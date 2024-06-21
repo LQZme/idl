@@ -5441,6 +5441,125 @@
 				]
 			}
 		},
+		"/v1/check_list": {
+			"get": {
+				"operationId": "MiniProgramService_QueryCheckList",
+				"parameters": [
+					{
+						"description": "搜索条件 姓名，手机号或就诊号",
+						"in": "query",
+						"name": "search",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "检查id",
+						"in": "query",
+						"name": "checkId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "患者id",
+						"in": "query",
+						"name": "patientId",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
+						"format": "int64",
+						"in": "query",
+						"name": "checkStatus",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "clinicCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "检查类型编码  调用机构管理相关配置获取对应编码",
+						"in": "query",
+						"name": "inspectProjectCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "检查类型编码  【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】",
+						"in": "query",
+						"name": "inspectTypeCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "开始时间  2023-09-11 15:33",
+						"in": "query",
+						"name": "startTime",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "结束时间  2023-09-11 19:33",
+						"in": "query",
+						"name": "endTime",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "当前页  必填",
+						"format": "int32",
+						"in": "query",
+						"name": "current",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "每页显示条数  必填",
+						"format": "int32",
+						"in": "query",
+						"name": "size",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "排序字段 年龄：age 申请时间：applicationTime",
+						"in": "query",
+						"name": "orderBy",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "排序规则 默认降序 false",
+						"in": "query",
+						"name": "ascFlag",
+						"required": false,
+						"type": "boolean"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceCheckInfoListVoPageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取检查列表",
+				"tags": [
+					"MiniProgramService"
+				]
+			}
+		},
 		"/v1/check_patient_data_exist": {
 			"get": {
 				"operationId": "CheckPatientDataExistService_CheckPatientDataExist",
@@ -16134,12 +16253,20 @@
 		},
 		"/v1/report": {
 			"get": {
-				"operationId": "ReportService_List",
+				"operationId": "MiniProgramService_GetReportInfo",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "check_id",
+						"required": false,
+						"type": "string"
+					}
+				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/reportListResponse"
+							"$ref": "#/definitions/medicalGetListResponse"
 						}
 					},
 					"default": {
@@ -16149,9 +16276,9 @@
 						}
 					}
 				},
-				"summary": "报告列表",
+				"summary": "获取报告内容",
 				"tags": [
-					"ReportService"
+					"MiniProgramService"
 				]
 			}
 		},

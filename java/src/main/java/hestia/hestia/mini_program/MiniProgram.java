@@ -2657,33 +2657,42 @@ public final class MiniProgram {
     java.lang.String[] descriptorData = {
       "\n&hestia/mini_program/mini_program.proto" +
       "\022\023hestia.mini_program\032!data/TMedicalReco" +
-      "rdUserInfo.proto\032\034google/api/annotations" +
-      ".proto\"4\n\013LoginParams\022\021\n\tauth_code\030\001 \001(\t" +
-      "\022\022\n\nphone_code\030\002 \001(\t\"=\n\rLoginResponse\022\r\n" +
-      "\005token\030\001 \001(\t\022\016\n\006expire\030\002 \001(\003\022\r\n\005phone\030\003 " +
-      "\001(\t\"h\n\016UserInfoParams\022\020\n\010raw_data\030\001 \001(\t\022" +
-      "\021\n\tsignature\030\002 \001(\t\022\026\n\016encrypted_data\030\003 \001" +
-      "(\t\022\n\n\002iv\030\004 \001(\t\022\r\n\005phone\030\005 \001(\t2\206\004\n\022MiniPr" +
-      "ogramService\022c\n\005Login\022 .hestia.mini_prog" +
-      "ram.LoginParams\032\".hestia.mini_program.Lo" +
-      "ginResponse\"\024\202\323\344\223\002\016\"\t/v1/login:\001*\022j\n\010Use" +
-      "rInfo\022#.hestia.mini_program.UserInfoPara" +
-      "ms\032$.data.medical.TMedicalRecordUserInfo" +
-      "\"\023\202\323\344\223\002\r\"\010/v1/user:\001*\022\217\001\n\nAddVisitor\0221.d" +
-      "ata.medical.CreateTMedicalRecordUserInfo" +
-      "Request\0322.data.medical.CreateTMedicalRec" +
-      "ordUserInfoResponse\"\032\202\323\344\223\002\024\"\017/v1/add_vis" +
-      "itor:\001*\022\214\001\n\016QueryMyVisitor\0220.data.medica" +
-      "l.QueryTMedicalRecordUserInfoRequest\032/.d" +
-      "ata.medical.ListMedicalRecordUserInfoRes" +
-      "ponse\"\027\202\323\344\223\002\021\022\017/v1/add_visitorB7Z5gitlab" +
-      ".yzygs.com/physician/idl/go/hestia/mini_" +
-      "programb\006proto3"
+      "rdUserInfo.proto\032!data/TInfraredMedicalR" +
+      "eport.proto\032\022device/check.proto\032\034google/" +
+      "api/annotations.proto\"4\n\013LoginParams\022\021\n\t" +
+      "auth_code\030\001 \001(\t\022\022\n\nphone_code\030\002 \001(\t\"=\n\rL" +
+      "oginResponse\022\r\n\005token\030\001 \001(\t\022\016\n\006expire\030\002 " +
+      "\001(\003\022\r\n\005phone\030\003 \001(\t\"h\n\016UserInfoParams\022\020\n\010" +
+      "raw_data\030\001 \001(\t\022\021\n\tsignature\030\002 \001(\t\022\026\n\016enc" +
+      "rypted_data\030\003 \001(\t\022\n\n\002iv\030\004 \001(\t\022\r\n\005phone\030\005" +
+      " \001(\t2\333\005\n\022MiniProgramService\022c\n\005Login\022 .h" +
+      "estia.mini_program.LoginParams\032\".hestia." +
+      "mini_program.LoginResponse\"\024\202\323\344\223\002\016\"\t/v1/" +
+      "login:\001*\022j\n\010UserInfo\022#.hestia.mini_progr" +
+      "am.UserInfoParams\032$.data.medical.TMedica" +
+      "lRecordUserInfo\"\023\202\323\344\223\002\r\"\010/v1/user:\001*\022\217\001\n" +
+      "\nAddVisitor\0221.data.medical.CreateTMedica" +
+      "lRecordUserInfoRequest\0322.data.medical.Cr" +
+      "eateTMedicalRecordUserInfoResponse\"\032\202\323\344\223" +
+      "\002\024\"\017/v1/add_visitor:\001*\022\214\001\n\016QueryMyVisito" +
+      "r\0220.data.medical.QueryTMedicalRecordUser" +
+      "InfoRequest\032/.data.medical.ListMedicalRe" +
+      "cordUserInfoResponse\"\027\202\323\344\223\002\021\022\017/v1/add_vi" +
+      "sitor\022q\n\016QueryCheckList\022\".device.ClinicC" +
+      "heckQueryDtoRequest\032#.device.CheckInfoLi" +
+      "stVoPageResponse\"\026\202\323\344\223\002\020\022\016/v1/check_list" +
+      "\022`\n\rGetReportInfo\022\034.data.medical.GetList" +
+      "Request\032\035.data.medical.GetListResponse\"\022" +
+      "\202\323\344\223\002\014\022\n/v1/reportB7Z5gitlab.yzygs.com/p" +
+      "hysician/idl/go/hestia/mini_programb\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           data.medical.MedicalRecordUserInfo.getDescriptor(),
+          data.medical.InfraredMedicalReportClass.getDescriptor(),
+          device.Check.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
         });
     internal_static_hestia_mini_program_LoginParams_descriptor =
@@ -2710,6 +2719,8 @@ public final class MiniProgram {
     com.google.protobuf.Descriptors.FileDescriptor
         .internalUpdateFileDescriptor(descriptor, registry);
     data.medical.MedicalRecordUserInfo.getDescriptor();
+    data.medical.InfraredMedicalReportClass.getDescriptor();
+    device.Check.getDescriptor();
     com.google.api.AnnotationsProto.getDescriptor();
   }
 
