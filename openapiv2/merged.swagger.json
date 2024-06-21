@@ -5646,37 +5646,6 @@
 			}
 		},
 		"/v1/consultation_room": {
-			"delete": {
-				"operationId": "ConsultationRoomService_Delete",
-				"parameters": [
-					{
-						"format": "int64",
-						"in": "query",
-						"name": "id",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "删除诊室",
-				"tags": [
-					"ConsultationRoomService"
-				]
-			},
 			"get": {
 				"operationId": "ConsultationRoomService_List",
 				"parameters": [
@@ -5744,7 +5713,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/consultation_roomCreateConsultationRoomRequest"
+							"$ref": "#/definitions/consultation_roomConsultationRoom"
 						}
 					}
 				],
@@ -5752,8 +5721,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"properties": {},
-							"type": "object"
+							"$ref": "#/definitions/consultation_roomConsultationRoom"
 						}
 					},
 					"default": {
@@ -5776,7 +5744,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/consultation_roomUpdateConsultationRoomRequest"
+							"$ref": "#/definitions/consultation_roomConsultationRoom"
 						}
 					}
 				],
@@ -5784,8 +5752,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"properties": {},
-							"type": "object"
+							"$ref": "#/definitions/consultation_roomConsultationRoom"
 						}
 					},
 					"default": {
@@ -22872,20 +22839,6 @@
 			"title": "诊室表",
 			"type": "object"
 		},
-		"consultation_roomCreateConsultationRoomRequest": {
-			"properties": {
-				"room_name": {
-					"title": "诊室名称",
-					"type": "string"
-				},
-				"room_status": {
-					"format": "int64",
-					"title": "诊室状态 （1:启用；2:停用）",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"consultation_roomListRoomResponse": {
 			"properties": {
 				"items": {
@@ -22898,20 +22851,6 @@
 				},
 				"total": {
 					"format": "int64",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"consultation_roomUpdateConsultationRoomRequest": {
-			"properties": {
-				"room_name": {
-					"title": "诊室名称",
-					"type": "string"
-				},
-				"room_status": {
-					"format": "int64",
-					"title": "诊室状态 （1:启用；2:停用）",
 					"type": "string"
 				}
 			},

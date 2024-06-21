@@ -77,29 +77,29 @@ public final class ConsultationRoomServiceGrpc {
     return getChangeStatusMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.consultation_room.ConsultationRoomOuterClass.CreateConsultationRoomRequest,
-      com.google.protobuf.Empty> getCreateMethod;
+  private static volatile io.grpc.MethodDescriptor<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom,
+      apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom> getCreateMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "Create",
-      requestType = apollo.consultation_room.ConsultationRoomOuterClass.CreateConsultationRoomRequest.class,
-      responseType = com.google.protobuf.Empty.class,
+      requestType = apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.class,
+      responseType = apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.consultation_room.ConsultationRoomOuterClass.CreateConsultationRoomRequest,
-      com.google.protobuf.Empty> getCreateMethod() {
-    io.grpc.MethodDescriptor<apollo.consultation_room.ConsultationRoomOuterClass.CreateConsultationRoomRequest, com.google.protobuf.Empty> getCreateMethod;
+  public static io.grpc.MethodDescriptor<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom,
+      apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom> getCreateMethod() {
+    io.grpc.MethodDescriptor<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom> getCreateMethod;
     if ((getCreateMethod = ConsultationRoomServiceGrpc.getCreateMethod) == null) {
       synchronized (ConsultationRoomServiceGrpc.class) {
         if ((getCreateMethod = ConsultationRoomServiceGrpc.getCreateMethod) == null) {
           ConsultationRoomServiceGrpc.getCreateMethod = getCreateMethod =
-              io.grpc.MethodDescriptor.<apollo.consultation_room.ConsultationRoomOuterClass.CreateConsultationRoomRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Create"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.consultation_room.ConsultationRoomOuterClass.CreateConsultationRoomRequest.getDefaultInstance()))
+                  apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
+                  apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.getDefaultInstance()))
               .setSchemaDescriptor(new ConsultationRoomServiceMethodDescriptorSupplier("Create"))
               .build();
         }
@@ -108,66 +108,35 @@ public final class ConsultationRoomServiceGrpc {
     return getCreateMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.consultation_room.ConsultationRoomOuterClass.UpdateConsultationRoomRequest,
-      com.google.protobuf.Empty> getUpdateMethod;
+  private static volatile io.grpc.MethodDescriptor<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom,
+      apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom> getUpdateMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "Update",
-      requestType = apollo.consultation_room.ConsultationRoomOuterClass.UpdateConsultationRoomRequest.class,
-      responseType = com.google.protobuf.Empty.class,
+      requestType = apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.class,
+      responseType = apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.consultation_room.ConsultationRoomOuterClass.UpdateConsultationRoomRequest,
-      com.google.protobuf.Empty> getUpdateMethod() {
-    io.grpc.MethodDescriptor<apollo.consultation_room.ConsultationRoomOuterClass.UpdateConsultationRoomRequest, com.google.protobuf.Empty> getUpdateMethod;
+  public static io.grpc.MethodDescriptor<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom,
+      apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom> getUpdateMethod() {
+    io.grpc.MethodDescriptor<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom> getUpdateMethod;
     if ((getUpdateMethod = ConsultationRoomServiceGrpc.getUpdateMethod) == null) {
       synchronized (ConsultationRoomServiceGrpc.class) {
         if ((getUpdateMethod = ConsultationRoomServiceGrpc.getUpdateMethod) == null) {
           ConsultationRoomServiceGrpc.getUpdateMethod = getUpdateMethod =
-              io.grpc.MethodDescriptor.<apollo.consultation_room.ConsultationRoomOuterClass.UpdateConsultationRoomRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom, apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Update"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.consultation_room.ConsultationRoomOuterClass.UpdateConsultationRoomRequest.getDefaultInstance()))
+                  apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
+                  apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom.getDefaultInstance()))
               .setSchemaDescriptor(new ConsultationRoomServiceMethodDescriptorSupplier("Update"))
               .build();
         }
       }
     }
     return getUpdateMethod;
-  }
-
-  private static volatile io.grpc.MethodDescriptor<apollo.consultation_room.ConsultationRoomOuterClass.DeleteConsultationRoomRequest,
-      com.google.protobuf.Empty> getDeleteMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "Delete",
-      requestType = apollo.consultation_room.ConsultationRoomOuterClass.DeleteConsultationRoomRequest.class,
-      responseType = com.google.protobuf.Empty.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.consultation_room.ConsultationRoomOuterClass.DeleteConsultationRoomRequest,
-      com.google.protobuf.Empty> getDeleteMethod() {
-    io.grpc.MethodDescriptor<apollo.consultation_room.ConsultationRoomOuterClass.DeleteConsultationRoomRequest, com.google.protobuf.Empty> getDeleteMethod;
-    if ((getDeleteMethod = ConsultationRoomServiceGrpc.getDeleteMethod) == null) {
-      synchronized (ConsultationRoomServiceGrpc.class) {
-        if ((getDeleteMethod = ConsultationRoomServiceGrpc.getDeleteMethod) == null) {
-          ConsultationRoomServiceGrpc.getDeleteMethod = getDeleteMethod =
-              io.grpc.MethodDescriptor.<apollo.consultation_room.ConsultationRoomOuterClass.DeleteConsultationRoomRequest, com.google.protobuf.Empty>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Delete"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.consultation_room.ConsultationRoomOuterClass.DeleteConsultationRoomRequest.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
-              .setSchemaDescriptor(new ConsultationRoomServiceMethodDescriptorSupplier("Delete"))
-              .build();
-        }
-      }
-    }
-    return getDeleteMethod;
   }
 
   /**
@@ -243,8 +212,8 @@ public final class ConsultationRoomServiceGrpc {
      * 创建诊室
      * </pre>
      */
-    public void create(apollo.consultation_room.ConsultationRoomOuterClass.CreateConsultationRoomRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+    public void create(apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom request,
+        io.grpc.stub.StreamObserver<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateMethod(), responseObserver);
     }
 
@@ -253,19 +222,9 @@ public final class ConsultationRoomServiceGrpc {
      * 更新诊室
      * </pre>
      */
-    public void update(apollo.consultation_room.ConsultationRoomOuterClass.UpdateConsultationRoomRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+    public void update(apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom request,
+        io.grpc.stub.StreamObserver<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateMethod(), responseObserver);
-    }
-
-    /**
-     * <pre>
-     * 删除诊室
-     * </pre>
-     */
-    public void delete(apollo.consultation_room.ConsultationRoomOuterClass.DeleteConsultationRoomRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDeleteMethod(), responseObserver);
     }
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
@@ -288,23 +247,16 @@ public final class ConsultationRoomServiceGrpc {
             getCreateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.consultation_room.ConsultationRoomOuterClass.CreateConsultationRoomRequest,
-                com.google.protobuf.Empty>(
+                apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom,
+                apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom>(
                   this, METHODID_CREATE)))
           .addMethod(
             getUpdateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.consultation_room.ConsultationRoomOuterClass.UpdateConsultationRoomRequest,
-                com.google.protobuf.Empty>(
+                apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom,
+                apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom>(
                   this, METHODID_UPDATE)))
-          .addMethod(
-            getDeleteMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                apollo.consultation_room.ConsultationRoomOuterClass.DeleteConsultationRoomRequest,
-                com.google.protobuf.Empty>(
-                  this, METHODID_DELETE)))
           .build();
     }
   }
@@ -350,8 +302,8 @@ public final class ConsultationRoomServiceGrpc {
      * 创建诊室
      * </pre>
      */
-    public void create(apollo.consultation_room.ConsultationRoomOuterClass.CreateConsultationRoomRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+    public void create(apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom request,
+        io.grpc.stub.StreamObserver<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateMethod(), getCallOptions()), request, responseObserver);
     }
@@ -361,21 +313,10 @@ public final class ConsultationRoomServiceGrpc {
      * 更新诊室
      * </pre>
      */
-    public void update(apollo.consultation_room.ConsultationRoomOuterClass.UpdateConsultationRoomRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+    public void update(apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom request,
+        io.grpc.stub.StreamObserver<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getUpdateMethod(), getCallOptions()), request, responseObserver);
-    }
-
-    /**
-     * <pre>
-     * 删除诊室
-     * </pre>
-     */
-    public void delete(apollo.consultation_room.ConsultationRoomOuterClass.DeleteConsultationRoomRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getDeleteMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -418,7 +359,7 @@ public final class ConsultationRoomServiceGrpc {
      * 创建诊室
      * </pre>
      */
-    public com.google.protobuf.Empty create(apollo.consultation_room.ConsultationRoomOuterClass.CreateConsultationRoomRequest request) {
+    public apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom create(apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateMethod(), getCallOptions(), request);
     }
@@ -428,19 +369,9 @@ public final class ConsultationRoomServiceGrpc {
      * 更新诊室
      * </pre>
      */
-    public com.google.protobuf.Empty update(apollo.consultation_room.ConsultationRoomOuterClass.UpdateConsultationRoomRequest request) {
+    public apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom update(apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getUpdateMethod(), getCallOptions(), request);
-    }
-
-    /**
-     * <pre>
-     * 删除诊室
-     * </pre>
-     */
-    public com.google.protobuf.Empty delete(apollo.consultation_room.ConsultationRoomOuterClass.DeleteConsultationRoomRequest request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getDeleteMethod(), getCallOptions(), request);
     }
   }
 
@@ -485,8 +416,8 @@ public final class ConsultationRoomServiceGrpc {
      * 创建诊室
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> create(
-        apollo.consultation_room.ConsultationRoomOuterClass.CreateConsultationRoomRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom> create(
+        apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateMethod(), getCallOptions()), request);
     }
@@ -496,21 +427,10 @@ public final class ConsultationRoomServiceGrpc {
      * 更新诊室
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> update(
-        apollo.consultation_room.ConsultationRoomOuterClass.UpdateConsultationRoomRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom> update(
+        apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getUpdateMethod(), getCallOptions()), request);
-    }
-
-    /**
-     * <pre>
-     * 删除诊室
-     * </pre>
-     */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> delete(
-        apollo.consultation_room.ConsultationRoomOuterClass.DeleteConsultationRoomRequest request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getDeleteMethod(), getCallOptions()), request);
     }
   }
 
@@ -518,7 +438,6 @@ public final class ConsultationRoomServiceGrpc {
   private static final int METHODID_CHANGE_STATUS = 1;
   private static final int METHODID_CREATE = 2;
   private static final int METHODID_UPDATE = 3;
-  private static final int METHODID_DELETE = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -546,16 +465,12 @@ public final class ConsultationRoomServiceGrpc {
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_CREATE:
-          serviceImpl.create((apollo.consultation_room.ConsultationRoomOuterClass.CreateConsultationRoomRequest) request,
-              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          serviceImpl.create((apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom) request,
+              (io.grpc.stub.StreamObserver<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom>) responseObserver);
           break;
         case METHODID_UPDATE:
-          serviceImpl.update((apollo.consultation_room.ConsultationRoomOuterClass.UpdateConsultationRoomRequest) request,
-              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
-          break;
-        case METHODID_DELETE:
-          serviceImpl.delete((apollo.consultation_room.ConsultationRoomOuterClass.DeleteConsultationRoomRequest) request,
-              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          serviceImpl.update((apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom) request,
+              (io.grpc.stub.StreamObserver<apollo.consultation_room.ConsultationRoomOuterClass.ConsultationRoom>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -622,7 +537,6 @@ public final class ConsultationRoomServiceGrpc {
               .addMethod(getChangeStatusMethod())
               .addMethod(getCreateMethod())
               .addMethod(getUpdateMethod())
-              .addMethod(getDeleteMethod())
               .build();
         }
       }
