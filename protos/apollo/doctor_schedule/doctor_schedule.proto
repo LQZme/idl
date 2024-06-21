@@ -110,8 +110,9 @@ message DoctorSchedulePlanDetail {
   string class_code = 9; // 班次编码
   string class_name = 10; // 班次名称
   string week = 11; // 星期
-  string detail = 16; // 详情
-  string stop_diagnosis_detail = 18; // 停诊详情
+  string detail = 16; // 全部详情
+  string stop_diagnosis_detail = 18; // 停诊计划详情
+  string diagnosis_detail = 19; // 出诊计划详情
   string create_time = 12; // 创建时间
   string creator = 13; // 创建人
   string update_time = 14; // 更新时间
@@ -189,6 +190,7 @@ message AppointmentRequest {
   string mechanism_code = 2; // 机构编码
   string department_name = 3; // 科室名称
   string doctor_name = 4; // 医生姓名
+  string department_code = 5; // 科室编码
 }
 
 message AppointmentResponse {
