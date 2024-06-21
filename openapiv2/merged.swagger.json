@@ -22874,6 +22874,14 @@
 		},
 		"consultation_roomCreateConsultationRoomRequest": {
 			"properties": {
+				"creator": {
+					"title": "操作人",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
 				"room_name": {
 					"title": "诊室名称",
 					"type": "string"
@@ -22912,6 +22920,10 @@
 				"room_status": {
 					"format": "int64",
 					"title": "诊室状态 （1:启用；2:停用）",
+					"type": "string"
+				},
+				"updater": {
+					"title": "修改人",
 					"type": "string"
 				}
 			},
@@ -26991,6 +27003,16 @@
 					"title": "处方名称",
 					"type": "string"
 				},
+				"patient_age": {
+					"format": "int32",
+					"title": "患者年龄",
+					"type": "integer"
+				},
+				"patient_gender": {
+					"format": "int32",
+					"title": "患者性别",
+					"type": "integer"
+				},
 				"patient_name": {
 					"title": "患者姓名",
 					"type": "string"
@@ -27070,10 +27092,6 @@
 		},
 		"gaeaPrescriptionDrugListResponse": {
 			"properties": {
-				"age": {
-					"format": "int32",
-					"type": "integer"
-				},
 				"drugs": {
 					"items": {
 						"$ref": "#/definitions/gaeaPrescriptionDrugDetail",
@@ -27081,17 +27099,21 @@
 					},
 					"type": "array"
 				},
-				"gender": {
+				"patient_age": {
 					"format": "int32",
 					"type": "integer"
 				},
-				"name": {
+				"patient_gender": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"patient_name": {
+					"type": "string"
+				},
+				"patient_phone": {
 					"type": "string"
 				},
 				"payment_time": {
-					"type": "string"
-				},
-				"phone": {
 					"type": "string"
 				},
 				"prescription_doctor": {

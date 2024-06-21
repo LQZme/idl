@@ -278,6 +278,14 @@
           "type": "string",
           "format": "int64",
           "title": "诊室状态 （1:启用；2:停用）"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "creator": {
+          "type": "string",
+          "title": "操作人"
         }
       }
     },
@@ -309,6 +317,10 @@
           "type": "string",
           "format": "int64",
           "title": "诊室状态 （1:启用；2:停用）"
+        },
+        "updater": {
+          "type": "string",
+          "title": "修改人"
         }
       }
     },

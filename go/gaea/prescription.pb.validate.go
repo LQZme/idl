@@ -658,6 +658,10 @@ func (m *PrescriptionCreateUpdateRequest) validate(all bool) error {
 
 	// no validation rules for PatientPhone
 
+	// no validation rules for PatientGender
+
+	// no validation rules for PatientAge
+
 	// no validation rules for PrescriptionState
 
 	// no validation rules for IsAgent
@@ -1692,13 +1696,13 @@ func (m *PrescriptionDrugListResponse) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Name
+	// no validation rules for PatientName
 
-	// no validation rules for Gender
+	// no validation rules for PatientGender
 
-	// no validation rules for Age
+	// no validation rules for PatientAge
 
-	// no validation rules for Phone
+	// no validation rules for PatientPhone
 
 	// no validation rules for PrescriptionDoctor
 

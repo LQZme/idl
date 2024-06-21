@@ -177,6 +177,10 @@ func (m *CreateConsultationRoomRequest) validate(all bool) error {
 
 	// no validation rules for RoomStatus
 
+	// no validation rules for MechanismCode
+
+	// no validation rules for Creator
+
 	if len(errors) > 0 {
 		return CreateConsultationRoomRequestMultiError(errors)
 	}
@@ -283,6 +287,8 @@ func (m *UpdateConsultationRoomRequest) validate(all bool) error {
 	// no validation rules for RoomName
 
 	// no validation rules for RoomStatus
+
+	// no validation rules for Updater
 
 	if len(errors) > 0 {
 		return UpdateConsultationRoomRequestMultiError(errors)
