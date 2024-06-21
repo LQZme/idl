@@ -50,6 +50,16 @@
     }
   },
   "definitions": {
+    "medicalCreateTMedicalRecordUserInfoResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32",
+          "title": "创建结果"
+        }
+      }
+    },
     "patientListResponse": {
       "type": "object",
       "properties": {

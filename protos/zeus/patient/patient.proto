@@ -8,7 +8,7 @@ option java_outer_classname = "PatientOuterClass";
 
 import "data/TMedicalRecordOutpatientChinesePrescription.proto";
 import "data/TMedicalRecordInspect.proto";
-import "apollo/patient/patient.proto";
+import "data/TMedicalRecordUserInfo.proto";
 import "google/api/annotations.proto";
 
 service PatientService {
@@ -32,13 +32,15 @@ service PatientService {
     };
   };
 
-  // 新建/更新 健康档案
-  rpc CreatePatientInfo(apollo.patient.Patient) returns(apollo.patient.Patient) {
+  //新建患者档案
+  rpc CreatePatientArchives(data.medical.CreateTMedicalRecordUserInfoRequest) returns (data.medical.CreateTMedicalRecordUserInfoResponse) {
     option (google.api.http) = {
-      post: "/v1/patient/create_or_update/patient_info"
+      post: "/v1/patient/archives/creat"
+      body: "*"
     };
-  }
+  };
 }
+
 
 message PatientListRequest {
   string patient_id = 1;//患者id

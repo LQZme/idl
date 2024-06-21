@@ -1,0 +1,378 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/diagnosis_classes/diagnosis_classes.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "DiagnosisClassesService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/diagnosis_classes/classes_status/change": {
+      "put": {
+        "summary": "班次 启用、停用",
+        "operationId": "DiagnosisClassesService_ChangeClassesStatus",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/diagnosis_classesChangeClassesStatusRequest"
+            }
+          }
+        ],
+        "tags": [
+          "DiagnosisClassesService"
+        ]
+      }
+    },
+    "/v1/diagnosis_classes/create": {
+      "post": {
+        "summary": "创建 班次",
+        "operationId": "DiagnosisClassesService_Create",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/diagnosis_classesDiagnosisClasses"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/diagnosis_classesDiagnosisClasses"
+            }
+          }
+        ],
+        "tags": [
+          "DiagnosisClassesService"
+        ]
+      }
+    },
+    "/v1/diagnosis_classes/list": {
+      "get": {
+        "summary": "获取班次列表",
+        "operationId": "DiagnosisClassesService_List",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/diagnosis_classesListClassesResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "room_name",
+            "description": "诊室名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "room_status",
+            "description": "诊室状态 （1:启用；2:停用）",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "page_size",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "DiagnosisClassesService"
+        ]
+      }
+    },
+    "/v1/diagnosis_classes/reference_status/bath_change": {
+      "put": {
+        "summary": "班次 引用状态批量修改",
+        "operationId": "DiagnosisClassesService_BathChangeReferenceStatus",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/diagnosis_classesbatchChangeReferenceStatusRequest"
+            }
+          }
+        ],
+        "tags": [
+          "DiagnosisClassesService"
+        ]
+      }
+    },
+    "/v1/diagnosis_classes/update": {
+      "put": {
+        "summary": "更新 班次",
+        "operationId": "DiagnosisClassesService_Update",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/diagnosis_classesDiagnosisClasses"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/diagnosis_classesDiagnosisClasses"
+            }
+          }
+        ],
+        "tags": [
+          "DiagnosisClassesService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "diagnosis_classesChangeClassesStatusRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键"
+        },
+        "room_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "班次状态 （1:启用；2:停用）"
+        },
+        "updater": {
+          "type": "string",
+          "title": "更新人"
+        }
+      }
+    },
+    "diagnosis_classesDiagnosisClasses": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键"
+        },
+        "classes_code": {
+          "type": "string",
+          "title": "班次code"
+        },
+        "classes_name": {
+          "type": "string",
+          "title": "班次名称"
+        },
+        "work_begin_time": {
+          "type": "string",
+          "title": "工作开始时间"
+        },
+        "work_end_time": {
+          "type": "string",
+          "title": "工作截止时间"
+        },
+        "rest_begin_time": {
+          "type": "string",
+          "title": "休息开始时间"
+        },
+        "rest_end_time": {
+          "type": "string",
+          "title": "休息截止时间"
+        },
+        "diagnosis_cost": {
+          "type": "string",
+          "format": "int64",
+          "title": "单时间段诊断时间"
+        },
+        "diagnosis_nums": {
+          "type": "string",
+          "format": "int64",
+          "title": "单时间段诊断人数"
+        },
+        "classes_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "班次状态 （1:启用；2:停用）"
+        },
+        "reference_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "引用状态 （1:引用；2:未引用）"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "creator": {
+          "type": "string",
+          "title": "操作人"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "updater": {
+          "type": "string",
+          "title": "修改人"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      },
+      "title": "诊断班次表"
+    },
+    "diagnosis_classesListClassesResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "string",
+          "format": "int64"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/diagnosis_classesDiagnosisClasses"
+          },
+          "title": "班次列表"
+        }
+      }
+    },
+    "diagnosis_classesbatchChangeReferenceStatusRequest": {
+      "type": "object",
+      "properties": {
+        "ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "int64"
+          },
+          "title": "主键"
+        },
+        "reference_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "班次状态 （1:启用；2:停用）"
+        },
+        "updater": {
+          "type": "string",
+          "title": "更新人"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

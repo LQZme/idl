@@ -11912,51 +11912,56 @@ public final class PatientOuterClass {
   static {
     java.lang.String[] descriptorData = {
       "\n\034apollo/patient/patient.proto\022\016apollo.p" +
-      "atient\032\033google/protobuf/empty.proto\032\034goo" +
-      "gle/api/annotations.proto\"\265\005\n\007Patient\022\n\n" +
-      "\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\016" +
-      "\n\006gender\030\004 \001(\003\022\017\n\007id_card\030\005 \001(\t\022\021\n\tcard_" +
-      "type\030\031 \001(\t\022\016\n\006nation\030\032 \001(\t\022\024\n\014marry_stat" +
-      "us\030\033 \001(\t\022\017\n\007contact\030\034 \001(\t\022\024\n\014relationshi" +
-      "p\030\036 \001(\t\022\025\n\rcontact_phone\030  \001(\t\022\021\n\teducat" +
-      "ion\030\035 \001(\t\022\022\n\noccupation\030\006 \001(\t\022\021\n\twork_un" +
-      "it\030\" \001(\t\022\023\n\013birth_place\030# \001(\t\022\020\n\010hometow" +
-      "n\030$ \001(\t\022\027\n\017current_address\030% \001(\t\022\033\n\023curr" +
-      "ent_address_add\030& \001(\t\022\030\n\020hometown_addres" +
-      "s\030\' \001(\t\022\034\n\024hometown_address_add\030( \001(\t\022\024\n" +
-      "\014address_type\030) \001(\t\022\023\n\013nationality\030* \001(\t" +
-      "\022\r\n\005email\030+ \001(\t\022\020\n\010province\030\013 \001(\t\022\014\n\004cit" +
-      "y\030\014 \001(\t\022\016\n\006county\030\r \001(\t\022\023\n\013province_id\030\016" +
-      " \001(\003\022\017\n\007city_id\030\017 \001(\003\022\021\n\tcounty_id\030\020 \001(\003" +
-      "\022\017\n\007address\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\022\023\n\013c" +
-      "reate_time\030\n \001(\t\022\025\n\routpatient_id\030\026 \001(\t\022" +
-      "\024\n\014inpatient_id\030\027 \001(\t\022\022\n\npatient_id\030\030 \001(" +
-      "\t\"\035\n\013ListRequest\022\016\n\006filter\030\001 \001(\t\"A\n\014List" +
-      "Response\0221\n\010patients\030\001 \003(\0132\037.apollo.pati" +
-      "ent.PatientResponse\" \n\nGetRequest\022\022\n\npat" +
-      "ient_id\030\001 \001(\t\"\351\002\n\017PatientResponse\022\014\n\004nam" +
-      "e\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\017" +
-      "\n\007id_card\030\005 \001(\t\022\022\n\noccupation\030\006 \001(\t\022\020\n\010p" +
-      "rovince\030\013 \001(\t\022\014\n\004city\030\014 \001(\t\022\016\n\006county\030\r " +
-      "\001(\t\022\023\n\013province_id\030\016 \001(\003\022\017\n\007city_id\030\017 \001(" +
-      "\003\022\021\n\tcounty_id\030\020 \001(\003\022\017\n\007address\030\010 \001(\t\022\020\n" +
-      "\010birthday\030\t \001(\t\022\023\n\013create_time\030\n \001(\t\022\025\n\r" +
-      "outpatient_id\030\026 \001(\t\022\024\n\014inpatient_id\030\027 \001(" +
-      "\t\022\022\n\npatient_id\030\030 \001(\t\022\013\n\003age\030\007 \001(\003\022\025\n\rou" +
-      "tpatient_no\030\031 \001(\t2\352\001\n\016PatientService\022B\n\014" +
-      "CreateUpdate\022\027.apollo.patient.Patient\032\027." +
-      "apollo.patient.Patient\"\000\022V\n\004List\022\033.apoll" +
-      "o.patient.ListRequest\032\034.apollo.patient.L" +
-      "istResponse\"\023\202\323\344\223\002\r\022\013/v1/patient\022<\n\003Get\022" +
-      "\032.apollo.patient.GetRequest\032\027.apollo.pat" +
-      "ient.Patient\"\000BU\n\016apollo.patientB\021Patien" +
-      "tOuterClassZ0gitlab.yzygs.com/physician/" +
-      "idl/go/apollo/patientb\006proto3"
+      "atient\032\033google/protobuf/empty.proto\032!dat" +
+      "a/TMedicalRecordUserInfo.proto\032\034google/a" +
+      "pi/annotations.proto\"\265\005\n\007Patient\022\n\n\002id\030\001" +
+      " \001(\003\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\016\n\006gen" +
+      "der\030\004 \001(\003\022\017\n\007id_card\030\005 \001(\t\022\021\n\tcard_type\030" +
+      "\031 \001(\t\022\016\n\006nation\030\032 \001(\t\022\024\n\014marry_status\030\033 " +
+      "\001(\t\022\017\n\007contact\030\034 \001(\t\022\024\n\014relationship\030\036 \001" +
+      "(\t\022\025\n\rcontact_phone\030  \001(\t\022\021\n\teducation\030\035" +
+      " \001(\t\022\022\n\noccupation\030\006 \001(\t\022\021\n\twork_unit\030\" " +
+      "\001(\t\022\023\n\013birth_place\030# \001(\t\022\020\n\010hometown\030$ \001" +
+      "(\t\022\027\n\017current_address\030% \001(\t\022\033\n\023current_a" +
+      "ddress_add\030& \001(\t\022\030\n\020hometown_address\030\' \001" +
+      "(\t\022\034\n\024hometown_address_add\030( \001(\t\022\024\n\014addr" +
+      "ess_type\030) \001(\t\022\023\n\013nationality\030* \001(\t\022\r\n\005e" +
+      "mail\030+ \001(\t\022\020\n\010province\030\013 \001(\t\022\014\n\004city\030\014 \001" +
+      "(\t\022\016\n\006county\030\r \001(\t\022\023\n\013province_id\030\016 \001(\003\022" +
+      "\017\n\007city_id\030\017 \001(\003\022\021\n\tcounty_id\030\020 \001(\003\022\017\n\007a" +
+      "ddress\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\022\023\n\013create" +
+      "_time\030\n \001(\t\022\025\n\routpatient_id\030\026 \001(\t\022\024\n\014in" +
+      "patient_id\030\027 \001(\t\022\022\n\npatient_id\030\030 \001(\t\"\035\n\013" +
+      "ListRequest\022\016\n\006filter\030\001 \001(\t\"A\n\014ListRespo" +
+      "nse\0221\n\010patients\030\001 \003(\0132\037.apollo.patient.P" +
+      "atientResponse\" \n\nGetRequest\022\022\n\npatient_" +
+      "id\030\001 \001(\t\"\351\002\n\017PatientResponse\022\014\n\004name\030\002 \001" +
+      "(\t\022\r\n\005phone\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\017\n\007id_" +
+      "card\030\005 \001(\t\022\022\n\noccupation\030\006 \001(\t\022\020\n\010provin" +
+      "ce\030\013 \001(\t\022\014\n\004city\030\014 \001(\t\022\016\n\006county\030\r \001(\t\022\023" +
+      "\n\013province_id\030\016 \001(\003\022\017\n\007city_id\030\017 \001(\003\022\021\n\t" +
+      "county_id\030\020 \001(\003\022\017\n\007address\030\010 \001(\t\022\020\n\010birt" +
+      "hday\030\t \001(\t\022\023\n\013create_time\030\n \001(\t\022\025\n\routpa" +
+      "tient_id\030\026 \001(\t\022\024\n\014inpatient_id\030\027 \001(\t\022\022\n\n" +
+      "patient_id\030\030 \001(\t\022\013\n\003age\030\007 \001(\003\022\025\n\routpati" +
+      "ent_no\030\031 \001(\t2\355\002\n\016PatientService\022B\n\014Creat" +
+      "eUpdate\022\027.apollo.patient.Patient\032\027.apoll" +
+      "o.patient.Patient\"\000\022V\n\004List\022\033.apollo.pat" +
+      "ient.ListRequest\032\034.apollo.patient.ListRe" +
+      "sponse\"\023\202\323\344\223\002\r\022\013/v1/patient\022<\n\003Get\022\032.apo" +
+      "llo.patient.GetRequest\032\027.apollo.patient." +
+      "Patient\"\000\022\200\001\n\025CreatePatientArchives\0221.da" +
+      "ta.medical.CreateTMedicalRecordUserInfoR" +
+      "equest\0322.data.medical.CreateTMedicalReco" +
+      "rdUserInfoResponse\"\000BU\n\016apollo.patientB\021" +
+      "PatientOuterClassZ0gitlab.yzygs.com/phys" +
+      "ician/idl/go/apollo/patientb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
+          data.medical.MedicalRecordUserInfo.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
         });
     internal_static_apollo_patient_Patient_descriptor =
@@ -11995,6 +12000,7 @@ public final class PatientOuterClass {
     com.google.protobuf.Descriptors.FileDescriptor
         .internalUpdateFileDescriptor(descriptor, registry);
     com.google.protobuf.EmptyProto.getDescriptor();
+    data.medical.MedicalRecordUserInfo.getDescriptor();
     com.google.api.AnnotationsProto.getDescriptor();
   }
 
