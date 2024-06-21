@@ -3392,6 +3392,10 @@
 									"title": "市(地区,州)",
 									"type": "string"
 								},
+								"cityId": {
+									"title": "市(地区,州) id",
+									"type": "string"
+								},
 								"companyName": {
 									"title": "患者所在公司名称",
 									"type": "string"
@@ -3412,12 +3416,56 @@
 									"title": "县(区)",
 									"type": "string"
 								},
+								"countyId": {
+									"title": "县(区) id",
+									"type": "string"
+								},
 								"currentAddress": {
 									"title": "现地址",
 									"type": "string"
 								},
 								"currentAddressAdd": {
 									"title": "现地址(补充)",
+									"type": "string"
+								},
+								"domicileCity": {
+									"title": "户籍市(地区,州)",
+									"type": "string"
+								},
+								"domicileCityId": {
+									"title": "市(地区,州) id",
+									"type": "string"
+								},
+								"domicileCounty": {
+									"title": "户籍县(区)",
+									"type": "string"
+								},
+								"domicileCountyId": {
+									"title": "县(区) id",
+									"type": "string"
+								},
+								"domicileHamlet": {
+									"title": "户籍村(街,路,弄等)",
+									"type": "string"
+								},
+								"domicileHouseNumber": {
+									"title": "户籍门牌号",
+									"type": "string"
+								},
+								"domicilePostalCode": {
+									"title": "户籍邮政编码",
+									"type": "string"
+								},
+								"domicileProvince": {
+									"title": "户籍省(自治区,直辖市)",
+									"type": "string"
+								},
+								"domicileProvinceId": {
+									"title": "省(自治区,直辖市) id",
+									"type": "string"
+								},
+								"domicileVillage": {
+									"title": "户籍乡(镇,街道办事处)",
 									"type": "string"
 								},
 								"education": {
@@ -3517,8 +3565,16 @@
 									"title": "省(自治区,直辖市)",
 									"type": "string"
 								},
+								"provinceId": {
+									"title": "省(自治区,直辖市) id",
+									"type": "string"
+								},
 								"relationship": {
 									"title": "关系编码GB/T4761",
+									"type": "string"
+								},
+								"relationshipPatientId": {
+									"title": "所属关系患者id",
 									"type": "string"
 								},
 								"sex": {
@@ -14209,6 +14265,37 @@
 					}
 				},
 				"summary": "分页时间维度查询患者基本信息数据列表",
+				"tags": [
+					"MedicalRecordUserInfoService"
+				]
+			}
+		},
+		"/v1/medical/record/user/relationship/{relationshipPatientId}": {
+			"get": {
+				"operationId": "MedicalRecordUserInfoService_GetTMedicalRecordUserInfoByPid",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "relationshipPatientId",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalListMedicalRecordUserInfoResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "通过主键id获取患者基本信息数据",
 				"tags": [
 					"MedicalRecordUserInfoService"
 				]
@@ -27732,6 +27819,10 @@
 					"title": "成功/失败原因",
 					"type": "string"
 				},
+				"orderId": {
+					"title": "缴费单id 支付成功有/失败没有",
+					"type": "string"
+				},
 				"result": {
 					"format": "int32",
 					"title": "返回结果 1 成功 2 失败",
@@ -29758,6 +29849,10 @@
 					"title": "市(地区,州)",
 					"type": "string"
 				},
+				"cityId": {
+					"title": "市(地区,州) id",
+					"type": "string"
+				},
 				"companyName": {
 					"title": "患者所在公司名称",
 					"type": "string"
@@ -29778,12 +29873,56 @@
 					"title": "县(区)",
 					"type": "string"
 				},
+				"countyId": {
+					"title": "县(区) id",
+					"type": "string"
+				},
 				"currentAddress": {
 					"title": "现地址",
 					"type": "string"
 				},
 				"currentAddressAdd": {
 					"title": "现地址(补充)",
+					"type": "string"
+				},
+				"domicileCity": {
+					"title": "户籍市(地区,州)",
+					"type": "string"
+				},
+				"domicileCityId": {
+					"title": "市(地区,州) id",
+					"type": "string"
+				},
+				"domicileCounty": {
+					"title": "户籍县(区)",
+					"type": "string"
+				},
+				"domicileCountyId": {
+					"title": "县(区) id",
+					"type": "string"
+				},
+				"domicileHamlet": {
+					"title": "户籍村(街,路,弄等)",
+					"type": "string"
+				},
+				"domicileHouseNumber": {
+					"title": "户籍门牌号",
+					"type": "string"
+				},
+				"domicilePostalCode": {
+					"title": "户籍邮政编码",
+					"type": "string"
+				},
+				"domicileProvince": {
+					"title": "户籍省(自治区,直辖市)",
+					"type": "string"
+				},
+				"domicileProvinceId": {
+					"title": "省(自治区,直辖市) id",
+					"type": "string"
+				},
+				"domicileVillage": {
+					"title": "户籍乡(镇,街道办事处)",
 					"type": "string"
 				},
 				"education": {
@@ -29882,8 +30021,16 @@
 					"title": "省(自治区,直辖市)",
 					"type": "string"
 				},
+				"provinceId": {
+					"title": "省(自治区,直辖市) id",
+					"type": "string"
+				},
 				"relationship": {
 					"title": "关系编码GB/T4761",
+					"type": "string"
+				},
+				"relationshipPatientId": {
+					"title": "所属关系患者id",
 					"type": "string"
 				},
 				"sex": {
@@ -34339,6 +34486,10 @@
 					"title": "市(地区,州)",
 					"type": "string"
 				},
+				"cityId": {
+					"title": "市(地区,州) id",
+					"type": "string"
+				},
 				"companyName": {
 					"title": "患者所在公司名称",
 					"type": "string"
@@ -34359,6 +34510,10 @@
 					"title": "县(区)",
 					"type": "string"
 				},
+				"countyId": {
+					"title": "县(区) id",
+					"type": "string"
+				},
 				"createTime": {
 					"title": "创建时间",
 					"type": "string"
@@ -34369,6 +34524,46 @@
 				},
 				"currentAddressAdd": {
 					"title": "现地址(补充)",
+					"type": "string"
+				},
+				"domicileCity": {
+					"title": "户籍市(地区,州)",
+					"type": "string"
+				},
+				"domicileCityId": {
+					"title": "市(地区,州) id",
+					"type": "string"
+				},
+				"domicileCounty": {
+					"title": "户籍县(区)",
+					"type": "string"
+				},
+				"domicileCountyId": {
+					"title": "县(区) id",
+					"type": "string"
+				},
+				"domicileHamlet": {
+					"title": "户籍村(街,路,弄等)",
+					"type": "string"
+				},
+				"domicileHouseNumber": {
+					"title": "户籍门牌号",
+					"type": "string"
+				},
+				"domicilePostalCode": {
+					"title": "户籍邮政编码",
+					"type": "string"
+				},
+				"domicileProvince": {
+					"title": "户籍省(自治区,直辖市)",
+					"type": "string"
+				},
+				"domicileProvinceId": {
+					"title": "省(自治区,直辖市) id",
+					"type": "string"
+				},
+				"domicileVillage": {
+					"title": "户籍乡(镇,街道办事处)",
 					"type": "string"
 				},
 				"education": {
@@ -34472,8 +34667,16 @@
 					"title": "省(自治区,直辖市)",
 					"type": "string"
 				},
+				"provinceId": {
+					"title": "省(自治区,直辖市) id",
+					"type": "string"
+				},
 				"relationship": {
 					"title": "关系编码GB/T4761",
+					"type": "string"
+				},
+				"relationshipPatientId": {
+					"title": "所属关系患者id",
 					"type": "string"
 				},
 				"sex": {
@@ -37683,6 +37886,10 @@
 					"title": "市(地区,州)",
 					"type": "string"
 				},
+				"cityId": {
+					"title": "市(地区,州) id",
+					"type": "string"
+				},
 				"companyName": {
 					"title": "患者所在公司名称",
 					"type": "string"
@@ -37703,12 +37910,56 @@
 					"title": "县(区)",
 					"type": "string"
 				},
+				"countyId": {
+					"title": "县(区) id",
+					"type": "string"
+				},
 				"currentAddress": {
 					"title": "现地址",
 					"type": "string"
 				},
 				"currentAddressAdd": {
 					"title": "现地址(补充)",
+					"type": "string"
+				},
+				"domicileCity": {
+					"title": "户籍市(地区,州)",
+					"type": "string"
+				},
+				"domicileCityId": {
+					"title": "市(地区,州) id",
+					"type": "string"
+				},
+				"domicileCounty": {
+					"title": "户籍县(区)",
+					"type": "string"
+				},
+				"domicileCountyId": {
+					"title": "县(区) id",
+					"type": "string"
+				},
+				"domicileHamlet": {
+					"title": "户籍村(街,路,弄等)",
+					"type": "string"
+				},
+				"domicileHouseNumber": {
+					"title": "户籍门牌号",
+					"type": "string"
+				},
+				"domicilePostalCode": {
+					"title": "户籍邮政编码",
+					"type": "string"
+				},
+				"domicileProvince": {
+					"title": "户籍省(自治区,直辖市)",
+					"type": "string"
+				},
+				"domicileProvinceId": {
+					"title": "省(自治区,直辖市) id",
+					"type": "string"
+				},
+				"domicileVillage": {
+					"title": "户籍乡(镇,街道办事处)",
 					"type": "string"
 				},
 				"education": {
@@ -37812,8 +38063,16 @@
 					"title": "省(自治区,直辖市)",
 					"type": "string"
 				},
+				"provinceId": {
+					"title": "省(自治区,直辖市) id",
+					"type": "string"
+				},
 				"relationship": {
 					"title": "关系编码GB/T4761",
+					"type": "string"
+				},
+				"relationshipPatientId": {
+					"title": "所属关系患者id",
 					"type": "string"
 				},
 				"sex": {
