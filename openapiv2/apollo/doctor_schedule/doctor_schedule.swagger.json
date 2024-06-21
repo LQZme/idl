@@ -172,6 +172,13 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "department_code",
+            "description": "科室编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
