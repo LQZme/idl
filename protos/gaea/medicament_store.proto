@@ -36,6 +36,8 @@ message MedicamentStoreBatchPageRequest{
   optional string storeBatchNo = 3;
   //药房code
   optional string departmentCode = 4;
+  //机构编号
+  optional string mechanismCode = 5;
 }
 
 message MedicamentStoreBatchPageResponse{
@@ -81,6 +83,8 @@ message MedicamentStoreBatchAddRequest{
   optional string preparer = 6;
   // 集合列表
   repeated MedicamentStoreDetailAddRequest detailList = 7;
+  //机构编号
+  optional string mechanismCode = 8;
 }
 
 
