@@ -108,29 +108,29 @@ public final class DiagnosisClassesServiceGrpc {
     return getBathChangeReferenceStatusMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses,
-      apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses> getCreateMethod;
+  private static volatile io.grpc.MethodDescriptor<apollo.diagnosis_classes.DiagnosisClassesOuterClass.CreateClassesRequest,
+      com.google.protobuf.Empty> getCreateMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "Create",
-      requestType = apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.class,
-      responseType = apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.class,
+      requestType = apollo.diagnosis_classes.DiagnosisClassesOuterClass.CreateClassesRequest.class,
+      responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses,
-      apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses> getCreateMethod() {
-    io.grpc.MethodDescriptor<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses> getCreateMethod;
+  public static io.grpc.MethodDescriptor<apollo.diagnosis_classes.DiagnosisClassesOuterClass.CreateClassesRequest,
+      com.google.protobuf.Empty> getCreateMethod() {
+    io.grpc.MethodDescriptor<apollo.diagnosis_classes.DiagnosisClassesOuterClass.CreateClassesRequest, com.google.protobuf.Empty> getCreateMethod;
     if ((getCreateMethod = DiagnosisClassesServiceGrpc.getCreateMethod) == null) {
       synchronized (DiagnosisClassesServiceGrpc.class) {
         if ((getCreateMethod = DiagnosisClassesServiceGrpc.getCreateMethod) == null) {
           DiagnosisClassesServiceGrpc.getCreateMethod = getCreateMethod =
-              io.grpc.MethodDescriptor.<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.diagnosis_classes.DiagnosisClassesOuterClass.CreateClassesRequest, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Create"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.getDefaultInstance()))
+                  apollo.diagnosis_classes.DiagnosisClassesOuterClass.CreateClassesRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.getDefaultInstance()))
+                  com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new DiagnosisClassesServiceMethodDescriptorSupplier("Create"))
               .build();
         }
@@ -139,29 +139,29 @@ public final class DiagnosisClassesServiceGrpc {
     return getCreateMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses,
-      apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses> getUpdateMethod;
+  private static volatile io.grpc.MethodDescriptor<apollo.diagnosis_classes.DiagnosisClassesOuterClass.UpdateClassesRequest,
+      com.google.protobuf.Empty> getUpdateMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "Update",
-      requestType = apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.class,
-      responseType = apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.class,
+      requestType = apollo.diagnosis_classes.DiagnosisClassesOuterClass.UpdateClassesRequest.class,
+      responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses,
-      apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses> getUpdateMethod() {
-    io.grpc.MethodDescriptor<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses> getUpdateMethod;
+  public static io.grpc.MethodDescriptor<apollo.diagnosis_classes.DiagnosisClassesOuterClass.UpdateClassesRequest,
+      com.google.protobuf.Empty> getUpdateMethod() {
+    io.grpc.MethodDescriptor<apollo.diagnosis_classes.DiagnosisClassesOuterClass.UpdateClassesRequest, com.google.protobuf.Empty> getUpdateMethod;
     if ((getUpdateMethod = DiagnosisClassesServiceGrpc.getUpdateMethod) == null) {
       synchronized (DiagnosisClassesServiceGrpc.class) {
         if ((getUpdateMethod = DiagnosisClassesServiceGrpc.getUpdateMethod) == null) {
           DiagnosisClassesServiceGrpc.getUpdateMethod = getUpdateMethod =
-              io.grpc.MethodDescriptor.<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses, apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.diagnosis_classes.DiagnosisClassesOuterClass.UpdateClassesRequest, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Update"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.getDefaultInstance()))
+                  apollo.diagnosis_classes.DiagnosisClassesOuterClass.UpdateClassesRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses.getDefaultInstance()))
+                  com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new DiagnosisClassesServiceMethodDescriptorSupplier("Update"))
               .build();
         }
@@ -253,8 +253,8 @@ public final class DiagnosisClassesServiceGrpc {
      * 创建 班次
      * </pre>
      */
-    public void create(apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses request,
-        io.grpc.stub.StreamObserver<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses> responseObserver) {
+    public void create(apollo.diagnosis_classes.DiagnosisClassesOuterClass.CreateClassesRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateMethod(), responseObserver);
     }
 
@@ -263,8 +263,8 @@ public final class DiagnosisClassesServiceGrpc {
      * 更新 班次
      * </pre>
      */
-    public void update(apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses request,
-        io.grpc.stub.StreamObserver<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses> responseObserver) {
+    public void update(apollo.diagnosis_classes.DiagnosisClassesOuterClass.UpdateClassesRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateMethod(), responseObserver);
     }
 
@@ -295,15 +295,15 @@ public final class DiagnosisClassesServiceGrpc {
             getCreateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses,
-                apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses>(
+                apollo.diagnosis_classes.DiagnosisClassesOuterClass.CreateClassesRequest,
+                com.google.protobuf.Empty>(
                   this, METHODID_CREATE)))
           .addMethod(
             getUpdateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses,
-                apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses>(
+                apollo.diagnosis_classes.DiagnosisClassesOuterClass.UpdateClassesRequest,
+                com.google.protobuf.Empty>(
                   this, METHODID_UPDATE)))
           .build();
     }
@@ -361,8 +361,8 @@ public final class DiagnosisClassesServiceGrpc {
      * 创建 班次
      * </pre>
      */
-    public void create(apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses request,
-        io.grpc.stub.StreamObserver<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses> responseObserver) {
+    public void create(apollo.diagnosis_classes.DiagnosisClassesOuterClass.CreateClassesRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateMethod(), getCallOptions()), request, responseObserver);
     }
@@ -372,8 +372,8 @@ public final class DiagnosisClassesServiceGrpc {
      * 更新 班次
      * </pre>
      */
-    public void update(apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses request,
-        io.grpc.stub.StreamObserver<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses> responseObserver) {
+    public void update(apollo.diagnosis_classes.DiagnosisClassesOuterClass.UpdateClassesRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getUpdateMethod(), getCallOptions()), request, responseObserver);
     }
@@ -428,7 +428,7 @@ public final class DiagnosisClassesServiceGrpc {
      * 创建 班次
      * </pre>
      */
-    public apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses create(apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses request) {
+    public com.google.protobuf.Empty create(apollo.diagnosis_classes.DiagnosisClassesOuterClass.CreateClassesRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateMethod(), getCallOptions(), request);
     }
@@ -438,7 +438,7 @@ public final class DiagnosisClassesServiceGrpc {
      * 更新 班次
      * </pre>
      */
-    public apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses update(apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses request) {
+    public com.google.protobuf.Empty update(apollo.diagnosis_classes.DiagnosisClassesOuterClass.UpdateClassesRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getUpdateMethod(), getCallOptions(), request);
     }
@@ -496,8 +496,8 @@ public final class DiagnosisClassesServiceGrpc {
      * 创建 班次
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses> create(
-        apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses request) {
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> create(
+        apollo.diagnosis_classes.DiagnosisClassesOuterClass.CreateClassesRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateMethod(), getCallOptions()), request);
     }
@@ -507,8 +507,8 @@ public final class DiagnosisClassesServiceGrpc {
      * 更新 班次
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses> update(
-        apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses request) {
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> update(
+        apollo.diagnosis_classes.DiagnosisClassesOuterClass.UpdateClassesRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getUpdateMethod(), getCallOptions()), request);
     }
@@ -550,12 +550,12 @@ public final class DiagnosisClassesServiceGrpc {
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_CREATE:
-          serviceImpl.create((apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses) request,
-              (io.grpc.stub.StreamObserver<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses>) responseObserver);
+          serviceImpl.create((apollo.diagnosis_classes.DiagnosisClassesOuterClass.CreateClassesRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_UPDATE:
-          serviceImpl.update((apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses) request,
-              (io.grpc.stub.StreamObserver<apollo.diagnosis_classes.DiagnosisClassesOuterClass.DiagnosisClasses>) responseObserver);
+          serviceImpl.update((apollo.diagnosis_classes.DiagnosisClassesOuterClass.UpdateClassesRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         default:
           throw new AssertionError();

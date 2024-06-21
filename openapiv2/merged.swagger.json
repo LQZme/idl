@@ -6500,6 +6500,72 @@
 				]
 			}
 		},
+		"/v1/diagnosis_classes": {
+			"post": {
+				"operationId": "DiagnosisClassesService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/diagnosis_classesCreateClassesRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建 班次",
+				"tags": [
+					"DiagnosisClassesService"
+				]
+			},
+			"put": {
+				"operationId": "DiagnosisClassesService_Update",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/diagnosis_classesUpdateClassesRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新 班次",
+				"tags": [
+					"DiagnosisClassesService"
+				]
+			}
+		},
 		"/v1/diagnosis_classes/classes_status/change": {
 			"put": {
 				"operationId": "DiagnosisClassesService_ChangeClassesStatus",
@@ -6529,39 +6595,6 @@
 					}
 				},
 				"summary": "班次 启用、停用",
-				"tags": [
-					"DiagnosisClassesService"
-				]
-			}
-		},
-		"/v1/diagnosis_classes/create": {
-			"post": {
-				"operationId": "DiagnosisClassesService_Create",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/diagnosis_classesDiagnosisClasses"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/diagnosis_classesDiagnosisClasses"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "创建 班次",
 				"tags": [
 					"DiagnosisClassesService"
 				]
@@ -6657,39 +6690,6 @@
 					}
 				},
 				"summary": "班次 引用状态批量修改",
-				"tags": [
-					"DiagnosisClassesService"
-				]
-			}
-		},
-		"/v1/diagnosis_classes/update": {
-			"put": {
-				"operationId": "DiagnosisClassesService_Update",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/diagnosis_classesDiagnosisClasses"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/diagnosis_classesDiagnosisClasses"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "更新 班次",
 				"tags": [
 					"DiagnosisClassesService"
 				]
@@ -24742,6 +24742,54 @@
 			},
 			"type": "object"
 		},
+		"diagnosis_classesCreateClassesRequest": {
+			"properties": {
+				"classes_name": {
+					"title": "班次名称",
+					"type": "string"
+				},
+				"classes_status": {
+					"format": "int64",
+					"title": "班次状态 （1:启用；2:停用）",
+					"type": "string"
+				},
+				"creator": {
+					"title": "操作人",
+					"type": "string"
+				},
+				"diagnosis_cost": {
+					"format": "int64",
+					"title": "单时间段诊断时间",
+					"type": "string"
+				},
+				"diagnosis_nums": {
+					"format": "int64",
+					"title": "单时间段诊断人数",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"rest_begin_time": {
+					"title": "休息开始时间",
+					"type": "string"
+				},
+				"rest_end_time": {
+					"title": "休息截止时间",
+					"type": "string"
+				},
+				"work_begin_time": {
+					"title": "工作开始时间",
+					"type": "string"
+				},
+				"work_end_time": {
+					"title": "工作截止时间",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"diagnosis_classesDiagnosisClasses": {
 			"properties": {
 				"classes_code": {
@@ -24829,6 +24877,50 @@
 				},
 				"total": {
 					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"diagnosis_classesUpdateClassesRequest": {
+			"properties": {
+				"classes_name": {
+					"title": "班次名称",
+					"type": "string"
+				},
+				"classes_status": {
+					"format": "int64",
+					"title": "班次状态 （1:启用；2:停用）",
+					"type": "string"
+				},
+				"diagnosis_cost": {
+					"format": "int64",
+					"title": "单时间段诊断时间",
+					"type": "string"
+				},
+				"diagnosis_nums": {
+					"format": "int64",
+					"title": "单时间段诊断人数",
+					"type": "string"
+				},
+				"rest_begin_time": {
+					"title": "休息开始时间",
+					"type": "string"
+				},
+				"rest_end_time": {
+					"title": "休息截止时间",
+					"type": "string"
+				},
+				"updater": {
+					"title": "操作人",
+					"type": "string"
+				},
+				"work_begin_time": {
+					"title": "工作开始时间",
+					"type": "string"
+				},
+				"work_end_time": {
+					"title": "工作截止时间",
 					"type": "string"
 				}
 			},

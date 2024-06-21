@@ -167,6 +167,248 @@ var _ interface {
 	ErrorName() string
 } = DiagnosisClassesValidationError{}
 
+// Validate checks the field values on CreateClassesRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CreateClassesRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CreateClassesRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CreateClassesRequestMultiError, or nil if none found.
+func (m *CreateClassesRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CreateClassesRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ClassesName
+
+	// no validation rules for WorkBeginTime
+
+	// no validation rules for WorkEndTime
+
+	// no validation rules for RestBeginTime
+
+	// no validation rules for RestEndTime
+
+	// no validation rules for DiagnosisCost
+
+	// no validation rules for DiagnosisNums
+
+	// no validation rules for ClassesStatus
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for Creator
+
+	if len(errors) > 0 {
+		return CreateClassesRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// CreateClassesRequestMultiError is an error wrapping multiple validation
+// errors returned by CreateClassesRequest.ValidateAll() if the designated
+// constraints aren't met.
+type CreateClassesRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CreateClassesRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CreateClassesRequestMultiError) AllErrors() []error { return m }
+
+// CreateClassesRequestValidationError is the validation error returned by
+// CreateClassesRequest.Validate if the designated constraints aren't met.
+type CreateClassesRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CreateClassesRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CreateClassesRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CreateClassesRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CreateClassesRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CreateClassesRequestValidationError) ErrorName() string {
+	return "CreateClassesRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CreateClassesRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCreateClassesRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CreateClassesRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CreateClassesRequestValidationError{}
+
+// Validate checks the field values on UpdateClassesRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *UpdateClassesRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on UpdateClassesRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// UpdateClassesRequestMultiError, or nil if none found.
+func (m *UpdateClassesRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *UpdateClassesRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ClassesName
+
+	// no validation rules for WorkBeginTime
+
+	// no validation rules for WorkEndTime
+
+	// no validation rules for RestBeginTime
+
+	// no validation rules for RestEndTime
+
+	// no validation rules for DiagnosisCost
+
+	// no validation rules for DiagnosisNums
+
+	// no validation rules for ClassesStatus
+
+	// no validation rules for Updater
+
+	if len(errors) > 0 {
+		return UpdateClassesRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// UpdateClassesRequestMultiError is an error wrapping multiple validation
+// errors returned by UpdateClassesRequest.ValidateAll() if the designated
+// constraints aren't met.
+type UpdateClassesRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m UpdateClassesRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m UpdateClassesRequestMultiError) AllErrors() []error { return m }
+
+// UpdateClassesRequestValidationError is the validation error returned by
+// UpdateClassesRequest.Validate if the designated constraints aren't met.
+type UpdateClassesRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e UpdateClassesRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e UpdateClassesRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e UpdateClassesRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e UpdateClassesRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e UpdateClassesRequestValidationError) ErrorName() string {
+	return "UpdateClassesRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e UpdateClassesRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sUpdateClassesRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = UpdateClassesRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = UpdateClassesRequestValidationError{}
+
 // Validate checks the field values on ListClassesRequest with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.

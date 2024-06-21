@@ -30,9 +30,9 @@ type DiagnosisClassesServiceClient interface {
 	// 班次 引用状态批量修改
 	BathChangeReferenceStatus(ctx context.Context, in *BatchChangeReferenceStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 创建 班次
-	Create(ctx context.Context, in *DiagnosisClasses, opts ...grpc.CallOption) (*DiagnosisClasses, error)
+	Create(ctx context.Context, in *CreateClassesRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 更新 班次
-	Update(ctx context.Context, in *DiagnosisClasses, opts ...grpc.CallOption) (*DiagnosisClasses, error)
+	Update(ctx context.Context, in *UpdateClassesRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type diagnosisClassesServiceClient struct {
@@ -70,8 +70,8 @@ func (c *diagnosisClassesServiceClient) BathChangeReferenceStatus(ctx context.Co
 	return out, nil
 }
 
-func (c *diagnosisClassesServiceClient) Create(ctx context.Context, in *DiagnosisClasses, opts ...grpc.CallOption) (*DiagnosisClasses, error) {
-	out := new(DiagnosisClasses)
+func (c *diagnosisClassesServiceClient) Create(ctx context.Context, in *CreateClassesRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/apollo.diagnosis_classes.DiagnosisClassesService/Create", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -79,8 +79,8 @@ func (c *diagnosisClassesServiceClient) Create(ctx context.Context, in *Diagnosi
 	return out, nil
 }
 
-func (c *diagnosisClassesServiceClient) Update(ctx context.Context, in *DiagnosisClasses, opts ...grpc.CallOption) (*DiagnosisClasses, error) {
-	out := new(DiagnosisClasses)
+func (c *diagnosisClassesServiceClient) Update(ctx context.Context, in *UpdateClassesRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/apollo.diagnosis_classes.DiagnosisClassesService/Update", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -99,9 +99,9 @@ type DiagnosisClassesServiceServer interface {
 	// 班次 引用状态批量修改
 	BathChangeReferenceStatus(context.Context, *BatchChangeReferenceStatusRequest) (*emptypb.Empty, error)
 	// 创建 班次
-	Create(context.Context, *DiagnosisClasses) (*DiagnosisClasses, error)
+	Create(context.Context, *CreateClassesRequest) (*emptypb.Empty, error)
 	// 更新 班次
-	Update(context.Context, *DiagnosisClasses) (*DiagnosisClasses, error)
+	Update(context.Context, *UpdateClassesRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedDiagnosisClassesServiceServer()
 }
 
@@ -118,10 +118,10 @@ func (UnimplementedDiagnosisClassesServiceServer) ChangeClassesStatus(context.Co
 func (UnimplementedDiagnosisClassesServiceServer) BathChangeReferenceStatus(context.Context, *BatchChangeReferenceStatusRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method BathChangeReferenceStatus not implemented")
 }
-func (UnimplementedDiagnosisClassesServiceServer) Create(context.Context, *DiagnosisClasses) (*DiagnosisClasses, error) {
+func (UnimplementedDiagnosisClassesServiceServer) Create(context.Context, *CreateClassesRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
 }
-func (UnimplementedDiagnosisClassesServiceServer) Update(context.Context, *DiagnosisClasses) (*DiagnosisClasses, error) {
+func (UnimplementedDiagnosisClassesServiceServer) Update(context.Context, *UpdateClassesRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Update not implemented")
 }
 func (UnimplementedDiagnosisClassesServiceServer) mustEmbedUnimplementedDiagnosisClassesServiceServer() {
@@ -193,7 +193,7 @@ func _DiagnosisClassesService_BathChangeReferenceStatus_Handler(srv interface{},
 }
 
 func _DiagnosisClassesService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(DiagnosisClasses)
+	in := new(CreateClassesRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -205,13 +205,13 @@ func _DiagnosisClassesService_Create_Handler(srv interface{}, ctx context.Contex
 		FullMethod: "/apollo.diagnosis_classes.DiagnosisClassesService/Create",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(DiagnosisClassesServiceServer).Create(ctx, req.(*DiagnosisClasses))
+		return srv.(DiagnosisClassesServiceServer).Create(ctx, req.(*CreateClassesRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _DiagnosisClassesService_Update_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(DiagnosisClasses)
+	in := new(UpdateClassesRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -223,7 +223,7 @@ func _DiagnosisClassesService_Update_Handler(srv interface{}, ctx context.Contex
 		FullMethod: "/apollo.diagnosis_classes.DiagnosisClassesService/Update",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(DiagnosisClassesServiceServer).Update(ctx, req.(*DiagnosisClasses))
+		return srv.(DiagnosisClassesServiceServer).Update(ctx, req.(*UpdateClassesRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

@@ -136,7 +136,7 @@ func local_request_DiagnosisClassesService_BathChangeReferenceStatus_0(ctx conte
 }
 
 func request_DiagnosisClassesService_Create_0(ctx context.Context, marshaler runtime.Marshaler, client DiagnosisClassesServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq DiagnosisClasses
+	var protoReq CreateClassesRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -153,7 +153,7 @@ func request_DiagnosisClassesService_Create_0(ctx context.Context, marshaler run
 }
 
 func local_request_DiagnosisClassesService_Create_0(ctx context.Context, marshaler runtime.Marshaler, server DiagnosisClassesServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq DiagnosisClasses
+	var protoReq CreateClassesRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -170,7 +170,7 @@ func local_request_DiagnosisClassesService_Create_0(ctx context.Context, marshal
 }
 
 func request_DiagnosisClassesService_Update_0(ctx context.Context, marshaler runtime.Marshaler, client DiagnosisClassesServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq DiagnosisClasses
+	var protoReq UpdateClassesRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -187,7 +187,7 @@ func request_DiagnosisClassesService_Update_0(ctx context.Context, marshaler run
 }
 
 func local_request_DiagnosisClassesService_Update_0(ctx context.Context, marshaler runtime.Marshaler, server DiagnosisClassesServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq DiagnosisClasses
+	var protoReq UpdateClassesRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -292,7 +292,7 @@ func RegisterDiagnosisClassesServiceHandlerServer(ctx context.Context, mux *runt
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.diagnosis_classes.DiagnosisClassesService/Create", runtime.WithHTTPPathPattern("/v1/diagnosis_classes/create"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.diagnosis_classes.DiagnosisClassesService/Create", runtime.WithHTTPPathPattern("/v1/diagnosis_classes"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -317,7 +317,7 @@ func RegisterDiagnosisClassesServiceHandlerServer(ctx context.Context, mux *runt
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.diagnosis_classes.DiagnosisClassesService/Update", runtime.WithHTTPPathPattern("/v1/diagnosis_classes/update"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.diagnosis_classes.DiagnosisClassesService/Update", runtime.WithHTTPPathPattern("/v1/diagnosis_classes"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -447,7 +447,7 @@ func RegisterDiagnosisClassesServiceHandlerClient(ctx context.Context, mux *runt
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.diagnosis_classes.DiagnosisClassesService/Create", runtime.WithHTTPPathPattern("/v1/diagnosis_classes/create"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.diagnosis_classes.DiagnosisClassesService/Create", runtime.WithHTTPPathPattern("/v1/diagnosis_classes"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -469,7 +469,7 @@ func RegisterDiagnosisClassesServiceHandlerClient(ctx context.Context, mux *runt
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.diagnosis_classes.DiagnosisClassesService/Update", runtime.WithHTTPPathPattern("/v1/diagnosis_classes/update"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.diagnosis_classes.DiagnosisClassesService/Update", runtime.WithHTTPPathPattern("/v1/diagnosis_classes"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -495,9 +495,9 @@ var (
 
 	pattern_DiagnosisClassesService_BathChangeReferenceStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "diagnosis_classes", "reference_status", "bath_change"}, ""))
 
-	pattern_DiagnosisClassesService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "diagnosis_classes", "create"}, ""))
+	pattern_DiagnosisClassesService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "diagnosis_classes"}, ""))
 
-	pattern_DiagnosisClassesService_Update_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "diagnosis_classes", "update"}, ""))
+	pattern_DiagnosisClassesService_Update_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "diagnosis_classes"}, ""))
 )
 
 var (
