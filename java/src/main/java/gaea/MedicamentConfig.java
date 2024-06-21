@@ -5454,10 +5454,9 @@ public final class MedicamentConfig {
       "icationManagement/updateDefaultConfig:\001*" +
       "\022l\n\014UpdateConfig\022\031.gaea.UpdateConfigRequ" +
       "est\032\022.gaea.FlagResponse\"-\202\323\344\223\002\'\"\"/medica" +
-      "tionManagement/updateConfig:\001*BR\n\004gaeaB\020" +
-      "MedicamentConfigZ8gitlab.yzygs.com/physi" +
-      "cian/idl/go/gaea/medicament_configb\006prot" +
-      "o3"
+      "tionManagement/updateConfig:\001*B@\n\004gaeaB\020" +
+      "MedicamentConfigZ&gitlab.yzygs.com/physi" +
+      "cian/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

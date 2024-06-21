@@ -373,6 +373,8 @@ func (m *ChargeResponse) validate(all bool) error {
 
 	// no validation rules for Message
 
+	// no validation rules for OrderId
+
 	if len(errors) > 0 {
 		return ChargeResponseMultiError(errors)
 	}

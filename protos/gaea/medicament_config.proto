@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package gaea;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/gaea/medicament_config";
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaea";
 option java_package = "gaea";
 option java_outer_classname = "MedicamentConfig";
 import "google/protobuf/empty.proto";

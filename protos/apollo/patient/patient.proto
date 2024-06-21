@@ -6,6 +6,7 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/patient";
 option java_package = "apollo.patient";
 option java_outer_classname = "PatientOuterClass";
 import "google/protobuf/empty.proto";
+import "data/TMedicalRecordUserInfo.proto";
 import "google/api/annotations.proto";
 
 
@@ -20,6 +21,8 @@ service PatientService {
   };
   // 获取患者详情
   rpc Get(GetRequest) returns(Patient) {};
+  // 创建患者档案
+  rpc CreatePatientArchives(data.medical.CreateTMedicalRecordUserInfoRequest) returns(data.medical.CreateTMedicalRecordUserInfoResponse) {};
 }
 
 // 患者表

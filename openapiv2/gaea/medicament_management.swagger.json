@@ -147,8 +147,7 @@
           "title": "药品名称"
         },
         "stock": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "药品库存"
         },
         "unitSalePrice": {
@@ -160,8 +159,7 @@
           "title": "库存预警数量"
         },
         "validPeriodWarn": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "有效期预警天数"
         }
       }
@@ -184,16 +182,20 @@
         "page": {
           "type": "integer",
           "format": "int32",
-          "title": "页码"
+          "title": "页码\n@gotags: binding:\"required\""
         },
         "pageSize": {
           "type": "integer",
           "format": "int32",
-          "title": "每页条数"
+          "title": "每页条数\n@gotags: binding:\"required\""
         },
         "medicamentCode": {
           "type": "string",
           "title": "药品编码"
+        },
+        "mechanismCode": {
+          "type": "string",
+          "title": "机构编码\n@gotags: binding:\"required\""
         }
       }
     },
@@ -218,8 +220,7 @@
           "title": "药品类型"
         },
         "stock": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "药品库存"
         },
         "departmentName": {
@@ -227,8 +228,7 @@
           "title": "药房名称"
         },
         "earlyStock": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "预警库存数量"
         }
       }
@@ -255,8 +255,7 @@
       "type": "object",
       "properties": {
         "stock": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "药品库存"
         },
         "batchNo": {
@@ -280,8 +279,7 @@
           "title": "有效期（年月日）"
         },
         "validPeriodWarn": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "有效期预警天数"
         },
         "medicamentCode": {
@@ -297,8 +295,7 @@
           "title": "药品类型中文名称"
         },
         "medicamentType": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "药品类型"
         }
       }

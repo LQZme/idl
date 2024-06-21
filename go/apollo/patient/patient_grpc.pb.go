@@ -8,6 +8,7 @@ package patient
 
 import (
 	context "context"
+	data "gitlab.yzygs.com/physician/idl/go/data"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -28,6 +29,8 @@ type PatientServiceClient interface {
 	List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 获取患者详情
 	Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*Patient, error)
+	// 创建患者档案
+	CreatePatientArchives(ctx context.Context, in *data.CreateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.CreateTMedicalRecordUserInfoResponse, error)
 }
 
 type patientServiceClient struct {
@@ -65,6 +68,15 @@ func (c *patientServiceClient) Get(ctx context.Context, in *GetRequest, opts ...
 	return out, nil
 }
 
+func (c *patientServiceClient) CreatePatientArchives(ctx context.Context, in *data.CreateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.CreateTMedicalRecordUserInfoResponse, error) {
+	out := new(data.CreateTMedicalRecordUserInfoResponse)
+	err := c.cc.Invoke(ctx, "/apollo.patient.PatientService/CreatePatientArchives", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // PatientServiceServer is the server API for PatientService service.
 // All implementations must embed UnimplementedPatientServiceServer
 // for forward compatibility
@@ -75,6 +87,8 @@ type PatientServiceServer interface {
 	List(context.Context, *ListRequest) (*ListResponse, error)
 	// 获取患者详情
 	Get(context.Context, *GetRequest) (*Patient, error)
+	// 创建患者档案
+	CreatePatientArchives(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*data.CreateTMedicalRecordUserInfoResponse, error)
 	mustEmbedUnimplementedPatientServiceServer()
 }
 
@@ -90,6 +104,9 @@ func (UnimplementedPatientServiceServer) List(context.Context, *ListRequest) (*L
 }
 func (UnimplementedPatientServiceServer) Get(context.Context, *GetRequest) (*Patient, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
+}
+func (UnimplementedPatientServiceServer) CreatePatientArchives(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*data.CreateTMedicalRecordUserInfoResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreatePatientArchives not implemented")
 }
 func (UnimplementedPatientServiceServer) mustEmbedUnimplementedPatientServiceServer() {}
 
@@ -158,6 +175,24 @@ func _PatientService_Get_Handler(srv interface{}, ctx context.Context, dec func(
 	return interceptor(ctx, in, info, handler)
 }
 
+func _PatientService_CreatePatientArchives_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(data.CreateTMedicalRecordUserInfoRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PatientServiceServer).CreatePatientArchives(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.patient.PatientService/CreatePatientArchives",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PatientServiceServer).CreatePatientArchives(ctx, req.(*data.CreateTMedicalRecordUserInfoRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // PatientService_ServiceDesc is the grpc.ServiceDesc for PatientService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -176,6 +211,10 @@ var PatientService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Get",
 			Handler:    _PatientService_Get_Handler,
+		},
+		{
+			MethodName: "CreatePatientArchives",
+			Handler:    _PatientService_CreatePatientArchives_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

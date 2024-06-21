@@ -1,0 +1,117 @@
+syntax = "proto3";
+
+package gaea;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaea";
+option java_package = "gaea";
+option java_outer_classname = "MedicamentStore";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service MedicamentStoreService {
+
+  //入库列表单分页查询接口
+  rpc QueryPage(MedicamentStoreBatchPageRequest) returns(MedicamentStoreBatchPageResponse) {
+    option (google.api.http) = {
+      post: "/v1/store_batch/queryPage"
+      body: "*"
+    };
+  };
+
+
+  //药品入库接口
+  rpc Save(MedicamentStoreBatchAddRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/store_batch/save"
+      body: "*"
+    };
+  };
+}
+
+message MedicamentStoreBatchPageRequest{
+  //分页参数
+  int32 page = 1;
+  int32 page_size = 2;
+  //入库单号
+  optional string storeBatchNo = 3;
+  //药房code
+  optional string departmentCode = 4;
+  //机构编号
+  optional string mechanismCode = 5;
+}
+
+message MedicamentStoreBatchPageResponse{
+  // 总数
+  int32 total = 1;
+  // 集合列表
+  repeated MedicamentStoreBatchVOResponse items = 2;
+}
+
+message MedicamentStoreBatchVOResponse{
+  int32 id = 1;
+  //入库单号
+  string storeBatchNo = 2;
+  //类型
+  string type = 3;
+  //类型名称
+  string typeName = 4;
+  //药房code
+  string departmentCode = 5;
+  //药房name
+  string departmentName = 6;
+  //入库人
+  string creator = 7;
+  //制单人
+  string preparer = 8;
+  //入库时间
+  string createTime = 9;
+}
+
+
+message MedicamentStoreBatchAddRequest{
+  //入库类型
+  optional string type = 1;
+  //入库药房code
+  optional string departmentCode = 2;
+  //入库药房name
+  optional string departmentName = 3;
+  //入库单号
+  optional string storeBatchNo = 4;
+  //入库人
+  optional string creator = 5;
+  //制单人
+  optional string preparer = 6;
+  // 集合列表
+  repeated MedicamentStoreDetailAddRequest detailList = 7;
+  //机构编号
+  optional string mechanismCode = 8;
+}
+
+
+message MedicamentStoreDetailAddRequest{
+  //药品code
+  string medicamentCode = 1;
+  //药品name
+  string medicamentName = 2;
+  //批次号
+  string batchNo = 3;
+  //生产厂家
+  string producer = 4;
+  //单位
+  string unit = 5;
+  //产地
+  string originPlace = 6;
+  //数量
+  string totalQuantity = 7;
+  //单位进价
+  string unitBuyingPrice = 8;
+  //进价总额
+  string totalBuyingPrice = 9;
+  //单位售价
+  string unitSalePrice = 10;
+  //生产日期
+  string productionDate = 11;
+  //有效期至
+  string expirationDate = 12;
+}
+

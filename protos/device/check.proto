@@ -34,6 +34,12 @@ service CheckService {
         };
     };
 
+    // 判断检查是否符合退款条件
+    rpc RefundCheck(CheckIdRequest) returns (RefundCheckResponse) {
+        option (google.api.http) = {
+            get: "/infrared-check/clinicCheck/refundCheck"
+        };
+    };
 
     // 外部his,素问检查创建接口
     rpc CreateClinicCheckRecord(CheckRecord) returns (CreateCheckResponse) {
@@ -122,6 +128,10 @@ message SaveInfraredTempRequest {
     // 温窗
     // @gotags: binding:"required"
     string warmWindow = 3;
+}
+
+message RefundCheckResponse{
+    int32 result = 1;
 }
 
 message SaveInfraredTempResponse {

@@ -1,0 +1,134 @@
+syntax = "proto3";
+
+package apollo.appointment_check_in;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/appointment_check_in";
+option java_package = "zeus.appointment_check_in";
+option java_outer_classname = "AppointmentCheckInOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+import "apollo/medical_record/medical_record.proto";
+import "data/TMedicalRecordUserInfo.proto";
+
+service AppointmentCheckInService {
+  // 查询预约列表
+  rpc List(ListRequest) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/appointment_check_in/list"
+    };
+  };
+
+  // 获取余票
+  rpc RemainingTickets(RemainingTicketsRequest) returns(RemainingTicketsResponse) {
+    option (google.api.http) = {
+      get: "/v1/appointment_check_in/remaining_tickets"
+    };
+  };
+
+  // 预约登记
+  rpc Create(CreateRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/appointment_check_in"
+      body: "*"
+    };
+  };
+
+  // 修改预约的状态
+  rpc UpdateStatus(UpdateStatusRequest) returns(AppointmentCheckIn) {
+    option (google.api.http) = {
+      put: "/v1/appointment_check_in"
+      body: "*"
+    };
+  };
+}
+
+message ListRequest {
+  int64 page = 1; // 页数
+  int64 page_size = 2; // 页大小
+  string patient_name = 3; // 患者姓名
+  string phone = 4; // 手机号
+  string dept_id = 5; // 就诊科室id
+  string start_time = 6; // 开始时间
+  string end_time = 7; // 结束时间
+  int64 appointment_status = 8; // 预约状态：0全部 1已预约 2已签到 -1已取消
+  string mechanism_code = 9; // 机构code
+  string patient_id = 10; // 患者id
+}
+
+message ListResponse {
+  int64 total = 1; // 总数
+  repeated AppointmentInfo appointment_info = 2; // 患者预约信息
+}
+
+message AppointmentInfo {
+  AppointmentCheckIn appointment_check_in = 1; // 患者预约详情
+  string expected_arrival_time = 2; // 预计就诊时间段
+}
+
+// 预约签到表
+message AppointmentCheckIn {
+  int64 id = 1;
+  string appointment_id = 2; // 预约号
+  string patient_id = 19; // 患者id
+  string patient_name = 3; // 患者信息
+  int64 gender = 4; // 性别：1男 2女
+  int64 age = 5; // 年龄
+  string phone = 6; // 手机号
+  string dept_id = 27; // 就诊科室id
+  string dept_name = 7; // 就诊科室名称
+  string doctor_code = 28; // 医生code
+  string doctor_name = 8; // 医生名称
+  string service_item = 9; // 服务项目
+  float price = 10; // 价格
+  int64 appointment_status = 12; // 预约状态：1已预约 2已签到 -1已取消
+  string check_in_time = 13; // 签到时间
+  string check_in_people = 14; // 签到人
+  string creator = 15; // 创建人
+  string create_time = 16; // 创建/预约时间
+  string updater = 17; // 修改人
+  string update_time = 18; // 修改时间
+  string cost_strategy = 20; // 费用策略
+  string patient_source = 21; // 患者来源
+  string expected_start_time = 11; // 预计就诊开始时间
+  string expected_end_time = 22; // 预计就诊结束时间
+  string remark = 23; // 说明
+  string consultation_room = 24; // 诊室
+  string mechanism_code = 25; // 机构code
+  string mechanism_name = 26; // 机构name
+}
+
+message CreateRequest {
+  int64 appointment_id = 1;
+  data.medical.TMedicalRecordUserInfo patient_info = 2; // 患者信息
+  string expected_arrival_time = 3; // 预计到诊时间
+  string dept_id = 4; // 就诊科室id
+  string dept_name = 17; // 就诊科室名称
+  string doctor_code = 18; // 就诊医生code
+  string doctor_name = 5; // 就诊医生名称
+  string service_item = 6; // 服务项目
+  float price = 7; // 价格
+  string creator = 8; // 创建人
+  string updater = 9; // 更新人
+  string cost_strategy = 10; // 费用策略
+  string patient_source = 11; // 患者来源
+  string expected_arrival_time_period = 12; // 预计到诊时间段
+  string remark = 13; // 说明
+  string consultation_room = 14; // 诊室
+  string mechanism_code = 15; // 机构code
+  string mechanism_name = 16; // 机构name
+}
+
+message UpdateStatusRequest {
+  string appointment_id = 1; // 预约号
+  int64 appointment_status = 2; // 预约状态：2签到 -1取消
+  string creator = 3; // 创建人
+  string updater = 4; // 更新人
+}
+
+message RemainingTicketsRequest {
+  string appointment_date = 1; // 预约日期
+}
+
+message RemainingTicketsResponse {
+  // todo:等逯秋志定义好排班信息直接用 排班信息
+}

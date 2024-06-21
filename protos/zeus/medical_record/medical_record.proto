@@ -13,10 +13,11 @@ import "apollo/external_treatment_medical_advice/external_treatment_medical_advi
 import "apollo/examination_medical_advice/examination_medical_advice.proto";
 import "apollo/patient/patient.proto";
 import "thallo/medicaladvice/MedicalAdviceService.proto";
+import "gaea/prescription.proto";
 
 service MedicalRecordService {
   // 新建病历
-  rpc CreateMedicalRecord(CreateMedicalRecordRequest) returns (apollo.medical_record.MedicalRecord) {
+  rpc CreateMedicalRecord(apollo.medical_record.CreateMedicalRecordRequest) returns (apollo.medical_record.MedicalRecord) {
     option (google.api.http) = {
       post: "/v1/medical_record"
       body: "*"
@@ -66,7 +67,8 @@ message CreateMedicalRecordRequest {
 
 message GetMedicalRecordResponse {
   apollo.medical_record.MedicalRecord medical_record = 1; // 病历基础信息
-  repeated apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表
+//  repeated apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表
+  repeated gaea.PrescriptionInfo prescriptions = 2; // 处方列表
 //  apollo.external_treatment_medical_advice.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
   thallo.ExternalTreatmentMedicalAdviceDetail external_treatment_medical_advice = 3; // 外治方案
   apollo.patient.Patient patient = 4; // 患者信息

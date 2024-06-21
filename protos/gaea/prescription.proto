@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package gaea;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/gaea/prescription";
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaea";
 option java_package = "gaea";
 option java_outer_classname = "GaeaPrescription";
 import "google/protobuf/empty.proto";
@@ -10,24 +10,31 @@ import "google/api/annotations.proto";
 
 service PrescriptionService {
   // 新建或更新处方
-  rpc CreateUpdate(PrescriptionInfo) returns(google.protobuf.Empty) {
+  rpc CreateUpdate(PrescriptionCreateUpdateRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       post: "/v1/prescription"
       body: "*"
     };
   };
 
-  // 获取处方列表
-  rpc List(PrescriptionListRequest) returns(PrescriptionListResponse) {
+  // 根据医嘱id获取处方详情
+  rpc GetPrescription(PrescriptionGetRequest) returns(PrescriptionGetResponse) {
+    option (google.api.http) = {
+      get: "/v1/prescription/{medical_record_id}"
+    };
+  };
+
+  // 获取处方明列表
+  rpc DetailList(PrescriptionDetailListRequest) returns(PrescriptionDetailListResponse) {
     option (google.api.http) = {
       get: "/v1/prescription"
     };
   };
 
-  // 获取处方详情
-  rpc Get(PrescriptionGetRequest) returns(PrescriptionInfo) {
+  // 根据id获取药材列表
+  rpc DrugList(PrescriptionDrugListRequest) returns(PrescriptionDrugListResponse) {
     option (google.api.http) = {
-      get: "/v1/prescription/{id}"
+      get: "/v1/prescription/drug/{id}"
     };
   };
 
@@ -36,6 +43,20 @@ service PrescriptionService {
     option (google.api.http) = {
       put: "/v1/prescription/state/{id}"
       body: "*"
+    };
+  };
+
+  // 获取处方单操作记录
+  rpc GetOperationRecord(PrescriptionGetOperationRecordRequest) returns(PrescriptionGetOperationRecordResponse) {
+    option (google.api.http) = {
+      get: "/v1/prescription/operation/{id}"
+    };
+  };
+
+  // 获取处方单打印数据
+  rpc GetPrintData(PrescriptionGetPrintDataRequest) returns(PrescriptionGetPrintDataResponse) {
+    option (google.api.http) = {
+      get: "/v1/prescription/print/{id}"
     };
   };
 }
@@ -90,6 +111,10 @@ message PrescriptionInfo {
   string reject_time = 25;
   // 驳回人
   string reject_user = 26;
+  // 创建人
+  string creator = 27;
+  // 更新人
+  string updater = 28;
   // 药材信息列表
   repeated DrugInfo drugs = 40;
 }
@@ -118,7 +143,7 @@ message DrugInfo {
   int64 toxicity = 11; 
 }
 
-message PrescriptionListRequest {
+message PrescriptionDetailListRequest {
   // 处方编号
   string prescription_no = 1;
   // 患者姓名
@@ -138,17 +163,126 @@ message PrescriptionListRequest {
   int32 page_size = 9;
 }
 
-message PrescriptionListResponse {
+message PrescriptionDetailListResponse {
   int32 total = 1;
   repeated PrescriptionInfo items = 2;
 }
 
-message PrescriptionGetRequest {
+message PrescriptionCreateUpdateRequest {
+  int64 id = 1;
+  // 病历id
+  int64 medical_record_id = 2;
+  // 处方名称
+  string name = 3;
+  // 加工类型，中药服法id
+  string machining_type = 4;
+  // 总剂数
+  int64 dosage_total = 5;
+  // 每日剂数
+  int64 daily_dosage = 6;
+  // 分几次服用
+  int64 daily_frequency = 7;
+  // 处方说明
+  string desc = 8;
+  // 处方编号
+  string prescription_no = 10;
+  // 科室科室编码
+  string department_code = 14;
+  // 科室名称
+  string department_name = 15;
+  // 处方类型
+  int32 prescription_type = 16;
+  // 处方医生
+  string prescription_doctor = 17;
+  // 患者姓名
+  string patient_name = 18;
+  // 患者手机号
+  string patient_phone = 19;
+  // 处方状态
+  int32 prescription_state = 22;
+  // 是否代煎
+  int32 is_agent = 23;
+  // 机构代码
+  string mechanism_code = 24;
+  // 创建人
+  string creator = 25;
+  // 更新人
+  string updater = 27;
+  // 药材信息列表
+  repeated DrugInfo drugs = 40;
+}
+
+message PrescriptionCreateUpdateResponse {
+  int64 id = 1;
+}
+
+message PrescriptionDeleteRequest {
   int32 id = 1;
 }
 
+message PrescriptionDeleteResponse {
+  int64 id = 1;
+}
+
+message PrescriptionGetRequest {
+  string medical_record_id = 1;
+}
+
+message PrescriptionGetResponse {
+  string medical_record_id = 1;
+  repeated PrescriptionInfo items = 2;
+}
 
 message PrescriptionUpdateStateRequest {
   int32 id = 1;
   int32 state = 2;
+  string creator = 3;
+}
+
+message PrescriptionDrugListRequest {
+  int32 id = 1;
+}
+
+message PrescriptionDrugDetail {
+  int32 prescription_id = 1;
+  string code = 2;
+  string name = 3;
+  string batch = 4;
+  int32 quantity = 5;
+  string unit = 6;
+  string price = 7;
+}
+
+message PrescriptionDrugListResponse {
+  string name = 1;
+  int32 gender = 2;
+  int32 age = 3;
+  string phone = 4;
+  string prescription_doctor = 5;
+  string payment_time = 6;
+
+  repeated PrescriptionDrugDetail drugs = 7;
+}
+
+message PrescriptionGetOperationRecordRequest {
+  int32 id = 1;
+}
+
+message PrescriptionOperationRecord {
+  int32 prescription_id = 1;
+  string operation = 2;
+  string create_time = 3;
+  string creator = 4;
+}
+
+message PrescriptionGetOperationRecordResponse {
+  repeated PrescriptionOperationRecord items = 1;
+}
+
+message PrescriptionGetPrintDataRequest {
+  int32 id = 1;
+}
+
+message PrescriptionGetPrintDataResponse {
+  string prescription_no = 1;
 }

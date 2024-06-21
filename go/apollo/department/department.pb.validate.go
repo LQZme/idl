@@ -525,6 +525,8 @@ func (m *AttributeData) validate(all bool) error {
 
 	// no validation rules for Name
 
+	// no validation rules for Tag
+
 	if len(errors) > 0 {
 		return AttributeDataMultiError(errors)
 	}
