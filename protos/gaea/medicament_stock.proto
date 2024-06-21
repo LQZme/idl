@@ -1,0 +1,246 @@
+syntax = "proto3";
+
+package gaea;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaea";
+option java_package = "gaea";
+option java_outer_classname = "MedicamentStock";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service MedicamentStockService {
+
+  // 获取入库明细列表
+  rpc GetInboundList(MedicamentStockRequest) returns(InboundListResponse) {
+    option (google.api.http) = {
+      post: "/medicamentStock/inPut"
+      body: "*"
+    };
+  };
+
+  // 获取出库明细列表
+  rpc GetOutboundList(MedicamentStockRequest) returns(OutboundListResponse) {
+    option (google.api.http) = {
+      post: "/medicamentStock/outPut"
+      body: "*"
+    };
+  }
+
+  // 获取失效明细列表
+  rpc GetInvalidList(MedicamentStockRequest) returns(InvalidListResponse) {
+    option (google.api.http) = {
+      post: "/medicamentStock/expire"
+      body: "*"
+    };
+  }
+
+  // 获取库存统计列表
+  rpc GetStatisticsList(MedicamentStockRequest) returns(StatisticsListResponse) {
+    option (google.api.http) = {
+      post: "/medicamentStock/statistics"
+      body: "*"
+    };
+  }
+
+  // 获取库存明细详情
+  rpc GetDetail(DetailRequest) returns(DetailResponse) {
+    option (google.api.http) = {
+      get: "/medicamentStock/info"
+    };
+  }
+}
+
+message DetailRequest {
+  // 药品编码
+  string medicamentCode = 1;
+  // 机构code
+  string mechanismCode = 2;
+}
+message MedicamentStockRequest {
+  // 页码
+  // @gotags: binding:"required"
+  int32 page = 1;
+  // 每页条数
+  // @gotags: binding:"required"
+  int32 pageSize = 2;
+  // 药房Code
+  string departmentCode = 3;
+  // 统计截止时间
+  string cutOffDate = 4;
+  // 药品名称
+  string medicamentName = 5;
+  // 药品类型 pieces-饮片
+  string medicamentType = 6;
+  // 机构code
+  // @gotags: binding:"required"
+  string mechanismCode = 7;
+}
+
+message InventoryItem {
+  // 入库单号
+  string storeBatchNo = 1;
+  // 批次编码
+  string batchNo = 2;
+  // 生产厂家
+  string producer = 3;
+  // 产地
+  string originPlace = 4;
+  // 入库数量
+  int32 totalQuantity = 5;
+  // 药房名称
+  string departmentName = 6;
+  // 入库单价
+  string unitBuyingPrice = 7;
+  // 单位
+  string unit = 8;
+  // 有效期
+  string expirationDate = 9;
+  // 入库时间
+  string createTime = 10;
+  // 药品名称
+  string medicamentName = 11;
+  // 药品编码
+  string medicamentCode = 12;
+  // 药品类型中文名称
+  string medicamentTypeStr = 13;
+  // 药品类型
+  string medicamentType = 14;
+}
+
+message InboundListResponse {
+  // 总条数
+  int32 total = 1;
+  // 入库信息
+  repeated InventoryItem items = 2;
+}
+
+message SalesItem {
+  // 销售数量
+  string totalQuantity = 1;
+  // 药房名称
+  string departmentName = 2;
+  // 单位
+  string unit = 3;
+  // 销售时间
+  string createTime = 4;
+  // 出库类型
+  string type = 5;
+  // 出库类型中文名称
+  string typeStr = 6;
+  // 销售单价
+  string unitSalePrice = 7;
+  // 药品编码
+  string medicamentCode = 8;
+  // 药品名称
+  string medicamentName = 9;
+  // 药品类型中文名称
+  string medicamentTypeStr = 10;
+  // 药品类型
+  string medicamentType = 11;
+}
+
+message OutboundListResponse {
+  // 总条数
+  int32 total = 1;
+  // 销售信息
+  repeated SalesItem items = 2;
+}
+
+message ExpiredItem {
+  // 药房名称
+  string departmentName = 1;
+  // 单位
+  string unit = 2;
+  // 失效时间
+  string createTime = 3;
+  // 药品批次
+  string batchNo = 4;
+  // 失效数量
+  int32 expireTotalQuantity = 5;
+  // 生产厂家
+  string producer = 6;
+  // 产地
+  string originPlace = 7;
+  // 药品名称
+  string medicamentName = 8;
+  // 药品编码
+  string medicamentCode = 9;
+  // 药品类型中文名称
+  string medicamentTypeStr = 10;
+  // 药品类型
+  string medicamentType = 11;
+}
+
+message InvalidListResponse {
+  // 总条数
+  int32 total = 1;
+  // 失效药品信息
+  repeated ExpiredItem items = 2;
+}
+
+message InventorySummaryItem {
+  // 药房名称
+  string departmentName = 1;
+  // 单位
+  string unit = 2;
+  // 入库数量
+  int32 inputTotalQuantity = 3;
+  // 出库数量
+  int32 outPutTotalQuantity = 4;
+  // 失效数量
+  int32 expireTotalQuantity = 5;
+  // 剩余库存
+  int32 residueStock = 6;
+  // 药品编码
+  string medicamentCode = 7;
+  // 药品名称
+  string medicamentName = 8;
+  // 药品类型中文名称
+  string medicamentTypeStr = 9;
+  // 药品类型
+  string medicamentType = 10;
+}
+
+message StatisticsListResponse {
+  // 总条数
+  int32 total = 1;
+  // 库存汇总信息
+  repeated InventorySummaryItem items = 2;
+}
+
+message DetailResponse {
+  // 药品编码
+  string medicamentCode = 1;
+  // 药品名称
+  string medicamentName = 2;
+  // 单位
+  string unit = 3;
+  // 药品类型
+  string medicamentType = 4;
+  // 药品类型-中文名称
+  string medicamentTypeStr = 5;
+  // 剩余库存
+  string residueStock = 6;
+  // 药品-药房详细信息 list
+  repeated MedicamentDetailInfo infos = 7;
+}
+
+message MedicamentDetailInfo {
+  // 类型
+  string typeStr = 1;
+  // 数量
+  string num = 2;
+  // 药房
+  string departmentName = 3;
+  // 时间
+  string createTime = 4;
+  // 批次号
+  string batchNo = 5;
+  // 单号
+  string oddNumbers = 6;
+  // 采购金额
+  string unitBuyingPrice = 7;
+  // 零售金额
+  string unitSalePrice = 8;
+}
+

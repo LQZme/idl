@@ -2,11 +2,11 @@
 // source: thallo/allocation/allocation.proto
 
 /*
-Package thallo is a reverse proxy.
+Package allocation is a reverse proxy.
 
 It translates gRPC into RESTful JSON APIs.
 */
-package thallo
+package allocation
 
 import (
 	"context"

@@ -1,0 +1,51 @@
+syntax = "proto3";
+
+package apollo.metadata_dict;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/metadata_dict";
+option java_package = "apollo.metadata_dict";
+option java_outer_classname = "MetadataDictOuterClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service MetadataDictService {
+
+  // 搜索
+  rpc Search(SearchRequest) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/metadata_dict/search"
+    };
+  };
+}
+
+message SearchRequest {
+  string search_body = 1;
+  string code = 2; //元数据数字编码(类别)
+}
+
+
+// 元数据字典表
+message MetadataDict {
+  int64 id = 1;
+  string code = 2; // 元数据数字编码(类别)
+  string name = 3; // 元数据编码名称
+  string value = 4; // 元数据数字值
+  string letter_value = 5; // 元数据字母值
+  string meaning = 6; // 元数据值含义
+  string caption = 7; // 元数据值说明
+  int32 status = 8; // 状态 1启用 -1停用
+  string pinyin_mf = 9; // 拼音声母
+  string pinyin = 10; // 拼音全拼
+  string creator = 11; // 创建人
+  string create_time = 12; // 创建时间
+}
+
+
+message DeleteRequest {
+  int64 id = 1;
+}
+
+message ListResponse {
+  repeated MetadataDict items = 1;
+  int64 total = 2;
+}

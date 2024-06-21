@@ -16,10 +16,75 @@
     "application/json"
   ],
   "paths": {
-    "/v1/external_consumable": {
+    "/v1/external_consumable/auth/list": {
+      "get": {
+        "summary": "获取机构下授权耗材列表",
+        "operationId": "ExternalConsumableService_GetAuthList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloGetAuthListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "ExternalConsumableService"
+        ]
+      }
+    },
+    "/v1/external_consumable/getLackConsumableList": {
+      "post": {
+        "summary": "处方引用缺失耗材弹窗标识和明细",
+        "operationId": "ExternalConsumableService_GetLackConsumableList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloLackConsumableAllResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/thalloListByProjectRequest"
+            }
+          }
+        ],
+        "tags": [
+          "ExternalConsumableService"
+        ]
+      }
+    },
+    "/v1/external_consumable/getList": {
       "get": {
         "summary": "获取列表",
-        "operationId": "ExternalConsumableService_List",
+        "operationId": "ExternalConsumableService_GetList",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -37,10 +102,110 @@
         "tags": [
           "ExternalConsumableService"
         ]
-      },
+      }
+    },
+    "/v1/external_consumable/getListByProject": {
+      "post": {
+        "summary": "开立外治根据方案计算耗材",
+        "operationId": "ExternalConsumableService_GetListByProject",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloGetListByProjectResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/thalloListByProjectRequest"
+            }
+          }
+        ],
+        "tags": [
+          "ExternalConsumableService"
+        ]
+      }
+    },
+    "/v1/external_consumable/getSingle": {
+      "get": {
+        "summary": "获取单个记录",
+        "operationId": "ExternalConsumableService_GetSingle",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloExternalConsumableVOResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "ExternalConsumableService"
+        ]
+      }
+    },
+    "/v1/external_consumable/queryPage": {
+      "post": {
+        "summary": "分页查询列表",
+        "operationId": "ExternalConsumableService_QueryPage",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloExternalConsumablePageResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/thalloExternalConsumablePageRequest"
+            }
+          }
+        ],
+        "tags": [
+          "ExternalConsumableService"
+        ]
+      }
+    },
+    "/v1/external_consumable/save": {
       "post": {
         "summary": "创建",
-        "operationId": "ExternalConsumableService_Create",
+        "operationId": "ExternalConsumableService_Save",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -62,14 +227,16 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/thalloExternalConsumable"
+              "$ref": "#/definitions/thalloExternalConsumableAddRequest"
             }
           }
         ],
         "tags": [
           "ExternalConsumableService"
         ]
-      },
+      }
+    },
+    "/v1/external_consumable/update": {
       "put": {
         "summary": "更新",
         "operationId": "ExternalConsumableService_Update",
@@ -94,41 +261,8 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/thalloExternalConsumable"
+              "$ref": "#/definitions/thalloExternalConsumableModifyRequest"
             }
-          }
-        ],
-        "tags": [
-          "ExternalConsumableService"
-        ]
-      }
-    },
-    "/v1/external_consumable/{id}": {
-      "delete": {
-        "summary": "删除",
-        "operationId": "ExternalConsumableService_Delete",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "type": "object",
-              "properties": {}
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "id",
-            "in": "path",
-            "required": true,
-            "type": "integer",
-            "format": "int32"
           }
         ],
         "tags": [
@@ -138,6 +272,27 @@
     }
   },
   "definitions": {
+    "GetAuthListResponseGetAuthListItem": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "code(唯一)"
+        },
+        "name": {
+          "type": "string",
+          "title": "名称"
+        },
+        "type": {
+          "type": "string",
+          "title": "类型"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        }
+      }
+    },
     "protobufAny": {
       "type": "object",
       "properties": {
@@ -166,21 +321,16 @@
         }
       }
     },
-    "thalloExternalConsumable": {
+    "thalloExternalConsumableAddRequest": {
       "type": "object",
       "properties": {
-        "id": {
-          "type": "integer",
-          "format": "int32",
-          "title": "数据id"
-        },
         "code": {
           "type": "string",
-          "title": "编码"
+          "title": "耗材编码"
         },
         "name": {
           "type": "string",
-          "title": "名称"
+          "title": "耗材名称"
         },
         "type": {
           "type": "string",
@@ -188,10 +338,17 @@
         },
         "unit": {
           "type": "string",
-          "title": "单位"
+          "title": "耗材单位"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
         }
-      },
-      "title": "外治耗材表"
+      }
     },
     "thalloExternalConsumableListResponse": {
       "type": "object",
@@ -200,9 +357,223 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/thalloExternalConsumable"
+            "$ref": "#/definitions/thalloExternalConsumableVOResponse"
           },
           "title": "耗材列表"
+        }
+      }
+    },
+    "thalloExternalConsumableModifyRequest": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "耗材编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "耗材名称"
+        },
+        "type": {
+          "type": "string",
+          "title": "类型"
+        },
+        "unit": {
+          "type": "string",
+          "title": "耗材单位"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        },
+        "updater": {
+          "type": "string",
+          "title": "修改人"
+        },
+        "id": {
+          "type": "integer",
+          "format": "int32"
+        }
+      }
+    },
+    "thalloExternalConsumablePageRequest": {
+      "type": "object",
+      "properties": {
+        "page": {
+          "type": "integer",
+          "format": "int32",
+          "title": "分页参数"
+        },
+        "page_size": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "name": {
+          "type": "string",
+          "title": "耗材名称"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        }
+      }
+    },
+    "thalloExternalConsumablePageResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总数"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloExternalConsumableVOResponse"
+          },
+          "title": "集合列表"
+        }
+      }
+    },
+    "thalloExternalConsumableVOResponse": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "code": {
+          "type": "string",
+          "title": "耗材编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "耗材名称"
+        },
+        "unit": {
+          "type": "string",
+          "title": "耗材单位"
+        },
+        "createTime": {
+          "type": "string"
+        },
+        "updateTime": {
+          "type": "string"
+        },
+        "remark": {
+          "type": "string",
+          "title": "耗材备注"
+        },
+        "creator": {
+          "type": "string"
+        },
+        "updater": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        }
+      }
+    },
+    "thalloGetAuthListResponse": {
+      "type": "object",
+      "properties": {
+        "itemList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/GetAuthListResponseGetAuthListItem"
+          }
+        }
+      }
+    },
+    "thalloGetListByProjectResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloGetVOByProject"
+          },
+          "title": "耗材列表"
+        }
+      }
+    },
+    "thalloGetVOByProject": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "code": {
+          "type": "string",
+          "title": "耗材编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "耗材名称"
+        },
+        "unit": {
+          "type": "string",
+          "title": "耗材单位"
+        },
+        "type": {
+          "type": "string"
+        }
+      }
+    },
+    "thalloLackConsumable": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "耗材名称"
+        },
+        "type": {
+          "type": "string",
+          "title": "耗材类型"
+        },
+        "unit": {
+          "type": "string",
+          "title": "耗材单位"
+        },
+        "code": {
+          "type": "string",
+          "title": "编码"
+        }
+      }
+    },
+    "thalloLackConsumableAllResponse": {
+      "type": "object",
+      "properties": {
+        "flag": {
+          "type": "boolean",
+          "title": "true 标识弹窗 false 不弹窗"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloLackConsumable"
+          },
+          "title": "耗材列表"
+        }
+      }
+    },
+    "thalloListByProjectRequest": {
+      "type": "object",
+      "properties": {
+        "mechanismCode": {
+          "type": "string"
+        },
+        "projectCodes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
         }
       }
     }

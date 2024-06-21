@@ -24,6 +24,8 @@ const _ = grpc.SupportPackageIsVersion7
 type MedicalRecordUserInfoServiceClient interface {
 	// 通过主键id获取患者基本信息数据
 	GetTMedicalRecordUserInfo(ctx context.Context, in *GetTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*TMedicalRecordUserInfo, error)
+	// 通过主键id获取患者基本信息数据
+	GetTMedicalRecordUserInfoByPid(ctx context.Context, in *RelationshipPatientIdRequest, opts ...grpc.CallOption) (*ListMedicalRecordUserInfoResponse, error)
 	// 添加患者基本信息数据
 	CreateTMedicalRecordUserInfo(ctx context.Context, in *CreateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*CreateTMedicalRecordUserInfoResponse, error)
 	// 更新患者基本信息数据
@@ -45,6 +47,15 @@ func NewMedicalRecordUserInfoServiceClient(cc grpc.ClientConnInterface) MedicalR
 func (c *medicalRecordUserInfoServiceClient) GetTMedicalRecordUserInfo(ctx context.Context, in *GetTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*TMedicalRecordUserInfo, error) {
 	out := new(TMedicalRecordUserInfo)
 	err := c.cc.Invoke(ctx, "/data.medical.MedicalRecordUserInfoService/GetTMedicalRecordUserInfo", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *medicalRecordUserInfoServiceClient) GetTMedicalRecordUserInfoByPid(ctx context.Context, in *RelationshipPatientIdRequest, opts ...grpc.CallOption) (*ListMedicalRecordUserInfoResponse, error) {
+	out := new(ListMedicalRecordUserInfoResponse)
+	err := c.cc.Invoke(ctx, "/data.medical.MedicalRecordUserInfoService/GetTMedicalRecordUserInfoByPid", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -116,6 +127,8 @@ func (x *medicalRecordUserInfoServiceSubUserInfoClient) Recv() (*UserInfoSubResp
 type MedicalRecordUserInfoServiceServer interface {
 	// 通过主键id获取患者基本信息数据
 	GetTMedicalRecordUserInfo(context.Context, *GetTMedicalRecordUserInfoRequest) (*TMedicalRecordUserInfo, error)
+	// 通过主键id获取患者基本信息数据
+	GetTMedicalRecordUserInfoByPid(context.Context, *RelationshipPatientIdRequest) (*ListMedicalRecordUserInfoResponse, error)
 	// 添加患者基本信息数据
 	CreateTMedicalRecordUserInfo(context.Context, *CreateTMedicalRecordUserInfoRequest) (*CreateTMedicalRecordUserInfoResponse, error)
 	// 更新患者基本信息数据
@@ -133,6 +146,9 @@ type UnimplementedMedicalRecordUserInfoServiceServer struct {
 
 func (UnimplementedMedicalRecordUserInfoServiceServer) GetTMedicalRecordUserInfo(context.Context, *GetTMedicalRecordUserInfoRequest) (*TMedicalRecordUserInfo, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetTMedicalRecordUserInfo not implemented")
+}
+func (UnimplementedMedicalRecordUserInfoServiceServer) GetTMedicalRecordUserInfoByPid(context.Context, *RelationshipPatientIdRequest) (*ListMedicalRecordUserInfoResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetTMedicalRecordUserInfoByPid not implemented")
 }
 func (UnimplementedMedicalRecordUserInfoServiceServer) CreateTMedicalRecordUserInfo(context.Context, *CreateTMedicalRecordUserInfoRequest) (*CreateTMedicalRecordUserInfoResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateTMedicalRecordUserInfo not implemented")
@@ -174,6 +190,24 @@ func _MedicalRecordUserInfoService_GetTMedicalRecordUserInfo_Handler(srv interfa
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(MedicalRecordUserInfoServiceServer).GetTMedicalRecordUserInfo(ctx, req.(*GetTMedicalRecordUserInfoRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _MedicalRecordUserInfoService_GetTMedicalRecordUserInfoByPid_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(RelationshipPatientIdRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MedicalRecordUserInfoServiceServer).GetTMedicalRecordUserInfoByPid(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/data.medical.MedicalRecordUserInfoService/GetTMedicalRecordUserInfoByPid",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MedicalRecordUserInfoServiceServer).GetTMedicalRecordUserInfoByPid(ctx, req.(*RelationshipPatientIdRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -263,6 +297,10 @@ var MedicalRecordUserInfoService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetTMedicalRecordUserInfo",
 			Handler:    _MedicalRecordUserInfoService_GetTMedicalRecordUserInfo_Handler,
+		},
+		{
+			MethodName: "GetTMedicalRecordUserInfoByPid",
+			Handler:    _MedicalRecordUserInfoService_GetTMedicalRecordUserInfoByPid_Handler,
 		},
 		{
 			MethodName: "CreateTMedicalRecordUserInfo",

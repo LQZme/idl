@@ -1,0 +1,105 @@
+syntax = "proto3";
+
+package gaea;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaea";
+option java_package = "gaea";
+option java_outer_classname = "MedicamentConfig";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service MedicamentConfigService {
+
+  // 获取机构药品默认配置
+  rpc GetDefaultConfig(GetDefaultConfigRequest) returns(DefaultConfigResponse) {
+    option (google.api.http) = {
+      get: "/medicationManagement/queryDefaultConfig"
+    };
+  };
+
+  // 获取药品配置
+  rpc GetConfig(GetConfigRequest) returns(ConfigResponse) {
+    option (google.api.http) = {
+      get: "/medicationManagement/queryConfig"
+    };
+  };
+
+  // 更新机构药品默认配置
+  rpc UpdateDefaultConfig(UpdateDefaultConfigRequest) returns(FlagResponse) {
+    option (google.api.http) = {
+      post: "/medicationManagement/updateDefaultConfig"
+      body: "*"
+    };
+  };
+
+  // 更新药品配置
+  rpc UpdateConfig(UpdateConfigRequest) returns(FlagResponse) {
+    option (google.api.http) = {
+      post: "/medicationManagement/updateConfig"
+      body: "*"
+    };
+  };
+}
+
+message GetDefaultConfigRequest {
+  // 机构code
+  // @gotags: binding:"required"
+  string mechanismCode = 1;
+}
+
+message DefaultConfigResponse {
+  // 有效期预警天数
+  int32 validPeriodWarn = 1;
+  // 库存预警数量
+  int32 totalQuantityWarn = 2;
+}
+
+message GetConfigRequest {
+  // 机构code
+  // @gotags: binding:"required"
+  string mechanismCode = 1;
+  // 药材编码
+  // @gotags: binding:"required"
+  string medicamentCode = 2;
+}
+
+message ConfigResponse {
+  // 有效期预警天数
+  int32 validPeriodWarn = 1;
+  // 库存预警数量
+  int32 totalQuantityWarn = 2;
+  // 售价
+  string unitSalePrice = 3;
+  // 药材编码
+  string medicamentCode = 4;
+}
+
+message UpdateDefaultConfigRequest {
+  // 机构code
+  // @gotags: binding:"required"
+  string mechanismCode = 1;
+  // 有效期预警天数
+  int32 validPeriodWarn = 2;
+  // 库存预警数量
+  int32 totalQuantityWarn = 3;
+}
+
+message UpdateConfigRequest {
+  // 机构code
+  // @gotags: binding:"required"
+  string mechanismCode = 1;
+  // 药材编码
+  // @gotags: binding:"required"
+  string medicamentCode = 2;
+  // 售价
+  string unitSalePrice = 3;
+  // 有效期预警天数
+  int32 validPeriodWarn = 4;
+  // 库存预警数量
+  int32 totalQuantityWarn = 5;
+}
+
+message FlagResponse {
+  // 状态
+  bool flag = 1;
+}

@@ -1,0 +1,506 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "data/Charge.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "ChargeService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/charge": {
+      "get": {
+        "summary": "通过orderId查询缴费单",
+        "operationId": "ChargeService_GetTCharge",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalTCharge"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "orderId",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "ChargeService"
+        ]
+      },
+      "post": {
+        "summary": "创建收费单",
+        "operationId": "ChargeService_CreateTCharge",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalChargeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalTCharge"
+            }
+          }
+        ],
+        "tags": [
+          "ChargeService"
+        ]
+      }
+    },
+    "/v1/charge/list": {
+      "post": {
+        "summary": "分页查询缴费单",
+        "operationId": "ChargeService_QueryTChargeInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalListChargeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalQueryTChargeRequest"
+            }
+          }
+        ],
+        "tags": [
+          "ChargeService"
+        ]
+      }
+    },
+    "/v1/charge/payment": {
+      "put": {
+        "summary": "批量缴费",
+        "operationId": "ChargeService_PaymentTCharge",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalChargeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalListChargeRequest"
+            }
+          }
+        ],
+        "tags": [
+          "ChargeService"
+        ]
+      }
+    },
+    "/v1/charge/printing": {
+      "get": {
+        "summary": "打印凭条",
+        "operationId": "ChargeService_PrintingTCharge",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalPrintingResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "paymentId",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "ChargeService"
+        ]
+      }
+    },
+    "/v1/charge/refunds": {
+      "get": {
+        "summary": "取消/退费",
+        "operationId": "ChargeService_RefundsTCharge",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalChargeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "orderId",
+            "description": "订单id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "description": "1取消 2退款",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "ChargeService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "medicalChargeResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32",
+          "title": "返回结果 1 成功 2 失败"
+        },
+        "message": {
+          "type": "string",
+          "title": "成功/失败原因"
+        },
+        "orderId": {
+          "type": "string",
+          "title": "缴费单id 支付成功有/失败没有"
+        }
+      }
+    },
+    "medicalListChargeRequest": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalTCharge"
+          },
+          "title": "list"
+        }
+      }
+    },
+    "medicalListChargeResponse": {
+      "type": "object",
+      "properties": {
+        "pageList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalpageList"
+          },
+          "title": "分页列表"
+        },
+        "count": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
+        }
+      }
+    },
+    "medicalOutpatientItem": {
+      "type": "object",
+      "properties": {
+        "outpatientNumber": {
+          "type": "string",
+          "title": "就诊号"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "departmentName": {
+          "type": "string",
+          "title": "就诊科室"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "就诊医生"
+        }
+      }
+    },
+    "medicalPrintingResponse": {
+      "type": "object",
+      "properties": {
+        "charge": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalTCharge"
+          },
+          "title": "缴费单列表"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "diagnosisDate": {
+          "type": "string",
+          "title": "就诊日期"
+        },
+        "totalAmount": {
+          "type": "number",
+          "format": "double",
+          "title": "合计金额"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "就诊号"
+        },
+        "paymentSource": {
+          "type": "integer",
+          "format": "int32",
+          "title": "支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费"
+        },
+        "paymentDate": {
+          "type": "string",
+          "title": "支付时间 yyyy-mm-dd hh:mm:ss"
+        },
+        "cashier": {
+          "type": "string",
+          "title": "收银员"
+        }
+      }
+    },
+    "medicalQueryTChargeRequest": {
+      "type": "object",
+      "properties": {
+        "outpatientNumber": {
+          "type": "string",
+          "title": "就诊号"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "startTime": {
+          "type": "string",
+          "title": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss"
+        },
+        "endTime": {
+          "type": "string",
+          "title": "创建日期-结束时间 yyyy-MM-dd HH:mm:ss"
+        },
+        "pageNum": {
+          "type": "integer",
+          "format": "int32",
+          "title": "页数"
+        },
+        "pageSize": {
+          "type": "integer",
+          "format": "int32",
+          "title": "条数"
+        },
+        "code": {
+          "type": "string",
+          "title": "机构code"
+        }
+      }
+    },
+    "medicalTCharge": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键id"
+        },
+        "orderId": {
+          "type": "string",
+          "title": "订单id"
+        },
+        "orderName": {
+          "type": "string",
+          "title": "订单名称"
+        },
+        "retailAmount": {
+          "type": "number",
+          "format": "double",
+          "title": "零售金额"
+        },
+        "receivableAmount": {
+          "type": "number",
+          "format": "double",
+          "title": "实收金额"
+        },
+        "discountAmount": {
+          "type": "number",
+          "format": "double",
+          "title": "折让金额"
+        },
+        "paymentStatus": {
+          "type": "integer",
+          "format": "int32",
+          "title": "支付状态 1 未收费、2 已收费、3 已退费、4 已取消"
+        },
+        "paymentSource": {
+          "type": "integer",
+          "format": "int32",
+          "title": "支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费"
+        },
+        "paymentDate": {
+          "type": "string",
+          "title": "支付时间 yyyy-mm-dd hh:mm:ss"
+        },
+        "orderType": {
+          "type": "integer",
+          "format": "int32",
+          "title": "订单类型 1 外治 2 处方 3检查"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "就诊号"
+        },
+        "cashier": {
+          "type": "string",
+          "title": "收银员"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        },
+        "discount": {
+          "type": "number",
+          "format": "double",
+          "title": "折扣"
+        },
+        "paymentId": {
+          "type": "string",
+          "title": "支付id"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "updateTime": {
+          "type": "string",
+          "title": "更新时间"
+        },
+        "thirdId": {
+          "type": "string",
+          "title": "三方业务id 处方就是处方单号 外治就是外治单号 检查就是检查单号"
+        }
+      }
+    },
+    "medicalpageList": {
+      "type": "object",
+      "properties": {
+        "outpatientItems": {
+          "$ref": "#/definitions/medicalOutpatientItem",
+          "title": "病历"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalTCharge"
+          }
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

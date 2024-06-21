@@ -46,29 +46,29 @@ public final class FastMedicalRecordServiceGrpc {
     return getFastCreateCheckMedicalMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateExternalTreatmentMedicalRequest,
-      com.google.protobuf.Empty> getFastCreateExternalTreatmentMedicalMethod;
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail,
+      thallo.ThalloMedicalAdvice.CreateUpdateResponse> getFastCreateExternalTreatmentMedicalMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "FastCreateExternalTreatmentMedical",
-      requestType = apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateExternalTreatmentMedicalRequest.class,
-      responseType = com.google.protobuf.Empty.class,
+      requestType = thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail.class,
+      responseType = thallo.ThalloMedicalAdvice.CreateUpdateResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateExternalTreatmentMedicalRequest,
-      com.google.protobuf.Empty> getFastCreateExternalTreatmentMedicalMethod() {
-    io.grpc.MethodDescriptor<apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateExternalTreatmentMedicalRequest, com.google.protobuf.Empty> getFastCreateExternalTreatmentMedicalMethod;
+  public static io.grpc.MethodDescriptor<thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail,
+      thallo.ThalloMedicalAdvice.CreateUpdateResponse> getFastCreateExternalTreatmentMedicalMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail, thallo.ThalloMedicalAdvice.CreateUpdateResponse> getFastCreateExternalTreatmentMedicalMethod;
     if ((getFastCreateExternalTreatmentMedicalMethod = FastMedicalRecordServiceGrpc.getFastCreateExternalTreatmentMedicalMethod) == null) {
       synchronized (FastMedicalRecordServiceGrpc.class) {
         if ((getFastCreateExternalTreatmentMedicalMethod = FastMedicalRecordServiceGrpc.getFastCreateExternalTreatmentMedicalMethod) == null) {
           FastMedicalRecordServiceGrpc.getFastCreateExternalTreatmentMedicalMethod = getFastCreateExternalTreatmentMedicalMethod =
-              io.grpc.MethodDescriptor.<apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateExternalTreatmentMedicalRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail, thallo.ThalloMedicalAdvice.CreateUpdateResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "FastCreateExternalTreatmentMedical"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateExternalTreatmentMedicalRequest.getDefaultInstance()))
+                  thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
+                  thallo.ThalloMedicalAdvice.CreateUpdateResponse.getDefaultInstance()))
               .setSchemaDescriptor(new FastMedicalRecordServiceMethodDescriptorSupplier("FastCreateExternalTreatmentMedical"))
               .build();
         }
@@ -140,8 +140,8 @@ public final class FastMedicalRecordServiceGrpc {
      * 快速新开外治病历
      * </pre>
      */
-    public void fastCreateExternalTreatmentMedical(apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateExternalTreatmentMedicalRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+    public void fastCreateExternalTreatmentMedical(thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail request,
+        io.grpc.stub.StreamObserver<thallo.ThalloMedicalAdvice.CreateUpdateResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getFastCreateExternalTreatmentMedicalMethod(), responseObserver);
     }
 
@@ -158,8 +158,8 @@ public final class FastMedicalRecordServiceGrpc {
             getFastCreateExternalTreatmentMedicalMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateExternalTreatmentMedicalRequest,
-                com.google.protobuf.Empty>(
+                thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail,
+                thallo.ThalloMedicalAdvice.CreateUpdateResponse>(
                   this, METHODID_FAST_CREATE_EXTERNAL_TREATMENT_MEDICAL)))
           .build();
     }
@@ -195,8 +195,8 @@ public final class FastMedicalRecordServiceGrpc {
      * 快速新开外治病历
      * </pre>
      */
-    public void fastCreateExternalTreatmentMedical(apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateExternalTreatmentMedicalRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+    public void fastCreateExternalTreatmentMedical(thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail request,
+        io.grpc.stub.StreamObserver<thallo.ThalloMedicalAdvice.CreateUpdateResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getFastCreateExternalTreatmentMedicalMethod(), getCallOptions()), request, responseObserver);
     }
@@ -231,7 +231,7 @@ public final class FastMedicalRecordServiceGrpc {
      * 快速新开外治病历
      * </pre>
      */
-    public com.google.protobuf.Empty fastCreateExternalTreatmentMedical(apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateExternalTreatmentMedicalRequest request) {
+    public thallo.ThalloMedicalAdvice.CreateUpdateResponse fastCreateExternalTreatmentMedical(thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getFastCreateExternalTreatmentMedicalMethod(), getCallOptions(), request);
     }
@@ -267,8 +267,8 @@ public final class FastMedicalRecordServiceGrpc {
      * 快速新开外治病历
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> fastCreateExternalTreatmentMedical(
-        apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateExternalTreatmentMedicalRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloMedicalAdvice.CreateUpdateResponse> fastCreateExternalTreatmentMedical(
+        thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getFastCreateExternalTreatmentMedicalMethod(), getCallOptions()), request);
     }
@@ -299,8 +299,8 @@ public final class FastMedicalRecordServiceGrpc {
               (io.grpc.stub.StreamObserver<zeus.medical_record.MedicalRecordOuterClass.GetMedicalRecordResponse>) responseObserver);
           break;
         case METHODID_FAST_CREATE_EXTERNAL_TREATMENT_MEDICAL:
-          serviceImpl.fastCreateExternalTreatmentMedical((apollo.fast_medical_record.FastMedicalRecordOuterClass.FastCreateExternalTreatmentMedicalRequest) request,
-              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          serviceImpl.fastCreateExternalTreatmentMedical((thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloMedicalAdvice.CreateUpdateResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();

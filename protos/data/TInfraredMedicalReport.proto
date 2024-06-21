@@ -61,6 +61,63 @@ service InfraredMedicalReportService {
       body: "*"
     };
   }
+
+  // 更新报告状态，仅供脑卒中，乳腺报告使用，待评估状态值为：11
+  rpc UpdateReportStatus(UpdateReportStatusRequest) returns (UpdateReportStatusResponse) {
+    option (google.api.http) = {
+      post: "/v1/infrared/medical/report/update_status/{report_id}"
+      body: "*"
+    };
+  }
+
+  // 删除报告
+  rpc Delete(DeleteReportRequest) returns (DeleteReportResponse) {
+    option (google.api.http) = {
+      post: "/v1/infrared/medical/report/delete/{check_id}"
+      body: "*"
+    };
+  }
+
+
+  // 删除报告
+  rpc UpdateReportFail(UpdateReportFailRequest) returns (UpdateReportFailResponse) {
+    option (google.api.http) = {
+      post: "/v1/infrared/medical/report/update_fail/{check_id}"
+      body: "*"
+    };
+  }
+
+}
+
+
+message UpdateReportFailRequest {
+  string check_id = 1;
+}
+message UpdateReportFailResponse {
+  string result = 1;
+}
+
+
+// 报告状态请求
+message DeleteReportRequest {
+  string check_id = 1;
+}
+
+// 报告状态响应
+message DeleteReportResponse {
+  string result = 1;
+}
+
+
+// 报告状态请求
+message UpdateReportStatusRequest {
+  string report_id = 1;
+  int32 status = 2; // 报告状态
+}
+
+// 报告状态响应
+message UpdateReportStatusResponse {
+  string result = 1;
 }
 
 //脑卒中报告初始化结构

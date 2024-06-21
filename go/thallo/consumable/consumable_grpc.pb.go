@@ -4,7 +4,7 @@
 // - protoc             v4.23.4
 // source: thallo/consumable/consumable.proto
 
-package thallo
+package consumable
 
 import (
 	context "context"
@@ -24,13 +24,21 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ExternalConsumableServiceClient interface {
 	// 获取列表
-	List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ExternalConsumableListResponse, error)
+	GetList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ExternalConsumableListResponse, error)
+	// 分页查询列表
+	QueryPage(ctx context.Context, in *ExternalConsumablePageRequest, opts ...grpc.CallOption) (*ExternalConsumablePageResponse, error)
 	// 创建
-	Create(ctx context.Context, in *ExternalConsumable, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	Save(ctx context.Context, in *ExternalConsumableAddRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 更新
-	Update(ctx context.Context, in *ExternalConsumable, opts ...grpc.CallOption) (*emptypb.Empty, error)
-	// 删除
-	Delete(ctx context.Context, in *ExternalConsumableDeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	Update(ctx context.Context, in *ExternalConsumableModifyRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 获取单个记录
+	GetSingle(ctx context.Context, in *IdRequest, opts ...grpc.CallOption) (*ExternalConsumableVOResponse, error)
+	// 处方引用缺失耗材弹窗标识和明细
+	GetLackConsumableList(ctx context.Context, in *ListByProjectRequest, opts ...grpc.CallOption) (*LackConsumableAllResponse, error)
+	// 开立外治根据方案计算耗材
+	GetListByProject(ctx context.Context, in *ListByProjectRequest, opts ...grpc.CallOption) (*GetListByProjectResponse, error)
+	// 获取机构下授权耗材列表
+	GetAuthList(ctx context.Context, in *GetAuthListRequest, opts ...grpc.CallOption) (*GetAuthListResponse, error)
 }
 
 type externalConsumableServiceClient struct {
@@ -41,25 +49,34 @@ func NewExternalConsumableServiceClient(cc grpc.ClientConnInterface) ExternalCon
 	return &externalConsumableServiceClient{cc}
 }
 
-func (c *externalConsumableServiceClient) List(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ExternalConsumableListResponse, error) {
+func (c *externalConsumableServiceClient) GetList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*ExternalConsumableListResponse, error) {
 	out := new(ExternalConsumableListResponse)
-	err := c.cc.Invoke(ctx, "/thallo.ExternalConsumableService/List", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/thallo.ExternalConsumableService/GetList", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *externalConsumableServiceClient) Create(ctx context.Context, in *ExternalConsumable, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *externalConsumableServiceClient) QueryPage(ctx context.Context, in *ExternalConsumablePageRequest, opts ...grpc.CallOption) (*ExternalConsumablePageResponse, error) {
+	out := new(ExternalConsumablePageResponse)
+	err := c.cc.Invoke(ctx, "/thallo.ExternalConsumableService/QueryPage", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *externalConsumableServiceClient) Save(ctx context.Context, in *ExternalConsumableAddRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/thallo.ExternalConsumableService/Create", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/thallo.ExternalConsumableService/Save", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-func (c *externalConsumableServiceClient) Update(ctx context.Context, in *ExternalConsumable, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *externalConsumableServiceClient) Update(ctx context.Context, in *ExternalConsumableModifyRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/thallo.ExternalConsumableService/Update", in, out, opts...)
 	if err != nil {
@@ -68,9 +85,36 @@ func (c *externalConsumableServiceClient) Update(ctx context.Context, in *Extern
 	return out, nil
 }
 
-func (c *externalConsumableServiceClient) Delete(ctx context.Context, in *ExternalConsumableDeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/thallo.ExternalConsumableService/Delete", in, out, opts...)
+func (c *externalConsumableServiceClient) GetSingle(ctx context.Context, in *IdRequest, opts ...grpc.CallOption) (*ExternalConsumableVOResponse, error) {
+	out := new(ExternalConsumableVOResponse)
+	err := c.cc.Invoke(ctx, "/thallo.ExternalConsumableService/GetSingle", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *externalConsumableServiceClient) GetLackConsumableList(ctx context.Context, in *ListByProjectRequest, opts ...grpc.CallOption) (*LackConsumableAllResponse, error) {
+	out := new(LackConsumableAllResponse)
+	err := c.cc.Invoke(ctx, "/thallo.ExternalConsumableService/GetLackConsumableList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *externalConsumableServiceClient) GetListByProject(ctx context.Context, in *ListByProjectRequest, opts ...grpc.CallOption) (*GetListByProjectResponse, error) {
+	out := new(GetListByProjectResponse)
+	err := c.cc.Invoke(ctx, "/thallo.ExternalConsumableService/GetListByProject", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *externalConsumableServiceClient) GetAuthList(ctx context.Context, in *GetAuthListRequest, opts ...grpc.CallOption) (*GetAuthListResponse, error) {
+	out := new(GetAuthListResponse)
+	err := c.cc.Invoke(ctx, "/thallo.ExternalConsumableService/GetAuthList", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -82,13 +126,21 @@ func (c *externalConsumableServiceClient) Delete(ctx context.Context, in *Extern
 // for forward compatibility
 type ExternalConsumableServiceServer interface {
 	// 获取列表
-	List(context.Context, *emptypb.Empty) (*ExternalConsumableListResponse, error)
+	GetList(context.Context, *emptypb.Empty) (*ExternalConsumableListResponse, error)
+	// 分页查询列表
+	QueryPage(context.Context, *ExternalConsumablePageRequest) (*ExternalConsumablePageResponse, error)
 	// 创建
-	Create(context.Context, *ExternalConsumable) (*emptypb.Empty, error)
+	Save(context.Context, *ExternalConsumableAddRequest) (*emptypb.Empty, error)
 	// 更新
-	Update(context.Context, *ExternalConsumable) (*emptypb.Empty, error)
-	// 删除
-	Delete(context.Context, *ExternalConsumableDeleteRequest) (*emptypb.Empty, error)
+	Update(context.Context, *ExternalConsumableModifyRequest) (*emptypb.Empty, error)
+	// 获取单个记录
+	GetSingle(context.Context, *IdRequest) (*ExternalConsumableVOResponse, error)
+	// 处方引用缺失耗材弹窗标识和明细
+	GetLackConsumableList(context.Context, *ListByProjectRequest) (*LackConsumableAllResponse, error)
+	// 开立外治根据方案计算耗材
+	GetListByProject(context.Context, *ListByProjectRequest) (*GetListByProjectResponse, error)
+	// 获取机构下授权耗材列表
+	GetAuthList(context.Context, *GetAuthListRequest) (*GetAuthListResponse, error)
 	mustEmbedUnimplementedExternalConsumableServiceServer()
 }
 
@@ -96,17 +148,29 @@ type ExternalConsumableServiceServer interface {
 type UnimplementedExternalConsumableServiceServer struct {
 }
 
-func (UnimplementedExternalConsumableServiceServer) List(context.Context, *emptypb.Empty) (*ExternalConsumableListResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
+func (UnimplementedExternalConsumableServiceServer) GetList(context.Context, *emptypb.Empty) (*ExternalConsumableListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetList not implemented")
 }
-func (UnimplementedExternalConsumableServiceServer) Create(context.Context, *ExternalConsumable) (*emptypb.Empty, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
+func (UnimplementedExternalConsumableServiceServer) QueryPage(context.Context, *ExternalConsumablePageRequest) (*ExternalConsumablePageResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method QueryPage not implemented")
 }
-func (UnimplementedExternalConsumableServiceServer) Update(context.Context, *ExternalConsumable) (*emptypb.Empty, error) {
+func (UnimplementedExternalConsumableServiceServer) Save(context.Context, *ExternalConsumableAddRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Save not implemented")
+}
+func (UnimplementedExternalConsumableServiceServer) Update(context.Context, *ExternalConsumableModifyRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Update not implemented")
 }
-func (UnimplementedExternalConsumableServiceServer) Delete(context.Context, *ExternalConsumableDeleteRequest) (*emptypb.Empty, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method Delete not implemented")
+func (UnimplementedExternalConsumableServiceServer) GetSingle(context.Context, *IdRequest) (*ExternalConsumableVOResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetSingle not implemented")
+}
+func (UnimplementedExternalConsumableServiceServer) GetLackConsumableList(context.Context, *ListByProjectRequest) (*LackConsumableAllResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetLackConsumableList not implemented")
+}
+func (UnimplementedExternalConsumableServiceServer) GetListByProject(context.Context, *ListByProjectRequest) (*GetListByProjectResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetListByProject not implemented")
+}
+func (UnimplementedExternalConsumableServiceServer) GetAuthList(context.Context, *GetAuthListRequest) (*GetAuthListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetAuthList not implemented")
 }
 func (UnimplementedExternalConsumableServiceServer) mustEmbedUnimplementedExternalConsumableServiceServer() {
 }
@@ -122,44 +186,62 @@ func RegisterExternalConsumableServiceServer(s grpc.ServiceRegistrar, srv Extern
 	s.RegisterService(&ExternalConsumableService_ServiceDesc, srv)
 }
 
-func _ExternalConsumableService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _ExternalConsumableService_GetList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(emptypb.Empty)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalConsumableServiceServer).List(ctx, in)
+		return srv.(ExternalConsumableServiceServer).GetList(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/thallo.ExternalConsumableService/List",
+		FullMethod: "/thallo.ExternalConsumableService/GetList",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalConsumableServiceServer).List(ctx, req.(*emptypb.Empty))
+		return srv.(ExternalConsumableServiceServer).GetList(ctx, req.(*emptypb.Empty))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ExternalConsumableService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ExternalConsumable)
+func _ExternalConsumableService_QueryPage_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ExternalConsumablePageRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalConsumableServiceServer).Create(ctx, in)
+		return srv.(ExternalConsumableServiceServer).QueryPage(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/thallo.ExternalConsumableService/Create",
+		FullMethod: "/thallo.ExternalConsumableService/QueryPage",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalConsumableServiceServer).Create(ctx, req.(*ExternalConsumable))
+		return srv.(ExternalConsumableServiceServer).QueryPage(ctx, req.(*ExternalConsumablePageRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _ExternalConsumableService_Save_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ExternalConsumableAddRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalConsumableServiceServer).Save(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.ExternalConsumableService/Save",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalConsumableServiceServer).Save(ctx, req.(*ExternalConsumableAddRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _ExternalConsumableService_Update_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ExternalConsumable)
+	in := new(ExternalConsumableModifyRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -171,25 +253,79 @@ func _ExternalConsumableService_Update_Handler(srv interface{}, ctx context.Cont
 		FullMethod: "/thallo.ExternalConsumableService/Update",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalConsumableServiceServer).Update(ctx, req.(*ExternalConsumable))
+		return srv.(ExternalConsumableServiceServer).Update(ctx, req.(*ExternalConsumableModifyRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ExternalConsumableService_Delete_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ExternalConsumableDeleteRequest)
+func _ExternalConsumableService_GetSingle_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(IdRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ExternalConsumableServiceServer).Delete(ctx, in)
+		return srv.(ExternalConsumableServiceServer).GetSingle(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/thallo.ExternalConsumableService/Delete",
+		FullMethod: "/thallo.ExternalConsumableService/GetSingle",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ExternalConsumableServiceServer).Delete(ctx, req.(*ExternalConsumableDeleteRequest))
+		return srv.(ExternalConsumableServiceServer).GetSingle(ctx, req.(*IdRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _ExternalConsumableService_GetLackConsumableList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ListByProjectRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalConsumableServiceServer).GetLackConsumableList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.ExternalConsumableService/GetLackConsumableList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalConsumableServiceServer).GetLackConsumableList(ctx, req.(*ListByProjectRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _ExternalConsumableService_GetListByProject_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ListByProjectRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalConsumableServiceServer).GetListByProject(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.ExternalConsumableService/GetListByProject",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalConsumableServiceServer).GetListByProject(ctx, req.(*ListByProjectRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _ExternalConsumableService_GetAuthList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetAuthListRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExternalConsumableServiceServer).GetAuthList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.ExternalConsumableService/GetAuthList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExternalConsumableServiceServer).GetAuthList(ctx, req.(*GetAuthListRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -202,20 +338,36 @@ var ExternalConsumableService_ServiceDesc = grpc.ServiceDesc{
 	HandlerType: (*ExternalConsumableServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
-			MethodName: "List",
-			Handler:    _ExternalConsumableService_List_Handler,
+			MethodName: "GetList",
+			Handler:    _ExternalConsumableService_GetList_Handler,
 		},
 		{
-			MethodName: "Create",
-			Handler:    _ExternalConsumableService_Create_Handler,
+			MethodName: "QueryPage",
+			Handler:    _ExternalConsumableService_QueryPage_Handler,
+		},
+		{
+			MethodName: "Save",
+			Handler:    _ExternalConsumableService_Save_Handler,
 		},
 		{
 			MethodName: "Update",
 			Handler:    _ExternalConsumableService_Update_Handler,
 		},
 		{
-			MethodName: "Delete",
-			Handler:    _ExternalConsumableService_Delete_Handler,
+			MethodName: "GetSingle",
+			Handler:    _ExternalConsumableService_GetSingle_Handler,
+		},
+		{
+			MethodName: "GetLackConsumableList",
+			Handler:    _ExternalConsumableService_GetLackConsumableList_Handler,
+		},
+		{
+			MethodName: "GetListByProject",
+			Handler:    _ExternalConsumableService_GetListByProject_Handler,
+		},
+		{
+			MethodName: "GetAuthList",
+			Handler:    _ExternalConsumableService_GetAuthList_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

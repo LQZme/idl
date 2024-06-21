@@ -184,7 +184,7 @@
           },
           {
             "name": "checkStatus",
-            "description": "检查状态  检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
+            "description": "检查状态  检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
             "in": "query",
             "required": false,
             "type": "string",
@@ -347,7 +347,7 @@
           },
           {
             "name": "checkStatus",
-            "description": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
+            "description": "检查状态 0 待检查 10 已检查 11 待评估 20 已取消 30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
             "in": "query",
             "required": false,
             "type": "string",
@@ -356,6 +356,13 @@
           {
             "name": "clinicCode",
             "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "inspectProjectCode",
+            "description": "检查类型编码  调用机构管理相关配置获取对应编码",
             "in": "query",
             "required": false,
             "type": "string"
@@ -396,6 +403,20 @@
             "required": false,
             "type": "integer",
             "format": "int32"
+          },
+          {
+            "name": "orderBy",
+            "description": "排序字段 年龄：age 申请时间：applicationTime",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "ascFlag",
+            "description": "排序规则 默认降序 false",
+            "in": "query",
+            "required": false,
+            "type": "boolean"
           }
         ],
         "tags": [
@@ -428,7 +449,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/external_treatment_execution_planInvalidRequest"
+              "$ref": "#/definitions/thalloInvalidRequest"
             }
           }
         ],
@@ -445,7 +466,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+              "$ref": "#/definitions/thalloExternalTreatmentPlan"
             }
           },
           "default": {
@@ -461,7 +482,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+              "$ref": "#/definitions/thalloExternalTreatmentPlan"
             }
           }
         ],
@@ -511,7 +532,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/external_treatment_planListPlanResponse"
+              "$ref": "#/definitions/thalloListPlanResponse"
             }
           },
           "default": {
@@ -526,15 +547,15 @@
             "name": "page",
             "in": "query",
             "required": false,
-            "type": "string",
-            "format": "int64"
+            "type": "integer",
+            "format": "int32"
           },
           {
             "name": "page_size",
             "in": "query",
             "required": false,
-            "type": "string",
-            "format": "int64"
+            "type": "integer",
+            "format": "int32"
           },
           {
             "name": "mechanism_code",
@@ -549,6 +570,68 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "plan_name",
+            "description": "方案名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "description": "方案类型",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "creator",
+            "description": "创建人",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "disease",
+            "description": "病症名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "diseaseCode",
+            "description": "病症编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "dialecticalClassification",
+            "description": "证型名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "dialecticalClassificationCode",
+            "description": "辩证编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "customTypeList",
+            "description": "外治方案类型集合",
+            "in": "query",
+            "required": false,
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "format": "int32"
+            },
+            "collectionFormat": "multi"
           }
         ],
         "tags": [
@@ -564,7 +647,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/external_treatment_planListPlanResponse"
+              "$ref": "#/definitions/thalloListPlanResponse"
             }
           },
           "default": {
@@ -579,15 +662,15 @@
             "name": "page",
             "in": "query",
             "required": false,
-            "type": "string",
-            "format": "int64"
+            "type": "integer",
+            "format": "int32"
           },
           {
             "name": "page_size",
             "in": "query",
             "required": false,
-            "type": "string",
-            "format": "int64"
+            "type": "integer",
+            "format": "int32"
           },
           {
             "name": "name",
@@ -598,19 +681,19 @@
           },
           {
             "name": "type",
-            "description": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义",
+            "description": "项目类型",
             "in": "query",
             "required": false,
-            "type": "string",
-            "format": "int64"
+            "type": "integer",
+            "format": "int32"
           },
           {
             "name": "status",
-            "description": "状态， 1启用 -1停用",
+            "description": "状态 1启用 -1停用",
             "in": "query",
             "required": false,
-            "type": "string",
-            "format": "int64"
+            "type": "integer",
+            "format": "int32"
           },
           {
             "name": "creator",
@@ -631,8 +714,8 @@
             "description": "来源，1运营后台 2机构自定义",
             "in": "query",
             "required": false,
-            "type": "string",
-            "format": "int64"
+            "type": "integer",
+            "format": "int32"
           }
         ],
         "tags": [
@@ -648,7 +731,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/external_treatment_medical_adviceSearchPlanResponse"
+              "$ref": "#/definitions/thalloSearchPlanResponse"
             }
           },
           "default": {
@@ -686,7 +769,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/external_treatment_planExternalTreatmentPlanTypeResp"
+              "$ref": "#/definitions/thalloExternalTreatmentPlanTypeResp"
             }
           },
           "default": {
@@ -869,6 +952,13 @@
           {
             "name": "name",
             "description": "姓名",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "phone",
+            "description": "手机号",
             "in": "query",
             "required": false,
             "type": "string"
@@ -1662,6 +1752,102 @@
                 "address": {
                   "type": "string",
                   "title": "详细地址"
+                },
+                "education": {
+                  "type": "string",
+                  "title": "文化程度编码GB/T4658"
+                },
+                "birthPlace": {
+                  "type": "string",
+                  "title": "出生地"
+                },
+                "hometown": {
+                  "type": "string",
+                  "title": "籍贯"
+                },
+                "currentAddress": {
+                  "type": "string",
+                  "title": "现地址"
+                },
+                "currentAddressAdd": {
+                  "type": "string",
+                  "title": "现地址(补充)"
+                },
+                "hometownAddress": {
+                  "type": "string",
+                  "title": "户籍地址"
+                },
+                "hometownAddressAdd": {
+                  "type": "string",
+                  "title": "户籍地址（补充）"
+                },
+                "nationality": {
+                  "type": "string",
+                  "title": "国籍"
+                },
+                "email": {
+                  "type": "string",
+                  "title": "邮箱"
+                },
+                "relationship": {
+                  "type": "string",
+                  "title": "关系编码GB/T4761"
+                },
+                "domicileProvince": {
+                  "type": "string",
+                  "title": "户籍省(自治区,直辖市)"
+                },
+                "domicileCity": {
+                  "type": "string",
+                  "title": "户籍市(地区,州)"
+                },
+                "domicileCounty": {
+                  "type": "string",
+                  "title": "户籍县(区)"
+                },
+                "domicileVillage": {
+                  "type": "string",
+                  "title": "户籍乡(镇,街道办事处)"
+                },
+                "domicileHamlet": {
+                  "type": "string",
+                  "title": "户籍村(街,路,弄等)"
+                },
+                "domicileHouseNumber": {
+                  "type": "string",
+                  "title": "户籍门牌号"
+                },
+                "domicilePostalCode": {
+                  "type": "string",
+                  "title": "户籍邮政编码"
+                },
+                "relationshipPatientId": {
+                  "type": "string",
+                  "title": "所属关系患者id"
+                },
+                "provinceId": {
+                  "type": "string",
+                  "title": "省(自治区,直辖市) id"
+                },
+                "cityId": {
+                  "type": "string",
+                  "title": "市(地区,州) id"
+                },
+                "countyId": {
+                  "type": "string",
+                  "title": "县(区) id"
+                },
+                "domicileProvinceId": {
+                  "type": "string",
+                  "title": "户籍省(自治区,直辖市) id"
+                },
+                "domicileCityId": {
+                  "type": "string",
+                  "title": "户籍市(地区,州) id"
+                },
+                "domicileCountyId": {
+                  "type": "string",
+                  "title": "户籍县(区) id"
                 }
               }
             }
@@ -1736,6 +1922,60 @@
     }
   },
   "definitions": {
+    "apolloprescriptionDrugInfo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "prescription_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "处方id"
+        },
+        "his_drug_id": {
+          "type": "string",
+          "title": "药材id(his)"
+        },
+        "his_drug_name": {
+          "type": "string",
+          "title": "药材名称(his)"
+        },
+        "center_drug_id": {
+          "type": "string",
+          "title": "药材id(算法中台)"
+        },
+        "center_drug_name": {
+          "type": "string",
+          "title": "药材名称(算法中台)"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "quantity": {
+          "type": "string",
+          "format": "int64",
+          "title": "数量"
+        },
+        "machining_type": {
+          "type": "string",
+          "title": "加工类型, 中药材煎法id"
+        },
+        "max_limit_quantity": {
+          "type": "string",
+          "format": "int64",
+          "title": "最高限制数量"
+        },
+        "toxicity": {
+          "type": "string",
+          "format": "int64",
+          "title": "毒性 0无 1无毒 2小毒 3大毒 4有毒"
+        }
+      },
+      "title": "处方药材信息表（关联表）"
+    },
     "apolloreportListResponse": {
       "type": "object",
       "properties": {
@@ -1886,6 +2126,10 @@
         "remark": {
           "type": "string",
           "title": "检查部位备注"
+        },
+        "content": {
+          "type": "string",
+          "title": "content 脑卒中/乳腺初始化结构数据"
         }
       },
       "title": "检查记录信息"
@@ -2033,7 +2277,7 @@
         "checkStatus": {
           "type": "string",
           "format": "int64",
-          "title": "检查状态 0 待检查 10 已检查 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
+          "title": "检查状态 0 待检查 10 已检查  11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
         },
         "applicationTime": {
           "type": "string",
@@ -2128,653 +2372,13 @@
         "projectName": {
           "type": "string",
           "title": "检查项目  2舌面检查(舌面检查类别)  5 红外全身检查(红外检查类别) 6 红外头面检查(红外检查类别)  8 红外乳腺检查(红外检查类别) 9 红外脑卒中检查(红外检查类别) 10 脉诊检查(脉诊检查类别)"
+        },
+        "content": {
+          "type": "string",
+          "title": "content 脑卒中/乳腺初始化结构数据"
         }
       },
       "title": "检查记录信息"
-    },
-    "external_treatment_execution_planInvalidRequest": {
-      "type": "object",
-      "properties": {
-        "ids": {
-          "type": "array",
-          "items": {
-            "type": "string",
-            "format": "int64"
-          },
-          "title": "待作废的执行记录id列表"
-        }
-      }
-    },
-    "external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "medical_record_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "病历id"
-        },
-        "medical_advice": {
-          "type": "string",
-          "title": "医嘱事项"
-        },
-        "price": {
-          "type": "string",
-          "format": "int64",
-          "title": "总价(分)"
-        },
-        "items": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentPlanRequest"
-          },
-          "title": "外治项目列表"
-        }
-      }
-    },
-    "external_treatment_medical_adviceExternalTreatmentPlanRequest": {
-      "type": "object",
-      "properties": {
-        "external_treatment_project": {
-          "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentProject",
-          "title": "外治项目"
-        },
-        "materials": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_medical_adviceProjectMaterial"
-          },
-          "title": "材料列表"
-        }
-      }
-    },
-    "external_treatment_medical_adviceExternalTreatmentProject": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "external_treatment_medical_advice_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "外治医嘱id"
-        },
-        "project_id": {
-          "type": "string",
-          "title": "项目id"
-        },
-        "name": {
-          "type": "string",
-          "title": "项目名称"
-        },
-        "type": {
-          "type": "string",
-          "title": "项目类型"
-        },
-        "frequency": {
-          "type": "string",
-          "title": "频率"
-        },
-        "days": {
-          "type": "string",
-          "format": "int64",
-          "title": "天数"
-        },
-        "total": {
-          "type": "string",
-          "format": "int64",
-          "title": "总数（次）"
-        },
-        "external_treat_exec_plan_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "外治执行记录id"
-        },
-        "plan_info": {
-          "type": "string",
-          "title": "方案详情"
-        }
-      },
-      "title": "外治项目表"
-    },
-    "external_treatment_medical_adviceProjectMaterial": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "external_treatment_project_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "外治项目id"
-        },
-        "code": {
-          "type": "string",
-          "title": "材料编码"
-        },
-        "name": {
-          "type": "string",
-          "title": "材料名称"
-        },
-        "type": {
-          "type": "string",
-          "title": "类型"
-        },
-        "dosage": {
-          "type": "string",
-          "format": "int64",
-          "title": "用量"
-        },
-        "total": {
-          "type": "string",
-          "format": "int64",
-          "title": "总数"
-        },
-        "unit": {
-          "type": "string",
-          "title": "单位"
-        }
-      },
-      "title": "项目材料表"
-    },
-    "external_treatment_medical_adviceSearchPlanResponse": {
-      "type": "object",
-      "properties": {
-        "items": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
-          }
-        }
-      }
-    },
-    "external_treatment_planCustomStep": {
-      "type": "object",
-      "properties": {
-        "content": {
-          "type": "string",
-          "title": "项目介绍内容"
-        },
-        "picture_or_video": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "title": "图片或视频"
-        }
-      }
-    },
-    "external_treatment_planExternalTreatmentPlan": {
-      "type": "object",
-      "properties": {
-        "code": {
-          "type": "string",
-          "title": "编码"
-        },
-        "name": {
-          "type": "string",
-          "title": "项目名称"
-        },
-        "desc": {
-          "type": "string",
-          "title": "项目介绍(方法、服务介绍)"
-        },
-        "disease_code": {
-          "type": "string",
-          "title": "病症编码"
-        },
-        "disease": {
-          "type": "string",
-          "title": "病名"
-        },
-        "dialectical_classification": {
-          "type": "string",
-          "title": "辩证分型"
-        },
-        "dialectical_classification_code": {
-          "type": "string",
-          "title": "辩证分型编码"
-        },
-        "main_acupoint": {
-          "type": "string",
-          "title": "主穴"
-        },
-        "matching_acupoint": {
-          "type": "string",
-          "title": "配穴"
-        },
-        "physique": {
-          "type": "string",
-          "title": "体质"
-        },
-        "syndrome": {
-          "type": "string",
-          "title": "证候"
-        },
-        "total_duration": {
-          "type": "string",
-          "format": "int64",
-          "title": "总时长（分钟）"
-        },
-        "classic_original": {
-          "type": "string",
-          "title": "经典原文"
-        },
-        "type": {
-          "type": "string",
-          "format": "int64",
-          "title": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义"
-        },
-        "creator": {
-          "type": "string",
-          "title": "创建人"
-        },
-        "create_time": {
-          "type": "string",
-          "title": "创建时间"
-        },
-        "status": {
-          "type": "string",
-          "format": "int64",
-          "title": "状态， 1启用 -1停用"
-        },
-        "pictures": {
-          "type": "string",
-          "title": "配图"
-        },
-        "remark": {
-          "type": "string",
-          "title": "备注"
-        },
-        "mechanism_code": {
-          "type": "string",
-          "title": "机构code"
-        },
-        "attribute": {
-          "type": "string",
-          "format": "int64",
-          "title": "项目属性， 1官方 2机构自定义 3知识库"
-        },
-        "therapeutic_method": {
-          "type": "string",
-          "title": "治法"
-        },
-        "updater": {
-          "type": "string",
-          "title": "更新人"
-        },
-        "update_time": {
-          "type": "string",
-          "title": "更新时间"
-        },
-        "service_name": {
-          "type": "string",
-          "title": "服务名称"
-        },
-        "services": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planServiceInfo"
-          },
-          "title": "服务列表"
-        },
-        "massage_steps": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planMassageStep"
-          },
-          "title": "古法经络按摩操作列表"
-        },
-        "pot_steps": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planPotStep"
-          },
-          "title": "纳米国瓷能量罐操作列表"
-        },
-        "moxibustion_steps": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planMoxibustionStep"
-          },
-          "title": "智能红外光灸操作列表"
-        },
-        "physical_steps": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planPhysicalStep"
-          },
-          "title": "九象特色体质调理操作列表"
-        },
-        "pat_steps": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planPatStep"
-          },
-          "title": "自然拍打法操作列表"
-        },
-        "life_energy_steps": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planFiveSStep"
-          },
-          "title": "生命能量5S疗法操作列表"
-        },
-        "regulate_steps": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planFiveSStep"
-          },
-          "title": "九象5S特色调理操作列表"
-        },
-        "custom_steps": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planCustomStep"
-          },
-          "title": "自定义操作列表"
-        }
-      }
-    },
-    "external_treatment_planExternalTreatmentPlanType": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "code": {
-          "type": "string",
-          "format": "int64",
-          "title": "编码"
-        },
-        "name": {
-          "type": "string",
-          "title": "类型名"
-        },
-        "status": {
-          "type": "string",
-          "format": "int64",
-          "title": "状态 1启用 -1停用"
-        },
-        "creator": {
-          "type": "string",
-          "title": "创建人"
-        },
-        "create_time": {
-          "type": "string",
-          "title": "创建时间"
-        },
-        "update_time": {
-          "type": "string",
-          "title": "更新时间"
-        }
-      }
-    },
-    "external_treatment_planExternalTreatmentPlanTypeResp": {
-      "type": "object",
-      "properties": {
-        "type": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planExternalTreatmentPlanType"
-          }
-        }
-      }
-    },
-    "external_treatment_planFiveSStep": {
-      "type": "object",
-      "properties": {
-        "content": {
-          "type": "string",
-          "title": "步骤内容"
-        },
-        "position": {
-          "type": "string",
-          "title": "体位"
-        },
-        "techniques": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "title": "手法"
-        },
-        "operation_direction": {
-          "type": "string",
-          "title": "操作方向"
-        },
-        "duration": {
-          "type": "string",
-          "format": "int64",
-          "title": "时长（分钟）"
-        },
-        "efficacy": {
-          "type": "string",
-          "title": "功效"
-        },
-        "pictures": {
-          "type": "string",
-          "title": "配图"
-        }
-      },
-      "title": "生命能量5s疗法和九象5S特色调理"
-    },
-    "external_treatment_planListPlanResponse": {
-      "type": "object",
-      "properties": {
-        "total": {
-          "type": "string",
-          "format": "int64",
-          "title": "总数"
-        },
-        "items": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
-          },
-          "title": "方案列表"
-        }
-      }
-    },
-    "external_treatment_planMassageStep": {
-      "type": "object",
-      "properties": {
-        "content": {
-          "type": "string",
-          "title": "步骤内容"
-        },
-        "key_acupoint": {
-          "type": "string",
-          "title": "重点穴位"
-        },
-        "position": {
-          "type": "string",
-          "title": "体位"
-        },
-        "techniques": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "title": "手法"
-        },
-        "operation_direction": {
-          "type": "string",
-          "title": "操作方向"
-        },
-        "duration": {
-          "type": "string",
-          "format": "int64",
-          "title": "时长（分钟）"
-        },
-        "efficacy": {
-          "type": "string",
-          "title": "功效"
-        },
-        "pictures": {
-          "type": "string",
-          "title": "配图"
-        }
-      }
-    },
-    "external_treatment_planMoxibustionStep": {
-      "type": "object",
-      "properties": {
-        "content": {
-          "type": "string",
-          "title": "步骤内容"
-        },
-        "part": {
-          "type": "string",
-          "title": "部位"
-        },
-        "operation": {
-          "type": "string",
-          "title": "操作"
-        },
-        "efficacy": {
-          "type": "string",
-          "title": "功效"
-        },
-        "pictures": {
-          "type": "string",
-          "title": "配图"
-        }
-      },
-      "title": "智能红外光灸步骤表"
-    },
-    "external_treatment_planPatStep": {
-      "type": "object",
-      "properties": {
-        "content": {
-          "type": "string",
-          "title": "步骤内容"
-        },
-        "key_acupoint": {
-          "type": "string",
-          "title": "重点穴位"
-        },
-        "position": {
-          "type": "string",
-          "title": "体位"
-        },
-        "techniques": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "title": "手法"
-        },
-        "operation_direction": {
-          "type": "string",
-          "title": "操作方向"
-        },
-        "duration": {
-          "type": "string",
-          "format": "int64",
-          "title": "时长（分钟）"
-        },
-        "efficacy": {
-          "type": "string",
-          "title": "功效"
-        },
-        "pictures": {
-          "type": "string",
-          "title": "配图"
-        }
-      }
-    },
-    "external_treatment_planPhysicalStep": {
-      "type": "object",
-      "properties": {
-        "name": {
-          "type": "string",
-          "title": "步骤名称"
-        },
-        "content": {
-          "type": "string",
-          "title": "步骤内容"
-        },
-        "pictures": {
-          "type": "string",
-          "title": "配图"
-        }
-      },
-      "title": "九象特色体质调理步骤表"
-    },
-    "external_treatment_planPotStep": {
-      "type": "object",
-      "properties": {
-        "content": {
-          "type": "string",
-          "title": "步骤内容"
-        },
-        "acupoint_extraction": {
-          "type": "string",
-          "title": "取穴"
-        },
-        "techniques": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "title": "手法"
-        },
-        "duration": {
-          "type": "string",
-          "format": "int64",
-          "title": "时长（分钟）"
-        },
-        "efficacy": {
-          "type": "string",
-          "title": "功效"
-        },
-        "pictures": {
-          "type": "string",
-          "title": "配图"
-        }
-      }
-    },
-    "external_treatment_planServiceInfo": {
-      "type": "object",
-      "properties": {
-        "name": {
-          "type": "string",
-          "title": "服务详情"
-        },
-        "details": {
-          "type": "string",
-          "title": "详情"
-        },
-        "pictures": {
-          "type": "string",
-          "title": "配图"
-        },
-        "remark": {
-          "type": "string",
-          "title": "备注"
-        }
-      }
     },
     "infrared_v2_algorithmConstitution": {
       "type": "object",
@@ -3723,6 +3327,102 @@
         "address": {
           "type": "string",
           "title": "详细地址"
+        },
+        "education": {
+          "type": "string",
+          "title": "文化程度编码GB/T4658"
+        },
+        "birthPlace": {
+          "type": "string",
+          "title": "出生地"
+        },
+        "hometown": {
+          "type": "string",
+          "title": "籍贯"
+        },
+        "currentAddress": {
+          "type": "string",
+          "title": "现地址"
+        },
+        "currentAddressAdd": {
+          "type": "string",
+          "title": "现地址(补充)"
+        },
+        "hometownAddress": {
+          "type": "string",
+          "title": "户籍地址"
+        },
+        "hometownAddressAdd": {
+          "type": "string",
+          "title": "户籍地址（补充）"
+        },
+        "nationality": {
+          "type": "string",
+          "title": "国籍"
+        },
+        "email": {
+          "type": "string",
+          "title": "邮箱"
+        },
+        "relationship": {
+          "type": "string",
+          "title": "关系编码GB/T4761"
+        },
+        "domicileProvince": {
+          "type": "string",
+          "title": "户籍省(自治区,直辖市)"
+        },
+        "domicileCity": {
+          "type": "string",
+          "title": "户籍市(地区,州)"
+        },
+        "domicileCounty": {
+          "type": "string",
+          "title": "户籍县(区)"
+        },
+        "domicileVillage": {
+          "type": "string",
+          "title": "户籍乡(镇,街道办事处)"
+        },
+        "domicileHamlet": {
+          "type": "string",
+          "title": "户籍村(街,路,弄等)"
+        },
+        "domicileHouseNumber": {
+          "type": "string",
+          "title": "户籍门牌号"
+        },
+        "domicilePostalCode": {
+          "type": "string",
+          "title": "户籍邮政编码"
+        },
+        "relationshipPatientId": {
+          "type": "string",
+          "title": "所属关系患者id"
+        },
+        "provinceId": {
+          "type": "string",
+          "title": "省(自治区,直辖市) id"
+        },
+        "cityId": {
+          "type": "string",
+          "title": "市(地区,州) id"
+        },
+        "countyId": {
+          "type": "string",
+          "title": "县(区) id"
+        },
+        "domicileProvinceId": {
+          "type": "string",
+          "title": "省(自治区,直辖市) id"
+        },
+        "domicileCityId": {
+          "type": "string",
+          "title": "市(地区,州) id"
+        },
+        "domicileCountyId": {
+          "type": "string",
+          "title": "县(区) id"
         }
       }
     },
@@ -4988,6 +4688,102 @@
         "address": {
           "type": "string",
           "title": "详细地址"
+        },
+        "education": {
+          "type": "string",
+          "title": "文化程度编码GB/T4658"
+        },
+        "birthPlace": {
+          "type": "string",
+          "title": "出生地"
+        },
+        "hometown": {
+          "type": "string",
+          "title": "籍贯"
+        },
+        "currentAddress": {
+          "type": "string",
+          "title": "现地址"
+        },
+        "currentAddressAdd": {
+          "type": "string",
+          "title": "现地址(补充)"
+        },
+        "hometownAddress": {
+          "type": "string",
+          "title": "户籍地址"
+        },
+        "hometownAddressAdd": {
+          "type": "string",
+          "title": "户籍地址（补充）"
+        },
+        "nationality": {
+          "type": "string",
+          "title": "国籍"
+        },
+        "email": {
+          "type": "string",
+          "title": "邮箱"
+        },
+        "relationship": {
+          "type": "string",
+          "title": "关系编码GB/T4761"
+        },
+        "domicileProvince": {
+          "type": "string",
+          "title": "户籍省(自治区,直辖市)"
+        },
+        "domicileCity": {
+          "type": "string",
+          "title": "户籍市(地区,州)"
+        },
+        "domicileCounty": {
+          "type": "string",
+          "title": "户籍县(区)"
+        },
+        "domicileVillage": {
+          "type": "string",
+          "title": "户籍乡(镇,街道办事处)"
+        },
+        "domicileHamlet": {
+          "type": "string",
+          "title": "户籍村(街,路,弄等)"
+        },
+        "domicileHouseNumber": {
+          "type": "string",
+          "title": "户籍门牌号"
+        },
+        "domicilePostalCode": {
+          "type": "string",
+          "title": "户籍邮政编码"
+        },
+        "relationshipPatientId": {
+          "type": "string",
+          "title": "所属关系患者id"
+        },
+        "provinceId": {
+          "type": "string",
+          "title": "省(自治区,直辖市) id"
+        },
+        "cityId": {
+          "type": "string",
+          "title": "市(地区,州) id"
+        },
+        "countyId": {
+          "type": "string",
+          "title": "县(区) id"
+        },
+        "domicileProvinceId": {
+          "type": "string",
+          "title": "省(自治区,直辖市) id"
+        },
+        "domicileCityId": {
+          "type": "string",
+          "title": "市(地区,州) id"
+        },
+        "domicileCountyId": {
+          "type": "string",
+          "title": "县(区) id"
         }
       }
     },
@@ -5239,6 +5035,9 @@
         "department": {
           "type": "string",
           "title": "科室"
+        },
+        "chief_complaint_keyword": {
+          "type": "string"
         }
       },
       "title": "病历"
@@ -5264,7 +5063,7 @@
           "title": "处方列表"
         },
         "external_treatment_medical_advice": {
-          "$ref": "#/definitions/external_treatment_medical_adviceExternalTreatmentMedicalAdviceDetail",
+          "$ref": "#/definitions/thalloExternalTreatmentMedicalAdviceDetail",
           "title": "外治方案"
         },
         "patient": {
@@ -5423,60 +5222,6 @@
       },
       "title": "患者表"
     },
-    "prescriptionDrugInfo": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "prescription_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "处方id"
-        },
-        "his_drug_id": {
-          "type": "string",
-          "title": "药材id(his)"
-        },
-        "his_drug_name": {
-          "type": "string",
-          "title": "药材名称(his)"
-        },
-        "center_drug_id": {
-          "type": "string",
-          "title": "药材id(算法中台)"
-        },
-        "center_drug_name": {
-          "type": "string",
-          "title": "药材名称(算法中台)"
-        },
-        "unit": {
-          "type": "string",
-          "title": "单位"
-        },
-        "quantity": {
-          "type": "string",
-          "format": "int64",
-          "title": "数量"
-        },
-        "machining_type": {
-          "type": "string",
-          "title": "加工类型, 中药材煎法id"
-        },
-        "max_limit_quantity": {
-          "type": "string",
-          "format": "int64",
-          "title": "最高限制数量"
-        },
-        "toxicity": {
-          "type": "string",
-          "format": "int64",
-          "title": "毒性 0无 1无毒 2小毒 3大毒 4有毒"
-        }
-      },
-      "title": "处方药材信息表（关联表）"
-    },
     "prescriptionPrescriptionBasicAndDrugInfo": {
       "type": "object",
       "properties": {
@@ -5524,7 +5269,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/prescriptionDrugInfo"
+            "$ref": "#/definitions/apolloprescriptionDrugInfo"
           },
           "title": "药材信息列表"
         },
@@ -5578,6 +5323,911 @@
           }
         }
       }
+    },
+    "thalloConsumable": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "耗材id"
+        },
+        "code": {
+          "type": "string",
+          "title": "耗材编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "耗材名称"
+        },
+        "type": {
+          "type": "string",
+          "title": "耗材类型"
+        },
+        "unit": {
+          "type": "string",
+          "title": "耗材单位"
+        }
+      },
+      "title": "耗材信息"
+    },
+    "thalloCustomStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "picture_or_video": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "图片或视频"
+        }
+      },
+      "title": "自定义操作列表"
+    },
+    "thalloExternalTreatmentMedicalAdviceDetail": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "medical_record_id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "病历id"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "dept_name": {
+          "type": "string",
+          "title": "开单科室名称"
+        },
+        "doctor_name": {
+          "type": "string",
+          "title": "申请医生名称"
+        },
+        "chief_complaint": {
+          "type": "string",
+          "title": "主诉"
+        },
+        "syndrome_type": {
+          "type": "string",
+          "title": "证型"
+        },
+        "western_medicine_diagnosis": {
+          "type": "string",
+          "title": "西医诊断"
+        },
+        "chinese_medicine_diagnosis": {
+          "type": "string",
+          "title": "中医诊断"
+        },
+        "ward": {
+          "type": "string",
+          "title": "病区"
+        },
+        "hospital_bed": {
+          "type": "string",
+          "title": "病床"
+        },
+        "medical_advice": {
+          "type": "string",
+          "title": "医嘱事项"
+        },
+        "price": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总价(分)"
+        },
+        "projects": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloExternalTreatmentProject"
+          },
+          "title": "外治项目列表"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "gender": {
+          "type": "integer",
+          "format": "int32",
+          "title": "性别, 1男 2女"
+        },
+        "id_card": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "inpatient_id": {
+          "type": "string",
+          "title": "住院ID"
+        },
+        "outpatient_id": {
+          "type": "string",
+          "title": "门诊号"
+        }
+      }
+    },
+    "thalloExternalTreatmentPlan": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "desc": {
+          "type": "string",
+          "title": "项目介绍(方法、服务介绍)"
+        },
+        "disease_code": {
+          "type": "string",
+          "title": "病症编码"
+        },
+        "disease": {
+          "type": "string",
+          "title": "病名"
+        },
+        "dialectical_classification": {
+          "type": "string",
+          "title": "辩证分型"
+        },
+        "dialectical_classification_code": {
+          "type": "string",
+          "title": "辩证分型编码"
+        },
+        "main_acupoint": {
+          "type": "string",
+          "title": "主穴"
+        },
+        "matching_acupoint": {
+          "type": "string",
+          "title": "配穴"
+        },
+        "physique": {
+          "type": "string",
+          "title": "体质"
+        },
+        "syndrome": {
+          "type": "string",
+          "title": "证候"
+        },
+        "total_duration": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总时长（分钟）"
+        },
+        "classic_original": {
+          "type": "string",
+          "title": "经典原文"
+        },
+        "type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义, 14九象疼痛调理方案（新增）"
+        },
+        "type_name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "状态， 1启用 -1停用"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        },
+        "videos": {
+          "type": "string",
+          "title": "视频"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "attribute": {
+          "type": "integer",
+          "format": "int32",
+          "title": "项目属性， 1官方 2机构自定义 3知识库"
+        },
+        "therapeutic_method": {
+          "type": "string",
+          "title": "治法"
+        },
+        "updater": {
+          "type": "string",
+          "title": "更新人"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        },
+        "service_name": {
+          "type": "string",
+          "title": "服务名称"
+        },
+        "display_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "展示方式 1 3d 2 图文"
+        },
+        "recommend_group": {
+          "type": "string",
+          "title": "推荐经络"
+        },
+        "recommend_action": {
+          "type": "string",
+          "title": "推荐操作"
+        },
+        "recommend_course": {
+          "type": "string",
+          "title": "推荐疗程"
+        },
+        "recommend_star": {
+          "type": "number",
+          "format": "float",
+          "title": "推荐星级"
+        },
+        "source": {
+          "type": "string",
+          "title": "出处"
+        },
+        "literature": {
+          "type": "string",
+          "title": "文献补充"
+        },
+        "pinyin_mf": {
+          "type": "string",
+          "title": "拼音声母"
+        },
+        "pinyin": {
+          "type": "string",
+          "title": "拼音全拼"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "wrap_info": {
+          "$ref": "#/definitions/thalloWrapInfo",
+          "title": "裹养调理"
+        },
+        "consumable_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloConsumable"
+          },
+          "title": "关联耗材"
+        },
+        "services": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloServiceInfo"
+          },
+          "title": "服务列表"
+        },
+        "massage_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloMassageStep"
+          },
+          "title": "古法经络按摩操作列表"
+        },
+        "pot_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloPotStep"
+          },
+          "title": "纳米国瓷能量罐操作列表"
+        },
+        "moxibustion_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloMoxibustionStep"
+          },
+          "title": "智能红外光灸操作列表"
+        },
+        "physical_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloPhysicalStep"
+          },
+          "title": "九象特色体质调理操作列表"
+        },
+        "pat_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloPatStep"
+          },
+          "title": "自然拍打法操作列表"
+        },
+        "life_energy_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloFiveSStep"
+          },
+          "title": "生命能量5S疗法操作列表"
+        },
+        "regulate_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloFiveSStep"
+          },
+          "title": "九象5S特色调理操作列表"
+        },
+        "custom_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloCustomStep"
+          },
+          "title": "自定义操作列表"
+        },
+        "pain_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloPainInfo"
+          },
+          "title": "九象疼痛调理方案（新增）"
+        }
+      }
+    },
+    "thalloExternalTreatmentPlanType": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "数据id"
+        },
+        "code": {
+          "type": "string",
+          "title": "编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "名称"
+        },
+        "status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "状态 1启用 -1停用"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      }
+    },
+    "thalloExternalTreatmentPlanTypeResp": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloExternalTreatmentPlanType"
+          }
+        }
+      }
+    },
+    "thalloExternalTreatmentProject": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "external_treatment_medical_advice_id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "外治医嘱id"
+        },
+        "project_name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "frequency": {
+          "type": "string",
+          "title": "频率"
+        },
+        "days": {
+          "type": "integer",
+          "format": "int32",
+          "title": "天数"
+        },
+        "total": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总数（次）"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloExternalTreatmentProjectDetail"
+          }
+        },
+        "materials": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloProjectMaterial"
+          }
+        }
+      },
+      "title": "外治项目表"
+    },
+    "thalloExternalTreatmentProjectDetail": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "project_id": {
+          "type": "string",
+          "title": "项目id"
+        },
+        "project_name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "hos_code": {
+          "type": "string",
+          "title": "his信息"
+        },
+        "plan_info": {
+          "type": "string",
+          "title": "方案信息"
+        }
+      },
+      "title": "外治项目明细"
+    },
+    "thalloFiveSStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "position": {
+          "type": "string",
+          "title": "体位"
+        },
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "手法"
+        },
+        "operation_direction": {
+          "type": "string",
+          "title": "操作方向"
+        },
+        "duration": {
+          "type": "integer",
+          "format": "int32",
+          "title": "时长（分钟）"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "生命能量5s疗法和九象5S特色调理"
+    },
+    "thalloInvalidRequest": {
+      "type": "object",
+      "properties": {
+        "ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "title": "待作废的执行记录id列表"
+        }
+      }
+    },
+    "thalloListPlanResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总数"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloExternalTreatmentPlan"
+          },
+          "title": "方案列表"
+        }
+      }
+    },
+    "thalloMassageStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "key_acupoint": {
+          "type": "string",
+          "title": "重点穴位"
+        },
+        "position": {
+          "type": "string",
+          "title": "体位"
+        },
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "手法"
+        },
+        "operation_direction": {
+          "type": "string",
+          "title": "操作方向"
+        },
+        "duration": {
+          "type": "integer",
+          "format": "int32",
+          "title": "时长（分钟）"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "自定义操作列表"
+    },
+    "thalloMoxibustionStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "part": {
+          "type": "string",
+          "title": "部位"
+        },
+        "operation": {
+          "type": "string",
+          "title": "操作"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "智能红外光灸步骤表"
+    },
+    "thalloPainInfo": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "服务名称"
+        },
+        "contents": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloPainInfoContent"
+          },
+          "title": "服务内容"
+        }
+      },
+      "title": "九象疼痛调理方案（新增）"
+    },
+    "thalloPainInfoContent": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "服务内容"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "九象疼痛调理方案（新增） - 服务内容"
+    },
+    "thalloPatStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "key_acupoint": {
+          "type": "string",
+          "title": "重点穴位"
+        },
+        "position": {
+          "type": "string",
+          "title": "体位"
+        },
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "手法"
+        },
+        "operation_direction": {
+          "type": "string",
+          "title": "操作方向"
+        },
+        "duration": {
+          "type": "integer",
+          "format": "int32",
+          "title": "时长（分钟）"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "自然拍打法操作列表"
+    },
+    "thalloPhysicalStep": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "步骤名称"
+        },
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "九象特色体质调理步骤表"
+    },
+    "thalloPotStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "acupoint_extraction": {
+          "type": "string",
+          "title": "取穴"
+        },
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "手法"
+        },
+        "duration": {
+          "type": "integer",
+          "format": "int32",
+          "title": "时长（分钟）"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "纳米国瓷能量罐操作列表"
+    },
+    "thalloProjectMaterial": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "external_treatment_project_id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "外治项目id"
+        },
+        "code": {
+          "type": "string",
+          "title": "材料编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "材料名称"
+        },
+        "type": {
+          "type": "string",
+          "title": "类型"
+        },
+        "dosage": {
+          "type": "integer",
+          "format": "int32",
+          "title": "用量"
+        },
+        "total": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总数"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        }
+      },
+      "title": "项目材料表"
+    },
+    "thalloSearchPlanResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloExternalTreatmentPlan"
+          }
+        }
+      }
+    },
+    "thalloServiceInfo": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "服务详情"
+        },
+        "details": {
+          "type": "string",
+          "title": "详情"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        }
+      },
+      "title": "古法经络按摩操作列表"
+    },
+    "thalloWrapInfo": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "服务名称"
+        },
+        "content": {
+          "type": "string",
+          "title": "服务内容"
+        },
+        "top_energy": {
+          "type": "integer",
+          "format": "int32",
+          "title": "上仓能量"
+        },
+        "bottom_energy": {
+          "type": "integer",
+          "format": "int32",
+          "title": "下仓能量"
+        },
+        "moxibustion_energy": {
+          "type": "integer",
+          "format": "int32",
+          "title": "艾灸能量"
+        },
+        "work_time": {
+          "type": "integer",
+          "format": "int32",
+          "title": "工作时间（min)"
+        },
+        "infrared_time": {
+          "type": "integer",
+          "format": "int32",
+          "title": "远红外时间（min）"
+        },
+        "sterilize_time": {
+          "type": "integer",
+          "format": "int32",
+          "title": "杀菌时间（min）"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        },
+        "tips": {
+          "type": "string",
+          "title": "注意事项"
+        }
+      },
+      "title": "裹养调理"
     },
     "v1AuthRequest": {
       "type": "object",
