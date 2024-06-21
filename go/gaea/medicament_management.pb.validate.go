@@ -69,6 +69,8 @@ func (m *MedicamentManagementRequest) validate(all bool) error {
 
 	// no validation rules for MedicamentCode
 
+	// no validation rules for MechanismCode
+
 	if len(errors) > 0 {
 		return MedicamentManagementRequestMultiError(errors)
 	}

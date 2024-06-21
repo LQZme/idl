@@ -43,11 +43,16 @@ message MedicamentManagementRequest {
   // 药房Code
   string departmentCode = 3;
   // 页码
+  // @gotags: binding:"required"
   int32 page = 4;
   // 每页条数
+  // @gotags: binding:"required"
   int32 pageSize = 5;
   // 药品编码
   string  medicamentCode = 6;
+  // 机构编码
+  // @gotags: binding:"required"
+  string mechanismCode = 7;
 }
 
 message AllStatisticsResponse {

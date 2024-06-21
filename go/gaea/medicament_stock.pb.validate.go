@@ -173,6 +173,8 @@ func (m *MedicamentStockRequest) validate(all bool) error {
 
 	// no validation rules for MedicamentType
 
+	// no validation rules for MechanismCode
+
 	if len(errors) > 0 {
 		return MedicamentStockRequestMultiError(errors)
 	}

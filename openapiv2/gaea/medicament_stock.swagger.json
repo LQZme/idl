@@ -472,12 +472,12 @@
         "page": {
           "type": "integer",
           "format": "int32",
-          "title": "页码"
+          "title": "页码\n@gotags: binding:\"required\""
         },
         "pageSize": {
           "type": "integer",
           "format": "int32",
-          "title": "每页条数"
+          "title": "每页条数\n@gotags: binding:\"required\""
         },
         "departmentCode": {
           "type": "string",
@@ -494,6 +494,10 @@
         "medicamentType": {
           "type": "string",
           "title": "药品类型 pieces-饮片"
+        },
+        "mechanismCode": {
+          "type": "string",
+          "title": "机构code\n@gotags: binding:\"required\""
         }
       }
     },
