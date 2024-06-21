@@ -111,6 +111,37 @@ public final class CheckServiceGrpc {
     return getQueryDeviceCheckListMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<device.Check.CheckIdRequest,
+      device.Check.RefundCheckResponse> getRefundCheckMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "RefundCheck",
+      requestType = device.Check.CheckIdRequest.class,
+      responseType = device.Check.RefundCheckResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Check.CheckIdRequest,
+      device.Check.RefundCheckResponse> getRefundCheckMethod() {
+    io.grpc.MethodDescriptor<device.Check.CheckIdRequest, device.Check.RefundCheckResponse> getRefundCheckMethod;
+    if ((getRefundCheckMethod = CheckServiceGrpc.getRefundCheckMethod) == null) {
+      synchronized (CheckServiceGrpc.class) {
+        if ((getRefundCheckMethod = CheckServiceGrpc.getRefundCheckMethod) == null) {
+          CheckServiceGrpc.getRefundCheckMethod = getRefundCheckMethod =
+              io.grpc.MethodDescriptor.<device.Check.CheckIdRequest, device.Check.RefundCheckResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "RefundCheck"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CheckIdRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.RefundCheckResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new CheckServiceMethodDescriptorSupplier("RefundCheck"))
+              .build();
+        }
+      }
+    }
+    return getRefundCheckMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<device.Check.CheckRecord,
       device.Check.CreateCheckResponse> getCreateClinicCheckRecordMethod;
 
@@ -504,6 +535,16 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
+     * 判断检查是否符合退款条件
+     * </pre>
+     */
+    public void refundCheck(device.Check.CheckIdRequest request,
+        io.grpc.stub.StreamObserver<device.Check.RefundCheckResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getRefundCheckMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 外部his,素问检查创建接口
      * </pre>
      */
@@ -626,6 +667,13 @@ public final class CheckServiceGrpc {
                 device.Check.CheckInfoListVoPageResponse>(
                   this, METHODID_QUERY_DEVICE_CHECK_LIST)))
           .addMethod(
+            getRefundCheckMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Check.CheckIdRequest,
+                device.Check.RefundCheckResponse>(
+                  this, METHODID_REFUND_CHECK)))
+          .addMethod(
             getCreateClinicCheckRecordMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
@@ -747,6 +795,17 @@ public final class CheckServiceGrpc {
         io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getQueryDeviceCheckListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 判断检查是否符合退款条件
+     * </pre>
+     */
+    public void refundCheck(device.Check.CheckIdRequest request,
+        io.grpc.stub.StreamObserver<device.Check.RefundCheckResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getRefundCheckMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -909,6 +968,16 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
+     * 判断检查是否符合退款条件
+     * </pre>
+     */
+    public device.Check.RefundCheckResponse refundCheck(device.Check.CheckIdRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getRefundCheckMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      * 外部his,素问检查创建接口
      * </pre>
      */
@@ -1060,6 +1129,17 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
+     * 判断检查是否符合退款条件
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Check.RefundCheckResponse> refundCheck(
+        device.Check.CheckIdRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getRefundCheckMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 外部his,素问检查创建接口
      * </pre>
      */
@@ -1172,16 +1252,17 @@ public final class CheckServiceGrpc {
   private static final int METHODID_UPLOAD_INFRARED = 0;
   private static final int METHODID_QUERY_CLINIC_CHECK_LIST = 1;
   private static final int METHODID_QUERY_DEVICE_CHECK_LIST = 2;
-  private static final int METHODID_CREATE_CLINIC_CHECK_RECORD = 3;
-  private static final int METHODID_CREATE_DEVICE_CHECK_RECORD = 4;
-  private static final int METHODID_GET_DEVICE_CHECK_ALIAS = 5;
-  private static final int METHODID_GET_RECORD_BY_ID = 6;
-  private static final int METHODID_UPDATE_STATUS_BY_CHECK_ID = 7;
-  private static final int METHODID_GET_LAST_CHECK = 8;
-  private static final int METHODID_GET_LAST_CHECK_ALL_STATUS = 9;
-  private static final int METHODID_UPDATE_CONTENT_BY_CHECK_ID = 10;
-  private static final int METHODID_GET_CHECK_LIST_BY_CHECK_IDS = 11;
-  private static final int METHODID_SAVE_INFRARED_TEMP = 12;
+  private static final int METHODID_REFUND_CHECK = 3;
+  private static final int METHODID_CREATE_CLINIC_CHECK_RECORD = 4;
+  private static final int METHODID_CREATE_DEVICE_CHECK_RECORD = 5;
+  private static final int METHODID_GET_DEVICE_CHECK_ALIAS = 6;
+  private static final int METHODID_GET_RECORD_BY_ID = 7;
+  private static final int METHODID_UPDATE_STATUS_BY_CHECK_ID = 8;
+  private static final int METHODID_GET_LAST_CHECK = 9;
+  private static final int METHODID_GET_LAST_CHECK_ALL_STATUS = 10;
+  private static final int METHODID_UPDATE_CONTENT_BY_CHECK_ID = 11;
+  private static final int METHODID_GET_CHECK_LIST_BY_CHECK_IDS = 12;
+  private static final int METHODID_SAVE_INFRARED_TEMP = 13;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1211,6 +1292,10 @@ public final class CheckServiceGrpc {
         case METHODID_QUERY_DEVICE_CHECK_LIST:
           serviceImpl.queryDeviceCheckList((device.Check.DeviceCheckQueryDtoRequest) request,
               (io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse>) responseObserver);
+          break;
+        case METHODID_REFUND_CHECK:
+          serviceImpl.refundCheck((device.Check.CheckIdRequest) request,
+              (io.grpc.stub.StreamObserver<device.Check.RefundCheckResponse>) responseObserver);
           break;
         case METHODID_CREATE_CLINIC_CHECK_RECORD:
           serviceImpl.createClinicCheckRecord((device.Check.CheckRecord) request,
@@ -1316,6 +1401,7 @@ public final class CheckServiceGrpc {
               .addMethod(getUploadInfraredMethod())
               .addMethod(getQueryClinicCheckListMethod())
               .addMethod(getQueryDeviceCheckListMethod())
+              .addMethod(getRefundCheckMethod())
               .addMethod(getCreateClinicCheckRecordMethod())
               .addMethod(getCreateDeviceCheckRecordMethod())
               .addMethod(getGetDeviceCheckAliasMethod())
