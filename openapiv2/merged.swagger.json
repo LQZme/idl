@@ -25841,6 +25841,10 @@
 					"title": "处方id",
 					"type": "string"
 				},
+				"price": {
+					"title": "价格",
+					"type": "string"
+				},
 				"quantity": {
 					"format": "int64",
 					"title": "数量",
@@ -26607,8 +26611,9 @@
 					"type": "integer"
 				},
 				"machining_type": {
+					"format": "int32",
 					"title": "加工类型，中药服法id",
-					"type": "string"
+					"type": "integer"
 				},
 				"mechanism_code": {
 					"title": "机构代码",
@@ -26834,6 +26839,10 @@
 					"title": "病历id",
 					"type": "string"
 				},
+				"name": {
+					"title": "处方名称",
+					"type": "string"
+				},
 				"patient_name": {
 					"title": "患者姓名",
 					"type": "string"
@@ -26853,10 +26862,6 @@
 				},
 				"prescription_doctor": {
 					"title": "处方医生",
-					"type": "string"
-				},
-				"prescription_name": {
-					"title": "处方名称",
 					"type": "string"
 				},
 				"prescription_no": {
