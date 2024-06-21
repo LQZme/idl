@@ -91,6 +91,35 @@ public final class MedicamentStore {
      */
     com.google.protobuf.ByteString
         getDepartmentCodeBytes();
+
+    /**
+     * <pre>
+     *机构编号
+     * </pre>
+     *
+     * <code>optional string mechanismCode = 5;</code>
+     * @return Whether the mechanismCode field is set.
+     */
+    boolean hasMechanismCode();
+    /**
+     * <pre>
+     *机构编号
+     * </pre>
+     *
+     * <code>optional string mechanismCode = 5;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     *机构编号
+     * </pre>
+     *
+     * <code>optional string mechanismCode = 5;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
   }
   /**
    * Protobuf type {@code gaea.MedicamentStoreBatchPageRequest}
@@ -107,6 +136,7 @@ public final class MedicamentStore {
     private MedicamentStoreBatchPageRequest() {
       storeBatchNo_ = "";
       departmentCode_ = "";
+      mechanismCode_ = "";
     }
 
     @java.lang.Override
@@ -274,6 +304,65 @@ public final class MedicamentStore {
       }
     }
 
+    public static final int MECHANISMCODE_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     *机构编号
+     * </pre>
+     *
+     * <code>optional string mechanismCode = 5;</code>
+     * @return Whether the mechanismCode field is set.
+     */
+    @java.lang.Override
+    public boolean hasMechanismCode() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <pre>
+     *机构编号
+     * </pre>
+     *
+     * <code>optional string mechanismCode = 5;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *机构编号
+     * </pre>
+     *
+     * <code>optional string mechanismCode = 5;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -300,6 +389,9 @@ public final class MedicamentStore {
       if (((bitField0_ & 0x00000002) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, departmentCode_);
       }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, mechanismCode_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -322,6 +414,9 @@ public final class MedicamentStore {
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, departmentCode_);
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, mechanismCode_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -352,6 +447,11 @@ public final class MedicamentStore {
         if (!getDepartmentCode()
             .equals(other.getDepartmentCode())) return false;
       }
+      if (hasMechanismCode() != other.hasMechanismCode()) return false;
+      if (hasMechanismCode()) {
+        if (!getMechanismCode()
+            .equals(other.getMechanismCode())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -374,6 +474,10 @@ public final class MedicamentStore {
       if (hasDepartmentCode()) {
         hash = (37 * hash) + DEPARTMENTCODE_FIELD_NUMBER;
         hash = (53 * hash) + getDepartmentCode().hashCode();
+      }
+      if (hasMechanismCode()) {
+        hash = (37 * hash) + MECHANISMCODE_FIELD_NUMBER;
+        hash = (53 * hash) + getMechanismCode().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -510,6 +614,7 @@ public final class MedicamentStore {
         pageSize_ = 0;
         storeBatchNo_ = "";
         departmentCode_ = "";
+        mechanismCode_ = "";
         return this;
       }
 
@@ -557,6 +662,10 @@ public final class MedicamentStore {
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.departmentCode_ = departmentCode_;
           to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+          to_bitField0_ |= 0x00000004;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -621,6 +730,11 @@ public final class MedicamentStore {
           bitField0_ |= 0x00000008;
           onChanged();
         }
+        if (other.hasMechanismCode()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -667,6 +781,11 @@ public final class MedicamentStore {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
+              case 42: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -962,6 +1081,109 @@ public final class MedicamentStore {
         checkByteStringIsUtf8(value);
         departmentCode_ = value;
         bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       *机构编号
+       * </pre>
+       *
+       * <code>optional string mechanismCode = 5;</code>
+       * @return Whether the mechanismCode field is set.
+       */
+      public boolean hasMechanismCode() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <pre>
+       *机构编号
+       * </pre>
+       *
+       * <code>optional string mechanismCode = 5;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构编号
+       * </pre>
+       *
+       * <code>optional string mechanismCode = 5;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构编号
+       * </pre>
+       *
+       * <code>optional string mechanismCode = 5;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构编号
+       * </pre>
+       *
+       * <code>optional string mechanismCode = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构编号
+       * </pre>
+       *
+       * <code>optional string mechanismCode = 5;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -4184,6 +4406,35 @@ public final class MedicamentStore {
      */
     gaea.MedicamentStore.MedicamentStoreDetailAddRequestOrBuilder getDetailListOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     *机构编号
+     * </pre>
+     *
+     * <code>optional string mechanismCode = 8;</code>
+     * @return Whether the mechanismCode field is set.
+     */
+    boolean hasMechanismCode();
+    /**
+     * <pre>
+     *机构编号
+     * </pre>
+     *
+     * <code>optional string mechanismCode = 8;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     *机构编号
+     * </pre>
+     *
+     * <code>optional string mechanismCode = 8;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
   }
   /**
    * Protobuf type {@code gaea.MedicamentStoreBatchAddRequest}
@@ -4205,6 +4456,7 @@ public final class MedicamentStore {
       creator_ = "";
       preparer_ = "";
       detailList_ = java.util.Collections.emptyList();
+      mechanismCode_ = "";
     }
 
     @java.lang.Override
@@ -4643,6 +4895,65 @@ public final class MedicamentStore {
       return detailList_.get(index);
     }
 
+    public static final int MECHANISMCODE_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     *机构编号
+     * </pre>
+     *
+     * <code>optional string mechanismCode = 8;</code>
+     * @return Whether the mechanismCode field is set.
+     */
+    @java.lang.Override
+    public boolean hasMechanismCode() {
+      return ((bitField0_ & 0x00000040) != 0);
+    }
+    /**
+     * <pre>
+     *机构编号
+     * </pre>
+     *
+     * <code>optional string mechanismCode = 8;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *机构编号
+     * </pre>
+     *
+     * <code>optional string mechanismCode = 8;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -4678,6 +4989,9 @@ public final class MedicamentStore {
       for (int i = 0; i < detailList_.size(); i++) {
         output.writeMessage(7, detailList_.get(i));
       }
+      if (((bitField0_ & 0x00000040) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, mechanismCode_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -4708,6 +5022,9 @@ public final class MedicamentStore {
       for (int i = 0; i < detailList_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(7, detailList_.get(i));
+      }
+      if (((bitField0_ & 0x00000040) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, mechanismCode_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -4756,6 +5073,11 @@ public final class MedicamentStore {
       }
       if (!getDetailListList()
           .equals(other.getDetailListList())) return false;
+      if (hasMechanismCode() != other.hasMechanismCode()) return false;
+      if (hasMechanismCode()) {
+        if (!getMechanismCode()
+            .equals(other.getMechanismCode())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -4794,6 +5116,10 @@ public final class MedicamentStore {
       if (getDetailListCount() > 0) {
         hash = (37 * hash) + DETAILLIST_FIELD_NUMBER;
         hash = (53 * hash) + getDetailListList().hashCode();
+      }
+      if (hasMechanismCode()) {
+        hash = (37 * hash) + MECHANISMCODE_FIELD_NUMBER;
+        hash = (53 * hash) + getMechanismCode().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -4939,6 +5265,7 @@ public final class MedicamentStore {
           detailListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000040);
+        mechanismCode_ = "";
         return this;
       }
 
@@ -5009,6 +5336,10 @@ public final class MedicamentStore {
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.preparer_ = preparer_;
           to_bitField0_ |= 0x00000020;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+          to_bitField0_ |= 0x00000040;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -5113,6 +5444,11 @@ public final class MedicamentStore {
             }
           }
         }
+        if (other.hasMechanismCode()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -5182,6 +5518,11 @@ public final class MedicamentStore {
                 }
                 break;
               } // case 58
+              case 66: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6127,6 +6468,109 @@ public final class MedicamentStore {
           detailList_ = null;
         }
         return detailListBuilder_;
+      }
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       *机构编号
+       * </pre>
+       *
+       * <code>optional string mechanismCode = 8;</code>
+       * @return Whether the mechanismCode field is set.
+       */
+      public boolean hasMechanismCode() {
+        return ((bitField0_ & 0x00000080) != 0);
+      }
+      /**
+       * <pre>
+       *机构编号
+       * </pre>
+       *
+       * <code>optional string mechanismCode = 8;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构编号
+       * </pre>
+       *
+       * <code>optional string mechanismCode = 8;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构编号
+       * </pre>
+       *
+       * <code>optional string mechanismCode = 8;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构编号
+       * </pre>
+       *
+       * <code>optional string mechanismCode = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构编号
+       * </pre>
+       *
+       * <code>optional string mechanismCode = 8;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -8840,43 +9284,45 @@ public final class MedicamentStore {
     java.lang.String[] descriptorData = {
       "\n\033gaea/medicament_store.proto\022\004gaea\032\033goo" +
       "gle/protobuf/empty.proto\032\034google/api/ann" +
-      "otations.proto\"\236\001\n\037MedicamentStoreBatchP" +
+      "otations.proto\"\314\001\n\037MedicamentStoreBatchP" +
       "ageRequest\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030\002 " +
       "\001(\005\022\031\n\014storeBatchNo\030\003 \001(\tH\000\210\001\001\022\033\n\016depart" +
-      "mentCode\030\004 \001(\tH\001\210\001\001B\017\n\r_storeBatchNoB\021\n\017" +
-      "_departmentCode\"f\n MedicamentStoreBatchP" +
-      "ageResponse\022\r\n\005total\030\001 \001(\005\0223\n\005items\030\002 \003(" +
-      "\0132$.gaea.MedicamentStoreBatchVOResponse\"" +
-      "\311\001\n\036MedicamentStoreBatchVOResponse\022\n\n\002id" +
-      "\030\001 \001(\005\022\024\n\014storeBatchNo\030\002 \001(\t\022\014\n\004type\030\003 \001" +
-      "(\t\022\020\n\010typeName\030\004 \001(\t\022\026\n\016departmentCode\030\005" +
-      " \001(\t\022\026\n\016departmentName\030\006 \001(\t\022\017\n\007creator\030" +
-      "\007 \001(\t\022\020\n\010preparer\030\010 \001(\t\022\022\n\ncreateTime\030\t " +
-      "\001(\t\"\311\002\n\036MedicamentStoreBatchAddRequest\022\021" +
-      "\n\004type\030\001 \001(\tH\000\210\001\001\022\033\n\016departmentCode\030\002 \001(" +
-      "\tH\001\210\001\001\022\033\n\016departmentName\030\003 \001(\tH\002\210\001\001\022\031\n\014s" +
-      "toreBatchNo\030\004 \001(\tH\003\210\001\001\022\024\n\007creator\030\005 \001(\tH" +
-      "\004\210\001\001\022\025\n\010preparer\030\006 \001(\tH\005\210\001\001\0229\n\ndetailLis" +
-      "t\030\007 \003(\0132%.gaea.MedicamentStoreDetailAddR" +
-      "equestB\007\n\005_typeB\021\n\017_departmentCodeB\021\n\017_d" +
-      "epartmentNameB\017\n\r_storeBatchNoB\n\n\010_creat" +
-      "orB\013\n\t_preparer\"\250\002\n\037MedicamentStoreDetai" +
-      "lAddRequest\022\026\n\016medicamentCode\030\001 \001(\t\022\026\n\016m" +
-      "edicamentName\030\002 \001(\t\022\017\n\007batchNo\030\003 \001(\t\022\020\n\010" +
-      "producer\030\004 \001(\t\022\014\n\004unit\030\005 \001(\t\022\023\n\013originPl" +
-      "ace\030\006 \001(\t\022\025\n\rtotalQuantity\030\007 \001(\t\022\027\n\017unit" +
-      "BuyingPrice\030\010 \001(\t\022\030\n\020totalBuyingPrice\030\t " +
-      "\001(\t\022\025\n\runitSalePrice\030\n \001(\t\022\026\n\016production" +
-      "Date\030\013 \001(\t\022\026\n\016expirationDate\030\014 \001(\t2\202\002\n\026M" +
-      "edicamentStoreService\022\200\001\n\tQueryPage\022%.ga" +
-      "ea.MedicamentStoreBatchPageRequest\032&.gae" +
-      "a.MedicamentStoreBatchPageResponse\"$\202\323\344\223" +
-      "\002\036\"\031/v1/store_batch/queryPage:\001*\022e\n\004Save" +
-      "\022$.gaea.MedicamentStoreBatchAddRequest\032\026" +
-      ".google.protobuf.Empty\"\037\202\323\344\223\002\031\"\024/v1/stor" +
-      "e_batch/save:\001*B?\n\004gaeaB\017MedicamentStore" +
-      "Z&gitlab.yzygs.com/physician/idl/go/gaea" +
-      "b\006proto3"
+      "mentCode\030\004 \001(\tH\001\210\001\001\022\032\n\rmechanismCode\030\005 \001" +
+      "(\tH\002\210\001\001B\017\n\r_storeBatchNoB\021\n\017_departmentC" +
+      "odeB\020\n\016_mechanismCode\"f\n MedicamentStore" +
+      "BatchPageResponse\022\r\n\005total\030\001 \001(\005\0223\n\005item" +
+      "s\030\002 \003(\0132$.gaea.MedicamentStoreBatchVORes" +
+      "ponse\"\311\001\n\036MedicamentStoreBatchVOResponse" +
+      "\022\n\n\002id\030\001 \001(\005\022\024\n\014storeBatchNo\030\002 \001(\t\022\014\n\004ty" +
+      "pe\030\003 \001(\t\022\020\n\010typeName\030\004 \001(\t\022\026\n\016department" +
+      "Code\030\005 \001(\t\022\026\n\016departmentName\030\006 \001(\t\022\017\n\007cr" +
+      "eator\030\007 \001(\t\022\020\n\010preparer\030\010 \001(\t\022\022\n\ncreateT" +
+      "ime\030\t \001(\t\"\367\002\n\036MedicamentStoreBatchAddReq" +
+      "uest\022\021\n\004type\030\001 \001(\tH\000\210\001\001\022\033\n\016departmentCod" +
+      "e\030\002 \001(\tH\001\210\001\001\022\033\n\016departmentName\030\003 \001(\tH\002\210\001" +
+      "\001\022\031\n\014storeBatchNo\030\004 \001(\tH\003\210\001\001\022\024\n\007creator\030" +
+      "\005 \001(\tH\004\210\001\001\022\025\n\010preparer\030\006 \001(\tH\005\210\001\001\0229\n\ndet" +
+      "ailList\030\007 \003(\0132%.gaea.MedicamentStoreDeta" +
+      "ilAddRequest\022\032\n\rmechanismCode\030\010 \001(\tH\006\210\001\001" +
+      "B\007\n\005_typeB\021\n\017_departmentCodeB\021\n\017_departm" +
+      "entNameB\017\n\r_storeBatchNoB\n\n\010_creatorB\013\n\t" +
+      "_preparerB\020\n\016_mechanismCode\"\250\002\n\037Medicame" +
+      "ntStoreDetailAddRequest\022\026\n\016medicamentCod" +
+      "e\030\001 \001(\t\022\026\n\016medicamentName\030\002 \001(\t\022\017\n\007batch" +
+      "No\030\003 \001(\t\022\020\n\010producer\030\004 \001(\t\022\014\n\004unit\030\005 \001(\t" +
+      "\022\023\n\013originPlace\030\006 \001(\t\022\025\n\rtotalQuantity\030\007" +
+      " \001(\t\022\027\n\017unitBuyingPrice\030\010 \001(\t\022\030\n\020totalBu" +
+      "yingPrice\030\t \001(\t\022\025\n\runitSalePrice\030\n \001(\t\022\026" +
+      "\n\016productionDate\030\013 \001(\t\022\026\n\016expirationDate" +
+      "\030\014 \001(\t2\202\002\n\026MedicamentStoreService\022\200\001\n\tQu" +
+      "eryPage\022%.gaea.MedicamentStoreBatchPageR" +
+      "equest\032&.gaea.MedicamentStoreBatchPageRe" +
+      "sponse\"$\202\323\344\223\002\036\"\031/v1/store_batch/queryPag" +
+      "e:\001*\022e\n\004Save\022$.gaea.MedicamentStoreBatch" +
+      "AddRequest\032\026.google.protobuf.Empty\"\037\202\323\344\223" +
+      "\002\031\"\024/v1/store_batch/save:\001*B?\n\004gaeaB\017Med" +
+      "icamentStoreZ&gitlab.yzygs.com/physician" +
+      "/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -8889,7 +9335,7 @@ public final class MedicamentStore {
     internal_static_gaea_MedicamentStoreBatchPageRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_MedicamentStoreBatchPageRequest_descriptor,
-        new java.lang.String[] { "Page", "PageSize", "StoreBatchNo", "DepartmentCode", "StoreBatchNo", "DepartmentCode", });
+        new java.lang.String[] { "Page", "PageSize", "StoreBatchNo", "DepartmentCode", "MechanismCode", "StoreBatchNo", "DepartmentCode", "MechanismCode", });
     internal_static_gaea_MedicamentStoreBatchPageResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_gaea_MedicamentStoreBatchPageResponse_fieldAccessorTable = new
@@ -8907,7 +9353,7 @@ public final class MedicamentStore {
     internal_static_gaea_MedicamentStoreBatchAddRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_MedicamentStoreBatchAddRequest_descriptor,
-        new java.lang.String[] { "Type", "DepartmentCode", "DepartmentName", "StoreBatchNo", "Creator", "Preparer", "DetailList", "Type", "DepartmentCode", "DepartmentName", "StoreBatchNo", "Creator", "Preparer", });
+        new java.lang.String[] { "Type", "DepartmentCode", "DepartmentName", "StoreBatchNo", "Creator", "Preparer", "DetailList", "MechanismCode", "Type", "DepartmentCode", "DepartmentName", "StoreBatchNo", "Creator", "Preparer", "MechanismCode", });
     internal_static_gaea_MedicamentStoreDetailAddRequest_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_gaea_MedicamentStoreDetailAddRequest_fieldAccessorTable = new

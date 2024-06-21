@@ -639,7 +639,7 @@ func (m *CreateRequest) validate(all bool) error {
 
 	// no validation rules for DoctorCode
 
-	// no validation rules for Doctor
+	// no validation rules for DoctorName
 
 	// no validation rules for ServiceItem
 

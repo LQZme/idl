@@ -77,7 +77,7 @@ message AppointmentCheckIn {
   string dept_id = 27; // 就诊科室id
   string dept_name = 7; // 就诊科室名称
   string doctor_code = 28; // 医生code
-  string doctor_name = 8; // 医生
+  string doctor_name = 8; // 医生名称
   string service_item = 9; // 服务项目
   float price = 10; // 价格
   int64 appointment_status = 12; // 预约状态：1已预约 2已签到 -1已取消
@@ -104,7 +104,7 @@ message CreateRequest {
   string dept_id = 4; // 就诊科室id
   string dept_name = 17; // 就诊科室名称
   string doctor_code = 18; // 就诊医生code
-  string doctor = 5; // 就诊医生
+  string doctor_name = 5; // 就诊医生名称
   string service_item = 6; // 服务项目
   float price = 7; // 价格
   string creator = 8; // 创建人

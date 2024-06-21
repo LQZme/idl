@@ -260,7 +260,7 @@
         },
         "doctor_name": {
           "type": "string",
-          "title": "医生"
+          "title": "医生名称"
         },
         "service_item": {
           "type": "string",
@@ -375,9 +375,9 @@
           "type": "string",
           "title": "就诊医生code"
         },
-        "doctor": {
+        "doctor_name": {
           "type": "string",
-          "title": "就诊医生"
+          "title": "就诊医生名称"
         },
         "service_item": {
           "type": "string",
@@ -649,6 +649,62 @@
         "relationship": {
           "type": "string",
           "title": "关系编码GB/T4761"
+        },
+        "domicileProvince": {
+          "type": "string",
+          "title": "户籍省(自治区,直辖市)"
+        },
+        "domicileCity": {
+          "type": "string",
+          "title": "户籍市(地区,州)"
+        },
+        "domicileCounty": {
+          "type": "string",
+          "title": "户籍县(区)"
+        },
+        "domicileVillage": {
+          "type": "string",
+          "title": "户籍乡(镇,街道办事处)"
+        },
+        "domicileHamlet": {
+          "type": "string",
+          "title": "户籍村(街,路,弄等)"
+        },
+        "domicileHouseNumber": {
+          "type": "string",
+          "title": "户籍门牌号"
+        },
+        "domicilePostalCode": {
+          "type": "string",
+          "title": "户籍邮政编码"
+        },
+        "relationshipPatientId": {
+          "type": "string",
+          "title": "所属关系患者id"
+        },
+        "provinceId": {
+          "type": "string",
+          "title": "省(自治区,直辖市) id"
+        },
+        "cityId": {
+          "type": "string",
+          "title": "市(地区,州) id"
+        },
+        "countyId": {
+          "type": "string",
+          "title": "县(区) id"
+        },
+        "domicileProvinceId": {
+          "type": "string",
+          "title": "省(自治区,直辖市) id"
+        },
+        "domicileCityId": {
+          "type": "string",
+          "title": "市(地区,州) id"
+        },
+        "domicileCountyId": {
+          "type": "string",
+          "title": "县(区) id"
         }
       }
     },

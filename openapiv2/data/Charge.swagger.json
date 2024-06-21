@@ -228,6 +228,10 @@
         "message": {
           "type": "string",
           "title": "成功/失败原因"
+        },
+        "orderId": {
+          "type": "string",
+          "title": "缴费单id 支付成功有/失败没有"
         }
       }
     },
