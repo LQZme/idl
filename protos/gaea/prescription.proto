@@ -200,6 +200,10 @@ message PrescriptionCreateUpdateRequest {
   string patient_name = 18;
   // 患者手机号
   string patient_phone = 19;
+  // 患者性别
+  int32 patient_gender = 20;
+  // 患者年龄
+  int32 patient_age = 21;
   // 处方状态
   int32 prescription_state = 22;
   // 是否代煎
@@ -256,10 +260,10 @@ message PrescriptionDrugDetail {
 }
 
 message PrescriptionDrugListResponse {
-  string name = 1;
-  int32 gender = 2;
-  int32 age = 3;
-  string phone = 4;
+  string patient_name = 1;
+  int32 patient_gender = 2;
+  int32 patient_age = 3;
+  string patient_phone = 4;
   string prescription_doctor = 5;
   string payment_time = 6;
 
