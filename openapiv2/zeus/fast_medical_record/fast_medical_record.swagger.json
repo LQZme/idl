@@ -466,6 +466,14 @@
           "type": "string",
           "title": "驳回人"
         },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "updater": {
+          "type": "string",
+          "title": "更新人"
+        },
         "drugs": {
           "type": "array",
           "items": {

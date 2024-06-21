@@ -16218,6 +16218,9 @@
 						"required": true,
 						"schema": {
 							"properties": {
+								"creator": {
+									"type": "string"
+								},
 								"state": {
 									"format": "int32",
 									"type": "integer"
@@ -26348,6 +26351,10 @@
 		},
 		"gaeaPrescriptionCreateUpdateRequest": {
 			"properties": {
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
 				"daily_dosage": {
 					"format": "int64",
 					"title": "每日剂数",
@@ -26396,6 +26403,10 @@
 					"title": "加工类型，中药服法id",
 					"type": "string"
 				},
+				"mechanism_code": {
+					"title": "机构代码",
+					"type": "string"
+				},
 				"medical_record_id": {
 					"format": "int64",
 					"title": "病历id",
@@ -26430,6 +26441,10 @@
 					"format": "int32",
 					"title": "处方类型",
 					"type": "integer"
+				},
+				"updater": {
+					"title": "更新人",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -26551,6 +26566,10 @@
 					"title": "创建时间",
 					"type": "string"
 				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
 				"daily_dosage": {
 					"format": "int64",
 					"title": "每日剂数",
@@ -26661,6 +26680,10 @@
 				},
 				"update_time": {
 					"title": "更新时间",
+					"type": "string"
+				},
+				"updater": {
+					"title": "更新人",
 					"type": "string"
 				}
 			},

@@ -271,6 +271,9 @@
                 "state": {
                   "type": "integer",
                   "format": "int32"
+                },
+                "creator": {
+                  "type": "string"
                 }
               }
             }
@@ -444,6 +447,18 @@
           "type": "integer",
           "format": "int32",
           "title": "是否代煎"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构代码"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "updater": {
+          "type": "string",
+          "title": "更新人"
         },
         "drugs": {
           "type": "array",
@@ -676,6 +691,14 @@
         "reject_user": {
           "type": "string",
           "title": "驳回人"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "updater": {
+          "type": "string",
+          "title": "更新人"
         },
         "drugs": {
           "type": "array",
