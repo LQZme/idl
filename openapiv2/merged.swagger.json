@@ -17514,6 +17514,61 @@
 				]
 			}
 		},
+		"/v1/store_batch/getDrugTypeList": {
+			"get": {
+				"operationId": "MedicamentStoreService_GetDrugTypeList",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaDrugTypeListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "入库 药品类型列表",
+				"tags": [
+					"MedicamentStoreService"
+				]
+			}
+		},
+		"/v1/store_batch/getSingle": {
+			"get": {
+				"operationId": "MedicamentStoreService_GetSingle",
+				"parameters": [
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "id",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaMedicamentStoreAllVOResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取单个记录",
+				"tags": [
+					"MedicamentStoreService"
+				]
+			}
+		},
 		"/v1/store_batch/queryPage": {
 			"post": {
 				"operationId": "MedicamentStoreService_QueryPage",
@@ -17576,6 +17631,39 @@
 					}
 				},
 				"summary": "药品入库接口",
+				"tags": [
+					"MedicamentStoreService"
+				]
+			}
+		},
+		"/v1/store_batch/validate": {
+			"post": {
+				"operationId": "MedicamentStoreService_Validate",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaMedicamentStoreBatchAddRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaValidateResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "校验接口  判断入库明细中相同机构，药房，批次编号，药品code,厂家，产地的有效期是否一致 不一致返回库里的有效期",
 				"tags": [
 					"MedicamentStoreService"
 				]
@@ -25770,6 +25858,30 @@
 			},
 			"type": "object"
 		},
+		"gaeaDrugTypeListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/gaeaDrugTypeVOResponse",
+						"type": "object"
+					},
+					"title": "集合列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaDrugTypeVOResponse": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"gaeaExpiredItem": {
 			"properties": {
 				"batchNo": {
@@ -26145,6 +26257,55 @@
 			},
 			"type": "object"
 		},
+		"gaeaMedicamentStoreAllVOResponse": {
+			"properties": {
+				"createTime": {
+					"title": "入库时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "入库人",
+					"type": "string"
+				},
+				"departmentCode": {
+					"title": "药房code",
+					"type": "string"
+				},
+				"departmentName": {
+					"title": "药房name",
+					"type": "string"
+				},
+				"detailList": {
+					"items": {
+						"$ref": "#/definitions/gaeaMedicamentStoreDetailVOResponse",
+						"type": "object"
+					},
+					"title": "集合列表",
+					"type": "array"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"preparer": {
+					"title": "制单人",
+					"type": "string"
+				},
+				"storeBatchNo": {
+					"title": "入库单号",
+					"type": "string"
+				},
+				"type": {
+					"title": "类型",
+					"type": "string"
+				},
+				"typeName": {
+					"title": "类型名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"gaeaMedicamentStoreBatchAddRequest": {
 			"properties": {
 				"creator": {
@@ -26272,6 +26433,59 @@
 			"type": "object"
 		},
 		"gaeaMedicamentStoreDetailAddRequest": {
+			"properties": {
+				"batchNo": {
+					"title": "批次号",
+					"type": "string"
+				},
+				"expirationDate": {
+					"title": "有效期至",
+					"type": "string"
+				},
+				"medicamentCode": {
+					"title": "药品code",
+					"type": "string"
+				},
+				"medicamentName": {
+					"title": "药品name",
+					"type": "string"
+				},
+				"originPlace": {
+					"title": "产地",
+					"type": "string"
+				},
+				"producer": {
+					"title": "生产厂家",
+					"type": "string"
+				},
+				"productionDate": {
+					"title": "生产日期",
+					"type": "string"
+				},
+				"totalBuyingPrice": {
+					"title": "进价总额",
+					"type": "string"
+				},
+				"totalQuantity": {
+					"title": "数量",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				},
+				"unitBuyingPrice": {
+					"title": "单位进价",
+					"type": "string"
+				},
+				"unitSalePrice": {
+					"title": "单位售价",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMedicamentStoreDetailVOResponse": {
 			"properties": {
 				"batchNo": {
 					"title": "批次号",
@@ -26894,6 +27108,55 @@
 					"format": "int32",
 					"title": "总条数",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaValidateItem": {
+			"properties": {
+				"batchNo": {
+					"title": "批次号",
+					"type": "string"
+				},
+				"departmentCode": {
+					"title": "药房code",
+					"type": "string"
+				},
+				"expirationDate": {
+					"title": "有效期至",
+					"type": "string"
+				},
+				"mechanismCode": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"medicamentCode": {
+					"title": "药品code",
+					"type": "string"
+				},
+				"originPlace": {
+					"title": "产地",
+					"type": "string"
+				},
+				"producer": {
+					"title": "生产厂家",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaValidateResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/gaeaValidateItem",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"success": {
+					"title": "是否校验通过标识 true 通过 false 不通过",
+					"type": "string"
 				}
 			},
 			"type": "object"

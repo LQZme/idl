@@ -77,6 +77,99 @@ public final class MedicamentStoreServiceGrpc {
     return getSaveMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<gaea.MedicamentStore.IdRequest,
+      gaea.MedicamentStore.MedicamentStoreAllVOResponse> getGetSingleMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetSingle",
+      requestType = gaea.MedicamentStore.IdRequest.class,
+      responseType = gaea.MedicamentStore.MedicamentStoreAllVOResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<gaea.MedicamentStore.IdRequest,
+      gaea.MedicamentStore.MedicamentStoreAllVOResponse> getGetSingleMethod() {
+    io.grpc.MethodDescriptor<gaea.MedicamentStore.IdRequest, gaea.MedicamentStore.MedicamentStoreAllVOResponse> getGetSingleMethod;
+    if ((getGetSingleMethod = MedicamentStoreServiceGrpc.getGetSingleMethod) == null) {
+      synchronized (MedicamentStoreServiceGrpc.class) {
+        if ((getGetSingleMethod = MedicamentStoreServiceGrpc.getGetSingleMethod) == null) {
+          MedicamentStoreServiceGrpc.getGetSingleMethod = getGetSingleMethod =
+              io.grpc.MethodDescriptor.<gaea.MedicamentStore.IdRequest, gaea.MedicamentStore.MedicamentStoreAllVOResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetSingle"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.MedicamentStore.IdRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.MedicamentStore.MedicamentStoreAllVOResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MedicamentStoreServiceMethodDescriptorSupplier("GetSingle"))
+              .build();
+        }
+      }
+    }
+    return getGetSingleMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+      gaea.MedicamentStore.DrugTypeListResponse> getGetDrugTypeListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetDrugTypeList",
+      requestType = com.google.protobuf.Empty.class,
+      responseType = gaea.MedicamentStore.DrugTypeListResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+      gaea.MedicamentStore.DrugTypeListResponse> getGetDrugTypeListMethod() {
+    io.grpc.MethodDescriptor<com.google.protobuf.Empty, gaea.MedicamentStore.DrugTypeListResponse> getGetDrugTypeListMethod;
+    if ((getGetDrugTypeListMethod = MedicamentStoreServiceGrpc.getGetDrugTypeListMethod) == null) {
+      synchronized (MedicamentStoreServiceGrpc.class) {
+        if ((getGetDrugTypeListMethod = MedicamentStoreServiceGrpc.getGetDrugTypeListMethod) == null) {
+          MedicamentStoreServiceGrpc.getGetDrugTypeListMethod = getGetDrugTypeListMethod =
+              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, gaea.MedicamentStore.DrugTypeListResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetDrugTypeList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.MedicamentStore.DrugTypeListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MedicamentStoreServiceMethodDescriptorSupplier("GetDrugTypeList"))
+              .build();
+        }
+      }
+    }
+    return getGetDrugTypeListMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<gaea.MedicamentStore.MedicamentStoreBatchAddRequest,
+      gaea.MedicamentStore.ValidateResponse> getValidateMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "Validate",
+      requestType = gaea.MedicamentStore.MedicamentStoreBatchAddRequest.class,
+      responseType = gaea.MedicamentStore.ValidateResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<gaea.MedicamentStore.MedicamentStoreBatchAddRequest,
+      gaea.MedicamentStore.ValidateResponse> getValidateMethod() {
+    io.grpc.MethodDescriptor<gaea.MedicamentStore.MedicamentStoreBatchAddRequest, gaea.MedicamentStore.ValidateResponse> getValidateMethod;
+    if ((getValidateMethod = MedicamentStoreServiceGrpc.getValidateMethod) == null) {
+      synchronized (MedicamentStoreServiceGrpc.class) {
+        if ((getValidateMethod = MedicamentStoreServiceGrpc.getValidateMethod) == null) {
+          MedicamentStoreServiceGrpc.getValidateMethod = getValidateMethod =
+              io.grpc.MethodDescriptor.<gaea.MedicamentStore.MedicamentStoreBatchAddRequest, gaea.MedicamentStore.ValidateResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Validate"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.MedicamentStore.MedicamentStoreBatchAddRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.MedicamentStore.ValidateResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MedicamentStoreServiceMethodDescriptorSupplier("Validate"))
+              .build();
+        }
+      }
+    }
+    return getValidateMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -145,6 +238,36 @@ public final class MedicamentStoreServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSaveMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 获取单个记录
+     * </pre>
+     */
+    public void getSingle(gaea.MedicamentStore.IdRequest request,
+        io.grpc.stub.StreamObserver<gaea.MedicamentStore.MedicamentStoreAllVOResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetSingleMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 入库 药品类型列表
+     * </pre>
+     */
+    public void getDrugTypeList(com.google.protobuf.Empty request,
+        io.grpc.stub.StreamObserver<gaea.MedicamentStore.DrugTypeListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetDrugTypeListMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *校验接口  判断入库明细中相同机构，药房，批次编号，药品code,厂家，产地的有效期是否一致 不一致返回库里的有效期
+     * </pre>
+     */
+    public void validate(gaea.MedicamentStore.MedicamentStoreBatchAddRequest request,
+        io.grpc.stub.StreamObserver<gaea.MedicamentStore.ValidateResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getValidateMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -161,6 +284,27 @@ public final class MedicamentStoreServiceGrpc {
                 gaea.MedicamentStore.MedicamentStoreBatchAddRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_SAVE)))
+          .addMethod(
+            getGetSingleMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                gaea.MedicamentStore.IdRequest,
+                gaea.MedicamentStore.MedicamentStoreAllVOResponse>(
+                  this, METHODID_GET_SINGLE)))
+          .addMethod(
+            getGetDrugTypeListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                com.google.protobuf.Empty,
+                gaea.MedicamentStore.DrugTypeListResponse>(
+                  this, METHODID_GET_DRUG_TYPE_LIST)))
+          .addMethod(
+            getValidateMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                gaea.MedicamentStore.MedicamentStoreBatchAddRequest,
+                gaea.MedicamentStore.ValidateResponse>(
+                  this, METHODID_VALIDATE)))
           .build();
     }
   }
@@ -200,6 +344,39 @@ public final class MedicamentStoreServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getSaveMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 获取单个记录
+     * </pre>
+     */
+    public void getSingle(gaea.MedicamentStore.IdRequest request,
+        io.grpc.stub.StreamObserver<gaea.MedicamentStore.MedicamentStoreAllVOResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetSingleMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 入库 药品类型列表
+     * </pre>
+     */
+    public void getDrugTypeList(com.google.protobuf.Empty request,
+        io.grpc.stub.StreamObserver<gaea.MedicamentStore.DrugTypeListResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetDrugTypeListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *校验接口  判断入库明细中相同机构，药房，批次编号，药品code,厂家，产地的有效期是否一致 不一致返回库里的有效期
+     * </pre>
+     */
+    public void validate(gaea.MedicamentStore.MedicamentStoreBatchAddRequest request,
+        io.grpc.stub.StreamObserver<gaea.MedicamentStore.ValidateResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getValidateMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -234,6 +411,36 @@ public final class MedicamentStoreServiceGrpc {
     public com.google.protobuf.Empty save(gaea.MedicamentStore.MedicamentStoreBatchAddRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getSaveMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 获取单个记录
+     * </pre>
+     */
+    public gaea.MedicamentStore.MedicamentStoreAllVOResponse getSingle(gaea.MedicamentStore.IdRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetSingleMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 入库 药品类型列表
+     * </pre>
+     */
+    public gaea.MedicamentStore.DrugTypeListResponse getDrugTypeList(com.google.protobuf.Empty request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetDrugTypeListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *校验接口  判断入库明细中相同机构，药房，批次编号，药品code,厂家，产地的有效期是否一致 不一致返回库里的有效期
+     * </pre>
+     */
+    public gaea.MedicamentStore.ValidateResponse validate(gaea.MedicamentStore.MedicamentStoreBatchAddRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getValidateMethod(), getCallOptions(), request);
     }
   }
 
@@ -272,10 +479,46 @@ public final class MedicamentStoreServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getSaveMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 获取单个记录
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<gaea.MedicamentStore.MedicamentStoreAllVOResponse> getSingle(
+        gaea.MedicamentStore.IdRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetSingleMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 入库 药品类型列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<gaea.MedicamentStore.DrugTypeListResponse> getDrugTypeList(
+        com.google.protobuf.Empty request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetDrugTypeListMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *校验接口  判断入库明细中相同机构，药房，批次编号，药品code,厂家，产地的有效期是否一致 不一致返回库里的有效期
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<gaea.MedicamentStore.ValidateResponse> validate(
+        gaea.MedicamentStore.MedicamentStoreBatchAddRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getValidateMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_QUERY_PAGE = 0;
   private static final int METHODID_SAVE = 1;
+  private static final int METHODID_GET_SINGLE = 2;
+  private static final int METHODID_GET_DRUG_TYPE_LIST = 3;
+  private static final int METHODID_VALIDATE = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -301,6 +544,18 @@ public final class MedicamentStoreServiceGrpc {
         case METHODID_SAVE:
           serviceImpl.save((gaea.MedicamentStore.MedicamentStoreBatchAddRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_GET_SINGLE:
+          serviceImpl.getSingle((gaea.MedicamentStore.IdRequest) request,
+              (io.grpc.stub.StreamObserver<gaea.MedicamentStore.MedicamentStoreAllVOResponse>) responseObserver);
+          break;
+        case METHODID_GET_DRUG_TYPE_LIST:
+          serviceImpl.getDrugTypeList((com.google.protobuf.Empty) request,
+              (io.grpc.stub.StreamObserver<gaea.MedicamentStore.DrugTypeListResponse>) responseObserver);
+          break;
+        case METHODID_VALIDATE:
+          serviceImpl.validate((gaea.MedicamentStore.MedicamentStoreBatchAddRequest) request,
+              (io.grpc.stub.StreamObserver<gaea.MedicamentStore.ValidateResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -365,6 +620,9 @@ public final class MedicamentStoreServiceGrpc {
               .setSchemaDescriptor(new MedicamentStoreServiceFileDescriptorSupplier())
               .addMethod(getQueryPageMethod())
               .addMethod(getSaveMethod())
+              .addMethod(getGetSingleMethod())
+              .addMethod(getGetDrugTypeListMethod())
+              .addMethod(getValidateMethod())
               .build();
         }
       }
