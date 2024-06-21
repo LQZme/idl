@@ -410,11 +410,11 @@ message UpdateTMedicalRecordUserInfoRequest {
   string cityId = 52;
   //县(区) id
   string countyId = 53;
-  //省(自治区,直辖市) id
+  //户籍省(自治区,直辖市) id
   string domicileProvinceId = 54;
-  //市(地区,州) id
+  //户籍市(地区,州) id
   string domicileCityId = 55;
-  //县(区) id
+  //户籍县(区) id
   string domicileCountyId = 56;
 }
 
