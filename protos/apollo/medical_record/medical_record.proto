@@ -40,6 +40,7 @@ message CreateMedicalRecordRequest {
   int64 gender = 2; // 性别, 1男 2女
   string birthday = 3; // 生日
   string phone = 4; // 手机号
+  string id_card = 20; //身份证号
   string doctor_code = 19; // 医生code
   string doctor = 5; // 医生
   string patient_id = 6; // 患者id
