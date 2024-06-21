@@ -16,74 +16,7 @@
     "application/json"
   ],
   "paths": {
-    "/v1/consultation_room/change_status": {
-      "put": {
-        "summary": "诊室 启用、停用",
-        "operationId": "ConsultationRoomService_ChangeStatus",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "type": "object",
-              "properties": {}
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/consultation_roomChangeRoomStatusRequest"
-            }
-          }
-        ],
-        "tags": [
-          "ConsultationRoomService"
-        ]
-      }
-    },
-    "/v1/consultation_room/create": {
-      "post": {
-        "summary": "创建诊室",
-        "operationId": "ConsultationRoomService_Create",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/consultation_roomConsultationRoom"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/consultation_roomConsultationRoom"
-            }
-          }
-        ],
-        "tags": [
-          "ConsultationRoomService"
-        ]
-      }
-    },
-    "/v1/consultation_room/list": {
+    "/v1/consultation_room": {
       "get": {
         "summary": "获取诊室列表",
         "operationId": "ConsultationRoomService_List",
@@ -114,8 +47,8 @@
             "description": "诊室状态 （1:启用；2:停用）",
             "in": "query",
             "required": false,
-            "type": "integer",
-            "format": "int32"
+            "type": "string",
+            "format": "int64"
           },
           {
             "name": "mechanism_code",
@@ -142,9 +75,38 @@
         "tags": [
           "ConsultationRoomService"
         ]
-      }
-    },
-    "/v1/consultation_room/update": {
+      },
+      "post": {
+        "summary": "创建诊室",
+        "operationId": "ConsultationRoomService_Create",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/consultation_roomConsultationRoom"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/consultation_roomConsultationRoom"
+            }
+          }
+        ],
+        "tags": [
+          "ConsultationRoomService"
+        ]
+      },
       "put": {
         "summary": "更新诊室",
         "operationId": "ConsultationRoomService_Update",
@@ -169,6 +131,40 @@
             "required": true,
             "schema": {
               "$ref": "#/definitions/consultation_roomConsultationRoom"
+            }
+          }
+        ],
+        "tags": [
+          "ConsultationRoomService"
+        ]
+      }
+    },
+    "/v1/consultation_room/change_status": {
+      "put": {
+        "summary": "诊室 启用、停用",
+        "operationId": "ConsultationRoomService_ChangeStatus",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/consultation_roomChangeRoomStatusRequest"
             }
           }
         ],

@@ -1745,10 +1745,10 @@ public final class ConsultationRoomOuterClass {
      * 诊室状态 （1:启用；2:停用）
      * </pre>
      *
-     * <code>int32 room_status = 2;</code>
+     * <code>int64 room_status = 2;</code>
      * @return The roomStatus.
      */
-    int getRoomStatus();
+    long getRoomStatus();
 
     /**
      * <pre>
@@ -1867,17 +1867,17 @@ public final class ConsultationRoomOuterClass {
     }
 
     public static final int ROOM_STATUS_FIELD_NUMBER = 2;
-    private int roomStatus_ = 0;
+    private long roomStatus_ = 0L;
     /**
      * <pre>
      * 诊室状态 （1:启用；2:停用）
      * </pre>
      *
-     * <code>int32 room_status = 2;</code>
+     * <code>int64 room_status = 2;</code>
      * @return The roomStatus.
      */
     @java.lang.Override
-    public int getRoomStatus() {
+    public long getRoomStatus() {
       return roomStatus_;
     }
 
@@ -1967,8 +1967,8 @@ public final class ConsultationRoomOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(roomName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, roomName_);
       }
-      if (roomStatus_ != 0) {
-        output.writeInt32(2, roomStatus_);
+      if (roomStatus_ != 0L) {
+        output.writeInt64(2, roomStatus_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, mechanismCode_);
@@ -1991,9 +1991,9 @@ public final class ConsultationRoomOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(roomName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, roomName_);
       }
-      if (roomStatus_ != 0) {
+      if (roomStatus_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, roomStatus_);
+          .computeInt64Size(2, roomStatus_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, mechanismCode_);
@@ -2045,7 +2045,8 @@ public final class ConsultationRoomOuterClass {
       hash = (37 * hash) + ROOM_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getRoomName().hashCode();
       hash = (37 * hash) + ROOM_STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + getRoomStatus();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getRoomStatus());
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (37 * hash) + PAGE_FIELD_NUMBER;
@@ -2186,7 +2187,7 @@ public final class ConsultationRoomOuterClass {
         super.clear();
         bitField0_ = 0;
         roomName_ = "";
-        roomStatus_ = 0;
+        roomStatus_ = 0L;
         mechanismCode_ = "";
         page_ = 0L;
         pageSize_ = 0L;
@@ -2289,7 +2290,7 @@ public final class ConsultationRoomOuterClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (other.getRoomStatus() != 0) {
+        if (other.getRoomStatus() != 0L) {
           setRoomStatus(other.getRoomStatus());
         }
         if (!other.getMechanismCode().isEmpty()) {
@@ -2335,7 +2336,7 @@ public final class ConsultationRoomOuterClass {
                 break;
               } // case 10
               case 16: {
-                roomStatus_ = input.readInt32();
+                roomStatus_ = input.readInt64();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
@@ -2463,17 +2464,17 @@ public final class ConsultationRoomOuterClass {
         return this;
       }
 
-      private int roomStatus_ ;
+      private long roomStatus_ ;
       /**
        * <pre>
        * 诊室状态 （1:启用；2:停用）
        * </pre>
        *
-       * <code>int32 room_status = 2;</code>
+       * <code>int64 room_status = 2;</code>
        * @return The roomStatus.
        */
       @java.lang.Override
-      public int getRoomStatus() {
+      public long getRoomStatus() {
         return roomStatus_;
       }
       /**
@@ -2481,11 +2482,11 @@ public final class ConsultationRoomOuterClass {
        * 诊室状态 （1:启用；2:停用）
        * </pre>
        *
-       * <code>int32 room_status = 2;</code>
+       * <code>int64 room_status = 2;</code>
        * @param value The roomStatus to set.
        * @return This builder for chaining.
        */
-      public Builder setRoomStatus(int value) {
+      public Builder setRoomStatus(long value) {
 
         roomStatus_ = value;
         bitField0_ |= 0x00000002;
@@ -2497,12 +2498,12 @@ public final class ConsultationRoomOuterClass {
        * 诊室状态 （1:启用；2:停用）
        * </pre>
        *
-       * <code>int32 room_status = 2;</code>
+       * <code>int64 room_status = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearRoomStatus() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        roomStatus_ = 0;
+        roomStatus_ = 0L;
         onChanged();
         return this;
       }
@@ -4505,30 +4506,29 @@ public final class ConsultationRoomOuterClass {
       "tor\030\005 \001(\t\022\023\n\013create_time\030\006 \001(\t\022\017\n\007update" +
       "r\030\007 \001(\t\022\023\n\013update_time\030\010 \001(\t\"r\n\017ListRoom" +
       "Request\022\021\n\troom_name\030\001 \001(\t\022\023\n\013room_statu" +
-      "s\030\002 \001(\005\022\026\n\016mechanism_code\030\003 \001(\t\022\014\n\004page\030" +
+      "s\030\002 \001(\003\022\026\n\016mechanism_code\030\003 \001(\t\022\014\n\004page\030" +
       "\004 \001(\003\022\021\n\tpage_size\030\005 \001(\003\"\\\n\020ListRoomResp" +
       "onse\022\r\n\005total\030\001 \001(\003\0229\n\005items\030\002 \003(\0132*.apo" +
       "llo.consultation_room.ConsultationRoom\"K" +
       "\n\027ChangeRoomStatusRequest\022\n\n\002id\030\001 \001(\003\022\023\n" +
-      "\013room_status\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t2\301\004\n\027" +
-      "ConsultationRoomService\022\201\001\n\004List\022).apoll" +
-      "o.consultation_room.ListRoomRequest\032*.ap" +
-      "ollo.consultation_room.ListRoomResponse\"" +
-      "\"\202\323\344\223\002\034\022\032/v1/consultation_room/list\022\211\001\n\014" +
-      "ChangeStatus\0221.apollo.consultation_room." +
-      "ChangeRoomStatusRequest\032\026.google.protobu" +
-      "f.Empty\".\202\323\344\223\002(\032#/v1/consultation_room/c" +
-      "hange_status:\001*\022\211\001\n\006Create\022*.apollo.cons" +
-      "ultation_room.ConsultationRoom\032*.apollo." +
-      "consultation_room.ConsultationRoom\"\'\202\323\344\223" +
-      "\002!\"\034/v1/consultation_room/create:\001*\022\211\001\n\006" +
-      "Update\022*.apollo.consultation_room.Consul" +
-      "tationRoom\032*.apollo.consultation_room.Co" +
-      "nsultationRoom\"\'\202\323\344\223\002!\032\034/v1/consultation" +
-      "_room/update:\001*Br\n\030apollo.consultation_r" +
-      "oomB\032ConsultationRoomOuterClassZ:gitlab." +
-      "yzygs.com/physician/idl/go/apollo/consul" +
-      "tation_roomb\006proto3"
+      "\013room_status\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t2\255\004\n\027" +
+      "ConsultationRoomService\022|\n\004List\022).apollo" +
+      ".consultation_room.ListRoomRequest\032*.apo" +
+      "llo.consultation_room.ListRoomResponse\"\035" +
+      "\202\323\344\223\002\027\022\025/v1/consultation_room\022\211\001\n\014Change" +
+      "Status\0221.apollo.consultation_room.Change" +
+      "RoomStatusRequest\032\026.google.protobuf.Empt" +
+      "y\".\202\323\344\223\002(\032#/v1/consultation_room/change_" +
+      "status:\001*\022\202\001\n\006Create\022*.apollo.consultati" +
+      "on_room.ConsultationRoom\032*.apollo.consul" +
+      "tation_room.ConsultationRoom\" \202\323\344\223\002\032\"\025/v" +
+      "1/consultation_room:\001*\022\202\001\n\006Update\022*.apol" +
+      "lo.consultation_room.ConsultationRoom\032*." +
+      "apollo.consultation_room.ConsultationRoo" +
+      "m\" \202\323\344\223\002\032\032\025/v1/consultation_room:\001*Br\n\030a" +
+      "pollo.consultation_roomB\032ConsultationRoo" +
+      "mOuterClassZ:gitlab.yzygs.com/physician/" +
+      "idl/go/apollo/consultation_roomb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
