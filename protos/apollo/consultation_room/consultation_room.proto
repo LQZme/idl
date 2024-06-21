@@ -25,27 +25,20 @@ service ConsultationRoomService {
   };
 
   // 创建诊室
-  rpc Create(CreateConsultationRoomRequest) returns(google.protobuf.Empty) {
+  rpc Create(ConsultationRoom) returns(ConsultationRoom) {
     option (google.api.http) = {
       post: "/v1/consultation_room"
       body: "*"
     };
   };
   // 更新诊室
-  rpc Update(UpdateConsultationRoomRequest) returns(google.protobuf.Empty) {
+  rpc Update(ConsultationRoom) returns(ConsultationRoom) {
     option (google.api.http) = {
       put: "/v1/consultation_room"
       body: "*"
     };
   };
-  // 删除诊室
-  rpc Delete(DeleteConsultationRoomRequest) returns(google.protobuf.Empty) {
-    option (google.api.http) = {
-      delete: "/v1/consultation_room"
-    };
-  };
 }
-
 
 
 
@@ -60,21 +53,6 @@ message ConsultationRoom {
   string updater = 7; // 修改人
   string update_time = 8; // 更新时间
 }
-
-message  CreateConsultationRoomRequest{
-  string room_name = 2; // 诊室名称
-  int64 room_status = 3; // 诊室状态 （1:启用；2:停用）
-}
-
-message  UpdateConsultationRoomRequest{
-  string room_name = 2; // 诊室名称
-  int64 room_status = 3; // 诊室状态 （1:启用；2:停用）
-}
-
-message  DeleteConsultationRoomRequest{
-  int64 id = 1;
-}
-
 
 message ListRoomRequest{
   string room_name = 1; // 诊室名称
