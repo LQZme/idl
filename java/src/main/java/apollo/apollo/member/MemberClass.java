@@ -4234,6 +4234,35 @@ public final class MemberClass {
      */
     com.google.protobuf.ByteString
         getMechanismCodeBytes();
+
+    /**
+     * <pre>
+     *用户IDs
+     * </pre>
+     *
+     * <code>repeated int64 user_id = 8;</code>
+     * @return A list containing the userId.
+     */
+    java.util.List<java.lang.Long> getUserIdList();
+    /**
+     * <pre>
+     *用户IDs
+     * </pre>
+     *
+     * <code>repeated int64 user_id = 8;</code>
+     * @return The count of userId.
+     */
+    int getUserIdCount();
+    /**
+     * <pre>
+     *用户IDs
+     * </pre>
+     *
+     * <code>repeated int64 user_id = 8;</code>
+     * @param index The index of the element to return.
+     * @return The userId at the given index.
+     */
+    long getUserId(int index);
   }
   /**
    * Protobuf type {@code apollo.member.ListRequest}
@@ -4253,6 +4282,7 @@ public final class MemberClass {
       departmentName_ = "";
       departmentCode_ = "";
       mechanismCode_ = "";
+      userId_ = emptyLongList();
     }
 
     @java.lang.Override
@@ -4540,6 +4570,47 @@ public final class MemberClass {
       }
     }
 
+    public static final int USER_ID_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.LongList userId_;
+    /**
+     * <pre>
+     *用户IDs
+     * </pre>
+     *
+     * <code>repeated int64 user_id = 8;</code>
+     * @return A list containing the userId.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Long>
+        getUserIdList() {
+      return userId_;
+    }
+    /**
+     * <pre>
+     *用户IDs
+     * </pre>
+     *
+     * <code>repeated int64 user_id = 8;</code>
+     * @return The count of userId.
+     */
+    public int getUserIdCount() {
+      return userId_.size();
+    }
+    /**
+     * <pre>
+     *用户IDs
+     * </pre>
+     *
+     * <code>repeated int64 user_id = 8;</code>
+     * @param index The index of the element to return.
+     * @return The userId at the given index.
+     */
+    public long getUserId(int index) {
+      return userId_.getLong(index);
+    }
+    private int userIdMemoizedSerializedSize = -1;
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -4554,6 +4625,7 @@ public final class MemberClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      getSerializedSize();
       if (page_ != 0) {
         output.writeInt32(1, page_);
       }
@@ -4574,6 +4646,13 @@ public final class MemberClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, mechanismCode_);
+      }
+      if (getUserIdList().size() > 0) {
+        output.writeUInt32NoTag(66);
+        output.writeUInt32NoTag(userIdMemoizedSerializedSize);
+      }
+      for (int i = 0; i < userId_.size(); i++) {
+        output.writeInt64NoTag(userId_.getLong(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -4607,6 +4686,20 @@ public final class MemberClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, mechanismCode_);
       }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < userId_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeInt64SizeNoTag(userId_.getLong(i));
+        }
+        size += dataSize;
+        if (!getUserIdList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        userIdMemoizedSerializedSize = dataSize;
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -4636,6 +4729,8 @@ public final class MemberClass {
           .equals(other.getDepartmentCode())) return false;
       if (!getMechanismCode()
           .equals(other.getMechanismCode())) return false;
+      if (!getUserIdList()
+          .equals(other.getUserIdList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -4661,6 +4756,10 @@ public final class MemberClass {
       hash = (53 * hash) + getDepartmentCode().hashCode();
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
+      if (getUserIdCount() > 0) {
+        hash = (37 * hash) + USER_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getUserIdList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -4799,6 +4898,7 @@ public final class MemberClass {
         departmentName_ = "";
         departmentCode_ = "";
         mechanismCode_ = "";
+        userId_ = emptyLongList();
         return this;
       }
 
@@ -4825,9 +4925,18 @@ public final class MemberClass {
       @java.lang.Override
       public apollo.member.MemberClass.ListRequest buildPartial() {
         apollo.member.MemberClass.ListRequest result = new apollo.member.MemberClass.ListRequest(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
+      }
+
+      private void buildPartialRepeatedFields(apollo.member.MemberClass.ListRequest result) {
+        if (((bitField0_ & 0x00000080) != 0)) {
+          userId_.makeImmutable();
+          bitField0_ = (bitField0_ & ~0x00000080);
+        }
+        result.userId_ = userId_;
       }
 
       private void buildPartial0(apollo.member.MemberClass.ListRequest result) {
@@ -4930,6 +5039,16 @@ public final class MemberClass {
           bitField0_ |= 0x00000040;
           onChanged();
         }
+        if (!other.userId_.isEmpty()) {
+          if (userId_.isEmpty()) {
+            userId_ = other.userId_;
+            bitField0_ = (bitField0_ & ~0x00000080);
+          } else {
+            ensureUserIdIsMutable();
+            userId_.addAll(other.userId_);
+          }
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -4991,6 +5110,22 @@ public final class MemberClass {
                 bitField0_ |= 0x00000040;
                 break;
               } // case 58
+              case 64: {
+                long v = input.readInt64();
+                ensureUserIdIsMutable();
+                userId_.addLong(v);
+                break;
+              } // case 64
+              case 66: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureUserIdIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  userId_.addLong(input.readInt64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5552,6 +5687,115 @@ public final class MemberClass {
         checkByteStringIsUtf8(value);
         mechanismCode_ = value;
         bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.LongList userId_ = emptyLongList();
+      private void ensureUserIdIsMutable() {
+        if (!((bitField0_ & 0x00000080) != 0)) {
+          userId_ = mutableCopy(userId_);
+          bitField0_ |= 0x00000080;
+        }
+      }
+      /**
+       * <pre>
+       *用户IDs
+       * </pre>
+       *
+       * <code>repeated int64 user_id = 8;</code>
+       * @return A list containing the userId.
+       */
+      public java.util.List<java.lang.Long>
+          getUserIdList() {
+        return ((bitField0_ & 0x00000080) != 0) ?
+                 java.util.Collections.unmodifiableList(userId_) : userId_;
+      }
+      /**
+       * <pre>
+       *用户IDs
+       * </pre>
+       *
+       * <code>repeated int64 user_id = 8;</code>
+       * @return The count of userId.
+       */
+      public int getUserIdCount() {
+        return userId_.size();
+      }
+      /**
+       * <pre>
+       *用户IDs
+       * </pre>
+       *
+       * <code>repeated int64 user_id = 8;</code>
+       * @param index The index of the element to return.
+       * @return The userId at the given index.
+       */
+      public long getUserId(int index) {
+        return userId_.getLong(index);
+      }
+      /**
+       * <pre>
+       *用户IDs
+       * </pre>
+       *
+       * <code>repeated int64 user_id = 8;</code>
+       * @param index The index to set the value at.
+       * @param value The userId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserId(
+          int index, long value) {
+
+        ensureUserIdIsMutable();
+        userId_.setLong(index, value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *用户IDs
+       * </pre>
+       *
+       * <code>repeated int64 user_id = 8;</code>
+       * @param value The userId to add.
+       * @return This builder for chaining.
+       */
+      public Builder addUserId(long value) {
+
+        ensureUserIdIsMutable();
+        userId_.addLong(value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *用户IDs
+       * </pre>
+       *
+       * <code>repeated int64 user_id = 8;</code>
+       * @param values The userId to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllUserId(
+          java.lang.Iterable<? extends java.lang.Long> values) {
+        ensureUserIdIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, userId_);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *用户IDs
+       * </pre>
+       *
+       * <code>repeated int64 user_id = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUserId() {
+        userId_ = emptyLongList();
+        bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
       }
@@ -10541,29 +10785,29 @@ public final class MemberClass {
       "d\030\002 \001(\003\022\026\n\016member_type_id\030\003 \001(\003\022\026\n\016membe" +
       "r_post_id\030\004 \001(\003\022\027\n\017department_code\030\005 \001(\t" +
       "\022\025\n\rmember_avatar\030\006 \001(\t\022\016\n\006remark\030\007 \001(\t\022" +
-      "\016\n\006status\030\010 \001(\003\"\231\001\n\013ListRequest\022\014\n\004page\030" +
+      "\016\n\006status\030\010 \001(\003\"\252\001\n\013ListRequest\022\014\n\004page\030" +
       "\001 \001(\005\022\020\n\010pageSize\030\002 \001(\005\022\020\n\010username\030\003 \001(" +
       "\t\022\016\n\006mobile\030\004 \001(\t\022\027\n\017department_name\030\005 \001" +
       "(\t\022\027\n\017department_code\030\006 \001(\t\022\026\n\016mechanism" +
-      "_code\030\007 \001(\t\"H\n\024DepartmentAttributes\022\027\n\017a" +
-      "ttributes_code\030\003 \001(\t\022\027\n\017attributes_name\030" +
-      "\004 \001(\t\"\350\002\n\nMemberItem\022\013\n\003uid\030\001 \001(\003\022\020\n\010use" +
-      "rname\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\r\n\005email\030\004 \001(\t" +
-      "\022\r\n\005phone\030\005 \001(\t\022\026\n\016member_type_id\030\006 \001(\003\022" +
-      "\030\n\020member_type_name\030\007 \001(\t\022\026\n\016member_post" +
-      "_id\030\010 \001(\003\022\030\n\020member_post_name\030\t \001(\t\022\027\n\017d" +
-      "epartment_code\030\n \001(\t\022\027\n\017department_name\030" +
-      "\013 \001(\t\022\025\n\rmember_avatar\030\014 \001(\t\022\016\n\006remark\030\r" +
-      " \001(\t\022\016\n\006status\030\016 \001(\003\022B\n\025department_attri" +
-      "butes\030\017 \003(\0132#.apollo.member.DepartmentAt" +
-      "tributes\"I\n\014ListResponse\022\r\n\005total\030\001 \001(\005\022" +
-      "*\n\007members\030\002 \003(\0132\031.apollo.member.MemberI" +
-      "tem2o\n\rMemberService\022^\n\nMemberList\022\032.apo" +
-      "llo.member.ListRequest\032\033.apollo.member.L" +
-      "istResponse\"\027\202\323\344\223\002\021\022\017/v1/member/listBM\n\r" +
-      "apollo.memberB\013MemberClassZ/gitlab.yzygs" +
-      ".com/physician/idl/go/apollo/memberb\006pro" +
-      "to3"
+      "_code\030\007 \001(\t\022\017\n\007user_id\030\010 \003(\003\"H\n\024Departme" +
+      "ntAttributes\022\027\n\017attributes_code\030\003 \001(\t\022\027\n" +
+      "\017attributes_name\030\004 \001(\t\"\350\002\n\nMemberItem\022\013\n" +
+      "\003uid\030\001 \001(\003\022\020\n\010username\030\002 \001(\t\022\014\n\004name\030\003 \001" +
+      "(\t\022\r\n\005email\030\004 \001(\t\022\r\n\005phone\030\005 \001(\t\022\026\n\016memb" +
+      "er_type_id\030\006 \001(\003\022\030\n\020member_type_name\030\007 \001" +
+      "(\t\022\026\n\016member_post_id\030\010 \001(\003\022\030\n\020member_pos" +
+      "t_name\030\t \001(\t\022\027\n\017department_code\030\n \001(\t\022\027\n" +
+      "\017department_name\030\013 \001(\t\022\025\n\rmember_avatar\030" +
+      "\014 \001(\t\022\016\n\006remark\030\r \001(\t\022\016\n\006status\030\016 \001(\003\022B\n" +
+      "\025department_attributes\030\017 \003(\0132#.apollo.me" +
+      "mber.DepartmentAttributes\"I\n\014ListRespons" +
+      "e\022\r\n\005total\030\001 \001(\005\022*\n\007members\030\002 \003(\0132\031.apol" +
+      "lo.member.MemberItem2o\n\rMemberService\022^\n" +
+      "\nMemberList\022\032.apollo.member.ListRequest\032" +
+      "\033.apollo.member.ListResponse\"\027\202\323\344\223\002\021\022\017/v" +
+      "1/member/listBM\n\rapollo.memberB\013MemberCl" +
+      "assZ/gitlab.yzygs.com/physician/idl/go/a" +
+      "pollo/memberb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10596,7 +10840,7 @@ public final class MemberClass {
     internal_static_apollo_member_ListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_member_ListRequest_descriptor,
-        new java.lang.String[] { "Page", "PageSize", "Username", "Mobile", "DepartmentName", "DepartmentCode", "MechanismCode", });
+        new java.lang.String[] { "Page", "PageSize", "Username", "Mobile", "DepartmentName", "DepartmentCode", "MechanismCode", "UserId", });
     internal_static_apollo_member_DepartmentAttributes_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_member_DepartmentAttributes_fieldAccessorTable = new

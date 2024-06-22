@@ -15743,6 +15743,18 @@
 						"name": "mechanism_code",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"collectionFormat": "multi",
+						"description": "用户IDs",
+						"in": "query",
+						"items": {
+							"format": "int64",
+							"type": "string"
+						},
+						"name": "user_id",
+						"required": false,
+						"type": "array"
 					}
 				],
 				"responses": {
