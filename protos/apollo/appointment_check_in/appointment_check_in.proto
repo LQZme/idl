@@ -40,6 +40,9 @@ service AppointmentCheckInService {
     };
   };
 
+  // 是否被预约（修改班次时停诊）
+  rpc GetByDoctor(GetByDoctorRequest) returns(ListResponse) {};
+
   // 预约登记
   rpc Create(CreateRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
@@ -182,4 +185,11 @@ message IsAppointmentSchedulingRequest {
   string effective_date = 4; // 生效日期
   repeated string effective_time_period = 5; // 生效时间段
   repeated string weekday = 6; // 周几
+}
+
+message GetByDoctorRequest {
+  string mechanism_code = 1; // 机构code
+  string dept_id = 2; // 科室id
+  string doctor_code = 3; // 医生code
+  string date = 4; // 生效日期
 }
