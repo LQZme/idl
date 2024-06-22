@@ -241,6 +241,61 @@ message ListUserResponse {
   int64 total = 2;
 }
 
+message FetchUserRequest {
+  int64 user_id = 1; // 用户id
+  string org_code = 2; // 机构
+}
+
+
+message User {
+  int64 user_id = 1; // 用户id
+  string username = 2; // 用户名
+  string name = 3; // 用户昵称
+  repeated Role roles = 4; // 用户关联的角色
+  string create_time = 5; // 创建时间
+  string update_time = 6; // 更新时间
+  string email = 7; // 用户邮箱
+  string phone = 8; // 用户手机号
+  string avatar = 9; // 用户头像
+  string profile = 10; // 用简介
+  int64 status = 11; // 用户状态
+
+  message Position {
+    int64 id = 1; // 职务id
+    string name = 2; //职务名称
+  }
+
+  message UserType {
+    int64 id = 1; // 用户类型id
+    string name = 2; // 用户类型名称
+  }
+
+  Position position = 12; // 用户职务
+  UserType user_type = 13;
+}
+
+message UpdateUserRequest {
+  int64 user_id = 1; // 用户id
+  string org_code = 2; // 机构code
+
+  string avatar = 9; // 用户头像
+  string profile = 10; // 用简介
+  int64 status = 11; // 用户状态
+
+  message Position {
+    int64 id = 1; // 职务id
+    string name = 2; //职务名称
+  }
+
+  message UserType {
+    int64 id = 1; // 用户类型id
+    string name = 2; // 用户类型名称
+  }
+
+  Position position = 12; // 用户职务
+  UserType user_type = 13; // 用户类型
+}
+
 service SystemRBACService {
   // CreateRole 创建角色。创建角色的时候可以选择当前角色对应的资源
   rpc CreateRole(CreateRoleRequest) returns(google.protobuf.Empty) {
@@ -344,6 +399,19 @@ service SystemRBACService {
   rpc ListUsers(ListUsersRequest) returns(ListUserResponse) {
     option (google.api.http) = {
       get: "/v1/system_rbac/users"
+    };
+  }
+  // FetchUser 获取用户详情
+  rpc FetchUser(FetchUserRequest) returns(User) {
+    option (google.api.http) = {
+      get: "/v1/system_rbac/org/{org_code}users/{user_id}"
+    };
+  }
+  // UpdateUser 更新用户
+  rpc UpdateUser(UpdateUserRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/system_rbac/org/{org_code}users/{user_id}"
+      body: "*"
     };
   }
 }
