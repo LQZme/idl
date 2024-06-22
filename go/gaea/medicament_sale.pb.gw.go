@@ -71,7 +71,7 @@ var (
 )
 
 func request_MedicamentSaleService_GetSingle_0(ctx context.Context, marshaler runtime.Marshaler, client MedicamentSaleServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq IdRequest
+	var protoReq SaleIdRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -87,7 +87,7 @@ func request_MedicamentSaleService_GetSingle_0(ctx context.Context, marshaler ru
 }
 
 func local_request_MedicamentSaleService_GetSingle_0(ctx context.Context, marshaler runtime.Marshaler, server MedicamentSaleServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq IdRequest
+	var protoReq SaleIdRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
