@@ -105,7 +105,7 @@ message ServiceProjectAddRequest {
   string dict_name = 4; // 类型名称
   string service_name = 5; // 服务名称
   int64 cure_minute = 6; //时间
-  float price = 7; //价格
+  double price = 7; //价格
   string remark = 8; // 描述
   string  creator = 9; //创建人
 }
