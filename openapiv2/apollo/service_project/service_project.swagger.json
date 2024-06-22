@@ -397,7 +397,7 @@
         },
         "price": {
           "type": "number",
-          "format": "float",
+          "format": "double",
           "title": "价格"
         },
         "remark": {

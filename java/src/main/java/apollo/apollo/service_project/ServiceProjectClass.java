@@ -5782,10 +5782,10 @@ public final class ServiceProjectClass {
      *价格
      * </pre>
      *
-     * <code>float price = 7;</code>
+     * <code>double price = 7;</code>
      * @return The price.
      */
-    float getPrice();
+    double getPrice();
 
     /**
      * <pre>
@@ -6091,17 +6091,17 @@ public final class ServiceProjectClass {
     }
 
     public static final int PRICE_FIELD_NUMBER = 7;
-    private float price_ = 0F;
+    private double price_ = 0D;
     /**
      * <pre>
      *价格
      * </pre>
      *
-     * <code>float price = 7;</code>
+     * <code>double price = 7;</code>
      * @return The price.
      */
     @java.lang.Override
-    public float getPrice() {
+    public double getPrice() {
       return price_;
     }
 
@@ -6231,8 +6231,8 @@ public final class ServiceProjectClass {
       if (cureMinute_ != 0L) {
         output.writeInt64(6, cureMinute_);
       }
-      if (java.lang.Float.floatToRawIntBits(price_) != 0) {
-        output.writeFloat(7, price_);
+      if (java.lang.Double.doubleToRawLongBits(price_) != 0) {
+        output.writeDouble(7, price_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, remark_);
@@ -6269,9 +6269,9 @@ public final class ServiceProjectClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(6, cureMinute_);
       }
-      if (java.lang.Float.floatToRawIntBits(price_) != 0) {
+      if (java.lang.Double.doubleToRawLongBits(price_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(7, price_);
+          .computeDoubleSize(7, price_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, remark_);
@@ -6306,8 +6306,8 @@ public final class ServiceProjectClass {
           .equals(other.getServiceName())) return false;
       if (getCureMinute()
           != other.getCureMinute()) return false;
-      if (java.lang.Float.floatToIntBits(getPrice())
-          != java.lang.Float.floatToIntBits(
+      if (java.lang.Double.doubleToLongBits(getPrice())
+          != java.lang.Double.doubleToLongBits(
               other.getPrice())) return false;
       if (!getRemark()
           .equals(other.getRemark())) return false;
@@ -6339,8 +6339,8 @@ public final class ServiceProjectClass {
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getCureMinute());
       hash = (37 * hash) + PRICE_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getPrice());
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getPrice()));
       hash = (37 * hash) + REMARK_FIELD_NUMBER;
       hash = (53 * hash) + getRemark().hashCode();
       hash = (37 * hash) + CREATOR_FIELD_NUMBER;
@@ -6486,7 +6486,7 @@ public final class ServiceProjectClass {
         dictName_ = "";
         serviceName_ = "";
         cureMinute_ = 0L;
-        price_ = 0F;
+        price_ = 0D;
         remark_ = "";
         creator_ = "";
         return this;
@@ -6621,7 +6621,7 @@ public final class ServiceProjectClass {
         if (other.getCureMinute() != 0L) {
           setCureMinute(other.getCureMinute());
         }
-        if (other.getPrice() != 0F) {
+        if (other.getPrice() != 0D) {
           setPrice(other.getPrice());
         }
         if (!other.getRemark().isEmpty()) {
@@ -6690,11 +6690,11 @@ public final class ServiceProjectClass {
                 bitField0_ |= 0x00000020;
                 break;
               } // case 48
-              case 61: {
-                price_ = input.readFloat();
+              case 57: {
+                price_ = input.readDouble();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 61
+              } // case 57
               case 66: {
                 remark_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000080;
@@ -7178,17 +7178,17 @@ public final class ServiceProjectClass {
         return this;
       }
 
-      private float price_ ;
+      private double price_ ;
       /**
        * <pre>
        *价格
        * </pre>
        *
-       * <code>float price = 7;</code>
+       * <code>double price = 7;</code>
        * @return The price.
        */
       @java.lang.Override
-      public float getPrice() {
+      public double getPrice() {
         return price_;
       }
       /**
@@ -7196,11 +7196,11 @@ public final class ServiceProjectClass {
        *价格
        * </pre>
        *
-       * <code>float price = 7;</code>
+       * <code>double price = 7;</code>
        * @param value The price to set.
        * @return This builder for chaining.
        */
-      public Builder setPrice(float value) {
+      public Builder setPrice(double value) {
 
         price_ = value;
         bitField0_ |= 0x00000040;
@@ -7212,12 +7212,12 @@ public final class ServiceProjectClass {
        *价格
        * </pre>
        *
-       * <code>float price = 7;</code>
+       * <code>double price = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearPrice() {
         bitField0_ = (bitField0_ & ~0x00000040);
-        price_ = 0F;
+        price_ = 0D;
         onChanged();
         return this;
       }
@@ -10995,7 +10995,7 @@ public final class ServiceProjectClass {
       "\030\001 \001(\t\022\024\n\014service_type\030\002 \001(\003\022\021\n\tdict_cod" +
       "e\030\003 \001(\t\022\021\n\tdict_name\030\004 \001(\t\022\024\n\014service_na" +
       "me\030\005 \001(\t\022\023\n\013cure_minute\030\006 \001(\003\022\r\n\005price\030\007" +
-      " \001(\002\022\016\n\006remark\030\010 \001(\t\022\017\n\007creator\030\t \001(\t\"\330\001" +
+      " \001(\001\022\016\n\006remark\030\010 \001(\t\022\017\n\007creator\030\t \001(\t\"\330\001" +
       "\n\033ServiceProjectUpdateRequest\022\n\n\002id\030\001 \001(" +
       "\003\022\026\n\016mechanism_code\030\002 \001(\t\022\024\n\014service_typ" +
       "e\030\003 \001(\003\022\021\n\tdict_code\030\004 \001(\t\022\021\n\tdict_name\030" +

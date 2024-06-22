@@ -15516,6 +15516,91 @@
 				]
 			}
 		},
+		"/v1/member/list": {
+			"get": {
+				"operationId": "MemberService_MemberList",
+				"parameters": [
+					{
+						"description": "页码",
+						"format": "int32",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "每页数量",
+						"format": "int32",
+						"in": "query",
+						"name": "pageSize",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "用户名",
+						"in": "query",
+						"name": "username",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "手机号",
+						"in": "query",
+						"name": "mobile",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "状态",
+						"format": "int32",
+						"in": "query",
+						"name": "status",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "角色",
+						"format": "int32",
+						"in": "query",
+						"name": "role",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "创建时间",
+						"in": "query",
+						"name": "createTime",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "更新时间",
+						"in": "query",
+						"name": "updateTime",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/memberListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取用户列表",
+				"tags": [
+					"MemberService"
+				]
+			}
+		},
 		"/v1/menu/opt/list": {
 			"get": {
 				"operationId": "MenuOptInfoService_menuOptList",
@@ -41911,6 +41996,64 @@
 			"title": "中药服法表",
 			"type": "object"
 		},
+		"memberListResponse": {
+			"properties": {
+				"members": {
+					"items": {
+						"$ref": "#/definitions/memberMember",
+						"type": "object"
+					},
+					"title": "用户列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总数",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"memberMember": {
+			"properties": {
+				"createTime": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"email": {
+					"title": "邮箱",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"title": "用户ID",
+					"type": "integer"
+				},
+				"mobile": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"role": {
+					"format": "int32",
+					"title": "角色",
+					"type": "integer"
+				},
+				"status": {
+					"format": "int32",
+					"title": "状态",
+					"type": "integer"
+				},
+				"updateTime": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"username": {
+					"title": "用户名",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"messageListMessageResponse": {
 			"properties": {
 				"items": {
@@ -44970,7 +45113,7 @@
 					"type": "string"
 				},
 				"price": {
-					"format": "float",
+					"format": "double",
 					"title": "价格",
 					"type": "number"
 				},
