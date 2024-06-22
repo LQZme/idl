@@ -81,10 +81,10 @@
         ]
       }
     },
-    "/v1/appointment_check_in/is_appointment": {
+    "/v1/appointment_check_in/is_appointment_direct": {
       "get": {
-        "summary": "是否被预约",
-        "operationId": "AppointmentCheckInService_IsAppointment",
+        "summary": "是否被预约（直接停诊）",
+        "operationId": "AppointmentCheckInService_IsAppointmentDirect",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -122,13 +122,6 @@
             "type": "string"
           },
           {
-            "name": "weekday",
-            "description": "周几",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
             "name": "effective_start_time",
             "description": "生效开始时间",
             "in": "query",
@@ -141,6 +134,70 @@
             "in": "query",
             "required": false,
             "type": "string"
+          }
+        ],
+        "tags": [
+          "AppointmentCheckInService"
+        ]
+      }
+    },
+    "/v1/appointment_check_in/is_appointment_scheduling": {
+      "get": {
+        "summary": "是否被预约（修改班次时停诊）",
+        "operationId": "AppointmentCheckInService_IsAppointmentScheduling",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/appointment_check_inListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "dept_id",
+            "description": "科室id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "doctor_code",
+            "description": "医生code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "effective_date",
+            "description": "生效日期",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "effective_time_period",
+            "description": "生效时间段",
+            "in": "query",
+            "required": false,
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "collectionFormat": "multi"
           }
         ],
         "tags": [
