@@ -119,7 +119,7 @@ message PatientRelationshipInfo {
   int64 id = 1;
   string name = 2; // 姓名
   string phone = 3; // 手机号
-  int64 sex = 4; // 性别, 1男 2女
+  int64 gender = 4; // 性别, 1男 2女
   string id_card = 5; // 身份证号
   string birthday = 6; // 生日（出生日期）
   int64  age = 7;// 年龄
