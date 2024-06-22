@@ -95,6 +95,7 @@ message CreateClassesRequest {
 
 
 message UpdateClassesRequest {
+  int64 id = 1;
   string classes_name = 1; //  班次名称
   string work_begin_time = 2; // 工作开始时间
   string work_end_time = 3; // 工作截止时间
@@ -102,7 +103,6 @@ message UpdateClassesRequest {
   string rest_end_time = 5; // 休息截止时间
   int64 diagnosis_cost = 6; // 单时间段诊断时间
   int64 diagnosis_nums = 7; // 单时间段诊断人数
-  int64 classes_status = 8; // 班次状态 （1:启用；2:停用）
   string classes_plan = 9; //班次计划
   string updater = 10; // 操作人
 }

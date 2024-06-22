@@ -69,9 +69,10 @@ message  CreateConsultationRoomRequest{
 }
 
 message  UpdateConsultationRoomRequest{
+  int64 id = 1;
   string room_name = 2; // 诊室名称
   int64 room_status = 3; // 诊室状态 （1:启用；2:停用）
-  string updater = 7; // 修改人
+  string updater = 4; // 修改人
 }
 
 message  DeleteConsultationRoomRequest{
