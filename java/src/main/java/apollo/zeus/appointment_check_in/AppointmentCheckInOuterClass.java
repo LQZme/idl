@@ -14584,20 +14584,20 @@ public final class AppointmentCheckInOuterClass {
      * 医生code
      * </pre>
      *
-     * <code>string docker_code = 3;</code>
-     * @return The dockerCode.
+     * <code>string doctor_code = 3;</code>
+     * @return The doctorCode.
      */
-    java.lang.String getDockerCode();
+    java.lang.String getDoctorCode();
     /**
      * <pre>
      * 医生code
      * </pre>
      *
-     * <code>string docker_code = 3;</code>
-     * @return The bytes for dockerCode.
+     * <code>string doctor_code = 3;</code>
+     * @return The bytes for doctorCode.
      */
     com.google.protobuf.ByteString
-        getDockerCodeBytes();
+        getDoctorCodeBytes();
 
     /**
      * <pre>
@@ -14674,7 +14674,7 @@ public final class AppointmentCheckInOuterClass {
     private IsAppointmentRequest() {
       mechanismCode_ = "";
       deptId_ = "";
-      dockerCode_ = "";
+      doctorCode_ = "";
       weekday_ = "";
       effectiveStartTime_ = "";
       effectiveEndTime_ = "";
@@ -14794,27 +14794,27 @@ public final class AppointmentCheckInOuterClass {
       }
     }
 
-    public static final int DOCKER_CODE_FIELD_NUMBER = 3;
+    public static final int DOCTOR_CODE_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object dockerCode_ = "";
+    private volatile java.lang.Object doctorCode_ = "";
     /**
      * <pre>
      * 医生code
      * </pre>
      *
-     * <code>string docker_code = 3;</code>
-     * @return The dockerCode.
+     * <code>string doctor_code = 3;</code>
+     * @return The doctorCode.
      */
     @java.lang.Override
-    public java.lang.String getDockerCode() {
-      java.lang.Object ref = dockerCode_;
+    public java.lang.String getDoctorCode() {
+      java.lang.Object ref = doctorCode_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        dockerCode_ = s;
+        doctorCode_ = s;
         return s;
       }
     }
@@ -14823,18 +14823,18 @@ public final class AppointmentCheckInOuterClass {
      * 医生code
      * </pre>
      *
-     * <code>string docker_code = 3;</code>
-     * @return The bytes for dockerCode.
+     * <code>string doctor_code = 3;</code>
+     * @return The bytes for doctorCode.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getDockerCodeBytes() {
-      java.lang.Object ref = dockerCode_;
+        getDoctorCodeBytes() {
+      java.lang.Object ref = doctorCode_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        dockerCode_ = b;
+        doctorCode_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -15002,8 +15002,8 @@ public final class AppointmentCheckInOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, deptId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dockerCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, dockerCode_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, doctorCode_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(weekday_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, weekday_);
@@ -15029,8 +15029,8 @@ public final class AppointmentCheckInOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, deptId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dockerCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, dockerCode_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, doctorCode_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(weekday_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, weekday_);
@@ -15060,8 +15060,8 @@ public final class AppointmentCheckInOuterClass {
           .equals(other.getMechanismCode())) return false;
       if (!getDeptId()
           .equals(other.getDeptId())) return false;
-      if (!getDockerCode()
-          .equals(other.getDockerCode())) return false;
+      if (!getDoctorCode()
+          .equals(other.getDoctorCode())) return false;
       if (!getWeekday()
           .equals(other.getWeekday())) return false;
       if (!getEffectiveStartTime()
@@ -15083,8 +15083,8 @@ public final class AppointmentCheckInOuterClass {
       hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (37 * hash) + DEPT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getDeptId().hashCode();
-      hash = (37 * hash) + DOCKER_CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getDockerCode().hashCode();
+      hash = (37 * hash) + DOCTOR_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDoctorCode().hashCode();
       hash = (37 * hash) + WEEKDAY_FIELD_NUMBER;
       hash = (53 * hash) + getWeekday().hashCode();
       hash = (37 * hash) + EFFECTIVE_START_TIME_FIELD_NUMBER;
@@ -15224,7 +15224,7 @@ public final class AppointmentCheckInOuterClass {
         bitField0_ = 0;
         mechanismCode_ = "";
         deptId_ = "";
-        dockerCode_ = "";
+        doctorCode_ = "";
         weekday_ = "";
         effectiveStartTime_ = "";
         effectiveEndTime_ = "";
@@ -15268,7 +15268,7 @@ public final class AppointmentCheckInOuterClass {
           result.deptId_ = deptId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.dockerCode_ = dockerCode_;
+          result.doctorCode_ = doctorCode_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.weekday_ = weekday_;
@@ -15335,8 +15335,8 @@ public final class AppointmentCheckInOuterClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getDockerCode().isEmpty()) {
-          dockerCode_ = other.dockerCode_;
+        if (!other.getDoctorCode().isEmpty()) {
+          doctorCode_ = other.doctorCode_;
           bitField0_ |= 0x00000004;
           onChanged();
         }
@@ -15392,7 +15392,7 @@ public final class AppointmentCheckInOuterClass {
                 break;
               } // case 18
               case 26: {
-                dockerCode_ = input.readStringRequireUtf8();
+                doctorCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
@@ -15612,22 +15612,22 @@ public final class AppointmentCheckInOuterClass {
         return this;
       }
 
-      private java.lang.Object dockerCode_ = "";
+      private java.lang.Object doctorCode_ = "";
       /**
        * <pre>
        * 医生code
        * </pre>
        *
-       * <code>string docker_code = 3;</code>
-       * @return The dockerCode.
+       * <code>string doctor_code = 3;</code>
+       * @return The doctorCode.
        */
-      public java.lang.String getDockerCode() {
-        java.lang.Object ref = dockerCode_;
+      public java.lang.String getDoctorCode() {
+        java.lang.Object ref = doctorCode_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          dockerCode_ = s;
+          doctorCode_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -15638,17 +15638,17 @@ public final class AppointmentCheckInOuterClass {
        * 医生code
        * </pre>
        *
-       * <code>string docker_code = 3;</code>
-       * @return The bytes for dockerCode.
+       * <code>string doctor_code = 3;</code>
+       * @return The bytes for doctorCode.
        */
       public com.google.protobuf.ByteString
-          getDockerCodeBytes() {
-        java.lang.Object ref = dockerCode_;
+          getDoctorCodeBytes() {
+        java.lang.Object ref = doctorCode_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          dockerCode_ = b;
+          doctorCode_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -15659,14 +15659,14 @@ public final class AppointmentCheckInOuterClass {
        * 医生code
        * </pre>
        *
-       * <code>string docker_code = 3;</code>
-       * @param value The dockerCode to set.
+       * <code>string doctor_code = 3;</code>
+       * @param value The doctorCode to set.
        * @return This builder for chaining.
        */
-      public Builder setDockerCode(
+      public Builder setDoctorCode(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        dockerCode_ = value;
+        doctorCode_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
@@ -15676,11 +15676,11 @@ public final class AppointmentCheckInOuterClass {
        * 医生code
        * </pre>
        *
-       * <code>string docker_code = 3;</code>
+       * <code>string doctor_code = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDockerCode() {
-        dockerCode_ = getDefaultInstance().getDockerCode();
+      public Builder clearDoctorCode() {
+        doctorCode_ = getDefaultInstance().getDoctorCode();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
@@ -15690,15 +15690,15 @@ public final class AppointmentCheckInOuterClass {
        * 医生code
        * </pre>
        *
-       * <code>string docker_code = 3;</code>
-       * @param value The bytes for dockerCode to set.
+       * <code>string doctor_code = 3;</code>
+       * @param value The bytes for doctorCode to set.
        * @return This builder for chaining.
        */
-      public Builder setDockerCodeBytes(
+      public Builder setDoctorCodeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        dockerCode_ = value;
+        doctorCode_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
@@ -16146,7 +16146,7 @@ public final class AppointmentCheckInOuterClass {
       "\t\"3\n\027RemainingTicketsRequest\022\030\n\020appointm" +
       "ent_date\030\001 \001(\t\"\032\n\030RemainingTicketsRespon" +
       "se\"\237\001\n\024IsAppointmentRequest\022\026\n\016mechanism" +
-      "_code\030\001 \001(\t\022\017\n\007dept_id\030\002 \001(\t\022\023\n\013docker_c" +
+      "_code\030\001 \001(\t\022\017\n\007dept_id\030\002 \001(\t\022\023\n\013doctor_c" +
       "ode\030\003 \001(\t\022\017\n\007weekday\030\004 \001(\t\022\034\n\024effective_" +
       "start_time\030\005 \001(\t\022\032\n\022effective_end_time\030\006" +
       " \001(\t2\203\006\n\031AppointmentCheckInService\022\202\001\n\004L" +
@@ -16234,7 +16234,7 @@ public final class AppointmentCheckInOuterClass {
     internal_static_apollo_appointment_check_in_IsAppointmentRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_appointment_check_in_IsAppointmentRequest_descriptor,
-        new java.lang.String[] { "MechanismCode", "DeptId", "DockerCode", "Weekday", "EffectiveStartTime", "EffectiveEndTime", });
+        new java.lang.String[] { "MechanismCode", "DeptId", "DoctorCode", "Weekday", "EffectiveStartTime", "EffectiveEndTime", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

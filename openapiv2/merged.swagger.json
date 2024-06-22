@@ -4463,7 +4463,7 @@
 					{
 						"description": "医生code",
 						"in": "query",
-						"name": "docker_code",
+						"name": "doctor_code",
 						"required": false,
 						"type": "string"
 					},

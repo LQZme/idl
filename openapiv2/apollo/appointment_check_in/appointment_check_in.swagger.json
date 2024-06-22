@@ -115,7 +115,7 @@
             "type": "string"
           },
           {
-            "name": "docker_code",
+            "name": "doctor_code",
             "description": "医生code",
             "in": "query",
             "required": false,

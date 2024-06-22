@@ -1083,7 +1083,7 @@ func (m *IsAppointmentRequest) validate(all bool) error {
 
 	// no validation rules for DeptId
 
-	// no validation rules for DockerCode
+	// no validation rules for DoctorCode
 
 	// no validation rules for Weekday
 
