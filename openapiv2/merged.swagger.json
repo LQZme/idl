@@ -15551,32 +15551,16 @@
 						"type": "string"
 					},
 					{
-						"description": "状态",
-						"format": "int32",
+						"description": "科室名称",
 						"in": "query",
-						"name": "status",
-						"required": false,
-						"type": "integer"
-					},
-					{
-						"description": "角色",
-						"format": "int32",
-						"in": "query",
-						"name": "role",
-						"required": false,
-						"type": "integer"
-					},
-					{
-						"description": "创建时间",
-						"in": "query",
-						"name": "createTime",
+						"name": "department_name",
 						"required": false,
 						"type": "string"
 					},
 					{
-						"description": "更新时间",
+						"description": "科室code",
 						"in": "query",
-						"name": "updateTime",
+						"name": "department_code",
 						"required": false,
 						"type": "string"
 					}

@@ -80,63 +80,43 @@ public final class MemberClass {
 
     /**
      * <pre>
-     * 状态
+     * 科室名称
      * </pre>
      *
-     * <code>int32 status = 5;</code>
-     * @return The status.
+     * <code>string department_name = 5;</code>
+     * @return The departmentName.
      */
-    int getStatus();
-
+    java.lang.String getDepartmentName();
     /**
      * <pre>
-     * 角色
+     * 科室名称
      * </pre>
      *
-     * <code>int32 role = 6;</code>
-     * @return The role.
-     */
-    int getRole();
-
-    /**
-     * <pre>
-     * 创建时间
-     * </pre>
-     *
-     * <code>string createTime = 7;</code>
-     * @return The createTime.
-     */
-    java.lang.String getCreateTime();
-    /**
-     * <pre>
-     * 创建时间
-     * </pre>
-     *
-     * <code>string createTime = 7;</code>
-     * @return The bytes for createTime.
+     * <code>string department_name = 5;</code>
+     * @return The bytes for departmentName.
      */
     com.google.protobuf.ByteString
-        getCreateTimeBytes();
+        getDepartmentNameBytes();
 
     /**
      * <pre>
-     * 更新时间
+     * 科室code
      * </pre>
      *
-     * <code>string updateTime = 8;</code>
-     * @return The updateTime.
+     * <code>string department_code = 6;</code>
+     * @return The departmentCode.
      */
-    java.lang.String getUpdateTime();
+    java.lang.String getDepartmentCode();
     /**
      * <pre>
-     * 更新时间
+     * 科室code
      * </pre>
      *
-     * <code>string updateTime = 8;</code>
-     * @return The bytes for updateTime.
+     * <code>string department_code = 6;</code>
+     * @return The bytes for departmentCode.
      */
     com.google.protobuf.ByteString
-        getUpdateTimeBytes();
+        getDepartmentCodeBytes();
   }
   /**
    * Protobuf type {@code apollo.member.ListRequest}
@@ -153,8 +133,8 @@ public final class MemberClass {
     private ListRequest() {
       username_ = "";
       mobile_ = "";
-      createTime_ = "";
-      updateTime_ = "";
+      departmentName_ = "";
+      departmentCode_ = "";
     }
 
     @java.lang.Override
@@ -301,124 +281,94 @@ public final class MemberClass {
       }
     }
 
-    public static final int STATUS_FIELD_NUMBER = 5;
-    private int status_ = 0;
-    /**
-     * <pre>
-     * 状态
-     * </pre>
-     *
-     * <code>int32 status = 5;</code>
-     * @return The status.
-     */
-    @java.lang.Override
-    public int getStatus() {
-      return status_;
-    }
-
-    public static final int ROLE_FIELD_NUMBER = 6;
-    private int role_ = 0;
-    /**
-     * <pre>
-     * 角色
-     * </pre>
-     *
-     * <code>int32 role = 6;</code>
-     * @return The role.
-     */
-    @java.lang.Override
-    public int getRole() {
-      return role_;
-    }
-
-    public static final int CREATETIME_FIELD_NUMBER = 7;
+    public static final int DEPARTMENT_NAME_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object createTime_ = "";
+    private volatile java.lang.Object departmentName_ = "";
     /**
      * <pre>
-     * 创建时间
+     * 科室名称
      * </pre>
      *
-     * <code>string createTime = 7;</code>
-     * @return The createTime.
+     * <code>string department_name = 5;</code>
+     * @return The departmentName.
      */
     @java.lang.Override
-    public java.lang.String getCreateTime() {
-      java.lang.Object ref = createTime_;
+    public java.lang.String getDepartmentName() {
+      java.lang.Object ref = departmentName_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        createTime_ = s;
+        departmentName_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     * 创建时间
+     * 科室名称
      * </pre>
      *
-     * <code>string createTime = 7;</code>
-     * @return The bytes for createTime.
+     * <code>string department_name = 5;</code>
+     * @return The bytes for departmentName.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getCreateTimeBytes() {
-      java.lang.Object ref = createTime_;
+        getDepartmentNameBytes() {
+      java.lang.Object ref = departmentName_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        createTime_ = b;
+        departmentName_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int UPDATETIME_FIELD_NUMBER = 8;
+    public static final int DEPARTMENT_CODE_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object updateTime_ = "";
+    private volatile java.lang.Object departmentCode_ = "";
     /**
      * <pre>
-     * 更新时间
+     * 科室code
      * </pre>
      *
-     * <code>string updateTime = 8;</code>
-     * @return The updateTime.
+     * <code>string department_code = 6;</code>
+     * @return The departmentCode.
      */
     @java.lang.Override
-    public java.lang.String getUpdateTime() {
-      java.lang.Object ref = updateTime_;
+    public java.lang.String getDepartmentCode() {
+      java.lang.Object ref = departmentCode_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        updateTime_ = s;
+        departmentCode_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     * 更新时间
+     * 科室code
      * </pre>
      *
-     * <code>string updateTime = 8;</code>
-     * @return The bytes for updateTime.
+     * <code>string department_code = 6;</code>
+     * @return The bytes for departmentCode.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getUpdateTimeBytes() {
-      java.lang.Object ref = updateTime_;
+        getDepartmentCodeBytes() {
+      java.lang.Object ref = departmentCode_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        updateTime_ = b;
+        departmentCode_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -451,17 +401,11 @@ public final class MemberClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mobile_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, mobile_);
       }
-      if (status_ != 0) {
-        output.writeInt32(5, status_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(departmentName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, departmentName_);
       }
-      if (role_ != 0) {
-        output.writeInt32(6, role_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, createTime_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, updateTime_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(departmentCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, departmentCode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -486,19 +430,11 @@ public final class MemberClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mobile_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, mobile_);
       }
-      if (status_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(5, status_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(departmentName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, departmentName_);
       }
-      if (role_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(6, role_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, createTime_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, updateTime_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(departmentCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, departmentCode_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -523,14 +459,10 @@ public final class MemberClass {
           .equals(other.getUsername())) return false;
       if (!getMobile()
           .equals(other.getMobile())) return false;
-      if (getStatus()
-          != other.getStatus()) return false;
-      if (getRole()
-          != other.getRole()) return false;
-      if (!getCreateTime()
-          .equals(other.getCreateTime())) return false;
-      if (!getUpdateTime()
-          .equals(other.getUpdateTime())) return false;
+      if (!getDepartmentName()
+          .equals(other.getDepartmentName())) return false;
+      if (!getDepartmentCode()
+          .equals(other.getDepartmentCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -550,14 +482,10 @@ public final class MemberClass {
       hash = (53 * hash) + getUsername().hashCode();
       hash = (37 * hash) + MOBILE_FIELD_NUMBER;
       hash = (53 * hash) + getMobile().hashCode();
-      hash = (37 * hash) + STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + getStatus();
-      hash = (37 * hash) + ROLE_FIELD_NUMBER;
-      hash = (53 * hash) + getRole();
-      hash = (37 * hash) + CREATETIME_FIELD_NUMBER;
-      hash = (53 * hash) + getCreateTime().hashCode();
-      hash = (37 * hash) + UPDATETIME_FIELD_NUMBER;
-      hash = (53 * hash) + getUpdateTime().hashCode();
+      hash = (37 * hash) + DEPARTMENT_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getDepartmentName().hashCode();
+      hash = (37 * hash) + DEPARTMENT_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDepartmentCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -693,10 +621,8 @@ public final class MemberClass {
         pageSize_ = 0;
         username_ = "";
         mobile_ = "";
-        status_ = 0;
-        role_ = 0;
-        createTime_ = "";
-        updateTime_ = "";
+        departmentName_ = "";
+        departmentCode_ = "";
         return this;
       }
 
@@ -743,16 +669,10 @@ public final class MemberClass {
           result.mobile_ = mobile_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.status_ = status_;
+          result.departmentName_ = departmentName_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.role_ = role_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.createTime_ = createTime_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.updateTime_ = updateTime_;
+          result.departmentCode_ = departmentCode_;
         }
       }
 
@@ -816,20 +736,14 @@ public final class MemberClass {
           bitField0_ |= 0x00000008;
           onChanged();
         }
-        if (other.getStatus() != 0) {
-          setStatus(other.getStatus());
-        }
-        if (other.getRole() != 0) {
-          setRole(other.getRole());
-        }
-        if (!other.getCreateTime().isEmpty()) {
-          createTime_ = other.createTime_;
-          bitField0_ |= 0x00000040;
+        if (!other.getDepartmentName().isEmpty()) {
+          departmentName_ = other.departmentName_;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
-        if (!other.getUpdateTime().isEmpty()) {
-          updateTime_ = other.updateTime_;
-          bitField0_ |= 0x00000080;
+        if (!other.getDepartmentCode().isEmpty()) {
+          departmentCode_ = other.departmentCode_;
+          bitField0_ |= 0x00000020;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -878,26 +792,16 @@ public final class MemberClass {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
-              case 40: {
-                status_ = input.readInt32();
+              case 42: {
+                departmentName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 40
-              case 48: {
-                role_ = input.readInt32();
+              } // case 42
+              case 50: {
+                departmentCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 48
-              case 58: {
-                createTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 58
-              case 66: {
-                updateTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 66
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1187,274 +1091,186 @@ public final class MemberClass {
         return this;
       }
 
-      private int status_ ;
+      private java.lang.Object departmentName_ = "";
       /**
        * <pre>
-       * 状态
+       * 科室名称
        * </pre>
        *
-       * <code>int32 status = 5;</code>
-       * @return The status.
+       * <code>string department_name = 5;</code>
+       * @return The departmentName.
        */
-      @java.lang.Override
-      public int getStatus() {
-        return status_;
+      public java.lang.String getDepartmentName() {
+        java.lang.Object ref = departmentName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          departmentName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
-       * 状态
+       * 科室名称
        * </pre>
        *
-       * <code>int32 status = 5;</code>
-       * @param value The status to set.
+       * <code>string department_name = 5;</code>
+       * @return The bytes for departmentName.
+       */
+      public com.google.protobuf.ByteString
+          getDepartmentNameBytes() {
+        java.lang.Object ref = departmentName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          departmentName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 科室名称
+       * </pre>
+       *
+       * <code>string department_name = 5;</code>
+       * @param value The departmentName to set.
        * @return This builder for chaining.
        */
-      public Builder setStatus(int value) {
-
-        status_ = value;
+      public Builder setDepartmentName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        departmentName_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 状态
+       * 科室名称
        * </pre>
        *
-       * <code>int32 status = 5;</code>
+       * <code>string department_name = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearStatus() {
+      public Builder clearDepartmentName() {
+        departmentName_ = getDefaultInstance().getDepartmentName();
         bitField0_ = (bitField0_ & ~0x00000010);
-        status_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 科室名称
+       * </pre>
+       *
+       * <code>string department_name = 5;</code>
+       * @param value The bytes for departmentName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDepartmentNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        departmentName_ = value;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
 
-      private int role_ ;
+      private java.lang.Object departmentCode_ = "";
       /**
        * <pre>
-       * 角色
+       * 科室code
        * </pre>
        *
-       * <code>int32 role = 6;</code>
-       * @return The role.
+       * <code>string department_code = 6;</code>
+       * @return The departmentCode.
        */
-      @java.lang.Override
-      public int getRole() {
-        return role_;
+      public java.lang.String getDepartmentCode() {
+        java.lang.Object ref = departmentCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          departmentCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
-       * 角色
+       * 科室code
        * </pre>
        *
-       * <code>int32 role = 6;</code>
-       * @param value The role to set.
+       * <code>string department_code = 6;</code>
+       * @return The bytes for departmentCode.
+       */
+      public com.google.protobuf.ByteString
+          getDepartmentCodeBytes() {
+        java.lang.Object ref = departmentCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          departmentCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 科室code
+       * </pre>
+       *
+       * <code>string department_code = 6;</code>
+       * @param value The departmentCode to set.
        * @return This builder for chaining.
        */
-      public Builder setRole(int value) {
-
-        role_ = value;
+      public Builder setDepartmentCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        departmentCode_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 角色
+       * 科室code
        * </pre>
        *
-       * <code>int32 role = 6;</code>
+       * <code>string department_code = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRole() {
+      public Builder clearDepartmentCode() {
+        departmentCode_ = getDefaultInstance().getDepartmentCode();
         bitField0_ = (bitField0_ & ~0x00000020);
-        role_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object createTime_ = "";
-      /**
-       * <pre>
-       * 创建时间
-       * </pre>
-       *
-       * <code>string createTime = 7;</code>
-       * @return The createTime.
-       */
-      public java.lang.String getCreateTime() {
-        java.lang.Object ref = createTime_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          createTime_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 创建时间
-       * </pre>
-       *
-       * <code>string createTime = 7;</code>
-       * @return The bytes for createTime.
-       */
-      public com.google.protobuf.ByteString
-          getCreateTimeBytes() {
-        java.lang.Object ref = createTime_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          createTime_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 创建时间
-       * </pre>
-       *
-       * <code>string createTime = 7;</code>
-       * @param value The createTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCreateTime(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        createTime_ = value;
-        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 创建时间
+       * 科室code
        * </pre>
        *
-       * <code>string createTime = 7;</code>
+       * <code>string department_code = 6;</code>
+       * @param value The bytes for departmentCode to set.
        * @return This builder for chaining.
        */
-      public Builder clearCreateTime() {
-        createTime_ = getDefaultInstance().getCreateTime();
-        bitField0_ = (bitField0_ & ~0x00000040);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 创建时间
-       * </pre>
-       *
-       * <code>string createTime = 7;</code>
-       * @param value The bytes for createTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCreateTimeBytes(
+      public Builder setDepartmentCodeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        createTime_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object updateTime_ = "";
-      /**
-       * <pre>
-       * 更新时间
-       * </pre>
-       *
-       * <code>string updateTime = 8;</code>
-       * @return The updateTime.
-       */
-      public java.lang.String getUpdateTime() {
-        java.lang.Object ref = updateTime_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          updateTime_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 更新时间
-       * </pre>
-       *
-       * <code>string updateTime = 8;</code>
-       * @return The bytes for updateTime.
-       */
-      public com.google.protobuf.ByteString
-          getUpdateTimeBytes() {
-        java.lang.Object ref = updateTime_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          updateTime_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 更新时间
-       * </pre>
-       *
-       * <code>string updateTime = 8;</code>
-       * @param value The updateTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUpdateTime(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        updateTime_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 更新时间
-       * </pre>
-       *
-       * <code>string updateTime = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearUpdateTime() {
-        updateTime_ = getDefaultInstance().getUpdateTime();
-        bitField0_ = (bitField0_ & ~0x00000080);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 更新时间
-       * </pre>
-       *
-       * <code>string updateTime = 8;</code>
-       * @param value The bytes for updateTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUpdateTimeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        updateTime_ = value;
-        bitField0_ |= 0x00000080;
+        departmentCode_ = value;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -4135,22 +3951,21 @@ public final class MemberClass {
       "\n\032apollo/member/member.proto\022\rapollo.mem" +
       "ber\032\033google/protobuf/empty.proto\032\034google" +
       "/protobuf/struct.proto\032\034google/api/annot" +
-      "ations.proto\032\027validate/validate.proto\"\225\001" +
+      "ations.proto\032\027validate/validate.proto\"\201\001" +
       "\n\013ListRequest\022\014\n\004page\030\001 \001(\005\022\020\n\010pageSize\030" +
       "\002 \001(\005\022\020\n\010username\030\003 \001(\t\022\016\n\006mobile\030\004 \001(\t\022" +
-      "\016\n\006status\030\005 \001(\005\022\014\n\004role\030\006 \001(\005\022\022\n\ncreateT" +
-      "ime\030\007 \001(\t\022\022\n\nupdateTime\030\010 \001(\t\"\213\001\n\006Member" +
-      "\022\n\n\002id\030\001 \001(\005\022\020\n\010username\030\002 \001(\t\022\016\n\006mobile" +
-      "\030\003 \001(\t\022\r\n\005email\030\004 \001(\t\022\016\n\006status\030\005 \001(\005\022\014\n" +
-      "\004role\030\006 \001(\005\022\022\n\ncreateTime\030\007 \001(\t\022\022\n\nupdat" +
-      "eTime\030\010 \001(\t\"E\n\014ListResponse\022\r\n\005total\030\001 \001" +
-      "(\005\022&\n\007members\030\002 \003(\0132\025.apollo.member.Memb" +
-      "er2o\n\rMemberService\022^\n\nMemberList\022\032.apol" +
-      "lo.member.ListRequest\032\033.apollo.member.Li" +
-      "stResponse\"\027\202\323\344\223\002\021\022\017/v1/member/listBM\n\ra" +
-      "pollo.memberB\013MemberClassZ/gitlab.yzygs." +
-      "com/physician/idl/go/apollo/memberb\006prot" +
-      "o3"
+      "\027\n\017department_name\030\005 \001(\t\022\027\n\017department_c" +
+      "ode\030\006 \001(\t\"\213\001\n\006Member\022\n\n\002id\030\001 \001(\005\022\020\n\010user" +
+      "name\030\002 \001(\t\022\016\n\006mobile\030\003 \001(\t\022\r\n\005email\030\004 \001(" +
+      "\t\022\016\n\006status\030\005 \001(\005\022\014\n\004role\030\006 \001(\005\022\022\n\ncreat" +
+      "eTime\030\007 \001(\t\022\022\n\nupdateTime\030\010 \001(\t\"E\n\014ListR" +
+      "esponse\022\r\n\005total\030\001 \001(\005\022&\n\007members\030\002 \003(\0132" +
+      "\025.apollo.member.Member2o\n\rMemberService\022" +
+      "^\n\nMemberList\022\032.apollo.member.ListReques" +
+      "t\032\033.apollo.member.ListResponse\"\027\202\323\344\223\002\021\022\017" +
+      "/v1/member/listBM\n\rapollo.memberB\013Member" +
+      "ClassZ/gitlab.yzygs.com/physician/idl/go" +
+      "/apollo/memberb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -4165,7 +3980,7 @@ public final class MemberClass {
     internal_static_apollo_member_ListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_member_ListRequest_descriptor,
-        new java.lang.String[] { "Page", "PageSize", "Username", "Mobile", "Status", "Role", "CreateTime", "UpdateTime", });
+        new java.lang.String[] { "Page", "PageSize", "Username", "Mobile", "DepartmentName", "DepartmentCode", });
     internal_static_apollo_member_Member_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_member_Member_fieldAccessorTable = new
