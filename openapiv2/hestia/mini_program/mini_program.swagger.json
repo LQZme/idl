@@ -1831,7 +1831,8 @@
         },
         "number": {
           "type": "string",
-          "title": "票"
+          "format": "int64",
+          "title": "票数"
         }
       }
     },

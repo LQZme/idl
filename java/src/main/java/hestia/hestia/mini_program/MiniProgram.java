@@ -6925,23 +6925,13 @@ public final class MiniProgram {
 
     /**
      * <pre>
-     *票
+     *票数
      * </pre>
      *
-     * <code>string number = 3;</code>
+     * <code>int64 number = 3;</code>
      * @return The number.
      */
-    java.lang.String getNumber();
-    /**
-     * <pre>
-     *票
-     * </pre>
-     *
-     * <code>string number = 3;</code>
-     * @return The bytes for number.
-     */
-    com.google.protobuf.ByteString
-        getNumberBytes();
+    long getNumber();
   }
   /**
    * Protobuf type {@code hestia.mini_program.TickerTimeInfo}
@@ -6958,7 +6948,6 @@ public final class MiniProgram {
     private TickerTimeInfo() {
       startTime_ = "";
       endTime_ = "";
-      number_ = "";
     }
 
     @java.lang.Override
@@ -7076,50 +7065,18 @@ public final class MiniProgram {
     }
 
     public static final int NUMBER_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object number_ = "";
+    private long number_ = 0L;
     /**
      * <pre>
-     *票
+     *票数
      * </pre>
      *
-     * <code>string number = 3;</code>
+     * <code>int64 number = 3;</code>
      * @return The number.
      */
     @java.lang.Override
-    public java.lang.String getNumber() {
-      java.lang.Object ref = number_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        number_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *票
-     * </pre>
-     *
-     * <code>string number = 3;</code>
-     * @return The bytes for number.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getNumberBytes() {
-      java.lang.Object ref = number_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        number_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getNumber() {
+      return number_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -7142,8 +7099,8 @@ public final class MiniProgram {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, endTime_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(number_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, number_);
+      if (number_ != 0L) {
+        output.writeInt64(3, number_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -7160,8 +7117,9 @@ public final class MiniProgram {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, endTime_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(number_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, number_);
+      if (number_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(3, number_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -7182,8 +7140,8 @@ public final class MiniProgram {
           .equals(other.getStartTime())) return false;
       if (!getEndTime()
           .equals(other.getEndTime())) return false;
-      if (!getNumber()
-          .equals(other.getNumber())) return false;
+      if (getNumber()
+          != other.getNumber()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -7200,7 +7158,8 @@ public final class MiniProgram {
       hash = (37 * hash) + END_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getEndTime().hashCode();
       hash = (37 * hash) + NUMBER_FIELD_NUMBER;
-      hash = (53 * hash) + getNumber().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getNumber());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -7334,7 +7293,7 @@ public final class MiniProgram {
         bitField0_ = 0;
         startTime_ = "";
         endTime_ = "";
-        number_ = "";
+        number_ = 0L;
         return this;
       }
 
@@ -7433,10 +7392,8 @@ public final class MiniProgram {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getNumber().isEmpty()) {
-          number_ = other.number_;
-          bitField0_ |= 0x00000004;
-          onChanged();
+        if (other.getNumber() != 0L) {
+          setNumber(other.getNumber());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -7474,11 +7431,11 @@ public final class MiniProgram {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 26: {
-                number_ = input.readStringRequireUtf8();
+              case 24: {
+                number_ = input.readInt64();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 26
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -7680,60 +7637,30 @@ public final class MiniProgram {
         return this;
       }
 
-      private java.lang.Object number_ = "";
+      private long number_ ;
       /**
        * <pre>
-       *票
+       *票数
        * </pre>
        *
-       * <code>string number = 3;</code>
+       * <code>int64 number = 3;</code>
        * @return The number.
        */
-      public java.lang.String getNumber() {
-        java.lang.Object ref = number_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          number_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getNumber() {
+        return number_;
       }
       /**
        * <pre>
-       *票
+       *票数
        * </pre>
        *
-       * <code>string number = 3;</code>
-       * @return The bytes for number.
-       */
-      public com.google.protobuf.ByteString
-          getNumberBytes() {
-        java.lang.Object ref = number_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          number_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *票
-       * </pre>
-       *
-       * <code>string number = 3;</code>
+       * <code>int64 number = 3;</code>
        * @param value The number to set.
        * @return This builder for chaining.
        */
-      public Builder setNumber(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setNumber(long value) {
+
         number_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
@@ -7741,33 +7668,15 @@ public final class MiniProgram {
       }
       /**
        * <pre>
-       *票
+       *票数
        * </pre>
        *
-       * <code>string number = 3;</code>
+       * <code>int64 number = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearNumber() {
-        number_ = getDefaultInstance().getNumber();
         bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *票
-       * </pre>
-       *
-       * <code>string number = 3;</code>
-       * @param value The bytes for number to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNumberBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        number_ = value;
-        bitField0_ |= 0x00000004;
+        number_ = 0L;
         onChanged();
         return this;
       }
@@ -9394,7 +9303,7 @@ public final class MiniProgram {
       "\036\n\026registration_type_name\030\t \001(\t\022\021\n\troom_" +
       "name\030\n \001(\t\"F\n\016TickerTimeInfo\022\022\n\nstart_ti" +
       "me\030\001 \001(\t\022\020\n\010end_time\030\002 \001(\t\022\016\n\006number\030\003 \001" +
-      "(\t\"O\n\021MechanismResponse\022:\n\016mechanism_inf" +
+      "(\003\"O\n\021MechanismResponse\022:\n\016mechanism_inf" +
       "o\030\001 \003(\0132\".hestia.mini_program.MechanismI" +
       "nfo\"?\n\rMechanismInfo\022\026\n\016mechanism_name\030\001" +
       " \001(\t\022\026\n\016mechanism_code\030\002 \001(\t2\220\005\n\022MiniPro" +

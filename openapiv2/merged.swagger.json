@@ -41999,7 +41999,8 @@
 					"type": "string"
 				},
 				"number": {
-					"title": "票",
+					"format": "int64",
+					"title": "票数",
 					"type": "string"
 				},
 				"start_time": {
