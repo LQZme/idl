@@ -194,6 +194,6 @@ message IsAppointmentSchedulingRequest {
 message GetByDoctorRequest {
   string mechanism_code = 1; // 机构code
   string dept_id = 2; // 科室id
-  string doctor_code = 3; // 医生code
+  repeated string doctor_code = 3; // 医生code
   string date = 4; // 生效日期
 }
