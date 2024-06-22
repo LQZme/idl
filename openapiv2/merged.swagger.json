@@ -17366,10 +17366,11 @@
 				"operationId": "PrescriptionService_GetPrescription",
 				"parameters": [
 					{
+						"format": "int32",
 						"in": "path",
 						"name": "medical_record_id",
 						"required": true,
-						"type": "string"
+						"type": "integer"
 					}
 				],
 				"responses": {
