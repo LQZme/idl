@@ -33,7 +33,7 @@ type DiagnosisClassesServiceClient interface {
 	Create(ctx context.Context, in *CreateClassesRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 更新 班次
 	Update(ctx context.Context, in *UpdateClassesRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
-	// 删除诊室
+	// 删除 班次
 	Delete(ctx context.Context, in *DeleteClassesRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
@@ -113,7 +113,7 @@ type DiagnosisClassesServiceServer interface {
 	Create(context.Context, *CreateClassesRequest) (*emptypb.Empty, error)
 	// 更新 班次
 	Update(context.Context, *UpdateClassesRequest) (*emptypb.Empty, error)
-	// 删除诊室
+	// 删除 班次
 	Delete(context.Context, *DeleteClassesRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedDiagnosisClassesServiceServer()
 }

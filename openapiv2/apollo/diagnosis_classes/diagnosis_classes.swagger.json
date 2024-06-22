@@ -18,7 +18,7 @@
   "paths": {
     "/v1/diagnosis_classes": {
       "delete": {
-        "summary": "删除诊室",
+        "summary": "删除 班次",
         "operationId": "DiagnosisClassesService_Delete",
         "responses": {
           "200": {
@@ -305,6 +305,10 @@
           "type": "string",
           "title": "机构code"
         },
+        "classes_plan": {
+          "type": "string",
+          "title": "班次计划"
+        },
         "creator": {
           "type": "string",
           "title": "操作人"
@@ -444,6 +448,10 @@
           "type": "string",
           "format": "int64",
           "title": "班次状态 （1:启用；2:停用）"
+        },
+        "classes_plan": {
+          "type": "string",
+          "title": "班次计划"
         },
         "updater": {
           "type": "string",

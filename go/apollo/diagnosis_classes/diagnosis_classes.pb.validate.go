@@ -209,6 +209,8 @@ func (m *CreateClassesRequest) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
+	// no validation rules for ClassesPlan
+
 	// no validation rules for Creator
 
 	if len(errors) > 0 {
@@ -328,6 +330,8 @@ func (m *UpdateClassesRequest) validate(all bool) error {
 	// no validation rules for DiagnosisNums
 
 	// no validation rules for ClassesStatus
+
+	// no validation rules for ClassesPlan
 
 	// no validation rules for Updater
 

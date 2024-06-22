@@ -301,7 +301,7 @@ public final class DiagnosisClassesServiceGrpc {
 
     /**
      * <pre>
-     * 删除诊室
+     * 删除 班次
      * </pre>
      */
     public void delete(apollo.diagnosis_classes.DiagnosisClassesOuterClass.DeleteClassesRequest request,
@@ -428,7 +428,7 @@ public final class DiagnosisClassesServiceGrpc {
 
     /**
      * <pre>
-     * 删除诊室
+     * 删除 班次
      * </pre>
      */
     public void delete(apollo.diagnosis_classes.DiagnosisClassesOuterClass.DeleteClassesRequest request,
@@ -504,7 +504,7 @@ public final class DiagnosisClassesServiceGrpc {
 
     /**
      * <pre>
-     * 删除诊室
+     * 删除 班次
      * </pre>
      */
     public com.google.protobuf.Empty delete(apollo.diagnosis_classes.DiagnosisClassesOuterClass.DeleteClassesRequest request) {
@@ -584,7 +584,7 @@ public final class DiagnosisClassesServiceGrpc {
 
     /**
      * <pre>
-     * 删除诊室
+     * 删除 班次
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> delete(

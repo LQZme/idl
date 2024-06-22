@@ -6527,7 +6527,7 @@
 						}
 					}
 				},
-				"summary": "删除诊室",
+				"summary": "删除 班次",
 				"tags": [
 					"DiagnosisClassesService"
 				]
@@ -24779,6 +24779,10 @@
 					"title": "班次名称",
 					"type": "string"
 				},
+				"classes_plan": {
+					"title": "班次计划",
+					"type": "string"
+				},
 				"classes_status": {
 					"format": "int64",
 					"title": "班次状态 （1:启用；2:停用）",
@@ -24921,6 +24925,10 @@
 			"properties": {
 				"classes_name": {
 					"title": "班次名称",
+					"type": "string"
+				},
+				"classes_plan": {
+					"title": "班次计划",
 					"type": "string"
 				},
 				"classes_status": {
