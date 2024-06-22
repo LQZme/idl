@@ -1,0 +1,672 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/doctor_schedule/doctor_schedule.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "DoctorScheduleService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/doctor_schedule": {
+      "get": {
+        "summary": "排班列表",
+        "operationId": "DoctorScheduleService_List",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/doctor_scheduleListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "doctor_name",
+            "description": "医生姓名",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "department_name",
+            "description": "科室名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "DoctorScheduleService"
+        ]
+      },
+      "post": {
+        "summary": "创建排班",
+        "operationId": "DoctorScheduleService_Create",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/doctor_scheduleCreateRequest"
+            }
+          }
+        ],
+        "tags": [
+          "DoctorScheduleService"
+        ]
+      },
+      "put": {
+        "summary": "修改排班",
+        "operationId": "DoctorScheduleService_Update",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/doctor_scheduleUpdateRequest"
+            }
+          }
+        ],
+        "tags": [
+          "DoctorScheduleService"
+        ]
+      }
+    },
+    "/v1/doctor_schedule/appointment": {
+      "get": {
+        "summary": "预约-排班信息",
+        "operationId": "DoctorScheduleService_AppointmentList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/doctor_scheduleAppointmentListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "date",
+            "description": "日期",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "department_name",
+            "description": "科室名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "doctor_name",
+            "description": "医生姓名",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "department_code",
+            "description": "科室编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "DoctorScheduleService"
+        ]
+      }
+    },
+    "/v1/doctor_schedule/dashboard": {
+      "get": {
+        "summary": "看板列表",
+        "operationId": "DoctorScheduleService_DashboardList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/doctor_scheduleDashboardListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "doctor_name",
+            "description": "医生姓名",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "department_name",
+            "description": "科室名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "start_time",
+            "description": "开始时间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "end_time",
+            "description": "结束时间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "DoctorScheduleService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "doctor_scheduleAppointmentInfo": {
+      "type": "object",
+      "properties": {
+        "doctor_id": {
+          "type": "string",
+          "title": "医生id"
+        },
+        "doctor_name": {
+          "type": "string",
+          "title": "医生姓名"
+        },
+        "postion": {
+          "type": "string",
+          "title": "职务"
+        },
+        "room_name": {
+          "type": "string",
+          "title": "诊室名称"
+        },
+        "registration_type_code": {
+          "type": "string",
+          "title": "挂号类型编码"
+        },
+        "registration_type_name": {
+          "type": "string",
+          "title": "挂号类型名称"
+        },
+        "plan": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/doctor_schedulePlanInfo"
+          },
+          "title": "具体计划"
+        }
+      }
+    },
+    "doctor_scheduleAppointmentListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/doctor_scheduleAppointmentInfo"
+          }
+        }
+      }
+    },
+    "doctor_scheduleCreateRequest": {
+      "type": "object",
+      "properties": {
+        "schedule_basic_info": {
+          "$ref": "#/definitions/doctor_scheduleDoctorSchedule",
+          "title": "排班基本信息"
+        },
+        "schedule_classes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/doctor_scheduleDoctorScheduleClassShow"
+          },
+          "title": "排班班次列表"
+        },
+        "plans": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/doctor_scheduleDoctorSchedulePlan"
+          },
+          "title": "具体计划列表"
+        }
+      }
+    },
+    "doctor_scheduleDashboardItem": {
+      "type": "object",
+      "properties": {
+        "doctor_id": {
+          "type": "string",
+          "title": "医生id"
+        },
+        "doctor_name": {
+          "type": "string",
+          "title": "医生姓名"
+        },
+        "department_name": {
+          "type": "string",
+          "title": "科室名称"
+        },
+        "department_code": {
+          "type": "string",
+          "title": "科室编码"
+        },
+        "infos": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/doctor_scheduleDashboardScheduleInfo"
+          },
+          "title": "排班列表"
+        }
+      }
+    },
+    "doctor_scheduleDashboardListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/doctor_scheduleDashboardItem"
+          }
+        }
+      }
+    },
+    "doctor_scheduleDashboardScheduleInfo": {
+      "type": "object",
+      "properties": {
+        "date": {
+          "type": "string",
+          "title": "日期"
+        },
+        "week": {
+          "type": "string",
+          "title": "星期"
+        },
+        "classes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "班次列表"
+        },
+        "stop_diagnosis_infos": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/doctor_schedulePlanInfo"
+          },
+          "title": "停诊计划列表"
+        }
+      }
+    },
+    "doctor_scheduleDoctorSchedule": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "doctor_id": {
+          "type": "string",
+          "title": "医生账号"
+        },
+        "doctor_name": {
+          "type": "string",
+          "title": "医生姓名"
+        },
+        "department_name": {
+          "type": "string",
+          "title": "科室名称"
+        },
+        "department_code": {
+          "type": "string",
+          "title": "科室编码"
+        },
+        "postion": {
+          "type": "string",
+          "title": "职务"
+        },
+        "phone": {
+          "type": "string",
+          "title": "联系方式"
+        },
+        "room_name": {
+          "type": "string",
+          "title": "诊室名称"
+        },
+        "registration_type_code": {
+          "type": "string",
+          "title": "挂号类型编码"
+        },
+        "registration_type_name": {
+          "type": "string",
+          "title": "挂号类型名称"
+        },
+        "effective_start_time": {
+          "type": "string",
+          "title": "起效开始时间"
+        },
+        "effective_end_time": {
+          "type": "string",
+          "title": "起效结束时间"
+        },
+        "stop_diagnosis_start_time": {
+          "type": "string",
+          "title": "停诊开始时间"
+        },
+        "stop_diagnosis_end_time": {
+          "type": "string",
+          "title": "停诊结束时间"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        },
+        "updater": {
+          "type": "string",
+          "title": "更新人"
+        },
+        "detail": {
+          "type": "string",
+          "title": "详情"
+        }
+      },
+      "title": "医生排班表"
+    },
+    "doctor_scheduleDoctorScheduleClassShow": {
+      "type": "object",
+      "properties": {
+        "class_name": {
+          "type": "string",
+          "title": "班次名称"
+        },
+        "class_code": {
+          "type": "string",
+          "title": "班次编码"
+        },
+        "apply_weeks": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "适用星期"
+        }
+      }
+    },
+    "doctor_scheduleDoctorSchedulePlan": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "doctor_schedule_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "排班表id"
+        },
+        "week": {
+          "type": "string",
+          "title": "星期"
+        },
+        "detail": {
+          "type": "string",
+          "title": "详情"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        },
+        "updater": {
+          "type": "string",
+          "title": "更新人"
+        }
+      },
+      "title": "医生排班-具体计划表"
+    },
+    "doctor_scheduleListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/doctor_scheduleScheduleShow"
+          }
+        }
+      }
+    },
+    "doctor_schedulePlanInfo": {
+      "type": "object",
+      "properties": {
+        "start_time": {
+          "type": "string",
+          "title": "开始时间"
+        },
+        "end_time": {
+          "type": "string",
+          "title": "结束时间"
+        },
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "可就诊人数"
+        },
+        "stop_diagnosis_status": {
+          "type": "boolean",
+          "title": "停诊状态"
+        }
+      }
+    },
+    "doctor_scheduleScheduleShow": {
+      "type": "object",
+      "properties": {
+        "schedule_basic_info": {
+          "$ref": "#/definitions/doctor_scheduleDoctorSchedule",
+          "title": "排班基本信息"
+        },
+        "schedule_classes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/doctor_scheduleDoctorScheduleClassShow"
+          },
+          "title": "排班班次列表"
+        }
+      }
+    },
+    "doctor_scheduleUpdateRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "room_name": {
+          "type": "string",
+          "title": "诊室名称"
+        },
+        "registration_type_code": {
+          "type": "string",
+          "title": "挂号类型编码"
+        },
+        "registration_type_name": {
+          "type": "string",
+          "title": "挂号类型名称"
+        },
+        "detail": {
+          "type": "string",
+          "title": "详情"
+        },
+        "effective_start_time": {
+          "type": "string",
+          "title": "起效开始时间"
+        },
+        "effective_end_time": {
+          "type": "string",
+          "title": "起效结束时间"
+        },
+        "stop_diagnosis_start_time": {
+          "type": "string",
+          "title": "停诊开始时间"
+        },
+        "stop_diagnosis_end_time": {
+          "type": "string",
+          "title": "停诊结束时间"
+        },
+        "schedule_classes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/doctor_scheduleDoctorScheduleClassShow"
+          },
+          "title": "排班班次列表"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

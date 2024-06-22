@@ -1,0 +1,217 @@
+syntax = "proto3";
+
+package apollo.doctor_schedule;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/doctor_schedule";
+option java_package = "apollo.doctor_schedule";
+option java_outer_classname = "DoctorSchedulingClass";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service DoctorScheduleService {
+  // 排班列表
+  rpc List(ListRequest) returns(ListResponse){
+    option (google.api.http) = {
+      get: "/v1/doctor_schedule"
+    };
+  }
+  // 创建排班
+  rpc Create(CreateRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/doctor_schedule"
+      body: "*"
+    };
+  }
+  // 修改排班
+  rpc Update(UpdateRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/doctor_schedule"
+      body: "*"
+    };
+  }
+  // 看板列表
+  rpc DashboardList(DashboardListRequest) returns(DashboardListResponse) {
+    option (google.api.http) = {
+      get: "/v1/doctor_schedule/dashboard"
+    };
+  }
+  // 预约-排班信息
+  rpc AppointmentList(AppointmentListRequest) returns(AppointmentListResponse) {
+    option (google.api.http) = {
+      get: "/v1/doctor_schedule/appointment"
+    };
+  }
+}
+
+
+// 医生排班表
+message DoctorSchedule {
+  int64 id = 1;
+  string mechanism_code = 2; // 机构code
+  string mechanism_name = 3; // 机构名称
+  string doctor_id = 4; // 医生账号
+  string doctor_name = 5; // 医生姓名
+  string department_name = 6; // 科室名称
+  string department_code = 7; // 科室编码
+  string postion = 8; // 职务
+  string phone = 9; // 联系方式
+  string room_name = 10; // 诊室名称
+  string registration_type_code = 11; // 挂号类型编码
+  string registration_type_name = 20; // 挂号类型名称
+  string effective_start_time = 12; // 起效开始时间
+  string effective_end_time = 13; // 起效结束时间
+  string stop_diagnosis_start_time = 14; // 停诊开始时间
+  string stop_diagnosis_end_time = 15; // 停诊结束时间
+  string create_time = 16; // 创建时间
+  string creator = 17; // 创建人
+  string update_time = 18; // 更新时间
+  string updater = 19; // 更新人
+  string detail = 21; // 详情
+}
+
+
+// 医生排班-班次信息表
+message DoctorScheduleClass {
+  int64 id = 1;
+  int64 doctor_schedule_id = 2; // 排班表id
+  string mechanism_code = 3; // 机构code
+  string mechanism_name = 4; // 机构名称
+  string class_name = 5; // 班次名称
+  string class_code = 6; // 班次编码
+  string apply_week = 7; // 适用星期
+  string create_time = 8; // 创建时间
+  string creator = 9; // 创建人
+  string update_time = 10; // 更新时间
+  string updater = 11; // 更新人
+}
+
+// 医生排班-具体计划表
+message DoctorSchedulePlan {
+  int64 id = 1;
+  int64 doctor_schedule_id = 2; // 排班表id
+  string week = 3; // 星期
+  string detail = 4; // 详情
+  string create_time = 5; // 创建时间
+  string creator = 6; // 创建人
+  string update_time = 7; // 更新时间
+  string updater = 8; // 更新人
+}
+
+message DoctorSchedulePlanDetail {
+  int64 id = 1;
+  int64 doctor_schedule_id = 17; // 排班表id
+  string mechanism_code = 2; // 机构编码
+  string mechanism_name = 3; // 机构名称
+  string doctor_id = 4; // 医生id
+  string doctor_name = 5; // 医生姓名
+  string department_code = 6; // 科室编码
+  string department_name = 7; // 科室名称
+  string day = 8; // 日期
+  string class_code = 9; // 班次编码
+  string class_name = 10; // 班次名称
+  string week = 11; // 星期
+  string detail = 16; // 全部详情
+  string stop_diagnosis_detail = 18; // 停诊计划详情
+  string diagnosis_detail = 19; // 出诊计划详情
+  string create_time = 12; // 创建时间
+  string creator = 13; // 创建人
+  string update_time = 14; // 更新时间
+  string updater = 15; // 更新人
+}
+
+message ListRequest {
+  string doctor_name = 1; // 医生姓名
+  string department_name = 2; // 科室名称
+  string mechanism_code = 3; // 机构编码
+}
+
+message ScheduleShow {
+  DoctorSchedule schedule_basic_info = 1; // 排班基本信息
+  repeated DoctorScheduleClassShow schedule_classes = 2; // 排班班次列表
+}
+
+message ListResponse {
+  repeated ScheduleShow items = 1;
+}
+
+message CreateRequest {
+  DoctorSchedule schedule_basic_info = 1; // 排班基本信息
+  repeated DoctorScheduleClassShow schedule_classes = 2; // 排班班次列表
+  repeated DoctorSchedulePlan plans = 3; // 具体计划列表
+}
+
+message DoctorScheduleClassShow {
+  string class_name = 5; // 班次名称
+  string class_code = 6; // 班次编码
+  repeated string apply_weeks = 7; // 适用星期
+}
+
+message UpdateRequest {
+  int64 id = 1;
+  string room_name = 2; // 诊室名称
+  string registration_type_code = 3; // 挂号类型编码
+  string registration_type_name = 8; // 挂号类型名称
+  string detail = 9; // 详情
+  string effective_start_time = 4; // 起效开始时间
+  string effective_end_time = 5; // 起效结束时间
+  string stop_diagnosis_start_time = 6; // 停诊开始时间
+  string stop_diagnosis_end_time = 7; // 停诊结束时间
+  repeated DoctorScheduleClassShow schedule_classes = 10; // 排班班次列表
+}
+
+message DashboardListRequest {
+  string doctor_name = 1; // 医生姓名
+  string department_name = 2; // 科室名称
+  string start_time = 3; // 开始时间
+  string end_time = 4; // 结束时间
+  string mechanism_code = 5; // 机构编码
+}
+
+message DashboardListResponse {
+  repeated DashboardItem items = 1;
+}
+
+message DashboardItem {
+  string doctor_id = 1; // 医生id
+  string doctor_name = 2; // 医生姓名
+  string department_name = 3; // 科室名称
+  string department_code = 4; // 科室编码
+  repeated DashboardScheduleInfo infos = 5; // 排班列表
+}
+
+message DashboardScheduleInfo {
+  string date = 1; // 日期
+  string week = 2; // 星期
+  repeated string classes = 3; // 班次列表
+  repeated PlanInfo stop_diagnosis_infos = 4; // 停诊计划列表
+}
+
+message AppointmentListRequest {
+  string date = 1;// 日期
+  string mechanism_code = 2; // 机构编码
+  string department_name = 3; // 科室名称
+  string doctor_name = 4; // 医生姓名
+  string department_code = 5; // 科室编码
+}
+
+message AppointmentListResponse {
+  repeated AppointmentInfo items = 1;
+}
+
+message AppointmentInfo {
+  string doctor_id = 1; // 医生id
+  string doctor_name = 2; // 医生姓名
+  string postion = 3; // 职务
+  string room_name = 4; // 诊室名称
+  string registration_type_code = 5; // 挂号类型编码
+  string registration_type_name = 6; // 挂号类型名称
+  repeated PlanInfo plan = 7; // 具体计划
+}
+
+
+message PlanInfo {
+  string start_time = 1; // 开始时间
+  string end_time = 2; // 结束时间
+  int64 total = 3; // 可就诊人数
+  bool stop_diagnosis_status = 4; // 停诊状态
+}
