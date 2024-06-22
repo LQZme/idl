@@ -1873,6 +1873,7 @@
         },
         "total_ticket": {
           "type": "string",
+          "format": "int64",
           "title": "剩余总票数"
         },
         "registration_type_name": {

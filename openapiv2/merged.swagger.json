@@ -43091,6 +43091,7 @@
 					"type": "array"
 				},
 				"total_ticket": {
+					"format": "int64",
 					"title": "剩余总票数",
 					"type": "string"
 				}

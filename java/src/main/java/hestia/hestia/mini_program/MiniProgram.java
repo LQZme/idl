@@ -4584,20 +4584,10 @@ public final class MiniProgram {
      *剩余总票数
      * </pre>
      *
-     * <code>string total_ticket = 8;</code>
+     * <code>int64 total_ticket = 8;</code>
      * @return The totalTicket.
      */
-    java.lang.String getTotalTicket();
-    /**
-     * <pre>
-     *剩余总票数
-     * </pre>
-     *
-     * <code>string total_ticket = 8;</code>
-     * @return The bytes for totalTicket.
-     */
-    com.google.protobuf.ByteString
-        getTotalTicketBytes();
+    long getTotalTicket();
 
     /**
      * <pre>
@@ -4658,7 +4648,6 @@ public final class MiniProgram {
       dockerAvatar_ = "";
       timeInfo_ = java.util.Collections.emptyList();
       period_ = "";
-      totalTicket_ = "";
       registrationTypeName_ = "";
       roomName_ = "";
     }
@@ -4975,50 +4964,18 @@ public final class MiniProgram {
     }
 
     public static final int TOTAL_TICKET_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object totalTicket_ = "";
+    private long totalTicket_ = 0L;
     /**
      * <pre>
      *剩余总票数
      * </pre>
      *
-     * <code>string total_ticket = 8;</code>
+     * <code>int64 total_ticket = 8;</code>
      * @return The totalTicket.
      */
     @java.lang.Override
-    public java.lang.String getTotalTicket() {
-      java.lang.Object ref = totalTicket_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        totalTicket_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *剩余总票数
-     * </pre>
-     *
-     * <code>string total_ticket = 8;</code>
-     * @return The bytes for totalTicket.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getTotalTicketBytes() {
-      java.lang.Object ref = totalTicket_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        totalTicket_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getTotalTicket() {
+      return totalTicket_;
     }
 
     public static final int REGISTRATION_TYPE_NAME_FIELD_NUMBER = 9;
@@ -5150,8 +5107,8 @@ public final class MiniProgram {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(period_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, period_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(totalTicket_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, totalTicket_);
+      if (totalTicket_ != 0L) {
+        output.writeInt64(8, totalTicket_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(registrationTypeName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, registrationTypeName_);
@@ -5191,8 +5148,9 @@ public final class MiniProgram {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(period_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, period_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(totalTicket_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, totalTicket_);
+      if (totalTicket_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(8, totalTicket_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(registrationTypeName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, registrationTypeName_);
@@ -5229,8 +5187,8 @@ public final class MiniProgram {
           .equals(other.getTimeInfoList())) return false;
       if (!getPeriod()
           .equals(other.getPeriod())) return false;
-      if (!getTotalTicket()
-          .equals(other.getTotalTicket())) return false;
+      if (getTotalTicket()
+          != other.getTotalTicket()) return false;
       if (!getRegistrationTypeName()
           .equals(other.getRegistrationTypeName())) return false;
       if (!getRoomName()
@@ -5264,7 +5222,8 @@ public final class MiniProgram {
       hash = (37 * hash) + PERIOD_FIELD_NUMBER;
       hash = (53 * hash) + getPeriod().hashCode();
       hash = (37 * hash) + TOTAL_TICKET_FIELD_NUMBER;
-      hash = (53 * hash) + getTotalTicket().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getTotalTicket());
       hash = (37 * hash) + REGISTRATION_TYPE_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getRegistrationTypeName().hashCode();
       hash = (37 * hash) + ROOM_NAME_FIELD_NUMBER;
@@ -5413,7 +5372,7 @@ public final class MiniProgram {
         }
         bitField0_ = (bitField0_ & ~0x00000020);
         period_ = "";
-        totalTicket_ = "";
+        totalTicket_ = 0L;
         registrationTypeName_ = "";
         roomName_ = "";
         return this;
@@ -5589,10 +5548,8 @@ public final class MiniProgram {
           bitField0_ |= 0x00000040;
           onChanged();
         }
-        if (!other.getTotalTicket().isEmpty()) {
-          totalTicket_ = other.totalTicket_;
-          bitField0_ |= 0x00000080;
-          onChanged();
+        if (other.getTotalTicket() != 0L) {
+          setTotalTicket(other.getTotalTicket());
         }
         if (!other.getRegistrationTypeName().isEmpty()) {
           registrationTypeName_ = other.registrationTypeName_;
@@ -5673,11 +5630,11 @@ public final class MiniProgram {
                 bitField0_ |= 0x00000040;
                 break;
               } // case 58
-              case 66: {
-                totalTicket_ = input.readStringRequireUtf8();
+              case 64: {
+                totalTicket_ = input.readInt64();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 66
+              } // case 64
               case 74: {
                 registrationTypeName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000100;
@@ -6449,60 +6406,30 @@ public final class MiniProgram {
         return this;
       }
 
-      private java.lang.Object totalTicket_ = "";
+      private long totalTicket_ ;
       /**
        * <pre>
        *剩余总票数
        * </pre>
        *
-       * <code>string total_ticket = 8;</code>
+       * <code>int64 total_ticket = 8;</code>
        * @return The totalTicket.
        */
-      public java.lang.String getTotalTicket() {
-        java.lang.Object ref = totalTicket_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          totalTicket_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getTotalTicket() {
+        return totalTicket_;
       }
       /**
        * <pre>
        *剩余总票数
        * </pre>
        *
-       * <code>string total_ticket = 8;</code>
-       * @return The bytes for totalTicket.
-       */
-      public com.google.protobuf.ByteString
-          getTotalTicketBytes() {
-        java.lang.Object ref = totalTicket_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          totalTicket_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *剩余总票数
-       * </pre>
-       *
-       * <code>string total_ticket = 8;</code>
+       * <code>int64 total_ticket = 8;</code>
        * @param value The totalTicket to set.
        * @return This builder for chaining.
        */
-      public Builder setTotalTicket(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setTotalTicket(long value) {
+
         totalTicket_ = value;
         bitField0_ |= 0x00000080;
         onChanged();
@@ -6513,30 +6440,12 @@ public final class MiniProgram {
        *剩余总票数
        * </pre>
        *
-       * <code>string total_ticket = 8;</code>
+       * <code>int64 total_ticket = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearTotalTicket() {
-        totalTicket_ = getDefaultInstance().getTotalTicket();
         bitField0_ = (bitField0_ & ~0x00000080);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *剩余总票数
-       * </pre>
-       *
-       * <code>string total_ticket = 8;</code>
-       * @param value The bytes for totalTicket to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTotalTicketBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        totalTicket_ = value;
-        bitField0_ |= 0x00000080;
+        totalTicket_ = 0L;
         onChanged();
         return this;
       }
@@ -9208,7 +9117,7 @@ public final class MiniProgram {
       " \001(\t\022\017\n\007postion\030\003 \001(\t\022\023\n\013docker_desc\030\004 \001" +
       "(\t\022\025\n\rdocker_avatar\030\005 \001(\t\0226\n\ttime_info\030\006" +
       " \003(\0132#.hestia.mini_program.TickerTimeInf" +
-      "o\022\016\n\006period\030\007 \001(\t\022\024\n\014total_ticket\030\010 \001(\t\022" +
+      "o\022\016\n\006period\030\007 \001(\t\022\024\n\014total_ticket\030\010 \001(\003\022" +
       "\036\n\026registration_type_name\030\t \001(\t\022\021\n\troom_" +
       "name\030\n \001(\t\"F\n\016TickerTimeInfo\022\022\n\nstart_ti" +
       "me\030\001 \001(\t\022\020\n\010end_time\030\002 \001(\t\022\016\n\006number\030\003 \001" +
