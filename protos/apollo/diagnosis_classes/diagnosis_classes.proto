@@ -47,7 +47,7 @@ service DiagnosisClassesService {
     };
   };
 
-  // 删除诊室
+  // 删除 班次
   rpc Delete(DeleteClassesRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       delete: "/v1/diagnosis_classes"
@@ -89,7 +89,8 @@ message CreateClassesRequest {
   int64 diagnosis_nums = 7; // 单时间段诊断人数
   int64 classes_status = 8; // 班次状态 （1:启用；2:停用）
   string mechanism_code = 9; // 机构code
-  string creator = 10; // 操作人
+  string classes_plan = 10; //班次计划
+  string creator = 11; // 操作人
 }
 
 
@@ -102,7 +103,8 @@ message UpdateClassesRequest {
   int64 diagnosis_cost = 6; // 单时间段诊断时间
   int64 diagnosis_nums = 7; // 单时间段诊断人数
   int64 classes_status = 8; // 班次状态 （1:启用；2:停用）
-  string updater = 9; // 操作人
+  string classes_plan = 9; //班次计划
+  string updater = 10; // 操作人
 }
 
 message DeleteClassesRequest{
