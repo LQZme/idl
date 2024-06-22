@@ -11,6 +11,7 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
+	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -29,7 +30,7 @@ type PatientServiceClient interface {
 	// 获取患者门诊病历详情
 	OutpatientMedicalRecordInfo(ctx context.Context, in *OutpatientMedicalRecordInfoRequest, opts ...grpc.CallOption) (*OutpatientMedicalRecord, error)
 	// 新建患者档案
-	CreatePatientArchives(ctx context.Context, in *CreatePatientArchivesRequest, opts ...grpc.CallOption) (*CreatePatientArchivesResponse, error)
+	CreatePatientArchives(ctx context.Context, in *CreatePatientArchivesRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type patientServiceClient struct {
@@ -67,8 +68,8 @@ func (c *patientServiceClient) OutpatientMedicalRecordInfo(ctx context.Context, 
 	return out, nil
 }
 
-func (c *patientServiceClient) CreatePatientArchives(ctx context.Context, in *CreatePatientArchivesRequest, opts ...grpc.CallOption) (*CreatePatientArchivesResponse, error) {
-	out := new(CreatePatientArchivesResponse)
+func (c *patientServiceClient) CreatePatientArchives(ctx context.Context, in *CreatePatientArchivesRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/zeus.patient.PatientService/CreatePatientArchives", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -87,7 +88,7 @@ type PatientServiceServer interface {
 	// 获取患者门诊病历详情
 	OutpatientMedicalRecordInfo(context.Context, *OutpatientMedicalRecordInfoRequest) (*OutpatientMedicalRecord, error)
 	// 新建患者档案
-	CreatePatientArchives(context.Context, *CreatePatientArchivesRequest) (*CreatePatientArchivesResponse, error)
+	CreatePatientArchives(context.Context, *CreatePatientArchivesRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedPatientServiceServer()
 }
 
@@ -104,7 +105,7 @@ func (UnimplementedPatientServiceServer) OutpatientMedicalRecordList(context.Con
 func (UnimplementedPatientServiceServer) OutpatientMedicalRecordInfo(context.Context, *OutpatientMedicalRecordInfoRequest) (*OutpatientMedicalRecord, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method OutpatientMedicalRecordInfo not implemented")
 }
-func (UnimplementedPatientServiceServer) CreatePatientArchives(context.Context, *CreatePatientArchivesRequest) (*CreatePatientArchivesResponse, error) {
+func (UnimplementedPatientServiceServer) CreatePatientArchives(context.Context, *CreatePatientArchivesRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreatePatientArchives not implemented")
 }
 func (UnimplementedPatientServiceServer) mustEmbedUnimplementedPatientServiceServer() {}

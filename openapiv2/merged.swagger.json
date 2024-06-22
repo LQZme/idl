@@ -16728,7 +16728,8 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/patientCreatePatientArchivesResponse"
+							"properties": {},
+							"type": "object"
 						}
 					},
 					"default": {
