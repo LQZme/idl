@@ -89,7 +89,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/apolloappointment_check_inListResponse"
+              "$ref": "#/definitions/appointment_check_inListResponse"
             }
           },
           "default": {
@@ -149,7 +149,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/apolloappointment_check_inListResponse"
+              "$ref": "#/definitions/appointment_check_inListResponse"
             }
           },
           "default": {
@@ -224,7 +224,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/apolloappointment_check_inListResponse"
+              "$ref": "#/definitions/appointment_check_inListResponse"
             }
           },
           "default": {
@@ -450,24 +450,6 @@
         }
       }
     },
-    "apolloappointment_check_inListResponse": {
-      "type": "object",
-      "properties": {
-        "total": {
-          "type": "string",
-          "format": "int64",
-          "title": "总数"
-        },
-        "appointment_info": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/apolloappointment_check_inAppointmentInfo"
-          },
-          "title": "患者预约信息"
-        }
-      }
-    },
     "appointment_check_inAppointmentCheckIn": {
       "type": "object",
       "properties": {
@@ -640,6 +622,24 @@
         "dept_name": {
           "type": "string",
           "title": "科室名称"
+        }
+      }
+    },
+    "appointment_check_inListResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
+        },
+        "appointment_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/apolloappointment_check_inAppointmentInfo"
+          },
+          "title": "患者预约信息"
         }
       }
     },

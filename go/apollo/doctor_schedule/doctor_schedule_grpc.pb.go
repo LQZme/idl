@@ -24,7 +24,9 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type DoctorScheduleServiceClient interface {
 	// 排班列表
-	List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
+	ScheduleList(ctx context.Context, in *ScheduleListRequest, opts ...grpc.CallOption) (*ScheduleListResponse, error)
+	// 医生列表
+	DoctorList(ctx context.Context, in *DoctorListRequest, opts ...grpc.CallOption) (*DoctorListResponse, error)
 	// 创建排班
 	Create(ctx context.Context, in *CreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 修改排班
@@ -43,9 +45,18 @@ func NewDoctorScheduleServiceClient(cc grpc.ClientConnInterface) DoctorScheduleS
 	return &doctorScheduleServiceClient{cc}
 }
 
-func (c *doctorScheduleServiceClient) List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error) {
-	out := new(ListResponse)
-	err := c.cc.Invoke(ctx, "/apollo.doctor_schedule.DoctorScheduleService/List", in, out, opts...)
+func (c *doctorScheduleServiceClient) ScheduleList(ctx context.Context, in *ScheduleListRequest, opts ...grpc.CallOption) (*ScheduleListResponse, error) {
+	out := new(ScheduleListResponse)
+	err := c.cc.Invoke(ctx, "/apollo.doctor_schedule.DoctorScheduleService/ScheduleList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *doctorScheduleServiceClient) DoctorList(ctx context.Context, in *DoctorListRequest, opts ...grpc.CallOption) (*DoctorListResponse, error) {
+	out := new(DoctorListResponse)
+	err := c.cc.Invoke(ctx, "/apollo.doctor_schedule.DoctorScheduleService/DoctorList", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -93,7 +104,9 @@ func (c *doctorScheduleServiceClient) AppointmentList(ctx context.Context, in *A
 // for forward compatibility
 type DoctorScheduleServiceServer interface {
 	// 排班列表
-	List(context.Context, *ListRequest) (*ListResponse, error)
+	ScheduleList(context.Context, *ScheduleListRequest) (*ScheduleListResponse, error)
+	// 医生列表
+	DoctorList(context.Context, *DoctorListRequest) (*DoctorListResponse, error)
 	// 创建排班
 	Create(context.Context, *CreateRequest) (*emptypb.Empty, error)
 	// 修改排班
@@ -109,8 +122,11 @@ type DoctorScheduleServiceServer interface {
 type UnimplementedDoctorScheduleServiceServer struct {
 }
 
-func (UnimplementedDoctorScheduleServiceServer) List(context.Context, *ListRequest) (*ListResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
+func (UnimplementedDoctorScheduleServiceServer) ScheduleList(context.Context, *ScheduleListRequest) (*ScheduleListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ScheduleList not implemented")
+}
+func (UnimplementedDoctorScheduleServiceServer) DoctorList(context.Context, *DoctorListRequest) (*DoctorListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method DoctorList not implemented")
 }
 func (UnimplementedDoctorScheduleServiceServer) Create(context.Context, *CreateRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
@@ -137,20 +153,38 @@ func RegisterDoctorScheduleServiceServer(s grpc.ServiceRegistrar, srv DoctorSche
 	s.RegisterService(&DoctorScheduleService_ServiceDesc, srv)
 }
 
-func _DoctorScheduleService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ListRequest)
+func _DoctorScheduleService_ScheduleList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ScheduleListRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(DoctorScheduleServiceServer).List(ctx, in)
+		return srv.(DoctorScheduleServiceServer).ScheduleList(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/apollo.doctor_schedule.DoctorScheduleService/List",
+		FullMethod: "/apollo.doctor_schedule.DoctorScheduleService/ScheduleList",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(DoctorScheduleServiceServer).List(ctx, req.(*ListRequest))
+		return srv.(DoctorScheduleServiceServer).ScheduleList(ctx, req.(*ScheduleListRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _DoctorScheduleService_DoctorList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(DoctorListRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(DoctorScheduleServiceServer).DoctorList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.doctor_schedule.DoctorScheduleService/DoctorList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(DoctorScheduleServiceServer).DoctorList(ctx, req.(*DoctorListRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -235,8 +269,12 @@ var DoctorScheduleService_ServiceDesc = grpc.ServiceDesc{
 	HandlerType: (*DoctorScheduleServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
-			MethodName: "List",
-			Handler:    _DoctorScheduleService_List_Handler,
+			MethodName: "ScheduleList",
+			Handler:    _DoctorScheduleService_ScheduleList_Handler,
+		},
+		{
+			MethodName: "DoctorList",
+			Handler:    _DoctorScheduleService_DoctorList_Handler,
 		},
 		{
 			MethodName: "Create",

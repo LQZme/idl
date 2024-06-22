@@ -4623,7 +4623,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/apolloappointment_check_inListResponse"
+							"$ref": "#/definitions/appointment_check_inListResponse"
 						}
 					},
 					"default": {
@@ -4698,7 +4698,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/apolloappointment_check_inListResponse"
+							"$ref": "#/definitions/appointment_check_inListResponse"
 						}
 					},
 					"default": {
@@ -4796,7 +4796,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/apolloappointment_check_inListResponse"
+							"$ref": "#/definitions/appointment_check_inListResponse"
 						}
 					},
 					"default": {
@@ -7006,19 +7006,19 @@
 		},
 		"/v1/doctor_schedule": {
 			"get": {
-				"operationId": "DoctorScheduleService_List",
+				"operationId": "DoctorScheduleService_ScheduleList",
 				"parameters": [
 					{
-						"description": "医生姓名",
+						"description": "医生id",
 						"in": "query",
-						"name": "doctor_name",
+						"name": "doctor_id",
 						"required": false,
 						"type": "string"
 					},
 					{
-						"description": "科室名称",
+						"description": "科室编码",
 						"in": "query",
-						"name": "department_name",
+						"name": "department_code",
 						"required": false,
 						"type": "string"
 					},
@@ -7034,7 +7034,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/doctor_scheduleListResponse"
+							"$ref": "#/definitions/doctor_scheduleScheduleListResponse"
 						}
 					},
 					"default": {
@@ -7133,20 +7133,6 @@
 						"type": "string"
 					},
 					{
-						"description": "科室名称",
-						"in": "query",
-						"name": "department_name",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "医生姓名",
-						"in": "query",
-						"name": "doctor_name",
-						"required": false,
-						"type": "string"
-					},
-					{
 						"description": "科室编码",
 						"in": "query",
 						"name": "department_code",
@@ -7229,6 +7215,52 @@
 					}
 				},
 				"summary": "看板列表",
+				"tags": [
+					"DoctorScheduleService"
+				]
+			}
+		},
+		"/v1/doctor_schedule/doctor": {
+			"get": {
+				"operationId": "DoctorScheduleService_DoctorList",
+				"parameters": [
+					{
+						"description": "医生姓名",
+						"in": "query",
+						"name": "doctor_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "科室名称",
+						"in": "query",
+						"name": "department_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构编码",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/doctor_scheduleDoctorListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "医生列表",
 				"tags": [
 					"DoctorScheduleService"
 				]
@@ -21191,24 +21223,6 @@
 			},
 			"type": "object"
 		},
-		"apolloappointment_check_inListResponse": {
-			"properties": {
-				"appointment_info": {
-					"items": {
-						"$ref": "#/definitions/apolloappointment_check_inAppointmentInfo",
-						"type": "object"
-					},
-					"title": "患者预约信息",
-					"type": "array"
-				},
-				"total": {
-					"format": "int64",
-					"title": "总数",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"apolloexternal_treatment_execution_planAcupoint": {
 			"properties": {
 				"acupoint_code": {
@@ -22578,6 +22592,24 @@
 				},
 				"room_name": {
 					"title": "诊室名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"appointment_check_inListResponse": {
+			"properties": {
+				"appointment_info": {
+					"items": {
+						"$ref": "#/definitions/apolloappointment_check_inAppointmentInfo",
+						"type": "object"
+					},
+					"title": "患者预约信息",
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
 					"type": "string"
 				}
 			},
@@ -25895,6 +25927,14 @@
 		},
 		"doctor_scheduleAppointmentInfo": {
 			"properties": {
+				"department_code": {
+					"title": "科室编码",
+					"type": "string"
+				},
+				"department_name": {
+					"title": "科室名称",
+					"type": "string"
+				},
 				"doctor_id": {
 					"title": "医生id",
 					"type": "string"
@@ -26032,6 +26072,45 @@
 				"week": {
 					"title": "星期",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"doctor_scheduleDoctorInfo": {
+			"properties": {
+				"id": {
+					"format": "int32",
+					"title": "用户ID",
+					"type": "integer"
+				},
+				"name": {
+					"title": "用户名",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"postion": {
+					"title": "职务",
+					"type": "string"
+				},
+				"visiting_status": {
+					"format": "int64",
+					"title": "出诊状态",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"doctor_scheduleDoctorListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/doctor_scheduleDoctorInfo",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
@@ -26185,18 +26264,6 @@
 			"title": "医生排班-具体计划表",
 			"type": "object"
 		},
-		"doctor_scheduleListResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/doctor_scheduleScheduleShow",
-						"type": "object"
-					},
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
 		"doctor_schedulePlanInfo": {
 			"properties": {
 				"end_time": {
@@ -26219,8 +26286,25 @@
 			},
 			"type": "object"
 		},
+		"doctor_scheduleScheduleListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/doctor_scheduleScheduleShow",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"doctor_scheduleScheduleShow": {
 			"properties": {
+				"effect_status": {
+					"format": "int64",
+					"title": "生效状态  1进行中 2未开始 -1 已失效",
+					"type": "string"
+				},
 				"schedule_basic_info": {
 					"$ref": "#/definitions/doctor_scheduleDoctorSchedule",
 					"title": "排班基本信息"
