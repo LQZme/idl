@@ -16820,7 +16820,7 @@
 		},
 		"/v1/prescription": {
 			"get": {
-				"operationId": "PrescriptionService_DetailList",
+				"operationId": "PrescriptionService_GetPrescriptionList",
 				"parameters": [
 					{
 						"description": "处方编号",
@@ -16902,7 +16902,7 @@
 						}
 					}
 				},
-				"summary": "获取处方明列表",
+				"summary": "获取处方列表",
 				"tags": [
 					"PrescriptionService"
 				]
@@ -17006,7 +17006,7 @@
 		},
 		"/v1/prescription/drug/{id}": {
 			"get": {
-				"operationId": "PrescriptionService_DrugList",
+				"operationId": "PrescriptionService_GetDrugList",
 				"parameters": [
 					{
 						"format": "int32",
@@ -17030,7 +17030,7 @@
 						}
 					}
 				},
-				"summary": "根据id获取药材列表",
+				"summary": "根据处方id获取药材列表",
 				"tags": [
 					"PrescriptionService"
 				]
@@ -28770,8 +28770,61 @@
 		},
 		"gaeaPrescriptionGetPrintDataResponse": {
 			"properties": {
+				"audit_user": {
+					"type": "string"
+				},
+				"chinese_diagnosis": {
+					"type": "string"
+				},
+				"cost_type": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"department_name": {
+					"type": "string"
+				},
+				"dispense_user": {
+					"type": "string"
+				},
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/gaeaPrescriptionPrintDrug",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"inpatient_id": {
+					"type": "string"
+				},
+				"outpatient_id": {
+					"type": "string"
+				},
+				"patient_address": {
+					"type": "string"
+				},
+				"patient_age": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"patient_gender": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"patient_name": {
+					"type": "string"
+				},
+				"prescription_desc": {
+					"type": "string"
+				},
 				"prescription_no": {
 					"type": "string"
+				},
+				"prescription_time": {
+					"type": "string"
+				},
+				"total_dosage": {
+					"format": "int32",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -28955,6 +29008,21 @@
 				"prescription_id": {
 					"format": "int32",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaPrescriptionPrintDrug": {
+			"properties": {
+				"drug_name": {
+					"type": "string"
+				},
+				"quantity": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"unit": {
+					"type": "string"
 				}
 			},
 			"type": "object"

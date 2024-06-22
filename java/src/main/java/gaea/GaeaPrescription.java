@@ -7646,7 +7646,16 @@ public final class GaeaPrescription {
      * 处方编号
      * </pre>
      *
-     * <code>string prescription_no = 1;</code>
+     * <code>optional string prescription_no = 1;</code>
+     * @return Whether the prescriptionNo field is set.
+     */
+    boolean hasPrescriptionNo();
+    /**
+     * <pre>
+     * 处方编号
+     * </pre>
+     *
+     * <code>optional string prescription_no = 1;</code>
      * @return The prescriptionNo.
      */
     java.lang.String getPrescriptionNo();
@@ -7655,7 +7664,7 @@ public final class GaeaPrescription {
      * 处方编号
      * </pre>
      *
-     * <code>string prescription_no = 1;</code>
+     * <code>optional string prescription_no = 1;</code>
      * @return The bytes for prescriptionNo.
      */
     com.google.protobuf.ByteString
@@ -7666,7 +7675,16 @@ public final class GaeaPrescription {
      * 患者姓名
      * </pre>
      *
-     * <code>string patient_name = 2;</code>
+     * <code>optional string patient_name = 2;</code>
+     * @return Whether the patientName field is set.
+     */
+    boolean hasPatientName();
+    /**
+     * <pre>
+     * 患者姓名
+     * </pre>
+     *
+     * <code>optional string patient_name = 2;</code>
      * @return The patientName.
      */
     java.lang.String getPatientName();
@@ -7675,7 +7693,7 @@ public final class GaeaPrescription {
      * 患者姓名
      * </pre>
      *
-     * <code>string patient_name = 2;</code>
+     * <code>optional string patient_name = 2;</code>
      * @return The bytes for patientName.
      */
     com.google.protobuf.ByteString
@@ -7686,7 +7704,16 @@ public final class GaeaPrescription {
      * 患者手机号
      * </pre>
      *
-     * <code>string patient_phone = 3;</code>
+     * <code>optional string patient_phone = 3;</code>
+     * @return Whether the patientPhone field is set.
+     */
+    boolean hasPatientPhone();
+    /**
+     * <pre>
+     * 患者手机号
+     * </pre>
+     *
+     * <code>optional string patient_phone = 3;</code>
      * @return The patientPhone.
      */
     java.lang.String getPatientPhone();
@@ -7695,7 +7722,7 @@ public final class GaeaPrescription {
      * 患者手机号
      * </pre>
      *
-     * <code>string patient_phone = 3;</code>
+     * <code>optional string patient_phone = 3;</code>
      * @return The bytes for patientPhone.
      */
     com.google.protobuf.ByteString
@@ -7706,7 +7733,16 @@ public final class GaeaPrescription {
      * 处方类型
      * </pre>
      *
-     * <code>int32 prescription_type = 4;</code>
+     * <code>optional int32 prescription_type = 4;</code>
+     * @return Whether the prescriptionType field is set.
+     */
+    boolean hasPrescriptionType();
+    /**
+     * <pre>
+     * 处方类型
+     * </pre>
+     *
+     * <code>optional int32 prescription_type = 4;</code>
      * @return The prescriptionType.
      */
     int getPrescriptionType();
@@ -7716,7 +7752,16 @@ public final class GaeaPrescription {
      * 机构code
      * </pre>
      *
-     * <code>string mechanism_code = 5;</code>
+     * <code>optional string mechanism_code = 5;</code>
+     * @return Whether the mechanismCode field is set.
+     */
+    boolean hasMechanismCode();
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>optional string mechanism_code = 5;</code>
      * @return The mechanismCode.
      */
     java.lang.String getMechanismCode();
@@ -7725,7 +7770,7 @@ public final class GaeaPrescription {
      * 机构code
      * </pre>
      *
-     * <code>string mechanism_code = 5;</code>
+     * <code>optional string mechanism_code = 5;</code>
      * @return The bytes for mechanismCode.
      */
     com.google.protobuf.ByteString
@@ -7736,7 +7781,16 @@ public final class GaeaPrescription {
      * 科室科室编码
      * </pre>
      *
-     * <code>string department_code = 6;</code>
+     * <code>optional string department_code = 6;</code>
+     * @return Whether the departmentCode field is set.
+     */
+    boolean hasDepartmentCode();
+    /**
+     * <pre>
+     * 科室科室编码
+     * </pre>
+     *
+     * <code>optional string department_code = 6;</code>
      * @return The departmentCode.
      */
     java.lang.String getDepartmentCode();
@@ -7745,7 +7799,7 @@ public final class GaeaPrescription {
      * 科室科室编码
      * </pre>
      *
-     * <code>string department_code = 6;</code>
+     * <code>optional string department_code = 6;</code>
      * @return The bytes for departmentCode.
      */
     com.google.protobuf.ByteString
@@ -7756,7 +7810,16 @@ public final class GaeaPrescription {
      * 缴费状态
      * </pre>
      *
-     * <code>int32 payment_state = 7;</code>
+     * <code>optional int32 payment_state = 7;</code>
+     * @return Whether the paymentState field is set.
+     */
+    boolean hasPaymentState();
+    /**
+     * <pre>
+     * 缴费状态
+     * </pre>
+     *
+     * <code>optional int32 payment_state = 7;</code>
      * @return The paymentState.
      */
     int getPaymentState();
@@ -7813,6 +7876,7 @@ public final class GaeaPrescription {
               gaea.GaeaPrescription.PrescriptionDetailListRequest.class, gaea.GaeaPrescription.PrescriptionDetailListRequest.Builder.class);
     }
 
+    private int bitField0_;
     public static final int PRESCRIPTION_NO_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object prescriptionNo_ = "";
@@ -7821,7 +7885,19 @@ public final class GaeaPrescription {
      * 处方编号
      * </pre>
      *
-     * <code>string prescription_no = 1;</code>
+     * <code>optional string prescription_no = 1;</code>
+     * @return Whether the prescriptionNo field is set.
+     */
+    @java.lang.Override
+    public boolean hasPrescriptionNo() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     * 处方编号
+     * </pre>
+     *
+     * <code>optional string prescription_no = 1;</code>
      * @return The prescriptionNo.
      */
     @java.lang.Override
@@ -7842,7 +7918,7 @@ public final class GaeaPrescription {
      * 处方编号
      * </pre>
      *
-     * <code>string prescription_no = 1;</code>
+     * <code>optional string prescription_no = 1;</code>
      * @return The bytes for prescriptionNo.
      */
     @java.lang.Override
@@ -7868,7 +7944,19 @@ public final class GaeaPrescription {
      * 患者姓名
      * </pre>
      *
-     * <code>string patient_name = 2;</code>
+     * <code>optional string patient_name = 2;</code>
+     * @return Whether the patientName field is set.
+     */
+    @java.lang.Override
+    public boolean hasPatientName() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <pre>
+     * 患者姓名
+     * </pre>
+     *
+     * <code>optional string patient_name = 2;</code>
      * @return The patientName.
      */
     @java.lang.Override
@@ -7889,7 +7977,7 @@ public final class GaeaPrescription {
      * 患者姓名
      * </pre>
      *
-     * <code>string patient_name = 2;</code>
+     * <code>optional string patient_name = 2;</code>
      * @return The bytes for patientName.
      */
     @java.lang.Override
@@ -7915,7 +8003,19 @@ public final class GaeaPrescription {
      * 患者手机号
      * </pre>
      *
-     * <code>string patient_phone = 3;</code>
+     * <code>optional string patient_phone = 3;</code>
+     * @return Whether the patientPhone field is set.
+     */
+    @java.lang.Override
+    public boolean hasPatientPhone() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <pre>
+     * 患者手机号
+     * </pre>
+     *
+     * <code>optional string patient_phone = 3;</code>
      * @return The patientPhone.
      */
     @java.lang.Override
@@ -7936,7 +8036,7 @@ public final class GaeaPrescription {
      * 患者手机号
      * </pre>
      *
-     * <code>string patient_phone = 3;</code>
+     * <code>optional string patient_phone = 3;</code>
      * @return The bytes for patientPhone.
      */
     @java.lang.Override
@@ -7961,7 +8061,19 @@ public final class GaeaPrescription {
      * 处方类型
      * </pre>
      *
-     * <code>int32 prescription_type = 4;</code>
+     * <code>optional int32 prescription_type = 4;</code>
+     * @return Whether the prescriptionType field is set.
+     */
+    @java.lang.Override
+    public boolean hasPrescriptionType() {
+      return ((bitField0_ & 0x00000008) != 0);
+    }
+    /**
+     * <pre>
+     * 处方类型
+     * </pre>
+     *
+     * <code>optional int32 prescription_type = 4;</code>
      * @return The prescriptionType.
      */
     @java.lang.Override
@@ -7977,7 +8089,19 @@ public final class GaeaPrescription {
      * 机构code
      * </pre>
      *
-     * <code>string mechanism_code = 5;</code>
+     * <code>optional string mechanism_code = 5;</code>
+     * @return Whether the mechanismCode field is set.
+     */
+    @java.lang.Override
+    public boolean hasMechanismCode() {
+      return ((bitField0_ & 0x00000010) != 0);
+    }
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>optional string mechanism_code = 5;</code>
      * @return The mechanismCode.
      */
     @java.lang.Override
@@ -7998,7 +8122,7 @@ public final class GaeaPrescription {
      * 机构code
      * </pre>
      *
-     * <code>string mechanism_code = 5;</code>
+     * <code>optional string mechanism_code = 5;</code>
      * @return The bytes for mechanismCode.
      */
     @java.lang.Override
@@ -8024,7 +8148,19 @@ public final class GaeaPrescription {
      * 科室科室编码
      * </pre>
      *
-     * <code>string department_code = 6;</code>
+     * <code>optional string department_code = 6;</code>
+     * @return Whether the departmentCode field is set.
+     */
+    @java.lang.Override
+    public boolean hasDepartmentCode() {
+      return ((bitField0_ & 0x00000020) != 0);
+    }
+    /**
+     * <pre>
+     * 科室科室编码
+     * </pre>
+     *
+     * <code>optional string department_code = 6;</code>
      * @return The departmentCode.
      */
     @java.lang.Override
@@ -8045,7 +8181,7 @@ public final class GaeaPrescription {
      * 科室科室编码
      * </pre>
      *
-     * <code>string department_code = 6;</code>
+     * <code>optional string department_code = 6;</code>
      * @return The bytes for departmentCode.
      */
     @java.lang.Override
@@ -8070,7 +8206,19 @@ public final class GaeaPrescription {
      * 缴费状态
      * </pre>
      *
-     * <code>int32 payment_state = 7;</code>
+     * <code>optional int32 payment_state = 7;</code>
+     * @return Whether the paymentState field is set.
+     */
+    @java.lang.Override
+    public boolean hasPaymentState() {
+      return ((bitField0_ & 0x00000040) != 0);
+    }
+    /**
+     * <pre>
+     * 缴费状态
+     * </pre>
+     *
+     * <code>optional int32 payment_state = 7;</code>
      * @return The paymentState.
      */
     @java.lang.Override
@@ -8114,25 +8262,25 @@ public final class GaeaPrescription {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prescriptionNo_)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, prescriptionNo_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientName_)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, patientName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientPhone_)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, patientPhone_);
       }
-      if (prescriptionType_ != 0) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         output.writeInt32(4, prescriptionType_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+      if (((bitField0_ & 0x00000010) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, mechanismCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(departmentCode_)) {
+      if (((bitField0_ & 0x00000020) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, departmentCode_);
       }
-      if (paymentState_ != 0) {
+      if (((bitField0_ & 0x00000040) != 0)) {
         output.writeInt32(7, paymentState_);
       }
       if (page_ != 0) {
@@ -8150,26 +8298,26 @@ public final class GaeaPrescription {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prescriptionNo_)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, prescriptionNo_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientName_)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, patientName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientPhone_)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, patientPhone_);
       }
-      if (prescriptionType_ != 0) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(4, prescriptionType_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+      if (((bitField0_ & 0x00000010) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, mechanismCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(departmentCode_)) {
+      if (((bitField0_ & 0x00000020) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, departmentCode_);
       }
-      if (paymentState_ != 0) {
+      if (((bitField0_ & 0x00000040) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(7, paymentState_);
       }
@@ -8196,20 +8344,41 @@ public final class GaeaPrescription {
       }
       gaea.GaeaPrescription.PrescriptionDetailListRequest other = (gaea.GaeaPrescription.PrescriptionDetailListRequest) obj;
 
-      if (!getPrescriptionNo()
-          .equals(other.getPrescriptionNo())) return false;
-      if (!getPatientName()
-          .equals(other.getPatientName())) return false;
-      if (!getPatientPhone()
-          .equals(other.getPatientPhone())) return false;
-      if (getPrescriptionType()
-          != other.getPrescriptionType()) return false;
-      if (!getMechanismCode()
-          .equals(other.getMechanismCode())) return false;
-      if (!getDepartmentCode()
-          .equals(other.getDepartmentCode())) return false;
-      if (getPaymentState()
-          != other.getPaymentState()) return false;
+      if (hasPrescriptionNo() != other.hasPrescriptionNo()) return false;
+      if (hasPrescriptionNo()) {
+        if (!getPrescriptionNo()
+            .equals(other.getPrescriptionNo())) return false;
+      }
+      if (hasPatientName() != other.hasPatientName()) return false;
+      if (hasPatientName()) {
+        if (!getPatientName()
+            .equals(other.getPatientName())) return false;
+      }
+      if (hasPatientPhone() != other.hasPatientPhone()) return false;
+      if (hasPatientPhone()) {
+        if (!getPatientPhone()
+            .equals(other.getPatientPhone())) return false;
+      }
+      if (hasPrescriptionType() != other.hasPrescriptionType()) return false;
+      if (hasPrescriptionType()) {
+        if (getPrescriptionType()
+            != other.getPrescriptionType()) return false;
+      }
+      if (hasMechanismCode() != other.hasMechanismCode()) return false;
+      if (hasMechanismCode()) {
+        if (!getMechanismCode()
+            .equals(other.getMechanismCode())) return false;
+      }
+      if (hasDepartmentCode() != other.hasDepartmentCode()) return false;
+      if (hasDepartmentCode()) {
+        if (!getDepartmentCode()
+            .equals(other.getDepartmentCode())) return false;
+      }
+      if (hasPaymentState() != other.hasPaymentState()) return false;
+      if (hasPaymentState()) {
+        if (getPaymentState()
+            != other.getPaymentState()) return false;
+      }
       if (getPage()
           != other.getPage()) return false;
       if (getPageSize()
@@ -8225,20 +8394,34 @@ public final class GaeaPrescription {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + PRESCRIPTION_NO_FIELD_NUMBER;
-      hash = (53 * hash) + getPrescriptionNo().hashCode();
-      hash = (37 * hash) + PATIENT_NAME_FIELD_NUMBER;
-      hash = (53 * hash) + getPatientName().hashCode();
-      hash = (37 * hash) + PATIENT_PHONE_FIELD_NUMBER;
-      hash = (53 * hash) + getPatientPhone().hashCode();
-      hash = (37 * hash) + PRESCRIPTION_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getPrescriptionType();
-      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getMechanismCode().hashCode();
-      hash = (37 * hash) + DEPARTMENT_CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getDepartmentCode().hashCode();
-      hash = (37 * hash) + PAYMENT_STATE_FIELD_NUMBER;
-      hash = (53 * hash) + getPaymentState();
+      if (hasPrescriptionNo()) {
+        hash = (37 * hash) + PRESCRIPTION_NO_FIELD_NUMBER;
+        hash = (53 * hash) + getPrescriptionNo().hashCode();
+      }
+      if (hasPatientName()) {
+        hash = (37 * hash) + PATIENT_NAME_FIELD_NUMBER;
+        hash = (53 * hash) + getPatientName().hashCode();
+      }
+      if (hasPatientPhone()) {
+        hash = (37 * hash) + PATIENT_PHONE_FIELD_NUMBER;
+        hash = (53 * hash) + getPatientPhone().hashCode();
+      }
+      if (hasPrescriptionType()) {
+        hash = (37 * hash) + PRESCRIPTION_TYPE_FIELD_NUMBER;
+        hash = (53 * hash) + getPrescriptionType();
+      }
+      if (hasMechanismCode()) {
+        hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+        hash = (53 * hash) + getMechanismCode().hashCode();
+      }
+      if (hasDepartmentCode()) {
+        hash = (37 * hash) + DEPARTMENT_CODE_FIELD_NUMBER;
+        hash = (53 * hash) + getDepartmentCode().hashCode();
+      }
+      if (hasPaymentState()) {
+        hash = (37 * hash) + PAYMENT_STATE_FIELD_NUMBER;
+        hash = (53 * hash) + getPaymentState();
+      }
       hash = (37 * hash) + PAGE_FIELD_NUMBER;
       hash = (53 * hash) + getPage();
       hash = (37 * hash) + PAGE_SIZE_FIELD_NUMBER;
@@ -8416,26 +8599,34 @@ public final class GaeaPrescription {
 
       private void buildPartial0(gaea.GaeaPrescription.PrescriptionDetailListRequest result) {
         int from_bitField0_ = bitField0_;
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.prescriptionNo_ = prescriptionNo_;
+          to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.patientName_ = patientName_;
+          to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.patientPhone_ = patientPhone_;
+          to_bitField0_ |= 0x00000004;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.prescriptionType_ = prescriptionType_;
+          to_bitField0_ |= 0x00000008;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.mechanismCode_ = mechanismCode_;
+          to_bitField0_ |= 0x00000010;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.departmentCode_ = departmentCode_;
+          to_bitField0_ |= 0x00000020;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.paymentState_ = paymentState_;
+          to_bitField0_ |= 0x00000040;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.page_ = page_;
@@ -8443,6 +8634,7 @@ public final class GaeaPrescription {
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.pageSize_ = pageSize_;
         }
+        result.bitField0_ |= to_bitField0_;
       }
 
       @java.lang.Override
@@ -8489,35 +8681,35 @@ public final class GaeaPrescription {
 
       public Builder mergeFrom(gaea.GaeaPrescription.PrescriptionDetailListRequest other) {
         if (other == gaea.GaeaPrescription.PrescriptionDetailListRequest.getDefaultInstance()) return this;
-        if (!other.getPrescriptionNo().isEmpty()) {
+        if (other.hasPrescriptionNo()) {
           prescriptionNo_ = other.prescriptionNo_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getPatientName().isEmpty()) {
+        if (other.hasPatientName()) {
           patientName_ = other.patientName_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getPatientPhone().isEmpty()) {
+        if (other.hasPatientPhone()) {
           patientPhone_ = other.patientPhone_;
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (other.getPrescriptionType() != 0) {
+        if (other.hasPrescriptionType()) {
           setPrescriptionType(other.getPrescriptionType());
         }
-        if (!other.getMechanismCode().isEmpty()) {
+        if (other.hasMechanismCode()) {
           mechanismCode_ = other.mechanismCode_;
           bitField0_ |= 0x00000010;
           onChanged();
         }
-        if (!other.getDepartmentCode().isEmpty()) {
+        if (other.hasDepartmentCode()) {
           departmentCode_ = other.departmentCode_;
           bitField0_ |= 0x00000020;
           onChanged();
         }
-        if (other.getPaymentState() != 0) {
+        if (other.hasPaymentState()) {
           setPaymentState(other.getPaymentState());
         }
         if (other.getPage() != 0) {
@@ -8620,7 +8812,18 @@ public final class GaeaPrescription {
        * 处方编号
        * </pre>
        *
-       * <code>string prescription_no = 1;</code>
+       * <code>optional string prescription_no = 1;</code>
+       * @return Whether the prescriptionNo field is set.
+       */
+      public boolean hasPrescriptionNo() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <pre>
+       * 处方编号
+       * </pre>
+       *
+       * <code>optional string prescription_no = 1;</code>
        * @return The prescriptionNo.
        */
       public java.lang.String getPrescriptionNo() {
@@ -8640,7 +8843,7 @@ public final class GaeaPrescription {
        * 处方编号
        * </pre>
        *
-       * <code>string prescription_no = 1;</code>
+       * <code>optional string prescription_no = 1;</code>
        * @return The bytes for prescriptionNo.
        */
       public com.google.protobuf.ByteString
@@ -8661,7 +8864,7 @@ public final class GaeaPrescription {
        * 处方编号
        * </pre>
        *
-       * <code>string prescription_no = 1;</code>
+       * <code>optional string prescription_no = 1;</code>
        * @param value The prescriptionNo to set.
        * @return This builder for chaining.
        */
@@ -8678,7 +8881,7 @@ public final class GaeaPrescription {
        * 处方编号
        * </pre>
        *
-       * <code>string prescription_no = 1;</code>
+       * <code>optional string prescription_no = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearPrescriptionNo() {
@@ -8692,7 +8895,7 @@ public final class GaeaPrescription {
        * 处方编号
        * </pre>
        *
-       * <code>string prescription_no = 1;</code>
+       * <code>optional string prescription_no = 1;</code>
        * @param value The bytes for prescriptionNo to set.
        * @return This builder for chaining.
        */
@@ -8712,7 +8915,18 @@ public final class GaeaPrescription {
        * 患者姓名
        * </pre>
        *
-       * <code>string patient_name = 2;</code>
+       * <code>optional string patient_name = 2;</code>
+       * @return Whether the patientName field is set.
+       */
+      public boolean hasPatientName() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <pre>
+       * 患者姓名
+       * </pre>
+       *
+       * <code>optional string patient_name = 2;</code>
        * @return The patientName.
        */
       public java.lang.String getPatientName() {
@@ -8732,7 +8946,7 @@ public final class GaeaPrescription {
        * 患者姓名
        * </pre>
        *
-       * <code>string patient_name = 2;</code>
+       * <code>optional string patient_name = 2;</code>
        * @return The bytes for patientName.
        */
       public com.google.protobuf.ByteString
@@ -8753,7 +8967,7 @@ public final class GaeaPrescription {
        * 患者姓名
        * </pre>
        *
-       * <code>string patient_name = 2;</code>
+       * <code>optional string patient_name = 2;</code>
        * @param value The patientName to set.
        * @return This builder for chaining.
        */
@@ -8770,7 +8984,7 @@ public final class GaeaPrescription {
        * 患者姓名
        * </pre>
        *
-       * <code>string patient_name = 2;</code>
+       * <code>optional string patient_name = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearPatientName() {
@@ -8784,7 +8998,7 @@ public final class GaeaPrescription {
        * 患者姓名
        * </pre>
        *
-       * <code>string patient_name = 2;</code>
+       * <code>optional string patient_name = 2;</code>
        * @param value The bytes for patientName to set.
        * @return This builder for chaining.
        */
@@ -8804,7 +9018,18 @@ public final class GaeaPrescription {
        * 患者手机号
        * </pre>
        *
-       * <code>string patient_phone = 3;</code>
+       * <code>optional string patient_phone = 3;</code>
+       * @return Whether the patientPhone field is set.
+       */
+      public boolean hasPatientPhone() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <pre>
+       * 患者手机号
+       * </pre>
+       *
+       * <code>optional string patient_phone = 3;</code>
        * @return The patientPhone.
        */
       public java.lang.String getPatientPhone() {
@@ -8824,7 +9049,7 @@ public final class GaeaPrescription {
        * 患者手机号
        * </pre>
        *
-       * <code>string patient_phone = 3;</code>
+       * <code>optional string patient_phone = 3;</code>
        * @return The bytes for patientPhone.
        */
       public com.google.protobuf.ByteString
@@ -8845,7 +9070,7 @@ public final class GaeaPrescription {
        * 患者手机号
        * </pre>
        *
-       * <code>string patient_phone = 3;</code>
+       * <code>optional string patient_phone = 3;</code>
        * @param value The patientPhone to set.
        * @return This builder for chaining.
        */
@@ -8862,7 +9087,7 @@ public final class GaeaPrescription {
        * 患者手机号
        * </pre>
        *
-       * <code>string patient_phone = 3;</code>
+       * <code>optional string patient_phone = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearPatientPhone() {
@@ -8876,7 +9101,7 @@ public final class GaeaPrescription {
        * 患者手机号
        * </pre>
        *
-       * <code>string patient_phone = 3;</code>
+       * <code>optional string patient_phone = 3;</code>
        * @param value The bytes for patientPhone to set.
        * @return This builder for chaining.
        */
@@ -8896,7 +9121,19 @@ public final class GaeaPrescription {
        * 处方类型
        * </pre>
        *
-       * <code>int32 prescription_type = 4;</code>
+       * <code>optional int32 prescription_type = 4;</code>
+       * @return Whether the prescriptionType field is set.
+       */
+      @java.lang.Override
+      public boolean hasPrescriptionType() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <pre>
+       * 处方类型
+       * </pre>
+       *
+       * <code>optional int32 prescription_type = 4;</code>
        * @return The prescriptionType.
        */
       @java.lang.Override
@@ -8908,7 +9145,7 @@ public final class GaeaPrescription {
        * 处方类型
        * </pre>
        *
-       * <code>int32 prescription_type = 4;</code>
+       * <code>optional int32 prescription_type = 4;</code>
        * @param value The prescriptionType to set.
        * @return This builder for chaining.
        */
@@ -8924,7 +9161,7 @@ public final class GaeaPrescription {
        * 处方类型
        * </pre>
        *
-       * <code>int32 prescription_type = 4;</code>
+       * <code>optional int32 prescription_type = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearPrescriptionType() {
@@ -8940,7 +9177,18 @@ public final class GaeaPrescription {
        * 机构code
        * </pre>
        *
-       * <code>string mechanism_code = 5;</code>
+       * <code>optional string mechanism_code = 5;</code>
+       * @return Whether the mechanismCode field is set.
+       */
+      public boolean hasMechanismCode() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>optional string mechanism_code = 5;</code>
        * @return The mechanismCode.
        */
       public java.lang.String getMechanismCode() {
@@ -8960,7 +9208,7 @@ public final class GaeaPrescription {
        * 机构code
        * </pre>
        *
-       * <code>string mechanism_code = 5;</code>
+       * <code>optional string mechanism_code = 5;</code>
        * @return The bytes for mechanismCode.
        */
       public com.google.protobuf.ByteString
@@ -8981,7 +9229,7 @@ public final class GaeaPrescription {
        * 机构code
        * </pre>
        *
-       * <code>string mechanism_code = 5;</code>
+       * <code>optional string mechanism_code = 5;</code>
        * @param value The mechanismCode to set.
        * @return This builder for chaining.
        */
@@ -8998,7 +9246,7 @@ public final class GaeaPrescription {
        * 机构code
        * </pre>
        *
-       * <code>string mechanism_code = 5;</code>
+       * <code>optional string mechanism_code = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearMechanismCode() {
@@ -9012,7 +9260,7 @@ public final class GaeaPrescription {
        * 机构code
        * </pre>
        *
-       * <code>string mechanism_code = 5;</code>
+       * <code>optional string mechanism_code = 5;</code>
        * @param value The bytes for mechanismCode to set.
        * @return This builder for chaining.
        */
@@ -9032,7 +9280,18 @@ public final class GaeaPrescription {
        * 科室科室编码
        * </pre>
        *
-       * <code>string department_code = 6;</code>
+       * <code>optional string department_code = 6;</code>
+       * @return Whether the departmentCode field is set.
+       */
+      public boolean hasDepartmentCode() {
+        return ((bitField0_ & 0x00000020) != 0);
+      }
+      /**
+       * <pre>
+       * 科室科室编码
+       * </pre>
+       *
+       * <code>optional string department_code = 6;</code>
        * @return The departmentCode.
        */
       public java.lang.String getDepartmentCode() {
@@ -9052,7 +9311,7 @@ public final class GaeaPrescription {
        * 科室科室编码
        * </pre>
        *
-       * <code>string department_code = 6;</code>
+       * <code>optional string department_code = 6;</code>
        * @return The bytes for departmentCode.
        */
       public com.google.protobuf.ByteString
@@ -9073,7 +9332,7 @@ public final class GaeaPrescription {
        * 科室科室编码
        * </pre>
        *
-       * <code>string department_code = 6;</code>
+       * <code>optional string department_code = 6;</code>
        * @param value The departmentCode to set.
        * @return This builder for chaining.
        */
@@ -9090,7 +9349,7 @@ public final class GaeaPrescription {
        * 科室科室编码
        * </pre>
        *
-       * <code>string department_code = 6;</code>
+       * <code>optional string department_code = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearDepartmentCode() {
@@ -9104,7 +9363,7 @@ public final class GaeaPrescription {
        * 科室科室编码
        * </pre>
        *
-       * <code>string department_code = 6;</code>
+       * <code>optional string department_code = 6;</code>
        * @param value The bytes for departmentCode to set.
        * @return This builder for chaining.
        */
@@ -9124,7 +9383,19 @@ public final class GaeaPrescription {
        * 缴费状态
        * </pre>
        *
-       * <code>int32 payment_state = 7;</code>
+       * <code>optional int32 payment_state = 7;</code>
+       * @return Whether the paymentState field is set.
+       */
+      @java.lang.Override
+      public boolean hasPaymentState() {
+        return ((bitField0_ & 0x00000040) != 0);
+      }
+      /**
+       * <pre>
+       * 缴费状态
+       * </pre>
+       *
+       * <code>optional int32 payment_state = 7;</code>
        * @return The paymentState.
        */
       @java.lang.Override
@@ -9136,7 +9407,7 @@ public final class GaeaPrescription {
        * 缴费状态
        * </pre>
        *
-       * <code>int32 payment_state = 7;</code>
+       * <code>optional int32 payment_state = 7;</code>
        * @param value The paymentState to set.
        * @return This builder for chaining.
        */
@@ -9152,7 +9423,7 @@ public final class GaeaPrescription {
        * 缴费状态
        * </pre>
        *
-       * <code>int32 payment_state = 7;</code>
+       * <code>optional int32 payment_state = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearPaymentState() {
@@ -22958,6 +23229,778 @@ public final class GaeaPrescription {
 
   }
 
+  public interface PrescriptionPrintDrugOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.PrescriptionPrintDrug)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string drug_name = 1;</code>
+     * @return The drugName.
+     */
+    java.lang.String getDrugName();
+    /**
+     * <code>string drug_name = 1;</code>
+     * @return The bytes for drugName.
+     */
+    com.google.protobuf.ByteString
+        getDrugNameBytes();
+
+    /**
+     * <code>int32 quantity = 2;</code>
+     * @return The quantity.
+     */
+    int getQuantity();
+
+    /**
+     * <code>string unit = 3;</code>
+     * @return The unit.
+     */
+    java.lang.String getUnit();
+    /**
+     * <code>string unit = 3;</code>
+     * @return The bytes for unit.
+     */
+    com.google.protobuf.ByteString
+        getUnitBytes();
+  }
+  /**
+   * Protobuf type {@code gaea.PrescriptionPrintDrug}
+   */
+  public static final class PrescriptionPrintDrug extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.PrescriptionPrintDrug)
+      PrescriptionPrintDrugOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use PrescriptionPrintDrug.newBuilder() to construct.
+    private PrescriptionPrintDrug(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private PrescriptionPrintDrug() {
+      drugName_ = "";
+      unit_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new PrescriptionPrintDrug();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.GaeaPrescription.internal_static_gaea_PrescriptionPrintDrug_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.GaeaPrescription.internal_static_gaea_PrescriptionPrintDrug_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.GaeaPrescription.PrescriptionPrintDrug.class, gaea.GaeaPrescription.PrescriptionPrintDrug.Builder.class);
+    }
+
+    public static final int DRUG_NAME_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object drugName_ = "";
+    /**
+     * <code>string drug_name = 1;</code>
+     * @return The drugName.
+     */
+    @java.lang.Override
+    public java.lang.String getDrugName() {
+      java.lang.Object ref = drugName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        drugName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string drug_name = 1;</code>
+     * @return The bytes for drugName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDrugNameBytes() {
+      java.lang.Object ref = drugName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        drugName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int QUANTITY_FIELD_NUMBER = 2;
+    private int quantity_ = 0;
+    /**
+     * <code>int32 quantity = 2;</code>
+     * @return The quantity.
+     */
+    @java.lang.Override
+    public int getQuantity() {
+      return quantity_;
+    }
+
+    public static final int UNIT_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object unit_ = "";
+    /**
+     * <code>string unit = 3;</code>
+     * @return The unit.
+     */
+    @java.lang.Override
+    public java.lang.String getUnit() {
+      java.lang.Object ref = unit_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        unit_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string unit = 3;</code>
+     * @return The bytes for unit.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUnitBytes() {
+      java.lang.Object ref = unit_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        unit_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(drugName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, drugName_);
+      }
+      if (quantity_ != 0) {
+        output.writeInt32(2, quantity_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, unit_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(drugName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, drugName_);
+      }
+      if (quantity_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(2, quantity_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, unit_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.GaeaPrescription.PrescriptionPrintDrug)) {
+        return super.equals(obj);
+      }
+      gaea.GaeaPrescription.PrescriptionPrintDrug other = (gaea.GaeaPrescription.PrescriptionPrintDrug) obj;
+
+      if (!getDrugName()
+          .equals(other.getDrugName())) return false;
+      if (getQuantity()
+          != other.getQuantity()) return false;
+      if (!getUnit()
+          .equals(other.getUnit())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DRUG_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getDrugName().hashCode();
+      hash = (37 * hash) + QUANTITY_FIELD_NUMBER;
+      hash = (53 * hash) + getQuantity();
+      hash = (37 * hash) + UNIT_FIELD_NUMBER;
+      hash = (53 * hash) + getUnit().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.GaeaPrescription.PrescriptionPrintDrug parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.GaeaPrescription.PrescriptionPrintDrug parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.GaeaPrescription.PrescriptionPrintDrug parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.GaeaPrescription.PrescriptionPrintDrug parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.GaeaPrescription.PrescriptionPrintDrug parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.GaeaPrescription.PrescriptionPrintDrug parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.GaeaPrescription.PrescriptionPrintDrug parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.GaeaPrescription.PrescriptionPrintDrug parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.GaeaPrescription.PrescriptionPrintDrug parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.GaeaPrescription.PrescriptionPrintDrug parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.GaeaPrescription.PrescriptionPrintDrug parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.GaeaPrescription.PrescriptionPrintDrug parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.GaeaPrescription.PrescriptionPrintDrug prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code gaea.PrescriptionPrintDrug}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.PrescriptionPrintDrug)
+        gaea.GaeaPrescription.PrescriptionPrintDrugOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.GaeaPrescription.internal_static_gaea_PrescriptionPrintDrug_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.GaeaPrescription.internal_static_gaea_PrescriptionPrintDrug_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.GaeaPrescription.PrescriptionPrintDrug.class, gaea.GaeaPrescription.PrescriptionPrintDrug.Builder.class);
+      }
+
+      // Construct using gaea.GaeaPrescription.PrescriptionPrintDrug.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        drugName_ = "";
+        quantity_ = 0;
+        unit_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.GaeaPrescription.internal_static_gaea_PrescriptionPrintDrug_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.GaeaPrescription.PrescriptionPrintDrug getDefaultInstanceForType() {
+        return gaea.GaeaPrescription.PrescriptionPrintDrug.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.GaeaPrescription.PrescriptionPrintDrug build() {
+        gaea.GaeaPrescription.PrescriptionPrintDrug result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.GaeaPrescription.PrescriptionPrintDrug buildPartial() {
+        gaea.GaeaPrescription.PrescriptionPrintDrug result = new gaea.GaeaPrescription.PrescriptionPrintDrug(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(gaea.GaeaPrescription.PrescriptionPrintDrug result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.drugName_ = drugName_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.quantity_ = quantity_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.unit_ = unit_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.GaeaPrescription.PrescriptionPrintDrug) {
+          return mergeFrom((gaea.GaeaPrescription.PrescriptionPrintDrug)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.GaeaPrescription.PrescriptionPrintDrug other) {
+        if (other == gaea.GaeaPrescription.PrescriptionPrintDrug.getDefaultInstance()) return this;
+        if (!other.getDrugName().isEmpty()) {
+          drugName_ = other.drugName_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (other.getQuantity() != 0) {
+          setQuantity(other.getQuantity());
+        }
+        if (!other.getUnit().isEmpty()) {
+          unit_ = other.unit_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                drugName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 16: {
+                quantity_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 26: {
+                unit_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object drugName_ = "";
+      /**
+       * <code>string drug_name = 1;</code>
+       * @return The drugName.
+       */
+      public java.lang.String getDrugName() {
+        java.lang.Object ref = drugName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          drugName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string drug_name = 1;</code>
+       * @return The bytes for drugName.
+       */
+      public com.google.protobuf.ByteString
+          getDrugNameBytes() {
+        java.lang.Object ref = drugName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          drugName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string drug_name = 1;</code>
+       * @param value The drugName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDrugName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        drugName_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string drug_name = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDrugName() {
+        drugName_ = getDefaultInstance().getDrugName();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string drug_name = 1;</code>
+       * @param value The bytes for drugName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDrugNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        drugName_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private int quantity_ ;
+      /**
+       * <code>int32 quantity = 2;</code>
+       * @return The quantity.
+       */
+      @java.lang.Override
+      public int getQuantity() {
+        return quantity_;
+      }
+      /**
+       * <code>int32 quantity = 2;</code>
+       * @param value The quantity to set.
+       * @return This builder for chaining.
+       */
+      public Builder setQuantity(int value) {
+
+        quantity_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 quantity = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearQuantity() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        quantity_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object unit_ = "";
+      /**
+       * <code>string unit = 3;</code>
+       * @return The unit.
+       */
+      public java.lang.String getUnit() {
+        java.lang.Object ref = unit_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          unit_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string unit = 3;</code>
+       * @return The bytes for unit.
+       */
+      public com.google.protobuf.ByteString
+          getUnitBytes() {
+        java.lang.Object ref = unit_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          unit_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string unit = 3;</code>
+       * @param value The unit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUnit(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        unit_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string unit = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUnit() {
+        unit_ = getDefaultInstance().getUnit();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string unit = 3;</code>
+       * @param value The bytes for unit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUnitBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        unit_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.PrescriptionPrintDrug)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.PrescriptionPrintDrug)
+    private static final gaea.GaeaPrescription.PrescriptionPrintDrug DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.GaeaPrescription.PrescriptionPrintDrug();
+    }
+
+    public static gaea.GaeaPrescription.PrescriptionPrintDrug getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<PrescriptionPrintDrug>
+        PARSER = new com.google.protobuf.AbstractParser<PrescriptionPrintDrug>() {
+      @java.lang.Override
+      public PrescriptionPrintDrug parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<PrescriptionPrintDrug> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<PrescriptionPrintDrug> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.GaeaPrescription.PrescriptionPrintDrug getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface PrescriptionGetPrintDataResponseOrBuilder extends
       // @@protoc_insertion_point(interface_extends:gaea.PrescriptionGetPrintDataResponse)
       com.google.protobuf.MessageOrBuilder {
@@ -22973,6 +24016,174 @@ public final class GaeaPrescription {
      */
     com.google.protobuf.ByteString
         getPrescriptionNoBytes();
+
+    /**
+     * <code>string prescription_time = 2;</code>
+     * @return The prescriptionTime.
+     */
+    java.lang.String getPrescriptionTime();
+    /**
+     * <code>string prescription_time = 2;</code>
+     * @return The bytes for prescriptionTime.
+     */
+    com.google.protobuf.ByteString
+        getPrescriptionTimeBytes();
+
+    /**
+     * <code>string outpatient_id = 3;</code>
+     * @return The outpatientId.
+     */
+    java.lang.String getOutpatientId();
+    /**
+     * <code>string outpatient_id = 3;</code>
+     * @return The bytes for outpatientId.
+     */
+    com.google.protobuf.ByteString
+        getOutpatientIdBytes();
+
+    /**
+     * <code>string inpatient_id = 4;</code>
+     * @return The inpatientId.
+     */
+    java.lang.String getInpatientId();
+    /**
+     * <code>string inpatient_id = 4;</code>
+     * @return The bytes for inpatientId.
+     */
+    com.google.protobuf.ByteString
+        getInpatientIdBytes();
+
+    /**
+     * <code>int32 cost_type = 5;</code>
+     * @return The costType.
+     */
+    int getCostType();
+
+    /**
+     * <code>string department_name = 6;</code>
+     * @return The departmentName.
+     */
+    java.lang.String getDepartmentName();
+    /**
+     * <code>string department_name = 6;</code>
+     * @return The bytes for departmentName.
+     */
+    com.google.protobuf.ByteString
+        getDepartmentNameBytes();
+
+    /**
+     * <code>string patient_name = 7;</code>
+     * @return The patientName.
+     */
+    java.lang.String getPatientName();
+    /**
+     * <code>string patient_name = 7;</code>
+     * @return The bytes for patientName.
+     */
+    com.google.protobuf.ByteString
+        getPatientNameBytes();
+
+    /**
+     * <code>int32 patient_gender = 8;</code>
+     * @return The patientGender.
+     */
+    int getPatientGender();
+
+    /**
+     * <code>int32 patient_age = 9;</code>
+     * @return The patientAge.
+     */
+    int getPatientAge();
+
+    /**
+     * <code>string patient_address = 10;</code>
+     * @return The patientAddress.
+     */
+    java.lang.String getPatientAddress();
+    /**
+     * <code>string patient_address = 10;</code>
+     * @return The bytes for patientAddress.
+     */
+    com.google.protobuf.ByteString
+        getPatientAddressBytes();
+
+    /**
+     * <code>string chinese_diagnosis = 11;</code>
+     * @return The chineseDiagnosis.
+     */
+    java.lang.String getChineseDiagnosis();
+    /**
+     * <code>string chinese_diagnosis = 11;</code>
+     * @return The bytes for chineseDiagnosis.
+     */
+    com.google.protobuf.ByteString
+        getChineseDiagnosisBytes();
+
+    /**
+     * <code>string prescription_desc = 12;</code>
+     * @return The prescriptionDesc.
+     */
+    java.lang.String getPrescriptionDesc();
+    /**
+     * <code>string prescription_desc = 12;</code>
+     * @return The bytes for prescriptionDesc.
+     */
+    com.google.protobuf.ByteString
+        getPrescriptionDescBytes();
+
+    /**
+     * <code>int32 total_dosage = 13;</code>
+     * @return The totalDosage.
+     */
+    int getTotalDosage();
+
+    /**
+     * <code>string audit_user = 14;</code>
+     * @return The auditUser.
+     */
+    java.lang.String getAuditUser();
+    /**
+     * <code>string audit_user = 14;</code>
+     * @return The bytes for auditUser.
+     */
+    com.google.protobuf.ByteString
+        getAuditUserBytes();
+
+    /**
+     * <code>string dispense_user = 15;</code>
+     * @return The dispenseUser.
+     */
+    java.lang.String getDispenseUser();
+    /**
+     * <code>string dispense_user = 15;</code>
+     * @return The bytes for dispenseUser.
+     */
+    com.google.protobuf.ByteString
+        getDispenseUserBytes();
+
+    /**
+     * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+     */
+    java.util.List<gaea.GaeaPrescription.PrescriptionPrintDrug> 
+        getDrugsList();
+    /**
+     * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+     */
+    gaea.GaeaPrescription.PrescriptionPrintDrug getDrugs(int index);
+    /**
+     * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+     */
+    int getDrugsCount();
+    /**
+     * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+     */
+    java.util.List<? extends gaea.GaeaPrescription.PrescriptionPrintDrugOrBuilder> 
+        getDrugsOrBuilderList();
+    /**
+     * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+     */
+    gaea.GaeaPrescription.PrescriptionPrintDrugOrBuilder getDrugsOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code gaea.PrescriptionGetPrintDataResponse}
@@ -22988,6 +24199,17 @@ public final class GaeaPrescription {
     }
     private PrescriptionGetPrintDataResponse() {
       prescriptionNo_ = "";
+      prescriptionTime_ = "";
+      outpatientId_ = "";
+      inpatientId_ = "";
+      departmentName_ = "";
+      patientName_ = "";
+      patientAddress_ = "";
+      chineseDiagnosis_ = "";
+      prescriptionDesc_ = "";
+      auditUser_ = "";
+      dispenseUser_ = "";
+      drugs_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -23049,6 +24271,481 @@ public final class GaeaPrescription {
       }
     }
 
+    public static final int PRESCRIPTION_TIME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object prescriptionTime_ = "";
+    /**
+     * <code>string prescription_time = 2;</code>
+     * @return The prescriptionTime.
+     */
+    @java.lang.Override
+    public java.lang.String getPrescriptionTime() {
+      java.lang.Object ref = prescriptionTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        prescriptionTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string prescription_time = 2;</code>
+     * @return The bytes for prescriptionTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPrescriptionTimeBytes() {
+      java.lang.Object ref = prescriptionTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        prescriptionTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int OUTPATIENT_ID_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object outpatientId_ = "";
+    /**
+     * <code>string outpatient_id = 3;</code>
+     * @return The outpatientId.
+     */
+    @java.lang.Override
+    public java.lang.String getOutpatientId() {
+      java.lang.Object ref = outpatientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        outpatientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string outpatient_id = 3;</code>
+     * @return The bytes for outpatientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOutpatientIdBytes() {
+      java.lang.Object ref = outpatientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        outpatientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int INPATIENT_ID_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object inpatientId_ = "";
+    /**
+     * <code>string inpatient_id = 4;</code>
+     * @return The inpatientId.
+     */
+    @java.lang.Override
+    public java.lang.String getInpatientId() {
+      java.lang.Object ref = inpatientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        inpatientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string inpatient_id = 4;</code>
+     * @return The bytes for inpatientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getInpatientIdBytes() {
+      java.lang.Object ref = inpatientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        inpatientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int COST_TYPE_FIELD_NUMBER = 5;
+    private int costType_ = 0;
+    /**
+     * <code>int32 cost_type = 5;</code>
+     * @return The costType.
+     */
+    @java.lang.Override
+    public int getCostType() {
+      return costType_;
+    }
+
+    public static final int DEPARTMENT_NAME_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object departmentName_ = "";
+    /**
+     * <code>string department_name = 6;</code>
+     * @return The departmentName.
+     */
+    @java.lang.Override
+    public java.lang.String getDepartmentName() {
+      java.lang.Object ref = departmentName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        departmentName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string department_name = 6;</code>
+     * @return The bytes for departmentName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDepartmentNameBytes() {
+      java.lang.Object ref = departmentName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        departmentName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PATIENT_NAME_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patientName_ = "";
+    /**
+     * <code>string patient_name = 7;</code>
+     * @return The patientName.
+     */
+    @java.lang.Override
+    public java.lang.String getPatientName() {
+      java.lang.Object ref = patientName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patientName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string patient_name = 7;</code>
+     * @return The bytes for patientName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatientNameBytes() {
+      java.lang.Object ref = patientName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patientName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PATIENT_GENDER_FIELD_NUMBER = 8;
+    private int patientGender_ = 0;
+    /**
+     * <code>int32 patient_gender = 8;</code>
+     * @return The patientGender.
+     */
+    @java.lang.Override
+    public int getPatientGender() {
+      return patientGender_;
+    }
+
+    public static final int PATIENT_AGE_FIELD_NUMBER = 9;
+    private int patientAge_ = 0;
+    /**
+     * <code>int32 patient_age = 9;</code>
+     * @return The patientAge.
+     */
+    @java.lang.Override
+    public int getPatientAge() {
+      return patientAge_;
+    }
+
+    public static final int PATIENT_ADDRESS_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patientAddress_ = "";
+    /**
+     * <code>string patient_address = 10;</code>
+     * @return The patientAddress.
+     */
+    @java.lang.Override
+    public java.lang.String getPatientAddress() {
+      java.lang.Object ref = patientAddress_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patientAddress_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string patient_address = 10;</code>
+     * @return The bytes for patientAddress.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatientAddressBytes() {
+      java.lang.Object ref = patientAddress_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patientAddress_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CHINESE_DIAGNOSIS_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object chineseDiagnosis_ = "";
+    /**
+     * <code>string chinese_diagnosis = 11;</code>
+     * @return The chineseDiagnosis.
+     */
+    @java.lang.Override
+    public java.lang.String getChineseDiagnosis() {
+      java.lang.Object ref = chineseDiagnosis_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        chineseDiagnosis_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string chinese_diagnosis = 11;</code>
+     * @return The bytes for chineseDiagnosis.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getChineseDiagnosisBytes() {
+      java.lang.Object ref = chineseDiagnosis_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        chineseDiagnosis_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PRESCRIPTION_DESC_FIELD_NUMBER = 12;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object prescriptionDesc_ = "";
+    /**
+     * <code>string prescription_desc = 12;</code>
+     * @return The prescriptionDesc.
+     */
+    @java.lang.Override
+    public java.lang.String getPrescriptionDesc() {
+      java.lang.Object ref = prescriptionDesc_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        prescriptionDesc_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string prescription_desc = 12;</code>
+     * @return The bytes for prescriptionDesc.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPrescriptionDescBytes() {
+      java.lang.Object ref = prescriptionDesc_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        prescriptionDesc_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TOTAL_DOSAGE_FIELD_NUMBER = 13;
+    private int totalDosage_ = 0;
+    /**
+     * <code>int32 total_dosage = 13;</code>
+     * @return The totalDosage.
+     */
+    @java.lang.Override
+    public int getTotalDosage() {
+      return totalDosage_;
+    }
+
+    public static final int AUDIT_USER_FIELD_NUMBER = 14;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object auditUser_ = "";
+    /**
+     * <code>string audit_user = 14;</code>
+     * @return The auditUser.
+     */
+    @java.lang.Override
+    public java.lang.String getAuditUser() {
+      java.lang.Object ref = auditUser_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        auditUser_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string audit_user = 14;</code>
+     * @return The bytes for auditUser.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAuditUserBytes() {
+      java.lang.Object ref = auditUser_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        auditUser_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DISPENSE_USER_FIELD_NUMBER = 15;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object dispenseUser_ = "";
+    /**
+     * <code>string dispense_user = 15;</code>
+     * @return The dispenseUser.
+     */
+    @java.lang.Override
+    public java.lang.String getDispenseUser() {
+      java.lang.Object ref = dispenseUser_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        dispenseUser_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string dispense_user = 15;</code>
+     * @return The bytes for dispenseUser.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDispenseUserBytes() {
+      java.lang.Object ref = dispenseUser_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        dispenseUser_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DRUGS_FIELD_NUMBER = 16;
+    @SuppressWarnings("serial")
+    private java.util.List<gaea.GaeaPrescription.PrescriptionPrintDrug> drugs_;
+    /**
+     * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+     */
+    @java.lang.Override
+    public java.util.List<gaea.GaeaPrescription.PrescriptionPrintDrug> getDrugsList() {
+      return drugs_;
+    }
+    /**
+     * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends gaea.GaeaPrescription.PrescriptionPrintDrugOrBuilder> 
+        getDrugsOrBuilderList() {
+      return drugs_;
+    }
+    /**
+     * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+     */
+    @java.lang.Override
+    public int getDrugsCount() {
+      return drugs_.size();
+    }
+    /**
+     * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+     */
+    @java.lang.Override
+    public gaea.GaeaPrescription.PrescriptionPrintDrug getDrugs(int index) {
+      return drugs_.get(index);
+    }
+    /**
+     * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+     */
+    @java.lang.Override
+    public gaea.GaeaPrescription.PrescriptionPrintDrugOrBuilder getDrugsOrBuilder(
+        int index) {
+      return drugs_.get(index);
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -23066,6 +24763,51 @@ public final class GaeaPrescription {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prescriptionNo_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, prescriptionNo_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prescriptionTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, prescriptionTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, outpatientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inpatientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, inpatientId_);
+      }
+      if (costType_ != 0) {
+        output.writeInt32(5, costType_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(departmentName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, departmentName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, patientName_);
+      }
+      if (patientGender_ != 0) {
+        output.writeInt32(8, patientGender_);
+      }
+      if (patientAge_ != 0) {
+        output.writeInt32(9, patientAge_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientAddress_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, patientAddress_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(chineseDiagnosis_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, chineseDiagnosis_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prescriptionDesc_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, prescriptionDesc_);
+      }
+      if (totalDosage_ != 0) {
+        output.writeInt32(13, totalDosage_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auditUser_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, auditUser_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dispenseUser_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 15, dispenseUser_);
+      }
+      for (int i = 0; i < drugs_.size(); i++) {
+        output.writeMessage(16, drugs_.get(i));
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -23077,6 +24819,56 @@ public final class GaeaPrescription {
       size = 0;
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prescriptionNo_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, prescriptionNo_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prescriptionTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, prescriptionTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, outpatientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(inpatientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, inpatientId_);
+      }
+      if (costType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(5, costType_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(departmentName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, departmentName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, patientName_);
+      }
+      if (patientGender_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(8, patientGender_);
+      }
+      if (patientAge_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(9, patientAge_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientAddress_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, patientAddress_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(chineseDiagnosis_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, chineseDiagnosis_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prescriptionDesc_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, prescriptionDesc_);
+      }
+      if (totalDosage_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(13, totalDosage_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(auditUser_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, auditUser_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dispenseUser_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, dispenseUser_);
+      }
+      for (int i = 0; i < drugs_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(16, drugs_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -23095,6 +24887,36 @@ public final class GaeaPrescription {
 
       if (!getPrescriptionNo()
           .equals(other.getPrescriptionNo())) return false;
+      if (!getPrescriptionTime()
+          .equals(other.getPrescriptionTime())) return false;
+      if (!getOutpatientId()
+          .equals(other.getOutpatientId())) return false;
+      if (!getInpatientId()
+          .equals(other.getInpatientId())) return false;
+      if (getCostType()
+          != other.getCostType()) return false;
+      if (!getDepartmentName()
+          .equals(other.getDepartmentName())) return false;
+      if (!getPatientName()
+          .equals(other.getPatientName())) return false;
+      if (getPatientGender()
+          != other.getPatientGender()) return false;
+      if (getPatientAge()
+          != other.getPatientAge()) return false;
+      if (!getPatientAddress()
+          .equals(other.getPatientAddress())) return false;
+      if (!getChineseDiagnosis()
+          .equals(other.getChineseDiagnosis())) return false;
+      if (!getPrescriptionDesc()
+          .equals(other.getPrescriptionDesc())) return false;
+      if (getTotalDosage()
+          != other.getTotalDosage()) return false;
+      if (!getAuditUser()
+          .equals(other.getAuditUser())) return false;
+      if (!getDispenseUser()
+          .equals(other.getDispenseUser())) return false;
+      if (!getDrugsList()
+          .equals(other.getDrugsList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -23108,6 +24930,38 @@ public final class GaeaPrescription {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + PRESCRIPTION_NO_FIELD_NUMBER;
       hash = (53 * hash) + getPrescriptionNo().hashCode();
+      hash = (37 * hash) + PRESCRIPTION_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getPrescriptionTime().hashCode();
+      hash = (37 * hash) + OUTPATIENT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getOutpatientId().hashCode();
+      hash = (37 * hash) + INPATIENT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getInpatientId().hashCode();
+      hash = (37 * hash) + COST_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getCostType();
+      hash = (37 * hash) + DEPARTMENT_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getDepartmentName().hashCode();
+      hash = (37 * hash) + PATIENT_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getPatientName().hashCode();
+      hash = (37 * hash) + PATIENT_GENDER_FIELD_NUMBER;
+      hash = (53 * hash) + getPatientGender();
+      hash = (37 * hash) + PATIENT_AGE_FIELD_NUMBER;
+      hash = (53 * hash) + getPatientAge();
+      hash = (37 * hash) + PATIENT_ADDRESS_FIELD_NUMBER;
+      hash = (53 * hash) + getPatientAddress().hashCode();
+      hash = (37 * hash) + CHINESE_DIAGNOSIS_FIELD_NUMBER;
+      hash = (53 * hash) + getChineseDiagnosis().hashCode();
+      hash = (37 * hash) + PRESCRIPTION_DESC_FIELD_NUMBER;
+      hash = (53 * hash) + getPrescriptionDesc().hashCode();
+      hash = (37 * hash) + TOTAL_DOSAGE_FIELD_NUMBER;
+      hash = (53 * hash) + getTotalDosage();
+      hash = (37 * hash) + AUDIT_USER_FIELD_NUMBER;
+      hash = (53 * hash) + getAuditUser().hashCode();
+      hash = (37 * hash) + DISPENSE_USER_FIELD_NUMBER;
+      hash = (53 * hash) + getDispenseUser().hashCode();
+      if (getDrugsCount() > 0) {
+        hash = (37 * hash) + DRUGS_FIELD_NUMBER;
+        hash = (53 * hash) + getDrugsList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -23240,6 +25094,27 @@ public final class GaeaPrescription {
         super.clear();
         bitField0_ = 0;
         prescriptionNo_ = "";
+        prescriptionTime_ = "";
+        outpatientId_ = "";
+        inpatientId_ = "";
+        costType_ = 0;
+        departmentName_ = "";
+        patientName_ = "";
+        patientGender_ = 0;
+        patientAge_ = 0;
+        patientAddress_ = "";
+        chineseDiagnosis_ = "";
+        prescriptionDesc_ = "";
+        totalDosage_ = 0;
+        auditUser_ = "";
+        dispenseUser_ = "";
+        if (drugsBuilder_ == null) {
+          drugs_ = java.util.Collections.emptyList();
+        } else {
+          drugs_ = null;
+          drugsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00008000);
         return this;
       }
 
@@ -23266,15 +25141,70 @@ public final class GaeaPrescription {
       @java.lang.Override
       public gaea.GaeaPrescription.PrescriptionGetPrintDataResponse buildPartial() {
         gaea.GaeaPrescription.PrescriptionGetPrintDataResponse result = new gaea.GaeaPrescription.PrescriptionGetPrintDataResponse(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
+      }
+
+      private void buildPartialRepeatedFields(gaea.GaeaPrescription.PrescriptionGetPrintDataResponse result) {
+        if (drugsBuilder_ == null) {
+          if (((bitField0_ & 0x00008000) != 0)) {
+            drugs_ = java.util.Collections.unmodifiableList(drugs_);
+            bitField0_ = (bitField0_ & ~0x00008000);
+          }
+          result.drugs_ = drugs_;
+        } else {
+          result.drugs_ = drugsBuilder_.build();
+        }
       }
 
       private void buildPartial0(gaea.GaeaPrescription.PrescriptionGetPrintDataResponse result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.prescriptionNo_ = prescriptionNo_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.prescriptionTime_ = prescriptionTime_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.outpatientId_ = outpatientId_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.inpatientId_ = inpatientId_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.costType_ = costType_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.departmentName_ = departmentName_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.patientName_ = patientName_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.patientGender_ = patientGender_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.patientAge_ = patientAge_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.patientAddress_ = patientAddress_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.chineseDiagnosis_ = chineseDiagnosis_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.prescriptionDesc_ = prescriptionDesc_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.totalDosage_ = totalDosage_;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
+          result.auditUser_ = auditUser_;
+        }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          result.dispenseUser_ = dispenseUser_;
         }
       }
 
@@ -23327,6 +25257,94 @@ public final class GaeaPrescription {
           bitField0_ |= 0x00000001;
           onChanged();
         }
+        if (!other.getPrescriptionTime().isEmpty()) {
+          prescriptionTime_ = other.prescriptionTime_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getOutpatientId().isEmpty()) {
+          outpatientId_ = other.outpatientId_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getInpatientId().isEmpty()) {
+          inpatientId_ = other.inpatientId_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (other.getCostType() != 0) {
+          setCostType(other.getCostType());
+        }
+        if (!other.getDepartmentName().isEmpty()) {
+          departmentName_ = other.departmentName_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        if (!other.getPatientName().isEmpty()) {
+          patientName_ = other.patientName_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
+        if (other.getPatientGender() != 0) {
+          setPatientGender(other.getPatientGender());
+        }
+        if (other.getPatientAge() != 0) {
+          setPatientAge(other.getPatientAge());
+        }
+        if (!other.getPatientAddress().isEmpty()) {
+          patientAddress_ = other.patientAddress_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        if (!other.getChineseDiagnosis().isEmpty()) {
+          chineseDiagnosis_ = other.chineseDiagnosis_;
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
+        if (!other.getPrescriptionDesc().isEmpty()) {
+          prescriptionDesc_ = other.prescriptionDesc_;
+          bitField0_ |= 0x00000800;
+          onChanged();
+        }
+        if (other.getTotalDosage() != 0) {
+          setTotalDosage(other.getTotalDosage());
+        }
+        if (!other.getAuditUser().isEmpty()) {
+          auditUser_ = other.auditUser_;
+          bitField0_ |= 0x00002000;
+          onChanged();
+        }
+        if (!other.getDispenseUser().isEmpty()) {
+          dispenseUser_ = other.dispenseUser_;
+          bitField0_ |= 0x00004000;
+          onChanged();
+        }
+        if (drugsBuilder_ == null) {
+          if (!other.drugs_.isEmpty()) {
+            if (drugs_.isEmpty()) {
+              drugs_ = other.drugs_;
+              bitField0_ = (bitField0_ & ~0x00008000);
+            } else {
+              ensureDrugsIsMutable();
+              drugs_.addAll(other.drugs_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.drugs_.isEmpty()) {
+            if (drugsBuilder_.isEmpty()) {
+              drugsBuilder_.dispose();
+              drugsBuilder_ = null;
+              drugs_ = other.drugs_;
+              bitField0_ = (bitField0_ & ~0x00008000);
+              drugsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getDrugsFieldBuilder() : null;
+            } else {
+              drugsBuilder_.addAllMessages(other.drugs_);
+            }
+          }
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -23358,6 +25376,89 @@ public final class GaeaPrescription {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
+              case 18: {
+                prescriptionTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                outpatientId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                inpatientId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 40: {
+                costType_ = input.readInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 50: {
+                departmentName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
+              case 58: {
+                patientName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 58
+              case 64: {
+                patientGender_ = input.readInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 64
+              case 72: {
+                patientAge_ = input.readInt32();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 72
+              case 82: {
+                patientAddress_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
+              case 90: {
+                chineseDiagnosis_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 90
+              case 98: {
+                prescriptionDesc_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 98
+              case 104: {
+                totalDosage_ = input.readInt32();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 104
+              case 114: {
+                auditUser_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 114
+              case 122: {
+                dispenseUser_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 122
+              case 130: {
+                gaea.GaeaPrescription.PrescriptionPrintDrug m =
+                    input.readMessage(
+                        gaea.GaeaPrescription.PrescriptionPrintDrug.parser(),
+                        extensionRegistry);
+                if (drugsBuilder_ == null) {
+                  ensureDrugsIsMutable();
+                  drugs_.add(m);
+                } else {
+                  drugsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 130
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -23445,6 +25546,1094 @@ public final class GaeaPrescription {
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
+      }
+
+      private java.lang.Object prescriptionTime_ = "";
+      /**
+       * <code>string prescription_time = 2;</code>
+       * @return The prescriptionTime.
+       */
+      public java.lang.String getPrescriptionTime() {
+        java.lang.Object ref = prescriptionTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          prescriptionTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string prescription_time = 2;</code>
+       * @return The bytes for prescriptionTime.
+       */
+      public com.google.protobuf.ByteString
+          getPrescriptionTimeBytes() {
+        java.lang.Object ref = prescriptionTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          prescriptionTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string prescription_time = 2;</code>
+       * @param value The prescriptionTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPrescriptionTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        prescriptionTime_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string prescription_time = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPrescriptionTime() {
+        prescriptionTime_ = getDefaultInstance().getPrescriptionTime();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string prescription_time = 2;</code>
+       * @param value The bytes for prescriptionTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPrescriptionTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        prescriptionTime_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object outpatientId_ = "";
+      /**
+       * <code>string outpatient_id = 3;</code>
+       * @return The outpatientId.
+       */
+      public java.lang.String getOutpatientId() {
+        java.lang.Object ref = outpatientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          outpatientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string outpatient_id = 3;</code>
+       * @return The bytes for outpatientId.
+       */
+      public com.google.protobuf.ByteString
+          getOutpatientIdBytes() {
+        java.lang.Object ref = outpatientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          outpatientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string outpatient_id = 3;</code>
+       * @param value The outpatientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOutpatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        outpatientId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string outpatient_id = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOutpatientId() {
+        outpatientId_ = getDefaultInstance().getOutpatientId();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string outpatient_id = 3;</code>
+       * @param value The bytes for outpatientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOutpatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        outpatientId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object inpatientId_ = "";
+      /**
+       * <code>string inpatient_id = 4;</code>
+       * @return The inpatientId.
+       */
+      public java.lang.String getInpatientId() {
+        java.lang.Object ref = inpatientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          inpatientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string inpatient_id = 4;</code>
+       * @return The bytes for inpatientId.
+       */
+      public com.google.protobuf.ByteString
+          getInpatientIdBytes() {
+        java.lang.Object ref = inpatientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          inpatientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string inpatient_id = 4;</code>
+       * @param value The inpatientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInpatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        inpatientId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string inpatient_id = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearInpatientId() {
+        inpatientId_ = getDefaultInstance().getInpatientId();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string inpatient_id = 4;</code>
+       * @param value The bytes for inpatientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInpatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        inpatientId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private int costType_ ;
+      /**
+       * <code>int32 cost_type = 5;</code>
+       * @return The costType.
+       */
+      @java.lang.Override
+      public int getCostType() {
+        return costType_;
+      }
+      /**
+       * <code>int32 cost_type = 5;</code>
+       * @param value The costType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCostType(int value) {
+
+        costType_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 cost_type = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCostType() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        costType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object departmentName_ = "";
+      /**
+       * <code>string department_name = 6;</code>
+       * @return The departmentName.
+       */
+      public java.lang.String getDepartmentName() {
+        java.lang.Object ref = departmentName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          departmentName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string department_name = 6;</code>
+       * @return The bytes for departmentName.
+       */
+      public com.google.protobuf.ByteString
+          getDepartmentNameBytes() {
+        java.lang.Object ref = departmentName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          departmentName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string department_name = 6;</code>
+       * @param value The departmentName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDepartmentName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        departmentName_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string department_name = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDepartmentName() {
+        departmentName_ = getDefaultInstance().getDepartmentName();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string department_name = 6;</code>
+       * @param value The bytes for departmentName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDepartmentNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        departmentName_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object patientName_ = "";
+      /**
+       * <code>string patient_name = 7;</code>
+       * @return The patientName.
+       */
+      public java.lang.String getPatientName() {
+        java.lang.Object ref = patientName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patientName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string patient_name = 7;</code>
+       * @return The bytes for patientName.
+       */
+      public com.google.protobuf.ByteString
+          getPatientNameBytes() {
+        java.lang.Object ref = patientName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patientName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string patient_name = 7;</code>
+       * @param value The patientName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        patientName_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string patient_name = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientName() {
+        patientName_ = getDefaultInstance().getPatientName();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string patient_name = 7;</code>
+       * @param value The bytes for patientName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patientName_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private int patientGender_ ;
+      /**
+       * <code>int32 patient_gender = 8;</code>
+       * @return The patientGender.
+       */
+      @java.lang.Override
+      public int getPatientGender() {
+        return patientGender_;
+      }
+      /**
+       * <code>int32 patient_gender = 8;</code>
+       * @param value The patientGender to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientGender(int value) {
+
+        patientGender_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 patient_gender = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientGender() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        patientGender_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int patientAge_ ;
+      /**
+       * <code>int32 patient_age = 9;</code>
+       * @return The patientAge.
+       */
+      @java.lang.Override
+      public int getPatientAge() {
+        return patientAge_;
+      }
+      /**
+       * <code>int32 patient_age = 9;</code>
+       * @param value The patientAge to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientAge(int value) {
+
+        patientAge_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 patient_age = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientAge() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        patientAge_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object patientAddress_ = "";
+      /**
+       * <code>string patient_address = 10;</code>
+       * @return The patientAddress.
+       */
+      public java.lang.String getPatientAddress() {
+        java.lang.Object ref = patientAddress_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patientAddress_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string patient_address = 10;</code>
+       * @return The bytes for patientAddress.
+       */
+      public com.google.protobuf.ByteString
+          getPatientAddressBytes() {
+        java.lang.Object ref = patientAddress_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patientAddress_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string patient_address = 10;</code>
+       * @param value The patientAddress to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientAddress(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        patientAddress_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string patient_address = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientAddress() {
+        patientAddress_ = getDefaultInstance().getPatientAddress();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string patient_address = 10;</code>
+       * @param value The bytes for patientAddress to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientAddressBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patientAddress_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object chineseDiagnosis_ = "";
+      /**
+       * <code>string chinese_diagnosis = 11;</code>
+       * @return The chineseDiagnosis.
+       */
+      public java.lang.String getChineseDiagnosis() {
+        java.lang.Object ref = chineseDiagnosis_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          chineseDiagnosis_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string chinese_diagnosis = 11;</code>
+       * @return The bytes for chineseDiagnosis.
+       */
+      public com.google.protobuf.ByteString
+          getChineseDiagnosisBytes() {
+        java.lang.Object ref = chineseDiagnosis_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          chineseDiagnosis_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string chinese_diagnosis = 11;</code>
+       * @param value The chineseDiagnosis to set.
+       * @return This builder for chaining.
+       */
+      public Builder setChineseDiagnosis(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        chineseDiagnosis_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string chinese_diagnosis = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearChineseDiagnosis() {
+        chineseDiagnosis_ = getDefaultInstance().getChineseDiagnosis();
+        bitField0_ = (bitField0_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string chinese_diagnosis = 11;</code>
+       * @param value The bytes for chineseDiagnosis to set.
+       * @return This builder for chaining.
+       */
+      public Builder setChineseDiagnosisBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        chineseDiagnosis_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object prescriptionDesc_ = "";
+      /**
+       * <code>string prescription_desc = 12;</code>
+       * @return The prescriptionDesc.
+       */
+      public java.lang.String getPrescriptionDesc() {
+        java.lang.Object ref = prescriptionDesc_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          prescriptionDesc_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string prescription_desc = 12;</code>
+       * @return The bytes for prescriptionDesc.
+       */
+      public com.google.protobuf.ByteString
+          getPrescriptionDescBytes() {
+        java.lang.Object ref = prescriptionDesc_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          prescriptionDesc_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string prescription_desc = 12;</code>
+       * @param value The prescriptionDesc to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPrescriptionDesc(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        prescriptionDesc_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string prescription_desc = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPrescriptionDesc() {
+        prescriptionDesc_ = getDefaultInstance().getPrescriptionDesc();
+        bitField0_ = (bitField0_ & ~0x00000800);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string prescription_desc = 12;</code>
+       * @param value The bytes for prescriptionDesc to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPrescriptionDescBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        prescriptionDesc_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+
+      private int totalDosage_ ;
+      /**
+       * <code>int32 total_dosage = 13;</code>
+       * @return The totalDosage.
+       */
+      @java.lang.Override
+      public int getTotalDosage() {
+        return totalDosage_;
+      }
+      /**
+       * <code>int32 total_dosage = 13;</code>
+       * @param value The totalDosage to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTotalDosage(int value) {
+
+        totalDosage_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 total_dosage = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTotalDosage() {
+        bitField0_ = (bitField0_ & ~0x00001000);
+        totalDosage_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object auditUser_ = "";
+      /**
+       * <code>string audit_user = 14;</code>
+       * @return The auditUser.
+       */
+      public java.lang.String getAuditUser() {
+        java.lang.Object ref = auditUser_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          auditUser_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string audit_user = 14;</code>
+       * @return The bytes for auditUser.
+       */
+      public com.google.protobuf.ByteString
+          getAuditUserBytes() {
+        java.lang.Object ref = auditUser_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          auditUser_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string audit_user = 14;</code>
+       * @param value The auditUser to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAuditUser(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        auditUser_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string audit_user = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAuditUser() {
+        auditUser_ = getDefaultInstance().getAuditUser();
+        bitField0_ = (bitField0_ & ~0x00002000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string audit_user = 14;</code>
+       * @param value The bytes for auditUser to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAuditUserBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        auditUser_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object dispenseUser_ = "";
+      /**
+       * <code>string dispense_user = 15;</code>
+       * @return The dispenseUser.
+       */
+      public java.lang.String getDispenseUser() {
+        java.lang.Object ref = dispenseUser_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          dispenseUser_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string dispense_user = 15;</code>
+       * @return The bytes for dispenseUser.
+       */
+      public com.google.protobuf.ByteString
+          getDispenseUserBytes() {
+        java.lang.Object ref = dispenseUser_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          dispenseUser_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string dispense_user = 15;</code>
+       * @param value The dispenseUser to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDispenseUser(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        dispenseUser_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string dispense_user = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDispenseUser() {
+        dispenseUser_ = getDefaultInstance().getDispenseUser();
+        bitField0_ = (bitField0_ & ~0x00004000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string dispense_user = 15;</code>
+       * @param value The bytes for dispenseUser to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDispenseUserBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        dispenseUser_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<gaea.GaeaPrescription.PrescriptionPrintDrug> drugs_ =
+        java.util.Collections.emptyList();
+      private void ensureDrugsIsMutable() {
+        if (!((bitField0_ & 0x00008000) != 0)) {
+          drugs_ = new java.util.ArrayList<gaea.GaeaPrescription.PrescriptionPrintDrug>(drugs_);
+          bitField0_ |= 0x00008000;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          gaea.GaeaPrescription.PrescriptionPrintDrug, gaea.GaeaPrescription.PrescriptionPrintDrug.Builder, gaea.GaeaPrescription.PrescriptionPrintDrugOrBuilder> drugsBuilder_;
+
+      /**
+       * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+       */
+      public java.util.List<gaea.GaeaPrescription.PrescriptionPrintDrug> getDrugsList() {
+        if (drugsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(drugs_);
+        } else {
+          return drugsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+       */
+      public int getDrugsCount() {
+        if (drugsBuilder_ == null) {
+          return drugs_.size();
+        } else {
+          return drugsBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+       */
+      public gaea.GaeaPrescription.PrescriptionPrintDrug getDrugs(int index) {
+        if (drugsBuilder_ == null) {
+          return drugs_.get(index);
+        } else {
+          return drugsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+       */
+      public Builder setDrugs(
+          int index, gaea.GaeaPrescription.PrescriptionPrintDrug value) {
+        if (drugsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDrugsIsMutable();
+          drugs_.set(index, value);
+          onChanged();
+        } else {
+          drugsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+       */
+      public Builder setDrugs(
+          int index, gaea.GaeaPrescription.PrescriptionPrintDrug.Builder builderForValue) {
+        if (drugsBuilder_ == null) {
+          ensureDrugsIsMutable();
+          drugs_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          drugsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+       */
+      public Builder addDrugs(gaea.GaeaPrescription.PrescriptionPrintDrug value) {
+        if (drugsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDrugsIsMutable();
+          drugs_.add(value);
+          onChanged();
+        } else {
+          drugsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+       */
+      public Builder addDrugs(
+          int index, gaea.GaeaPrescription.PrescriptionPrintDrug value) {
+        if (drugsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDrugsIsMutable();
+          drugs_.add(index, value);
+          onChanged();
+        } else {
+          drugsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+       */
+      public Builder addDrugs(
+          gaea.GaeaPrescription.PrescriptionPrintDrug.Builder builderForValue) {
+        if (drugsBuilder_ == null) {
+          ensureDrugsIsMutable();
+          drugs_.add(builderForValue.build());
+          onChanged();
+        } else {
+          drugsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+       */
+      public Builder addDrugs(
+          int index, gaea.GaeaPrescription.PrescriptionPrintDrug.Builder builderForValue) {
+        if (drugsBuilder_ == null) {
+          ensureDrugsIsMutable();
+          drugs_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          drugsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+       */
+      public Builder addAllDrugs(
+          java.lang.Iterable<? extends gaea.GaeaPrescription.PrescriptionPrintDrug> values) {
+        if (drugsBuilder_ == null) {
+          ensureDrugsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, drugs_);
+          onChanged();
+        } else {
+          drugsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+       */
+      public Builder clearDrugs() {
+        if (drugsBuilder_ == null) {
+          drugs_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00008000);
+          onChanged();
+        } else {
+          drugsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+       */
+      public Builder removeDrugs(int index) {
+        if (drugsBuilder_ == null) {
+          ensureDrugsIsMutable();
+          drugs_.remove(index);
+          onChanged();
+        } else {
+          drugsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+       */
+      public gaea.GaeaPrescription.PrescriptionPrintDrug.Builder getDrugsBuilder(
+          int index) {
+        return getDrugsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+       */
+      public gaea.GaeaPrescription.PrescriptionPrintDrugOrBuilder getDrugsOrBuilder(
+          int index) {
+        if (drugsBuilder_ == null) {
+          return drugs_.get(index);  } else {
+          return drugsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+       */
+      public java.util.List<? extends gaea.GaeaPrescription.PrescriptionPrintDrugOrBuilder> 
+           getDrugsOrBuilderList() {
+        if (drugsBuilder_ != null) {
+          return drugsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(drugs_);
+        }
+      }
+      /**
+       * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+       */
+      public gaea.GaeaPrescription.PrescriptionPrintDrug.Builder addDrugsBuilder() {
+        return getDrugsFieldBuilder().addBuilder(
+            gaea.GaeaPrescription.PrescriptionPrintDrug.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+       */
+      public gaea.GaeaPrescription.PrescriptionPrintDrug.Builder addDrugsBuilder(
+          int index) {
+        return getDrugsFieldBuilder().addBuilder(
+            index, gaea.GaeaPrescription.PrescriptionPrintDrug.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .gaea.PrescriptionPrintDrug drugs = 16;</code>
+       */
+      public java.util.List<gaea.GaeaPrescription.PrescriptionPrintDrug.Builder> 
+           getDrugsBuilderList() {
+        return getDrugsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          gaea.GaeaPrescription.PrescriptionPrintDrug, gaea.GaeaPrescription.PrescriptionPrintDrug.Builder, gaea.GaeaPrescription.PrescriptionPrintDrugOrBuilder> 
+          getDrugsFieldBuilder() {
+        if (drugsBuilder_ == null) {
+          drugsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              gaea.GaeaPrescription.PrescriptionPrintDrug, gaea.GaeaPrescription.PrescriptionPrintDrug.Builder, gaea.GaeaPrescription.PrescriptionPrintDrugOrBuilder>(
+                  drugs_,
+                  ((bitField0_ & 0x00008000) != 0),
+                  getParentForChildren(),
+                  isClean());
+          drugs_ = null;
+        }
+        return drugsBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -23601,6 +26790,11 @@ public final class GaeaPrescription {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_PrescriptionGetPrintDataRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_PrescriptionPrintDrug_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_PrescriptionPrintDrug_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_PrescriptionGetPrintDataResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -23640,79 +26834,95 @@ public final class GaeaPrescription {
       "\005 \001(\t\022\030\n\020center_drug_name\030\006 \001(\t\022\014\n\004unit\030" +
       "\007 \001(\t\022\020\n\010quantity\030\010 \001(\003\022\026\n\016machining_typ" +
       "e\030\t \001(\t\022\032\n\022max_limit_quantity\030\n \001(\003\022\020\n\010t" +
-      "oxicity\030\013 \001(\003\022\r\n\005price\030\014 \001(\t\"\351\001\n\035Prescri" +
-      "ptionDetailListRequest\022\027\n\017prescription_n" +
-      "o\030\001 \001(\t\022\024\n\014patient_name\030\002 \001(\t\022\025\n\rpatient" +
-      "_phone\030\003 \001(\t\022\031\n\021prescription_type\030\004 \001(\005\022" +
-      "\026\n\016mechanism_code\030\005 \001(\t\022\027\n\017department_co" +
-      "de\030\006 \001(\t\022\025\n\rpayment_state\030\007 \001(\005\022\014\n\004page\030" +
-      "\010 \001(\005\022\021\n\tpage_size\030\t \001(\005\"V\n\036Prescription" +
-      "DetailListResponse\022\r\n\005total\030\001 \001(\005\022%\n\005ite" +
-      "ms\030\002 \003(\0132\026.gaea.PrescriptionInfo\"\305\003\n\037Pre" +
-      "scriptionCreateUpdateRequest\022\n\n\002id\030\001 \001(\003" +
-      "\022\031\n\021medical_record_id\030\002 \001(\003\022\014\n\004name\030\003 \001(" +
-      "\t\022\026\n\016machining_type\030\004 \001(\005\022\024\n\014dosage_tota" +
-      "l\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017daily_f" +
-      "requency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\027\n\017departme" +
-      "nt_code\030\016 \001(\t\022\027\n\017department_name\030\017 \001(\t\022\031" +
-      "\n\021prescription_type\030\020 \001(\005\022\033\n\023prescriptio" +
-      "n_doctor\030\021 \001(\t\022\032\n\022prescription_state\030\027 \001" +
-      "(\005\022\020\n\010is_agent\030\030 \001(\005\022\026\n\016mechanism_code\030\031" +
-      " \001(\t\022\017\n\007creator\030\032 \001(\t\022\017\n\007updater\030\033 \001(\t\022\021" +
-      "\n\tcost_type\030\" \001(\005\022\035\n\005drugs\030( \003(\0132\016.gaea." +
-      "DrugInfo\".\n PrescriptionCreateUpdateResp" +
-      "onse\022\n\n\002id\030\001 \001(\003\"\'\n\031PrescriptionDeleteRe" +
-      "quest\022\n\n\002id\030\001 \001(\005\"(\n\032PrescriptionDeleteR" +
-      "esponse\022\n\n\002id\030\001 \001(\003\"3\n\026PrescriptionGetRe" +
-      "quest\022\031\n\021medical_record_id\030\001 \001(\t\"[\n\027Pres" +
-      "criptionGetResponse\022\031\n\021medical_record_id" +
-      "\030\001 \001(\t\022%\n\005items\030\002 \003(\0132\026.gaea.Prescriptio" +
-      "nInfo\"L\n\036PrescriptionUpdateStateRequest\022" +
-      "\n\n\002id\030\001 \001(\005\022\r\n\005state\030\002 \001(\005\022\017\n\007creator\030\003 " +
-      "\001(\t\")\n\033PrescriptionDrugListRequest\022\n\n\002id" +
-      "\030\001 \001(\005\"\213\001\n\026PrescriptionDrugDetail\022\027\n\017pre" +
-      "scription_id\030\001 \001(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name" +
-      "\030\003 \001(\t\022\r\n\005batch\030\004 \001(\t\022\020\n\010quantity\030\005 \001(\005\022" +
-      "\014\n\004unit\030\006 \001(\t\022\r\n\005price\030\007 \001(\t\"\330\001\n\034Prescri" +
-      "ptionDrugListResponse\022\024\n\014patient_name\030\001 " +
-      "\001(\t\022\026\n\016patient_gender\030\002 \001(\005\022\023\n\013patient_a" +
-      "ge\030\003 \001(\005\022\025\n\rpatient_phone\030\004 \001(\t\022\033\n\023presc" +
-      "ription_doctor\030\005 \001(\t\022\024\n\014payment_time\030\006 \001" +
-      "(\t\022+\n\005drugs\030\007 \003(\0132\034.gaea.PrescriptionDru" +
-      "gDetail\"3\n%PrescriptionGetOperationRecor" +
-      "dRequest\022\n\n\002id\030\001 \001(\005\"o\n\033PrescriptionOper" +
-      "ationRecord\022\027\n\017prescription_id\030\001 \001(\005\022\021\n\t" +
-      "operation\030\002 \001(\t\022\023\n\013create_time\030\003 \001(\t\022\017\n\007" +
-      "creator\030\004 \001(\t\"Z\n&PrescriptionGetOperatio" +
-      "nRecordResponse\0220\n\005items\030\001 \003(\0132!.gaea.Pr" +
-      "escriptionOperationRecord\"-\n\037Prescriptio" +
-      "nGetPrintDataRequest\022\n\n\002id\030\001 \001(\005\";\n Pres" +
-      "criptionGetPrintDataResponse\022\027\n\017prescrip" +
-      "tion_no\030\001 \001(\t2\376\006\n\023PrescriptionService\022j\n" +
-      "\014CreateUpdate\022%.gaea.PrescriptionCreateU" +
-      "pdateRequest\032\026.google.protobuf.Empty\"\033\202\323" +
-      "\344\223\002\025\"\020/v1/prescription:\001*\022|\n\017GetPrescrip" +
-      "tion\022\034.gaea.PrescriptionGetRequest\032\035.gae" +
-      "a.PrescriptionGetResponse\",\202\323\344\223\002&\022$/v1/p" +
-      "rescription/{medical_record_id}\022q\n\nDetai" +
-      "lList\022#.gaea.PrescriptionDetailListReque" +
-      "st\032$.gaea.PrescriptionDetailListResponse" +
-      "\"\030\202\323\344\223\002\022\022\020/v1/prescription\022u\n\010DrugList\022!" +
-      ".gaea.PrescriptionDrugListRequest\032\".gaea" +
-      ".PrescriptionDrugListResponse\"\"\202\323\344\223\002\034\022\032/" +
-      "v1/prescription/drug/{id}\022s\n\013UpdateState" +
-      "\022$.gaea.PrescriptionUpdateStateRequest\032\026" +
-      ".google.protobuf.Empty\"&\202\323\344\223\002 \032\033/v1/pres" +
-      "cription/state/{id}:\001*\022\230\001\n\022GetOperationR" +
-      "ecord\022+.gaea.PrescriptionGetOperationRec" +
-      "ordRequest\032,.gaea.PrescriptionGetOperati" +
-      "onRecordResponse\"\'\202\323\344\223\002!\022\037/v1/prescripti" +
-      "on/operation/{id}\022\202\001\n\014GetPrintData\022%.gae" +
-      "a.PrescriptionGetPrintDataRequest\032&.gaea" +
-      ".PrescriptionGetPrintDataResponse\"#\202\323\344\223\002" +
-      "\035\022\033/v1/prescription/print/{id}B@\n\004gaeaB\020" +
-      "GaeaPrescriptionZ&gitlab.yzygs.com/physi" +
-      "cian/idl/go/gaeab\006proto3"
+      "oxicity\030\013 \001(\003\022\r\n\005price\030\014 \001(\t\"\222\003\n\035Prescri" +
+      "ptionDetailListRequest\022\034\n\017prescription_n" +
+      "o\030\001 \001(\tH\000\210\001\001\022\031\n\014patient_name\030\002 \001(\tH\001\210\001\001\022" +
+      "\032\n\rpatient_phone\030\003 \001(\tH\002\210\001\001\022\036\n\021prescript" +
+      "ion_type\030\004 \001(\005H\003\210\001\001\022\033\n\016mechanism_code\030\005 " +
+      "\001(\tH\004\210\001\001\022\034\n\017department_code\030\006 \001(\tH\005\210\001\001\022\032" +
+      "\n\rpayment_state\030\007 \001(\005H\006\210\001\001\022\014\n\004page\030\010 \001(\005" +
+      "\022\021\n\tpage_size\030\t \001(\005B\022\n\020_prescription_noB" +
+      "\017\n\r_patient_nameB\020\n\016_patient_phoneB\024\n\022_p" +
+      "rescription_typeB\021\n\017_mechanism_codeB\022\n\020_" +
+      "department_codeB\020\n\016_payment_state\"V\n\036Pre" +
+      "scriptionDetailListResponse\022\r\n\005total\030\001 \001" +
+      "(\005\022%\n\005items\030\002 \003(\0132\026.gaea.PrescriptionInf" +
+      "o\"\305\003\n\037PrescriptionCreateUpdateRequest\022\n\n" +
+      "\002id\030\001 \001(\003\022\031\n\021medical_record_id\030\002 \001(\003\022\014\n\004" +
+      "name\030\003 \001(\t\022\026\n\016machining_type\030\004 \001(\005\022\024\n\014do" +
+      "sage_total\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027" +
+      "\n\017daily_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\027\n" +
+      "\017department_code\030\016 \001(\t\022\027\n\017department_nam" +
+      "e\030\017 \001(\t\022\031\n\021prescription_type\030\020 \001(\005\022\033\n\023pr" +
+      "escription_doctor\030\021 \001(\t\022\032\n\022prescription_" +
+      "state\030\027 \001(\005\022\020\n\010is_agent\030\030 \001(\005\022\026\n\016mechani" +
+      "sm_code\030\031 \001(\t\022\017\n\007creator\030\032 \001(\t\022\017\n\007update" +
+      "r\030\033 \001(\t\022\021\n\tcost_type\030\" \001(\005\022\035\n\005drugs\030( \003(" +
+      "\0132\016.gaea.DrugInfo\".\n PrescriptionCreateU" +
+      "pdateResponse\022\n\n\002id\030\001 \001(\003\"\'\n\031Prescriptio" +
+      "nDeleteRequest\022\n\n\002id\030\001 \001(\005\"(\n\032Prescripti" +
+      "onDeleteResponse\022\n\n\002id\030\001 \001(\003\"3\n\026Prescrip" +
+      "tionGetRequest\022\031\n\021medical_record_id\030\001 \001(" +
+      "\t\"[\n\027PrescriptionGetResponse\022\031\n\021medical_" +
+      "record_id\030\001 \001(\t\022%\n\005items\030\002 \003(\0132\026.gaea.Pr" +
+      "escriptionInfo\"L\n\036PrescriptionUpdateStat" +
+      "eRequest\022\n\n\002id\030\001 \001(\005\022\r\n\005state\030\002 \001(\005\022\017\n\007c" +
+      "reator\030\003 \001(\t\")\n\033PrescriptionDrugListRequ" +
+      "est\022\n\n\002id\030\001 \001(\005\"\213\001\n\026PrescriptionDrugDeta" +
+      "il\022\027\n\017prescription_id\030\001 \001(\005\022\014\n\004code\030\002 \001(" +
+      "\t\022\014\n\004name\030\003 \001(\t\022\r\n\005batch\030\004 \001(\t\022\020\n\010quanti" +
+      "ty\030\005 \001(\005\022\014\n\004unit\030\006 \001(\t\022\r\n\005price\030\007 \001(\t\"\330\001" +
+      "\n\034PrescriptionDrugListResponse\022\024\n\014patien" +
+      "t_name\030\001 \001(\t\022\026\n\016patient_gender\030\002 \001(\005\022\023\n\013" +
+      "patient_age\030\003 \001(\005\022\025\n\rpatient_phone\030\004 \001(\t" +
+      "\022\033\n\023prescription_doctor\030\005 \001(\t\022\024\n\014payment" +
+      "_time\030\006 \001(\t\022+\n\005drugs\030\007 \003(\0132\034.gaea.Prescr" +
+      "iptionDrugDetail\"3\n%PrescriptionGetOpera" +
+      "tionRecordRequest\022\n\n\002id\030\001 \001(\005\"o\n\033Prescri" +
+      "ptionOperationRecord\022\027\n\017prescription_id\030" +
+      "\001 \001(\005\022\021\n\toperation\030\002 \001(\t\022\023\n\013create_time\030" +
+      "\003 \001(\t\022\017\n\007creator\030\004 \001(\t\"Z\n&PrescriptionGe" +
+      "tOperationRecordResponse\0220\n\005items\030\001 \003(\0132" +
+      "!.gaea.PrescriptionOperationRecord\"-\n\037Pr" +
+      "escriptionGetPrintDataRequest\022\n\n\002id\030\001 \001(" +
+      "\005\"J\n\025PrescriptionPrintDrug\022\021\n\tdrug_name\030" +
+      "\001 \001(\t\022\020\n\010quantity\030\002 \001(\005\022\014\n\004unit\030\003 \001(\t\"\256\003" +
+      "\n PrescriptionGetPrintDataResponse\022\027\n\017pr" +
+      "escription_no\030\001 \001(\t\022\031\n\021prescription_time" +
+      "\030\002 \001(\t\022\025\n\routpatient_id\030\003 \001(\t\022\024\n\014inpatie" +
+      "nt_id\030\004 \001(\t\022\021\n\tcost_type\030\005 \001(\005\022\027\n\017depart" +
+      "ment_name\030\006 \001(\t\022\024\n\014patient_name\030\007 \001(\t\022\026\n" +
+      "\016patient_gender\030\010 \001(\005\022\023\n\013patient_age\030\t \001" +
+      "(\005\022\027\n\017patient_address\030\n \001(\t\022\031\n\021chinese_d" +
+      "iagnosis\030\013 \001(\t\022\031\n\021prescription_desc\030\014 \001(" +
+      "\t\022\024\n\014total_dosage\030\r \001(\005\022\022\n\naudit_user\030\016 " +
+      "\001(\t\022\025\n\rdispense_user\030\017 \001(\t\022*\n\005drugs\030\020 \003(" +
+      "\0132\033.gaea.PrescriptionPrintDrug2\212\007\n\023Presc" +
+      "riptionService\022j\n\014CreateUpdate\022%.gaea.Pr" +
+      "escriptionCreateUpdateRequest\032\026.google.p" +
+      "rotobuf.Empty\"\033\202\323\344\223\002\025\"\020/v1/prescription:" +
+      "\001*\022|\n\017GetPrescription\022\034.gaea.Prescriptio" +
+      "nGetRequest\032\035.gaea.PrescriptionGetRespon" +
+      "se\",\202\323\344\223\002&\022$/v1/prescription/{medical_re" +
+      "cord_id}\022z\n\023GetPrescriptionList\022#.gaea.P" +
+      "rescriptionDetailListRequest\032$.gaea.Pres" +
+      "criptionDetailListResponse\"\030\202\323\344\223\002\022\022\020/v1/" +
+      "prescription\022x\n\013GetDrugList\022!.gaea.Presc" +
+      "riptionDrugListRequest\032\".gaea.Prescripti" +
+      "onDrugListResponse\"\"\202\323\344\223\002\034\022\032/v1/prescrip" +
+      "tion/drug/{id}\022s\n\013UpdateState\022$.gaea.Pre" +
+      "scriptionUpdateStateRequest\032\026.google.pro" +
+      "tobuf.Empty\"&\202\323\344\223\002 \032\033/v1/prescription/st" +
+      "ate/{id}:\001*\022\230\001\n\022GetOperationRecord\022+.gae" +
+      "a.PrescriptionGetOperationRecordRequest\032" +
+      ",.gaea.PrescriptionGetOperationRecordRes" +
+      "ponse\"\'\202\323\344\223\002!\022\037/v1/prescription/operatio" +
+      "n/{id}\022\202\001\n\014GetPrintData\022%.gaea.Prescript" +
+      "ionGetPrintDataRequest\032&.gaea.Prescripti" +
+      "onGetPrintDataResponse\"#\202\323\344\223\002\035\022\033/v1/pres" +
+      "cription/print/{id}B@\n\004gaeaB\020GaeaPrescri" +
+      "ptionZ&gitlab.yzygs.com/physician/idl/go" +
+      "/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -23737,7 +26947,7 @@ public final class GaeaPrescription {
     internal_static_gaea_PrescriptionDetailListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_PrescriptionDetailListRequest_descriptor,
-        new java.lang.String[] { "PrescriptionNo", "PatientName", "PatientPhone", "PrescriptionType", "MechanismCode", "DepartmentCode", "PaymentState", "Page", "PageSize", });
+        new java.lang.String[] { "PrescriptionNo", "PatientName", "PatientPhone", "PrescriptionType", "MechanismCode", "DepartmentCode", "PaymentState", "Page", "PageSize", "PrescriptionNo", "PatientName", "PatientPhone", "PrescriptionType", "MechanismCode", "DepartmentCode", "PaymentState", });
     internal_static_gaea_PrescriptionDetailListResponse_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_gaea_PrescriptionDetailListResponse_fieldAccessorTable = new
@@ -23828,12 +27038,18 @@ public final class GaeaPrescription {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_PrescriptionGetPrintDataRequest_descriptor,
         new java.lang.String[] { "Id", });
-    internal_static_gaea_PrescriptionGetPrintDataResponse_descriptor =
+    internal_static_gaea_PrescriptionPrintDrug_descriptor =
       getDescriptor().getMessageTypes().get(18);
+    internal_static_gaea_PrescriptionPrintDrug_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_PrescriptionPrintDrug_descriptor,
+        new java.lang.String[] { "DrugName", "Quantity", "Unit", });
+    internal_static_gaea_PrescriptionGetPrintDataResponse_descriptor =
+      getDescriptor().getMessageTypes().get(19);
     internal_static_gaea_PrescriptionGetPrintDataResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_PrescriptionGetPrintDataResponse_descriptor,
-        new java.lang.String[] { "PrescriptionNo", });
+        new java.lang.String[] { "PrescriptionNo", "PrescriptionTime", "OutpatientId", "InpatientId", "CostType", "DepartmentName", "PatientName", "PatientGender", "PatientAge", "PatientAddress", "ChineseDiagnosis", "PrescriptionDesc", "TotalDosage", "AuditUser", "DispenseUser", "Drugs", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

@@ -78,65 +78,65 @@ public final class PrescriptionServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionDetailListRequest,
-      gaea.GaeaPrescription.PrescriptionDetailListResponse> getDetailListMethod;
+      gaea.GaeaPrescription.PrescriptionDetailListResponse> getGetPrescriptionListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "DetailList",
+      fullMethodName = SERVICE_NAME + '/' + "GetPrescriptionList",
       requestType = gaea.GaeaPrescription.PrescriptionDetailListRequest.class,
       responseType = gaea.GaeaPrescription.PrescriptionDetailListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionDetailListRequest,
-      gaea.GaeaPrescription.PrescriptionDetailListResponse> getDetailListMethod() {
-    io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionDetailListRequest, gaea.GaeaPrescription.PrescriptionDetailListResponse> getDetailListMethod;
-    if ((getDetailListMethod = PrescriptionServiceGrpc.getDetailListMethod) == null) {
+      gaea.GaeaPrescription.PrescriptionDetailListResponse> getGetPrescriptionListMethod() {
+    io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionDetailListRequest, gaea.GaeaPrescription.PrescriptionDetailListResponse> getGetPrescriptionListMethod;
+    if ((getGetPrescriptionListMethod = PrescriptionServiceGrpc.getGetPrescriptionListMethod) == null) {
       synchronized (PrescriptionServiceGrpc.class) {
-        if ((getDetailListMethod = PrescriptionServiceGrpc.getDetailListMethod) == null) {
-          PrescriptionServiceGrpc.getDetailListMethod = getDetailListMethod =
+        if ((getGetPrescriptionListMethod = PrescriptionServiceGrpc.getGetPrescriptionListMethod) == null) {
+          PrescriptionServiceGrpc.getGetPrescriptionListMethod = getGetPrescriptionListMethod =
               io.grpc.MethodDescriptor.<gaea.GaeaPrescription.PrescriptionDetailListRequest, gaea.GaeaPrescription.PrescriptionDetailListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "DetailList"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetPrescriptionList"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   gaea.GaeaPrescription.PrescriptionDetailListRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   gaea.GaeaPrescription.PrescriptionDetailListResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new PrescriptionServiceMethodDescriptorSupplier("DetailList"))
+              .setSchemaDescriptor(new PrescriptionServiceMethodDescriptorSupplier("GetPrescriptionList"))
               .build();
         }
       }
     }
-    return getDetailListMethod;
+    return getGetPrescriptionListMethod;
   }
 
   private static volatile io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionDrugListRequest,
-      gaea.GaeaPrescription.PrescriptionDrugListResponse> getDrugListMethod;
+      gaea.GaeaPrescription.PrescriptionDrugListResponse> getGetDrugListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "DrugList",
+      fullMethodName = SERVICE_NAME + '/' + "GetDrugList",
       requestType = gaea.GaeaPrescription.PrescriptionDrugListRequest.class,
       responseType = gaea.GaeaPrescription.PrescriptionDrugListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionDrugListRequest,
-      gaea.GaeaPrescription.PrescriptionDrugListResponse> getDrugListMethod() {
-    io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionDrugListRequest, gaea.GaeaPrescription.PrescriptionDrugListResponse> getDrugListMethod;
-    if ((getDrugListMethod = PrescriptionServiceGrpc.getDrugListMethod) == null) {
+      gaea.GaeaPrescription.PrescriptionDrugListResponse> getGetDrugListMethod() {
+    io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionDrugListRequest, gaea.GaeaPrescription.PrescriptionDrugListResponse> getGetDrugListMethod;
+    if ((getGetDrugListMethod = PrescriptionServiceGrpc.getGetDrugListMethod) == null) {
       synchronized (PrescriptionServiceGrpc.class) {
-        if ((getDrugListMethod = PrescriptionServiceGrpc.getDrugListMethod) == null) {
-          PrescriptionServiceGrpc.getDrugListMethod = getDrugListMethod =
+        if ((getGetDrugListMethod = PrescriptionServiceGrpc.getGetDrugListMethod) == null) {
+          PrescriptionServiceGrpc.getGetDrugListMethod = getGetDrugListMethod =
               io.grpc.MethodDescriptor.<gaea.GaeaPrescription.PrescriptionDrugListRequest, gaea.GaeaPrescription.PrescriptionDrugListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "DrugList"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetDrugList"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   gaea.GaeaPrescription.PrescriptionDrugListRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   gaea.GaeaPrescription.PrescriptionDrugListResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new PrescriptionServiceMethodDescriptorSupplier("DrugList"))
+              .setSchemaDescriptor(new PrescriptionServiceMethodDescriptorSupplier("GetDrugList"))
               .build();
         }
       }
     }
-    return getDrugListMethod;
+    return getGetDrugListMethod;
   }
 
   private static volatile io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionUpdateStateRequest,
@@ -302,22 +302,22 @@ public final class PrescriptionServiceGrpc {
 
     /**
      * <pre>
-     * 获取处方明列表
+     * 获取处方列表
      * </pre>
      */
-    public void detailList(gaea.GaeaPrescription.PrescriptionDetailListRequest request,
+    public void getPrescriptionList(gaea.GaeaPrescription.PrescriptionDetailListRequest request,
         io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PrescriptionDetailListResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDetailListMethod(), responseObserver);
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetPrescriptionListMethod(), responseObserver);
     }
 
     /**
      * <pre>
-     * 根据id获取药材列表
+     * 根据处方id获取药材列表
      * </pre>
      */
-    public void drugList(gaea.GaeaPrescription.PrescriptionDrugListRequest request,
+    public void getDrugList(gaea.GaeaPrescription.PrescriptionDrugListRequest request,
         io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PrescriptionDrugListResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDrugListMethod(), responseObserver);
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetDrugListMethod(), responseObserver);
     }
 
     /**
@@ -367,19 +367,19 @@ public final class PrescriptionServiceGrpc {
                 gaea.GaeaPrescription.PrescriptionGetResponse>(
                   this, METHODID_GET_PRESCRIPTION)))
           .addMethod(
-            getDetailListMethod(),
+            getGetPrescriptionListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 gaea.GaeaPrescription.PrescriptionDetailListRequest,
                 gaea.GaeaPrescription.PrescriptionDetailListResponse>(
-                  this, METHODID_DETAIL_LIST)))
+                  this, METHODID_GET_PRESCRIPTION_LIST)))
           .addMethod(
-            getDrugListMethod(),
+            getGetDrugListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 gaea.GaeaPrescription.PrescriptionDrugListRequest,
                 gaea.GaeaPrescription.PrescriptionDrugListResponse>(
-                  this, METHODID_DRUG_LIST)))
+                  this, METHODID_GET_DRUG_LIST)))
           .addMethod(
             getUpdateStateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -443,24 +443,24 @@ public final class PrescriptionServiceGrpc {
 
     /**
      * <pre>
-     * 获取处方明列表
+     * 获取处方列表
      * </pre>
      */
-    public void detailList(gaea.GaeaPrescription.PrescriptionDetailListRequest request,
+    public void getPrescriptionList(gaea.GaeaPrescription.PrescriptionDetailListRequest request,
         io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PrescriptionDetailListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getDetailListMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getGetPrescriptionListMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
      * <pre>
-     * 根据id获取药材列表
+     * 根据处方id获取药材列表
      * </pre>
      */
-    public void drugList(gaea.GaeaPrescription.PrescriptionDrugListRequest request,
+    public void getDrugList(gaea.GaeaPrescription.PrescriptionDrugListRequest request,
         io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PrescriptionDrugListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getDrugListMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getGetDrugListMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -533,22 +533,22 @@ public final class PrescriptionServiceGrpc {
 
     /**
      * <pre>
-     * 获取处方明列表
+     * 获取处方列表
      * </pre>
      */
-    public gaea.GaeaPrescription.PrescriptionDetailListResponse detailList(gaea.GaeaPrescription.PrescriptionDetailListRequest request) {
+    public gaea.GaeaPrescription.PrescriptionDetailListResponse getPrescriptionList(gaea.GaeaPrescription.PrescriptionDetailListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getDetailListMethod(), getCallOptions(), request);
+          getChannel(), getGetPrescriptionListMethod(), getCallOptions(), request);
     }
 
     /**
      * <pre>
-     * 根据id获取药材列表
+     * 根据处方id获取药材列表
      * </pre>
      */
-    public gaea.GaeaPrescription.PrescriptionDrugListResponse drugList(gaea.GaeaPrescription.PrescriptionDrugListRequest request) {
+    public gaea.GaeaPrescription.PrescriptionDrugListResponse getDrugList(gaea.GaeaPrescription.PrescriptionDrugListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getDrugListMethod(), getCallOptions(), request);
+          getChannel(), getGetDrugListMethod(), getCallOptions(), request);
     }
 
     /**
@@ -620,24 +620,24 @@ public final class PrescriptionServiceGrpc {
 
     /**
      * <pre>
-     * 获取处方明列表
+     * 获取处方列表
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<gaea.GaeaPrescription.PrescriptionDetailListResponse> detailList(
+    public com.google.common.util.concurrent.ListenableFuture<gaea.GaeaPrescription.PrescriptionDetailListResponse> getPrescriptionList(
         gaea.GaeaPrescription.PrescriptionDetailListRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getDetailListMethod(), getCallOptions()), request);
+          getChannel().newCall(getGetPrescriptionListMethod(), getCallOptions()), request);
     }
 
     /**
      * <pre>
-     * 根据id获取药材列表
+     * 根据处方id获取药材列表
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<gaea.GaeaPrescription.PrescriptionDrugListResponse> drugList(
+    public com.google.common.util.concurrent.ListenableFuture<gaea.GaeaPrescription.PrescriptionDrugListResponse> getDrugList(
         gaea.GaeaPrescription.PrescriptionDrugListRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getDrugListMethod(), getCallOptions()), request);
+          getChannel().newCall(getGetDrugListMethod(), getCallOptions()), request);
     }
 
     /**
@@ -676,8 +676,8 @@ public final class PrescriptionServiceGrpc {
 
   private static final int METHODID_CREATE_UPDATE = 0;
   private static final int METHODID_GET_PRESCRIPTION = 1;
-  private static final int METHODID_DETAIL_LIST = 2;
-  private static final int METHODID_DRUG_LIST = 3;
+  private static final int METHODID_GET_PRESCRIPTION_LIST = 2;
+  private static final int METHODID_GET_DRUG_LIST = 3;
   private static final int METHODID_UPDATE_STATE = 4;
   private static final int METHODID_GET_OPERATION_RECORD = 5;
   private static final int METHODID_GET_PRINT_DATA = 6;
@@ -707,12 +707,12 @@ public final class PrescriptionServiceGrpc {
           serviceImpl.getPrescription((gaea.GaeaPrescription.PrescriptionGetRequest) request,
               (io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PrescriptionGetResponse>) responseObserver);
           break;
-        case METHODID_DETAIL_LIST:
-          serviceImpl.detailList((gaea.GaeaPrescription.PrescriptionDetailListRequest) request,
+        case METHODID_GET_PRESCRIPTION_LIST:
+          serviceImpl.getPrescriptionList((gaea.GaeaPrescription.PrescriptionDetailListRequest) request,
               (io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PrescriptionDetailListResponse>) responseObserver);
           break;
-        case METHODID_DRUG_LIST:
-          serviceImpl.drugList((gaea.GaeaPrescription.PrescriptionDrugListRequest) request,
+        case METHODID_GET_DRUG_LIST:
+          serviceImpl.getDrugList((gaea.GaeaPrescription.PrescriptionDrugListRequest) request,
               (io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PrescriptionDrugListResponse>) responseObserver);
           break;
         case METHODID_UPDATE_STATE:
@@ -790,8 +790,8 @@ public final class PrescriptionServiceGrpc {
               .setSchemaDescriptor(new PrescriptionServiceFileDescriptorSupplier())
               .addMethod(getCreateUpdateMethod())
               .addMethod(getGetPrescriptionMethod())
-              .addMethod(getDetailListMethod())
-              .addMethod(getDrugListMethod())
+              .addMethod(getGetPrescriptionListMethod())
+              .addMethod(getGetDrugListMethod())
               .addMethod(getUpdateStateMethod())
               .addMethod(getGetOperationRecordMethod())
               .addMethod(getGetPrintDataMethod())
