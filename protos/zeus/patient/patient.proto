@@ -41,6 +41,13 @@ service PatientService {
       body: "*"
     };
   };
+  //更新患者档案
+  rpc UpdatePatientArchives(UpdatePatientArchivesRequest) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/patient/archives/update"
+      body: "*"
+    };
+  };
 }
 
 
@@ -129,6 +136,94 @@ message CreatePatientArchivesRequest {
   int64 domicileCityId = 41;
   //县(区) id
   int64 domicileCountyId = 42;
+}
+
+message UpdatePatientArchivesRequest {
+  //身份证号
+  string idCardCode = 1;
+  //身份证号类型 CV02.01.101
+  string idCardType = 2;
+  //患者姓名
+  string name = 3;
+  //患者出生年月日 yyyy-MM-dd
+  string birthday = 4;
+  //性别 GB/T 2261.1
+  string sex = 5;
+  //婚姻状况 GB/T2261.2
+  string maritalStatus = 6;
+  //民族GB/T3304
+  string nation = 7;
+  //职业GB/T2261.4
+  string employment = 8;
+  //患者工作单位
+  string companyName = 9;
+  //患者所在公司电话(包括国际国内区号,和分机号)
+  string companyPhone = 10;
+  //地址类别代码CV02.01.205
+  string addressType = 11;
+  //省(自治区,直辖市)
+  string province = 12;
+  //市(地区,州)
+  string city = 13;
+  //县(区)
+  string county = 14;
+  //邮政编码
+  string postalCode = 15;
+  //患者手机号
+  string phone = 16;
+  //联系人姓名
+  string contactsName = 17;
+  //联系人手机号
+  string contactsPhone = 18;
+  //建档日期
+  string archivesDate = 19;
+  //建档医疗组织机构代码 WS218-2002
+  string medicalOrganizationCode = 20;
+  //建档者姓名
+  string archivesUserName = 21;
+  //门诊号
+  string outpatientNumber = 22;
+  //住院号
+  string inpatientNumber = 23;
+  //详细地址
+  string address = 24;
+  //文化程度编码GB/T4658
+  string education = 25;
+  //出生地
+  string birthPlace = 26;
+  //籍贯
+  string hometown = 27;
+  //现地址(补充)
+  string currentAddressAdd  = 28;
+  //户籍地址
+  string hometownAddress = 29;
+  //户籍地址（补充）
+  string hometownAddressAdd = 30;
+  //国籍
+  string nationality = 31;
+  //邮箱
+  string email = 32;
+  //关系编码GB/T4761
+  string relationship  = 33;
+  //户籍省(自治区,直辖市)
+  string domicileProvince = 34;
+  //户籍市(地区,州)
+  string domicileCity = 35;
+  //户籍县(区)
+  string domicileCounty = 36;
+  //省(自治区,直辖市) id
+  int64 provinceId = 37;
+  //市(地区,州) id
+  int64 cityId = 38;
+  //县(区) id
+  int64 countyId = 39;
+  //省(自治区,直辖市) id
+  int64 domicileProvinceId = 40;
+  //市(地区,州) id
+  int64 domicileCityId = 41;
+  //县(区) id
+  int64 domicileCountyId = 42;
+  string patient_id = 43;//患者id
 }
 
 
