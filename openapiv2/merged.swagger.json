@@ -7012,6 +7012,7 @@
 				"parameters": [
 					{
 						"description": "医生id",
+						"format": "int64",
 						"in": "query",
 						"name": "doctor_id",
 						"required": false,
@@ -22299,6 +22300,7 @@
 					"type": "string"
 				},
 				"doctor_code": {
+					"format": "int64",
 					"title": "医生code",
 					"type": "string"
 				},
@@ -26052,6 +26054,7 @@
 					"type": "string"
 				},
 				"doctor_id": {
+					"format": "int64",
 					"title": "医生id",
 					"type": "string"
 				},
@@ -26134,6 +26137,7 @@
 					"type": "string"
 				},
 				"doctor_id": {
+					"format": "int64",
 					"title": "医生id",
 					"type": "string"
 				},
@@ -26254,6 +26258,7 @@
 					"type": "string"
 				},
 				"doctor_id": {
+					"format": "int64",
 					"title": "医生账号",
 					"type": "string"
 				},
@@ -42153,6 +42158,7 @@
 					"type": "string"
 				},
 				"doctor_code": {
+					"format": "int64",
 					"title": "接诊医生code",
 					"type": "string"
 				},
