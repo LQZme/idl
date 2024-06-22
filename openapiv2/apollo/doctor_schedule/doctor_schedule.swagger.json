@@ -629,6 +629,14 @@
         "stop_diagnosis_end_time": {
           "type": "string",
           "title": "停诊结束时间"
+        },
+        "schedule_classes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/doctor_scheduleDoctorScheduleClassShow"
+          },
+          "title": "排班班次列表"
         }
       }
     },
