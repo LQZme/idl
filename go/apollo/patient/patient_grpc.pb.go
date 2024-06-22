@@ -12,6 +12,7 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
+	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -215,6 +216,207 @@ var PatientService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "CreatePatientArchives",
 			Handler:    _PatientService_CreatePatientArchives_Handler,
+		},
+	},
+	Streams:  []grpc.StreamDesc{},
+	Metadata: "apollo/patient/patient.proto",
+}
+
+// PatientRelationshipServiceClient is the client API for PatientRelationshipService service.
+//
+// For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
+type PatientRelationshipServiceClient interface {
+	Create(ctx context.Context, in *PatientRelationship, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 创建患者关系（小程序）
+	CreatePatientRelationship(ctx context.Context, in *CreateRelationshipRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 更新患者关系（小程序）
+	UpdatePatientRelationship(ctx context.Context, in *UpdateRelationshipRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 获取患者关系列表
+	ListPatientRelationship(ctx context.Context, in *ListPatientRelationshipRequest, opts ...grpc.CallOption) (*ListPatientRelationshipResponse, error)
+}
+
+type patientRelationshipServiceClient struct {
+	cc grpc.ClientConnInterface
+}
+
+func NewPatientRelationshipServiceClient(cc grpc.ClientConnInterface) PatientRelationshipServiceClient {
+	return &patientRelationshipServiceClient{cc}
+}
+
+func (c *patientRelationshipServiceClient) Create(ctx context.Context, in *PatientRelationship, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/apollo.patient.PatientRelationshipService/Create", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *patientRelationshipServiceClient) CreatePatientRelationship(ctx context.Context, in *CreateRelationshipRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/apollo.patient.PatientRelationshipService/CreatePatientRelationship", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *patientRelationshipServiceClient) UpdatePatientRelationship(ctx context.Context, in *UpdateRelationshipRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/apollo.patient.PatientRelationshipService/UpdatePatientRelationship", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *patientRelationshipServiceClient) ListPatientRelationship(ctx context.Context, in *ListPatientRelationshipRequest, opts ...grpc.CallOption) (*ListPatientRelationshipResponse, error) {
+	out := new(ListPatientRelationshipResponse)
+	err := c.cc.Invoke(ctx, "/apollo.patient.PatientRelationshipService/ListPatientRelationship", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+// PatientRelationshipServiceServer is the server API for PatientRelationshipService service.
+// All implementations must embed UnimplementedPatientRelationshipServiceServer
+// for forward compatibility
+type PatientRelationshipServiceServer interface {
+	Create(context.Context, *PatientRelationship) (*emptypb.Empty, error)
+	// 创建患者关系（小程序）
+	CreatePatientRelationship(context.Context, *CreateRelationshipRequest) (*emptypb.Empty, error)
+	// 更新患者关系（小程序）
+	UpdatePatientRelationship(context.Context, *UpdateRelationshipRequest) (*emptypb.Empty, error)
+	// 获取患者关系列表
+	ListPatientRelationship(context.Context, *ListPatientRelationshipRequest) (*ListPatientRelationshipResponse, error)
+	mustEmbedUnimplementedPatientRelationshipServiceServer()
+}
+
+// UnimplementedPatientRelationshipServiceServer must be embedded to have forward compatible implementations.
+type UnimplementedPatientRelationshipServiceServer struct {
+}
+
+func (UnimplementedPatientRelationshipServiceServer) Create(context.Context, *PatientRelationship) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
+}
+func (UnimplementedPatientRelationshipServiceServer) CreatePatientRelationship(context.Context, *CreateRelationshipRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreatePatientRelationship not implemented")
+}
+func (UnimplementedPatientRelationshipServiceServer) UpdatePatientRelationship(context.Context, *UpdateRelationshipRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UpdatePatientRelationship not implemented")
+}
+func (UnimplementedPatientRelationshipServiceServer) ListPatientRelationship(context.Context, *ListPatientRelationshipRequest) (*ListPatientRelationshipResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ListPatientRelationship not implemented")
+}
+func (UnimplementedPatientRelationshipServiceServer) mustEmbedUnimplementedPatientRelationshipServiceServer() {
+}
+
+// UnsafePatientRelationshipServiceServer may be embedded to opt out of forward compatibility for this service.
+// Use of this interface is not recommended, as added methods to PatientRelationshipServiceServer will
+// result in compilation errors.
+type UnsafePatientRelationshipServiceServer interface {
+	mustEmbedUnimplementedPatientRelationshipServiceServer()
+}
+
+func RegisterPatientRelationshipServiceServer(s grpc.ServiceRegistrar, srv PatientRelationshipServiceServer) {
+	s.RegisterService(&PatientRelationshipService_ServiceDesc, srv)
+}
+
+func _PatientRelationshipService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(PatientRelationship)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PatientRelationshipServiceServer).Create(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.patient.PatientRelationshipService/Create",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PatientRelationshipServiceServer).Create(ctx, req.(*PatientRelationship))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _PatientRelationshipService_CreatePatientRelationship_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CreateRelationshipRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PatientRelationshipServiceServer).CreatePatientRelationship(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.patient.PatientRelationshipService/CreatePatientRelationship",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PatientRelationshipServiceServer).CreatePatientRelationship(ctx, req.(*CreateRelationshipRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _PatientRelationshipService_UpdatePatientRelationship_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(UpdateRelationshipRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PatientRelationshipServiceServer).UpdatePatientRelationship(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.patient.PatientRelationshipService/UpdatePatientRelationship",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PatientRelationshipServiceServer).UpdatePatientRelationship(ctx, req.(*UpdateRelationshipRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _PatientRelationshipService_ListPatientRelationship_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ListPatientRelationshipRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PatientRelationshipServiceServer).ListPatientRelationship(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.patient.PatientRelationshipService/ListPatientRelationship",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PatientRelationshipServiceServer).ListPatientRelationship(ctx, req.(*ListPatientRelationshipRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+// PatientRelationshipService_ServiceDesc is the grpc.ServiceDesc for PatientRelationshipService service.
+// It's only intended for direct use with grpc.RegisterService,
+// and not to be introspected or modified (even as a copy)
+var PatientRelationshipService_ServiceDesc = grpc.ServiceDesc{
+	ServiceName: "apollo.patient.PatientRelationshipService",
+	HandlerType: (*PatientRelationshipServiceServer)(nil),
+	Methods: []grpc.MethodDesc{
+		{
+			MethodName: "Create",
+			Handler:    _PatientRelationshipService_Create_Handler,
+		},
+		{
+			MethodName: "CreatePatientRelationship",
+			Handler:    _PatientRelationshipService_CreatePatientRelationship_Handler,
+		},
+		{
+			MethodName: "UpdatePatientRelationship",
+			Handler:    _PatientRelationshipService_UpdatePatientRelationship_Handler,
+		},
+		{
+			MethodName: "ListPatientRelationship",
+			Handler:    _PatientRelationshipService_ListPatientRelationship_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
