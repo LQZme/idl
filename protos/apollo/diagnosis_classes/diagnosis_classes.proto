@@ -13,7 +13,7 @@ service DiagnosisClassesService {
   // 获取班次列表
   rpc List(ListClassesRequest) returns(ListClassesResponse) {
     option (google.api.http) = {
-      get: "/v1/diagnosis_classes/list"
+      get: "/v1/diagnosis_classes"
     };
   };
   // 班次 启用、停用
@@ -112,8 +112,8 @@ message DeleteClassesRequest{
 }
 
 message ListClassesRequest{
-  string room_name = 1; // 诊室名称
-  int32 room_status = 2; // 诊室状态 （1:启用；2:停用）
+  string classes_name = 1; // 班次名称
+  int32 classes_status = 2; // 班次启用状态 （1:启用；2:停用）
   string mechanism_code = 3; // 机构code
   int64 page = 4;
   int64 page_size = 5;
@@ -125,7 +125,7 @@ message ListClassesResponse{
 
 message ChangeClassesStatusRequest{
   int64 id = 1; // 主键
-  int64 room_status = 2; // 班次状态 （1:启用；2:停用）
+  int64 classes_status = 2; // 班次状态 （1:启用；2:停用）
   string updater = 3; //更新人
 }
 
