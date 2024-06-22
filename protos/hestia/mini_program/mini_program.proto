@@ -95,7 +95,7 @@ message TicketInfo {
   string docker_avatar =5; //用户头像
   repeated TickerTimeInfo time_info = 6;
   string period = 7; //时期，上午下午
-  string total_ticket =8; //剩余总票数
+  int64 total_ticket =8; //剩余总票数
   string registration_type_name = 9; //挂号类型
   string room_name = 10; //诊室
 }
