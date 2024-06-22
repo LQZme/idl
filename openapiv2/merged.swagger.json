@@ -6871,16 +6871,16 @@
 				"operationId": "DoctorScheduleService_ScheduleList",
 				"parameters": [
 					{
-						"description": "医生姓名",
+						"description": "医生id",
 						"in": "query",
-						"name": "doctor_name",
+						"name": "doctor_id",
 						"required": false,
 						"type": "string"
 					},
 					{
-						"description": "科室名称",
+						"description": "科室编码",
 						"in": "query",
-						"name": "department_name",
+						"name": "department_code",
 						"required": false,
 						"type": "string"
 					},
@@ -6896,7 +6896,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/doctor_scheduleListResponse"
+							"$ref": "#/definitions/doctor_scheduleScheduleListResponse"
 						}
 					},
 					"default": {
@@ -7112,7 +7112,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/doctor_scheduleListResponse"
+							"$ref": "#/definitions/doctor_scheduleDoctorListResponse"
 						}
 					},
 					"default": {
@@ -25838,6 +25838,18 @@
 			},
 			"type": "object"
 		},
+		"doctor_scheduleDoctorListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/doctor_scheduleDoctorInfo",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"doctor_scheduleDoctorSchedule": {
 			"properties": {
 				"create_time": {
@@ -25987,18 +25999,6 @@
 			"title": "医生排班-具体计划表",
 			"type": "object"
 		},
-		"doctor_scheduleListResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/doctor_scheduleDoctorInfo",
-						"type": "object"
-					},
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
 		"doctor_schedulePlanInfo": {
 			"properties": {
 				"end_time": {
@@ -26017,6 +26017,35 @@
 					"format": "int64",
 					"title": "可就诊人数",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"doctor_scheduleScheduleListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/doctor_scheduleScheduleShow",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"doctor_scheduleScheduleShow": {
+			"properties": {
+				"schedule_basic_info": {
+					"$ref": "#/definitions/doctor_scheduleDoctorSchedule",
+					"title": "排班基本信息"
+				},
+				"schedule_classes": {
+					"items": {
+						"$ref": "#/definitions/doctor_scheduleDoctorScheduleClassShow",
+						"type": "object"
+					},
+					"title": "排班班次列表",
+					"type": "array"
 				}
 			},
 			"type": "object"
