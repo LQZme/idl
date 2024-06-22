@@ -97,6 +97,12 @@ message PrescriptionInfo {
   string patient_name = 18;
   // 患者手机号
   string patient_phone = 19;
+  // 患者性别
+  int32 patient_gender = 29;
+  // 患者年龄
+  int32 patient_age = 30;
+  // 患者住址
+  string patient_address = 31;
   // 缴费时间
   string payment_time = 20;
   // 缴费状态
@@ -115,8 +121,24 @@ message PrescriptionInfo {
   string creator = 27;
   // 更新人
   string updater = 28;
+  // 中医诊断
+  string chinese_diagnosis = 33;
+  // 费用类型
+  int32 cost_type = 34;
+  // 审核人
+  string audit_user = 35;
+  // 审核时间
+  string audit_time = 36;
+  // 调配人
+  string dispense_user = 37;
+  // 调配时间
+  string dispense_time = 38;
+  // 发药人
+  string deliver_user = 39;
+  // 发药时间
+  string deliver_time = 40;
   // 药材信息列表
-  repeated DrugInfo drugs = 40;
+  repeated DrugInfo drugs = 41;
 }
 
 message DrugInfo {
@@ -200,16 +222,26 @@ message PrescriptionCreateUpdateRequest {
   string patient_name = 18;
   // 患者手机号
   string patient_phone = 19;
+  // 患者性别
+  int32 patient_gender = 20;
+  // 患者年龄
+  int32 patient_age = 21;
+  // 患者地址
+  string patient_address = 22;
   // 处方状态
-  int32 prescription_state = 22;
+  int32 prescription_state = 23;
   // 是否代煎
-  int32 is_agent = 23;
+  int32 is_agent = 24;
   // 机构代码
-  string mechanism_code = 24;
+  string mechanism_code = 25;
   // 创建人
-  string creator = 25;
+  string creator = 26;
   // 更新人
   string updater = 27;
+  // 中医诊断
+  string chinese_diagnosis = 33;
+  // 费用类型
+  int32 cost_type = 34;
   // 药材信息列表
   repeated DrugInfo drugs = 40;
 }
@@ -256,10 +288,10 @@ message PrescriptionDrugDetail {
 }
 
 message PrescriptionDrugListResponse {
-  string name = 1;
-  int32 gender = 2;
-  int32 age = 3;
-  string phone = 4;
+  string patient_name = 1;
+  int32 patient_gender = 2;
+  int32 patient_age = 3;
+  string patient_phone = 4;
   string prescription_doctor = 5;
   string payment_time = 6;
 

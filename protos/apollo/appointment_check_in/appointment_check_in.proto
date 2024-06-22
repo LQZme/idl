@@ -91,6 +91,7 @@ message AppointmentCheckIn {
   string patient_source = 21; // 患者来源
   string expected_start_time = 11; // 预计就诊开始时间
   string expected_end_time = 22; // 预计就诊结束时间
+  string weekday = 29; // 周几
   string remark = 23; // 说明
   string consultation_room = 24; // 诊室
   string mechanism_code = 25; // 机构code
@@ -127,6 +128,7 @@ message UpdateStatusRequest {
 
 message RemainingTicketsRequest {
   string appointment_date = 1; // 预约日期
+  string mechanism_code = 2; // 机构code
 }
 
 message RemainingTicketsResponse {

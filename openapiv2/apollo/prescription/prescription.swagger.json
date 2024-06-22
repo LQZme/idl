@@ -363,6 +363,20 @@
           "type": "string",
           "title": "患者手机号"
         },
+        "patient_gender": {
+          "type": "integer",
+          "format": "int32",
+          "title": "患者性别"
+        },
+        "patient_age": {
+          "type": "integer",
+          "format": "int32",
+          "title": "患者年龄"
+        },
+        "patient_address": {
+          "type": "string",
+          "title": "患者地址"
+        },
         "prescription_state": {
           "type": "integer",
           "format": "int32",
@@ -384,6 +398,15 @@
         "updater": {
           "type": "string",
           "title": "更新人"
+        },
+        "chinese_diagnosis": {
+          "type": "string",
+          "title": "中医诊断"
+        },
+        "cost_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "费用类型"
         },
         "drugs": {
           "type": "array",

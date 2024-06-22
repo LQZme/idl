@@ -480,6 +480,37 @@ public final class SystemRBACServiceGrpc {
     return getGetPermissionsMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.system_rbac.SystemRBACClass.ListUsersRequest,
+      apollo.system_rbac.SystemRBACClass.ListUserResponse> getListUsersMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ListUsers",
+      requestType = apollo.system_rbac.SystemRBACClass.ListUsersRequest.class,
+      responseType = apollo.system_rbac.SystemRBACClass.ListUserResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.system_rbac.SystemRBACClass.ListUsersRequest,
+      apollo.system_rbac.SystemRBACClass.ListUserResponse> getListUsersMethod() {
+    io.grpc.MethodDescriptor<apollo.system_rbac.SystemRBACClass.ListUsersRequest, apollo.system_rbac.SystemRBACClass.ListUserResponse> getListUsersMethod;
+    if ((getListUsersMethod = SystemRBACServiceGrpc.getListUsersMethod) == null) {
+      synchronized (SystemRBACServiceGrpc.class) {
+        if ((getListUsersMethod = SystemRBACServiceGrpc.getListUsersMethod) == null) {
+          SystemRBACServiceGrpc.getListUsersMethod = getListUsersMethod =
+              io.grpc.MethodDescriptor.<apollo.system_rbac.SystemRBACClass.ListUsersRequest, apollo.system_rbac.SystemRBACClass.ListUserResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ListUsers"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.system_rbac.SystemRBACClass.ListUsersRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.system_rbac.SystemRBACClass.ListUserResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new SystemRBACServiceMethodDescriptorSupplier("ListUsers"))
+              .build();
+        }
+      }
+    }
+    return getListUsersMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -675,6 +706,16 @@ public final class SystemRBACServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetPermissionsMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * ListUsers 用户列表
+     * </pre>
+     */
+    public void listUsers(apollo.system_rbac.SystemRBACClass.ListUsersRequest request,
+        io.grpc.stub.StreamObserver<apollo.system_rbac.SystemRBACClass.ListUserResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListUsersMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -782,6 +823,13 @@ public final class SystemRBACServiceGrpc {
                 apollo.system_rbac.SystemRBACClass.GetPermissionsRequest,
                 apollo.system_rbac.SystemRBACClass.GetPermissionsResponse>(
                   this, METHODID_GET_PERMISSIONS)))
+          .addMethod(
+            getListUsersMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.system_rbac.SystemRBACClass.ListUsersRequest,
+                apollo.system_rbac.SystemRBACClass.ListUserResponse>(
+                  this, METHODID_LIST_USERS)))
           .build();
     }
   }
@@ -961,6 +1009,17 @@ public final class SystemRBACServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetPermissionsMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * ListUsers 用户列表
+     * </pre>
+     */
+    public void listUsers(apollo.system_rbac.SystemRBACClass.ListUsersRequest request,
+        io.grpc.stub.StreamObserver<apollo.system_rbac.SystemRBACClass.ListUserResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getListUsersMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -1122,6 +1181,16 @@ public final class SystemRBACServiceGrpc {
     public apollo.system_rbac.SystemRBACClass.GetPermissionsResponse getPermissions(apollo.system_rbac.SystemRBACClass.GetPermissionsRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetPermissionsMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * ListUsers 用户列表
+     * </pre>
+     */
+    public apollo.system_rbac.SystemRBACClass.ListUserResponse listUsers(apollo.system_rbac.SystemRBACClass.ListUsersRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getListUsersMethod(), getCallOptions(), request);
     }
   }
 
@@ -1300,6 +1369,17 @@ public final class SystemRBACServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetPermissionsMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * ListUsers 用户列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.system_rbac.SystemRBACClass.ListUserResponse> listUsers(
+        apollo.system_rbac.SystemRBACClass.ListUsersRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getListUsersMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CREATE_ROLE = 0;
@@ -1317,6 +1397,7 @@ public final class SystemRBACServiceGrpc {
   private static final int METHODID_ENABLE_RESOURCE = 12;
   private static final int METHODID_GET_RESOURCE = 13;
   private static final int METHODID_GET_PERMISSIONS = 14;
+  private static final int METHODID_LIST_USERS = 15;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1395,6 +1476,10 @@ public final class SystemRBACServiceGrpc {
           serviceImpl.getPermissions((apollo.system_rbac.SystemRBACClass.GetPermissionsRequest) request,
               (io.grpc.stub.StreamObserver<apollo.system_rbac.SystemRBACClass.GetPermissionsResponse>) responseObserver);
           break;
+        case METHODID_LIST_USERS:
+          serviceImpl.listUsers((apollo.system_rbac.SystemRBACClass.ListUsersRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.system_rbac.SystemRBACClass.ListUserResponse>) responseObserver);
+          break;
         default:
           throw new AssertionError();
       }
@@ -1471,6 +1556,7 @@ public final class SystemRBACServiceGrpc {
               .addMethod(getEnableResourceMethod())
               .addMethod(getGetResourceMethod())
               .addMethod(getGetPermissionsMethod())
+              .addMethod(getListUsersMethod())
               .build();
         }
       }

@@ -106,6 +106,8 @@ func (m *Role) validate(all bool) error {
 
 	}
 
+	// no validation rules for Status
+
 	if len(errors) > 0 {
 		return RoleMultiError(errors)
 	}
@@ -220,6 +222,8 @@ func (m *RoleItem) validate(all bool) error {
 	// no validation rules for Updater
 
 	// no validation rules for OrgCode
+
+	// no validation rules for Status
 
 	if len(errors) > 0 {
 		return RoleItemMultiError(errors)
@@ -1037,6 +1041,8 @@ func (m *Resource) validate(all bool) error {
 		}
 
 	}
+
+	// no validation rules for Status
 
 	if len(errors) > 0 {
 		return ResourceMultiError(errors)
@@ -2516,6 +2522,250 @@ var _ interface {
 	ErrorName() string
 } = GetResourceRequestValidationError{}
 
+// Validate checks the field values on ListUsersRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *ListUsersRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ListUsersRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ListUsersRequestMultiError, or nil if none found.
+func (m *ListUsersRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ListUsersRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for OrgCode
+
+	// no validation rules for Page
+
+	// no validation rules for PageSize
+
+	// no validation rules for Query
+
+	if len(errors) > 0 {
+		return ListUsersRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// ListUsersRequestMultiError is an error wrapping multiple validation errors
+// returned by ListUsersRequest.ValidateAll() if the designated constraints
+// aren't met.
+type ListUsersRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ListUsersRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ListUsersRequestMultiError) AllErrors() []error { return m }
+
+// ListUsersRequestValidationError is the validation error returned by
+// ListUsersRequest.Validate if the designated constraints aren't met.
+type ListUsersRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ListUsersRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ListUsersRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ListUsersRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ListUsersRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ListUsersRequestValidationError) ErrorName() string { return "ListUsersRequestValidationError" }
+
+// Error satisfies the builtin error interface
+func (e ListUsersRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sListUsersRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ListUsersRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ListUsersRequestValidationError{}
+
+// Validate checks the field values on ListUserResponse with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *ListUserResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ListUserResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ListUserResponseMultiError, or nil if none found.
+func (m *ListUserResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ListUserResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ListUserResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ListUserResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ListUserResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	// no validation rules for Total
+
+	if len(errors) > 0 {
+		return ListUserResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// ListUserResponseMultiError is an error wrapping multiple validation errors
+// returned by ListUserResponse.ValidateAll() if the designated constraints
+// aren't met.
+type ListUserResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ListUserResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ListUserResponseMultiError) AllErrors() []error { return m }
+
+// ListUserResponseValidationError is the validation error returned by
+// ListUserResponse.Validate if the designated constraints aren't met.
+type ListUserResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ListUserResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ListUserResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ListUserResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ListUserResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ListUserResponseValidationError) ErrorName() string { return "ListUserResponseValidationError" }
+
+// Error satisfies the builtin error interface
+func (e ListUserResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sListUserResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ListUserResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ListUserResponseValidationError{}
+
 // Validate checks the field values on Role_Action with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
@@ -3714,3 +3964,257 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = UpdateRoleResourceRequest_ResourceValidationError{}
+
+// Validate checks the field values on ListUserResponse_Role with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ListUserResponse_Role) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ListUserResponse_Role with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ListUserResponse_RoleMultiError, or nil if none found.
+func (m *ListUserResponse_Role) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ListUserResponse_Role) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Code
+
+	// no validation rules for Name
+
+	// no validation rules for OrgCode
+
+	if len(errors) > 0 {
+		return ListUserResponse_RoleMultiError(errors)
+	}
+
+	return nil
+}
+
+// ListUserResponse_RoleMultiError is an error wrapping multiple validation
+// errors returned by ListUserResponse_Role.ValidateAll() if the designated
+// constraints aren't met.
+type ListUserResponse_RoleMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ListUserResponse_RoleMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ListUserResponse_RoleMultiError) AllErrors() []error { return m }
+
+// ListUserResponse_RoleValidationError is the validation error returned by
+// ListUserResponse_Role.Validate if the designated constraints aren't met.
+type ListUserResponse_RoleValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ListUserResponse_RoleValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ListUserResponse_RoleValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ListUserResponse_RoleValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ListUserResponse_RoleValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ListUserResponse_RoleValidationError) ErrorName() string {
+	return "ListUserResponse_RoleValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ListUserResponse_RoleValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sListUserResponse_Role.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ListUserResponse_RoleValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ListUserResponse_RoleValidationError{}
+
+// Validate checks the field values on ListUserResponse_User with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ListUserResponse_User) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ListUserResponse_User with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ListUserResponse_UserMultiError, or nil if none found.
+func (m *ListUserResponse_User) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ListUserResponse_User) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for UserId
+
+	// no validation rules for Username
+
+	// no validation rules for Name
+
+	for idx, item := range m.GetRoles() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ListUserResponse_UserValidationError{
+						field:  fmt.Sprintf("Roles[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ListUserResponse_UserValidationError{
+						field:  fmt.Sprintf("Roles[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ListUserResponse_UserValidationError{
+					field:  fmt.Sprintf("Roles[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
+	if len(errors) > 0 {
+		return ListUserResponse_UserMultiError(errors)
+	}
+
+	return nil
+}
+
+// ListUserResponse_UserMultiError is an error wrapping multiple validation
+// errors returned by ListUserResponse_User.ValidateAll() if the designated
+// constraints aren't met.
+type ListUserResponse_UserMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ListUserResponse_UserMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ListUserResponse_UserMultiError) AllErrors() []error { return m }
+
+// ListUserResponse_UserValidationError is the validation error returned by
+// ListUserResponse_User.Validate if the designated constraints aren't met.
+type ListUserResponse_UserValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ListUserResponse_UserValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ListUserResponse_UserValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ListUserResponse_UserValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ListUserResponse_UserValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ListUserResponse_UserValidationError) ErrorName() string {
+	return "ListUserResponse_UserValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ListUserResponse_UserValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sListUserResponse_User.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ListUserResponse_UserValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ListUserResponse_UserValidationError{}

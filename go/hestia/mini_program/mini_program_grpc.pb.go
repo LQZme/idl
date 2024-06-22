@@ -13,6 +13,7 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
+	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -28,14 +29,14 @@ type MiniProgramServiceClient interface {
 	Login(ctx context.Context, in *LoginParams, opts ...grpc.CallOption) (*LoginResponse, error)
 	// 获取用户信息
 	UserInfo(ctx context.Context, in *UserInfoParams, opts ...grpc.CallOption) (*data.TMedicalRecordUserInfo, error)
-	// 增加就诊人
-	AddVisitor(ctx context.Context, in *data.CreateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.CreateTMedicalRecordUserInfoResponse, error)
-	// 查询我的就诊人
-	QueryMyVisitor(ctx context.Context, in *data.QueryTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.ListMedicalRecordUserInfoResponse, error)
 	// 获取检查列表
 	QueryCheckList(ctx context.Context, in *device.ClinicCheckQueryDtoRequest, opts ...grpc.CallOption) (*device.CheckInfoListVoPageResponse, error)
 	// 获取报告内容
 	GetReportInfo(ctx context.Context, in *data.GetListRequest, opts ...grpc.CallOption) (*data.GetListResponse, error)
+	// 获取票号余额
+	GetTicket(ctx context.Context, in *GetTicketParams, opts ...grpc.CallOption) (*GetTicketResponse, error)
+	// 获取可预约的机构
+	GetMechanism(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*MechanismResponse, error)
 }
 
 type miniProgramServiceClient struct {
@@ -64,24 +65,6 @@ func (c *miniProgramServiceClient) UserInfo(ctx context.Context, in *UserInfoPar
 	return out, nil
 }
 
-func (c *miniProgramServiceClient) AddVisitor(ctx context.Context, in *data.CreateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.CreateTMedicalRecordUserInfoResponse, error) {
-	out := new(data.CreateTMedicalRecordUserInfoResponse)
-	err := c.cc.Invoke(ctx, "/hestia.mini_program.MiniProgramService/AddVisitor", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *miniProgramServiceClient) QueryMyVisitor(ctx context.Context, in *data.QueryTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.ListMedicalRecordUserInfoResponse, error) {
-	out := new(data.ListMedicalRecordUserInfoResponse)
-	err := c.cc.Invoke(ctx, "/hestia.mini_program.MiniProgramService/QueryMyVisitor", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
 func (c *miniProgramServiceClient) QueryCheckList(ctx context.Context, in *device.ClinicCheckQueryDtoRequest, opts ...grpc.CallOption) (*device.CheckInfoListVoPageResponse, error) {
 	out := new(device.CheckInfoListVoPageResponse)
 	err := c.cc.Invoke(ctx, "/hestia.mini_program.MiniProgramService/QueryCheckList", in, out, opts...)
@@ -100,6 +83,24 @@ func (c *miniProgramServiceClient) GetReportInfo(ctx context.Context, in *data.G
 	return out, nil
 }
 
+func (c *miniProgramServiceClient) GetTicket(ctx context.Context, in *GetTicketParams, opts ...grpc.CallOption) (*GetTicketResponse, error) {
+	out := new(GetTicketResponse)
+	err := c.cc.Invoke(ctx, "/hestia.mini_program.MiniProgramService/GetTicket", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *miniProgramServiceClient) GetMechanism(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*MechanismResponse, error) {
+	out := new(MechanismResponse)
+	err := c.cc.Invoke(ctx, "/hestia.mini_program.MiniProgramService/GetMechanism", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // MiniProgramServiceServer is the server API for MiniProgramService service.
 // All implementations must embed UnimplementedMiniProgramServiceServer
 // for forward compatibility
@@ -108,14 +109,14 @@ type MiniProgramServiceServer interface {
 	Login(context.Context, *LoginParams) (*LoginResponse, error)
 	// 获取用户信息
 	UserInfo(context.Context, *UserInfoParams) (*data.TMedicalRecordUserInfo, error)
-	// 增加就诊人
-	AddVisitor(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*data.CreateTMedicalRecordUserInfoResponse, error)
-	// 查询我的就诊人
-	QueryMyVisitor(context.Context, *data.QueryTMedicalRecordUserInfoRequest) (*data.ListMedicalRecordUserInfoResponse, error)
 	// 获取检查列表
 	QueryCheckList(context.Context, *device.ClinicCheckQueryDtoRequest) (*device.CheckInfoListVoPageResponse, error)
 	// 获取报告内容
 	GetReportInfo(context.Context, *data.GetListRequest) (*data.GetListResponse, error)
+	// 获取票号余额
+	GetTicket(context.Context, *GetTicketParams) (*GetTicketResponse, error)
+	// 获取可预约的机构
+	GetMechanism(context.Context, *emptypb.Empty) (*MechanismResponse, error)
 	mustEmbedUnimplementedMiniProgramServiceServer()
 }
 
@@ -129,17 +130,17 @@ func (UnimplementedMiniProgramServiceServer) Login(context.Context, *LoginParams
 func (UnimplementedMiniProgramServiceServer) UserInfo(context.Context, *UserInfoParams) (*data.TMedicalRecordUserInfo, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UserInfo not implemented")
 }
-func (UnimplementedMiniProgramServiceServer) AddVisitor(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*data.CreateTMedicalRecordUserInfoResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method AddVisitor not implemented")
-}
-func (UnimplementedMiniProgramServiceServer) QueryMyVisitor(context.Context, *data.QueryTMedicalRecordUserInfoRequest) (*data.ListMedicalRecordUserInfoResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method QueryMyVisitor not implemented")
-}
 func (UnimplementedMiniProgramServiceServer) QueryCheckList(context.Context, *device.ClinicCheckQueryDtoRequest) (*device.CheckInfoListVoPageResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method QueryCheckList not implemented")
 }
 func (UnimplementedMiniProgramServiceServer) GetReportInfo(context.Context, *data.GetListRequest) (*data.GetListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetReportInfo not implemented")
+}
+func (UnimplementedMiniProgramServiceServer) GetTicket(context.Context, *GetTicketParams) (*GetTicketResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetTicket not implemented")
+}
+func (UnimplementedMiniProgramServiceServer) GetMechanism(context.Context, *emptypb.Empty) (*MechanismResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetMechanism not implemented")
 }
 func (UnimplementedMiniProgramServiceServer) mustEmbedUnimplementedMiniProgramServiceServer() {}
 
@@ -190,42 +191,6 @@ func _MiniProgramService_UserInfo_Handler(srv interface{}, ctx context.Context, 
 	return interceptor(ctx, in, info, handler)
 }
 
-func _MiniProgramService_AddVisitor_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(data.CreateTMedicalRecordUserInfoRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(MiniProgramServiceServer).AddVisitor(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/hestia.mini_program.MiniProgramService/AddVisitor",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MiniProgramServiceServer).AddVisitor(ctx, req.(*data.CreateTMedicalRecordUserInfoRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _MiniProgramService_QueryMyVisitor_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(data.QueryTMedicalRecordUserInfoRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(MiniProgramServiceServer).QueryMyVisitor(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/hestia.mini_program.MiniProgramService/QueryMyVisitor",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MiniProgramServiceServer).QueryMyVisitor(ctx, req.(*data.QueryTMedicalRecordUserInfoRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
 func _MiniProgramService_QueryCheckList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(device.ClinicCheckQueryDtoRequest)
 	if err := dec(in); err != nil {
@@ -262,6 +227,42 @@ func _MiniProgramService_GetReportInfo_Handler(srv interface{}, ctx context.Cont
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MiniProgramService_GetTicket_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetTicketParams)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MiniProgramServiceServer).GetTicket(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/hestia.mini_program.MiniProgramService/GetTicket",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MiniProgramServiceServer).GetTicket(ctx, req.(*GetTicketParams))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _MiniProgramService_GetMechanism_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(emptypb.Empty)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MiniProgramServiceServer).GetMechanism(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/hestia.mini_program.MiniProgramService/GetMechanism",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MiniProgramServiceServer).GetMechanism(ctx, req.(*emptypb.Empty))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // MiniProgramService_ServiceDesc is the grpc.ServiceDesc for MiniProgramService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -278,20 +279,20 @@ var MiniProgramService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _MiniProgramService_UserInfo_Handler,
 		},
 		{
-			MethodName: "AddVisitor",
-			Handler:    _MiniProgramService_AddVisitor_Handler,
-		},
-		{
-			MethodName: "QueryMyVisitor",
-			Handler:    _MiniProgramService_QueryMyVisitor_Handler,
-		},
-		{
 			MethodName: "QueryCheckList",
 			Handler:    _MiniProgramService_QueryCheckList_Handler,
 		},
 		{
 			MethodName: "GetReportInfo",
 			Handler:    _MiniProgramService_GetReportInfo_Handler,
+		},
+		{
+			MethodName: "GetTicket",
+			Handler:    _MiniProgramService_GetTicket_Handler,
+		},
+		{
+			MethodName: "GetMechanism",
+			Handler:    _MiniProgramService_GetMechanism_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

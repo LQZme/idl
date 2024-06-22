@@ -77,68 +77,6 @@ public final class MiniProgramServiceGrpc {
     return getUserInfoMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest,
-      data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse> getAddVisitorMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "AddVisitor",
-      requestType = data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest.class,
-      responseType = data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest,
-      data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse> getAddVisitorMethod() {
-    io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest, data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse> getAddVisitorMethod;
-    if ((getAddVisitorMethod = MiniProgramServiceGrpc.getAddVisitorMethod) == null) {
-      synchronized (MiniProgramServiceGrpc.class) {
-        if ((getAddVisitorMethod = MiniProgramServiceGrpc.getAddVisitorMethod) == null) {
-          MiniProgramServiceGrpc.getAddVisitorMethod = getAddVisitorMethod =
-              io.grpc.MethodDescriptor.<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest, data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "AddVisitor"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new MiniProgramServiceMethodDescriptorSupplier("AddVisitor"))
-              .build();
-        }
-      }
-    }
-    return getAddVisitorMethod;
-  }
-
-  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest,
-      data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse> getQueryMyVisitorMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "QueryMyVisitor",
-      requestType = data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest.class,
-      responseType = data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest,
-      data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse> getQueryMyVisitorMethod() {
-    io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest, data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse> getQueryMyVisitorMethod;
-    if ((getQueryMyVisitorMethod = MiniProgramServiceGrpc.getQueryMyVisitorMethod) == null) {
-      synchronized (MiniProgramServiceGrpc.class) {
-        if ((getQueryMyVisitorMethod = MiniProgramServiceGrpc.getQueryMyVisitorMethod) == null) {
-          MiniProgramServiceGrpc.getQueryMyVisitorMethod = getQueryMyVisitorMethod =
-              io.grpc.MethodDescriptor.<data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest, data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "QueryMyVisitor"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new MiniProgramServiceMethodDescriptorSupplier("QueryMyVisitor"))
-              .build();
-        }
-      }
-    }
-    return getQueryMyVisitorMethod;
-  }
-
   private static volatile io.grpc.MethodDescriptor<device.Check.ClinicCheckQueryDtoRequest,
       device.Check.CheckInfoListVoPageResponse> getQueryCheckListMethod;
 
@@ -199,6 +137,68 @@ public final class MiniProgramServiceGrpc {
       }
     }
     return getGetReportInfoMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<hestia.mini_program.MiniProgram.GetTicketParams,
+      hestia.mini_program.MiniProgram.GetTicketResponse> getGetTicketMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetTicket",
+      requestType = hestia.mini_program.MiniProgram.GetTicketParams.class,
+      responseType = hestia.mini_program.MiniProgram.GetTicketResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<hestia.mini_program.MiniProgram.GetTicketParams,
+      hestia.mini_program.MiniProgram.GetTicketResponse> getGetTicketMethod() {
+    io.grpc.MethodDescriptor<hestia.mini_program.MiniProgram.GetTicketParams, hestia.mini_program.MiniProgram.GetTicketResponse> getGetTicketMethod;
+    if ((getGetTicketMethod = MiniProgramServiceGrpc.getGetTicketMethod) == null) {
+      synchronized (MiniProgramServiceGrpc.class) {
+        if ((getGetTicketMethod = MiniProgramServiceGrpc.getGetTicketMethod) == null) {
+          MiniProgramServiceGrpc.getGetTicketMethod = getGetTicketMethod =
+              io.grpc.MethodDescriptor.<hestia.mini_program.MiniProgram.GetTicketParams, hestia.mini_program.MiniProgram.GetTicketResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetTicket"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  hestia.mini_program.MiniProgram.GetTicketParams.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  hestia.mini_program.MiniProgram.GetTicketResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MiniProgramServiceMethodDescriptorSupplier("GetTicket"))
+              .build();
+        }
+      }
+    }
+    return getGetTicketMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+      hestia.mini_program.MiniProgram.MechanismResponse> getGetMechanismMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetMechanism",
+      requestType = com.google.protobuf.Empty.class,
+      responseType = hestia.mini_program.MiniProgram.MechanismResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+      hestia.mini_program.MiniProgram.MechanismResponse> getGetMechanismMethod() {
+    io.grpc.MethodDescriptor<com.google.protobuf.Empty, hestia.mini_program.MiniProgram.MechanismResponse> getGetMechanismMethod;
+    if ((getGetMechanismMethod = MiniProgramServiceGrpc.getGetMechanismMethod) == null) {
+      synchronized (MiniProgramServiceGrpc.class) {
+        if ((getGetMechanismMethod = MiniProgramServiceGrpc.getGetMechanismMethod) == null) {
+          MiniProgramServiceGrpc.getGetMechanismMethod = getGetMechanismMethod =
+              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, hestia.mini_program.MiniProgram.MechanismResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetMechanism"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  hestia.mini_program.MiniProgram.MechanismResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MiniProgramServiceMethodDescriptorSupplier("GetMechanism"))
+              .build();
+        }
+      }
+    }
+    return getGetMechanismMethod;
   }
 
   /**
@@ -271,26 +271,6 @@ public final class MiniProgramServiceGrpc {
 
     /**
      * <pre>
-     *增加就诊人
-     * </pre>
-     */
-    public void addVisitor(data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest request,
-        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getAddVisitorMethod(), responseObserver);
-    }
-
-    /**
-     * <pre>
-     *查询我的就诊人
-     * </pre>
-     */
-    public void queryMyVisitor(data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest request,
-        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryMyVisitorMethod(), responseObserver);
-    }
-
-    /**
-     * <pre>
      *获取检查列表
      * </pre>
      */
@@ -307,6 +287,26 @@ public final class MiniProgramServiceGrpc {
     public void getReportInfo(data.medical.InfraredMedicalReportClass.GetListRequest request,
         io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetReportInfoMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *获取票号余额
+     * </pre>
+     */
+    public void getTicket(hestia.mini_program.MiniProgram.GetTicketParams request,
+        io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.GetTicketResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetTicketMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *获取可预约的机构
+     * </pre>
+     */
+    public void getMechanism(com.google.protobuf.Empty request,
+        io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.MechanismResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetMechanismMethod(), responseObserver);
     }
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
@@ -326,20 +326,6 @@ public final class MiniProgramServiceGrpc {
                 data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo>(
                   this, METHODID_USER_INFO)))
           .addMethod(
-            getAddVisitorMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest,
-                data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse>(
-                  this, METHODID_ADD_VISITOR)))
-          .addMethod(
-            getQueryMyVisitorMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest,
-                data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse>(
-                  this, METHODID_QUERY_MY_VISITOR)))
-          .addMethod(
             getQueryCheckListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
@@ -353,6 +339,20 @@ public final class MiniProgramServiceGrpc {
                 data.medical.InfraredMedicalReportClass.GetListRequest,
                 data.medical.InfraredMedicalReportClass.GetListResponse>(
                   this, METHODID_GET_REPORT_INFO)))
+          .addMethod(
+            getGetTicketMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                hestia.mini_program.MiniProgram.GetTicketParams,
+                hestia.mini_program.MiniProgram.GetTicketResponse>(
+                  this, METHODID_GET_TICKET)))
+          .addMethod(
+            getGetMechanismMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                com.google.protobuf.Empty,
+                hestia.mini_program.MiniProgram.MechanismResponse>(
+                  this, METHODID_GET_MECHANISM)))
           .build();
     }
   }
@@ -395,28 +395,6 @@ public final class MiniProgramServiceGrpc {
 
     /**
      * <pre>
-     *增加就诊人
-     * </pre>
-     */
-    public void addVisitor(data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest request,
-        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getAddVisitorMethod(), getCallOptions()), request, responseObserver);
-    }
-
-    /**
-     * <pre>
-     *查询我的就诊人
-     * </pre>
-     */
-    public void queryMyVisitor(data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest request,
-        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getQueryMyVisitorMethod(), getCallOptions()), request, responseObserver);
-    }
-
-    /**
-     * <pre>
      *获取检查列表
      * </pre>
      */
@@ -435,6 +413,28 @@ public final class MiniProgramServiceGrpc {
         io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetReportInfoMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *获取票号余额
+     * </pre>
+     */
+    public void getTicket(hestia.mini_program.MiniProgram.GetTicketParams request,
+        io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.GetTicketResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetTicketMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *获取可预约的机构
+     * </pre>
+     */
+    public void getMechanism(com.google.protobuf.Empty request,
+        io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.MechanismResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetMechanismMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -474,26 +474,6 @@ public final class MiniProgramServiceGrpc {
 
     /**
      * <pre>
-     *增加就诊人
-     * </pre>
-     */
-    public data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse addVisitor(data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getAddVisitorMethod(), getCallOptions(), request);
-    }
-
-    /**
-     * <pre>
-     *查询我的就诊人
-     * </pre>
-     */
-    public data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse queryMyVisitor(data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getQueryMyVisitorMethod(), getCallOptions(), request);
-    }
-
-    /**
-     * <pre>
      *获取检查列表
      * </pre>
      */
@@ -510,6 +490,26 @@ public final class MiniProgramServiceGrpc {
     public data.medical.InfraredMedicalReportClass.GetListResponse getReportInfo(data.medical.InfraredMedicalReportClass.GetListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetReportInfoMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *获取票号余额
+     * </pre>
+     */
+    public hestia.mini_program.MiniProgram.GetTicketResponse getTicket(hestia.mini_program.MiniProgram.GetTicketParams request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetTicketMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *获取可预约的机构
+     * </pre>
+     */
+    public hestia.mini_program.MiniProgram.MechanismResponse getMechanism(com.google.protobuf.Empty request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetMechanismMethod(), getCallOptions(), request);
     }
   }
 
@@ -551,28 +551,6 @@ public final class MiniProgramServiceGrpc {
 
     /**
      * <pre>
-     *增加就诊人
-     * </pre>
-     */
-    public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse> addVisitor(
-        data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getAddVisitorMethod(), getCallOptions()), request);
-    }
-
-    /**
-     * <pre>
-     *查询我的就诊人
-     * </pre>
-     */
-    public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse> queryMyVisitor(
-        data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getQueryMyVisitorMethod(), getCallOptions()), request);
-    }
-
-    /**
-     * <pre>
      *获取检查列表
      * </pre>
      */
@@ -592,14 +570,36 @@ public final class MiniProgramServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetReportInfoMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     *获取票号余额
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<hestia.mini_program.MiniProgram.GetTicketResponse> getTicket(
+        hestia.mini_program.MiniProgram.GetTicketParams request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetTicketMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *获取可预约的机构
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<hestia.mini_program.MiniProgram.MechanismResponse> getMechanism(
+        com.google.protobuf.Empty request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetMechanismMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_LOGIN = 0;
   private static final int METHODID_USER_INFO = 1;
-  private static final int METHODID_ADD_VISITOR = 2;
-  private static final int METHODID_QUERY_MY_VISITOR = 3;
-  private static final int METHODID_QUERY_CHECK_LIST = 4;
-  private static final int METHODID_GET_REPORT_INFO = 5;
+  private static final int METHODID_QUERY_CHECK_LIST = 2;
+  private static final int METHODID_GET_REPORT_INFO = 3;
+  private static final int METHODID_GET_TICKET = 4;
+  private static final int METHODID_GET_MECHANISM = 5;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -626,14 +626,6 @@ public final class MiniProgramServiceGrpc {
           serviceImpl.userInfo((hestia.mini_program.MiniProgram.UserInfoParams) request,
               (io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo>) responseObserver);
           break;
-        case METHODID_ADD_VISITOR:
-          serviceImpl.addVisitor((data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest) request,
-              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse>) responseObserver);
-          break;
-        case METHODID_QUERY_MY_VISITOR:
-          serviceImpl.queryMyVisitor((data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest) request,
-              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse>) responseObserver);
-          break;
         case METHODID_QUERY_CHECK_LIST:
           serviceImpl.queryCheckList((device.Check.ClinicCheckQueryDtoRequest) request,
               (io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse>) responseObserver);
@@ -641,6 +633,14 @@ public final class MiniProgramServiceGrpc {
         case METHODID_GET_REPORT_INFO:
           serviceImpl.getReportInfo((data.medical.InfraredMedicalReportClass.GetListRequest) request,
               (io.grpc.stub.StreamObserver<data.medical.InfraredMedicalReportClass.GetListResponse>) responseObserver);
+          break;
+        case METHODID_GET_TICKET:
+          serviceImpl.getTicket((hestia.mini_program.MiniProgram.GetTicketParams) request,
+              (io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.GetTicketResponse>) responseObserver);
+          break;
+        case METHODID_GET_MECHANISM:
+          serviceImpl.getMechanism((com.google.protobuf.Empty) request,
+              (io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.MechanismResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -705,10 +705,10 @@ public final class MiniProgramServiceGrpc {
               .setSchemaDescriptor(new MiniProgramServiceFileDescriptorSupplier())
               .addMethod(getLoginMethod())
               .addMethod(getUserInfoMethod())
-              .addMethod(getAddVisitorMethod())
-              .addMethod(getQueryMyVisitorMethod())
               .addMethod(getQueryCheckListMethod())
               .addMethod(getGetReportInfoMethod())
+              .addMethod(getGetTicketMethod())
+              .addMethod(getGetMechanismMethod())
               .build();
         }
       }
