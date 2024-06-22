@@ -4385,7 +4385,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/appointment_check_inCreateRequest"
+							"$ref": "#/definitions/apolloappointment_check_inCreateRequest"
 						}
 					}
 				],
@@ -4485,7 +4485,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/appointment_check_inListResponse"
+							"$ref": "#/definitions/apolloappointment_check_inListResponse"
 						}
 					},
 					"default": {
@@ -4560,7 +4560,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/appointment_check_inListResponse"
+							"$ref": "#/definitions/apolloappointment_check_inListResponse"
 						}
 					},
 					"default": {
@@ -4658,7 +4658,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/appointment_check_inListResponse"
+							"$ref": "#/definitions/apolloappointment_check_inListResponse"
 						}
 					},
 					"default": {
@@ -20916,6 +20916,119 @@
 			},
 			"type": "object"
 		},
+		"apolloappointment_check_inAppointmentInfo": {
+			"properties": {
+				"appointment_check_in": {
+					"$ref": "#/definitions/appointment_check_inAppointmentCheckIn",
+					"title": "患者预约详情"
+				},
+				"expected_arrival_time": {
+					"title": "预计就诊时间段",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"apolloappointment_check_inCreateRequest": {
+			"properties": {
+				"appointment_id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"consultation_room": {
+					"title": "诊室",
+					"type": "string"
+				},
+				"cost_strategy": {
+					"title": "费用策略",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"dept_id": {
+					"title": "就诊科室id",
+					"type": "string"
+				},
+				"dept_name": {
+					"title": "就诊科室名称",
+					"type": "string"
+				},
+				"doctor_code": {
+					"title": "就诊医生code",
+					"type": "string"
+				},
+				"doctor_name": {
+					"title": "就诊医生名称",
+					"type": "string"
+				},
+				"expected_arrival_time": {
+					"title": "预计到诊时间",
+					"type": "string"
+				},
+				"expected_arrival_time_period": {
+					"title": "预计到诊时间段",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构name",
+					"type": "string"
+				},
+				"patient_info": {
+					"$ref": "#/definitions/medicalTMedicalRecordUserInfo",
+					"title": "患者信息"
+				},
+				"patient_source": {
+					"title": "患者来源",
+					"type": "string"
+				},
+				"price": {
+					"format": "float",
+					"title": "价格",
+					"type": "number"
+				},
+				"remark": {
+					"title": "说明",
+					"type": "string"
+				},
+				"service_item_code": {
+					"title": "服务项目编码",
+					"type": "string"
+				},
+				"service_item_name": {
+					"title": "服务项目名称",
+					"type": "string"
+				},
+				"updater": {
+					"title": "更新人",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"apolloappointment_check_inListResponse": {
+			"properties": {
+				"appointment_info": {
+					"items": {
+						"$ref": "#/definitions/apolloappointment_check_inAppointmentInfo",
+						"type": "object"
+					},
+					"title": "患者预约信息",
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"apolloexternal_treatment_execution_planAcupoint": {
 			"properties": {
 				"acupoint_code": {
@@ -22128,7 +22241,7 @@
 				},
 				"appointment_status": {
 					"format": "int64",
-					"title": "预约状态：1已预约 2已签到 -1已取消",
+					"title": "预约状态：1已预约 2已签到 -1已取消 3已停诊",
 					"type": "string"
 				},
 				"check_in_people": {
@@ -22221,8 +22334,12 @@
 					"title": "说明",
 					"type": "string"
 				},
-				"service_item": {
-					"title": "服务项目",
+				"service_item_code": {
+					"title": "服务项目编码",
+					"type": "string"
+				},
+				"service_item_name": {
+					"title": "服务项目名称",
 					"type": "string"
 				},
 				"update_time": {
@@ -22241,117 +22358,72 @@
 			"title": "预约签到表",
 			"type": "object"
 		},
-		"appointment_check_inAppointmentInfo": {
+		"appointment_check_inPlanList": {
 			"properties": {
-				"appointment_check_in": {
-					"$ref": "#/definitions/appointment_check_inAppointmentCheckIn",
-					"title": "患者预约详情"
+				"stop_diagnosis_status": {
+					"title": "停诊状态",
+					"type": "boolean"
 				},
-				"expected_arrival_time": {
-					"title": "预计就诊时间段",
+				"time_period": {
+					"title": "时间段",
 					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"appointment_check_inCreateRequest": {
-			"properties": {
-				"appointment_id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"consultation_room": {
-					"title": "诊室",
-					"type": "string"
-				},
-				"cost_strategy": {
-					"title": "费用策略",
-					"type": "string"
-				},
-				"creator": {
-					"title": "创建人",
-					"type": "string"
-				},
-				"dept_id": {
-					"title": "就诊科室id",
-					"type": "string"
-				},
-				"dept_name": {
-					"title": "就诊科室名称",
-					"type": "string"
-				},
-				"doctor_code": {
-					"title": "就诊医生code",
-					"type": "string"
-				},
-				"doctor_name": {
-					"title": "就诊医生名称",
-					"type": "string"
-				},
-				"expected_arrival_time": {
-					"title": "预计到诊时间",
-					"type": "string"
-				},
-				"expected_arrival_time_period": {
-					"title": "预计到诊时间段",
-					"type": "string"
-				},
-				"mechanism_code": {
-					"title": "机构code",
-					"type": "string"
-				},
-				"mechanism_name": {
-					"title": "机构name",
-					"type": "string"
-				},
-				"patient_info": {
-					"$ref": "#/definitions/medicalTMedicalRecordUserInfo",
-					"title": "患者信息"
-				},
-				"patient_source": {
-					"title": "患者来源",
-					"type": "string"
-				},
-				"price": {
-					"format": "float",
-					"title": "价格",
-					"type": "number"
-				},
-				"remark": {
-					"title": "说明",
-					"type": "string"
-				},
-				"service_item": {
-					"title": "服务项目",
-					"type": "string"
-				},
-				"updater": {
-					"title": "更新人",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"appointment_check_inListResponse": {
-			"properties": {
-				"appointment_info": {
-					"items": {
-						"$ref": "#/definitions/appointment_check_inAppointmentInfo",
-						"type": "object"
-					},
-					"title": "患者预约信息",
-					"type": "array"
 				},
 				"total": {
 					"format": "int64",
-					"title": "总数",
+					"title": "可就诊总人数",
+					"type": "string"
+				},
+				"usable": {
+					"format": "int64",
+					"title": "可就诊人数",
 					"type": "string"
 				}
 			},
 			"type": "object"
 		},
 		"appointment_check_inRemainingTicketsResponse": {
-			"title": "todo:等逯秋志定义好排班信息直接用 排班信息",
+			"properties": {
+				"dept_id": {
+					"title": "科室id",
+					"type": "string"
+				},
+				"dept_name": {
+					"title": "科室名称",
+					"type": "string"
+				},
+				"doctor_id": {
+					"title": "医生id",
+					"type": "string"
+				},
+				"doctor_name": {
+					"title": "医生姓名",
+					"type": "string"
+				},
+				"plan": {
+					"items": {
+						"$ref": "#/definitions/appointment_check_inPlanList",
+						"type": "object"
+					},
+					"title": "具体计划",
+					"type": "array"
+				},
+				"postion": {
+					"title": "职务",
+					"type": "string"
+				},
+				"registration_type_code": {
+					"title": "挂号类型编码",
+					"type": "string"
+				},
+				"registration_type_name": {
+					"title": "挂号类型名称",
+					"type": "string"
+				},
+				"room_name": {
+					"title": "诊室名称",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"appointment_check_inUpdateStatusRequest": {
@@ -22362,7 +22434,7 @@
 				},
 				"appointment_status": {
 					"format": "int64",
-					"title": "预约状态：2签到 -1取消",
+					"title": "预约状态：2签到 -1取消 3已停诊",
 					"type": "string"
 				},
 				"creator": {
