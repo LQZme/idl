@@ -33,6 +33,8 @@ type DiagnosisClassesServiceClient interface {
 	Create(ctx context.Context, in *CreateClassesRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 更新 班次
 	Update(ctx context.Context, in *UpdateClassesRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 删除诊室
+	Delete(ctx context.Context, in *DeleteClassesRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type diagnosisClassesServiceClient struct {
@@ -88,6 +90,15 @@ func (c *diagnosisClassesServiceClient) Update(ctx context.Context, in *UpdateCl
 	return out, nil
 }
 
+func (c *diagnosisClassesServiceClient) Delete(ctx context.Context, in *DeleteClassesRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/apollo.diagnosis_classes.DiagnosisClassesService/Delete", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // DiagnosisClassesServiceServer is the server API for DiagnosisClassesService service.
 // All implementations must embed UnimplementedDiagnosisClassesServiceServer
 // for forward compatibility
@@ -102,6 +113,8 @@ type DiagnosisClassesServiceServer interface {
 	Create(context.Context, *CreateClassesRequest) (*emptypb.Empty, error)
 	// 更新 班次
 	Update(context.Context, *UpdateClassesRequest) (*emptypb.Empty, error)
+	// 删除诊室
+	Delete(context.Context, *DeleteClassesRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedDiagnosisClassesServiceServer()
 }
 
@@ -123,6 +136,9 @@ func (UnimplementedDiagnosisClassesServiceServer) Create(context.Context, *Creat
 }
 func (UnimplementedDiagnosisClassesServiceServer) Update(context.Context, *UpdateClassesRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Update not implemented")
+}
+func (UnimplementedDiagnosisClassesServiceServer) Delete(context.Context, *DeleteClassesRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Delete not implemented")
 }
 func (UnimplementedDiagnosisClassesServiceServer) mustEmbedUnimplementedDiagnosisClassesServiceServer() {
 }
@@ -228,6 +244,24 @@ func _DiagnosisClassesService_Update_Handler(srv interface{}, ctx context.Contex
 	return interceptor(ctx, in, info, handler)
 }
 
+func _DiagnosisClassesService_Delete_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(DeleteClassesRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(DiagnosisClassesServiceServer).Delete(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.diagnosis_classes.DiagnosisClassesService/Delete",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(DiagnosisClassesServiceServer).Delete(ctx, req.(*DeleteClassesRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // DiagnosisClassesService_ServiceDesc is the grpc.ServiceDesc for DiagnosisClassesService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -254,6 +288,10 @@ var DiagnosisClassesService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Update",
 			Handler:    _DiagnosisClassesService_Update_Handler,
+		},
+		{
+			MethodName: "Delete",
+			Handler:    _DiagnosisClassesService_Delete_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

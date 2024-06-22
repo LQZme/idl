@@ -17,6 +17,37 @@
   ],
   "paths": {
     "/v1/diagnosis_classes": {
+      "delete": {
+        "summary": "删除诊室",
+        "operationId": "DiagnosisClassesService_Delete",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "DiagnosisClassesService"
+        ]
+      },
       "post": {
         "summary": "创建 班次",
         "operationId": "DiagnosisClassesService_Create",
@@ -335,6 +366,10 @@
         "mechanism_code": {
           "type": "string",
           "title": "机构code"
+        },
+        "classes_plan": {
+          "type": "string",
+          "title": "班次计划"
         },
         "creator": {
           "type": "string",

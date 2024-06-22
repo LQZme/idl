@@ -6501,6 +6501,37 @@
 			}
 		},
 		"/v1/diagnosis_classes": {
+			"delete": {
+				"operationId": "DiagnosisClassesService_Delete",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除诊室",
+				"tags": [
+					"DiagnosisClassesService"
+				]
+			},
 			"post": {
 				"operationId": "DiagnosisClassesService_Create",
 				"parameters": [
@@ -24798,6 +24829,10 @@
 				},
 				"classes_name": {
 					"title": "班次名称",
+					"type": "string"
+				},
+				"classes_plan": {
+					"title": "班次计划",
 					"type": "string"
 				},
 				"classes_status": {

@@ -81,6 +81,8 @@ func (m *DiagnosisClasses) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
+	// no validation rules for ClassesPlan
+
 	// no validation rules for Creator
 
 	// no validation rules for CreateTime
@@ -408,6 +410,110 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = UpdateClassesRequestValidationError{}
+
+// Validate checks the field values on DeleteClassesRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *DeleteClassesRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on DeleteClassesRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// DeleteClassesRequestMultiError, or nil if none found.
+func (m *DeleteClassesRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *DeleteClassesRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	if len(errors) > 0 {
+		return DeleteClassesRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// DeleteClassesRequestMultiError is an error wrapping multiple validation
+// errors returned by DeleteClassesRequest.ValidateAll() if the designated
+// constraints aren't met.
+type DeleteClassesRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m DeleteClassesRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m DeleteClassesRequestMultiError) AllErrors() []error { return m }
+
+// DeleteClassesRequestValidationError is the validation error returned by
+// DeleteClassesRequest.Validate if the designated constraints aren't met.
+type DeleteClassesRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e DeleteClassesRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e DeleteClassesRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e DeleteClassesRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e DeleteClassesRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e DeleteClassesRequestValidationError) ErrorName() string {
+	return "DeleteClassesRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e DeleteClassesRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sDeleteClassesRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = DeleteClassesRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = DeleteClassesRequestValidationError{}
 
 // Validate checks the field values on ListClassesRequest with the rules
 // defined in the proto definition for this message. If any rules are
