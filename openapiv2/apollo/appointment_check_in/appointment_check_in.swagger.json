@@ -598,30 +598,7 @@
       },
       "title": "预约签到表"
     },
-    "appointment_check_inPlanList": {
-      "type": "object",
-      "properties": {
-        "time_period": {
-          "type": "string",
-          "title": "时间段"
-        },
-        "total": {
-          "type": "string",
-          "format": "int64",
-          "title": "可就诊总人数"
-        },
-        "usable": {
-          "type": "string",
-          "format": "int64",
-          "title": "可就诊人数"
-        },
-        "stop_diagnosis_status": {
-          "type": "boolean",
-          "title": "停诊状态"
-        }
-      }
-    },
-    "appointment_check_inRemainingTicketsResponse": {
+    "appointment_check_inAppointmentList": {
       "type": "object",
       "properties": {
         "doctor_id": {
@@ -663,6 +640,42 @@
         "dept_name": {
           "type": "string",
           "title": "科室名称"
+        }
+      }
+    },
+    "appointment_check_inPlanList": {
+      "type": "object",
+      "properties": {
+        "time_period": {
+          "type": "string",
+          "title": "时间段"
+        },
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "可就诊总人数"
+        },
+        "usable": {
+          "type": "string",
+          "format": "int64",
+          "title": "可就诊人数"
+        },
+        "stop_diagnosis_status": {
+          "type": "boolean",
+          "title": "停诊状态"
+        }
+      }
+    },
+    "appointment_check_inRemainingTicketsResponse": {
+      "type": "object",
+      "properties": {
+        "appointment_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/appointment_check_inAppointmentList"
+          },
+          "title": "排班信息"
         }
       }
     },

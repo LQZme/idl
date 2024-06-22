@@ -113,7 +113,7 @@
           "type": "integer",
           "format": "int32"
         },
-        "storeBatchNo": {
+        "saleBatchNo": {
           "type": "string",
           "title": "出库单号"
         },

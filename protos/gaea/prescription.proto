@@ -24,15 +24,15 @@ service PrescriptionService {
     };
   };
 
-  // 获取处方明列表
-  rpc DetailList(PrescriptionDetailListRequest) returns(PrescriptionDetailListResponse) {
+  // 获取处方列表
+  rpc GetPrescriptionList(PrescriptionDetailListRequest) returns(PrescriptionDetailListResponse) {
     option (google.api.http) = {
       get: "/v1/prescription"
     };
   };
 
-  // 根据id获取药材列表
-  rpc DrugList(PrescriptionDrugListRequest) returns(PrescriptionDrugListResponse) {
+  // 根据处方id获取药材列表
+  rpc GetDrugList(PrescriptionDrugListRequest) returns(PrescriptionDrugListResponse) {
     option (google.api.http) = {
       get: "/v1/prescription/drug/{id}"
     };
@@ -153,19 +153,19 @@ message DrugInfo {
 
 message PrescriptionDetailListRequest {
   // 处方编号
-  string prescription_no = 1;
+  optional string prescription_no = 1;
   // 患者姓名
-  string patient_name = 2;
+  optional string patient_name = 2;
   // 患者手机号
-  string patient_phone = 3;
+  optional string patient_phone = 3;
   // 处方类型
-  int32 prescription_type = 4;
+  optional int32 prescription_type = 4;
   // 机构code
-  string mechanism_code = 5;
+  optional string mechanism_code = 5;
   // 科室科室编码
-  string department_code = 6;
+  optional string department_code = 6;
   // 缴费状态
-  int32 payment_state = 7;
+  optional int32 payment_state = 7;
 
   int32 page = 8;
   int32 page_size = 9;
@@ -287,6 +287,28 @@ message PrescriptionGetPrintDataRequest {
   int32 id = 1;
 }
 
+message PrescriptionPrintDrug {
+  string drug_name = 1;
+  int32 quantity = 2;
+  string unit = 3;
+}
+
 message PrescriptionGetPrintDataResponse {
   string prescription_no = 1;
+  string prescription_time = 2;
+  string outpatient_id = 3;
+  string inpatient_id = 4;
+  int32 cost_type = 5;
+  string department_name = 6;
+  string patient_name = 7;
+  int32 patient_gender = 8;
+  int32 patient_age = 9;
+  string patient_address = 10;
+  string chinese_diagnosis = 11;
+  string prescription_desc = 12;
+  int32 total_dosage = 13;
+  string audit_user = 14;
+  string dispense_user = 15;
+
+  repeated PrescriptionPrintDrug drugs = 16;
 }

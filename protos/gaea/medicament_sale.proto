@@ -85,7 +85,7 @@ message SaleIdRequest{
 message MedicamentSaleAllVOResponse{
   int32 id = 1;
   //出库单号
-  string storeBatchNo = 2;
+  string saleBatchNo = 2;
   //类型
   string type = 3;
   //类型名称

@@ -322,7 +322,7 @@ public final class AppointmentCheckInServiceGrpc {
 
     /**
      * <pre>
-     * 是否被预约（修改班次时停诊）
+     * 根据医生返回医生名下的预约信息
      * </pre>
      */
     public void getByDoctor(zeus.appointment_check_in.AppointmentCheckInOuterClass.GetByDoctorRequest request,
@@ -465,7 +465,7 @@ public final class AppointmentCheckInServiceGrpc {
 
     /**
      * <pre>
-     * 是否被预约（修改班次时停诊）
+     * 根据医生返回医生名下的预约信息
      * </pre>
      */
     public void getByDoctor(zeus.appointment_check_in.AppointmentCheckInOuterClass.GetByDoctorRequest request,
@@ -553,7 +553,7 @@ public final class AppointmentCheckInServiceGrpc {
 
     /**
      * <pre>
-     * 是否被预约（修改班次时停诊）
+     * 根据医生返回医生名下的预约信息
      * </pre>
      */
     public zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse getByDoctor(zeus.appointment_check_in.AppointmentCheckInOuterClass.GetByDoctorRequest request) {
@@ -642,7 +642,7 @@ public final class AppointmentCheckInServiceGrpc {
 
     /**
      * <pre>
-     * 是否被预约（修改班次时停诊）
+     * 根据医生返回医生名下的预约信息
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse> getByDoctor(

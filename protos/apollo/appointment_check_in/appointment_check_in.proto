@@ -40,7 +40,7 @@ service AppointmentCheckInService {
     };
   };
 
-  // 是否被预约（修改班次时停诊）
+  // 根据医生返回医生名下的预约信息
   rpc GetByDoctor(GetByDoctorRequest) returns(ListResponse) {};
 
   // 预约登记
@@ -152,6 +152,10 @@ message RemainingTicketsRequest {
 }
 
 message RemainingTicketsResponse {
+  repeated AppointmentList appointment_list = 1; // 排班信息
+}
+
+message AppointmentList {
   string doctor_id = 1; // 医生id
   string doctor_name = 2; // 医生姓名
   string postion = 3; // 职务

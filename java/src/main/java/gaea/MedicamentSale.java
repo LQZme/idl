@@ -5380,20 +5380,20 @@ public final class MedicamentSale {
      *出库单号
      * </pre>
      *
-     * <code>string storeBatchNo = 2;</code>
-     * @return The storeBatchNo.
+     * <code>string saleBatchNo = 2;</code>
+     * @return The saleBatchNo.
      */
-    java.lang.String getStoreBatchNo();
+    java.lang.String getSaleBatchNo();
     /**
      * <pre>
      *出库单号
      * </pre>
      *
-     * <code>string storeBatchNo = 2;</code>
-     * @return The bytes for storeBatchNo.
+     * <code>string saleBatchNo = 2;</code>
+     * @return The bytes for saleBatchNo.
      */
     com.google.protobuf.ByteString
-        getStoreBatchNoBytes();
+        getSaleBatchNoBytes();
 
     /**
      * <pre>
@@ -5572,7 +5572,7 @@ public final class MedicamentSale {
       super(builder);
     }
     private MedicamentSaleAllVOResponse() {
-      storeBatchNo_ = "";
+      saleBatchNo_ = "";
       type_ = "";
       typeName_ = "";
       departmentCode_ = "";
@@ -5613,27 +5613,27 @@ public final class MedicamentSale {
       return id_;
     }
 
-    public static final int STOREBATCHNO_FIELD_NUMBER = 2;
+    public static final int SALEBATCHNO_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object storeBatchNo_ = "";
+    private volatile java.lang.Object saleBatchNo_ = "";
     /**
      * <pre>
      *出库单号
      * </pre>
      *
-     * <code>string storeBatchNo = 2;</code>
-     * @return The storeBatchNo.
+     * <code>string saleBatchNo = 2;</code>
+     * @return The saleBatchNo.
      */
     @java.lang.Override
-    public java.lang.String getStoreBatchNo() {
-      java.lang.Object ref = storeBatchNo_;
+    public java.lang.String getSaleBatchNo() {
+      java.lang.Object ref = saleBatchNo_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        storeBatchNo_ = s;
+        saleBatchNo_ = s;
         return s;
       }
     }
@@ -5642,18 +5642,18 @@ public final class MedicamentSale {
      *出库单号
      * </pre>
      *
-     * <code>string storeBatchNo = 2;</code>
-     * @return The bytes for storeBatchNo.
+     * <code>string saleBatchNo = 2;</code>
+     * @return The bytes for saleBatchNo.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getStoreBatchNoBytes() {
-      java.lang.Object ref = storeBatchNo_;
+        getSaleBatchNoBytes() {
+      java.lang.Object ref = saleBatchNo_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        storeBatchNo_ = b;
+        saleBatchNo_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -6020,8 +6020,8 @@ public final class MedicamentSale {
       if (id_ != 0) {
         output.writeInt32(1, id_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(storeBatchNo_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, storeBatchNo_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(saleBatchNo_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, saleBatchNo_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(type_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, type_);
@@ -6057,8 +6057,8 @@ public final class MedicamentSale {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(1, id_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(storeBatchNo_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, storeBatchNo_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(saleBatchNo_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, saleBatchNo_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(type_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, type_);
@@ -6099,8 +6099,8 @@ public final class MedicamentSale {
 
       if (getId()
           != other.getId()) return false;
-      if (!getStoreBatchNo()
-          .equals(other.getStoreBatchNo())) return false;
+      if (!getSaleBatchNo()
+          .equals(other.getSaleBatchNo())) return false;
       if (!getType()
           .equals(other.getType())) return false;
       if (!getTypeName()
@@ -6128,8 +6128,8 @@ public final class MedicamentSale {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + ID_FIELD_NUMBER;
       hash = (53 * hash) + getId();
-      hash = (37 * hash) + STOREBATCHNO_FIELD_NUMBER;
-      hash = (53 * hash) + getStoreBatchNo().hashCode();
+      hash = (37 * hash) + SALEBATCHNO_FIELD_NUMBER;
+      hash = (53 * hash) + getSaleBatchNo().hashCode();
       hash = (37 * hash) + TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getType().hashCode();
       hash = (37 * hash) + TYPENAME_FIELD_NUMBER;
@@ -6278,7 +6278,7 @@ public final class MedicamentSale {
         super.clear();
         bitField0_ = 0;
         id_ = 0;
-        storeBatchNo_ = "";
+        saleBatchNo_ = "";
         type_ = "";
         typeName_ = "";
         departmentCode_ = "";
@@ -6342,7 +6342,7 @@ public final class MedicamentSale {
           result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.storeBatchNo_ = storeBatchNo_;
+          result.saleBatchNo_ = saleBatchNo_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.type_ = type_;
@@ -6411,8 +6411,8 @@ public final class MedicamentSale {
         if (other.getId() != 0) {
           setId(other.getId());
         }
-        if (!other.getStoreBatchNo().isEmpty()) {
-          storeBatchNo_ = other.storeBatchNo_;
+        if (!other.getSaleBatchNo().isEmpty()) {
+          saleBatchNo_ = other.saleBatchNo_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
@@ -6504,7 +6504,7 @@ public final class MedicamentSale {
                 break;
               } // case 8
               case 18: {
-                storeBatchNo_ = input.readStringRequireUtf8();
+                saleBatchNo_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
@@ -6600,22 +6600,22 @@ public final class MedicamentSale {
         return this;
       }
 
-      private java.lang.Object storeBatchNo_ = "";
+      private java.lang.Object saleBatchNo_ = "";
       /**
        * <pre>
        *出库单号
        * </pre>
        *
-       * <code>string storeBatchNo = 2;</code>
-       * @return The storeBatchNo.
+       * <code>string saleBatchNo = 2;</code>
+       * @return The saleBatchNo.
        */
-      public java.lang.String getStoreBatchNo() {
-        java.lang.Object ref = storeBatchNo_;
+      public java.lang.String getSaleBatchNo() {
+        java.lang.Object ref = saleBatchNo_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          storeBatchNo_ = s;
+          saleBatchNo_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -6626,17 +6626,17 @@ public final class MedicamentSale {
        *出库单号
        * </pre>
        *
-       * <code>string storeBatchNo = 2;</code>
-       * @return The bytes for storeBatchNo.
+       * <code>string saleBatchNo = 2;</code>
+       * @return The bytes for saleBatchNo.
        */
       public com.google.protobuf.ByteString
-          getStoreBatchNoBytes() {
-        java.lang.Object ref = storeBatchNo_;
+          getSaleBatchNoBytes() {
+        java.lang.Object ref = saleBatchNo_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          storeBatchNo_ = b;
+          saleBatchNo_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -6647,14 +6647,14 @@ public final class MedicamentSale {
        *出库单号
        * </pre>
        *
-       * <code>string storeBatchNo = 2;</code>
-       * @param value The storeBatchNo to set.
+       * <code>string saleBatchNo = 2;</code>
+       * @param value The saleBatchNo to set.
        * @return This builder for chaining.
        */
-      public Builder setStoreBatchNo(
+      public Builder setSaleBatchNo(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        storeBatchNo_ = value;
+        saleBatchNo_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -6664,11 +6664,11 @@ public final class MedicamentSale {
        *出库单号
        * </pre>
        *
-       * <code>string storeBatchNo = 2;</code>
+       * <code>string saleBatchNo = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearStoreBatchNo() {
-        storeBatchNo_ = getDefaultInstance().getStoreBatchNo();
+      public Builder clearSaleBatchNo() {
+        saleBatchNo_ = getDefaultInstance().getSaleBatchNo();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -6678,15 +6678,15 @@ public final class MedicamentSale {
        *出库单号
        * </pre>
        *
-       * <code>string storeBatchNo = 2;</code>
-       * @param value The bytes for storeBatchNo to set.
+       * <code>string saleBatchNo = 2;</code>
+       * @param value The bytes for saleBatchNo to set.
        * @return This builder for chaining.
        */
-      public Builder setStoreBatchNoBytes(
+      public Builder setSaleBatchNoBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        storeBatchNo_ = value;
+        saleBatchNo_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -11892,34 +11892,34 @@ public final class MedicamentSale {
       "\022\014\n\004type\030\003 \001(\t\022\020\n\010typeName\030\004 \001(\t\022\026\n\016depa" +
       "rtmentCode\030\005 \001(\t\022\026\n\016departmentName\030\006 \001(\t" +
       "\022\017\n\007creator\030\007 \001(\t\022\022\n\ncreateTime\030\010 \001(\t\"\033\n" +
-      "\rSaleIdRequest\022\n\n\002id\030\001 \001(\005\"\356\001\n\033Medicamen" +
-      "tSaleAllVOResponse\022\n\n\002id\030\001 \001(\005\022\024\n\014storeB" +
-      "atchNo\030\002 \001(\t\022\014\n\004type\030\003 \001(\t\022\020\n\010typeName\030\004" +
-      " \001(\t\022\026\n\016departmentCode\030\005 \001(\t\022\026\n\016departme" +
-      "ntName\030\006 \001(\t\022\017\n\007creator\030\007 \001(\t\022\022\n\ncreateT" +
-      "ime\030\t \001(\t\0228\n\ndetailList\030\n \003(\0132$.gaea.Med" +
-      "icamentSaleDetailVOResponse\"\247\002\n\036Medicame" +
-      "ntSaleDetailVOResponse\022\026\n\016medicamentCode" +
-      "\030\001 \001(\t\022\026\n\016medicamentName\030\002 \001(\t\022\017\n\007batchN" +
-      "o\030\003 \001(\t\022\020\n\010producer\030\004 \001(\t\022\014\n\004unit\030\005 \001(\t\022" +
-      "\023\n\013originPlace\030\006 \001(\t\022\025\n\rtotalQuantity\030\007 " +
-      "\001(\t\022\027\n\017unitBuyingPrice\030\010 \001(\t\022\030\n\020totalBuy" +
-      "ingPrice\030\t \001(\t\022\025\n\runitSalePrice\030\n \001(\t\022\026\n" +
-      "\016productionDate\030\013 \001(\t\022\026\n\016expirationDate\030" +
-      "\014 \001(\t\"?\n\024SaleTypeListResponse\022\'\n\005items\030\001" +
-      " \003(\0132\030.gaea.SaleTypeVOResponse\"0\n\022SaleTy" +
-      "peVOResponse\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t" +
-      "2\354\002\n\025MedicamentSaleService\022}\n\tQueryPage\022" +
-      "$.gaea.MedicamentSaleBatchPageRequest\032%." +
-      "gaea.MedicamentSaleBatchPageResponse\"#\202\323" +
-      "\344\223\002\035\"\030/v1/sale_batch/queryPage:\001*\022e\n\tGet" +
-      "Single\022\023.gaea.SaleIdRequest\032!.gaea.Medic" +
-      "amentSaleAllVOResponse\" \202\323\344\223\002\032\022\030/v1/sale" +
-      "_batch/getSingle\022m\n\017GetSaleTypeList\022\026.go" +
-      "ogle.protobuf.Empty\032\032.gaea.SaleTypeListR" +
-      "esponse\"&\202\323\344\223\002 \022\036/v1/sale_batch/getSaleT" +
-      "ypeListB>\n\004gaeaB\016MedicamentSaleZ&gitlab." +
-      "yzygs.com/physician/idl/go/gaeab\006proto3"
+      "\rSaleIdRequest\022\n\n\002id\030\001 \001(\005\"\355\001\n\033Medicamen" +
+      "tSaleAllVOResponse\022\n\n\002id\030\001 \001(\005\022\023\n\013saleBa" +
+      "tchNo\030\002 \001(\t\022\014\n\004type\030\003 \001(\t\022\020\n\010typeName\030\004 " +
+      "\001(\t\022\026\n\016departmentCode\030\005 \001(\t\022\026\n\016departmen" +
+      "tName\030\006 \001(\t\022\017\n\007creator\030\007 \001(\t\022\022\n\ncreateTi" +
+      "me\030\t \001(\t\0228\n\ndetailList\030\n \003(\0132$.gaea.Medi" +
+      "camentSaleDetailVOResponse\"\247\002\n\036Medicamen" +
+      "tSaleDetailVOResponse\022\026\n\016medicamentCode\030" +
+      "\001 \001(\t\022\026\n\016medicamentName\030\002 \001(\t\022\017\n\007batchNo" +
+      "\030\003 \001(\t\022\020\n\010producer\030\004 \001(\t\022\014\n\004unit\030\005 \001(\t\022\023" +
+      "\n\013originPlace\030\006 \001(\t\022\025\n\rtotalQuantity\030\007 \001" +
+      "(\t\022\027\n\017unitBuyingPrice\030\010 \001(\t\022\030\n\020totalBuyi" +
+      "ngPrice\030\t \001(\t\022\025\n\runitSalePrice\030\n \001(\t\022\026\n\016" +
+      "productionDate\030\013 \001(\t\022\026\n\016expirationDate\030\014" +
+      " \001(\t\"?\n\024SaleTypeListResponse\022\'\n\005items\030\001 " +
+      "\003(\0132\030.gaea.SaleTypeVOResponse\"0\n\022SaleTyp" +
+      "eVOResponse\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t2" +
+      "\354\002\n\025MedicamentSaleService\022}\n\tQueryPage\022$" +
+      ".gaea.MedicamentSaleBatchPageRequest\032%.g" +
+      "aea.MedicamentSaleBatchPageResponse\"#\202\323\344" +
+      "\223\002\035\"\030/v1/sale_batch/queryPage:\001*\022e\n\tGetS" +
+      "ingle\022\023.gaea.SaleIdRequest\032!.gaea.Medica" +
+      "mentSaleAllVOResponse\" \202\323\344\223\002\032\022\030/v1/sale_" +
+      "batch/getSingle\022m\n\017GetSaleTypeList\022\026.goo" +
+      "gle.protobuf.Empty\032\032.gaea.SaleTypeListRe" +
+      "sponse\"&\202\323\344\223\002 \022\036/v1/sale_batch/getSaleTy" +
+      "peListB>\n\004gaeaB\016MedicamentSaleZ&gitlab.y" +
+      "zygs.com/physician/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11956,7 +11956,7 @@ public final class MedicamentSale {
     internal_static_gaea_MedicamentSaleAllVOResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_MedicamentSaleAllVOResponse_descriptor,
-        new java.lang.String[] { "Id", "StoreBatchNo", "Type", "TypeName", "DepartmentCode", "DepartmentName", "Creator", "CreateTime", "DetailList", });
+        new java.lang.String[] { "Id", "SaleBatchNo", "Type", "TypeName", "DepartmentCode", "DepartmentName", "Creator", "CreateTime", "DetailList", });
     internal_static_gaea_MedicamentSaleDetailVOResponse_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_gaea_MedicamentSaleDetailVOResponse_fieldAccessorTable = new

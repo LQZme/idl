@@ -962,6 +962,12 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "searchBody",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
