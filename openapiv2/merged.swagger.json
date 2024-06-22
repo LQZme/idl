@@ -17310,6 +17310,9 @@
 								"creator": {
 									"type": "string"
 								},
+								"reject_reason": {
+									"type": "string"
+								},
 								"state": {
 									"format": "int32",
 									"type": "integer"
