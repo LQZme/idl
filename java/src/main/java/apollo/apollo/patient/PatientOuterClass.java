@@ -19944,22 +19944,23 @@ public final class PatientOuterClass {
       ".Patient\"\000\022\200\001\n\025CreatePatientArchives\0221.d" +
       "ata.medical.CreateTMedicalRecordUserInfo" +
       "Request\0322.data.medical.CreateTMedicalRec" +
-      "ordUserInfoResponse\"\0002\204\004\n\032PatientRelatio" +
-      "nshipService\022;\n\006Create\022\027.apollo.patient." +
-      "Patient\032\026.google.protobuf.Empty\"\000\022\203\001\n\031Cr" +
-      "eatePatientRelationship\022).apollo.patient" +
-      ".CreateRelationshipRequest\032\026.google.prot" +
-      "obuf.Empty\"#\202\323\344\223\002\035\"\030/v1/patient/relation" +
-      "ship:\001*\022\203\001\n\031UpdatePatientRelationship\022)." +
-      "apollo.patient.UpdateRelationshipRequest" +
-      "\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035\032\030/v1/pa" +
-      "tient/relationship:\001*\022\234\001\n\027ListPatientRel" +
-      "ationship\022..apollo.patient.ListPatientRe" +
-      "lationshipRequest\032/.apollo.patient.ListP" +
-      "atientRelationshipResponse\" \202\323\344\223\002\032\022\030/v1/" +
-      "patient/relationshipBU\n\016apollo.patientB\021" +
-      "PatientOuterClassZ0gitlab.yzygs.com/phys" +
-      "ician/idl/go/apollo/patientb\006proto3"
+      "ordUserInfoResponse\"\0002\220\004\n\032PatientRelatio" +
+      "nshipService\022G\n\006Create\022#.apollo.patient." +
+      "PatientRelationship\032\026.google.protobuf.Em" +
+      "pty\"\000\022\203\001\n\031CreatePatientRelationship\022).ap" +
+      "ollo.patient.CreateRelationshipRequest\032\026" +
+      ".google.protobuf.Empty\"#\202\323\344\223\002\035\"\030/v1/pati" +
+      "ent/relationship:\001*\022\203\001\n\031UpdatePatientRel" +
+      "ationship\022).apollo.patient.UpdateRelatio" +
+      "nshipRequest\032\026.google.protobuf.Empty\"#\202\323" +
+      "\344\223\002\035\032\030/v1/patient/relationship:\001*\022\234\001\n\027Li" +
+      "stPatientRelationship\022..apollo.patient.L" +
+      "istPatientRelationshipRequest\032/.apollo.p" +
+      "atient.ListPatientRelationshipResponse\" " +
+      "\202\323\344\223\002\032\022\030/v1/patient/relationshipBU\n\016apol" +
+      "lo.patientB\021PatientOuterClassZ0gitlab.yz" +
+      "ygs.com/physician/idl/go/apollo/patientb" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

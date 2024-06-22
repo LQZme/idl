@@ -15,27 +15,27 @@ public final class PatientRelationshipServiceGrpc {
   public static final String SERVICE_NAME = "apollo.patient.PatientRelationshipService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.Patient,
+  private static volatile io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.PatientRelationship,
       com.google.protobuf.Empty> getCreateMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "Create",
-      requestType = apollo.patient.PatientOuterClass.Patient.class,
+      requestType = apollo.patient.PatientOuterClass.PatientRelationship.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.Patient,
+  public static io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.PatientRelationship,
       com.google.protobuf.Empty> getCreateMethod() {
-    io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.Patient, com.google.protobuf.Empty> getCreateMethod;
+    io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.PatientRelationship, com.google.protobuf.Empty> getCreateMethod;
     if ((getCreateMethod = PatientRelationshipServiceGrpc.getCreateMethod) == null) {
       synchronized (PatientRelationshipServiceGrpc.class) {
         if ((getCreateMethod = PatientRelationshipServiceGrpc.getCreateMethod) == null) {
           PatientRelationshipServiceGrpc.getCreateMethod = getCreateMethod =
-              io.grpc.MethodDescriptor.<apollo.patient.PatientOuterClass.Patient, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.patient.PatientOuterClass.PatientRelationship, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Create"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.patient.PatientOuterClass.Patient.getDefaultInstance()))
+                  apollo.patient.PatientOuterClass.PatientRelationship.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new PatientRelationshipServiceMethodDescriptorSupplier("Create"))
@@ -189,7 +189,7 @@ public final class PatientRelationshipServiceGrpc {
 
     /**
      */
-    public void create(apollo.patient.PatientOuterClass.Patient request,
+    public void create(apollo.patient.PatientOuterClass.PatientRelationship request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateMethod(), responseObserver);
     }
@@ -230,7 +230,7 @@ public final class PatientRelationshipServiceGrpc {
             getCreateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.patient.PatientOuterClass.Patient,
+                apollo.patient.PatientOuterClass.PatientRelationship,
                 com.google.protobuf.Empty>(
                   this, METHODID_CREATE)))
           .addMethod(
@@ -274,7 +274,7 @@ public final class PatientRelationshipServiceGrpc {
 
     /**
      */
-    public void create(apollo.patient.PatientOuterClass.Patient request,
+    public void create(apollo.patient.PatientOuterClass.PatientRelationship request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateMethod(), getCallOptions()), request, responseObserver);
@@ -330,7 +330,7 @@ public final class PatientRelationshipServiceGrpc {
 
     /**
      */
-    public com.google.protobuf.Empty create(apollo.patient.PatientOuterClass.Patient request) {
+    public com.google.protobuf.Empty create(apollo.patient.PatientOuterClass.PatientRelationship request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateMethod(), getCallOptions(), request);
     }
@@ -383,7 +383,7 @@ public final class PatientRelationshipServiceGrpc {
     /**
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> create(
-        apollo.patient.PatientOuterClass.Patient request) {
+        apollo.patient.PatientOuterClass.PatientRelationship request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateMethod(), getCallOptions()), request);
     }
@@ -445,7 +445,7 @@ public final class PatientRelationshipServiceGrpc {
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
         case METHODID_CREATE:
-          serviceImpl.create((apollo.patient.PatientOuterClass.Patient) request,
+          serviceImpl.create((apollo.patient.PatientOuterClass.PatientRelationship) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_CREATE_PATIENT_RELATIONSHIP:
