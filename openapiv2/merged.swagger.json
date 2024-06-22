@@ -19161,7 +19161,60 @@
 				]
 			}
 		},
-		"/v1/system_rbac/users/{user_id}/organizations/{org_code}": {
+		"/v1/system_rbac/users": {
+			"get": {
+				"operationId": "SystemRBACService_ListUsers",
+				"parameters": [
+					{
+						"description": "架构code。默认为全局",
+						"in": "query",
+						"name": "org_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "查询查询（用户名、昵称和手机号）",
+						"in": "query",
+						"name": "query",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/system_rbacListUserResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "ListUsers 用户列表",
+				"tags": [
+					"SystemRBACService"
+				]
+			}
+		},
+		"/v1/system_rbac/users/{user_id}/organizations/{org_code}/permissions": {
 			"get": {
 				"operationId": "SystemRBACService_GetPermissions",
 				"parameters": [
@@ -20112,6 +20165,40 @@
 				},
 				"name": {
 					"title": "名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"ListUserResponseUser": {
+			"properties": {
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"name": {
+					"title": "用户昵称",
+					"type": "string"
+				},
+				"roles": {
+					"items": {
+						"$ref": "#/definitions/system_rbacListUserResponseRole",
+						"type": "object"
+					},
+					"title": "用户关联的角色",
+					"type": "array"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"user_id": {
+					"format": "int64",
+					"title": "用户id",
+					"type": "string"
+				},
+				"username": {
+					"title": "用户名",
 					"type": "string"
 				}
 			},
@@ -44624,6 +44711,39 @@
 				},
 				"total": {
 					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacListUserResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/ListUserResponseUser",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacListUserResponseRole": {
+			"properties": {
+				"code": {
+					"title": "角色code",
+					"type": "string"
+				},
+				"name": {
+					"title": "角色名称",
+					"type": "string"
+				},
+				"org_code": {
+					"title": "角色所属机构",
 					"type": "string"
 				}
 			},
