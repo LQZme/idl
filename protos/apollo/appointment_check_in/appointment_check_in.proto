@@ -18,6 +18,20 @@ service AppointmentCheckInService {
     };
   };
 
+  // 是否被预约（直接停诊）
+  rpc IsAppointmentDirect(IsAppointmentDirectRequest) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/appointment_check_in/is_appointment_direct"
+    };
+  };
+
+  // 是否被预约（修改班次时停诊）
+  rpc IsAppointmentScheduling(IsAppointmentSchedulingRequest) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/appointment_check_in/is_appointment_scheduling"
+    };
+  };
+
   // 获取余票
   rpc RemainingTickets(RemainingTicketsRequest) returns(RemainingTicketsResponse) {
     option (google.api.http) = {
@@ -133,4 +147,21 @@ message RemainingTicketsRequest {
 
 message RemainingTicketsResponse {
   // todo:等逯秋志定义好排班信息直接用 排班信息
+}
+
+message IsAppointmentDirectRequest {
+  string mechanism_code = 1; // 机构code
+  string dept_id = 2; // 科室id
+  string doctor_code = 3; // 医生code
+  string effective_start_time = 4; // 生效开始时间
+  string effective_end_time = 5; // 生效结束时间
+}
+
+message IsAppointmentSchedulingRequest {
+  string mechanism_code = 1; // 机构code
+  string dept_id = 2; // 科室id
+  string doctor_code = 3; // 医生code
+  string effective_date = 4; // 生效日期
+  repeated string effective_time_period = 5; // 生效时间段
+  repeated string weekday = 6; // 周几
 }
