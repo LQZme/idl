@@ -26435,14 +26435,6 @@
 					"title": "药材名称(算法中台)",
 					"type": "string"
 				},
-				"his_drug_id": {
-					"title": "药材id(his)",
-					"type": "string"
-				},
-				"his_drug_name": {
-					"title": "药材名称(his)",
-					"type": "string"
-				},
 				"id": {
 					"format": "int64",
 					"type": "string"
@@ -27324,10 +27316,6 @@
 		},
 		"gaeaPrescriptionCreateUpdateRequest": {
 			"properties": {
-				"chinese_diagnosis": {
-					"title": "中医诊断",
-					"type": "string"
-				},
 				"cost_type": {
 					"format": "int32",
 					"title": "费用类型",
@@ -27348,7 +27336,7 @@
 					"type": "string"
 				},
 				"department_code": {
-					"title": "科室科室编码",
+					"title": "科室编码",
 					"type": "string"
 				},
 				"department_name": {
@@ -27399,34 +27387,8 @@
 					"title": "处方名称",
 					"type": "string"
 				},
-				"patient_address": {
-					"title": "患者地址",
-					"type": "string"
-				},
-				"patient_age": {
-					"format": "int32",
-					"title": "患者年龄",
-					"type": "integer"
-				},
-				"patient_gender": {
-					"format": "int32",
-					"title": "患者性别",
-					"type": "integer"
-				},
-				"patient_name": {
-					"title": "患者姓名",
-					"type": "string"
-				},
-				"patient_phone": {
-					"title": "患者手机号",
-					"type": "string"
-				},
 				"prescription_doctor": {
 					"title": "处方医生",
-					"type": "string"
-				},
-				"prescription_no": {
-					"title": "处方编号",
 					"type": "string"
 				},
 				"prescription_state": {
@@ -27567,10 +27529,6 @@
 					"title": "审核人",
 					"type": "string"
 				},
-				"chinese_diagnosis": {
-					"title": "中医诊断",
-					"type": "string"
-				},
 				"cost_type": {
 					"format": "int32",
 					"title": "费用类型",
@@ -27578,10 +27536,6 @@
 				},
 				"create_time": {
 					"title": "创建时间",
-					"type": "string"
-				},
-				"creator": {
-					"title": "创建人",
 					"type": "string"
 				},
 				"daily_dosage": {
@@ -27661,26 +27615,12 @@
 					"title": "处方名称",
 					"type": "string"
 				},
-				"patient_address": {
-					"title": "患者住址",
+				"payment_msg": {
+					"title": "缴费信息",
 					"type": "string"
 				},
-				"patient_age": {
-					"format": "int32",
-					"title": "患者年龄",
-					"type": "integer"
-				},
-				"patient_gender": {
-					"format": "int32",
-					"title": "患者性别",
-					"type": "integer"
-				},
-				"patient_name": {
-					"title": "患者姓名",
-					"type": "string"
-				},
-				"patient_phone": {
-					"title": "患者手机号",
+				"payment_order_no": {
+					"title": "缴费单号",
 					"type": "string"
 				},
 				"payment_state": {
@@ -27724,10 +27664,6 @@
 				},
 				"update_time": {
 					"title": "更新时间",
-					"type": "string"
-				},
-				"updater": {
-					"title": "更新人",
 					"type": "string"
 				}
 			},
