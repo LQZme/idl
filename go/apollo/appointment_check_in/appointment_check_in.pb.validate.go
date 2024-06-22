@@ -1199,6 +1199,8 @@ func (m *IsAppointmentSchedulingRequest) validate(all bool) error {
 
 	// no validation rules for EffectiveDate
 
+	// no validation rules for Weekday
+
 	if len(errors) > 0 {
 		return IsAppointmentSchedulingRequestMultiError(errors)
 	}

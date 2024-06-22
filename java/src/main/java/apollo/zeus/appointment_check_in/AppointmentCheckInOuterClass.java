@@ -15983,6 +15983,26 @@ public final class AppointmentCheckInOuterClass {
      */
     com.google.protobuf.ByteString
         getEffectiveTimePeriodBytes(int index);
+
+    /**
+     * <pre>
+     * 周几
+     * </pre>
+     *
+     * <code>string weekday = 6;</code>
+     * @return The weekday.
+     */
+    java.lang.String getWeekday();
+    /**
+     * <pre>
+     * 周几
+     * </pre>
+     *
+     * <code>string weekday = 6;</code>
+     * @return The bytes for weekday.
+     */
+    com.google.protobuf.ByteString
+        getWeekdayBytes();
   }
   /**
    * Protobuf type {@code apollo.appointment_check_in.IsAppointmentSchedulingRequest}
@@ -16003,6 +16023,7 @@ public final class AppointmentCheckInOuterClass {
       effectiveDate_ = "";
       effectiveTimePeriod_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
+      weekday_ = "";
     }
 
     @java.lang.Override
@@ -16266,6 +16287,53 @@ public final class AppointmentCheckInOuterClass {
       return effectiveTimePeriod_.getByteString(index);
     }
 
+    public static final int WEEKDAY_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object weekday_ = "";
+    /**
+     * <pre>
+     * 周几
+     * </pre>
+     *
+     * <code>string weekday = 6;</code>
+     * @return The weekday.
+     */
+    @java.lang.Override
+    public java.lang.String getWeekday() {
+      java.lang.Object ref = weekday_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        weekday_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 周几
+     * </pre>
+     *
+     * <code>string weekday = 6;</code>
+     * @return The bytes for weekday.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getWeekdayBytes() {
+      java.lang.Object ref = weekday_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        weekday_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -16294,6 +16362,9 @@ public final class AppointmentCheckInOuterClass {
       }
       for (int i = 0; i < effectiveTimePeriod_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, effectiveTimePeriod_.getRaw(i));
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(weekday_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, weekday_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -16324,6 +16395,9 @@ public final class AppointmentCheckInOuterClass {
         size += dataSize;
         size += 1 * getEffectiveTimePeriodList().size();
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(weekday_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, weekday_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -16349,6 +16423,8 @@ public final class AppointmentCheckInOuterClass {
           .equals(other.getEffectiveDate())) return false;
       if (!getEffectiveTimePeriodList()
           .equals(other.getEffectiveTimePeriodList())) return false;
+      if (!getWeekday()
+          .equals(other.getWeekday())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -16372,6 +16448,8 @@ public final class AppointmentCheckInOuterClass {
         hash = (37 * hash) + EFFECTIVE_TIME_PERIOD_FIELD_NUMBER;
         hash = (53 * hash) + getEffectiveTimePeriodList().hashCode();
       }
+      hash = (37 * hash) + WEEKDAY_FIELD_NUMBER;
+      hash = (53 * hash) + getWeekday().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -16509,6 +16587,7 @@ public final class AppointmentCheckInOuterClass {
         effectiveDate_ = "";
         effectiveTimePeriod_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
+        weekday_ = "";
         return this;
       }
 
@@ -16557,6 +16636,9 @@ public final class AppointmentCheckInOuterClass {
         if (((from_bitField0_ & 0x00000010) != 0)) {
           effectiveTimePeriod_.makeImmutable();
           result.effectiveTimePeriod_ = effectiveTimePeriod_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.weekday_ = weekday_;
         }
       }
 
@@ -16634,6 +16716,11 @@ public final class AppointmentCheckInOuterClass {
           }
           onChanged();
         }
+        if (!other.getWeekday().isEmpty()) {
+          weekday_ = other.weekday_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -16686,6 +16773,11 @@ public final class AppointmentCheckInOuterClass {
                 effectiveTimePeriod_.add(s);
                 break;
               } // case 42
+              case 50: {
+                weekday_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -17217,6 +17309,98 @@ public final class AppointmentCheckInOuterClass {
         onChanged();
         return this;
       }
+
+      private java.lang.Object weekday_ = "";
+      /**
+       * <pre>
+       * 周几
+       * </pre>
+       *
+       * <code>string weekday = 6;</code>
+       * @return The weekday.
+       */
+      public java.lang.String getWeekday() {
+        java.lang.Object ref = weekday_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          weekday_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 周几
+       * </pre>
+       *
+       * <code>string weekday = 6;</code>
+       * @return The bytes for weekday.
+       */
+      public com.google.protobuf.ByteString
+          getWeekdayBytes() {
+        java.lang.Object ref = weekday_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          weekday_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 周几
+       * </pre>
+       *
+       * <code>string weekday = 6;</code>
+       * @param value The weekday to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWeekday(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        weekday_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 周几
+       * </pre>
+       *
+       * <code>string weekday = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearWeekday() {
+        weekday_ = getDefaultInstance().getWeekday();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 周几
+       * </pre>
+       *
+       * <code>string weekday = 6;</code>
+       * @param value The bytes for weekday to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWeekdayBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        weekday_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -17391,39 +17575,39 @@ public final class AppointmentCheckInOuterClass {
       "se\"\224\001\n\032IsAppointmentDirectRequest\022\026\n\016mec" +
       "hanism_code\030\001 \001(\t\022\017\n\007dept_id\030\002 \001(\t\022\023\n\013do" +
       "ctor_code\030\003 \001(\t\022\034\n\024effective_start_time\030" +
-      "\004 \001(\t\022\032\n\022effective_end_time\030\005 \001(\t\"\225\001\n\036Is" +
+      "\004 \001(\t\022\032\n\022effective_end_time\030\005 \001(\t\"\246\001\n\036Is" +
       "AppointmentSchedulingRequest\022\026\n\016mechanis" +
       "m_code\030\001 \001(\t\022\017\n\007dept_id\030\002 \001(\t\022\023\n\013doctor_" +
       "code\030\003 \001(\t\022\026\n\016effective_date\030\004 \001(\t\022\035\n\025ef" +
-      "fective_time_period\030\005 \003(\t2\326\007\n\031Appointmen" +
-      "tCheckInService\022\202\001\n\004List\022(.apollo.appoin" +
-      "tment_check_in.ListRequest\032).apollo.appo" +
-      "intment_check_in.ListResponse\"%\202\323\344\223\002\037\022\035/" +
-      "v1/appointment_check_in/list\022\261\001\n\023IsAppoi" +
-      "ntmentDirect\0227.apollo.appointment_check_" +
-      "in.IsAppointmentDirectRequest\032).apollo.a" +
-      "ppointment_check_in.ListResponse\"6\202\323\344\223\0020" +
-      "\022./v1/appointment_check_in/is_appointmen" +
-      "t_direct\022\275\001\n\027IsAppointmentScheduling\022;.a" +
-      "pollo.appointment_check_in.IsAppointment" +
-      "SchedulingRequest\032).apollo.appointment_c" +
-      "heck_in.ListResponse\":\202\323\344\223\0024\0222/v1/appoin" +
-      "tment_check_in/is_appointment_scheduling" +
-      "\022\263\001\n\020RemainingTickets\0224.apollo.appointme" +
-      "nt_check_in.RemainingTicketsRequest\0325.ap" +
-      "ollo.appointment_check_in.RemainingTicke" +
-      "tsResponse\"2\202\323\344\223\002,\022*/v1/appointment_chec" +
-      "k_in/remaining_tickets\022q\n\006Create\022*.apoll" +
-      "o.appointment_check_in.CreateRequest\032\026.g" +
-      "oogle.protobuf.Empty\"#\202\323\344\223\002\035\"\030/v1/appoin" +
-      "tment_check_in:\001*\022\226\001\n\014UpdateStatus\0220.apo" +
-      "llo.appointment_check_in.UpdateStatusReq" +
-      "uest\032/.apollo.appointment_check_in.Appoi" +
-      "ntmentCheckIn\"#\202\323\344\223\002\035\032\030/v1/appointment_c" +
-      "heck_in:\001*Bx\n\031zeus.appointment_check_inB" +
-      "\034AppointmentCheckInOuterClassZ=gitlab.yz" +
-      "ygs.com/physician/idl/go/apollo/appointm" +
-      "ent_check_inb\006proto3"
+      "fective_time_period\030\005 \003(\t\022\017\n\007weekday\030\006 \001" +
+      "(\t2\326\007\n\031AppointmentCheckInService\022\202\001\n\004Lis" +
+      "t\022(.apollo.appointment_check_in.ListRequ" +
+      "est\032).apollo.appointment_check_in.ListRe" +
+      "sponse\"%\202\323\344\223\002\037\022\035/v1/appointment_check_in" +
+      "/list\022\261\001\n\023IsAppointmentDirect\0227.apollo.a" +
+      "ppointment_check_in.IsAppointmentDirectR" +
+      "equest\032).apollo.appointment_check_in.Lis" +
+      "tResponse\"6\202\323\344\223\0020\022./v1/appointment_check" +
+      "_in/is_appointment_direct\022\275\001\n\027IsAppointm" +
+      "entScheduling\022;.apollo.appointment_check" +
+      "_in.IsAppointmentSchedulingRequest\032).apo" +
+      "llo.appointment_check_in.ListResponse\":\202" +
+      "\323\344\223\0024\0222/v1/appointment_check_in/is_appoi" +
+      "ntment_scheduling\022\263\001\n\020RemainingTickets\0224" +
+      ".apollo.appointment_check_in.RemainingTi" +
+      "cketsRequest\0325.apollo.appointment_check_" +
+      "in.RemainingTicketsResponse\"2\202\323\344\223\002,\022*/v1" +
+      "/appointment_check_in/remaining_tickets\022" +
+      "q\n\006Create\022*.apollo.appointment_check_in." +
+      "CreateRequest\032\026.google.protobuf.Empty\"#\202" +
+      "\323\344\223\002\035\"\030/v1/appointment_check_in:\001*\022\226\001\n\014U" +
+      "pdateStatus\0220.apollo.appointment_check_i" +
+      "n.UpdateStatusRequest\032/.apollo.appointme" +
+      "nt_check_in.AppointmentCheckIn\"#\202\323\344\223\002\035\032\030" +
+      "/v1/appointment_check_in:\001*Bx\n\031zeus.appo" +
+      "intment_check_inB\034AppointmentCheckInOute" +
+      "rClassZ=gitlab.yzygs.com/physician/idl/g" +
+      "o/apollo/appointment_check_inb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -17492,7 +17676,7 @@ public final class AppointmentCheckInOuterClass {
     internal_static_apollo_appointment_check_in_IsAppointmentSchedulingRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_appointment_check_in_IsAppointmentSchedulingRequest_descriptor,
-        new java.lang.String[] { "MechanismCode", "DeptId", "DoctorCode", "EffectiveDate", "EffectiveTimePeriod", });
+        new java.lang.String[] { "MechanismCode", "DeptId", "DoctorCode", "EffectiveDate", "EffectiveTimePeriod", "Weekday", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

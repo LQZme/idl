@@ -4544,6 +4544,13 @@
 						"name": "effective_time_period",
 						"required": false,
 						"type": "array"
+					},
+					{
+						"description": "周几",
+						"in": "query",
+						"name": "weekday",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {

@@ -198,6 +198,13 @@
               "type": "string"
             },
             "collectionFormat": "multi"
+          },
+          {
+            "name": "weekday",
+            "description": "周几",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
