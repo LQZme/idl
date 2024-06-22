@@ -27447,7 +27447,7 @@
 				},
 				"detailList": {
 					"items": {
-						"$ref": "#/definitions/gaeaMedicamentStoreDetailVOResponse",
+						"$ref": "#/definitions/gaeaMedicamentSaleDetailVOResponse",
 						"type": "object"
 					},
 					"title": "集合列表",
@@ -27564,6 +27564,59 @@
 				},
 				"typeName": {
 					"title": "类型名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMedicamentSaleDetailVOResponse": {
+			"properties": {
+				"batchNo": {
+					"title": "批次号",
+					"type": "string"
+				},
+				"expirationDate": {
+					"title": "有效期至",
+					"type": "string"
+				},
+				"medicamentCode": {
+					"title": "药品code",
+					"type": "string"
+				},
+				"medicamentName": {
+					"title": "药品name",
+					"type": "string"
+				},
+				"originPlace": {
+					"title": "产地",
+					"type": "string"
+				},
+				"producer": {
+					"title": "生产厂家",
+					"type": "string"
+				},
+				"productionDate": {
+					"title": "生产日期",
+					"type": "string"
+				},
+				"totalBuyingPrice": {
+					"title": "进价总额",
+					"type": "string"
+				},
+				"totalQuantity": {
+					"title": "数量",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				},
+				"unitBuyingPrice": {
+					"title": "单位进价",
+					"type": "string"
+				},
+				"unitSalePrice": {
+					"title": "单位售价",
 					"type": "string"
 				}
 			},

@@ -683,22 +683,22 @@ var _ interface {
 	ErrorName() string
 } = MedicamentSaleAllVOResponseValidationError{}
 
-// Validate checks the field values on MedicamentStoreDetailVOResponse with the
+// Validate checks the field values on MedicamentSaleDetailVOResponse with the
 // rules defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
-func (m *MedicamentStoreDetailVOResponse) Validate() error {
+func (m *MedicamentSaleDetailVOResponse) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on MedicamentStoreDetailVOResponse with
+// ValidateAll checks the field values on MedicamentSaleDetailVOResponse with
 // the rules defined in the proto definition for this message. If any rules
 // are violated, the result is a list of violation errors wrapped in
-// MedicamentStoreDetailVOResponseMultiError, or nil if none found.
-func (m *MedicamentStoreDetailVOResponse) ValidateAll() error {
+// MedicamentSaleDetailVOResponseMultiError, or nil if none found.
+func (m *MedicamentSaleDetailVOResponse) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *MedicamentStoreDetailVOResponse) validate(all bool) error {
+func (m *MedicamentSaleDetailVOResponse) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -730,19 +730,19 @@ func (m *MedicamentStoreDetailVOResponse) validate(all bool) error {
 	// no validation rules for ExpirationDate
 
 	if len(errors) > 0 {
-		return MedicamentStoreDetailVOResponseMultiError(errors)
+		return MedicamentSaleDetailVOResponseMultiError(errors)
 	}
 
 	return nil
 }
 
-// MedicamentStoreDetailVOResponseMultiError is an error wrapping multiple
-// validation errors returned by MedicamentStoreDetailVOResponse.ValidateAll()
+// MedicamentSaleDetailVOResponseMultiError is an error wrapping multiple
+// validation errors returned by MedicamentSaleDetailVOResponse.ValidateAll()
 // if the designated constraints aren't met.
-type MedicamentStoreDetailVOResponseMultiError []error
+type MedicamentSaleDetailVOResponseMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m MedicamentStoreDetailVOResponseMultiError) Error() string {
+func (m MedicamentSaleDetailVOResponseMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -751,12 +751,12 @@ func (m MedicamentStoreDetailVOResponseMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m MedicamentStoreDetailVOResponseMultiError) AllErrors() []error { return m }
+func (m MedicamentSaleDetailVOResponseMultiError) AllErrors() []error { return m }
 
-// MedicamentStoreDetailVOResponseValidationError is the validation error
-// returned by MedicamentStoreDetailVOResponse.Validate if the designated
+// MedicamentSaleDetailVOResponseValidationError is the validation error
+// returned by MedicamentSaleDetailVOResponse.Validate if the designated
 // constraints aren't met.
-type MedicamentStoreDetailVOResponseValidationError struct {
+type MedicamentSaleDetailVOResponseValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -764,24 +764,24 @@ type MedicamentStoreDetailVOResponseValidationError struct {
 }
 
 // Field function returns field value.
-func (e MedicamentStoreDetailVOResponseValidationError) Field() string { return e.field }
+func (e MedicamentSaleDetailVOResponseValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e MedicamentStoreDetailVOResponseValidationError) Reason() string { return e.reason }
+func (e MedicamentSaleDetailVOResponseValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e MedicamentStoreDetailVOResponseValidationError) Cause() error { return e.cause }
+func (e MedicamentSaleDetailVOResponseValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e MedicamentStoreDetailVOResponseValidationError) Key() bool { return e.key }
+func (e MedicamentSaleDetailVOResponseValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e MedicamentStoreDetailVOResponseValidationError) ErrorName() string {
-	return "MedicamentStoreDetailVOResponseValidationError"
+func (e MedicamentSaleDetailVOResponseValidationError) ErrorName() string {
+	return "MedicamentSaleDetailVOResponseValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e MedicamentStoreDetailVOResponseValidationError) Error() string {
+func (e MedicamentSaleDetailVOResponseValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -793,14 +793,14 @@ func (e MedicamentStoreDetailVOResponseValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sMedicamentStoreDetailVOResponse.%s: %s%s",
+		"invalid %sMedicamentSaleDetailVOResponse.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = MedicamentStoreDetailVOResponseValidationError{}
+var _ error = MedicamentSaleDetailVOResponseValidationError{}
 
 var _ interface {
 	Field() string
@@ -808,7 +808,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = MedicamentStoreDetailVOResponseValidationError{}
+} = MedicamentSaleDetailVOResponseValidationError{}
 
 // Validate checks the field values on SaleTypeListResponse with the rules
 // defined in the proto definition for this message. If any rules are

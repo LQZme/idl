@@ -145,7 +145,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/gaeaMedicamentStoreDetailVOResponse"
+            "$ref": "#/definitions/gaeaMedicamentSaleDetailVOResponse"
           },
           "title": "集合列表"
         }
@@ -248,7 +248,7 @@
         }
       }
     },
-    "gaeaMedicamentStoreDetailVOResponse": {
+    "gaeaMedicamentSaleDetailVOResponse": {
       "type": "object",
       "properties": {
         "medicamentCode": {
