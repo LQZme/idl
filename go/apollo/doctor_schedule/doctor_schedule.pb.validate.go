@@ -1207,6 +1207,8 @@ func (m *ScheduleShow) validate(all bool) error {
 		}
 	}
 
+	// no validation rules for EffectStatus
+
 	for idx, item := range m.GetScheduleClasses() {
 		_, _ = idx, item
 

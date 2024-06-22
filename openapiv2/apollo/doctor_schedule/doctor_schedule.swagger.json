@@ -660,6 +660,11 @@
           "$ref": "#/definitions/doctor_scheduleDoctorSchedule",
           "title": "排班基本信息"
         },
+        "effect_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "生效状态  1进行中 2未开始 -1 已失效"
+        },
         "schedule_classes": {
           "type": "array",
           "items": {

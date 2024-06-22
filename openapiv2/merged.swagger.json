@@ -26035,6 +26035,11 @@
 		},
 		"doctor_scheduleScheduleShow": {
 			"properties": {
+				"effect_status": {
+					"format": "int64",
+					"title": "生效状态  1进行中 2未开始 -1 已失效",
+					"type": "string"
+				},
 				"schedule_basic_info": {
 					"$ref": "#/definitions/doctor_scheduleDoctorSchedule",
 					"title": "排班基本信息"

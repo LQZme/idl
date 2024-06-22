@@ -16443,6 +16443,16 @@ public final class DoctorSchedulingClass {
 
     /**
      * <pre>
+     * 生效状态  1进行中 2未开始 -1 已失效
+     * </pre>
+     *
+     * <code>int64 effect_status = 3;</code>
+     * @return The effectStatus.
+     */
+    long getEffectStatus();
+
+    /**
+     * <pre>
      * 排班班次列表
      * </pre>
      *
@@ -16559,6 +16569,21 @@ public final class DoctorSchedulingClass {
       return scheduleBasicInfo_ == null ? apollo.doctor_schedule.DoctorSchedulingClass.DoctorSchedule.getDefaultInstance() : scheduleBasicInfo_;
     }
 
+    public static final int EFFECT_STATUS_FIELD_NUMBER = 3;
+    private long effectStatus_ = 0L;
+    /**
+     * <pre>
+     * 生效状态  1进行中 2未开始 -1 已失效
+     * </pre>
+     *
+     * <code>int64 effect_status = 3;</code>
+     * @return The effectStatus.
+     */
+    @java.lang.Override
+    public long getEffectStatus() {
+      return effectStatus_;
+    }
+
     public static final int SCHEDULE_CLASSES_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<apollo.doctor_schedule.DoctorSchedulingClass.DoctorScheduleClassShow> scheduleClasses_;
@@ -16640,6 +16665,9 @@ public final class DoctorSchedulingClass {
       for (int i = 0; i < scheduleClasses_.size(); i++) {
         output.writeMessage(2, scheduleClasses_.get(i));
       }
+      if (effectStatus_ != 0L) {
+        output.writeInt64(3, effectStatus_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -16656,6 +16684,10 @@ public final class DoctorSchedulingClass {
       for (int i = 0; i < scheduleClasses_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(2, scheduleClasses_.get(i));
+      }
+      if (effectStatus_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(3, effectStatus_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -16677,6 +16709,8 @@ public final class DoctorSchedulingClass {
         if (!getScheduleBasicInfo()
             .equals(other.getScheduleBasicInfo())) return false;
       }
+      if (getEffectStatus()
+          != other.getEffectStatus()) return false;
       if (!getScheduleClassesList()
           .equals(other.getScheduleClassesList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -16694,6 +16728,9 @@ public final class DoctorSchedulingClass {
         hash = (37 * hash) + SCHEDULE_BASIC_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getScheduleBasicInfo().hashCode();
       }
+      hash = (37 * hash) + EFFECT_STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getEffectStatus());
       if (getScheduleClassesCount() > 0) {
         hash = (37 * hash) + SCHEDULE_CLASSES_FIELD_NUMBER;
         hash = (53 * hash) + getScheduleClassesList().hashCode();
@@ -16834,13 +16871,14 @@ public final class DoctorSchedulingClass {
           scheduleBasicInfoBuilder_.dispose();
           scheduleBasicInfoBuilder_ = null;
         }
+        effectStatus_ = 0L;
         if (scheduleClassesBuilder_ == null) {
           scheduleClasses_ = java.util.Collections.emptyList();
         } else {
           scheduleClasses_ = null;
           scheduleClassesBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         return this;
       }
 
@@ -16875,9 +16913,9 @@ public final class DoctorSchedulingClass {
 
       private void buildPartialRepeatedFields(apollo.doctor_schedule.DoctorSchedulingClass.ScheduleShow result) {
         if (scheduleClassesBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000004) != 0)) {
             scheduleClasses_ = java.util.Collections.unmodifiableList(scheduleClasses_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
           result.scheduleClasses_ = scheduleClasses_;
         } else {
@@ -16891,6 +16929,9 @@ public final class DoctorSchedulingClass {
           result.scheduleBasicInfo_ = scheduleBasicInfoBuilder_ == null
               ? scheduleBasicInfo_
               : scheduleBasicInfoBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.effectStatus_ = effectStatus_;
         }
       }
 
@@ -16941,11 +16982,14 @@ public final class DoctorSchedulingClass {
         if (other.hasScheduleBasicInfo()) {
           mergeScheduleBasicInfo(other.getScheduleBasicInfo());
         }
+        if (other.getEffectStatus() != 0L) {
+          setEffectStatus(other.getEffectStatus());
+        }
         if (scheduleClassesBuilder_ == null) {
           if (!other.scheduleClasses_.isEmpty()) {
             if (scheduleClasses_.isEmpty()) {
               scheduleClasses_ = other.scheduleClasses_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureScheduleClassesIsMutable();
               scheduleClasses_.addAll(other.scheduleClasses_);
@@ -16958,7 +17002,7 @@ public final class DoctorSchedulingClass {
               scheduleClassesBuilder_.dispose();
               scheduleClassesBuilder_ = null;
               scheduleClasses_ = other.scheduleClasses_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000004);
               scheduleClassesBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getScheduleClassesFieldBuilder() : null;
@@ -17013,6 +17057,11 @@ public final class DoctorSchedulingClass {
                 }
                 break;
               } // case 18
+              case 24: {
+                effectStatus_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -17185,12 +17234,56 @@ public final class DoctorSchedulingClass {
         return scheduleBasicInfoBuilder_;
       }
 
+      private long effectStatus_ ;
+      /**
+       * <pre>
+       * 生效状态  1进行中 2未开始 -1 已失效
+       * </pre>
+       *
+       * <code>int64 effect_status = 3;</code>
+       * @return The effectStatus.
+       */
+      @java.lang.Override
+      public long getEffectStatus() {
+        return effectStatus_;
+      }
+      /**
+       * <pre>
+       * 生效状态  1进行中 2未开始 -1 已失效
+       * </pre>
+       *
+       * <code>int64 effect_status = 3;</code>
+       * @param value The effectStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEffectStatus(long value) {
+
+        effectStatus_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 生效状态  1进行中 2未开始 -1 已失效
+       * </pre>
+       *
+       * <code>int64 effect_status = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEffectStatus() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        effectStatus_ = 0L;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<apollo.doctor_schedule.DoctorSchedulingClass.DoctorScheduleClassShow> scheduleClasses_ =
         java.util.Collections.emptyList();
       private void ensureScheduleClassesIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000004) != 0)) {
           scheduleClasses_ = new java.util.ArrayList<apollo.doctor_schedule.DoctorSchedulingClass.DoctorScheduleClassShow>(scheduleClasses_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
          }
       }
 
@@ -17384,7 +17477,7 @@ public final class DoctorSchedulingClass {
       public Builder clearScheduleClasses() {
         if (scheduleClassesBuilder_ == null) {
           scheduleClasses_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
           scheduleClassesBuilder_.clear();
@@ -17489,7 +17582,7 @@ public final class DoctorSchedulingClass {
           scheduleClassesBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               apollo.doctor_schedule.DoctorSchedulingClass.DoctorScheduleClassShow, apollo.doctor_schedule.DoctorSchedulingClass.DoctorScheduleClassShow.Builder, apollo.doctor_schedule.DoctorSchedulingClass.DoctorScheduleClassShowOrBuilder>(
                   scheduleClasses_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
           scheduleClasses_ = null;
@@ -33192,76 +33285,77 @@ public final class DoctorSchedulingClass {
       "octor_id\030\001 \001(\t\022\027\n\017department_code\030\002 \001(\t\022" +
       "\026\n\016mechanism_code\030\003 \001(\t\"K\n\024ScheduleListR" +
       "esponse\0223\n\005items\030\001 \003(\0132$.apollo.doctor_s" +
-      "chedule.ScheduleShow\"\236\001\n\014ScheduleShow\022C\n" +
+      "chedule.ScheduleShow\"\265\001\n\014ScheduleShow\022C\n" +
       "\023schedule_basic_info\030\001 \001(\0132&.apollo.doct" +
-      "or_schedule.DoctorSchedule\022I\n\020schedule_c" +
-      "lasses\030\002 \003(\0132/.apollo.doctor_schedule.Do" +
-      "ctorScheduleClassShow\"\332\001\n\rCreateRequest\022" +
-      "C\n\023schedule_basic_info\030\001 \001(\0132&.apollo.do" +
-      "ctor_schedule.DoctorSchedule\022I\n\020schedule" +
-      "_classes\030\002 \003(\0132/.apollo.doctor_schedule." +
-      "DoctorScheduleClassShow\0229\n\005plans\030\003 \003(\0132*" +
-      ".apollo.doctor_schedule.DoctorSchedulePl" +
-      "an\"V\n\027DoctorScheduleClassShow\022\022\n\nclass_n" +
-      "ame\030\005 \001(\t\022\022\n\nclass_code\030\006 \001(\t\022\023\n\013apply_w" +
-      "eeks\030\007 \003(\t\"\307\002\n\rUpdateRequest\022\n\n\002id\030\001 \001(\003" +
-      "\022\021\n\troom_name\030\002 \001(\t\022\036\n\026registration_type" +
-      "_code\030\003 \001(\t\022\036\n\026registration_type_name\030\010 " +
-      "\001(\t\022\016\n\006detail\030\t \001(\t\022\034\n\024effective_start_t" +
-      "ime\030\004 \001(\t\022\032\n\022effective_end_time\030\005 \001(\t\022!\n" +
-      "\031stop_diagnosis_start_time\030\006 \001(\t\022\037\n\027stop" +
-      "_diagnosis_end_time\030\007 \001(\t\022I\n\020schedule_cl" +
-      "asses\030\n \003(\0132/.apollo.doctor_schedule.Doc" +
-      "torScheduleClassShow\"\202\001\n\024DashboardListRe" +
-      "quest\022\023\n\013doctor_name\030\001 \001(\t\022\027\n\017department" +
-      "_name\030\002 \001(\t\022\022\n\nstart_time\030\003 \001(\t\022\020\n\010end_t" +
-      "ime\030\004 \001(\t\022\026\n\016mechanism_code\030\005 \001(\t\"M\n\025Das" +
-      "hboardListResponse\0224\n\005items\030\001 \003(\0132%.apol" +
-      "lo.doctor_schedule.DashboardItem\"\247\001\n\rDas" +
-      "hboardItem\022\021\n\tdoctor_id\030\001 \001(\t\022\023\n\013doctor_" +
-      "name\030\002 \001(\t\022\027\n\017department_name\030\003 \001(\t\022\027\n\017d" +
-      "epartment_code\030\004 \001(\t\022<\n\005infos\030\005 \003(\0132-.ap" +
-      "ollo.doctor_schedule.DashboardScheduleIn" +
-      "fo\"\204\001\n\025DashboardScheduleInfo\022\014\n\004date\030\001 \001" +
-      "(\t\022\014\n\004week\030\002 \001(\t\022\017\n\007classes\030\003 \003(\t\022>\n\024sto" +
-      "p_diagnosis_infos\030\004 \003(\0132 .apollo.doctor_" +
-      "schedule.PlanInfo\"W\n\026AppointmentListRequ" +
-      "est\022\014\n\004date\030\001 \001(\t\022\026\n\016mechanism_code\030\002 \001(" +
-      "\t\022\027\n\017department_code\030\005 \001(\t\"Q\n\027Appointmen" +
-      "tListResponse\0226\n\005items\030\001 \003(\0132\'.apollo.do" +
-      "ctor_schedule.AppointmentInfo\"\377\001\n\017Appoin" +
-      "tmentInfo\022\021\n\tdoctor_id\030\001 \001(\t\022\023\n\013doctor_n" +
-      "ame\030\002 \001(\t\022\017\n\007postion\030\003 \001(\t\022\021\n\troom_name\030" +
-      "\004 \001(\t\022\036\n\026registration_type_code\030\005 \001(\t\022\036\n" +
-      "\026registration_type_name\030\006 \001(\t\022\027\n\017departm" +
-      "ent_name\030\010 \001(\t\022\027\n\017department_code\030\t \001(\t\022" +
-      ".\n\004plan\030\007 \003(\0132 .apollo.doctor_schedule.P" +
-      "lanInfo\"^\n\010PlanInfo\022\022\n\nstart_time\030\001 \001(\t\022" +
-      "\020\n\010end_time\030\002 \001(\t\022\r\n\005total\030\003 \001(\003\022\035\n\025stop" +
-      "_diagnosis_status\030\004 \001(\0102\260\006\n\025DoctorSchedu" +
-      "leService\022\206\001\n\014ScheduleList\022+.apollo.doct" +
-      "or_schedule.ScheduleListRequest\032,.apollo" +
-      ".doctor_schedule.ScheduleListResponse\"\033\202" +
-      "\323\344\223\002\025\022\023/v1/doctor_schedule\022\207\001\n\nDoctorLis" +
-      "t\022).apollo.doctor_schedule.DoctorListReq" +
-      "uest\032*.apollo.doctor_schedule.DoctorList" +
-      "Response\"\"\202\323\344\223\002\034\022\032/v1/doctor_schedule/do" +
-      "ctor\022g\n\006Create\022%.apollo.doctor_schedule." +
-      "CreateRequest\032\026.google.protobuf.Empty\"\036\202" +
-      "\323\344\223\002\030\"\023/v1/doctor_schedule:\001*\022g\n\006Update\022" +
-      "%.apollo.doctor_schedule.UpdateRequest\032\026" +
-      ".google.protobuf.Empty\"\036\202\323\344\223\002\030\032\023/v1/doct" +
-      "or_schedule:\001*\022\223\001\n\rDashboardList\022,.apoll" +
-      "o.doctor_schedule.DashboardListRequest\032-" +
-      ".apollo.doctor_schedule.DashboardListRes" +
-      "ponse\"%\202\323\344\223\002\037\022\035/v1/doctor_schedule/dashb" +
-      "oard\022\233\001\n\017AppointmentList\022..apollo.doctor" +
-      "_schedule.AppointmentListRequest\032/.apoll" +
-      "o.doctor_schedule.AppointmentListRespons" +
-      "e\"\'\202\323\344\223\002!\022\037/v1/doctor_schedule/appointme" +
-      "ntBi\n\026apollo.doctor_scheduleB\025DoctorSche" +
-      "dulingClassZ8gitlab.yzygs.com/physician/" +
-      "idl/go/apollo/doctor_scheduleb\006proto3"
+      "or_schedule.DoctorSchedule\022\025\n\reffect_sta" +
+      "tus\030\003 \001(\003\022I\n\020schedule_classes\030\002 \003(\0132/.ap" +
+      "ollo.doctor_schedule.DoctorScheduleClass" +
+      "Show\"\332\001\n\rCreateRequest\022C\n\023schedule_basic" +
+      "_info\030\001 \001(\0132&.apollo.doctor_schedule.Doc" +
+      "torSchedule\022I\n\020schedule_classes\030\002 \003(\0132/." +
+      "apollo.doctor_schedule.DoctorScheduleCla" +
+      "ssShow\0229\n\005plans\030\003 \003(\0132*.apollo.doctor_sc" +
+      "hedule.DoctorSchedulePlan\"V\n\027DoctorSched" +
+      "uleClassShow\022\022\n\nclass_name\030\005 \001(\t\022\022\n\nclas" +
+      "s_code\030\006 \001(\t\022\023\n\013apply_weeks\030\007 \003(\t\"\307\002\n\rUp" +
+      "dateRequest\022\n\n\002id\030\001 \001(\003\022\021\n\troom_name\030\002 \001" +
+      "(\t\022\036\n\026registration_type_code\030\003 \001(\t\022\036\n\026re" +
+      "gistration_type_name\030\010 \001(\t\022\016\n\006detail\030\t \001" +
+      "(\t\022\034\n\024effective_start_time\030\004 \001(\t\022\032\n\022effe" +
+      "ctive_end_time\030\005 \001(\t\022!\n\031stop_diagnosis_s" +
+      "tart_time\030\006 \001(\t\022\037\n\027stop_diagnosis_end_ti" +
+      "me\030\007 \001(\t\022I\n\020schedule_classes\030\n \003(\0132/.apo" +
+      "llo.doctor_schedule.DoctorScheduleClassS" +
+      "how\"\202\001\n\024DashboardListRequest\022\023\n\013doctor_n" +
+      "ame\030\001 \001(\t\022\027\n\017department_name\030\002 \001(\t\022\022\n\nst" +
+      "art_time\030\003 \001(\t\022\020\n\010end_time\030\004 \001(\t\022\026\n\016mech" +
+      "anism_code\030\005 \001(\t\"M\n\025DashboardListRespons" +
+      "e\0224\n\005items\030\001 \003(\0132%.apollo.doctor_schedul" +
+      "e.DashboardItem\"\247\001\n\rDashboardItem\022\021\n\tdoc" +
+      "tor_id\030\001 \001(\t\022\023\n\013doctor_name\030\002 \001(\t\022\027\n\017dep" +
+      "artment_name\030\003 \001(\t\022\027\n\017department_code\030\004 " +
+      "\001(\t\022<\n\005infos\030\005 \003(\0132-.apollo.doctor_sched" +
+      "ule.DashboardScheduleInfo\"\204\001\n\025DashboardS" +
+      "cheduleInfo\022\014\n\004date\030\001 \001(\t\022\014\n\004week\030\002 \001(\t\022" +
+      "\017\n\007classes\030\003 \003(\t\022>\n\024stop_diagnosis_infos" +
+      "\030\004 \003(\0132 .apollo.doctor_schedule.PlanInfo" +
+      "\"W\n\026AppointmentListRequest\022\014\n\004date\030\001 \001(\t" +
+      "\022\026\n\016mechanism_code\030\002 \001(\t\022\027\n\017department_c" +
+      "ode\030\005 \001(\t\"Q\n\027AppointmentListResponse\0226\n\005" +
+      "items\030\001 \003(\0132\'.apollo.doctor_schedule.App" +
+      "ointmentInfo\"\377\001\n\017AppointmentInfo\022\021\n\tdoct" +
+      "or_id\030\001 \001(\t\022\023\n\013doctor_name\030\002 \001(\t\022\017\n\007post" +
+      "ion\030\003 \001(\t\022\021\n\troom_name\030\004 \001(\t\022\036\n\026registra" +
+      "tion_type_code\030\005 \001(\t\022\036\n\026registration_typ" +
+      "e_name\030\006 \001(\t\022\027\n\017department_name\030\010 \001(\t\022\027\n" +
+      "\017department_code\030\t \001(\t\022.\n\004plan\030\007 \003(\0132 .a" +
+      "pollo.doctor_schedule.PlanInfo\"^\n\010PlanIn" +
+      "fo\022\022\n\nstart_time\030\001 \001(\t\022\020\n\010end_time\030\002 \001(\t" +
+      "\022\r\n\005total\030\003 \001(\003\022\035\n\025stop_diagnosis_status" +
+      "\030\004 \001(\0102\260\006\n\025DoctorScheduleService\022\206\001\n\014Sch" +
+      "eduleList\022+.apollo.doctor_schedule.Sched" +
+      "uleListRequest\032,.apollo.doctor_schedule." +
+      "ScheduleListResponse\"\033\202\323\344\223\002\025\022\023/v1/doctor" +
+      "_schedule\022\207\001\n\nDoctorList\022).apollo.doctor" +
+      "_schedule.DoctorListRequest\032*.apollo.doc" +
+      "tor_schedule.DoctorListResponse\"\"\202\323\344\223\002\034\022" +
+      "\032/v1/doctor_schedule/doctor\022g\n\006Create\022%." +
+      "apollo.doctor_schedule.CreateRequest\032\026.g" +
+      "oogle.protobuf.Empty\"\036\202\323\344\223\002\030\"\023/v1/doctor" +
+      "_schedule:\001*\022g\n\006Update\022%.apollo.doctor_s" +
+      "chedule.UpdateRequest\032\026.google.protobuf." +
+      "Empty\"\036\202\323\344\223\002\030\032\023/v1/doctor_schedule:\001*\022\223\001" +
+      "\n\rDashboardList\022,.apollo.doctor_schedule" +
+      ".DashboardListRequest\032-.apollo.doctor_sc" +
+      "hedule.DashboardListResponse\"%\202\323\344\223\002\037\022\035/v" +
+      "1/doctor_schedule/dashboard\022\233\001\n\017Appointm" +
+      "entList\022..apollo.doctor_schedule.Appoint" +
+      "mentListRequest\032/.apollo.doctor_schedule" +
+      ".AppointmentListResponse\"\'\202\323\344\223\002!\022\037/v1/do" +
+      "ctor_schedule/appointmentBi\n\026apollo.doct" +
+      "or_scheduleB\025DoctorSchedulingClassZ8gitl" +
+      "ab.yzygs.com/physician/idl/go/apollo/doc" +
+      "tor_scheduleb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -33328,7 +33422,7 @@ public final class DoctorSchedulingClass {
     internal_static_apollo_doctor_schedule_ScheduleShow_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_doctor_schedule_ScheduleShow_descriptor,
-        new java.lang.String[] { "ScheduleBasicInfo", "ScheduleClasses", });
+        new java.lang.String[] { "ScheduleBasicInfo", "EffectStatus", "ScheduleClasses", });
     internal_static_apollo_doctor_schedule_CreateRequest_descriptor =
       getDescriptor().getMessageTypes().get(10);
     internal_static_apollo_doctor_schedule_CreateRequest_fieldAccessorTable = new
