@@ -7688,33 +7688,33 @@ public final class DiagnosisClassesOuterClass {
 
     /**
      * <pre>
-     * 诊室名称
+     * 班次名称
      * </pre>
      *
-     * <code>string room_name = 1;</code>
-     * @return The roomName.
+     * <code>string classes_name = 1;</code>
+     * @return The classesName.
      */
-    java.lang.String getRoomName();
+    java.lang.String getClassesName();
     /**
      * <pre>
-     * 诊室名称
+     * 班次名称
      * </pre>
      *
-     * <code>string room_name = 1;</code>
-     * @return The bytes for roomName.
+     * <code>string classes_name = 1;</code>
+     * @return The bytes for classesName.
      */
     com.google.protobuf.ByteString
-        getRoomNameBytes();
+        getClassesNameBytes();
 
     /**
      * <pre>
-     * 诊室状态 （1:启用；2:停用）
+     * 班次启用状态 （1:启用；2:停用）
      * </pre>
      *
-     * <code>int32 room_status = 2;</code>
-     * @return The roomStatus.
+     * <code>int32 classes_status = 2;</code>
+     * @return The classesStatus.
      */
-    int getRoomStatus();
+    int getClassesStatus();
 
     /**
      * <pre>
@@ -7761,7 +7761,7 @@ public final class DiagnosisClassesOuterClass {
       super(builder);
     }
     private ListClassesRequest() {
-      roomName_ = "";
+      classesName_ = "";
       mechanismCode_ = "";
     }
 
@@ -7785,66 +7785,66 @@ public final class DiagnosisClassesOuterClass {
               apollo.diagnosis_classes.DiagnosisClassesOuterClass.ListClassesRequest.class, apollo.diagnosis_classes.DiagnosisClassesOuterClass.ListClassesRequest.Builder.class);
     }
 
-    public static final int ROOM_NAME_FIELD_NUMBER = 1;
+    public static final int CLASSES_NAME_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object roomName_ = "";
+    private volatile java.lang.Object classesName_ = "";
     /**
      * <pre>
-     * 诊室名称
+     * 班次名称
      * </pre>
      *
-     * <code>string room_name = 1;</code>
-     * @return The roomName.
+     * <code>string classes_name = 1;</code>
+     * @return The classesName.
      */
     @java.lang.Override
-    public java.lang.String getRoomName() {
-      java.lang.Object ref = roomName_;
+    public java.lang.String getClassesName() {
+      java.lang.Object ref = classesName_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        roomName_ = s;
+        classesName_ = s;
         return s;
       }
     }
     /**
      * <pre>
-     * 诊室名称
+     * 班次名称
      * </pre>
      *
-     * <code>string room_name = 1;</code>
-     * @return The bytes for roomName.
+     * <code>string classes_name = 1;</code>
+     * @return The bytes for classesName.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getRoomNameBytes() {
-      java.lang.Object ref = roomName_;
+        getClassesNameBytes() {
+      java.lang.Object ref = classesName_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        roomName_ = b;
+        classesName_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int ROOM_STATUS_FIELD_NUMBER = 2;
-    private int roomStatus_ = 0;
+    public static final int CLASSES_STATUS_FIELD_NUMBER = 2;
+    private int classesStatus_ = 0;
     /**
      * <pre>
-     * 诊室状态 （1:启用；2:停用）
+     * 班次启用状态 （1:启用；2:停用）
      * </pre>
      *
-     * <code>int32 room_status = 2;</code>
-     * @return The roomStatus.
+     * <code>int32 classes_status = 2;</code>
+     * @return The classesStatus.
      */
     @java.lang.Override
-    public int getRoomStatus() {
-      return roomStatus_;
+    public int getClassesStatus() {
+      return classesStatus_;
     }
 
     public static final int MECHANISM_CODE_FIELD_NUMBER = 3;
@@ -7930,11 +7930,11 @@ public final class DiagnosisClassesOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(roomName_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, roomName_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(classesName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, classesName_);
       }
-      if (roomStatus_ != 0) {
-        output.writeInt32(2, roomStatus_);
+      if (classesStatus_ != 0) {
+        output.writeInt32(2, classesStatus_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, mechanismCode_);
@@ -7954,12 +7954,12 @@ public final class DiagnosisClassesOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(roomName_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, roomName_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(classesName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, classesName_);
       }
-      if (roomStatus_ != 0) {
+      if (classesStatus_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, roomStatus_);
+          .computeInt32Size(2, classesStatus_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, mechanismCode_);
@@ -7987,10 +7987,10 @@ public final class DiagnosisClassesOuterClass {
       }
       apollo.diagnosis_classes.DiagnosisClassesOuterClass.ListClassesRequest other = (apollo.diagnosis_classes.DiagnosisClassesOuterClass.ListClassesRequest) obj;
 
-      if (!getRoomName()
-          .equals(other.getRoomName())) return false;
-      if (getRoomStatus()
-          != other.getRoomStatus()) return false;
+      if (!getClassesName()
+          .equals(other.getClassesName())) return false;
+      if (getClassesStatus()
+          != other.getClassesStatus()) return false;
       if (!getMechanismCode()
           .equals(other.getMechanismCode())) return false;
       if (getPage()
@@ -8008,10 +8008,10 @@ public final class DiagnosisClassesOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ROOM_NAME_FIELD_NUMBER;
-      hash = (53 * hash) + getRoomName().hashCode();
-      hash = (37 * hash) + ROOM_STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + getRoomStatus();
+      hash = (37 * hash) + CLASSES_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getClassesName().hashCode();
+      hash = (37 * hash) + CLASSES_STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + getClassesStatus();
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (37 * hash) + PAGE_FIELD_NUMBER;
@@ -8151,8 +8151,8 @@ public final class DiagnosisClassesOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        roomName_ = "";
-        roomStatus_ = 0;
+        classesName_ = "";
+        classesStatus_ = 0;
         mechanismCode_ = "";
         page_ = 0L;
         pageSize_ = 0L;
@@ -8190,10 +8190,10 @@ public final class DiagnosisClassesOuterClass {
       private void buildPartial0(apollo.diagnosis_classes.DiagnosisClassesOuterClass.ListClassesRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.roomName_ = roomName_;
+          result.classesName_ = classesName_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.roomStatus_ = roomStatus_;
+          result.classesStatus_ = classesStatus_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.mechanismCode_ = mechanismCode_;
@@ -8250,13 +8250,13 @@ public final class DiagnosisClassesOuterClass {
 
       public Builder mergeFrom(apollo.diagnosis_classes.DiagnosisClassesOuterClass.ListClassesRequest other) {
         if (other == apollo.diagnosis_classes.DiagnosisClassesOuterClass.ListClassesRequest.getDefaultInstance()) return this;
-        if (!other.getRoomName().isEmpty()) {
-          roomName_ = other.roomName_;
+        if (!other.getClassesName().isEmpty()) {
+          classesName_ = other.classesName_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (other.getRoomStatus() != 0) {
-          setRoomStatus(other.getRoomStatus());
+        if (other.getClassesStatus() != 0) {
+          setClassesStatus(other.getClassesStatus());
         }
         if (!other.getMechanismCode().isEmpty()) {
           mechanismCode_ = other.mechanismCode_;
@@ -8296,12 +8296,12 @@ public final class DiagnosisClassesOuterClass {
                 done = true;
                 break;
               case 10: {
-                roomName_ = input.readStringRequireUtf8();
+                classesName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 16: {
-                roomStatus_ = input.readInt32();
+                classesStatus_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
@@ -8337,22 +8337,22 @@ public final class DiagnosisClassesOuterClass {
       }
       private int bitField0_;
 
-      private java.lang.Object roomName_ = "";
+      private java.lang.Object classesName_ = "";
       /**
        * <pre>
-       * 诊室名称
+       * 班次名称
        * </pre>
        *
-       * <code>string room_name = 1;</code>
-       * @return The roomName.
+       * <code>string classes_name = 1;</code>
+       * @return The classesName.
        */
-      public java.lang.String getRoomName() {
-        java.lang.Object ref = roomName_;
+      public java.lang.String getClassesName() {
+        java.lang.Object ref = classesName_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          roomName_ = s;
+          classesName_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -8360,20 +8360,20 @@ public final class DiagnosisClassesOuterClass {
       }
       /**
        * <pre>
-       * 诊室名称
+       * 班次名称
        * </pre>
        *
-       * <code>string room_name = 1;</code>
-       * @return The bytes for roomName.
+       * <code>string classes_name = 1;</code>
+       * @return The bytes for classesName.
        */
       public com.google.protobuf.ByteString
-          getRoomNameBytes() {
-        java.lang.Object ref = roomName_;
+          getClassesNameBytes() {
+        java.lang.Object ref = classesName_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          roomName_ = b;
+          classesName_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -8381,94 +8381,94 @@ public final class DiagnosisClassesOuterClass {
       }
       /**
        * <pre>
-       * 诊室名称
+       * 班次名称
        * </pre>
        *
-       * <code>string room_name = 1;</code>
-       * @param value The roomName to set.
+       * <code>string classes_name = 1;</code>
+       * @param value The classesName to set.
        * @return This builder for chaining.
        */
-      public Builder setRoomName(
+      public Builder setClassesName(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        roomName_ = value;
+        classesName_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 诊室名称
+       * 班次名称
        * </pre>
        *
-       * <code>string room_name = 1;</code>
+       * <code>string classes_name = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRoomName() {
-        roomName_ = getDefaultInstance().getRoomName();
+      public Builder clearClassesName() {
+        classesName_ = getDefaultInstance().getClassesName();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 诊室名称
+       * 班次名称
        * </pre>
        *
-       * <code>string room_name = 1;</code>
-       * @param value The bytes for roomName to set.
+       * <code>string classes_name = 1;</code>
+       * @param value The bytes for classesName to set.
        * @return This builder for chaining.
        */
-      public Builder setRoomNameBytes(
+      public Builder setClassesNameBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        roomName_ = value;
+        classesName_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
 
-      private int roomStatus_ ;
+      private int classesStatus_ ;
       /**
        * <pre>
-       * 诊室状态 （1:启用；2:停用）
+       * 班次启用状态 （1:启用；2:停用）
        * </pre>
        *
-       * <code>int32 room_status = 2;</code>
-       * @return The roomStatus.
+       * <code>int32 classes_status = 2;</code>
+       * @return The classesStatus.
        */
       @java.lang.Override
-      public int getRoomStatus() {
-        return roomStatus_;
+      public int getClassesStatus() {
+        return classesStatus_;
       }
       /**
        * <pre>
-       * 诊室状态 （1:启用；2:停用）
+       * 班次启用状态 （1:启用；2:停用）
        * </pre>
        *
-       * <code>int32 room_status = 2;</code>
-       * @param value The roomStatus to set.
+       * <code>int32 classes_status = 2;</code>
+       * @param value The classesStatus to set.
        * @return This builder for chaining.
        */
-      public Builder setRoomStatus(int value) {
+      public Builder setClassesStatus(int value) {
 
-        roomStatus_ = value;
+        classesStatus_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 诊室状态 （1:启用；2:停用）
+       * 班次启用状态 （1:启用；2:停用）
        * </pre>
        *
-       * <code>int32 room_status = 2;</code>
+       * <code>int32 classes_status = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRoomStatus() {
+      public Builder clearClassesStatus() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        roomStatus_ = 0;
+        classesStatus_ = 0;
         onChanged();
         return this;
       }
@@ -9678,10 +9678,10 @@ public final class DiagnosisClassesOuterClass {
      * 班次状态 （1:启用；2:停用）
      * </pre>
      *
-     * <code>int64 room_status = 2;</code>
-     * @return The roomStatus.
+     * <code>int64 classes_status = 2;</code>
+     * @return The classesStatus.
      */
-    long getRoomStatus();
+    long getClassesStatus();
 
     /**
      * <pre>
@@ -9754,19 +9754,19 @@ public final class DiagnosisClassesOuterClass {
       return id_;
     }
 
-    public static final int ROOM_STATUS_FIELD_NUMBER = 2;
-    private long roomStatus_ = 0L;
+    public static final int CLASSES_STATUS_FIELD_NUMBER = 2;
+    private long classesStatus_ = 0L;
     /**
      * <pre>
      * 班次状态 （1:启用；2:停用）
      * </pre>
      *
-     * <code>int64 room_status = 2;</code>
-     * @return The roomStatus.
+     * <code>int64 classes_status = 2;</code>
+     * @return The classesStatus.
      */
     @java.lang.Override
-    public long getRoomStatus() {
-      return roomStatus_;
+    public long getClassesStatus() {
+      return classesStatus_;
     }
 
     public static final int UPDATER_FIELD_NUMBER = 3;
@@ -9833,8 +9833,8 @@ public final class DiagnosisClassesOuterClass {
       if (id_ != 0L) {
         output.writeInt64(1, id_);
       }
-      if (roomStatus_ != 0L) {
-        output.writeInt64(2, roomStatus_);
+      if (classesStatus_ != 0L) {
+        output.writeInt64(2, classesStatus_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, updater_);
@@ -9852,9 +9852,9 @@ public final class DiagnosisClassesOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(1, id_);
       }
-      if (roomStatus_ != 0L) {
+      if (classesStatus_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(2, roomStatus_);
+          .computeInt64Size(2, classesStatus_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, updater_);
@@ -9876,8 +9876,8 @@ public final class DiagnosisClassesOuterClass {
 
       if (getId()
           != other.getId()) return false;
-      if (getRoomStatus()
-          != other.getRoomStatus()) return false;
+      if (getClassesStatus()
+          != other.getClassesStatus()) return false;
       if (!getUpdater()
           .equals(other.getUpdater())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -9894,9 +9894,9 @@ public final class DiagnosisClassesOuterClass {
       hash = (37 * hash) + ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getId());
-      hash = (37 * hash) + ROOM_STATUS_FIELD_NUMBER;
+      hash = (37 * hash) + CLASSES_STATUS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getRoomStatus());
+          getClassesStatus());
       hash = (37 * hash) + UPDATER_FIELD_NUMBER;
       hash = (53 * hash) + getUpdater().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -10031,7 +10031,7 @@ public final class DiagnosisClassesOuterClass {
         super.clear();
         bitField0_ = 0;
         id_ = 0L;
-        roomStatus_ = 0L;
+        classesStatus_ = 0L;
         updater_ = "";
         return this;
       }
@@ -10070,7 +10070,7 @@ public final class DiagnosisClassesOuterClass {
           result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.roomStatus_ = roomStatus_;
+          result.classesStatus_ = classesStatus_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.updater_ = updater_;
@@ -10124,8 +10124,8 @@ public final class DiagnosisClassesOuterClass {
         if (other.getId() != 0L) {
           setId(other.getId());
         }
-        if (other.getRoomStatus() != 0L) {
-          setRoomStatus(other.getRoomStatus());
+        if (other.getClassesStatus() != 0L) {
+          setClassesStatus(other.getClassesStatus());
         }
         if (!other.getUpdater().isEmpty()) {
           updater_ = other.updater_;
@@ -10164,7 +10164,7 @@ public final class DiagnosisClassesOuterClass {
                 break;
               } // case 8
               case 16: {
-                roomStatus_ = input.readInt64();
+                classesStatus_ = input.readInt64();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
@@ -10234,31 +10234,31 @@ public final class DiagnosisClassesOuterClass {
         return this;
       }
 
-      private long roomStatus_ ;
+      private long classesStatus_ ;
       /**
        * <pre>
        * 班次状态 （1:启用；2:停用）
        * </pre>
        *
-       * <code>int64 room_status = 2;</code>
-       * @return The roomStatus.
+       * <code>int64 classes_status = 2;</code>
+       * @return The classesStatus.
        */
       @java.lang.Override
-      public long getRoomStatus() {
-        return roomStatus_;
+      public long getClassesStatus() {
+        return classesStatus_;
       }
       /**
        * <pre>
        * 班次状态 （1:启用；2:停用）
        * </pre>
        *
-       * <code>int64 room_status = 2;</code>
-       * @param value The roomStatus to set.
+       * <code>int64 classes_status = 2;</code>
+       * @param value The classesStatus to set.
        * @return This builder for chaining.
        */
-      public Builder setRoomStatus(long value) {
+      public Builder setClassesStatus(long value) {
 
-        roomStatus_ = value;
+        classesStatus_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -10268,12 +10268,12 @@ public final class DiagnosisClassesOuterClass {
        * 班次状态 （1:启用；2:停用）
        * </pre>
        *
-       * <code>int64 room_status = 2;</code>
+       * <code>int64 classes_status = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRoomStatus() {
+      public Builder clearClassesStatus() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        roomStatus_ = 0L;
+        classesStatus_ = 0L;
         onChanged();
         return this;
       }
@@ -11434,41 +11434,41 @@ public final class DiagnosisClassesOuterClass {
       "\t\022\026\n\016diagnosis_cost\030\007 \001(\003\022\026\n\016diagnosis_n" +
       "ums\030\010 \001(\003\022\024\n\014classes_plan\030\t \001(\t\022\017\n\007updat" +
       "er\030\n \001(\t\"\"\n\024DeleteClassesRequest\022\n\n\002id\030\001" +
-      " \001(\003\"u\n\022ListClassesRequest\022\021\n\troom_name\030" +
-      "\001 \001(\t\022\023\n\013room_status\030\002 \001(\005\022\026\n\016mechanism_" +
-      "code\030\003 \001(\t\022\014\n\004page\030\004 \001(\003\022\021\n\tpage_size\030\005 " +
-      "\001(\003\"_\n\023ListClassesResponse\022\r\n\005total\030\001 \001(" +
-      "\003\0229\n\005items\030\002 \003(\0132*.apollo.diagnosis_clas" +
-      "ses.DiagnosisClasses\"N\n\032ChangeClassesSta" +
-      "tusRequest\022\n\n\002id\030\001 \001(\003\022\023\n\013room_status\030\002 " +
-      "\001(\003\022\017\n\007updater\030\003 \001(\t\"[\n!batchChangeRefer" +
-      "enceStatusRequest\022\013\n\003ids\030\001 \003(\003\022\030\n\020refere" +
-      "nce_status\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t2\314\006\n\027Di" +
-      "agnosisClassesService\022\207\001\n\004List\022,.apollo." +
-      "diagnosis_classes.ListClassesRequest\032-.a" +
-      "pollo.diagnosis_classes.ListClassesRespo" +
-      "nse\"\"\202\323\344\223\002\034\022\032/v1/diagnosis_classes/list\022" +
-      "\233\001\n\023ChangeClassesStatus\0224.apollo.diagnos" +
-      "is_classes.ChangeClassesStatusRequest\032\026." +
-      "google.protobuf.Empty\"6\202\323\344\223\0020\032+/v1/diagn" +
-      "osis_classes/classes_status/change:\001*\022\257\001" +
-      "\n\031BathChangeReferenceStatus\022;.apollo.dia" +
-      "gnosis_classes.batchChangeReferenceStatu" +
-      "sRequest\032\026.google.protobuf.Empty\"=\202\323\344\223\0027" +
-      "\0322/v1/diagnosis_classes/reference_status" +
-      "/bath_change:\001*\022r\n\006Create\022..apollo.diagn" +
-      "osis_classes.CreateClassesRequest\032\026.goog" +
-      "le.protobuf.Empty\" \202\323\344\223\002\032\"\025/v1/diagnosis" +
-      "_classes:\001*\022r\n\006Update\022..apollo.diagnosis" +
-      "_classes.UpdateClassesRequest\032\026.google.p" +
-      "rotobuf.Empty\" \202\323\344\223\002\032\032\025/v1/diagnosis_cla" +
-      "sses:\001*\022o\n\006Delete\022..apollo.diagnosis_cla" +
-      "sses.DeleteClassesRequest\032\026.google.proto" +
-      "buf.Empty\"\035\202\323\344\223\002\027*\025/v1/diagnosis_classes" +
-      "Br\n\030apollo.diagnosis_classesB\032DiagnosisC" +
-      "lassesOuterClassZ:gitlab.yzygs.com/physi" +
-      "cian/idl/go/apollo/diagnosis_classesb\006pr" +
-      "oto3"
+      " \001(\003\"{\n\022ListClassesRequest\022\024\n\014classes_na" +
+      "me\030\001 \001(\t\022\026\n\016classes_status\030\002 \001(\005\022\026\n\016mech" +
+      "anism_code\030\003 \001(\t\022\014\n\004page\030\004 \001(\003\022\021\n\tpage_s" +
+      "ize\030\005 \001(\003\"_\n\023ListClassesResponse\022\r\n\005tota" +
+      "l\030\001 \001(\003\0229\n\005items\030\002 \003(\0132*.apollo.diagnosi" +
+      "s_classes.DiagnosisClasses\"Q\n\032ChangeClas" +
+      "sesStatusRequest\022\n\n\002id\030\001 \001(\003\022\026\n\016classes_" +
+      "status\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t\"[\n!batchCh" +
+      "angeReferenceStatusRequest\022\013\n\003ids\030\001 \003(\003\022" +
+      "\030\n\020reference_status\030\002 \001(\003\022\017\n\007updater\030\003 \001" +
+      "(\t2\307\006\n\027DiagnosisClassesService\022\202\001\n\004List\022" +
+      ",.apollo.diagnosis_classes.ListClassesRe" +
+      "quest\032-.apollo.diagnosis_classes.ListCla" +
+      "ssesResponse\"\035\202\323\344\223\002\027\022\025/v1/diagnosis_clas" +
+      "ses\022\233\001\n\023ChangeClassesStatus\0224.apollo.dia" +
+      "gnosis_classes.ChangeClassesStatusReques" +
+      "t\032\026.google.protobuf.Empty\"6\202\323\344\223\0020\032+/v1/d" +
+      "iagnosis_classes/classes_status/change:\001" +
+      "*\022\257\001\n\031BathChangeReferenceStatus\022;.apollo" +
+      ".diagnosis_classes.batchChangeReferenceS" +
+      "tatusRequest\032\026.google.protobuf.Empty\"=\202\323" +
+      "\344\223\0027\0322/v1/diagnosis_classes/reference_st" +
+      "atus/bath_change:\001*\022r\n\006Create\022..apollo.d" +
+      "iagnosis_classes.CreateClassesRequest\032\026." +
+      "google.protobuf.Empty\" \202\323\344\223\002\032\"\025/v1/diagn" +
+      "osis_classes:\001*\022r\n\006Update\022..apollo.diagn" +
+      "osis_classes.UpdateClassesRequest\032\026.goog" +
+      "le.protobuf.Empty\" \202\323\344\223\002\032\032\025/v1/diagnosis" +
+      "_classes:\001*\022o\n\006Delete\022..apollo.diagnosis" +
+      "_classes.DeleteClassesRequest\032\026.google.p" +
+      "rotobuf.Empty\"\035\202\323\344\223\002\027*\025/v1/diagnosis_cla" +
+      "ssesBr\n\030apollo.diagnosis_classesB\032Diagno" +
+      "sisClassesOuterClassZ:gitlab.yzygs.com/p" +
+      "hysician/idl/go/apollo/diagnosis_classes" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11505,7 +11505,7 @@ public final class DiagnosisClassesOuterClass {
     internal_static_apollo_diagnosis_classes_ListClassesRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_diagnosis_classes_ListClassesRequest_descriptor,
-        new java.lang.String[] { "RoomName", "RoomStatus", "MechanismCode", "Page", "PageSize", });
+        new java.lang.String[] { "ClassesName", "ClassesStatus", "MechanismCode", "Page", "PageSize", });
     internal_static_apollo_diagnosis_classes_ListClassesResponse_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_diagnosis_classes_ListClassesResponse_fieldAccessorTable = new
@@ -11517,7 +11517,7 @@ public final class DiagnosisClassesOuterClass {
     internal_static_apollo_diagnosis_classes_ChangeClassesStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_diagnosis_classes_ChangeClassesStatusRequest_descriptor,
-        new java.lang.String[] { "Id", "RoomStatus", "Updater", });
+        new java.lang.String[] { "Id", "ClassesStatus", "Updater", });
     internal_static_apollo_diagnosis_classes_batchChangeReferenceStatusRequest_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_apollo_diagnosis_classes_batchChangeReferenceStatusRequest_fieldAccessorTable = new

@@ -6532,6 +6532,65 @@
 					"DiagnosisClassesService"
 				]
 			},
+			"get": {
+				"operationId": "DiagnosisClassesService_List",
+				"parameters": [
+					{
+						"description": "班次名称",
+						"in": "query",
+						"name": "classes_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "班次启用状态 （1:启用；2:停用）",
+						"format": "int32",
+						"in": "query",
+						"name": "classes_status",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/diagnosis_classesListClassesResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取班次列表",
+				"tags": [
+					"DiagnosisClassesService"
+				]
+			},
 			"post": {
 				"operationId": "DiagnosisClassesService_Create",
 				"parameters": [
@@ -6626,67 +6685,6 @@
 					}
 				},
 				"summary": "班次 启用、停用",
-				"tags": [
-					"DiagnosisClassesService"
-				]
-			}
-		},
-		"/v1/diagnosis_classes/list": {
-			"get": {
-				"operationId": "DiagnosisClassesService_List",
-				"parameters": [
-					{
-						"description": "诊室名称",
-						"in": "query",
-						"name": "room_name",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "诊室状态 （1:启用；2:停用）",
-						"format": "int32",
-						"in": "query",
-						"name": "room_status",
-						"required": false,
-						"type": "integer"
-					},
-					{
-						"description": "机构code",
-						"in": "query",
-						"name": "mechanism_code",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"format": "int64",
-						"in": "query",
-						"name": "page",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"format": "int64",
-						"in": "query",
-						"name": "page_size",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/diagnosis_classesListClassesResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "获取班次列表",
 				"tags": [
 					"DiagnosisClassesService"
 				]
@@ -24760,14 +24758,14 @@
 		},
 		"diagnosis_classesChangeClassesStatusRequest": {
 			"properties": {
+				"classes_status": {
+					"format": "int64",
+					"title": "班次状态 （1:启用；2:停用）",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"title": "主键",
-					"type": "string"
-				},
-				"room_status": {
-					"format": "int64",
-					"title": "班次状态 （1:启用；2:停用）",
 					"type": "string"
 				},
 				"updater": {
