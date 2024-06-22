@@ -6474,17 +6474,16 @@
 				]
 			}
 		},
-		"/v1/diagnosis_classes/classes_status/change": {
-			"put": {
-				"operationId": "DiagnosisClassesService_ChangeClassesStatus",
+		"/v1/diagnosis_classes": {
+			"delete": {
+				"operationId": "DiagnosisClassesService_Delete",
 				"parameters": [
 					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/diagnosis_classesChangeClassesStatusRequest"
-						}
+						"format": "int64",
+						"in": "query",
+						"name": "id",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -6502,61 +6501,26 @@
 						}
 					}
 				},
-				"summary": "班次 启用、停用",
+				"summary": "删除 班次",
 				"tags": [
 					"DiagnosisClassesService"
 				]
-			}
-		},
-		"/v1/diagnosis_classes/create": {
-			"post": {
-				"operationId": "DiagnosisClassesService_Create",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/diagnosis_classesDiagnosisClasses"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/diagnosis_classesDiagnosisClasses"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "创建 班次",
-				"tags": [
-					"DiagnosisClassesService"
-				]
-			}
-		},
-		"/v1/diagnosis_classes/list": {
+			},
 			"get": {
 				"operationId": "DiagnosisClassesService_List",
 				"parameters": [
 					{
-						"description": "诊室名称",
+						"description": "班次名称",
 						"in": "query",
-						"name": "room_name",
+						"name": "classes_name",
 						"required": false,
 						"type": "string"
 					},
 					{
-						"description": "诊室状态 （1:启用；2:停用）",
+						"description": "班次启用状态 （1:启用；2:停用）",
 						"format": "int32",
 						"in": "query",
-						"name": "room_status",
+						"name": "classes_status",
 						"required": false,
 						"type": "integer"
 					},
@@ -6600,6 +6564,104 @@
 				"tags": [
 					"DiagnosisClassesService"
 				]
+			},
+			"post": {
+				"operationId": "DiagnosisClassesService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/diagnosis_classesCreateClassesRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建 班次",
+				"tags": [
+					"DiagnosisClassesService"
+				]
+			},
+			"put": {
+				"operationId": "DiagnosisClassesService_Update",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/diagnosis_classesUpdateClassesRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新 班次",
+				"tags": [
+					"DiagnosisClassesService"
+				]
+			}
+		},
+		"/v1/diagnosis_classes/classes_status/change": {
+			"put": {
+				"operationId": "DiagnosisClassesService_ChangeClassesStatus",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/diagnosis_classesChangeClassesStatusRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "班次 启用、停用",
+				"tags": [
+					"DiagnosisClassesService"
+				]
 			}
 		},
 		"/v1/diagnosis_classes/reference_status/bath_change": {
@@ -6636,24 +6698,37 @@
 				]
 			}
 		},
-		"/v1/diagnosis_classes/update": {
-			"put": {
-				"operationId": "DiagnosisClassesService_Update",
+		"/v1/doctor_schedule": {
+			"get": {
+				"operationId": "DoctorScheduleService_List",
 				"parameters": [
 					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/diagnosis_classesDiagnosisClasses"
-						}
+						"description": "医生姓名",
+						"in": "query",
+						"name": "doctor_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "科室名称",
+						"in": "query",
+						"name": "department_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构编码",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/diagnosis_classesDiagnosisClasses"
+							"$ref": "#/definitions/doctor_scheduleListResponse"
 						}
 					},
 					"default": {
@@ -6663,9 +6738,193 @@
 						}
 					}
 				},
-				"summary": "更新 班次",
+				"summary": "排班列表",
 				"tags": [
-					"DiagnosisClassesService"
+					"DoctorScheduleService"
+				]
+			},
+			"post": {
+				"operationId": "DoctorScheduleService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/doctor_scheduleCreateRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建排班",
+				"tags": [
+					"DoctorScheduleService"
+				]
+			},
+			"put": {
+				"operationId": "DoctorScheduleService_Update",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/doctor_scheduleUpdateRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "修改排班",
+				"tags": [
+					"DoctorScheduleService"
+				]
+			}
+		},
+		"/v1/doctor_schedule/appointment": {
+			"get": {
+				"operationId": "DoctorScheduleService_AppointmentList",
+				"parameters": [
+					{
+						"description": "日期",
+						"in": "query",
+						"name": "date",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构编码",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "科室名称",
+						"in": "query",
+						"name": "department_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "医生姓名",
+						"in": "query",
+						"name": "doctor_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "科室编码",
+						"in": "query",
+						"name": "department_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/doctor_scheduleAppointmentListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "预约-排班信息",
+				"tags": [
+					"DoctorScheduleService"
+				]
+			}
+		},
+		"/v1/doctor_schedule/dashboard": {
+			"get": {
+				"operationId": "DoctorScheduleService_DashboardList",
+				"parameters": [
+					{
+						"description": "医生姓名",
+						"in": "query",
+						"name": "doctor_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "科室名称",
+						"in": "query",
+						"name": "department_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "开始时间",
+						"in": "query",
+						"name": "start_time",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "结束时间",
+						"in": "query",
+						"name": "end_time",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构编码",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/doctor_scheduleDashboardListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "看板列表",
+				"tags": [
+					"DoctorScheduleService"
 				]
 			}
 		},
@@ -17377,6 +17636,94 @@
 				]
 			}
 		},
+		"/v1/sale_batch/getSaleTypeList": {
+			"get": {
+				"operationId": "MedicamentSaleService_GetSaleTypeList",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaSaleTypeListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "出库类型列表",
+				"tags": [
+					"MedicamentSaleService"
+				]
+			}
+		},
+		"/v1/sale_batch/getSingle": {
+			"get": {
+				"operationId": "MedicamentSaleService_GetSingle",
+				"parameters": [
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "id",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaMedicamentSaleAllVOResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取单个记录",
+				"tags": [
+					"MedicamentSaleService"
+				]
+			}
+		},
+		"/v1/sale_batch/queryPage": {
+			"post": {
+				"operationId": "MedicamentSaleService_QueryPage",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaMedicamentSaleBatchPageRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaMedicamentSaleBatchPageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "出库列表单分页查询接口",
+				"tags": [
+					"MedicamentSaleService"
+				]
+			}
+		},
 		"/v1/save_config": {
 			"post": {
 				"operationId": "MechanismModelConfigService_SaveConfig",
@@ -19044,7 +19391,60 @@
 				]
 			}
 		},
-		"/v1/system_rbac/users/{user_id}/organizations/{org_code}": {
+		"/v1/system_rbac/users": {
+			"get": {
+				"operationId": "SystemRBACService_ListUsers",
+				"parameters": [
+					{
+						"description": "架构code。默认为全局",
+						"in": "query",
+						"name": "org_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "查询查询（用户名、昵称和手机号）",
+						"in": "query",
+						"name": "query",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/system_rbacListUserResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "ListUsers 用户列表",
+				"tags": [
+					"SystemRBACService"
+				]
+			}
+		},
+		"/v1/system_rbac/users/{user_id}/organizations/{org_code}/permissions": {
 			"get": {
 				"operationId": "SystemRBACService_GetPermissions",
 				"parameters": [
@@ -19995,6 +20395,40 @@
 				},
 				"name": {
 					"title": "名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"ListUserResponseUser": {
+			"properties": {
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"name": {
+					"title": "用户昵称",
+					"type": "string"
+				},
+				"roles": {
+					"items": {
+						"$ref": "#/definitions/system_rbacListUserResponseRole",
+						"type": "object"
+					},
+					"title": "用户关联的角色",
+					"type": "array"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"user_id": {
+					"format": "int64",
+					"title": "用户id",
+					"type": "string"
+				},
+				"username": {
+					"title": "用户名",
 					"type": "string"
 				}
 			},
@@ -24663,18 +25097,70 @@
 		},
 		"diagnosis_classesChangeClassesStatusRequest": {
 			"properties": {
+				"classes_status": {
+					"format": "int64",
+					"title": "班次状态 （1:启用；2:停用）",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"title": "主键",
 					"type": "string"
 				},
-				"room_status": {
+				"updater": {
+					"title": "更新人",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"diagnosis_classesCreateClassesRequest": {
+			"properties": {
+				"classes_name": {
+					"title": "班次名称",
+					"type": "string"
+				},
+				"classes_plan": {
+					"title": "班次计划",
+					"type": "string"
+				},
+				"classes_status": {
 					"format": "int64",
 					"title": "班次状态 （1:启用；2:停用）",
 					"type": "string"
 				},
-				"updater": {
-					"title": "更新人",
+				"creator": {
+					"title": "操作人",
+					"type": "string"
+				},
+				"diagnosis_cost": {
+					"format": "int64",
+					"title": "单时间段诊断时间",
+					"type": "string"
+				},
+				"diagnosis_nums": {
+					"format": "int64",
+					"title": "单时间段诊断人数",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"rest_begin_time": {
+					"title": "休息开始时间",
+					"type": "string"
+				},
+				"rest_end_time": {
+					"title": "休息截止时间",
+					"type": "string"
+				},
+				"work_begin_time": {
+					"title": "工作开始时间",
+					"type": "string"
+				},
+				"work_end_time": {
+					"title": "工作截止时间",
 					"type": "string"
 				}
 			},
@@ -24688,6 +25174,10 @@
 				},
 				"classes_name": {
 					"title": "班次名称",
+					"type": "string"
+				},
+				"classes_plan": {
+					"title": "班次计划",
 					"type": "string"
 				},
 				"classes_status": {
@@ -24772,6 +25262,53 @@
 			},
 			"type": "object"
 		},
+		"diagnosis_classesUpdateClassesRequest": {
+			"properties": {
+				"classes_name": {
+					"title": "班次名称",
+					"type": "string"
+				},
+				"classes_plan": {
+					"title": "班次计划",
+					"type": "string"
+				},
+				"diagnosis_cost": {
+					"format": "int64",
+					"title": "单时间段诊断时间",
+					"type": "string"
+				},
+				"diagnosis_nums": {
+					"format": "int64",
+					"title": "单时间段诊断人数",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"rest_begin_time": {
+					"title": "休息开始时间",
+					"type": "string"
+				},
+				"rest_end_time": {
+					"title": "休息截止时间",
+					"type": "string"
+				},
+				"updater": {
+					"title": "操作人",
+					"type": "string"
+				},
+				"work_begin_time": {
+					"title": "工作开始时间",
+					"type": "string"
+				},
+				"work_end_time": {
+					"title": "工作截止时间",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"diagnosis_classesbatchChangeReferenceStatusRequest": {
 			"properties": {
 				"ids": {
@@ -24789,6 +25326,398 @@
 				},
 				"updater": {
 					"title": "更新人",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"doctor_scheduleAppointmentInfo": {
+			"properties": {
+				"doctor_id": {
+					"title": "医生id",
+					"type": "string"
+				},
+				"doctor_name": {
+					"title": "医生姓名",
+					"type": "string"
+				},
+				"plan": {
+					"items": {
+						"$ref": "#/definitions/doctor_schedulePlanInfo",
+						"type": "object"
+					},
+					"title": "具体计划",
+					"type": "array"
+				},
+				"postion": {
+					"title": "职务",
+					"type": "string"
+				},
+				"registration_type_code": {
+					"title": "挂号类型编码",
+					"type": "string"
+				},
+				"registration_type_name": {
+					"title": "挂号类型名称",
+					"type": "string"
+				},
+				"room_name": {
+					"title": "诊室名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"doctor_scheduleAppointmentListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/doctor_scheduleAppointmentInfo",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"doctor_scheduleCreateRequest": {
+			"properties": {
+				"plans": {
+					"items": {
+						"$ref": "#/definitions/doctor_scheduleDoctorSchedulePlan",
+						"type": "object"
+					},
+					"title": "具体计划列表",
+					"type": "array"
+				},
+				"schedule_basic_info": {
+					"$ref": "#/definitions/doctor_scheduleDoctorSchedule",
+					"title": "排班基本信息"
+				},
+				"schedule_classes": {
+					"items": {
+						"$ref": "#/definitions/doctor_scheduleDoctorScheduleClassShow",
+						"type": "object"
+					},
+					"title": "排班班次列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"doctor_scheduleDashboardItem": {
+			"properties": {
+				"department_code": {
+					"title": "科室编码",
+					"type": "string"
+				},
+				"department_name": {
+					"title": "科室名称",
+					"type": "string"
+				},
+				"doctor_id": {
+					"title": "医生id",
+					"type": "string"
+				},
+				"doctor_name": {
+					"title": "医生姓名",
+					"type": "string"
+				},
+				"infos": {
+					"items": {
+						"$ref": "#/definitions/doctor_scheduleDashboardScheduleInfo",
+						"type": "object"
+					},
+					"title": "排班列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"doctor_scheduleDashboardListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/doctor_scheduleDashboardItem",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"doctor_scheduleDashboardScheduleInfo": {
+			"properties": {
+				"classes": {
+					"items": {
+						"type": "string"
+					},
+					"title": "班次列表",
+					"type": "array"
+				},
+				"date": {
+					"title": "日期",
+					"type": "string"
+				},
+				"stop_diagnosis_infos": {
+					"items": {
+						"$ref": "#/definitions/doctor_schedulePlanInfo",
+						"type": "object"
+					},
+					"title": "停诊计划列表",
+					"type": "array"
+				},
+				"week": {
+					"title": "星期",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"doctor_scheduleDoctorSchedule": {
+			"properties": {
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"department_code": {
+					"title": "科室编码",
+					"type": "string"
+				},
+				"department_name": {
+					"title": "科室名称",
+					"type": "string"
+				},
+				"detail": {
+					"title": "详情",
+					"type": "string"
+				},
+				"doctor_id": {
+					"title": "医生账号",
+					"type": "string"
+				},
+				"doctor_name": {
+					"title": "医生姓名",
+					"type": "string"
+				},
+				"effective_end_time": {
+					"title": "起效结束时间",
+					"type": "string"
+				},
+				"effective_start_time": {
+					"title": "起效开始时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"phone": {
+					"title": "联系方式",
+					"type": "string"
+				},
+				"postion": {
+					"title": "职务",
+					"type": "string"
+				},
+				"registration_type_code": {
+					"title": "挂号类型编码",
+					"type": "string"
+				},
+				"registration_type_name": {
+					"title": "挂号类型名称",
+					"type": "string"
+				},
+				"room_name": {
+					"title": "诊室名称",
+					"type": "string"
+				},
+				"stop_diagnosis_end_time": {
+					"title": "停诊结束时间",
+					"type": "string"
+				},
+				"stop_diagnosis_start_time": {
+					"title": "停诊开始时间",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"updater": {
+					"title": "更新人",
+					"type": "string"
+				}
+			},
+			"title": "医生排班表",
+			"type": "object"
+		},
+		"doctor_scheduleDoctorScheduleClassShow": {
+			"properties": {
+				"apply_weeks": {
+					"items": {
+						"type": "string"
+					},
+					"title": "适用星期",
+					"type": "array"
+				},
+				"class_code": {
+					"title": "班次编码",
+					"type": "string"
+				},
+				"class_name": {
+					"title": "班次名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"doctor_scheduleDoctorSchedulePlan": {
+			"properties": {
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"detail": {
+					"title": "详情",
+					"type": "string"
+				},
+				"doctor_schedule_id": {
+					"format": "int64",
+					"title": "排班表id",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"updater": {
+					"title": "更新人",
+					"type": "string"
+				},
+				"week": {
+					"title": "星期",
+					"type": "string"
+				}
+			},
+			"title": "医生排班-具体计划表",
+			"type": "object"
+		},
+		"doctor_scheduleListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/doctor_scheduleScheduleShow",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"doctor_schedulePlanInfo": {
+			"properties": {
+				"end_time": {
+					"title": "结束时间",
+					"type": "string"
+				},
+				"start_time": {
+					"title": "开始时间",
+					"type": "string"
+				},
+				"stop_diagnosis_status": {
+					"title": "停诊状态",
+					"type": "boolean"
+				},
+				"total": {
+					"format": "int64",
+					"title": "可就诊人数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"doctor_scheduleScheduleShow": {
+			"properties": {
+				"schedule_basic_info": {
+					"$ref": "#/definitions/doctor_scheduleDoctorSchedule",
+					"title": "排班基本信息"
+				},
+				"schedule_classes": {
+					"items": {
+						"$ref": "#/definitions/doctor_scheduleDoctorScheduleClassShow",
+						"type": "object"
+					},
+					"title": "排班班次列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"doctor_scheduleUpdateRequest": {
+			"properties": {
+				"detail": {
+					"title": "详情",
+					"type": "string"
+				},
+				"effective_end_time": {
+					"title": "起效结束时间",
+					"type": "string"
+				},
+				"effective_start_time": {
+					"title": "起效开始时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"registration_type_code": {
+					"title": "挂号类型编码",
+					"type": "string"
+				},
+				"registration_type_name": {
+					"title": "挂号类型名称",
+					"type": "string"
+				},
+				"room_name": {
+					"title": "诊室名称",
+					"type": "string"
+				},
+				"schedule_classes": {
+					"items": {
+						"$ref": "#/definitions/doctor_scheduleDoctorScheduleClassShow",
+						"type": "object"
+					},
+					"title": "排班班次列表",
+					"type": "array"
+				},
+				"stop_diagnosis_end_time": {
+					"title": "停诊结束时间",
+					"type": "string"
+				},
+				"stop_diagnosis_start_time": {
+					"title": "停诊开始时间",
 					"type": "string"
 				}
 			},
@@ -26128,14 +27057,6 @@
 					"title": "药材名称(算法中台)",
 					"type": "string"
 				},
-				"his_drug_id": {
-					"title": "药材id(his)",
-					"type": "string"
-				},
-				"his_drug_name": {
-					"title": "药材名称(his)",
-					"type": "string"
-				},
 				"id": {
 					"format": "int64",
 					"type": "string"
@@ -26502,6 +27423,148 @@
 					"format": "int32",
 					"title": "每页条数\n@gotags: binding:\"required\"",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMedicamentSaleAllVOResponse": {
+			"properties": {
+				"createTime": {
+					"title": "出库时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "出库人",
+					"type": "string"
+				},
+				"departmentCode": {
+					"title": "药房code",
+					"type": "string"
+				},
+				"departmentName": {
+					"title": "药房name",
+					"type": "string"
+				},
+				"detailList": {
+					"items": {
+						"$ref": "#/definitions/gaeaMedicamentStoreDetailVOResponse",
+						"type": "object"
+					},
+					"title": "集合列表",
+					"type": "array"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"storeBatchNo": {
+					"title": "出库单号",
+					"type": "string"
+				},
+				"type": {
+					"title": "类型",
+					"type": "string"
+				},
+				"typeName": {
+					"title": "类型名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMedicamentSaleBatchPageRequest": {
+			"properties": {
+				"beginTime": {
+					"title": "开始时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "出库人",
+					"type": "string"
+				},
+				"departmentCode": {
+					"title": "药房code",
+					"type": "string"
+				},
+				"endTime": {
+					"title": "结束时间",
+					"type": "string"
+				},
+				"mechanismCode": {
+					"title": "机构编号",
+					"type": "string"
+				},
+				"page": {
+					"format": "int32",
+					"title": "分页参数",
+					"type": "integer"
+				},
+				"page_size": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"saleBatchNo": {
+					"title": "入库单号",
+					"type": "string"
+				},
+				"type": {
+					"title": "出库类型",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMedicamentSaleBatchPageResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/gaeaMedicamentSaleBatchVOResponse",
+						"type": "object"
+					},
+					"title": "集合列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总数",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMedicamentSaleBatchVOResponse": {
+			"properties": {
+				"createTime": {
+					"title": "入库时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "出库人",
+					"type": "string"
+				},
+				"departmentCode": {
+					"title": "药房code",
+					"type": "string"
+				},
+				"departmentName": {
+					"title": "药房name",
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"saleBatchNo": {
+					"title": "出库单号",
+					"type": "string"
+				},
+				"type": {
+					"title": "类型",
+					"type": "string"
+				},
+				"typeName": {
+					"title": "类型名称",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -26875,10 +27938,6 @@
 		},
 		"gaeaPrescriptionCreateUpdateRequest": {
 			"properties": {
-				"chinese_diagnosis": {
-					"title": "中医诊断",
-					"type": "string"
-				},
 				"cost_type": {
 					"format": "int32",
 					"title": "费用类型",
@@ -26899,7 +27958,7 @@
 					"type": "string"
 				},
 				"department_code": {
-					"title": "科室科室编码",
+					"title": "科室编码",
 					"type": "string"
 				},
 				"department_name": {
@@ -26950,34 +28009,8 @@
 					"title": "处方名称",
 					"type": "string"
 				},
-				"patient_address": {
-					"title": "患者地址",
-					"type": "string"
-				},
-				"patient_age": {
-					"format": "int32",
-					"title": "患者年龄",
-					"type": "integer"
-				},
-				"patient_gender": {
-					"format": "int32",
-					"title": "患者性别",
-					"type": "integer"
-				},
-				"patient_name": {
-					"title": "患者姓名",
-					"type": "string"
-				},
-				"patient_phone": {
-					"title": "患者手机号",
-					"type": "string"
-				},
 				"prescription_doctor": {
 					"title": "处方医生",
-					"type": "string"
-				},
-				"prescription_no": {
-					"title": "处方编号",
 					"type": "string"
 				},
 				"prescription_state": {
@@ -27118,10 +28151,6 @@
 					"title": "审核人",
 					"type": "string"
 				},
-				"chinese_diagnosis": {
-					"title": "中医诊断",
-					"type": "string"
-				},
 				"cost_type": {
 					"format": "int32",
 					"title": "费用类型",
@@ -27129,10 +28158,6 @@
 				},
 				"create_time": {
 					"title": "创建时间",
-					"type": "string"
-				},
-				"creator": {
-					"title": "创建人",
 					"type": "string"
 				},
 				"daily_dosage": {
@@ -27212,26 +28237,12 @@
 					"title": "处方名称",
 					"type": "string"
 				},
-				"patient_address": {
-					"title": "患者住址",
+				"payment_msg": {
+					"title": "缴费信息",
 					"type": "string"
 				},
-				"patient_age": {
-					"format": "int32",
-					"title": "患者年龄",
-					"type": "integer"
-				},
-				"patient_gender": {
-					"format": "int32",
-					"title": "患者性别",
-					"type": "integer"
-				},
-				"patient_name": {
-					"title": "患者姓名",
-					"type": "string"
-				},
-				"patient_phone": {
-					"title": "患者手机号",
+				"payment_order_no": {
+					"title": "缴费单号",
 					"type": "string"
 				},
 				"payment_state": {
@@ -27276,10 +28287,6 @@
 				"update_time": {
 					"title": "更新时间",
 					"type": "string"
-				},
-				"updater": {
-					"title": "更新人",
-					"type": "string"
 				}
 			},
 			"type": "object"
@@ -27298,6 +28305,30 @@
 				"prescription_id": {
 					"format": "int32",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaSaleTypeListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/gaeaSaleTypeVOResponse",
+						"type": "object"
+					},
+					"title": "集合列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaSaleTypeVOResponse": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -44238,6 +45269,39 @@
 				},
 				"total": {
 					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacListUserResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/ListUserResponseUser",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacListUserResponseRole": {
+			"properties": {
+				"code": {
+					"title": "角色code",
+					"type": "string"
+				},
+				"name": {
+					"title": "角色名称",
+					"type": "string"
+				},
+				"org_code": {
+					"title": "角色所属机构",
 					"type": "string"
 				}
 			},

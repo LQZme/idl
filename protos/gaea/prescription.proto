@@ -93,20 +93,14 @@ message PrescriptionInfo {
   int32 prescription_type = 16;
   // 处方医生
   string prescription_doctor = 17;
-  // 患者姓名
-  string patient_name = 18;
-  // 患者手机号
-  string patient_phone = 19;
-  // 患者性别
-  int32 patient_gender = 29;
-  // 患者年龄
-  int32 patient_age = 30;
-  // 患者住址
-  string patient_address = 31;
   // 缴费时间
   string payment_time = 20;
   // 缴费状态
   int32 payment_state = 21;
+  // 缴费单号
+  string payment_order_no = 42;
+  // 缴费信息
+  string payment_msg = 43;
   // 处方状态
   int32 prescription_state = 22;
   // 是否代煎
@@ -117,12 +111,6 @@ message PrescriptionInfo {
   string reject_time = 25;
   // 驳回人
   string reject_user = 26;
-  // 创建人
-  string creator = 27;
-  // 更新人
-  string updater = 28;
-  // 中医诊断
-  string chinese_diagnosis = 33;
   // 费用类型
   int32 cost_type = 34;
   // 审核人
@@ -145,10 +133,6 @@ message DrugInfo {
   int64 id = 1;
   // 处方id
   int64 prescription_id = 2; 
-  // 药材id(his)
-  string his_drug_id = 3; 
-  // 药材名称(his)
-  string his_drug_name = 4; 
   // 药材id(算法中台)
   string center_drug_id = 5;
   // 药材名称(算法中台)
@@ -208,9 +192,7 @@ message PrescriptionCreateUpdateRequest {
   int64 daily_frequency = 7;
   // 处方说明
   string desc = 8;
-  // 处方编号
-  string prescription_no = 10;
-  // 科室科室编码
+  // 科室编码
   string department_code = 14;
   // 科室名称
   string department_name = 15;
@@ -218,16 +200,6 @@ message PrescriptionCreateUpdateRequest {
   int32 prescription_type = 16;
   // 处方医生
   string prescription_doctor = 17;
-  // 患者姓名
-  string patient_name = 18;
-  // 患者手机号
-  string patient_phone = 19;
-  // 患者性别
-  int32 patient_gender = 20;
-  // 患者年龄
-  int32 patient_age = 21;
-  // 患者地址
-  string patient_address = 22;
   // 处方状态
   int32 prescription_state = 23;
   // 是否代煎
@@ -238,8 +210,6 @@ message PrescriptionCreateUpdateRequest {
   string creator = 26;
   // 更新人
   string updater = 27;
-  // 中医诊断
-  string chinese_diagnosis = 33;
   // 费用类型
   int32 cost_type = 34;
   // 药材信息列表

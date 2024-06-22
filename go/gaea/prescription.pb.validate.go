@@ -89,19 +89,13 @@ func (m *PrescriptionInfo) validate(all bool) error {
 
 	// no validation rules for PrescriptionDoctor
 
-	// no validation rules for PatientName
-
-	// no validation rules for PatientPhone
-
-	// no validation rules for PatientGender
-
-	// no validation rules for PatientAge
-
-	// no validation rules for PatientAddress
-
 	// no validation rules for PaymentTime
 
 	// no validation rules for PaymentState
+
+	// no validation rules for PaymentOrderNo
+
+	// no validation rules for PaymentMsg
 
 	// no validation rules for PrescriptionState
 
@@ -112,12 +106,6 @@ func (m *PrescriptionInfo) validate(all bool) error {
 	// no validation rules for RejectTime
 
 	// no validation rules for RejectUser
-
-	// no validation rules for Creator
-
-	// no validation rules for Updater
-
-	// no validation rules for ChineseDiagnosis
 
 	// no validation rules for CostType
 
@@ -270,10 +258,6 @@ func (m *DrugInfo) validate(all bool) error {
 	// no validation rules for Id
 
 	// no validation rules for PrescriptionId
-
-	// no validation rules for HisDrugId
-
-	// no validation rules for HisDrugName
 
 	// no validation rules for CenterDrugId
 
@@ -666,8 +650,6 @@ func (m *PrescriptionCreateUpdateRequest) validate(all bool) error {
 
 	// no validation rules for Desc
 
-	// no validation rules for PrescriptionNo
-
 	// no validation rules for DepartmentCode
 
 	// no validation rules for DepartmentName
@@ -675,16 +657,6 @@ func (m *PrescriptionCreateUpdateRequest) validate(all bool) error {
 	// no validation rules for PrescriptionType
 
 	// no validation rules for PrescriptionDoctor
-
-	// no validation rules for PatientName
-
-	// no validation rules for PatientPhone
-
-	// no validation rules for PatientGender
-
-	// no validation rules for PatientAge
-
-	// no validation rules for PatientAddress
 
 	// no validation rules for PrescriptionState
 
@@ -695,8 +667,6 @@ func (m *PrescriptionCreateUpdateRequest) validate(all bool) error {
 	// no validation rules for Creator
 
 	// no validation rules for Updater
-
-	// no validation rules for ChineseDiagnosis
 
 	// no validation rules for CostType
 

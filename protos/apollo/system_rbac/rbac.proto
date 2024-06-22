@@ -216,6 +216,31 @@ message GetResourceRequest {
   string org_code = 2; // 资源所属机构。目前非必填，默认为全局机构
 }
 
+message ListUsersRequest {
+  string org_code = 1; // 架构code。默认为全局
+  int64 page = 2;
+  int64 page_size = 3;
+  string query = 4; // 查询查询（用户名、昵称和手机号）
+}
+
+message ListUserResponse {
+  message Role {
+    string code = 1; // 角色code
+    string name = 2; // 角色名称
+    string org_code = 3; // 角色所属机构
+  }
+  message User {
+    int64 user_id = 1; // 用户id
+    string username = 2; // 用户名
+    string name = 3; // 用户昵称
+    repeated Role roles = 4; // 用户关联的角色
+    string create_time = 5; // 创建时间
+    string update_time = 6; // 更新时间
+  }
+  repeated User items = 1;
+  int64 total = 2;
+}
+
 service SystemRBACService {
   // CreateRole 创建角色。创建角色的时候可以选择当前角色对应的资源
   rpc CreateRole(CreateRoleRequest) returns(google.protobuf.Empty) {
@@ -312,7 +337,13 @@ service SystemRBACService {
   // GetPermissions 获取用户在指定机构下的资源
   rpc GetPermissions(GetPermissionsRequest) returns(GetPermissionsResponse) {
     option (google.api.http) = {
-      get: "/v1/system_rbac/users/{user_id}/organizations/{org_code}"
+      get: "/v1/system_rbac/users/{user_id}/organizations/{org_code}/permissions"
     };
   };
+  // ListUsers 用户列表
+  rpc ListUsers(ListUsersRequest) returns(ListUserResponse) {
+    option (google.api.http) = {
+      get: "/v1/system_rbac/users"
+    };
+  }
 }
