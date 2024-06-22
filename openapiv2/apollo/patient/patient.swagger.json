@@ -178,8 +178,8 @@
           "title": "手机号"
         },
         "gender": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
+          "format": "int64",
           "title": "性别, 1男 2女"
         },
         "id_card": {
@@ -392,8 +392,8 @@
       "type": "object",
       "properties": {
         "id": {
-          "type": "integer",
-          "format": "int32"
+          "type": "string",
+          "format": "int64"
         },
         "name": {
           "type": "string",
@@ -404,8 +404,8 @@
           "title": "手机号"
         },
         "gender": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
+          "format": "int64",
           "title": "性别, 1男 2女"
         },
         "id_card": {
@@ -549,8 +549,8 @@
           "title": "手机号"
         },
         "gender": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
+          "format": "int64",
           "title": "性别, 1男 2女"
         },
         "id_card": {

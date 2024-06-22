@@ -6403,10 +6403,10 @@ public final class PatientOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 id = 1;</code>
+     * <code>int64 id = 1;</code>
      * @return The id.
      */
-    int getId();
+    long getId();
 
     /**
      * <pre>
@@ -6453,10 +6453,10 @@ public final class PatientOuterClass {
      * 性别, 1男 2女
      * </pre>
      *
-     * <code>int32 gender = 4;</code>
+     * <code>int64 gender = 4;</code>
      * @return The gender.
      */
-    int getGender();
+    long getGender();
 
     /**
      * <pre>
@@ -6689,13 +6689,13 @@ public final class PatientOuterClass {
     }
 
     public static final int ID_FIELD_NUMBER = 1;
-    private int id_ = 0;
+    private long id_ = 0L;
     /**
-     * <code>int32 id = 1;</code>
+     * <code>int64 id = 1;</code>
      * @return The id.
      */
     @java.lang.Override
-    public int getId() {
+    public long getId() {
       return id_;
     }
 
@@ -6794,17 +6794,17 @@ public final class PatientOuterClass {
     }
 
     public static final int GENDER_FIELD_NUMBER = 4;
-    private int gender_ = 0;
+    private long gender_ = 0L;
     /**
      * <pre>
      * 性别, 1男 2女
      * </pre>
      *
-     * <code>int32 gender = 4;</code>
+     * <code>int64 gender = 4;</code>
      * @return The gender.
      */
     @java.lang.Override
-    public int getGender() {
+    public long getGender() {
       return gender_;
     }
 
@@ -7245,8 +7245,8 @@ public final class PatientOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (id_ != 0) {
-        output.writeInt32(1, id_);
+      if (id_ != 0L) {
+        output.writeInt64(1, id_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
@@ -7254,8 +7254,8 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, phone_);
       }
-      if (gender_ != 0) {
-        output.writeInt32(4, gender_);
+      if (gender_ != 0L) {
+        output.writeInt64(4, gender_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCard_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, idCard_);
@@ -7293,9 +7293,9 @@ public final class PatientOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (id_ != 0) {
+      if (id_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, id_);
+          .computeInt64Size(1, id_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
@@ -7303,9 +7303,9 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, phone_);
       }
-      if (gender_ != 0) {
+      if (gender_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(4, gender_);
+          .computeInt64Size(4, gender_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCard_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, idCard_);
@@ -7387,13 +7387,15 @@ public final class PatientOuterClass {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + getId();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + PHONE_FIELD_NUMBER;
       hash = (53 * hash) + getPhone().hashCode();
       hash = (37 * hash) + GENDER_FIELD_NUMBER;
-      hash = (53 * hash) + getGender();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getGender());
       hash = (37 * hash) + ID_CARD_FIELD_NUMBER;
       hash = (53 * hash) + getIdCard().hashCode();
       hash = (37 * hash) + BIRTHDAY_FIELD_NUMBER;
@@ -7547,10 +7549,10 @@ public final class PatientOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        id_ = 0;
+        id_ = 0L;
         name_ = "";
         phone_ = "";
-        gender_ = 0;
+        gender_ = 0L;
         idCard_ = "";
         birthday_ = "";
         patientId_ = "";
@@ -7678,7 +7680,7 @@ public final class PatientOuterClass {
 
       public Builder mergeFrom(apollo.patient.PatientOuterClass.PatientRelationship other) {
         if (other == apollo.patient.PatientOuterClass.PatientRelationship.getDefaultInstance()) return this;
-        if (other.getId() != 0) {
+        if (other.getId() != 0L) {
           setId(other.getId());
         }
         if (!other.getName().isEmpty()) {
@@ -7691,7 +7693,7 @@ public final class PatientOuterClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (other.getGender() != 0) {
+        if (other.getGender() != 0L) {
           setGender(other.getGender());
         }
         if (!other.getIdCard().isEmpty()) {
@@ -7766,7 +7768,7 @@ public final class PatientOuterClass {
                 done = true;
                 break;
               case 8: {
-                id_ = input.readInt32();
+                id_ = input.readInt64();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
@@ -7781,7 +7783,7 @@ public final class PatientOuterClass {
                 break;
               } // case 26
               case 32: {
-                gender_ = input.readInt32();
+                gender_ = input.readInt64();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
@@ -7847,21 +7849,21 @@ public final class PatientOuterClass {
       }
       private int bitField0_;
 
-      private int id_ ;
+      private long id_ ;
       /**
-       * <code>int32 id = 1;</code>
+       * <code>int64 id = 1;</code>
        * @return The id.
        */
       @java.lang.Override
-      public int getId() {
+      public long getId() {
         return id_;
       }
       /**
-       * <code>int32 id = 1;</code>
+       * <code>int64 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
        */
-      public Builder setId(int value) {
+      public Builder setId(long value) {
 
         id_ = value;
         bitField0_ |= 0x00000001;
@@ -7869,12 +7871,12 @@ public final class PatientOuterClass {
         return this;
       }
       /**
-       * <code>int32 id = 1;</code>
+       * <code>int64 id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        id_ = 0;
+        id_ = 0L;
         onChanged();
         return this;
       }
@@ -8063,17 +8065,17 @@ public final class PatientOuterClass {
         return this;
       }
 
-      private int gender_ ;
+      private long gender_ ;
       /**
        * <pre>
        * 性别, 1男 2女
        * </pre>
        *
-       * <code>int32 gender = 4;</code>
+       * <code>int64 gender = 4;</code>
        * @return The gender.
        */
       @java.lang.Override
-      public int getGender() {
+      public long getGender() {
         return gender_;
       }
       /**
@@ -8081,11 +8083,11 @@ public final class PatientOuterClass {
        * 性别, 1男 2女
        * </pre>
        *
-       * <code>int32 gender = 4;</code>
+       * <code>int64 gender = 4;</code>
        * @param value The gender to set.
        * @return This builder for chaining.
        */
-      public Builder setGender(int value) {
+      public Builder setGender(long value) {
 
         gender_ = value;
         bitField0_ |= 0x00000008;
@@ -8097,12 +8099,12 @@ public final class PatientOuterClass {
        * 性别, 1男 2女
        * </pre>
        *
-       * <code>int32 gender = 4;</code>
+       * <code>int64 gender = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearGender() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        gender_ = 0;
+        gender_ = 0L;
         onChanged();
         return this;
       }
@@ -9047,10 +9049,10 @@ public final class PatientOuterClass {
      * 性别, 1男 2女
      * </pre>
      *
-     * <code>int32 gender = 3;</code>
+     * <code>int64 gender = 3;</code>
      * @return The gender.
      */
-    int getGender();
+    long getGender();
 
     /**
      * <pre>
@@ -9310,17 +9312,17 @@ public final class PatientOuterClass {
     }
 
     public static final int GENDER_FIELD_NUMBER = 3;
-    private int gender_ = 0;
+    private long gender_ = 0L;
     /**
      * <pre>
      * 性别, 1男 2女
      * </pre>
      *
-     * <code>int32 gender = 3;</code>
+     * <code>int64 gender = 3;</code>
      * @return The gender.
      */
     @java.lang.Override
-    public int getGender() {
+    public long getGender() {
       return gender_;
     }
 
@@ -9626,8 +9628,8 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, phone_);
       }
-      if (gender_ != 0) {
-        output.writeInt32(3, gender_);
+      if (gender_ != 0L) {
+        output.writeInt64(3, gender_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCard_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, idCard_);
@@ -9662,9 +9664,9 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, phone_);
       }
-      if (gender_ != 0) {
+      if (gender_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, gender_);
+          .computeInt64Size(3, gender_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCard_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, idCard_);
@@ -9733,7 +9735,8 @@ public final class PatientOuterClass {
       hash = (37 * hash) + PHONE_FIELD_NUMBER;
       hash = (53 * hash) + getPhone().hashCode();
       hash = (37 * hash) + GENDER_FIELD_NUMBER;
-      hash = (53 * hash) + getGender();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getGender());
       hash = (37 * hash) + ID_CARD_FIELD_NUMBER;
       hash = (53 * hash) + getIdCard().hashCode();
       hash = (37 * hash) + BIRTHDAY_FIELD_NUMBER;
@@ -9879,7 +9882,7 @@ public final class PatientOuterClass {
         bitField0_ = 0;
         name_ = "";
         phone_ = "";
-        gender_ = 0;
+        gender_ = 0L;
         idCard_ = "";
         birthday_ = "";
         patientId_ = "";
@@ -10002,7 +10005,7 @@ public final class PatientOuterClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (other.getGender() != 0) {
+        if (other.getGender() != 0L) {
           setGender(other.getGender());
         }
         if (!other.getIdCard().isEmpty()) {
@@ -10072,7 +10075,7 @@ public final class PatientOuterClass {
                 break;
               } // case 18
               case 24: {
-                gender_ = input.readInt32();
+                gender_ = input.readInt64();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 24
@@ -10307,17 +10310,17 @@ public final class PatientOuterClass {
         return this;
       }
 
-      private int gender_ ;
+      private long gender_ ;
       /**
        * <pre>
        * 性别, 1男 2女
        * </pre>
        *
-       * <code>int32 gender = 3;</code>
+       * <code>int64 gender = 3;</code>
        * @return The gender.
        */
       @java.lang.Override
-      public int getGender() {
+      public long getGender() {
         return gender_;
       }
       /**
@@ -10325,11 +10328,11 @@ public final class PatientOuterClass {
        * 性别, 1男 2女
        * </pre>
        *
-       * <code>int32 gender = 3;</code>
+       * <code>int64 gender = 3;</code>
        * @param value The gender to set.
        * @return This builder for chaining.
        */
-      public Builder setGender(int value) {
+      public Builder setGender(long value) {
 
         gender_ = value;
         bitField0_ |= 0x00000004;
@@ -10341,12 +10344,12 @@ public final class PatientOuterClass {
        * 性别, 1男 2女
        * </pre>
        *
-       * <code>int32 gender = 3;</code>
+       * <code>int64 gender = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearGender() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        gender_ = 0;
+        gender_ = 0L;
         onChanged();
         return this;
       }
@@ -11021,10 +11024,10 @@ public final class PatientOuterClass {
      * 性别, 1男 2女
      * </pre>
      *
-     * <code>int32 gender = 4;</code>
+     * <code>int64 gender = 4;</code>
      * @return The gender.
      */
-    int getGender();
+    long getGender();
 
     /**
      * <pre>
@@ -11274,17 +11277,17 @@ public final class PatientOuterClass {
     }
 
     public static final int GENDER_FIELD_NUMBER = 4;
-    private int gender_ = 0;
+    private long gender_ = 0L;
     /**
      * <pre>
      * 性别, 1男 2女
      * </pre>
      *
-     * <code>int32 gender = 4;</code>
+     * <code>int64 gender = 4;</code>
      * @return The gender.
      */
     @java.lang.Override
-    public int getGender() {
+    public long getGender() {
       return gender_;
     }
 
@@ -11546,8 +11549,8 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, phone_);
       }
-      if (gender_ != 0) {
-        output.writeInt32(4, gender_);
+      if (gender_ != 0L) {
+        output.writeInt64(4, gender_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCard_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, idCard_);
@@ -11583,9 +11586,9 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, phone_);
       }
-      if (gender_ != 0) {
+      if (gender_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(4, gender_);
+          .computeInt64Size(4, gender_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCard_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, idCard_);
@@ -11654,7 +11657,8 @@ public final class PatientOuterClass {
       hash = (37 * hash) + PHONE_FIELD_NUMBER;
       hash = (53 * hash) + getPhone().hashCode();
       hash = (37 * hash) + GENDER_FIELD_NUMBER;
-      hash = (53 * hash) + getGender();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getGender());
       hash = (37 * hash) + ID_CARD_FIELD_NUMBER;
       hash = (53 * hash) + getIdCard().hashCode();
       hash = (37 * hash) + BIRTHDAY_FIELD_NUMBER;
@@ -11799,7 +11803,7 @@ public final class PatientOuterClass {
         id_ = 0L;
         name_ = "";
         phone_ = "";
-        gender_ = 0;
+        gender_ = 0L;
         idCard_ = "";
         birthday_ = "";
         patientId_ = "";
@@ -11924,7 +11928,7 @@ public final class PatientOuterClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (other.getGender() != 0) {
+        if (other.getGender() != 0L) {
           setGender(other.getGender());
         }
         if (!other.getIdCard().isEmpty()) {
@@ -11994,7 +11998,7 @@ public final class PatientOuterClass {
                 break;
               } // case 26
               case 32: {
-                gender_ = input.readInt32();
+                gender_ = input.readInt64();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
@@ -12256,17 +12260,17 @@ public final class PatientOuterClass {
         return this;
       }
 
-      private int gender_ ;
+      private long gender_ ;
       /**
        * <pre>
        * 性别, 1男 2女
        * </pre>
        *
-       * <code>int32 gender = 4;</code>
+       * <code>int64 gender = 4;</code>
        * @return The gender.
        */
       @java.lang.Override
-      public int getGender() {
+      public long getGender() {
         return gender_;
       }
       /**
@@ -12274,11 +12278,11 @@ public final class PatientOuterClass {
        * 性别, 1男 2女
        * </pre>
        *
-       * <code>int32 gender = 4;</code>
+       * <code>int64 gender = 4;</code>
        * @param value The gender to set.
        * @return This builder for chaining.
        */
-      public Builder setGender(int value) {
+      public Builder setGender(long value) {
 
         gender_ = value;
         bitField0_ |= 0x00000008;
@@ -12290,12 +12294,12 @@ public final class PatientOuterClass {
        * 性别, 1男 2女
        * </pre>
        *
-       * <code>int32 gender = 4;</code>
+       * <code>int64 gender = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearGender() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        gender_ = 0;
+        gender_ = 0L;
         onChanged();
         return this;
       }
@@ -19899,20 +19903,20 @@ public final class PatientOuterClass {
       "ddress\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\022\023\n\013create" +
       "_time\030\n \001(\t\022\025\n\routpatient_id\030\026 \001(\t\022\024\n\014in" +
       "patient_id\030\027 \001(\t\022\022\n\npatient_id\030\030 \001(\t\"\377\001\n" +
-      "\023PatientRelationship\022\n\n\002id\030\001 \001(\005\022\014\n\004name" +
-      "\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\016\n\006gender\030\004 \001(\005\022\017\n" +
+      "\023PatientRelationship\022\n\n\002id\030\001 \001(\003\022\014\n\004name" +
+      "\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\017\n" +
       "\007id_card\030\005 \001(\t\022\020\n\010birthday\030\006 \001(\t\022\022\n\npati" +
       "ent_id\030\007 \001(\t\022\026\n\016sup_patient_id\030\010 \001(\t\022\024\n\014" +
       "relationship\030\t \001(\t\022\017\n\007creator\030\n \001(\t\022\023\n\013c" +
       "reate_time\030\013 \001(\t\022\017\n\007updater\030\014 \001(\t\022\023\n\013upd" +
       "ate_time\030\r \001(\t\"\276\001\n\031CreateRelationshipReq" +
       "uest\022\014\n\004name\030\001 \001(\t\022\r\n\005phone\030\002 \001(\t\022\016\n\006gen" +
-      "der\030\003 \001(\005\022\017\n\007id_card\030\004 \001(\t\022\020\n\010birthday\030\005" +
+      "der\030\003 \001(\003\022\017\n\007id_card\030\004 \001(\t\022\020\n\010birthday\030\005" +
       " \001(\t\022\022\n\npatient_id\030\006 \001(\t\022\026\n\016sup_patient_" +
       "id\030\007 \001(\t\022\024\n\014relationship\030\010 \001(\t\022\017\n\007creato" +
       "r\030\t \001(\t\"\262\001\n\031UpdateRelationshipRequest\022\n\n" +
       "\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\016" +
-      "\n\006gender\030\004 \001(\005\022\017\n\007id_card\030\005 \001(\t\022\020\n\010birth" +
+      "\n\006gender\030\004 \001(\003\022\017\n\007id_card\030\005 \001(\t\022\020\n\010birth" +
       "day\030\006 \001(\t\022\022\n\npatient_id\030\007 \001(\t\022\024\n\014relatio" +
       "nship\030\010 \001(\t\022\017\n\007updater\030\t \001(\t\"A\n\036ListPati" +
       "entRelationshipRequest\022\014\n\004page\030\001 \001(\003\022\021\n\t" +

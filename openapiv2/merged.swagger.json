@@ -42458,9 +42458,9 @@
 					"type": "string"
 				},
 				"gender": {
-					"format": "int32",
+					"format": "int64",
 					"title": "性别, 1男 2女",
-					"type": "integer"
+					"type": "string"
 				},
 				"id_card": {
 					"title": "身份证号",
@@ -42854,13 +42854,13 @@
 					"type": "string"
 				},
 				"gender": {
-					"format": "int32",
+					"format": "int64",
 					"title": "性别, 1男 2女",
-					"type": "integer"
+					"type": "string"
 				},
 				"id": {
-					"format": "int32",
-					"type": "integer"
+					"format": "int64",
+					"type": "string"
 				},
 				"id_card": {
 					"title": "身份证号",
@@ -42991,9 +42991,9 @@
 					"type": "string"
 				},
 				"gender": {
-					"format": "int32",
+					"format": "int64",
 					"title": "性别, 1男 2女",
-					"type": "integer"
+					"type": "string"
 				},
 				"id": {
 					"format": "int64",
