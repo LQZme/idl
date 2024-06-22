@@ -121,8 +121,6 @@ message PrescriptionInfo {
   string creator = 27;
   // 更新人
   string updater = 28;
-  // 机构编码
-  string mechanism_code = 32;
   // 中医诊断
   string chinese_diagnosis = 33;
   // 费用类型
@@ -219,13 +217,13 @@ message PrescriptionCreateUpdateRequest {
   // 患者地址
   string patient_address = 22;
   // 处方状态
-  int32 prescription_state = 22;
+  int32 prescription_state = 23;
   // 是否代煎
-  int32 is_agent = 23;
+  int32 is_agent = 24;
   // 机构代码
-  string mechanism_code = 24;
+  string mechanism_code = 25;
   // 创建人
-  string creator = 25;
+  string creator = 26;
   // 更新人
   string updater = 27;
   // 机构编码
