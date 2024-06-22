@@ -38,6 +38,8 @@ type MedicamentStockServiceClient interface {
 	OccupyStock(ctx context.Context, in *OccupyStockRequest, opts ...grpc.CallOption) (*OccupyStockResponse, error)
 	// 释放药品库存占用
 	ReleaseStock(ctx context.Context, in *ReleaseStockRequest, opts ...grpc.CallOption) (*ReleaseStockResponse, error)
+	// 计算开方时药品总金额
+	CalculateTotalPrice(ctx context.Context, in *CalculateTotalPriceRequest, opts ...grpc.CallOption) (*CalculateTotalPriceResponse, error)
 }
 
 type medicamentStockServiceClient struct {
@@ -120,6 +122,15 @@ func (c *medicamentStockServiceClient) ReleaseStock(ctx context.Context, in *Rel
 	return out, nil
 }
 
+func (c *medicamentStockServiceClient) CalculateTotalPrice(ctx context.Context, in *CalculateTotalPriceRequest, opts ...grpc.CallOption) (*CalculateTotalPriceResponse, error) {
+	out := new(CalculateTotalPriceResponse)
+	err := c.cc.Invoke(ctx, "/gaea.MedicamentStockService/CalculateTotalPrice", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // MedicamentStockServiceServer is the server API for MedicamentStockService service.
 // All implementations must embed UnimplementedMedicamentStockServiceServer
 // for forward compatibility
@@ -140,6 +151,8 @@ type MedicamentStockServiceServer interface {
 	OccupyStock(context.Context, *OccupyStockRequest) (*OccupyStockResponse, error)
 	// 释放药品库存占用
 	ReleaseStock(context.Context, *ReleaseStockRequest) (*ReleaseStockResponse, error)
+	// 计算开方时药品总金额
+	CalculateTotalPrice(context.Context, *CalculateTotalPriceRequest) (*CalculateTotalPriceResponse, error)
 	mustEmbedUnimplementedMedicamentStockServiceServer()
 }
 
@@ -170,6 +183,9 @@ func (UnimplementedMedicamentStockServiceServer) OccupyStock(context.Context, *O
 }
 func (UnimplementedMedicamentStockServiceServer) ReleaseStock(context.Context, *ReleaseStockRequest) (*ReleaseStockResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ReleaseStock not implemented")
+}
+func (UnimplementedMedicamentStockServiceServer) CalculateTotalPrice(context.Context, *CalculateTotalPriceRequest) (*CalculateTotalPriceResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CalculateTotalPrice not implemented")
 }
 func (UnimplementedMedicamentStockServiceServer) mustEmbedUnimplementedMedicamentStockServiceServer() {
 }
@@ -329,6 +345,24 @@ func _MedicamentStockService_ReleaseStock_Handler(srv interface{}, ctx context.C
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MedicamentStockService_CalculateTotalPrice_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CalculateTotalPriceRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MedicamentStockServiceServer).CalculateTotalPrice(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/gaea.MedicamentStockService/CalculateTotalPrice",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MedicamentStockServiceServer).CalculateTotalPrice(ctx, req.(*CalculateTotalPriceRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // MedicamentStockService_ServiceDesc is the grpc.ServiceDesc for MedicamentStockService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -367,6 +401,10 @@ var MedicamentStockService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "ReleaseStock",
 			Handler:    _MedicamentStockService_ReleaseStock_Handler,
+		},
+		{
+			MethodName: "CalculateTotalPrice",
+			Handler:    _MedicamentStockService_CalculateTotalPrice_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

@@ -35,6 +35,253 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on CalculateTotalPriceRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CalculateTotalPriceRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CalculateTotalPriceRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CalculateTotalPriceRequestMultiError, or nil if none found.
+func (m *CalculateTotalPriceRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CalculateTotalPriceRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for DepartmentCode
+
+	// no validation rules for MechanismCode
+
+	for idx, item := range m.GetMedicamentInfos() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, CalculateTotalPriceRequestValidationError{
+						field:  fmt.Sprintf("MedicamentInfos[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, CalculateTotalPriceRequestValidationError{
+						field:  fmt.Sprintf("MedicamentInfos[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return CalculateTotalPriceRequestValidationError{
+					field:  fmt.Sprintf("MedicamentInfos[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	// no validation rules for TotalDosage
+
+	if len(errors) > 0 {
+		return CalculateTotalPriceRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// CalculateTotalPriceRequestMultiError is an error wrapping multiple
+// validation errors returned by CalculateTotalPriceRequest.ValidateAll() if
+// the designated constraints aren't met.
+type CalculateTotalPriceRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CalculateTotalPriceRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CalculateTotalPriceRequestMultiError) AllErrors() []error { return m }
+
+// CalculateTotalPriceRequestValidationError is the validation error returned
+// by CalculateTotalPriceRequest.Validate if the designated constraints aren't met.
+type CalculateTotalPriceRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CalculateTotalPriceRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CalculateTotalPriceRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CalculateTotalPriceRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CalculateTotalPriceRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CalculateTotalPriceRequestValidationError) ErrorName() string {
+	return "CalculateTotalPriceRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CalculateTotalPriceRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCalculateTotalPriceRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CalculateTotalPriceRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CalculateTotalPriceRequestValidationError{}
+
+// Validate checks the field values on CalculateTotalPriceResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CalculateTotalPriceResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CalculateTotalPriceResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CalculateTotalPriceResponseMultiError, or nil if none found.
+func (m *CalculateTotalPriceResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CalculateTotalPriceResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for TotalPrice
+
+	if len(errors) > 0 {
+		return CalculateTotalPriceResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// CalculateTotalPriceResponseMultiError is an error wrapping multiple
+// validation errors returned by CalculateTotalPriceResponse.ValidateAll() if
+// the designated constraints aren't met.
+type CalculateTotalPriceResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CalculateTotalPriceResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CalculateTotalPriceResponseMultiError) AllErrors() []error { return m }
+
+// CalculateTotalPriceResponseValidationError is the validation error returned
+// by CalculateTotalPriceResponse.Validate if the designated constraints
+// aren't met.
+type CalculateTotalPriceResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CalculateTotalPriceResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CalculateTotalPriceResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CalculateTotalPriceResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CalculateTotalPriceResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CalculateTotalPriceResponseValidationError) ErrorName() string {
+	return "CalculateTotalPriceResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CalculateTotalPriceResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCalculateTotalPriceResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CalculateTotalPriceResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CalculateTotalPriceResponseValidationError{}
+
 // Validate checks the field values on CheckStockRequest with the rules defined
 // in the proto definition for this message. If any rules are violated, the
 // first error encountered is returned, or nil if there are no violations.
@@ -304,6 +551,8 @@ func (m *CheckStockResponse) validate(all bool) error {
 	// no validation rules for MedicamentName
 
 	// no validation rules for MedicamentCode
+
+	// no validation rules for AvailableQuantity
 
 	if len(errors) > 0 {
 		return CheckStockResponseMultiError(errors)

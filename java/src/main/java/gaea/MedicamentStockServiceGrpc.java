@@ -263,6 +263,37 @@ public final class MedicamentStockServiceGrpc {
     return getReleaseStockMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<gaea.MedicamentStock.CalculateTotalPriceRequest,
+      gaea.MedicamentStock.CalculateTotalPriceResponse> getCalculateTotalPriceMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CalculateTotalPrice",
+      requestType = gaea.MedicamentStock.CalculateTotalPriceRequest.class,
+      responseType = gaea.MedicamentStock.CalculateTotalPriceResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<gaea.MedicamentStock.CalculateTotalPriceRequest,
+      gaea.MedicamentStock.CalculateTotalPriceResponse> getCalculateTotalPriceMethod() {
+    io.grpc.MethodDescriptor<gaea.MedicamentStock.CalculateTotalPriceRequest, gaea.MedicamentStock.CalculateTotalPriceResponse> getCalculateTotalPriceMethod;
+    if ((getCalculateTotalPriceMethod = MedicamentStockServiceGrpc.getCalculateTotalPriceMethod) == null) {
+      synchronized (MedicamentStockServiceGrpc.class) {
+        if ((getCalculateTotalPriceMethod = MedicamentStockServiceGrpc.getCalculateTotalPriceMethod) == null) {
+          MedicamentStockServiceGrpc.getCalculateTotalPriceMethod = getCalculateTotalPriceMethod =
+              io.grpc.MethodDescriptor.<gaea.MedicamentStock.CalculateTotalPriceRequest, gaea.MedicamentStock.CalculateTotalPriceResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CalculateTotalPrice"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.MedicamentStock.CalculateTotalPriceRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.MedicamentStock.CalculateTotalPriceResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MedicamentStockServiceMethodDescriptorSupplier("CalculateTotalPrice"))
+              .build();
+        }
+      }
+    }
+    return getCalculateTotalPriceMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -391,6 +422,16 @@ public final class MedicamentStockServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getReleaseStockMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 计算开方时药品总金额
+     * </pre>
+     */
+    public void calculateTotalPrice(gaea.MedicamentStock.CalculateTotalPriceRequest request,
+        io.grpc.stub.StreamObserver<gaea.MedicamentStock.CalculateTotalPriceResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCalculateTotalPriceMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -449,6 +490,13 @@ public final class MedicamentStockServiceGrpc {
                 gaea.MedicamentStock.ReleaseStockRequest,
                 gaea.MedicamentStock.ReleaseStockResponse>(
                   this, METHODID_RELEASE_STOCK)))
+          .addMethod(
+            getCalculateTotalPriceMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                gaea.MedicamentStock.CalculateTotalPriceRequest,
+                gaea.MedicamentStock.CalculateTotalPriceResponse>(
+                  this, METHODID_CALCULATE_TOTAL_PRICE)))
           .build();
     }
   }
@@ -554,6 +602,17 @@ public final class MedicamentStockServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getReleaseStockMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 计算开方时药品总金额
+     * </pre>
+     */
+    public void calculateTotalPrice(gaea.MedicamentStock.CalculateTotalPriceRequest request,
+        io.grpc.stub.StreamObserver<gaea.MedicamentStock.CalculateTotalPriceResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCalculateTotalPriceMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -648,6 +707,16 @@ public final class MedicamentStockServiceGrpc {
     public gaea.MedicamentStock.ReleaseStockResponse releaseStock(gaea.MedicamentStock.ReleaseStockRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getReleaseStockMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 计算开方时药品总金额
+     * </pre>
+     */
+    public gaea.MedicamentStock.CalculateTotalPriceResponse calculateTotalPrice(gaea.MedicamentStock.CalculateTotalPriceRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCalculateTotalPriceMethod(), getCallOptions(), request);
     }
   }
 
@@ -752,6 +821,17 @@ public final class MedicamentStockServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getReleaseStockMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 计算开方时药品总金额
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<gaea.MedicamentStock.CalculateTotalPriceResponse> calculateTotalPrice(
+        gaea.MedicamentStock.CalculateTotalPriceRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCalculateTotalPriceMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_GET_INBOUND_LIST = 0;
@@ -762,6 +842,7 @@ public final class MedicamentStockServiceGrpc {
   private static final int METHODID_CHECK_STOCK = 5;
   private static final int METHODID_OCCUPY_STOCK = 6;
   private static final int METHODID_RELEASE_STOCK = 7;
+  private static final int METHODID_CALCULATE_TOTAL_PRICE = 8;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -811,6 +892,10 @@ public final class MedicamentStockServiceGrpc {
         case METHODID_RELEASE_STOCK:
           serviceImpl.releaseStock((gaea.MedicamentStock.ReleaseStockRequest) request,
               (io.grpc.stub.StreamObserver<gaea.MedicamentStock.ReleaseStockResponse>) responseObserver);
+          break;
+        case METHODID_CALCULATE_TOTAL_PRICE:
+          serviceImpl.calculateTotalPrice((gaea.MedicamentStock.CalculateTotalPriceRequest) request,
+              (io.grpc.stub.StreamObserver<gaea.MedicamentStock.CalculateTotalPriceResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -881,6 +966,7 @@ public final class MedicamentStockServiceGrpc {
               .addMethod(getCheckStockMethod())
               .addMethod(getOccupyStockMethod())
               .addMethod(getReleaseStockMethod())
+              .addMethod(getCalculateTotalPriceMethod())
               .build();
         }
       }

@@ -1630,6 +1630,39 @@
 				]
 			}
 		},
+		"/medicamentStock/totalPrice": {
+			"post": {
+				"operationId": "MedicamentStockService_CalculateTotalPrice",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaCalculateTotalPriceRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaCalculateTotalPriceResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "计算开方时药品总金额",
+				"tags": [
+					"MedicamentStockService"
+				]
+			}
+		},
 		"/medicationManagement/allMedication": {
 			"post": {
 				"operationId": "MedicamentManagementService_GetAllStatistics",
@@ -27501,6 +27534,41 @@
 			},
 			"type": "object"
 		},
+		"gaeaCalculateTotalPriceRequest": {
+			"properties": {
+				"departmentCode": {
+					"title": "药房Code",
+					"type": "string"
+				},
+				"mechanismCode": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"medicamentInfos": {
+					"items": {
+						"$ref": "#/definitions/gaeaMedicamentInfo",
+						"type": "object"
+					},
+					"title": "药品信息",
+					"type": "array"
+				},
+				"totalDosage": {
+					"format": "int32",
+					"title": "总剂次",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaCalculateTotalPriceResponse": {
+			"properties": {
+				"totalPrice": {
+					"title": "总金额",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"gaeaCheckStockRequest": {
 			"properties": {
 				"departmentCode": {
@@ -27513,7 +27581,7 @@
 				},
 				"medicamentInfos": {
 					"items": {
-						"$ref": "#/definitions/gaeamedicamentInfo",
+						"$ref": "#/definitions/gaeaMedicamentInfo",
 						"type": "object"
 					},
 					"title": "药品信息",
@@ -27524,6 +27592,11 @@
 		},
 		"gaeaCheckStockResponse": {
 			"properties": {
+				"availableQuantity": {
+					"format": "int32",
+					"title": "可用数量",
+					"type": "integer"
+				},
 				"medicamentCode": {
 					"title": "药品编码",
 					"type": "string"
@@ -27922,6 +27995,20 @@
 				"unitSalePrice": {
 					"title": "零售金额",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMedicamentInfo": {
+			"properties": {
+				"medicamentCode": {
+					"title": "药品编码",
+					"type": "string"
+				},
+				"occupyQuantity": {
+					"format": "int32",
+					"title": "占用数量",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -28546,7 +28633,7 @@
 				},
 				"medicamentInfos": {
 					"items": {
-						"$ref": "#/definitions/gaeamedicamentInfo",
+						"$ref": "#/definitions/gaeaMedicamentInfo",
 						"type": "object"
 					},
 					"title": "药品信息",
@@ -29320,20 +29407,6 @@
 				"success": {
 					"title": "是否校验通过标识 true 通过 false 不通过",
 					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"gaeamedicamentInfo": {
-			"properties": {
-				"medicamentCode": {
-					"title": "药品编码",
-					"type": "string"
-				},
-				"occupyQuantity": {
-					"format": "int32",
-					"title": "占用数量",
-					"type": "integer"
 				}
 			},
 			"type": "object"
