@@ -36,12 +36,11 @@
         },
         "parameters": [
           {
-            "name": "doctor_id",
+            "name": "doctor_code",
             "description": "医生id",
             "in": "query",
             "required": false,
-            "type": "string",
-            "format": "int64"
+            "type": "string"
           },
           {
             "name": "department_code",
@@ -284,9 +283,8 @@
     "doctor_scheduleAppointmentInfo": {
       "type": "object",
       "properties": {
-        "doctor_id": {
+        "doctor_code": {
           "type": "string",
-          "format": "int64",
           "title": "医生id"
         },
         "doctor_name": {
@@ -367,9 +365,8 @@
     "doctor_scheduleDashboardItem": {
       "type": "object",
       "properties": {
-        "doctor_id": {
+        "doctor_code": {
           "type": "string",
-          "format": "int64",
           "title": "医生id"
         },
         "doctor_name": {
@@ -488,9 +485,8 @@
           "type": "string",
           "title": "机构名称"
         },
-        "doctor_id": {
+        "doctor_code": {
           "type": "string",
-          "format": "int64",
           "title": "医生账号"
         },
         "doctor_name": {

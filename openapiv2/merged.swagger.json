@@ -4599,9 +4599,8 @@
 					},
 					{
 						"description": "医生code",
-						"format": "int64",
 						"in": "query",
-						"name": "doctor_id",
+						"name": "doctor_code",
 						"required": false,
 						"type": "string"
 					},
@@ -4660,9 +4659,8 @@
 					},
 					{
 						"description": "医生id",
-						"format": "int64",
 						"in": "query",
-						"name": "doctor_id",
+						"name": "doctor_code",
 						"required": false,
 						"type": "string"
 					},
@@ -7012,9 +7010,8 @@
 				"parameters": [
 					{
 						"description": "医生id",
-						"format": "int64",
 						"in": "query",
-						"name": "doctor_id",
+						"name": "doctor_code",
 						"required": false,
 						"type": "string"
 					},
@@ -21296,8 +21293,7 @@
 					"title": "就诊科室名称",
 					"type": "string"
 				},
-				"doctor_id": {
-					"format": "int64",
+				"doctor_code": {
 					"title": "就诊医生id",
 					"type": "string"
 				},
@@ -22318,11 +22314,6 @@
 					"title": "医生code",
 					"type": "string"
 				},
-				"doctor_id": {
-					"format": "int64",
-					"title": "医生id",
-					"type": "string"
-				},
 				"gender": {
 					"format": "int64",
 					"title": "性别, 1男 2女",
@@ -22605,8 +22596,7 @@
 					"title": "就诊科室名称",
 					"type": "string"
 				},
-				"doctor_id": {
-					"format": "int64",
+				"doctor_code": {
 					"title": "医生id",
 					"type": "string"
 				},
@@ -22698,8 +22688,7 @@
 					"title": "科室名称",
 					"type": "string"
 				},
-				"doctor_id": {
-					"format": "int64",
+				"doctor_code": {
 					"title": "医生id",
 					"type": "string"
 				},
@@ -26072,8 +26061,7 @@
 					"title": "科室名称",
 					"type": "string"
 				},
-				"doctor_id": {
-					"format": "int64",
+				"doctor_code": {
 					"title": "医生id",
 					"type": "string"
 				},
@@ -26155,8 +26143,7 @@
 					"title": "科室名称",
 					"type": "string"
 				},
-				"doctor_id": {
-					"format": "int64",
+				"doctor_code": {
 					"title": "医生id",
 					"type": "string"
 				},
@@ -26276,8 +26263,7 @@
 					"title": "详情",
 					"type": "string"
 				},
-				"doctor_id": {
-					"format": "int64",
+				"doctor_code": {
 					"title": "医生账号",
 					"type": "string"
 				},
@@ -42178,11 +42164,6 @@
 				},
 				"doctor_code": {
 					"title": "接诊医生code",
-					"type": "string"
-				},
-				"doctor_id": {
-					"format": "int64",
-					"title": "医生id",
 					"type": "string"
 				},
 				"family_history": {

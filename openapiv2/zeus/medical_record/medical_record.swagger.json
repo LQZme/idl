@@ -292,11 +292,6 @@
           "type": "string",
           "title": "医生code"
         },
-        "doctor_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "医生id"
-        },
         "doctor": {
           "type": "string",
           "title": "医生"
@@ -1068,11 +1063,6 @@
         "doctor_code": {
           "type": "string",
           "title": "接诊医生code"
-        },
-        "doctor_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "医生id"
         },
         "main_suit": {
           "type": "string"
