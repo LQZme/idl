@@ -15,7 +15,6 @@ import (
 
 	"github.com/grpc-ecosystem/grpc-gateway/v2/runtime"
 	"github.com/grpc-ecosystem/grpc-gateway/v2/utilities"
-	"gitlab.yzygs.com/physician/idl/go/data"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/grpclog"
@@ -211,7 +210,7 @@ func local_request_PatientService_OutpatientMedicalRecordInfo_0(ctx context.Cont
 }
 
 func request_PatientService_CreatePatientArchives_0(ctx context.Context, marshaler runtime.Marshaler, client PatientServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq data.CreateTMedicalRecordUserInfoRequest
+	var protoReq CreatePatientArchivesRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -228,7 +227,7 @@ func request_PatientService_CreatePatientArchives_0(ctx context.Context, marshal
 }
 
 func local_request_PatientService_CreatePatientArchives_0(ctx context.Context, marshaler runtime.Marshaler, server PatientServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq data.CreateTMedicalRecordUserInfoRequest
+	var protoReq CreatePatientArchivesRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
