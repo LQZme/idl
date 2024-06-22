@@ -99,10 +99,10 @@ message Patient {
 
 //患者关系表
 message PatientRelationship {
-  int32 id = 1;
+  int64 id = 1;
   string name = 2; // 姓名
   string phone = 3; // 手机号
-  int32 gender = 4; // 性别, 1男 2女
+  int64 gender = 4; // 性别, 1男 2女
   string id_card = 5; // 身份证号
   string birthday = 6; // 生日（出生日期）
   string patient_id = 7; // 患者ID
@@ -118,7 +118,7 @@ message PatientRelationship {
 message CreateRelationshipRequest {
   string name = 1; // 姓名
   string phone = 2; // 手机号
-  int32 gender = 3; // 性别, 1男 2女
+  int64 gender = 3; // 性别, 1男 2女
   string id_card = 4; // 身份证号
   string birthday = 5; // 生日（出生日期）
   string patient_id = 6; // 患者ID
@@ -131,7 +131,7 @@ message UpdateRelationshipRequest {
   int64  id =1;
   string name = 2; // 姓名
   string phone = 3; // 手机号
-  int32 gender = 4; // 性别, 1男 2女
+  int64 gender = 4; // 性别, 1男 2女
   string id_card = 5; // 身份证号
   string birthday = 6; // 生日（出生日期）
   string patient_id = 7; // 患者ID
