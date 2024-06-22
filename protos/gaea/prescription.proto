@@ -82,7 +82,7 @@ message PrescriptionInfo {
   // 机构code
   string mechanism_code = 11;
   // 创建时间
-  string create_time = 12; 
+  string create_time = 12;
   // 更新时间
   string update_time = 13;
   // 科室科室编码
@@ -132,21 +132,21 @@ message PrescriptionInfo {
 message DrugInfo {
   int64 id = 1;
   // 处方id
-  int64 prescription_id = 2; 
+  int64 prescription_id = 2;
   // 药材id(算法中台)
   string center_drug_id = 5;
   // 药材名称(算法中台)
-  string center_drug_name = 6; 
+  string center_drug_name = 6;
   // 单位
-  string unit = 7; 
+  string unit = 7;
   // 数量
-  int64 quantity = 8; 
+  int64 quantity = 8;
   // 加工类型, 中药材煎法id
-  string machining_type = 9; 
+  string machining_type = 9;
   // 最高限制数量
-  int64 max_limit_quantity = 10; 
+  int64 max_limit_quantity = 10;
   // 毒性 0无 1无毒 2小毒 3大毒 4有毒
-  int64 toxicity = 11; 
+  int64 toxicity = 11;
   // 价格
   string price = 12;
 }
@@ -241,6 +241,7 @@ message PrescriptionUpdateStateRequest {
   int32 id = 1;
   int32 state = 2;
   string creator = 3;
+  string reject_reason = 4;
 }
 
 message PrescriptionDrugListRequest {
