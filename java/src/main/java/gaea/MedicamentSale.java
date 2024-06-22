@@ -4889,8 +4889,8 @@ public final class MedicamentSale {
 
   }
 
-  public interface IdRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:gaea.IdRequest)
+  public interface SaleIdRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.SaleIdRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -4900,38 +4900,38 @@ public final class MedicamentSale {
     int getId();
   }
   /**
-   * Protobuf type {@code gaea.IdRequest}
+   * Protobuf type {@code gaea.SaleIdRequest}
    */
-  public static final class IdRequest extends
+  public static final class SaleIdRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:gaea.IdRequest)
-      IdRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:gaea.SaleIdRequest)
+      SaleIdRequestOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use IdRequest.newBuilder() to construct.
-    private IdRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use SaleIdRequest.newBuilder() to construct.
+    private SaleIdRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private IdRequest() {
+    private SaleIdRequest() {
     }
 
     @java.lang.Override
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new IdRequest();
+      return new SaleIdRequest();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return gaea.MedicamentSale.internal_static_gaea_IdRequest_descriptor;
+      return gaea.MedicamentSale.internal_static_gaea_SaleIdRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return gaea.MedicamentSale.internal_static_gaea_IdRequest_fieldAccessorTable
+      return gaea.MedicamentSale.internal_static_gaea_SaleIdRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              gaea.MedicamentSale.IdRequest.class, gaea.MedicamentSale.IdRequest.Builder.class);
+              gaea.MedicamentSale.SaleIdRequest.class, gaea.MedicamentSale.SaleIdRequest.Builder.class);
     }
 
     public static final int ID_FIELD_NUMBER = 1;
@@ -4985,10 +4985,10 @@ public final class MedicamentSale {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof gaea.MedicamentSale.IdRequest)) {
+      if (!(obj instanceof gaea.MedicamentSale.SaleIdRequest)) {
         return super.equals(obj);
       }
-      gaea.MedicamentSale.IdRequest other = (gaea.MedicamentSale.IdRequest) obj;
+      gaea.MedicamentSale.SaleIdRequest other = (gaea.MedicamentSale.SaleIdRequest) obj;
 
       if (getId()
           != other.getId()) return false;
@@ -5010,44 +5010,44 @@ public final class MedicamentSale {
       return hash;
     }
 
-    public static gaea.MedicamentSale.IdRequest parseFrom(
+    public static gaea.MedicamentSale.SaleIdRequest parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.MedicamentSale.IdRequest parseFrom(
+    public static gaea.MedicamentSale.SaleIdRequest parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.MedicamentSale.IdRequest parseFrom(
+    public static gaea.MedicamentSale.SaleIdRequest parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.MedicamentSale.IdRequest parseFrom(
+    public static gaea.MedicamentSale.SaleIdRequest parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.MedicamentSale.IdRequest parseFrom(byte[] data)
+    public static gaea.MedicamentSale.SaleIdRequest parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.MedicamentSale.IdRequest parseFrom(
+    public static gaea.MedicamentSale.SaleIdRequest parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.MedicamentSale.IdRequest parseFrom(java.io.InputStream input)
+    public static gaea.MedicamentSale.SaleIdRequest parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static gaea.MedicamentSale.IdRequest parseFrom(
+    public static gaea.MedicamentSale.SaleIdRequest parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -5055,26 +5055,26 @@ public final class MedicamentSale {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static gaea.MedicamentSale.IdRequest parseDelimitedFrom(java.io.InputStream input)
+    public static gaea.MedicamentSale.SaleIdRequest parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static gaea.MedicamentSale.IdRequest parseDelimitedFrom(
+    public static gaea.MedicamentSale.SaleIdRequest parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static gaea.MedicamentSale.IdRequest parseFrom(
+    public static gaea.MedicamentSale.SaleIdRequest parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static gaea.MedicamentSale.IdRequest parseFrom(
+    public static gaea.MedicamentSale.SaleIdRequest parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -5087,7 +5087,7 @@ public final class MedicamentSale {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(gaea.MedicamentSale.IdRequest prototype) {
+    public static Builder newBuilder(gaea.MedicamentSale.SaleIdRequest prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -5103,26 +5103,26 @@ public final class MedicamentSale {
       return builder;
     }
     /**
-     * Protobuf type {@code gaea.IdRequest}
+     * Protobuf type {@code gaea.SaleIdRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:gaea.IdRequest)
-        gaea.MedicamentSale.IdRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:gaea.SaleIdRequest)
+        gaea.MedicamentSale.SaleIdRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return gaea.MedicamentSale.internal_static_gaea_IdRequest_descriptor;
+        return gaea.MedicamentSale.internal_static_gaea_SaleIdRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return gaea.MedicamentSale.internal_static_gaea_IdRequest_fieldAccessorTable
+        return gaea.MedicamentSale.internal_static_gaea_SaleIdRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                gaea.MedicamentSale.IdRequest.class, gaea.MedicamentSale.IdRequest.Builder.class);
+                gaea.MedicamentSale.SaleIdRequest.class, gaea.MedicamentSale.SaleIdRequest.Builder.class);
       }
 
-      // Construct using gaea.MedicamentSale.IdRequest.newBuilder()
+      // Construct using gaea.MedicamentSale.SaleIdRequest.newBuilder()
       private Builder() {
 
       }
@@ -5143,17 +5143,17 @@ public final class MedicamentSale {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return gaea.MedicamentSale.internal_static_gaea_IdRequest_descriptor;
+        return gaea.MedicamentSale.internal_static_gaea_SaleIdRequest_descriptor;
       }
 
       @java.lang.Override
-      public gaea.MedicamentSale.IdRequest getDefaultInstanceForType() {
-        return gaea.MedicamentSale.IdRequest.getDefaultInstance();
+      public gaea.MedicamentSale.SaleIdRequest getDefaultInstanceForType() {
+        return gaea.MedicamentSale.SaleIdRequest.getDefaultInstance();
       }
 
       @java.lang.Override
-      public gaea.MedicamentSale.IdRequest build() {
-        gaea.MedicamentSale.IdRequest result = buildPartial();
+      public gaea.MedicamentSale.SaleIdRequest build() {
+        gaea.MedicamentSale.SaleIdRequest result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -5161,14 +5161,14 @@ public final class MedicamentSale {
       }
 
       @java.lang.Override
-      public gaea.MedicamentSale.IdRequest buildPartial() {
-        gaea.MedicamentSale.IdRequest result = new gaea.MedicamentSale.IdRequest(this);
+      public gaea.MedicamentSale.SaleIdRequest buildPartial() {
+        gaea.MedicamentSale.SaleIdRequest result = new gaea.MedicamentSale.SaleIdRequest(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(gaea.MedicamentSale.IdRequest result) {
+      private void buildPartial0(gaea.MedicamentSale.SaleIdRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.id_ = id_;
@@ -5209,16 +5209,16 @@ public final class MedicamentSale {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof gaea.MedicamentSale.IdRequest) {
-          return mergeFrom((gaea.MedicamentSale.IdRequest)other);
+        if (other instanceof gaea.MedicamentSale.SaleIdRequest) {
+          return mergeFrom((gaea.MedicamentSale.SaleIdRequest)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(gaea.MedicamentSale.IdRequest other) {
-        if (other == gaea.MedicamentSale.IdRequest.getDefaultInstance()) return this;
+      public Builder mergeFrom(gaea.MedicamentSale.SaleIdRequest other) {
+        if (other == gaea.MedicamentSale.SaleIdRequest.getDefaultInstance()) return this;
         if (other.getId() != 0) {
           setId(other.getId());
         }
@@ -5314,23 +5314,23 @@ public final class MedicamentSale {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:gaea.IdRequest)
+      // @@protoc_insertion_point(builder_scope:gaea.SaleIdRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:gaea.IdRequest)
-    private static final gaea.MedicamentSale.IdRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:gaea.SaleIdRequest)
+    private static final gaea.MedicamentSale.SaleIdRequest DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new gaea.MedicamentSale.IdRequest();
+      DEFAULT_INSTANCE = new gaea.MedicamentSale.SaleIdRequest();
     }
 
-    public static gaea.MedicamentSale.IdRequest getDefaultInstance() {
+    public static gaea.MedicamentSale.SaleIdRequest getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<IdRequest>
-        PARSER = new com.google.protobuf.AbstractParser<IdRequest>() {
+    private static final com.google.protobuf.Parser<SaleIdRequest>
+        PARSER = new com.google.protobuf.AbstractParser<SaleIdRequest>() {
       @java.lang.Override
-      public IdRequest parsePartialFrom(
+      public SaleIdRequest parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -5349,17 +5349,17 @@ public final class MedicamentSale {
       }
     };
 
-    public static com.google.protobuf.Parser<IdRequest> parser() {
+    public static com.google.protobuf.Parser<SaleIdRequest> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<IdRequest> getParserForType() {
+    public com.google.protobuf.Parser<SaleIdRequest> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public gaea.MedicamentSale.IdRequest getDefaultInstanceForType() {
+    public gaea.MedicamentSale.SaleIdRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -5520,24 +5520,24 @@ public final class MedicamentSale {
      * 集合列表
      * </pre>
      *
-     * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+     * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
      */
-    java.util.List<gaea.MedicamentSale.MedicamentStoreDetailVOResponse> 
+    java.util.List<gaea.MedicamentSale.MedicamentSaleDetailVOResponse> 
         getDetailListList();
     /**
      * <pre>
      * 集合列表
      * </pre>
      *
-     * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+     * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
      */
-    gaea.MedicamentSale.MedicamentStoreDetailVOResponse getDetailList(int index);
+    gaea.MedicamentSale.MedicamentSaleDetailVOResponse getDetailList(int index);
     /**
      * <pre>
      * 集合列表
      * </pre>
      *
-     * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+     * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
      */
     int getDetailListCount();
     /**
@@ -5545,18 +5545,18 @@ public final class MedicamentSale {
      * 集合列表
      * </pre>
      *
-     * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+     * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
      */
-    java.util.List<? extends gaea.MedicamentSale.MedicamentStoreDetailVOResponseOrBuilder> 
+    java.util.List<? extends gaea.MedicamentSale.MedicamentSaleDetailVOResponseOrBuilder> 
         getDetailListOrBuilderList();
     /**
      * <pre>
      * 集合列表
      * </pre>
      *
-     * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+     * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
      */
-    gaea.MedicamentSale.MedicamentStoreDetailVOResponseOrBuilder getDetailListOrBuilder(
+    gaea.MedicamentSale.MedicamentSaleDetailVOResponseOrBuilder getDetailListOrBuilder(
         int index);
   }
   /**
@@ -5944,16 +5944,16 @@ public final class MedicamentSale {
 
     public static final int DETAILLIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
-    private java.util.List<gaea.MedicamentSale.MedicamentStoreDetailVOResponse> detailList_;
+    private java.util.List<gaea.MedicamentSale.MedicamentSaleDetailVOResponse> detailList_;
     /**
      * <pre>
      * 集合列表
      * </pre>
      *
-     * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+     * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
      */
     @java.lang.Override
-    public java.util.List<gaea.MedicamentSale.MedicamentStoreDetailVOResponse> getDetailListList() {
+    public java.util.List<gaea.MedicamentSale.MedicamentSaleDetailVOResponse> getDetailListList() {
       return detailList_;
     }
     /**
@@ -5961,10 +5961,10 @@ public final class MedicamentSale {
      * 集合列表
      * </pre>
      *
-     * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+     * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends gaea.MedicamentSale.MedicamentStoreDetailVOResponseOrBuilder> 
+    public java.util.List<? extends gaea.MedicamentSale.MedicamentSaleDetailVOResponseOrBuilder> 
         getDetailListOrBuilderList() {
       return detailList_;
     }
@@ -5973,7 +5973,7 @@ public final class MedicamentSale {
      * 集合列表
      * </pre>
      *
-     * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+     * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
      */
     @java.lang.Override
     public int getDetailListCount() {
@@ -5984,10 +5984,10 @@ public final class MedicamentSale {
      * 集合列表
      * </pre>
      *
-     * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+     * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
      */
     @java.lang.Override
-    public gaea.MedicamentSale.MedicamentStoreDetailVOResponse getDetailList(int index) {
+    public gaea.MedicamentSale.MedicamentSaleDetailVOResponse getDetailList(int index) {
       return detailList_.get(index);
     }
     /**
@@ -5995,10 +5995,10 @@ public final class MedicamentSale {
      * 集合列表
      * </pre>
      *
-     * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+     * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
      */
     @java.lang.Override
-    public gaea.MedicamentSale.MedicamentStoreDetailVOResponseOrBuilder getDetailListOrBuilder(
+    public gaea.MedicamentSale.MedicamentSaleDetailVOResponseOrBuilder getDetailListOrBuilder(
         int index) {
       return detailList_.get(index);
     }
@@ -6539,9 +6539,9 @@ public final class MedicamentSale {
                 break;
               } // case 74
               case 82: {
-                gaea.MedicamentSale.MedicamentStoreDetailVOResponse m =
+                gaea.MedicamentSale.MedicamentSaleDetailVOResponse m =
                     input.readMessage(
-                        gaea.MedicamentSale.MedicamentStoreDetailVOResponse.parser(),
+                        gaea.MedicamentSale.MedicamentSaleDetailVOResponse.parser(),
                         extensionRegistry);
                 if (detailListBuilder_ == null) {
                   ensureDetailListIsMutable();
@@ -7244,26 +7244,26 @@ public final class MedicamentSale {
         return this;
       }
 
-      private java.util.List<gaea.MedicamentSale.MedicamentStoreDetailVOResponse> detailList_ =
+      private java.util.List<gaea.MedicamentSale.MedicamentSaleDetailVOResponse> detailList_ =
         java.util.Collections.emptyList();
       private void ensureDetailListIsMutable() {
         if (!((bitField0_ & 0x00000100) != 0)) {
-          detailList_ = new java.util.ArrayList<gaea.MedicamentSale.MedicamentStoreDetailVOResponse>(detailList_);
+          detailList_ = new java.util.ArrayList<gaea.MedicamentSale.MedicamentSaleDetailVOResponse>(detailList_);
           bitField0_ |= 0x00000100;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          gaea.MedicamentSale.MedicamentStoreDetailVOResponse, gaea.MedicamentSale.MedicamentStoreDetailVOResponse.Builder, gaea.MedicamentSale.MedicamentStoreDetailVOResponseOrBuilder> detailListBuilder_;
+          gaea.MedicamentSale.MedicamentSaleDetailVOResponse, gaea.MedicamentSale.MedicamentSaleDetailVOResponse.Builder, gaea.MedicamentSale.MedicamentSaleDetailVOResponseOrBuilder> detailListBuilder_;
 
       /**
        * <pre>
        * 集合列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+       * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
        */
-      public java.util.List<gaea.MedicamentSale.MedicamentStoreDetailVOResponse> getDetailListList() {
+      public java.util.List<gaea.MedicamentSale.MedicamentSaleDetailVOResponse> getDetailListList() {
         if (detailListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(detailList_);
         } else {
@@ -7275,7 +7275,7 @@ public final class MedicamentSale {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+       * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
        */
       public int getDetailListCount() {
         if (detailListBuilder_ == null) {
@@ -7289,9 +7289,9 @@ public final class MedicamentSale {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+       * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
        */
-      public gaea.MedicamentSale.MedicamentStoreDetailVOResponse getDetailList(int index) {
+      public gaea.MedicamentSale.MedicamentSaleDetailVOResponse getDetailList(int index) {
         if (detailListBuilder_ == null) {
           return detailList_.get(index);
         } else {
@@ -7303,10 +7303,10 @@ public final class MedicamentSale {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+       * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
        */
       public Builder setDetailList(
-          int index, gaea.MedicamentSale.MedicamentStoreDetailVOResponse value) {
+          int index, gaea.MedicamentSale.MedicamentSaleDetailVOResponse value) {
         if (detailListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -7324,10 +7324,10 @@ public final class MedicamentSale {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+       * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
        */
       public Builder setDetailList(
-          int index, gaea.MedicamentSale.MedicamentStoreDetailVOResponse.Builder builderForValue) {
+          int index, gaea.MedicamentSale.MedicamentSaleDetailVOResponse.Builder builderForValue) {
         if (detailListBuilder_ == null) {
           ensureDetailListIsMutable();
           detailList_.set(index, builderForValue.build());
@@ -7342,9 +7342,9 @@ public final class MedicamentSale {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+       * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
        */
-      public Builder addDetailList(gaea.MedicamentSale.MedicamentStoreDetailVOResponse value) {
+      public Builder addDetailList(gaea.MedicamentSale.MedicamentSaleDetailVOResponse value) {
         if (detailListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -7362,10 +7362,10 @@ public final class MedicamentSale {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+       * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
        */
       public Builder addDetailList(
-          int index, gaea.MedicamentSale.MedicamentStoreDetailVOResponse value) {
+          int index, gaea.MedicamentSale.MedicamentSaleDetailVOResponse value) {
         if (detailListBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -7383,10 +7383,10 @@ public final class MedicamentSale {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+       * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
        */
       public Builder addDetailList(
-          gaea.MedicamentSale.MedicamentStoreDetailVOResponse.Builder builderForValue) {
+          gaea.MedicamentSale.MedicamentSaleDetailVOResponse.Builder builderForValue) {
         if (detailListBuilder_ == null) {
           ensureDetailListIsMutable();
           detailList_.add(builderForValue.build());
@@ -7401,10 +7401,10 @@ public final class MedicamentSale {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+       * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
        */
       public Builder addDetailList(
-          int index, gaea.MedicamentSale.MedicamentStoreDetailVOResponse.Builder builderForValue) {
+          int index, gaea.MedicamentSale.MedicamentSaleDetailVOResponse.Builder builderForValue) {
         if (detailListBuilder_ == null) {
           ensureDetailListIsMutable();
           detailList_.add(index, builderForValue.build());
@@ -7419,10 +7419,10 @@ public final class MedicamentSale {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+       * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
        */
       public Builder addAllDetailList(
-          java.lang.Iterable<? extends gaea.MedicamentSale.MedicamentStoreDetailVOResponse> values) {
+          java.lang.Iterable<? extends gaea.MedicamentSale.MedicamentSaleDetailVOResponse> values) {
         if (detailListBuilder_ == null) {
           ensureDetailListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -7438,7 +7438,7 @@ public final class MedicamentSale {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+       * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
        */
       public Builder clearDetailList() {
         if (detailListBuilder_ == null) {
@@ -7455,7 +7455,7 @@ public final class MedicamentSale {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+       * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
        */
       public Builder removeDetailList(int index) {
         if (detailListBuilder_ == null) {
@@ -7472,9 +7472,9 @@ public final class MedicamentSale {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+       * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
        */
-      public gaea.MedicamentSale.MedicamentStoreDetailVOResponse.Builder getDetailListBuilder(
+      public gaea.MedicamentSale.MedicamentSaleDetailVOResponse.Builder getDetailListBuilder(
           int index) {
         return getDetailListFieldBuilder().getBuilder(index);
       }
@@ -7483,9 +7483,9 @@ public final class MedicamentSale {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+       * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
        */
-      public gaea.MedicamentSale.MedicamentStoreDetailVOResponseOrBuilder getDetailListOrBuilder(
+      public gaea.MedicamentSale.MedicamentSaleDetailVOResponseOrBuilder getDetailListOrBuilder(
           int index) {
         if (detailListBuilder_ == null) {
           return detailList_.get(index);  } else {
@@ -7497,9 +7497,9 @@ public final class MedicamentSale {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+       * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
        */
-      public java.util.List<? extends gaea.MedicamentSale.MedicamentStoreDetailVOResponseOrBuilder> 
+      public java.util.List<? extends gaea.MedicamentSale.MedicamentSaleDetailVOResponseOrBuilder> 
            getDetailListOrBuilderList() {
         if (detailListBuilder_ != null) {
           return detailListBuilder_.getMessageOrBuilderList();
@@ -7512,41 +7512,41 @@ public final class MedicamentSale {
        * 集合列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+       * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
        */
-      public gaea.MedicamentSale.MedicamentStoreDetailVOResponse.Builder addDetailListBuilder() {
+      public gaea.MedicamentSale.MedicamentSaleDetailVOResponse.Builder addDetailListBuilder() {
         return getDetailListFieldBuilder().addBuilder(
-            gaea.MedicamentSale.MedicamentStoreDetailVOResponse.getDefaultInstance());
+            gaea.MedicamentSale.MedicamentSaleDetailVOResponse.getDefaultInstance());
       }
       /**
        * <pre>
        * 集合列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+       * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
        */
-      public gaea.MedicamentSale.MedicamentStoreDetailVOResponse.Builder addDetailListBuilder(
+      public gaea.MedicamentSale.MedicamentSaleDetailVOResponse.Builder addDetailListBuilder(
           int index) {
         return getDetailListFieldBuilder().addBuilder(
-            index, gaea.MedicamentSale.MedicamentStoreDetailVOResponse.getDefaultInstance());
+            index, gaea.MedicamentSale.MedicamentSaleDetailVOResponse.getDefaultInstance());
       }
       /**
        * <pre>
        * 集合列表
        * </pre>
        *
-       * <code>repeated .gaea.MedicamentStoreDetailVOResponse detailList = 10;</code>
+       * <code>repeated .gaea.MedicamentSaleDetailVOResponse detailList = 10;</code>
        */
-      public java.util.List<gaea.MedicamentSale.MedicamentStoreDetailVOResponse.Builder> 
+      public java.util.List<gaea.MedicamentSale.MedicamentSaleDetailVOResponse.Builder> 
            getDetailListBuilderList() {
         return getDetailListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          gaea.MedicamentSale.MedicamentStoreDetailVOResponse, gaea.MedicamentSale.MedicamentStoreDetailVOResponse.Builder, gaea.MedicamentSale.MedicamentStoreDetailVOResponseOrBuilder> 
+          gaea.MedicamentSale.MedicamentSaleDetailVOResponse, gaea.MedicamentSale.MedicamentSaleDetailVOResponse.Builder, gaea.MedicamentSale.MedicamentSaleDetailVOResponseOrBuilder> 
           getDetailListFieldBuilder() {
         if (detailListBuilder_ == null) {
           detailListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              gaea.MedicamentSale.MedicamentStoreDetailVOResponse, gaea.MedicamentSale.MedicamentStoreDetailVOResponse.Builder, gaea.MedicamentSale.MedicamentStoreDetailVOResponseOrBuilder>(
+              gaea.MedicamentSale.MedicamentSaleDetailVOResponse, gaea.MedicamentSale.MedicamentSaleDetailVOResponse.Builder, gaea.MedicamentSale.MedicamentSaleDetailVOResponseOrBuilder>(
                   detailList_,
                   ((bitField0_ & 0x00000100) != 0),
                   getParentForChildren(),
@@ -7619,8 +7619,8 @@ public final class MedicamentSale {
 
   }
 
-  public interface MedicamentStoreDetailVOResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:gaea.MedicamentStoreDetailVOResponse)
+  public interface MedicamentSaleDetailVOResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.MedicamentSaleDetailVOResponse)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -7864,18 +7864,18 @@ public final class MedicamentSale {
         getExpirationDateBytes();
   }
   /**
-   * Protobuf type {@code gaea.MedicamentStoreDetailVOResponse}
+   * Protobuf type {@code gaea.MedicamentSaleDetailVOResponse}
    */
-  public static final class MedicamentStoreDetailVOResponse extends
+  public static final class MedicamentSaleDetailVOResponse extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:gaea.MedicamentStoreDetailVOResponse)
-      MedicamentStoreDetailVOResponseOrBuilder {
+      // @@protoc_insertion_point(message_implements:gaea.MedicamentSaleDetailVOResponse)
+      MedicamentSaleDetailVOResponseOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use MedicamentStoreDetailVOResponse.newBuilder() to construct.
-    private MedicamentStoreDetailVOResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use MedicamentSaleDetailVOResponse.newBuilder() to construct.
+    private MedicamentSaleDetailVOResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private MedicamentStoreDetailVOResponse() {
+    private MedicamentSaleDetailVOResponse() {
       medicamentCode_ = "";
       medicamentName_ = "";
       batchNo_ = "";
@@ -7894,20 +7894,20 @@ public final class MedicamentSale {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new MedicamentStoreDetailVOResponse();
+      return new MedicamentSaleDetailVOResponse();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return gaea.MedicamentSale.internal_static_gaea_MedicamentStoreDetailVOResponse_descriptor;
+      return gaea.MedicamentSale.internal_static_gaea_MedicamentSaleDetailVOResponse_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return gaea.MedicamentSale.internal_static_gaea_MedicamentStoreDetailVOResponse_fieldAccessorTable
+      return gaea.MedicamentSale.internal_static_gaea_MedicamentSaleDetailVOResponse_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              gaea.MedicamentSale.MedicamentStoreDetailVOResponse.class, gaea.MedicamentSale.MedicamentStoreDetailVOResponse.Builder.class);
+              gaea.MedicamentSale.MedicamentSaleDetailVOResponse.class, gaea.MedicamentSale.MedicamentSaleDetailVOResponse.Builder.class);
     }
 
     public static final int MEDICAMENTCODE_FIELD_NUMBER = 1;
@@ -8579,10 +8579,10 @@ public final class MedicamentSale {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof gaea.MedicamentSale.MedicamentStoreDetailVOResponse)) {
+      if (!(obj instanceof gaea.MedicamentSale.MedicamentSaleDetailVOResponse)) {
         return super.equals(obj);
       }
-      gaea.MedicamentSale.MedicamentStoreDetailVOResponse other = (gaea.MedicamentSale.MedicamentStoreDetailVOResponse) obj;
+      gaea.MedicamentSale.MedicamentSaleDetailVOResponse other = (gaea.MedicamentSale.MedicamentSaleDetailVOResponse) obj;
 
       if (!getMedicamentCode()
           .equals(other.getMedicamentCode())) return false;
@@ -8648,44 +8648,44 @@ public final class MedicamentSale {
       return hash;
     }
 
-    public static gaea.MedicamentSale.MedicamentStoreDetailVOResponse parseFrom(
+    public static gaea.MedicamentSale.MedicamentSaleDetailVOResponse parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.MedicamentSale.MedicamentStoreDetailVOResponse parseFrom(
+    public static gaea.MedicamentSale.MedicamentSaleDetailVOResponse parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.MedicamentSale.MedicamentStoreDetailVOResponse parseFrom(
+    public static gaea.MedicamentSale.MedicamentSaleDetailVOResponse parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.MedicamentSale.MedicamentStoreDetailVOResponse parseFrom(
+    public static gaea.MedicamentSale.MedicamentSaleDetailVOResponse parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.MedicamentSale.MedicamentStoreDetailVOResponse parseFrom(byte[] data)
+    public static gaea.MedicamentSale.MedicamentSaleDetailVOResponse parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.MedicamentSale.MedicamentStoreDetailVOResponse parseFrom(
+    public static gaea.MedicamentSale.MedicamentSaleDetailVOResponse parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.MedicamentSale.MedicamentStoreDetailVOResponse parseFrom(java.io.InputStream input)
+    public static gaea.MedicamentSale.MedicamentSaleDetailVOResponse parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static gaea.MedicamentSale.MedicamentStoreDetailVOResponse parseFrom(
+    public static gaea.MedicamentSale.MedicamentSaleDetailVOResponse parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -8693,26 +8693,26 @@ public final class MedicamentSale {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static gaea.MedicamentSale.MedicamentStoreDetailVOResponse parseDelimitedFrom(java.io.InputStream input)
+    public static gaea.MedicamentSale.MedicamentSaleDetailVOResponse parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static gaea.MedicamentSale.MedicamentStoreDetailVOResponse parseDelimitedFrom(
+    public static gaea.MedicamentSale.MedicamentSaleDetailVOResponse parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static gaea.MedicamentSale.MedicamentStoreDetailVOResponse parseFrom(
+    public static gaea.MedicamentSale.MedicamentSaleDetailVOResponse parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static gaea.MedicamentSale.MedicamentStoreDetailVOResponse parseFrom(
+    public static gaea.MedicamentSale.MedicamentSaleDetailVOResponse parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -8725,7 +8725,7 @@ public final class MedicamentSale {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(gaea.MedicamentSale.MedicamentStoreDetailVOResponse prototype) {
+    public static Builder newBuilder(gaea.MedicamentSale.MedicamentSaleDetailVOResponse prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -8741,26 +8741,26 @@ public final class MedicamentSale {
       return builder;
     }
     /**
-     * Protobuf type {@code gaea.MedicamentStoreDetailVOResponse}
+     * Protobuf type {@code gaea.MedicamentSaleDetailVOResponse}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:gaea.MedicamentStoreDetailVOResponse)
-        gaea.MedicamentSale.MedicamentStoreDetailVOResponseOrBuilder {
+        // @@protoc_insertion_point(builder_implements:gaea.MedicamentSaleDetailVOResponse)
+        gaea.MedicamentSale.MedicamentSaleDetailVOResponseOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return gaea.MedicamentSale.internal_static_gaea_MedicamentStoreDetailVOResponse_descriptor;
+        return gaea.MedicamentSale.internal_static_gaea_MedicamentSaleDetailVOResponse_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return gaea.MedicamentSale.internal_static_gaea_MedicamentStoreDetailVOResponse_fieldAccessorTable
+        return gaea.MedicamentSale.internal_static_gaea_MedicamentSaleDetailVOResponse_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                gaea.MedicamentSale.MedicamentStoreDetailVOResponse.class, gaea.MedicamentSale.MedicamentStoreDetailVOResponse.Builder.class);
+                gaea.MedicamentSale.MedicamentSaleDetailVOResponse.class, gaea.MedicamentSale.MedicamentSaleDetailVOResponse.Builder.class);
       }
 
-      // Construct using gaea.MedicamentSale.MedicamentStoreDetailVOResponse.newBuilder()
+      // Construct using gaea.MedicamentSale.MedicamentSaleDetailVOResponse.newBuilder()
       private Builder() {
 
       }
@@ -8792,17 +8792,17 @@ public final class MedicamentSale {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return gaea.MedicamentSale.internal_static_gaea_MedicamentStoreDetailVOResponse_descriptor;
+        return gaea.MedicamentSale.internal_static_gaea_MedicamentSaleDetailVOResponse_descriptor;
       }
 
       @java.lang.Override
-      public gaea.MedicamentSale.MedicamentStoreDetailVOResponse getDefaultInstanceForType() {
-        return gaea.MedicamentSale.MedicamentStoreDetailVOResponse.getDefaultInstance();
+      public gaea.MedicamentSale.MedicamentSaleDetailVOResponse getDefaultInstanceForType() {
+        return gaea.MedicamentSale.MedicamentSaleDetailVOResponse.getDefaultInstance();
       }
 
       @java.lang.Override
-      public gaea.MedicamentSale.MedicamentStoreDetailVOResponse build() {
-        gaea.MedicamentSale.MedicamentStoreDetailVOResponse result = buildPartial();
+      public gaea.MedicamentSale.MedicamentSaleDetailVOResponse build() {
+        gaea.MedicamentSale.MedicamentSaleDetailVOResponse result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -8810,14 +8810,14 @@ public final class MedicamentSale {
       }
 
       @java.lang.Override
-      public gaea.MedicamentSale.MedicamentStoreDetailVOResponse buildPartial() {
-        gaea.MedicamentSale.MedicamentStoreDetailVOResponse result = new gaea.MedicamentSale.MedicamentStoreDetailVOResponse(this);
+      public gaea.MedicamentSale.MedicamentSaleDetailVOResponse buildPartial() {
+        gaea.MedicamentSale.MedicamentSaleDetailVOResponse result = new gaea.MedicamentSale.MedicamentSaleDetailVOResponse(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(gaea.MedicamentSale.MedicamentStoreDetailVOResponse result) {
+      private void buildPartial0(gaea.MedicamentSale.MedicamentSaleDetailVOResponse result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.medicamentCode_ = medicamentCode_;
@@ -8891,16 +8891,16 @@ public final class MedicamentSale {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof gaea.MedicamentSale.MedicamentStoreDetailVOResponse) {
-          return mergeFrom((gaea.MedicamentSale.MedicamentStoreDetailVOResponse)other);
+        if (other instanceof gaea.MedicamentSale.MedicamentSaleDetailVOResponse) {
+          return mergeFrom((gaea.MedicamentSale.MedicamentSaleDetailVOResponse)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(gaea.MedicamentSale.MedicamentStoreDetailVOResponse other) {
-        if (other == gaea.MedicamentSale.MedicamentStoreDetailVOResponse.getDefaultInstance()) return this;
+      public Builder mergeFrom(gaea.MedicamentSale.MedicamentSaleDetailVOResponse other) {
+        if (other == gaea.MedicamentSale.MedicamentSaleDetailVOResponse.getDefaultInstance()) return this;
         if (!other.getMedicamentCode().isEmpty()) {
           medicamentCode_ = other.medicamentCode_;
           bitField0_ |= 0x00000001;
@@ -10180,23 +10180,23 @@ public final class MedicamentSale {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:gaea.MedicamentStoreDetailVOResponse)
+      // @@protoc_insertion_point(builder_scope:gaea.MedicamentSaleDetailVOResponse)
     }
 
-    // @@protoc_insertion_point(class_scope:gaea.MedicamentStoreDetailVOResponse)
-    private static final gaea.MedicamentSale.MedicamentStoreDetailVOResponse DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:gaea.MedicamentSaleDetailVOResponse)
+    private static final gaea.MedicamentSale.MedicamentSaleDetailVOResponse DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new gaea.MedicamentSale.MedicamentStoreDetailVOResponse();
+      DEFAULT_INSTANCE = new gaea.MedicamentSale.MedicamentSaleDetailVOResponse();
     }
 
-    public static gaea.MedicamentSale.MedicamentStoreDetailVOResponse getDefaultInstance() {
+    public static gaea.MedicamentSale.MedicamentSaleDetailVOResponse getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<MedicamentStoreDetailVOResponse>
-        PARSER = new com.google.protobuf.AbstractParser<MedicamentStoreDetailVOResponse>() {
+    private static final com.google.protobuf.Parser<MedicamentSaleDetailVOResponse>
+        PARSER = new com.google.protobuf.AbstractParser<MedicamentSaleDetailVOResponse>() {
       @java.lang.Override
-      public MedicamentStoreDetailVOResponse parsePartialFrom(
+      public MedicamentSaleDetailVOResponse parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -10215,17 +10215,17 @@ public final class MedicamentSale {
       }
     };
 
-    public static com.google.protobuf.Parser<MedicamentStoreDetailVOResponse> parser() {
+    public static com.google.protobuf.Parser<MedicamentSaleDetailVOResponse> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<MedicamentStoreDetailVOResponse> getParserForType() {
+    public com.google.protobuf.Parser<MedicamentSaleDetailVOResponse> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public gaea.MedicamentSale.MedicamentStoreDetailVOResponse getDefaultInstanceForType() {
+    public gaea.MedicamentSale.MedicamentSaleDetailVOResponse getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -11841,20 +11841,20 @@ public final class MedicamentSale {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_MedicamentSaleBatchVOResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_gaea_IdRequest_descriptor;
+    internal_static_gaea_SaleIdRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_gaea_IdRequest_fieldAccessorTable;
+      internal_static_gaea_SaleIdRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_MedicamentSaleAllVOResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_MedicamentSaleAllVOResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_gaea_MedicamentStoreDetailVOResponse_descriptor;
+    internal_static_gaea_MedicamentSaleDetailVOResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_gaea_MedicamentStoreDetailVOResponse_fieldAccessorTable;
+      internal_static_gaea_MedicamentSaleDetailVOResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_SaleTypeListResponse_descriptor;
   private static final 
@@ -11891,35 +11891,35 @@ public final class MedicamentSale {
       "esponse\022\n\n\002id\030\001 \001(\005\022\023\n\013saleBatchNo\030\002 \001(\t" +
       "\022\014\n\004type\030\003 \001(\t\022\020\n\010typeName\030\004 \001(\t\022\026\n\016depa" +
       "rtmentCode\030\005 \001(\t\022\026\n\016departmentName\030\006 \001(\t" +
-      "\022\017\n\007creator\030\007 \001(\t\022\022\n\ncreateTime\030\010 \001(\t\"\027\n" +
-      "\tIdRequest\022\n\n\002id\030\001 \001(\005\"\357\001\n\033MedicamentSal" +
-      "eAllVOResponse\022\n\n\002id\030\001 \001(\005\022\024\n\014storeBatch" +
-      "No\030\002 \001(\t\022\014\n\004type\030\003 \001(\t\022\020\n\010typeName\030\004 \001(\t" +
-      "\022\026\n\016departmentCode\030\005 \001(\t\022\026\n\016departmentNa" +
-      "me\030\006 \001(\t\022\017\n\007creator\030\007 \001(\t\022\022\n\ncreateTime\030" +
-      "\t \001(\t\0229\n\ndetailList\030\n \003(\0132%.gaea.Medicam" +
-      "entStoreDetailVOResponse\"\250\002\n\037MedicamentS" +
-      "toreDetailVOResponse\022\026\n\016medicamentCode\030\001" +
-      " \001(\t\022\026\n\016medicamentName\030\002 \001(\t\022\017\n\007batchNo\030" +
-      "\003 \001(\t\022\020\n\010producer\030\004 \001(\t\022\014\n\004unit\030\005 \001(\t\022\023\n" +
-      "\013originPlace\030\006 \001(\t\022\025\n\rtotalQuantity\030\007 \001(" +
-      "\t\022\027\n\017unitBuyingPrice\030\010 \001(\t\022\030\n\020totalBuyin" +
-      "gPrice\030\t \001(\t\022\025\n\runitSalePrice\030\n \001(\t\022\026\n\016p" +
-      "roductionDate\030\013 \001(\t\022\026\n\016expirationDate\030\014 " +
-      "\001(\t\"?\n\024SaleTypeListResponse\022\'\n\005items\030\001 \003" +
-      "(\0132\030.gaea.SaleTypeVOResponse\"0\n\022SaleType" +
-      "VOResponse\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t2\350" +
-      "\002\n\025MedicamentSaleService\022}\n\tQueryPage\022$." +
-      "gaea.MedicamentSaleBatchPageRequest\032%.ga" +
-      "ea.MedicamentSaleBatchPageResponse\"#\202\323\344\223" +
-      "\002\035\"\030/v1/sale_batch/queryPage:\001*\022a\n\tGetSi" +
-      "ngle\022\017.gaea.IdRequest\032!.gaea.MedicamentS" +
-      "aleAllVOResponse\" \202\323\344\223\002\032\022\030/v1/sale_batch" +
-      "/getSingle\022m\n\017GetSaleTypeList\022\026.google.p" +
-      "rotobuf.Empty\032\032.gaea.SaleTypeListRespons" +
-      "e\"&\202\323\344\223\002 \022\036/v1/sale_batch/getSaleTypeLis" +
-      "tB>\n\004gaeaB\016MedicamentSaleZ&gitlab.yzygs." +
-      "com/physician/idl/go/gaeab\006proto3"
+      "\022\017\n\007creator\030\007 \001(\t\022\022\n\ncreateTime\030\010 \001(\t\"\033\n" +
+      "\rSaleIdRequest\022\n\n\002id\030\001 \001(\005\"\356\001\n\033Medicamen" +
+      "tSaleAllVOResponse\022\n\n\002id\030\001 \001(\005\022\024\n\014storeB" +
+      "atchNo\030\002 \001(\t\022\014\n\004type\030\003 \001(\t\022\020\n\010typeName\030\004" +
+      " \001(\t\022\026\n\016departmentCode\030\005 \001(\t\022\026\n\016departme" +
+      "ntName\030\006 \001(\t\022\017\n\007creator\030\007 \001(\t\022\022\n\ncreateT" +
+      "ime\030\t \001(\t\0228\n\ndetailList\030\n \003(\0132$.gaea.Med" +
+      "icamentSaleDetailVOResponse\"\247\002\n\036Medicame" +
+      "ntSaleDetailVOResponse\022\026\n\016medicamentCode" +
+      "\030\001 \001(\t\022\026\n\016medicamentName\030\002 \001(\t\022\017\n\007batchN" +
+      "o\030\003 \001(\t\022\020\n\010producer\030\004 \001(\t\022\014\n\004unit\030\005 \001(\t\022" +
+      "\023\n\013originPlace\030\006 \001(\t\022\025\n\rtotalQuantity\030\007 " +
+      "\001(\t\022\027\n\017unitBuyingPrice\030\010 \001(\t\022\030\n\020totalBuy" +
+      "ingPrice\030\t \001(\t\022\025\n\runitSalePrice\030\n \001(\t\022\026\n" +
+      "\016productionDate\030\013 \001(\t\022\026\n\016expirationDate\030" +
+      "\014 \001(\t\"?\n\024SaleTypeListResponse\022\'\n\005items\030\001" +
+      " \003(\0132\030.gaea.SaleTypeVOResponse\"0\n\022SaleTy" +
+      "peVOResponse\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t" +
+      "2\354\002\n\025MedicamentSaleService\022}\n\tQueryPage\022" +
+      "$.gaea.MedicamentSaleBatchPageRequest\032%." +
+      "gaea.MedicamentSaleBatchPageResponse\"#\202\323" +
+      "\344\223\002\035\"\030/v1/sale_batch/queryPage:\001*\022e\n\tGet" +
+      "Single\022\023.gaea.SaleIdRequest\032!.gaea.Medic" +
+      "amentSaleAllVOResponse\" \202\323\344\223\002\032\022\030/v1/sale" +
+      "_batch/getSingle\022m\n\017GetSaleTypeList\022\026.go" +
+      "ogle.protobuf.Empty\032\032.gaea.SaleTypeListR" +
+      "esponse\"&\202\323\344\223\002 \022\036/v1/sale_batch/getSaleT" +
+      "ypeListB>\n\004gaeaB\016MedicamentSaleZ&gitlab." +
+      "yzygs.com/physician/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11945,11 +11945,11 @@ public final class MedicamentSale {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_MedicamentSaleBatchVOResponse_descriptor,
         new java.lang.String[] { "Id", "SaleBatchNo", "Type", "TypeName", "DepartmentCode", "DepartmentName", "Creator", "CreateTime", });
-    internal_static_gaea_IdRequest_descriptor =
+    internal_static_gaea_SaleIdRequest_descriptor =
       getDescriptor().getMessageTypes().get(3);
-    internal_static_gaea_IdRequest_fieldAccessorTable = new
+    internal_static_gaea_SaleIdRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_gaea_IdRequest_descriptor,
+        internal_static_gaea_SaleIdRequest_descriptor,
         new java.lang.String[] { "Id", });
     internal_static_gaea_MedicamentSaleAllVOResponse_descriptor =
       getDescriptor().getMessageTypes().get(4);
@@ -11957,11 +11957,11 @@ public final class MedicamentSale {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_MedicamentSaleAllVOResponse_descriptor,
         new java.lang.String[] { "Id", "StoreBatchNo", "Type", "TypeName", "DepartmentCode", "DepartmentName", "Creator", "CreateTime", "DetailList", });
-    internal_static_gaea_MedicamentStoreDetailVOResponse_descriptor =
+    internal_static_gaea_MedicamentSaleDetailVOResponse_descriptor =
       getDescriptor().getMessageTypes().get(5);
-    internal_static_gaea_MedicamentStoreDetailVOResponse_fieldAccessorTable = new
+    internal_static_gaea_MedicamentSaleDetailVOResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_gaea_MedicamentStoreDetailVOResponse_descriptor,
+        internal_static_gaea_MedicamentSaleDetailVOResponse_descriptor,
         new java.lang.String[] { "MedicamentCode", "MedicamentName", "BatchNo", "Producer", "Unit", "OriginPlace", "TotalQuantity", "UnitBuyingPrice", "TotalBuyingPrice", "UnitSalePrice", "ProductionDate", "ExpirationDate", });
     internal_static_gaea_SaleTypeListResponse_descriptor =
       getDescriptor().getMessageTypes().get(6);

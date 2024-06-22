@@ -5653,6 +5653,37 @@
 			}
 		},
 		"/v1/consultation_room": {
+			"delete": {
+				"operationId": "ConsultationRoomService_Delete",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除诊室",
+				"tags": [
+					"ConsultationRoomService"
+				]
+			},
 			"get": {
 				"operationId": "ConsultationRoomService_List",
 				"parameters": [
@@ -5720,7 +5751,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/consultation_roomConsultationRoom"
+							"$ref": "#/definitions/consultation_roomCreateConsultationRoomRequest"
 						}
 					}
 				],
@@ -5728,7 +5759,8 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/consultation_roomConsultationRoom"
+							"properties": {},
+							"type": "object"
 						}
 					},
 					"default": {
@@ -5751,7 +5783,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/consultation_roomConsultationRoom"
+							"$ref": "#/definitions/consultation_roomUpdateConsultationRoomRequest"
 						}
 					}
 				],
@@ -5759,7 +5791,8 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/consultation_roomConsultationRoom"
+							"properties": {},
+							"type": "object"
 						}
 					},
 					"default": {
@@ -23284,6 +23317,28 @@
 			"title": "诊室表",
 			"type": "object"
 		},
+		"consultation_roomCreateConsultationRoomRequest": {
+			"properties": {
+				"creator": {
+					"title": "操作人",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"room_name": {
+					"title": "诊室名称",
+					"type": "string"
+				},
+				"room_status": {
+					"format": "int64",
+					"title": "诊室状态 （1:启用；2:停用）",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"consultation_roomListRoomResponse": {
 			"properties": {
 				"items": {
@@ -23296,6 +23351,28 @@
 				},
 				"total": {
 					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"consultation_roomUpdateConsultationRoomRequest": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"room_name": {
+					"title": "诊室名称",
+					"type": "string"
+				},
+				"room_status": {
+					"format": "int64",
+					"title": "诊室状态 （1:启用；2:停用）",
+					"type": "string"
+				},
+				"updater": {
+					"title": "修改人",
 					"type": "string"
 				}
 			},
@@ -27447,7 +27524,7 @@
 				},
 				"detailList": {
 					"items": {
-						"$ref": "#/definitions/gaeaMedicamentStoreDetailVOResponse",
+						"$ref": "#/definitions/gaeaMedicamentSaleDetailVOResponse",
 						"type": "object"
 					},
 					"title": "集合列表",
@@ -27564,6 +27641,59 @@
 				},
 				"typeName": {
 					"title": "类型名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMedicamentSaleDetailVOResponse": {
+			"properties": {
+				"batchNo": {
+					"title": "批次号",
+					"type": "string"
+				},
+				"expirationDate": {
+					"title": "有效期至",
+					"type": "string"
+				},
+				"medicamentCode": {
+					"title": "药品code",
+					"type": "string"
+				},
+				"medicamentName": {
+					"title": "药品name",
+					"type": "string"
+				},
+				"originPlace": {
+					"title": "产地",
+					"type": "string"
+				},
+				"producer": {
+					"title": "生产厂家",
+					"type": "string"
+				},
+				"productionDate": {
+					"title": "生产日期",
+					"type": "string"
+				},
+				"totalBuyingPrice": {
+					"title": "进价总额",
+					"type": "string"
+				},
+				"totalQuantity": {
+					"title": "数量",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				},
+				"unitBuyingPrice": {
+					"title": "单位进价",
+					"type": "string"
+				},
+				"unitSalePrice": {
+					"title": "单位售价",
 					"type": "string"
 				}
 			},

@@ -28,9 +28,11 @@ type ConsultationRoomServiceClient interface {
 	// 诊室 启用、停用
 	ChangeStatus(ctx context.Context, in *ChangeRoomStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 创建诊室
-	Create(ctx context.Context, in *ConsultationRoom, opts ...grpc.CallOption) (*ConsultationRoom, error)
+	Create(ctx context.Context, in *CreateConsultationRoomRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 更新诊室
-	Update(ctx context.Context, in *ConsultationRoom, opts ...grpc.CallOption) (*ConsultationRoom, error)
+	Update(ctx context.Context, in *UpdateConsultationRoomRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 删除诊室
+	Delete(ctx context.Context, in *DeleteConsultationRoomRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type consultationRoomServiceClient struct {
@@ -59,8 +61,8 @@ func (c *consultationRoomServiceClient) ChangeStatus(ctx context.Context, in *Ch
 	return out, nil
 }
 
-func (c *consultationRoomServiceClient) Create(ctx context.Context, in *ConsultationRoom, opts ...grpc.CallOption) (*ConsultationRoom, error) {
-	out := new(ConsultationRoom)
+func (c *consultationRoomServiceClient) Create(ctx context.Context, in *CreateConsultationRoomRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/apollo.consultation_room.ConsultationRoomService/Create", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -68,9 +70,18 @@ func (c *consultationRoomServiceClient) Create(ctx context.Context, in *Consulta
 	return out, nil
 }
 
-func (c *consultationRoomServiceClient) Update(ctx context.Context, in *ConsultationRoom, opts ...grpc.CallOption) (*ConsultationRoom, error) {
-	out := new(ConsultationRoom)
+func (c *consultationRoomServiceClient) Update(ctx context.Context, in *UpdateConsultationRoomRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/apollo.consultation_room.ConsultationRoomService/Update", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *consultationRoomServiceClient) Delete(ctx context.Context, in *DeleteConsultationRoomRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/apollo.consultation_room.ConsultationRoomService/Delete", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -86,9 +97,11 @@ type ConsultationRoomServiceServer interface {
 	// 诊室 启用、停用
 	ChangeStatus(context.Context, *ChangeRoomStatusRequest) (*emptypb.Empty, error)
 	// 创建诊室
-	Create(context.Context, *ConsultationRoom) (*ConsultationRoom, error)
+	Create(context.Context, *CreateConsultationRoomRequest) (*emptypb.Empty, error)
 	// 更新诊室
-	Update(context.Context, *ConsultationRoom) (*ConsultationRoom, error)
+	Update(context.Context, *UpdateConsultationRoomRequest) (*emptypb.Empty, error)
+	// 删除诊室
+	Delete(context.Context, *DeleteConsultationRoomRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedConsultationRoomServiceServer()
 }
 
@@ -102,11 +115,14 @@ func (UnimplementedConsultationRoomServiceServer) List(context.Context, *ListRoo
 func (UnimplementedConsultationRoomServiceServer) ChangeStatus(context.Context, *ChangeRoomStatusRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ChangeStatus not implemented")
 }
-func (UnimplementedConsultationRoomServiceServer) Create(context.Context, *ConsultationRoom) (*ConsultationRoom, error) {
+func (UnimplementedConsultationRoomServiceServer) Create(context.Context, *CreateConsultationRoomRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
 }
-func (UnimplementedConsultationRoomServiceServer) Update(context.Context, *ConsultationRoom) (*ConsultationRoom, error) {
+func (UnimplementedConsultationRoomServiceServer) Update(context.Context, *UpdateConsultationRoomRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Update not implemented")
+}
+func (UnimplementedConsultationRoomServiceServer) Delete(context.Context, *DeleteConsultationRoomRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Delete not implemented")
 }
 func (UnimplementedConsultationRoomServiceServer) mustEmbedUnimplementedConsultationRoomServiceServer() {
 }
@@ -159,7 +175,7 @@ func _ConsultationRoomService_ChangeStatus_Handler(srv interface{}, ctx context.
 }
 
 func _ConsultationRoomService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ConsultationRoom)
+	in := new(CreateConsultationRoomRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -171,13 +187,13 @@ func _ConsultationRoomService_Create_Handler(srv interface{}, ctx context.Contex
 		FullMethod: "/apollo.consultation_room.ConsultationRoomService/Create",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ConsultationRoomServiceServer).Create(ctx, req.(*ConsultationRoom))
+		return srv.(ConsultationRoomServiceServer).Create(ctx, req.(*CreateConsultationRoomRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _ConsultationRoomService_Update_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ConsultationRoom)
+	in := new(UpdateConsultationRoomRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -189,7 +205,25 @@ func _ConsultationRoomService_Update_Handler(srv interface{}, ctx context.Contex
 		FullMethod: "/apollo.consultation_room.ConsultationRoomService/Update",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ConsultationRoomServiceServer).Update(ctx, req.(*ConsultationRoom))
+		return srv.(ConsultationRoomServiceServer).Update(ctx, req.(*UpdateConsultationRoomRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _ConsultationRoomService_Delete_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(DeleteConsultationRoomRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ConsultationRoomServiceServer).Delete(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.consultation_room.ConsultationRoomService/Delete",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ConsultationRoomServiceServer).Delete(ctx, req.(*DeleteConsultationRoomRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -216,6 +250,10 @@ var ConsultationRoomService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Update",
 			Handler:    _ConsultationRoomService_Update_Handler,
+		},
+		{
+			MethodName: "Delete",
+			Handler:    _ConsultationRoomService_Delete_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
