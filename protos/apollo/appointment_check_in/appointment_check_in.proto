@@ -143,7 +143,7 @@ message RemainingTicketsResponse {
 message IsAppointmentRequest {
   string mechanism_code = 1; // 机构code
   string dept_id = 2; // 科室id
-  string docker_code = 3; // 医生code
+  string doctor_code = 3; // 医生code
   string weekday = 4; // 周几
   string effective_start_time = 5; // 生效开始时间
   string effective_end_time = 6; // 生效结束时间
