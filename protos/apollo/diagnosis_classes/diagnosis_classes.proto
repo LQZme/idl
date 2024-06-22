@@ -96,13 +96,13 @@ message CreateClassesRequest {
 
 message UpdateClassesRequest {
   int64 id = 1;
-  string classes_name = 1; //  班次名称
-  string work_begin_time = 2; // 工作开始时间
-  string work_end_time = 3; // 工作截止时间
-  string rest_begin_time = 4; // 休息开始时间
-  string rest_end_time = 5; // 休息截止时间
-  int64 diagnosis_cost = 6; // 单时间段诊断时间
-  int64 diagnosis_nums = 7; // 单时间段诊断人数
+  string classes_name = 2; //  班次名称
+  string work_begin_time = 3; // 工作开始时间
+  string work_end_time = 4; // 工作截止时间
+  string rest_begin_time = 5; // 休息开始时间
+  string rest_end_time = 6; // 休息截止时间
+  int64 diagnosis_cost = 7; // 单时间段诊断时间
+  int64 diagnosis_nums = 8; // 单时间段诊断人数
   string classes_plan = 9; //班次计划
   string updater = 10; // 操作人
 }
