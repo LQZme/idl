@@ -31,7 +31,7 @@ type AppointmentCheckInServiceClient interface {
 	IsAppointmentScheduling(ctx context.Context, in *IsAppointmentSchedulingRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 获取余票
 	RemainingTickets(ctx context.Context, in *RemainingTicketsRequest, opts ...grpc.CallOption) (*RemainingTicketsResponse, error)
-	// 是否被预约（修改班次时停诊）
+	// 根据医生返回医生名下的预约信息
 	GetByDoctor(ctx context.Context, in *GetByDoctorRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 预约登记
 	Create(ctx context.Context, in *CreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
@@ -122,7 +122,7 @@ type AppointmentCheckInServiceServer interface {
 	IsAppointmentScheduling(context.Context, *IsAppointmentSchedulingRequest) (*ListResponse, error)
 	// 获取余票
 	RemainingTickets(context.Context, *RemainingTicketsRequest) (*RemainingTicketsResponse, error)
-	// 是否被预约（修改班次时停诊）
+	// 根据医生返回医生名下的预约信息
 	GetByDoctor(context.Context, *GetByDoctorRequest) (*ListResponse, error)
 	// 预约登记
 	Create(context.Context, *CreateRequest) (*emptypb.Empty, error)
