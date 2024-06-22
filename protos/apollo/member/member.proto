@@ -25,10 +25,8 @@ message ListRequest {
 	int32 pageSize = 2; 		// 每页数量
 	string username = 3; 		// 用户名
 	string mobile = 4; 		// 手机号
-	int32 status = 5; 		// 状态
-	int32 role = 6; 		// 角色
-	string createTime = 7; 		// 创建时间
-	string updateTime = 8; 		// 更新时间
+	string department_name = 5; 		// 科室名称
+	string department_code = 6; 		// 科室code
 }
 
 message Member {

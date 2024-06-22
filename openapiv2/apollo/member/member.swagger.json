@@ -66,31 +66,15 @@
             "type": "string"
           },
           {
-            "name": "status",
-            "description": "状态",
-            "in": "query",
-            "required": false,
-            "type": "integer",
-            "format": "int32"
-          },
-          {
-            "name": "role",
-            "description": "角色",
-            "in": "query",
-            "required": false,
-            "type": "integer",
-            "format": "int32"
-          },
-          {
-            "name": "createTime",
-            "description": "创建时间",
+            "name": "department_name",
+            "description": "科室名称",
             "in": "query",
             "required": false,
             "type": "string"
           },
           {
-            "name": "updateTime",
-            "description": "更新时间",
+            "name": "department_code",
+            "description": "科室code",
             "in": "query",
             "required": false,
             "type": "string"

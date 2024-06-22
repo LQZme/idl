@@ -36,6 +36,19 @@
         },
         "parameters": [
           {
+            "name": "type",
+            "description": " - NONE: 无类型，筛选时用到，表示type不加where条件\n - INTERNAL: 站内信\n - SMS: 短信",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "enum": [
+              "NONE",
+              "INTERNAL",
+              "SMS"
+            ],
+            "default": "NONE"
+          },
+          {
             "name": "page",
             "description": "页码",
             "in": "query",
@@ -53,16 +66,16 @@
           },
           {
             "name": "send",
-            "description": "筛选条件-send_time\n\n - NONE: 不添加send_time筛选条件\n - TRUE: 已发送\n - FALSE: 未发送",
+            "description": "筛选条件-send_time\n\n - S_NONE: 不添加send_time筛选条件\n - S_TRUE: 已发送\n - S_FALSE: 未发送",
             "in": "query",
             "required": false,
             "type": "string",
             "enum": [
-              "NONE",
-              "TRUE",
-              "FALSE"
+              "S_NONE",
+              "S_TRUE",
+              "S_FALSE"
             ],
-            "default": "NONE"
+            "default": "S_NONE"
           },
           {
             "name": "user_id",
@@ -92,6 +105,19 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "is_viewed",
+            "description": "是否已查看\n\n - I_NONE: 不添加viewed_time筛选条件\n - I_TRUE: 已查看\n - I_FALSE: 未查看",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "enum": [
+              "I_NONE",
+              "I_TRUE",
+              "I_FALSE"
+            ],
+            "default": "I_NONE"
           }
         ],
         "tags": [
@@ -160,6 +186,38 @@
             "schema": {
               "$ref": "#/definitions/messageMessage"
             }
+          }
+        ],
+        "tags": [
+          "MessageService"
+        ]
+      }
+    },
+    "/v1/message/home": {
+      "get": {
+        "summary": "小程序首页-消息部分",
+        "operationId": "MessageService_MiniHome",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/messageMiniHomeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "user_id",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
           }
         ],
         "tags": [
@@ -323,11 +381,22 @@
     "hestiamessageType": {
       "type": "string",
       "enum": [
+        "NONE",
         "INTERNAL",
         "SMS"
       ],
-      "default": "INTERNAL",
-      "title": "- INTERNAL: 站内信\n - SMS: 短信"
+      "default": "NONE",
+      "title": "- NONE: 无类型，筛选时用到，表示type不加where条件\n - INTERNAL: 站内信\n - SMS: 短信"
+    },
+    "messageIsViewed": {
+      "type": "string",
+      "enum": [
+        "I_NONE",
+        "I_TRUE",
+        "I_FALSE"
+      ],
+      "default": "I_NONE",
+      "title": "- I_NONE: 不添加viewed_time筛选条件\n - I_TRUE: 已查看\n - I_FALSE: 未查看"
     },
     "messageListMessageResponse": {
       "type": "object",
@@ -401,15 +470,28 @@
         }
       }
     },
+    "messageMiniHomeResponse": {
+      "type": "object",
+      "properties": {
+        "total_count": {
+          "type": "string",
+          "format": "int64"
+        },
+        "new_count": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
     "messageSendState": {
       "type": "string",
       "enum": [
-        "NONE",
-        "TRUE",
-        "FALSE"
+        "S_NONE",
+        "S_TRUE",
+        "S_FALSE"
       ],
-      "default": "NONE",
-      "title": "- NONE: 不添加send_time筛选条件\n - TRUE: 已发送\n - FALSE: 未发送"
+      "default": "S_NONE",
+      "title": "- S_NONE: 不添加send_time筛选条件\n - S_TRUE: 已发送\n - S_FALSE: 未发送"
     },
     "protobufAny": {
       "type": "object",

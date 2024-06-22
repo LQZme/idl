@@ -4385,7 +4385,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/appointment_check_inCreateRequest"
+							"$ref": "#/definitions/apolloappointment_check_inCreateRequest"
 						}
 					}
 				],
@@ -4485,7 +4485,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/appointment_check_inListResponse"
+							"$ref": "#/definitions/apolloappointment_check_inListResponse"
 						}
 					},
 					"default": {
@@ -4560,7 +4560,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/appointment_check_inListResponse"
+							"$ref": "#/definitions/apolloappointment_check_inListResponse"
 						}
 					},
 					"default": {
@@ -4658,7 +4658,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/appointment_check_inListResponse"
+							"$ref": "#/definitions/apolloappointment_check_inListResponse"
 						}
 					},
 					"default": {
@@ -15583,32 +15583,16 @@
 						"type": "string"
 					},
 					{
-						"description": "状态",
-						"format": "int32",
+						"description": "科室名称",
 						"in": "query",
-						"name": "status",
-						"required": false,
-						"type": "integer"
-					},
-					{
-						"description": "角色",
-						"format": "int32",
-						"in": "query",
-						"name": "role",
-						"required": false,
-						"type": "integer"
-					},
-					{
-						"description": "创建时间",
-						"in": "query",
-						"name": "createTime",
+						"name": "department_name",
 						"required": false,
 						"type": "string"
 					},
 					{
-						"description": "更新时间",
+						"description": "科室code",
 						"in": "query",
-						"name": "updateTime",
+						"name": "department_code",
 						"required": false,
 						"type": "string"
 					}
@@ -15714,6 +15698,19 @@
 				"operationId": "MessageService_List",
 				"parameters": [
 					{
+						"default": "NONE",
+						"description": " - NONE: 无类型，筛选时用到，表示type不加where条件\n - INTERNAL: 站内信\n - SMS: 短信",
+						"enum": [
+							"NONE",
+							"INTERNAL",
+							"SMS"
+						],
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "string"
+					},
+					{
 						"description": "页码",
 						"format": "int64",
 						"in": "query",
@@ -15730,12 +15727,12 @@
 						"type": "integer"
 					},
 					{
-						"default": "NONE",
-						"description": "筛选条件-send_time\n\n - NONE: 不添加send_time筛选条件\n - TRUE: 已发送\n - FALSE: 未发送",
+						"default": "S_NONE",
+						"description": "筛选条件-send_time\n\n - S_NONE: 不添加send_time筛选条件\n - S_TRUE: 已发送\n - S_FALSE: 未发送",
 						"enum": [
-							"NONE",
-							"TRUE",
-							"FALSE"
+							"S_NONE",
+							"S_TRUE",
+							"S_FALSE"
 						],
 						"in": "query",
 						"name": "send",
@@ -15768,6 +15765,19 @@
 						"description": "通知时间筛选-开始时间",
 						"in": "query",
 						"name": "notice_end_time",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"default": "I_NONE",
+						"description": "是否已查看\n\n - I_NONE: 不添加viewed_time筛选条件\n - I_TRUE: 已查看\n - I_FALSE: 未查看",
+						"enum": [
+							"I_NONE",
+							"I_TRUE",
+							"I_FALSE"
+						],
+						"in": "query",
+						"name": "is_viewed",
 						"required": false,
 						"type": "string"
 					}
@@ -15818,6 +15828,38 @@
 					}
 				},
 				"summary": "创建消息",
+				"tags": [
+					"MessageService"
+				]
+			}
+		},
+		"/v1/message/home": {
+			"get": {
+				"operationId": "MessageService_MiniHome",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "user_id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/messageMiniHomeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "小程序首页-消息部分",
 				"tags": [
 					"MessageService"
 				]
@@ -20948,6 +20990,119 @@
 			},
 			"type": "object"
 		},
+		"apolloappointment_check_inAppointmentInfo": {
+			"properties": {
+				"appointment_check_in": {
+					"$ref": "#/definitions/appointment_check_inAppointmentCheckIn",
+					"title": "患者预约详情"
+				},
+				"expected_arrival_time": {
+					"title": "预计就诊时间段",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"apolloappointment_check_inCreateRequest": {
+			"properties": {
+				"appointment_id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"consultation_room": {
+					"title": "诊室",
+					"type": "string"
+				},
+				"cost_strategy": {
+					"title": "费用策略",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"dept_id": {
+					"title": "就诊科室id",
+					"type": "string"
+				},
+				"dept_name": {
+					"title": "就诊科室名称",
+					"type": "string"
+				},
+				"doctor_code": {
+					"title": "就诊医生code",
+					"type": "string"
+				},
+				"doctor_name": {
+					"title": "就诊医生名称",
+					"type": "string"
+				},
+				"expected_arrival_time": {
+					"title": "预计到诊时间",
+					"type": "string"
+				},
+				"expected_arrival_time_period": {
+					"title": "预计到诊时间段",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构name",
+					"type": "string"
+				},
+				"patient_info": {
+					"$ref": "#/definitions/medicalTMedicalRecordUserInfo",
+					"title": "患者信息"
+				},
+				"patient_source": {
+					"title": "患者来源",
+					"type": "string"
+				},
+				"price": {
+					"format": "float",
+					"title": "价格",
+					"type": "number"
+				},
+				"remark": {
+					"title": "说明",
+					"type": "string"
+				},
+				"service_item_code": {
+					"title": "服务项目编码",
+					"type": "string"
+				},
+				"service_item_name": {
+					"title": "服务项目名称",
+					"type": "string"
+				},
+				"updater": {
+					"title": "更新人",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"apolloappointment_check_inListResponse": {
+			"properties": {
+				"appointment_info": {
+					"items": {
+						"$ref": "#/definitions/apolloappointment_check_inAppointmentInfo",
+						"type": "object"
+					},
+					"title": "患者预约信息",
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"apolloexternal_treatment_execution_planAcupoint": {
 			"properties": {
 				"acupoint_code": {
@@ -22160,7 +22315,7 @@
 				},
 				"appointment_status": {
 					"format": "int64",
-					"title": "预约状态：1已预约 2已签到 -1已取消",
+					"title": "预约状态：1已预约 2已签到 -1已取消 3已停诊",
 					"type": "string"
 				},
 				"check_in_people": {
@@ -22253,8 +22408,12 @@
 					"title": "说明",
 					"type": "string"
 				},
-				"service_item": {
-					"title": "服务项目",
+				"service_item_code": {
+					"title": "服务项目编码",
+					"type": "string"
+				},
+				"service_item_name": {
+					"title": "服务项目名称",
 					"type": "string"
 				},
 				"update_time": {
@@ -22273,117 +22432,72 @@
 			"title": "预约签到表",
 			"type": "object"
 		},
-		"appointment_check_inAppointmentInfo": {
+		"appointment_check_inPlanList": {
 			"properties": {
-				"appointment_check_in": {
-					"$ref": "#/definitions/appointment_check_inAppointmentCheckIn",
-					"title": "患者预约详情"
+				"stop_diagnosis_status": {
+					"title": "停诊状态",
+					"type": "boolean"
 				},
-				"expected_arrival_time": {
-					"title": "预计就诊时间段",
+				"time_period": {
+					"title": "时间段",
 					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"appointment_check_inCreateRequest": {
-			"properties": {
-				"appointment_id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"consultation_room": {
-					"title": "诊室",
-					"type": "string"
-				},
-				"cost_strategy": {
-					"title": "费用策略",
-					"type": "string"
-				},
-				"creator": {
-					"title": "创建人",
-					"type": "string"
-				},
-				"dept_id": {
-					"title": "就诊科室id",
-					"type": "string"
-				},
-				"dept_name": {
-					"title": "就诊科室名称",
-					"type": "string"
-				},
-				"doctor_code": {
-					"title": "就诊医生code",
-					"type": "string"
-				},
-				"doctor_name": {
-					"title": "就诊医生名称",
-					"type": "string"
-				},
-				"expected_arrival_time": {
-					"title": "预计到诊时间",
-					"type": "string"
-				},
-				"expected_arrival_time_period": {
-					"title": "预计到诊时间段",
-					"type": "string"
-				},
-				"mechanism_code": {
-					"title": "机构code",
-					"type": "string"
-				},
-				"mechanism_name": {
-					"title": "机构name",
-					"type": "string"
-				},
-				"patient_info": {
-					"$ref": "#/definitions/medicalTMedicalRecordUserInfo",
-					"title": "患者信息"
-				},
-				"patient_source": {
-					"title": "患者来源",
-					"type": "string"
-				},
-				"price": {
-					"format": "float",
-					"title": "价格",
-					"type": "number"
-				},
-				"remark": {
-					"title": "说明",
-					"type": "string"
-				},
-				"service_item": {
-					"title": "服务项目",
-					"type": "string"
-				},
-				"updater": {
-					"title": "更新人",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"appointment_check_inListResponse": {
-			"properties": {
-				"appointment_info": {
-					"items": {
-						"$ref": "#/definitions/appointment_check_inAppointmentInfo",
-						"type": "object"
-					},
-					"title": "患者预约信息",
-					"type": "array"
 				},
 				"total": {
 					"format": "int64",
-					"title": "总数",
+					"title": "可就诊总人数",
+					"type": "string"
+				},
+				"usable": {
+					"format": "int64",
+					"title": "可就诊人数",
 					"type": "string"
 				}
 			},
 			"type": "object"
 		},
 		"appointment_check_inRemainingTicketsResponse": {
-			"title": "todo:等逯秋志定义好排班信息直接用 排班信息",
+			"properties": {
+				"dept_id": {
+					"title": "科室id",
+					"type": "string"
+				},
+				"dept_name": {
+					"title": "科室名称",
+					"type": "string"
+				},
+				"doctor_id": {
+					"title": "医生id",
+					"type": "string"
+				},
+				"doctor_name": {
+					"title": "医生姓名",
+					"type": "string"
+				},
+				"plan": {
+					"items": {
+						"$ref": "#/definitions/appointment_check_inPlanList",
+						"type": "object"
+					},
+					"title": "具体计划",
+					"type": "array"
+				},
+				"postion": {
+					"title": "职务",
+					"type": "string"
+				},
+				"registration_type_code": {
+					"title": "挂号类型编码",
+					"type": "string"
+				},
+				"registration_type_name": {
+					"title": "挂号类型名称",
+					"type": "string"
+				},
+				"room_name": {
+					"title": "诊室名称",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"appointment_check_inUpdateStatusRequest": {
@@ -22394,7 +22508,7 @@
 				},
 				"appointment_status": {
 					"format": "int64",
-					"title": "预约状态：2签到 -1取消",
+					"title": "预约状态：2签到 -1取消 3已停诊",
 					"type": "string"
 				},
 				"creator": {
@@ -29015,12 +29129,13 @@
 			"type": "object"
 		},
 		"hestiamessageType": {
-			"default": "INTERNAL",
+			"default": "NONE",
 			"enum": [
+				"NONE",
 				"INTERNAL",
 				"SMS"
 			],
-			"title": "- INTERNAL: 站内信\n - SMS: 短信",
+			"title": "- NONE: 无类型，筛选时用到，表示type不加where条件\n - INTERNAL: 站内信\n - SMS: 短信",
 			"type": "string"
 		},
 		"hospital_dockGetPrescriptionAndPdfResponse": {
@@ -42138,6 +42253,16 @@
 			},
 			"type": "object"
 		},
+		"messageIsViewed": {
+			"default": "I_NONE",
+			"enum": [
+				"I_NONE",
+				"I_TRUE",
+				"I_FALSE"
+			],
+			"title": "- I_NONE: 不添加viewed_time筛选条件\n - I_TRUE: 已查看\n - I_FALSE: 未查看",
+			"type": "string"
+		},
 		"messageListMessageResponse": {
 			"properties": {
 				"items": {
@@ -42210,14 +42335,27 @@
 			},
 			"type": "object"
 		},
+		"messageMiniHomeResponse": {
+			"properties": {
+				"new_count": {
+					"format": "int64",
+					"type": "string"
+				},
+				"total_count": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"messageSendState": {
-			"default": "NONE",
+			"default": "S_NONE",
 			"enum": [
-				"NONE",
-				"TRUE",
-				"FALSE"
+				"S_NONE",
+				"S_TRUE",
+				"S_FALSE"
 			],
-			"title": "- NONE: 不添加send_time筛选条件\n - TRUE: 已发送\n - FALSE: 未发送",
+			"title": "- S_NONE: 不添加send_time筛选条件\n - S_TRUE: 已发送\n - S_FALSE: 未发送",
 			"type": "string"
 		},
 		"metadata_dictListResponse": {
