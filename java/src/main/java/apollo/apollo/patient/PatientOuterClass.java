@@ -6398,6 +6398,7952 @@ public final class PatientOuterClass {
 
   }
 
+  public interface PatientRelationshipOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.patient.PatientRelationship)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    long getId();
+
+    /**
+     * <pre>
+     * 姓名
+     * </pre>
+     *
+     * <code>string name = 2;</code>
+     * @return The name.
+     */
+    java.lang.String getName();
+    /**
+     * <pre>
+     * 姓名
+     * </pre>
+     *
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
+
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 3;</code>
+     * @return The phone.
+     */
+    java.lang.String getPhone();
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 3;</code>
+     * @return The bytes for phone.
+     */
+    com.google.protobuf.ByteString
+        getPhoneBytes();
+
+    /**
+     * <pre>
+     * 性别, 1男 2女
+     * </pre>
+     *
+     * <code>int64 gender = 4;</code>
+     * @return The gender.
+     */
+    long getGender();
+
+    /**
+     * <pre>
+     * 身份证号
+     * </pre>
+     *
+     * <code>string id_card = 5;</code>
+     * @return The idCard.
+     */
+    java.lang.String getIdCard();
+    /**
+     * <pre>
+     * 身份证号
+     * </pre>
+     *
+     * <code>string id_card = 5;</code>
+     * @return The bytes for idCard.
+     */
+    com.google.protobuf.ByteString
+        getIdCardBytes();
+
+    /**
+     * <pre>
+     * 生日（出生日期）
+     * </pre>
+     *
+     * <code>string birthday = 6;</code>
+     * @return The birthday.
+     */
+    java.lang.String getBirthday();
+    /**
+     * <pre>
+     * 生日（出生日期）
+     * </pre>
+     *
+     * <code>string birthday = 6;</code>
+     * @return The bytes for birthday.
+     */
+    com.google.protobuf.ByteString
+        getBirthdayBytes();
+
+    /**
+     * <pre>
+     * 患者ID
+     * </pre>
+     *
+     * <code>string patient_id = 7;</code>
+     * @return The patientId.
+     */
+    java.lang.String getPatientId();
+    /**
+     * <pre>
+     * 患者ID
+     * </pre>
+     *
+     * <code>string patient_id = 7;</code>
+     * @return The bytes for patientId.
+     */
+    com.google.protobuf.ByteString
+        getPatientIdBytes();
+
+    /**
+     * <pre>
+     * 从属上级患者ID
+     * </pre>
+     *
+     * <code>string sup_patient_id = 8;</code>
+     * @return The supPatientId.
+     */
+    java.lang.String getSupPatientId();
+    /**
+     * <pre>
+     * 从属上级患者ID
+     * </pre>
+     *
+     * <code>string sup_patient_id = 8;</code>
+     * @return The bytes for supPatientId.
+     */
+    com.google.protobuf.ByteString
+        getSupPatientIdBytes();
+
+    /**
+     * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship = 9;</code>
+     * @return The relationship.
+     */
+    java.lang.String getRelationship();
+    /**
+     * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship = 9;</code>
+     * @return The bytes for relationship.
+     */
+    com.google.protobuf.ByteString
+        getRelationshipBytes();
+
+    /**
+     * <pre>
+     * 创建人
+     * </pre>
+     *
+     * <code>string creator = 10;</code>
+     * @return The creator.
+     */
+    java.lang.String getCreator();
+    /**
+     * <pre>
+     * 创建人
+     * </pre>
+     *
+     * <code>string creator = 10;</code>
+     * @return The bytes for creator.
+     */
+    com.google.protobuf.ByteString
+        getCreatorBytes();
+
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 11;</code>
+     * @return The createTime.
+     */
+    java.lang.String getCreateTime();
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 11;</code>
+     * @return The bytes for createTime.
+     */
+    com.google.protobuf.ByteString
+        getCreateTimeBytes();
+
+    /**
+     * <pre>
+     * 修改人
+     * </pre>
+     *
+     * <code>string updater = 12;</code>
+     * @return The updater.
+     */
+    java.lang.String getUpdater();
+    /**
+     * <pre>
+     * 修改人
+     * </pre>
+     *
+     * <code>string updater = 12;</code>
+     * @return The bytes for updater.
+     */
+    com.google.protobuf.ByteString
+        getUpdaterBytes();
+
+    /**
+     * <pre>
+     * 更新时间
+     * </pre>
+     *
+     * <code>string update_time = 13;</code>
+     * @return The updateTime.
+     */
+    java.lang.String getUpdateTime();
+    /**
+     * <pre>
+     * 更新时间
+     * </pre>
+     *
+     * <code>string update_time = 13;</code>
+     * @return The bytes for updateTime.
+     */
+    com.google.protobuf.ByteString
+        getUpdateTimeBytes();
+  }
+  /**
+   * <pre>
+   *患者关系表
+   * </pre>
+   *
+   * Protobuf type {@code apollo.patient.PatientRelationship}
+   */
+  public static final class PatientRelationship extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.patient.PatientRelationship)
+      PatientRelationshipOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use PatientRelationship.newBuilder() to construct.
+    private PatientRelationship(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private PatientRelationship() {
+      name_ = "";
+      phone_ = "";
+      idCard_ = "";
+      birthday_ = "";
+      patientId_ = "";
+      supPatientId_ = "";
+      relationship_ = "";
+      creator_ = "";
+      createTime_ = "";
+      updater_ = "";
+      updateTime_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new PatientRelationship();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.patient.PatientOuterClass.internal_static_apollo_patient_PatientRelationship_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.patient.PatientOuterClass.internal_static_apollo_patient_PatientRelationship_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.patient.PatientOuterClass.PatientRelationship.class, apollo.patient.PatientOuterClass.PatientRelationship.Builder.class);
+    }
+
+    public static final int ID_FIELD_NUMBER = 1;
+    private long id_ = 0L;
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public long getId() {
+      return id_;
+    }
+
+    public static final int NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    /**
+     * <pre>
+     * 姓名
+     * </pre>
+     *
+     * <code>string name = 2;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 姓名
+     * </pre>
+     *
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PHONE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object phone_ = "";
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 3;</code>
+     * @return The phone.
+     */
+    @java.lang.Override
+    public java.lang.String getPhone() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phone_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 3;</code>
+     * @return The bytes for phone.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhoneBytes() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phone_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int GENDER_FIELD_NUMBER = 4;
+    private long gender_ = 0L;
+    /**
+     * <pre>
+     * 性别, 1男 2女
+     * </pre>
+     *
+     * <code>int64 gender = 4;</code>
+     * @return The gender.
+     */
+    @java.lang.Override
+    public long getGender() {
+      return gender_;
+    }
+
+    public static final int ID_CARD_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object idCard_ = "";
+    /**
+     * <pre>
+     * 身份证号
+     * </pre>
+     *
+     * <code>string id_card = 5;</code>
+     * @return The idCard.
+     */
+    @java.lang.Override
+    public java.lang.String getIdCard() {
+      java.lang.Object ref = idCard_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        idCard_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 身份证号
+     * </pre>
+     *
+     * <code>string id_card = 5;</code>
+     * @return The bytes for idCard.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getIdCardBytes() {
+      java.lang.Object ref = idCard_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        idCard_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int BIRTHDAY_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object birthday_ = "";
+    /**
+     * <pre>
+     * 生日（出生日期）
+     * </pre>
+     *
+     * <code>string birthday = 6;</code>
+     * @return The birthday.
+     */
+    @java.lang.Override
+    public java.lang.String getBirthday() {
+      java.lang.Object ref = birthday_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        birthday_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 生日（出生日期）
+     * </pre>
+     *
+     * <code>string birthday = 6;</code>
+     * @return The bytes for birthday.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBirthdayBytes() {
+      java.lang.Object ref = birthday_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        birthday_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PATIENT_ID_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patientId_ = "";
+    /**
+     * <pre>
+     * 患者ID
+     * </pre>
+     *
+     * <code>string patient_id = 7;</code>
+     * @return The patientId.
+     */
+    @java.lang.Override
+    public java.lang.String getPatientId() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 患者ID
+     * </pre>
+     *
+     * <code>string patient_id = 7;</code>
+     * @return The bytes for patientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatientIdBytes() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SUP_PATIENT_ID_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object supPatientId_ = "";
+    /**
+     * <pre>
+     * 从属上级患者ID
+     * </pre>
+     *
+     * <code>string sup_patient_id = 8;</code>
+     * @return The supPatientId.
+     */
+    @java.lang.Override
+    public java.lang.String getSupPatientId() {
+      java.lang.Object ref = supPatientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        supPatientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 从属上级患者ID
+     * </pre>
+     *
+     * <code>string sup_patient_id = 8;</code>
+     * @return The bytes for supPatientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSupPatientIdBytes() {
+      java.lang.Object ref = supPatientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        supPatientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int RELATIONSHIP_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object relationship_ = "";
+    /**
+     * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship = 9;</code>
+     * @return The relationship.
+     */
+    @java.lang.Override
+    public java.lang.String getRelationship() {
+      java.lang.Object ref = relationship_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        relationship_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship = 9;</code>
+     * @return The bytes for relationship.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRelationshipBytes() {
+      java.lang.Object ref = relationship_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        relationship_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CREATOR_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object creator_ = "";
+    /**
+     * <pre>
+     * 创建人
+     * </pre>
+     *
+     * <code>string creator = 10;</code>
+     * @return The creator.
+     */
+    @java.lang.Override
+    public java.lang.String getCreator() {
+      java.lang.Object ref = creator_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        creator_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 创建人
+     * </pre>
+     *
+     * <code>string creator = 10;</code>
+     * @return The bytes for creator.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCreatorBytes() {
+      java.lang.Object ref = creator_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        creator_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CREATE_TIME_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object createTime_ = "";
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 11;</code>
+     * @return The createTime.
+     */
+    @java.lang.Override
+    public java.lang.String getCreateTime() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        createTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 11;</code>
+     * @return The bytes for createTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCreateTimeBytes() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        createTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int UPDATER_FIELD_NUMBER = 12;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object updater_ = "";
+    /**
+     * <pre>
+     * 修改人
+     * </pre>
+     *
+     * <code>string updater = 12;</code>
+     * @return The updater.
+     */
+    @java.lang.Override
+    public java.lang.String getUpdater() {
+      java.lang.Object ref = updater_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        updater_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 修改人
+     * </pre>
+     *
+     * <code>string updater = 12;</code>
+     * @return The bytes for updater.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUpdaterBytes() {
+      java.lang.Object ref = updater_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        updater_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int UPDATE_TIME_FIELD_NUMBER = 13;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object updateTime_ = "";
+    /**
+     * <pre>
+     * 更新时间
+     * </pre>
+     *
+     * <code>string update_time = 13;</code>
+     * @return The updateTime.
+     */
+    @java.lang.Override
+    public java.lang.String getUpdateTime() {
+      java.lang.Object ref = updateTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        updateTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 更新时间
+     * </pre>
+     *
+     * <code>string update_time = 13;</code>
+     * @return The bytes for updateTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUpdateTimeBytes() {
+      java.lang.Object ref = updateTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        updateTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (id_ != 0L) {
+        output.writeInt64(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, phone_);
+      }
+      if (gender_ != 0L) {
+        output.writeInt64(4, gender_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCard_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, idCard_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthday_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, birthday_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, patientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(supPatientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, supPatientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationship_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, relationship_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, creator_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, createTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, updater_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, updateTime_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (id_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, phone_);
+      }
+      if (gender_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(4, gender_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCard_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, idCard_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthday_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, birthday_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, patientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(supPatientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, supPatientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationship_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, relationship_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, creator_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, createTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, updater_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, updateTime_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.patient.PatientOuterClass.PatientRelationship)) {
+        return super.equals(obj);
+      }
+      apollo.patient.PatientOuterClass.PatientRelationship other = (apollo.patient.PatientOuterClass.PatientRelationship) obj;
+
+      if (getId()
+          != other.getId()) return false;
+      if (!getName()
+          .equals(other.getName())) return false;
+      if (!getPhone()
+          .equals(other.getPhone())) return false;
+      if (getGender()
+          != other.getGender()) return false;
+      if (!getIdCard()
+          .equals(other.getIdCard())) return false;
+      if (!getBirthday()
+          .equals(other.getBirthday())) return false;
+      if (!getPatientId()
+          .equals(other.getPatientId())) return false;
+      if (!getSupPatientId()
+          .equals(other.getSupPatientId())) return false;
+      if (!getRelationship()
+          .equals(other.getRelationship())) return false;
+      if (!getCreator()
+          .equals(other.getCreator())) return false;
+      if (!getCreateTime()
+          .equals(other.getCreateTime())) return false;
+      if (!getUpdater()
+          .equals(other.getUpdater())) return false;
+      if (!getUpdateTime()
+          .equals(other.getUpdateTime())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + PHONE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhone().hashCode();
+      hash = (37 * hash) + GENDER_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getGender());
+      hash = (37 * hash) + ID_CARD_FIELD_NUMBER;
+      hash = (53 * hash) + getIdCard().hashCode();
+      hash = (37 * hash) + BIRTHDAY_FIELD_NUMBER;
+      hash = (53 * hash) + getBirthday().hashCode();
+      hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPatientId().hashCode();
+      hash = (37 * hash) + SUP_PATIENT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getSupPatientId().hashCode();
+      hash = (37 * hash) + RELATIONSHIP_FIELD_NUMBER;
+      hash = (53 * hash) + getRelationship().hashCode();
+      hash = (37 * hash) + CREATOR_FIELD_NUMBER;
+      hash = (53 * hash) + getCreator().hashCode();
+      hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getCreateTime().hashCode();
+      hash = (37 * hash) + UPDATER_FIELD_NUMBER;
+      hash = (53 * hash) + getUpdater().hashCode();
+      hash = (37 * hash) + UPDATE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getUpdateTime().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.patient.PatientOuterClass.PatientRelationship parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.patient.PatientOuterClass.PatientRelationship parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.PatientRelationship parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.patient.PatientOuterClass.PatientRelationship parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.PatientRelationship parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.patient.PatientOuterClass.PatientRelationship parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.PatientRelationship parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.patient.PatientOuterClass.PatientRelationship parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.patient.PatientOuterClass.PatientRelationship parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.patient.PatientOuterClass.PatientRelationship parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.PatientRelationship parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.patient.PatientOuterClass.PatientRelationship parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.patient.PatientOuterClass.PatientRelationship prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * <pre>
+     *患者关系表
+     * </pre>
+     *
+     * Protobuf type {@code apollo.patient.PatientRelationship}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.patient.PatientRelationship)
+        apollo.patient.PatientOuterClass.PatientRelationshipOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_PatientRelationship_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_PatientRelationship_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.patient.PatientOuterClass.PatientRelationship.class, apollo.patient.PatientOuterClass.PatientRelationship.Builder.class);
+      }
+
+      // Construct using apollo.patient.PatientOuterClass.PatientRelationship.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        id_ = 0L;
+        name_ = "";
+        phone_ = "";
+        gender_ = 0L;
+        idCard_ = "";
+        birthday_ = "";
+        patientId_ = "";
+        supPatientId_ = "";
+        relationship_ = "";
+        creator_ = "";
+        createTime_ = "";
+        updater_ = "";
+        updateTime_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_PatientRelationship_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.patient.PatientOuterClass.PatientRelationship getDefaultInstanceForType() {
+        return apollo.patient.PatientOuterClass.PatientRelationship.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.patient.PatientOuterClass.PatientRelationship build() {
+        apollo.patient.PatientOuterClass.PatientRelationship result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.patient.PatientOuterClass.PatientRelationship buildPartial() {
+        apollo.patient.PatientOuterClass.PatientRelationship result = new apollo.patient.PatientOuterClass.PatientRelationship(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.patient.PatientOuterClass.PatientRelationship result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.name_ = name_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.phone_ = phone_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.gender_ = gender_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.idCard_ = idCard_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.birthday_ = birthday_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.patientId_ = patientId_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.supPatientId_ = supPatientId_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.relationship_ = relationship_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.creator_ = creator_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.createTime_ = createTime_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.updater_ = updater_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.updateTime_ = updateTime_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.patient.PatientOuterClass.PatientRelationship) {
+          return mergeFrom((apollo.patient.PatientOuterClass.PatientRelationship)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.patient.PatientOuterClass.PatientRelationship other) {
+        if (other == apollo.patient.PatientOuterClass.PatientRelationship.getDefaultInstance()) return this;
+        if (other.getId() != 0L) {
+          setId(other.getId());
+        }
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getPhone().isEmpty()) {
+          phone_ = other.phone_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (other.getGender() != 0L) {
+          setGender(other.getGender());
+        }
+        if (!other.getIdCard().isEmpty()) {
+          idCard_ = other.idCard_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        if (!other.getBirthday().isEmpty()) {
+          birthday_ = other.birthday_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        if (!other.getPatientId().isEmpty()) {
+          patientId_ = other.patientId_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
+        if (!other.getSupPatientId().isEmpty()) {
+          supPatientId_ = other.supPatientId_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        if (!other.getRelationship().isEmpty()) {
+          relationship_ = other.relationship_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
+        if (!other.getCreator().isEmpty()) {
+          creator_ = other.creator_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        if (!other.getCreateTime().isEmpty()) {
+          createTime_ = other.createTime_;
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
+        if (!other.getUpdater().isEmpty()) {
+          updater_ = other.updater_;
+          bitField0_ |= 0x00000800;
+          onChanged();
+        }
+        if (!other.getUpdateTime().isEmpty()) {
+          updateTime_ = other.updateTime_;
+          bitField0_ |= 0x00001000;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                id_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                name_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                phone_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 32: {
+                gender_ = input.readInt64();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 42: {
+                idCard_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
+              case 50: {
+                birthday_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
+              case 58: {
+                patientId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 58
+              case 66: {
+                supPatientId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 74: {
+                relationship_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
+              case 82: {
+                creator_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
+              case 90: {
+                createTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 90
+              case 98: {
+                updater_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 98
+              case 106: {
+                updateTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 106
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long id_ ;
+      /**
+       * <code>int64 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public long getId() {
+        return id_;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(long value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object name_ = "";
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @return The name.
+       */
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        name_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        name_ = getDefaultInstance().getName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object phone_ = "";
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 3;</code>
+       * @return The phone.
+       */
+      public java.lang.String getPhone() {
+        java.lang.Object ref = phone_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phone_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 3;</code>
+       * @return The bytes for phone.
+       */
+      public com.google.protobuf.ByteString
+          getPhoneBytes() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 3;</code>
+       * @param value The phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhone(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        phone_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhone() {
+        phone_ = getDefaultInstance().getPhone();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 3;</code>
+       * @param value The bytes for phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        phone_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private long gender_ ;
+      /**
+       * <pre>
+       * 性别, 1男 2女
+       * </pre>
+       *
+       * <code>int64 gender = 4;</code>
+       * @return The gender.
+       */
+      @java.lang.Override
+      public long getGender() {
+        return gender_;
+      }
+      /**
+       * <pre>
+       * 性别, 1男 2女
+       * </pre>
+       *
+       * <code>int64 gender = 4;</code>
+       * @param value The gender to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGender(long value) {
+
+        gender_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 性别, 1男 2女
+       * </pre>
+       *
+       * <code>int64 gender = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGender() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        gender_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object idCard_ = "";
+      /**
+       * <pre>
+       * 身份证号
+       * </pre>
+       *
+       * <code>string id_card = 5;</code>
+       * @return The idCard.
+       */
+      public java.lang.String getIdCard() {
+        java.lang.Object ref = idCard_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          idCard_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 身份证号
+       * </pre>
+       *
+       * <code>string id_card = 5;</code>
+       * @return The bytes for idCard.
+       */
+      public com.google.protobuf.ByteString
+          getIdCardBytes() {
+        java.lang.Object ref = idCard_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          idCard_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 身份证号
+       * </pre>
+       *
+       * <code>string id_card = 5;</code>
+       * @param value The idCard to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIdCard(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        idCard_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 身份证号
+       * </pre>
+       *
+       * <code>string id_card = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIdCard() {
+        idCard_ = getDefaultInstance().getIdCard();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 身份证号
+       * </pre>
+       *
+       * <code>string id_card = 5;</code>
+       * @param value The bytes for idCard to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIdCardBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        idCard_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object birthday_ = "";
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 6;</code>
+       * @return The birthday.
+       */
+      public java.lang.String getBirthday() {
+        java.lang.Object ref = birthday_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          birthday_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 6;</code>
+       * @return The bytes for birthday.
+       */
+      public com.google.protobuf.ByteString
+          getBirthdayBytes() {
+        java.lang.Object ref = birthday_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          birthday_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 6;</code>
+       * @param value The birthday to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBirthday(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        birthday_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBirthday() {
+        birthday_ = getDefaultInstance().getBirthday();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 6;</code>
+       * @param value The bytes for birthday to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBirthdayBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        birthday_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object patientId_ = "";
+      /**
+       * <pre>
+       * 患者ID
+       * </pre>
+       *
+       * <code>string patient_id = 7;</code>
+       * @return The patientId.
+       */
+      public java.lang.String getPatientId() {
+        java.lang.Object ref = patientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 患者ID
+       * </pre>
+       *
+       * <code>string patient_id = 7;</code>
+       * @return The bytes for patientId.
+       */
+      public com.google.protobuf.ByteString
+          getPatientIdBytes() {
+        java.lang.Object ref = patientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 患者ID
+       * </pre>
+       *
+       * <code>string patient_id = 7;</code>
+       * @param value The patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        patientId_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者ID
+       * </pre>
+       *
+       * <code>string patient_id = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientId() {
+        patientId_ = getDefaultInstance().getPatientId();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者ID
+       * </pre>
+       *
+       * <code>string patient_id = 7;</code>
+       * @param value The bytes for patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patientId_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object supPatientId_ = "";
+      /**
+       * <pre>
+       * 从属上级患者ID
+       * </pre>
+       *
+       * <code>string sup_patient_id = 8;</code>
+       * @return The supPatientId.
+       */
+      public java.lang.String getSupPatientId() {
+        java.lang.Object ref = supPatientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          supPatientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 从属上级患者ID
+       * </pre>
+       *
+       * <code>string sup_patient_id = 8;</code>
+       * @return The bytes for supPatientId.
+       */
+      public com.google.protobuf.ByteString
+          getSupPatientIdBytes() {
+        java.lang.Object ref = supPatientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          supPatientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 从属上级患者ID
+       * </pre>
+       *
+       * <code>string sup_patient_id = 8;</code>
+       * @param value The supPatientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSupPatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        supPatientId_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 从属上级患者ID
+       * </pre>
+       *
+       * <code>string sup_patient_id = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSupPatientId() {
+        supPatientId_ = getDefaultInstance().getSupPatientId();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 从属上级患者ID
+       * </pre>
+       *
+       * <code>string sup_patient_id = 8;</code>
+       * @param value The bytes for supPatientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSupPatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        supPatientId_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object relationship_ = "";
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship = 9;</code>
+       * @return The relationship.
+       */
+      public java.lang.String getRelationship() {
+        java.lang.Object ref = relationship_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          relationship_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship = 9;</code>
+       * @return The bytes for relationship.
+       */
+      public com.google.protobuf.ByteString
+          getRelationshipBytes() {
+        java.lang.Object ref = relationship_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          relationship_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship = 9;</code>
+       * @param value The relationship to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationship(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        relationship_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRelationship() {
+        relationship_ = getDefaultInstance().getRelationship();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship = 9;</code>
+       * @param value The bytes for relationship to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationshipBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        relationship_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object creator_ = "";
+      /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
+       * <code>string creator = 10;</code>
+       * @return The creator.
+       */
+      public java.lang.String getCreator() {
+        java.lang.Object ref = creator_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          creator_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
+       * <code>string creator = 10;</code>
+       * @return The bytes for creator.
+       */
+      public com.google.protobuf.ByteString
+          getCreatorBytes() {
+        java.lang.Object ref = creator_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          creator_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
+       * <code>string creator = 10;</code>
+       * @param value The creator to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreator(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        creator_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
+       * <code>string creator = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreator() {
+        creator_ = getDefaultInstance().getCreator();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
+       * <code>string creator = 10;</code>
+       * @param value The bytes for creator to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreatorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        creator_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object createTime_ = "";
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 11;</code>
+       * @return The createTime.
+       */
+      public java.lang.String getCreateTime() {
+        java.lang.Object ref = createTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          createTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 11;</code>
+       * @return The bytes for createTime.
+       */
+      public com.google.protobuf.ByteString
+          getCreateTimeBytes() {
+        java.lang.Object ref = createTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          createTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 11;</code>
+       * @param value The createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        createTime_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreateTime() {
+        createTime_ = getDefaultInstance().getCreateTime();
+        bitField0_ = (bitField0_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 11;</code>
+       * @param value The bytes for createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        createTime_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object updater_ = "";
+      /**
+       * <pre>
+       * 修改人
+       * </pre>
+       *
+       * <code>string updater = 12;</code>
+       * @return The updater.
+       */
+      public java.lang.String getUpdater() {
+        java.lang.Object ref = updater_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          updater_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 修改人
+       * </pre>
+       *
+       * <code>string updater = 12;</code>
+       * @return The bytes for updater.
+       */
+      public com.google.protobuf.ByteString
+          getUpdaterBytes() {
+        java.lang.Object ref = updater_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          updater_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 修改人
+       * </pre>
+       *
+       * <code>string updater = 12;</code>
+       * @param value The updater to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdater(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        updater_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 修改人
+       * </pre>
+       *
+       * <code>string updater = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUpdater() {
+        updater_ = getDefaultInstance().getUpdater();
+        bitField0_ = (bitField0_ & ~0x00000800);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 修改人
+       * </pre>
+       *
+       * <code>string updater = 12;</code>
+       * @param value The bytes for updater to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdaterBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        updater_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object updateTime_ = "";
+      /**
+       * <pre>
+       * 更新时间
+       * </pre>
+       *
+       * <code>string update_time = 13;</code>
+       * @return The updateTime.
+       */
+      public java.lang.String getUpdateTime() {
+        java.lang.Object ref = updateTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          updateTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 更新时间
+       * </pre>
+       *
+       * <code>string update_time = 13;</code>
+       * @return The bytes for updateTime.
+       */
+      public com.google.protobuf.ByteString
+          getUpdateTimeBytes() {
+        java.lang.Object ref = updateTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          updateTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 更新时间
+       * </pre>
+       *
+       * <code>string update_time = 13;</code>
+       * @param value The updateTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdateTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        updateTime_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 更新时间
+       * </pre>
+       *
+       * <code>string update_time = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUpdateTime() {
+        updateTime_ = getDefaultInstance().getUpdateTime();
+        bitField0_ = (bitField0_ & ~0x00001000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 更新时间
+       * </pre>
+       *
+       * <code>string update_time = 13;</code>
+       * @param value The bytes for updateTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdateTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        updateTime_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.patient.PatientRelationship)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.patient.PatientRelationship)
+    private static final apollo.patient.PatientOuterClass.PatientRelationship DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.patient.PatientOuterClass.PatientRelationship();
+    }
+
+    public static apollo.patient.PatientOuterClass.PatientRelationship getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<PatientRelationship>
+        PARSER = new com.google.protobuf.AbstractParser<PatientRelationship>() {
+      @java.lang.Override
+      public PatientRelationship parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<PatientRelationship> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<PatientRelationship> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.patient.PatientOuterClass.PatientRelationship getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface CreateRelationshipRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.patient.CreateRelationshipRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 姓名
+     * </pre>
+     *
+     * <code>string name = 1;</code>
+     * @return The name.
+     */
+    java.lang.String getName();
+    /**
+     * <pre>
+     * 姓名
+     * </pre>
+     *
+     * <code>string name = 1;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
+
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 2;</code>
+     * @return The phone.
+     */
+    java.lang.String getPhone();
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 2;</code>
+     * @return The bytes for phone.
+     */
+    com.google.protobuf.ByteString
+        getPhoneBytes();
+
+    /**
+     * <pre>
+     * 性别, 1男 2女
+     * </pre>
+     *
+     * <code>int64 gender = 3;</code>
+     * @return The gender.
+     */
+    long getGender();
+
+    /**
+     * <pre>
+     * 身份证号
+     * </pre>
+     *
+     * <code>string id_card = 4;</code>
+     * @return The idCard.
+     */
+    java.lang.String getIdCard();
+    /**
+     * <pre>
+     * 身份证号
+     * </pre>
+     *
+     * <code>string id_card = 4;</code>
+     * @return The bytes for idCard.
+     */
+    com.google.protobuf.ByteString
+        getIdCardBytes();
+
+    /**
+     * <pre>
+     * 生日（出生日期）
+     * </pre>
+     *
+     * <code>string birthday = 5;</code>
+     * @return The birthday.
+     */
+    java.lang.String getBirthday();
+    /**
+     * <pre>
+     * 生日（出生日期）
+     * </pre>
+     *
+     * <code>string birthday = 5;</code>
+     * @return The bytes for birthday.
+     */
+    com.google.protobuf.ByteString
+        getBirthdayBytes();
+
+    /**
+     * <pre>
+     * 患者ID
+     * </pre>
+     *
+     * <code>string patient_id = 6;</code>
+     * @return The patientId.
+     */
+    java.lang.String getPatientId();
+    /**
+     * <pre>
+     * 患者ID
+     * </pre>
+     *
+     * <code>string patient_id = 6;</code>
+     * @return The bytes for patientId.
+     */
+    com.google.protobuf.ByteString
+        getPatientIdBytes();
+
+    /**
+     * <pre>
+     * 从属上级患者ID
+     * </pre>
+     *
+     * <code>string sup_patient_id = 7;</code>
+     * @return The supPatientId.
+     */
+    java.lang.String getSupPatientId();
+    /**
+     * <pre>
+     * 从属上级患者ID
+     * </pre>
+     *
+     * <code>string sup_patient_id = 7;</code>
+     * @return The bytes for supPatientId.
+     */
+    com.google.protobuf.ByteString
+        getSupPatientIdBytes();
+
+    /**
+     * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship = 8;</code>
+     * @return The relationship.
+     */
+    java.lang.String getRelationship();
+    /**
+     * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship = 8;</code>
+     * @return The bytes for relationship.
+     */
+    com.google.protobuf.ByteString
+        getRelationshipBytes();
+
+    /**
+     * <pre>
+     * 创建人
+     * </pre>
+     *
+     * <code>string creator = 9;</code>
+     * @return The creator.
+     */
+    java.lang.String getCreator();
+    /**
+     * <pre>
+     * 创建人
+     * </pre>
+     *
+     * <code>string creator = 9;</code>
+     * @return The bytes for creator.
+     */
+    com.google.protobuf.ByteString
+        getCreatorBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.patient.CreateRelationshipRequest}
+   */
+  public static final class CreateRelationshipRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.patient.CreateRelationshipRequest)
+      CreateRelationshipRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use CreateRelationshipRequest.newBuilder() to construct.
+    private CreateRelationshipRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private CreateRelationshipRequest() {
+      name_ = "";
+      phone_ = "";
+      idCard_ = "";
+      birthday_ = "";
+      patientId_ = "";
+      supPatientId_ = "";
+      relationship_ = "";
+      creator_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new CreateRelationshipRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.patient.PatientOuterClass.internal_static_apollo_patient_CreateRelationshipRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.patient.PatientOuterClass.internal_static_apollo_patient_CreateRelationshipRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.patient.PatientOuterClass.CreateRelationshipRequest.class, apollo.patient.PatientOuterClass.CreateRelationshipRequest.Builder.class);
+    }
+
+    public static final int NAME_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    /**
+     * <pre>
+     * 姓名
+     * </pre>
+     *
+     * <code>string name = 1;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 姓名
+     * </pre>
+     *
+     * <code>string name = 1;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PHONE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object phone_ = "";
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 2;</code>
+     * @return The phone.
+     */
+    @java.lang.Override
+    public java.lang.String getPhone() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phone_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 2;</code>
+     * @return The bytes for phone.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhoneBytes() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phone_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int GENDER_FIELD_NUMBER = 3;
+    private long gender_ = 0L;
+    /**
+     * <pre>
+     * 性别, 1男 2女
+     * </pre>
+     *
+     * <code>int64 gender = 3;</code>
+     * @return The gender.
+     */
+    @java.lang.Override
+    public long getGender() {
+      return gender_;
+    }
+
+    public static final int ID_CARD_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object idCard_ = "";
+    /**
+     * <pre>
+     * 身份证号
+     * </pre>
+     *
+     * <code>string id_card = 4;</code>
+     * @return The idCard.
+     */
+    @java.lang.Override
+    public java.lang.String getIdCard() {
+      java.lang.Object ref = idCard_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        idCard_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 身份证号
+     * </pre>
+     *
+     * <code>string id_card = 4;</code>
+     * @return The bytes for idCard.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getIdCardBytes() {
+      java.lang.Object ref = idCard_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        idCard_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int BIRTHDAY_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object birthday_ = "";
+    /**
+     * <pre>
+     * 生日（出生日期）
+     * </pre>
+     *
+     * <code>string birthday = 5;</code>
+     * @return The birthday.
+     */
+    @java.lang.Override
+    public java.lang.String getBirthday() {
+      java.lang.Object ref = birthday_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        birthday_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 生日（出生日期）
+     * </pre>
+     *
+     * <code>string birthday = 5;</code>
+     * @return The bytes for birthday.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBirthdayBytes() {
+      java.lang.Object ref = birthday_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        birthday_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PATIENT_ID_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patientId_ = "";
+    /**
+     * <pre>
+     * 患者ID
+     * </pre>
+     *
+     * <code>string patient_id = 6;</code>
+     * @return The patientId.
+     */
+    @java.lang.Override
+    public java.lang.String getPatientId() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 患者ID
+     * </pre>
+     *
+     * <code>string patient_id = 6;</code>
+     * @return The bytes for patientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatientIdBytes() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SUP_PATIENT_ID_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object supPatientId_ = "";
+    /**
+     * <pre>
+     * 从属上级患者ID
+     * </pre>
+     *
+     * <code>string sup_patient_id = 7;</code>
+     * @return The supPatientId.
+     */
+    @java.lang.Override
+    public java.lang.String getSupPatientId() {
+      java.lang.Object ref = supPatientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        supPatientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 从属上级患者ID
+     * </pre>
+     *
+     * <code>string sup_patient_id = 7;</code>
+     * @return The bytes for supPatientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSupPatientIdBytes() {
+      java.lang.Object ref = supPatientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        supPatientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int RELATIONSHIP_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object relationship_ = "";
+    /**
+     * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship = 8;</code>
+     * @return The relationship.
+     */
+    @java.lang.Override
+    public java.lang.String getRelationship() {
+      java.lang.Object ref = relationship_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        relationship_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship = 8;</code>
+     * @return The bytes for relationship.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRelationshipBytes() {
+      java.lang.Object ref = relationship_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        relationship_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CREATOR_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object creator_ = "";
+    /**
+     * <pre>
+     * 创建人
+     * </pre>
+     *
+     * <code>string creator = 9;</code>
+     * @return The creator.
+     */
+    @java.lang.Override
+    public java.lang.String getCreator() {
+      java.lang.Object ref = creator_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        creator_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 创建人
+     * </pre>
+     *
+     * <code>string creator = 9;</code>
+     * @return The bytes for creator.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCreatorBytes() {
+      java.lang.Object ref = creator_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        creator_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, phone_);
+      }
+      if (gender_ != 0L) {
+        output.writeInt64(3, gender_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCard_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, idCard_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthday_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, birthday_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, patientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(supPatientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, supPatientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationship_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, relationship_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, creator_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, phone_);
+      }
+      if (gender_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(3, gender_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCard_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, idCard_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthday_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, birthday_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, patientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(supPatientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, supPatientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationship_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, relationship_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, creator_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.patient.PatientOuterClass.CreateRelationshipRequest)) {
+        return super.equals(obj);
+      }
+      apollo.patient.PatientOuterClass.CreateRelationshipRequest other = (apollo.patient.PatientOuterClass.CreateRelationshipRequest) obj;
+
+      if (!getName()
+          .equals(other.getName())) return false;
+      if (!getPhone()
+          .equals(other.getPhone())) return false;
+      if (getGender()
+          != other.getGender()) return false;
+      if (!getIdCard()
+          .equals(other.getIdCard())) return false;
+      if (!getBirthday()
+          .equals(other.getBirthday())) return false;
+      if (!getPatientId()
+          .equals(other.getPatientId())) return false;
+      if (!getSupPatientId()
+          .equals(other.getSupPatientId())) return false;
+      if (!getRelationship()
+          .equals(other.getRelationship())) return false;
+      if (!getCreator()
+          .equals(other.getCreator())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + PHONE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhone().hashCode();
+      hash = (37 * hash) + GENDER_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getGender());
+      hash = (37 * hash) + ID_CARD_FIELD_NUMBER;
+      hash = (53 * hash) + getIdCard().hashCode();
+      hash = (37 * hash) + BIRTHDAY_FIELD_NUMBER;
+      hash = (53 * hash) + getBirthday().hashCode();
+      hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPatientId().hashCode();
+      hash = (37 * hash) + SUP_PATIENT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getSupPatientId().hashCode();
+      hash = (37 * hash) + RELATIONSHIP_FIELD_NUMBER;
+      hash = (53 * hash) + getRelationship().hashCode();
+      hash = (37 * hash) + CREATOR_FIELD_NUMBER;
+      hash = (53 * hash) + getCreator().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.patient.PatientOuterClass.CreateRelationshipRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.patient.PatientOuterClass.CreateRelationshipRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.CreateRelationshipRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.patient.PatientOuterClass.CreateRelationshipRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.CreateRelationshipRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.patient.PatientOuterClass.CreateRelationshipRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.CreateRelationshipRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.patient.PatientOuterClass.CreateRelationshipRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.patient.PatientOuterClass.CreateRelationshipRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.patient.PatientOuterClass.CreateRelationshipRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.CreateRelationshipRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.patient.PatientOuterClass.CreateRelationshipRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.patient.PatientOuterClass.CreateRelationshipRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.patient.CreateRelationshipRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.patient.CreateRelationshipRequest)
+        apollo.patient.PatientOuterClass.CreateRelationshipRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_CreateRelationshipRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_CreateRelationshipRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.patient.PatientOuterClass.CreateRelationshipRequest.class, apollo.patient.PatientOuterClass.CreateRelationshipRequest.Builder.class);
+      }
+
+      // Construct using apollo.patient.PatientOuterClass.CreateRelationshipRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        name_ = "";
+        phone_ = "";
+        gender_ = 0L;
+        idCard_ = "";
+        birthday_ = "";
+        patientId_ = "";
+        supPatientId_ = "";
+        relationship_ = "";
+        creator_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_CreateRelationshipRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.patient.PatientOuterClass.CreateRelationshipRequest getDefaultInstanceForType() {
+        return apollo.patient.PatientOuterClass.CreateRelationshipRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.patient.PatientOuterClass.CreateRelationshipRequest build() {
+        apollo.patient.PatientOuterClass.CreateRelationshipRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.patient.PatientOuterClass.CreateRelationshipRequest buildPartial() {
+        apollo.patient.PatientOuterClass.CreateRelationshipRequest result = new apollo.patient.PatientOuterClass.CreateRelationshipRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.patient.PatientOuterClass.CreateRelationshipRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.name_ = name_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.phone_ = phone_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.gender_ = gender_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.idCard_ = idCard_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.birthday_ = birthday_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.patientId_ = patientId_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.supPatientId_ = supPatientId_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.relationship_ = relationship_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.creator_ = creator_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.patient.PatientOuterClass.CreateRelationshipRequest) {
+          return mergeFrom((apollo.patient.PatientOuterClass.CreateRelationshipRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.patient.PatientOuterClass.CreateRelationshipRequest other) {
+        if (other == apollo.patient.PatientOuterClass.CreateRelationshipRequest.getDefaultInstance()) return this;
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getPhone().isEmpty()) {
+          phone_ = other.phone_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (other.getGender() != 0L) {
+          setGender(other.getGender());
+        }
+        if (!other.getIdCard().isEmpty()) {
+          idCard_ = other.idCard_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (!other.getBirthday().isEmpty()) {
+          birthday_ = other.birthday_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        if (!other.getPatientId().isEmpty()) {
+          patientId_ = other.patientId_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        if (!other.getSupPatientId().isEmpty()) {
+          supPatientId_ = other.supPatientId_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
+        if (!other.getRelationship().isEmpty()) {
+          relationship_ = other.relationship_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        if (!other.getCreator().isEmpty()) {
+          creator_ = other.creator_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                name_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                phone_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 24: {
+                gender_ = input.readInt64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              case 34: {
+                idCard_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 42: {
+                birthday_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
+              case 50: {
+                patientId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
+              case 58: {
+                supPatientId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 58
+              case 66: {
+                relationship_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 74: {
+                creator_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object name_ = "";
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 1;</code>
+       * @return The name.
+       */
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 1;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 1;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        name_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        name_ = getDefaultInstance().getName();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 1;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object phone_ = "";
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 2;</code>
+       * @return The phone.
+       */
+      public java.lang.String getPhone() {
+        java.lang.Object ref = phone_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phone_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 2;</code>
+       * @return The bytes for phone.
+       */
+      public com.google.protobuf.ByteString
+          getPhoneBytes() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 2;</code>
+       * @param value The phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhone(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        phone_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhone() {
+        phone_ = getDefaultInstance().getPhone();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 2;</code>
+       * @param value The bytes for phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        phone_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private long gender_ ;
+      /**
+       * <pre>
+       * 性别, 1男 2女
+       * </pre>
+       *
+       * <code>int64 gender = 3;</code>
+       * @return The gender.
+       */
+      @java.lang.Override
+      public long getGender() {
+        return gender_;
+      }
+      /**
+       * <pre>
+       * 性别, 1男 2女
+       * </pre>
+       *
+       * <code>int64 gender = 3;</code>
+       * @param value The gender to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGender(long value) {
+
+        gender_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 性别, 1男 2女
+       * </pre>
+       *
+       * <code>int64 gender = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGender() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        gender_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object idCard_ = "";
+      /**
+       * <pre>
+       * 身份证号
+       * </pre>
+       *
+       * <code>string id_card = 4;</code>
+       * @return The idCard.
+       */
+      public java.lang.String getIdCard() {
+        java.lang.Object ref = idCard_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          idCard_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 身份证号
+       * </pre>
+       *
+       * <code>string id_card = 4;</code>
+       * @return The bytes for idCard.
+       */
+      public com.google.protobuf.ByteString
+          getIdCardBytes() {
+        java.lang.Object ref = idCard_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          idCard_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 身份证号
+       * </pre>
+       *
+       * <code>string id_card = 4;</code>
+       * @param value The idCard to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIdCard(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        idCard_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 身份证号
+       * </pre>
+       *
+       * <code>string id_card = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIdCard() {
+        idCard_ = getDefaultInstance().getIdCard();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 身份证号
+       * </pre>
+       *
+       * <code>string id_card = 4;</code>
+       * @param value The bytes for idCard to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIdCardBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        idCard_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object birthday_ = "";
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 5;</code>
+       * @return The birthday.
+       */
+      public java.lang.String getBirthday() {
+        java.lang.Object ref = birthday_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          birthday_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 5;</code>
+       * @return The bytes for birthday.
+       */
+      public com.google.protobuf.ByteString
+          getBirthdayBytes() {
+        java.lang.Object ref = birthday_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          birthday_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 5;</code>
+       * @param value The birthday to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBirthday(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        birthday_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBirthday() {
+        birthday_ = getDefaultInstance().getBirthday();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 5;</code>
+       * @param value The bytes for birthday to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBirthdayBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        birthday_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object patientId_ = "";
+      /**
+       * <pre>
+       * 患者ID
+       * </pre>
+       *
+       * <code>string patient_id = 6;</code>
+       * @return The patientId.
+       */
+      public java.lang.String getPatientId() {
+        java.lang.Object ref = patientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 患者ID
+       * </pre>
+       *
+       * <code>string patient_id = 6;</code>
+       * @return The bytes for patientId.
+       */
+      public com.google.protobuf.ByteString
+          getPatientIdBytes() {
+        java.lang.Object ref = patientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 患者ID
+       * </pre>
+       *
+       * <code>string patient_id = 6;</code>
+       * @param value The patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        patientId_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者ID
+       * </pre>
+       *
+       * <code>string patient_id = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientId() {
+        patientId_ = getDefaultInstance().getPatientId();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者ID
+       * </pre>
+       *
+       * <code>string patient_id = 6;</code>
+       * @param value The bytes for patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patientId_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object supPatientId_ = "";
+      /**
+       * <pre>
+       * 从属上级患者ID
+       * </pre>
+       *
+       * <code>string sup_patient_id = 7;</code>
+       * @return The supPatientId.
+       */
+      public java.lang.String getSupPatientId() {
+        java.lang.Object ref = supPatientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          supPatientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 从属上级患者ID
+       * </pre>
+       *
+       * <code>string sup_patient_id = 7;</code>
+       * @return The bytes for supPatientId.
+       */
+      public com.google.protobuf.ByteString
+          getSupPatientIdBytes() {
+        java.lang.Object ref = supPatientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          supPatientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 从属上级患者ID
+       * </pre>
+       *
+       * <code>string sup_patient_id = 7;</code>
+       * @param value The supPatientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSupPatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        supPatientId_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 从属上级患者ID
+       * </pre>
+       *
+       * <code>string sup_patient_id = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSupPatientId() {
+        supPatientId_ = getDefaultInstance().getSupPatientId();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 从属上级患者ID
+       * </pre>
+       *
+       * <code>string sup_patient_id = 7;</code>
+       * @param value The bytes for supPatientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSupPatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        supPatientId_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object relationship_ = "";
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship = 8;</code>
+       * @return The relationship.
+       */
+      public java.lang.String getRelationship() {
+        java.lang.Object ref = relationship_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          relationship_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship = 8;</code>
+       * @return The bytes for relationship.
+       */
+      public com.google.protobuf.ByteString
+          getRelationshipBytes() {
+        java.lang.Object ref = relationship_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          relationship_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship = 8;</code>
+       * @param value The relationship to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationship(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        relationship_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRelationship() {
+        relationship_ = getDefaultInstance().getRelationship();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship = 8;</code>
+       * @param value The bytes for relationship to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationshipBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        relationship_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object creator_ = "";
+      /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
+       * <code>string creator = 9;</code>
+       * @return The creator.
+       */
+      public java.lang.String getCreator() {
+        java.lang.Object ref = creator_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          creator_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
+       * <code>string creator = 9;</code>
+       * @return The bytes for creator.
+       */
+      public com.google.protobuf.ByteString
+          getCreatorBytes() {
+        java.lang.Object ref = creator_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          creator_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
+       * <code>string creator = 9;</code>
+       * @param value The creator to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreator(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        creator_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
+       * <code>string creator = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreator() {
+        creator_ = getDefaultInstance().getCreator();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
+       * <code>string creator = 9;</code>
+       * @param value The bytes for creator to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreatorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        creator_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.patient.CreateRelationshipRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.patient.CreateRelationshipRequest)
+    private static final apollo.patient.PatientOuterClass.CreateRelationshipRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.patient.PatientOuterClass.CreateRelationshipRequest();
+    }
+
+    public static apollo.patient.PatientOuterClass.CreateRelationshipRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<CreateRelationshipRequest>
+        PARSER = new com.google.protobuf.AbstractParser<CreateRelationshipRequest>() {
+      @java.lang.Override
+      public CreateRelationshipRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<CreateRelationshipRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CreateRelationshipRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.patient.PatientOuterClass.CreateRelationshipRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface UpdateRelationshipRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.patient.UpdateRelationshipRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    long getId();
+
+    /**
+     * <pre>
+     * 姓名
+     * </pre>
+     *
+     * <code>string name = 2;</code>
+     * @return The name.
+     */
+    java.lang.String getName();
+    /**
+     * <pre>
+     * 姓名
+     * </pre>
+     *
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
+
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 3;</code>
+     * @return The phone.
+     */
+    java.lang.String getPhone();
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 3;</code>
+     * @return The bytes for phone.
+     */
+    com.google.protobuf.ByteString
+        getPhoneBytes();
+
+    /**
+     * <pre>
+     * 性别, 1男 2女
+     * </pre>
+     *
+     * <code>int64 gender = 4;</code>
+     * @return The gender.
+     */
+    long getGender();
+
+    /**
+     * <pre>
+     * 身份证号
+     * </pre>
+     *
+     * <code>string id_card = 5;</code>
+     * @return The idCard.
+     */
+    java.lang.String getIdCard();
+    /**
+     * <pre>
+     * 身份证号
+     * </pre>
+     *
+     * <code>string id_card = 5;</code>
+     * @return The bytes for idCard.
+     */
+    com.google.protobuf.ByteString
+        getIdCardBytes();
+
+    /**
+     * <pre>
+     * 生日（出生日期）
+     * </pre>
+     *
+     * <code>string birthday = 6;</code>
+     * @return The birthday.
+     */
+    java.lang.String getBirthday();
+    /**
+     * <pre>
+     * 生日（出生日期）
+     * </pre>
+     *
+     * <code>string birthday = 6;</code>
+     * @return The bytes for birthday.
+     */
+    com.google.protobuf.ByteString
+        getBirthdayBytes();
+
+    /**
+     * <pre>
+     * 患者ID
+     * </pre>
+     *
+     * <code>string patient_id = 7;</code>
+     * @return The patientId.
+     */
+    java.lang.String getPatientId();
+    /**
+     * <pre>
+     * 患者ID
+     * </pre>
+     *
+     * <code>string patient_id = 7;</code>
+     * @return The bytes for patientId.
+     */
+    com.google.protobuf.ByteString
+        getPatientIdBytes();
+
+    /**
+     * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship = 8;</code>
+     * @return The relationship.
+     */
+    java.lang.String getRelationship();
+    /**
+     * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship = 8;</code>
+     * @return The bytes for relationship.
+     */
+    com.google.protobuf.ByteString
+        getRelationshipBytes();
+
+    /**
+     * <pre>
+     * 更新人
+     * </pre>
+     *
+     * <code>string updater = 9;</code>
+     * @return The updater.
+     */
+    java.lang.String getUpdater();
+    /**
+     * <pre>
+     * 更新人
+     * </pre>
+     *
+     * <code>string updater = 9;</code>
+     * @return The bytes for updater.
+     */
+    com.google.protobuf.ByteString
+        getUpdaterBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.patient.UpdateRelationshipRequest}
+   */
+  public static final class UpdateRelationshipRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.patient.UpdateRelationshipRequest)
+      UpdateRelationshipRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use UpdateRelationshipRequest.newBuilder() to construct.
+    private UpdateRelationshipRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private UpdateRelationshipRequest() {
+      name_ = "";
+      phone_ = "";
+      idCard_ = "";
+      birthday_ = "";
+      patientId_ = "";
+      relationship_ = "";
+      updater_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new UpdateRelationshipRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.patient.PatientOuterClass.internal_static_apollo_patient_UpdateRelationshipRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.patient.PatientOuterClass.internal_static_apollo_patient_UpdateRelationshipRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.patient.PatientOuterClass.UpdateRelationshipRequest.class, apollo.patient.PatientOuterClass.UpdateRelationshipRequest.Builder.class);
+    }
+
+    public static final int ID_FIELD_NUMBER = 1;
+    private long id_ = 0L;
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public long getId() {
+      return id_;
+    }
+
+    public static final int NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    /**
+     * <pre>
+     * 姓名
+     * </pre>
+     *
+     * <code>string name = 2;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 姓名
+     * </pre>
+     *
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PHONE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object phone_ = "";
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 3;</code>
+     * @return The phone.
+     */
+    @java.lang.Override
+    public java.lang.String getPhone() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phone_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 3;</code>
+     * @return The bytes for phone.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhoneBytes() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phone_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int GENDER_FIELD_NUMBER = 4;
+    private long gender_ = 0L;
+    /**
+     * <pre>
+     * 性别, 1男 2女
+     * </pre>
+     *
+     * <code>int64 gender = 4;</code>
+     * @return The gender.
+     */
+    @java.lang.Override
+    public long getGender() {
+      return gender_;
+    }
+
+    public static final int ID_CARD_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object idCard_ = "";
+    /**
+     * <pre>
+     * 身份证号
+     * </pre>
+     *
+     * <code>string id_card = 5;</code>
+     * @return The idCard.
+     */
+    @java.lang.Override
+    public java.lang.String getIdCard() {
+      java.lang.Object ref = idCard_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        idCard_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 身份证号
+     * </pre>
+     *
+     * <code>string id_card = 5;</code>
+     * @return The bytes for idCard.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getIdCardBytes() {
+      java.lang.Object ref = idCard_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        idCard_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int BIRTHDAY_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object birthday_ = "";
+    /**
+     * <pre>
+     * 生日（出生日期）
+     * </pre>
+     *
+     * <code>string birthday = 6;</code>
+     * @return The birthday.
+     */
+    @java.lang.Override
+    public java.lang.String getBirthday() {
+      java.lang.Object ref = birthday_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        birthday_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 生日（出生日期）
+     * </pre>
+     *
+     * <code>string birthday = 6;</code>
+     * @return The bytes for birthday.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBirthdayBytes() {
+      java.lang.Object ref = birthday_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        birthday_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PATIENT_ID_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patientId_ = "";
+    /**
+     * <pre>
+     * 患者ID
+     * </pre>
+     *
+     * <code>string patient_id = 7;</code>
+     * @return The patientId.
+     */
+    @java.lang.Override
+    public java.lang.String getPatientId() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 患者ID
+     * </pre>
+     *
+     * <code>string patient_id = 7;</code>
+     * @return The bytes for patientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatientIdBytes() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int RELATIONSHIP_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object relationship_ = "";
+    /**
+     * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship = 8;</code>
+     * @return The relationship.
+     */
+    @java.lang.Override
+    public java.lang.String getRelationship() {
+      java.lang.Object ref = relationship_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        relationship_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship = 8;</code>
+     * @return The bytes for relationship.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRelationshipBytes() {
+      java.lang.Object ref = relationship_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        relationship_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int UPDATER_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object updater_ = "";
+    /**
+     * <pre>
+     * 更新人
+     * </pre>
+     *
+     * <code>string updater = 9;</code>
+     * @return The updater.
+     */
+    @java.lang.Override
+    public java.lang.String getUpdater() {
+      java.lang.Object ref = updater_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        updater_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 更新人
+     * </pre>
+     *
+     * <code>string updater = 9;</code>
+     * @return The bytes for updater.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUpdaterBytes() {
+      java.lang.Object ref = updater_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        updater_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (id_ != 0L) {
+        output.writeInt64(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, phone_);
+      }
+      if (gender_ != 0L) {
+        output.writeInt64(4, gender_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCard_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, idCard_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthday_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, birthday_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, patientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationship_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, relationship_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, updater_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (id_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, phone_);
+      }
+      if (gender_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(4, gender_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCard_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, idCard_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthday_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, birthday_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, patientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationship_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, relationship_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, updater_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.patient.PatientOuterClass.UpdateRelationshipRequest)) {
+        return super.equals(obj);
+      }
+      apollo.patient.PatientOuterClass.UpdateRelationshipRequest other = (apollo.patient.PatientOuterClass.UpdateRelationshipRequest) obj;
+
+      if (getId()
+          != other.getId()) return false;
+      if (!getName()
+          .equals(other.getName())) return false;
+      if (!getPhone()
+          .equals(other.getPhone())) return false;
+      if (getGender()
+          != other.getGender()) return false;
+      if (!getIdCard()
+          .equals(other.getIdCard())) return false;
+      if (!getBirthday()
+          .equals(other.getBirthday())) return false;
+      if (!getPatientId()
+          .equals(other.getPatientId())) return false;
+      if (!getRelationship()
+          .equals(other.getRelationship())) return false;
+      if (!getUpdater()
+          .equals(other.getUpdater())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + PHONE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhone().hashCode();
+      hash = (37 * hash) + GENDER_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getGender());
+      hash = (37 * hash) + ID_CARD_FIELD_NUMBER;
+      hash = (53 * hash) + getIdCard().hashCode();
+      hash = (37 * hash) + BIRTHDAY_FIELD_NUMBER;
+      hash = (53 * hash) + getBirthday().hashCode();
+      hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPatientId().hashCode();
+      hash = (37 * hash) + RELATIONSHIP_FIELD_NUMBER;
+      hash = (53 * hash) + getRelationship().hashCode();
+      hash = (37 * hash) + UPDATER_FIELD_NUMBER;
+      hash = (53 * hash) + getUpdater().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.patient.PatientOuterClass.UpdateRelationshipRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.patient.PatientOuterClass.UpdateRelationshipRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.UpdateRelationshipRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.patient.PatientOuterClass.UpdateRelationshipRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.UpdateRelationshipRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.patient.PatientOuterClass.UpdateRelationshipRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.UpdateRelationshipRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.patient.PatientOuterClass.UpdateRelationshipRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.patient.PatientOuterClass.UpdateRelationshipRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.patient.PatientOuterClass.UpdateRelationshipRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.UpdateRelationshipRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.patient.PatientOuterClass.UpdateRelationshipRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.patient.PatientOuterClass.UpdateRelationshipRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.patient.UpdateRelationshipRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.patient.UpdateRelationshipRequest)
+        apollo.patient.PatientOuterClass.UpdateRelationshipRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_UpdateRelationshipRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_UpdateRelationshipRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.patient.PatientOuterClass.UpdateRelationshipRequest.class, apollo.patient.PatientOuterClass.UpdateRelationshipRequest.Builder.class);
+      }
+
+      // Construct using apollo.patient.PatientOuterClass.UpdateRelationshipRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        id_ = 0L;
+        name_ = "";
+        phone_ = "";
+        gender_ = 0L;
+        idCard_ = "";
+        birthday_ = "";
+        patientId_ = "";
+        relationship_ = "";
+        updater_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_UpdateRelationshipRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.patient.PatientOuterClass.UpdateRelationshipRequest getDefaultInstanceForType() {
+        return apollo.patient.PatientOuterClass.UpdateRelationshipRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.patient.PatientOuterClass.UpdateRelationshipRequest build() {
+        apollo.patient.PatientOuterClass.UpdateRelationshipRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.patient.PatientOuterClass.UpdateRelationshipRequest buildPartial() {
+        apollo.patient.PatientOuterClass.UpdateRelationshipRequest result = new apollo.patient.PatientOuterClass.UpdateRelationshipRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.patient.PatientOuterClass.UpdateRelationshipRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.name_ = name_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.phone_ = phone_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.gender_ = gender_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.idCard_ = idCard_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.birthday_ = birthday_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.patientId_ = patientId_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.relationship_ = relationship_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.updater_ = updater_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.patient.PatientOuterClass.UpdateRelationshipRequest) {
+          return mergeFrom((apollo.patient.PatientOuterClass.UpdateRelationshipRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.patient.PatientOuterClass.UpdateRelationshipRequest other) {
+        if (other == apollo.patient.PatientOuterClass.UpdateRelationshipRequest.getDefaultInstance()) return this;
+        if (other.getId() != 0L) {
+          setId(other.getId());
+        }
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getPhone().isEmpty()) {
+          phone_ = other.phone_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (other.getGender() != 0L) {
+          setGender(other.getGender());
+        }
+        if (!other.getIdCard().isEmpty()) {
+          idCard_ = other.idCard_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        if (!other.getBirthday().isEmpty()) {
+          birthday_ = other.birthday_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        if (!other.getPatientId().isEmpty()) {
+          patientId_ = other.patientId_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
+        if (!other.getRelationship().isEmpty()) {
+          relationship_ = other.relationship_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        if (!other.getUpdater().isEmpty()) {
+          updater_ = other.updater_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                id_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                name_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                phone_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 32: {
+                gender_ = input.readInt64();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 42: {
+                idCard_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
+              case 50: {
+                birthday_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
+              case 58: {
+                patientId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 58
+              case 66: {
+                relationship_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 74: {
+                updater_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long id_ ;
+      /**
+       * <code>int64 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public long getId() {
+        return id_;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(long value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object name_ = "";
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @return The name.
+       */
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        name_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        name_ = getDefaultInstance().getName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 2;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object phone_ = "";
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 3;</code>
+       * @return The phone.
+       */
+      public java.lang.String getPhone() {
+        java.lang.Object ref = phone_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phone_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 3;</code>
+       * @return The bytes for phone.
+       */
+      public com.google.protobuf.ByteString
+          getPhoneBytes() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 3;</code>
+       * @param value The phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhone(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        phone_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhone() {
+        phone_ = getDefaultInstance().getPhone();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 3;</code>
+       * @param value The bytes for phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        phone_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private long gender_ ;
+      /**
+       * <pre>
+       * 性别, 1男 2女
+       * </pre>
+       *
+       * <code>int64 gender = 4;</code>
+       * @return The gender.
+       */
+      @java.lang.Override
+      public long getGender() {
+        return gender_;
+      }
+      /**
+       * <pre>
+       * 性别, 1男 2女
+       * </pre>
+       *
+       * <code>int64 gender = 4;</code>
+       * @param value The gender to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGender(long value) {
+
+        gender_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 性别, 1男 2女
+       * </pre>
+       *
+       * <code>int64 gender = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGender() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        gender_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object idCard_ = "";
+      /**
+       * <pre>
+       * 身份证号
+       * </pre>
+       *
+       * <code>string id_card = 5;</code>
+       * @return The idCard.
+       */
+      public java.lang.String getIdCard() {
+        java.lang.Object ref = idCard_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          idCard_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 身份证号
+       * </pre>
+       *
+       * <code>string id_card = 5;</code>
+       * @return The bytes for idCard.
+       */
+      public com.google.protobuf.ByteString
+          getIdCardBytes() {
+        java.lang.Object ref = idCard_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          idCard_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 身份证号
+       * </pre>
+       *
+       * <code>string id_card = 5;</code>
+       * @param value The idCard to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIdCard(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        idCard_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 身份证号
+       * </pre>
+       *
+       * <code>string id_card = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIdCard() {
+        idCard_ = getDefaultInstance().getIdCard();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 身份证号
+       * </pre>
+       *
+       * <code>string id_card = 5;</code>
+       * @param value The bytes for idCard to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIdCardBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        idCard_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object birthday_ = "";
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 6;</code>
+       * @return The birthday.
+       */
+      public java.lang.String getBirthday() {
+        java.lang.Object ref = birthday_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          birthday_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 6;</code>
+       * @return The bytes for birthday.
+       */
+      public com.google.protobuf.ByteString
+          getBirthdayBytes() {
+        java.lang.Object ref = birthday_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          birthday_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 6;</code>
+       * @param value The birthday to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBirthday(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        birthday_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBirthday() {
+        birthday_ = getDefaultInstance().getBirthday();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 6;</code>
+       * @param value The bytes for birthday to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBirthdayBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        birthday_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object patientId_ = "";
+      /**
+       * <pre>
+       * 患者ID
+       * </pre>
+       *
+       * <code>string patient_id = 7;</code>
+       * @return The patientId.
+       */
+      public java.lang.String getPatientId() {
+        java.lang.Object ref = patientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 患者ID
+       * </pre>
+       *
+       * <code>string patient_id = 7;</code>
+       * @return The bytes for patientId.
+       */
+      public com.google.protobuf.ByteString
+          getPatientIdBytes() {
+        java.lang.Object ref = patientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 患者ID
+       * </pre>
+       *
+       * <code>string patient_id = 7;</code>
+       * @param value The patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        patientId_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者ID
+       * </pre>
+       *
+       * <code>string patient_id = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientId() {
+        patientId_ = getDefaultInstance().getPatientId();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 患者ID
+       * </pre>
+       *
+       * <code>string patient_id = 7;</code>
+       * @param value The bytes for patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patientId_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object relationship_ = "";
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship = 8;</code>
+       * @return The relationship.
+       */
+      public java.lang.String getRelationship() {
+        java.lang.Object ref = relationship_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          relationship_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship = 8;</code>
+       * @return The bytes for relationship.
+       */
+      public com.google.protobuf.ByteString
+          getRelationshipBytes() {
+        java.lang.Object ref = relationship_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          relationship_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship = 8;</code>
+       * @param value The relationship to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationship(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        relationship_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRelationship() {
+        relationship_ = getDefaultInstance().getRelationship();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship = 8;</code>
+       * @param value The bytes for relationship to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationshipBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        relationship_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object updater_ = "";
+      /**
+       * <pre>
+       * 更新人
+       * </pre>
+       *
+       * <code>string updater = 9;</code>
+       * @return The updater.
+       */
+      public java.lang.String getUpdater() {
+        java.lang.Object ref = updater_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          updater_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 更新人
+       * </pre>
+       *
+       * <code>string updater = 9;</code>
+       * @return The bytes for updater.
+       */
+      public com.google.protobuf.ByteString
+          getUpdaterBytes() {
+        java.lang.Object ref = updater_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          updater_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 更新人
+       * </pre>
+       *
+       * <code>string updater = 9;</code>
+       * @param value The updater to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdater(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        updater_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 更新人
+       * </pre>
+       *
+       * <code>string updater = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUpdater() {
+        updater_ = getDefaultInstance().getUpdater();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 更新人
+       * </pre>
+       *
+       * <code>string updater = 9;</code>
+       * @param value The bytes for updater to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdaterBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        updater_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.patient.UpdateRelationshipRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.patient.UpdateRelationshipRequest)
+    private static final apollo.patient.PatientOuterClass.UpdateRelationshipRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.patient.PatientOuterClass.UpdateRelationshipRequest();
+    }
+
+    public static apollo.patient.PatientOuterClass.UpdateRelationshipRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<UpdateRelationshipRequest>
+        PARSER = new com.google.protobuf.AbstractParser<UpdateRelationshipRequest>() {
+      @java.lang.Override
+      public UpdateRelationshipRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<UpdateRelationshipRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<UpdateRelationshipRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.patient.PatientOuterClass.UpdateRelationshipRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface ListPatientRelationshipRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.patient.ListPatientRelationshipRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int64 page = 1;</code>
+     * @return The page.
+     */
+    long getPage();
+
+    /**
+     * <code>int64 page_size = 2;</code>
+     * @return The pageSize.
+     */
+    long getPageSize();
+  }
+  /**
+   * Protobuf type {@code apollo.patient.ListPatientRelationshipRequest}
+   */
+  public static final class ListPatientRelationshipRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.patient.ListPatientRelationshipRequest)
+      ListPatientRelationshipRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ListPatientRelationshipRequest.newBuilder() to construct.
+    private ListPatientRelationshipRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ListPatientRelationshipRequest() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ListPatientRelationshipRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.patient.PatientOuterClass.internal_static_apollo_patient_ListPatientRelationshipRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.patient.PatientOuterClass.internal_static_apollo_patient_ListPatientRelationshipRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.patient.PatientOuterClass.ListPatientRelationshipRequest.class, apollo.patient.PatientOuterClass.ListPatientRelationshipRequest.Builder.class);
+    }
+
+    public static final int PAGE_FIELD_NUMBER = 1;
+    private long page_ = 0L;
+    /**
+     * <code>int64 page = 1;</code>
+     * @return The page.
+     */
+    @java.lang.Override
+    public long getPage() {
+      return page_;
+    }
+
+    public static final int PAGE_SIZE_FIELD_NUMBER = 2;
+    private long pageSize_ = 0L;
+    /**
+     * <code>int64 page_size = 2;</code>
+     * @return The pageSize.
+     */
+    @java.lang.Override
+    public long getPageSize() {
+      return pageSize_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (page_ != 0L) {
+        output.writeInt64(1, page_);
+      }
+      if (pageSize_ != 0L) {
+        output.writeInt64(2, pageSize_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (page_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, page_);
+      }
+      if (pageSize_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, pageSize_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.patient.PatientOuterClass.ListPatientRelationshipRequest)) {
+        return super.equals(obj);
+      }
+      apollo.patient.PatientOuterClass.ListPatientRelationshipRequest other = (apollo.patient.PatientOuterClass.ListPatientRelationshipRequest) obj;
+
+      if (getPage()
+          != other.getPage()) return false;
+      if (getPageSize()
+          != other.getPageSize()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PAGE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getPage());
+      hash = (37 * hash) + PAGE_SIZE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getPageSize());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.patient.PatientOuterClass.ListPatientRelationshipRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.patient.ListPatientRelationshipRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.patient.ListPatientRelationshipRequest)
+        apollo.patient.PatientOuterClass.ListPatientRelationshipRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_ListPatientRelationshipRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_ListPatientRelationshipRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.patient.PatientOuterClass.ListPatientRelationshipRequest.class, apollo.patient.PatientOuterClass.ListPatientRelationshipRequest.Builder.class);
+      }
+
+      // Construct using apollo.patient.PatientOuterClass.ListPatientRelationshipRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        page_ = 0L;
+        pageSize_ = 0L;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_ListPatientRelationshipRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.patient.PatientOuterClass.ListPatientRelationshipRequest getDefaultInstanceForType() {
+        return apollo.patient.PatientOuterClass.ListPatientRelationshipRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.patient.PatientOuterClass.ListPatientRelationshipRequest build() {
+        apollo.patient.PatientOuterClass.ListPatientRelationshipRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.patient.PatientOuterClass.ListPatientRelationshipRequest buildPartial() {
+        apollo.patient.PatientOuterClass.ListPatientRelationshipRequest result = new apollo.patient.PatientOuterClass.ListPatientRelationshipRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.patient.PatientOuterClass.ListPatientRelationshipRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.page_ = page_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.pageSize_ = pageSize_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.patient.PatientOuterClass.ListPatientRelationshipRequest) {
+          return mergeFrom((apollo.patient.PatientOuterClass.ListPatientRelationshipRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.patient.PatientOuterClass.ListPatientRelationshipRequest other) {
+        if (other == apollo.patient.PatientOuterClass.ListPatientRelationshipRequest.getDefaultInstance()) return this;
+        if (other.getPage() != 0L) {
+          setPage(other.getPage());
+        }
+        if (other.getPageSize() != 0L) {
+          setPageSize(other.getPageSize());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                page_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 16: {
+                pageSize_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long page_ ;
+      /**
+       * <code>int64 page = 1;</code>
+       * @return The page.
+       */
+      @java.lang.Override
+      public long getPage() {
+        return page_;
+      }
+      /**
+       * <code>int64 page = 1;</code>
+       * @param value The page to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPage(long value) {
+
+        page_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 page = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPage() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        page_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long pageSize_ ;
+      /**
+       * <code>int64 page_size = 2;</code>
+       * @return The pageSize.
+       */
+      @java.lang.Override
+      public long getPageSize() {
+        return pageSize_;
+      }
+      /**
+       * <code>int64 page_size = 2;</code>
+       * @param value The pageSize to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPageSize(long value) {
+
+        pageSize_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 page_size = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPageSize() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        pageSize_ = 0L;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.patient.ListPatientRelationshipRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.patient.ListPatientRelationshipRequest)
+    private static final apollo.patient.PatientOuterClass.ListPatientRelationshipRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.patient.PatientOuterClass.ListPatientRelationshipRequest();
+    }
+
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ListPatientRelationshipRequest>
+        PARSER = new com.google.protobuf.AbstractParser<ListPatientRelationshipRequest>() {
+      @java.lang.Override
+      public ListPatientRelationshipRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ListPatientRelationshipRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ListPatientRelationshipRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.patient.PatientOuterClass.ListPatientRelationshipRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface ListPatientRelationshipResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.patient.ListPatientRelationshipResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int64 total = 1;</code>
+     * @return The total.
+     */
+    long getTotal();
+
+    /**
+     * <pre>
+     *患者关系列表
+     * </pre>
+     *
+     * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+     */
+    java.util.List<apollo.patient.PatientOuterClass.PatientRelationship> 
+        getItemsList();
+    /**
+     * <pre>
+     *患者关系列表
+     * </pre>
+     *
+     * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+     */
+    apollo.patient.PatientOuterClass.PatientRelationship getItems(int index);
+    /**
+     * <pre>
+     *患者关系列表
+     * </pre>
+     *
+     * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+     */
+    int getItemsCount();
+    /**
+     * <pre>
+     *患者关系列表
+     * </pre>
+     *
+     * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+     */
+    java.util.List<? extends apollo.patient.PatientOuterClass.PatientRelationshipOrBuilder> 
+        getItemsOrBuilderList();
+    /**
+     * <pre>
+     *患者关系列表
+     * </pre>
+     *
+     * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+     */
+    apollo.patient.PatientOuterClass.PatientRelationshipOrBuilder getItemsOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code apollo.patient.ListPatientRelationshipResponse}
+   */
+  public static final class ListPatientRelationshipResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.patient.ListPatientRelationshipResponse)
+      ListPatientRelationshipResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ListPatientRelationshipResponse.newBuilder() to construct.
+    private ListPatientRelationshipResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ListPatientRelationshipResponse() {
+      items_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ListPatientRelationshipResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.patient.PatientOuterClass.internal_static_apollo_patient_ListPatientRelationshipResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.patient.PatientOuterClass.internal_static_apollo_patient_ListPatientRelationshipResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.patient.PatientOuterClass.ListPatientRelationshipResponse.class, apollo.patient.PatientOuterClass.ListPatientRelationshipResponse.Builder.class);
+    }
+
+    public static final int TOTAL_FIELD_NUMBER = 1;
+    private long total_ = 0L;
+    /**
+     * <code>int64 total = 1;</code>
+     * @return The total.
+     */
+    @java.lang.Override
+    public long getTotal() {
+      return total_;
+    }
+
+    public static final int ITEMS_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.patient.PatientOuterClass.PatientRelationship> items_;
+    /**
+     * <pre>
+     *患者关系列表
+     * </pre>
+     *
+     * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.patient.PatientOuterClass.PatientRelationship> getItemsList() {
+      return items_;
+    }
+    /**
+     * <pre>
+     *患者关系列表
+     * </pre>
+     *
+     * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.patient.PatientOuterClass.PatientRelationshipOrBuilder> 
+        getItemsOrBuilderList() {
+      return items_;
+    }
+    /**
+     * <pre>
+     *患者关系列表
+     * </pre>
+     *
+     * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+     */
+    @java.lang.Override
+    public int getItemsCount() {
+      return items_.size();
+    }
+    /**
+     * <pre>
+     *患者关系列表
+     * </pre>
+     *
+     * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+     */
+    @java.lang.Override
+    public apollo.patient.PatientOuterClass.PatientRelationship getItems(int index) {
+      return items_.get(index);
+    }
+    /**
+     * <pre>
+     *患者关系列表
+     * </pre>
+     *
+     * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+     */
+    @java.lang.Override
+    public apollo.patient.PatientOuterClass.PatientRelationshipOrBuilder getItemsOrBuilder(
+        int index) {
+      return items_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (total_ != 0L) {
+        output.writeInt64(1, total_);
+      }
+      for (int i = 0; i < items_.size(); i++) {
+        output.writeMessage(2, items_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (total_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, total_);
+      }
+      for (int i = 0; i < items_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(2, items_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.patient.PatientOuterClass.ListPatientRelationshipResponse)) {
+        return super.equals(obj);
+      }
+      apollo.patient.PatientOuterClass.ListPatientRelationshipResponse other = (apollo.patient.PatientOuterClass.ListPatientRelationshipResponse) obj;
+
+      if (getTotal()
+          != other.getTotal()) return false;
+      if (!getItemsList()
+          .equals(other.getItemsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + TOTAL_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getTotal());
+      if (getItemsCount() > 0) {
+        hash = (37 * hash) + ITEMS_FIELD_NUMBER;
+        hash = (53 * hash) + getItemsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.patient.PatientOuterClass.ListPatientRelationshipResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.patient.ListPatientRelationshipResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.patient.ListPatientRelationshipResponse)
+        apollo.patient.PatientOuterClass.ListPatientRelationshipResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_ListPatientRelationshipResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_ListPatientRelationshipResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.patient.PatientOuterClass.ListPatientRelationshipResponse.class, apollo.patient.PatientOuterClass.ListPatientRelationshipResponse.Builder.class);
+      }
+
+      // Construct using apollo.patient.PatientOuterClass.ListPatientRelationshipResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        total_ = 0L;
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+        } else {
+          items_ = null;
+          itemsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000002);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_ListPatientRelationshipResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.patient.PatientOuterClass.ListPatientRelationshipResponse getDefaultInstanceForType() {
+        return apollo.patient.PatientOuterClass.ListPatientRelationshipResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.patient.PatientOuterClass.ListPatientRelationshipResponse build() {
+        apollo.patient.PatientOuterClass.ListPatientRelationshipResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.patient.PatientOuterClass.ListPatientRelationshipResponse buildPartial() {
+        apollo.patient.PatientOuterClass.ListPatientRelationshipResponse result = new apollo.patient.PatientOuterClass.ListPatientRelationshipResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(apollo.patient.PatientOuterClass.ListPatientRelationshipResponse result) {
+        if (itemsBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            items_ = java.util.Collections.unmodifiableList(items_);
+            bitField0_ = (bitField0_ & ~0x00000002);
+          }
+          result.items_ = items_;
+        } else {
+          result.items_ = itemsBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(apollo.patient.PatientOuterClass.ListPatientRelationshipResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.total_ = total_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.patient.PatientOuterClass.ListPatientRelationshipResponse) {
+          return mergeFrom((apollo.patient.PatientOuterClass.ListPatientRelationshipResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.patient.PatientOuterClass.ListPatientRelationshipResponse other) {
+        if (other == apollo.patient.PatientOuterClass.ListPatientRelationshipResponse.getDefaultInstance()) return this;
+        if (other.getTotal() != 0L) {
+          setTotal(other.getTotal());
+        }
+        if (itemsBuilder_ == null) {
+          if (!other.items_.isEmpty()) {
+            if (items_.isEmpty()) {
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+            } else {
+              ensureItemsIsMutable();
+              items_.addAll(other.items_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.items_.isEmpty()) {
+            if (itemsBuilder_.isEmpty()) {
+              itemsBuilder_.dispose();
+              itemsBuilder_ = null;
+              items_ = other.items_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              itemsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getItemsFieldBuilder() : null;
+            } else {
+              itemsBuilder_.addAllMessages(other.items_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                total_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                apollo.patient.PatientOuterClass.PatientRelationship m =
+                    input.readMessage(
+                        apollo.patient.PatientOuterClass.PatientRelationship.parser(),
+                        extensionRegistry);
+                if (itemsBuilder_ == null) {
+                  ensureItemsIsMutable();
+                  items_.add(m);
+                } else {
+                  itemsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long total_ ;
+      /**
+       * <code>int64 total = 1;</code>
+       * @return The total.
+       */
+      @java.lang.Override
+      public long getTotal() {
+        return total_;
+      }
+      /**
+       * <code>int64 total = 1;</code>
+       * @param value The total to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTotal(long value) {
+
+        total_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 total = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTotal() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        total_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<apollo.patient.PatientOuterClass.PatientRelationship> items_ =
+        java.util.Collections.emptyList();
+      private void ensureItemsIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          items_ = new java.util.ArrayList<apollo.patient.PatientOuterClass.PatientRelationship>(items_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.patient.PatientOuterClass.PatientRelationship, apollo.patient.PatientOuterClass.PatientRelationship.Builder, apollo.patient.PatientOuterClass.PatientRelationshipOrBuilder> itemsBuilder_;
+
+      /**
+       * <pre>
+       *患者关系列表
+       * </pre>
+       *
+       * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+       */
+      public java.util.List<apollo.patient.PatientOuterClass.PatientRelationship> getItemsList() {
+        if (itemsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(items_);
+        } else {
+          return itemsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       *患者关系列表
+       * </pre>
+       *
+       * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+       */
+      public int getItemsCount() {
+        if (itemsBuilder_ == null) {
+          return items_.size();
+        } else {
+          return itemsBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       *患者关系列表
+       * </pre>
+       *
+       * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+       */
+      public apollo.patient.PatientOuterClass.PatientRelationship getItems(int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);
+        } else {
+          return itemsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       *患者关系列表
+       * </pre>
+       *
+       * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+       */
+      public Builder setItems(
+          int index, apollo.patient.PatientOuterClass.PatientRelationship value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.set(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *患者关系列表
+       * </pre>
+       *
+       * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+       */
+      public Builder setItems(
+          int index, apollo.patient.PatientOuterClass.PatientRelationship.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *患者关系列表
+       * </pre>
+       *
+       * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+       */
+      public Builder addItems(apollo.patient.PatientOuterClass.PatientRelationship value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *患者关系列表
+       * </pre>
+       *
+       * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+       */
+      public Builder addItems(
+          int index, apollo.patient.PatientOuterClass.PatientRelationship value) {
+        if (itemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureItemsIsMutable();
+          items_.add(index, value);
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *患者关系列表
+       * </pre>
+       *
+       * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+       */
+      public Builder addItems(
+          apollo.patient.PatientOuterClass.PatientRelationship.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *患者关系列表
+       * </pre>
+       *
+       * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+       */
+      public Builder addItems(
+          int index, apollo.patient.PatientOuterClass.PatientRelationship.Builder builderForValue) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          itemsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *患者关系列表
+       * </pre>
+       *
+       * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+       */
+      public Builder addAllItems(
+          java.lang.Iterable<? extends apollo.patient.PatientOuterClass.PatientRelationship> values) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, items_);
+          onChanged();
+        } else {
+          itemsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *患者关系列表
+       * </pre>
+       *
+       * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+       */
+      public Builder clearItems() {
+        if (itemsBuilder_ == null) {
+          items_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          itemsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *患者关系列表
+       * </pre>
+       *
+       * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+       */
+      public Builder removeItems(int index) {
+        if (itemsBuilder_ == null) {
+          ensureItemsIsMutable();
+          items_.remove(index);
+          onChanged();
+        } else {
+          itemsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *患者关系列表
+       * </pre>
+       *
+       * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+       */
+      public apollo.patient.PatientOuterClass.PatientRelationship.Builder getItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       *患者关系列表
+       * </pre>
+       *
+       * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+       */
+      public apollo.patient.PatientOuterClass.PatientRelationshipOrBuilder getItemsOrBuilder(
+          int index) {
+        if (itemsBuilder_ == null) {
+          return items_.get(index);  } else {
+          return itemsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       *患者关系列表
+       * </pre>
+       *
+       * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+       */
+      public java.util.List<? extends apollo.patient.PatientOuterClass.PatientRelationshipOrBuilder> 
+           getItemsOrBuilderList() {
+        if (itemsBuilder_ != null) {
+          return itemsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(items_);
+        }
+      }
+      /**
+       * <pre>
+       *患者关系列表
+       * </pre>
+       *
+       * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+       */
+      public apollo.patient.PatientOuterClass.PatientRelationship.Builder addItemsBuilder() {
+        return getItemsFieldBuilder().addBuilder(
+            apollo.patient.PatientOuterClass.PatientRelationship.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *患者关系列表
+       * </pre>
+       *
+       * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+       */
+      public apollo.patient.PatientOuterClass.PatientRelationship.Builder addItemsBuilder(
+          int index) {
+        return getItemsFieldBuilder().addBuilder(
+            index, apollo.patient.PatientOuterClass.PatientRelationship.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *患者关系列表
+       * </pre>
+       *
+       * <code>repeated .apollo.patient.PatientRelationship items = 2;</code>
+       */
+      public java.util.List<apollo.patient.PatientOuterClass.PatientRelationship.Builder> 
+           getItemsBuilderList() {
+        return getItemsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.patient.PatientOuterClass.PatientRelationship, apollo.patient.PatientOuterClass.PatientRelationship.Builder, apollo.patient.PatientOuterClass.PatientRelationshipOrBuilder> 
+          getItemsFieldBuilder() {
+        if (itemsBuilder_ == null) {
+          itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.patient.PatientOuterClass.PatientRelationship, apollo.patient.PatientOuterClass.PatientRelationship.Builder, apollo.patient.PatientOuterClass.PatientRelationshipOrBuilder>(
+                  items_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          items_ = null;
+        }
+        return itemsBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.patient.ListPatientRelationshipResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.patient.ListPatientRelationshipResponse)
+    private static final apollo.patient.PatientOuterClass.ListPatientRelationshipResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.patient.PatientOuterClass.ListPatientRelationshipResponse();
+    }
+
+    public static apollo.patient.PatientOuterClass.ListPatientRelationshipResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ListPatientRelationshipResponse>
+        PARSER = new com.google.protobuf.AbstractParser<ListPatientRelationshipResponse>() {
+      @java.lang.Override
+      public ListPatientRelationshipResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ListPatientRelationshipResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ListPatientRelationshipResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.patient.PatientOuterClass.ListPatientRelationshipResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface ListRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:apollo.patient.ListRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -11883,6 +19829,31 @@ public final class PatientOuterClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_patient_Patient_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_patient_PatientRelationship_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_patient_PatientRelationship_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_patient_CreateRelationshipRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_patient_CreateRelationshipRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_patient_UpdateRelationshipRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_patient_UpdateRelationshipRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_patient_ListPatientRelationshipRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_patient_ListPatientRelationshipRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_patient_ListPatientRelationshipResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_patient_ListPatientRelationshipResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_patient_ListRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -11931,31 +19902,65 @@ public final class PatientOuterClass {
       "\017\n\007city_id\030\017 \001(\003\022\021\n\tcounty_id\030\020 \001(\003\022\017\n\007a" +
       "ddress\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\022\023\n\013create" +
       "_time\030\n \001(\t\022\025\n\routpatient_id\030\026 \001(\t\022\024\n\014in" +
-      "patient_id\030\027 \001(\t\022\022\n\npatient_id\030\030 \001(\t\"\035\n\013" +
-      "ListRequest\022\016\n\006filter\030\001 \001(\t\"A\n\014ListRespo" +
-      "nse\0221\n\010patients\030\001 \003(\0132\037.apollo.patient.P" +
-      "atientResponse\" \n\nGetRequest\022\022\n\npatient_" +
-      "id\030\001 \001(\t\"\351\002\n\017PatientResponse\022\014\n\004name\030\002 \001" +
-      "(\t\022\r\n\005phone\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\017\n\007id_" +
-      "card\030\005 \001(\t\022\022\n\noccupation\030\006 \001(\t\022\020\n\010provin" +
-      "ce\030\013 \001(\t\022\014\n\004city\030\014 \001(\t\022\016\n\006county\030\r \001(\t\022\023" +
-      "\n\013province_id\030\016 \001(\003\022\017\n\007city_id\030\017 \001(\003\022\021\n\t" +
-      "county_id\030\020 \001(\003\022\017\n\007address\030\010 \001(\t\022\020\n\010birt" +
-      "hday\030\t \001(\t\022\023\n\013create_time\030\n \001(\t\022\025\n\routpa" +
-      "tient_id\030\026 \001(\t\022\024\n\014inpatient_id\030\027 \001(\t\022\022\n\n" +
-      "patient_id\030\030 \001(\t\022\013\n\003age\030\007 \001(\003\022\025\n\routpati" +
-      "ent_no\030\031 \001(\t2\355\002\n\016PatientService\022B\n\014Creat" +
-      "eUpdate\022\027.apollo.patient.Patient\032\027.apoll" +
-      "o.patient.Patient\"\000\022V\n\004List\022\033.apollo.pat" +
-      "ient.ListRequest\032\034.apollo.patient.ListRe" +
-      "sponse\"\023\202\323\344\223\002\r\022\013/v1/patient\022<\n\003Get\022\032.apo" +
-      "llo.patient.GetRequest\032\027.apollo.patient." +
-      "Patient\"\000\022\200\001\n\025CreatePatientArchives\0221.da" +
-      "ta.medical.CreateTMedicalRecordUserInfoR" +
-      "equest\0322.data.medical.CreateTMedicalReco" +
-      "rdUserInfoResponse\"\000BU\n\016apollo.patientB\021" +
-      "PatientOuterClassZ0gitlab.yzygs.com/phys" +
-      "ician/idl/go/apollo/patientb\006proto3"
+      "patient_id\030\027 \001(\t\022\022\n\npatient_id\030\030 \001(\t\"\377\001\n" +
+      "\023PatientRelationship\022\n\n\002id\030\001 \001(\003\022\014\n\004name" +
+      "\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\017\n" +
+      "\007id_card\030\005 \001(\t\022\020\n\010birthday\030\006 \001(\t\022\022\n\npati" +
+      "ent_id\030\007 \001(\t\022\026\n\016sup_patient_id\030\010 \001(\t\022\024\n\014" +
+      "relationship\030\t \001(\t\022\017\n\007creator\030\n \001(\t\022\023\n\013c" +
+      "reate_time\030\013 \001(\t\022\017\n\007updater\030\014 \001(\t\022\023\n\013upd" +
+      "ate_time\030\r \001(\t\"\276\001\n\031CreateRelationshipReq" +
+      "uest\022\014\n\004name\030\001 \001(\t\022\r\n\005phone\030\002 \001(\t\022\016\n\006gen" +
+      "der\030\003 \001(\003\022\017\n\007id_card\030\004 \001(\t\022\020\n\010birthday\030\005" +
+      " \001(\t\022\022\n\npatient_id\030\006 \001(\t\022\026\n\016sup_patient_" +
+      "id\030\007 \001(\t\022\024\n\014relationship\030\010 \001(\t\022\017\n\007creato" +
+      "r\030\t \001(\t\"\262\001\n\031UpdateRelationshipRequest\022\n\n" +
+      "\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\016" +
+      "\n\006gender\030\004 \001(\003\022\017\n\007id_card\030\005 \001(\t\022\020\n\010birth" +
+      "day\030\006 \001(\t\022\022\n\npatient_id\030\007 \001(\t\022\024\n\014relatio" +
+      "nship\030\010 \001(\t\022\017\n\007updater\030\t \001(\t\"A\n\036ListPati" +
+      "entRelationshipRequest\022\014\n\004page\030\001 \001(\003\022\021\n\t" +
+      "page_size\030\002 \001(\003\"d\n\037ListPatientRelationsh" +
+      "ipResponse\022\r\n\005total\030\001 \001(\003\0222\n\005items\030\002 \003(\013" +
+      "2#.apollo.patient.PatientRelationship\"\035\n" +
+      "\013ListRequest\022\016\n\006filter\030\001 \001(\t\"A\n\014ListResp" +
+      "onse\0221\n\010patients\030\001 \003(\0132\037.apollo.patient." +
+      "PatientResponse\" \n\nGetRequest\022\022\n\npatient" +
+      "_id\030\001 \001(\t\"\351\002\n\017PatientResponse\022\014\n\004name\030\002 " +
+      "\001(\t\022\r\n\005phone\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\017\n\007id" +
+      "_card\030\005 \001(\t\022\022\n\noccupation\030\006 \001(\t\022\020\n\010provi" +
+      "nce\030\013 \001(\t\022\014\n\004city\030\014 \001(\t\022\016\n\006county\030\r \001(\t\022" +
+      "\023\n\013province_id\030\016 \001(\003\022\017\n\007city_id\030\017 \001(\003\022\021\n" +
+      "\tcounty_id\030\020 \001(\003\022\017\n\007address\030\010 \001(\t\022\020\n\010bir" +
+      "thday\030\t \001(\t\022\023\n\013create_time\030\n \001(\t\022\025\n\routp" +
+      "atient_id\030\026 \001(\t\022\024\n\014inpatient_id\030\027 \001(\t\022\022\n" +
+      "\npatient_id\030\030 \001(\t\022\013\n\003age\030\007 \001(\003\022\025\n\routpat" +
+      "ient_no\030\031 \001(\t2\355\002\n\016PatientService\022B\n\014Crea" +
+      "teUpdate\022\027.apollo.patient.Patient\032\027.apol" +
+      "lo.patient.Patient\"\000\022V\n\004List\022\033.apollo.pa" +
+      "tient.ListRequest\032\034.apollo.patient.ListR" +
+      "esponse\"\023\202\323\344\223\002\r\022\013/v1/patient\022<\n\003Get\022\032.ap" +
+      "ollo.patient.GetRequest\032\027.apollo.patient" +
+      ".Patient\"\000\022\200\001\n\025CreatePatientArchives\0221.d" +
+      "ata.medical.CreateTMedicalRecordUserInfo" +
+      "Request\0322.data.medical.CreateTMedicalRec" +
+      "ordUserInfoResponse\"\0002\220\004\n\032PatientRelatio" +
+      "nshipService\022G\n\006Create\022#.apollo.patient." +
+      "PatientRelationship\032\026.google.protobuf.Em" +
+      "pty\"\000\022\203\001\n\031CreatePatientRelationship\022).ap" +
+      "ollo.patient.CreateRelationshipRequest\032\026" +
+      ".google.protobuf.Empty\"#\202\323\344\223\002\035\"\030/v1/pati" +
+      "ent/relationship:\001*\022\203\001\n\031UpdatePatientRel" +
+      "ationship\022).apollo.patient.UpdateRelatio" +
+      "nshipRequest\032\026.google.protobuf.Empty\"#\202\323" +
+      "\344\223\002\035\032\030/v1/patient/relationship:\001*\022\234\001\n\027Li" +
+      "stPatientRelationship\022..apollo.patient.L" +
+      "istPatientRelationshipRequest\032/.apollo.p" +
+      "atient.ListPatientRelationshipResponse\" " +
+      "\202\323\344\223\002\032\022\030/v1/patient/relationshipBU\n\016apol" +
+      "lo.patientB\021PatientOuterClassZ0gitlab.yz" +
+      "ygs.com/physician/idl/go/apollo/patientb" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11970,26 +19975,56 @@ public final class PatientOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_patient_Patient_descriptor,
         new java.lang.String[] { "Id", "Name", "Phone", "Gender", "IdCard", "CardType", "Nation", "MarryStatus", "Contact", "Relationship", "ContactPhone", "Education", "Occupation", "WorkUnit", "BirthPlace", "Hometown", "CurrentAddress", "CurrentAddressAdd", "HometownAddress", "HometownAddressAdd", "AddressType", "Nationality", "Email", "Province", "City", "County", "ProvinceId", "CityId", "CountyId", "Address", "Birthday", "CreateTime", "OutpatientId", "InpatientId", "PatientId", });
-    internal_static_apollo_patient_ListRequest_descriptor =
+    internal_static_apollo_patient_PatientRelationship_descriptor =
       getDescriptor().getMessageTypes().get(1);
+    internal_static_apollo_patient_PatientRelationship_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_patient_PatientRelationship_descriptor,
+        new java.lang.String[] { "Id", "Name", "Phone", "Gender", "IdCard", "Birthday", "PatientId", "SupPatientId", "Relationship", "Creator", "CreateTime", "Updater", "UpdateTime", });
+    internal_static_apollo_patient_CreateRelationshipRequest_descriptor =
+      getDescriptor().getMessageTypes().get(2);
+    internal_static_apollo_patient_CreateRelationshipRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_patient_CreateRelationshipRequest_descriptor,
+        new java.lang.String[] { "Name", "Phone", "Gender", "IdCard", "Birthday", "PatientId", "SupPatientId", "Relationship", "Creator", });
+    internal_static_apollo_patient_UpdateRelationshipRequest_descriptor =
+      getDescriptor().getMessageTypes().get(3);
+    internal_static_apollo_patient_UpdateRelationshipRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_patient_UpdateRelationshipRequest_descriptor,
+        new java.lang.String[] { "Id", "Name", "Phone", "Gender", "IdCard", "Birthday", "PatientId", "Relationship", "Updater", });
+    internal_static_apollo_patient_ListPatientRelationshipRequest_descriptor =
+      getDescriptor().getMessageTypes().get(4);
+    internal_static_apollo_patient_ListPatientRelationshipRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_patient_ListPatientRelationshipRequest_descriptor,
+        new java.lang.String[] { "Page", "PageSize", });
+    internal_static_apollo_patient_ListPatientRelationshipResponse_descriptor =
+      getDescriptor().getMessageTypes().get(5);
+    internal_static_apollo_patient_ListPatientRelationshipResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_patient_ListPatientRelationshipResponse_descriptor,
+        new java.lang.String[] { "Total", "Items", });
+    internal_static_apollo_patient_ListRequest_descriptor =
+      getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_patient_ListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_patient_ListRequest_descriptor,
         new java.lang.String[] { "Filter", });
     internal_static_apollo_patient_ListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_apollo_patient_ListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_patient_ListResponse_descriptor,
         new java.lang.String[] { "Patients", });
     internal_static_apollo_patient_GetRequest_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_apollo_patient_GetRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_patient_GetRequest_descriptor,
         new java.lang.String[] { "PatientId", });
     internal_static_apollo_patient_PatientResponse_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_apollo_patient_PatientResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_patient_PatientResponse_descriptor,

@@ -78,6 +78,13 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -87,6 +94,19 @@
     }
   },
   "definitions": {
+    "memberDepartmentAttributes": {
+      "type": "object",
+      "properties": {
+        "attributes_code": {
+          "type": "string",
+          "title": "属性编码"
+        },
+        "attributes_name": {
+          "type": "string",
+          "title": "属性名称"
+        }
+      }
+    },
     "memberListResponse": {
       "type": "object",
       "properties": {
@@ -99,49 +119,82 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/memberMember"
+            "$ref": "#/definitions/memberMemberItem"
           },
           "title": "用户列表"
         }
       }
     },
-    "memberMember": {
+    "memberMemberItem": {
       "type": "object",
       "properties": {
-        "id": {
-          "type": "integer",
-          "format": "int32",
+        "uid": {
+          "type": "string",
+          "format": "int64",
           "title": "用户ID"
         },
         "username": {
           "type": "string",
-          "title": "用户名"
+          "title": "用户username"
         },
-        "mobile": {
+        "name": {
           "type": "string",
-          "title": "手机号"
+          "title": "用户昵称"
         },
         "email": {
           "type": "string",
-          "title": "邮箱"
+          "title": "用户邮箱"
+        },
+        "phone": {
+          "type": "string",
+          "title": "用户手机号"
+        },
+        "member_type_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "用户类型ID"
+        },
+        "member_type_name": {
+          "type": "string",
+          "title": "用户类型名称"
+        },
+        "member_post_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "用户职务ID"
+        },
+        "member_post_name": {
+          "type": "string",
+          "title": "用户职务名称"
+        },
+        "department_code": {
+          "type": "string",
+          "title": "科室code"
+        },
+        "department_name": {
+          "type": "string",
+          "title": "科室名称"
+        },
+        "member_avatar": {
+          "type": "string",
+          "title": "用户头像"
+        },
+        "remark": {
+          "type": "string",
+          "title": "用户简介"
         },
         "status": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
+          "format": "int64",
           "title": "状态"
         },
-        "role": {
-          "type": "integer",
-          "format": "int32",
-          "title": "角色"
-        },
-        "createTime": {
-          "type": "string",
-          "title": "创建时间"
-        },
-        "updateTime": {
-          "type": "string",
-          "title": "更新时间"
+        "department_attributes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/memberDepartmentAttributes"
+          },
+          "title": "科室属性"
         }
       }
     },

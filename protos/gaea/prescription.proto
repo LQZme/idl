@@ -229,7 +229,7 @@ message PrescriptionDeleteResponse {
 }
 
 message PrescriptionGetRequest {
-  string medical_record_id = 1;
+  int32 medical_record_id = 1;
 }
 
 message PrescriptionGetResponse {

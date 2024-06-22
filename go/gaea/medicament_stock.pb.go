@@ -634,10 +634,10 @@ type MedicamentStockRequest struct {
 	unknownFields protoimpl.UnknownFields
 
 	// 页码
-
+	 
 	Page int32 `protobuf:"varint,1,opt,name=page,proto3" json:"page,omitempty" binding:"required"`
 	// 每页条数
-
+	 
 	PageSize int32 `protobuf:"varint,2,opt,name=pageSize,proto3" json:"pageSize,omitempty" binding:"required"`
 	// 药房Code
 	DepartmentCode string `protobuf:"bytes,3,opt,name=departmentCode,proto3" json:"departmentCode,omitempty"`
@@ -648,7 +648,7 @@ type MedicamentStockRequest struct {
 	// 药品类型 pieces-饮片
 	MedicamentType string `protobuf:"bytes,6,opt,name=medicamentType,proto3" json:"medicamentType,omitempty"`
 	// 机构code
-
+	 
 	MechanismCode string `protobuf:"bytes,7,opt,name=mechanismCode,proto3" json:"mechanismCode,omitempty" binding:"required"`
 }
 
