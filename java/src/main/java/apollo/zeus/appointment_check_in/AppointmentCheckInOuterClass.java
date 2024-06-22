@@ -22070,20 +22070,41 @@ public final class AppointmentCheckInOuterClass {
      * 医生code
      * </pre>
      *
-     * <code>string doctor_code = 3;</code>
-     * @return The doctorCode.
+     * <code>repeated string doctor_code = 3;</code>
+     * @return A list containing the doctorCode.
      */
-    java.lang.String getDoctorCode();
+    java.util.List<java.lang.String>
+        getDoctorCodeList();
     /**
      * <pre>
      * 医生code
      * </pre>
      *
-     * <code>string doctor_code = 3;</code>
-     * @return The bytes for doctorCode.
+     * <code>repeated string doctor_code = 3;</code>
+     * @return The count of doctorCode.
+     */
+    int getDoctorCodeCount();
+    /**
+     * <pre>
+     * 医生code
+     * </pre>
+     *
+     * <code>repeated string doctor_code = 3;</code>
+     * @param index The index of the element to return.
+     * @return The doctorCode at the given index.
+     */
+    java.lang.String getDoctorCode(int index);
+    /**
+     * <pre>
+     * 医生code
+     * </pre>
+     *
+     * <code>repeated string doctor_code = 3;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the doctorCode at the given index.
      */
     com.google.protobuf.ByteString
-        getDoctorCodeBytes();
+        getDoctorCodeBytes(int index);
 
     /**
      * <pre>
@@ -22120,7 +22141,8 @@ public final class AppointmentCheckInOuterClass {
     private GetByDoctorRequest() {
       mechanismCode_ = "";
       deptId_ = "";
-      doctorCode_ = "";
+      doctorCode_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
       date_ = "";
     }
 
@@ -22240,49 +22262,55 @@ public final class AppointmentCheckInOuterClass {
 
     public static final int DOCTOR_CODE_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object doctorCode_ = "";
+    private com.google.protobuf.LazyStringArrayList doctorCode_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 医生code
      * </pre>
      *
-     * <code>string doctor_code = 3;</code>
-     * @return The doctorCode.
+     * <code>repeated string doctor_code = 3;</code>
+     * @return A list containing the doctorCode.
      */
-    @java.lang.Override
-    public java.lang.String getDoctorCode() {
-      java.lang.Object ref = doctorCode_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        doctorCode_ = s;
-        return s;
-      }
+    public com.google.protobuf.ProtocolStringList
+        getDoctorCodeList() {
+      return doctorCode_;
     }
     /**
      * <pre>
      * 医生code
      * </pre>
      *
-     * <code>string doctor_code = 3;</code>
-     * @return The bytes for doctorCode.
+     * <code>repeated string doctor_code = 3;</code>
+     * @return The count of doctorCode.
      */
-    @java.lang.Override
+    public int getDoctorCodeCount() {
+      return doctorCode_.size();
+    }
+    /**
+     * <pre>
+     * 医生code
+     * </pre>
+     *
+     * <code>repeated string doctor_code = 3;</code>
+     * @param index The index of the element to return.
+     * @return The doctorCode at the given index.
+     */
+    public java.lang.String getDoctorCode(int index) {
+      return doctorCode_.get(index);
+    }
+    /**
+     * <pre>
+     * 医生code
+     * </pre>
+     *
+     * <code>repeated string doctor_code = 3;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the doctorCode at the given index.
+     */
     public com.google.protobuf.ByteString
-        getDoctorCodeBytes() {
-      java.lang.Object ref = doctorCode_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        doctorCode_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+        getDoctorCodeBytes(int index) {
+      return doctorCode_.getByteString(index);
     }
 
     public static final int DATE_FIELD_NUMBER = 4;
@@ -22352,8 +22380,8 @@ public final class AppointmentCheckInOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, deptId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, doctorCode_);
+      for (int i = 0; i < doctorCode_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, doctorCode_.getRaw(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(date_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, date_);
@@ -22373,8 +22401,13 @@ public final class AppointmentCheckInOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, deptId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, doctorCode_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < doctorCode_.size(); i++) {
+          dataSize += computeStringSizeNoTag(doctorCode_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getDoctorCodeList().size();
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(date_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, date_);
@@ -22398,8 +22431,8 @@ public final class AppointmentCheckInOuterClass {
           .equals(other.getMechanismCode())) return false;
       if (!getDeptId()
           .equals(other.getDeptId())) return false;
-      if (!getDoctorCode()
-          .equals(other.getDoctorCode())) return false;
+      if (!getDoctorCodeList()
+          .equals(other.getDoctorCodeList())) return false;
       if (!getDate()
           .equals(other.getDate())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -22417,8 +22450,10 @@ public final class AppointmentCheckInOuterClass {
       hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (37 * hash) + DEPT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getDeptId().hashCode();
-      hash = (37 * hash) + DOCTOR_CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getDoctorCode().hashCode();
+      if (getDoctorCodeCount() > 0) {
+        hash = (37 * hash) + DOCTOR_CODE_FIELD_NUMBER;
+        hash = (53 * hash) + getDoctorCodeList().hashCode();
+      }
       hash = (37 * hash) + DATE_FIELD_NUMBER;
       hash = (53 * hash) + getDate().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -22554,7 +22589,8 @@ public final class AppointmentCheckInOuterClass {
         bitField0_ = 0;
         mechanismCode_ = "";
         deptId_ = "";
-        doctorCode_ = "";
+        doctorCode_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         date_ = "";
         return this;
       }
@@ -22596,6 +22632,7 @@ public final class AppointmentCheckInOuterClass {
           result.deptId_ = deptId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
+          doctorCode_.makeImmutable();
           result.doctorCode_ = doctorCode_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -22657,9 +22694,14 @@ public final class AppointmentCheckInOuterClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getDoctorCode().isEmpty()) {
-          doctorCode_ = other.doctorCode_;
-          bitField0_ |= 0x00000004;
+        if (!other.doctorCode_.isEmpty()) {
+          if (doctorCode_.isEmpty()) {
+            doctorCode_ = other.doctorCode_;
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureDoctorCodeIsMutable();
+            doctorCode_.addAll(other.doctorCode_);
+          }
           onChanged();
         }
         if (!other.getDate().isEmpty()) {
@@ -22704,8 +22746,9 @@ public final class AppointmentCheckInOuterClass {
                 break;
               } // case 18
               case 26: {
-                doctorCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureDoctorCodeIsMutable();
+                doctorCode_.add(s);
                 break;
               } // case 26
               case 34: {
@@ -22914,61 +22957,78 @@ public final class AppointmentCheckInOuterClass {
         return this;
       }
 
-      private java.lang.Object doctorCode_ = "";
-      /**
-       * <pre>
-       * 医生code
-       * </pre>
-       *
-       * <code>string doctor_code = 3;</code>
-       * @return The doctorCode.
-       */
-      public java.lang.String getDoctorCode() {
-        java.lang.Object ref = doctorCode_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          doctorCode_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
+      private com.google.protobuf.LazyStringArrayList doctorCode_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureDoctorCodeIsMutable() {
+        if (!doctorCode_.isModifiable()) {
+          doctorCode_ = new com.google.protobuf.LazyStringArrayList(doctorCode_);
         }
+        bitField0_ |= 0x00000004;
       }
       /**
        * <pre>
        * 医生code
        * </pre>
        *
-       * <code>string doctor_code = 3;</code>
-       * @return The bytes for doctorCode.
+       * <code>repeated string doctor_code = 3;</code>
+       * @return A list containing the doctorCode.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getDoctorCodeList() {
+        doctorCode_.makeImmutable();
+        return doctorCode_;
+      }
+      /**
+       * <pre>
+       * 医生code
+       * </pre>
+       *
+       * <code>repeated string doctor_code = 3;</code>
+       * @return The count of doctorCode.
+       */
+      public int getDoctorCodeCount() {
+        return doctorCode_.size();
+      }
+      /**
+       * <pre>
+       * 医生code
+       * </pre>
+       *
+       * <code>repeated string doctor_code = 3;</code>
+       * @param index The index of the element to return.
+       * @return The doctorCode at the given index.
+       */
+      public java.lang.String getDoctorCode(int index) {
+        return doctorCode_.get(index);
+      }
+      /**
+       * <pre>
+       * 医生code
+       * </pre>
+       *
+       * <code>repeated string doctor_code = 3;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the doctorCode at the given index.
        */
       public com.google.protobuf.ByteString
-          getDoctorCodeBytes() {
-        java.lang.Object ref = doctorCode_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          doctorCode_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
+          getDoctorCodeBytes(int index) {
+        return doctorCode_.getByteString(index);
       }
       /**
        * <pre>
        * 医生code
        * </pre>
        *
-       * <code>string doctor_code = 3;</code>
+       * <code>repeated string doctor_code = 3;</code>
+       * @param index The index to set the value at.
        * @param value The doctorCode to set.
        * @return This builder for chaining.
        */
       public Builder setDoctorCode(
-          java.lang.String value) {
+          int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        doctorCode_ = value;
+        ensureDoctorCodeIsMutable();
+        doctorCode_.set(index, value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
@@ -22978,12 +23038,16 @@ public final class AppointmentCheckInOuterClass {
        * 医生code
        * </pre>
        *
-       * <code>string doctor_code = 3;</code>
+       * <code>repeated string doctor_code = 3;</code>
+       * @param value The doctorCode to add.
        * @return This builder for chaining.
        */
-      public Builder clearDoctorCode() {
-        doctorCode_ = getDefaultInstance().getDoctorCode();
-        bitField0_ = (bitField0_ & ~0x00000004);
+      public Builder addDoctorCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureDoctorCodeIsMutable();
+        doctorCode_.add(value);
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -22992,15 +23056,49 @@ public final class AppointmentCheckInOuterClass {
        * 医生code
        * </pre>
        *
-       * <code>string doctor_code = 3;</code>
-       * @param value The bytes for doctorCode to set.
+       * <code>repeated string doctor_code = 3;</code>
+       * @param values The doctorCode to add.
        * @return This builder for chaining.
        */
-      public Builder setDoctorCodeBytes(
+      public Builder addAllDoctorCode(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureDoctorCodeIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, doctorCode_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 医生code
+       * </pre>
+       *
+       * <code>repeated string doctor_code = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDoctorCode() {
+        doctorCode_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000004);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 医生code
+       * </pre>
+       *
+       * <code>repeated string doctor_code = 3;</code>
+       * @param value The bytes of the doctorCode to add.
+       * @return This builder for chaining.
+       */
+      public Builder addDoctorCodeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        doctorCode_ = value;
+        ensureDoctorCodeIsMutable();
+        doctorCode_.add(value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
@@ -23307,7 +23405,7 @@ public final class AppointmentCheckInOuterClass {
       "\t\022\035\n\025effective_time_period\030\005 \003(\t\022\017\n\007week" +
       "day\030\006 \003(\t\"`\n\022GetByDoctorRequest\022\026\n\016mecha" +
       "nism_code\030\001 \001(\t\022\017\n\007dept_id\030\002 \001(\t\022\023\n\013doct" +
-      "or_code\030\003 \001(\t\022\014\n\004date\030\004 \001(\t2\303\010\n\031Appointm" +
+      "or_code\030\003 \003(\t\022\014\n\004date\030\004 \001(\t2\303\010\n\031Appointm" +
       "entCheckInService\022\202\001\n\004List\022(.apollo.appo" +
       "intment_check_in.ListRequest\032).apollo.ap" +
       "pointment_check_in.ListResponse\"%\202\323\344\223\002\037\022" +
