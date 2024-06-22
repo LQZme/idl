@@ -6868,7 +6868,7 @@
 		},
 		"/v1/doctor_schedule": {
 			"get": {
-				"operationId": "DoctorScheduleService_List",
+				"operationId": "DoctorScheduleService_ScheduleList",
 				"parameters": [
 					{
 						"description": "医生姓名",
@@ -6995,20 +6995,6 @@
 						"type": "string"
 					},
 					{
-						"description": "科室名称",
-						"in": "query",
-						"name": "department_name",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "医生姓名",
-						"in": "query",
-						"name": "doctor_name",
-						"required": false,
-						"type": "string"
-					},
-					{
 						"description": "科室编码",
 						"in": "query",
 						"name": "department_code",
@@ -7091,6 +7077,52 @@
 					}
 				},
 				"summary": "看板列表",
+				"tags": [
+					"DoctorScheduleService"
+				]
+			}
+		},
+		"/v1/doctor_schedule/doctor": {
+			"get": {
+				"operationId": "DoctorScheduleService_DoctorList",
+				"parameters": [
+					{
+						"description": "医生姓名",
+						"in": "query",
+						"name": "doctor_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "科室名称",
+						"in": "query",
+						"name": "department_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构编码",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/doctor_scheduleListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "医生列表",
 				"tags": [
 					"DoctorScheduleService"
 				]
@@ -25630,6 +25662,14 @@
 		},
 		"doctor_scheduleAppointmentInfo": {
 			"properties": {
+				"department_code": {
+					"title": "科室编码",
+					"type": "string"
+				},
+				"department_name": {
+					"title": "科室名称",
+					"type": "string"
+				},
 				"doctor_id": {
 					"title": "医生id",
 					"type": "string"
@@ -25766,6 +25806,33 @@
 				},
 				"week": {
 					"title": "星期",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"doctor_scheduleDoctorInfo": {
+			"properties": {
+				"id": {
+					"format": "int32",
+					"title": "用户ID",
+					"type": "integer"
+				},
+				"name": {
+					"title": "用户名",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"postion": {
+					"title": "职务",
+					"type": "string"
+				},
+				"visiting_status": {
+					"format": "int64",
+					"title": "出诊状态",
 					"type": "string"
 				}
 			},
@@ -25924,7 +25991,7 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/doctor_scheduleScheduleShow",
+						"$ref": "#/definitions/doctor_scheduleDoctorInfo",
 						"type": "object"
 					},
 					"type": "array"
@@ -25950,23 +26017,6 @@
 					"format": "int64",
 					"title": "可就诊人数",
 					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"doctor_scheduleScheduleShow": {
-			"properties": {
-				"schedule_basic_info": {
-					"$ref": "#/definitions/doctor_scheduleDoctorSchedule",
-					"title": "排班基本信息"
-				},
-				"schedule_classes": {
-					"items": {
-						"$ref": "#/definitions/doctor_scheduleDoctorScheduleClassShow",
-						"type": "object"
-					},
-					"title": "排班班次列表",
-					"type": "array"
 				}
 			},
 			"type": "object"
