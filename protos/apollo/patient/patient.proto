@@ -27,7 +27,7 @@ service PatientService {
 
 service PatientRelationshipService {
 
-  rpc Create(Patient) returns(google.protobuf.Empty) {};
+  rpc Create(PatientRelationship) returns(google.protobuf.Empty) {};
 
   //创建患者关系（小程序）
   rpc CreatePatientRelationship(CreateRelationshipRequest) returns(google.protobuf.Empty) {
