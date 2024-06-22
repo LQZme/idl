@@ -449,6 +449,10 @@
           "format": "int32",
           "title": "患者年龄"
         },
+        "patient_address": {
+          "type": "string",
+          "title": "患者住址"
+        },
         "payment_time": {
           "type": "string",
           "title": "缴费时间"
@@ -487,6 +491,39 @@
         "updater": {
           "type": "string",
           "title": "更新人"
+        },
+        "chinese_diagnosis": {
+          "type": "string",
+          "title": "中医诊断"
+        },
+        "cost_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "费用类型"
+        },
+        "audit_user": {
+          "type": "string",
+          "title": "审核人"
+        },
+        "audit_time": {
+          "type": "string",
+          "title": "审核时间"
+        },
+        "dispense_user": {
+          "type": "string",
+          "title": "调配人"
+        },
+        "dispense_time": {
+          "type": "string",
+          "title": "调配时间"
+        },
+        "deliver_user": {
+          "type": "string",
+          "title": "发药人"
+        },
+        "deliver_time": {
+          "type": "string",
+          "title": "发药时间"
         },
         "drugs": {
           "type": "array",

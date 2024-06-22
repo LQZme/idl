@@ -97,6 +97,8 @@ func (m *PrescriptionInfo) validate(all bool) error {
 
 	// no validation rules for PatientAge
 
+	// no validation rules for PatientAddress
+
 	// no validation rules for PaymentTime
 
 	// no validation rules for PaymentState
@@ -114,6 +116,22 @@ func (m *PrescriptionInfo) validate(all bool) error {
 	// no validation rules for Creator
 
 	// no validation rules for Updater
+
+	// no validation rules for ChineseDiagnosis
+
+	// no validation rules for CostType
+
+	// no validation rules for AuditUser
+
+	// no validation rules for AuditTime
+
+	// no validation rules for DispenseUser
+
+	// no validation rules for DispenseTime
+
+	// no validation rules for DeliverUser
+
+	// no validation rules for DeliverTime
 
 	for idx, item := range m.GetDrugs() {
 		_, _ = idx, item
@@ -666,6 +684,8 @@ func (m *PrescriptionCreateUpdateRequest) validate(all bool) error {
 
 	// no validation rules for PatientAge
 
+	// no validation rules for PatientAddress
+
 	// no validation rules for PrescriptionState
 
 	// no validation rules for IsAgent
@@ -675,6 +695,10 @@ func (m *PrescriptionCreateUpdateRequest) validate(all bool) error {
 	// no validation rules for Creator
 
 	// no validation rules for Updater
+
+	// no validation rules for ChineseDiagnosis
+
+	// no validation rules for CostType
 
 	for idx, item := range m.GetDrugs() {
 		_, _ = idx, item
