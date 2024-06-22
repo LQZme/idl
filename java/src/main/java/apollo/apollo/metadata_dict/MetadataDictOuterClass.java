@@ -885,10 +885,10 @@ public final class MetadataDictOuterClass {
      * 状态 1启用 -1停用
      * </pre>
      *
-     * <code>int32 status = 8;</code>
+     * <code>int64 status = 8;</code>
      * @return The status.
      */
-    int getStatus();
+    long getStatus();
 
     /**
      * <pre>
@@ -1313,17 +1313,17 @@ public final class MetadataDictOuterClass {
     }
 
     public static final int STATUS_FIELD_NUMBER = 8;
-    private int status_ = 0;
+    private long status_ = 0L;
     /**
      * <pre>
      * 状态 1启用 -1停用
      * </pre>
      *
-     * <code>int32 status = 8;</code>
+     * <code>int64 status = 8;</code>
      * @return The status.
      */
     @java.lang.Override
-    public int getStatus() {
+    public long getStatus() {
       return status_;
     }
 
@@ -1550,8 +1550,8 @@ public final class MetadataDictOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(caption_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, caption_);
       }
-      if (status_ != 0) {
-        output.writeInt32(8, status_);
+      if (status_ != 0L) {
+        output.writeInt64(8, status_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pinyinMf_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, pinyinMf_);
@@ -1596,9 +1596,9 @@ public final class MetadataDictOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(caption_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, caption_);
       }
-      if (status_ != 0) {
+      if (status_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(8, status_);
+          .computeInt64Size(8, status_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(pinyinMf_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, pinyinMf_);
@@ -1678,7 +1678,8 @@ public final class MetadataDictOuterClass {
       hash = (37 * hash) + CAPTION_FIELD_NUMBER;
       hash = (53 * hash) + getCaption().hashCode();
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + getStatus();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getStatus());
       hash = (37 * hash) + PINYIN_MF_FIELD_NUMBER;
       hash = (53 * hash) + getPinyinMf().hashCode();
       hash = (37 * hash) + PINYIN_FIELD_NUMBER;
@@ -1829,7 +1830,7 @@ public final class MetadataDictOuterClass {
         letterValue_ = "";
         meaning_ = "";
         caption_ = "";
-        status_ = 0;
+        status_ = 0L;
         pinyinMf_ = "";
         pinyin_ = "";
         creator_ = "";
@@ -1982,7 +1983,7 @@ public final class MetadataDictOuterClass {
           bitField0_ |= 0x00000040;
           onChanged();
         }
-        if (other.getStatus() != 0) {
+        if (other.getStatus() != 0L) {
           setStatus(other.getStatus());
         }
         if (!other.getPinyinMf().isEmpty()) {
@@ -2067,7 +2068,7 @@ public final class MetadataDictOuterClass {
                 break;
               } // case 58
               case 64: {
-                status_ = input.readInt32();
+                status_ = input.readInt64();
                 bitField0_ |= 0x00000080;
                 break;
               } // case 64
@@ -2692,17 +2693,17 @@ public final class MetadataDictOuterClass {
         return this;
       }
 
-      private int status_ ;
+      private long status_ ;
       /**
        * <pre>
        * 状态 1启用 -1停用
        * </pre>
        *
-       * <code>int32 status = 8;</code>
+       * <code>int64 status = 8;</code>
        * @return The status.
        */
       @java.lang.Override
-      public int getStatus() {
+      public long getStatus() {
         return status_;
       }
       /**
@@ -2710,11 +2711,11 @@ public final class MetadataDictOuterClass {
        * 状态 1启用 -1停用
        * </pre>
        *
-       * <code>int32 status = 8;</code>
+       * <code>int64 status = 8;</code>
        * @param value The status to set.
        * @return This builder for chaining.
        */
-      public Builder setStatus(int value) {
+      public Builder setStatus(long value) {
 
         status_ = value;
         bitField0_ |= 0x00000080;
@@ -2726,12 +2727,12 @@ public final class MetadataDictOuterClass {
        * 状态 1启用 -1停用
        * </pre>
        *
-       * <code>int32 status = 8;</code>
+       * <code>int64 status = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
         bitField0_ = (bitField0_ & ~0x00000080);
-        status_ = 0;
+        status_ = 0L;
         onChanged();
         return this;
       }
@@ -4535,7 +4536,7 @@ public final class MetadataDictOuterClass {
       "\t\022\014\n\004code\030\002 \001(\t\"\326\001\n\014MetadataDict\022\n\n\002id\030\001" +
       " \001(\003\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\r\n\005valu" +
       "e\030\004 \001(\t\022\024\n\014letter_value\030\005 \001(\t\022\017\n\007meaning" +
-      "\030\006 \001(\t\022\017\n\007caption\030\007 \001(\t\022\016\n\006status\030\010 \001(\005\022" +
+      "\030\006 \001(\t\022\017\n\007caption\030\007 \001(\t\022\016\n\006status\030\010 \001(\003\022" +
       "\021\n\tpinyin_mf\030\t \001(\t\022\016\n\006pinyin\030\n \001(\t\022\017\n\007cr" +
       "eator\030\013 \001(\t\022\023\n\013create_time\030\014 \001(\t\"\033\n\rDele" +
       "teRequest\022\n\n\002id\030\001 \001(\003\"P\n\014ListResponse\0221\n" +

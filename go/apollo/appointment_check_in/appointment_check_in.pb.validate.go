@@ -460,7 +460,7 @@ func (m *AppointmentCheckIn) validate(all bool) error {
 
 	// no validation rules for DeptName
 
-	// no validation rules for DoctorId
+	// no validation rules for DoctorCode
 
 	// no validation rules for DoctorName
 
@@ -641,7 +641,7 @@ func (m *CreateRequest) validate(all bool) error {
 
 	// no validation rules for DeptName
 
-	// no validation rules for DoctorId
+	// no validation rules for DoctorCode
 
 	// no validation rules for DoctorName
 
@@ -1121,7 +1121,7 @@ func (m *AppointmentList) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for DoctorId
+	// no validation rules for DoctorCode
 
 	// no validation rules for DoctorName
 
@@ -1382,7 +1382,7 @@ func (m *IsAppointmentDirectRequest) validate(all bool) error {
 
 	// no validation rules for DeptId
 
-	// no validation rules for DoctorId
+	// no validation rules for DoctorCode
 
 	// no validation rules for EffectiveStartTime
 
@@ -1494,7 +1494,7 @@ func (m *IsAppointmentSchedulingRequest) validate(all bool) error {
 
 	// no validation rules for DeptId
 
-	// no validation rules for DoctorId
+	// no validation rules for DoctorCode
 
 	// no validation rules for EffectiveDate
 

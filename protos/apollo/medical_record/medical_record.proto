@@ -41,7 +41,7 @@ message CreateMedicalRecordRequest {
   string birthday = 3; // 生日
   string phone = 4; // 手机号
   string id_card = 20; //身份证号
-  int64 doctor_code = 19; // 医生code
+  string doctor_code = 19; // 医生code
   string doctor = 5; // 医生
   string patient_id = 6; // 患者id
   string outpatient_id = 8; //门诊号
@@ -127,7 +127,7 @@ message MedicalRecord {
   string mechanism_code = 44; // 机构code
   string update_time = 45; // 更新时间
   string mechanism_name = 46; //机构名称
-  int64 doctor_code = 47; //接诊医生code
+  string doctor_code = 47; //接诊医生code
   string main_suit = 48;
   string operation_status = 49;
   string qibo_status = 51;

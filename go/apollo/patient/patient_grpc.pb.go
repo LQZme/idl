@@ -31,7 +31,7 @@ type PatientServiceClient interface {
 	// 获取患者详情
 	Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*Patient, error)
 	// 创建患者档案
-	CreatePatientArchives(ctx context.Context, in *data.CreateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.CreateTMedicalRecordUserInfoResponse, error)
+	CreatePatientArchives(ctx context.Context, in *data.CreateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*CreatePatientArchivesResponse, error)
 }
 
 type patientServiceClient struct {
@@ -69,8 +69,8 @@ func (c *patientServiceClient) Get(ctx context.Context, in *GetRequest, opts ...
 	return out, nil
 }
 
-func (c *patientServiceClient) CreatePatientArchives(ctx context.Context, in *data.CreateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.CreateTMedicalRecordUserInfoResponse, error) {
-	out := new(data.CreateTMedicalRecordUserInfoResponse)
+func (c *patientServiceClient) CreatePatientArchives(ctx context.Context, in *data.CreateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*CreatePatientArchivesResponse, error) {
+	out := new(CreatePatientArchivesResponse)
 	err := c.cc.Invoke(ctx, "/apollo.patient.PatientService/CreatePatientArchives", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -89,7 +89,7 @@ type PatientServiceServer interface {
 	// 获取患者详情
 	Get(context.Context, *GetRequest) (*Patient, error)
 	// 创建患者档案
-	CreatePatientArchives(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*data.CreateTMedicalRecordUserInfoResponse, error)
+	CreatePatientArchives(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*CreatePatientArchivesResponse, error)
 	mustEmbedUnimplementedPatientServiceServer()
 }
 
@@ -106,7 +106,7 @@ func (UnimplementedPatientServiceServer) List(context.Context, *ListRequest) (*L
 func (UnimplementedPatientServiceServer) Get(context.Context, *GetRequest) (*Patient, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
 }
-func (UnimplementedPatientServiceServer) CreatePatientArchives(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*data.CreateTMedicalRecordUserInfoResponse, error) {
+func (UnimplementedPatientServiceServer) CreatePatientArchives(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*CreatePatientArchivesResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreatePatientArchives not implemented")
 }
 func (UnimplementedPatientServiceServer) mustEmbedUnimplementedPatientServiceServer() {}

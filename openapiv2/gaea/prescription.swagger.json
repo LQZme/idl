@@ -274,6 +274,9 @@
                 },
                 "creator": {
                   "type": "string"
+                },
+                "reject_reason": {
+                  "type": "string"
                 }
               }
             }

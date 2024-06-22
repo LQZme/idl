@@ -294,7 +294,6 @@
         },
         "doctor_code": {
           "type": "string",
-          "format": "int64",
           "title": "接诊医生code"
         },
         "main_suit": {

@@ -55,7 +55,7 @@ message DoctorSchedule {
   int64 id = 1;
   string mechanism_code = 2; // 机构code
   string mechanism_name = 3; // 机构名称
-  int64 doctor_id = 4; // 医生账号
+  string doctor_code = 4; // 医生账号
   string doctor_name = 5; // 医生姓名
   string department_name = 6; // 科室名称
   string department_code = 7; // 科室编码
@@ -108,7 +108,7 @@ message DoctorSchedulePlanDetail {
   int64 doctor_schedule_id = 17; // 排班表id
   string mechanism_code = 2; // 机构编码
   string mechanism_name = 3; // 机构名称
-  int64 doctor_id = 4; // 医生id
+  string doctor_code = 4; // 医生id
   string doctor_name = 5; // 医生姓名
   string department_code = 6; // 科室编码
   string department_name = 7; // 科室名称
@@ -144,7 +144,7 @@ message DoctorInfo {
 }
 
 message ScheduleListRequest {
-  int64 doctor_id = 1; // 医生id
+  string doctor_code = 1; // 医生id
   string department_code = 2; // 科室编码
   string mechanism_code = 3; // 机构编码
 }
@@ -197,7 +197,7 @@ message DashboardListResponse {
 }
 
 message DashboardItem {
-  int64 doctor_id = 1; // 医生id
+  string doctor_code = 1; // 医生id
   string doctor_name = 2; // 医生姓名
   string department_name = 3; // 科室名称
   string department_code = 4; // 科室编码
@@ -222,7 +222,7 @@ message AppointmentListResponse {
 }
 
 message AppointmentInfo {
-  int64 doctor_id = 1; // 医生id
+  string doctor_code = 1; // 医生id
   string doctor_name = 2; // 医生姓名
   string postion = 3; // 职务
   string room_name = 4; // 诊室名称

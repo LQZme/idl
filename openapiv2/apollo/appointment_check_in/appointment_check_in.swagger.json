@@ -115,12 +115,11 @@
             "type": "string"
           },
           {
-            "name": "doctor_id",
+            "name": "doctor_code",
             "description": "医生code",
             "in": "query",
             "required": false,
-            "type": "string",
-            "format": "int64"
+            "type": "string"
           },
           {
             "name": "effective_start_time",
@@ -176,12 +175,11 @@
             "type": "string"
           },
           {
-            "name": "doctor_id",
+            "name": "doctor_code",
             "description": "医生id",
             "in": "query",
             "required": false,
-            "type": "string",
-            "format": "int64"
+            "type": "string"
           },
           {
             "name": "effective_date",
@@ -393,9 +391,8 @@
           "type": "string",
           "title": "就诊科室名称"
         },
-        "doctor_id": {
+        "doctor_code": {
           "type": "string",
-          "format": "int64",
           "title": "就诊医生id"
         },
         "doctor_name": {
@@ -494,9 +491,8 @@
           "type": "string",
           "title": "就诊科室名称"
         },
-        "doctor_id": {
+        "doctor_code": {
           "type": "string",
-          "format": "int64",
           "title": "医生id"
         },
         "doctor_name": {
@@ -587,9 +583,8 @@
     "appointment_check_inAppointmentList": {
       "type": "object",
       "properties": {
-        "doctor_id": {
+        "doctor_code": {
           "type": "string",
-          "format": "int64",
           "title": "医生id"
         },
         "doctor_name": {

@@ -126,7 +126,7 @@ type CreateMedicalRecordRequest struct {
 	Birthday                 string `protobuf:"bytes,3,opt,name=birthday,proto3" json:"birthday,omitempty"`                                                                    // 生日
 	Phone                    string `protobuf:"bytes,4,opt,name=phone,proto3" json:"phone,omitempty"`                                                                          // 手机号
 	IdCard                   string `protobuf:"bytes,20,opt,name=id_card,json=idCard,proto3" json:"id_card,omitempty"`                                                         //身份证号
-	DoctorCode               int64  `protobuf:"varint,19,opt,name=doctor_code,json=doctorCode,proto3" json:"doctor_code,omitempty"`                                            // 医生code
+	DoctorCode               string `protobuf:"bytes,19,opt,name=doctor_code,json=doctorCode,proto3" json:"doctor_code,omitempty"`                                             // 医生code
 	Doctor                   string `protobuf:"bytes,5,opt,name=doctor,proto3" json:"doctor,omitempty"`                                                                        // 医生
 	PatientId                string `protobuf:"bytes,6,opt,name=patient_id,json=patientId,proto3" json:"patient_id,omitempty"`                                                 // 患者id
 	OutpatientId             string `protobuf:"bytes,8,opt,name=outpatient_id,json=outpatientId,proto3" json:"outpatient_id,omitempty"`                                        //门诊号
@@ -209,11 +209,11 @@ func (x *CreateMedicalRecordRequest) GetIdCard() string {
 	return ""
 }
 
-func (x *CreateMedicalRecordRequest) GetDoctorCode() int64 {
+func (x *CreateMedicalRecordRequest) GetDoctorCode() string {
 	if x != nil {
 		return x.DoctorCode
 	}
-	return 0
+	return ""
 }
 
 func (x *CreateMedicalRecordRequest) GetDoctor() string {
@@ -573,7 +573,7 @@ type MedicalRecord struct {
 	MechanismCode                string  `protobuf:"bytes,44,opt,name=mechanism_code,json=mechanismCode,proto3" json:"mechanism_code,omitempty"`                                                  // 机构code
 	UpdateTime                   string  `protobuf:"bytes,45,opt,name=update_time,json=updateTime,proto3" json:"update_time,omitempty"`                                                           // 更新时间
 	MechanismName                string  `protobuf:"bytes,46,opt,name=mechanism_name,json=mechanismName,proto3" json:"mechanism_name,omitempty"`                                                  //机构名称
-	DoctorCode                   int64   `protobuf:"varint,47,opt,name=doctor_code,json=doctorCode,proto3" json:"doctor_code,omitempty"`                                                          //接诊医生code
+	DoctorCode                   string  `protobuf:"bytes,47,opt,name=doctor_code,json=doctorCode,proto3" json:"doctor_code,omitempty"`                                                           //接诊医生code
 	MainSuit                     string  `protobuf:"bytes,48,opt,name=main_suit,json=mainSuit,proto3" json:"main_suit,omitempty"`
 	OperationStatus              string  `protobuf:"bytes,49,opt,name=operation_status,json=operationStatus,proto3" json:"operation_status,omitempty"`
 	QiboStatus                   string  `protobuf:"bytes,51,opt,name=qibo_status,json=qiboStatus,proto3" json:"qibo_status,omitempty"`
@@ -944,11 +944,11 @@ func (x *MedicalRecord) GetMechanismName() string {
 	return ""
 }
 
-func (x *MedicalRecord) GetDoctorCode() int64 {
+func (x *MedicalRecord) GetDoctorCode() string {
 	if x != nil {
 		return x.DoctorCode
 	}
-	return 0
+	return ""
 }
 
 func (x *MedicalRecord) GetMainSuit() string {
@@ -1028,7 +1028,7 @@ var file_apollo_medical_record_medical_record_proto_rawDesc = []byte{
 	0x52, 0x05, 0x70, 0x68, 0x6f, 0x6e, 0x65, 0x12, 0x17, 0x0a, 0x07, 0x69, 0x64, 0x5f, 0x63, 0x61,
 	0x72, 0x64, 0x18, 0x14, 0x20, 0x01, 0x28, 0x09, 0x52, 0x06, 0x69, 0x64, 0x43, 0x61, 0x72, 0x64,
 	0x12, 0x1f, 0x0a, 0x0b, 0x64, 0x6f, 0x63, 0x74, 0x6f, 0x72, 0x5f, 0x63, 0x6f, 0x64, 0x65, 0x18,
-	0x13, 0x20, 0x01, 0x28, 0x03, 0x52, 0x0a, 0x64, 0x6f, 0x63, 0x74, 0x6f, 0x72, 0x43, 0x6f, 0x64,
+	0x13, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0a, 0x64, 0x6f, 0x63, 0x74, 0x6f, 0x72, 0x43, 0x6f, 0x64,
 	0x65, 0x12, 0x16, 0x0a, 0x06, 0x64, 0x6f, 0x63, 0x74, 0x6f, 0x72, 0x18, 0x05, 0x20, 0x01, 0x28,
 	0x09, 0x52, 0x06, 0x64, 0x6f, 0x63, 0x74, 0x6f, 0x72, 0x12, 0x1d, 0x0a, 0x0a, 0x70, 0x61, 0x74,
 	0x69, 0x65, 0x6e, 0x74, 0x5f, 0x69, 0x64, 0x18, 0x06, 0x20, 0x01, 0x28, 0x09, 0x52, 0x09, 0x70,
@@ -1202,7 +1202,7 @@ var file_apollo_medical_record_medical_record_proto_rawDesc = []byte{
 	0x61, 0x6e, 0x69, 0x73, 0x6d, 0x5f, 0x6e, 0x61, 0x6d, 0x65, 0x18, 0x2e, 0x20, 0x01, 0x28, 0x09,
 	0x52, 0x0d, 0x6d, 0x65, 0x63, 0x68, 0x61, 0x6e, 0x69, 0x73, 0x6d, 0x4e, 0x61, 0x6d, 0x65, 0x12,
 	0x1f, 0x0a, 0x0b, 0x64, 0x6f, 0x63, 0x74, 0x6f, 0x72, 0x5f, 0x63, 0x6f, 0x64, 0x65, 0x18, 0x2f,
-	0x20, 0x01, 0x28, 0x03, 0x52, 0x0a, 0x64, 0x6f, 0x63, 0x74, 0x6f, 0x72, 0x43, 0x6f, 0x64, 0x65,
+	0x20, 0x01, 0x28, 0x09, 0x52, 0x0a, 0x64, 0x6f, 0x63, 0x74, 0x6f, 0x72, 0x43, 0x6f, 0x64, 0x65,
 	0x12, 0x1b, 0x0a, 0x09, 0x6d, 0x61, 0x69, 0x6e, 0x5f, 0x73, 0x75, 0x69, 0x74, 0x18, 0x30, 0x20,
 	0x01, 0x28, 0x09, 0x52, 0x08, 0x6d, 0x61, 0x69, 0x6e, 0x53, 0x75, 0x69, 0x74, 0x12, 0x29, 0x0a,
 	0x10, 0x6f, 0x70, 0x65, 0x72, 0x61, 0x74, 0x69, 0x6f, 0x6e, 0x5f, 0x73, 0x74, 0x61, 0x74, 0x75,

@@ -35,6 +35,193 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on CreatePatientArchivesRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CreatePatientArchivesRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CreatePatientArchivesRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CreatePatientArchivesRequestMultiError, or nil if none found.
+func (m *CreatePatientArchivesRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CreatePatientArchivesRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for IdCardCode
+
+	// no validation rules for IdCardType
+
+	// no validation rules for Name
+
+	// no validation rules for Birthday
+
+	// no validation rules for Sex
+
+	// no validation rules for MaritalStatus
+
+	// no validation rules for Nation
+
+	// no validation rules for Employment
+
+	// no validation rules for CompanyName
+
+	// no validation rules for CompanyPhone
+
+	// no validation rules for AddressType
+
+	// no validation rules for Province
+
+	// no validation rules for City
+
+	// no validation rules for County
+
+	// no validation rules for PostalCode
+
+	// no validation rules for Phone
+
+	// no validation rules for ContactsName
+
+	// no validation rules for ContactsPhone
+
+	// no validation rules for ArchivesDate
+
+	// no validation rules for MedicalOrganizationCode
+
+	// no validation rules for ArchivesUserName
+
+	// no validation rules for OutpatientNumber
+
+	// no validation rules for InpatientNumber
+
+	// no validation rules for Address
+
+	// no validation rules for Education
+
+	// no validation rules for BirthPlace
+
+	// no validation rules for Hometown
+
+	// no validation rules for CurrentAddressAdd
+
+	// no validation rules for HometownAddress
+
+	// no validation rules for HometownAddressAdd
+
+	// no validation rules for Nationality
+
+	// no validation rules for Email
+
+	// no validation rules for Relationship
+
+	// no validation rules for DomicileProvince
+
+	// no validation rules for DomicileCity
+
+	// no validation rules for DomicileCounty
+
+	// no validation rules for ProvinceId
+
+	// no validation rules for CityId
+
+	// no validation rules for CountyId
+
+	// no validation rules for DomicileProvinceId
+
+	// no validation rules for DomicileCityId
+
+	// no validation rules for DomicileCountyId
+
+	if len(errors) > 0 {
+		return CreatePatientArchivesRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// CreatePatientArchivesRequestMultiError is an error wrapping multiple
+// validation errors returned by CreatePatientArchivesRequest.ValidateAll() if
+// the designated constraints aren't met.
+type CreatePatientArchivesRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CreatePatientArchivesRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CreatePatientArchivesRequestMultiError) AllErrors() []error { return m }
+
+// CreatePatientArchivesRequestValidationError is the validation error returned
+// by CreatePatientArchivesRequest.Validate if the designated constraints
+// aren't met.
+type CreatePatientArchivesRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CreatePatientArchivesRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CreatePatientArchivesRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CreatePatientArchivesRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CreatePatientArchivesRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CreatePatientArchivesRequestValidationError) ErrorName() string {
+	return "CreatePatientArchivesRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CreatePatientArchivesRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCreatePatientArchivesRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CreatePatientArchivesRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CreatePatientArchivesRequestValidationError{}
+
 // Validate checks the field values on PatientListRequest with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
