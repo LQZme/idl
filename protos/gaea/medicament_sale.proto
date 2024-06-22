@@ -99,10 +99,10 @@ message MedicamentSaleAllVOResponse{
   //出库时间
   string createTime = 9;
   // 集合列表
-  repeated MedicamentStoreDetailVOResponse detailList = 10;
+  repeated MedicamentSaleDetailVOResponse detailList = 10;
 }
 
-message MedicamentStoreDetailVOResponse{
+message MedicamentSaleDetailVOResponse{
   //药品code
   string medicamentCode = 1;
   //药品name
