@@ -156,6 +156,7 @@ message UpdateRequest {
   string effective_end_time = 5; // 起效结束时间
   string stop_diagnosis_start_time = 6; // 停诊开始时间
   string stop_diagnosis_end_time = 7; // 停诊结束时间
+  repeated DoctorScheduleClassShow schedule_classes = 10; // 排班班次列表
 }
 
 message DashboardListRequest {
