@@ -43623,7 +43623,7 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/patientPatientRelationship",
+						"$ref": "#/definitions/patientPatientRelationshipInfo",
 						"type": "object"
 					},
 					"title": "患者关系列表",
@@ -43969,8 +43969,13 @@
 			},
 			"type": "object"
 		},
-		"patientPatientRelationship": {
+		"patientPatientRelationshipInfo": {
 			"properties": {
+				"age": {
+					"format": "int64",
+					"title": "年龄",
+					"type": "string"
+				},
 				"birthday": {
 					"title": "生日（出生日期）",
 					"type": "string"
@@ -44025,7 +44030,6 @@
 					"type": "string"
 				}
 			},
-			"title": "患者关系表",
 			"type": "object"
 		},
 		"patientPatientResponse": {
