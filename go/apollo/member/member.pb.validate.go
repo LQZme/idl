@@ -65,13 +65,9 @@ func (m *ListRequest) validate(all bool) error {
 
 	// no validation rules for Mobile
 
-	// no validation rules for Status
+	// no validation rules for DepartmentName
 
-	// no validation rules for Role
-
-	// no validation rules for CreateTime
-
-	// no validation rules for UpdateTime
+	// no validation rules for DepartmentCode
 
 	if len(errors) > 0 {
 		return ListRequestMultiError(errors)

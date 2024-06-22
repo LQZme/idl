@@ -21,39 +21,55 @@ public final class MessageOuterClass {
       implements com.google.protobuf.ProtocolMessageEnum {
     /**
      * <pre>
+     * 无类型，筛选时用到，表示type不加where条件
+     * </pre>
+     *
+     * <code>NONE = 0;</code>
+     */
+    NONE(0),
+    /**
+     * <pre>
      * 站内信
      * </pre>
      *
-     * <code>INTERNAL = 0;</code>
+     * <code>INTERNAL = 1;</code>
      */
-    INTERNAL(0),
+    INTERNAL(1),
     /**
      * <pre>
      * 短信
      * </pre>
      *
-     * <code>SMS = 1;</code>
+     * <code>SMS = 2;</code>
      */
-    SMS(1),
+    SMS(2),
     UNRECOGNIZED(-1),
     ;
 
     /**
      * <pre>
+     * 无类型，筛选时用到，表示type不加where条件
+     * </pre>
+     *
+     * <code>NONE = 0;</code>
+     */
+    public static final int NONE_VALUE = 0;
+    /**
+     * <pre>
      * 站内信
      * </pre>
      *
-     * <code>INTERNAL = 0;</code>
+     * <code>INTERNAL = 1;</code>
      */
-    public static final int INTERNAL_VALUE = 0;
+    public static final int INTERNAL_VALUE = 1;
     /**
      * <pre>
      * 短信
      * </pre>
      *
-     * <code>SMS = 1;</code>
+     * <code>SMS = 2;</code>
      */
-    public static final int SMS_VALUE = 1;
+    public static final int SMS_VALUE = 2;
 
 
     public final int getNumber() {
@@ -80,8 +96,9 @@ public final class MessageOuterClass {
      */
     public static Type forNumber(int value) {
       switch (value) {
-        case 0: return INTERNAL;
-        case 1: return SMS;
+        case 0: return NONE;
+        case 1: return INTERNAL;
+        case 2: return SMS;
         default: return null;
       }
     }
@@ -272,25 +289,25 @@ public final class MessageOuterClass {
      * 不添加send_time筛选条件
      * </pre>
      *
-     * <code>NONE = 0;</code>
+     * <code>S_NONE = 0;</code>
      */
-    NONE(0),
+    S_NONE(0),
     /**
      * <pre>
      * 已发送
      * </pre>
      *
-     * <code>TRUE = 1;</code>
+     * <code>S_TRUE = 1;</code>
      */
-    TRUE(1),
+    S_TRUE(1),
     /**
      * <pre>
      * 未发送
      * </pre>
      *
-     * <code>FALSE = 2;</code>
+     * <code>S_FALSE = 2;</code>
      */
-    FALSE(2),
+    S_FALSE(2),
     UNRECOGNIZED(-1),
     ;
 
@@ -299,25 +316,25 @@ public final class MessageOuterClass {
      * 不添加send_time筛选条件
      * </pre>
      *
-     * <code>NONE = 0;</code>
+     * <code>S_NONE = 0;</code>
      */
-    public static final int NONE_VALUE = 0;
+    public static final int S_NONE_VALUE = 0;
     /**
      * <pre>
      * 已发送
      * </pre>
      *
-     * <code>TRUE = 1;</code>
+     * <code>S_TRUE = 1;</code>
      */
-    public static final int TRUE_VALUE = 1;
+    public static final int S_TRUE_VALUE = 1;
     /**
      * <pre>
      * 未发送
      * </pre>
      *
-     * <code>FALSE = 2;</code>
+     * <code>S_FALSE = 2;</code>
      */
-    public static final int FALSE_VALUE = 2;
+    public static final int S_FALSE_VALUE = 2;
 
 
     public final int getNumber() {
@@ -344,9 +361,9 @@ public final class MessageOuterClass {
      */
     public static SendState forNumber(int value) {
       switch (value) {
-        case 0: return NONE;
-        case 1: return TRUE;
-        case 2: return FALSE;
+        case 0: return S_NONE;
+        case 1: return S_TRUE;
+        case 2: return S_FALSE;
         default: return null;
       }
     }
@@ -401,6 +418,147 @@ public final class MessageOuterClass {
     }
 
     // @@protoc_insertion_point(enum_scope:hestia.message.SendState)
+  }
+
+  /**
+   * Protobuf enum {@code hestia.message.IsViewed}
+   */
+  public enum IsViewed
+      implements com.google.protobuf.ProtocolMessageEnum {
+    /**
+     * <pre>
+     * 不添加viewed_time筛选条件
+     * </pre>
+     *
+     * <code>I_NONE = 0;</code>
+     */
+    I_NONE(0),
+    /**
+     * <pre>
+     * 已查看
+     * </pre>
+     *
+     * <code>I_TRUE = 1;</code>
+     */
+    I_TRUE(1),
+    /**
+     * <pre>
+     * 未查看
+     * </pre>
+     *
+     * <code>I_FALSE = 2;</code>
+     */
+    I_FALSE(2),
+    UNRECOGNIZED(-1),
+    ;
+
+    /**
+     * <pre>
+     * 不添加viewed_time筛选条件
+     * </pre>
+     *
+     * <code>I_NONE = 0;</code>
+     */
+    public static final int I_NONE_VALUE = 0;
+    /**
+     * <pre>
+     * 已查看
+     * </pre>
+     *
+     * <code>I_TRUE = 1;</code>
+     */
+    public static final int I_TRUE_VALUE = 1;
+    /**
+     * <pre>
+     * 未查看
+     * </pre>
+     *
+     * <code>I_FALSE = 2;</code>
+     */
+    public static final int I_FALSE_VALUE = 2;
+
+
+    public final int getNumber() {
+      if (this == UNRECOGNIZED) {
+        throw new java.lang.IllegalArgumentException(
+            "Can't get the number of an unknown enum value.");
+      }
+      return value;
+    }
+
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     * @deprecated Use {@link #forNumber(int)} instead.
+     */
+    @java.lang.Deprecated
+    public static IsViewed valueOf(int value) {
+      return forNumber(value);
+    }
+
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     */
+    public static IsViewed forNumber(int value) {
+      switch (value) {
+        case 0: return I_NONE;
+        case 1: return I_TRUE;
+        case 2: return I_FALSE;
+        default: return null;
+      }
+    }
+
+    public static com.google.protobuf.Internal.EnumLiteMap<IsViewed>
+        internalGetValueMap() {
+      return internalValueMap;
+    }
+    private static final com.google.protobuf.Internal.EnumLiteMap<
+        IsViewed> internalValueMap =
+          new com.google.protobuf.Internal.EnumLiteMap<IsViewed>() {
+            public IsViewed findValueByNumber(int number) {
+              return IsViewed.forNumber(number);
+            }
+          };
+
+    public final com.google.protobuf.Descriptors.EnumValueDescriptor
+        getValueDescriptor() {
+      if (this == UNRECOGNIZED) {
+        throw new java.lang.IllegalStateException(
+            "Can't get the descriptor of an unrecognized enum value.");
+      }
+      return getDescriptor().getValues().get(ordinal());
+    }
+    public final com.google.protobuf.Descriptors.EnumDescriptor
+        getDescriptorForType() {
+      return getDescriptor();
+    }
+    public static final com.google.protobuf.Descriptors.EnumDescriptor
+        getDescriptor() {
+      return hestia.message.MessageOuterClass.getDescriptor().getEnumTypes().get(3);
+    }
+
+    private static final IsViewed[] VALUES = values();
+
+    public static IsViewed valueOf(
+        com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+      if (desc.getType() != getDescriptor()) {
+        throw new java.lang.IllegalArgumentException(
+          "EnumValueDescriptor is not for this type.");
+      }
+      if (desc.getIndex() == -1) {
+        return UNRECOGNIZED;
+      }
+      return VALUES[desc.getIndex()];
+    }
+
+    private final int value;
+
+    private IsViewed(int value) {
+      this.value = value;
+    }
+
+    // @@protoc_insertion_point(enum_scope:hestia.message.IsViewed)
   }
 
   public interface MessageOrBuilder extends
@@ -1195,7 +1353,7 @@ public final class MessageOuterClass {
       if (id_ != 0L) {
         output.writeInt64(1, id_);
       }
-      if (type_ != hestia.message.MessageOuterClass.Type.INTERNAL.getNumber()) {
+      if (type_ != hestia.message.MessageOuterClass.Type.NONE.getNumber()) {
         output.writeEnum(2, type_);
       }
       if (userId_ != 0L) {
@@ -1244,7 +1402,7 @@ public final class MessageOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(1, id_);
       }
-      if (type_ != hestia.message.MessageOuterClass.Type.INTERNAL.getNumber()) {
+      if (type_ != hestia.message.MessageOuterClass.Type.NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(2, type_);
       }
@@ -3379,7 +3537,7 @@ public final class MessageOuterClass {
       if (action_ != hestia.message.MessageOuterClass.Action.ADD.getNumber()) {
         output.writeEnum(1, action_);
       }
-      if (type_ != hestia.message.MessageOuterClass.Type.INTERNAL.getNumber()) {
+      if (type_ != hestia.message.MessageOuterClass.Type.NONE.getNumber()) {
         output.writeEnum(2, type_);
       }
       if (userId_ != 0L) {
@@ -3413,7 +3571,7 @@ public final class MessageOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(1, action_);
       }
-      if (type_ != hestia.message.MessageOuterClass.Type.INTERNAL.getNumber()) {
+      if (type_ != hestia.message.MessageOuterClass.Type.NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(2, type_);
       }
@@ -5499,8 +5657,8 @@ public final class MessageOuterClass {
 
   }
 
-  public interface DeleteMessageFromBusinessRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:hestia.message.DeleteMessageFromBusinessRequest)
+  public interface DeleteMessageWithBusinessRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:hestia.message.DeleteMessageWithBusinessRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -5522,18 +5680,18 @@ public final class MessageOuterClass {
         getBusinessUuidBytes();
   }
   /**
-   * Protobuf type {@code hestia.message.DeleteMessageFromBusinessRequest}
+   * Protobuf type {@code hestia.message.DeleteMessageWithBusinessRequest}
    */
-  public static final class DeleteMessageFromBusinessRequest extends
+  public static final class DeleteMessageWithBusinessRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:hestia.message.DeleteMessageFromBusinessRequest)
-      DeleteMessageFromBusinessRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:hestia.message.DeleteMessageWithBusinessRequest)
+      DeleteMessageWithBusinessRequestOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use DeleteMessageFromBusinessRequest.newBuilder() to construct.
-    private DeleteMessageFromBusinessRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use DeleteMessageWithBusinessRequest.newBuilder() to construct.
+    private DeleteMessageWithBusinessRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private DeleteMessageFromBusinessRequest() {
+    private DeleteMessageWithBusinessRequest() {
       businessUuid_ = "";
     }
 
@@ -5541,20 +5699,20 @@ public final class MessageOuterClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new DeleteMessageFromBusinessRequest();
+      return new DeleteMessageWithBusinessRequest();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return hestia.message.MessageOuterClass.internal_static_hestia_message_DeleteMessageFromBusinessRequest_descriptor;
+      return hestia.message.MessageOuterClass.internal_static_hestia_message_DeleteMessageWithBusinessRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return hestia.message.MessageOuterClass.internal_static_hestia_message_DeleteMessageFromBusinessRequest_fieldAccessorTable
+      return hestia.message.MessageOuterClass.internal_static_hestia_message_DeleteMessageWithBusinessRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest.class, hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest.Builder.class);
+              hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest.class, hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest.Builder.class);
     }
 
     public static final int USER_ID_FIELD_NUMBER = 1;
@@ -5653,10 +5811,10 @@ public final class MessageOuterClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest)) {
+      if (!(obj instanceof hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest)) {
         return super.equals(obj);
       }
-      hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest other = (hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest) obj;
+      hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest other = (hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest) obj;
 
       if (getUserId()
           != other.getUserId()) return false;
@@ -5683,44 +5841,44 @@ public final class MessageOuterClass {
       return hash;
     }
 
-    public static hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest parseFrom(
+    public static hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest parseFrom(
+    public static hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest parseFrom(
+    public static hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest parseFrom(
+    public static hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest parseFrom(byte[] data)
+    public static hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest parseFrom(
+    public static hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest parseFrom(java.io.InputStream input)
+    public static hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest parseFrom(
+    public static hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -5728,26 +5886,26 @@ public final class MessageOuterClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest parseDelimitedFrom(java.io.InputStream input)
+    public static hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest parseDelimitedFrom(
+    public static hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest parseFrom(
+    public static hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest parseFrom(
+    public static hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -5760,7 +5918,7 @@ public final class MessageOuterClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest prototype) {
+    public static Builder newBuilder(hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -5776,26 +5934,26 @@ public final class MessageOuterClass {
       return builder;
     }
     /**
-     * Protobuf type {@code hestia.message.DeleteMessageFromBusinessRequest}
+     * Protobuf type {@code hestia.message.DeleteMessageWithBusinessRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:hestia.message.DeleteMessageFromBusinessRequest)
-        hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:hestia.message.DeleteMessageWithBusinessRequest)
+        hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return hestia.message.MessageOuterClass.internal_static_hestia_message_DeleteMessageFromBusinessRequest_descriptor;
+        return hestia.message.MessageOuterClass.internal_static_hestia_message_DeleteMessageWithBusinessRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return hestia.message.MessageOuterClass.internal_static_hestia_message_DeleteMessageFromBusinessRequest_fieldAccessorTable
+        return hestia.message.MessageOuterClass.internal_static_hestia_message_DeleteMessageWithBusinessRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest.class, hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest.Builder.class);
+                hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest.class, hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest.Builder.class);
       }
 
-      // Construct using hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest.newBuilder()
+      // Construct using hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest.newBuilder()
       private Builder() {
 
       }
@@ -5817,17 +5975,17 @@ public final class MessageOuterClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return hestia.message.MessageOuterClass.internal_static_hestia_message_DeleteMessageFromBusinessRequest_descriptor;
+        return hestia.message.MessageOuterClass.internal_static_hestia_message_DeleteMessageWithBusinessRequest_descriptor;
       }
 
       @java.lang.Override
-      public hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest getDefaultInstanceForType() {
-        return hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest.getDefaultInstance();
+      public hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest getDefaultInstanceForType() {
+        return hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest.getDefaultInstance();
       }
 
       @java.lang.Override
-      public hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest build() {
-        hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest result = buildPartial();
+      public hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest build() {
+        hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -5835,14 +5993,14 @@ public final class MessageOuterClass {
       }
 
       @java.lang.Override
-      public hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest buildPartial() {
-        hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest result = new hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest(this);
+      public hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest buildPartial() {
+        hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest result = new hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest result) {
+      private void buildPartial0(hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.userId_ = userId_;
@@ -5886,16 +6044,16 @@ public final class MessageOuterClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest) {
-          return mergeFrom((hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest)other);
+        if (other instanceof hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest) {
+          return mergeFrom((hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest other) {
-        if (other == hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest.getDefaultInstance()) return this;
+      public Builder mergeFrom(hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest other) {
+        if (other == hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest.getDefaultInstance()) return this;
         if (other.getUserId() != 0L) {
           setUserId(other.getUserId());
         }
@@ -6073,23 +6231,23 @@ public final class MessageOuterClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:hestia.message.DeleteMessageFromBusinessRequest)
+      // @@protoc_insertion_point(builder_scope:hestia.message.DeleteMessageWithBusinessRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:hestia.message.DeleteMessageFromBusinessRequest)
-    private static final hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:hestia.message.DeleteMessageWithBusinessRequest)
+    private static final hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest();
+      DEFAULT_INSTANCE = new hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest();
     }
 
-    public static hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest getDefaultInstance() {
+    public static hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<DeleteMessageFromBusinessRequest>
-        PARSER = new com.google.protobuf.AbstractParser<DeleteMessageFromBusinessRequest>() {
+    private static final com.google.protobuf.Parser<DeleteMessageWithBusinessRequest>
+        PARSER = new com.google.protobuf.AbstractParser<DeleteMessageWithBusinessRequest>() {
       @java.lang.Override
-      public DeleteMessageFromBusinessRequest parsePartialFrom(
+      public DeleteMessageWithBusinessRequest parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -6108,17 +6266,17 @@ public final class MessageOuterClass {
       }
     };
 
-    public static com.google.protobuf.Parser<DeleteMessageFromBusinessRequest> parser() {
+    public static com.google.protobuf.Parser<DeleteMessageWithBusinessRequest> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<DeleteMessageFromBusinessRequest> getParserForType() {
+    public com.google.protobuf.Parser<DeleteMessageWithBusinessRequest> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public hestia.message.MessageOuterClass.DeleteMessageFromBusinessRequest getDefaultInstanceForType() {
+    public hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -6129,11 +6287,22 @@ public final class MessageOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>.hestia.message.Type type = 1;</code>
+     * @return The enum numeric value on the wire for type.
+     */
+    int getTypeValue();
+    /**
+     * <code>.hestia.message.Type type = 1;</code>
+     * @return The type.
+     */
+    hestia.message.MessageOuterClass.Type getType();
+
+    /**
      * <pre>
      * 页码
      * </pre>
      *
-     * <code>uint32 page = 1;</code>
+     * <code>uint32 page = 2;</code>
      * @return The page.
      */
     int getPage();
@@ -6143,7 +6312,7 @@ public final class MessageOuterClass {
      * 每页条数
      * </pre>
      *
-     * <code>uint32 pageSize = 2;</code>
+     * <code>uint32 pageSize = 3;</code>
      * @return The pageSize.
      */
     int getPageSize();
@@ -6153,7 +6322,7 @@ public final class MessageOuterClass {
      * 筛选条件-send_time
      * </pre>
      *
-     * <code>.hestia.message.SendState send = 3;</code>
+     * <code>.hestia.message.SendState send = 4;</code>
      * @return The enum numeric value on the wire for send.
      */
     int getSendValue();
@@ -6162,7 +6331,7 @@ public final class MessageOuterClass {
      * 筛选条件-send_time
      * </pre>
      *
-     * <code>.hestia.message.SendState send = 3;</code>
+     * <code>.hestia.message.SendState send = 4;</code>
      * @return The send.
      */
     hestia.message.MessageOuterClass.SendState getSend();
@@ -6172,7 +6341,7 @@ public final class MessageOuterClass {
      * 筛选条件-用户id
      * </pre>
      *
-     * <code>int64 user_id = 4;</code>
+     * <code>int64 user_id = 5;</code>
      * @return The userId.
      */
     long getUserId();
@@ -6182,7 +6351,7 @@ public final class MessageOuterClass {
      * 筛选条件-业务方消息uuid
      * </pre>
      *
-     * <code>string business_uuid = 5;</code>
+     * <code>string business_uuid = 6;</code>
      * @return The businessUuid.
      */
     java.lang.String getBusinessUuid();
@@ -6191,7 +6360,7 @@ public final class MessageOuterClass {
      * 筛选条件-业务方消息uuid
      * </pre>
      *
-     * <code>string business_uuid = 5;</code>
+     * <code>string business_uuid = 6;</code>
      * @return The bytes for businessUuid.
      */
     com.google.protobuf.ByteString
@@ -6202,7 +6371,7 @@ public final class MessageOuterClass {
      * 通知时间筛选-开始时间
      * </pre>
      *
-     * <code>string notice_start_time = 6;</code>
+     * <code>string notice_start_time = 7;</code>
      * @return The noticeStartTime.
      */
     java.lang.String getNoticeStartTime();
@@ -6211,7 +6380,7 @@ public final class MessageOuterClass {
      * 通知时间筛选-开始时间
      * </pre>
      *
-     * <code>string notice_start_time = 6;</code>
+     * <code>string notice_start_time = 7;</code>
      * @return The bytes for noticeStartTime.
      */
     com.google.protobuf.ByteString
@@ -6222,7 +6391,7 @@ public final class MessageOuterClass {
      * 通知时间筛选-开始时间
      * </pre>
      *
-     * <code>string notice_end_time = 7;</code>
+     * <code>string notice_end_time = 8;</code>
      * @return The noticeEndTime.
      */
     java.lang.String getNoticeEndTime();
@@ -6231,11 +6400,30 @@ public final class MessageOuterClass {
      * 通知时间筛选-开始时间
      * </pre>
      *
-     * <code>string notice_end_time = 7;</code>
+     * <code>string notice_end_time = 8;</code>
      * @return The bytes for noticeEndTime.
      */
     com.google.protobuf.ByteString
         getNoticeEndTimeBytes();
+
+    /**
+     * <pre>
+     * 是否已查看
+     * </pre>
+     *
+     * <code>.hestia.message.IsViewed is_viewed = 9;</code>
+     * @return The enum numeric value on the wire for isViewed.
+     */
+    int getIsViewedValue();
+    /**
+     * <pre>
+     * 是否已查看
+     * </pre>
+     *
+     * <code>.hestia.message.IsViewed is_viewed = 9;</code>
+     * @return The isViewed.
+     */
+    hestia.message.MessageOuterClass.IsViewed getIsViewed();
   }
   /**
    * Protobuf type {@code hestia.message.ListMessageRequest}
@@ -6250,10 +6438,12 @@ public final class MessageOuterClass {
       super(builder);
     }
     private ListMessageRequest() {
+      type_ = 0;
       send_ = 0;
       businessUuid_ = "";
       noticeStartTime_ = "";
       noticeEndTime_ = "";
+      isViewed_ = 0;
     }
 
     @java.lang.Override
@@ -6276,14 +6466,32 @@ public final class MessageOuterClass {
               hestia.message.MessageOuterClass.ListMessageRequest.class, hestia.message.MessageOuterClass.ListMessageRequest.Builder.class);
     }
 
-    public static final int PAGE_FIELD_NUMBER = 1;
+    public static final int TYPE_FIELD_NUMBER = 1;
+    private int type_ = 0;
+    /**
+     * <code>.hestia.message.Type type = 1;</code>
+     * @return The enum numeric value on the wire for type.
+     */
+    @java.lang.Override public int getTypeValue() {
+      return type_;
+    }
+    /**
+     * <code>.hestia.message.Type type = 1;</code>
+     * @return The type.
+     */
+    @java.lang.Override public hestia.message.MessageOuterClass.Type getType() {
+      hestia.message.MessageOuterClass.Type result = hestia.message.MessageOuterClass.Type.forNumber(type_);
+      return result == null ? hestia.message.MessageOuterClass.Type.UNRECOGNIZED : result;
+    }
+
+    public static final int PAGE_FIELD_NUMBER = 2;
     private int page_ = 0;
     /**
      * <pre>
      * 页码
      * </pre>
      *
-     * <code>uint32 page = 1;</code>
+     * <code>uint32 page = 2;</code>
      * @return The page.
      */
     @java.lang.Override
@@ -6291,14 +6499,14 @@ public final class MessageOuterClass {
       return page_;
     }
 
-    public static final int PAGESIZE_FIELD_NUMBER = 2;
+    public static final int PAGESIZE_FIELD_NUMBER = 3;
     private int pageSize_ = 0;
     /**
      * <pre>
      * 每页条数
      * </pre>
      *
-     * <code>uint32 pageSize = 2;</code>
+     * <code>uint32 pageSize = 3;</code>
      * @return The pageSize.
      */
     @java.lang.Override
@@ -6306,14 +6514,14 @@ public final class MessageOuterClass {
       return pageSize_;
     }
 
-    public static final int SEND_FIELD_NUMBER = 3;
+    public static final int SEND_FIELD_NUMBER = 4;
     private int send_ = 0;
     /**
      * <pre>
      * 筛选条件-send_time
      * </pre>
      *
-     * <code>.hestia.message.SendState send = 3;</code>
+     * <code>.hestia.message.SendState send = 4;</code>
      * @return The enum numeric value on the wire for send.
      */
     @java.lang.Override public int getSendValue() {
@@ -6324,7 +6532,7 @@ public final class MessageOuterClass {
      * 筛选条件-send_time
      * </pre>
      *
-     * <code>.hestia.message.SendState send = 3;</code>
+     * <code>.hestia.message.SendState send = 4;</code>
      * @return The send.
      */
     @java.lang.Override public hestia.message.MessageOuterClass.SendState getSend() {
@@ -6332,14 +6540,14 @@ public final class MessageOuterClass {
       return result == null ? hestia.message.MessageOuterClass.SendState.UNRECOGNIZED : result;
     }
 
-    public static final int USER_ID_FIELD_NUMBER = 4;
+    public static final int USER_ID_FIELD_NUMBER = 5;
     private long userId_ = 0L;
     /**
      * <pre>
      * 筛选条件-用户id
      * </pre>
      *
-     * <code>int64 user_id = 4;</code>
+     * <code>int64 user_id = 5;</code>
      * @return The userId.
      */
     @java.lang.Override
@@ -6347,7 +6555,7 @@ public final class MessageOuterClass {
       return userId_;
     }
 
-    public static final int BUSINESS_UUID_FIELD_NUMBER = 5;
+    public static final int BUSINESS_UUID_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private volatile java.lang.Object businessUuid_ = "";
     /**
@@ -6355,7 +6563,7 @@ public final class MessageOuterClass {
      * 筛选条件-业务方消息uuid
      * </pre>
      *
-     * <code>string business_uuid = 5;</code>
+     * <code>string business_uuid = 6;</code>
      * @return The businessUuid.
      */
     @java.lang.Override
@@ -6376,7 +6584,7 @@ public final class MessageOuterClass {
      * 筛选条件-业务方消息uuid
      * </pre>
      *
-     * <code>string business_uuid = 5;</code>
+     * <code>string business_uuid = 6;</code>
      * @return The bytes for businessUuid.
      */
     @java.lang.Override
@@ -6394,7 +6602,7 @@ public final class MessageOuterClass {
       }
     }
 
-    public static final int NOTICE_START_TIME_FIELD_NUMBER = 6;
+    public static final int NOTICE_START_TIME_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private volatile java.lang.Object noticeStartTime_ = "";
     /**
@@ -6402,7 +6610,7 @@ public final class MessageOuterClass {
      * 通知时间筛选-开始时间
      * </pre>
      *
-     * <code>string notice_start_time = 6;</code>
+     * <code>string notice_start_time = 7;</code>
      * @return The noticeStartTime.
      */
     @java.lang.Override
@@ -6423,7 +6631,7 @@ public final class MessageOuterClass {
      * 通知时间筛选-开始时间
      * </pre>
      *
-     * <code>string notice_start_time = 6;</code>
+     * <code>string notice_start_time = 7;</code>
      * @return The bytes for noticeStartTime.
      */
     @java.lang.Override
@@ -6441,7 +6649,7 @@ public final class MessageOuterClass {
       }
     }
 
-    public static final int NOTICE_END_TIME_FIELD_NUMBER = 7;
+    public static final int NOTICE_END_TIME_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private volatile java.lang.Object noticeEndTime_ = "";
     /**
@@ -6449,7 +6657,7 @@ public final class MessageOuterClass {
      * 通知时间筛选-开始时间
      * </pre>
      *
-     * <code>string notice_end_time = 7;</code>
+     * <code>string notice_end_time = 8;</code>
      * @return The noticeEndTime.
      */
     @java.lang.Override
@@ -6470,7 +6678,7 @@ public final class MessageOuterClass {
      * 通知时间筛选-开始时间
      * </pre>
      *
-     * <code>string notice_end_time = 7;</code>
+     * <code>string notice_end_time = 8;</code>
      * @return The bytes for noticeEndTime.
      */
     @java.lang.Override
@@ -6488,6 +6696,32 @@ public final class MessageOuterClass {
       }
     }
 
+    public static final int IS_VIEWED_FIELD_NUMBER = 9;
+    private int isViewed_ = 0;
+    /**
+     * <pre>
+     * 是否已查看
+     * </pre>
+     *
+     * <code>.hestia.message.IsViewed is_viewed = 9;</code>
+     * @return The enum numeric value on the wire for isViewed.
+     */
+    @java.lang.Override public int getIsViewedValue() {
+      return isViewed_;
+    }
+    /**
+     * <pre>
+     * 是否已查看
+     * </pre>
+     *
+     * <code>.hestia.message.IsViewed is_viewed = 9;</code>
+     * @return The isViewed.
+     */
+    @java.lang.Override public hestia.message.MessageOuterClass.IsViewed getIsViewed() {
+      hestia.message.MessageOuterClass.IsViewed result = hestia.message.MessageOuterClass.IsViewed.forNumber(isViewed_);
+      return result == null ? hestia.message.MessageOuterClass.IsViewed.UNRECOGNIZED : result;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -6502,26 +6736,32 @@ public final class MessageOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (type_ != hestia.message.MessageOuterClass.Type.NONE.getNumber()) {
+        output.writeEnum(1, type_);
+      }
       if (page_ != 0) {
-        output.writeUInt32(1, page_);
+        output.writeUInt32(2, page_);
       }
       if (pageSize_ != 0) {
-        output.writeUInt32(2, pageSize_);
+        output.writeUInt32(3, pageSize_);
       }
-      if (send_ != hestia.message.MessageOuterClass.SendState.NONE.getNumber()) {
-        output.writeEnum(3, send_);
+      if (send_ != hestia.message.MessageOuterClass.SendState.S_NONE.getNumber()) {
+        output.writeEnum(4, send_);
       }
       if (userId_ != 0L) {
-        output.writeInt64(4, userId_);
+        output.writeInt64(5, userId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(businessUuid_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, businessUuid_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, businessUuid_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(noticeStartTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, noticeStartTime_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, noticeStartTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(noticeEndTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, noticeEndTime_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, noticeEndTime_);
+      }
+      if (isViewed_ != hestia.message.MessageOuterClass.IsViewed.I_NONE.getNumber()) {
+        output.writeEnum(9, isViewed_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -6532,30 +6772,38 @@ public final class MessageOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      if (type_ != hestia.message.MessageOuterClass.Type.NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(1, type_);
+      }
       if (page_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, page_);
+          .computeUInt32Size(2, page_);
       }
       if (pageSize_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, pageSize_);
+          .computeUInt32Size(3, pageSize_);
       }
-      if (send_ != hestia.message.MessageOuterClass.SendState.NONE.getNumber()) {
+      if (send_ != hestia.message.MessageOuterClass.SendState.S_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(3, send_);
+          .computeEnumSize(4, send_);
       }
       if (userId_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(4, userId_);
+          .computeInt64Size(5, userId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(businessUuid_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, businessUuid_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, businessUuid_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(noticeStartTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, noticeStartTime_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, noticeStartTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(noticeEndTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, noticeEndTime_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, noticeEndTime_);
+      }
+      if (isViewed_ != hestia.message.MessageOuterClass.IsViewed.I_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(9, isViewed_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -6572,6 +6820,7 @@ public final class MessageOuterClass {
       }
       hestia.message.MessageOuterClass.ListMessageRequest other = (hestia.message.MessageOuterClass.ListMessageRequest) obj;
 
+      if (type_ != other.type_) return false;
       if (getPage()
           != other.getPage()) return false;
       if (getPageSize()
@@ -6585,6 +6834,7 @@ public final class MessageOuterClass {
           .equals(other.getNoticeStartTime())) return false;
       if (!getNoticeEndTime()
           .equals(other.getNoticeEndTime())) return false;
+      if (isViewed_ != other.isViewed_) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -6596,6 +6846,8 @@ public final class MessageOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + type_;
       hash = (37 * hash) + PAGE_FIELD_NUMBER;
       hash = (53 * hash) + getPage();
       hash = (37 * hash) + PAGESIZE_FIELD_NUMBER;
@@ -6611,6 +6863,8 @@ public final class MessageOuterClass {
       hash = (53 * hash) + getNoticeStartTime().hashCode();
       hash = (37 * hash) + NOTICE_END_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getNoticeEndTime().hashCode();
+      hash = (37 * hash) + IS_VIEWED_FIELD_NUMBER;
+      hash = (53 * hash) + isViewed_;
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -6742,6 +6996,7 @@ public final class MessageOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        type_ = 0;
         page_ = 0;
         pageSize_ = 0;
         send_ = 0;
@@ -6749,6 +7004,7 @@ public final class MessageOuterClass {
         businessUuid_ = "";
         noticeStartTime_ = "";
         noticeEndTime_ = "";
+        isViewed_ = 0;
         return this;
       }
 
@@ -6783,25 +7039,31 @@ public final class MessageOuterClass {
       private void buildPartial0(hestia.message.MessageOuterClass.ListMessageRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.page_ = page_;
+          result.type_ = type_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.pageSize_ = pageSize_;
+          result.page_ = page_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.send_ = send_;
+          result.pageSize_ = pageSize_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.userId_ = userId_;
+          result.send_ = send_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.businessUuid_ = businessUuid_;
+          result.userId_ = userId_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.noticeStartTime_ = noticeStartTime_;
+          result.businessUuid_ = businessUuid_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.noticeStartTime_ = noticeStartTime_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
           result.noticeEndTime_ = noticeEndTime_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.isViewed_ = isViewed_;
         }
       }
 
@@ -6849,6 +7111,9 @@ public final class MessageOuterClass {
 
       public Builder mergeFrom(hestia.message.MessageOuterClass.ListMessageRequest other) {
         if (other == hestia.message.MessageOuterClass.ListMessageRequest.getDefaultInstance()) return this;
+        if (other.type_ != 0) {
+          setTypeValue(other.getTypeValue());
+        }
         if (other.getPage() != 0) {
           setPage(other.getPage());
         }
@@ -6863,18 +7128,21 @@ public final class MessageOuterClass {
         }
         if (!other.getBusinessUuid().isEmpty()) {
           businessUuid_ = other.businessUuid_;
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000020;
           onChanged();
         }
         if (!other.getNoticeStartTime().isEmpty()) {
           noticeStartTime_ = other.noticeStartTime_;
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000040;
           onChanged();
         }
         if (!other.getNoticeEndTime().isEmpty()) {
           noticeEndTime_ = other.noticeEndTime_;
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000080;
           onChanged();
+        }
+        if (other.isViewed_ != 0) {
+          setIsViewedValue(other.getIsViewedValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -6903,40 +7171,50 @@ public final class MessageOuterClass {
                 done = true;
                 break;
               case 8: {
-                page_ = input.readUInt32();
+                type_ = input.readEnum();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
-                pageSize_ = input.readUInt32();
+                page_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
-                send_ = input.readEnum();
+                pageSize_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
-                userId_ = input.readInt64();
+                send_ = input.readEnum();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
-              case 42: {
-                businessUuid_ = input.readStringRequireUtf8();
+              case 40: {
+                userId_ = input.readInt64();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 42
+              } // case 40
               case 50: {
-                noticeStartTime_ = input.readStringRequireUtf8();
+                businessUuid_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000020;
                 break;
               } // case 50
               case 58: {
-                noticeEndTime_ = input.readStringRequireUtf8();
+                noticeStartTime_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000040;
                 break;
               } // case 58
+              case 66: {
+                noticeEndTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 72: {
+                isViewed_ = input.readEnum();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6954,13 +7232,66 @@ public final class MessageOuterClass {
       }
       private int bitField0_;
 
+      private int type_ = 0;
+      /**
+       * <code>.hestia.message.Type type = 1;</code>
+       * @return The enum numeric value on the wire for type.
+       */
+      @java.lang.Override public int getTypeValue() {
+        return type_;
+      }
+      /**
+       * <code>.hestia.message.Type type = 1;</code>
+       * @param value The enum numeric value on the wire for type to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTypeValue(int value) {
+        type_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.hestia.message.Type type = 1;</code>
+       * @return The type.
+       */
+      @java.lang.Override
+      public hestia.message.MessageOuterClass.Type getType() {
+        hestia.message.MessageOuterClass.Type result = hestia.message.MessageOuterClass.Type.forNumber(type_);
+        return result == null ? hestia.message.MessageOuterClass.Type.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.hestia.message.Type type = 1;</code>
+       * @param value The type to set.
+       * @return This builder for chaining.
+       */
+      public Builder setType(hestia.message.MessageOuterClass.Type value) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        bitField0_ |= 0x00000001;
+        type_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.hestia.message.Type type = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearType() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        type_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int page_ ;
       /**
        * <pre>
        * 页码
        * </pre>
        *
-       * <code>uint32 page = 1;</code>
+       * <code>uint32 page = 2;</code>
        * @return The page.
        */
       @java.lang.Override
@@ -6972,14 +7303,14 @@ public final class MessageOuterClass {
        * 页码
        * </pre>
        *
-       * <code>uint32 page = 1;</code>
+       * <code>uint32 page = 2;</code>
        * @param value The page to set.
        * @return This builder for chaining.
        */
       public Builder setPage(int value) {
 
         page_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -6988,11 +7319,11 @@ public final class MessageOuterClass {
        * 页码
        * </pre>
        *
-       * <code>uint32 page = 1;</code>
+       * <code>uint32 page = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearPage() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         page_ = 0;
         onChanged();
         return this;
@@ -7004,7 +7335,7 @@ public final class MessageOuterClass {
        * 每页条数
        * </pre>
        *
-       * <code>uint32 pageSize = 2;</code>
+       * <code>uint32 pageSize = 3;</code>
        * @return The pageSize.
        */
       @java.lang.Override
@@ -7016,14 +7347,14 @@ public final class MessageOuterClass {
        * 每页条数
        * </pre>
        *
-       * <code>uint32 pageSize = 2;</code>
+       * <code>uint32 pageSize = 3;</code>
        * @param value The pageSize to set.
        * @return This builder for chaining.
        */
       public Builder setPageSize(int value) {
 
         pageSize_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -7032,11 +7363,11 @@ public final class MessageOuterClass {
        * 每页条数
        * </pre>
        *
-       * <code>uint32 pageSize = 2;</code>
+       * <code>uint32 pageSize = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearPageSize() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         pageSize_ = 0;
         onChanged();
         return this;
@@ -7048,7 +7379,7 @@ public final class MessageOuterClass {
        * 筛选条件-send_time
        * </pre>
        *
-       * <code>.hestia.message.SendState send = 3;</code>
+       * <code>.hestia.message.SendState send = 4;</code>
        * @return The enum numeric value on the wire for send.
        */
       @java.lang.Override public int getSendValue() {
@@ -7059,13 +7390,13 @@ public final class MessageOuterClass {
        * 筛选条件-send_time
        * </pre>
        *
-       * <code>.hestia.message.SendState send = 3;</code>
+       * <code>.hestia.message.SendState send = 4;</code>
        * @param value The enum numeric value on the wire for send to set.
        * @return This builder for chaining.
        */
       public Builder setSendValue(int value) {
         send_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -7074,7 +7405,7 @@ public final class MessageOuterClass {
        * 筛选条件-send_time
        * </pre>
        *
-       * <code>.hestia.message.SendState send = 3;</code>
+       * <code>.hestia.message.SendState send = 4;</code>
        * @return The send.
        */
       @java.lang.Override
@@ -7087,7 +7418,7 @@ public final class MessageOuterClass {
        * 筛选条件-send_time
        * </pre>
        *
-       * <code>.hestia.message.SendState send = 3;</code>
+       * <code>.hestia.message.SendState send = 4;</code>
        * @param value The send to set.
        * @return This builder for chaining.
        */
@@ -7095,7 +7426,7 @@ public final class MessageOuterClass {
         if (value == null) {
           throw new NullPointerException();
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         send_ = value.getNumber();
         onChanged();
         return this;
@@ -7105,11 +7436,11 @@ public final class MessageOuterClass {
        * 筛选条件-send_time
        * </pre>
        *
-       * <code>.hestia.message.SendState send = 3;</code>
+       * <code>.hestia.message.SendState send = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearSend() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         send_ = 0;
         onChanged();
         return this;
@@ -7121,7 +7452,7 @@ public final class MessageOuterClass {
        * 筛选条件-用户id
        * </pre>
        *
-       * <code>int64 user_id = 4;</code>
+       * <code>int64 user_id = 5;</code>
        * @return The userId.
        */
       @java.lang.Override
@@ -7133,14 +7464,14 @@ public final class MessageOuterClass {
        * 筛选条件-用户id
        * </pre>
        *
-       * <code>int64 user_id = 4;</code>
+       * <code>int64 user_id = 5;</code>
        * @param value The userId to set.
        * @return This builder for chaining.
        */
       public Builder setUserId(long value) {
 
         userId_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -7149,11 +7480,11 @@ public final class MessageOuterClass {
        * 筛选条件-用户id
        * </pre>
        *
-       * <code>int64 user_id = 4;</code>
+       * <code>int64 user_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearUserId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000010);
         userId_ = 0L;
         onChanged();
         return this;
@@ -7165,7 +7496,7 @@ public final class MessageOuterClass {
        * 筛选条件-业务方消息uuid
        * </pre>
        *
-       * <code>string business_uuid = 5;</code>
+       * <code>string business_uuid = 6;</code>
        * @return The businessUuid.
        */
       public java.lang.String getBusinessUuid() {
@@ -7185,7 +7516,7 @@ public final class MessageOuterClass {
        * 筛选条件-业务方消息uuid
        * </pre>
        *
-       * <code>string business_uuid = 5;</code>
+       * <code>string business_uuid = 6;</code>
        * @return The bytes for businessUuid.
        */
       public com.google.protobuf.ByteString
@@ -7206,7 +7537,7 @@ public final class MessageOuterClass {
        * 筛选条件-业务方消息uuid
        * </pre>
        *
-       * <code>string business_uuid = 5;</code>
+       * <code>string business_uuid = 6;</code>
        * @param value The businessUuid to set.
        * @return This builder for chaining.
        */
@@ -7214,7 +7545,7 @@ public final class MessageOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         businessUuid_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -7223,12 +7554,12 @@ public final class MessageOuterClass {
        * 筛选条件-业务方消息uuid
        * </pre>
        *
-       * <code>string business_uuid = 5;</code>
+       * <code>string business_uuid = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearBusinessUuid() {
         businessUuid_ = getDefaultInstance().getBusinessUuid();
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
@@ -7237,7 +7568,7 @@ public final class MessageOuterClass {
        * 筛选条件-业务方消息uuid
        * </pre>
        *
-       * <code>string business_uuid = 5;</code>
+       * <code>string business_uuid = 6;</code>
        * @param value The bytes for businessUuid to set.
        * @return This builder for chaining.
        */
@@ -7246,7 +7577,7 @@ public final class MessageOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         businessUuid_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -7257,7 +7588,7 @@ public final class MessageOuterClass {
        * 通知时间筛选-开始时间
        * </pre>
        *
-       * <code>string notice_start_time = 6;</code>
+       * <code>string notice_start_time = 7;</code>
        * @return The noticeStartTime.
        */
       public java.lang.String getNoticeStartTime() {
@@ -7277,7 +7608,7 @@ public final class MessageOuterClass {
        * 通知时间筛选-开始时间
        * </pre>
        *
-       * <code>string notice_start_time = 6;</code>
+       * <code>string notice_start_time = 7;</code>
        * @return The bytes for noticeStartTime.
        */
       public com.google.protobuf.ByteString
@@ -7298,7 +7629,7 @@ public final class MessageOuterClass {
        * 通知时间筛选-开始时间
        * </pre>
        *
-       * <code>string notice_start_time = 6;</code>
+       * <code>string notice_start_time = 7;</code>
        * @param value The noticeStartTime to set.
        * @return This builder for chaining.
        */
@@ -7306,7 +7637,7 @@ public final class MessageOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         noticeStartTime_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -7315,12 +7646,12 @@ public final class MessageOuterClass {
        * 通知时间筛选-开始时间
        * </pre>
        *
-       * <code>string notice_start_time = 6;</code>
+       * <code>string notice_start_time = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearNoticeStartTime() {
         noticeStartTime_ = getDefaultInstance().getNoticeStartTime();
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
@@ -7329,7 +7660,7 @@ public final class MessageOuterClass {
        * 通知时间筛选-开始时间
        * </pre>
        *
-       * <code>string notice_start_time = 6;</code>
+       * <code>string notice_start_time = 7;</code>
        * @param value The bytes for noticeStartTime to set.
        * @return This builder for chaining.
        */
@@ -7338,7 +7669,7 @@ public final class MessageOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         noticeStartTime_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -7349,7 +7680,7 @@ public final class MessageOuterClass {
        * 通知时间筛选-开始时间
        * </pre>
        *
-       * <code>string notice_end_time = 7;</code>
+       * <code>string notice_end_time = 8;</code>
        * @return The noticeEndTime.
        */
       public java.lang.String getNoticeEndTime() {
@@ -7369,7 +7700,7 @@ public final class MessageOuterClass {
        * 通知时间筛选-开始时间
        * </pre>
        *
-       * <code>string notice_end_time = 7;</code>
+       * <code>string notice_end_time = 8;</code>
        * @return The bytes for noticeEndTime.
        */
       public com.google.protobuf.ByteString
@@ -7390,7 +7721,7 @@ public final class MessageOuterClass {
        * 通知时间筛选-开始时间
        * </pre>
        *
-       * <code>string notice_end_time = 7;</code>
+       * <code>string notice_end_time = 8;</code>
        * @param value The noticeEndTime to set.
        * @return This builder for chaining.
        */
@@ -7398,7 +7729,7 @@ public final class MessageOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         noticeEndTime_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -7407,12 +7738,12 @@ public final class MessageOuterClass {
        * 通知时间筛选-开始时间
        * </pre>
        *
-       * <code>string notice_end_time = 7;</code>
+       * <code>string notice_end_time = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearNoticeEndTime() {
         noticeEndTime_ = getDefaultInstance().getNoticeEndTime();
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
       }
@@ -7421,7 +7752,7 @@ public final class MessageOuterClass {
        * 通知时间筛选-开始时间
        * </pre>
        *
-       * <code>string notice_end_time = 7;</code>
+       * <code>string notice_end_time = 8;</code>
        * @param value The bytes for noticeEndTime to set.
        * @return This builder for chaining.
        */
@@ -7430,7 +7761,80 @@ public final class MessageOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         noticeEndTime_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private int isViewed_ = 0;
+      /**
+       * <pre>
+       * 是否已查看
+       * </pre>
+       *
+       * <code>.hestia.message.IsViewed is_viewed = 9;</code>
+       * @return The enum numeric value on the wire for isViewed.
+       */
+      @java.lang.Override public int getIsViewedValue() {
+        return isViewed_;
+      }
+      /**
+       * <pre>
+       * 是否已查看
+       * </pre>
+       *
+       * <code>.hestia.message.IsViewed is_viewed = 9;</code>
+       * @param value The enum numeric value on the wire for isViewed to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsViewedValue(int value) {
+        isViewed_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 是否已查看
+       * </pre>
+       *
+       * <code>.hestia.message.IsViewed is_viewed = 9;</code>
+       * @return The isViewed.
+       */
+      @java.lang.Override
+      public hestia.message.MessageOuterClass.IsViewed getIsViewed() {
+        hestia.message.MessageOuterClass.IsViewed result = hestia.message.MessageOuterClass.IsViewed.forNumber(isViewed_);
+        return result == null ? hestia.message.MessageOuterClass.IsViewed.UNRECOGNIZED : result;
+      }
+      /**
+       * <pre>
+       * 是否已查看
+       * </pre>
+       *
+       * <code>.hestia.message.IsViewed is_viewed = 9;</code>
+       * @param value The isViewed to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsViewed(hestia.message.MessageOuterClass.IsViewed value) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        bitField0_ |= 0x00000100;
+        isViewed_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 是否已查看
+       * </pre>
+       *
+       * <code>.hestia.message.IsViewed is_viewed = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsViewed() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        isViewed_ = 0;
         onChanged();
         return this;
       }
@@ -8353,6 +8757,1033 @@ public final class MessageOuterClass {
 
   }
 
+  public interface MiniHomeRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:hestia.message.MiniHomeRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int64 user_id = 1;</code>
+     * @return The userId.
+     */
+    long getUserId();
+  }
+  /**
+   * Protobuf type {@code hestia.message.MiniHomeRequest}
+   */
+  public static final class MiniHomeRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:hestia.message.MiniHomeRequest)
+      MiniHomeRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use MiniHomeRequest.newBuilder() to construct.
+    private MiniHomeRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private MiniHomeRequest() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new MiniHomeRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return hestia.message.MessageOuterClass.internal_static_hestia_message_MiniHomeRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return hestia.message.MessageOuterClass.internal_static_hestia_message_MiniHomeRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              hestia.message.MessageOuterClass.MiniHomeRequest.class, hestia.message.MessageOuterClass.MiniHomeRequest.Builder.class);
+    }
+
+    public static final int USER_ID_FIELD_NUMBER = 1;
+    private long userId_ = 0L;
+    /**
+     * <code>int64 user_id = 1;</code>
+     * @return The userId.
+     */
+    @java.lang.Override
+    public long getUserId() {
+      return userId_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (userId_ != 0L) {
+        output.writeInt64(1, userId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (userId_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, userId_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof hestia.message.MessageOuterClass.MiniHomeRequest)) {
+        return super.equals(obj);
+      }
+      hestia.message.MessageOuterClass.MiniHomeRequest other = (hestia.message.MessageOuterClass.MiniHomeRequest) obj;
+
+      if (getUserId()
+          != other.getUserId()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + USER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getUserId());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static hestia.message.MessageOuterClass.MiniHomeRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hestia.message.MessageOuterClass.MiniHomeRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hestia.message.MessageOuterClass.MiniHomeRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hestia.message.MessageOuterClass.MiniHomeRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hestia.message.MessageOuterClass.MiniHomeRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hestia.message.MessageOuterClass.MiniHomeRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hestia.message.MessageOuterClass.MiniHomeRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static hestia.message.MessageOuterClass.MiniHomeRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static hestia.message.MessageOuterClass.MiniHomeRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static hestia.message.MessageOuterClass.MiniHomeRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static hestia.message.MessageOuterClass.MiniHomeRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static hestia.message.MessageOuterClass.MiniHomeRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(hestia.message.MessageOuterClass.MiniHomeRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code hestia.message.MiniHomeRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:hestia.message.MiniHomeRequest)
+        hestia.message.MessageOuterClass.MiniHomeRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return hestia.message.MessageOuterClass.internal_static_hestia_message_MiniHomeRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return hestia.message.MessageOuterClass.internal_static_hestia_message_MiniHomeRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                hestia.message.MessageOuterClass.MiniHomeRequest.class, hestia.message.MessageOuterClass.MiniHomeRequest.Builder.class);
+      }
+
+      // Construct using hestia.message.MessageOuterClass.MiniHomeRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        userId_ = 0L;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return hestia.message.MessageOuterClass.internal_static_hestia_message_MiniHomeRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public hestia.message.MessageOuterClass.MiniHomeRequest getDefaultInstanceForType() {
+        return hestia.message.MessageOuterClass.MiniHomeRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public hestia.message.MessageOuterClass.MiniHomeRequest build() {
+        hestia.message.MessageOuterClass.MiniHomeRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public hestia.message.MessageOuterClass.MiniHomeRequest buildPartial() {
+        hestia.message.MessageOuterClass.MiniHomeRequest result = new hestia.message.MessageOuterClass.MiniHomeRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(hestia.message.MessageOuterClass.MiniHomeRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.userId_ = userId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof hestia.message.MessageOuterClass.MiniHomeRequest) {
+          return mergeFrom((hestia.message.MessageOuterClass.MiniHomeRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(hestia.message.MessageOuterClass.MiniHomeRequest other) {
+        if (other == hestia.message.MessageOuterClass.MiniHomeRequest.getDefaultInstance()) return this;
+        if (other.getUserId() != 0L) {
+          setUserId(other.getUserId());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                userId_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long userId_ ;
+      /**
+       * <code>int64 user_id = 1;</code>
+       * @return The userId.
+       */
+      @java.lang.Override
+      public long getUserId() {
+        return userId_;
+      }
+      /**
+       * <code>int64 user_id = 1;</code>
+       * @param value The userId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserId(long value) {
+
+        userId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 user_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUserId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        userId_ = 0L;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:hestia.message.MiniHomeRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:hestia.message.MiniHomeRequest)
+    private static final hestia.message.MessageOuterClass.MiniHomeRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new hestia.message.MessageOuterClass.MiniHomeRequest();
+    }
+
+    public static hestia.message.MessageOuterClass.MiniHomeRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<MiniHomeRequest>
+        PARSER = new com.google.protobuf.AbstractParser<MiniHomeRequest>() {
+      @java.lang.Override
+      public MiniHomeRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<MiniHomeRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<MiniHomeRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public hestia.message.MessageOuterClass.MiniHomeRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface MiniHomeResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:hestia.message.MiniHomeResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int64 total_count = 1;</code>
+     * @return The totalCount.
+     */
+    long getTotalCount();
+
+    /**
+     * <code>int64 new_count = 2;</code>
+     * @return The newCount.
+     */
+    long getNewCount();
+  }
+  /**
+   * Protobuf type {@code hestia.message.MiniHomeResponse}
+   */
+  public static final class MiniHomeResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:hestia.message.MiniHomeResponse)
+      MiniHomeResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use MiniHomeResponse.newBuilder() to construct.
+    private MiniHomeResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private MiniHomeResponse() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new MiniHomeResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return hestia.message.MessageOuterClass.internal_static_hestia_message_MiniHomeResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return hestia.message.MessageOuterClass.internal_static_hestia_message_MiniHomeResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              hestia.message.MessageOuterClass.MiniHomeResponse.class, hestia.message.MessageOuterClass.MiniHomeResponse.Builder.class);
+    }
+
+    public static final int TOTAL_COUNT_FIELD_NUMBER = 1;
+    private long totalCount_ = 0L;
+    /**
+     * <code>int64 total_count = 1;</code>
+     * @return The totalCount.
+     */
+    @java.lang.Override
+    public long getTotalCount() {
+      return totalCount_;
+    }
+
+    public static final int NEW_COUNT_FIELD_NUMBER = 2;
+    private long newCount_ = 0L;
+    /**
+     * <code>int64 new_count = 2;</code>
+     * @return The newCount.
+     */
+    @java.lang.Override
+    public long getNewCount() {
+      return newCount_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (totalCount_ != 0L) {
+        output.writeInt64(1, totalCount_);
+      }
+      if (newCount_ != 0L) {
+        output.writeInt64(2, newCount_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (totalCount_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, totalCount_);
+      }
+      if (newCount_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, newCount_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof hestia.message.MessageOuterClass.MiniHomeResponse)) {
+        return super.equals(obj);
+      }
+      hestia.message.MessageOuterClass.MiniHomeResponse other = (hestia.message.MessageOuterClass.MiniHomeResponse) obj;
+
+      if (getTotalCount()
+          != other.getTotalCount()) return false;
+      if (getNewCount()
+          != other.getNewCount()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + TOTAL_COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getTotalCount());
+      hash = (37 * hash) + NEW_COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getNewCount());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static hestia.message.MessageOuterClass.MiniHomeResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hestia.message.MessageOuterClass.MiniHomeResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hestia.message.MessageOuterClass.MiniHomeResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hestia.message.MessageOuterClass.MiniHomeResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hestia.message.MessageOuterClass.MiniHomeResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static hestia.message.MessageOuterClass.MiniHomeResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static hestia.message.MessageOuterClass.MiniHomeResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static hestia.message.MessageOuterClass.MiniHomeResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static hestia.message.MessageOuterClass.MiniHomeResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static hestia.message.MessageOuterClass.MiniHomeResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static hestia.message.MessageOuterClass.MiniHomeResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static hestia.message.MessageOuterClass.MiniHomeResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(hestia.message.MessageOuterClass.MiniHomeResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code hestia.message.MiniHomeResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:hestia.message.MiniHomeResponse)
+        hestia.message.MessageOuterClass.MiniHomeResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return hestia.message.MessageOuterClass.internal_static_hestia_message_MiniHomeResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return hestia.message.MessageOuterClass.internal_static_hestia_message_MiniHomeResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                hestia.message.MessageOuterClass.MiniHomeResponse.class, hestia.message.MessageOuterClass.MiniHomeResponse.Builder.class);
+      }
+
+      // Construct using hestia.message.MessageOuterClass.MiniHomeResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        totalCount_ = 0L;
+        newCount_ = 0L;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return hestia.message.MessageOuterClass.internal_static_hestia_message_MiniHomeResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public hestia.message.MessageOuterClass.MiniHomeResponse getDefaultInstanceForType() {
+        return hestia.message.MessageOuterClass.MiniHomeResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public hestia.message.MessageOuterClass.MiniHomeResponse build() {
+        hestia.message.MessageOuterClass.MiniHomeResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public hestia.message.MessageOuterClass.MiniHomeResponse buildPartial() {
+        hestia.message.MessageOuterClass.MiniHomeResponse result = new hestia.message.MessageOuterClass.MiniHomeResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(hestia.message.MessageOuterClass.MiniHomeResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.totalCount_ = totalCount_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.newCount_ = newCount_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof hestia.message.MessageOuterClass.MiniHomeResponse) {
+          return mergeFrom((hestia.message.MessageOuterClass.MiniHomeResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(hestia.message.MessageOuterClass.MiniHomeResponse other) {
+        if (other == hestia.message.MessageOuterClass.MiniHomeResponse.getDefaultInstance()) return this;
+        if (other.getTotalCount() != 0L) {
+          setTotalCount(other.getTotalCount());
+        }
+        if (other.getNewCount() != 0L) {
+          setNewCount(other.getNewCount());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                totalCount_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 16: {
+                newCount_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long totalCount_ ;
+      /**
+       * <code>int64 total_count = 1;</code>
+       * @return The totalCount.
+       */
+      @java.lang.Override
+      public long getTotalCount() {
+        return totalCount_;
+      }
+      /**
+       * <code>int64 total_count = 1;</code>
+       * @param value The totalCount to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTotalCount(long value) {
+
+        totalCount_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 total_count = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTotalCount() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        totalCount_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long newCount_ ;
+      /**
+       * <code>int64 new_count = 2;</code>
+       * @return The newCount.
+       */
+      @java.lang.Override
+      public long getNewCount() {
+        return newCount_;
+      }
+      /**
+       * <code>int64 new_count = 2;</code>
+       * @param value The newCount to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNewCount(long value) {
+
+        newCount_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 new_count = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNewCount() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        newCount_ = 0L;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:hestia.message.MiniHomeResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:hestia.message.MiniHomeResponse)
+    private static final hestia.message.MessageOuterClass.MiniHomeResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new hestia.message.MessageOuterClass.MiniHomeResponse();
+    }
+
+    public static hestia.message.MessageOuterClass.MiniHomeResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<MiniHomeResponse>
+        PARSER = new com.google.protobuf.AbstractParser<MiniHomeResponse>() {
+      @java.lang.Override
+      public MiniHomeResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<MiniHomeResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<MiniHomeResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public hestia.message.MessageOuterClass.MiniHomeResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_hestia_message_Message_descriptor;
   private static final 
@@ -8374,10 +9805,10 @@ public final class MessageOuterClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_hestia_message_DeleteMessageRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_hestia_message_DeleteMessageFromBusinessRequest_descriptor;
+    internal_static_hestia_message_DeleteMessageWithBusinessRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_hestia_message_DeleteMessageFromBusinessRequest_fieldAccessorTable;
+      internal_static_hestia_message_DeleteMessageWithBusinessRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_hestia_message_ListMessageRequest_descriptor;
   private static final 
@@ -8388,6 +9819,16 @@ public final class MessageOuterClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_hestia_message_ListMessageResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_hestia_message_MiniHomeRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_hestia_message_MiniHomeRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_hestia_message_MiniHomeResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_hestia_message_MiniHomeResponse_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -8413,35 +9854,44 @@ public final class MessageOuterClass {
       "notice_time\030\006 \001(\t\022\r\n\005extra\030\007 \001(\t\022\025\n\rbusi" +
       "ness_uuid\030\010 \001(\t\"\037\n\021GetMessageRequest\022\n\n\002" +
       "id\030\001 \001(\003\"\"\n\024DeleteMessageRequest\022\n\n\002id\030\001" +
-      " \001(\003\"J\n DeleteMessageFromBusinessRequest" +
+      " \001(\003\"J\n DeleteMessageWithBusinessRequest" +
       "\022\017\n\007user_id\030\001 \001(\003\022\025\n\rbusiness_uuid\030\002 \001(\t" +
-      "\"\271\001\n\022ListMessageRequest\022\014\n\004page\030\001 \001(\r\022\020\n" +
-      "\010pageSize\030\002 \001(\r\022\'\n\004send\030\003 \001(\0162\031.hestia.m" +
-      "essage.SendState\022\017\n\007user_id\030\004 \001(\003\022\025\n\rbus" +
-      "iness_uuid\030\005 \001(\t\022\031\n\021notice_start_time\030\006 " +
-      "\001(\t\022\027\n\017notice_end_time\030\007 \001(\t\"L\n\023ListMess" +
-      "ageResponse\022\r\n\005total\030\001 \001(\003\022&\n\005items\030\002 \003(" +
-      "\0132\027.hestia.message.Message*\035\n\004Type\022\014\n\010IN" +
-      "TERNAL\020\000\022\007\n\003SMS\020\001*\035\n\006Action\022\007\n\003ADD\020\000\022\n\n\006" +
-      "CANCEL\020\001**\n\tSendState\022\010\n\004NONE\020\000\022\010\n\004TRUE\020" +
-      "\001\022\t\n\005FALSE\020\0022\326\004\n\016MessageService\022R\n\006Creat" +
-      "e\022\027.hestia.message.Message\032\027.hestia.mess" +
-      "age.Message\"\026\202\323\344\223\002\020\"\013/v1/message:\001*\022V\n\006U" +
-      "pdate\022\027.hestia.message.Message\032\026.google." +
-      "protobuf.Empty\"\033\202\323\344\223\002\025\032\020/v1/message/{id}" +
-      ":\001*\022`\n\006Delete\022$.hestia.message.DeleteMes" +
-      "sageRequest\032\026.google.protobuf.Empty\"\030\202\323\344" +
-      "\223\002\022*\020/v1/message/{id}\022s\n\022DeleteWithBusin" +
-      "ess\0220.hestia.message.DeleteMessageFromBu" +
-      "sinessRequest\032\026.google.protobuf.Empty\"\023\202" +
-      "\323\344\223\002\r*\013/v1/message\022d\n\004List\022\".hestia.mess" +
-      "age.ListMessageRequest\032#.hestia.message." +
-      "ListMessageResponse\"\023\202\323\344\223\002\r\022\013/v1/message" +
-      "\022[\n\003Get\022!.hestia.message.GetMessageReque" +
-      "st\032\027.hestia.message.Message\"\030\202\323\344\223\002\022\022\020/v1" +
-      "/message/{id}BU\n\016hestia.messageB\021Message" +
-      "OuterClassZ0gitlab.yzygs.com/physician/i" +
-      "dl/go/hestia/messageb\006proto3"
+      "\"\212\002\n\022ListMessageRequest\022\"\n\004type\030\001 \001(\0162\024." +
+      "hestia.message.Type\022\014\n\004page\030\002 \001(\r\022\020\n\010pag" +
+      "eSize\030\003 \001(\r\022\'\n\004send\030\004 \001(\0162\031.hestia.messa" +
+      "ge.SendState\022\017\n\007user_id\030\005 \001(\003\022\025\n\rbusines" +
+      "s_uuid\030\006 \001(\t\022\031\n\021notice_start_time\030\007 \001(\t\022" +
+      "\027\n\017notice_end_time\030\010 \001(\t\022+\n\tis_viewed\030\t " +
+      "\001(\0162\030.hestia.message.IsViewed\"L\n\023ListMes" +
+      "sageResponse\022\r\n\005total\030\001 \001(\003\022&\n\005items\030\002 \003" +
+      "(\0132\027.hestia.message.Message\"\"\n\017MiniHomeR" +
+      "equest\022\017\n\007user_id\030\001 \001(\003\":\n\020MiniHomeRespo" +
+      "nse\022\023\n\013total_count\030\001 \001(\003\022\021\n\tnew_count\030\002 " +
+      "\001(\003*\'\n\004Type\022\010\n\004NONE\020\000\022\014\n\010INTERNAL\020\001\022\007\n\003S" +
+      "MS\020\002*\035\n\006Action\022\007\n\003ADD\020\000\022\n\n\006CANCEL\020\001*0\n\tS" +
+      "endState\022\n\n\006S_NONE\020\000\022\n\n\006S_TRUE\020\001\022\013\n\007S_FA" +
+      "LSE\020\002*/\n\010IsViewed\022\n\n\006I_NONE\020\000\022\n\n\006I_TRUE\020" +
+      "\001\022\013\n\007I_FALSE\020\0022\277\005\n\016MessageService\022R\n\006Cre" +
+      "ate\022\027.hestia.message.Message\032\027.hestia.me" +
+      "ssage.Message\"\026\202\323\344\223\002\020\"\013/v1/message:\001*\022V\n" +
+      "\006Update\022\027.hestia.message.Message\032\026.googl" +
+      "e.protobuf.Empty\"\033\202\323\344\223\002\025\032\020/v1/message/{i" +
+      "d}:\001*\022`\n\006Delete\022$.hestia.message.DeleteM" +
+      "essageRequest\032\026.google.protobuf.Empty\"\030\202" +
+      "\323\344\223\002\022*\020/v1/message/{id}\022s\n\022DeleteWithBus" +
+      "iness\0220.hestia.message.DeleteMessageWith" +
+      "BusinessRequest\032\026.google.protobuf.Empty\"" +
+      "\023\202\323\344\223\002\r*\013/v1/message\022d\n\004List\022\".hestia.me" +
+      "ssage.ListMessageRequest\032#.hestia.messag" +
+      "e.ListMessageResponse\"\023\202\323\344\223\002\r\022\013/v1/messa" +
+      "ge\022g\n\010MiniHome\022\037.hestia.message.MiniHome" +
+      "Request\032 .hestia.message.MiniHomeRespons" +
+      "e\"\030\202\323\344\223\002\022\022\020/v1/message/home\022[\n\003Get\022!.hes" +
+      "tia.message.GetMessageRequest\032\027.hestia.m" +
+      "essage.Message\"\030\202\323\344\223\002\022\022\020/v1/message/{id}" +
+      "BU\n\016hestia.messageB\021MessageOuterClassZ0g" +
+      "itlab.yzygs.com/physician/idl/go/hestia/" +
+      "messageb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -8473,24 +9923,36 @@ public final class MessageOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_message_DeleteMessageRequest_descriptor,
         new java.lang.String[] { "Id", });
-    internal_static_hestia_message_DeleteMessageFromBusinessRequest_descriptor =
+    internal_static_hestia_message_DeleteMessageWithBusinessRequest_descriptor =
       getDescriptor().getMessageTypes().get(4);
-    internal_static_hestia_message_DeleteMessageFromBusinessRequest_fieldAccessorTable = new
+    internal_static_hestia_message_DeleteMessageWithBusinessRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_hestia_message_DeleteMessageFromBusinessRequest_descriptor,
+        internal_static_hestia_message_DeleteMessageWithBusinessRequest_descriptor,
         new java.lang.String[] { "UserId", "BusinessUuid", });
     internal_static_hestia_message_ListMessageRequest_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_hestia_message_ListMessageRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_message_ListMessageRequest_descriptor,
-        new java.lang.String[] { "Page", "PageSize", "Send", "UserId", "BusinessUuid", "NoticeStartTime", "NoticeEndTime", });
+        new java.lang.String[] { "Type", "Page", "PageSize", "Send", "UserId", "BusinessUuid", "NoticeStartTime", "NoticeEndTime", "IsViewed", });
     internal_static_hestia_message_ListMessageResponse_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_hestia_message_ListMessageResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_message_ListMessageResponse_descriptor,
         new java.lang.String[] { "Total", "Items", });
+    internal_static_hestia_message_MiniHomeRequest_descriptor =
+      getDescriptor().getMessageTypes().get(7);
+    internal_static_hestia_message_MiniHomeRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_hestia_message_MiniHomeRequest_descriptor,
+        new java.lang.String[] { "UserId", });
+    internal_static_hestia_message_MiniHomeResponse_descriptor =
+      getDescriptor().getMessageTypes().get(8);
+    internal_static_hestia_message_MiniHomeResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_hestia_message_MiniHomeResponse_descriptor,
+        new java.lang.String[] { "TotalCount", "NewCount", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

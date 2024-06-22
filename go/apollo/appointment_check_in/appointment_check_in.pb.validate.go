@@ -1444,3 +1444,113 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = IsAppointmentSchedulingRequestValidationError{}
+
+// Validate checks the field values on GetByDoctorRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetByDoctorRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetByDoctorRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetByDoctorRequestMultiError, or nil if none found.
+func (m *GetByDoctorRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetByDoctorRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for DeptId
+
+	// no validation rules for DoctorCode
+
+	// no validation rules for Date
+
+	if len(errors) > 0 {
+		return GetByDoctorRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetByDoctorRequestMultiError is an error wrapping multiple validation errors
+// returned by GetByDoctorRequest.ValidateAll() if the designated constraints
+// aren't met.
+type GetByDoctorRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetByDoctorRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetByDoctorRequestMultiError) AllErrors() []error { return m }
+
+// GetByDoctorRequestValidationError is the validation error returned by
+// GetByDoctorRequest.Validate if the designated constraints aren't met.
+type GetByDoctorRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetByDoctorRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetByDoctorRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetByDoctorRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetByDoctorRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetByDoctorRequestValidationError) ErrorName() string {
+	return "GetByDoctorRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetByDoctorRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetByDoctorRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetByDoctorRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetByDoctorRequestValidationError{}
