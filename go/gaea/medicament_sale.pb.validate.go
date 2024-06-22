@@ -554,7 +554,7 @@ func (m *MedicamentSaleAllVOResponse) validate(all bool) error {
 
 	// no validation rules for Id
 
-	// no validation rules for StoreBatchNo
+	// no validation rules for SaleBatchNo
 
 	// no validation rules for Type
 

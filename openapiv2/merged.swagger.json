@@ -28007,7 +28007,7 @@
 					"format": "int32",
 					"type": "integer"
 				},
-				"storeBatchNo": {
+				"saleBatchNo": {
 					"title": "出库单号",
 					"type": "string"
 				},
