@@ -33,7 +33,7 @@ service PatientService {
   };
 
   //新建患者档案
-  rpc CreatePatientArchivesRequest(CreatePatientArchivesRequest) returns (CreatePatientArchivesResponse) {
+  rpc CreatePatientArchives(CreatePatientArchivesRequest) returns (CreatePatientArchivesResponse) {
     option (google.api.http) = {
       post: "/v1/patient/archives/creat"
       body: "*"
