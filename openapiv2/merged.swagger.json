@@ -22312,8 +22312,12 @@
 					"type": "string"
 				},
 				"doctor_code": {
-					"format": "int64",
 					"title": "医生code",
+					"type": "string"
+				},
+				"doctor_id": {
+					"format": "int64",
+					"title": "医生id",
 					"type": "string"
 				},
 				"gender": {
@@ -42170,8 +42174,12 @@
 					"type": "string"
 				},
 				"doctor_code": {
-					"format": "int64",
 					"title": "接诊医生code",
+					"type": "string"
+				},
+				"doctor_id": {
+					"format": "int64",
+					"title": "医生id",
 					"type": "string"
 				},
 				"family_history": {

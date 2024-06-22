@@ -277,6 +277,8 @@ func (m *CreateMedicalRecordRequest) validate(all bool) error {
 
 	// no validation rules for DoctorCode
 
+	// no validation rules for DoctorId
+
 	// no validation rules for Doctor
 
 	// no validation rules for PatientId
@@ -864,6 +866,8 @@ func (m *MedicalRecord) validate(all bool) error {
 	// no validation rules for MechanismName
 
 	// no validation rules for DoctorCode
+
+	// no validation rules for DoctorId
 
 	// no validation rules for MainSuit
 
