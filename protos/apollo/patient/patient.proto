@@ -110,6 +110,8 @@ message PatientRelationship {
   string relationship = 9; // 关系
   string creator = 10; // 创建人
   string create_time = 11; // 创建时间
+  string updater = 12; // 修改人
+  string update_time = 13; // 更新时间
 }
 
 
