@@ -88,7 +88,7 @@ message GetTicketResponse {
 }
 
 message TicketInfo {
-  int64 docker_id = 1; //医生ID
+  string docker_code = 1; //医生code
   string docker_name = 2; //医生名称
   string postion = 3; //职务
   string docker_desc =4; //医生描述
