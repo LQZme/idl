@@ -155,6 +155,7 @@ message ScheduleListResponse {
 
 message ScheduleShow {
   DoctorSchedule schedule_basic_info = 1; // 排班基本信息
+  int64 effect_status = 3; // 生效状态  1进行中 2未开始 -1 已失效
   repeated DoctorScheduleClassShow schedule_classes = 2; // 排班班次列表
 }
 
