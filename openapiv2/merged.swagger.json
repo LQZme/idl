@@ -4599,8 +4599,9 @@
 					},
 					{
 						"description": "医生code",
+						"format": "int64",
 						"in": "query",
-						"name": "doctor_code",
+						"name": "doctor_id",
 						"required": false,
 						"type": "string"
 					},
@@ -4658,9 +4659,10 @@
 						"type": "string"
 					},
 					{
-						"description": "医生code",
+						"description": "医生id",
+						"format": "int64",
 						"in": "query",
-						"name": "doctor_code",
+						"name": "doctor_id",
 						"required": false,
 						"type": "string"
 					},
@@ -21277,8 +21279,9 @@
 					"title": "就诊科室名称",
 					"type": "string"
 				},
-				"doctor_code": {
-					"title": "就诊医生code",
+				"doctor_id": {
+					"format": "int64",
+					"title": "就诊医生id",
 					"type": "string"
 				},
 				"doctor_name": {
@@ -22580,8 +22583,9 @@
 					"title": "就诊科室名称",
 					"type": "string"
 				},
-				"doctor_code": {
-					"title": "医生code",
+				"doctor_id": {
+					"format": "int64",
+					"title": "医生id",
 					"type": "string"
 				},
 				"doctor_name": {
@@ -22673,6 +22677,7 @@
 					"type": "string"
 				},
 				"doctor_id": {
+					"format": "int64",
 					"title": "医生id",
 					"type": "string"
 				},
@@ -43047,6 +43052,7 @@
 					"type": "string"
 				},
 				"docker_id": {
+					"format": "int64",
 					"title": "医生ID",
 					"type": "string"
 				},

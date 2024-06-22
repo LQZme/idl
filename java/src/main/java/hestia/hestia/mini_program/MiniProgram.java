@@ -4450,20 +4450,10 @@ public final class MiniProgram {
      *医生ID
      * </pre>
      *
-     * <code>string docker_id = 1;</code>
+     * <code>int64 docker_id = 1;</code>
      * @return The dockerId.
      */
-    java.lang.String getDockerId();
-    /**
-     * <pre>
-     *医生ID
-     * </pre>
-     *
-     * <code>string docker_id = 1;</code>
-     * @return The bytes for dockerId.
-     */
-    com.google.protobuf.ByteString
-        getDockerIdBytes();
+    long getDockerId();
 
     /**
      * <pre>
@@ -4662,7 +4652,6 @@ public final class MiniProgram {
       super(builder);
     }
     private TicketInfo() {
-      dockerId_ = "";
       dockerName_ = "";
       postion_ = "";
       dockerDesc_ = "";
@@ -4695,50 +4684,18 @@ public final class MiniProgram {
     }
 
     public static final int DOCKER_ID_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object dockerId_ = "";
+    private long dockerId_ = 0L;
     /**
      * <pre>
      *医生ID
      * </pre>
      *
-     * <code>string docker_id = 1;</code>
+     * <code>int64 docker_id = 1;</code>
      * @return The dockerId.
      */
     @java.lang.Override
-    public java.lang.String getDockerId() {
-      java.lang.Object ref = dockerId_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        dockerId_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *医生ID
-     * </pre>
-     *
-     * <code>string docker_id = 1;</code>
-     * @return The bytes for dockerId.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getDockerIdBytes() {
-      java.lang.Object ref = dockerId_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        dockerId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getDockerId() {
+      return dockerId_;
     }
 
     public static final int DOCKER_NAME_FIELD_NUMBER = 2;
@@ -5172,8 +5129,8 @@ public final class MiniProgram {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dockerId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, dockerId_);
+      if (dockerId_ != 0L) {
+        output.writeInt64(1, dockerId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dockerName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, dockerName_);
@@ -5211,8 +5168,9 @@ public final class MiniProgram {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dockerId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, dockerId_);
+      if (dockerId_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, dockerId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dockerName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, dockerName_);
@@ -5257,8 +5215,8 @@ public final class MiniProgram {
       }
       hestia.mini_program.MiniProgram.TicketInfo other = (hestia.mini_program.MiniProgram.TicketInfo) obj;
 
-      if (!getDockerId()
-          .equals(other.getDockerId())) return false;
+      if (getDockerId()
+          != other.getDockerId()) return false;
       if (!getDockerName()
           .equals(other.getDockerName())) return false;
       if (!getPostion()
@@ -5289,7 +5247,8 @@ public final class MiniProgram {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + DOCKER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getDockerId().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getDockerId());
       hash = (37 * hash) + DOCKER_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getDockerName().hashCode();
       hash = (37 * hash) + POSTION_FIELD_NUMBER;
@@ -5441,7 +5400,7 @@ public final class MiniProgram {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        dockerId_ = "";
+        dockerId_ = 0L;
         dockerName_ = "";
         postion_ = "";
         dockerDesc_ = "";
@@ -5576,10 +5535,8 @@ public final class MiniProgram {
 
       public Builder mergeFrom(hestia.mini_program.MiniProgram.TicketInfo other) {
         if (other == hestia.mini_program.MiniProgram.TicketInfo.getDefaultInstance()) return this;
-        if (!other.getDockerId().isEmpty()) {
-          dockerId_ = other.dockerId_;
-          bitField0_ |= 0x00000001;
-          onChanged();
+        if (other.getDockerId() != 0L) {
+          setDockerId(other.getDockerId());
         }
         if (!other.getDockerName().isEmpty()) {
           dockerName_ = other.dockerName_;
@@ -5673,11 +5630,11 @@ public final class MiniProgram {
               case 0:
                 done = true;
                 break;
-              case 10: {
-                dockerId_ = input.readStringRequireUtf8();
+              case 8: {
+                dockerId_ = input.readInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
+              } // case 8
               case 18: {
                 dockerName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
@@ -5748,60 +5705,30 @@ public final class MiniProgram {
       }
       private int bitField0_;
 
-      private java.lang.Object dockerId_ = "";
+      private long dockerId_ ;
       /**
        * <pre>
        *医生ID
        * </pre>
        *
-       * <code>string docker_id = 1;</code>
+       * <code>int64 docker_id = 1;</code>
        * @return The dockerId.
        */
-      public java.lang.String getDockerId() {
-        java.lang.Object ref = dockerId_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          dockerId_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getDockerId() {
+        return dockerId_;
       }
       /**
        * <pre>
        *医生ID
        * </pre>
        *
-       * <code>string docker_id = 1;</code>
-       * @return The bytes for dockerId.
-       */
-      public com.google.protobuf.ByteString
-          getDockerIdBytes() {
-        java.lang.Object ref = dockerId_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          dockerId_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *医生ID
-       * </pre>
-       *
-       * <code>string docker_id = 1;</code>
+       * <code>int64 docker_id = 1;</code>
        * @param value The dockerId to set.
        * @return This builder for chaining.
        */
-      public Builder setDockerId(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setDockerId(long value) {
+
         dockerId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
@@ -5812,30 +5739,12 @@ public final class MiniProgram {
        *医生ID
        * </pre>
        *
-       * <code>string docker_id = 1;</code>
+       * <code>int64 docker_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearDockerId() {
-        dockerId_ = getDefaultInstance().getDockerId();
         bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *医生ID
-       * </pre>
-       *
-       * <code>string docker_id = 1;</code>
-       * @param value The bytes for dockerId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDockerIdBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        dockerId_ = value;
-        bitField0_ |= 0x00000001;
+        dockerId_ = 0L;
         onChanged();
         return this;
       }
@@ -9295,7 +9204,7 @@ public final class MiniProgram {
       "dept_id\030\002 \001(\t\022\023\n\013select_data\030\003 \001(\t\"I\n\021Ge" +
       "tTicketResponse\0224\n\013ticket_info\030\001 \003(\0132\037.h" +
       "estia.mini_program.TicketInfo\"\202\002\n\nTicket" +
-      "Info\022\021\n\tdocker_id\030\001 \001(\t\022\023\n\013docker_name\030\002" +
+      "Info\022\021\n\tdocker_id\030\001 \001(\003\022\023\n\013docker_name\030\002" +
       " \001(\t\022\017\n\007postion\030\003 \001(\t\022\023\n\013docker_desc\030\004 \001" +
       "(\t\022\025\n\rdocker_avatar\030\005 \001(\t\0226\n\ttime_info\030\006" +
       " \003(\0132#.hestia.mini_program.TickerTimeInf" +

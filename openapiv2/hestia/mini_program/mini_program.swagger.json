@@ -1841,6 +1841,7 @@
       "properties": {
         "docker_id": {
           "type": "string",
+          "format": "int64",
           "title": "医生ID"
         },
         "docker_name": {
