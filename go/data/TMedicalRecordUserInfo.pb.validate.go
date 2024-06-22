@@ -1389,6 +1389,8 @@ func (m *QueryTMedicalRecordUserInfoRequest) validate(all bool) error {
 
 	// no validation rules for Phone
 
+	// no validation rules for SearchBody
+
 	if len(errors) > 0 {
 		return QueryTMedicalRecordUserInfoRequestMultiError(errors)
 	}

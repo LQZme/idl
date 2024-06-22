@@ -479,6 +479,9 @@
         "phone": {
           "type": "string",
           "title": "手机号"
+        },
+        "searchBody": {
+          "type": "string"
         }
       }
     },

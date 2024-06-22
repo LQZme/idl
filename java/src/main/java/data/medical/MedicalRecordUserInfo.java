@@ -35691,6 +35691,18 @@ public final class MedicalRecordUserInfo {
      */
     com.google.protobuf.ByteString
         getPhoneBytes();
+
+    /**
+     * <code>string searchBody = 10;</code>
+     * @return The searchBody.
+     */
+    java.lang.String getSearchBody();
+    /**
+     * <code>string searchBody = 10;</code>
+     * @return The bytes for searchBody.
+     */
+    com.google.protobuf.ByteString
+        getSearchBodyBytes();
   }
   /**
    * Protobuf type {@code data.medical.QueryTMedicalRecordUserInfoRequest}
@@ -35711,6 +35723,7 @@ public final class MedicalRecordUserInfo {
       idCardCode_ = "";
       name_ = "";
       phone_ = "";
+      searchBody_ = "";
     }
 
     @java.lang.Override
@@ -36060,6 +36073,45 @@ public final class MedicalRecordUserInfo {
       }
     }
 
+    public static final int SEARCHBODY_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object searchBody_ = "";
+    /**
+     * <code>string searchBody = 10;</code>
+     * @return The searchBody.
+     */
+    @java.lang.Override
+    public java.lang.String getSearchBody() {
+      java.lang.Object ref = searchBody_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        searchBody_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string searchBody = 10;</code>
+     * @return The bytes for searchBody.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSearchBodyBytes() {
+      java.lang.Object ref = searchBody_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        searchBody_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -36101,6 +36153,9 @@ public final class MedicalRecordUserInfo {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, phone_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(searchBody_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, searchBody_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -36140,6 +36195,9 @@ public final class MedicalRecordUserInfo {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, phone_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(searchBody_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, searchBody_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -36173,6 +36231,8 @@ public final class MedicalRecordUserInfo {
           .equals(other.getName())) return false;
       if (!getPhone()
           .equals(other.getPhone())) return false;
+      if (!getSearchBody()
+          .equals(other.getSearchBody())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -36203,6 +36263,8 @@ public final class MedicalRecordUserInfo {
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + PHONE_FIELD_NUMBER;
       hash = (53 * hash) + getPhone().hashCode();
+      hash = (37 * hash) + SEARCHBODY_FIELD_NUMBER;
+      hash = (53 * hash) + getSearchBody().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -36343,6 +36405,7 @@ public final class MedicalRecordUserInfo {
         idCardCode_ = "";
         name_ = "";
         phone_ = "";
+        searchBody_ = "";
         return this;
       }
 
@@ -36402,6 +36465,9 @@ public final class MedicalRecordUserInfo {
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.phone_ = phone_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.searchBody_ = searchBody_;
         }
       }
 
@@ -36488,6 +36554,11 @@ public final class MedicalRecordUserInfo {
           bitField0_ |= 0x00000100;
           onChanged();
         }
+        if (!other.getSearchBody().isEmpty()) {
+          searchBody_ = other.searchBody_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -36559,6 +36630,11 @@ public final class MedicalRecordUserInfo {
                 bitField0_ |= 0x00000100;
                 break;
               } // case 74
+              case 82: {
+                searchBody_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -37256,6 +37332,78 @@ public final class MedicalRecordUserInfo {
         checkByteStringIsUtf8(value);
         phone_ = value;
         bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object searchBody_ = "";
+      /**
+       * <code>string searchBody = 10;</code>
+       * @return The searchBody.
+       */
+      public java.lang.String getSearchBody() {
+        java.lang.Object ref = searchBody_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          searchBody_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string searchBody = 10;</code>
+       * @return The bytes for searchBody.
+       */
+      public com.google.protobuf.ByteString
+          getSearchBodyBytes() {
+        java.lang.Object ref = searchBody_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          searchBody_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string searchBody = 10;</code>
+       * @param value The searchBody to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSearchBody(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        searchBody_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string searchBody = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSearchBody() {
+        searchBody_ = getDefaultInstance().getSearchBody();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string searchBody = 10;</code>
+       * @param value The bytes for searchBody to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSearchBodyBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        searchBody_ = value;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -38458,41 +38606,42 @@ public final class MedicalRecordUserInfo {
       "ProvinceId\0306 \001(\t\022\026\n\016domicileCityId\0307 \001(\t" +
       "\022\030\n\020domicileCountyId\0308 \001(\t\"6\n$UpdateTMed" +
       "icalRecordUserInfoResponse\022\016\n\006result\030\001 \001" +
-      "(\005\"\273\001\n\"QueryTMedicalRecordUserInfoReques" +
+      "(\005\"\317\001\n\"QueryTMedicalRecordUserInfoReques" +
       "t\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\021\n\tstar" +
       "tTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum\030" +
       "\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\022\022\n\nidCardCode\030\007 " +
-      "\001(\t\022\014\n\004name\030\010 \001(\t\022\r\n\005phone\030\t \001(\t\"g\n!List" +
-      "MedicalRecordUserInfoResponse\0223\n\005items\030\001" +
-      " \003(\0132$.data.medical.TMedicalRecordUserIn" +
-      "fo\022\r\n\005count\030\002 \001(\0032\351\007\n\034MedicalRecordUserI" +
-      "nfoService\022\234\001\n\031GetTMedicalRecordUserInfo" +
-      "\022..data.medical.GetTMedicalRecordUserInf" +
-      "oRequest\032$.data.medical.TMedicalRecordUs" +
-      "erInfo\")\202\323\344\223\002#\022!/v1/medical/record/user/" +
-      "info/{id}\022\303\001\n\036GetTMedicalRecordUserInfoB" +
-      "yPid\022*.data.medical.RelationshipPatientI" +
-      "dRequest\032/.data.medical.ListMedicalRecor" +
-      "dUserInfoResponse\"D\202\323\344\223\002>\022</v1/medical/r" +
-      "ecord/user/relationship/{relationshipPat" +
-      "ientId}\022\256\001\n\034CreateTMedicalRecordUserInfo" +
-      "\0221.data.medical.CreateTMedicalRecordUser" +
-      "InfoRequest\0322.data.medical.CreateTMedica" +
-      "lRecordUserInfoResponse\"\'\202\323\344\223\002!\"\034/v1/med" +
-      "ical/record/user/info:\001*\022\256\001\n\034UpdateTMedi" +
-      "calRecordUserInfo\0221.data.medical.UpdateT" +
-      "MedicalRecordUserInfoRequest\0322.data.medi" +
-      "cal.UpdateTMedicalRecordUserInfoResponse" +
-      "\"\'\202\323\344\223\002!\032\034/v1/medical/record/user/info:\001" +
-      "*\022\251\001\n\033QueryTMedicalRecordUserInfo\0220.data" +
-      ".medical.QueryTMedicalRecordUserInfoRequ" +
-      "est\032/.data.medical.ListMedicalRecordUser" +
-      "InfoResponse\"\'\202\323\344\223\002!\"\034/v1/medical/record" +
-      "/user/list:\001*\022V\n\013subUserInfo\022 .data.medi" +
-      "cal.UserInfoSubRequest\032!.data.medical.Us" +
-      "erInfoSubResponse\"\0000\001BM\n\014data.medicalB\025M" +
-      "edicalRecordUserInfoZ&gitlab.yzygs.com/p" +
-      "hysician/idl/go/datab\006proto3"
+      "\001(\t\022\014\n\004name\030\010 \001(\t\022\r\n\005phone\030\t \001(\t\022\022\n\nsear" +
+      "chBody\030\n \001(\t\"g\n!ListMedicalRecordUserInf" +
+      "oResponse\0223\n\005items\030\001 \003(\0132$.data.medical." +
+      "TMedicalRecordUserInfo\022\r\n\005count\030\002 \001(\0032\351\007" +
+      "\n\034MedicalRecordUserInfoService\022\234\001\n\031GetTM" +
+      "edicalRecordUserInfo\022..data.medical.GetT" +
+      "MedicalRecordUserInfoRequest\032$.data.medi" +
+      "cal.TMedicalRecordUserInfo\")\202\323\344\223\002#\022!/v1/" +
+      "medical/record/user/info/{id}\022\303\001\n\036GetTMe" +
+      "dicalRecordUserInfoByPid\022*.data.medical." +
+      "RelationshipPatientIdRequest\032/.data.medi" +
+      "cal.ListMedicalRecordUserInfoResponse\"D\202" +
+      "\323\344\223\002>\022</v1/medical/record/user/relations" +
+      "hip/{relationshipPatientId}\022\256\001\n\034CreateTM" +
+      "edicalRecordUserInfo\0221.data.medical.Crea" +
+      "teTMedicalRecordUserInfoRequest\0322.data.m" +
+      "edical.CreateTMedicalRecordUserInfoRespo" +
+      "nse\"\'\202\323\344\223\002!\"\034/v1/medical/record/user/inf" +
+      "o:\001*\022\256\001\n\034UpdateTMedicalRecordUserInfo\0221." +
+      "data.medical.UpdateTMedicalRecordUserInf" +
+      "oRequest\0322.data.medical.UpdateTMedicalRe" +
+      "cordUserInfoResponse\"\'\202\323\344\223\002!\032\034/v1/medica" +
+      "l/record/user/info:\001*\022\251\001\n\033QueryTMedicalR" +
+      "ecordUserInfo\0220.data.medical.QueryTMedic" +
+      "alRecordUserInfoRequest\032/.data.medical.L" +
+      "istMedicalRecordUserInfoResponse\"\'\202\323\344\223\002!" +
+      "\"\034/v1/medical/record/user/list:\001*\022V\n\013sub" +
+      "UserInfo\022 .data.medical.UserInfoSubReque" +
+      "st\032!.data.medical.UserInfoSubResponse\"\0000" +
+      "\001BM\n\014data.medicalB\025MedicalRecordUserInfo" +
+      "Z&gitlab.yzygs.com/physician/idl/go/data" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -38558,7 +38707,7 @@ public final class MedicalRecordUserInfo {
     internal_static_data_medical_QueryTMedicalRecordUserInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_QueryTMedicalRecordUserInfoRequest_descriptor,
-        new java.lang.String[] { "Id", "PatientId", "StartTime", "EndTime", "PageNum", "PageSize", "IdCardCode", "Name", "Phone", });
+        new java.lang.String[] { "Id", "PatientId", "StartTime", "EndTime", "PageNum", "PageSize", "IdCardCode", "Name", "Phone", "SearchBody", });
     internal_static_data_medical_ListMedicalRecordUserInfoResponse_descriptor =
       getDescriptor().getMessageTypes().get(10);
     internal_static_data_medical_ListMedicalRecordUserInfoResponse_fieldAccessorTable = new

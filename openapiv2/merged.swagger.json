@@ -2830,6 +2830,12 @@
 						"name": "phone",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "searchBody",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -34968,6 +34974,9 @@
 				},
 				"phone": {
 					"title": "手机号",
+					"type": "string"
+				},
+				"searchBody": {
 					"type": "string"
 				},
 				"startTime": {
