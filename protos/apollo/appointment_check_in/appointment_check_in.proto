@@ -161,5 +161,5 @@ message IsAppointmentSchedulingRequest {
   string doctor_code = 3; // 医生code
   string effective_date = 4; // 生效日期
   repeated string effective_time_period = 5; // 生效时间段
-  string weekday = 6; // 周几
+  repeated string weekday = 6; // 周几
 }
