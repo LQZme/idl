@@ -125,8 +125,20 @@ message PrescriptionInfo {
   string chinese_diagnosis = 33;
   // 费用类型
   int32 cost_type = 34;
+  // 审核人
+  string audit_user = 35;
+  // 审核时间
+  string audit_time = 36;
+  // 调配人
+  string dispense_user = 37;
+  // 调配时间
+  string dispense_time = 38;
+  // 发药人
+  string deliver_user = 39;
+  // 发药时间
+  string deliver_time = 40;
   // 药材信息列表
-  repeated DrugInfo drugs = 40;
+  repeated DrugInfo drugs = 41;
 }
 
 message DrugInfo {
