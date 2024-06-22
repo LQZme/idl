@@ -60,6 +60,7 @@ message ListRequest {
 	string department_name = 5; 		// 科室名称
 	string department_code = 6; 		// 科室code
 	string mechanism_code = 7; 		// 机构code
+	repeated int64 user_id = 8; //用户IDs
 }
 
 message DepartmentAttributes {
