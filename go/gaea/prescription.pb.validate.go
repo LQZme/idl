@@ -93,6 +93,10 @@ func (m *PrescriptionInfo) validate(all bool) error {
 
 	// no validation rules for PatientPhone
 
+	// no validation rules for PatientGender
+
+	// no validation rules for PatientAge
+
 	// no validation rules for PaymentTime
 
 	// no validation rules for PaymentState

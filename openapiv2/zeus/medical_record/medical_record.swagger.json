@@ -762,6 +762,16 @@
           "type": "string",
           "title": "患者手机号"
         },
+        "patient_gender": {
+          "type": "integer",
+          "format": "int32",
+          "title": "患者性别"
+        },
+        "patient_age": {
+          "type": "integer",
+          "format": "int32",
+          "title": "患者年龄"
+        },
         "payment_time": {
           "type": "string",
           "title": "缴费时间"
