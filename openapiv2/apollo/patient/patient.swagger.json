@@ -7,6 +7,9 @@
   "tags": [
     {
       "name": "PatientService"
+    },
+    {
+      "name": "PatientRelationshipService"
     }
   ],
   "consumes": [
@@ -47,6 +50,77 @@
           "PatientService"
         ]
       }
+    },
+    "/v1/patient/relationship": {
+      "get": {
+        "summary": "获取患者关系列表",
+        "operationId": "PatientRelationshipService_ListPatientRelationship",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/patientListPatientRelationshipResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "page_size",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "PatientRelationshipService"
+        ]
+      },
+      "post": {
+        "summary": "创建患者关系（小程序）",
+        "operationId": "PatientRelationshipService_CreatePatientRelationship",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/patientCreateRelationshipRequest"
+            }
+          }
+        ],
+        "tags": [
+          "PatientRelationshipService"
+        ]
+      }
     }
   },
   "definitions": {
@@ -57,6 +131,65 @@
           "type": "integer",
           "format": "int32",
           "title": "创建结果"
+        }
+      }
+    },
+    "patientCreateRelationshipRequest": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "gender": {
+          "type": "integer",
+          "format": "int32",
+          "title": "性别, 1男 2女"
+        },
+        "id_card": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日（出生日期）"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者ID"
+        },
+        "sup_patient_id": {
+          "type": "string",
+          "title": "从属上级患者ID"
+        },
+        "relationship": {
+          "type": "string",
+          "title": "关系"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        }
+      }
+    },
+    "patientListPatientRelationshipResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "string",
+          "format": "int64"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/patientPatientRelationship"
+          },
+          "title": "患者关系列表"
         }
       }
     },
@@ -222,6 +355,57 @@
         }
       },
       "title": "患者表"
+    },
+    "patientPatientRelationship": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "gender": {
+          "type": "integer",
+          "format": "int32",
+          "title": "性别, 1男 2女"
+        },
+        "id_card": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日（出生日期）"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者ID"
+        },
+        "sup_patient_id": {
+          "type": "string",
+          "title": "从属上级患者ID"
+        },
+        "relationship": {
+          "type": "string",
+          "title": "关系"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        }
+      },
+      "title": "患者关系表"
     },
     "patientPatientResponse": {
       "type": "object",
