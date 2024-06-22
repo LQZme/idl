@@ -36,7 +36,7 @@ service DoctorScheduleService {
     };
   }
   // 预约-排班信息
-  rpc Appointment(AppointmentRequest) returns(AppointmentResponse) {
+  rpc AppointmentList(AppointmentListRequest) returns(AppointmentListResponse) {
     option (google.api.http) = {
       get: "/v1/doctor_schedule/appointment"
     };
@@ -186,7 +186,7 @@ message DashboardScheduleInfo {
   repeated PlanInfo stop_diagnosis_infos = 4; // 停诊计划列表
 }
 
-message AppointmentRequest {
+message AppointmentListRequest {
   string date = 1;// 日期
   string mechanism_code = 2; // 机构编码
   string department_name = 3; // 科室名称
@@ -194,7 +194,7 @@ message AppointmentRequest {
   string department_code = 5; // 科室编码
 }
 
-message AppointmentResponse {
+message AppointmentListResponse {
   repeated AppointmentInfo items = 1;
 }
 
