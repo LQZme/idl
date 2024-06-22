@@ -1056,3 +1056,117 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = RemainingTicketsResponseValidationError{}
+
+// Validate checks the field values on IsAppointmentRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *IsAppointmentRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on IsAppointmentRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// IsAppointmentRequestMultiError, or nil if none found.
+func (m *IsAppointmentRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *IsAppointmentRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for DeptId
+
+	// no validation rules for DockerCode
+
+	// no validation rules for Weekday
+
+	// no validation rules for EffectiveStartTime
+
+	// no validation rules for EffectiveEndTime
+
+	if len(errors) > 0 {
+		return IsAppointmentRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// IsAppointmentRequestMultiError is an error wrapping multiple validation
+// errors returned by IsAppointmentRequest.ValidateAll() if the designated
+// constraints aren't met.
+type IsAppointmentRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m IsAppointmentRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m IsAppointmentRequestMultiError) AllErrors() []error { return m }
+
+// IsAppointmentRequestValidationError is the validation error returned by
+// IsAppointmentRequest.Validate if the designated constraints aren't met.
+type IsAppointmentRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e IsAppointmentRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e IsAppointmentRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e IsAppointmentRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e IsAppointmentRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e IsAppointmentRequestValidationError) ErrorName() string {
+	return "IsAppointmentRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e IsAppointmentRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sIsAppointmentRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = IsAppointmentRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = IsAppointmentRequestValidationError{}

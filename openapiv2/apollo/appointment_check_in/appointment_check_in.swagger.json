@@ -81,6 +81,73 @@
         ]
       }
     },
+    "/v1/appointment_check_in/is_appointment": {
+      "get": {
+        "summary": "是否被预约",
+        "operationId": "AppointmentCheckInService_IsAppointment",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/appointment_check_inListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "dept_id",
+            "description": "科室id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "docker_code",
+            "description": "医生code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "weekday",
+            "description": "周几",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "effective_start_time",
+            "description": "生效开始时间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "effective_end_time",
+            "description": "生效结束时间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "AppointmentCheckInService"
+        ]
+      }
+    },
     "/v1/appointment_check_in/list": {
       "get": {
         "summary": "查询预约列表",
