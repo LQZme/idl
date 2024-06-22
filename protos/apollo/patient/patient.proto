@@ -25,6 +25,30 @@ service PatientService {
   rpc CreatePatientArchives(data.medical.CreateTMedicalRecordUserInfoRequest) returns(data.medical.CreateTMedicalRecordUserInfoResponse) {};
 }
 
+service PatientRelationshipService {
+
+  rpc Create(Patient) returns(google.protobuf.Empty) {};
+
+  //创建患者关系（小程序）
+  rpc CreatePatientRelationship(CreateRelationshipRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/patient/relationship"
+      body: "*"
+    };
+  };
+
+
+  // 获取患者关系列表
+  rpc ListPatientRelationship(ListPatientRelationshipRequest) returns(ListPatientRelationshipResponse) {
+    option (google.api.http) = {
+      get: "/v1/patient/relationship"
+    };
+  };
+
+}
+
+
+
 // 患者表
 message Patient {
   int64 id = 1;
@@ -65,6 +89,45 @@ message Patient {
   string patient_id = 24; //患者ID
 }
 
+//患者关系表
+message PatientRelationship {
+  int32 id = 1;
+  string name = 2; // 姓名
+  string phone = 3; // 手机号
+  int32 gender = 4; // 性别, 1男 2女
+  string id_card = 5; // 身份证号
+  string birthday = 6; // 生日（出生日期）
+  string patient_id = 7; // 患者ID
+  string sup_patient_id = 8; // 从属上级患者ID
+  string relationship = 9; // 关系
+  string creator = 10; // 创建人
+  string create_time = 11; // 创建时间
+}
+
+
+message CreateRelationshipRequest {
+  string name = 1; // 姓名
+  string phone = 2; // 手机号
+  int32 gender = 3; // 性别, 1男 2女
+  string id_card = 4; // 身份证号
+  string birthday = 5; // 生日（出生日期）
+  string patient_id = 6; // 患者ID
+  string sup_patient_id = 7; // 从属上级患者ID
+  string relationship = 8; // 关系
+  string creator = 9; // 创建人
+}
+
+
+message ListPatientRelationshipRequest{
+  int64 page = 1;
+  int64 page_size = 2;
+}
+
+message ListPatientRelationshipResponse{
+  int64 total = 1;
+  repeated PatientRelationship items = 2; //患者关系列表
+}
+
 message ListRequest {
   string filter = 1; // 搜索条件，姓名/手机号
 }
@@ -97,6 +160,5 @@ message PatientResponse {
   string patient_id = 24; //患者ID
   int64 age = 7; // 年龄
   string outpatient_no = 25; //门诊号
-
-
 }
+
