@@ -238,8 +238,6 @@ message PrescriptionCreateUpdateRequest {
   string creator = 26;
   // 更新人
   string updater = 27;
-  // 机构编码
-  string mechanism_code = 32;
   // 中医诊断
   string chinese_diagnosis = 33;
   // 费用类型
