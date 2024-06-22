@@ -97,6 +97,10 @@ message PrescriptionInfo {
   string patient_name = 18;
   // 患者手机号
   string patient_phone = 19;
+  // 患者性别
+  int32 patient_gender = 29;
+  // 患者年龄
+  int32 patient_age = 30;
   // 缴费时间
   string payment_time = 20;
   // 缴费状态
