@@ -20,6 +20,38 @@ service MemberService {
 
 }
 
+// 用户类别表
+message MemberType {
+	int64 id = 1;	// 类别ID
+	string type_name = 2;	// 类别名称
+	string type_code = 3;	// 类别code
+	string createTime = 4;	// 创建时间
+	string updateTime = 5;	// 更新时间
+	int64 status = 6;	// 状态
+}
+
+// 用户职位表
+message MemberPost {
+	int64 id = 1;	// 职位ID
+	string post_name = 2;	// 职位名称
+	string post_code = 3;	// 职位code
+	string createTime = 4;	// 创建时间
+	string updateTime = 5;	// 更新时间
+	int64 status = 6;	// 状态
+}
+
+//用户关系表
+message MemberRelation {
+	int64 id = 1;	// 关系ID
+	int64 member_id = 2;	// 用户ID
+	int64 member_type_id = 3;	// 用户类型ID
+	int64 member_post_id = 4;	// 职务ID
+	string department_code = 5;	// 科室
+	string member_avatar = 6;	// 用户头像
+	string remark = 7;	// 用户简介
+	int64 status = 8;	// 状态
+}
+
 message ListRequest {
 	int32 page = 1;	// 页码
 	int32 pageSize = 2; 		// 每页数量
@@ -27,6 +59,7 @@ message ListRequest {
 	string mobile = 4; 		// 手机号
 	string department_name = 5; 		// 科室名称
 	string department_code = 6; 		// 科室code
+	string mechanism_code = 7; 		// 机构code
 }
 
 message Member {
