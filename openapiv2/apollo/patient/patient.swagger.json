@@ -435,6 +435,14 @@
         "create_time": {
           "type": "string",
           "title": "创建时间"
+        },
+        "updater": {
+          "type": "string",
+          "title": "修改人"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
         }
       },
       "title": "患者关系表"

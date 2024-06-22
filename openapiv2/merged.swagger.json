@@ -42885,6 +42885,14 @@
 				"sup_patient_id": {
 					"title": "从属上级患者ID",
 					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"updater": {
+					"title": "修改人",
+					"type": "string"
 				}
 			},
 			"title": "患者关系表",

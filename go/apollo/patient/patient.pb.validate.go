@@ -247,6 +247,10 @@ func (m *PatientRelationship) validate(all bool) error {
 
 	// no validation rules for CreateTime
 
+	// no validation rules for Updater
+
+	// no validation rules for UpdateTime
+
 	if len(errors) > 0 {
 		return PatientRelationshipMultiError(errors)
 	}
