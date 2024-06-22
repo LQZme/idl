@@ -46,7 +46,7 @@ message CreatePatientArchivesRequest {
   //身份证号
   string idCardCode = 1;
   //身份证号类型 CV02.01.101
-  sting idCardType = 2;
+  string idCardType = 2;
   //患者姓名
   string name = 3;
   //患者出生年月日 yyyy-MM-dd
