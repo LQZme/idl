@@ -10,6 +10,8 @@ import "data/TMedicalRecordOutpatientChinesePrescription.proto";
 import "data/TMedicalRecordInspect.proto";
 import "data/TMedicalRecordUserInfo.proto";
 import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
+
 
 service PatientService {
   // 获取患者列表
@@ -33,7 +35,7 @@ service PatientService {
   };
 
   //新建患者档案
-  rpc CreatePatientArchives(CreatePatientArchivesRequest) returns (CreatePatientArchivesResponse) {
+  rpc CreatePatientArchives(CreatePatientArchivesRequest) returns (google.protobuf.Empty) {
     option (google.api.http) = {
       post: "/v1/patient/archives/creat"
       body: "*"
@@ -129,9 +131,6 @@ message CreatePatientArchivesRequest {
   int64 domicileCountyId = 42;
 }
 
-message CreatePatientArchivesResponse{
-  string patient_id = 1;//患者id
-}
 
 
 message PatientListRequest {
