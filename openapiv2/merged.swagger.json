@@ -15682,6 +15682,19 @@
 				"operationId": "MessageService_List",
 				"parameters": [
 					{
+						"default": "NONE",
+						"description": " - NONE: 无类型，筛选时用到，表示type不加where条件\n - INTERNAL: 站内信\n - SMS: 短信",
+						"enum": [
+							"NONE",
+							"INTERNAL",
+							"SMS"
+						],
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "string"
+					},
+					{
 						"description": "页码",
 						"format": "int64",
 						"in": "query",
@@ -15698,12 +15711,12 @@
 						"type": "integer"
 					},
 					{
-						"default": "NONE",
-						"description": "筛选条件-send_time\n\n - NONE: 不添加send_time筛选条件\n - TRUE: 已发送\n - FALSE: 未发送",
+						"default": "S_NONE",
+						"description": "筛选条件-send_time\n\n - S_NONE: 不添加send_time筛选条件\n - S_TRUE: 已发送\n - S_FALSE: 未发送",
 						"enum": [
-							"NONE",
-							"TRUE",
-							"FALSE"
+							"S_NONE",
+							"S_TRUE",
+							"S_FALSE"
 						],
 						"in": "query",
 						"name": "send",
@@ -15736,6 +15749,19 @@
 						"description": "通知时间筛选-开始时间",
 						"in": "query",
 						"name": "notice_end_time",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"default": "I_NONE",
+						"description": "是否已查看\n\n - I_NONE: 不添加viewed_time筛选条件\n - I_TRUE: 已查看\n - I_FALSE: 未查看",
+						"enum": [
+							"I_NONE",
+							"I_TRUE",
+							"I_FALSE"
+						],
+						"in": "query",
+						"name": "is_viewed",
 						"required": false,
 						"type": "string"
 					}
@@ -15786,6 +15812,38 @@
 					}
 				},
 				"summary": "创建消息",
+				"tags": [
+					"MessageService"
+				]
+			}
+		},
+		"/v1/message/home": {
+			"get": {
+				"operationId": "MessageService_MiniHome",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "user_id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/messageMiniHomeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "小程序首页-消息部分",
 				"tags": [
 					"MessageService"
 				]
@@ -28931,12 +28989,13 @@
 			"type": "object"
 		},
 		"hestiamessageType": {
-			"default": "INTERNAL",
+			"default": "NONE",
 			"enum": [
+				"NONE",
 				"INTERNAL",
 				"SMS"
 			],
-			"title": "- INTERNAL: 站内信\n - SMS: 短信",
+			"title": "- NONE: 无类型，筛选时用到，表示type不加where条件\n - INTERNAL: 站内信\n - SMS: 短信",
 			"type": "string"
 		},
 		"hospital_dockGetPrescriptionAndPdfResponse": {
@@ -42054,6 +42113,16 @@
 			},
 			"type": "object"
 		},
+		"messageIsViewed": {
+			"default": "I_NONE",
+			"enum": [
+				"I_NONE",
+				"I_TRUE",
+				"I_FALSE"
+			],
+			"title": "- I_NONE: 不添加viewed_time筛选条件\n - I_TRUE: 已查看\n - I_FALSE: 未查看",
+			"type": "string"
+		},
 		"messageListMessageResponse": {
 			"properties": {
 				"items": {
@@ -42126,14 +42195,27 @@
 			},
 			"type": "object"
 		},
+		"messageMiniHomeResponse": {
+			"properties": {
+				"new_count": {
+					"format": "int64",
+					"type": "string"
+				},
+				"total_count": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"messageSendState": {
-			"default": "NONE",
+			"default": "S_NONE",
 			"enum": [
-				"NONE",
-				"TRUE",
-				"FALSE"
+				"S_NONE",
+				"S_TRUE",
+				"S_FALSE"
 			],
-			"title": "- NONE: 不添加send_time筛选条件\n - TRUE: 已发送\n - FALSE: 未发送",
+			"title": "- S_NONE: 不添加send_time筛选条件\n - S_TRUE: 已发送\n - S_FALSE: 未发送",
 			"type": "string"
 		},
 		"metadata_dictListResponse": {
