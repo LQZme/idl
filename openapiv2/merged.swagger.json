@@ -20631,6 +20631,10 @@
 				"updater": {
 					"title": "修改人",
 					"type": "string"
+				},
+				"weekday": {
+					"title": "周几",
+					"type": "string"
 				}
 			},
 			"title": "预约签到表",

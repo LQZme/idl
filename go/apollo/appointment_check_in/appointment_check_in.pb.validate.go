@@ -490,6 +490,8 @@ func (m *AppointmentCheckIn) validate(all bool) error {
 
 	// no validation rules for ExpectedEndTime
 
+	// no validation rules for Weekday
+
 	// no validation rules for Remark
 
 	// no validation rules for ConsultationRoom

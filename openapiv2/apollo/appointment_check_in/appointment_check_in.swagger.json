@@ -451,6 +451,10 @@
           "type": "string",
           "title": "预计就诊结束时间"
         },
+        "weekday": {
+          "type": "string",
+          "title": "周几"
+        },
         "remark": {
           "type": "string",
           "title": "说明"
