@@ -15743,13 +15743,12 @@
 					},
 					{
 						"collectionFormat": "multi",
-						"description": "用户IDs",
+						"description": "用户用户名s",
 						"in": "query",
 						"items": {
-							"format": "int64",
 							"type": "string"
 						},
-						"name": "user_id",
+						"name": "usernames",
 						"required": false,
 						"type": "array"
 					}
@@ -43093,13 +43092,12 @@
 					"title": "用户头像",
 					"type": "string"
 				},
-				"docker_desc": {
-					"title": "医生描述",
+				"docker_code": {
+					"title": "医生code",
 					"type": "string"
 				},
-				"docker_id": {
-					"format": "int64",
-					"title": "医生ID",
+				"docker_desc": {
+					"title": "医生描述",
 					"type": "string"
 				},
 				"docker_name": {

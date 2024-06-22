@@ -4447,13 +4447,23 @@ public final class MiniProgram {
 
     /**
      * <pre>
-     *医生ID
+     *医生code
      * </pre>
      *
-     * <code>int64 docker_id = 1;</code>
-     * @return The dockerId.
+     * <code>string docker_code = 1;</code>
+     * @return The dockerCode.
      */
-    long getDockerId();
+    java.lang.String getDockerCode();
+    /**
+     * <pre>
+     *医生code
+     * </pre>
+     *
+     * <code>string docker_code = 1;</code>
+     * @return The bytes for dockerCode.
+     */
+    com.google.protobuf.ByteString
+        getDockerCodeBytes();
 
     /**
      * <pre>
@@ -4642,6 +4652,7 @@ public final class MiniProgram {
       super(builder);
     }
     private TicketInfo() {
+      dockerCode_ = "";
       dockerName_ = "";
       postion_ = "";
       dockerDesc_ = "";
@@ -4672,19 +4683,51 @@ public final class MiniProgram {
               hestia.mini_program.MiniProgram.TicketInfo.class, hestia.mini_program.MiniProgram.TicketInfo.Builder.class);
     }
 
-    public static final int DOCKER_ID_FIELD_NUMBER = 1;
-    private long dockerId_ = 0L;
+    public static final int DOCKER_CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object dockerCode_ = "";
     /**
      * <pre>
-     *医生ID
+     *医生code
      * </pre>
      *
-     * <code>int64 docker_id = 1;</code>
-     * @return The dockerId.
+     * <code>string docker_code = 1;</code>
+     * @return The dockerCode.
      */
     @java.lang.Override
-    public long getDockerId() {
-      return dockerId_;
+    public java.lang.String getDockerCode() {
+      java.lang.Object ref = dockerCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        dockerCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *医生code
+     * </pre>
+     *
+     * <code>string docker_code = 1;</code>
+     * @return The bytes for dockerCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDockerCodeBytes() {
+      java.lang.Object ref = dockerCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        dockerCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int DOCKER_NAME_FIELD_NUMBER = 2;
@@ -5086,8 +5129,8 @@ public final class MiniProgram {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (dockerId_ != 0L) {
-        output.writeInt64(1, dockerId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dockerCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, dockerCode_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dockerName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, dockerName_);
@@ -5125,9 +5168,8 @@ public final class MiniProgram {
       if (size != -1) return size;
 
       size = 0;
-      if (dockerId_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, dockerId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dockerCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, dockerCode_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dockerName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, dockerName_);
@@ -5173,8 +5215,8 @@ public final class MiniProgram {
       }
       hestia.mini_program.MiniProgram.TicketInfo other = (hestia.mini_program.MiniProgram.TicketInfo) obj;
 
-      if (getDockerId()
-          != other.getDockerId()) return false;
+      if (!getDockerCode()
+          .equals(other.getDockerCode())) return false;
       if (!getDockerName()
           .equals(other.getDockerName())) return false;
       if (!getPostion()
@@ -5204,9 +5246,8 @@ public final class MiniProgram {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + DOCKER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getDockerId());
+      hash = (37 * hash) + DOCKER_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDockerCode().hashCode();
       hash = (37 * hash) + DOCKER_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getDockerName().hashCode();
       hash = (37 * hash) + POSTION_FIELD_NUMBER;
@@ -5359,7 +5400,7 @@ public final class MiniProgram {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        dockerId_ = 0L;
+        dockerCode_ = "";
         dockerName_ = "";
         postion_ = "";
         dockerDesc_ = "";
@@ -5422,7 +5463,7 @@ public final class MiniProgram {
       private void buildPartial0(hestia.mini_program.MiniProgram.TicketInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.dockerId_ = dockerId_;
+          result.dockerCode_ = dockerCode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.dockerName_ = dockerName_;
@@ -5494,8 +5535,10 @@ public final class MiniProgram {
 
       public Builder mergeFrom(hestia.mini_program.MiniProgram.TicketInfo other) {
         if (other == hestia.mini_program.MiniProgram.TicketInfo.getDefaultInstance()) return this;
-        if (other.getDockerId() != 0L) {
-          setDockerId(other.getDockerId());
+        if (!other.getDockerCode().isEmpty()) {
+          dockerCode_ = other.dockerCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
         }
         if (!other.getDockerName().isEmpty()) {
           dockerName_ = other.dockerName_;
@@ -5587,11 +5630,11 @@ public final class MiniProgram {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                dockerId_ = input.readInt64();
+              case 10: {
+                dockerCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 10
               case 18: {
                 dockerName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
@@ -5662,46 +5705,94 @@ public final class MiniProgram {
       }
       private int bitField0_;
 
-      private long dockerId_ ;
+      private java.lang.Object dockerCode_ = "";
       /**
        * <pre>
-       *医生ID
+       *医生code
        * </pre>
        *
-       * <code>int64 docker_id = 1;</code>
-       * @return The dockerId.
+       * <code>string docker_code = 1;</code>
+       * @return The dockerCode.
        */
-      @java.lang.Override
-      public long getDockerId() {
-        return dockerId_;
+      public java.lang.String getDockerCode() {
+        java.lang.Object ref = dockerCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          dockerCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
-       *医生ID
+       *医生code
        * </pre>
        *
-       * <code>int64 docker_id = 1;</code>
-       * @param value The dockerId to set.
+       * <code>string docker_code = 1;</code>
+       * @return The bytes for dockerCode.
+       */
+      public com.google.protobuf.ByteString
+          getDockerCodeBytes() {
+        java.lang.Object ref = dockerCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          dockerCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *医生code
+       * </pre>
+       *
+       * <code>string docker_code = 1;</code>
+       * @param value The dockerCode to set.
        * @return This builder for chaining.
        */
-      public Builder setDockerId(long value) {
-
-        dockerId_ = value;
+      public Builder setDockerCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        dockerCode_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *医生ID
+       *医生code
        * </pre>
        *
-       * <code>int64 docker_id = 1;</code>
+       * <code>string docker_code = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDockerId() {
+      public Builder clearDockerCode() {
+        dockerCode_ = getDefaultInstance().getDockerCode();
         bitField0_ = (bitField0_ & ~0x00000001);
-        dockerId_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *医生code
+       * </pre>
+       *
+       * <code>string docker_code = 1;</code>
+       * @param value The bytes for dockerCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDockerCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        dockerCode_ = value;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -9112,37 +9203,37 @@ public final class MiniProgram {
       "TicketParams\022\026\n\016mechanism_code\030\001 \001(\t\022\017\n\007" +
       "dept_id\030\002 \001(\t\022\023\n\013select_data\030\003 \001(\t\"I\n\021Ge" +
       "tTicketResponse\0224\n\013ticket_info\030\001 \003(\0132\037.h" +
-      "estia.mini_program.TicketInfo\"\202\002\n\nTicket" +
-      "Info\022\021\n\tdocker_id\030\001 \001(\003\022\023\n\013docker_name\030\002" +
-      " \001(\t\022\017\n\007postion\030\003 \001(\t\022\023\n\013docker_desc\030\004 \001" +
-      "(\t\022\025\n\rdocker_avatar\030\005 \001(\t\0226\n\ttime_info\030\006" +
-      " \003(\0132#.hestia.mini_program.TickerTimeInf" +
-      "o\022\016\n\006period\030\007 \001(\t\022\024\n\014total_ticket\030\010 \001(\003\022" +
-      "\036\n\026registration_type_name\030\t \001(\t\022\021\n\troom_" +
-      "name\030\n \001(\t\"F\n\016TickerTimeInfo\022\022\n\nstart_ti" +
-      "me\030\001 \001(\t\022\020\n\010end_time\030\002 \001(\t\022\016\n\006number\030\003 \001" +
-      "(\003\"O\n\021MechanismResponse\022:\n\016mechanism_inf" +
-      "o\030\001 \003(\0132\".hestia.mini_program.MechanismI" +
-      "nfo\"?\n\rMechanismInfo\022\026\n\016mechanism_name\030\001" +
-      " \001(\t\022\026\n\016mechanism_code\030\002 \001(\t2\220\005\n\022MiniPro" +
-      "gramService\022c\n\005Login\022 .hestia.mini_progr" +
-      "am.LoginParams\032\".hestia.mini_program.Log" +
-      "inResponse\"\024\202\323\344\223\002\016\"\t/v1/login:\001*\022j\n\010User" +
-      "Info\022#.hestia.mini_program.UserInfoParam" +
-      "s\032$.data.medical.TMedicalRecordUserInfo\"" +
-      "\023\202\323\344\223\002\r\"\010/v1/user:\001*\022q\n\016QueryCheckList\022\"" +
-      ".device.ClinicCheckQueryDtoRequest\032#.dev" +
-      "ice.CheckInfoListVoPageResponse\"\026\202\323\344\223\002\020\022" +
-      "\016/v1/check_list\022`\n\rGetReportInfo\022\034.data." +
-      "medical.GetListRequest\032\035.data.medical.Ge" +
-      "tListResponse\"\022\202\323\344\223\002\014\022\n/v1/report\022m\n\tGet" +
-      "Ticket\022$.hestia.mini_program.GetTicketPa" +
-      "rams\032&.hestia.mini_program.GetTicketResp" +
-      "onse\"\022\202\323\344\223\002\014\022\n/v1/ticket\022e\n\014GetMechanism" +
-      "\022\026.google.protobuf.Empty\032&.hestia.mini_p" +
-      "rogram.MechanismResponse\"\025\202\323\344\223\002\017\022\r/v1/me" +
-      "chanismB7Z5gitlab.yzygs.com/physician/id" +
-      "l/go/hestia/mini_programb\006proto3"
+      "estia.mini_program.TicketInfo\"\204\002\n\nTicket" +
+      "Info\022\023\n\013docker_code\030\001 \001(\t\022\023\n\013docker_name" +
+      "\030\002 \001(\t\022\017\n\007postion\030\003 \001(\t\022\023\n\013docker_desc\030\004" +
+      " \001(\t\022\025\n\rdocker_avatar\030\005 \001(\t\0226\n\ttime_info" +
+      "\030\006 \003(\0132#.hestia.mini_program.TickerTimeI" +
+      "nfo\022\016\n\006period\030\007 \001(\t\022\024\n\014total_ticket\030\010 \001(" +
+      "\003\022\036\n\026registration_type_name\030\t \001(\t\022\021\n\troo" +
+      "m_name\030\n \001(\t\"F\n\016TickerTimeInfo\022\022\n\nstart_" +
+      "time\030\001 \001(\t\022\020\n\010end_time\030\002 \001(\t\022\016\n\006number\030\003" +
+      " \001(\003\"O\n\021MechanismResponse\022:\n\016mechanism_i" +
+      "nfo\030\001 \003(\0132\".hestia.mini_program.Mechanis" +
+      "mInfo\"?\n\rMechanismInfo\022\026\n\016mechanism_name" +
+      "\030\001 \001(\t\022\026\n\016mechanism_code\030\002 \001(\t2\220\005\n\022MiniP" +
+      "rogramService\022c\n\005Login\022 .hestia.mini_pro" +
+      "gram.LoginParams\032\".hestia.mini_program.L" +
+      "oginResponse\"\024\202\323\344\223\002\016\"\t/v1/login:\001*\022j\n\010Us" +
+      "erInfo\022#.hestia.mini_program.UserInfoPar" +
+      "ams\032$.data.medical.TMedicalRecordUserInf" +
+      "o\"\023\202\323\344\223\002\r\"\010/v1/user:\001*\022q\n\016QueryCheckList" +
+      "\022\".device.ClinicCheckQueryDtoRequest\032#.d" +
+      "evice.CheckInfoListVoPageResponse\"\026\202\323\344\223\002" +
+      "\020\022\016/v1/check_list\022`\n\rGetReportInfo\022\034.dat" +
+      "a.medical.GetListRequest\032\035.data.medical." +
+      "GetListResponse\"\022\202\323\344\223\002\014\022\n/v1/report\022m\n\tG" +
+      "etTicket\022$.hestia.mini_program.GetTicket" +
+      "Params\032&.hestia.mini_program.GetTicketRe" +
+      "sponse\"\022\202\323\344\223\002\014\022\n/v1/ticket\022e\n\014GetMechani" +
+      "sm\022\026.google.protobuf.Empty\032&.hestia.mini" +
+      "_program.MechanismResponse\"\025\202\323\344\223\002\017\022\r/v1/" +
+      "mechanismB7Z5gitlab.yzygs.com/physician/" +
+      "idl/go/hestia/mini_programb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -9188,7 +9279,7 @@ public final class MiniProgram {
     internal_static_hestia_mini_program_TicketInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_mini_program_TicketInfo_descriptor,
-        new java.lang.String[] { "DockerId", "DockerName", "Postion", "DockerDesc", "DockerAvatar", "TimeInfo", "Period", "TotalTicket", "RegistrationTypeName", "RoomName", });
+        new java.lang.String[] { "DockerCode", "DockerName", "Postion", "DockerDesc", "DockerAvatar", "TimeInfo", "Period", "TotalTicket", "RegistrationTypeName", "RoomName", });
     internal_static_hestia_mini_program_TickerTimeInfo_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_hestia_mini_program_TickerTimeInfo_fieldAccessorTable = new

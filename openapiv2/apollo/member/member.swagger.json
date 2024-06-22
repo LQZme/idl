@@ -87,14 +87,13 @@
             "type": "string"
           },
           {
-            "name": "user_id",
-            "description": "用户IDs",
+            "name": "usernames",
+            "description": "用户用户名s",
             "in": "query",
             "required": false,
             "type": "array",
             "items": {
-              "type": "string",
-              "format": "int64"
+              "type": "string"
             },
             "collectionFormat": "multi"
           }
