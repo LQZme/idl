@@ -36,7 +36,7 @@ var (
 )
 
 func request_DoctorScheduleService_ScheduleList_0(ctx context.Context, marshaler runtime.Marshaler, client DoctorScheduleServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ListRequest
+	var protoReq ScheduleListRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -52,7 +52,7 @@ func request_DoctorScheduleService_ScheduleList_0(ctx context.Context, marshaler
 }
 
 func local_request_DoctorScheduleService_ScheduleList_0(ctx context.Context, marshaler runtime.Marshaler, server DoctorScheduleServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ListRequest
+	var protoReq ScheduleListRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -72,7 +72,7 @@ var (
 )
 
 func request_DoctorScheduleService_DoctorList_0(ctx context.Context, marshaler runtime.Marshaler, client DoctorScheduleServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ListRequest
+	var protoReq DoctorListRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -88,7 +88,7 @@ func request_DoctorScheduleService_DoctorList_0(ctx context.Context, marshaler r
 }
 
 func local_request_DoctorScheduleService_DoctorList_0(ctx context.Context, marshaler runtime.Marshaler, server DoctorScheduleServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ListRequest
+	var protoReq DoctorListRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {

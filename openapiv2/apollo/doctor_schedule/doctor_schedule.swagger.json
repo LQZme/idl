@@ -24,7 +24,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/doctor_scheduleListResponse"
+              "$ref": "#/definitions/doctor_scheduleScheduleListResponse"
             }
           },
           "default": {
@@ -36,15 +36,15 @@
         },
         "parameters": [
           {
-            "name": "doctor_name",
-            "description": "医生姓名",
+            "name": "doctor_id",
+            "description": "医生id",
             "in": "query",
             "required": false,
             "type": "string"
           },
           {
-            "name": "department_name",
-            "description": "科室名称",
+            "name": "department_code",
+            "description": "科室编码",
             "in": "query",
             "required": false,
             "type": "string"
@@ -240,7 +240,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/doctor_scheduleListResponse"
+              "$ref": "#/definitions/doctor_scheduleDoctorListResponse"
             }
           },
           "default": {
@@ -458,6 +458,18 @@
         }
       }
     },
+    "doctor_scheduleDoctorListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/doctor_scheduleDoctorInfo"
+          }
+        }
+      }
+    },
     "doctor_scheduleDoctorSchedule": {
       "type": "object",
       "properties": {
@@ -607,18 +619,6 @@
       },
       "title": "医生排班-具体计划表"
     },
-    "doctor_scheduleListResponse": {
-      "type": "object",
-      "properties": {
-        "items": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/doctor_scheduleDoctorInfo"
-          }
-        }
-      }
-    },
     "doctor_schedulePlanInfo": {
       "type": "object",
       "properties": {
@@ -638,6 +638,35 @@
         "stop_diagnosis_status": {
           "type": "boolean",
           "title": "停诊状态"
+        }
+      }
+    },
+    "doctor_scheduleScheduleListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/doctor_scheduleScheduleShow"
+          }
+        }
+      }
+    },
+    "doctor_scheduleScheduleShow": {
+      "type": "object",
+      "properties": {
+        "schedule_basic_info": {
+          "$ref": "#/definitions/doctor_scheduleDoctorSchedule",
+          "title": "排班基本信息"
+        },
+        "schedule_classes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/doctor_scheduleDoctorScheduleClassShow"
+          },
+          "title": "排班班次列表"
         }
       }
     },
