@@ -484,7 +484,7 @@ func RegisterMessageServiceHandlerServer(ctx context.Context, mux *runtime.Serve
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hestia.message.MessageService/MiniHome", runtime.WithHTTPPathPattern("/v1/message/home"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/hestia.message.MessageService/MiniHome", runtime.WithHTTPPathPattern("/v1/message-mini-home"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -683,7 +683,7 @@ func RegisterMessageServiceHandlerClient(ctx context.Context, mux *runtime.Serve
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hestia.message.MessageService/MiniHome", runtime.WithHTTPPathPattern("/v1/message/home"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/hestia.message.MessageService/MiniHome", runtime.WithHTTPPathPattern("/v1/message-mini-home"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -735,7 +735,7 @@ var (
 
 	pattern_MessageService_List_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "message"}, ""))
 
-	pattern_MessageService_MiniHome_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "message", "home"}, ""))
+	pattern_MessageService_MiniHome_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "message-mini-home"}, ""))
 
 	pattern_MessageService_Get_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 1, 0, 4, 1, 5, 2}, []string{"v1", "message", "id"}, ""))
 )
