@@ -193,7 +193,7 @@
         ]
       }
     },
-    "/v1/message/home": {
+    "/v1/message-mini-home": {
       "get": {
         "summary": "小程序首页-消息部分",
         "operationId": "MessageService_MiniHome",

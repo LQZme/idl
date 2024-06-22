@@ -15993,7 +15993,7 @@
 				]
 			}
 		},
-		"/v1/message/home": {
+		"/v1/message-mini-home": {
 			"get": {
 				"operationId": "MessageService_MiniHome",
 				"parameters": [
