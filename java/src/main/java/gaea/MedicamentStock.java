@@ -14,6 +14,6116 @@ public final class MedicamentStock {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface CheckStockRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.CheckStockRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 药房Code
+     * </pre>
+     *
+     * <code>string departmentCode = 1;</code>
+     * @return The departmentCode.
+     */
+    java.lang.String getDepartmentCode();
+    /**
+     * <pre>
+     * 药房Code
+     * </pre>
+     *
+     * <code>string departmentCode = 1;</code>
+     * @return The bytes for departmentCode.
+     */
+    com.google.protobuf.ByteString
+        getDepartmentCodeBytes();
+
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanismCode = 2;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanismCode = 2;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+
+    /**
+     * <pre>
+     * 药品信息
+     * </pre>
+     *
+     * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+     */
+    java.util.List<gaea.MedicamentStock.medicamentInfo> 
+        getMedicamentInfosList();
+    /**
+     * <pre>
+     * 药品信息
+     * </pre>
+     *
+     * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+     */
+    gaea.MedicamentStock.medicamentInfo getMedicamentInfos(int index);
+    /**
+     * <pre>
+     * 药品信息
+     * </pre>
+     *
+     * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+     */
+    int getMedicamentInfosCount();
+    /**
+     * <pre>
+     * 药品信息
+     * </pre>
+     *
+     * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+     */
+    java.util.List<? extends gaea.MedicamentStock.medicamentInfoOrBuilder> 
+        getMedicamentInfosOrBuilderList();
+    /**
+     * <pre>
+     * 药品信息
+     * </pre>
+     *
+     * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+     */
+    gaea.MedicamentStock.medicamentInfoOrBuilder getMedicamentInfosOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code gaea.CheckStockRequest}
+   */
+  public static final class CheckStockRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.CheckStockRequest)
+      CheckStockRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use CheckStockRequest.newBuilder() to construct.
+    private CheckStockRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private CheckStockRequest() {
+      departmentCode_ = "";
+      mechanismCode_ = "";
+      medicamentInfos_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new CheckStockRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.MedicamentStock.internal_static_gaea_CheckStockRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.MedicamentStock.internal_static_gaea_CheckStockRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.MedicamentStock.CheckStockRequest.class, gaea.MedicamentStock.CheckStockRequest.Builder.class);
+    }
+
+    public static final int DEPARTMENTCODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object departmentCode_ = "";
+    /**
+     * <pre>
+     * 药房Code
+     * </pre>
+     *
+     * <code>string departmentCode = 1;</code>
+     * @return The departmentCode.
+     */
+    @java.lang.Override
+    public java.lang.String getDepartmentCode() {
+      java.lang.Object ref = departmentCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        departmentCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 药房Code
+     * </pre>
+     *
+     * <code>string departmentCode = 1;</code>
+     * @return The bytes for departmentCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDepartmentCodeBytes() {
+      java.lang.Object ref = departmentCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        departmentCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MECHANISMCODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanismCode = 2;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanismCode = 2;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MEDICAMENTINFOS_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private java.util.List<gaea.MedicamentStock.medicamentInfo> medicamentInfos_;
+    /**
+     * <pre>
+     * 药品信息
+     * </pre>
+     *
+     * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<gaea.MedicamentStock.medicamentInfo> getMedicamentInfosList() {
+      return medicamentInfos_;
+    }
+    /**
+     * <pre>
+     * 药品信息
+     * </pre>
+     *
+     * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends gaea.MedicamentStock.medicamentInfoOrBuilder> 
+        getMedicamentInfosOrBuilderList() {
+      return medicamentInfos_;
+    }
+    /**
+     * <pre>
+     * 药品信息
+     * </pre>
+     *
+     * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+     */
+    @java.lang.Override
+    public int getMedicamentInfosCount() {
+      return medicamentInfos_.size();
+    }
+    /**
+     * <pre>
+     * 药品信息
+     * </pre>
+     *
+     * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+     */
+    @java.lang.Override
+    public gaea.MedicamentStock.medicamentInfo getMedicamentInfos(int index) {
+      return medicamentInfos_.get(index);
+    }
+    /**
+     * <pre>
+     * 药品信息
+     * </pre>
+     *
+     * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+     */
+    @java.lang.Override
+    public gaea.MedicamentStock.medicamentInfoOrBuilder getMedicamentInfosOrBuilder(
+        int index) {
+      return medicamentInfos_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(departmentCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, departmentCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, mechanismCode_);
+      }
+      for (int i = 0; i < medicamentInfos_.size(); i++) {
+        output.writeMessage(3, medicamentInfos_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(departmentCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, departmentCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, mechanismCode_);
+      }
+      for (int i = 0; i < medicamentInfos_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(3, medicamentInfos_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.MedicamentStock.CheckStockRequest)) {
+        return super.equals(obj);
+      }
+      gaea.MedicamentStock.CheckStockRequest other = (gaea.MedicamentStock.CheckStockRequest) obj;
+
+      if (!getDepartmentCode()
+          .equals(other.getDepartmentCode())) return false;
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (!getMedicamentInfosList()
+          .equals(other.getMedicamentInfosList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DEPARTMENTCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDepartmentCode().hashCode();
+      hash = (37 * hash) + MECHANISMCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      if (getMedicamentInfosCount() > 0) {
+        hash = (37 * hash) + MEDICAMENTINFOS_FIELD_NUMBER;
+        hash = (53 * hash) + getMedicamentInfosList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.MedicamentStock.CheckStockRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicamentStock.CheckStockRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.CheckStockRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicamentStock.CheckStockRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.CheckStockRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicamentStock.CheckStockRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.CheckStockRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.MedicamentStock.CheckStockRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.MedicamentStock.CheckStockRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.MedicamentStock.CheckStockRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.CheckStockRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.MedicamentStock.CheckStockRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.MedicamentStock.CheckStockRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code gaea.CheckStockRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.CheckStockRequest)
+        gaea.MedicamentStock.CheckStockRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.MedicamentStock.internal_static_gaea_CheckStockRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.MedicamentStock.internal_static_gaea_CheckStockRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.MedicamentStock.CheckStockRequest.class, gaea.MedicamentStock.CheckStockRequest.Builder.class);
+      }
+
+      // Construct using gaea.MedicamentStock.CheckStockRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        departmentCode_ = "";
+        mechanismCode_ = "";
+        if (medicamentInfosBuilder_ == null) {
+          medicamentInfos_ = java.util.Collections.emptyList();
+        } else {
+          medicamentInfos_ = null;
+          medicamentInfosBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000004);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.MedicamentStock.internal_static_gaea_CheckStockRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.MedicamentStock.CheckStockRequest getDefaultInstanceForType() {
+        return gaea.MedicamentStock.CheckStockRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.MedicamentStock.CheckStockRequest build() {
+        gaea.MedicamentStock.CheckStockRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.MedicamentStock.CheckStockRequest buildPartial() {
+        gaea.MedicamentStock.CheckStockRequest result = new gaea.MedicamentStock.CheckStockRequest(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(gaea.MedicamentStock.CheckStockRequest result) {
+        if (medicamentInfosBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0)) {
+            medicamentInfos_ = java.util.Collections.unmodifiableList(medicamentInfos_);
+            bitField0_ = (bitField0_ & ~0x00000004);
+          }
+          result.medicamentInfos_ = medicamentInfos_;
+        } else {
+          result.medicamentInfos_ = medicamentInfosBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(gaea.MedicamentStock.CheckStockRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.departmentCode_ = departmentCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.MedicamentStock.CheckStockRequest) {
+          return mergeFrom((gaea.MedicamentStock.CheckStockRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.MedicamentStock.CheckStockRequest other) {
+        if (other == gaea.MedicamentStock.CheckStockRequest.getDefaultInstance()) return this;
+        if (!other.getDepartmentCode().isEmpty()) {
+          departmentCode_ = other.departmentCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (medicamentInfosBuilder_ == null) {
+          if (!other.medicamentInfos_.isEmpty()) {
+            if (medicamentInfos_.isEmpty()) {
+              medicamentInfos_ = other.medicamentInfos_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+            } else {
+              ensureMedicamentInfosIsMutable();
+              medicamentInfos_.addAll(other.medicamentInfos_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.medicamentInfos_.isEmpty()) {
+            if (medicamentInfosBuilder_.isEmpty()) {
+              medicamentInfosBuilder_.dispose();
+              medicamentInfosBuilder_ = null;
+              medicamentInfos_ = other.medicamentInfos_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+              medicamentInfosBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getMedicamentInfosFieldBuilder() : null;
+            } else {
+              medicamentInfosBuilder_.addAllMessages(other.medicamentInfos_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                departmentCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                gaea.MedicamentStock.medicamentInfo m =
+                    input.readMessage(
+                        gaea.MedicamentStock.medicamentInfo.parser(),
+                        extensionRegistry);
+                if (medicamentInfosBuilder_ == null) {
+                  ensureMedicamentInfosIsMutable();
+                  medicamentInfos_.add(m);
+                } else {
+                  medicamentInfosBuilder_.addMessage(m);
+                }
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object departmentCode_ = "";
+      /**
+       * <pre>
+       * 药房Code
+       * </pre>
+       *
+       * <code>string departmentCode = 1;</code>
+       * @return The departmentCode.
+       */
+      public java.lang.String getDepartmentCode() {
+        java.lang.Object ref = departmentCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          departmentCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 药房Code
+       * </pre>
+       *
+       * <code>string departmentCode = 1;</code>
+       * @return The bytes for departmentCode.
+       */
+      public com.google.protobuf.ByteString
+          getDepartmentCodeBytes() {
+        java.lang.Object ref = departmentCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          departmentCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 药房Code
+       * </pre>
+       *
+       * <code>string departmentCode = 1;</code>
+       * @param value The departmentCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDepartmentCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        departmentCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 药房Code
+       * </pre>
+       *
+       * <code>string departmentCode = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDepartmentCode() {
+        departmentCode_ = getDefaultInstance().getDepartmentCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 药房Code
+       * </pre>
+       *
+       * <code>string departmentCode = 1;</code>
+       * @param value The bytes for departmentCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDepartmentCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        departmentCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanismCode = 2;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanismCode = 2;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanismCode = 2;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanismCode = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanismCode = 2;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<gaea.MedicamentStock.medicamentInfo> medicamentInfos_ =
+        java.util.Collections.emptyList();
+      private void ensureMedicamentInfosIsMutable() {
+        if (!((bitField0_ & 0x00000004) != 0)) {
+          medicamentInfos_ = new java.util.ArrayList<gaea.MedicamentStock.medicamentInfo>(medicamentInfos_);
+          bitField0_ |= 0x00000004;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          gaea.MedicamentStock.medicamentInfo, gaea.MedicamentStock.medicamentInfo.Builder, gaea.MedicamentStock.medicamentInfoOrBuilder> medicamentInfosBuilder_;
+
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+       */
+      public java.util.List<gaea.MedicamentStock.medicamentInfo> getMedicamentInfosList() {
+        if (medicamentInfosBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(medicamentInfos_);
+        } else {
+          return medicamentInfosBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+       */
+      public int getMedicamentInfosCount() {
+        if (medicamentInfosBuilder_ == null) {
+          return medicamentInfos_.size();
+        } else {
+          return medicamentInfosBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+       */
+      public gaea.MedicamentStock.medicamentInfo getMedicamentInfos(int index) {
+        if (medicamentInfosBuilder_ == null) {
+          return medicamentInfos_.get(index);
+        } else {
+          return medicamentInfosBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+       */
+      public Builder setMedicamentInfos(
+          int index, gaea.MedicamentStock.medicamentInfo value) {
+        if (medicamentInfosBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMedicamentInfosIsMutable();
+          medicamentInfos_.set(index, value);
+          onChanged();
+        } else {
+          medicamentInfosBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+       */
+      public Builder setMedicamentInfos(
+          int index, gaea.MedicamentStock.medicamentInfo.Builder builderForValue) {
+        if (medicamentInfosBuilder_ == null) {
+          ensureMedicamentInfosIsMutable();
+          medicamentInfos_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          medicamentInfosBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+       */
+      public Builder addMedicamentInfos(gaea.MedicamentStock.medicamentInfo value) {
+        if (medicamentInfosBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMedicamentInfosIsMutable();
+          medicamentInfos_.add(value);
+          onChanged();
+        } else {
+          medicamentInfosBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+       */
+      public Builder addMedicamentInfos(
+          int index, gaea.MedicamentStock.medicamentInfo value) {
+        if (medicamentInfosBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMedicamentInfosIsMutable();
+          medicamentInfos_.add(index, value);
+          onChanged();
+        } else {
+          medicamentInfosBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+       */
+      public Builder addMedicamentInfos(
+          gaea.MedicamentStock.medicamentInfo.Builder builderForValue) {
+        if (medicamentInfosBuilder_ == null) {
+          ensureMedicamentInfosIsMutable();
+          medicamentInfos_.add(builderForValue.build());
+          onChanged();
+        } else {
+          medicamentInfosBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+       */
+      public Builder addMedicamentInfos(
+          int index, gaea.MedicamentStock.medicamentInfo.Builder builderForValue) {
+        if (medicamentInfosBuilder_ == null) {
+          ensureMedicamentInfosIsMutable();
+          medicamentInfos_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          medicamentInfosBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+       */
+      public Builder addAllMedicamentInfos(
+          java.lang.Iterable<? extends gaea.MedicamentStock.medicamentInfo> values) {
+        if (medicamentInfosBuilder_ == null) {
+          ensureMedicamentInfosIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, medicamentInfos_);
+          onChanged();
+        } else {
+          medicamentInfosBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+       */
+      public Builder clearMedicamentInfos() {
+        if (medicamentInfosBuilder_ == null) {
+          medicamentInfos_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+        } else {
+          medicamentInfosBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+       */
+      public Builder removeMedicamentInfos(int index) {
+        if (medicamentInfosBuilder_ == null) {
+          ensureMedicamentInfosIsMutable();
+          medicamentInfos_.remove(index);
+          onChanged();
+        } else {
+          medicamentInfosBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+       */
+      public gaea.MedicamentStock.medicamentInfo.Builder getMedicamentInfosBuilder(
+          int index) {
+        return getMedicamentInfosFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+       */
+      public gaea.MedicamentStock.medicamentInfoOrBuilder getMedicamentInfosOrBuilder(
+          int index) {
+        if (medicamentInfosBuilder_ == null) {
+          return medicamentInfos_.get(index);  } else {
+          return medicamentInfosBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+       */
+      public java.util.List<? extends gaea.MedicamentStock.medicamentInfoOrBuilder> 
+           getMedicamentInfosOrBuilderList() {
+        if (medicamentInfosBuilder_ != null) {
+          return medicamentInfosBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(medicamentInfos_);
+        }
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+       */
+      public gaea.MedicamentStock.medicamentInfo.Builder addMedicamentInfosBuilder() {
+        return getMedicamentInfosFieldBuilder().addBuilder(
+            gaea.MedicamentStock.medicamentInfo.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+       */
+      public gaea.MedicamentStock.medicamentInfo.Builder addMedicamentInfosBuilder(
+          int index) {
+        return getMedicamentInfosFieldBuilder().addBuilder(
+            index, gaea.MedicamentStock.medicamentInfo.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 3;</code>
+       */
+      public java.util.List<gaea.MedicamentStock.medicamentInfo.Builder> 
+           getMedicamentInfosBuilderList() {
+        return getMedicamentInfosFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          gaea.MedicamentStock.medicamentInfo, gaea.MedicamentStock.medicamentInfo.Builder, gaea.MedicamentStock.medicamentInfoOrBuilder> 
+          getMedicamentInfosFieldBuilder() {
+        if (medicamentInfosBuilder_ == null) {
+          medicamentInfosBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              gaea.MedicamentStock.medicamentInfo, gaea.MedicamentStock.medicamentInfo.Builder, gaea.MedicamentStock.medicamentInfoOrBuilder>(
+                  medicamentInfos_,
+                  ((bitField0_ & 0x00000004) != 0),
+                  getParentForChildren(),
+                  isClean());
+          medicamentInfos_ = null;
+        }
+        return medicamentInfosBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.CheckStockRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.CheckStockRequest)
+    private static final gaea.MedicamentStock.CheckStockRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.MedicamentStock.CheckStockRequest();
+    }
+
+    public static gaea.MedicamentStock.CheckStockRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<CheckStockRequest>
+        PARSER = new com.google.protobuf.AbstractParser<CheckStockRequest>() {
+      @java.lang.Override
+      public CheckStockRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<CheckStockRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CheckStockRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.MedicamentStock.CheckStockRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface medicamentInfoOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.medicamentInfo)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 药品编码
+     * </pre>
+     *
+     * <code>string medicamentCode = 1;</code>
+     * @return The medicamentCode.
+     */
+    java.lang.String getMedicamentCode();
+    /**
+     * <pre>
+     * 药品编码
+     * </pre>
+     *
+     * <code>string medicamentCode = 1;</code>
+     * @return The bytes for medicamentCode.
+     */
+    com.google.protobuf.ByteString
+        getMedicamentCodeBytes();
+
+    /**
+     * <pre>
+     * 占用数量
+     * </pre>
+     *
+     * <code>int32 occupyQuantity = 2;</code>
+     * @return The occupyQuantity.
+     */
+    int getOccupyQuantity();
+  }
+  /**
+   * Protobuf type {@code gaea.medicamentInfo}
+   */
+  public static final class medicamentInfo extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.medicamentInfo)
+      medicamentInfoOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use medicamentInfo.newBuilder() to construct.
+    private medicamentInfo(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private medicamentInfo() {
+      medicamentCode_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new medicamentInfo();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.MedicamentStock.internal_static_gaea_medicamentInfo_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.MedicamentStock.internal_static_gaea_medicamentInfo_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.MedicamentStock.medicamentInfo.class, gaea.MedicamentStock.medicamentInfo.Builder.class);
+    }
+
+    public static final int MEDICAMENTCODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object medicamentCode_ = "";
+    /**
+     * <pre>
+     * 药品编码
+     * </pre>
+     *
+     * <code>string medicamentCode = 1;</code>
+     * @return The medicamentCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMedicamentCode() {
+      java.lang.Object ref = medicamentCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        medicamentCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 药品编码
+     * </pre>
+     *
+     * <code>string medicamentCode = 1;</code>
+     * @return The bytes for medicamentCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMedicamentCodeBytes() {
+      java.lang.Object ref = medicamentCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        medicamentCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int OCCUPYQUANTITY_FIELD_NUMBER = 2;
+    private int occupyQuantity_ = 0;
+    /**
+     * <pre>
+     * 占用数量
+     * </pre>
+     *
+     * <code>int32 occupyQuantity = 2;</code>
+     * @return The occupyQuantity.
+     */
+    @java.lang.Override
+    public int getOccupyQuantity() {
+      return occupyQuantity_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicamentCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, medicamentCode_);
+      }
+      if (occupyQuantity_ != 0) {
+        output.writeInt32(2, occupyQuantity_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicamentCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, medicamentCode_);
+      }
+      if (occupyQuantity_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(2, occupyQuantity_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.MedicamentStock.medicamentInfo)) {
+        return super.equals(obj);
+      }
+      gaea.MedicamentStock.medicamentInfo other = (gaea.MedicamentStock.medicamentInfo) obj;
+
+      if (!getMedicamentCode()
+          .equals(other.getMedicamentCode())) return false;
+      if (getOccupyQuantity()
+          != other.getOccupyQuantity()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MEDICAMENTCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMedicamentCode().hashCode();
+      hash = (37 * hash) + OCCUPYQUANTITY_FIELD_NUMBER;
+      hash = (53 * hash) + getOccupyQuantity();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.MedicamentStock.medicamentInfo parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicamentStock.medicamentInfo parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.medicamentInfo parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicamentStock.medicamentInfo parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.medicamentInfo parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicamentStock.medicamentInfo parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.medicamentInfo parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.MedicamentStock.medicamentInfo parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.MedicamentStock.medicamentInfo parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.MedicamentStock.medicamentInfo parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.medicamentInfo parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.MedicamentStock.medicamentInfo parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.MedicamentStock.medicamentInfo prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code gaea.medicamentInfo}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.medicamentInfo)
+        gaea.MedicamentStock.medicamentInfoOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.MedicamentStock.internal_static_gaea_medicamentInfo_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.MedicamentStock.internal_static_gaea_medicamentInfo_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.MedicamentStock.medicamentInfo.class, gaea.MedicamentStock.medicamentInfo.Builder.class);
+      }
+
+      // Construct using gaea.MedicamentStock.medicamentInfo.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        medicamentCode_ = "";
+        occupyQuantity_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.MedicamentStock.internal_static_gaea_medicamentInfo_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.MedicamentStock.medicamentInfo getDefaultInstanceForType() {
+        return gaea.MedicamentStock.medicamentInfo.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.MedicamentStock.medicamentInfo build() {
+        gaea.MedicamentStock.medicamentInfo result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.MedicamentStock.medicamentInfo buildPartial() {
+        gaea.MedicamentStock.medicamentInfo result = new gaea.MedicamentStock.medicamentInfo(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(gaea.MedicamentStock.medicamentInfo result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.medicamentCode_ = medicamentCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.occupyQuantity_ = occupyQuantity_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.MedicamentStock.medicamentInfo) {
+          return mergeFrom((gaea.MedicamentStock.medicamentInfo)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.MedicamentStock.medicamentInfo other) {
+        if (other == gaea.MedicamentStock.medicamentInfo.getDefaultInstance()) return this;
+        if (!other.getMedicamentCode().isEmpty()) {
+          medicamentCode_ = other.medicamentCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (other.getOccupyQuantity() != 0) {
+          setOccupyQuantity(other.getOccupyQuantity());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                medicamentCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 16: {
+                occupyQuantity_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object medicamentCode_ = "";
+      /**
+       * <pre>
+       * 药品编码
+       * </pre>
+       *
+       * <code>string medicamentCode = 1;</code>
+       * @return The medicamentCode.
+       */
+      public java.lang.String getMedicamentCode() {
+        java.lang.Object ref = medicamentCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          medicamentCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 药品编码
+       * </pre>
+       *
+       * <code>string medicamentCode = 1;</code>
+       * @return The bytes for medicamentCode.
+       */
+      public com.google.protobuf.ByteString
+          getMedicamentCodeBytes() {
+        java.lang.Object ref = medicamentCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          medicamentCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 药品编码
+       * </pre>
+       *
+       * <code>string medicamentCode = 1;</code>
+       * @param value The medicamentCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicamentCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        medicamentCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 药品编码
+       * </pre>
+       *
+       * <code>string medicamentCode = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMedicamentCode() {
+        medicamentCode_ = getDefaultInstance().getMedicamentCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 药品编码
+       * </pre>
+       *
+       * <code>string medicamentCode = 1;</code>
+       * @param value The bytes for medicamentCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicamentCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        medicamentCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private int occupyQuantity_ ;
+      /**
+       * <pre>
+       * 占用数量
+       * </pre>
+       *
+       * <code>int32 occupyQuantity = 2;</code>
+       * @return The occupyQuantity.
+       */
+      @java.lang.Override
+      public int getOccupyQuantity() {
+        return occupyQuantity_;
+      }
+      /**
+       * <pre>
+       * 占用数量
+       * </pre>
+       *
+       * <code>int32 occupyQuantity = 2;</code>
+       * @param value The occupyQuantity to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOccupyQuantity(int value) {
+
+        occupyQuantity_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 占用数量
+       * </pre>
+       *
+       * <code>int32 occupyQuantity = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOccupyQuantity() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        occupyQuantity_ = 0;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.medicamentInfo)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.medicamentInfo)
+    private static final gaea.MedicamentStock.medicamentInfo DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.MedicamentStock.medicamentInfo();
+    }
+
+    public static gaea.MedicamentStock.medicamentInfo getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<medicamentInfo>
+        PARSER = new com.google.protobuf.AbstractParser<medicamentInfo>() {
+      @java.lang.Override
+      public medicamentInfo parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<medicamentInfo> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<medicamentInfo> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.MedicamentStock.medicamentInfo getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface CheckStockResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.CheckStockResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 药品名称
+     * </pre>
+     *
+     * <code>string medicamentName = 1;</code>
+     * @return The medicamentName.
+     */
+    java.lang.String getMedicamentName();
+    /**
+     * <pre>
+     * 药品名称
+     * </pre>
+     *
+     * <code>string medicamentName = 1;</code>
+     * @return The bytes for medicamentName.
+     */
+    com.google.protobuf.ByteString
+        getMedicamentNameBytes();
+
+    /**
+     * <pre>
+     * 药品编码
+     * </pre>
+     *
+     * <code>string medicamentCode = 2;</code>
+     * @return The medicamentCode.
+     */
+    java.lang.String getMedicamentCode();
+    /**
+     * <pre>
+     * 药品编码
+     * </pre>
+     *
+     * <code>string medicamentCode = 2;</code>
+     * @return The bytes for medicamentCode.
+     */
+    com.google.protobuf.ByteString
+        getMedicamentCodeBytes();
+  }
+  /**
+   * Protobuf type {@code gaea.CheckStockResponse}
+   */
+  public static final class CheckStockResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.CheckStockResponse)
+      CheckStockResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use CheckStockResponse.newBuilder() to construct.
+    private CheckStockResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private CheckStockResponse() {
+      medicamentName_ = "";
+      medicamentCode_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new CheckStockResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.MedicamentStock.internal_static_gaea_CheckStockResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.MedicamentStock.internal_static_gaea_CheckStockResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.MedicamentStock.CheckStockResponse.class, gaea.MedicamentStock.CheckStockResponse.Builder.class);
+    }
+
+    public static final int MEDICAMENTNAME_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object medicamentName_ = "";
+    /**
+     * <pre>
+     * 药品名称
+     * </pre>
+     *
+     * <code>string medicamentName = 1;</code>
+     * @return The medicamentName.
+     */
+    @java.lang.Override
+    public java.lang.String getMedicamentName() {
+      java.lang.Object ref = medicamentName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        medicamentName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 药品名称
+     * </pre>
+     *
+     * <code>string medicamentName = 1;</code>
+     * @return The bytes for medicamentName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMedicamentNameBytes() {
+      java.lang.Object ref = medicamentName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        medicamentName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MEDICAMENTCODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object medicamentCode_ = "";
+    /**
+     * <pre>
+     * 药品编码
+     * </pre>
+     *
+     * <code>string medicamentCode = 2;</code>
+     * @return The medicamentCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMedicamentCode() {
+      java.lang.Object ref = medicamentCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        medicamentCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 药品编码
+     * </pre>
+     *
+     * <code>string medicamentCode = 2;</code>
+     * @return The bytes for medicamentCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMedicamentCodeBytes() {
+      java.lang.Object ref = medicamentCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        medicamentCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicamentName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, medicamentName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicamentCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, medicamentCode_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicamentName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, medicamentName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicamentCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, medicamentCode_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.MedicamentStock.CheckStockResponse)) {
+        return super.equals(obj);
+      }
+      gaea.MedicamentStock.CheckStockResponse other = (gaea.MedicamentStock.CheckStockResponse) obj;
+
+      if (!getMedicamentName()
+          .equals(other.getMedicamentName())) return false;
+      if (!getMedicamentCode()
+          .equals(other.getMedicamentCode())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MEDICAMENTNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getMedicamentName().hashCode();
+      hash = (37 * hash) + MEDICAMENTCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMedicamentCode().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.MedicamentStock.CheckStockResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicamentStock.CheckStockResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.CheckStockResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicamentStock.CheckStockResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.CheckStockResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicamentStock.CheckStockResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.CheckStockResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.MedicamentStock.CheckStockResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.MedicamentStock.CheckStockResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.MedicamentStock.CheckStockResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.CheckStockResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.MedicamentStock.CheckStockResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.MedicamentStock.CheckStockResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code gaea.CheckStockResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.CheckStockResponse)
+        gaea.MedicamentStock.CheckStockResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.MedicamentStock.internal_static_gaea_CheckStockResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.MedicamentStock.internal_static_gaea_CheckStockResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.MedicamentStock.CheckStockResponse.class, gaea.MedicamentStock.CheckStockResponse.Builder.class);
+      }
+
+      // Construct using gaea.MedicamentStock.CheckStockResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        medicamentName_ = "";
+        medicamentCode_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.MedicamentStock.internal_static_gaea_CheckStockResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.MedicamentStock.CheckStockResponse getDefaultInstanceForType() {
+        return gaea.MedicamentStock.CheckStockResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.MedicamentStock.CheckStockResponse build() {
+        gaea.MedicamentStock.CheckStockResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.MedicamentStock.CheckStockResponse buildPartial() {
+        gaea.MedicamentStock.CheckStockResponse result = new gaea.MedicamentStock.CheckStockResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(gaea.MedicamentStock.CheckStockResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.medicamentName_ = medicamentName_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.medicamentCode_ = medicamentCode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.MedicamentStock.CheckStockResponse) {
+          return mergeFrom((gaea.MedicamentStock.CheckStockResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.MedicamentStock.CheckStockResponse other) {
+        if (other == gaea.MedicamentStock.CheckStockResponse.getDefaultInstance()) return this;
+        if (!other.getMedicamentName().isEmpty()) {
+          medicamentName_ = other.medicamentName_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getMedicamentCode().isEmpty()) {
+          medicamentCode_ = other.medicamentCode_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                medicamentName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                medicamentCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object medicamentName_ = "";
+      /**
+       * <pre>
+       * 药品名称
+       * </pre>
+       *
+       * <code>string medicamentName = 1;</code>
+       * @return The medicamentName.
+       */
+      public java.lang.String getMedicamentName() {
+        java.lang.Object ref = medicamentName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          medicamentName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 药品名称
+       * </pre>
+       *
+       * <code>string medicamentName = 1;</code>
+       * @return The bytes for medicamentName.
+       */
+      public com.google.protobuf.ByteString
+          getMedicamentNameBytes() {
+        java.lang.Object ref = medicamentName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          medicamentName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 药品名称
+       * </pre>
+       *
+       * <code>string medicamentName = 1;</code>
+       * @param value The medicamentName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicamentName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        medicamentName_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 药品名称
+       * </pre>
+       *
+       * <code>string medicamentName = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMedicamentName() {
+        medicamentName_ = getDefaultInstance().getMedicamentName();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 药品名称
+       * </pre>
+       *
+       * <code>string medicamentName = 1;</code>
+       * @param value The bytes for medicamentName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicamentNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        medicamentName_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object medicamentCode_ = "";
+      /**
+       * <pre>
+       * 药品编码
+       * </pre>
+       *
+       * <code>string medicamentCode = 2;</code>
+       * @return The medicamentCode.
+       */
+      public java.lang.String getMedicamentCode() {
+        java.lang.Object ref = medicamentCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          medicamentCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 药品编码
+       * </pre>
+       *
+       * <code>string medicamentCode = 2;</code>
+       * @return The bytes for medicamentCode.
+       */
+      public com.google.protobuf.ByteString
+          getMedicamentCodeBytes() {
+        java.lang.Object ref = medicamentCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          medicamentCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 药品编码
+       * </pre>
+       *
+       * <code>string medicamentCode = 2;</code>
+       * @param value The medicamentCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicamentCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        medicamentCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 药品编码
+       * </pre>
+       *
+       * <code>string medicamentCode = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMedicamentCode() {
+        medicamentCode_ = getDefaultInstance().getMedicamentCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 药品编码
+       * </pre>
+       *
+       * <code>string medicamentCode = 2;</code>
+       * @param value The bytes for medicamentCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicamentCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        medicamentCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.CheckStockResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.CheckStockResponse)
+    private static final gaea.MedicamentStock.CheckStockResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.MedicamentStock.CheckStockResponse();
+    }
+
+    public static gaea.MedicamentStock.CheckStockResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<CheckStockResponse>
+        PARSER = new com.google.protobuf.AbstractParser<CheckStockResponse>() {
+      @java.lang.Override
+      public CheckStockResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<CheckStockResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CheckStockResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.MedicamentStock.CheckStockResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface OccupyStockRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.OccupyStockRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 药房Code
+     * </pre>
+     *
+     * <code>string departmentCode = 1;</code>
+     * @return The departmentCode.
+     */
+    java.lang.String getDepartmentCode();
+    /**
+     * <pre>
+     * 药房Code
+     * </pre>
+     *
+     * <code>string departmentCode = 1;</code>
+     * @return The bytes for departmentCode.
+     */
+    com.google.protobuf.ByteString
+        getDepartmentCodeBytes();
+
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanismCode = 2;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanismCode = 2;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+
+    /**
+     * <pre>
+     * 处方单号
+     * </pre>
+     *
+     * <code>string prescriptionNo = 3;</code>
+     * @return The prescriptionNo.
+     */
+    java.lang.String getPrescriptionNo();
+    /**
+     * <pre>
+     * 处方单号
+     * </pre>
+     *
+     * <code>string prescriptionNo = 3;</code>
+     * @return The bytes for prescriptionNo.
+     */
+    com.google.protobuf.ByteString
+        getPrescriptionNoBytes();
+
+    /**
+     * <pre>
+     * 药品信息
+     * </pre>
+     *
+     * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+     */
+    java.util.List<gaea.MedicamentStock.medicamentInfo> 
+        getMedicamentInfosList();
+    /**
+     * <pre>
+     * 药品信息
+     * </pre>
+     *
+     * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+     */
+    gaea.MedicamentStock.medicamentInfo getMedicamentInfos(int index);
+    /**
+     * <pre>
+     * 药品信息
+     * </pre>
+     *
+     * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+     */
+    int getMedicamentInfosCount();
+    /**
+     * <pre>
+     * 药品信息
+     * </pre>
+     *
+     * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+     */
+    java.util.List<? extends gaea.MedicamentStock.medicamentInfoOrBuilder> 
+        getMedicamentInfosOrBuilderList();
+    /**
+     * <pre>
+     * 药品信息
+     * </pre>
+     *
+     * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+     */
+    gaea.MedicamentStock.medicamentInfoOrBuilder getMedicamentInfosOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code gaea.OccupyStockRequest}
+   */
+  public static final class OccupyStockRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.OccupyStockRequest)
+      OccupyStockRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use OccupyStockRequest.newBuilder() to construct.
+    private OccupyStockRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private OccupyStockRequest() {
+      departmentCode_ = "";
+      mechanismCode_ = "";
+      prescriptionNo_ = "";
+      medicamentInfos_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new OccupyStockRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.MedicamentStock.internal_static_gaea_OccupyStockRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.MedicamentStock.internal_static_gaea_OccupyStockRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.MedicamentStock.OccupyStockRequest.class, gaea.MedicamentStock.OccupyStockRequest.Builder.class);
+    }
+
+    public static final int DEPARTMENTCODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object departmentCode_ = "";
+    /**
+     * <pre>
+     * 药房Code
+     * </pre>
+     *
+     * <code>string departmentCode = 1;</code>
+     * @return The departmentCode.
+     */
+    @java.lang.Override
+    public java.lang.String getDepartmentCode() {
+      java.lang.Object ref = departmentCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        departmentCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 药房Code
+     * </pre>
+     *
+     * <code>string departmentCode = 1;</code>
+     * @return The bytes for departmentCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDepartmentCodeBytes() {
+      java.lang.Object ref = departmentCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        departmentCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MECHANISMCODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanismCode = 2;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanismCode = 2;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PRESCRIPTIONNO_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object prescriptionNo_ = "";
+    /**
+     * <pre>
+     * 处方单号
+     * </pre>
+     *
+     * <code>string prescriptionNo = 3;</code>
+     * @return The prescriptionNo.
+     */
+    @java.lang.Override
+    public java.lang.String getPrescriptionNo() {
+      java.lang.Object ref = prescriptionNo_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        prescriptionNo_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 处方单号
+     * </pre>
+     *
+     * <code>string prescriptionNo = 3;</code>
+     * @return The bytes for prescriptionNo.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPrescriptionNoBytes() {
+      java.lang.Object ref = prescriptionNo_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        prescriptionNo_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MEDICAMENTINFOS_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private java.util.List<gaea.MedicamentStock.medicamentInfo> medicamentInfos_;
+    /**
+     * <pre>
+     * 药品信息
+     * </pre>
+     *
+     * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<gaea.MedicamentStock.medicamentInfo> getMedicamentInfosList() {
+      return medicamentInfos_;
+    }
+    /**
+     * <pre>
+     * 药品信息
+     * </pre>
+     *
+     * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends gaea.MedicamentStock.medicamentInfoOrBuilder> 
+        getMedicamentInfosOrBuilderList() {
+      return medicamentInfos_;
+    }
+    /**
+     * <pre>
+     * 药品信息
+     * </pre>
+     *
+     * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+     */
+    @java.lang.Override
+    public int getMedicamentInfosCount() {
+      return medicamentInfos_.size();
+    }
+    /**
+     * <pre>
+     * 药品信息
+     * </pre>
+     *
+     * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+     */
+    @java.lang.Override
+    public gaea.MedicamentStock.medicamentInfo getMedicamentInfos(int index) {
+      return medicamentInfos_.get(index);
+    }
+    /**
+     * <pre>
+     * 药品信息
+     * </pre>
+     *
+     * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+     */
+    @java.lang.Override
+    public gaea.MedicamentStock.medicamentInfoOrBuilder getMedicamentInfosOrBuilder(
+        int index) {
+      return medicamentInfos_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(departmentCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, departmentCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prescriptionNo_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, prescriptionNo_);
+      }
+      for (int i = 0; i < medicamentInfos_.size(); i++) {
+        output.writeMessage(4, medicamentInfos_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(departmentCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, departmentCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prescriptionNo_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, prescriptionNo_);
+      }
+      for (int i = 0; i < medicamentInfos_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, medicamentInfos_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.MedicamentStock.OccupyStockRequest)) {
+        return super.equals(obj);
+      }
+      gaea.MedicamentStock.OccupyStockRequest other = (gaea.MedicamentStock.OccupyStockRequest) obj;
+
+      if (!getDepartmentCode()
+          .equals(other.getDepartmentCode())) return false;
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (!getPrescriptionNo()
+          .equals(other.getPrescriptionNo())) return false;
+      if (!getMedicamentInfosList()
+          .equals(other.getMedicamentInfosList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DEPARTMENTCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDepartmentCode().hashCode();
+      hash = (37 * hash) + MECHANISMCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (37 * hash) + PRESCRIPTIONNO_FIELD_NUMBER;
+      hash = (53 * hash) + getPrescriptionNo().hashCode();
+      if (getMedicamentInfosCount() > 0) {
+        hash = (37 * hash) + MEDICAMENTINFOS_FIELD_NUMBER;
+        hash = (53 * hash) + getMedicamentInfosList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.MedicamentStock.OccupyStockRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicamentStock.OccupyStockRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.OccupyStockRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicamentStock.OccupyStockRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.OccupyStockRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicamentStock.OccupyStockRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.OccupyStockRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.MedicamentStock.OccupyStockRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.MedicamentStock.OccupyStockRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.MedicamentStock.OccupyStockRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.OccupyStockRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.MedicamentStock.OccupyStockRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.MedicamentStock.OccupyStockRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code gaea.OccupyStockRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.OccupyStockRequest)
+        gaea.MedicamentStock.OccupyStockRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.MedicamentStock.internal_static_gaea_OccupyStockRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.MedicamentStock.internal_static_gaea_OccupyStockRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.MedicamentStock.OccupyStockRequest.class, gaea.MedicamentStock.OccupyStockRequest.Builder.class);
+      }
+
+      // Construct using gaea.MedicamentStock.OccupyStockRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        departmentCode_ = "";
+        mechanismCode_ = "";
+        prescriptionNo_ = "";
+        if (medicamentInfosBuilder_ == null) {
+          medicamentInfos_ = java.util.Collections.emptyList();
+        } else {
+          medicamentInfos_ = null;
+          medicamentInfosBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000008);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.MedicamentStock.internal_static_gaea_OccupyStockRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.MedicamentStock.OccupyStockRequest getDefaultInstanceForType() {
+        return gaea.MedicamentStock.OccupyStockRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.MedicamentStock.OccupyStockRequest build() {
+        gaea.MedicamentStock.OccupyStockRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.MedicamentStock.OccupyStockRequest buildPartial() {
+        gaea.MedicamentStock.OccupyStockRequest result = new gaea.MedicamentStock.OccupyStockRequest(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(gaea.MedicamentStock.OccupyStockRequest result) {
+        if (medicamentInfosBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0)) {
+            medicamentInfos_ = java.util.Collections.unmodifiableList(medicamentInfos_);
+            bitField0_ = (bitField0_ & ~0x00000008);
+          }
+          result.medicamentInfos_ = medicamentInfos_;
+        } else {
+          result.medicamentInfos_ = medicamentInfosBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(gaea.MedicamentStock.OccupyStockRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.departmentCode_ = departmentCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.prescriptionNo_ = prescriptionNo_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.MedicamentStock.OccupyStockRequest) {
+          return mergeFrom((gaea.MedicamentStock.OccupyStockRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.MedicamentStock.OccupyStockRequest other) {
+        if (other == gaea.MedicamentStock.OccupyStockRequest.getDefaultInstance()) return this;
+        if (!other.getDepartmentCode().isEmpty()) {
+          departmentCode_ = other.departmentCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getPrescriptionNo().isEmpty()) {
+          prescriptionNo_ = other.prescriptionNo_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (medicamentInfosBuilder_ == null) {
+          if (!other.medicamentInfos_.isEmpty()) {
+            if (medicamentInfos_.isEmpty()) {
+              medicamentInfos_ = other.medicamentInfos_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+            } else {
+              ensureMedicamentInfosIsMutable();
+              medicamentInfos_.addAll(other.medicamentInfos_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.medicamentInfos_.isEmpty()) {
+            if (medicamentInfosBuilder_.isEmpty()) {
+              medicamentInfosBuilder_.dispose();
+              medicamentInfosBuilder_ = null;
+              medicamentInfos_ = other.medicamentInfos_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+              medicamentInfosBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getMedicamentInfosFieldBuilder() : null;
+            } else {
+              medicamentInfosBuilder_.addAllMessages(other.medicamentInfos_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                departmentCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                prescriptionNo_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                gaea.MedicamentStock.medicamentInfo m =
+                    input.readMessage(
+                        gaea.MedicamentStock.medicamentInfo.parser(),
+                        extensionRegistry);
+                if (medicamentInfosBuilder_ == null) {
+                  ensureMedicamentInfosIsMutable();
+                  medicamentInfos_.add(m);
+                } else {
+                  medicamentInfosBuilder_.addMessage(m);
+                }
+                break;
+              } // case 34
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object departmentCode_ = "";
+      /**
+       * <pre>
+       * 药房Code
+       * </pre>
+       *
+       * <code>string departmentCode = 1;</code>
+       * @return The departmentCode.
+       */
+      public java.lang.String getDepartmentCode() {
+        java.lang.Object ref = departmentCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          departmentCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 药房Code
+       * </pre>
+       *
+       * <code>string departmentCode = 1;</code>
+       * @return The bytes for departmentCode.
+       */
+      public com.google.protobuf.ByteString
+          getDepartmentCodeBytes() {
+        java.lang.Object ref = departmentCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          departmentCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 药房Code
+       * </pre>
+       *
+       * <code>string departmentCode = 1;</code>
+       * @param value The departmentCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDepartmentCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        departmentCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 药房Code
+       * </pre>
+       *
+       * <code>string departmentCode = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDepartmentCode() {
+        departmentCode_ = getDefaultInstance().getDepartmentCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 药房Code
+       * </pre>
+       *
+       * <code>string departmentCode = 1;</code>
+       * @param value The bytes for departmentCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDepartmentCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        departmentCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanismCode = 2;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanismCode = 2;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanismCode = 2;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanismCode = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanismCode = 2;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object prescriptionNo_ = "";
+      /**
+       * <pre>
+       * 处方单号
+       * </pre>
+       *
+       * <code>string prescriptionNo = 3;</code>
+       * @return The prescriptionNo.
+       */
+      public java.lang.String getPrescriptionNo() {
+        java.lang.Object ref = prescriptionNo_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          prescriptionNo_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 处方单号
+       * </pre>
+       *
+       * <code>string prescriptionNo = 3;</code>
+       * @return The bytes for prescriptionNo.
+       */
+      public com.google.protobuf.ByteString
+          getPrescriptionNoBytes() {
+        java.lang.Object ref = prescriptionNo_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          prescriptionNo_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 处方单号
+       * </pre>
+       *
+       * <code>string prescriptionNo = 3;</code>
+       * @param value The prescriptionNo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPrescriptionNo(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        prescriptionNo_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方单号
+       * </pre>
+       *
+       * <code>string prescriptionNo = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPrescriptionNo() {
+        prescriptionNo_ = getDefaultInstance().getPrescriptionNo();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方单号
+       * </pre>
+       *
+       * <code>string prescriptionNo = 3;</code>
+       * @param value The bytes for prescriptionNo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPrescriptionNoBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        prescriptionNo_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<gaea.MedicamentStock.medicamentInfo> medicamentInfos_ =
+        java.util.Collections.emptyList();
+      private void ensureMedicamentInfosIsMutable() {
+        if (!((bitField0_ & 0x00000008) != 0)) {
+          medicamentInfos_ = new java.util.ArrayList<gaea.MedicamentStock.medicamentInfo>(medicamentInfos_);
+          bitField0_ |= 0x00000008;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          gaea.MedicamentStock.medicamentInfo, gaea.MedicamentStock.medicamentInfo.Builder, gaea.MedicamentStock.medicamentInfoOrBuilder> medicamentInfosBuilder_;
+
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+       */
+      public java.util.List<gaea.MedicamentStock.medicamentInfo> getMedicamentInfosList() {
+        if (medicamentInfosBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(medicamentInfos_);
+        } else {
+          return medicamentInfosBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+       */
+      public int getMedicamentInfosCount() {
+        if (medicamentInfosBuilder_ == null) {
+          return medicamentInfos_.size();
+        } else {
+          return medicamentInfosBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+       */
+      public gaea.MedicamentStock.medicamentInfo getMedicamentInfos(int index) {
+        if (medicamentInfosBuilder_ == null) {
+          return medicamentInfos_.get(index);
+        } else {
+          return medicamentInfosBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+       */
+      public Builder setMedicamentInfos(
+          int index, gaea.MedicamentStock.medicamentInfo value) {
+        if (medicamentInfosBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMedicamentInfosIsMutable();
+          medicamentInfos_.set(index, value);
+          onChanged();
+        } else {
+          medicamentInfosBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+       */
+      public Builder setMedicamentInfos(
+          int index, gaea.MedicamentStock.medicamentInfo.Builder builderForValue) {
+        if (medicamentInfosBuilder_ == null) {
+          ensureMedicamentInfosIsMutable();
+          medicamentInfos_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          medicamentInfosBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+       */
+      public Builder addMedicamentInfos(gaea.MedicamentStock.medicamentInfo value) {
+        if (medicamentInfosBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMedicamentInfosIsMutable();
+          medicamentInfos_.add(value);
+          onChanged();
+        } else {
+          medicamentInfosBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+       */
+      public Builder addMedicamentInfos(
+          int index, gaea.MedicamentStock.medicamentInfo value) {
+        if (medicamentInfosBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureMedicamentInfosIsMutable();
+          medicamentInfos_.add(index, value);
+          onChanged();
+        } else {
+          medicamentInfosBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+       */
+      public Builder addMedicamentInfos(
+          gaea.MedicamentStock.medicamentInfo.Builder builderForValue) {
+        if (medicamentInfosBuilder_ == null) {
+          ensureMedicamentInfosIsMutable();
+          medicamentInfos_.add(builderForValue.build());
+          onChanged();
+        } else {
+          medicamentInfosBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+       */
+      public Builder addMedicamentInfos(
+          int index, gaea.MedicamentStock.medicamentInfo.Builder builderForValue) {
+        if (medicamentInfosBuilder_ == null) {
+          ensureMedicamentInfosIsMutable();
+          medicamentInfos_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          medicamentInfosBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+       */
+      public Builder addAllMedicamentInfos(
+          java.lang.Iterable<? extends gaea.MedicamentStock.medicamentInfo> values) {
+        if (medicamentInfosBuilder_ == null) {
+          ensureMedicamentInfosIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, medicamentInfos_);
+          onChanged();
+        } else {
+          medicamentInfosBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+       */
+      public Builder clearMedicamentInfos() {
+        if (medicamentInfosBuilder_ == null) {
+          medicamentInfos_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000008);
+          onChanged();
+        } else {
+          medicamentInfosBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+       */
+      public Builder removeMedicamentInfos(int index) {
+        if (medicamentInfosBuilder_ == null) {
+          ensureMedicamentInfosIsMutable();
+          medicamentInfos_.remove(index);
+          onChanged();
+        } else {
+          medicamentInfosBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+       */
+      public gaea.MedicamentStock.medicamentInfo.Builder getMedicamentInfosBuilder(
+          int index) {
+        return getMedicamentInfosFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+       */
+      public gaea.MedicamentStock.medicamentInfoOrBuilder getMedicamentInfosOrBuilder(
+          int index) {
+        if (medicamentInfosBuilder_ == null) {
+          return medicamentInfos_.get(index);  } else {
+          return medicamentInfosBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+       */
+      public java.util.List<? extends gaea.MedicamentStock.medicamentInfoOrBuilder> 
+           getMedicamentInfosOrBuilderList() {
+        if (medicamentInfosBuilder_ != null) {
+          return medicamentInfosBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(medicamentInfos_);
+        }
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+       */
+      public gaea.MedicamentStock.medicamentInfo.Builder addMedicamentInfosBuilder() {
+        return getMedicamentInfosFieldBuilder().addBuilder(
+            gaea.MedicamentStock.medicamentInfo.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+       */
+      public gaea.MedicamentStock.medicamentInfo.Builder addMedicamentInfosBuilder(
+          int index) {
+        return getMedicamentInfosFieldBuilder().addBuilder(
+            index, gaea.MedicamentStock.medicamentInfo.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 药品信息
+       * </pre>
+       *
+       * <code>repeated .gaea.medicamentInfo medicamentInfos = 4;</code>
+       */
+      public java.util.List<gaea.MedicamentStock.medicamentInfo.Builder> 
+           getMedicamentInfosBuilderList() {
+        return getMedicamentInfosFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          gaea.MedicamentStock.medicamentInfo, gaea.MedicamentStock.medicamentInfo.Builder, gaea.MedicamentStock.medicamentInfoOrBuilder> 
+          getMedicamentInfosFieldBuilder() {
+        if (medicamentInfosBuilder_ == null) {
+          medicamentInfosBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              gaea.MedicamentStock.medicamentInfo, gaea.MedicamentStock.medicamentInfo.Builder, gaea.MedicamentStock.medicamentInfoOrBuilder>(
+                  medicamentInfos_,
+                  ((bitField0_ & 0x00000008) != 0),
+                  getParentForChildren(),
+                  isClean());
+          medicamentInfos_ = null;
+        }
+        return medicamentInfosBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.OccupyStockRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.OccupyStockRequest)
+    private static final gaea.MedicamentStock.OccupyStockRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.MedicamentStock.OccupyStockRequest();
+    }
+
+    public static gaea.MedicamentStock.OccupyStockRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<OccupyStockRequest>
+        PARSER = new com.google.protobuf.AbstractParser<OccupyStockRequest>() {
+      @java.lang.Override
+      public OccupyStockRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<OccupyStockRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<OccupyStockRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.MedicamentStock.OccupyStockRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface OccupyStockResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.OccupyStockResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 占用是否成功
+     * </pre>
+     *
+     * <code>bool flag = 1;</code>
+     * @return The flag.
+     */
+    boolean getFlag();
+  }
+  /**
+   * Protobuf type {@code gaea.OccupyStockResponse}
+   */
+  public static final class OccupyStockResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.OccupyStockResponse)
+      OccupyStockResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use OccupyStockResponse.newBuilder() to construct.
+    private OccupyStockResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private OccupyStockResponse() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new OccupyStockResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.MedicamentStock.internal_static_gaea_OccupyStockResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.MedicamentStock.internal_static_gaea_OccupyStockResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.MedicamentStock.OccupyStockResponse.class, gaea.MedicamentStock.OccupyStockResponse.Builder.class);
+    }
+
+    public static final int FLAG_FIELD_NUMBER = 1;
+    private boolean flag_ = false;
+    /**
+     * <pre>
+     * 占用是否成功
+     * </pre>
+     *
+     * <code>bool flag = 1;</code>
+     * @return The flag.
+     */
+    @java.lang.Override
+    public boolean getFlag() {
+      return flag_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (flag_ != false) {
+        output.writeBool(1, flag_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (flag_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(1, flag_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.MedicamentStock.OccupyStockResponse)) {
+        return super.equals(obj);
+      }
+      gaea.MedicamentStock.OccupyStockResponse other = (gaea.MedicamentStock.OccupyStockResponse) obj;
+
+      if (getFlag()
+          != other.getFlag()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + FLAG_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getFlag());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.MedicamentStock.OccupyStockResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicamentStock.OccupyStockResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.OccupyStockResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicamentStock.OccupyStockResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.OccupyStockResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicamentStock.OccupyStockResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.OccupyStockResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.MedicamentStock.OccupyStockResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.MedicamentStock.OccupyStockResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.MedicamentStock.OccupyStockResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.OccupyStockResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.MedicamentStock.OccupyStockResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.MedicamentStock.OccupyStockResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code gaea.OccupyStockResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.OccupyStockResponse)
+        gaea.MedicamentStock.OccupyStockResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.MedicamentStock.internal_static_gaea_OccupyStockResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.MedicamentStock.internal_static_gaea_OccupyStockResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.MedicamentStock.OccupyStockResponse.class, gaea.MedicamentStock.OccupyStockResponse.Builder.class);
+      }
+
+      // Construct using gaea.MedicamentStock.OccupyStockResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        flag_ = false;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.MedicamentStock.internal_static_gaea_OccupyStockResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.MedicamentStock.OccupyStockResponse getDefaultInstanceForType() {
+        return gaea.MedicamentStock.OccupyStockResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.MedicamentStock.OccupyStockResponse build() {
+        gaea.MedicamentStock.OccupyStockResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.MedicamentStock.OccupyStockResponse buildPartial() {
+        gaea.MedicamentStock.OccupyStockResponse result = new gaea.MedicamentStock.OccupyStockResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(gaea.MedicamentStock.OccupyStockResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.flag_ = flag_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.MedicamentStock.OccupyStockResponse) {
+          return mergeFrom((gaea.MedicamentStock.OccupyStockResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.MedicamentStock.OccupyStockResponse other) {
+        if (other == gaea.MedicamentStock.OccupyStockResponse.getDefaultInstance()) return this;
+        if (other.getFlag() != false) {
+          setFlag(other.getFlag());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                flag_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private boolean flag_ ;
+      /**
+       * <pre>
+       * 占用是否成功
+       * </pre>
+       *
+       * <code>bool flag = 1;</code>
+       * @return The flag.
+       */
+      @java.lang.Override
+      public boolean getFlag() {
+        return flag_;
+      }
+      /**
+       * <pre>
+       * 占用是否成功
+       * </pre>
+       *
+       * <code>bool flag = 1;</code>
+       * @param value The flag to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFlag(boolean value) {
+
+        flag_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 占用是否成功
+       * </pre>
+       *
+       * <code>bool flag = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFlag() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        flag_ = false;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.OccupyStockResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.OccupyStockResponse)
+    private static final gaea.MedicamentStock.OccupyStockResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.MedicamentStock.OccupyStockResponse();
+    }
+
+    public static gaea.MedicamentStock.OccupyStockResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<OccupyStockResponse>
+        PARSER = new com.google.protobuf.AbstractParser<OccupyStockResponse>() {
+      @java.lang.Override
+      public OccupyStockResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<OccupyStockResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<OccupyStockResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.MedicamentStock.OccupyStockResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface ReleaseStockRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.ReleaseStockRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 药房Code
+     * </pre>
+     *
+     * <code>string departmentCode = 1;</code>
+     * @return The departmentCode.
+     */
+    java.lang.String getDepartmentCode();
+    /**
+     * <pre>
+     * 药房Code
+     * </pre>
+     *
+     * <code>string departmentCode = 1;</code>
+     * @return The bytes for departmentCode.
+     */
+    com.google.protobuf.ByteString
+        getDepartmentCodeBytes();
+
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanismCode = 2;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanismCode = 2;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+
+    /**
+     * <pre>
+     * 处方单号
+     * </pre>
+     *
+     * <code>string prescriptionNo = 3;</code>
+     * @return The prescriptionNo.
+     */
+    java.lang.String getPrescriptionNo();
+    /**
+     * <pre>
+     * 处方单号
+     * </pre>
+     *
+     * <code>string prescriptionNo = 3;</code>
+     * @return The bytes for prescriptionNo.
+     */
+    com.google.protobuf.ByteString
+        getPrescriptionNoBytes();
+  }
+  /**
+   * Protobuf type {@code gaea.ReleaseStockRequest}
+   */
+  public static final class ReleaseStockRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.ReleaseStockRequest)
+      ReleaseStockRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ReleaseStockRequest.newBuilder() to construct.
+    private ReleaseStockRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ReleaseStockRequest() {
+      departmentCode_ = "";
+      mechanismCode_ = "";
+      prescriptionNo_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ReleaseStockRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.MedicamentStock.internal_static_gaea_ReleaseStockRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.MedicamentStock.internal_static_gaea_ReleaseStockRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.MedicamentStock.ReleaseStockRequest.class, gaea.MedicamentStock.ReleaseStockRequest.Builder.class);
+    }
+
+    public static final int DEPARTMENTCODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object departmentCode_ = "";
+    /**
+     * <pre>
+     * 药房Code
+     * </pre>
+     *
+     * <code>string departmentCode = 1;</code>
+     * @return The departmentCode.
+     */
+    @java.lang.Override
+    public java.lang.String getDepartmentCode() {
+      java.lang.Object ref = departmentCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        departmentCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 药房Code
+     * </pre>
+     *
+     * <code>string departmentCode = 1;</code>
+     * @return The bytes for departmentCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDepartmentCodeBytes() {
+      java.lang.Object ref = departmentCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        departmentCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MECHANISMCODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanismCode = 2;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanismCode = 2;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PRESCRIPTIONNO_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object prescriptionNo_ = "";
+    /**
+     * <pre>
+     * 处方单号
+     * </pre>
+     *
+     * <code>string prescriptionNo = 3;</code>
+     * @return The prescriptionNo.
+     */
+    @java.lang.Override
+    public java.lang.String getPrescriptionNo() {
+      java.lang.Object ref = prescriptionNo_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        prescriptionNo_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 处方单号
+     * </pre>
+     *
+     * <code>string prescriptionNo = 3;</code>
+     * @return The bytes for prescriptionNo.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPrescriptionNoBytes() {
+      java.lang.Object ref = prescriptionNo_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        prescriptionNo_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(departmentCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, departmentCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prescriptionNo_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, prescriptionNo_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(departmentCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, departmentCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(prescriptionNo_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, prescriptionNo_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.MedicamentStock.ReleaseStockRequest)) {
+        return super.equals(obj);
+      }
+      gaea.MedicamentStock.ReleaseStockRequest other = (gaea.MedicamentStock.ReleaseStockRequest) obj;
+
+      if (!getDepartmentCode()
+          .equals(other.getDepartmentCode())) return false;
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (!getPrescriptionNo()
+          .equals(other.getPrescriptionNo())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DEPARTMENTCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDepartmentCode().hashCode();
+      hash = (37 * hash) + MECHANISMCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (37 * hash) + PRESCRIPTIONNO_FIELD_NUMBER;
+      hash = (53 * hash) + getPrescriptionNo().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.MedicamentStock.ReleaseStockRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicamentStock.ReleaseStockRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.ReleaseStockRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicamentStock.ReleaseStockRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.ReleaseStockRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicamentStock.ReleaseStockRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.ReleaseStockRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.MedicamentStock.ReleaseStockRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.MedicamentStock.ReleaseStockRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.MedicamentStock.ReleaseStockRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.ReleaseStockRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.MedicamentStock.ReleaseStockRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.MedicamentStock.ReleaseStockRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code gaea.ReleaseStockRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.ReleaseStockRequest)
+        gaea.MedicamentStock.ReleaseStockRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.MedicamentStock.internal_static_gaea_ReleaseStockRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.MedicamentStock.internal_static_gaea_ReleaseStockRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.MedicamentStock.ReleaseStockRequest.class, gaea.MedicamentStock.ReleaseStockRequest.Builder.class);
+      }
+
+      // Construct using gaea.MedicamentStock.ReleaseStockRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        departmentCode_ = "";
+        mechanismCode_ = "";
+        prescriptionNo_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.MedicamentStock.internal_static_gaea_ReleaseStockRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.MedicamentStock.ReleaseStockRequest getDefaultInstanceForType() {
+        return gaea.MedicamentStock.ReleaseStockRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.MedicamentStock.ReleaseStockRequest build() {
+        gaea.MedicamentStock.ReleaseStockRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.MedicamentStock.ReleaseStockRequest buildPartial() {
+        gaea.MedicamentStock.ReleaseStockRequest result = new gaea.MedicamentStock.ReleaseStockRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(gaea.MedicamentStock.ReleaseStockRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.departmentCode_ = departmentCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.prescriptionNo_ = prescriptionNo_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.MedicamentStock.ReleaseStockRequest) {
+          return mergeFrom((gaea.MedicamentStock.ReleaseStockRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.MedicamentStock.ReleaseStockRequest other) {
+        if (other == gaea.MedicamentStock.ReleaseStockRequest.getDefaultInstance()) return this;
+        if (!other.getDepartmentCode().isEmpty()) {
+          departmentCode_ = other.departmentCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getPrescriptionNo().isEmpty()) {
+          prescriptionNo_ = other.prescriptionNo_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                departmentCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                prescriptionNo_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object departmentCode_ = "";
+      /**
+       * <pre>
+       * 药房Code
+       * </pre>
+       *
+       * <code>string departmentCode = 1;</code>
+       * @return The departmentCode.
+       */
+      public java.lang.String getDepartmentCode() {
+        java.lang.Object ref = departmentCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          departmentCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 药房Code
+       * </pre>
+       *
+       * <code>string departmentCode = 1;</code>
+       * @return The bytes for departmentCode.
+       */
+      public com.google.protobuf.ByteString
+          getDepartmentCodeBytes() {
+        java.lang.Object ref = departmentCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          departmentCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 药房Code
+       * </pre>
+       *
+       * <code>string departmentCode = 1;</code>
+       * @param value The departmentCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDepartmentCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        departmentCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 药房Code
+       * </pre>
+       *
+       * <code>string departmentCode = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDepartmentCode() {
+        departmentCode_ = getDefaultInstance().getDepartmentCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 药房Code
+       * </pre>
+       *
+       * <code>string departmentCode = 1;</code>
+       * @param value The bytes for departmentCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDepartmentCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        departmentCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanismCode = 2;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanismCode = 2;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanismCode = 2;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanismCode = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanismCode = 2;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object prescriptionNo_ = "";
+      /**
+       * <pre>
+       * 处方单号
+       * </pre>
+       *
+       * <code>string prescriptionNo = 3;</code>
+       * @return The prescriptionNo.
+       */
+      public java.lang.String getPrescriptionNo() {
+        java.lang.Object ref = prescriptionNo_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          prescriptionNo_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 处方单号
+       * </pre>
+       *
+       * <code>string prescriptionNo = 3;</code>
+       * @return The bytes for prescriptionNo.
+       */
+      public com.google.protobuf.ByteString
+          getPrescriptionNoBytes() {
+        java.lang.Object ref = prescriptionNo_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          prescriptionNo_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 处方单号
+       * </pre>
+       *
+       * <code>string prescriptionNo = 3;</code>
+       * @param value The prescriptionNo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPrescriptionNo(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        prescriptionNo_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方单号
+       * </pre>
+       *
+       * <code>string prescriptionNo = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPrescriptionNo() {
+        prescriptionNo_ = getDefaultInstance().getPrescriptionNo();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方单号
+       * </pre>
+       *
+       * <code>string prescriptionNo = 3;</code>
+       * @param value The bytes for prescriptionNo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPrescriptionNoBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        prescriptionNo_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.ReleaseStockRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.ReleaseStockRequest)
+    private static final gaea.MedicamentStock.ReleaseStockRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.MedicamentStock.ReleaseStockRequest();
+    }
+
+    public static gaea.MedicamentStock.ReleaseStockRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ReleaseStockRequest>
+        PARSER = new com.google.protobuf.AbstractParser<ReleaseStockRequest>() {
+      @java.lang.Override
+      public ReleaseStockRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ReleaseStockRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ReleaseStockRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.MedicamentStock.ReleaseStockRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface ReleaseStockResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.ReleaseStockResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 释放是否成功
+     * </pre>
+     *
+     * <code>bool flag = 1;</code>
+     * @return The flag.
+     */
+    boolean getFlag();
+  }
+  /**
+   * Protobuf type {@code gaea.ReleaseStockResponse}
+   */
+  public static final class ReleaseStockResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.ReleaseStockResponse)
+      ReleaseStockResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ReleaseStockResponse.newBuilder() to construct.
+    private ReleaseStockResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ReleaseStockResponse() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ReleaseStockResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.MedicamentStock.internal_static_gaea_ReleaseStockResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.MedicamentStock.internal_static_gaea_ReleaseStockResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.MedicamentStock.ReleaseStockResponse.class, gaea.MedicamentStock.ReleaseStockResponse.Builder.class);
+    }
+
+    public static final int FLAG_FIELD_NUMBER = 1;
+    private boolean flag_ = false;
+    /**
+     * <pre>
+     * 释放是否成功
+     * </pre>
+     *
+     * <code>bool flag = 1;</code>
+     * @return The flag.
+     */
+    @java.lang.Override
+    public boolean getFlag() {
+      return flag_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (flag_ != false) {
+        output.writeBool(1, flag_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (flag_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(1, flag_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.MedicamentStock.ReleaseStockResponse)) {
+        return super.equals(obj);
+      }
+      gaea.MedicamentStock.ReleaseStockResponse other = (gaea.MedicamentStock.ReleaseStockResponse) obj;
+
+      if (getFlag()
+          != other.getFlag()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + FLAG_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getFlag());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.MedicamentStock.ReleaseStockResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicamentStock.ReleaseStockResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.ReleaseStockResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicamentStock.ReleaseStockResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.ReleaseStockResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.MedicamentStock.ReleaseStockResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.ReleaseStockResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.MedicamentStock.ReleaseStockResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.MedicamentStock.ReleaseStockResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.MedicamentStock.ReleaseStockResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.MedicamentStock.ReleaseStockResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.MedicamentStock.ReleaseStockResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.MedicamentStock.ReleaseStockResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code gaea.ReleaseStockResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.ReleaseStockResponse)
+        gaea.MedicamentStock.ReleaseStockResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.MedicamentStock.internal_static_gaea_ReleaseStockResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.MedicamentStock.internal_static_gaea_ReleaseStockResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.MedicamentStock.ReleaseStockResponse.class, gaea.MedicamentStock.ReleaseStockResponse.Builder.class);
+      }
+
+      // Construct using gaea.MedicamentStock.ReleaseStockResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        flag_ = false;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.MedicamentStock.internal_static_gaea_ReleaseStockResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.MedicamentStock.ReleaseStockResponse getDefaultInstanceForType() {
+        return gaea.MedicamentStock.ReleaseStockResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.MedicamentStock.ReleaseStockResponse build() {
+        gaea.MedicamentStock.ReleaseStockResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.MedicamentStock.ReleaseStockResponse buildPartial() {
+        gaea.MedicamentStock.ReleaseStockResponse result = new gaea.MedicamentStock.ReleaseStockResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(gaea.MedicamentStock.ReleaseStockResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.flag_ = flag_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.MedicamentStock.ReleaseStockResponse) {
+          return mergeFrom((gaea.MedicamentStock.ReleaseStockResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.MedicamentStock.ReleaseStockResponse other) {
+        if (other == gaea.MedicamentStock.ReleaseStockResponse.getDefaultInstance()) return this;
+        if (other.getFlag() != false) {
+          setFlag(other.getFlag());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                flag_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private boolean flag_ ;
+      /**
+       * <pre>
+       * 释放是否成功
+       * </pre>
+       *
+       * <code>bool flag = 1;</code>
+       * @return The flag.
+       */
+      @java.lang.Override
+      public boolean getFlag() {
+        return flag_;
+      }
+      /**
+       * <pre>
+       * 释放是否成功
+       * </pre>
+       *
+       * <code>bool flag = 1;</code>
+       * @param value The flag to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFlag(boolean value) {
+
+        flag_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 释放是否成功
+       * </pre>
+       *
+       * <code>bool flag = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFlag() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        flag_ = false;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.ReleaseStockResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.ReleaseStockResponse)
+    private static final gaea.MedicamentStock.ReleaseStockResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.MedicamentStock.ReleaseStockResponse();
+    }
+
+    public static gaea.MedicamentStock.ReleaseStockResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ReleaseStockResponse>
+        PARSER = new com.google.protobuf.AbstractParser<ReleaseStockResponse>() {
+      @java.lang.Override
+      public ReleaseStockResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ReleaseStockResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ReleaseStockResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.MedicamentStock.ReleaseStockResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface DetailRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:gaea.DetailRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -19660,6 +25770,41 @@ public final class MedicamentStock {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_CheckStockRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_CheckStockRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_medicamentInfo_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_medicamentInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_CheckStockResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_CheckStockResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_OccupyStockRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_OccupyStockRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_OccupyStockResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_OccupyStockResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_ReleaseStockRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_ReleaseStockRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_ReleaseStockResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_ReleaseStockResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_DetailRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -19730,73 +25875,95 @@ public final class MedicamentStock {
     java.lang.String[] descriptorData = {
       "\n\033gaea/medicament_stock.proto\022\004gaea\032\033goo" +
       "gle/protobuf/empty.proto\032\034google/api/ann" +
-      "otations.proto\">\n\rDetailRequest\022\026\n\016medic" +
-      "amentCode\030\001 \001(\t\022\025\n\rmechanismCode\030\002 \001(\t\"\253" +
-      "\001\n\026MedicamentStockRequest\022\014\n\004page\030\001 \001(\005\022" +
-      "\020\n\010pageSize\030\002 \001(\005\022\026\n\016departmentCode\030\003 \001(" +
-      "\t\022\022\n\ncutOffDate\030\004 \001(\t\022\026\n\016medicamentName\030" +
-      "\005 \001(\t\022\026\n\016medicamentType\030\006 \001(\t\022\025\n\rmechani" +
-      "smCode\030\007 \001(\t\"\302\002\n\rInventoryItem\022\024\n\014storeB" +
-      "atchNo\030\001 \001(\t\022\017\n\007batchNo\030\002 \001(\t\022\020\n\010produce" +
-      "r\030\003 \001(\t\022\023\n\013originPlace\030\004 \001(\t\022\025\n\rtotalQua" +
-      "ntity\030\005 \001(\005\022\026\n\016departmentName\030\006 \001(\t\022\027\n\017u" +
-      "nitBuyingPrice\030\007 \001(\t\022\014\n\004unit\030\010 \001(\t\022\026\n\016ex" +
-      "pirationDate\030\t \001(\t\022\022\n\ncreateTime\030\n \001(\t\022\026" +
-      "\n\016medicamentName\030\013 \001(\t\022\026\n\016medicamentCode" +
-      "\030\014 \001(\t\022\031\n\021medicamentTypeStr\030\r \001(\t\022\026\n\016med" +
-      "icamentType\030\016 \001(\t\"H\n\023InboundListResponse" +
-      "\022\r\n\005total\030\001 \001(\005\022\"\n\005items\030\002 \003(\0132\023.gaea.In" +
-      "ventoryItem\"\365\001\n\tSalesItem\022\025\n\rtotalQuanti" +
-      "ty\030\001 \001(\t\022\026\n\016departmentName\030\002 \001(\t\022\014\n\004unit" +
-      "\030\003 \001(\t\022\022\n\ncreateTime\030\004 \001(\t\022\014\n\004type\030\005 \001(\t" +
-      "\022\017\n\007typeStr\030\006 \001(\t\022\025\n\runitSalePrice\030\007 \001(\t" +
-      "\022\026\n\016medicamentCode\030\010 \001(\t\022\026\n\016medicamentNa" +
-      "me\030\t \001(\t\022\031\n\021medicamentTypeStr\030\n \001(\t\022\026\n\016m" +
-      "edicamentType\030\013 \001(\t\"E\n\024OutboundListRespo" +
-      "nse\022\r\n\005total\030\001 \001(\005\022\036\n\005items\030\002 \003(\0132\017.gaea" +
-      ".SalesItem\"\377\001\n\013ExpiredItem\022\026\n\016department" +
-      "Name\030\001 \001(\t\022\014\n\004unit\030\002 \001(\t\022\022\n\ncreateTime\030\003" +
-      " \001(\t\022\017\n\007batchNo\030\004 \001(\t\022\033\n\023expireTotalQuan" +
-      "tity\030\005 \001(\005\022\020\n\010producer\030\006 \001(\t\022\023\n\013originPl" +
-      "ace\030\007 \001(\t\022\026\n\016medicamentName\030\010 \001(\t\022\026\n\016med" +
-      "icamentCode\030\t \001(\t\022\031\n\021medicamentTypeStr\030\n" +
-      " \001(\t\022\026\n\016medicamentType\030\013 \001(\t\"F\n\023InvalidL" +
-      "istResponse\022\r\n\005total\030\001 \001(\005\022 \n\005items\030\002 \003(" +
-      "\0132\021.gaea.ExpiredItem\"\213\002\n\024InventorySummar" +
-      "yItem\022\026\n\016departmentName\030\001 \001(\t\022\014\n\004unit\030\002 " +
-      "\001(\t\022\032\n\022inputTotalQuantity\030\003 \001(\005\022\033\n\023outPu" +
-      "tTotalQuantity\030\004 \001(\005\022\033\n\023expireTotalQuant" +
-      "ity\030\005 \001(\005\022\024\n\014residueStock\030\006 \001(\005\022\026\n\016medic" +
-      "amentCode\030\007 \001(\t\022\026\n\016medicamentName\030\010 \001(\t\022" +
-      "\031\n\021medicamentTypeStr\030\t \001(\t\022\026\n\016medicament" +
-      "Type\030\n \001(\t\"R\n\026StatisticsListResponse\022\r\n\005" +
-      "total\030\001 \001(\005\022)\n\005items\030\002 \003(\0132\032.gaea.Invent" +
-      "orySummaryItem\"\302\001\n\016DetailResponse\022\026\n\016med" +
-      "icamentCode\030\001 \001(\t\022\026\n\016medicamentName\030\002 \001(" +
-      "\t\022\014\n\004unit\030\003 \001(\t\022\026\n\016medicamentType\030\004 \001(\t\022" +
-      "\031\n\021medicamentTypeStr\030\005 \001(\t\022\024\n\014residueSto" +
-      "ck\030\006 \001(\t\022)\n\005infos\030\007 \003(\0132\032.gaea.Medicamen" +
-      "tDetailInfo\"\265\001\n\024MedicamentDetailInfo\022\017\n\007" +
-      "typeStr\030\001 \001(\t\022\013\n\003num\030\002 \001(\t\022\026\n\016department" +
-      "Name\030\003 \001(\t\022\022\n\ncreateTime\030\004 \001(\t\022\017\n\007batchN" +
-      "o\030\005 \001(\t\022\022\n\noddNumbers\030\006 \001(\t\022\027\n\017unitBuyin" +
-      "gPrice\030\007 \001(\t\022\025\n\runitSalePrice\030\010 \001(\t2\266\004\n\026" +
-      "MedicamentStockService\022l\n\016GetInboundList" +
-      "\022\034.gaea.MedicamentStockRequest\032\031.gaea.In" +
-      "boundListResponse\"!\202\323\344\223\002\033\"\026/medicamentSt" +
-      "ock/inPut:\001*\022o\n\017GetOutboundList\022\034.gaea.M" +
-      "edicamentStockRequest\032\032.gaea.OutboundLis" +
-      "tResponse\"\"\202\323\344\223\002\034\"\027/medicamentStock/outP" +
-      "ut:\001*\022m\n\016GetInvalidList\022\034.gaea.Medicamen" +
-      "tStockRequest\032\031.gaea.InvalidListResponse" +
-      "\"\"\202\323\344\223\002\034\"\027/medicamentStock/expire:\001*\022w\n\021" +
-      "GetStatisticsList\022\034.gaea.MedicamentStock" +
-      "Request\032\034.gaea.StatisticsListResponse\"&\202" +
-      "\323\344\223\002 \"\033/medicamentStock/statistics:\001*\022U\n" +
-      "\tGetDetail\022\023.gaea.DetailRequest\032\024.gaea.D" +
-      "etailResponse\"\035\202\323\344\223\002\027\022\025/medicamentStock/" +
-      "infoB?\n\004gaeaB\017MedicamentStockZ&gitlab.yz" +
-      "ygs.com/physician/idl/go/gaeab\006proto3"
+      "otations.proto\"q\n\021CheckStockRequest\022\026\n\016d" +
+      "epartmentCode\030\001 \001(\t\022\025\n\rmechanismCode\030\002 \001" +
+      "(\t\022-\n\017medicamentInfos\030\003 \003(\0132\024.gaea.medic" +
+      "amentInfo\"@\n\016medicamentInfo\022\026\n\016medicamen" +
+      "tCode\030\001 \001(\t\022\026\n\016occupyQuantity\030\002 \001(\005\"D\n\022C" +
+      "heckStockResponse\022\026\n\016medicamentName\030\001 \001(" +
+      "\t\022\026\n\016medicamentCode\030\002 \001(\t\"\212\001\n\022OccupyStoc" +
+      "kRequest\022\026\n\016departmentCode\030\001 \001(\t\022\025\n\rmech" +
+      "anismCode\030\002 \001(\t\022\026\n\016prescriptionNo\030\003 \001(\t\022" +
+      "-\n\017medicamentInfos\030\004 \003(\0132\024.gaea.medicame" +
+      "ntInfo\"#\n\023OccupyStockResponse\022\014\n\004flag\030\001 " +
+      "\001(\010\"\\\n\023ReleaseStockRequest\022\026\n\016department" +
+      "Code\030\001 \001(\t\022\025\n\rmechanismCode\030\002 \001(\t\022\026\n\016pre" +
+      "scriptionNo\030\003 \001(\t\"$\n\024ReleaseStockRespons" +
+      "e\022\014\n\004flag\030\001 \001(\010\">\n\rDetailRequest\022\026\n\016medi" +
+      "camentCode\030\001 \001(\t\022\025\n\rmechanismCode\030\002 \001(\t\"" +
+      "\253\001\n\026MedicamentStockRequest\022\014\n\004page\030\001 \001(\005" +
+      "\022\020\n\010pageSize\030\002 \001(\005\022\026\n\016departmentCode\030\003 \001" +
+      "(\t\022\022\n\ncutOffDate\030\004 \001(\t\022\026\n\016medicamentName" +
+      "\030\005 \001(\t\022\026\n\016medicamentType\030\006 \001(\t\022\025\n\rmechan" +
+      "ismCode\030\007 \001(\t\"\302\002\n\rInventoryItem\022\024\n\014store" +
+      "BatchNo\030\001 \001(\t\022\017\n\007batchNo\030\002 \001(\t\022\020\n\010produc" +
+      "er\030\003 \001(\t\022\023\n\013originPlace\030\004 \001(\t\022\025\n\rtotalQu" +
+      "antity\030\005 \001(\005\022\026\n\016departmentName\030\006 \001(\t\022\027\n\017" +
+      "unitBuyingPrice\030\007 \001(\t\022\014\n\004unit\030\010 \001(\t\022\026\n\016e" +
+      "xpirationDate\030\t \001(\t\022\022\n\ncreateTime\030\n \001(\t\022" +
+      "\026\n\016medicamentName\030\013 \001(\t\022\026\n\016medicamentCod" +
+      "e\030\014 \001(\t\022\031\n\021medicamentTypeStr\030\r \001(\t\022\026\n\016me" +
+      "dicamentType\030\016 \001(\t\"H\n\023InboundListRespons" +
+      "e\022\r\n\005total\030\001 \001(\005\022\"\n\005items\030\002 \003(\0132\023.gaea.I" +
+      "nventoryItem\"\365\001\n\tSalesItem\022\025\n\rtotalQuant" +
+      "ity\030\001 \001(\t\022\026\n\016departmentName\030\002 \001(\t\022\014\n\004uni" +
+      "t\030\003 \001(\t\022\022\n\ncreateTime\030\004 \001(\t\022\014\n\004type\030\005 \001(" +
+      "\t\022\017\n\007typeStr\030\006 \001(\t\022\025\n\runitSalePrice\030\007 \001(" +
+      "\t\022\026\n\016medicamentCode\030\010 \001(\t\022\026\n\016medicamentN" +
+      "ame\030\t \001(\t\022\031\n\021medicamentTypeStr\030\n \001(\t\022\026\n\016" +
+      "medicamentType\030\013 \001(\t\"E\n\024OutboundListResp" +
+      "onse\022\r\n\005total\030\001 \001(\005\022\036\n\005items\030\002 \003(\0132\017.gae" +
+      "a.SalesItem\"\377\001\n\013ExpiredItem\022\026\n\016departmen" +
+      "tName\030\001 \001(\t\022\014\n\004unit\030\002 \001(\t\022\022\n\ncreateTime\030" +
+      "\003 \001(\t\022\017\n\007batchNo\030\004 \001(\t\022\033\n\023expireTotalQua" +
+      "ntity\030\005 \001(\005\022\020\n\010producer\030\006 \001(\t\022\023\n\013originP" +
+      "lace\030\007 \001(\t\022\026\n\016medicamentName\030\010 \001(\t\022\026\n\016me" +
+      "dicamentCode\030\t \001(\t\022\031\n\021medicamentTypeStr\030" +
+      "\n \001(\t\022\026\n\016medicamentType\030\013 \001(\t\"F\n\023Invalid" +
+      "ListResponse\022\r\n\005total\030\001 \001(\005\022 \n\005items\030\002 \003" +
+      "(\0132\021.gaea.ExpiredItem\"\213\002\n\024InventorySumma" +
+      "ryItem\022\026\n\016departmentName\030\001 \001(\t\022\014\n\004unit\030\002" +
+      " \001(\t\022\032\n\022inputTotalQuantity\030\003 \001(\005\022\033\n\023outP" +
+      "utTotalQuantity\030\004 \001(\005\022\033\n\023expireTotalQuan" +
+      "tity\030\005 \001(\005\022\024\n\014residueStock\030\006 \001(\005\022\026\n\016medi" +
+      "camentCode\030\007 \001(\t\022\026\n\016medicamentName\030\010 \001(\t" +
+      "\022\031\n\021medicamentTypeStr\030\t \001(\t\022\026\n\016medicamen" +
+      "tType\030\n \001(\t\"R\n\026StatisticsListResponse\022\r\n" +
+      "\005total\030\001 \001(\005\022)\n\005items\030\002 \003(\0132\032.gaea.Inven" +
+      "torySummaryItem\"\302\001\n\016DetailResponse\022\026\n\016me" +
+      "dicamentCode\030\001 \001(\t\022\026\n\016medicamentName\030\002 \001" +
+      "(\t\022\014\n\004unit\030\003 \001(\t\022\026\n\016medicamentType\030\004 \001(\t" +
+      "\022\031\n\021medicamentTypeStr\030\005 \001(\t\022\024\n\014residueSt" +
+      "ock\030\006 \001(\t\022)\n\005infos\030\007 \003(\0132\032.gaea.Medicame" +
+      "ntDetailInfo\"\265\001\n\024MedicamentDetailInfo\022\017\n" +
+      "\007typeStr\030\001 \001(\t\022\013\n\003num\030\002 \001(\t\022\026\n\016departmen" +
+      "tName\030\003 \001(\t\022\022\n\ncreateTime\030\004 \001(\t\022\017\n\007batch" +
+      "No\030\005 \001(\t\022\022\n\noddNumbers\030\006 \001(\t\022\027\n\017unitBuyi" +
+      "ngPrice\030\007 \001(\t\022\025\n\runitSalePrice\030\010 \001(\t2\356\006\n" +
+      "\026MedicamentStockService\022l\n\016GetInboundLis" +
+      "t\022\034.gaea.MedicamentStockRequest\032\031.gaea.I" +
+      "nboundListResponse\"!\202\323\344\223\002\033\"\026/medicamentS" +
+      "tock/inPut:\001*\022o\n\017GetOutboundList\022\034.gaea." +
+      "MedicamentStockRequest\032\032.gaea.OutboundLi" +
+      "stResponse\"\"\202\323\344\223\002\034\"\027/medicamentStock/out" +
+      "Put:\001*\022m\n\016GetInvalidList\022\034.gaea.Medicame" +
+      "ntStockRequest\032\031.gaea.InvalidListRespons" +
+      "e\"\"\202\323\344\223\002\034\"\027/medicamentStock/expire:\001*\022w\n" +
+      "\021GetStatisticsList\022\034.gaea.MedicamentStoc" +
+      "kRequest\032\034.gaea.StatisticsListResponse\"&" +
+      "\202\323\344\223\002 \"\033/medicamentStock/statistics:\001*\022U" +
+      "\n\tGetDetail\022\023.gaea.DetailRequest\032\024.gaea." +
+      "DetailResponse\"\035\202\323\344\223\002\027\022\025/medicamentStock" +
+      "/info\022b\n\nCheckStock\022\027.gaea.CheckStockReq" +
+      "uest\032\030.gaea.CheckStockResponse\"!\202\323\344\223\002\033\"\026" +
+      "/medicamentStock/check:\001*\022f\n\013OccupyStock" +
+      "\022\030.gaea.OccupyStockRequest\032\031.gaea.Occupy" +
+      "StockResponse\"\"\202\323\344\223\002\034\"\027/medicamentStock/" +
+      "occupy:\001*\022j\n\014ReleaseStock\022\031.gaea.Release" +
+      "StockRequest\032\032.gaea.ReleaseStockResponse" +
+      "\"#\202\323\344\223\002\035\"\030/medicamentStock/release:\001*B?\n" +
+      "\004gaeaB\017MedicamentStockZ&gitlab.yzygs.com" +
+      "/physician/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -19804,74 +25971,116 @@ public final class MedicamentStock {
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
         });
-    internal_static_gaea_DetailRequest_descriptor =
+    internal_static_gaea_CheckStockRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
+    internal_static_gaea_CheckStockRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_CheckStockRequest_descriptor,
+        new java.lang.String[] { "DepartmentCode", "MechanismCode", "MedicamentInfos", });
+    internal_static_gaea_medicamentInfo_descriptor =
+      getDescriptor().getMessageTypes().get(1);
+    internal_static_gaea_medicamentInfo_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_medicamentInfo_descriptor,
+        new java.lang.String[] { "MedicamentCode", "OccupyQuantity", });
+    internal_static_gaea_CheckStockResponse_descriptor =
+      getDescriptor().getMessageTypes().get(2);
+    internal_static_gaea_CheckStockResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_CheckStockResponse_descriptor,
+        new java.lang.String[] { "MedicamentName", "MedicamentCode", });
+    internal_static_gaea_OccupyStockRequest_descriptor =
+      getDescriptor().getMessageTypes().get(3);
+    internal_static_gaea_OccupyStockRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_OccupyStockRequest_descriptor,
+        new java.lang.String[] { "DepartmentCode", "MechanismCode", "PrescriptionNo", "MedicamentInfos", });
+    internal_static_gaea_OccupyStockResponse_descriptor =
+      getDescriptor().getMessageTypes().get(4);
+    internal_static_gaea_OccupyStockResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_OccupyStockResponse_descriptor,
+        new java.lang.String[] { "Flag", });
+    internal_static_gaea_ReleaseStockRequest_descriptor =
+      getDescriptor().getMessageTypes().get(5);
+    internal_static_gaea_ReleaseStockRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_ReleaseStockRequest_descriptor,
+        new java.lang.String[] { "DepartmentCode", "MechanismCode", "PrescriptionNo", });
+    internal_static_gaea_ReleaseStockResponse_descriptor =
+      getDescriptor().getMessageTypes().get(6);
+    internal_static_gaea_ReleaseStockResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_ReleaseStockResponse_descriptor,
+        new java.lang.String[] { "Flag", });
+    internal_static_gaea_DetailRequest_descriptor =
+      getDescriptor().getMessageTypes().get(7);
     internal_static_gaea_DetailRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_DetailRequest_descriptor,
         new java.lang.String[] { "MedicamentCode", "MechanismCode", });
     internal_static_gaea_MedicamentStockRequest_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_gaea_MedicamentStockRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_MedicamentStockRequest_descriptor,
         new java.lang.String[] { "Page", "PageSize", "DepartmentCode", "CutOffDate", "MedicamentName", "MedicamentType", "MechanismCode", });
     internal_static_gaea_InventoryItem_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_gaea_InventoryItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_InventoryItem_descriptor,
         new java.lang.String[] { "StoreBatchNo", "BatchNo", "Producer", "OriginPlace", "TotalQuantity", "DepartmentName", "UnitBuyingPrice", "Unit", "ExpirationDate", "CreateTime", "MedicamentName", "MedicamentCode", "MedicamentTypeStr", "MedicamentType", });
     internal_static_gaea_InboundListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_gaea_InboundListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_InboundListResponse_descriptor,
         new java.lang.String[] { "Total", "Items", });
     internal_static_gaea_SalesItem_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_gaea_SalesItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_SalesItem_descriptor,
         new java.lang.String[] { "TotalQuantity", "DepartmentName", "Unit", "CreateTime", "Type", "TypeStr", "UnitSalePrice", "MedicamentCode", "MedicamentName", "MedicamentTypeStr", "MedicamentType", });
     internal_static_gaea_OutboundListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_gaea_OutboundListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_OutboundListResponse_descriptor,
         new java.lang.String[] { "Total", "Items", });
     internal_static_gaea_ExpiredItem_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_gaea_ExpiredItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ExpiredItem_descriptor,
         new java.lang.String[] { "DepartmentName", "Unit", "CreateTime", "BatchNo", "ExpireTotalQuantity", "Producer", "OriginPlace", "MedicamentName", "MedicamentCode", "MedicamentTypeStr", "MedicamentType", });
     internal_static_gaea_InvalidListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(14);
     internal_static_gaea_InvalidListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_InvalidListResponse_descriptor,
         new java.lang.String[] { "Total", "Items", });
     internal_static_gaea_InventorySummaryItem_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(15);
     internal_static_gaea_InventorySummaryItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_InventorySummaryItem_descriptor,
         new java.lang.String[] { "DepartmentName", "Unit", "InputTotalQuantity", "OutPutTotalQuantity", "ExpireTotalQuantity", "ResidueStock", "MedicamentCode", "MedicamentName", "MedicamentTypeStr", "MedicamentType", });
     internal_static_gaea_StatisticsListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(16);
     internal_static_gaea_StatisticsListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_StatisticsListResponse_descriptor,
         new java.lang.String[] { "Total", "Items", });
     internal_static_gaea_DetailResponse_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(17);
     internal_static_gaea_DetailResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_DetailResponse_descriptor,
         new java.lang.String[] { "MedicamentCode", "MedicamentName", "Unit", "MedicamentType", "MedicamentTypeStr", "ResidueStock", "Infos", });
     internal_static_gaea_MedicamentDetailInfo_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(18);
     internal_static_gaea_MedicamentDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_MedicamentDetailInfo_descriptor,

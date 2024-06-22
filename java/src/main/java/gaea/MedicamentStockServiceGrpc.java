@@ -170,6 +170,99 @@ public final class MedicamentStockServiceGrpc {
     return getGetDetailMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<gaea.MedicamentStock.CheckStockRequest,
+      gaea.MedicamentStock.CheckStockResponse> getCheckStockMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CheckStock",
+      requestType = gaea.MedicamentStock.CheckStockRequest.class,
+      responseType = gaea.MedicamentStock.CheckStockResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<gaea.MedicamentStock.CheckStockRequest,
+      gaea.MedicamentStock.CheckStockResponse> getCheckStockMethod() {
+    io.grpc.MethodDescriptor<gaea.MedicamentStock.CheckStockRequest, gaea.MedicamentStock.CheckStockResponse> getCheckStockMethod;
+    if ((getCheckStockMethod = MedicamentStockServiceGrpc.getCheckStockMethod) == null) {
+      synchronized (MedicamentStockServiceGrpc.class) {
+        if ((getCheckStockMethod = MedicamentStockServiceGrpc.getCheckStockMethod) == null) {
+          MedicamentStockServiceGrpc.getCheckStockMethod = getCheckStockMethod =
+              io.grpc.MethodDescriptor.<gaea.MedicamentStock.CheckStockRequest, gaea.MedicamentStock.CheckStockResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CheckStock"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.MedicamentStock.CheckStockRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.MedicamentStock.CheckStockResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MedicamentStockServiceMethodDescriptorSupplier("CheckStock"))
+              .build();
+        }
+      }
+    }
+    return getCheckStockMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<gaea.MedicamentStock.OccupyStockRequest,
+      gaea.MedicamentStock.OccupyStockResponse> getOccupyStockMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "OccupyStock",
+      requestType = gaea.MedicamentStock.OccupyStockRequest.class,
+      responseType = gaea.MedicamentStock.OccupyStockResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<gaea.MedicamentStock.OccupyStockRequest,
+      gaea.MedicamentStock.OccupyStockResponse> getOccupyStockMethod() {
+    io.grpc.MethodDescriptor<gaea.MedicamentStock.OccupyStockRequest, gaea.MedicamentStock.OccupyStockResponse> getOccupyStockMethod;
+    if ((getOccupyStockMethod = MedicamentStockServiceGrpc.getOccupyStockMethod) == null) {
+      synchronized (MedicamentStockServiceGrpc.class) {
+        if ((getOccupyStockMethod = MedicamentStockServiceGrpc.getOccupyStockMethod) == null) {
+          MedicamentStockServiceGrpc.getOccupyStockMethod = getOccupyStockMethod =
+              io.grpc.MethodDescriptor.<gaea.MedicamentStock.OccupyStockRequest, gaea.MedicamentStock.OccupyStockResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "OccupyStock"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.MedicamentStock.OccupyStockRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.MedicamentStock.OccupyStockResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MedicamentStockServiceMethodDescriptorSupplier("OccupyStock"))
+              .build();
+        }
+      }
+    }
+    return getOccupyStockMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<gaea.MedicamentStock.ReleaseStockRequest,
+      gaea.MedicamentStock.ReleaseStockResponse> getReleaseStockMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ReleaseStock",
+      requestType = gaea.MedicamentStock.ReleaseStockRequest.class,
+      responseType = gaea.MedicamentStock.ReleaseStockResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<gaea.MedicamentStock.ReleaseStockRequest,
+      gaea.MedicamentStock.ReleaseStockResponse> getReleaseStockMethod() {
+    io.grpc.MethodDescriptor<gaea.MedicamentStock.ReleaseStockRequest, gaea.MedicamentStock.ReleaseStockResponse> getReleaseStockMethod;
+    if ((getReleaseStockMethod = MedicamentStockServiceGrpc.getReleaseStockMethod) == null) {
+      synchronized (MedicamentStockServiceGrpc.class) {
+        if ((getReleaseStockMethod = MedicamentStockServiceGrpc.getReleaseStockMethod) == null) {
+          MedicamentStockServiceGrpc.getReleaseStockMethod = getReleaseStockMethod =
+              io.grpc.MethodDescriptor.<gaea.MedicamentStock.ReleaseStockRequest, gaea.MedicamentStock.ReleaseStockResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ReleaseStock"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.MedicamentStock.ReleaseStockRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.MedicamentStock.ReleaseStockResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MedicamentStockServiceMethodDescriptorSupplier("ReleaseStock"))
+              .build();
+        }
+      }
+    }
+    return getReleaseStockMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -268,6 +361,36 @@ public final class MedicamentStockServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetDetailMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 校验药品库存情况
+     * </pre>
+     */
+    public void checkStock(gaea.MedicamentStock.CheckStockRequest request,
+        io.grpc.stub.StreamObserver<gaea.MedicamentStock.CheckStockResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCheckStockMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 占用库存
+     * </pre>
+     */
+    public void occupyStock(gaea.MedicamentStock.OccupyStockRequest request,
+        io.grpc.stub.StreamObserver<gaea.MedicamentStock.OccupyStockResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getOccupyStockMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 释放药品库存占用
+     * </pre>
+     */
+    public void releaseStock(gaea.MedicamentStock.ReleaseStockRequest request,
+        io.grpc.stub.StreamObserver<gaea.MedicamentStock.ReleaseStockResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getReleaseStockMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -305,6 +428,27 @@ public final class MedicamentStockServiceGrpc {
                 gaea.MedicamentStock.DetailRequest,
                 gaea.MedicamentStock.DetailResponse>(
                   this, METHODID_GET_DETAIL)))
+          .addMethod(
+            getCheckStockMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                gaea.MedicamentStock.CheckStockRequest,
+                gaea.MedicamentStock.CheckStockResponse>(
+                  this, METHODID_CHECK_STOCK)))
+          .addMethod(
+            getOccupyStockMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                gaea.MedicamentStock.OccupyStockRequest,
+                gaea.MedicamentStock.OccupyStockResponse>(
+                  this, METHODID_OCCUPY_STOCK)))
+          .addMethod(
+            getReleaseStockMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                gaea.MedicamentStock.ReleaseStockRequest,
+                gaea.MedicamentStock.ReleaseStockResponse>(
+                  this, METHODID_RELEASE_STOCK)))
           .build();
     }
   }
@@ -377,6 +521,39 @@ public final class MedicamentStockServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetDetailMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 校验药品库存情况
+     * </pre>
+     */
+    public void checkStock(gaea.MedicamentStock.CheckStockRequest request,
+        io.grpc.stub.StreamObserver<gaea.MedicamentStock.CheckStockResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCheckStockMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 占用库存
+     * </pre>
+     */
+    public void occupyStock(gaea.MedicamentStock.OccupyStockRequest request,
+        io.grpc.stub.StreamObserver<gaea.MedicamentStock.OccupyStockResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getOccupyStockMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 释放药品库存占用
+     * </pre>
+     */
+    public void releaseStock(gaea.MedicamentStock.ReleaseStockRequest request,
+        io.grpc.stub.StreamObserver<gaea.MedicamentStock.ReleaseStockResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getReleaseStockMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -441,6 +618,36 @@ public final class MedicamentStockServiceGrpc {
     public gaea.MedicamentStock.DetailResponse getDetail(gaea.MedicamentStock.DetailRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetDetailMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 校验药品库存情况
+     * </pre>
+     */
+    public gaea.MedicamentStock.CheckStockResponse checkStock(gaea.MedicamentStock.CheckStockRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCheckStockMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 占用库存
+     * </pre>
+     */
+    public gaea.MedicamentStock.OccupyStockResponse occupyStock(gaea.MedicamentStock.OccupyStockRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getOccupyStockMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 释放药品库存占用
+     * </pre>
+     */
+    public gaea.MedicamentStock.ReleaseStockResponse releaseStock(gaea.MedicamentStock.ReleaseStockRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getReleaseStockMethod(), getCallOptions(), request);
     }
   }
 
@@ -512,6 +719,39 @@ public final class MedicamentStockServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetDetailMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 校验药品库存情况
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<gaea.MedicamentStock.CheckStockResponse> checkStock(
+        gaea.MedicamentStock.CheckStockRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCheckStockMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 占用库存
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<gaea.MedicamentStock.OccupyStockResponse> occupyStock(
+        gaea.MedicamentStock.OccupyStockRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getOccupyStockMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 释放药品库存占用
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<gaea.MedicamentStock.ReleaseStockResponse> releaseStock(
+        gaea.MedicamentStock.ReleaseStockRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getReleaseStockMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_GET_INBOUND_LIST = 0;
@@ -519,6 +759,9 @@ public final class MedicamentStockServiceGrpc {
   private static final int METHODID_GET_INVALID_LIST = 2;
   private static final int METHODID_GET_STATISTICS_LIST = 3;
   private static final int METHODID_GET_DETAIL = 4;
+  private static final int METHODID_CHECK_STOCK = 5;
+  private static final int METHODID_OCCUPY_STOCK = 6;
+  private static final int METHODID_RELEASE_STOCK = 7;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -556,6 +799,18 @@ public final class MedicamentStockServiceGrpc {
         case METHODID_GET_DETAIL:
           serviceImpl.getDetail((gaea.MedicamentStock.DetailRequest) request,
               (io.grpc.stub.StreamObserver<gaea.MedicamentStock.DetailResponse>) responseObserver);
+          break;
+        case METHODID_CHECK_STOCK:
+          serviceImpl.checkStock((gaea.MedicamentStock.CheckStockRequest) request,
+              (io.grpc.stub.StreamObserver<gaea.MedicamentStock.CheckStockResponse>) responseObserver);
+          break;
+        case METHODID_OCCUPY_STOCK:
+          serviceImpl.occupyStock((gaea.MedicamentStock.OccupyStockRequest) request,
+              (io.grpc.stub.StreamObserver<gaea.MedicamentStock.OccupyStockResponse>) responseObserver);
+          break;
+        case METHODID_RELEASE_STOCK:
+          serviceImpl.releaseStock((gaea.MedicamentStock.ReleaseStockRequest) request,
+              (io.grpc.stub.StreamObserver<gaea.MedicamentStock.ReleaseStockResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -623,6 +878,9 @@ public final class MedicamentStockServiceGrpc {
               .addMethod(getGetInvalidListMethod())
               .addMethod(getGetStatisticsListMethod())
               .addMethod(getGetDetailMethod())
+              .addMethod(getCheckStockMethod())
+              .addMethod(getOccupyStockMethod())
+              .addMethod(getReleaseStockMethod())
               .build();
         }
       }
