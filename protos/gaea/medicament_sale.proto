@@ -1,0 +1,141 @@
+syntax = "proto3";
+
+package gaea;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaea";
+option java_package = "gaea";
+option java_outer_classname = "MedicamentSale";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service MedicamentSaleService {
+
+  //出库列表单分页查询接口
+  rpc QueryPage(MedicamentSaleBatchPageRequest) returns(MedicamentSaleBatchPageResponse) {
+    option (google.api.http) = {
+      post: "/v1/sale_batch/queryPage"
+      body: "*"
+    };
+  };
+
+  // 获取单个记录
+  rpc GetSingle(IdRequest) returns(MedicamentSaleAllVOResponse) {
+    option (google.api.http) = {
+      get: "/v1/sale_batch/getSingle"
+    };
+  };
+
+  // 出库类型列表
+  rpc GetSaleTypeList(google.protobuf.Empty) returns(SaleTypeListResponse) {
+    option (google.api.http) = {
+      get: "/v1/sale_batch/getSaleTypeList"
+    };
+  };
+}
+
+message MedicamentSaleBatchPageRequest{
+  //分页参数
+  int32 page = 1;
+  int32 page_size = 2;
+  //入库单号
+  optional string saleBatchNo = 3;
+  //药房code
+  optional string departmentCode = 4;
+  //机构编号
+  optional string mechanismCode = 5;
+  //开始时间
+  optional string beginTime = 6;
+  //结束时间
+  optional string endTime = 7;
+  //出库人
+  optional string creator = 8;
+  //出库类型
+  optional string type = 9;
+}
+
+message MedicamentSaleBatchPageResponse{
+  // 总数
+  int32 total = 1;
+  // 集合列表
+  repeated MedicamentSaleBatchVOResponse items = 2;
+}
+
+message MedicamentSaleBatchVOResponse{
+  int32 id = 1;
+  //出库单号
+  string saleBatchNo = 2;
+  //类型
+  string type = 3;
+  //类型名称
+  string typeName = 4;
+  //药房code
+  string departmentCode = 5;
+  //药房name
+  string departmentName = 6;
+  //出库人
+  string creator = 7;
+  //入库时间
+  string createTime = 8;
+}
+
+message IdRequest{
+  int32 id = 1;
+}
+
+message MedicamentSaleAllVOResponse{
+  int32 id = 1;
+  //出库单号
+  string storeBatchNo = 2;
+  //类型
+  string type = 3;
+  //类型名称
+  string typeName = 4;
+  //药房code
+  string departmentCode = 5;
+  //药房name
+  string departmentName = 6;
+  //出库人
+  string creator = 7;
+  //出库时间
+  string createTime = 9;
+  // 集合列表
+  repeated MedicamentStoreDetailVOResponse detailList = 10;
+}
+
+message MedicamentStoreDetailVOResponse{
+  //药品code
+  string medicamentCode = 1;
+  //药品name
+  string medicamentName = 2;
+  //批次号
+  string batchNo = 3;
+  //生产厂家
+  string producer = 4;
+  //单位
+  string unit = 5;
+  //产地
+  string originPlace = 6;
+  //数量
+  string totalQuantity = 7;
+  //单位进价
+  string unitBuyingPrice = 8;
+  //进价总额
+  string totalBuyingPrice = 9;
+  //单位售价
+  string unitSalePrice = 10;
+  //生产日期
+  string productionDate = 11;
+  //有效期至
+  string expirationDate = 12;
+}
+
+message SaleTypeListResponse{
+  // 集合列表
+  repeated SaleTypeVOResponse items = 1;
+}
+
+message SaleTypeVOResponse{
+  string code = 1;
+  string name = 2;
+}
+
