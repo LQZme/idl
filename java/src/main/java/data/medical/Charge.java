@@ -7794,6 +7794,26 @@ public final class Charge {
      */
     com.google.protobuf.ByteString
         getCodeBytes();
+
+    /**
+     * <pre>
+     *支付状态 1 未收费、2 已收费、3 已退费、4 已取消
+     * </pre>
+     *
+     * <code>int32 paymentStatus = 9;</code>
+     * @return The paymentStatus.
+     */
+    int getPaymentStatus();
+
+    /**
+     * <pre>
+     *支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费
+     * </pre>
+     *
+     * <code>int32 paymentSource = 10;</code>
+     * @return The paymentSource.
+     */
+    int getPaymentSource();
   }
   /**
    * Protobuf type {@code data.medical.QueryTChargeRequest}
@@ -8148,6 +8168,36 @@ public final class Charge {
       }
     }
 
+    public static final int PAYMENTSTATUS_FIELD_NUMBER = 9;
+    private int paymentStatus_ = 0;
+    /**
+     * <pre>
+     *支付状态 1 未收费、2 已收费、3 已退费、4 已取消
+     * </pre>
+     *
+     * <code>int32 paymentStatus = 9;</code>
+     * @return The paymentStatus.
+     */
+    @java.lang.Override
+    public int getPaymentStatus() {
+      return paymentStatus_;
+    }
+
+    public static final int PAYMENTSOURCE_FIELD_NUMBER = 10;
+    private int paymentSource_ = 0;
+    /**
+     * <pre>
+     *支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费
+     * </pre>
+     *
+     * <code>int32 paymentSource = 10;</code>
+     * @return The paymentSource.
+     */
+    @java.lang.Override
+    public int getPaymentSource() {
+      return paymentSource_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -8186,6 +8236,12 @@ public final class Charge {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, code_);
       }
+      if (paymentStatus_ != 0) {
+        output.writeInt32(9, paymentStatus_);
+      }
+      if (paymentSource_ != 0) {
+        output.writeInt32(10, paymentSource_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -8221,6 +8277,14 @@ public final class Charge {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, code_);
       }
+      if (paymentStatus_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(9, paymentStatus_);
+      }
+      if (paymentSource_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(10, paymentSource_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -8252,6 +8316,10 @@ public final class Charge {
           != other.getPageSize()) return false;
       if (!getCode()
           .equals(other.getCode())) return false;
+      if (getPaymentStatus()
+          != other.getPaymentStatus()) return false;
+      if (getPaymentSource()
+          != other.getPaymentSource()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -8279,6 +8347,10 @@ public final class Charge {
       hash = (53 * hash) + getPageSize();
       hash = (37 * hash) + CODE_FIELD_NUMBER;
       hash = (53 * hash) + getCode().hashCode();
+      hash = (37 * hash) + PAYMENTSTATUS_FIELD_NUMBER;
+      hash = (53 * hash) + getPaymentStatus();
+      hash = (37 * hash) + PAYMENTSOURCE_FIELD_NUMBER;
+      hash = (53 * hash) + getPaymentSource();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -8418,6 +8490,8 @@ public final class Charge {
         pageNum_ = 0;
         pageSize_ = 0;
         code_ = "";
+        paymentStatus_ = 0;
+        paymentSource_ = 0;
         return this;
       }
 
@@ -8474,6 +8548,12 @@ public final class Charge {
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.code_ = code_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.paymentStatus_ = paymentStatus_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.paymentSource_ = paymentSource_;
         }
       }
 
@@ -8557,6 +8637,12 @@ public final class Charge {
           bitField0_ |= 0x00000080;
           onChanged();
         }
+        if (other.getPaymentStatus() != 0) {
+          setPaymentStatus(other.getPaymentStatus());
+        }
+        if (other.getPaymentSource() != 0) {
+          setPaymentSource(other.getPaymentSource());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -8623,6 +8709,16 @@ public final class Charge {
                 bitField0_ |= 0x00000080;
                 break;
               } // case 66
+              case 72: {
+                paymentStatus_ = input.readInt32();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 72
+              case 80: {
+                paymentSource_ = input.readInt32();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -9276,6 +9372,94 @@ public final class Charge {
         checkByteStringIsUtf8(value);
         code_ = value;
         bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private int paymentStatus_ ;
+      /**
+       * <pre>
+       *支付状态 1 未收费、2 已收费、3 已退费、4 已取消
+       * </pre>
+       *
+       * <code>int32 paymentStatus = 9;</code>
+       * @return The paymentStatus.
+       */
+      @java.lang.Override
+      public int getPaymentStatus() {
+        return paymentStatus_;
+      }
+      /**
+       * <pre>
+       *支付状态 1 未收费、2 已收费、3 已退费、4 已取消
+       * </pre>
+       *
+       * <code>int32 paymentStatus = 9;</code>
+       * @param value The paymentStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPaymentStatus(int value) {
+
+        paymentStatus_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *支付状态 1 未收费、2 已收费、3 已退费、4 已取消
+       * </pre>
+       *
+       * <code>int32 paymentStatus = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPaymentStatus() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        paymentStatus_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int paymentSource_ ;
+      /**
+       * <pre>
+       *支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费
+       * </pre>
+       *
+       * <code>int32 paymentSource = 10;</code>
+       * @return The paymentSource.
+       */
+      @java.lang.Override
+      public int getPaymentSource() {
+        return paymentSource_;
+      }
+      /**
+       * <pre>
+       *支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费
+       * </pre>
+       *
+       * <code>int32 paymentSource = 10;</code>
+       * @param value The paymentSource to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPaymentSource(int value) {
+
+        paymentSource_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费
+       * </pre>
+       *
+       * <code>int32 paymentSource = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPaymentSource() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        paymentSource_ = 0;
         onChanged();
         return this;
       }
@@ -13671,38 +13855,39 @@ public final class Charge {
       "ier\030\014 \001(\t\022\016\n\006remark\030\r \001(\t\022\020\n\010discount\030\016 " +
       "\001(\001\022\021\n\tpaymentId\030\017 \001(\t\022\022\n\ncreateTime\030\020 \001" +
       "(\t\022\022\n\nupdateTime\030\021 \001(\t\022\017\n\007thirdId\030\022 \001(\t\"" +
-      "\241\001\n\023QueryTChargeRequest\022\030\n\020outpatientNum" +
+      "\317\001\n\023QueryTChargeRequest\022\030\n\020outpatientNum" +
       "ber\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\021" +
       "\n\tstartTime\030\004 \001(\t\022\017\n\007endTime\030\005 \001(\t\022\017\n\007pa" +
       "geNum\030\006 \001(\005\022\020\n\010pageSize\030\007 \001(\005\022\014\n\004code\030\010 " +
-      "\001(\t\"9\n\021ListChargeRequest\022$\n\005items\030\001 \003(\0132" +
-      "\025.data.medical.TCharge\"M\n\022ListChargeResp" +
-      "onse\022(\n\010pageList\030\001 \003(\0132\026.data.medical.pa" +
-      "geList\022\r\n\005count\030\002 \001(\003\"g\n\010pageList\0225\n\017out" +
-      "patientItems\030\001 \001(\0132\034.data.medical.Outpat" +
-      "ientItem\022$\n\005items\030\002 \003(\0132\025.data.medical.T" +
-      "Charge\"o\n\016OutpatientItem\022\030\n\020outpatientNu" +
-      "mber\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022" +
-      "\026\n\016departmentName\030\004 \001(\t\022\016\n\006doctor\030\005 \001(\t2" +
-      "\213\005\n\rChargeService\022X\n\nGetTCharge\022\037.data.m" +
-      "edical.GetTChargeRequest\032\025.data.medical." +
-      "TCharge\"\022\202\323\344\223\002\014\022\n/v1/charge\022[\n\rCreateTCh" +
-      "arge\022\025.data.medical.TCharge\032\034.data.medic" +
-      "al.ChargeResponse\"\025\202\323\344\223\002\017\"\n/v1/charge:\001*" +
-      "\022n\n\016PaymentTCharge\022\037.data.medical.ListCh" +
-      "argeRequest\032\034.data.medical.ChargeRespons" +
-      "e\"\035\202\323\344\223\002\027\032\022/v1/charge/payment:\001*\022s\n\020Quer" +
-      "yTChargeInfo\022!.data.medical.QueryTCharge" +
-      "Request\032 .data.medical.ListChargeRespons" +
-      "e\"\032\202\323\344\223\002\024\"\017/v1/charge/list:\001*\022h\n\016Refunds" +
-      "TCharge\022\034.data.medical.RefundsRequest\032\034." +
-      "data.medical.ChargeResponse\"\032\202\323\344\223\002\024\022\022/v1" +
-      "/charge/refunds\022t\n\017PrintingTCharge\022$.dat" +
-      "a.medical.PrintingTChargeRequest\032\036.data." +
-      "medical.PrintingResponse\"\033\202\323\344\223\002\025\022\023/v1/ch" +
-      "arge/printingB>\n\014data.medicalB\006ChargeZ&g" +
-      "itlab.yzygs.com/physician/idl/go/datab\006p" +
-      "roto3"
+      "\001(\t\022\025\n\rpaymentStatus\030\t \001(\005\022\025\n\rpaymentSou" +
+      "rce\030\n \001(\005\"9\n\021ListChargeRequest\022$\n\005items\030" +
+      "\001 \003(\0132\025.data.medical.TCharge\"M\n\022ListChar" +
+      "geResponse\022(\n\010pageList\030\001 \003(\0132\026.data.medi" +
+      "cal.pageList\022\r\n\005count\030\002 \001(\003\"g\n\010pageList\022" +
+      "5\n\017outpatientItems\030\001 \001(\0132\034.data.medical." +
+      "OutpatientItem\022$\n\005items\030\002 \003(\0132\025.data.med" +
+      "ical.TCharge\"o\n\016OutpatientItem\022\030\n\020outpat" +
+      "ientNumber\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030" +
+      "\003 \001(\t\022\026\n\016departmentName\030\004 \001(\t\022\016\n\006doctor\030" +
+      "\005 \001(\t2\213\005\n\rChargeService\022X\n\nGetTCharge\022\037." +
+      "data.medical.GetTChargeRequest\032\025.data.me" +
+      "dical.TCharge\"\022\202\323\344\223\002\014\022\n/v1/charge\022[\n\rCre" +
+      "ateTCharge\022\025.data.medical.TCharge\032\034.data" +
+      ".medical.ChargeResponse\"\025\202\323\344\223\002\017\"\n/v1/cha" +
+      "rge:\001*\022n\n\016PaymentTCharge\022\037.data.medical." +
+      "ListChargeRequest\032\034.data.medical.ChargeR" +
+      "esponse\"\035\202\323\344\223\002\027\032\022/v1/charge/payment:\001*\022s" +
+      "\n\020QueryTChargeInfo\022!.data.medical.QueryT" +
+      "ChargeRequest\032 .data.medical.ListChargeR" +
+      "esponse\"\032\202\323\344\223\002\024\"\017/v1/charge/list:\001*\022h\n\016R" +
+      "efundsTCharge\022\034.data.medical.RefundsRequ" +
+      "est\032\034.data.medical.ChargeResponse\"\032\202\323\344\223\002" +
+      "\024\022\022/v1/charge/refunds\022t\n\017PrintingTCharge" +
+      "\022$.data.medical.PrintingTChargeRequest\032\036" +
+      ".data.medical.PrintingResponse\"\033\202\323\344\223\002\025\022\023" +
+      "/v1/charge/printingB>\n\014data.medicalB\006Cha" +
+      "rgeZ&gitlab.yzygs.com/physician/idl/go/d" +
+      "atab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -13750,7 +13935,7 @@ public final class Charge {
     internal_static_data_medical_QueryTChargeRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_QueryTChargeRequest_descriptor,
-        new java.lang.String[] { "OutpatientNumber", "Name", "Phone", "StartTime", "EndTime", "PageNum", "PageSize", "Code", });
+        new java.lang.String[] { "OutpatientNumber", "Name", "Phone", "StartTime", "EndTime", "PageNum", "PageSize", "Code", "PaymentStatus", "PaymentSource", });
     internal_static_data_medical_ListChargeRequest_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_data_medical_ListChargeRequest_fieldAccessorTable = new

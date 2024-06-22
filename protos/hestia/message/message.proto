@@ -1,0 +1,126 @@
+syntax = "proto3";
+
+package hestia.message;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/hestia/message";
+option java_package = "hestia.message";
+option java_outer_classname = "MessageOuterClass";
+
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+// 消息管理
+service MessageService {
+  // 创建消息
+  rpc Create(Message) returns(Message) {
+    option (google.api.http) = {
+      post: "/v1/message"
+      body: "*"
+    };
+  };
+  // 更新消息
+  rpc Update(Message) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/message/{id}"
+      body: "*"
+    };
+  };
+  // 删除消息
+  rpc Delete(DeleteMessageRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/message/{id}"
+    };
+  };
+
+  // 删除消息-业务方
+  rpc DeleteWithBusiness(DeleteMessageFromBusinessRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/message"
+    };
+  };
+
+  // 查询多条消息
+  rpc List(ListMessageRequest) returns(ListMessageResponse) {
+    option (google.api.http) = {
+      get: "/v1/message"
+    };
+  };
+
+  // 查询消息
+  rpc Get(GetMessageRequest) returns(Message) {
+    option (google.api.http) = {
+      get: "/v1/message/{id}"
+    };
+  };
+}
+
+enum Type {
+  INTERNAL = 0; // 站内信
+  SMS = 1; // 短信
+}
+
+message Message {
+  int64 id = 1;
+  Type type = 2; // 消息类型
+  int64 user_id = 3; // 用户id
+  string title = 4; // 标题
+  string content = 5; // 内容
+  string notice_time = 6; // 通知时间
+  string send_time = 7; // 发送时间
+  string viewed_time = 8; // 查看时间
+  string extra = 9; // 扩展信息
+  string business_uuid = 10; // 业务方消息对应的uuid，取消消息发送时要用到
+  string deleted_time = 11; // 删除时间
+  string create_time = 12;
+  string update_time = 13;
+}
+
+enum Action {
+  ADD = 0; // 新增消息
+  CANCEL = 1; // 取消发送某一条消息，此时MessageMQ只需要user_id、business_uuid字段
+}
+
+message MessageMQ {
+  Action action = 1;
+  Type type = 2; // 消息类型
+  int64 user_id = 3; // 用户id
+  string title = 4; // 消息标题
+  string content = 5; // 消息内容
+  string notice_time = 6; // 通知时间
+  string extra = 7; // 扩展信息
+  string business_uuid = 8; // 消息对应的业务费uuid，取消消息发送时要用到
+}
+
+message GetMessageRequest {
+  int64 id = 1;
+}
+
+message DeleteMessageRequest {
+  int64 id = 1;
+}
+
+message DeleteMessageFromBusinessRequest {
+  int64 user_id = 1;
+  string business_uuid = 2;
+}
+
+enum SendState {
+  NONE = 0; // 不添加send_time筛选条件
+  TRUE = 1; // 已发送
+  FALSE = 2; // 未发送
+}
+
+message ListMessageRequest {
+  uint32 page = 1; // 页码
+  uint32 pageSize = 2; // 每页条数
+  SendState send = 3; // 筛选条件-send_time
+  int64 user_id = 4; // 筛选条件-用户id
+  string business_uuid = 5; // 筛选条件-业务方消息uuid
+  string notice_start_time = 6; // 通知时间筛选-开始时间
+  string notice_end_time = 7; // 通知时间筛选-开始时间
+}
+
+message ListMessageResponse {
+  int64 total = 1;
+  repeated Message items = 2;
+}

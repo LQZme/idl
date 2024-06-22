@@ -3991,128 +3991,6 @@
 				]
 			}
 		},
-		"/v1/add_visitor": {
-			"get": {
-				"operationId": "MiniProgramService_QueryMyVisitor",
-				"parameters": [
-					{
-						"description": "主键",
-						"format": "int64",
-						"in": "query",
-						"name": "id",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "病人id",
-						"in": "query",
-						"name": "patientId",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss",
-						"in": "query",
-						"name": "startTime",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "创建日期-结束时间 yyyy-MM-dd HH:mm:ss",
-						"in": "query",
-						"name": "endTime",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "页数",
-						"format": "int32",
-						"in": "query",
-						"name": "pageNum",
-						"required": false,
-						"type": "integer"
-					},
-					{
-						"description": "条数",
-						"format": "int32",
-						"in": "query",
-						"name": "pageSize",
-						"required": false,
-						"type": "integer"
-					},
-					{
-						"description": "身份证",
-						"in": "query",
-						"name": "idCardCode",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "姓名",
-						"in": "query",
-						"name": "name",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "手机号",
-						"in": "query",
-						"name": "phone",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medicalListMedicalRecordUserInfoResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "查询我的就诊人",
-				"tags": [
-					"MiniProgramService"
-				]
-			},
-			"post": {
-				"operationId": "MiniProgramService_AddVisitor",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/medicalCreateTMedicalRecordUserInfoRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medicalCreateTMedicalRecordUserInfoResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "增加就诊人",
-				"tags": [
-					"MiniProgramService"
-				]
-			}
-		},
 		"/v1/agency_push_switch": {
 			"get": {
 				"operationId": "AgencyPushSwitchService_List",
@@ -4412,6 +4290,39 @@
 				]
 			}
 		},
+		"/v1/android/plan/list": {
+			"post": {
+				"operationId": "PlanService_AndroidPlanList",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloExternalTreatmentPlanInfoAndroidReq"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloListPlanResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "外治屏上启用方案查询",
+				"tags": [
+					"PlanService"
+				]
+			}
+		},
 		"/v1/answer_info": {
 			"get": {
 				"operationId": "SurveyService_AnswerInfo",
@@ -4636,6 +4547,13 @@
 						"description": "预约日期",
 						"in": "query",
 						"name": "appointment_date",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
 						"required": false,
 						"type": "string"
 					}
@@ -5734,74 +5652,7 @@
 				]
 			}
 		},
-		"/v1/consultation_room/change_status": {
-			"put": {
-				"operationId": "ConsultationRoomService_ChangeStatus",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/consultation_roomChangeRoomStatusRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "诊室 启用、停用",
-				"tags": [
-					"ConsultationRoomService"
-				]
-			}
-		},
-		"/v1/consultation_room/create": {
-			"post": {
-				"operationId": "ConsultationRoomService_Create",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/consultation_roomConsultationRoom"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/consultation_roomConsultationRoom"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "创建诊室",
-				"tags": [
-					"ConsultationRoomService"
-				]
-			}
-		},
-		"/v1/consultation_room/list": {
+		"/v1/consultation_room": {
 			"get": {
 				"operationId": "ConsultationRoomService_List",
 				"parameters": [
@@ -5814,11 +5665,11 @@
 					},
 					{
 						"description": "诊室状态 （1:启用；2:停用）",
-						"format": "int32",
+						"format": "int64",
 						"in": "query",
 						"name": "room_status",
 						"required": false,
-						"type": "integer"
+						"type": "string"
 					},
 					{
 						"description": "机构code",
@@ -5860,9 +5711,38 @@
 				"tags": [
 					"ConsultationRoomService"
 				]
-			}
-		},
-		"/v1/consultation_room/update": {
+			},
+			"post": {
+				"operationId": "ConsultationRoomService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/consultation_roomConsultationRoom"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/consultation_roomConsultationRoom"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建诊室",
+				"tags": [
+					"ConsultationRoomService"
+				]
+			},
 			"put": {
 				"operationId": "ConsultationRoomService_Update",
 				"parameters": [
@@ -5890,6 +5770,40 @@
 					}
 				},
 				"summary": "更新诊室",
+				"tags": [
+					"ConsultationRoomService"
+				]
+			}
+		},
+		"/v1/consultation_room/change_status": {
+			"put": {
+				"operationId": "ConsultationRoomService_ChangeStatus",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/consultation_roomChangeRoomStatusRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "诊室 启用、停用",
 				"tags": [
 					"ConsultationRoomService"
 				]
@@ -12198,6 +12112,29 @@
 				]
 			}
 		},
+		"/v1/mechanism": {
+			"get": {
+				"operationId": "MiniProgramService_GetMechanism",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mini_programMechanismResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取可预约的机构",
+				"tags": [
+					"MiniProgramService"
+				]
+			}
+		},
 		"/v1/mechanism/menu/list": {
 			"get": {
 				"operationId": "MenuOptInfoService_mechanismMenuList",
@@ -15191,6 +15128,308 @@
 				]
 			}
 		},
+		"/v1/message": {
+			"delete": {
+				"operationId": "MessageService_DeleteWithBusiness",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "user_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "business_uuid",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除消息-业务方",
+				"tags": [
+					"MessageService"
+				]
+			},
+			"get": {
+				"operationId": "MessageService_List",
+				"parameters": [
+					{
+						"description": "页码",
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "每页条数",
+						"format": "int64",
+						"in": "query",
+						"name": "pageSize",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"default": "NONE",
+						"description": "筛选条件-send_time\n\n - NONE: 不添加send_time筛选条件\n - TRUE: 已发送\n - FALSE: 未发送",
+						"enum": [
+							"NONE",
+							"TRUE",
+							"FALSE"
+						],
+						"in": "query",
+						"name": "send",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "筛选条件-用户id",
+						"format": "int64",
+						"in": "query",
+						"name": "user_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "筛选条件-业务方消息uuid",
+						"in": "query",
+						"name": "business_uuid",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "通知时间筛选-开始时间",
+						"in": "query",
+						"name": "notice_start_time",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "通知时间筛选-开始时间",
+						"in": "query",
+						"name": "notice_end_time",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/messageListMessageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "查询多条消息",
+				"tags": [
+					"MessageService"
+				]
+			},
+			"post": {
+				"operationId": "MessageService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/messageMessage"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/messageMessage"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建消息",
+				"tags": [
+					"MessageService"
+				]
+			}
+		},
+		"/v1/message/{id}": {
+			"delete": {
+				"operationId": "MessageService_Delete",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除消息",
+				"tags": [
+					"MessageService"
+				]
+			},
+			"get": {
+				"operationId": "MessageService_Get",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/messageMessage"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "查询消息",
+				"tags": [
+					"MessageService"
+				]
+			},
+			"put": {
+				"operationId": "MessageService_Update",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "path",
+						"name": "id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"business_uuid": {
+									"title": "业务方消息对应的uuid，取消消息发送时要用到",
+									"type": "string"
+								},
+								"content": {
+									"title": "内容",
+									"type": "string"
+								},
+								"create_time": {
+									"type": "string"
+								},
+								"deleted_time": {
+									"title": "删除时间",
+									"type": "string"
+								},
+								"extra": {
+									"title": "扩展信息",
+									"type": "string"
+								},
+								"notice_time": {
+									"title": "通知时间",
+									"type": "string"
+								},
+								"send_time": {
+									"title": "发送时间",
+									"type": "string"
+								},
+								"title": {
+									"title": "标题",
+									"type": "string"
+								},
+								"type": {
+									"$ref": "#/definitions/hestiamessageType",
+									"title": "消息类型"
+								},
+								"update_time": {
+									"type": "string"
+								},
+								"user_id": {
+									"format": "int64",
+									"title": "用户id",
+									"type": "string"
+								},
+								"viewed_time": {
+									"title": "查看时间",
+									"type": "string"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新消息",
+				"tags": [
+					"MessageService"
+				]
+			}
+		},
 		"/v1/metadata_dict/search": {
 			"get": {
 				"operationId": "MetadataDictService_Search",
@@ -17258,6 +17497,10 @@
 									"format": "int64",
 									"title": "状态， 1启用  -1停用",
 									"type": "string"
+								},
+								"updater": {
+									"title": "修改人",
+									"type": "string"
 								}
 							},
 							"title": "服务项目启用、停用请求",
@@ -17389,14 +17632,14 @@
 					{
 						"description": "类型编码",
 						"in": "query",
-						"name": "code",
+						"name": "dict_code",
 						"required": false,
 						"type": "string"
 					},
 					{
 						"description": "类型名称",
 						"in": "query",
-						"name": "code_name",
+						"name": "dict_name",
 						"required": false,
 						"type": "string"
 					},
@@ -17453,11 +17696,16 @@
 						"required": true,
 						"schema": {
 							"properties": {
-								"code": {
+								"cure_minute": {
+									"format": "int64",
+									"title": "时间",
+									"type": "string"
+								},
+								"dict_code": {
 									"title": "类型编码",
 									"type": "string"
 								},
-								"code_name": {
+								"dict_name": {
 									"title": "类型名称",
 									"type": "string"
 								},
@@ -17483,9 +17731,8 @@
 									"title": "服务类型 1外治2检查3问诊",
 									"type": "string"
 								},
-								"time_number": {
-									"format": "int64",
-									"title": "时间",
+								"updater": {
+									"title": "修改人",
 									"type": "string"
 								}
 							},
@@ -19093,6 +19340,52 @@
 				]
 			}
 		},
+		"/v1/ticket": {
+			"get": {
+				"operationId": "MiniProgramService_GetTicket",
+				"parameters": [
+					{
+						"description": "机构ID",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "科室ID",
+						"in": "query",
+						"name": "dept_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "选择时间",
+						"in": "query",
+						"name": "select_data",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mini_programGetTicketResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取票号余额",
+				"tags": [
+					"MiniProgramService"
+				]
+			}
+		},
 		"/v1/tongue_ai_dict": {
 			"get": {
 				"operationId": "TongueAiDictService_List",
@@ -19829,6 +20122,15 @@
 				"order_no": {
 					"title": "订单编号（his接入）",
 					"type": "string"
+				},
+				"paymentStatusShow": {
+					"title": "付款状态描述",
+					"type": "string"
+				},
+				"payment_status": {
+					"format": "int32",
+					"title": "付款状态",
+					"type": "integer"
 				},
 				"phone": {
 					"title": "手机号(脱敏)",
@@ -21329,6 +21631,10 @@
 				},
 				"updater": {
 					"title": "修改人",
+					"type": "string"
+				},
+				"weekday": {
+					"title": "周几",
 					"type": "string"
 				}
 			},
@@ -26656,6 +26962,15 @@
 		},
 		"gaeaPrescriptionCreateUpdateRequest": {
 			"properties": {
+				"chinese_diagnosis": {
+					"title": "中医诊断",
+					"type": "string"
+				},
+				"cost_type": {
+					"format": "int32",
+					"title": "费用类型",
+					"type": "integer"
+				},
 				"creator": {
 					"title": "创建人",
 					"type": "string"
@@ -26721,6 +27036,20 @@
 				"name": {
 					"title": "处方名称",
 					"type": "string"
+				},
+				"patient_address": {
+					"title": "患者地址",
+					"type": "string"
+				},
+				"patient_age": {
+					"format": "int32",
+					"title": "患者年龄",
+					"type": "integer"
+				},
+				"patient_gender": {
+					"format": "int32",
+					"title": "患者性别",
+					"type": "integer"
 				},
 				"patient_name": {
 					"title": "患者姓名",
@@ -26801,10 +27130,6 @@
 		},
 		"gaeaPrescriptionDrugListResponse": {
 			"properties": {
-				"age": {
-					"format": "int32",
-					"type": "integer"
-				},
 				"drugs": {
 					"items": {
 						"$ref": "#/definitions/gaeaPrescriptionDrugDetail",
@@ -26812,17 +27137,21 @@
 					},
 					"type": "array"
 				},
-				"gender": {
+				"patient_age": {
 					"format": "int32",
 					"type": "integer"
 				},
-				"name": {
+				"patient_gender": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"patient_name": {
+					"type": "string"
+				},
+				"patient_phone": {
 					"type": "string"
 				},
 				"payment_time": {
-					"type": "string"
-				},
-				"phone": {
 					"type": "string"
 				},
 				"prescription_doctor": {
@@ -26868,6 +27197,23 @@
 		},
 		"gaeaPrescriptionInfo": {
 			"properties": {
+				"audit_time": {
+					"title": "审核时间",
+					"type": "string"
+				},
+				"audit_user": {
+					"title": "审核人",
+					"type": "string"
+				},
+				"chinese_diagnosis": {
+					"title": "中医诊断",
+					"type": "string"
+				},
+				"cost_type": {
+					"format": "int32",
+					"title": "费用类型",
+					"type": "integer"
+				},
 				"create_time": {
 					"title": "创建时间",
 					"type": "string"
@@ -26886,6 +27232,14 @@
 					"title": "分几次服用",
 					"type": "string"
 				},
+				"deliver_time": {
+					"title": "发药时间",
+					"type": "string"
+				},
+				"deliver_user": {
+					"title": "发药人",
+					"type": "string"
+				},
 				"department_code": {
 					"title": "科室科室编码",
 					"type": "string"
@@ -26896,6 +27250,14 @@
 				},
 				"desc": {
 					"title": "处方说明",
+					"type": "string"
+				},
+				"dispense_time": {
+					"title": "调配时间",
+					"type": "string"
+				},
+				"dispense_user": {
+					"title": "调配人",
 					"type": "string"
 				},
 				"dosage_total": {
@@ -26936,6 +27298,20 @@
 				"name": {
 					"title": "处方名称",
 					"type": "string"
+				},
+				"patient_address": {
+					"title": "患者住址",
+					"type": "string"
+				},
+				"patient_age": {
+					"format": "int32",
+					"title": "患者年龄",
+					"type": "integer"
+				},
+				"patient_gender": {
+					"format": "int32",
+					"title": "患者性别",
+					"type": "integer"
 				},
 				"patient_name": {
 					"title": "患者姓名",
@@ -27259,6 +27635,15 @@
 				}
 			},
 			"type": "object"
+		},
+		"hestiamessageType": {
+			"default": "INTERNAL",
+			"enum": [
+				"INTERNAL",
+				"SMS"
+			],
+			"title": "- INTERNAL: 站内信\n - SMS: 短信",
+			"type": "string"
 		},
 		"hospital_dockGetPrescriptionAndPdfResponse": {
 			"properties": {
@@ -32576,6 +32961,16 @@
 				"pageSize": {
 					"format": "int32",
 					"title": "条数",
+					"type": "integer"
+				},
+				"paymentSource": {
+					"format": "int32",
+					"title": "支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费",
+					"type": "integer"
+				},
+				"paymentStatus": {
+					"format": "int32",
+					"title": "支付状态 1 未收费、2 已收费、3 已退费、4 已取消",
 					"type": "integer"
 				},
 				"phone": {
@@ -40307,6 +40702,88 @@
 			"title": "中药服法表",
 			"type": "object"
 		},
+		"messageListMessageResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/messageMessage",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"messageMessage": {
+			"properties": {
+				"business_uuid": {
+					"title": "业务方消息对应的uuid，取消消息发送时要用到",
+					"type": "string"
+				},
+				"content": {
+					"title": "内容",
+					"type": "string"
+				},
+				"create_time": {
+					"type": "string"
+				},
+				"deleted_time": {
+					"title": "删除时间",
+					"type": "string"
+				},
+				"extra": {
+					"title": "扩展信息",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"notice_time": {
+					"title": "通知时间",
+					"type": "string"
+				},
+				"send_time": {
+					"title": "发送时间",
+					"type": "string"
+				},
+				"title": {
+					"title": "标题",
+					"type": "string"
+				},
+				"type": {
+					"$ref": "#/definitions/hestiamessageType",
+					"title": "消息类型"
+				},
+				"update_time": {
+					"type": "string"
+				},
+				"user_id": {
+					"format": "int64",
+					"title": "用户id",
+					"type": "string"
+				},
+				"viewed_time": {
+					"title": "查看时间",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"messageSendState": {
+			"default": "NONE",
+			"enum": [
+				"NONE",
+				"TRUE",
+				"FALSE"
+			],
+			"title": "- NONE: 不添加send_time筛选条件\n - TRUE: 已发送\n - FALSE: 未发送",
+			"type": "string"
+		},
 		"metadata_dictListResponse": {
 			"properties": {
 				"items": {
@@ -40378,12 +40855,26 @@
 			"title": "元数据字典表",
 			"type": "object"
 		},
+		"mini_programGetTicketResponse": {
+			"properties": {
+				"ticket_info": {
+					"items": {
+						"$ref": "#/definitions/mini_programTicketInfo",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"mini_programLoginParams": {
 			"properties": {
 				"auth_code": {
+					"title": "登录code",
 					"type": "string"
 				},
 				"phone_code": {
+					"title": "获取手机code",
 					"type": "string"
 				}
 			},
@@ -40399,6 +40890,94 @@
 					"type": "string"
 				},
 				"token": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mini_programMechanismInfo": {
+			"properties": {
+				"mechanism_code": {
+					"type": "string"
+				},
+				"mechanism_name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mini_programMechanismResponse": {
+			"properties": {
+				"mechanism_info": {
+					"items": {
+						"$ref": "#/definitions/mini_programMechanismInfo",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"mini_programTickerTimeInfo": {
+			"properties": {
+				"end_time": {
+					"title": "结束时间",
+					"type": "string"
+				},
+				"number": {
+					"title": "票",
+					"type": "string"
+				},
+				"start_time": {
+					"title": "起始时间",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mini_programTicketInfo": {
+			"properties": {
+				"docker_avatar": {
+					"title": "用户头像",
+					"type": "string"
+				},
+				"docker_desc": {
+					"title": "医生描述",
+					"type": "string"
+				},
+				"docker_id": {
+					"title": "医生ID",
+					"type": "string"
+				},
+				"docker_name": {
+					"title": "医生名称",
+					"type": "string"
+				},
+				"period": {
+					"title": "时期，上午下午",
+					"type": "string"
+				},
+				"postion": {
+					"title": "职务",
+					"type": "string"
+				},
+				"registration_type_name": {
+					"title": "挂号类型",
+					"type": "string"
+				},
+				"room_name": {
+					"title": "诊室",
+					"type": "string"
+				},
+				"time_info": {
+					"items": {
+						"$ref": "#/definitions/mini_programTickerTimeInfo",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total_ticket": {
+					"title": "剩余总票数",
 					"type": "string"
 				}
 			},
@@ -43159,11 +43738,20 @@
 		},
 		"service_projectServiceProjectAddRequest": {
 			"properties": {
-				"code": {
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"cure_minute": {
+					"format": "int64",
+					"title": "时间",
+					"type": "string"
+				},
+				"dict_code": {
 					"title": "类型编码",
 					"type": "string"
 				},
-				"code_name": {
+				"dict_name": {
 					"title": "类型名称",
 					"type": "string"
 				},
@@ -43187,11 +43775,6 @@
 				"service_type": {
 					"format": "int64",
 					"title": "服务类型 1外治2检查3问诊",
-					"type": "string"
-				},
-				"time_number": {
-					"format": "int64",
-					"title": "时间",
 					"type": "string"
 				}
 			},
@@ -43226,14 +43809,6 @@
 		},
 		"service_projectservice_project": {
 			"properties": {
-				"code": {
-					"title": "类型编码",
-					"type": "string"
-				},
-				"code_name": {
-					"title": "类型名称",
-					"type": "string"
-				},
 				"create_time": {
 					"title": "创建时间",
 					"type": "string"
@@ -43243,7 +43818,16 @@
 					"type": "string"
 				},
 				"cure_minute": {
+					"format": "int64",
 					"title": "治疗分钟",
+					"type": "string"
+				},
+				"dict_code": {
+					"title": "类型编码",
+					"type": "string"
+				},
+				"dict_name": {
+					"title": "类型名称",
 					"type": "string"
 				},
 				"id": {
@@ -45139,6 +45723,55 @@
 				},
 				"updater": {
 					"title": "更新人",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloExternalTreatmentPlanInfoAndroidReq": {
+			"properties": {
+				"customTypeList": {
+					"items": {
+						"format": "int32",
+						"type": "integer"
+					},
+					"title": "外治方案类型集合",
+					"type": "array"
+				},
+				"dialecticalClassification": {
+					"title": "证型名称",
+					"type": "string"
+				},
+				"dialecticalClassificationCode": {
+					"title": "辩证编码",
+					"type": "string"
+				},
+				"disease": {
+					"title": "病症名称",
+					"type": "string"
+				},
+				"diseaseCode": {
+					"title": "病症编码",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"page": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"page_size": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"plan_code": {
+					"title": "外治方案code",
+					"type": "string"
+				},
+				"plan_name": {
+					"title": "方案名称",
 					"type": "string"
 				}
 			},

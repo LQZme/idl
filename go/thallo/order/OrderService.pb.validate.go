@@ -4612,6 +4612,10 @@ func (m *OrderPageResponse_OrderPageList) validate(all bool) error {
 
 	// no validation rules for DesensitizationPhone
 
+	// no validation rules for PaymentStatus
+
+	// no validation rules for PaymentStatusShow
+
 	if len(errors) > 0 {
 		return OrderPageResponse_OrderPageListMultiError(errors)
 	}

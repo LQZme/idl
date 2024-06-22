@@ -394,6 +394,15 @@
         "desensitizationPhone": {
           "type": "string",
           "title": "手机号"
+        },
+        "payment_status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "付款状态"
+        },
+        "paymentStatusShow": {
+          "type": "string",
+          "title": "付款状态描述"
         }
       }
     },

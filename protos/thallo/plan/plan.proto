@@ -71,6 +71,35 @@ service PlanService {
       get: "/v1/external_treatment_plan/authorized"
     };
   };
+
+  // 外治屏上启用方案查询
+  rpc AndroidPlanList(ExternalTreatmentPlanInfoAndroidReq) returns(ListPlanResponse) {
+    option (google.api.http) = {
+      post: "/v1/android/plan/list"
+      body: "*"
+    };
+  };
+}
+
+message ExternalTreatmentPlanInfoAndroidReq {
+  int32 page = 1;
+  int32 page_size = 2;
+  // 机构code
+  string mechanism_code = 3;
+  // 外治方案code
+  string plan_code = 4;
+  // 方案名称
+  string plan_name = 5;
+  // 病症名称
+  string disease = 8;
+  // 病症编码
+  string diseaseCode = 9;
+  // 证型名称
+  string dialecticalClassification = 10;
+  // 辩证编码
+  string dialecticalClassificationCode = 11;
+  // 外治方案类型集合
+  repeated int32 customTypeList = 12;
 }
 
 message GetPlanByCodeRequest {

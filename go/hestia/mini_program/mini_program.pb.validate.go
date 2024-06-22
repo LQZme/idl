@@ -353,3 +353,742 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = UserInfoParamsValidationError{}
+
+// Validate checks the field values on GetTicketParams with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *GetTicketParams) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetTicketParams with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetTicketParamsMultiError, or nil if none found.
+func (m *GetTicketParams) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetTicketParams) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for DeptId
+
+	// no validation rules for SelectData
+
+	if len(errors) > 0 {
+		return GetTicketParamsMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetTicketParamsMultiError is an error wrapping multiple validation errors
+// returned by GetTicketParams.ValidateAll() if the designated constraints
+// aren't met.
+type GetTicketParamsMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetTicketParamsMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetTicketParamsMultiError) AllErrors() []error { return m }
+
+// GetTicketParamsValidationError is the validation error returned by
+// GetTicketParams.Validate if the designated constraints aren't met.
+type GetTicketParamsValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetTicketParamsValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetTicketParamsValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetTicketParamsValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetTicketParamsValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetTicketParamsValidationError) ErrorName() string { return "GetTicketParamsValidationError" }
+
+// Error satisfies the builtin error interface
+func (e GetTicketParamsValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetTicketParams.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetTicketParamsValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetTicketParamsValidationError{}
+
+// Validate checks the field values on GetTicketResponse with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *GetTicketResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetTicketResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetTicketResponseMultiError, or nil if none found.
+func (m *GetTicketResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetTicketResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetTicketInfo() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, GetTicketResponseValidationError{
+						field:  fmt.Sprintf("TicketInfo[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, GetTicketResponseValidationError{
+						field:  fmt.Sprintf("TicketInfo[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return GetTicketResponseValidationError{
+					field:  fmt.Sprintf("TicketInfo[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return GetTicketResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetTicketResponseMultiError is an error wrapping multiple validation errors
+// returned by GetTicketResponse.ValidateAll() if the designated constraints
+// aren't met.
+type GetTicketResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetTicketResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetTicketResponseMultiError) AllErrors() []error { return m }
+
+// GetTicketResponseValidationError is the validation error returned by
+// GetTicketResponse.Validate if the designated constraints aren't met.
+type GetTicketResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetTicketResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetTicketResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetTicketResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetTicketResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetTicketResponseValidationError) ErrorName() string {
+	return "GetTicketResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetTicketResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetTicketResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetTicketResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetTicketResponseValidationError{}
+
+// Validate checks the field values on TicketInfo with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *TicketInfo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on TicketInfo with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in TicketInfoMultiError, or
+// nil if none found.
+func (m *TicketInfo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *TicketInfo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for DockerId
+
+	// no validation rules for DockerName
+
+	// no validation rules for Postion
+
+	// no validation rules for DockerDesc
+
+	// no validation rules for DockerAvatar
+
+	for idx, item := range m.GetTimeInfo() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, TicketInfoValidationError{
+						field:  fmt.Sprintf("TimeInfo[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, TicketInfoValidationError{
+						field:  fmt.Sprintf("TimeInfo[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return TicketInfoValidationError{
+					field:  fmt.Sprintf("TimeInfo[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	// no validation rules for Period
+
+	// no validation rules for TotalTicket
+
+	// no validation rules for RegistrationTypeName
+
+	// no validation rules for RoomName
+
+	if len(errors) > 0 {
+		return TicketInfoMultiError(errors)
+	}
+
+	return nil
+}
+
+// TicketInfoMultiError is an error wrapping multiple validation errors
+// returned by TicketInfo.ValidateAll() if the designated constraints aren't met.
+type TicketInfoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m TicketInfoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m TicketInfoMultiError) AllErrors() []error { return m }
+
+// TicketInfoValidationError is the validation error returned by
+// TicketInfo.Validate if the designated constraints aren't met.
+type TicketInfoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e TicketInfoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e TicketInfoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e TicketInfoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e TicketInfoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e TicketInfoValidationError) ErrorName() string { return "TicketInfoValidationError" }
+
+// Error satisfies the builtin error interface
+func (e TicketInfoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sTicketInfo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = TicketInfoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = TicketInfoValidationError{}
+
+// Validate checks the field values on TickerTimeInfo with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *TickerTimeInfo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on TickerTimeInfo with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in TickerTimeInfoMultiError,
+// or nil if none found.
+func (m *TickerTimeInfo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *TickerTimeInfo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for StartTime
+
+	// no validation rules for EndTime
+
+	// no validation rules for Number
+
+	if len(errors) > 0 {
+		return TickerTimeInfoMultiError(errors)
+	}
+
+	return nil
+}
+
+// TickerTimeInfoMultiError is an error wrapping multiple validation errors
+// returned by TickerTimeInfo.ValidateAll() if the designated constraints
+// aren't met.
+type TickerTimeInfoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m TickerTimeInfoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m TickerTimeInfoMultiError) AllErrors() []error { return m }
+
+// TickerTimeInfoValidationError is the validation error returned by
+// TickerTimeInfo.Validate if the designated constraints aren't met.
+type TickerTimeInfoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e TickerTimeInfoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e TickerTimeInfoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e TickerTimeInfoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e TickerTimeInfoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e TickerTimeInfoValidationError) ErrorName() string { return "TickerTimeInfoValidationError" }
+
+// Error satisfies the builtin error interface
+func (e TickerTimeInfoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sTickerTimeInfo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = TickerTimeInfoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = TickerTimeInfoValidationError{}
+
+// Validate checks the field values on MechanismResponse with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *MechanismResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MechanismResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// MechanismResponseMultiError, or nil if none found.
+func (m *MechanismResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MechanismResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetMechanismInfo() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, MechanismResponseValidationError{
+						field:  fmt.Sprintf("MechanismInfo[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, MechanismResponseValidationError{
+						field:  fmt.Sprintf("MechanismInfo[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return MechanismResponseValidationError{
+					field:  fmt.Sprintf("MechanismInfo[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return MechanismResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// MechanismResponseMultiError is an error wrapping multiple validation errors
+// returned by MechanismResponse.ValidateAll() if the designated constraints
+// aren't met.
+type MechanismResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MechanismResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MechanismResponseMultiError) AllErrors() []error { return m }
+
+// MechanismResponseValidationError is the validation error returned by
+// MechanismResponse.Validate if the designated constraints aren't met.
+type MechanismResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MechanismResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MechanismResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MechanismResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MechanismResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MechanismResponseValidationError) ErrorName() string {
+	return "MechanismResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e MechanismResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMechanismResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MechanismResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MechanismResponseValidationError{}
+
+// Validate checks the field values on MechanismInfo with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *MechanismInfo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MechanismInfo with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in MechanismInfoMultiError, or
+// nil if none found.
+func (m *MechanismInfo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MechanismInfo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MechanismName
+
+	// no validation rules for MechanismCode
+
+	if len(errors) > 0 {
+		return MechanismInfoMultiError(errors)
+	}
+
+	return nil
+}
+
+// MechanismInfoMultiError is an error wrapping multiple validation errors
+// returned by MechanismInfo.ValidateAll() if the designated constraints
+// aren't met.
+type MechanismInfoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MechanismInfoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MechanismInfoMultiError) AllErrors() []error { return m }
+
+// MechanismInfoValidationError is the validation error returned by
+// MechanismInfo.Validate if the designated constraints aren't met.
+type MechanismInfoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MechanismInfoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MechanismInfoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MechanismInfoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MechanismInfoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MechanismInfoValidationError) ErrorName() string { return "MechanismInfoValidationError" }
+
+// Error satisfies the builtin error interface
+func (e MechanismInfoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMechanismInfo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MechanismInfoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MechanismInfoValidationError{}

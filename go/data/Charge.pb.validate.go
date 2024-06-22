@@ -773,6 +773,10 @@ func (m *QueryTChargeRequest) validate(all bool) error {
 
 	// no validation rules for Code
 
+	// no validation rules for PaymentStatus
+
+	// no validation rules for PaymentSource
+
 	if len(errors) > 0 {
 		return QueryTChargeRequestMultiError(errors)
 	}

@@ -204,6 +204,13 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -315,6 +322,10 @@
         "expected_end_time": {
           "type": "string",
           "title": "预计就诊结束时间"
+        },
+        "weekday": {
+          "type": "string",
+          "title": "周几"
         },
         "remark": {
           "type": "string",

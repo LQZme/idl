@@ -16,128 +16,6 @@
     "application/json"
   ],
   "paths": {
-    "/v1/add_visitor": {
-      "get": {
-        "summary": "查询我的就诊人",
-        "operationId": "MiniProgramService_QueryMyVisitor",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/medicalListMedicalRecordUserInfoResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "id",
-            "description": "主键",
-            "in": "query",
-            "required": false,
-            "type": "string",
-            "format": "int64"
-          },
-          {
-            "name": "patientId",
-            "description": "病人id",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "startTime",
-            "description": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "endTime",
-            "description": "创建日期-结束时间 yyyy-MM-dd HH:mm:ss",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "pageNum",
-            "description": "页数",
-            "in": "query",
-            "required": false,
-            "type": "integer",
-            "format": "int32"
-          },
-          {
-            "name": "pageSize",
-            "description": "条数",
-            "in": "query",
-            "required": false,
-            "type": "integer",
-            "format": "int32"
-          },
-          {
-            "name": "idCardCode",
-            "description": "身份证",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "name",
-            "description": "姓名",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "phone",
-            "description": "手机号",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          }
-        ],
-        "tags": [
-          "MiniProgramService"
-        ]
-      },
-      "post": {
-        "summary": "增加就诊人",
-        "operationId": "MiniProgramService_AddVisitor",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/medicalCreateTMedicalRecordUserInfoResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/medicalCreateTMedicalRecordUserInfoRequest"
-            }
-          }
-        ],
-        "tags": [
-          "MiniProgramService"
-        ]
-      }
-    },
     "/v1/check_list": {
       "get": {
         "summary": "获取检查列表",
@@ -290,6 +168,29 @@
         ]
       }
     },
+    "/v1/mechanism": {
+      "get": {
+        "summary": "获取可预约的机构",
+        "operationId": "MiniProgramService_GetMechanism",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/mini_programMechanismResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "MiniProgramService"
+        ]
+      }
+    },
     "/v1/report": {
       "get": {
         "summary": "获取报告内容",
@@ -311,6 +212,52 @@
         "parameters": [
           {
             "name": "check_id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MiniProgramService"
+        ]
+      }
+    },
+    "/v1/ticket": {
+      "get": {
+        "summary": "获取票号余额",
+        "operationId": "MiniProgramService_GetTicket",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/mini_programGetTicketResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanism_code",
+            "description": "机构ID",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "dept_id",
+            "description": "科室ID",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "select_data",
+            "description": "选择时间",
             "in": "query",
             "required": false,
             "type": "string"
@@ -857,241 +804,6 @@
         }
       }
     },
-    "medicalCreateTMedicalRecordUserInfoRequest": {
-      "type": "object",
-      "properties": {
-        "patientId": {
-          "type": "string",
-          "title": "病人id"
-        },
-        "healthCode": {
-          "type": "string",
-          "title": "健康档案编号"
-        },
-        "idCardCode": {
-          "type": "string",
-          "title": "身份证号"
-        },
-        "idCardType": {
-          "type": "string",
-          "title": "身份证号类型 CV02.01.101"
-        },
-        "healthCardNumber": {
-          "type": "string",
-          "title": "居民健康卡号"
-        },
-        "insureType": {
-          "type": "string",
-          "title": "医疗保险编码 CV02.01.204"
-        },
-        "name": {
-          "type": "string",
-          "title": "患者姓名"
-        },
-        "birthday": {
-          "type": "string",
-          "title": "患者出生年月日 yyyy-MM-dd"
-        },
-        "sex": {
-          "type": "string",
-          "title": "性别 GB/T 2261.1"
-        },
-        "maritalStatus": {
-          "type": "string",
-          "title": "婚姻状况 GB/T2261.2"
-        },
-        "nation": {
-          "type": "string",
-          "title": "民族GB/T3304"
-        },
-        "employment": {
-          "type": "string",
-          "title": "职业GB/T2261.4"
-        },
-        "companyName": {
-          "type": "string",
-          "title": "患者所在公司名称"
-        },
-        "companyPhone": {
-          "type": "string",
-          "title": "患者所在公司电话(包括国际国内区号,和分机号)"
-        },
-        "addressType": {
-          "type": "string",
-          "title": "地址类别代码CV02.01.205"
-        },
-        "province": {
-          "type": "string",
-          "title": "省(自治区,直辖市)"
-        },
-        "city": {
-          "type": "string",
-          "title": "市(地区,州)"
-        },
-        "county": {
-          "type": "string",
-          "title": "县(区)"
-        },
-        "village": {
-          "type": "string",
-          "title": "乡(镇,街道办事处)"
-        },
-        "hamlet": {
-          "type": "string",
-          "title": "村(街,路,弄等)"
-        },
-        "houseNumber": {
-          "type": "string",
-          "title": "门牌号"
-        },
-        "postalCode": {
-          "type": "string",
-          "title": "邮政编码"
-        },
-        "phone": {
-          "type": "string",
-          "title": "患者手机号"
-        },
-        "contactsName": {
-          "type": "string",
-          "title": "联系人姓名"
-        },
-        "contactsPhone": {
-          "type": "string",
-          "title": "联系人手机号"
-        },
-        "archivesDate": {
-          "type": "string",
-          "title": "建档日期"
-        },
-        "medicalOrganizationCode": {
-          "type": "string",
-          "title": "建档医疗组织机构代码 WS218-2002"
-        },
-        "archivesUserName": {
-          "type": "string",
-          "title": "建档者姓名"
-        },
-        "outpatientNumber": {
-          "type": "string",
-          "title": "门诊号"
-        },
-        "inpatientNumber": {
-          "type": "string",
-          "title": "住院号"
-        },
-        "address": {
-          "type": "string",
-          "title": "详细地址"
-        },
-        "education": {
-          "type": "string",
-          "title": "文化程度编码GB/T4658"
-        },
-        "birthPlace": {
-          "type": "string",
-          "title": "出生地"
-        },
-        "hometown": {
-          "type": "string",
-          "title": "籍贯"
-        },
-        "currentAddress": {
-          "type": "string",
-          "title": "现地址"
-        },
-        "currentAddressAdd": {
-          "type": "string",
-          "title": "现地址(补充)"
-        },
-        "hometownAddress": {
-          "type": "string",
-          "title": "户籍地址"
-        },
-        "hometownAddressAdd": {
-          "type": "string",
-          "title": "户籍地址（补充）"
-        },
-        "nationality": {
-          "type": "string",
-          "title": "国籍"
-        },
-        "email": {
-          "type": "string",
-          "title": "邮箱"
-        },
-        "relationship": {
-          "type": "string",
-          "title": "关系编码GB/T4761"
-        },
-        "domicileProvince": {
-          "type": "string",
-          "title": "户籍省(自治区,直辖市)"
-        },
-        "domicileCity": {
-          "type": "string",
-          "title": "户籍市(地区,州)"
-        },
-        "domicileCounty": {
-          "type": "string",
-          "title": "户籍县(区)"
-        },
-        "domicileVillage": {
-          "type": "string",
-          "title": "户籍乡(镇,街道办事处)"
-        },
-        "domicileHamlet": {
-          "type": "string",
-          "title": "户籍村(街,路,弄等)"
-        },
-        "domicileHouseNumber": {
-          "type": "string",
-          "title": "户籍门牌号"
-        },
-        "domicilePostalCode": {
-          "type": "string",
-          "title": "户籍邮政编码"
-        },
-        "relationshipPatientId": {
-          "type": "string",
-          "title": "所属关系患者id"
-        },
-        "provinceId": {
-          "type": "string",
-          "title": "省(自治区,直辖市) id"
-        },
-        "cityId": {
-          "type": "string",
-          "title": "市(地区,州) id"
-        },
-        "countyId": {
-          "type": "string",
-          "title": "县(区) id"
-        },
-        "domicileProvinceId": {
-          "type": "string",
-          "title": "省(自治区,直辖市) id"
-        },
-        "domicileCityId": {
-          "type": "string",
-          "title": "市(地区,州) id"
-        },
-        "domicileCountyId": {
-          "type": "string",
-          "title": "县(区) id"
-        }
-      }
-    },
-    "medicalCreateTMedicalRecordUserInfoResponse": {
-      "type": "object",
-      "properties": {
-        "result": {
-          "type": "integer",
-          "format": "int32",
-          "title": "创建结果"
-        }
-      }
-    },
     "medicalGetListResponse": {
       "type": "object",
       "properties": {
@@ -1472,23 +1184,6 @@
         }
       },
       "title": "报告主体"
-    },
-    "medicalListMedicalRecordUserInfoResponse": {
-      "type": "object",
-      "properties": {
-        "items": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/medicalTMedicalRecordUserInfo"
-          },
-          "title": "list"
-        },
-        "count": {
-          "type": "string",
-          "format": "int64"
-        }
-      }
     },
     "medicalTMedicalRecordInspect": {
       "type": "object",
@@ -2060,14 +1755,28 @@
         }
       }
     },
+    "mini_programGetTicketResponse": {
+      "type": "object",
+      "properties": {
+        "ticket_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mini_programTicketInfo"
+          }
+        }
+      }
+    },
     "mini_programLoginParams": {
       "type": "object",
       "properties": {
         "auth_code": {
-          "type": "string"
+          "type": "string",
+          "title": "登录code"
         },
         "phone_code": {
-          "type": "string"
+          "type": "string",
+          "title": "获取手机code"
         }
       }
     },
@@ -2083,6 +1792,94 @@
         },
         "phone": {
           "type": "string"
+        }
+      }
+    },
+    "mini_programMechanismInfo": {
+      "type": "object",
+      "properties": {
+        "mechanism_name": {
+          "type": "string"
+        },
+        "mechanism_code": {
+          "type": "string"
+        }
+      }
+    },
+    "mini_programMechanismResponse": {
+      "type": "object",
+      "properties": {
+        "mechanism_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mini_programMechanismInfo"
+          }
+        }
+      }
+    },
+    "mini_programTickerTimeInfo": {
+      "type": "object",
+      "properties": {
+        "start_time": {
+          "type": "string",
+          "title": "起始时间"
+        },
+        "end_time": {
+          "type": "string",
+          "title": "结束时间"
+        },
+        "number": {
+          "type": "string",
+          "title": "票"
+        }
+      }
+    },
+    "mini_programTicketInfo": {
+      "type": "object",
+      "properties": {
+        "docker_id": {
+          "type": "string",
+          "title": "医生ID"
+        },
+        "docker_name": {
+          "type": "string",
+          "title": "医生名称"
+        },
+        "postion": {
+          "type": "string",
+          "title": "职务"
+        },
+        "docker_desc": {
+          "type": "string",
+          "title": "医生描述"
+        },
+        "docker_avatar": {
+          "type": "string",
+          "title": "用户头像"
+        },
+        "time_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mini_programTickerTimeInfo"
+          }
+        },
+        "period": {
+          "type": "string",
+          "title": "时期，上午下午"
+        },
+        "total_ticket": {
+          "type": "string",
+          "title": "剩余总票数"
+        },
+        "registration_type_name": {
+          "type": "string",
+          "title": "挂号类型"
+        },
+        "room_name": {
+          "type": "string",
+          "title": "诊室"
         }
       }
     },

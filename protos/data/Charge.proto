@@ -155,6 +155,10 @@ message QueryTChargeRequest {
   int32 pageSize = 7;
   //机构code
   string code = 8;
+  //支付状态 1 未收费、2 已收费、3 已退费、4 已取消
+  int32 paymentStatus = 9;
+  //支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费
+  int32 paymentSource = 10;
 }
 
 message ListChargeRequest {

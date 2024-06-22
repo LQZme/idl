@@ -63,9 +63,9 @@ func (m *ServiceProject) validate(all bool) error {
 
 	// no validation rules for ServiceType
 
-	// no validation rules for Code
+	// no validation rules for DictCode
 
-	// no validation rules for CodeName
+	// no validation rules for DictName
 
 	// no validation rules for ServiceName
 
@@ -193,9 +193,9 @@ func (m *ServiceProjectListRequest) validate(all bool) error {
 
 	// no validation rules for ServiceType
 
-	// no validation rules for Code
+	// no validation rules for DictCode
 
-	// no validation rules for CodeName
+	// no validation rules for DictName
 
 	// no validation rules for ServiceName
 
@@ -446,6 +446,8 @@ func (m *ServiceProjectChangeStatusRequest) validate(all bool) error {
 
 	// no validation rules for Status
 
+	// no validation rules for Updater
+
 	if len(errors) > 0 {
 		return ServiceProjectChangeStatusRequestMultiError(errors)
 	}
@@ -554,17 +556,19 @@ func (m *ServiceProjectAddRequest) validate(all bool) error {
 
 	// no validation rules for ServiceType
 
-	// no validation rules for Code
+	// no validation rules for DictCode
 
-	// no validation rules for CodeName
+	// no validation rules for DictName
 
 	// no validation rules for ServiceName
 
-	// no validation rules for TimeNumber
+	// no validation rules for CureMinute
 
 	// no validation rules for Price
 
 	// no validation rules for Remark
+
+	// no validation rules for Creator
 
 	if len(errors) > 0 {
 		return ServiceProjectAddRequestMultiError(errors)
@@ -674,17 +678,19 @@ func (m *ServiceProjectUpdateRequest) validate(all bool) error {
 
 	// no validation rules for ServiceType
 
-	// no validation rules for Code
+	// no validation rules for DictCode
 
-	// no validation rules for CodeName
+	// no validation rules for DictName
 
 	// no validation rules for ServiceName
 
-	// no validation rules for TimeNumber
+	// no validation rules for CureMinute
 
 	// no validation rules for Price
 
 	// no validation rules for Remark
+
+	// no validation rules for Updater
 
 	if len(errors) > 0 {
 		return ServiceProjectUpdateRequestMultiError(errors)

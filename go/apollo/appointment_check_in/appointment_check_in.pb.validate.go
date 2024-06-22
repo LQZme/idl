@@ -490,6 +490,8 @@ func (m *AppointmentCheckIn) validate(all bool) error {
 
 	// no validation rules for ExpectedEndTime
 
+	// no validation rules for Weekday
+
 	// no validation rules for Remark
 
 	// no validation rules for ConsultationRoom
@@ -874,6 +876,8 @@ func (m *RemainingTicketsRequest) validate(all bool) error {
 	var errors []error
 
 	// no validation rules for AppointmentDate
+
+	// no validation rules for MechanismCode
 
 	if len(errors) > 0 {
 		return RemainingTicketsRequestMultiError(errors)
