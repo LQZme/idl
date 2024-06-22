@@ -22299,6 +22299,7 @@
 					"type": "string"
 				},
 				"doctor_code": {
+					"format": "int64",
 					"title": "医生code",
 					"type": "string"
 				},
@@ -42153,6 +42154,7 @@
 					"type": "string"
 				},
 				"doctor_code": {
+					"format": "int64",
 					"title": "接诊医生code",
 					"type": "string"
 				},
