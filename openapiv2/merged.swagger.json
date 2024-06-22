@@ -4485,7 +4485,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/apolloappointment_check_inListResponse"
+							"$ref": "#/definitions/appointment_check_inListResponse"
 						}
 					},
 					"default": {
@@ -4560,7 +4560,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/apolloappointment_check_inListResponse"
+							"$ref": "#/definitions/appointment_check_inListResponse"
 						}
 					},
 					"default": {
@@ -4658,7 +4658,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/apolloappointment_check_inListResponse"
+							"$ref": "#/definitions/appointment_check_inListResponse"
 						}
 					},
 					"default": {
@@ -21085,24 +21085,6 @@
 			},
 			"type": "object"
 		},
-		"apolloappointment_check_inListResponse": {
-			"properties": {
-				"appointment_info": {
-					"items": {
-						"$ref": "#/definitions/apolloappointment_check_inAppointmentInfo",
-						"type": "object"
-					},
-					"title": "患者预约信息",
-					"type": "array"
-				},
-				"total": {
-					"format": "int64",
-					"title": "总数",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"apolloexternal_treatment_execution_planAcupoint": {
 			"properties": {
 				"acupoint_code": {
@@ -22430,6 +22412,24 @@
 				}
 			},
 			"title": "预约签到表",
+			"type": "object"
+		},
+		"appointment_check_inListResponse": {
+			"properties": {
+				"appointment_info": {
+					"items": {
+						"$ref": "#/definitions/apolloappointment_check_inAppointmentInfo",
+						"type": "object"
+					},
+					"title": "患者预约信息",
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"appointment_check_inPlanList": {
