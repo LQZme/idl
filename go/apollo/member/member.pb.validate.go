@@ -35,6 +35,344 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on MemberType with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *MemberType) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MemberType with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in MemberTypeMultiError, or
+// nil if none found.
+func (m *MemberType) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MemberType) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for TypeName
+
+	// no validation rules for TypeCode
+
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
+	// no validation rules for Status
+
+	if len(errors) > 0 {
+		return MemberTypeMultiError(errors)
+	}
+
+	return nil
+}
+
+// MemberTypeMultiError is an error wrapping multiple validation errors
+// returned by MemberType.ValidateAll() if the designated constraints aren't met.
+type MemberTypeMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MemberTypeMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MemberTypeMultiError) AllErrors() []error { return m }
+
+// MemberTypeValidationError is the validation error returned by
+// MemberType.Validate if the designated constraints aren't met.
+type MemberTypeValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MemberTypeValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MemberTypeValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MemberTypeValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MemberTypeValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MemberTypeValidationError) ErrorName() string { return "MemberTypeValidationError" }
+
+// Error satisfies the builtin error interface
+func (e MemberTypeValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMemberType.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MemberTypeValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MemberTypeValidationError{}
+
+// Validate checks the field values on MemberPost with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *MemberPost) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MemberPost with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in MemberPostMultiError, or
+// nil if none found.
+func (m *MemberPost) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MemberPost) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for PostName
+
+	// no validation rules for PostCode
+
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
+	// no validation rules for Status
+
+	if len(errors) > 0 {
+		return MemberPostMultiError(errors)
+	}
+
+	return nil
+}
+
+// MemberPostMultiError is an error wrapping multiple validation errors
+// returned by MemberPost.ValidateAll() if the designated constraints aren't met.
+type MemberPostMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MemberPostMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MemberPostMultiError) AllErrors() []error { return m }
+
+// MemberPostValidationError is the validation error returned by
+// MemberPost.Validate if the designated constraints aren't met.
+type MemberPostValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MemberPostValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MemberPostValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MemberPostValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MemberPostValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MemberPostValidationError) ErrorName() string { return "MemberPostValidationError" }
+
+// Error satisfies the builtin error interface
+func (e MemberPostValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMemberPost.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MemberPostValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MemberPostValidationError{}
+
+// Validate checks the field values on MemberRelation with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *MemberRelation) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MemberRelation with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in MemberRelationMultiError,
+// or nil if none found.
+func (m *MemberRelation) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MemberRelation) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for MemberId
+
+	// no validation rules for MemberTypeId
+
+	// no validation rules for MemberPostId
+
+	// no validation rules for DepartmentCode
+
+	// no validation rules for MemberAvatar
+
+	// no validation rules for Remark
+
+	// no validation rules for Status
+
+	if len(errors) > 0 {
+		return MemberRelationMultiError(errors)
+	}
+
+	return nil
+}
+
+// MemberRelationMultiError is an error wrapping multiple validation errors
+// returned by MemberRelation.ValidateAll() if the designated constraints
+// aren't met.
+type MemberRelationMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MemberRelationMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MemberRelationMultiError) AllErrors() []error { return m }
+
+// MemberRelationValidationError is the validation error returned by
+// MemberRelation.Validate if the designated constraints aren't met.
+type MemberRelationValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MemberRelationValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MemberRelationValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MemberRelationValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MemberRelationValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MemberRelationValidationError) ErrorName() string { return "MemberRelationValidationError" }
+
+// Error satisfies the builtin error interface
+func (e MemberRelationValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMemberRelation.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MemberRelationValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MemberRelationValidationError{}
+
 // Validate checks the field values on ListRequest with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
@@ -68,6 +406,8 @@ func (m *ListRequest) validate(all bool) error {
 	// no validation rules for DepartmentName
 
 	// no validation rules for DepartmentCode
+
+	// no validation rules for MechanismCode
 
 	if len(errors) > 0 {
 		return ListRequestMultiError(errors)
