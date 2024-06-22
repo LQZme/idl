@@ -101,6 +101,8 @@ message PrescriptionInfo {
   int32 patient_gender = 29;
   // 患者年龄
   int32 patient_age = 30;
+  // 患者住址
+  string patient_address = 31;
   // 缴费时间
   string payment_time = 20;
   // 缴费状态
@@ -119,6 +121,12 @@ message PrescriptionInfo {
   string creator = 27;
   // 更新人
   string updater = 28;
+  // 机构编码
+  string mechanism_code = 32;
+  // 中医诊断
+  string chinese_diagnosis = 33;
+  // 费用类型
+  int32 cost_type = 34;
   // 药材信息列表
   repeated DrugInfo drugs = 40;
 }
@@ -208,6 +216,8 @@ message PrescriptionCreateUpdateRequest {
   int32 patient_gender = 20;
   // 患者年龄
   int32 patient_age = 21;
+  // 患者地址
+  string patient_address = 22;
   // 处方状态
   int32 prescription_state = 22;
   // 是否代煎
@@ -218,6 +228,12 @@ message PrescriptionCreateUpdateRequest {
   string creator = 25;
   // 更新人
   string updater = 27;
+  // 机构编码
+  string mechanism_code = 32;
+  // 中医诊断
+  string chinese_diagnosis = 33;
+  // 费用类型
+  int32 cost_type = 34;
   // 药材信息列表
   repeated DrugInfo drugs = 40;
 }
