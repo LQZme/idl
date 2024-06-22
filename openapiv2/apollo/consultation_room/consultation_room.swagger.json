@@ -309,6 +309,10 @@
     "consultation_roomUpdateConsultationRoomRequest": {
       "type": "object",
       "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
         "room_name": {
           "type": "string",
           "title": "诊室名称"

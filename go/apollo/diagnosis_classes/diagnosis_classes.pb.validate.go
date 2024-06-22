@@ -315,6 +315,8 @@ func (m *UpdateClassesRequest) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for Id
+
 	// no validation rules for ClassesName
 
 	// no validation rules for WorkBeginTime
@@ -328,8 +330,6 @@ func (m *UpdateClassesRequest) validate(all bool) error {
 	// no validation rules for DiagnosisCost
 
 	// no validation rules for DiagnosisNums
-
-	// no validation rules for ClassesStatus
 
 	// no validation rules for ClassesPlan
 

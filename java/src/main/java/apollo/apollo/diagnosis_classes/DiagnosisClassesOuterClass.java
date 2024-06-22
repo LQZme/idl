@@ -5259,11 +5259,17 @@ public final class DiagnosisClassesOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    long getId();
+
+    /**
      * <pre>
      *  班次名称
      * </pre>
      *
-     * <code>string classes_name = 1;</code>
+     * <code>string classes_name = 2;</code>
      * @return The classesName.
      */
     java.lang.String getClassesName();
@@ -5272,7 +5278,7 @@ public final class DiagnosisClassesOuterClass {
      *  班次名称
      * </pre>
      *
-     * <code>string classes_name = 1;</code>
+     * <code>string classes_name = 2;</code>
      * @return The bytes for classesName.
      */
     com.google.protobuf.ByteString
@@ -5283,7 +5289,7 @@ public final class DiagnosisClassesOuterClass {
      * 工作开始时间
      * </pre>
      *
-     * <code>string work_begin_time = 2;</code>
+     * <code>string work_begin_time = 3;</code>
      * @return The workBeginTime.
      */
     java.lang.String getWorkBeginTime();
@@ -5292,7 +5298,7 @@ public final class DiagnosisClassesOuterClass {
      * 工作开始时间
      * </pre>
      *
-     * <code>string work_begin_time = 2;</code>
+     * <code>string work_begin_time = 3;</code>
      * @return The bytes for workBeginTime.
      */
     com.google.protobuf.ByteString
@@ -5303,7 +5309,7 @@ public final class DiagnosisClassesOuterClass {
      * 工作截止时间
      * </pre>
      *
-     * <code>string work_end_time = 3;</code>
+     * <code>string work_end_time = 4;</code>
      * @return The workEndTime.
      */
     java.lang.String getWorkEndTime();
@@ -5312,7 +5318,7 @@ public final class DiagnosisClassesOuterClass {
      * 工作截止时间
      * </pre>
      *
-     * <code>string work_end_time = 3;</code>
+     * <code>string work_end_time = 4;</code>
      * @return The bytes for workEndTime.
      */
     com.google.protobuf.ByteString
@@ -5323,7 +5329,7 @@ public final class DiagnosisClassesOuterClass {
      * 休息开始时间
      * </pre>
      *
-     * <code>string rest_begin_time = 4;</code>
+     * <code>string rest_begin_time = 5;</code>
      * @return The restBeginTime.
      */
     java.lang.String getRestBeginTime();
@@ -5332,7 +5338,7 @@ public final class DiagnosisClassesOuterClass {
      * 休息开始时间
      * </pre>
      *
-     * <code>string rest_begin_time = 4;</code>
+     * <code>string rest_begin_time = 5;</code>
      * @return The bytes for restBeginTime.
      */
     com.google.protobuf.ByteString
@@ -5343,7 +5349,7 @@ public final class DiagnosisClassesOuterClass {
      * 休息截止时间
      * </pre>
      *
-     * <code>string rest_end_time = 5;</code>
+     * <code>string rest_end_time = 6;</code>
      * @return The restEndTime.
      */
     java.lang.String getRestEndTime();
@@ -5352,7 +5358,7 @@ public final class DiagnosisClassesOuterClass {
      * 休息截止时间
      * </pre>
      *
-     * <code>string rest_end_time = 5;</code>
+     * <code>string rest_end_time = 6;</code>
      * @return The bytes for restEndTime.
      */
     com.google.protobuf.ByteString
@@ -5363,7 +5369,7 @@ public final class DiagnosisClassesOuterClass {
      * 单时间段诊断时间
      * </pre>
      *
-     * <code>int64 diagnosis_cost = 6;</code>
+     * <code>int64 diagnosis_cost = 7;</code>
      * @return The diagnosisCost.
      */
     long getDiagnosisCost();
@@ -5373,20 +5379,10 @@ public final class DiagnosisClassesOuterClass {
      * 单时间段诊断人数
      * </pre>
      *
-     * <code>int64 diagnosis_nums = 7;</code>
+     * <code>int64 diagnosis_nums = 8;</code>
      * @return The diagnosisNums.
      */
     long getDiagnosisNums();
-
-    /**
-     * <pre>
-     * 班次状态 （1:启用；2:停用）
-     * </pre>
-     *
-     * <code>int64 classes_status = 8;</code>
-     * @return The classesStatus.
-     */
-    long getClassesStatus();
 
     /**
      * <pre>
@@ -5470,7 +5466,18 @@ public final class DiagnosisClassesOuterClass {
               apollo.diagnosis_classes.DiagnosisClassesOuterClass.UpdateClassesRequest.class, apollo.diagnosis_classes.DiagnosisClassesOuterClass.UpdateClassesRequest.Builder.class);
     }
 
-    public static final int CLASSES_NAME_FIELD_NUMBER = 1;
+    public static final int ID_FIELD_NUMBER = 1;
+    private long id_ = 0L;
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public long getId() {
+      return id_;
+    }
+
+    public static final int CLASSES_NAME_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object classesName_ = "";
     /**
@@ -5478,7 +5485,7 @@ public final class DiagnosisClassesOuterClass {
      *  班次名称
      * </pre>
      *
-     * <code>string classes_name = 1;</code>
+     * <code>string classes_name = 2;</code>
      * @return The classesName.
      */
     @java.lang.Override
@@ -5499,7 +5506,7 @@ public final class DiagnosisClassesOuterClass {
      *  班次名称
      * </pre>
      *
-     * <code>string classes_name = 1;</code>
+     * <code>string classes_name = 2;</code>
      * @return The bytes for classesName.
      */
     @java.lang.Override
@@ -5517,7 +5524,7 @@ public final class DiagnosisClassesOuterClass {
       }
     }
 
-    public static final int WORK_BEGIN_TIME_FIELD_NUMBER = 2;
+    public static final int WORK_BEGIN_TIME_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private volatile java.lang.Object workBeginTime_ = "";
     /**
@@ -5525,7 +5532,7 @@ public final class DiagnosisClassesOuterClass {
      * 工作开始时间
      * </pre>
      *
-     * <code>string work_begin_time = 2;</code>
+     * <code>string work_begin_time = 3;</code>
      * @return The workBeginTime.
      */
     @java.lang.Override
@@ -5546,7 +5553,7 @@ public final class DiagnosisClassesOuterClass {
      * 工作开始时间
      * </pre>
      *
-     * <code>string work_begin_time = 2;</code>
+     * <code>string work_begin_time = 3;</code>
      * @return The bytes for workBeginTime.
      */
     @java.lang.Override
@@ -5564,7 +5571,7 @@ public final class DiagnosisClassesOuterClass {
       }
     }
 
-    public static final int WORK_END_TIME_FIELD_NUMBER = 3;
+    public static final int WORK_END_TIME_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private volatile java.lang.Object workEndTime_ = "";
     /**
@@ -5572,7 +5579,7 @@ public final class DiagnosisClassesOuterClass {
      * 工作截止时间
      * </pre>
      *
-     * <code>string work_end_time = 3;</code>
+     * <code>string work_end_time = 4;</code>
      * @return The workEndTime.
      */
     @java.lang.Override
@@ -5593,7 +5600,7 @@ public final class DiagnosisClassesOuterClass {
      * 工作截止时间
      * </pre>
      *
-     * <code>string work_end_time = 3;</code>
+     * <code>string work_end_time = 4;</code>
      * @return The bytes for workEndTime.
      */
     @java.lang.Override
@@ -5611,7 +5618,7 @@ public final class DiagnosisClassesOuterClass {
       }
     }
 
-    public static final int REST_BEGIN_TIME_FIELD_NUMBER = 4;
+    public static final int REST_BEGIN_TIME_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private volatile java.lang.Object restBeginTime_ = "";
     /**
@@ -5619,7 +5626,7 @@ public final class DiagnosisClassesOuterClass {
      * 休息开始时间
      * </pre>
      *
-     * <code>string rest_begin_time = 4;</code>
+     * <code>string rest_begin_time = 5;</code>
      * @return The restBeginTime.
      */
     @java.lang.Override
@@ -5640,7 +5647,7 @@ public final class DiagnosisClassesOuterClass {
      * 休息开始时间
      * </pre>
      *
-     * <code>string rest_begin_time = 4;</code>
+     * <code>string rest_begin_time = 5;</code>
      * @return The bytes for restBeginTime.
      */
     @java.lang.Override
@@ -5658,7 +5665,7 @@ public final class DiagnosisClassesOuterClass {
       }
     }
 
-    public static final int REST_END_TIME_FIELD_NUMBER = 5;
+    public static final int REST_END_TIME_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private volatile java.lang.Object restEndTime_ = "";
     /**
@@ -5666,7 +5673,7 @@ public final class DiagnosisClassesOuterClass {
      * 休息截止时间
      * </pre>
      *
-     * <code>string rest_end_time = 5;</code>
+     * <code>string rest_end_time = 6;</code>
      * @return The restEndTime.
      */
     @java.lang.Override
@@ -5687,7 +5694,7 @@ public final class DiagnosisClassesOuterClass {
      * 休息截止时间
      * </pre>
      *
-     * <code>string rest_end_time = 5;</code>
+     * <code>string rest_end_time = 6;</code>
      * @return The bytes for restEndTime.
      */
     @java.lang.Override
@@ -5705,14 +5712,14 @@ public final class DiagnosisClassesOuterClass {
       }
     }
 
-    public static final int DIAGNOSIS_COST_FIELD_NUMBER = 6;
+    public static final int DIAGNOSIS_COST_FIELD_NUMBER = 7;
     private long diagnosisCost_ = 0L;
     /**
      * <pre>
      * 单时间段诊断时间
      * </pre>
      *
-     * <code>int64 diagnosis_cost = 6;</code>
+     * <code>int64 diagnosis_cost = 7;</code>
      * @return The diagnosisCost.
      */
     @java.lang.Override
@@ -5720,34 +5727,19 @@ public final class DiagnosisClassesOuterClass {
       return diagnosisCost_;
     }
 
-    public static final int DIAGNOSIS_NUMS_FIELD_NUMBER = 7;
+    public static final int DIAGNOSIS_NUMS_FIELD_NUMBER = 8;
     private long diagnosisNums_ = 0L;
     /**
      * <pre>
      * 单时间段诊断人数
      * </pre>
      *
-     * <code>int64 diagnosis_nums = 7;</code>
+     * <code>int64 diagnosis_nums = 8;</code>
      * @return The diagnosisNums.
      */
     @java.lang.Override
     public long getDiagnosisNums() {
       return diagnosisNums_;
-    }
-
-    public static final int CLASSES_STATUS_FIELD_NUMBER = 8;
-    private long classesStatus_ = 0L;
-    /**
-     * <pre>
-     * 班次状态 （1:启用；2:停用）
-     * </pre>
-     *
-     * <code>int64 classes_status = 8;</code>
-     * @return The classesStatus.
-     */
-    @java.lang.Override
-    public long getClassesStatus() {
-      return classesStatus_;
     }
 
     public static final int CLASSES_PLAN_FIELD_NUMBER = 9;
@@ -5858,29 +5850,29 @@ public final class DiagnosisClassesOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (id_ != 0L) {
+        output.writeInt64(1, id_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(classesName_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, classesName_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, classesName_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(workBeginTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, workBeginTime_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, workBeginTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(workEndTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, workEndTime_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, workEndTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(restBeginTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, restBeginTime_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, restBeginTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(restEndTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, restEndTime_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, restEndTime_);
       }
       if (diagnosisCost_ != 0L) {
-        output.writeInt64(6, diagnosisCost_);
+        output.writeInt64(7, diagnosisCost_);
       }
       if (diagnosisNums_ != 0L) {
-        output.writeInt64(7, diagnosisNums_);
-      }
-      if (classesStatus_ != 0L) {
-        output.writeInt64(8, classesStatus_);
+        output.writeInt64(8, diagnosisNums_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(classesPlan_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, classesPlan_);
@@ -5897,32 +5889,32 @@ public final class DiagnosisClassesOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      if (id_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, id_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(classesName_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, classesName_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, classesName_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(workBeginTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, workBeginTime_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, workBeginTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(workEndTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, workEndTime_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, workEndTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(restBeginTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, restBeginTime_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, restBeginTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(restEndTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, restEndTime_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, restEndTime_);
       }
       if (diagnosisCost_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(6, diagnosisCost_);
+          .computeInt64Size(7, diagnosisCost_);
       }
       if (diagnosisNums_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(7, diagnosisNums_);
-      }
-      if (classesStatus_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(8, classesStatus_);
+          .computeInt64Size(8, diagnosisNums_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(classesPlan_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, classesPlan_);
@@ -5945,6 +5937,8 @@ public final class DiagnosisClassesOuterClass {
       }
       apollo.diagnosis_classes.DiagnosisClassesOuterClass.UpdateClassesRequest other = (apollo.diagnosis_classes.DiagnosisClassesOuterClass.UpdateClassesRequest) obj;
 
+      if (getId()
+          != other.getId()) return false;
       if (!getClassesName()
           .equals(other.getClassesName())) return false;
       if (!getWorkBeginTime()
@@ -5959,8 +5953,6 @@ public final class DiagnosisClassesOuterClass {
           != other.getDiagnosisCost()) return false;
       if (getDiagnosisNums()
           != other.getDiagnosisNums()) return false;
-      if (getClassesStatus()
-          != other.getClassesStatus()) return false;
       if (!getClassesPlan()
           .equals(other.getClassesPlan())) return false;
       if (!getUpdater()
@@ -5976,6 +5968,9 @@ public final class DiagnosisClassesOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
       hash = (37 * hash) + CLASSES_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getClassesName().hashCode();
       hash = (37 * hash) + WORK_BEGIN_TIME_FIELD_NUMBER;
@@ -5992,9 +5987,6 @@ public final class DiagnosisClassesOuterClass {
       hash = (37 * hash) + DIAGNOSIS_NUMS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getDiagnosisNums());
-      hash = (37 * hash) + CLASSES_STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getClassesStatus());
       hash = (37 * hash) + CLASSES_PLAN_FIELD_NUMBER;
       hash = (53 * hash) + getClassesPlan().hashCode();
       hash = (37 * hash) + UPDATER_FIELD_NUMBER;
@@ -6130,6 +6122,7 @@ public final class DiagnosisClassesOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        id_ = 0L;
         classesName_ = "";
         workBeginTime_ = "";
         workEndTime_ = "";
@@ -6137,7 +6130,6 @@ public final class DiagnosisClassesOuterClass {
         restEndTime_ = "";
         diagnosisCost_ = 0L;
         diagnosisNums_ = 0L;
-        classesStatus_ = 0L;
         classesPlan_ = "";
         updater_ = "";
         return this;
@@ -6174,28 +6166,28 @@ public final class DiagnosisClassesOuterClass {
       private void buildPartial0(apollo.diagnosis_classes.DiagnosisClassesOuterClass.UpdateClassesRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.classesName_ = classesName_;
+          result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.workBeginTime_ = workBeginTime_;
+          result.classesName_ = classesName_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.workEndTime_ = workEndTime_;
+          result.workBeginTime_ = workBeginTime_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.restBeginTime_ = restBeginTime_;
+          result.workEndTime_ = workEndTime_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.restEndTime_ = restEndTime_;
+          result.restBeginTime_ = restBeginTime_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.diagnosisCost_ = diagnosisCost_;
+          result.restEndTime_ = restEndTime_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.diagnosisNums_ = diagnosisNums_;
+          result.diagnosisCost_ = diagnosisCost_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.classesStatus_ = classesStatus_;
+          result.diagnosisNums_ = diagnosisNums_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.classesPlan_ = classesPlan_;
@@ -6249,29 +6241,32 @@ public final class DiagnosisClassesOuterClass {
 
       public Builder mergeFrom(apollo.diagnosis_classes.DiagnosisClassesOuterClass.UpdateClassesRequest other) {
         if (other == apollo.diagnosis_classes.DiagnosisClassesOuterClass.UpdateClassesRequest.getDefaultInstance()) return this;
+        if (other.getId() != 0L) {
+          setId(other.getId());
+        }
         if (!other.getClassesName().isEmpty()) {
           classesName_ = other.classesName_;
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         if (!other.getWorkBeginTime().isEmpty()) {
           workBeginTime_ = other.workBeginTime_;
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         if (!other.getWorkEndTime().isEmpty()) {
           workEndTime_ = other.workEndTime_;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         if (!other.getRestBeginTime().isEmpty()) {
           restBeginTime_ = other.restBeginTime_;
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         if (!other.getRestEndTime().isEmpty()) {
           restEndTime_ = other.restEndTime_;
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000020;
           onChanged();
         }
         if (other.getDiagnosisCost() != 0L) {
@@ -6279,9 +6274,6 @@ public final class DiagnosisClassesOuterClass {
         }
         if (other.getDiagnosisNums() != 0L) {
           setDiagnosisNums(other.getDiagnosisNums());
-        }
-        if (other.getClassesStatus() != 0L) {
-          setClassesStatus(other.getClassesStatus());
         }
         if (!other.getClassesPlan().isEmpty()) {
           classesPlan_ = other.classesPlan_;
@@ -6319,43 +6311,43 @@ public final class DiagnosisClassesOuterClass {
               case 0:
                 done = true;
                 break;
-              case 10: {
-                classesName_ = input.readStringRequireUtf8();
+              case 8: {
+                id_ = input.readInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
+              } // case 8
               case 18: {
-                workBeginTime_ = input.readStringRequireUtf8();
+                classesName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 26: {
-                workEndTime_ = input.readStringRequireUtf8();
+                workBeginTime_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 34: {
-                restBeginTime_ = input.readStringRequireUtf8();
+                workEndTime_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
               case 42: {
-                restEndTime_ = input.readStringRequireUtf8();
+                restBeginTime_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000010;
                 break;
               } // case 42
-              case 48: {
-                diagnosisCost_ = input.readInt64();
+              case 50: {
+                restEndTime_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 48
+              } // case 50
               case 56: {
-                diagnosisNums_ = input.readInt64();
+                diagnosisCost_ = input.readInt64();
                 bitField0_ |= 0x00000040;
                 break;
               } // case 56
               case 64: {
-                classesStatus_ = input.readInt64();
+                diagnosisNums_ = input.readInt64();
                 bitField0_ |= 0x00000080;
                 break;
               } // case 64
@@ -6386,13 +6378,45 @@ public final class DiagnosisClassesOuterClass {
       }
       private int bitField0_;
 
+      private long id_ ;
+      /**
+       * <code>int64 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public long getId() {
+        return id_;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(long value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0L;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object classesName_ = "";
       /**
        * <pre>
        *  班次名称
        * </pre>
        *
-       * <code>string classes_name = 1;</code>
+       * <code>string classes_name = 2;</code>
        * @return The classesName.
        */
       public java.lang.String getClassesName() {
@@ -6412,7 +6436,7 @@ public final class DiagnosisClassesOuterClass {
        *  班次名称
        * </pre>
        *
-       * <code>string classes_name = 1;</code>
+       * <code>string classes_name = 2;</code>
        * @return The bytes for classesName.
        */
       public com.google.protobuf.ByteString
@@ -6433,7 +6457,7 @@ public final class DiagnosisClassesOuterClass {
        *  班次名称
        * </pre>
        *
-       * <code>string classes_name = 1;</code>
+       * <code>string classes_name = 2;</code>
        * @param value The classesName to set.
        * @return This builder for chaining.
        */
@@ -6441,7 +6465,7 @@ public final class DiagnosisClassesOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         classesName_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -6450,12 +6474,12 @@ public final class DiagnosisClassesOuterClass {
        *  班次名称
        * </pre>
        *
-       * <code>string classes_name = 1;</code>
+       * <code>string classes_name = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearClassesName() {
         classesName_ = getDefaultInstance().getClassesName();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -6464,7 +6488,7 @@ public final class DiagnosisClassesOuterClass {
        *  班次名称
        * </pre>
        *
-       * <code>string classes_name = 1;</code>
+       * <code>string classes_name = 2;</code>
        * @param value The bytes for classesName to set.
        * @return This builder for chaining.
        */
@@ -6473,7 +6497,7 @@ public final class DiagnosisClassesOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         classesName_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -6484,7 +6508,7 @@ public final class DiagnosisClassesOuterClass {
        * 工作开始时间
        * </pre>
        *
-       * <code>string work_begin_time = 2;</code>
+       * <code>string work_begin_time = 3;</code>
        * @return The workBeginTime.
        */
       public java.lang.String getWorkBeginTime() {
@@ -6504,7 +6528,7 @@ public final class DiagnosisClassesOuterClass {
        * 工作开始时间
        * </pre>
        *
-       * <code>string work_begin_time = 2;</code>
+       * <code>string work_begin_time = 3;</code>
        * @return The bytes for workBeginTime.
        */
       public com.google.protobuf.ByteString
@@ -6525,7 +6549,7 @@ public final class DiagnosisClassesOuterClass {
        * 工作开始时间
        * </pre>
        *
-       * <code>string work_begin_time = 2;</code>
+       * <code>string work_begin_time = 3;</code>
        * @param value The workBeginTime to set.
        * @return This builder for chaining.
        */
@@ -6533,7 +6557,7 @@ public final class DiagnosisClassesOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         workBeginTime_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -6542,12 +6566,12 @@ public final class DiagnosisClassesOuterClass {
        * 工作开始时间
        * </pre>
        *
-       * <code>string work_begin_time = 2;</code>
+       * <code>string work_begin_time = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearWorkBeginTime() {
         workBeginTime_ = getDefaultInstance().getWorkBeginTime();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -6556,7 +6580,7 @@ public final class DiagnosisClassesOuterClass {
        * 工作开始时间
        * </pre>
        *
-       * <code>string work_begin_time = 2;</code>
+       * <code>string work_begin_time = 3;</code>
        * @param value The bytes for workBeginTime to set.
        * @return This builder for chaining.
        */
@@ -6565,7 +6589,7 @@ public final class DiagnosisClassesOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         workBeginTime_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -6576,7 +6600,7 @@ public final class DiagnosisClassesOuterClass {
        * 工作截止时间
        * </pre>
        *
-       * <code>string work_end_time = 3;</code>
+       * <code>string work_end_time = 4;</code>
        * @return The workEndTime.
        */
       public java.lang.String getWorkEndTime() {
@@ -6596,7 +6620,7 @@ public final class DiagnosisClassesOuterClass {
        * 工作截止时间
        * </pre>
        *
-       * <code>string work_end_time = 3;</code>
+       * <code>string work_end_time = 4;</code>
        * @return The bytes for workEndTime.
        */
       public com.google.protobuf.ByteString
@@ -6617,7 +6641,7 @@ public final class DiagnosisClassesOuterClass {
        * 工作截止时间
        * </pre>
        *
-       * <code>string work_end_time = 3;</code>
+       * <code>string work_end_time = 4;</code>
        * @param value The workEndTime to set.
        * @return This builder for chaining.
        */
@@ -6625,7 +6649,7 @@ public final class DiagnosisClassesOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         workEndTime_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -6634,12 +6658,12 @@ public final class DiagnosisClassesOuterClass {
        * 工作截止时间
        * </pre>
        *
-       * <code>string work_end_time = 3;</code>
+       * <code>string work_end_time = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearWorkEndTime() {
         workEndTime_ = getDefaultInstance().getWorkEndTime();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -6648,7 +6672,7 @@ public final class DiagnosisClassesOuterClass {
        * 工作截止时间
        * </pre>
        *
-       * <code>string work_end_time = 3;</code>
+       * <code>string work_end_time = 4;</code>
        * @param value The bytes for workEndTime to set.
        * @return This builder for chaining.
        */
@@ -6657,7 +6681,7 @@ public final class DiagnosisClassesOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         workEndTime_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -6668,7 +6692,7 @@ public final class DiagnosisClassesOuterClass {
        * 休息开始时间
        * </pre>
        *
-       * <code>string rest_begin_time = 4;</code>
+       * <code>string rest_begin_time = 5;</code>
        * @return The restBeginTime.
        */
       public java.lang.String getRestBeginTime() {
@@ -6688,7 +6712,7 @@ public final class DiagnosisClassesOuterClass {
        * 休息开始时间
        * </pre>
        *
-       * <code>string rest_begin_time = 4;</code>
+       * <code>string rest_begin_time = 5;</code>
        * @return The bytes for restBeginTime.
        */
       public com.google.protobuf.ByteString
@@ -6709,7 +6733,7 @@ public final class DiagnosisClassesOuterClass {
        * 休息开始时间
        * </pre>
        *
-       * <code>string rest_begin_time = 4;</code>
+       * <code>string rest_begin_time = 5;</code>
        * @param value The restBeginTime to set.
        * @return This builder for chaining.
        */
@@ -6717,7 +6741,7 @@ public final class DiagnosisClassesOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         restBeginTime_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -6726,12 +6750,12 @@ public final class DiagnosisClassesOuterClass {
        * 休息开始时间
        * </pre>
        *
-       * <code>string rest_begin_time = 4;</code>
+       * <code>string rest_begin_time = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearRestBeginTime() {
         restBeginTime_ = getDefaultInstance().getRestBeginTime();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
@@ -6740,7 +6764,7 @@ public final class DiagnosisClassesOuterClass {
        * 休息开始时间
        * </pre>
        *
-       * <code>string rest_begin_time = 4;</code>
+       * <code>string rest_begin_time = 5;</code>
        * @param value The bytes for restBeginTime to set.
        * @return This builder for chaining.
        */
@@ -6749,7 +6773,7 @@ public final class DiagnosisClassesOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         restBeginTime_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -6760,7 +6784,7 @@ public final class DiagnosisClassesOuterClass {
        * 休息截止时间
        * </pre>
        *
-       * <code>string rest_end_time = 5;</code>
+       * <code>string rest_end_time = 6;</code>
        * @return The restEndTime.
        */
       public java.lang.String getRestEndTime() {
@@ -6780,7 +6804,7 @@ public final class DiagnosisClassesOuterClass {
        * 休息截止时间
        * </pre>
        *
-       * <code>string rest_end_time = 5;</code>
+       * <code>string rest_end_time = 6;</code>
        * @return The bytes for restEndTime.
        */
       public com.google.protobuf.ByteString
@@ -6801,7 +6825,7 @@ public final class DiagnosisClassesOuterClass {
        * 休息截止时间
        * </pre>
        *
-       * <code>string rest_end_time = 5;</code>
+       * <code>string rest_end_time = 6;</code>
        * @param value The restEndTime to set.
        * @return This builder for chaining.
        */
@@ -6809,7 +6833,7 @@ public final class DiagnosisClassesOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         restEndTime_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -6818,12 +6842,12 @@ public final class DiagnosisClassesOuterClass {
        * 休息截止时间
        * </pre>
        *
-       * <code>string rest_end_time = 5;</code>
+       * <code>string rest_end_time = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearRestEndTime() {
         restEndTime_ = getDefaultInstance().getRestEndTime();
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
@@ -6832,7 +6856,7 @@ public final class DiagnosisClassesOuterClass {
        * 休息截止时间
        * </pre>
        *
-       * <code>string rest_end_time = 5;</code>
+       * <code>string rest_end_time = 6;</code>
        * @param value The bytes for restEndTime to set.
        * @return This builder for chaining.
        */
@@ -6841,7 +6865,7 @@ public final class DiagnosisClassesOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         restEndTime_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -6852,7 +6876,7 @@ public final class DiagnosisClassesOuterClass {
        * 单时间段诊断时间
        * </pre>
        *
-       * <code>int64 diagnosis_cost = 6;</code>
+       * <code>int64 diagnosis_cost = 7;</code>
        * @return The diagnosisCost.
        */
       @java.lang.Override
@@ -6864,14 +6888,14 @@ public final class DiagnosisClassesOuterClass {
        * 单时间段诊断时间
        * </pre>
        *
-       * <code>int64 diagnosis_cost = 6;</code>
+       * <code>int64 diagnosis_cost = 7;</code>
        * @param value The diagnosisCost to set.
        * @return This builder for chaining.
        */
       public Builder setDiagnosisCost(long value) {
 
         diagnosisCost_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -6880,11 +6904,11 @@ public final class DiagnosisClassesOuterClass {
        * 单时间段诊断时间
        * </pre>
        *
-       * <code>int64 diagnosis_cost = 6;</code>
+       * <code>int64 diagnosis_cost = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearDiagnosisCost() {
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000040);
         diagnosisCost_ = 0L;
         onChanged();
         return this;
@@ -6896,7 +6920,7 @@ public final class DiagnosisClassesOuterClass {
        * 单时间段诊断人数
        * </pre>
        *
-       * <code>int64 diagnosis_nums = 7;</code>
+       * <code>int64 diagnosis_nums = 8;</code>
        * @return The diagnosisNums.
        */
       @java.lang.Override
@@ -6908,14 +6932,14 @@ public final class DiagnosisClassesOuterClass {
        * 单时间段诊断人数
        * </pre>
        *
-       * <code>int64 diagnosis_nums = 7;</code>
+       * <code>int64 diagnosis_nums = 8;</code>
        * @param value The diagnosisNums to set.
        * @return This builder for chaining.
        */
       public Builder setDiagnosisNums(long value) {
 
         diagnosisNums_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -6924,56 +6948,12 @@ public final class DiagnosisClassesOuterClass {
        * 单时间段诊断人数
        * </pre>
        *
-       * <code>int64 diagnosis_nums = 7;</code>
+       * <code>int64 diagnosis_nums = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearDiagnosisNums() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        diagnosisNums_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private long classesStatus_ ;
-      /**
-       * <pre>
-       * 班次状态 （1:启用；2:停用）
-       * </pre>
-       *
-       * <code>int64 classes_status = 8;</code>
-       * @return The classesStatus.
-       */
-      @java.lang.Override
-      public long getClassesStatus() {
-        return classesStatus_;
-      }
-      /**
-       * <pre>
-       * 班次状态 （1:启用；2:停用）
-       * </pre>
-       *
-       * <code>int64 classes_status = 8;</code>
-       * @param value The classesStatus to set.
-       * @return This builder for chaining.
-       */
-      public Builder setClassesStatus(long value) {
-
-        classesStatus_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 班次状态 （1:启用；2:停用）
-       * </pre>
-       *
-       * <code>int64 classes_status = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearClassesStatus() {
         bitField0_ = (bitField0_ & ~0x00000080);
-        classesStatus_ = 0L;
+        diagnosisNums_ = 0L;
         onChanged();
         return this;
       }
@@ -11447,48 +11427,48 @@ public final class DiagnosisClassesOuterClass {
       "osis_cost\030\006 \001(\003\022\026\n\016diagnosis_nums\030\007 \001(\003\022" +
       "\026\n\016classes_status\030\010 \001(\003\022\026\n\016mechanism_cod" +
       "e\030\t \001(\t\022\024\n\014classes_plan\030\n \001(\t\022\017\n\007creator" +
-      "\030\013 \001(\t\"\373\001\n\024UpdateClassesRequest\022\024\n\014class" +
-      "es_name\030\001 \001(\t\022\027\n\017work_begin_time\030\002 \001(\t\022\025" +
-      "\n\rwork_end_time\030\003 \001(\t\022\027\n\017rest_begin_time" +
-      "\030\004 \001(\t\022\025\n\rrest_end_time\030\005 \001(\t\022\026\n\016diagnos" +
-      "is_cost\030\006 \001(\003\022\026\n\016diagnosis_nums\030\007 \001(\003\022\026\n" +
-      "\016classes_status\030\010 \001(\003\022\024\n\014classes_plan\030\t " +
-      "\001(\t\022\017\n\007updater\030\n \001(\t\"\"\n\024DeleteClassesReq" +
-      "uest\022\n\n\002id\030\001 \001(\003\"u\n\022ListClassesRequest\022\021" +
-      "\n\troom_name\030\001 \001(\t\022\023\n\013room_status\030\002 \001(\005\022\026" +
-      "\n\016mechanism_code\030\003 \001(\t\022\014\n\004page\030\004 \001(\003\022\021\n\t" +
-      "page_size\030\005 \001(\003\"_\n\023ListClassesResponse\022\r" +
-      "\n\005total\030\001 \001(\003\0229\n\005items\030\002 \003(\0132*.apollo.di" +
-      "agnosis_classes.DiagnosisClasses\"N\n\032Chan" +
-      "geClassesStatusRequest\022\n\n\002id\030\001 \001(\003\022\023\n\013ro" +
-      "om_status\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t\"[\n!batc" +
-      "hChangeReferenceStatusRequest\022\013\n\003ids\030\001 \003" +
-      "(\003\022\030\n\020reference_status\030\002 \001(\003\022\017\n\007updater\030" +
-      "\003 \001(\t2\314\006\n\027DiagnosisClassesService\022\207\001\n\004Li" +
-      "st\022,.apollo.diagnosis_classes.ListClasse" +
-      "sRequest\032-.apollo.diagnosis_classes.List" +
-      "ClassesResponse\"\"\202\323\344\223\002\034\022\032/v1/diagnosis_c" +
-      "lasses/list\022\233\001\n\023ChangeClassesStatus\0224.ap" +
-      "ollo.diagnosis_classes.ChangeClassesStat" +
-      "usRequest\032\026.google.protobuf.Empty\"6\202\323\344\223\002" +
-      "0\032+/v1/diagnosis_classes/classes_status/" +
-      "change:\001*\022\257\001\n\031BathChangeReferenceStatus\022" +
-      ";.apollo.diagnosis_classes.batchChangeRe" +
-      "ferenceStatusRequest\032\026.google.protobuf.E" +
-      "mpty\"=\202\323\344\223\0027\0322/v1/diagnosis_classes/refe" +
-      "rence_status/bath_change:\001*\022r\n\006Create\022.." +
-      "apollo.diagnosis_classes.CreateClassesRe" +
-      "quest\032\026.google.protobuf.Empty\" \202\323\344\223\002\032\"\025/" +
-      "v1/diagnosis_classes:\001*\022r\n\006Update\022..apol" +
-      "lo.diagnosis_classes.UpdateClassesReques" +
-      "t\032\026.google.protobuf.Empty\" \202\323\344\223\002\032\032\025/v1/d" +
-      "iagnosis_classes:\001*\022o\n\006Delete\022..apollo.d" +
-      "iagnosis_classes.DeleteClassesRequest\032\026." +
-      "google.protobuf.Empty\"\035\202\323\344\223\002\027*\025/v1/diagn" +
-      "osis_classesBr\n\030apollo.diagnosis_classes" +
-      "B\032DiagnosisClassesOuterClassZ:gitlab.yzy" +
-      "gs.com/physician/idl/go/apollo/diagnosis" +
-      "_classesb\006proto3"
+      "\030\013 \001(\t\"\357\001\n\024UpdateClassesRequest\022\n\n\002id\030\001 " +
+      "\001(\003\022\024\n\014classes_name\030\002 \001(\t\022\027\n\017work_begin_" +
+      "time\030\003 \001(\t\022\025\n\rwork_end_time\030\004 \001(\t\022\027\n\017res" +
+      "t_begin_time\030\005 \001(\t\022\025\n\rrest_end_time\030\006 \001(" +
+      "\t\022\026\n\016diagnosis_cost\030\007 \001(\003\022\026\n\016diagnosis_n" +
+      "ums\030\010 \001(\003\022\024\n\014classes_plan\030\t \001(\t\022\017\n\007updat" +
+      "er\030\n \001(\t\"\"\n\024DeleteClassesRequest\022\n\n\002id\030\001" +
+      " \001(\003\"u\n\022ListClassesRequest\022\021\n\troom_name\030" +
+      "\001 \001(\t\022\023\n\013room_status\030\002 \001(\005\022\026\n\016mechanism_" +
+      "code\030\003 \001(\t\022\014\n\004page\030\004 \001(\003\022\021\n\tpage_size\030\005 " +
+      "\001(\003\"_\n\023ListClassesResponse\022\r\n\005total\030\001 \001(" +
+      "\003\0229\n\005items\030\002 \003(\0132*.apollo.diagnosis_clas" +
+      "ses.DiagnosisClasses\"N\n\032ChangeClassesSta" +
+      "tusRequest\022\n\n\002id\030\001 \001(\003\022\023\n\013room_status\030\002 " +
+      "\001(\003\022\017\n\007updater\030\003 \001(\t\"[\n!batchChangeRefer" +
+      "enceStatusRequest\022\013\n\003ids\030\001 \003(\003\022\030\n\020refere" +
+      "nce_status\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t2\314\006\n\027Di" +
+      "agnosisClassesService\022\207\001\n\004List\022,.apollo." +
+      "diagnosis_classes.ListClassesRequest\032-.a" +
+      "pollo.diagnosis_classes.ListClassesRespo" +
+      "nse\"\"\202\323\344\223\002\034\022\032/v1/diagnosis_classes/list\022" +
+      "\233\001\n\023ChangeClassesStatus\0224.apollo.diagnos" +
+      "is_classes.ChangeClassesStatusRequest\032\026." +
+      "google.protobuf.Empty\"6\202\323\344\223\0020\032+/v1/diagn" +
+      "osis_classes/classes_status/change:\001*\022\257\001" +
+      "\n\031BathChangeReferenceStatus\022;.apollo.dia" +
+      "gnosis_classes.batchChangeReferenceStatu" +
+      "sRequest\032\026.google.protobuf.Empty\"=\202\323\344\223\0027" +
+      "\0322/v1/diagnosis_classes/reference_status" +
+      "/bath_change:\001*\022r\n\006Create\022..apollo.diagn" +
+      "osis_classes.CreateClassesRequest\032\026.goog" +
+      "le.protobuf.Empty\" \202\323\344\223\002\032\"\025/v1/diagnosis" +
+      "_classes:\001*\022r\n\006Update\022..apollo.diagnosis" +
+      "_classes.UpdateClassesRequest\032\026.google.p" +
+      "rotobuf.Empty\" \202\323\344\223\002\032\032\025/v1/diagnosis_cla" +
+      "sses:\001*\022o\n\006Delete\022..apollo.diagnosis_cla" +
+      "sses.DeleteClassesRequest\032\026.google.proto" +
+      "buf.Empty\"\035\202\323\344\223\002\027*\025/v1/diagnosis_classes" +
+      "Br\n\030apollo.diagnosis_classesB\032DiagnosisC" +
+      "lassesOuterClassZ:gitlab.yzygs.com/physi" +
+      "cian/idl/go/apollo/diagnosis_classesb\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11513,7 +11493,7 @@ public final class DiagnosisClassesOuterClass {
     internal_static_apollo_diagnosis_classes_UpdateClassesRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_diagnosis_classes_UpdateClassesRequest_descriptor,
-        new java.lang.String[] { "ClassesName", "WorkBeginTime", "WorkEndTime", "RestBeginTime", "RestEndTime", "DiagnosisCost", "DiagnosisNums", "ClassesStatus", "ClassesPlan", "Updater", });
+        new java.lang.String[] { "Id", "ClassesName", "WorkBeginTime", "WorkEndTime", "RestBeginTime", "RestEndTime", "DiagnosisCost", "DiagnosisNums", "ClassesPlan", "Updater", });
     internal_static_apollo_diagnosis_classes_DeleteClassesRequest_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_diagnosis_classes_DeleteClassesRequest_fieldAccessorTable = new

@@ -22944,6 +22944,10 @@
 		},
 		"consultation_roomUpdateConsultationRoomRequest": {
 			"properties": {
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
 				"room_name": {
 					"title": "诊室名称",
 					"type": "string"
@@ -24931,11 +24935,6 @@
 					"title": "班次计划",
 					"type": "string"
 				},
-				"classes_status": {
-					"format": "int64",
-					"title": "班次状态 （1:启用；2:停用）",
-					"type": "string"
-				},
 				"diagnosis_cost": {
 					"format": "int64",
 					"title": "单时间段诊断时间",
@@ -24944,6 +24943,10 @@
 				"diagnosis_nums": {
 					"format": "int64",
 					"title": "单时间段诊断人数",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
 					"type": "string"
 				},
 				"rest_begin_time": {
