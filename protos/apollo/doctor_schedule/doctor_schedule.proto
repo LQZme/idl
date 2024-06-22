@@ -10,13 +10,13 @@ import "google/api/annotations.proto";
 
 service DoctorScheduleService {
   // 排班列表
-  rpc ScheduleList(ListRequest) returns(ListResponse){
+  rpc ScheduleList(ScheduleListRequest) returns(ScheduleListResponse){
     option (google.api.http) = {
       get: "/v1/doctor_schedule"
     };
   }
   // 医生列表
-  rpc DoctorList(ListRequest) returns(ListResponse) {
+  rpc DoctorList(DoctorListRequest) returns(DoctorListResponse) {
     option (google.api.http) = {
       get: "/v1/doctor_schedule/doctor"
     };
@@ -125,13 +125,13 @@ message DoctorSchedulePlanDetail {
   string updater = 15; // 更新人
 }
 
-message ListRequest {
+message DoctorListRequest {
   string doctor_name = 1; // 医生姓名
   string department_name = 2; // 科室名称
   string mechanism_code = 3; // 机构编码
 }
 
-message ListResponse {
+message DoctorListResponse {
   repeated DoctorInfo items = 1;
 }
 
