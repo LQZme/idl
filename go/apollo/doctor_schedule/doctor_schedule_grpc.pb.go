@@ -32,7 +32,7 @@ type DoctorScheduleServiceClient interface {
 	// 看板列表
 	DashboardList(ctx context.Context, in *DashboardListRequest, opts ...grpc.CallOption) (*DashboardListResponse, error)
 	// 预约-排班信息
-	Appointment(ctx context.Context, in *AppointmentRequest, opts ...grpc.CallOption) (*AppointmentResponse, error)
+	AppointmentList(ctx context.Context, in *AppointmentListRequest, opts ...grpc.CallOption) (*AppointmentListResponse, error)
 }
 
 type doctorScheduleServiceClient struct {
@@ -79,9 +79,9 @@ func (c *doctorScheduleServiceClient) DashboardList(ctx context.Context, in *Das
 	return out, nil
 }
 
-func (c *doctorScheduleServiceClient) Appointment(ctx context.Context, in *AppointmentRequest, opts ...grpc.CallOption) (*AppointmentResponse, error) {
-	out := new(AppointmentResponse)
-	err := c.cc.Invoke(ctx, "/apollo.doctor_schedule.DoctorScheduleService/Appointment", in, out, opts...)
+func (c *doctorScheduleServiceClient) AppointmentList(ctx context.Context, in *AppointmentListRequest, opts ...grpc.CallOption) (*AppointmentListResponse, error) {
+	out := new(AppointmentListResponse)
+	err := c.cc.Invoke(ctx, "/apollo.doctor_schedule.DoctorScheduleService/AppointmentList", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -101,7 +101,7 @@ type DoctorScheduleServiceServer interface {
 	// 看板列表
 	DashboardList(context.Context, *DashboardListRequest) (*DashboardListResponse, error)
 	// 预约-排班信息
-	Appointment(context.Context, *AppointmentRequest) (*AppointmentResponse, error)
+	AppointmentList(context.Context, *AppointmentListRequest) (*AppointmentListResponse, error)
 	mustEmbedUnimplementedDoctorScheduleServiceServer()
 }
 
@@ -121,8 +121,8 @@ func (UnimplementedDoctorScheduleServiceServer) Update(context.Context, *UpdateR
 func (UnimplementedDoctorScheduleServiceServer) DashboardList(context.Context, *DashboardListRequest) (*DashboardListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method DashboardList not implemented")
 }
-func (UnimplementedDoctorScheduleServiceServer) Appointment(context.Context, *AppointmentRequest) (*AppointmentResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method Appointment not implemented")
+func (UnimplementedDoctorScheduleServiceServer) AppointmentList(context.Context, *AppointmentListRequest) (*AppointmentListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method AppointmentList not implemented")
 }
 func (UnimplementedDoctorScheduleServiceServer) mustEmbedUnimplementedDoctorScheduleServiceServer() {}
 
@@ -209,20 +209,20 @@ func _DoctorScheduleService_DashboardList_Handler(srv interface{}, ctx context.C
 	return interceptor(ctx, in, info, handler)
 }
 
-func _DoctorScheduleService_Appointment_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(AppointmentRequest)
+func _DoctorScheduleService_AppointmentList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(AppointmentListRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(DoctorScheduleServiceServer).Appointment(ctx, in)
+		return srv.(DoctorScheduleServiceServer).AppointmentList(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/apollo.doctor_schedule.DoctorScheduleService/Appointment",
+		FullMethod: "/apollo.doctor_schedule.DoctorScheduleService/AppointmentList",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(DoctorScheduleServiceServer).Appointment(ctx, req.(*AppointmentRequest))
+		return srv.(DoctorScheduleServiceServer).AppointmentList(ctx, req.(*AppointmentListRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -251,8 +251,8 @@ var DoctorScheduleService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _DoctorScheduleService_DashboardList_Handler,
 		},
 		{
-			MethodName: "Appointment",
-			Handler:    _DoctorScheduleService_Appointment_Handler,
+			MethodName: "AppointmentList",
+			Handler:    _DoctorScheduleService_AppointmentList_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

@@ -139,35 +139,35 @@ public final class DoctorScheduleServiceGrpc {
     return getDashboardListMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.doctor_schedule.DoctorSchedulingClass.AppointmentRequest,
-      apollo.doctor_schedule.DoctorSchedulingClass.AppointmentResponse> getAppointmentMethod;
+  private static volatile io.grpc.MethodDescriptor<apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListRequest,
+      apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListResponse> getAppointmentListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "Appointment",
-      requestType = apollo.doctor_schedule.DoctorSchedulingClass.AppointmentRequest.class,
-      responseType = apollo.doctor_schedule.DoctorSchedulingClass.AppointmentResponse.class,
+      fullMethodName = SERVICE_NAME + '/' + "AppointmentList",
+      requestType = apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListRequest.class,
+      responseType = apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.doctor_schedule.DoctorSchedulingClass.AppointmentRequest,
-      apollo.doctor_schedule.DoctorSchedulingClass.AppointmentResponse> getAppointmentMethod() {
-    io.grpc.MethodDescriptor<apollo.doctor_schedule.DoctorSchedulingClass.AppointmentRequest, apollo.doctor_schedule.DoctorSchedulingClass.AppointmentResponse> getAppointmentMethod;
-    if ((getAppointmentMethod = DoctorScheduleServiceGrpc.getAppointmentMethod) == null) {
+  public static io.grpc.MethodDescriptor<apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListRequest,
+      apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListResponse> getAppointmentListMethod() {
+    io.grpc.MethodDescriptor<apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListRequest, apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListResponse> getAppointmentListMethod;
+    if ((getAppointmentListMethod = DoctorScheduleServiceGrpc.getAppointmentListMethod) == null) {
       synchronized (DoctorScheduleServiceGrpc.class) {
-        if ((getAppointmentMethod = DoctorScheduleServiceGrpc.getAppointmentMethod) == null) {
-          DoctorScheduleServiceGrpc.getAppointmentMethod = getAppointmentMethod =
-              io.grpc.MethodDescriptor.<apollo.doctor_schedule.DoctorSchedulingClass.AppointmentRequest, apollo.doctor_schedule.DoctorSchedulingClass.AppointmentResponse>newBuilder()
+        if ((getAppointmentListMethod = DoctorScheduleServiceGrpc.getAppointmentListMethod) == null) {
+          DoctorScheduleServiceGrpc.getAppointmentListMethod = getAppointmentListMethod =
+              io.grpc.MethodDescriptor.<apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListRequest, apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Appointment"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "AppointmentList"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.doctor_schedule.DoctorSchedulingClass.AppointmentRequest.getDefaultInstance()))
+                  apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.doctor_schedule.DoctorSchedulingClass.AppointmentResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new DoctorScheduleServiceMethodDescriptorSupplier("Appointment"))
+                  apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new DoctorScheduleServiceMethodDescriptorSupplier("AppointmentList"))
               .build();
         }
       }
     }
-    return getAppointmentMethod;
+    return getAppointmentListMethod;
   }
 
   /**
@@ -263,9 +263,9 @@ public final class DoctorScheduleServiceGrpc {
      * 预约-排班信息
      * </pre>
      */
-    public void appointment(apollo.doctor_schedule.DoctorSchedulingClass.AppointmentRequest request,
-        io.grpc.stub.StreamObserver<apollo.doctor_schedule.DoctorSchedulingClass.AppointmentResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getAppointmentMethod(), responseObserver);
+    public void appointmentList(apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListRequest request,
+        io.grpc.stub.StreamObserver<apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getAppointmentListMethod(), responseObserver);
     }
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
@@ -299,12 +299,12 @@ public final class DoctorScheduleServiceGrpc {
                 apollo.doctor_schedule.DoctorSchedulingClass.DashboardListResponse>(
                   this, METHODID_DASHBOARD_LIST)))
           .addMethod(
-            getAppointmentMethod(),
+            getAppointmentListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.doctor_schedule.DoctorSchedulingClass.AppointmentRequest,
-                apollo.doctor_schedule.DoctorSchedulingClass.AppointmentResponse>(
-                  this, METHODID_APPOINTMENT)))
+                apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListRequest,
+                apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListResponse>(
+                  this, METHODID_APPOINTMENT_LIST)))
           .build();
     }
   }
@@ -372,10 +372,10 @@ public final class DoctorScheduleServiceGrpc {
      * 预约-排班信息
      * </pre>
      */
-    public void appointment(apollo.doctor_schedule.DoctorSchedulingClass.AppointmentRequest request,
-        io.grpc.stub.StreamObserver<apollo.doctor_schedule.DoctorSchedulingClass.AppointmentResponse> responseObserver) {
+    public void appointmentList(apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListRequest request,
+        io.grpc.stub.StreamObserver<apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getAppointmentMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getAppointmentListMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -438,9 +438,9 @@ public final class DoctorScheduleServiceGrpc {
      * 预约-排班信息
      * </pre>
      */
-    public apollo.doctor_schedule.DoctorSchedulingClass.AppointmentResponse appointment(apollo.doctor_schedule.DoctorSchedulingClass.AppointmentRequest request) {
+    public apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListResponse appointmentList(apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getAppointmentMethod(), getCallOptions(), request);
+          getChannel(), getAppointmentListMethod(), getCallOptions(), request);
     }
   }
 
@@ -507,10 +507,10 @@ public final class DoctorScheduleServiceGrpc {
      * 预约-排班信息
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.doctor_schedule.DoctorSchedulingClass.AppointmentResponse> appointment(
-        apollo.doctor_schedule.DoctorSchedulingClass.AppointmentRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListResponse> appointmentList(
+        apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getAppointmentMethod(), getCallOptions()), request);
+          getChannel().newCall(getAppointmentListMethod(), getCallOptions()), request);
     }
   }
 
@@ -518,7 +518,7 @@ public final class DoctorScheduleServiceGrpc {
   private static final int METHODID_CREATE = 1;
   private static final int METHODID_UPDATE = 2;
   private static final int METHODID_DASHBOARD_LIST = 3;
-  private static final int METHODID_APPOINTMENT = 4;
+  private static final int METHODID_APPOINTMENT_LIST = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -553,9 +553,9 @@ public final class DoctorScheduleServiceGrpc {
           serviceImpl.dashboardList((apollo.doctor_schedule.DoctorSchedulingClass.DashboardListRequest) request,
               (io.grpc.stub.StreamObserver<apollo.doctor_schedule.DoctorSchedulingClass.DashboardListResponse>) responseObserver);
           break;
-        case METHODID_APPOINTMENT:
-          serviceImpl.appointment((apollo.doctor_schedule.DoctorSchedulingClass.AppointmentRequest) request,
-              (io.grpc.stub.StreamObserver<apollo.doctor_schedule.DoctorSchedulingClass.AppointmentResponse>) responseObserver);
+        case METHODID_APPOINTMENT_LIST:
+          serviceImpl.appointmentList((apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -622,7 +622,7 @@ public final class DoctorScheduleServiceGrpc {
               .addMethod(getCreateMethod())
               .addMethod(getUpdateMethod())
               .addMethod(getDashboardListMethod())
-              .addMethod(getAppointmentMethod())
+              .addMethod(getAppointmentListMethod())
               .build();
         }
       }

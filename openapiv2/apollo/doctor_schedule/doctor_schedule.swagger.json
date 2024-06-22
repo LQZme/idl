@@ -129,12 +129,12 @@
     "/v1/doctor_schedule/appointment": {
       "get": {
         "summary": "预约-排班信息",
-        "operationId": "DoctorScheduleService_Appointment",
+        "operationId": "DoctorScheduleService_AppointmentList",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/doctor_scheduleAppointmentResponse"
+              "$ref": "#/definitions/doctor_scheduleAppointmentListResponse"
             }
           },
           "default": {
@@ -285,7 +285,7 @@
         }
       }
     },
-    "doctor_scheduleAppointmentResponse": {
+    "doctor_scheduleAppointmentListResponse": {
       "type": "object",
       "properties": {
         "items": {
