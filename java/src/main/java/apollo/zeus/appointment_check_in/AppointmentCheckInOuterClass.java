@@ -15989,20 +15989,41 @@ public final class AppointmentCheckInOuterClass {
      * 周几
      * </pre>
      *
-     * <code>string weekday = 6;</code>
-     * @return The weekday.
+     * <code>repeated string weekday = 6;</code>
+     * @return A list containing the weekday.
      */
-    java.lang.String getWeekday();
+    java.util.List<java.lang.String>
+        getWeekdayList();
     /**
      * <pre>
      * 周几
      * </pre>
      *
-     * <code>string weekday = 6;</code>
-     * @return The bytes for weekday.
+     * <code>repeated string weekday = 6;</code>
+     * @return The count of weekday.
+     */
+    int getWeekdayCount();
+    /**
+     * <pre>
+     * 周几
+     * </pre>
+     *
+     * <code>repeated string weekday = 6;</code>
+     * @param index The index of the element to return.
+     * @return The weekday at the given index.
+     */
+    java.lang.String getWeekday(int index);
+    /**
+     * <pre>
+     * 周几
+     * </pre>
+     *
+     * <code>repeated string weekday = 6;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the weekday at the given index.
      */
     com.google.protobuf.ByteString
-        getWeekdayBytes();
+        getWeekdayBytes(int index);
   }
   /**
    * Protobuf type {@code apollo.appointment_check_in.IsAppointmentSchedulingRequest}
@@ -16023,7 +16044,8 @@ public final class AppointmentCheckInOuterClass {
       effectiveDate_ = "";
       effectiveTimePeriod_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      weekday_ = "";
+      weekday_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
     }
 
     @java.lang.Override
@@ -16289,49 +16311,55 @@ public final class AppointmentCheckInOuterClass {
 
     public static final int WEEKDAY_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object weekday_ = "";
+    private com.google.protobuf.LazyStringArrayList weekday_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 周几
      * </pre>
      *
-     * <code>string weekday = 6;</code>
-     * @return The weekday.
+     * <code>repeated string weekday = 6;</code>
+     * @return A list containing the weekday.
      */
-    @java.lang.Override
-    public java.lang.String getWeekday() {
-      java.lang.Object ref = weekday_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        weekday_ = s;
-        return s;
-      }
+    public com.google.protobuf.ProtocolStringList
+        getWeekdayList() {
+      return weekday_;
     }
     /**
      * <pre>
      * 周几
      * </pre>
      *
-     * <code>string weekday = 6;</code>
-     * @return The bytes for weekday.
+     * <code>repeated string weekday = 6;</code>
+     * @return The count of weekday.
      */
-    @java.lang.Override
+    public int getWeekdayCount() {
+      return weekday_.size();
+    }
+    /**
+     * <pre>
+     * 周几
+     * </pre>
+     *
+     * <code>repeated string weekday = 6;</code>
+     * @param index The index of the element to return.
+     * @return The weekday at the given index.
+     */
+    public java.lang.String getWeekday(int index) {
+      return weekday_.get(index);
+    }
+    /**
+     * <pre>
+     * 周几
+     * </pre>
+     *
+     * <code>repeated string weekday = 6;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the weekday at the given index.
+     */
     public com.google.protobuf.ByteString
-        getWeekdayBytes() {
-      java.lang.Object ref = weekday_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        weekday_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+        getWeekdayBytes(int index) {
+      return weekday_.getByteString(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -16363,8 +16391,8 @@ public final class AppointmentCheckInOuterClass {
       for (int i = 0; i < effectiveTimePeriod_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, effectiveTimePeriod_.getRaw(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(weekday_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, weekday_);
+      for (int i = 0; i < weekday_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, weekday_.getRaw(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -16395,8 +16423,13 @@ public final class AppointmentCheckInOuterClass {
         size += dataSize;
         size += 1 * getEffectiveTimePeriodList().size();
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(weekday_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, weekday_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < weekday_.size(); i++) {
+          dataSize += computeStringSizeNoTag(weekday_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getWeekdayList().size();
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -16423,8 +16456,8 @@ public final class AppointmentCheckInOuterClass {
           .equals(other.getEffectiveDate())) return false;
       if (!getEffectiveTimePeriodList()
           .equals(other.getEffectiveTimePeriodList())) return false;
-      if (!getWeekday()
-          .equals(other.getWeekday())) return false;
+      if (!getWeekdayList()
+          .equals(other.getWeekdayList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -16448,8 +16481,10 @@ public final class AppointmentCheckInOuterClass {
         hash = (37 * hash) + EFFECTIVE_TIME_PERIOD_FIELD_NUMBER;
         hash = (53 * hash) + getEffectiveTimePeriodList().hashCode();
       }
-      hash = (37 * hash) + WEEKDAY_FIELD_NUMBER;
-      hash = (53 * hash) + getWeekday().hashCode();
+      if (getWeekdayCount() > 0) {
+        hash = (37 * hash) + WEEKDAY_FIELD_NUMBER;
+        hash = (53 * hash) + getWeekdayList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -16587,7 +16622,8 @@ public final class AppointmentCheckInOuterClass {
         effectiveDate_ = "";
         effectiveTimePeriod_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        weekday_ = "";
+        weekday_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         return this;
       }
 
@@ -16638,6 +16674,7 @@ public final class AppointmentCheckInOuterClass {
           result.effectiveTimePeriod_ = effectiveTimePeriod_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
+          weekday_.makeImmutable();
           result.weekday_ = weekday_;
         }
       }
@@ -16716,9 +16753,14 @@ public final class AppointmentCheckInOuterClass {
           }
           onChanged();
         }
-        if (!other.getWeekday().isEmpty()) {
-          weekday_ = other.weekday_;
-          bitField0_ |= 0x00000020;
+        if (!other.weekday_.isEmpty()) {
+          if (weekday_.isEmpty()) {
+            weekday_ = other.weekday_;
+            bitField0_ |= 0x00000020;
+          } else {
+            ensureWeekdayIsMutable();
+            weekday_.addAll(other.weekday_);
+          }
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -16774,8 +16816,9 @@ public final class AppointmentCheckInOuterClass {
                 break;
               } // case 42
               case 50: {
-                weekday_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000020;
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureWeekdayIsMutable();
+                weekday_.add(s);
                 break;
               } // case 50
               default: {
@@ -17310,61 +17353,78 @@ public final class AppointmentCheckInOuterClass {
         return this;
       }
 
-      private java.lang.Object weekday_ = "";
-      /**
-       * <pre>
-       * 周几
-       * </pre>
-       *
-       * <code>string weekday = 6;</code>
-       * @return The weekday.
-       */
-      public java.lang.String getWeekday() {
-        java.lang.Object ref = weekday_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          weekday_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
+      private com.google.protobuf.LazyStringArrayList weekday_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureWeekdayIsMutable() {
+        if (!weekday_.isModifiable()) {
+          weekday_ = new com.google.protobuf.LazyStringArrayList(weekday_);
         }
+        bitField0_ |= 0x00000020;
       }
       /**
        * <pre>
        * 周几
        * </pre>
        *
-       * <code>string weekday = 6;</code>
-       * @return The bytes for weekday.
+       * <code>repeated string weekday = 6;</code>
+       * @return A list containing the weekday.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getWeekdayList() {
+        weekday_.makeImmutable();
+        return weekday_;
+      }
+      /**
+       * <pre>
+       * 周几
+       * </pre>
+       *
+       * <code>repeated string weekday = 6;</code>
+       * @return The count of weekday.
+       */
+      public int getWeekdayCount() {
+        return weekday_.size();
+      }
+      /**
+       * <pre>
+       * 周几
+       * </pre>
+       *
+       * <code>repeated string weekday = 6;</code>
+       * @param index The index of the element to return.
+       * @return The weekday at the given index.
+       */
+      public java.lang.String getWeekday(int index) {
+        return weekday_.get(index);
+      }
+      /**
+       * <pre>
+       * 周几
+       * </pre>
+       *
+       * <code>repeated string weekday = 6;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the weekday at the given index.
        */
       public com.google.protobuf.ByteString
-          getWeekdayBytes() {
-        java.lang.Object ref = weekday_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          weekday_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
+          getWeekdayBytes(int index) {
+        return weekday_.getByteString(index);
       }
       /**
        * <pre>
        * 周几
        * </pre>
        *
-       * <code>string weekday = 6;</code>
+       * <code>repeated string weekday = 6;</code>
+       * @param index The index to set the value at.
        * @param value The weekday to set.
        * @return This builder for chaining.
        */
       public Builder setWeekday(
-          java.lang.String value) {
+          int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        weekday_ = value;
+        ensureWeekdayIsMutable();
+        weekday_.set(index, value);
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
@@ -17374,12 +17434,16 @@ public final class AppointmentCheckInOuterClass {
        * 周几
        * </pre>
        *
-       * <code>string weekday = 6;</code>
+       * <code>repeated string weekday = 6;</code>
+       * @param value The weekday to add.
        * @return This builder for chaining.
        */
-      public Builder clearWeekday() {
-        weekday_ = getDefaultInstance().getWeekday();
-        bitField0_ = (bitField0_ & ~0x00000020);
+      public Builder addWeekday(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureWeekdayIsMutable();
+        weekday_.add(value);
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -17388,15 +17452,49 @@ public final class AppointmentCheckInOuterClass {
        * 周几
        * </pre>
        *
-       * <code>string weekday = 6;</code>
-       * @param value The bytes for weekday to set.
+       * <code>repeated string weekday = 6;</code>
+       * @param values The weekday to add.
        * @return This builder for chaining.
        */
-      public Builder setWeekdayBytes(
+      public Builder addAllWeekday(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureWeekdayIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, weekday_);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 周几
+       * </pre>
+       *
+       * <code>repeated string weekday = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearWeekday() {
+        weekday_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000020);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 周几
+       * </pre>
+       *
+       * <code>repeated string weekday = 6;</code>
+       * @param value The bytes of the weekday to add.
+       * @return This builder for chaining.
+       */
+      public Builder addWeekdayBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        weekday_ = value;
+        ensureWeekdayIsMutable();
+        weekday_.add(value);
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
@@ -17579,7 +17677,7 @@ public final class AppointmentCheckInOuterClass {
       "AppointmentSchedulingRequest\022\026\n\016mechanis" +
       "m_code\030\001 \001(\t\022\017\n\007dept_id\030\002 \001(\t\022\023\n\013doctor_" +
       "code\030\003 \001(\t\022\026\n\016effective_date\030\004 \001(\t\022\035\n\025ef" +
-      "fective_time_period\030\005 \003(\t\022\017\n\007weekday\030\006 \001" +
+      "fective_time_period\030\005 \003(\t\022\017\n\007weekday\030\006 \003" +
       "(\t2\326\007\n\031AppointmentCheckInService\022\202\001\n\004Lis" +
       "t\022(.apollo.appointment_check_in.ListRequ" +
       "est\032).apollo.appointment_check_in.ListRe" +
