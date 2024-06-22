@@ -46,27 +46,27 @@ public final class MedicamentSaleServiceGrpc {
     return getQueryPageMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<gaea.MedicamentSale.IdRequest,
+  private static volatile io.grpc.MethodDescriptor<gaea.MedicamentSale.SaleIdRequest,
       gaea.MedicamentSale.MedicamentSaleAllVOResponse> getGetSingleMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "GetSingle",
-      requestType = gaea.MedicamentSale.IdRequest.class,
+      requestType = gaea.MedicamentSale.SaleIdRequest.class,
       responseType = gaea.MedicamentSale.MedicamentSaleAllVOResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<gaea.MedicamentSale.IdRequest,
+  public static io.grpc.MethodDescriptor<gaea.MedicamentSale.SaleIdRequest,
       gaea.MedicamentSale.MedicamentSaleAllVOResponse> getGetSingleMethod() {
-    io.grpc.MethodDescriptor<gaea.MedicamentSale.IdRequest, gaea.MedicamentSale.MedicamentSaleAllVOResponse> getGetSingleMethod;
+    io.grpc.MethodDescriptor<gaea.MedicamentSale.SaleIdRequest, gaea.MedicamentSale.MedicamentSaleAllVOResponse> getGetSingleMethod;
     if ((getGetSingleMethod = MedicamentSaleServiceGrpc.getGetSingleMethod) == null) {
       synchronized (MedicamentSaleServiceGrpc.class) {
         if ((getGetSingleMethod = MedicamentSaleServiceGrpc.getGetSingleMethod) == null) {
           MedicamentSaleServiceGrpc.getGetSingleMethod = getGetSingleMethod =
-              io.grpc.MethodDescriptor.<gaea.MedicamentSale.IdRequest, gaea.MedicamentSale.MedicamentSaleAllVOResponse>newBuilder()
+              io.grpc.MethodDescriptor.<gaea.MedicamentSale.SaleIdRequest, gaea.MedicamentSale.MedicamentSaleAllVOResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetSingle"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  gaea.MedicamentSale.IdRequest.getDefaultInstance()))
+                  gaea.MedicamentSale.SaleIdRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   gaea.MedicamentSale.MedicamentSaleAllVOResponse.getDefaultInstance()))
               .setSchemaDescriptor(new MedicamentSaleServiceMethodDescriptorSupplier("GetSingle"))
@@ -171,7 +171,7 @@ public final class MedicamentSaleServiceGrpc {
      * 获取单个记录
      * </pre>
      */
-    public void getSingle(gaea.MedicamentSale.IdRequest request,
+    public void getSingle(gaea.MedicamentSale.SaleIdRequest request,
         io.grpc.stub.StreamObserver<gaea.MedicamentSale.MedicamentSaleAllVOResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetSingleMethod(), responseObserver);
     }
@@ -199,7 +199,7 @@ public final class MedicamentSaleServiceGrpc {
             getGetSingleMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                gaea.MedicamentSale.IdRequest,
+                gaea.MedicamentSale.SaleIdRequest,
                 gaea.MedicamentSale.MedicamentSaleAllVOResponse>(
                   this, METHODID_GET_SINGLE)))
           .addMethod(
@@ -243,7 +243,7 @@ public final class MedicamentSaleServiceGrpc {
      * 获取单个记录
      * </pre>
      */
-    public void getSingle(gaea.MedicamentSale.IdRequest request,
+    public void getSingle(gaea.MedicamentSale.SaleIdRequest request,
         io.grpc.stub.StreamObserver<gaea.MedicamentSale.MedicamentSaleAllVOResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetSingleMethod(), getCallOptions()), request, responseObserver);
@@ -290,7 +290,7 @@ public final class MedicamentSaleServiceGrpc {
      * 获取单个记录
      * </pre>
      */
-    public gaea.MedicamentSale.MedicamentSaleAllVOResponse getSingle(gaea.MedicamentSale.IdRequest request) {
+    public gaea.MedicamentSale.MedicamentSaleAllVOResponse getSingle(gaea.MedicamentSale.SaleIdRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetSingleMethod(), getCallOptions(), request);
     }
@@ -337,7 +337,7 @@ public final class MedicamentSaleServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<gaea.MedicamentSale.MedicamentSaleAllVOResponse> getSingle(
-        gaea.MedicamentSale.IdRequest request) {
+        gaea.MedicamentSale.SaleIdRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetSingleMethod(), getCallOptions()), request);
     }
@@ -380,7 +380,7 @@ public final class MedicamentSaleServiceGrpc {
               (io.grpc.stub.StreamObserver<gaea.MedicamentSale.MedicamentSaleBatchPageResponse>) responseObserver);
           break;
         case METHODID_GET_SINGLE:
-          serviceImpl.getSingle((gaea.MedicamentSale.IdRequest) request,
+          serviceImpl.getSingle((gaea.MedicamentSale.SaleIdRequest) request,
               (io.grpc.stub.StreamObserver<gaea.MedicamentSale.MedicamentSaleAllVOResponse>) responseObserver);
           break;
         case METHODID_GET_SALE_TYPE_LIST:

@@ -26,7 +26,7 @@ type MedicamentSaleServiceClient interface {
 	// 出库列表单分页查询接口
 	QueryPage(ctx context.Context, in *MedicamentSaleBatchPageRequest, opts ...grpc.CallOption) (*MedicamentSaleBatchPageResponse, error)
 	// 获取单个记录
-	GetSingle(ctx context.Context, in *IdRequest, opts ...grpc.CallOption) (*MedicamentSaleAllVOResponse, error)
+	GetSingle(ctx context.Context, in *SaleIdRequest, opts ...grpc.CallOption) (*MedicamentSaleAllVOResponse, error)
 	// 出库类型列表
 	GetSaleTypeList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*SaleTypeListResponse, error)
 }
@@ -48,7 +48,7 @@ func (c *medicamentSaleServiceClient) QueryPage(ctx context.Context, in *Medicam
 	return out, nil
 }
 
-func (c *medicamentSaleServiceClient) GetSingle(ctx context.Context, in *IdRequest, opts ...grpc.CallOption) (*MedicamentSaleAllVOResponse, error) {
+func (c *medicamentSaleServiceClient) GetSingle(ctx context.Context, in *SaleIdRequest, opts ...grpc.CallOption) (*MedicamentSaleAllVOResponse, error) {
 	out := new(MedicamentSaleAllVOResponse)
 	err := c.cc.Invoke(ctx, "/gaea.MedicamentSaleService/GetSingle", in, out, opts...)
 	if err != nil {
@@ -73,7 +73,7 @@ type MedicamentSaleServiceServer interface {
 	// 出库列表单分页查询接口
 	QueryPage(context.Context, *MedicamentSaleBatchPageRequest) (*MedicamentSaleBatchPageResponse, error)
 	// 获取单个记录
-	GetSingle(context.Context, *IdRequest) (*MedicamentSaleAllVOResponse, error)
+	GetSingle(context.Context, *SaleIdRequest) (*MedicamentSaleAllVOResponse, error)
 	// 出库类型列表
 	GetSaleTypeList(context.Context, *emptypb.Empty) (*SaleTypeListResponse, error)
 	mustEmbedUnimplementedMedicamentSaleServiceServer()
@@ -86,7 +86,7 @@ type UnimplementedMedicamentSaleServiceServer struct {
 func (UnimplementedMedicamentSaleServiceServer) QueryPage(context.Context, *MedicamentSaleBatchPageRequest) (*MedicamentSaleBatchPageResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method QueryPage not implemented")
 }
-func (UnimplementedMedicamentSaleServiceServer) GetSingle(context.Context, *IdRequest) (*MedicamentSaleAllVOResponse, error) {
+func (UnimplementedMedicamentSaleServiceServer) GetSingle(context.Context, *SaleIdRequest) (*MedicamentSaleAllVOResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetSingle not implemented")
 }
 func (UnimplementedMedicamentSaleServiceServer) GetSaleTypeList(context.Context, *emptypb.Empty) (*SaleTypeListResponse, error) {
@@ -124,7 +124,7 @@ func _MedicamentSaleService_QueryPage_Handler(srv interface{}, ctx context.Conte
 }
 
 func _MedicamentSaleService_GetSingle_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(IdRequest)
+	in := new(SaleIdRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -136,7 +136,7 @@ func _MedicamentSaleService_GetSingle_Handler(srv interface{}, ctx context.Conte
 		FullMethod: "/gaea.MedicamentSaleService/GetSingle",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MedicamentSaleServiceServer).GetSingle(ctx, req.(*IdRequest))
+		return srv.(MedicamentSaleServiceServer).GetSingle(ctx, req.(*SaleIdRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
