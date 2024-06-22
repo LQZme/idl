@@ -42675,11 +42675,24 @@
 			"title": "中药服法表",
 			"type": "object"
 		},
+		"memberDepartmentAttributes": {
+			"properties": {
+				"attributes_code": {
+					"title": "属性编码",
+					"type": "string"
+				},
+				"attributes_name": {
+					"title": "属性名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"memberListResponse": {
 			"properties": {
 				"members": {
 					"items": {
-						"$ref": "#/definitions/memberMember",
+						"$ref": "#/definitions/memberMemberItem",
 						"type": "object"
 					},
 					"title": "用户列表",
@@ -42693,41 +42706,74 @@
 			},
 			"type": "object"
 		},
-		"memberMember": {
+		"memberMemberItem": {
 			"properties": {
-				"createTime": {
-					"title": "创建时间",
+				"department_attributes": {
+					"items": {
+						"$ref": "#/definitions/memberDepartmentAttributes",
+						"type": "object"
+					},
+					"title": "科室属性",
+					"type": "array"
+				},
+				"department_code": {
+					"title": "科室code",
+					"type": "string"
+				},
+				"department_name": {
+					"title": "科室名称",
 					"type": "string"
 				},
 				"email": {
-					"title": "邮箱",
+					"title": "用户邮箱",
 					"type": "string"
 				},
-				"id": {
-					"format": "int32",
-					"title": "用户ID",
-					"type": "integer"
-				},
-				"mobile": {
-					"title": "手机号",
+				"member_avatar": {
+					"title": "用户头像",
 					"type": "string"
 				},
-				"role": {
-					"format": "int32",
-					"title": "角色",
-					"type": "integer"
+				"member_post_id": {
+					"format": "int64",
+					"title": "用户职务ID",
+					"type": "string"
+				},
+				"member_post_name": {
+					"title": "用户职务名称",
+					"type": "string"
+				},
+				"member_type_id": {
+					"format": "int64",
+					"title": "用户类型ID",
+					"type": "string"
+				},
+				"member_type_name": {
+					"title": "用户类型名称",
+					"type": "string"
+				},
+				"name": {
+					"title": "用户昵称",
+					"type": "string"
+				},
+				"phone": {
+					"title": "用户手机号",
+					"type": "string"
+				},
+				"remark": {
+					"title": "用户简介",
+					"type": "string"
 				},
 				"status": {
-					"format": "int32",
+					"format": "int64",
 					"title": "状态",
-					"type": "integer"
+					"type": "string"
 				},
-				"updateTime": {
-					"title": "更新时间",
+				"uid": {
+					"format": "int64",
+					"title": "用户ID",
 					"type": "string"
 				},
 				"username": {
-					"title": "用户名",
+					"title": "用户username",
 					"type": "string"
 				}
 			},
