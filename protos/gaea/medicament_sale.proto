@@ -19,7 +19,7 @@ service MedicamentSaleService {
   };
 
   // 获取单个记录
-  rpc GetSingle(IdRequest) returns(MedicamentSaleAllVOResponse) {
+  rpc GetSingle(SaleIdRequest) returns(MedicamentSaleAllVOResponse) {
     option (google.api.http) = {
       get: "/v1/sale_batch/getSingle"
     };
@@ -78,7 +78,7 @@ message MedicamentSaleBatchVOResponse{
   string createTime = 8;
 }
 
-message IdRequest{
+message SaleIdRequest{
   int32 id = 1;
 }
 
