@@ -16520,6 +16520,38 @@
 				"tags": [
 					"PatientRelationshipService"
 				]
+			},
+			"put": {
+				"operationId": "PatientRelationshipService_UpdatePatientRelationship",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/patientUpdateRelationshipRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新患者关系（小程序）",
+				"tags": [
+					"PatientRelationshipService"
+				]
 			}
 		},
 		"/v1/prescription": {
@@ -42939,6 +42971,48 @@
 				"province_id": {
 					"format": "int64",
 					"title": "省id",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"patientUpdateRelationshipRequest": {
+			"properties": {
+				"birthday": {
+					"title": "生日（出生日期）",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int32",
+					"title": "性别, 1男 2女",
+					"type": "integer"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"id_card": {
+					"title": "身份证号",
+					"type": "string"
+				},
+				"name": {
+					"title": "姓名",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者ID",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"relationship": {
+					"title": "关系",
+					"type": "string"
+				},
+				"updater": {
+					"title": "更新人",
 					"type": "string"
 				}
 			},

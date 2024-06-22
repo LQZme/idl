@@ -120,6 +120,38 @@
         "tags": [
           "PatientRelationshipService"
         ]
+      },
+      "put": {
+        "summary": "更新患者关系（小程序）",
+        "operationId": "PatientRelationshipService_UpdatePatientRelationship",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/patientUpdateRelationshipRequest"
+            }
+          }
+        ],
+        "tags": [
+          "PatientRelationshipService"
+        ]
       }
     }
   },
@@ -490,6 +522,48 @@
         "outpatient_no": {
           "type": "string",
           "title": "门诊号"
+        }
+      }
+    },
+    "patientUpdateRelationshipRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "gender": {
+          "type": "integer",
+          "format": "int32",
+          "title": "性别, 1男 2女"
+        },
+        "id_card": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日（出生日期）"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者ID"
+        },
+        "relationship": {
+          "type": "string",
+          "title": "关系"
+        },
+        "updater": {
+          "type": "string",
+          "title": "更新人"
         }
       }
     },
