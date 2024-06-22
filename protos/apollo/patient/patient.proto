@@ -38,6 +38,14 @@ service PatientRelationshipService {
   };
 
 
+  //更新患者关系（小程序）
+  rpc UpdatePatientRelationship(UpdateRelationshipRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/patient/relationship"
+      body: "*"
+    };
+  };
+
   // 获取患者关系列表
   rpc ListPatientRelationship(ListPatientRelationshipRequest) returns(ListPatientRelationshipResponse) {
     option (google.api.http) = {
@@ -117,6 +125,17 @@ message CreateRelationshipRequest {
   string creator = 9; // 创建人
 }
 
+message UpdateRelationshipRequest {
+  int64  id =1;
+  string name = 2; // 姓名
+  string phone = 3; // 手机号
+  int32 gender = 4; // 性别, 1男 2女
+  string id_card = 5; // 身份证号
+  string birthday = 6; // 生日（出生日期）
+  string patient_id = 7; // 患者ID
+  string relationship = 8; // 关系
+  string updater = 9; // 更新人
+}
 
 message ListPatientRelationshipRequest{
   int64 page = 1;
