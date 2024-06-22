@@ -442,6 +442,8 @@ message QueryTMedicalRecordUserInfoRequest {
   string name = 8;
   //手机号
   string phone = 9;
+
+  string searchBody = 10;
 }
 
 

@@ -18,8 +18,8 @@
   "paths": {
     "/v1/prescription": {
       "get": {
-        "summary": "获取处方明列表",
-        "operationId": "PrescriptionService_DetailList",
+        "summary": "获取处方列表",
+        "operationId": "PrescriptionService_GetPrescriptionList",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -140,8 +140,8 @@
     },
     "/v1/prescription/drug/{id}": {
       "get": {
-        "summary": "根据id获取药材列表",
-        "operationId": "PrescriptionService_DrugList",
+        "summary": "根据处方id获取药材列表",
+        "operationId": "PrescriptionService_GetDrugList",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -553,6 +553,59 @@
       "properties": {
         "prescription_no": {
           "type": "string"
+        },
+        "prescription_time": {
+          "type": "string"
+        },
+        "outpatient_id": {
+          "type": "string"
+        },
+        "inpatient_id": {
+          "type": "string"
+        },
+        "cost_type": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "department_name": {
+          "type": "string"
+        },
+        "patient_name": {
+          "type": "string"
+        },
+        "patient_gender": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "patient_age": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "patient_address": {
+          "type": "string"
+        },
+        "chinese_diagnosis": {
+          "type": "string"
+        },
+        "prescription_desc": {
+          "type": "string"
+        },
+        "total_dosage": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "audit_user": {
+          "type": "string"
+        },
+        "dispense_user": {
+          "type": "string"
+        },
+        "drugs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaPrescriptionPrintDrug"
+          }
         }
       }
     },
@@ -735,6 +788,21 @@
           "type": "string"
         },
         "creator": {
+          "type": "string"
+        }
+      }
+    },
+    "gaeaPrescriptionPrintDrug": {
+      "type": "object",
+      "properties": {
+        "drug_name": {
+          "type": "string"
+        },
+        "quantity": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "unit": {
           "type": "string"
         }
       }
