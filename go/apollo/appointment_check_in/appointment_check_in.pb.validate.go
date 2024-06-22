@@ -1605,8 +1605,6 @@ func (m *GetByDoctorRequest) validate(all bool) error {
 
 	// no validation rules for DeptId
 
-	// no validation rules for DoctorCode
-
 	// no validation rules for Date
 
 	if len(errors) > 0 {

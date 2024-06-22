@@ -40,7 +40,8 @@
             "description": "医生id",
             "in": "query",
             "required": false,
-            "type": "string"
+            "type": "string",
+            "format": "int64"
           },
           {
             "name": "department_code",
@@ -285,6 +286,7 @@
       "properties": {
         "doctor_id": {
           "type": "string",
+          "format": "int64",
           "title": "医生id"
         },
         "doctor_name": {
@@ -367,6 +369,7 @@
       "properties": {
         "doctor_id": {
           "type": "string",
+          "format": "int64",
           "title": "医生id"
         },
         "doctor_name": {
@@ -487,6 +490,7 @@
         },
         "doctor_id": {
           "type": "string",
+          "format": "int64",
           "title": "医生账号"
         },
         "doctor_name": {
