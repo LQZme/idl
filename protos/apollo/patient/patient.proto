@@ -115,6 +115,23 @@ message PatientRelationship {
 }
 
 
+message PatientRelationshipInfo {
+  int64 id = 1;
+  string name = 2; // 姓名
+  string phone = 3; // 手机号
+  int64 sex = 4; // 性别, 1男 2女
+  string id_card = 5; // 身份证号
+  string birthday = 6; // 生日（出生日期）
+  int64  age = 7;// 年龄
+  string patient_id = 7; // 患者ID
+  string sup_patient_id = 8; // 从属上级患者ID
+  string relationship = 9; // 关系
+  string creator = 10; // 创建人
+  string create_time = 11; // 创建时间
+  string updater = 12; // 修改人
+  string update_time = 13; // 更新时间
+}
+
 message CreateRelationshipRequest {
   string name = 1; // 姓名
   string phone = 2; // 手机号
@@ -146,7 +163,7 @@ message ListPatientRelationshipRequest{
 
 message ListPatientRelationshipResponse{
   int64 total = 1;
-  repeated PatientRelationship items = 2; //患者关系列表
+  repeated PatientRelationshipInfo items = 2; //患者关系列表
 }
 
 message ListRequest {
