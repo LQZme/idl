@@ -82,7 +82,6 @@ message GetTicketParams {
   string select_data = 3; //选择时间
 }
 
-
 message GetTicketResponse {
   repeated TicketInfo ticket_info = 1;
 }
@@ -103,7 +102,7 @@ message TicketInfo {
 message TickerTimeInfo {
   string start_time = 1; //起始时间
   string end_time = 2; //结束时间
-  string number = 3; //票
+  int64 number = 3; //票数
 }
 
 message MechanismResponse {
