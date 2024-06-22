@@ -22,7 +22,7 @@ service PatientService {
   // 获取患者详情
   rpc Get(GetRequest) returns(Patient) {};
   // 创建患者档案
-  rpc CreatePatientArchives(data.medical.CreateTMedicalRecordUserInfoRequest) returns(data.medical.CreateTMedicalRecordUserInfoResponse) {};
+  rpc CreatePatientArchives(data.medical.CreateTMedicalRecordUserInfoRequest) returns(CreatePatientArchivesResponse) {};
 }
 
 service PatientRelationshipService {
@@ -198,5 +198,9 @@ message PatientResponse {
   string patient_id = 24; //患者ID
   int64 age = 7; // 年龄
   string outpatient_no = 25; //门诊号
+}
+
+message CreatePatientArchivesResponse{
+  string patient_id = 1;//患者id
 }
 
