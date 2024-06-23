@@ -404,13 +404,13 @@ service SystemRBACService {
   // FetchUser 获取用户详情
   rpc FetchUser(FetchUserRequest) returns(User) {
     option (google.api.http) = {
-      get: "/v1/system_rbac/org/{org_code}users/{user_id}"
+      get: "/v1/system_rbac/org/{org_code}/users/{user_id}"
     };
   }
   // UpdateUser 更新用户
   rpc UpdateUser(UpdateUserRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      put: "/v1/system_rbac/org/{org_code}users/{user_id}"
+      put: "/v1/system_rbac/org/{org_code}/users/{user_id}"
       body: "*"
     };
   }
