@@ -324,11 +324,40 @@ func (m *CreateRoleRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Code
+	if len(m.GetCode()) > 8 {
+		err := CreateRoleRequestValidationError{
+			field:  "Code",
+			reason: "value length must be at most 8 bytes",
+		}
+		if !all {
+			return err
+		}
+		errors = append(errors, err)
+	}
+
+	if !_CreateRoleRequest_Code_Pattern.MatchString(m.GetCode()) {
+		err := CreateRoleRequestValidationError{
+			field:  "Code",
+			reason: "value does not match regex pattern \"^[a-zA-Z]+([a-zA-Z_0-9]+)*$\"",
+		}
+		if !all {
+			return err
+		}
+		errors = append(errors, err)
+	}
 
 	// no validation rules for OrgCode
 
-	// no validation rules for Name
+	if len(m.GetName()) > 8 {
+		err := CreateRoleRequestValidationError{
+			field:  "Name",
+			reason: "value length must be at most 8 bytes",
+		}
+		if !all {
+			return err
+		}
+		errors = append(errors, err)
+	}
 
 	for idx, item := range m.GetResources() {
 		_, _ = idx, item
@@ -443,6 +472,8 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = CreateRoleRequestValidationError{}
+
+var _CreateRoleRequest_Code_Pattern = regexp.MustCompile("^[a-zA-Z]+([a-zA-Z_0-9]+)*$")
 
 // Validate checks the field values on DeleteRoleRequest with the rules defined
 // in the proto definition for this message. If any rules are violated, the

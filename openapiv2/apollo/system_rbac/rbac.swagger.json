@@ -562,7 +562,7 @@
         "parameters": [
           {
             "name": "code",
-            "description": "角色code（或者叫做key）",
+            "description": "角色code（或者叫做key）。使用英文字符和阿拉伯数字",
             "in": "path",
             "required": true,
             "type": "string"
@@ -576,11 +576,11 @@
               "properties": {
                 "org_code": {
                   "type": "string",
-                  "title": "结构code。如果是全局的角色可以不用填"
+                  "title": "结构code。默认为全局。当前版本非必填"
                 },
                 "name": {
                   "type": "string",
-                  "title": "角色的name"
+                  "title": "角色的name 建议使用中文来描述"
                 },
                 "resources": {
                   "type": "array",
@@ -591,7 +591,10 @@
                   "title": "角色关联的资源"
                 }
               },
-              "title": "CreateRoleRequest 在创建角色的时候可以选择当前角色对应的资源。当前创建角色只能是全局的"
+              "title": "CreateRoleRequest 在创建角色的时候可以选择当前角色对应的资源。当前创建角色只能是全局的",
+              "required": [
+                "name"
+              ]
             }
           }
         ],
@@ -1079,15 +1082,15 @@
       "properties": {
         "code": {
           "type": "string",
-          "title": "角色code（或者叫做key）"
+          "title": "角色code（或者叫做key）。使用英文字符和阿拉伯数字"
         },
         "org_code": {
           "type": "string",
-          "title": "结构code。如果是全局的角色可以不用填"
+          "title": "结构code。默认为全局。当前版本非必填"
         },
         "name": {
           "type": "string",
-          "title": "角色的name"
+          "title": "角色的name 建议使用中文来描述"
         },
         "resources": {
           "type": "array",
@@ -1098,7 +1101,11 @@
           "title": "角色关联的资源"
         }
       },
-      "title": "CreateRoleRequest 在创建角色的时候可以选择当前角色对应的资源。当前创建角色只能是全局的"
+      "title": "CreateRoleRequest 在创建角色的时候可以选择当前角色对应的资源。当前创建角色只能是全局的",
+      "required": [
+        "code",
+        "name"
+      ]
     },
     "system_rbacCreateRoleRequestAction": {
       "type": "object",
@@ -1109,7 +1116,7 @@
         },
         "checked": {
           "type": "boolean",
-          "title": "是否选择"
+          "title": "checked 是否选择"
         }
       }
     },

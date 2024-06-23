@@ -19972,7 +19972,7 @@
 				"operationId": "SystemRBACService_UpdateRole",
 				"parameters": [
 					{
-						"description": "角色code（或者叫做key）",
+						"description": "角色code（或者叫做key）。使用英文字符和阿拉伯数字",
 						"in": "path",
 						"name": "code",
 						"required": true,
@@ -19985,11 +19985,11 @@
 						"schema": {
 							"properties": {
 								"name": {
-									"title": "角色的name",
+									"title": "角色的name 建议使用中文来描述",
 									"type": "string"
 								},
 								"org_code": {
-									"title": "结构code。如果是全局的角色可以不用填",
+									"title": "结构code。默认为全局。当前版本非必填",
 									"type": "string"
 								},
 								"resources": {
@@ -20001,6 +20001,9 @@
 									"type": "array"
 								}
 							},
+							"required": [
+								"name"
+							],
 							"title": "CreateRoleRequest 在创建角色的时候可以选择当前角色对应的资源。当前创建角色只能是全局的",
 							"type": "object"
 						}
@@ -46992,15 +46995,15 @@
 		"system_rbacCreateRoleRequest": {
 			"properties": {
 				"code": {
-					"title": "角色code（或者叫做key）",
+					"title": "角色code（或者叫做key）。使用英文字符和阿拉伯数字",
 					"type": "string"
 				},
 				"name": {
-					"title": "角色的name",
+					"title": "角色的name 建议使用中文来描述",
 					"type": "string"
 				},
 				"org_code": {
-					"title": "结构code。如果是全局的角色可以不用填",
+					"title": "结构code。默认为全局。当前版本非必填",
 					"type": "string"
 				},
 				"resources": {
@@ -47012,13 +47015,17 @@
 					"type": "array"
 				}
 			},
+			"required": [
+				"code",
+				"name"
+			],
 			"title": "CreateRoleRequest 在创建角色的时候可以选择当前角色对应的资源。当前创建角色只能是全局的",
 			"type": "object"
 		},
 		"system_rbacCreateRoleRequestAction": {
 			"properties": {
 				"checked": {
-					"title": "是否选择",
+					"title": "checked 是否选择",
 					"type": "boolean"
 				},
 				"code": {

@@ -6384,19 +6384,19 @@ public final class SystemRBACClass {
 
     /**
      * <pre>
-     * 角色code（或者叫做key）
+     * 角色code（或者叫做key）。使用英文字符和阿拉伯数字
      * </pre>
      *
-     * <code>string code = 1;</code>
+     * <code>string code = 1 [(.google.api.field_behavior) = REQUIRED, (.validate.rules) = { ... }</code>
      * @return The code.
      */
     java.lang.String getCode();
     /**
      * <pre>
-     * 角色code（或者叫做key）
+     * 角色code（或者叫做key）。使用英文字符和阿拉伯数字
      * </pre>
      *
-     * <code>string code = 1;</code>
+     * <code>string code = 1 [(.google.api.field_behavior) = REQUIRED, (.validate.rules) = { ... }</code>
      * @return The bytes for code.
      */
     com.google.protobuf.ByteString
@@ -6404,7 +6404,7 @@ public final class SystemRBACClass {
 
     /**
      * <pre>
-     * 结构code。如果是全局的角色可以不用填
+     * 结构code。默认为全局。当前版本非必填
      * </pre>
      *
      * <code>string org_code = 2;</code>
@@ -6413,7 +6413,7 @@ public final class SystemRBACClass {
     java.lang.String getOrgCode();
     /**
      * <pre>
-     * 结构code。如果是全局的角色可以不用填
+     * 结构code。默认为全局。当前版本非必填
      * </pre>
      *
      * <code>string org_code = 2;</code>
@@ -6424,19 +6424,19 @@ public final class SystemRBACClass {
 
     /**
      * <pre>
-     * 角色的name
+     * 角色的name 建议使用中文来描述
      * </pre>
      *
-     * <code>string name = 3;</code>
+     * <code>string name = 3 [(.google.api.field_behavior) = REQUIRED, (.validate.rules) = { ... }</code>
      * @return The name.
      */
     java.lang.String getName();
     /**
      * <pre>
-     * 角色的name
+     * 角色的name 建议使用中文来描述
      * </pre>
      *
-     * <code>string name = 3;</code>
+     * <code>string name = 3 [(.google.api.field_behavior) = REQUIRED, (.validate.rules) = { ... }</code>
      * @return The bytes for name.
      */
     com.google.protobuf.ByteString
@@ -6555,7 +6555,7 @@ public final class SystemRBACClass {
 
       /**
        * <pre>
-       * 是否选择
+       * checked 是否选择
        * </pre>
        *
        * <code>bool checked = 2;</code>
@@ -6650,7 +6650,7 @@ public final class SystemRBACClass {
       private boolean checked_ = false;
       /**
        * <pre>
-       * 是否选择
+       * checked 是否选择
        * </pre>
        *
        * <code>bool checked = 2;</code>
@@ -7106,7 +7106,7 @@ public final class SystemRBACClass {
         private boolean checked_ ;
         /**
          * <pre>
-         * 是否选择
+         * checked 是否选择
          * </pre>
          *
          * <code>bool checked = 2;</code>
@@ -7118,7 +7118,7 @@ public final class SystemRBACClass {
         }
         /**
          * <pre>
-         * 是否选择
+         * checked 是否选择
          * </pre>
          *
          * <code>bool checked = 2;</code>
@@ -7134,7 +7134,7 @@ public final class SystemRBACClass {
         }
         /**
          * <pre>
-         * 是否选择
+         * checked 是否选择
          * </pre>
          *
          * <code>bool checked = 2;</code>
@@ -8872,10 +8872,10 @@ public final class SystemRBACClass {
     private volatile java.lang.Object code_ = "";
     /**
      * <pre>
-     * 角色code（或者叫做key）
+     * 角色code（或者叫做key）。使用英文字符和阿拉伯数字
      * </pre>
      *
-     * <code>string code = 1;</code>
+     * <code>string code = 1 [(.google.api.field_behavior) = REQUIRED, (.validate.rules) = { ... }</code>
      * @return The code.
      */
     @java.lang.Override
@@ -8893,10 +8893,10 @@ public final class SystemRBACClass {
     }
     /**
      * <pre>
-     * 角色code（或者叫做key）
+     * 角色code（或者叫做key）。使用英文字符和阿拉伯数字
      * </pre>
      *
-     * <code>string code = 1;</code>
+     * <code>string code = 1 [(.google.api.field_behavior) = REQUIRED, (.validate.rules) = { ... }</code>
      * @return The bytes for code.
      */
     @java.lang.Override
@@ -8919,7 +8919,7 @@ public final class SystemRBACClass {
     private volatile java.lang.Object orgCode_ = "";
     /**
      * <pre>
-     * 结构code。如果是全局的角色可以不用填
+     * 结构code。默认为全局。当前版本非必填
      * </pre>
      *
      * <code>string org_code = 2;</code>
@@ -8940,7 +8940,7 @@ public final class SystemRBACClass {
     }
     /**
      * <pre>
-     * 结构code。如果是全局的角色可以不用填
+     * 结构code。默认为全局。当前版本非必填
      * </pre>
      *
      * <code>string org_code = 2;</code>
@@ -8966,10 +8966,10 @@ public final class SystemRBACClass {
     private volatile java.lang.Object name_ = "";
     /**
      * <pre>
-     * 角色的name
+     * 角色的name 建议使用中文来描述
      * </pre>
      *
-     * <code>string name = 3;</code>
+     * <code>string name = 3 [(.google.api.field_behavior) = REQUIRED, (.validate.rules) = { ... }</code>
      * @return The name.
      */
     @java.lang.Override
@@ -8987,10 +8987,10 @@ public final class SystemRBACClass {
     }
     /**
      * <pre>
-     * 角色的name
+     * 角色的name 建议使用中文来描述
      * </pre>
      *
-     * <code>string name = 3;</code>
+     * <code>string name = 3 [(.google.api.field_behavior) = REQUIRED, (.validate.rules) = { ... }</code>
      * @return The bytes for name.
      */
     @java.lang.Override
@@ -9522,10 +9522,10 @@ public final class SystemRBACClass {
       private java.lang.Object code_ = "";
       /**
        * <pre>
-       * 角色code（或者叫做key）
+       * 角色code（或者叫做key）。使用英文字符和阿拉伯数字
        * </pre>
        *
-       * <code>string code = 1;</code>
+       * <code>string code = 1 [(.google.api.field_behavior) = REQUIRED, (.validate.rules) = { ... }</code>
        * @return The code.
        */
       public java.lang.String getCode() {
@@ -9542,10 +9542,10 @@ public final class SystemRBACClass {
       }
       /**
        * <pre>
-       * 角色code（或者叫做key）
+       * 角色code（或者叫做key）。使用英文字符和阿拉伯数字
        * </pre>
        *
-       * <code>string code = 1;</code>
+       * <code>string code = 1 [(.google.api.field_behavior) = REQUIRED, (.validate.rules) = { ... }</code>
        * @return The bytes for code.
        */
       public com.google.protobuf.ByteString
@@ -9563,10 +9563,10 @@ public final class SystemRBACClass {
       }
       /**
        * <pre>
-       * 角色code（或者叫做key）
+       * 角色code（或者叫做key）。使用英文字符和阿拉伯数字
        * </pre>
        *
-       * <code>string code = 1;</code>
+       * <code>string code = 1 [(.google.api.field_behavior) = REQUIRED, (.validate.rules) = { ... }</code>
        * @param value The code to set.
        * @return This builder for chaining.
        */
@@ -9580,10 +9580,10 @@ public final class SystemRBACClass {
       }
       /**
        * <pre>
-       * 角色code（或者叫做key）
+       * 角色code（或者叫做key）。使用英文字符和阿拉伯数字
        * </pre>
        *
-       * <code>string code = 1;</code>
+       * <code>string code = 1 [(.google.api.field_behavior) = REQUIRED, (.validate.rules) = { ... }</code>
        * @return This builder for chaining.
        */
       public Builder clearCode() {
@@ -9594,10 +9594,10 @@ public final class SystemRBACClass {
       }
       /**
        * <pre>
-       * 角色code（或者叫做key）
+       * 角色code（或者叫做key）。使用英文字符和阿拉伯数字
        * </pre>
        *
-       * <code>string code = 1;</code>
+       * <code>string code = 1 [(.google.api.field_behavior) = REQUIRED, (.validate.rules) = { ... }</code>
        * @param value The bytes for code to set.
        * @return This builder for chaining.
        */
@@ -9614,7 +9614,7 @@ public final class SystemRBACClass {
       private java.lang.Object orgCode_ = "";
       /**
        * <pre>
-       * 结构code。如果是全局的角色可以不用填
+       * 结构code。默认为全局。当前版本非必填
        * </pre>
        *
        * <code>string org_code = 2;</code>
@@ -9634,7 +9634,7 @@ public final class SystemRBACClass {
       }
       /**
        * <pre>
-       * 结构code。如果是全局的角色可以不用填
+       * 结构code。默认为全局。当前版本非必填
        * </pre>
        *
        * <code>string org_code = 2;</code>
@@ -9655,7 +9655,7 @@ public final class SystemRBACClass {
       }
       /**
        * <pre>
-       * 结构code。如果是全局的角色可以不用填
+       * 结构code。默认为全局。当前版本非必填
        * </pre>
        *
        * <code>string org_code = 2;</code>
@@ -9672,7 +9672,7 @@ public final class SystemRBACClass {
       }
       /**
        * <pre>
-       * 结构code。如果是全局的角色可以不用填
+       * 结构code。默认为全局。当前版本非必填
        * </pre>
        *
        * <code>string org_code = 2;</code>
@@ -9686,7 +9686,7 @@ public final class SystemRBACClass {
       }
       /**
        * <pre>
-       * 结构code。如果是全局的角色可以不用填
+       * 结构code。默认为全局。当前版本非必填
        * </pre>
        *
        * <code>string org_code = 2;</code>
@@ -9706,10 +9706,10 @@ public final class SystemRBACClass {
       private java.lang.Object name_ = "";
       /**
        * <pre>
-       * 角色的name
+       * 角色的name 建议使用中文来描述
        * </pre>
        *
-       * <code>string name = 3;</code>
+       * <code>string name = 3 [(.google.api.field_behavior) = REQUIRED, (.validate.rules) = { ... }</code>
        * @return The name.
        */
       public java.lang.String getName() {
@@ -9726,10 +9726,10 @@ public final class SystemRBACClass {
       }
       /**
        * <pre>
-       * 角色的name
+       * 角色的name 建议使用中文来描述
        * </pre>
        *
-       * <code>string name = 3;</code>
+       * <code>string name = 3 [(.google.api.field_behavior) = REQUIRED, (.validate.rules) = { ... }</code>
        * @return The bytes for name.
        */
       public com.google.protobuf.ByteString
@@ -9747,10 +9747,10 @@ public final class SystemRBACClass {
       }
       /**
        * <pre>
-       * 角色的name
+       * 角色的name 建议使用中文来描述
        * </pre>
        *
-       * <code>string name = 3;</code>
+       * <code>string name = 3 [(.google.api.field_behavior) = REQUIRED, (.validate.rules) = { ... }</code>
        * @param value The name to set.
        * @return This builder for chaining.
        */
@@ -9764,10 +9764,10 @@ public final class SystemRBACClass {
       }
       /**
        * <pre>
-       * 角色的name
+       * 角色的name 建议使用中文来描述
        * </pre>
        *
-       * <code>string name = 3;</code>
+       * <code>string name = 3 [(.google.api.field_behavior) = REQUIRED, (.validate.rules) = { ... }</code>
        * @return This builder for chaining.
        */
       public Builder clearName() {
@@ -9778,10 +9778,10 @@ public final class SystemRBACClass {
       }
       /**
        * <pre>
-       * 角色的name
+       * 角色的name 建议使用中文来描述
        * </pre>
        *
-       * <code>string name = 3;</code>
+       * <code>string name = 3 [(.google.api.field_behavior) = REQUIRED, (.validate.rules) = { ... }</code>
        * @param value The bytes for name to set.
        * @return This builder for chaining.
        */
@@ -44019,176 +44019,179 @@ public final class SystemRBACClass {
     java.lang.String[] descriptorData = {
       "\n\035apollo/system_rbac/rbac.proto\022\022apollo." +
       "system_rbac\032\034google/api/annotations.prot" +
-      "o\032\033google/protobuf/empty.proto\032\027validate" +
-      "/validate.proto\"\251\003\n\004Role\022\n\n\002id\030\001 \001(\003\022\014\n\004" +
-      "code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\023\n\013create_time\030" +
-      "\004 \001(\t\022\017\n\007creator\030\005 \001(\t\022\023\n\013update_time\030\006 " +
-      "\001(\t\022\017\n\007updater\030\007 \001(\t\022\020\n\010org_code\030\010 \001(\t\0223" +
-      "\n\010resource\030\t \003(\0132!.apollo.system_rbac.Ro" +
-      "le.Resource\022\016\n\006status\030\n \001(\010\0325\n\006Action\022\014\n" +
-      "\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\017\n\007checked\030\003 \001" +
-      "(\010\032\236\001\n\010Resource\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 " +
-      "\001(\t\0223\n\010children\030\003 \003(\0132!.apollo.system_rb" +
-      "ac.Role.Resource\0220\n\007actions\030\004 \003(\0132\037.apol" +
-      "lo.system_rbac.Role.Action\022\017\n\007checked\030\005 " +
-      "\001(\010\"\240\001\n\010RoleItem\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001" +
-      "(\t\022\014\n\004name\030\003 \001(\t\022\023\n\013create_time\030\004 \001(\t\022\017\n" +
-      "\007creator\030\005 \001(\t\022\023\n\013update_time\030\006 \001(\t\022\017\n\007u" +
-      "pdater\030\007 \001(\t\022\020\n\010org_code\030\010 \001(\t\022\016\n\006status" +
-      "\030\t \001(\010\"\332\002\n\021CreateRoleRequest\022\014\n\004code\030\001 \001" +
-      "(\t\022\020\n\010org_code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022A\n\tre" +
-      "sources\030\004 \003(\0132..apollo.system_rbac.Creat" +
-      "eRoleRequest.Resource\032\'\n\006Action\022\014\n\004code\030" +
-      "\001 \001(\t\022\017\n\007checked\030\002 \001(\010\032\252\001\n\010Resource\022\014\n\004c" +
-      "ode\030\001 \001(\t\022@\n\010children\030\002 \003(\0132..apollo.sys" +
-      "tem_rbac.CreateRoleRequest.Resource\022=\n\007a" +
-      "ctions\030\003 \003(\0132,.apollo.system_rbac.Create" +
-      "RoleRequest.Action\022\017\n\007checked\030\004 \001(\010\"3\n\021D" +
-      "eleteRoleRequest\022\020\n\010org_code\030\001 \001(\t\022\014\n\004co" +
-      "de\030\002 \001(\t\"R\n\020ListRolesRequest\022\014\n\004page\030\001 \001" +
-      "(\003\022\020\n\010pageSize\030\002 \001(\003\022\020\n\010org_code\030\003 \001(\t\022\014" +
-      "\n\004code\030\004 \001(\t\"O\n\021ListRolesResponse\022+\n\005ite" +
-      "ms\030\001 \003(\0132\034.apollo.system_rbac.RoleItem\022\r" +
-      "\n\005total\030\002 \001(\003\"\232\001\n\022AssignRolesRequest\022\020\n\010" +
-      "org_code\030\001 \001(\t\022\017\n\007user_id\030\002 \001(\003\022:\n\005roles" +
-      "\030\003 \003(\0132+.apollo.system_rbac.AssignRolesR" +
-      "equest.Role\032%\n\004Role\022\014\n\004code\030\001 \001(\t\022\017\n\007che" +
-      "cked\030\002 \001(\010\"\375\001\n\010Resource\022\n\n\002id\030\001 \001(\003\022\014\n\004c" +
-      "ode\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022+\n\007actions\030\004 \003(\013" +
-      "2\032.apollo.system_rbac.Action\022\023\n\013create_t" +
-      "ime\030\005 \001(\t\022\017\n\007creator\030\006 \001(\t\022\023\n\013update_tim" +
-      "e\030\007 \001(\t\022\017\n\007updater\030\010 \001(\t\022\020\n\010org_code\030\t \001" +
-      "(\t\022.\n\010children\030\n \003(\0132\034.apollo.system_rba" +
-      "c.Resource\022\016\n\006status\030\013 \001(\010\"$\n\006Action\022\014\n\004" +
-      "code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\"u\n\025CreateResour" +
-      "ceRequest\022\023\n\013parent_code\030\001 \001(\t\022\014\n\004name\030\002" +
-      " \001(\t\022\014\n\004code\030\003 \001(\t\022+\n\007actions\030\004 \003(\0132\032.ap" +
-      "ollo.system_rbac.Action\"V\n\024ListResources" +
-      "Request\022\014\n\004page\030\001 \001(\003\022\020\n\010pageSize\030\002 \001(\003\022" +
-      "\020\n\010org_code\030\003 \001(\t\022\014\n\004code\030\004 \001(\t\"R\n\024ListR" +
-      "esourceResponse\022+\n\005items\030\001 \003(\0132\034.apollo." +
-      "system_rbac.Resource\022\r\n\005total\030\002 \001(\003\"D\n\021E" +
-      "nableRoleRequest\022\020\n\010org_code\030\001 \001(\t\022\014\n\004co" +
-      "de\030\002 \001(\t\022\017\n\007enabled\030\003 \001(\010\"7\n\025DeleteResou" +
-      "rceRequest\022\014\n\004code\030\001 \001(\t\022\020\n\010org_code\030\002 \001" +
-      "(\t\"H\n\025EnableResourceRequest\022\014\n\004code\030\001 \001(" +
-      "\t\022\020\n\010org_code\030\002 \001(\t\022\017\n\007enabled\030\003 \001(\010\":\n\025" +
-      "GetPermissionsRequest\022\020\n\010org_code\030\001 \001(\t\022" +
-      "\017\n\007user_id\030\002 \001(\003\"\272\002\n\026GetPermissionsRespo" +
-      "nse\022F\n\tresources\030\001 \003(\01323.apollo.system_r" +
-      "bac.GetPermissionsResponse.Resource\032\261\001\n\010" +
-      "Resource\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022E\n\010" +
-      "children\030\003 \003(\01323.apollo.system_rbac.GetP" +
-      "ermissionsResponse.Resource\022B\n\007actions\030\004" +
-      " \003(\01321.apollo.system_rbac.GetPermissions" +
-      "Response.Action\032$\n\006Action\022\014\n\004code\030\001 \001(\t\022" +
-      "\014\n\004name\030\002 \001(\t\"\236\002\n\031UpdateRoleResourceRequ" +
-      "est\022\020\n\010org_code\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022H\n\010r" +
-      "esource\030\003 \001(\01326.apollo.system_rbac.Updat" +
-      "eRoleResourceRequest.Resource\032\'\n\006Action\022" +
-      "\014\n\004code\030\001 \001(\t\022\017\n\007checked\030\002 \001(\010\032n\n\010Resour" +
-      "ce\022\014\n\004code\030\001 \001(\t\022E\n\007actions\030\003 \003(\01324.apol" +
-      "lo.system_rbac.UpdateRoleResourceRequest" +
-      ".Action\022\r\n\005check\030\004 \001(\010\"0\n\016GetRoleRequest" +
-      "\022\020\n\010org_code\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\"4\n\022GetR" +
-      "esourceRequest\022\014\n\004code\030\001 \001(\t\022\020\n\010org_code" +
-      "\030\002 \001(\t\"T\n\020ListUsersRequest\022\020\n\010org_code\030\001" +
-      " \001(\t\022\014\n\004page\030\002 \001(\003\022\021\n\tpage_size\030\003 \001(\003\022\r\n" +
-      "\005query\030\004 \001(\t\"\257\002\n\020ListUserResponse\0228\n\005ite" +
-      "ms\030\001 \003(\0132).apollo.system_rbac.ListUserRe" +
-      "sponse.User\022\r\n\005total\030\002 \001(\003\0324\n\004Role\022\014\n\004co" +
-      "de\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\020\n\010org_code\030\003 \001(\t" +
-      "\032\233\001\n\004User\022\017\n\007user_id\030\001 \001(\003\022\020\n\010username\030\002" +
-      " \001(\t\022\014\n\004name\030\003 \001(\t\0228\n\005roles\030\004 \003(\0132).apol" +
-      "lo.system_rbac.ListUserResponse.Role\022\023\n\013" +
-      "create_time\030\005 \001(\t\022\023\n\013update_time\030\006 \001(\t\"5" +
-      "\n\020FetchUserRequest\022\017\n\007user_id\030\001 \001(\003\022\020\n\010o" +
-      "rg_code\030\002 \001(\t\"\220\003\n\004User\022\017\n\007user_id\030\001 \001(\003\022" +
-      "\020\n\010username\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\'\n\005roles" +
-      "\030\004 \003(\0132\030.apollo.system_rbac.Role\022\023\n\013crea" +
-      "te_time\030\005 \001(\t\022\023\n\013update_time\030\006 \001(\t\022\r\n\005em" +
-      "ail\030\007 \001(\t\022\r\n\005phone\030\010 \001(\t\022\016\n\006avatar\030\t \001(\t" +
-      "\022\017\n\007profile\030\n \001(\t\022\016\n\006status\030\013 \001(\003\0223\n\010pos" +
-      "ition\030\014 \001(\0132!.apollo.system_rbac.User.Po" +
-      "sition\0224\n\tuser_type\030\r \001(\0132!.apollo.syste" +
-      "m_rbac.User.UserType\032$\n\010Position\022\n\n\002id\030\001" +
-      " \001(\003\022\014\n\004name\030\002 \001(\t\032$\n\010UserType\022\n\n\002id\030\001 \001" +
-      "(\003\022\014\n\004name\030\002 \001(\t\"\270\002\n\021UpdateUserRequest\022\017" +
-      "\n\007user_id\030\001 \001(\003\022\020\n\010org_code\030\002 \001(\t\022\016\n\006ava" +
-      "tar\030\t \001(\t\022\017\n\007profile\030\n \001(\t\022\016\n\006status\030\013 \001" +
-      "(\003\022@\n\010position\030\014 \001(\0132..apollo.system_rba" +
-      "c.UpdateUserRequest.Position\022A\n\tuser_typ" +
-      "e\030\r \001(\0132..apollo.system_rbac.UpdateUserR" +
-      "equest.UserType\032$\n\010Position\022\n\n\002id\030\001 \001(\003\022" +
-      "\014\n\004name\030\002 \001(\t\032$\n\010UserType\022\n\n\002id\030\001 \001(\003\022\014\n" +
-      "\004name\030\002 \001(\t2\242\022\n\021SystemRBACService\022m\n\nCre" +
-      "ateRole\022%.apollo.system_rbac.CreateRoleR" +
-      "equest\032\026.google.protobuf.Empty\" \202\323\344\223\002\032\"\025" +
-      "/v1/system_rbac/roles:\001*\022q\n\nDeleteRole\022%" +
-      ".apollo.system_rbac.DeleteRoleRequest\032\026." +
-      "google.protobuf.Empty\"$\202\323\344\223\002\036*\034/v1/syste" +
-      "m_rbac/roles/{code}\022t\n\nUpdateRole\022%.apol" +
-      "lo.system_rbac.CreateRoleRequest\032\026.googl" +
-      "e.protobuf.Empty\"\'\202\323\344\223\002!\"\034/v1/system_rba" +
-      "c/roles/{code}:\001*\022\216\001\n\022UpdateRoleResource" +
-      "\022-.apollo.system_rbac.UpdateRoleResource" +
-      "Request\032\026.google.protobuf.Empty\"1\202\323\344\223\002+\"" +
-      "&/v1/system_rbac/roles/{code}/resources:" +
-      "\001*\022{\n\nEnableRole\022%.apollo.system_rbac.En" +
-      "ableRoleRequest\032\026.google.protobuf.Empty\"" +
-      ".\202\323\344\223\002(\"#/v1/system_rbac/roles/{code}/en" +
-      "able:\001*\022m\n\007GetRole\022\".apollo.system_rbac." +
-      "GetRoleRequest\032\030.apollo.system_rbac.Role" +
-      "\"$\202\323\344\223\002\036\022\034/v1/system_rbac/roles/{code}\022w" +
-      "\n\tListRoles\022$.apollo.system_rbac.ListRol" +
-      "esRequest\032%.apollo.system_rbac.ListRoles" +
-      "Response\"\035\202\323\344\223\002\027\022\025/v1/system_rbac/roles\022" +
-      "\177\n\013AssignRoles\022&.apollo.system_rbac.Assi" +
-      "gnRolesRequest\032\026.google.protobuf.Empty\"0" +
-      "\202\323\344\223\002*\"%/v1/system_rbac/users/{user_id}/" +
-      "roles:\001*\022x\n\016CreateResource\022).apollo.syst" +
-      "em_rbac.CreateResourceRequest\032\026.google.p" +
-      "rotobuf.Empty\"#\202\323\344\223\002\035\"\030/v1/system_rbac/r" +
-      "esource:\001*\022\205\001\n\rListResources\022(.apollo.sy" +
-      "stem_rbac.ListResourcesRequest\032(.apollo." +
-      "system_rbac.ListResourceResponse\" \202\323\344\223\002\032" +
-      "\022\030/v1/system_rbac/resource\022}\n\017DeleteReso" +
-      "urces\022).apollo.system_rbac.DeleteResourc" +
-      "eRequest\032\026.google.protobuf.Empty\"\'\202\323\344\223\002!" +
-      "*\037/v1/system_rbac/resource/{code}\022\177\n\016Upd" +
-      "ateResource\022).apollo.system_rbac.CreateR" +
-      "esourceRequest\032\026.google.protobuf.Empty\"*" +
-      "\202\323\344\223\002$\"\037/v1/system_rbac/resource/{code}:" +
-      "\001*\022\177\n\016EnableResource\022).apollo.system_rba" +
-      "c.EnableResourceRequest\032\026.google.protobu" +
-      "f.Empty\"*\202\323\344\223\002$\"\037/v1/system_rbac/resourc" +
-      "e/enable:\001*\022|\n\013GetResource\022&.apollo.syst" +
-      "em_rbac.GetResourceRequest\032\034.apollo.syst" +
-      "em_rbac.Resource\"\'\202\323\344\223\002!\022\037/v1/system_rba" +
-      "c/resource/{code}\022\265\001\n\016GetPermissions\022).a" +
-      "pollo.system_rbac.GetPermissionsRequest\032" +
-      "*.apollo.system_rbac.GetPermissionsRespo" +
-      "nse\"L\202\323\344\223\002F\022D/v1/system_rbac/users/{user" +
-      "_id}/organizations/{org_code}/permission" +
-      "s\022v\n\tListUsers\022$.apollo.system_rbac.List" +
-      "UsersRequest\032$.apollo.system_rbac.ListUs" +
-      "erResponse\"\035\202\323\344\223\002\027\022\025/v1/system_rbac/user" +
-      "s\022\203\001\n\tFetchUser\022$.apollo.system_rbac.Fet" +
-      "chUserRequest\032\030.apollo.system_rbac.User\"" +
-      "6\202\323\344\223\0020\022./v1/system_rbac/org/{org_code}/" +
-      "users/{user_id}\022\206\001\n\nUpdateUser\022%.apollo." +
-      "system_rbac.UpdateUserRequest\032\026.google.p" +
-      "rotobuf.Empty\"9\202\323\344\223\0023\032./v1/system_rbac/o" +
-      "rg/{org_code}/users/{user_id}:\001*B[\n\022apol" +
-      "lo.system_rbacB\017SystemRBACClassZ4gitlab." +
-      "yzygs.com/physician/idl/go/apollo/system" +
-      "_rbacb\006proto3"
+      "o\032\033google/protobuf/empty.proto\032\037google/a" +
+      "pi/field_behavior.proto\032\027validate/valida" +
+      "te.proto\"\251\003\n\004Role\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 " +
+      "\001(\t\022\014\n\004name\030\003 \001(\t\022\023\n\013create_time\030\004 \001(\t\022\017" +
+      "\n\007creator\030\005 \001(\t\022\023\n\013update_time\030\006 \001(\t\022\017\n\007" +
+      "updater\030\007 \001(\t\022\020\n\010org_code\030\010 \001(\t\0223\n\010resou" +
+      "rce\030\t \003(\0132!.apollo.system_rbac.Role.Reso" +
+      "urce\022\016\n\006status\030\n \001(\010\0325\n\006Action\022\014\n\004code\030\001" +
+      " \001(\t\022\014\n\004name\030\002 \001(\t\022\017\n\007checked\030\003 \001(\010\032\236\001\n\010" +
+      "Resource\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\0223\n\010" +
+      "children\030\003 \003(\0132!.apollo.system_rbac.Role" +
+      ".Resource\0220\n\007actions\030\004 \003(\0132\037.apollo.syst" +
+      "em_rbac.Role.Action\022\017\n\007checked\030\005 \001(\010\"\240\001\n" +
+      "\010RoleItem\022\n\n\002id\030\001 \001(\003\022\014\n\004code\030\002 \001(\t\022\014\n\004n" +
+      "ame\030\003 \001(\t\022\023\n\013create_time\030\004 \001(\t\022\017\n\007creato" +
+      "r\030\005 \001(\t\022\023\n\013update_time\030\006 \001(\t\022\017\n\007updater\030" +
+      "\007 \001(\t\022\020\n\010org_code\030\010 \001(\t\022\016\n\006status\030\t \001(\010\"" +
+      "\221\003\n\021CreateRoleRequest\0226\n\004code\030\001 \001(\tB(\342A\001" +
+      "\002\372B!r\037(\0102\033^[a-zA-Z]+([a-zA-Z_0-9]+)*$\022\020\n" +
+      "\010org_code\030\002 \001(\t\022\031\n\004name\030\003 \001(\tB\013\342A\001\002\372B\004r\002" +
+      "(\010\022A\n\tresources\030\004 \003(\0132..apollo.system_rb" +
+      "ac.CreateRoleRequest.Resource\032\'\n\006Action\022" +
+      "\014\n\004code\030\001 \001(\t\022\017\n\007checked\030\002 \001(\010\032\252\001\n\010Resou" +
+      "rce\022\014\n\004code\030\001 \001(\t\022@\n\010children\030\002 \003(\0132..ap" +
+      "ollo.system_rbac.CreateRoleRequest.Resou" +
+      "rce\022=\n\007actions\030\003 \003(\0132,.apollo.system_rba" +
+      "c.CreateRoleRequest.Action\022\017\n\007checked\030\004 " +
+      "\001(\010\"3\n\021DeleteRoleRequest\022\020\n\010org_code\030\001 \001" +
+      "(\t\022\014\n\004code\030\002 \001(\t\"R\n\020ListRolesRequest\022\014\n\004" +
+      "page\030\001 \001(\003\022\020\n\010pageSize\030\002 \001(\003\022\020\n\010org_code" +
+      "\030\003 \001(\t\022\014\n\004code\030\004 \001(\t\"O\n\021ListRolesRespons" +
+      "e\022+\n\005items\030\001 \003(\0132\034.apollo.system_rbac.Ro" +
+      "leItem\022\r\n\005total\030\002 \001(\003\"\232\001\n\022AssignRolesReq" +
+      "uest\022\020\n\010org_code\030\001 \001(\t\022\017\n\007user_id\030\002 \001(\003\022" +
+      ":\n\005roles\030\003 \003(\0132+.apollo.system_rbac.Assi" +
+      "gnRolesRequest.Role\032%\n\004Role\022\014\n\004code\030\001 \001(" +
+      "\t\022\017\n\007checked\030\002 \001(\010\"\375\001\n\010Resource\022\n\n\002id\030\001 " +
+      "\001(\003\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022+\n\007actio" +
+      "ns\030\004 \003(\0132\032.apollo.system_rbac.Action\022\023\n\013" +
+      "create_time\030\005 \001(\t\022\017\n\007creator\030\006 \001(\t\022\023\n\013up" +
+      "date_time\030\007 \001(\t\022\017\n\007updater\030\010 \001(\t\022\020\n\010org_" +
+      "code\030\t \001(\t\022.\n\010children\030\n \003(\0132\034.apollo.sy" +
+      "stem_rbac.Resource\022\016\n\006status\030\013 \001(\010\"$\n\006Ac" +
+      "tion\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\"u\n\025Crea" +
+      "teResourceRequest\022\023\n\013parent_code\030\001 \001(\t\022\014" +
+      "\n\004name\030\002 \001(\t\022\014\n\004code\030\003 \001(\t\022+\n\007actions\030\004 " +
+      "\003(\0132\032.apollo.system_rbac.Action\"V\n\024ListR" +
+      "esourcesRequest\022\014\n\004page\030\001 \001(\003\022\020\n\010pageSiz" +
+      "e\030\002 \001(\003\022\020\n\010org_code\030\003 \001(\t\022\014\n\004code\030\004 \001(\t\"" +
+      "R\n\024ListResourceResponse\022+\n\005items\030\001 \003(\0132\034" +
+      ".apollo.system_rbac.Resource\022\r\n\005total\030\002 " +
+      "\001(\003\"D\n\021EnableRoleRequest\022\020\n\010org_code\030\001 \001" +
+      "(\t\022\014\n\004code\030\002 \001(\t\022\017\n\007enabled\030\003 \001(\010\"7\n\025Del" +
+      "eteResourceRequest\022\014\n\004code\030\001 \001(\t\022\020\n\010org_" +
+      "code\030\002 \001(\t\"H\n\025EnableResourceRequest\022\014\n\004c" +
+      "ode\030\001 \001(\t\022\020\n\010org_code\030\002 \001(\t\022\017\n\007enabled\030\003" +
+      " \001(\010\":\n\025GetPermissionsRequest\022\020\n\010org_cod" +
+      "e\030\001 \001(\t\022\017\n\007user_id\030\002 \001(\003\"\272\002\n\026GetPermissi" +
+      "onsResponse\022F\n\tresources\030\001 \003(\01323.apollo." +
+      "system_rbac.GetPermissionsResponse.Resou" +
+      "rce\032\261\001\n\010Resource\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002" +
+      " \001(\t\022E\n\010children\030\003 \003(\01323.apollo.system_r" +
+      "bac.GetPermissionsResponse.Resource\022B\n\007a" +
+      "ctions\030\004 \003(\01321.apollo.system_rbac.GetPer" +
+      "missionsResponse.Action\032$\n\006Action\022\014\n\004cod" +
+      "e\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\"\236\002\n\031UpdateRoleReso" +
+      "urceRequest\022\020\n\010org_code\030\001 \001(\t\022\014\n\004code\030\002 " +
+      "\001(\t\022H\n\010resource\030\003 \001(\01326.apollo.system_rb" +
+      "ac.UpdateRoleResourceRequest.Resource\032\'\n" +
+      "\006Action\022\014\n\004code\030\001 \001(\t\022\017\n\007checked\030\002 \001(\010\032n" +
+      "\n\010Resource\022\014\n\004code\030\001 \001(\t\022E\n\007actions\030\003 \003(" +
+      "\01324.apollo.system_rbac.UpdateRoleResourc" +
+      "eRequest.Action\022\r\n\005check\030\004 \001(\010\"0\n\016GetRol" +
+      "eRequest\022\020\n\010org_code\030\001 \001(\t\022\014\n\004code\030\002 \001(\t" +
+      "\"4\n\022GetResourceRequest\022\014\n\004code\030\001 \001(\t\022\020\n\010" +
+      "org_code\030\002 \001(\t\"T\n\020ListUsersRequest\022\020\n\010or" +
+      "g_code\030\001 \001(\t\022\014\n\004page\030\002 \001(\003\022\021\n\tpage_size\030" +
+      "\003 \001(\003\022\r\n\005query\030\004 \001(\t\"\257\002\n\020ListUserRespons" +
+      "e\0228\n\005items\030\001 \003(\0132).apollo.system_rbac.Li" +
+      "stUserResponse.User\022\r\n\005total\030\002 \001(\003\0324\n\004Ro" +
+      "le\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\020\n\010org_co" +
+      "de\030\003 \001(\t\032\233\001\n\004User\022\017\n\007user_id\030\001 \001(\003\022\020\n\010us" +
+      "ername\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\0228\n\005roles\030\004 \003(" +
+      "\0132).apollo.system_rbac.ListUserResponse." +
+      "Role\022\023\n\013create_time\030\005 \001(\t\022\023\n\013update_time" +
+      "\030\006 \001(\t\"5\n\020FetchUserRequest\022\017\n\007user_id\030\001 " +
+      "\001(\003\022\020\n\010org_code\030\002 \001(\t\"\220\003\n\004User\022\017\n\007user_i" +
+      "d\030\001 \001(\003\022\020\n\010username\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022" +
+      "\'\n\005roles\030\004 \003(\0132\030.apollo.system_rbac.Role" +
+      "\022\023\n\013create_time\030\005 \001(\t\022\023\n\013update_time\030\006 \001" +
+      "(\t\022\r\n\005email\030\007 \001(\t\022\r\n\005phone\030\010 \001(\t\022\016\n\006avat" +
+      "ar\030\t \001(\t\022\017\n\007profile\030\n \001(\t\022\016\n\006status\030\013 \001(" +
+      "\003\0223\n\010position\030\014 \001(\0132!.apollo.system_rbac" +
+      ".User.Position\0224\n\tuser_type\030\r \001(\0132!.apol" +
+      "lo.system_rbac.User.UserType\032$\n\010Position" +
+      "\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\032$\n\010UserType\022\n" +
+      "\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\"\270\002\n\021UpdateUserR" +
+      "equest\022\017\n\007user_id\030\001 \001(\003\022\020\n\010org_code\030\002 \001(" +
+      "\t\022\016\n\006avatar\030\t \001(\t\022\017\n\007profile\030\n \001(\t\022\016\n\006st" +
+      "atus\030\013 \001(\003\022@\n\010position\030\014 \001(\0132..apollo.sy" +
+      "stem_rbac.UpdateUserRequest.Position\022A\n\t" +
+      "user_type\030\r \001(\0132..apollo.system_rbac.Upd" +
+      "ateUserRequest.UserType\032$\n\010Position\022\n\n\002i" +
+      "d\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\032$\n\010UserType\022\n\n\002id\030" +
+      "\001 \001(\003\022\014\n\004name\030\002 \001(\t2\242\022\n\021SystemRBACServic" +
+      "e\022m\n\nCreateRole\022%.apollo.system_rbac.Cre" +
+      "ateRoleRequest\032\026.google.protobuf.Empty\" " +
+      "\202\323\344\223\002\032\"\025/v1/system_rbac/roles:\001*\022q\n\nDele" +
+      "teRole\022%.apollo.system_rbac.DeleteRoleRe" +
+      "quest\032\026.google.protobuf.Empty\"$\202\323\344\223\002\036*\034/" +
+      "v1/system_rbac/roles/{code}\022t\n\nUpdateRol" +
+      "e\022%.apollo.system_rbac.CreateRoleRequest" +
+      "\032\026.google.protobuf.Empty\"\'\202\323\344\223\002!\"\034/v1/sy" +
+      "stem_rbac/roles/{code}:\001*\022\216\001\n\022UpdateRole" +
+      "Resource\022-.apollo.system_rbac.UpdateRole" +
+      "ResourceRequest\032\026.google.protobuf.Empty\"" +
+      "1\202\323\344\223\002+\"&/v1/system_rbac/roles/{code}/re" +
+      "sources:\001*\022{\n\nEnableRole\022%.apollo.system" +
+      "_rbac.EnableRoleRequest\032\026.google.protobu" +
+      "f.Empty\".\202\323\344\223\002(\"#/v1/system_rbac/roles/{" +
+      "code}/enable:\001*\022m\n\007GetRole\022\".apollo.syst" +
+      "em_rbac.GetRoleRequest\032\030.apollo.system_r" +
+      "bac.Role\"$\202\323\344\223\002\036\022\034/v1/system_rbac/roles/" +
+      "{code}\022w\n\tListRoles\022$.apollo.system_rbac" +
+      ".ListRolesRequest\032%.apollo.system_rbac.L" +
+      "istRolesResponse\"\035\202\323\344\223\002\027\022\025/v1/system_rba" +
+      "c/roles\022\177\n\013AssignRoles\022&.apollo.system_r" +
+      "bac.AssignRolesRequest\032\026.google.protobuf" +
+      ".Empty\"0\202\323\344\223\002*\"%/v1/system_rbac/users/{u" +
+      "ser_id}/roles:\001*\022x\n\016CreateResource\022).apo" +
+      "llo.system_rbac.CreateResourceRequest\032\026." +
+      "google.protobuf.Empty\"#\202\323\344\223\002\035\"\030/v1/syste" +
+      "m_rbac/resource:\001*\022\205\001\n\rListResources\022(.a" +
+      "pollo.system_rbac.ListResourcesRequest\032(" +
+      ".apollo.system_rbac.ListResourceResponse" +
+      "\" \202\323\344\223\002\032\022\030/v1/system_rbac/resource\022}\n\017De" +
+      "leteResources\022).apollo.system_rbac.Delet" +
+      "eResourceRequest\032\026.google.protobuf.Empty" +
+      "\"\'\202\323\344\223\002!*\037/v1/system_rbac/resource/{code" +
+      "}\022\177\n\016UpdateResource\022).apollo.system_rbac" +
+      ".CreateResourceRequest\032\026.google.protobuf" +
+      ".Empty\"*\202\323\344\223\002$\"\037/v1/system_rbac/resource" +
+      "/{code}:\001*\022\177\n\016EnableResource\022).apollo.sy" +
+      "stem_rbac.EnableResourceRequest\032\026.google" +
+      ".protobuf.Empty\"*\202\323\344\223\002$\"\037/v1/system_rbac" +
+      "/resource/enable:\001*\022|\n\013GetResource\022&.apo" +
+      "llo.system_rbac.GetResourceRequest\032\034.apo" +
+      "llo.system_rbac.Resource\"\'\202\323\344\223\002!\022\037/v1/sy" +
+      "stem_rbac/resource/{code}\022\265\001\n\016GetPermiss" +
+      "ions\022).apollo.system_rbac.GetPermissions" +
+      "Request\032*.apollo.system_rbac.GetPermissi" +
+      "onsResponse\"L\202\323\344\223\002F\022D/v1/system_rbac/use" +
+      "rs/{user_id}/organizations/{org_code}/pe" +
+      "rmissions\022v\n\tListUsers\022$.apollo.system_r" +
+      "bac.ListUsersRequest\032$.apollo.system_rba" +
+      "c.ListUserResponse\"\035\202\323\344\223\002\027\022\025/v1/system_r" +
+      "bac/users\022\203\001\n\tFetchUser\022$.apollo.system_" +
+      "rbac.FetchUserRequest\032\030.apollo.system_rb" +
+      "ac.User\"6\202\323\344\223\0020\022./v1/system_rbac/org/{or" +
+      "g_code}/users/{user_id}\022\206\001\n\nUpdateUser\022%" +
+      ".apollo.system_rbac.UpdateUserRequest\032\026." +
+      "google.protobuf.Empty\"9\202\323\344\223\0023\032./v1/syste" +
+      "m_rbac/org/{org_code}/users/{user_id}:\001*" +
+      "B[\n\022apollo.system_rbacB\017SystemRBACClassZ" +
+      "4gitlab.yzygs.com/physician/idl/go/apoll" +
+      "o/system_rbacb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.api.AnnotationsProto.getDescriptor(),
           com.google.protobuf.EmptyProto.getDescriptor(),
+          com.google.api.FieldBehaviorProto.getDescriptor(),
           io.envoyproxy.pgv.validate.Validate.getDescriptor(),
         });
     internal_static_apollo_system_rbac_Role_descriptor =
@@ -44433,11 +44436,14 @@ public final class SystemRBACClass {
         new java.lang.String[] { "Id", "Name", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
+    registry.add(com.google.api.FieldBehaviorProto.fieldBehavior);
     registry.add(com.google.api.AnnotationsProto.http);
+    registry.add(io.envoyproxy.pgv.validate.Validate.rules);
     com.google.protobuf.Descriptors.FileDescriptor
         .internalUpdateFileDescriptor(descriptor, registry);
     com.google.api.AnnotationsProto.getDescriptor();
     com.google.protobuf.EmptyProto.getDescriptor();
+    com.google.api.FieldBehaviorProto.getDescriptor();
     io.envoyproxy.pgv.validate.Validate.getDescriptor();
   }
 
