@@ -511,6 +511,68 @@ public final class SystemRBACServiceGrpc {
     return getListUsersMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.system_rbac.SystemRBACClass.FetchUserRequest,
+      apollo.system_rbac.SystemRBACClass.User> getFetchUserMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "FetchUser",
+      requestType = apollo.system_rbac.SystemRBACClass.FetchUserRequest.class,
+      responseType = apollo.system_rbac.SystemRBACClass.User.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.system_rbac.SystemRBACClass.FetchUserRequest,
+      apollo.system_rbac.SystemRBACClass.User> getFetchUserMethod() {
+    io.grpc.MethodDescriptor<apollo.system_rbac.SystemRBACClass.FetchUserRequest, apollo.system_rbac.SystemRBACClass.User> getFetchUserMethod;
+    if ((getFetchUserMethod = SystemRBACServiceGrpc.getFetchUserMethod) == null) {
+      synchronized (SystemRBACServiceGrpc.class) {
+        if ((getFetchUserMethod = SystemRBACServiceGrpc.getFetchUserMethod) == null) {
+          SystemRBACServiceGrpc.getFetchUserMethod = getFetchUserMethod =
+              io.grpc.MethodDescriptor.<apollo.system_rbac.SystemRBACClass.FetchUserRequest, apollo.system_rbac.SystemRBACClass.User>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "FetchUser"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.system_rbac.SystemRBACClass.FetchUserRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.system_rbac.SystemRBACClass.User.getDefaultInstance()))
+              .setSchemaDescriptor(new SystemRBACServiceMethodDescriptorSupplier("FetchUser"))
+              .build();
+        }
+      }
+    }
+    return getFetchUserMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<apollo.system_rbac.SystemRBACClass.UpdateUserRequest,
+      com.google.protobuf.Empty> getUpdateUserMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "UpdateUser",
+      requestType = apollo.system_rbac.SystemRBACClass.UpdateUserRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.system_rbac.SystemRBACClass.UpdateUserRequest,
+      com.google.protobuf.Empty> getUpdateUserMethod() {
+    io.grpc.MethodDescriptor<apollo.system_rbac.SystemRBACClass.UpdateUserRequest, com.google.protobuf.Empty> getUpdateUserMethod;
+    if ((getUpdateUserMethod = SystemRBACServiceGrpc.getUpdateUserMethod) == null) {
+      synchronized (SystemRBACServiceGrpc.class) {
+        if ((getUpdateUserMethod = SystemRBACServiceGrpc.getUpdateUserMethod) == null) {
+          SystemRBACServiceGrpc.getUpdateUserMethod = getUpdateUserMethod =
+              io.grpc.MethodDescriptor.<apollo.system_rbac.SystemRBACClass.UpdateUserRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UpdateUser"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.system_rbac.SystemRBACClass.UpdateUserRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new SystemRBACServiceMethodDescriptorSupplier("UpdateUser"))
+              .build();
+        }
+      }
+    }
+    return getUpdateUserMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -716,6 +778,26 @@ public final class SystemRBACServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListUsersMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * FetchUser 获取用户详情
+     * </pre>
+     */
+    public void fetchUser(apollo.system_rbac.SystemRBACClass.FetchUserRequest request,
+        io.grpc.stub.StreamObserver<apollo.system_rbac.SystemRBACClass.User> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getFetchUserMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * UpdateUser 更新用户
+     * </pre>
+     */
+    public void updateUser(apollo.system_rbac.SystemRBACClass.UpdateUserRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateUserMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -830,6 +912,20 @@ public final class SystemRBACServiceGrpc {
                 apollo.system_rbac.SystemRBACClass.ListUsersRequest,
                 apollo.system_rbac.SystemRBACClass.ListUserResponse>(
                   this, METHODID_LIST_USERS)))
+          .addMethod(
+            getFetchUserMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.system_rbac.SystemRBACClass.FetchUserRequest,
+                apollo.system_rbac.SystemRBACClass.User>(
+                  this, METHODID_FETCH_USER)))
+          .addMethod(
+            getUpdateUserMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.system_rbac.SystemRBACClass.UpdateUserRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_UPDATE_USER)))
           .build();
     }
   }
@@ -1020,6 +1116,28 @@ public final class SystemRBACServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListUsersMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * FetchUser 获取用户详情
+     * </pre>
+     */
+    public void fetchUser(apollo.system_rbac.SystemRBACClass.FetchUserRequest request,
+        io.grpc.stub.StreamObserver<apollo.system_rbac.SystemRBACClass.User> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getFetchUserMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * UpdateUser 更新用户
+     * </pre>
+     */
+    public void updateUser(apollo.system_rbac.SystemRBACClass.UpdateUserRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getUpdateUserMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -1191,6 +1309,26 @@ public final class SystemRBACServiceGrpc {
     public apollo.system_rbac.SystemRBACClass.ListUserResponse listUsers(apollo.system_rbac.SystemRBACClass.ListUsersRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getListUsersMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * FetchUser 获取用户详情
+     * </pre>
+     */
+    public apollo.system_rbac.SystemRBACClass.User fetchUser(apollo.system_rbac.SystemRBACClass.FetchUserRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getFetchUserMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * UpdateUser 更新用户
+     * </pre>
+     */
+    public com.google.protobuf.Empty updateUser(apollo.system_rbac.SystemRBACClass.UpdateUserRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getUpdateUserMethod(), getCallOptions(), request);
     }
   }
 
@@ -1380,6 +1518,28 @@ public final class SystemRBACServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getListUsersMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * FetchUser 获取用户详情
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.system_rbac.SystemRBACClass.User> fetchUser(
+        apollo.system_rbac.SystemRBACClass.FetchUserRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getFetchUserMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * UpdateUser 更新用户
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> updateUser(
+        apollo.system_rbac.SystemRBACClass.UpdateUserRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getUpdateUserMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CREATE_ROLE = 0;
@@ -1398,6 +1558,8 @@ public final class SystemRBACServiceGrpc {
   private static final int METHODID_GET_RESOURCE = 13;
   private static final int METHODID_GET_PERMISSIONS = 14;
   private static final int METHODID_LIST_USERS = 15;
+  private static final int METHODID_FETCH_USER = 16;
+  private static final int METHODID_UPDATE_USER = 17;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1480,6 +1642,14 @@ public final class SystemRBACServiceGrpc {
           serviceImpl.listUsers((apollo.system_rbac.SystemRBACClass.ListUsersRequest) request,
               (io.grpc.stub.StreamObserver<apollo.system_rbac.SystemRBACClass.ListUserResponse>) responseObserver);
           break;
+        case METHODID_FETCH_USER:
+          serviceImpl.fetchUser((apollo.system_rbac.SystemRBACClass.FetchUserRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.system_rbac.SystemRBACClass.User>) responseObserver);
+          break;
+        case METHODID_UPDATE_USER:
+          serviceImpl.updateUser((apollo.system_rbac.SystemRBACClass.UpdateUserRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
         default:
           throw new AssertionError();
       }
@@ -1557,6 +1727,8 @@ public final class SystemRBACServiceGrpc {
               .addMethod(getGetResourceMethod())
               .addMethod(getGetPermissionsMethod())
               .addMethod(getListUsersMethod())
+              .addMethod(getFetchUserMethod())
+              .addMethod(getUpdateUserMethod())
               .build();
         }
       }
