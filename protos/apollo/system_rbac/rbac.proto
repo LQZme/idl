@@ -7,6 +7,7 @@ option java_package = "apollo.system_rbac";
 option java_outer_classname = "SystemRBACClass";
 import "google/api/annotations.proto";
 import "google/protobuf/empty.proto";
+import "google/api/field_behavior.proto";
 import "validate/validate.proto";
 
 // Role 一般在角色的详情结构体中使用
@@ -58,13 +59,29 @@ message RoleItem {
 
 // CreateRoleRequest 在创建角色的时候可以选择当前角色对应的资源。当前创建角色只能是全局的
 message CreateRoleRequest {
-  string code = 1; // 角色code（或者叫做key）
-  string org_code = 2; // 结构code。如果是全局的角色可以不用填
-  string name = 3; // 角色的name
+  // 角色code（或者叫做key）。使用英文字符和阿拉伯数字
+  string code = 1 [
+    (google.api.field_behavior) = REQUIRED,
+    (validate.rules).string = {
+      pattern: "^[a-zA-Z]+([a-zA-Z_0-9]+)*$",
+      max_bytes: 8,
+    }
+  ];
+  // 结构code。默认为全局。当前版本非必填
+  string org_code = 2;
+  // 角色的name 建议使用中文来描述
+  string name = 3 [
+    (google.api.field_behavior) = REQUIRED,
+    (validate.rules).string = {
+      max_bytes: 8
+    }
+  ];
 
   message Action {
-    string code = 1; // action的code
-    bool checked = 2; // 是否选择
+    // action的code
+    string code = 1;
+    // checked 是否选择
+    bool checked = 2;
   }
 
   message Resource {
