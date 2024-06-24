@@ -111,6 +111,16 @@ public final class MedicamentStock {
      * @return The totalDosage.
      */
     int getTotalDosage();
+
+    /**
+     * <pre>
+     * 是否代煎 是否代煎 -1 否 1 是
+     * </pre>
+     *
+     * <code>int32 isAgent = 5;</code>
+     * @return The isAgent.
+     */
+    int getIsAgent();
   }
   /**
    * Protobuf type {@code gaea.CalculateTotalPriceRequest}
@@ -320,6 +330,21 @@ public final class MedicamentStock {
       return totalDosage_;
     }
 
+    public static final int ISAGENT_FIELD_NUMBER = 5;
+    private int isAgent_ = 0;
+    /**
+     * <pre>
+     * 是否代煎 是否代煎 -1 否 1 是
+     * </pre>
+     *
+     * <code>int32 isAgent = 5;</code>
+     * @return The isAgent.
+     */
+    @java.lang.Override
+    public int getIsAgent() {
+      return isAgent_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -346,6 +371,9 @@ public final class MedicamentStock {
       if (totalDosage_ != 0) {
         output.writeInt32(4, totalDosage_);
       }
+      if (isAgent_ != 0) {
+        output.writeInt32(5, isAgent_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -368,6 +396,10 @@ public final class MedicamentStock {
       if (totalDosage_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(4, totalDosage_);
+      }
+      if (isAgent_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(5, isAgent_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -392,6 +424,8 @@ public final class MedicamentStock {
           .equals(other.getMedicamentInfosList())) return false;
       if (getTotalDosage()
           != other.getTotalDosage()) return false;
+      if (getIsAgent()
+          != other.getIsAgent()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -413,6 +447,8 @@ public final class MedicamentStock {
       }
       hash = (37 * hash) + TOTALDOSAGE_FIELD_NUMBER;
       hash = (53 * hash) + getTotalDosage();
+      hash = (37 * hash) + ISAGENT_FIELD_NUMBER;
+      hash = (53 * hash) + getIsAgent();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -554,6 +590,7 @@ public final class MedicamentStock {
         }
         bitField0_ = (bitField0_ & ~0x00000004);
         totalDosage_ = 0;
+        isAgent_ = 0;
         return this;
       }
 
@@ -608,6 +645,9 @@ public final class MedicamentStock {
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.totalDosage_ = totalDosage_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.isAgent_ = isAgent_;
         }
       }
 
@@ -694,6 +734,9 @@ public final class MedicamentStock {
         if (other.getTotalDosage() != 0) {
           setTotalDosage(other.getTotalDosage());
         }
+        if (other.getIsAgent() != 0) {
+          setIsAgent(other.getIsAgent());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -748,6 +791,11 @@ public final class MedicamentStock {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
+              case 40: {
+                isAgent_ = input.readInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1301,6 +1349,50 @@ public final class MedicamentStock {
       public Builder clearTotalDosage() {
         bitField0_ = (bitField0_ & ~0x00000008);
         totalDosage_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int isAgent_ ;
+      /**
+       * <pre>
+       * 是否代煎 是否代煎 -1 否 1 是
+       * </pre>
+       *
+       * <code>int32 isAgent = 5;</code>
+       * @return The isAgent.
+       */
+      @java.lang.Override
+      public int getIsAgent() {
+        return isAgent_;
+      }
+      /**
+       * <pre>
+       * 是否代煎 是否代煎 -1 否 1 是
+       * </pre>
+       *
+       * <code>int32 isAgent = 5;</code>
+       * @param value The isAgent to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsAgent(int value) {
+
+        isAgent_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 是否代煎 是否代煎 -1 否 1 是
+       * </pre>
+       *
+       * <code>int32 isAgent = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsAgent() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        isAgent_ = 0;
         onChanged();
         return this;
       }
@@ -27919,104 +28011,105 @@ public final class MedicamentStock {
     java.lang.String[] descriptorData = {
       "\n\033gaea/medicament_stock.proto\022\004gaea\032\033goo" +
       "gle/protobuf/empty.proto\032\034google/api/ann" +
-      "otations.proto\"\217\001\n\032CalculateTotalPriceRe" +
+      "otations.proto\"\240\001\n\032CalculateTotalPriceRe" +
       "quest\022\026\n\016departmentCode\030\001 \001(\t\022\025\n\rmechani" +
       "smCode\030\002 \001(\t\022-\n\017medicamentInfos\030\003 \003(\0132\024." +
       "gaea.MedicamentInfo\022\023\n\013totalDosage\030\004 \001(\005" +
-      "\"1\n\033CalculateTotalPriceResponse\022\022\n\ntotal" +
-      "Price\030\001 \001(\t\"q\n\021CheckStockRequest\022\026\n\016depa" +
-      "rtmentCode\030\001 \001(\t\022\025\n\rmechanismCode\030\002 \001(\t\022" +
-      "-\n\017medicamentInfos\030\003 \003(\0132\024.gaea.Medicame" +
-      "ntInfo\"@\n\016MedicamentInfo\022\026\n\016medicamentCo" +
-      "de\030\001 \001(\t\022\026\n\016occupyQuantity\030\002 \001(\005\"_\n\022Chec" +
-      "kStockResponse\022\026\n\016medicamentName\030\001 \001(\t\022\026" +
-      "\n\016medicamentCode\030\002 \001(\t\022\031\n\021availableQuant" +
-      "ity\030\003 \001(\005\"\212\001\n\022OccupyStockRequest\022\026\n\016depa" +
-      "rtmentCode\030\001 \001(\t\022\025\n\rmechanismCode\030\002 \001(\t\022" +
-      "\026\n\016prescriptionNo\030\003 \001(\t\022-\n\017medicamentInf" +
-      "os\030\004 \003(\0132\024.gaea.MedicamentInfo\"#\n\023Occupy" +
-      "StockResponse\022\014\n\004flag\030\001 \001(\010\"\\\n\023ReleaseSt" +
-      "ockRequest\022\026\n\016departmentCode\030\001 \001(\t\022\025\n\rme" +
-      "chanismCode\030\002 \001(\t\022\026\n\016prescriptionNo\030\003 \001(" +
-      "\t\"$\n\024ReleaseStockResponse\022\014\n\004flag\030\001 \001(\010\"" +
-      ">\n\rDetailRequest\022\026\n\016medicamentCode\030\001 \001(\t" +
-      "\022\025\n\rmechanismCode\030\002 \001(\t\"\253\001\n\026MedicamentSt" +
-      "ockRequest\022\014\n\004page\030\001 \001(\005\022\020\n\010pageSize\030\002 \001" +
-      "(\005\022\026\n\016departmentCode\030\003 \001(\t\022\022\n\ncutOffDate" +
-      "\030\004 \001(\t\022\026\n\016medicamentName\030\005 \001(\t\022\026\n\016medica" +
-      "mentType\030\006 \001(\t\022\025\n\rmechanismCode\030\007 \001(\t\"\302\002" +
-      "\n\rInventoryItem\022\024\n\014storeBatchNo\030\001 \001(\t\022\017\n" +
-      "\007batchNo\030\002 \001(\t\022\020\n\010producer\030\003 \001(\t\022\023\n\013orig" +
-      "inPlace\030\004 \001(\t\022\025\n\rtotalQuantity\030\005 \001(\005\022\026\n\016" +
-      "departmentName\030\006 \001(\t\022\027\n\017unitBuyingPrice\030" +
-      "\007 \001(\t\022\014\n\004unit\030\010 \001(\t\022\026\n\016expirationDate\030\t " +
-      "\001(\t\022\022\n\ncreateTime\030\n \001(\t\022\026\n\016medicamentNam" +
-      "e\030\013 \001(\t\022\026\n\016medicamentCode\030\014 \001(\t\022\031\n\021medic" +
-      "amentTypeStr\030\r \001(\t\022\026\n\016medicamentType\030\016 \001" +
-      "(\t\"H\n\023InboundListResponse\022\r\n\005total\030\001 \001(\005" +
-      "\022\"\n\005items\030\002 \003(\0132\023.gaea.InventoryItem\"\365\001\n" +
-      "\tSalesItem\022\025\n\rtotalQuantity\030\001 \001(\t\022\026\n\016dep" +
-      "artmentName\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t\022\022\n\ncreat" +
-      "eTime\030\004 \001(\t\022\014\n\004type\030\005 \001(\t\022\017\n\007typeStr\030\006 \001" +
-      "(\t\022\025\n\runitSalePrice\030\007 \001(\t\022\026\n\016medicamentC" +
-      "ode\030\010 \001(\t\022\026\n\016medicamentName\030\t \001(\t\022\031\n\021med" +
-      "icamentTypeStr\030\n \001(\t\022\026\n\016medicamentType\030\013" +
-      " \001(\t\"E\n\024OutboundListResponse\022\r\n\005total\030\001 " +
-      "\001(\005\022\036\n\005items\030\002 \003(\0132\017.gaea.SalesItem\"\377\001\n\013" +
-      "ExpiredItem\022\026\n\016departmentName\030\001 \001(\t\022\014\n\004u" +
-      "nit\030\002 \001(\t\022\022\n\ncreateTime\030\003 \001(\t\022\017\n\007batchNo" +
-      "\030\004 \001(\t\022\033\n\023expireTotalQuantity\030\005 \001(\005\022\020\n\010p" +
-      "roducer\030\006 \001(\t\022\023\n\013originPlace\030\007 \001(\t\022\026\n\016me" +
-      "dicamentName\030\010 \001(\t\022\026\n\016medicamentCode\030\t \001" +
-      "(\t\022\031\n\021medicamentTypeStr\030\n \001(\t\022\026\n\016medicam" +
-      "entType\030\013 \001(\t\"F\n\023InvalidListResponse\022\r\n\005" +
-      "total\030\001 \001(\005\022 \n\005items\030\002 \003(\0132\021.gaea.Expire" +
-      "dItem\"\213\002\n\024InventorySummaryItem\022\026\n\016depart" +
-      "mentName\030\001 \001(\t\022\014\n\004unit\030\002 \001(\t\022\032\n\022inputTot" +
-      "alQuantity\030\003 \001(\005\022\033\n\023outPutTotalQuantity\030" +
-      "\004 \001(\005\022\033\n\023expireTotalQuantity\030\005 \001(\005\022\024\n\014re" +
-      "sidueStock\030\006 \001(\005\022\026\n\016medicamentCode\030\007 \001(\t" +
-      "\022\026\n\016medicamentName\030\010 \001(\t\022\031\n\021medicamentTy" +
-      "peStr\030\t \001(\t\022\026\n\016medicamentType\030\n \001(\t\"R\n\026S" +
-      "tatisticsListResponse\022\r\n\005total\030\001 \001(\005\022)\n\005" +
-      "items\030\002 \003(\0132\032.gaea.InventorySummaryItem\"" +
-      "\302\001\n\016DetailResponse\022\026\n\016medicamentCode\030\001 \001" +
-      "(\t\022\026\n\016medicamentName\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t" +
-      "\022\026\n\016medicamentType\030\004 \001(\t\022\031\n\021medicamentTy" +
-      "peStr\030\005 \001(\t\022\024\n\014residueStock\030\006 \001(\t\022)\n\005inf" +
-      "os\030\007 \003(\0132\032.gaea.MedicamentDetailInfo\"\265\001\n" +
-      "\024MedicamentDetailInfo\022\017\n\007typeStr\030\001 \001(\t\022\013" +
-      "\n\003num\030\002 \001(\t\022\026\n\016departmentName\030\003 \001(\t\022\022\n\nc" +
-      "reateTime\030\004 \001(\t\022\017\n\007batchNo\030\005 \001(\t\022\022\n\noddN" +
-      "umbers\030\006 \001(\t\022\027\n\017unitBuyingPrice\030\007 \001(\t\022\025\n" +
-      "\runitSalePrice\030\010 \001(\t2\363\007\n\026MedicamentStock" +
-      "Service\022l\n\016GetInboundList\022\034.gaea.Medicam" +
-      "entStockRequest\032\031.gaea.InboundListRespon" +
-      "se\"!\202\323\344\223\002\033\"\026/medicamentStock/inPut:\001*\022o\n" +
-      "\017GetOutboundList\022\034.gaea.MedicamentStockR" +
-      "equest\032\032.gaea.OutboundListResponse\"\"\202\323\344\223" +
-      "\002\034\"\027/medicamentStock/outPut:\001*\022m\n\016GetInv" +
-      "alidList\022\034.gaea.MedicamentStockRequest\032\031" +
-      ".gaea.InvalidListResponse\"\"\202\323\344\223\002\034\"\027/medi" +
-      "camentStock/expire:\001*\022w\n\021GetStatisticsLi" +
-      "st\022\034.gaea.MedicamentStockRequest\032\034.gaea." +
-      "StatisticsListResponse\"&\202\323\344\223\002 \"\033/medicam" +
-      "entStock/statistics:\001*\022U\n\tGetDetail\022\023.ga" +
-      "ea.DetailRequest\032\024.gaea.DetailResponse\"\035" +
-      "\202\323\344\223\002\027\022\025/medicamentStock/info\022b\n\nCheckSt" +
-      "ock\022\027.gaea.CheckStockRequest\032\030.gaea.Chec" +
-      "kStockResponse\"!\202\323\344\223\002\033\"\026/medicamentStock" +
-      "/check:\001*\022f\n\013OccupyStock\022\030.gaea.OccupySt" +
-      "ockRequest\032\031.gaea.OccupyStockResponse\"\"\202" +
-      "\323\344\223\002\034\"\027/medicamentStock/occupy:\001*\022j\n\014Rel" +
-      "easeStock\022\031.gaea.ReleaseStockRequest\032\032.g" +
-      "aea.ReleaseStockResponse\"#\202\323\344\223\002\035\"\030/medic" +
-      "amentStock/release:\001*\022\202\001\n\023CalculateTotal" +
-      "Price\022 .gaea.CalculateTotalPriceRequest\032" +
-      "!.gaea.CalculateTotalPriceResponse\"&\202\323\344\223" +
-      "\002 \"\033/medicamentStock/totalPrice:\001*B?\n\004ga" +
-      "eaB\017MedicamentStockZ&gitlab.yzygs.com/ph" +
-      "ysician/idl/go/gaeab\006proto3"
+      "\022\017\n\007isAgent\030\005 \001(\005\"1\n\033CalculateTotalPrice" +
+      "Response\022\022\n\ntotalPrice\030\001 \001(\t\"q\n\021CheckSto" +
+      "ckRequest\022\026\n\016departmentCode\030\001 \001(\t\022\025\n\rmec" +
+      "hanismCode\030\002 \001(\t\022-\n\017medicamentInfos\030\003 \003(" +
+      "\0132\024.gaea.MedicamentInfo\"@\n\016MedicamentInf" +
+      "o\022\026\n\016medicamentCode\030\001 \001(\t\022\026\n\016occupyQuant" +
+      "ity\030\002 \001(\005\"_\n\022CheckStockResponse\022\026\n\016medic" +
+      "amentName\030\001 \001(\t\022\026\n\016medicamentCode\030\002 \001(\t\022" +
+      "\031\n\021availableQuantity\030\003 \001(\005\"\212\001\n\022OccupySto" +
+      "ckRequest\022\026\n\016departmentCode\030\001 \001(\t\022\025\n\rmec" +
+      "hanismCode\030\002 \001(\t\022\026\n\016prescriptionNo\030\003 \001(\t" +
+      "\022-\n\017medicamentInfos\030\004 \003(\0132\024.gaea.Medicam" +
+      "entInfo\"#\n\023OccupyStockResponse\022\014\n\004flag\030\001" +
+      " \001(\010\"\\\n\023ReleaseStockRequest\022\026\n\016departmen" +
+      "tCode\030\001 \001(\t\022\025\n\rmechanismCode\030\002 \001(\t\022\026\n\016pr" +
+      "escriptionNo\030\003 \001(\t\"$\n\024ReleaseStockRespon" +
+      "se\022\014\n\004flag\030\001 \001(\010\">\n\rDetailRequest\022\026\n\016med" +
+      "icamentCode\030\001 \001(\t\022\025\n\rmechanismCode\030\002 \001(\t" +
+      "\"\253\001\n\026MedicamentStockRequest\022\014\n\004page\030\001 \001(" +
+      "\005\022\020\n\010pageSize\030\002 \001(\005\022\026\n\016departmentCode\030\003 " +
+      "\001(\t\022\022\n\ncutOffDate\030\004 \001(\t\022\026\n\016medicamentNam" +
+      "e\030\005 \001(\t\022\026\n\016medicamentType\030\006 \001(\t\022\025\n\rmecha" +
+      "nismCode\030\007 \001(\t\"\302\002\n\rInventoryItem\022\024\n\014stor" +
+      "eBatchNo\030\001 \001(\t\022\017\n\007batchNo\030\002 \001(\t\022\020\n\010produ" +
+      "cer\030\003 \001(\t\022\023\n\013originPlace\030\004 \001(\t\022\025\n\rtotalQ" +
+      "uantity\030\005 \001(\005\022\026\n\016departmentName\030\006 \001(\t\022\027\n" +
+      "\017unitBuyingPrice\030\007 \001(\t\022\014\n\004unit\030\010 \001(\t\022\026\n\016" +
+      "expirationDate\030\t \001(\t\022\022\n\ncreateTime\030\n \001(\t" +
+      "\022\026\n\016medicamentName\030\013 \001(\t\022\026\n\016medicamentCo" +
+      "de\030\014 \001(\t\022\031\n\021medicamentTypeStr\030\r \001(\t\022\026\n\016m" +
+      "edicamentType\030\016 \001(\t\"H\n\023InboundListRespon" +
+      "se\022\r\n\005total\030\001 \001(\005\022\"\n\005items\030\002 \003(\0132\023.gaea." +
+      "InventoryItem\"\365\001\n\tSalesItem\022\025\n\rtotalQuan" +
+      "tity\030\001 \001(\t\022\026\n\016departmentName\030\002 \001(\t\022\014\n\004un" +
+      "it\030\003 \001(\t\022\022\n\ncreateTime\030\004 \001(\t\022\014\n\004type\030\005 \001" +
+      "(\t\022\017\n\007typeStr\030\006 \001(\t\022\025\n\runitSalePrice\030\007 \001" +
+      "(\t\022\026\n\016medicamentCode\030\010 \001(\t\022\026\n\016medicament" +
+      "Name\030\t \001(\t\022\031\n\021medicamentTypeStr\030\n \001(\t\022\026\n" +
+      "\016medicamentType\030\013 \001(\t\"E\n\024OutboundListRes" +
+      "ponse\022\r\n\005total\030\001 \001(\005\022\036\n\005items\030\002 \003(\0132\017.ga" +
+      "ea.SalesItem\"\377\001\n\013ExpiredItem\022\026\n\016departme" +
+      "ntName\030\001 \001(\t\022\014\n\004unit\030\002 \001(\t\022\022\n\ncreateTime" +
+      "\030\003 \001(\t\022\017\n\007batchNo\030\004 \001(\t\022\033\n\023expireTotalQu" +
+      "antity\030\005 \001(\005\022\020\n\010producer\030\006 \001(\t\022\023\n\013origin" +
+      "Place\030\007 \001(\t\022\026\n\016medicamentName\030\010 \001(\t\022\026\n\016m" +
+      "edicamentCode\030\t \001(\t\022\031\n\021medicamentTypeStr" +
+      "\030\n \001(\t\022\026\n\016medicamentType\030\013 \001(\t\"F\n\023Invali" +
+      "dListResponse\022\r\n\005total\030\001 \001(\005\022 \n\005items\030\002 " +
+      "\003(\0132\021.gaea.ExpiredItem\"\213\002\n\024InventorySumm" +
+      "aryItem\022\026\n\016departmentName\030\001 \001(\t\022\014\n\004unit\030" +
+      "\002 \001(\t\022\032\n\022inputTotalQuantity\030\003 \001(\005\022\033\n\023out" +
+      "PutTotalQuantity\030\004 \001(\005\022\033\n\023expireTotalQua" +
+      "ntity\030\005 \001(\005\022\024\n\014residueStock\030\006 \001(\005\022\026\n\016med" +
+      "icamentCode\030\007 \001(\t\022\026\n\016medicamentName\030\010 \001(" +
+      "\t\022\031\n\021medicamentTypeStr\030\t \001(\t\022\026\n\016medicame" +
+      "ntType\030\n \001(\t\"R\n\026StatisticsListResponse\022\r" +
+      "\n\005total\030\001 \001(\005\022)\n\005items\030\002 \003(\0132\032.gaea.Inve" +
+      "ntorySummaryItem\"\302\001\n\016DetailResponse\022\026\n\016m" +
+      "edicamentCode\030\001 \001(\t\022\026\n\016medicamentName\030\002 " +
+      "\001(\t\022\014\n\004unit\030\003 \001(\t\022\026\n\016medicamentType\030\004 \001(" +
+      "\t\022\031\n\021medicamentTypeStr\030\005 \001(\t\022\024\n\014residueS" +
+      "tock\030\006 \001(\t\022)\n\005infos\030\007 \003(\0132\032.gaea.Medicam" +
+      "entDetailInfo\"\265\001\n\024MedicamentDetailInfo\022\017" +
+      "\n\007typeStr\030\001 \001(\t\022\013\n\003num\030\002 \001(\t\022\026\n\016departme" +
+      "ntName\030\003 \001(\t\022\022\n\ncreateTime\030\004 \001(\t\022\017\n\007batc" +
+      "hNo\030\005 \001(\t\022\022\n\noddNumbers\030\006 \001(\t\022\027\n\017unitBuy" +
+      "ingPrice\030\007 \001(\t\022\025\n\runitSalePrice\030\010 \001(\t2\363\007" +
+      "\n\026MedicamentStockService\022l\n\016GetInboundLi" +
+      "st\022\034.gaea.MedicamentStockRequest\032\031.gaea." +
+      "InboundListResponse\"!\202\323\344\223\002\033\"\026/medicament" +
+      "Stock/inPut:\001*\022o\n\017GetOutboundList\022\034.gaea" +
+      ".MedicamentStockRequest\032\032.gaea.OutboundL" +
+      "istResponse\"\"\202\323\344\223\002\034\"\027/medicamentStock/ou" +
+      "tPut:\001*\022m\n\016GetInvalidList\022\034.gaea.Medicam" +
+      "entStockRequest\032\031.gaea.InvalidListRespon" +
+      "se\"\"\202\323\344\223\002\034\"\027/medicamentStock/expire:\001*\022w" +
+      "\n\021GetStatisticsList\022\034.gaea.MedicamentSto" +
+      "ckRequest\032\034.gaea.StatisticsListResponse\"" +
+      "&\202\323\344\223\002 \"\033/medicamentStock/statistics:\001*\022" +
+      "U\n\tGetDetail\022\023.gaea.DetailRequest\032\024.gaea" +
+      ".DetailResponse\"\035\202\323\344\223\002\027\022\025/medicamentStoc" +
+      "k/info\022b\n\nCheckStock\022\027.gaea.CheckStockRe" +
+      "quest\032\030.gaea.CheckStockResponse\"!\202\323\344\223\002\033\"" +
+      "\026/medicamentStock/check:\001*\022f\n\013OccupyStoc" +
+      "k\022\030.gaea.OccupyStockRequest\032\031.gaea.Occup" +
+      "yStockResponse\"\"\202\323\344\223\002\034\"\027/medicamentStock" +
+      "/occupy:\001*\022j\n\014ReleaseStock\022\031.gaea.Releas" +
+      "eStockRequest\032\032.gaea.ReleaseStockRespons" +
+      "e\"#\202\323\344\223\002\035\"\030/medicamentStock/release:\001*\022\202" +
+      "\001\n\023CalculateTotalPrice\022 .gaea.CalculateT" +
+      "otalPriceRequest\032!.gaea.CalculateTotalPr" +
+      "iceResponse\"&\202\323\344\223\002 \"\033/medicamentStock/to" +
+      "talPrice:\001*B?\n\004gaeaB\017MedicamentStockZ&gi" +
+      "tlab.yzygs.com/physician/idl/go/gaeab\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -28029,7 +28122,7 @@ public final class MedicamentStock {
     internal_static_gaea_CalculateTotalPriceRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_CalculateTotalPriceRequest_descriptor,
-        new java.lang.String[] { "DepartmentCode", "MechanismCode", "MedicamentInfos", "TotalDosage", });
+        new java.lang.String[] { "DepartmentCode", "MechanismCode", "MedicamentInfos", "TotalDosage", "IsAgent", });
     internal_static_gaea_CalculateTotalPriceResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_gaea_CalculateTotalPriceResponse_fieldAccessorTable = new

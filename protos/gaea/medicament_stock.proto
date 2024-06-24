@@ -93,6 +93,8 @@ message CalculateTotalPriceRequest {
   repeated MedicamentInfo medicamentInfos = 3;
   // 总剂次
   int32 totalDosage = 4;
+  // 是否代煎 是否代煎 -1 否 1 是
+  int32 isAgent = 5;
 }
 
 message CalculateTotalPriceResponse{

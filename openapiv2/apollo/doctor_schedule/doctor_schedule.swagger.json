@@ -472,11 +472,11 @@
     "doctor_scheduleDoctorInfo": {
       "type": "object",
       "properties": {
-        "code": {
+        "doctor_code": {
           "type": "string",
           "title": "医生账号"
         },
-        "name": {
+        "doctor_name": {
           "type": "string",
           "title": "用户名"
         },

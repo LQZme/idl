@@ -344,6 +344,11 @@
           "type": "integer",
           "format": "int32",
           "title": "总剂次"
+        },
+        "isAgent": {
+          "type": "integer",
+          "format": "int32",
+          "title": "是否代煎 是否代煎 -1 否 1 是"
         }
       }
     },
