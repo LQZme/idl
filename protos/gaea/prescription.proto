@@ -61,7 +61,9 @@ service PrescriptionService {
   };
 
   // 处方单是否进行到调配(及已发药)阶段
-  rpc PrescriptionCheck(PrescriptionNoRequest) returns(PrescriptionCheckResponse) {};
+  rpc PrescriptionCheck(PrescriptionNoRequest) returns(PrescriptionCheckResponse) {
+
+  };
 }
 
 message PrescriptionNoRequest{
