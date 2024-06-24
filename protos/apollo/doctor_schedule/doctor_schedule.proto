@@ -150,6 +150,8 @@ message DoctorInfo {
   string phone = 3;	// 手机号
   string postion = 4; // 职务
   string photo = 6; // 照片
+  string department_code = 7; // 科室编码
+  string department_name = 8; // 科室名称
   int64 visiting_status = 5; // 出诊状态 1出诊 -1未设置 -2停诊
 }
 
