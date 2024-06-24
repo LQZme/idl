@@ -9030,6 +9030,43 @@
 				]
 			}
 		},
+		"/v1/external_treatment_medical_advice/calculate/price": {
+			"get": {
+				"operationId": "MedicalAdviceService_CalculatePrice",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "search_body",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloSearchPlanResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"MedicalAdviceService"
+				]
+			}
+		},
 		"/v1/external_treatment_medical_advice/plans": {
 			"get": {
 				"operationId": "MedicalAdviceService_GetPlans",
