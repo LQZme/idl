@@ -57,23 +57,7 @@ func (m *ListRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Page
-
-	// no validation rules for PageSize
-
-	// no validation rules for PatientName
-
-	// no validation rules for Phone
-
-	// no validation rules for DeptId
-
-	// no validation rules for StartTime
-
-	// no validation rules for EndTime
-
 	// no validation rules for AppointmentStatus
-
-	// no validation rules for MechanismCode
 
 	// no validation rules for PatientId
 
@@ -703,6 +687,8 @@ func (m *CreateRequest) validate(all bool) error {
 	// no validation rules for MechanismCode
 
 	// no validation rules for MechanismName
+
+	// no validation rules for IsFuzhen
 
 	if len(errors) > 0 {
 		return CreateRequestMultiError(errors)

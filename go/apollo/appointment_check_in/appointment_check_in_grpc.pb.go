@@ -25,6 +25,8 @@ const _ = grpc.SupportPackageIsVersion7
 type AppointmentCheckInServiceClient interface {
 	// 查询预约列表
 	List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
+	// 查询我的预约列表
+	ListOwn(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 是否被预约（直接停诊）
 	IsAppointmentDirect(ctx context.Context, in *IsAppointmentDirectRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 是否被预约（修改班次时停诊）
@@ -50,6 +52,15 @@ func NewAppointmentCheckInServiceClient(cc grpc.ClientConnInterface) Appointment
 func (c *appointmentCheckInServiceClient) List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error) {
 	out := new(ListResponse)
 	err := c.cc.Invoke(ctx, "/apollo.appointment_check_in.AppointmentCheckInService/List", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *appointmentCheckInServiceClient) ListOwn(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error) {
+	out := new(ListResponse)
+	err := c.cc.Invoke(ctx, "/apollo.appointment_check_in.AppointmentCheckInService/ListOwn", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -116,6 +127,8 @@ func (c *appointmentCheckInServiceClient) UpdateStatus(ctx context.Context, in *
 type AppointmentCheckInServiceServer interface {
 	// 查询预约列表
 	List(context.Context, *ListRequest) (*ListResponse, error)
+	// 查询我的预约列表
+	ListOwn(context.Context, *ListRequest) (*ListResponse, error)
 	// 是否被预约（直接停诊）
 	IsAppointmentDirect(context.Context, *IsAppointmentDirectRequest) (*ListResponse, error)
 	// 是否被预约（修改班次时停诊）
@@ -137,6 +150,9 @@ type UnimplementedAppointmentCheckInServiceServer struct {
 
 func (UnimplementedAppointmentCheckInServiceServer) List(context.Context, *ListRequest) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
+}
+func (UnimplementedAppointmentCheckInServiceServer) ListOwn(context.Context, *ListRequest) (*ListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ListOwn not implemented")
 }
 func (UnimplementedAppointmentCheckInServiceServer) IsAppointmentDirect(context.Context, *IsAppointmentDirectRequest) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method IsAppointmentDirect not implemented")
@@ -184,6 +200,24 @@ func _AppointmentCheckInService_List_Handler(srv interface{}, ctx context.Contex
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(AppointmentCheckInServiceServer).List(ctx, req.(*ListRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _AppointmentCheckInService_ListOwn_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ListRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(AppointmentCheckInServiceServer).ListOwn(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.appointment_check_in.AppointmentCheckInService/ListOwn",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(AppointmentCheckInServiceServer).ListOwn(ctx, req.(*ListRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -306,6 +340,10 @@ var AppointmentCheckInService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "List",
 			Handler:    _AppointmentCheckInService_List_Handler,
+		},
+		{
+			MethodName: "ListOwn",
+			Handler:    _AppointmentCheckInService_ListOwn_Handler,
 		},
 		{
 			MethodName: "IsAppointmentDirect",
