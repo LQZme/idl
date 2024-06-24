@@ -57,10 +57,12 @@ service MedicalAdviceService {
 }
 
 message CalculatePriceRequest{
+  //机构编码
+  string mechanism_code = 1;
   //外治方案类型
-  repeated string planTypeList = 1;
+  repeated string planTypeList = 2;
   //数量
-  int32 totalNum = 2;
+  int32 totalNum = 3;
 }
 
 message CalculatePriceResponse{
