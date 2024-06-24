@@ -615,13 +615,13 @@
           "type": "string",
           "title": "诊室名称"
         },
-        "registration_type_code": {
+        "service_item_code": {
           "type": "string",
-          "title": "挂号类型编码"
+          "title": "服务项目编码"
         },
-        "registration_type_name": {
+        "service_item_name": {
           "type": "string",
-          "title": "挂号类型名称"
+          "title": "服务项目名称"
         },
         "plan": {
           "type": "array",
@@ -643,6 +643,10 @@
           "type": "number",
           "format": "float",
           "title": "价格"
+        },
+        "classes_name": {
+          "type": "string",
+          "title": "班次名称"
         }
       }
     },

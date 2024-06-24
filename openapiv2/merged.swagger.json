@@ -23284,6 +23284,10 @@
 		},
 		"appointment_check_inAppointmentList": {
 			"properties": {
+				"classes_name": {
+					"title": "班次名称",
+					"type": "string"
+				},
 				"dept_id": {
 					"title": "科室id",
 					"type": "string"
@@ -23317,16 +23321,16 @@
 					"title": "价格",
 					"type": "number"
 				},
-				"registration_type_code": {
-					"title": "挂号类型编码",
-					"type": "string"
-				},
-				"registration_type_name": {
-					"title": "挂号类型名称",
-					"type": "string"
-				},
 				"room_name": {
 					"title": "诊室名称",
+					"type": "string"
+				},
+				"service_item_code": {
+					"title": "服务项目编码",
+					"type": "string"
+				},
+				"service_item_name": {
+					"title": "服务项目名称",
 					"type": "string"
 				}
 			},
