@@ -19576,8 +19576,16 @@
 						"required": true,
 						"schema": {
 							"properties": {
+								"address": {
+									"title": "地址",
+									"type": "string"
+								},
 								"avatar": {
 									"title": "用户头像",
+									"type": "string"
+								},
+								"id_number": {
+									"title": "身份证号码",
 									"type": "string"
 								},
 								"position": {
@@ -22733,6 +22741,10 @@
 		},
 		"apollosystem_rbacUser": {
 			"properties": {
+				"address": {
+					"title": "地址",
+					"type": "string"
+				},
 				"avatar": {
 					"title": "用户头像",
 					"type": "string"
@@ -22743,6 +22755,10 @@
 				},
 				"email": {
 					"title": "用户邮箱",
+					"type": "string"
+				},
+				"id_number": {
+					"title": "身份证号码",
 					"type": "string"
 				},
 				"name": {
@@ -22763,7 +22779,7 @@
 				},
 				"roles": {
 					"items": {
-						"$ref": "#/definitions/apollosystem_rbacRole",
+						"$ref": "#/definitions/system_rbacUserRole",
 						"type": "object"
 					},
 					"title": "用户关联的角色",
@@ -22784,7 +22800,8 @@
 					"type": "string"
 				},
 				"user_type": {
-					"$ref": "#/definitions/system_rbacUserUserType"
+					"$ref": "#/definitions/system_rbacUserUserType",
+					"title": "用户类型。医生etc"
 				},
 				"username": {
 					"title": "用户名",
@@ -47358,6 +47375,17 @@
 				},
 				"name": {
 					"title": "职务名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacUserRole": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"name": {
 					"type": "string"
 				}
 			},

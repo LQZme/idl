@@ -116,6 +116,14 @@
                 "user_type": {
                   "$ref": "#/definitions/system_rbacUpdateUserRequestUserType",
                   "title": "用户类型"
+                },
+                "id_number": {
+                  "type": "string",
+                  "title": "身份证号码"
+                },
+                "address": {
+                  "type": "string",
+                  "title": "地址"
                 }
               }
             }
@@ -970,7 +978,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/apollosystem_rbacRole"
+            "$ref": "#/definitions/system_rbacUserRole"
           },
           "title": "用户关联的角色"
         },
@@ -1008,7 +1016,16 @@
           "title": "用户职务"
         },
         "user_type": {
-          "$ref": "#/definitions/system_rbacUserUserType"
+          "$ref": "#/definitions/system_rbacUserUserType",
+          "title": "用户类型。医生etc"
+        },
+        "id_number": {
+          "type": "string",
+          "title": "身份证号码"
+        },
+        "address": {
+          "type": "string",
+          "title": "地址"
         }
       }
     },
@@ -1472,6 +1489,17 @@
         "name": {
           "type": "string",
           "title": "职务名称"
+        }
+      }
+    },
+    "system_rbacUserRole": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
         }
       }
     },
