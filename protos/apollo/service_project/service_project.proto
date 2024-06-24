@@ -1,0 +1,140 @@
+syntax = "proto3";
+
+package apollo.service_project;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/service_project";
+option java_package = "apollo.service_project";
+option java_outer_classname = "ServiceProjectClass";
+import "google/protobuf/empty.proto";
+import "google/protobuf/struct.proto";
+import "google/api/annotations.proto";
+import "validate/validate.proto";
+
+service ServiceProjectService {
+  // 获取服务项目列表
+  rpc ServiceProjectList(ServiceProjectListRequest) returns(ServiceProjectListResponse) {
+    option (google.api.http) = {
+      get: "/v1/service_project_list"
+    };
+  }
+  // 服务项目启用、停用
+  rpc ServiceProjectChangeStatus(ServiceProjectChangeStatusRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/service_project_change/{id}"
+      body: "*"
+    };
+  }
+  // 服务项目新增
+  rpc ServiceProjectAdd(ServiceProjectAddRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/service_project_add"
+      body: "*"
+    };
+  }
+  // 服务项目修改
+  rpc ServiceProjectUpdate(ServiceProjectUpdateRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/service_project_update/{id}"
+      body: "*"
+    };
+  }
+  // 服务项目删除
+  rpc ServiceProjectDelete(ServiceProjectDeleteRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/service_project_delete/{id}"
+    };
+  }
+  // 服务项目详情
+  rpc ServiceProjectDetail(ServiceProjectDetailRequest) returns(ServiceProjectDetailResponse) {
+    option (google.api.http) = {
+      get: "/v1/service_project_detail/{id}"
+    };
+  }
+
+
+}
+
+// 服务项目表
+message service_project {
+  int64 id = 1;
+  string mechanism_code = 2; // 机构code
+  int64 service_type = 3; // 服务类型 1外治2检查3问诊
+  string dict_code = 4; // 类型编码
+  string dict_name = 5; // 类型名称
+  string service_name = 6; // 服务名称
+  int64 cure_minute = 7; //治疗分钟
+  float price = 8; //价格
+  string remark = 9; // 描述
+  int64  status = 10; //状态， 1启用  -1停用
+  string  creator = 11; //创建人
+  string  create_time = 12; //创建时间
+  string  updater = 13; //修改人
+  string  update_time = 14; //修改时间
+}
+
+// 服务项目列表请求
+message ServiceProjectListRequest {
+  int64 page = 1; // 页码
+  int64 page_size = 2; // 每页数量
+  string mechanism_code = 3; // 机构code
+  int64 service_type = 4; // 服务类型 1外治2检查3问诊
+  string dict_code = 5; // 类型编码
+  string dict_name = 6; // 类型名称
+  string service_name = 7; // 服务名称
+  int64 status = 8; //状态， 1启用  -1停用
+}
+
+// 服务项目列表响应
+message ServiceProjectListResponse {
+  repeated service_project data = 1;
+  int64 total = 2;
+}
+
+// 服务项目启用、停用请求
+message ServiceProjectChangeStatusRequest {
+  int64 id = 1;
+  int64 status = 2; //状态， 1启用  -1停用
+  string  updater = 3; //修改人
+}
+
+// 服务项目新增请求
+message ServiceProjectAddRequest {
+  string mechanism_code = 1; // 机构code
+  int64 service_type = 2; // 服务类型 1外治2检查3问诊
+  string dict_code = 3; // 类型编码
+  string dict_name = 4; // 类型名称
+  string service_name = 5; // 服务名称
+  int64 cure_minute = 6; //时间
+  double price = 7; //价格
+  string remark = 8; // 描述
+  string  creator = 9; //创建人
+}
+
+// 服务项目修改请求
+message ServiceProjectUpdateRequest {
+  int64 id = 1;
+  string mechanism_code = 2; // 机构code
+  int64 service_type = 3; // 服务类型 1外治2检查3问诊
+  string dict_code = 4; // 类型编码
+  string dict_name = 5; // 类型名称
+  string service_name = 6; // 服务名称
+  int64 cure_minute = 7; //时间
+  float price = 8; //价格
+  string remark = 9; // 描述
+  string  updater = 10; //修改人
+}
+
+// 服务项目删除请求
+message ServiceProjectDeleteRequest {
+  int64 id = 1;
+}
+
+// 服务项目详情请求
+message ServiceProjectDetailRequest {
+  int64 id = 1;
+}
+
+// 服务项目详情响应
+message ServiceProjectDetailResponse {
+  service_project data = 1;
+}

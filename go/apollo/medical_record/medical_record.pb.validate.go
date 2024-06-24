@@ -273,6 +273,10 @@ func (m *CreateMedicalRecordRequest) validate(all bool) error {
 
 	// no validation rules for Phone
 
+	// no validation rules for IdCard
+
+	// no validation rules for DoctorCode
+
 	// no validation rules for Doctor
 
 	// no validation rules for PatientId
@@ -294,6 +298,10 @@ func (m *CreateMedicalRecordRequest) validate(all bool) error {
 	// no validation rules for ChineseMedicineDiagnosis
 
 	// no validation rules for Department
+
+	// no validation rules for DeptId
+
+	// no validation rules for DeptName
 
 	if len(errors) > 0 {
 		return CreateMedicalRecordRequestMultiError(errors)
@@ -412,6 +420,8 @@ func (m *GetMedicalRecordListRequest) validate(all bool) error {
 	// no validation rules for MechanismCode
 
 	// no validation rules for PatientId
+
+	// no validation rules for DeptId
 
 	if len(errors) > 0 {
 		return GetMedicalRecordListRequestMultiError(errors)

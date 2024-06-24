@@ -6,6 +6,7 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/patient";
 option java_package = "apollo.patient";
 option java_outer_classname = "PatientOuterClass";
 import "google/protobuf/empty.proto";
+import "data/TMedicalRecordUserInfo.proto";
 import "google/api/annotations.proto";
 
 
@@ -20,7 +21,41 @@ service PatientService {
   };
   // 获取患者详情
   rpc Get(GetRequest) returns(Patient) {};
+  // 创建/更新患者档案
+  rpc CreateUpdatePatientArchives(CreateUpdatePatientArchivesRequest) returns(CreateUpdatePatientArchivesResponse) {};
 }
+
+service PatientRelationshipService {
+
+  rpc Create(PatientRelationship) returns(google.protobuf.Empty) {};
+
+  //创建患者关系（小程序）
+  rpc CreatePatientRelationship(CreateRelationshipRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/patient/relationship"
+      body: "*"
+    };
+  };
+
+
+  //更新患者关系（小程序）
+  rpc UpdatePatientRelationship(UpdateRelationshipRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/patient/relationship"
+      body: "*"
+    };
+  };
+
+  // 获取患者关系列表
+  rpc ListPatientRelationship(ListPatientRelationshipRequest) returns(ListPatientRelationshipResponse) {
+    option (google.api.http) = {
+      get: "/v1/patient/relationship"
+    };
+  };
+
+}
+
+
 
 // 患者表
 message Patient {
@@ -29,7 +64,25 @@ message Patient {
   string phone = 3; // 手机号
   int64 gender = 4; // 性别, 1男 2女
   string id_card = 5; // 身份证号
+  string card_type = 25; //证件类型
+  string nation = 26; //民族
+  string marry_status = 27; //婚姻状况
+  string contact = 28; //联系人
+  string relationship  = 30; //关系
+  string contact_phone = 32; //联系人电话
+  string education = 29; //文化程度
   string occupation = 6; // 职业
+  string work_unit = 34; //工作单位
+  string birth_place = 35; //出生地
+  string hometown = 36; //籍贯
+  string current_address = 37; //现地址
+  string current_address_add  = 38; //现地址(补充)
+  string hometown_address = 39; //户籍地址
+  string hometown_address_add = 40; //户籍地址（补充）
+  string address_type = 41; //常住类型
+  string nationality = 42; //国籍
+  string email = 43; //邮箱
+
   string province = 11; // 省
   string city = 12; // 市
   string county = 13; // 县
@@ -42,6 +95,75 @@ message Patient {
   string outpatient_id  = 22; //门诊ID
   string inpatient_id = 23; //住院ID
   string patient_id = 24; //患者ID
+}
+
+//患者关系表
+message PatientRelationship {
+  int64 id = 1;
+  string name = 2; // 姓名
+  string phone = 3; // 手机号
+  int64 gender = 4; // 性别, 1男 2女
+  string id_card = 5; // 身份证号
+  string birthday = 6; // 生日（出生日期）
+  string patient_id = 7; // 患者ID
+  string sup_patient_id = 8; // 从属上级患者ID
+  string relationship = 9; // 关系
+  string creator = 10; // 创建人
+  string create_time = 11; // 创建时间
+  string updater = 12; // 修改人
+  string update_time = 13; // 更新时间
+}
+
+
+message PatientRelationshipInfo {
+  int64 id = 1;
+  string name = 2; // 姓名
+  string phone = 3; // 手机号
+  int64 gender = 4; // 性别, 1男 2女
+  string id_card = 5; // 身份证号
+  string birthday = 6; // 生日（出生日期）
+  int64  age = 7;// 年龄
+  string patient_id = 8; // 患者ID
+  string sup_patient_id = 9; // 从属上级患者ID
+  string relationship = 10; // 关系
+  string creator = 11; // 创建人
+  string create_time = 12; // 创建时间
+  string updater = 13; // 修改人
+  string update_time = 14; // 更新时间
+}
+
+message CreateRelationshipRequest {
+  string name = 1; // 姓名
+  string phone = 2; // 手机号
+  int64 gender = 3; // 性别, 1男 2女
+  string id_card = 4; // 身份证号
+  string birthday = 5; // 生日（出生日期）
+  string patient_id = 6; // 患者ID
+  string sup_patient_id = 7; // 从属上级患者ID
+  string relationship = 8; // 关系
+  string creator = 9; // 创建人
+}
+
+message UpdateRelationshipRequest {
+  int64  id =1;
+  string name = 2; // 姓名
+  string phone = 3; // 手机号
+  int64 gender = 4; // 性别, 1男 2女
+  string id_card = 5; // 身份证号
+  string birthday = 6; // 生日（出生日期）
+  string patient_id = 7; // 患者ID
+  string relationship = 8; // 关系
+  string updater = 9; // 更新人
+}
+
+message ListPatientRelationshipRequest{
+  int64 page = 1;
+  int64 page_size = 2;
+}
+
+message ListPatientRelationshipResponse{
+  int64 total = 1;
+  repeated PatientRelationshipInfo items = 2; //患者关系列表
 }
 
 message ListRequest {
@@ -77,3 +199,55 @@ message PatientResponse {
   int64 age = 7; // 年龄
   string outpatient_no = 25; //门诊号
 }
+
+message CreateUpdatePatientArchivesResponse{
+  string patient_id = 1;//患者id
+}
+
+
+message CreateUpdatePatientArchivesRequest {
+  string id_card_code = 1;  //身份证号
+  string id_card_type = 2;  //身份证号类型 CV02.01.101
+  string name = 3;  //患者姓名
+  string birthday = 4;  //患者出生年月日 yyyy-MM-dd
+  string sex = 5;  //性别
+  string marital_status = 6;  //婚姻状况 GB/T2261.2
+  string nation = 7;  //民族GB/T3304
+  string employment = 8;  //职业GB/T2261.4
+  string company_name = 9;  //患者工作单位
+  string company_phone = 10;  //患者所在公司电话
+  string address_type = 11;  //地址类别代码CV02.01.205
+  string province = 12;  //省(自治区,直辖市)
+  string city = 13;  //市(地区,州)
+  string county = 14;  //县(区)
+  string postal_code = 15;  //邮政编码
+  string phone = 16;  //患者手机号
+  string contacts_name = 17;  //联系人姓名
+  string contacts_phone = 18;  //联系人手机号
+  string archives_date = 19;  //建档日期
+  string medical_organization_code = 20;  //建档医疗组织机构代码 WS218-2002
+  string archives_user_name = 21;  //建档者姓名
+  string outpatient_number = 22;  //门诊号
+  string inpatient_number = 23;  //住院号
+  string address = 24;  //详细地址
+  string education = 25;  //文化程度编码GB/T4658
+  string birth_place = 26;  //出生地
+  string hometown = 27;  //籍贯
+  string current_address_add  = 28;  //现地址(补充)
+  string hometown_address = 29;  //户籍地址
+  string hometown_address_add = 30;  //户籍地址（补充）
+  string nationality = 31;//国籍
+  string email = 32;  //邮箱
+  string relationship  = 33;  //关系编码GB/T4761
+  string domicile_province = 34;  //户籍省(自治区,直辖市)
+  string domicile_city = 35;  //户籍市(地区,州)
+  string domicile_county = 36;  //户籍县(区)
+  int64 province_id = 37;  //省(自治区,直辖市) id
+  int64 city_id = 38;  //市(地区,州) id
+  int64 county_id = 39;  //县(区) id
+  int64 domicile_province_id = 40;  //省(自治区,直辖市) id
+  int64 domicile_city_id = 41;  //市(地区,州) id
+  int64 domicile_county_id = 42;  //县(区) id
+  string patient_id = 43; //患者id
+}
+

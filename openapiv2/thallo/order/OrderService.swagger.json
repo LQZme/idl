@@ -16,6 +16,71 @@
     "application/json"
   ],
   "paths": {
+    "/v1/create/payment": {
+      "get": {
+        "summary": "手动生成缴费单",
+        "operationId": "OrderService_createPayment",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "orderNo",
+            "description": "订单编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "OrderService"
+        ]
+      }
+    },
+    "/v1/data/order/check": {
+      "get": {
+        "summary": "外治订单下是否存在执行中(及已完成)项目",
+        "operationId": "OrderService_OrderCheck",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloOrderCheckResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "orderNo",
+            "description": "订单编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "OrderService"
+        ]
+      }
+    },
     "/v1/external_treatment_execution_plan": {
       "get": {
         "summary": "获取列表",
@@ -1071,6 +1136,15 @@
         "desensitizationPhone": {
           "type": "string",
           "title": "手机号"
+        },
+        "payment_status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "付款状态"
+        },
+        "paymentStatusShow": {
+          "type": "string",
+          "title": "付款状态描述"
         }
       }
     },
@@ -1991,6 +2065,15 @@
           "type": "integer",
           "format": "int32",
           "title": "总数"
+        }
+      }
+    },
+    "thalloOrderCheckResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32"
         }
       }
     },

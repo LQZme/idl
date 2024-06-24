@@ -1,0 +1,332 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/member/member.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "MemberService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/member/attributes_list": {
+      "get": {
+        "summary": "获取机构下科室属性用户列表",
+        "operationId": "MemberService_MemberListByDepartmentAttributes",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/memberListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "namespace",
+            "description": "命名空间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "department_attributes_code",
+            "description": "科室属性code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MemberService"
+        ]
+      }
+    },
+    "/v1/member/bind/department/type": {
+      "post": {
+        "summary": "用户绑定科室和类型",
+        "operationId": "MemberService_MemberBindDepartmentAndType",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/memberMemberBindDepartmentAndTypeRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MemberService"
+        ]
+      }
+    },
+    "/v1/member/list": {
+      "get": {
+        "summary": "获取机构下用户列表",
+        "operationId": "MemberService_MemberList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/memberListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "page",
+            "description": "页码",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "pageSize",
+            "description": "每页数量",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "username",
+            "description": "用户名",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "mobile",
+            "description": "手机号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "department_name",
+            "description": "科室名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "department_code",
+            "description": "科室code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "namespace",
+            "description": "命名空间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MemberService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "memberListResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总数"
+        },
+        "members": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/memberMemberItem"
+          },
+          "title": "用户列表"
+        }
+      }
+    },
+    "memberMemberBindDepartmentAndTypeRequest": {
+      "type": "object",
+      "properties": {
+        "member_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "用户ID"
+        },
+        "member_type_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "用户类型ID"
+        },
+        "member_post_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "用户职务ID"
+        },
+        "department_code": {
+          "type": "string",
+          "title": "科室code"
+        },
+        "member_avatar": {
+          "type": "string",
+          "title": "用户头像"
+        },
+        "remark": {
+          "type": "string",
+          "title": "用户简介"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        }
+      }
+    },
+    "memberMemberItem": {
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "format": "int64",
+          "title": "用户ID"
+        },
+        "username": {
+          "type": "string",
+          "title": "用户username"
+        },
+        "name": {
+          "type": "string",
+          "title": "用户昵称"
+        },
+        "email": {
+          "type": "string",
+          "title": "用户邮箱"
+        },
+        "phone": {
+          "type": "string",
+          "title": "用户手机号"
+        },
+        "member_type_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "用户类型ID"
+        },
+        "member_type_name": {
+          "type": "string",
+          "title": "用户类型名称"
+        },
+        "member_post_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "用户职务ID"
+        },
+        "member_post_name": {
+          "type": "string",
+          "title": "用户职务名称"
+        },
+        "department_code": {
+          "type": "string",
+          "title": "科室code"
+        },
+        "department_name": {
+          "type": "string",
+          "title": "科室名称"
+        },
+        "member_avatar": {
+          "type": "string",
+          "title": "用户头像"
+        },
+        "remark": {
+          "type": "string",
+          "title": "用户简介"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

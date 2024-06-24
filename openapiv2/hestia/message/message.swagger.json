@@ -1,0 +1,525 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "hestia/message/message.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "MessageService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/message": {
+      "get": {
+        "summary": "查询多条消息",
+        "operationId": "MessageService_List",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/messageListMessageResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "type",
+            "description": " - NONE: 无类型，筛选时用到，表示type不加where条件\n - INTERNAL: 站内信\n - SMS: 短信",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "enum": [
+              "NONE",
+              "INTERNAL",
+              "SMS"
+            ],
+            "default": "NONE"
+          },
+          {
+            "name": "page",
+            "description": "页码",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int64"
+          },
+          {
+            "name": "pageSize",
+            "description": "每页条数",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int64"
+          },
+          {
+            "name": "send",
+            "description": "筛选条件-send_time\n\n - S_NONE: 不添加send_time筛选条件\n - S_TRUE: 已发送\n - S_FALSE: 未发送",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "enum": [
+              "S_NONE",
+              "S_TRUE",
+              "S_FALSE"
+            ],
+            "default": "S_NONE"
+          },
+          {
+            "name": "user_id",
+            "description": "筛选条件-用户id",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "business_uuid",
+            "description": "筛选条件-业务方消息uuid",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "notice_start_time",
+            "description": "通知时间筛选-开始时间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "notice_end_time",
+            "description": "通知时间筛选-开始时间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "is_viewed",
+            "description": "是否已查看\n\n - I_NONE: 不添加viewed_time筛选条件\n - I_TRUE: 已查看\n - I_FALSE: 未查看",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "enum": [
+              "I_NONE",
+              "I_TRUE",
+              "I_FALSE"
+            ],
+            "default": "I_NONE"
+          }
+        ],
+        "tags": [
+          "MessageService"
+        ]
+      },
+      "delete": {
+        "summary": "删除消息-业务方",
+        "operationId": "MessageService_DeleteWithBusiness",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "user_id",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "business_uuid",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MessageService"
+        ]
+      },
+      "post": {
+        "summary": "创建消息",
+        "operationId": "MessageService_Create",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/messageMessage"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/messageMessage"
+            }
+          }
+        ],
+        "tags": [
+          "MessageService"
+        ]
+      }
+    },
+    "/v1/message-mini-home": {
+      "get": {
+        "summary": "小程序首页-消息部分",
+        "operationId": "MessageService_MiniHome",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/messageMiniHomeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "user_id",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "MessageService"
+        ]
+      }
+    },
+    "/v1/message/{id}": {
+      "get": {
+        "summary": "查询消息",
+        "operationId": "MessageService_Get",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/messageMessage"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "MessageService"
+        ]
+      },
+      "delete": {
+        "summary": "删除消息",
+        "operationId": "MessageService_Delete",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "MessageService"
+        ]
+      },
+      "put": {
+        "summary": "更新消息",
+        "operationId": "MessageService_Update",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "$ref": "#/definitions/hestiamessageType",
+                  "title": "消息类型"
+                },
+                "user_id": {
+                  "type": "string",
+                  "format": "int64",
+                  "title": "用户id"
+                },
+                "title": {
+                  "type": "string",
+                  "title": "标题"
+                },
+                "content": {
+                  "type": "string",
+                  "title": "内容"
+                },
+                "notice_time": {
+                  "type": "string",
+                  "title": "通知时间"
+                },
+                "send_time": {
+                  "type": "string",
+                  "title": "发送时间"
+                },
+                "viewed_time": {
+                  "type": "string",
+                  "title": "查看时间"
+                },
+                "extra": {
+                  "type": "string",
+                  "title": "扩展信息"
+                },
+                "business_uuid": {
+                  "type": "string",
+                  "title": "业务方消息对应的uuid，取消消息发送时要用到"
+                },
+                "deleted_time": {
+                  "type": "string",
+                  "title": "删除时间"
+                },
+                "create_time": {
+                  "type": "string"
+                },
+                "update_time": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        ],
+        "tags": [
+          "MessageService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "hestiamessageType": {
+      "type": "string",
+      "enum": [
+        "NONE",
+        "INTERNAL",
+        "SMS"
+      ],
+      "default": "NONE",
+      "title": "- NONE: 无类型，筛选时用到，表示type不加where条件\n - INTERNAL: 站内信\n - SMS: 短信"
+    },
+    "messageIsViewed": {
+      "type": "string",
+      "enum": [
+        "I_NONE",
+        "I_TRUE",
+        "I_FALSE"
+      ],
+      "default": "I_NONE",
+      "title": "- I_NONE: 不添加viewed_time筛选条件\n - I_TRUE: 已查看\n - I_FALSE: 未查看"
+    },
+    "messageListMessageResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "string",
+          "format": "int64"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/messageMessage"
+          }
+        }
+      }
+    },
+    "messageMessage": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "type": {
+          "$ref": "#/definitions/hestiamessageType",
+          "title": "消息类型"
+        },
+        "user_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "用户id"
+        },
+        "title": {
+          "type": "string",
+          "title": "标题"
+        },
+        "content": {
+          "type": "string",
+          "title": "内容"
+        },
+        "notice_time": {
+          "type": "string",
+          "title": "通知时间"
+        },
+        "send_time": {
+          "type": "string",
+          "title": "发送时间"
+        },
+        "viewed_time": {
+          "type": "string",
+          "title": "查看时间"
+        },
+        "extra": {
+          "type": "string",
+          "title": "扩展信息"
+        },
+        "business_uuid": {
+          "type": "string",
+          "title": "业务方消息对应的uuid，取消消息发送时要用到"
+        },
+        "deleted_time": {
+          "type": "string",
+          "title": "删除时间"
+        },
+        "create_time": {
+          "type": "string"
+        },
+        "update_time": {
+          "type": "string"
+        }
+      }
+    },
+    "messageMiniHomeResponse": {
+      "type": "object",
+      "properties": {
+        "total_count": {
+          "type": "string",
+          "format": "int64"
+        },
+        "new_count": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
+    "messageSendState": {
+      "type": "string",
+      "enum": [
+        "S_NONE",
+        "S_TRUE",
+        "S_FALSE"
+      ],
+      "default": "S_NONE",
+      "title": "- S_NONE: 不添加send_time筛选条件\n - S_TRUE: 已发送\n - S_FALSE: 未发送"
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

@@ -160,6 +160,20 @@ service OrderService{
       get: "/v1/screen/plan/name/select/list"
     };
   };
+
+  // 外治订单下是否存在执行中(及已完成)项目
+  rpc OrderCheck(OrderNoRequest) returns(OrderCheckResponse) {
+    option (google.api.http) = {
+      get: "/v1/data/order/check"
+    };
+  };
+
+  //手动生成缴费单
+  rpc createPayment (OrderNoRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      get: "/v1/create/payment"
+    };
+  };
 }
 
 message AndroidListRequest{
@@ -173,6 +187,10 @@ message AndroidListResponse{
 message OrderNoRequest{
   //订单编码
   string orderNo = 1 ;
+}
+
+message OrderCheckResponse{
+  int32 result = 1;
 }
 
 message OrderPrintResponse{
@@ -371,6 +389,10 @@ message OrderPageResponse {
     string statusShow = 11;
     // 手机号
     string desensitizationPhone = 12;
+    // 付款状态
+    int32 payment_status = 13;
+    // 付款状态描述
+    string paymentStatusShow = 14;
   }
 }
 

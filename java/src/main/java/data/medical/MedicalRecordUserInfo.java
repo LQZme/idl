@@ -1287,6 +1287,486 @@ public final class MedicalRecordUserInfo {
      */
     com.google.protobuf.ByteString
         getAddressBytes();
+
+    /**
+     * <pre>
+     *文化程度编码GB/T4658
+     * </pre>
+     *
+     * <code>string education = 35;</code>
+     * @return The education.
+     */
+    java.lang.String getEducation();
+    /**
+     * <pre>
+     *文化程度编码GB/T4658
+     * </pre>
+     *
+     * <code>string education = 35;</code>
+     * @return The bytes for education.
+     */
+    com.google.protobuf.ByteString
+        getEducationBytes();
+
+    /**
+     * <pre>
+     *出生地
+     * </pre>
+     *
+     * <code>string birthPlace = 36;</code>
+     * @return The birthPlace.
+     */
+    java.lang.String getBirthPlace();
+    /**
+     * <pre>
+     *出生地
+     * </pre>
+     *
+     * <code>string birthPlace = 36;</code>
+     * @return The bytes for birthPlace.
+     */
+    com.google.protobuf.ByteString
+        getBirthPlaceBytes();
+
+    /**
+     * <pre>
+     *籍贯
+     * </pre>
+     *
+     * <code>string hometown = 37;</code>
+     * @return The hometown.
+     */
+    java.lang.String getHometown();
+    /**
+     * <pre>
+     *籍贯
+     * </pre>
+     *
+     * <code>string hometown = 37;</code>
+     * @return The bytes for hometown.
+     */
+    com.google.protobuf.ByteString
+        getHometownBytes();
+
+    /**
+     * <pre>
+     *现地址
+     * </pre>
+     *
+     * <code>string currentAddress = 38;</code>
+     * @return The currentAddress.
+     */
+    java.lang.String getCurrentAddress();
+    /**
+     * <pre>
+     *现地址
+     * </pre>
+     *
+     * <code>string currentAddress = 38;</code>
+     * @return The bytes for currentAddress.
+     */
+    com.google.protobuf.ByteString
+        getCurrentAddressBytes();
+
+    /**
+     * <pre>
+     *现地址(补充)
+     * </pre>
+     *
+     * <code>string currentAddressAdd = 39;</code>
+     * @return The currentAddressAdd.
+     */
+    java.lang.String getCurrentAddressAdd();
+    /**
+     * <pre>
+     *现地址(补充)
+     * </pre>
+     *
+     * <code>string currentAddressAdd = 39;</code>
+     * @return The bytes for currentAddressAdd.
+     */
+    com.google.protobuf.ByteString
+        getCurrentAddressAddBytes();
+
+    /**
+     * <pre>
+     *户籍地址
+     * </pre>
+     *
+     * <code>string hometownAddress = 40;</code>
+     * @return The hometownAddress.
+     */
+    java.lang.String getHometownAddress();
+    /**
+     * <pre>
+     *户籍地址
+     * </pre>
+     *
+     * <code>string hometownAddress = 40;</code>
+     * @return The bytes for hometownAddress.
+     */
+    com.google.protobuf.ByteString
+        getHometownAddressBytes();
+
+    /**
+     * <pre>
+     *户籍地址（补充）
+     * </pre>
+     *
+     * <code>string hometownAddressAdd = 41;</code>
+     * @return The hometownAddressAdd.
+     */
+    java.lang.String getHometownAddressAdd();
+    /**
+     * <pre>
+     *户籍地址（补充）
+     * </pre>
+     *
+     * <code>string hometownAddressAdd = 41;</code>
+     * @return The bytes for hometownAddressAdd.
+     */
+    com.google.protobuf.ByteString
+        getHometownAddressAddBytes();
+
+    /**
+     * <pre>
+     *国籍
+     * </pre>
+     *
+     * <code>string nationality = 42;</code>
+     * @return The nationality.
+     */
+    java.lang.String getNationality();
+    /**
+     * <pre>
+     *国籍
+     * </pre>
+     *
+     * <code>string nationality = 42;</code>
+     * @return The bytes for nationality.
+     */
+    com.google.protobuf.ByteString
+        getNationalityBytes();
+
+    /**
+     * <pre>
+     *邮箱
+     * </pre>
+     *
+     * <code>string email = 43;</code>
+     * @return The email.
+     */
+    java.lang.String getEmail();
+    /**
+     * <pre>
+     *邮箱
+     * </pre>
+     *
+     * <code>string email = 43;</code>
+     * @return The bytes for email.
+     */
+    com.google.protobuf.ByteString
+        getEmailBytes();
+
+    /**
+     * <pre>
+     *关系编码GB/T4761
+     * </pre>
+     *
+     * <code>string relationship = 44;</code>
+     * @return The relationship.
+     */
+    java.lang.String getRelationship();
+    /**
+     * <pre>
+     *关系编码GB/T4761
+     * </pre>
+     *
+     * <code>string relationship = 44;</code>
+     * @return The bytes for relationship.
+     */
+    com.google.protobuf.ByteString
+        getRelationshipBytes();
+
+    /**
+     * <pre>
+     *户籍省(自治区,直辖市)
+     * </pre>
+     *
+     * <code>string domicileProvince = 45;</code>
+     * @return The domicileProvince.
+     */
+    java.lang.String getDomicileProvince();
+    /**
+     * <pre>
+     *户籍省(自治区,直辖市)
+     * </pre>
+     *
+     * <code>string domicileProvince = 45;</code>
+     * @return The bytes for domicileProvince.
+     */
+    com.google.protobuf.ByteString
+        getDomicileProvinceBytes();
+
+    /**
+     * <pre>
+     *户籍市(地区,州)
+     * </pre>
+     *
+     * <code>string domicileCity = 46;</code>
+     * @return The domicileCity.
+     */
+    java.lang.String getDomicileCity();
+    /**
+     * <pre>
+     *户籍市(地区,州)
+     * </pre>
+     *
+     * <code>string domicileCity = 46;</code>
+     * @return The bytes for domicileCity.
+     */
+    com.google.protobuf.ByteString
+        getDomicileCityBytes();
+
+    /**
+     * <pre>
+     *户籍县(区)
+     * </pre>
+     *
+     * <code>string domicileCounty = 47;</code>
+     * @return The domicileCounty.
+     */
+    java.lang.String getDomicileCounty();
+    /**
+     * <pre>
+     *户籍县(区)
+     * </pre>
+     *
+     * <code>string domicileCounty = 47;</code>
+     * @return The bytes for domicileCounty.
+     */
+    com.google.protobuf.ByteString
+        getDomicileCountyBytes();
+
+    /**
+     * <pre>
+     *户籍乡(镇,街道办事处)
+     * </pre>
+     *
+     * <code>string domicileVillage = 48;</code>
+     * @return The domicileVillage.
+     */
+    java.lang.String getDomicileVillage();
+    /**
+     * <pre>
+     *户籍乡(镇,街道办事处)
+     * </pre>
+     *
+     * <code>string domicileVillage = 48;</code>
+     * @return The bytes for domicileVillage.
+     */
+    com.google.protobuf.ByteString
+        getDomicileVillageBytes();
+
+    /**
+     * <pre>
+     *户籍村(街,路,弄等)
+     * </pre>
+     *
+     * <code>string domicileHamlet = 49;</code>
+     * @return The domicileHamlet.
+     */
+    java.lang.String getDomicileHamlet();
+    /**
+     * <pre>
+     *户籍村(街,路,弄等)
+     * </pre>
+     *
+     * <code>string domicileHamlet = 49;</code>
+     * @return The bytes for domicileHamlet.
+     */
+    com.google.protobuf.ByteString
+        getDomicileHamletBytes();
+
+    /**
+     * <pre>
+     *户籍门牌号
+     * </pre>
+     *
+     * <code>string domicileHouseNumber = 50;</code>
+     * @return The domicileHouseNumber.
+     */
+    java.lang.String getDomicileHouseNumber();
+    /**
+     * <pre>
+     *户籍门牌号
+     * </pre>
+     *
+     * <code>string domicileHouseNumber = 50;</code>
+     * @return The bytes for domicileHouseNumber.
+     */
+    com.google.protobuf.ByteString
+        getDomicileHouseNumberBytes();
+
+    /**
+     * <pre>
+     *户籍邮政编码
+     * </pre>
+     *
+     * <code>string domicilePostalCode = 51;</code>
+     * @return The domicilePostalCode.
+     */
+    java.lang.String getDomicilePostalCode();
+    /**
+     * <pre>
+     *户籍邮政编码
+     * </pre>
+     *
+     * <code>string domicilePostalCode = 51;</code>
+     * @return The bytes for domicilePostalCode.
+     */
+    com.google.protobuf.ByteString
+        getDomicilePostalCodeBytes();
+
+    /**
+     * <pre>
+     *所属关系患者id
+     * </pre>
+     *
+     * <code>string relationshipPatientId = 52;</code>
+     * @return The relationshipPatientId.
+     */
+    java.lang.String getRelationshipPatientId();
+    /**
+     * <pre>
+     *所属关系患者id
+     * </pre>
+     *
+     * <code>string relationshipPatientId = 52;</code>
+     * @return The bytes for relationshipPatientId.
+     */
+    com.google.protobuf.ByteString
+        getRelationshipPatientIdBytes();
+
+    /**
+     * <pre>
+     *省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string provinceId = 53;</code>
+     * @return The provinceId.
+     */
+    java.lang.String getProvinceId();
+    /**
+     * <pre>
+     *省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string provinceId = 53;</code>
+     * @return The bytes for provinceId.
+     */
+    com.google.protobuf.ByteString
+        getProvinceIdBytes();
+
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string cityId = 54;</code>
+     * @return The cityId.
+     */
+    java.lang.String getCityId();
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string cityId = 54;</code>
+     * @return The bytes for cityId.
+     */
+    com.google.protobuf.ByteString
+        getCityIdBytes();
+
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string countyId = 55;</code>
+     * @return The countyId.
+     */
+    java.lang.String getCountyId();
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string countyId = 55;</code>
+     * @return The bytes for countyId.
+     */
+    com.google.protobuf.ByteString
+        getCountyIdBytes();
+
+    /**
+     * <pre>
+     *省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string domicileProvinceId = 56;</code>
+     * @return The domicileProvinceId.
+     */
+    java.lang.String getDomicileProvinceId();
+    /**
+     * <pre>
+     *省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string domicileProvinceId = 56;</code>
+     * @return The bytes for domicileProvinceId.
+     */
+    com.google.protobuf.ByteString
+        getDomicileProvinceIdBytes();
+
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string domicileCityId = 57;</code>
+     * @return The domicileCityId.
+     */
+    java.lang.String getDomicileCityId();
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string domicileCityId = 57;</code>
+     * @return The bytes for domicileCityId.
+     */
+    com.google.protobuf.ByteString
+        getDomicileCityIdBytes();
+
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string domicileCountyId = 58;</code>
+     * @return The domicileCountyId.
+     */
+    java.lang.String getDomicileCountyId();
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string domicileCountyId = 58;</code>
+     * @return The bytes for domicileCountyId.
+     */
+    com.google.protobuf.ByteString
+        getDomicileCountyIdBytes();
   }
   /**
    * Protobuf type {@code data.medical.TMedicalRecordUserInfo}
@@ -1334,6 +1814,30 @@ public final class MedicalRecordUserInfo {
       createTime_ = "";
       updateTime_ = "";
       address_ = "";
+      education_ = "";
+      birthPlace_ = "";
+      hometown_ = "";
+      currentAddress_ = "";
+      currentAddressAdd_ = "";
+      hometownAddress_ = "";
+      hometownAddressAdd_ = "";
+      nationality_ = "";
+      email_ = "";
+      relationship_ = "";
+      domicileProvince_ = "";
+      domicileCity_ = "";
+      domicileCounty_ = "";
+      domicileVillage_ = "";
+      domicileHamlet_ = "";
+      domicileHouseNumber_ = "";
+      domicilePostalCode_ = "";
+      relationshipPatientId_ = "";
+      provinceId_ = "";
+      cityId_ = "";
+      countyId_ = "";
+      domicileProvinceId_ = "";
+      domicileCityId_ = "";
+      domicileCountyId_ = "";
     }
 
     @java.lang.Override
@@ -2922,6 +3426,1134 @@ public final class MedicalRecordUserInfo {
       }
     }
 
+    public static final int EDUCATION_FIELD_NUMBER = 35;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object education_ = "";
+    /**
+     * <pre>
+     *文化程度编码GB/T4658
+     * </pre>
+     *
+     * <code>string education = 35;</code>
+     * @return The education.
+     */
+    @java.lang.Override
+    public java.lang.String getEducation() {
+      java.lang.Object ref = education_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        education_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *文化程度编码GB/T4658
+     * </pre>
+     *
+     * <code>string education = 35;</code>
+     * @return The bytes for education.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEducationBytes() {
+      java.lang.Object ref = education_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        education_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int BIRTHPLACE_FIELD_NUMBER = 36;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object birthPlace_ = "";
+    /**
+     * <pre>
+     *出生地
+     * </pre>
+     *
+     * <code>string birthPlace = 36;</code>
+     * @return The birthPlace.
+     */
+    @java.lang.Override
+    public java.lang.String getBirthPlace() {
+      java.lang.Object ref = birthPlace_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        birthPlace_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *出生地
+     * </pre>
+     *
+     * <code>string birthPlace = 36;</code>
+     * @return The bytes for birthPlace.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBirthPlaceBytes() {
+      java.lang.Object ref = birthPlace_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        birthPlace_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int HOMETOWN_FIELD_NUMBER = 37;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object hometown_ = "";
+    /**
+     * <pre>
+     *籍贯
+     * </pre>
+     *
+     * <code>string hometown = 37;</code>
+     * @return The hometown.
+     */
+    @java.lang.Override
+    public java.lang.String getHometown() {
+      java.lang.Object ref = hometown_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        hometown_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *籍贯
+     * </pre>
+     *
+     * <code>string hometown = 37;</code>
+     * @return The bytes for hometown.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getHometownBytes() {
+      java.lang.Object ref = hometown_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        hometown_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CURRENTADDRESS_FIELD_NUMBER = 38;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object currentAddress_ = "";
+    /**
+     * <pre>
+     *现地址
+     * </pre>
+     *
+     * <code>string currentAddress = 38;</code>
+     * @return The currentAddress.
+     */
+    @java.lang.Override
+    public java.lang.String getCurrentAddress() {
+      java.lang.Object ref = currentAddress_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        currentAddress_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *现地址
+     * </pre>
+     *
+     * <code>string currentAddress = 38;</code>
+     * @return The bytes for currentAddress.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCurrentAddressBytes() {
+      java.lang.Object ref = currentAddress_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        currentAddress_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CURRENTADDRESSADD_FIELD_NUMBER = 39;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object currentAddressAdd_ = "";
+    /**
+     * <pre>
+     *现地址(补充)
+     * </pre>
+     *
+     * <code>string currentAddressAdd = 39;</code>
+     * @return The currentAddressAdd.
+     */
+    @java.lang.Override
+    public java.lang.String getCurrentAddressAdd() {
+      java.lang.Object ref = currentAddressAdd_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        currentAddressAdd_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *现地址(补充)
+     * </pre>
+     *
+     * <code>string currentAddressAdd = 39;</code>
+     * @return The bytes for currentAddressAdd.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCurrentAddressAddBytes() {
+      java.lang.Object ref = currentAddressAdd_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        currentAddressAdd_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int HOMETOWNADDRESS_FIELD_NUMBER = 40;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object hometownAddress_ = "";
+    /**
+     * <pre>
+     *户籍地址
+     * </pre>
+     *
+     * <code>string hometownAddress = 40;</code>
+     * @return The hometownAddress.
+     */
+    @java.lang.Override
+    public java.lang.String getHometownAddress() {
+      java.lang.Object ref = hometownAddress_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        hometownAddress_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍地址
+     * </pre>
+     *
+     * <code>string hometownAddress = 40;</code>
+     * @return The bytes for hometownAddress.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getHometownAddressBytes() {
+      java.lang.Object ref = hometownAddress_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        hometownAddress_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int HOMETOWNADDRESSADD_FIELD_NUMBER = 41;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object hometownAddressAdd_ = "";
+    /**
+     * <pre>
+     *户籍地址（补充）
+     * </pre>
+     *
+     * <code>string hometownAddressAdd = 41;</code>
+     * @return The hometownAddressAdd.
+     */
+    @java.lang.Override
+    public java.lang.String getHometownAddressAdd() {
+      java.lang.Object ref = hometownAddressAdd_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        hometownAddressAdd_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍地址（补充）
+     * </pre>
+     *
+     * <code>string hometownAddressAdd = 41;</code>
+     * @return The bytes for hometownAddressAdd.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getHometownAddressAddBytes() {
+      java.lang.Object ref = hometownAddressAdd_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        hometownAddressAdd_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int NATIONALITY_FIELD_NUMBER = 42;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object nationality_ = "";
+    /**
+     * <pre>
+     *国籍
+     * </pre>
+     *
+     * <code>string nationality = 42;</code>
+     * @return The nationality.
+     */
+    @java.lang.Override
+    public java.lang.String getNationality() {
+      java.lang.Object ref = nationality_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        nationality_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *国籍
+     * </pre>
+     *
+     * <code>string nationality = 42;</code>
+     * @return The bytes for nationality.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNationalityBytes() {
+      java.lang.Object ref = nationality_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        nationality_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int EMAIL_FIELD_NUMBER = 43;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object email_ = "";
+    /**
+     * <pre>
+     *邮箱
+     * </pre>
+     *
+     * <code>string email = 43;</code>
+     * @return The email.
+     */
+    @java.lang.Override
+    public java.lang.String getEmail() {
+      java.lang.Object ref = email_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        email_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *邮箱
+     * </pre>
+     *
+     * <code>string email = 43;</code>
+     * @return The bytes for email.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEmailBytes() {
+      java.lang.Object ref = email_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        email_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int RELATIONSHIP_FIELD_NUMBER = 44;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object relationship_ = "";
+    /**
+     * <pre>
+     *关系编码GB/T4761
+     * </pre>
+     *
+     * <code>string relationship = 44;</code>
+     * @return The relationship.
+     */
+    @java.lang.Override
+    public java.lang.String getRelationship() {
+      java.lang.Object ref = relationship_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        relationship_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *关系编码GB/T4761
+     * </pre>
+     *
+     * <code>string relationship = 44;</code>
+     * @return The bytes for relationship.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRelationshipBytes() {
+      java.lang.Object ref = relationship_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        relationship_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILEPROVINCE_FIELD_NUMBER = 45;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileProvince_ = "";
+    /**
+     * <pre>
+     *户籍省(自治区,直辖市)
+     * </pre>
+     *
+     * <code>string domicileProvince = 45;</code>
+     * @return The domicileProvince.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileProvince() {
+      java.lang.Object ref = domicileProvince_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileProvince_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍省(自治区,直辖市)
+     * </pre>
+     *
+     * <code>string domicileProvince = 45;</code>
+     * @return The bytes for domicileProvince.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileProvinceBytes() {
+      java.lang.Object ref = domicileProvince_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileProvince_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILECITY_FIELD_NUMBER = 46;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileCity_ = "";
+    /**
+     * <pre>
+     *户籍市(地区,州)
+     * </pre>
+     *
+     * <code>string domicileCity = 46;</code>
+     * @return The domicileCity.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileCity() {
+      java.lang.Object ref = domicileCity_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileCity_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍市(地区,州)
+     * </pre>
+     *
+     * <code>string domicileCity = 46;</code>
+     * @return The bytes for domicileCity.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileCityBytes() {
+      java.lang.Object ref = domicileCity_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileCity_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILECOUNTY_FIELD_NUMBER = 47;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileCounty_ = "";
+    /**
+     * <pre>
+     *户籍县(区)
+     * </pre>
+     *
+     * <code>string domicileCounty = 47;</code>
+     * @return The domicileCounty.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileCounty() {
+      java.lang.Object ref = domicileCounty_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileCounty_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍县(区)
+     * </pre>
+     *
+     * <code>string domicileCounty = 47;</code>
+     * @return The bytes for domicileCounty.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileCountyBytes() {
+      java.lang.Object ref = domicileCounty_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileCounty_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILEVILLAGE_FIELD_NUMBER = 48;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileVillage_ = "";
+    /**
+     * <pre>
+     *户籍乡(镇,街道办事处)
+     * </pre>
+     *
+     * <code>string domicileVillage = 48;</code>
+     * @return The domicileVillage.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileVillage() {
+      java.lang.Object ref = domicileVillage_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileVillage_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍乡(镇,街道办事处)
+     * </pre>
+     *
+     * <code>string domicileVillage = 48;</code>
+     * @return The bytes for domicileVillage.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileVillageBytes() {
+      java.lang.Object ref = domicileVillage_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileVillage_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILEHAMLET_FIELD_NUMBER = 49;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileHamlet_ = "";
+    /**
+     * <pre>
+     *户籍村(街,路,弄等)
+     * </pre>
+     *
+     * <code>string domicileHamlet = 49;</code>
+     * @return The domicileHamlet.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileHamlet() {
+      java.lang.Object ref = domicileHamlet_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileHamlet_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍村(街,路,弄等)
+     * </pre>
+     *
+     * <code>string domicileHamlet = 49;</code>
+     * @return The bytes for domicileHamlet.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileHamletBytes() {
+      java.lang.Object ref = domicileHamlet_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileHamlet_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILEHOUSENUMBER_FIELD_NUMBER = 50;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileHouseNumber_ = "";
+    /**
+     * <pre>
+     *户籍门牌号
+     * </pre>
+     *
+     * <code>string domicileHouseNumber = 50;</code>
+     * @return The domicileHouseNumber.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileHouseNumber() {
+      java.lang.Object ref = domicileHouseNumber_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileHouseNumber_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍门牌号
+     * </pre>
+     *
+     * <code>string domicileHouseNumber = 50;</code>
+     * @return The bytes for domicileHouseNumber.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileHouseNumberBytes() {
+      java.lang.Object ref = domicileHouseNumber_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileHouseNumber_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILEPOSTALCODE_FIELD_NUMBER = 51;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicilePostalCode_ = "";
+    /**
+     * <pre>
+     *户籍邮政编码
+     * </pre>
+     *
+     * <code>string domicilePostalCode = 51;</code>
+     * @return The domicilePostalCode.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicilePostalCode() {
+      java.lang.Object ref = domicilePostalCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicilePostalCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍邮政编码
+     * </pre>
+     *
+     * <code>string domicilePostalCode = 51;</code>
+     * @return The bytes for domicilePostalCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicilePostalCodeBytes() {
+      java.lang.Object ref = domicilePostalCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicilePostalCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int RELATIONSHIPPATIENTID_FIELD_NUMBER = 52;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object relationshipPatientId_ = "";
+    /**
+     * <pre>
+     *所属关系患者id
+     * </pre>
+     *
+     * <code>string relationshipPatientId = 52;</code>
+     * @return The relationshipPatientId.
+     */
+    @java.lang.Override
+    public java.lang.String getRelationshipPatientId() {
+      java.lang.Object ref = relationshipPatientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        relationshipPatientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *所属关系患者id
+     * </pre>
+     *
+     * <code>string relationshipPatientId = 52;</code>
+     * @return The bytes for relationshipPatientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRelationshipPatientIdBytes() {
+      java.lang.Object ref = relationshipPatientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        relationshipPatientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PROVINCEID_FIELD_NUMBER = 53;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object provinceId_ = "";
+    /**
+     * <pre>
+     *省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string provinceId = 53;</code>
+     * @return The provinceId.
+     */
+    @java.lang.Override
+    public java.lang.String getProvinceId() {
+      java.lang.Object ref = provinceId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        provinceId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string provinceId = 53;</code>
+     * @return The bytes for provinceId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getProvinceIdBytes() {
+      java.lang.Object ref = provinceId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        provinceId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CITYID_FIELD_NUMBER = 54;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object cityId_ = "";
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string cityId = 54;</code>
+     * @return The cityId.
+     */
+    @java.lang.Override
+    public java.lang.String getCityId() {
+      java.lang.Object ref = cityId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        cityId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string cityId = 54;</code>
+     * @return The bytes for cityId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCityIdBytes() {
+      java.lang.Object ref = cityId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        cityId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int COUNTYID_FIELD_NUMBER = 55;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object countyId_ = "";
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string countyId = 55;</code>
+     * @return The countyId.
+     */
+    @java.lang.Override
+    public java.lang.String getCountyId() {
+      java.lang.Object ref = countyId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        countyId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string countyId = 55;</code>
+     * @return The bytes for countyId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCountyIdBytes() {
+      java.lang.Object ref = countyId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        countyId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILEPROVINCEID_FIELD_NUMBER = 56;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileProvinceId_ = "";
+    /**
+     * <pre>
+     *省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string domicileProvinceId = 56;</code>
+     * @return The domicileProvinceId.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileProvinceId() {
+      java.lang.Object ref = domicileProvinceId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileProvinceId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string domicileProvinceId = 56;</code>
+     * @return The bytes for domicileProvinceId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileProvinceIdBytes() {
+      java.lang.Object ref = domicileProvinceId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileProvinceId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILECITYID_FIELD_NUMBER = 57;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileCityId_ = "";
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string domicileCityId = 57;</code>
+     * @return The domicileCityId.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileCityId() {
+      java.lang.Object ref = domicileCityId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileCityId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string domicileCityId = 57;</code>
+     * @return The bytes for domicileCityId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileCityIdBytes() {
+      java.lang.Object ref = domicileCityId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileCityId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILECOUNTYID_FIELD_NUMBER = 58;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileCountyId_ = "";
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string domicileCountyId = 58;</code>
+     * @return The domicileCountyId.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileCountyId() {
+      java.lang.Object ref = domicileCountyId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileCountyId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string domicileCountyId = 58;</code>
+     * @return The bytes for domicileCountyId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileCountyIdBytes() {
+      java.lang.Object ref = domicileCountyId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileCountyId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3038,6 +4670,78 @@ public final class MedicalRecordUserInfo {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(address_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 34, address_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(education_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 35, education_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthPlace_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 36, birthPlace_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hometown_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 37, hometown_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentAddress_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 38, currentAddress_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentAddressAdd_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 39, currentAddressAdd_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hometownAddress_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 40, hometownAddress_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hometownAddressAdd_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 41, hometownAddressAdd_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(nationality_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 42, nationality_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(email_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 43, email_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationship_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 44, relationship_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileProvince_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 45, domicileProvince_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCity_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 46, domicileCity_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCounty_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 47, domicileCounty_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileVillage_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 48, domicileVillage_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileHamlet_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 49, domicileHamlet_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileHouseNumber_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 50, domicileHouseNumber_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicilePostalCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 51, domicilePostalCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationshipPatientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 52, relationshipPatientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(provinceId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 53, provinceId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cityId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 54, cityId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(countyId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 55, countyId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileProvinceId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 56, domicileProvinceId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCityId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 57, domicileCityId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCountyId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 58, domicileCountyId_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3150,6 +4854,78 @@ public final class MedicalRecordUserInfo {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(address_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(34, address_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(education_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(35, education_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthPlace_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(36, birthPlace_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hometown_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(37, hometown_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentAddress_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(38, currentAddress_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentAddressAdd_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(39, currentAddressAdd_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hometownAddress_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(40, hometownAddress_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hometownAddressAdd_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(41, hometownAddressAdd_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(nationality_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(42, nationality_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(email_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(43, email_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationship_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(44, relationship_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileProvince_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(45, domicileProvince_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCity_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(46, domicileCity_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCounty_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(47, domicileCounty_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileVillage_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(48, domicileVillage_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileHamlet_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(49, domicileHamlet_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileHouseNumber_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(50, domicileHouseNumber_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicilePostalCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(51, domicilePostalCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationshipPatientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(52, relationshipPatientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(provinceId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(53, provinceId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cityId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(54, cityId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(countyId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(55, countyId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileProvinceId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(56, domicileProvinceId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCityId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(57, domicileCityId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCountyId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(58, domicileCountyId_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -3233,6 +5009,54 @@ public final class MedicalRecordUserInfo {
           .equals(other.getUpdateTime())) return false;
       if (!getAddress()
           .equals(other.getAddress())) return false;
+      if (!getEducation()
+          .equals(other.getEducation())) return false;
+      if (!getBirthPlace()
+          .equals(other.getBirthPlace())) return false;
+      if (!getHometown()
+          .equals(other.getHometown())) return false;
+      if (!getCurrentAddress()
+          .equals(other.getCurrentAddress())) return false;
+      if (!getCurrentAddressAdd()
+          .equals(other.getCurrentAddressAdd())) return false;
+      if (!getHometownAddress()
+          .equals(other.getHometownAddress())) return false;
+      if (!getHometownAddressAdd()
+          .equals(other.getHometownAddressAdd())) return false;
+      if (!getNationality()
+          .equals(other.getNationality())) return false;
+      if (!getEmail()
+          .equals(other.getEmail())) return false;
+      if (!getRelationship()
+          .equals(other.getRelationship())) return false;
+      if (!getDomicileProvince()
+          .equals(other.getDomicileProvince())) return false;
+      if (!getDomicileCity()
+          .equals(other.getDomicileCity())) return false;
+      if (!getDomicileCounty()
+          .equals(other.getDomicileCounty())) return false;
+      if (!getDomicileVillage()
+          .equals(other.getDomicileVillage())) return false;
+      if (!getDomicileHamlet()
+          .equals(other.getDomicileHamlet())) return false;
+      if (!getDomicileHouseNumber()
+          .equals(other.getDomicileHouseNumber())) return false;
+      if (!getDomicilePostalCode()
+          .equals(other.getDomicilePostalCode())) return false;
+      if (!getRelationshipPatientId()
+          .equals(other.getRelationshipPatientId())) return false;
+      if (!getProvinceId()
+          .equals(other.getProvinceId())) return false;
+      if (!getCityId()
+          .equals(other.getCityId())) return false;
+      if (!getCountyId()
+          .equals(other.getCountyId())) return false;
+      if (!getDomicileProvinceId()
+          .equals(other.getDomicileProvinceId())) return false;
+      if (!getDomicileCityId()
+          .equals(other.getDomicileCityId())) return false;
+      if (!getDomicileCountyId()
+          .equals(other.getDomicileCountyId())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3313,6 +5137,54 @@ public final class MedicalRecordUserInfo {
       hash = (53 * hash) + getUpdateTime().hashCode();
       hash = (37 * hash) + ADDRESS_FIELD_NUMBER;
       hash = (53 * hash) + getAddress().hashCode();
+      hash = (37 * hash) + EDUCATION_FIELD_NUMBER;
+      hash = (53 * hash) + getEducation().hashCode();
+      hash = (37 * hash) + BIRTHPLACE_FIELD_NUMBER;
+      hash = (53 * hash) + getBirthPlace().hashCode();
+      hash = (37 * hash) + HOMETOWN_FIELD_NUMBER;
+      hash = (53 * hash) + getHometown().hashCode();
+      hash = (37 * hash) + CURRENTADDRESS_FIELD_NUMBER;
+      hash = (53 * hash) + getCurrentAddress().hashCode();
+      hash = (37 * hash) + CURRENTADDRESSADD_FIELD_NUMBER;
+      hash = (53 * hash) + getCurrentAddressAdd().hashCode();
+      hash = (37 * hash) + HOMETOWNADDRESS_FIELD_NUMBER;
+      hash = (53 * hash) + getHometownAddress().hashCode();
+      hash = (37 * hash) + HOMETOWNADDRESSADD_FIELD_NUMBER;
+      hash = (53 * hash) + getHometownAddressAdd().hashCode();
+      hash = (37 * hash) + NATIONALITY_FIELD_NUMBER;
+      hash = (53 * hash) + getNationality().hashCode();
+      hash = (37 * hash) + EMAIL_FIELD_NUMBER;
+      hash = (53 * hash) + getEmail().hashCode();
+      hash = (37 * hash) + RELATIONSHIP_FIELD_NUMBER;
+      hash = (53 * hash) + getRelationship().hashCode();
+      hash = (37 * hash) + DOMICILEPROVINCE_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileProvince().hashCode();
+      hash = (37 * hash) + DOMICILECITY_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileCity().hashCode();
+      hash = (37 * hash) + DOMICILECOUNTY_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileCounty().hashCode();
+      hash = (37 * hash) + DOMICILEVILLAGE_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileVillage().hashCode();
+      hash = (37 * hash) + DOMICILEHAMLET_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileHamlet().hashCode();
+      hash = (37 * hash) + DOMICILEHOUSENUMBER_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileHouseNumber().hashCode();
+      hash = (37 * hash) + DOMICILEPOSTALCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicilePostalCode().hashCode();
+      hash = (37 * hash) + RELATIONSHIPPATIENTID_FIELD_NUMBER;
+      hash = (53 * hash) + getRelationshipPatientId().hashCode();
+      hash = (37 * hash) + PROVINCEID_FIELD_NUMBER;
+      hash = (53 * hash) + getProvinceId().hashCode();
+      hash = (37 * hash) + CITYID_FIELD_NUMBER;
+      hash = (53 * hash) + getCityId().hashCode();
+      hash = (37 * hash) + COUNTYID_FIELD_NUMBER;
+      hash = (53 * hash) + getCountyId().hashCode();
+      hash = (37 * hash) + DOMICILEPROVINCEID_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileProvinceId().hashCode();
+      hash = (37 * hash) + DOMICILECITYID_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileCityId().hashCode();
+      hash = (37 * hash) + DOMICILECOUNTYID_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileCountyId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3479,6 +5351,30 @@ public final class MedicalRecordUserInfo {
         createTime_ = "";
         updateTime_ = "";
         address_ = "";
+        education_ = "";
+        birthPlace_ = "";
+        hometown_ = "";
+        currentAddress_ = "";
+        currentAddressAdd_ = "";
+        hometownAddress_ = "";
+        hometownAddressAdd_ = "";
+        nationality_ = "";
+        email_ = "";
+        relationship_ = "";
+        domicileProvince_ = "";
+        domicileCity_ = "";
+        domicileCounty_ = "";
+        domicileVillage_ = "";
+        domicileHamlet_ = "";
+        domicileHouseNumber_ = "";
+        domicilePostalCode_ = "";
+        relationshipPatientId_ = "";
+        provinceId_ = "";
+        cityId_ = "";
+        countyId_ = "";
+        domicileProvinceId_ = "";
+        domicileCityId_ = "";
+        domicileCountyId_ = "";
         return this;
       }
 
@@ -3618,6 +5514,78 @@ public final class MedicalRecordUserInfo {
         }
         if (((from_bitField1_ & 0x00000002) != 0)) {
           result.address_ = address_;
+        }
+        if (((from_bitField1_ & 0x00000004) != 0)) {
+          result.education_ = education_;
+        }
+        if (((from_bitField1_ & 0x00000008) != 0)) {
+          result.birthPlace_ = birthPlace_;
+        }
+        if (((from_bitField1_ & 0x00000010) != 0)) {
+          result.hometown_ = hometown_;
+        }
+        if (((from_bitField1_ & 0x00000020) != 0)) {
+          result.currentAddress_ = currentAddress_;
+        }
+        if (((from_bitField1_ & 0x00000040) != 0)) {
+          result.currentAddressAdd_ = currentAddressAdd_;
+        }
+        if (((from_bitField1_ & 0x00000080) != 0)) {
+          result.hometownAddress_ = hometownAddress_;
+        }
+        if (((from_bitField1_ & 0x00000100) != 0)) {
+          result.hometownAddressAdd_ = hometownAddressAdd_;
+        }
+        if (((from_bitField1_ & 0x00000200) != 0)) {
+          result.nationality_ = nationality_;
+        }
+        if (((from_bitField1_ & 0x00000400) != 0)) {
+          result.email_ = email_;
+        }
+        if (((from_bitField1_ & 0x00000800) != 0)) {
+          result.relationship_ = relationship_;
+        }
+        if (((from_bitField1_ & 0x00001000) != 0)) {
+          result.domicileProvince_ = domicileProvince_;
+        }
+        if (((from_bitField1_ & 0x00002000) != 0)) {
+          result.domicileCity_ = domicileCity_;
+        }
+        if (((from_bitField1_ & 0x00004000) != 0)) {
+          result.domicileCounty_ = domicileCounty_;
+        }
+        if (((from_bitField1_ & 0x00008000) != 0)) {
+          result.domicileVillage_ = domicileVillage_;
+        }
+        if (((from_bitField1_ & 0x00010000) != 0)) {
+          result.domicileHamlet_ = domicileHamlet_;
+        }
+        if (((from_bitField1_ & 0x00020000) != 0)) {
+          result.domicileHouseNumber_ = domicileHouseNumber_;
+        }
+        if (((from_bitField1_ & 0x00040000) != 0)) {
+          result.domicilePostalCode_ = domicilePostalCode_;
+        }
+        if (((from_bitField1_ & 0x00080000) != 0)) {
+          result.relationshipPatientId_ = relationshipPatientId_;
+        }
+        if (((from_bitField1_ & 0x00100000) != 0)) {
+          result.provinceId_ = provinceId_;
+        }
+        if (((from_bitField1_ & 0x00200000) != 0)) {
+          result.cityId_ = cityId_;
+        }
+        if (((from_bitField1_ & 0x00400000) != 0)) {
+          result.countyId_ = countyId_;
+        }
+        if (((from_bitField1_ & 0x00800000) != 0)) {
+          result.domicileProvinceId_ = domicileProvinceId_;
+        }
+        if (((from_bitField1_ & 0x01000000) != 0)) {
+          result.domicileCityId_ = domicileCityId_;
+        }
+        if (((from_bitField1_ & 0x02000000) != 0)) {
+          result.domicileCountyId_ = domicileCountyId_;
         }
       }
 
@@ -3833,6 +5801,126 @@ public final class MedicalRecordUserInfo {
           bitField1_ |= 0x00000002;
           onChanged();
         }
+        if (!other.getEducation().isEmpty()) {
+          education_ = other.education_;
+          bitField1_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getBirthPlace().isEmpty()) {
+          birthPlace_ = other.birthPlace_;
+          bitField1_ |= 0x00000008;
+          onChanged();
+        }
+        if (!other.getHometown().isEmpty()) {
+          hometown_ = other.hometown_;
+          bitField1_ |= 0x00000010;
+          onChanged();
+        }
+        if (!other.getCurrentAddress().isEmpty()) {
+          currentAddress_ = other.currentAddress_;
+          bitField1_ |= 0x00000020;
+          onChanged();
+        }
+        if (!other.getCurrentAddressAdd().isEmpty()) {
+          currentAddressAdd_ = other.currentAddressAdd_;
+          bitField1_ |= 0x00000040;
+          onChanged();
+        }
+        if (!other.getHometownAddress().isEmpty()) {
+          hometownAddress_ = other.hometownAddress_;
+          bitField1_ |= 0x00000080;
+          onChanged();
+        }
+        if (!other.getHometownAddressAdd().isEmpty()) {
+          hometownAddressAdd_ = other.hometownAddressAdd_;
+          bitField1_ |= 0x00000100;
+          onChanged();
+        }
+        if (!other.getNationality().isEmpty()) {
+          nationality_ = other.nationality_;
+          bitField1_ |= 0x00000200;
+          onChanged();
+        }
+        if (!other.getEmail().isEmpty()) {
+          email_ = other.email_;
+          bitField1_ |= 0x00000400;
+          onChanged();
+        }
+        if (!other.getRelationship().isEmpty()) {
+          relationship_ = other.relationship_;
+          bitField1_ |= 0x00000800;
+          onChanged();
+        }
+        if (!other.getDomicileProvince().isEmpty()) {
+          domicileProvince_ = other.domicileProvince_;
+          bitField1_ |= 0x00001000;
+          onChanged();
+        }
+        if (!other.getDomicileCity().isEmpty()) {
+          domicileCity_ = other.domicileCity_;
+          bitField1_ |= 0x00002000;
+          onChanged();
+        }
+        if (!other.getDomicileCounty().isEmpty()) {
+          domicileCounty_ = other.domicileCounty_;
+          bitField1_ |= 0x00004000;
+          onChanged();
+        }
+        if (!other.getDomicileVillage().isEmpty()) {
+          domicileVillage_ = other.domicileVillage_;
+          bitField1_ |= 0x00008000;
+          onChanged();
+        }
+        if (!other.getDomicileHamlet().isEmpty()) {
+          domicileHamlet_ = other.domicileHamlet_;
+          bitField1_ |= 0x00010000;
+          onChanged();
+        }
+        if (!other.getDomicileHouseNumber().isEmpty()) {
+          domicileHouseNumber_ = other.domicileHouseNumber_;
+          bitField1_ |= 0x00020000;
+          onChanged();
+        }
+        if (!other.getDomicilePostalCode().isEmpty()) {
+          domicilePostalCode_ = other.domicilePostalCode_;
+          bitField1_ |= 0x00040000;
+          onChanged();
+        }
+        if (!other.getRelationshipPatientId().isEmpty()) {
+          relationshipPatientId_ = other.relationshipPatientId_;
+          bitField1_ |= 0x00080000;
+          onChanged();
+        }
+        if (!other.getProvinceId().isEmpty()) {
+          provinceId_ = other.provinceId_;
+          bitField1_ |= 0x00100000;
+          onChanged();
+        }
+        if (!other.getCityId().isEmpty()) {
+          cityId_ = other.cityId_;
+          bitField1_ |= 0x00200000;
+          onChanged();
+        }
+        if (!other.getCountyId().isEmpty()) {
+          countyId_ = other.countyId_;
+          bitField1_ |= 0x00400000;
+          onChanged();
+        }
+        if (!other.getDomicileProvinceId().isEmpty()) {
+          domicileProvinceId_ = other.domicileProvinceId_;
+          bitField1_ |= 0x00800000;
+          onChanged();
+        }
+        if (!other.getDomicileCityId().isEmpty()) {
+          domicileCityId_ = other.domicileCityId_;
+          bitField1_ |= 0x01000000;
+          onChanged();
+        }
+        if (!other.getDomicileCountyId().isEmpty()) {
+          domicileCountyId_ = other.domicileCountyId_;
+          bitField1_ |= 0x02000000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -4029,6 +6117,126 @@ public final class MedicalRecordUserInfo {
                 bitField1_ |= 0x00000002;
                 break;
               } // case 274
+              case 282: {
+                education_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000004;
+                break;
+              } // case 282
+              case 290: {
+                birthPlace_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000008;
+                break;
+              } // case 290
+              case 298: {
+                hometown_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000010;
+                break;
+              } // case 298
+              case 306: {
+                currentAddress_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000020;
+                break;
+              } // case 306
+              case 314: {
+                currentAddressAdd_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000040;
+                break;
+              } // case 314
+              case 322: {
+                hometownAddress_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000080;
+                break;
+              } // case 322
+              case 330: {
+                hometownAddressAdd_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000100;
+                break;
+              } // case 330
+              case 338: {
+                nationality_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000200;
+                break;
+              } // case 338
+              case 346: {
+                email_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000400;
+                break;
+              } // case 346
+              case 354: {
+                relationship_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000800;
+                break;
+              } // case 354
+              case 362: {
+                domicileProvince_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00001000;
+                break;
+              } // case 362
+              case 370: {
+                domicileCity_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00002000;
+                break;
+              } // case 370
+              case 378: {
+                domicileCounty_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00004000;
+                break;
+              } // case 378
+              case 386: {
+                domicileVillage_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00008000;
+                break;
+              } // case 386
+              case 394: {
+                domicileHamlet_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00010000;
+                break;
+              } // case 394
+              case 402: {
+                domicileHouseNumber_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00020000;
+                break;
+              } // case 402
+              case 410: {
+                domicilePostalCode_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00040000;
+                break;
+              } // case 410
+              case 418: {
+                relationshipPatientId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00080000;
+                break;
+              } // case 418
+              case 426: {
+                provinceId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00100000;
+                break;
+              } // case 426
+              case 434: {
+                cityId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00200000;
+                break;
+              } // case 434
+              case 442: {
+                countyId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00400000;
+                break;
+              } // case 442
+              case 450: {
+                domicileProvinceId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00800000;
+                break;
+              } // case 450
+              case 458: {
+                domicileCityId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x01000000;
+                break;
+              } // case 458
+              case 466: {
+                domicileCountyId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x02000000;
+                break;
+              } // case 466
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -7126,6 +9334,2214 @@ public final class MedicalRecordUserInfo {
         onChanged();
         return this;
       }
+
+      private java.lang.Object education_ = "";
+      /**
+       * <pre>
+       *文化程度编码GB/T4658
+       * </pre>
+       *
+       * <code>string education = 35;</code>
+       * @return The education.
+       */
+      public java.lang.String getEducation() {
+        java.lang.Object ref = education_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          education_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *文化程度编码GB/T4658
+       * </pre>
+       *
+       * <code>string education = 35;</code>
+       * @return The bytes for education.
+       */
+      public com.google.protobuf.ByteString
+          getEducationBytes() {
+        java.lang.Object ref = education_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          education_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *文化程度编码GB/T4658
+       * </pre>
+       *
+       * <code>string education = 35;</code>
+       * @param value The education to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEducation(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        education_ = value;
+        bitField1_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *文化程度编码GB/T4658
+       * </pre>
+       *
+       * <code>string education = 35;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEducation() {
+        education_ = getDefaultInstance().getEducation();
+        bitField1_ = (bitField1_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *文化程度编码GB/T4658
+       * </pre>
+       *
+       * <code>string education = 35;</code>
+       * @param value The bytes for education to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEducationBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        education_ = value;
+        bitField1_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object birthPlace_ = "";
+      /**
+       * <pre>
+       *出生地
+       * </pre>
+       *
+       * <code>string birthPlace = 36;</code>
+       * @return The birthPlace.
+       */
+      public java.lang.String getBirthPlace() {
+        java.lang.Object ref = birthPlace_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          birthPlace_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *出生地
+       * </pre>
+       *
+       * <code>string birthPlace = 36;</code>
+       * @return The bytes for birthPlace.
+       */
+      public com.google.protobuf.ByteString
+          getBirthPlaceBytes() {
+        java.lang.Object ref = birthPlace_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          birthPlace_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *出生地
+       * </pre>
+       *
+       * <code>string birthPlace = 36;</code>
+       * @param value The birthPlace to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBirthPlace(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        birthPlace_ = value;
+        bitField1_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *出生地
+       * </pre>
+       *
+       * <code>string birthPlace = 36;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBirthPlace() {
+        birthPlace_ = getDefaultInstance().getBirthPlace();
+        bitField1_ = (bitField1_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *出生地
+       * </pre>
+       *
+       * <code>string birthPlace = 36;</code>
+       * @param value The bytes for birthPlace to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBirthPlaceBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        birthPlace_ = value;
+        bitField1_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object hometown_ = "";
+      /**
+       * <pre>
+       *籍贯
+       * </pre>
+       *
+       * <code>string hometown = 37;</code>
+       * @return The hometown.
+       */
+      public java.lang.String getHometown() {
+        java.lang.Object ref = hometown_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          hometown_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *籍贯
+       * </pre>
+       *
+       * <code>string hometown = 37;</code>
+       * @return The bytes for hometown.
+       */
+      public com.google.protobuf.ByteString
+          getHometownBytes() {
+        java.lang.Object ref = hometown_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          hometown_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *籍贯
+       * </pre>
+       *
+       * <code>string hometown = 37;</code>
+       * @param value The hometown to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHometown(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        hometown_ = value;
+        bitField1_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *籍贯
+       * </pre>
+       *
+       * <code>string hometown = 37;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHometown() {
+        hometown_ = getDefaultInstance().getHometown();
+        bitField1_ = (bitField1_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *籍贯
+       * </pre>
+       *
+       * <code>string hometown = 37;</code>
+       * @param value The bytes for hometown to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHometownBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        hometown_ = value;
+        bitField1_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object currentAddress_ = "";
+      /**
+       * <pre>
+       *现地址
+       * </pre>
+       *
+       * <code>string currentAddress = 38;</code>
+       * @return The currentAddress.
+       */
+      public java.lang.String getCurrentAddress() {
+        java.lang.Object ref = currentAddress_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          currentAddress_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *现地址
+       * </pre>
+       *
+       * <code>string currentAddress = 38;</code>
+       * @return The bytes for currentAddress.
+       */
+      public com.google.protobuf.ByteString
+          getCurrentAddressBytes() {
+        java.lang.Object ref = currentAddress_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          currentAddress_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *现地址
+       * </pre>
+       *
+       * <code>string currentAddress = 38;</code>
+       * @param value The currentAddress to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurrentAddress(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        currentAddress_ = value;
+        bitField1_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *现地址
+       * </pre>
+       *
+       * <code>string currentAddress = 38;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurrentAddress() {
+        currentAddress_ = getDefaultInstance().getCurrentAddress();
+        bitField1_ = (bitField1_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *现地址
+       * </pre>
+       *
+       * <code>string currentAddress = 38;</code>
+       * @param value The bytes for currentAddress to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurrentAddressBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        currentAddress_ = value;
+        bitField1_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object currentAddressAdd_ = "";
+      /**
+       * <pre>
+       *现地址(补充)
+       * </pre>
+       *
+       * <code>string currentAddressAdd = 39;</code>
+       * @return The currentAddressAdd.
+       */
+      public java.lang.String getCurrentAddressAdd() {
+        java.lang.Object ref = currentAddressAdd_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          currentAddressAdd_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *现地址(补充)
+       * </pre>
+       *
+       * <code>string currentAddressAdd = 39;</code>
+       * @return The bytes for currentAddressAdd.
+       */
+      public com.google.protobuf.ByteString
+          getCurrentAddressAddBytes() {
+        java.lang.Object ref = currentAddressAdd_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          currentAddressAdd_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *现地址(补充)
+       * </pre>
+       *
+       * <code>string currentAddressAdd = 39;</code>
+       * @param value The currentAddressAdd to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurrentAddressAdd(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        currentAddressAdd_ = value;
+        bitField1_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *现地址(补充)
+       * </pre>
+       *
+       * <code>string currentAddressAdd = 39;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurrentAddressAdd() {
+        currentAddressAdd_ = getDefaultInstance().getCurrentAddressAdd();
+        bitField1_ = (bitField1_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *现地址(补充)
+       * </pre>
+       *
+       * <code>string currentAddressAdd = 39;</code>
+       * @param value The bytes for currentAddressAdd to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurrentAddressAddBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        currentAddressAdd_ = value;
+        bitField1_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object hometownAddress_ = "";
+      /**
+       * <pre>
+       *户籍地址
+       * </pre>
+       *
+       * <code>string hometownAddress = 40;</code>
+       * @return The hometownAddress.
+       */
+      public java.lang.String getHometownAddress() {
+        java.lang.Object ref = hometownAddress_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          hometownAddress_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍地址
+       * </pre>
+       *
+       * <code>string hometownAddress = 40;</code>
+       * @return The bytes for hometownAddress.
+       */
+      public com.google.protobuf.ByteString
+          getHometownAddressBytes() {
+        java.lang.Object ref = hometownAddress_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          hometownAddress_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍地址
+       * </pre>
+       *
+       * <code>string hometownAddress = 40;</code>
+       * @param value The hometownAddress to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHometownAddress(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        hometownAddress_ = value;
+        bitField1_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍地址
+       * </pre>
+       *
+       * <code>string hometownAddress = 40;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHometownAddress() {
+        hometownAddress_ = getDefaultInstance().getHometownAddress();
+        bitField1_ = (bitField1_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍地址
+       * </pre>
+       *
+       * <code>string hometownAddress = 40;</code>
+       * @param value The bytes for hometownAddress to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHometownAddressBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        hometownAddress_ = value;
+        bitField1_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object hometownAddressAdd_ = "";
+      /**
+       * <pre>
+       *户籍地址（补充）
+       * </pre>
+       *
+       * <code>string hometownAddressAdd = 41;</code>
+       * @return The hometownAddressAdd.
+       */
+      public java.lang.String getHometownAddressAdd() {
+        java.lang.Object ref = hometownAddressAdd_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          hometownAddressAdd_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍地址（补充）
+       * </pre>
+       *
+       * <code>string hometownAddressAdd = 41;</code>
+       * @return The bytes for hometownAddressAdd.
+       */
+      public com.google.protobuf.ByteString
+          getHometownAddressAddBytes() {
+        java.lang.Object ref = hometownAddressAdd_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          hometownAddressAdd_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍地址（补充）
+       * </pre>
+       *
+       * <code>string hometownAddressAdd = 41;</code>
+       * @param value The hometownAddressAdd to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHometownAddressAdd(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        hometownAddressAdd_ = value;
+        bitField1_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍地址（补充）
+       * </pre>
+       *
+       * <code>string hometownAddressAdd = 41;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHometownAddressAdd() {
+        hometownAddressAdd_ = getDefaultInstance().getHometownAddressAdd();
+        bitField1_ = (bitField1_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍地址（补充）
+       * </pre>
+       *
+       * <code>string hometownAddressAdd = 41;</code>
+       * @param value The bytes for hometownAddressAdd to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHometownAddressAddBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        hometownAddressAdd_ = value;
+        bitField1_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object nationality_ = "";
+      /**
+       * <pre>
+       *国籍
+       * </pre>
+       *
+       * <code>string nationality = 42;</code>
+       * @return The nationality.
+       */
+      public java.lang.String getNationality() {
+        java.lang.Object ref = nationality_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          nationality_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *国籍
+       * </pre>
+       *
+       * <code>string nationality = 42;</code>
+       * @return The bytes for nationality.
+       */
+      public com.google.protobuf.ByteString
+          getNationalityBytes() {
+        java.lang.Object ref = nationality_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          nationality_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *国籍
+       * </pre>
+       *
+       * <code>string nationality = 42;</code>
+       * @param value The nationality to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNationality(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        nationality_ = value;
+        bitField1_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *国籍
+       * </pre>
+       *
+       * <code>string nationality = 42;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNationality() {
+        nationality_ = getDefaultInstance().getNationality();
+        bitField1_ = (bitField1_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *国籍
+       * </pre>
+       *
+       * <code>string nationality = 42;</code>
+       * @param value The bytes for nationality to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNationalityBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        nationality_ = value;
+        bitField1_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object email_ = "";
+      /**
+       * <pre>
+       *邮箱
+       * </pre>
+       *
+       * <code>string email = 43;</code>
+       * @return The email.
+       */
+      public java.lang.String getEmail() {
+        java.lang.Object ref = email_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          email_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *邮箱
+       * </pre>
+       *
+       * <code>string email = 43;</code>
+       * @return The bytes for email.
+       */
+      public com.google.protobuf.ByteString
+          getEmailBytes() {
+        java.lang.Object ref = email_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          email_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *邮箱
+       * </pre>
+       *
+       * <code>string email = 43;</code>
+       * @param value The email to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEmail(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        email_ = value;
+        bitField1_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *邮箱
+       * </pre>
+       *
+       * <code>string email = 43;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEmail() {
+        email_ = getDefaultInstance().getEmail();
+        bitField1_ = (bitField1_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *邮箱
+       * </pre>
+       *
+       * <code>string email = 43;</code>
+       * @param value The bytes for email to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEmailBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        email_ = value;
+        bitField1_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object relationship_ = "";
+      /**
+       * <pre>
+       *关系编码GB/T4761
+       * </pre>
+       *
+       * <code>string relationship = 44;</code>
+       * @return The relationship.
+       */
+      public java.lang.String getRelationship() {
+        java.lang.Object ref = relationship_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          relationship_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *关系编码GB/T4761
+       * </pre>
+       *
+       * <code>string relationship = 44;</code>
+       * @return The bytes for relationship.
+       */
+      public com.google.protobuf.ByteString
+          getRelationshipBytes() {
+        java.lang.Object ref = relationship_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          relationship_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *关系编码GB/T4761
+       * </pre>
+       *
+       * <code>string relationship = 44;</code>
+       * @param value The relationship to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationship(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        relationship_ = value;
+        bitField1_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *关系编码GB/T4761
+       * </pre>
+       *
+       * <code>string relationship = 44;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRelationship() {
+        relationship_ = getDefaultInstance().getRelationship();
+        bitField1_ = (bitField1_ & ~0x00000800);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *关系编码GB/T4761
+       * </pre>
+       *
+       * <code>string relationship = 44;</code>
+       * @param value The bytes for relationship to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationshipBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        relationship_ = value;
+        bitField1_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileProvince_ = "";
+      /**
+       * <pre>
+       *户籍省(自治区,直辖市)
+       * </pre>
+       *
+       * <code>string domicileProvince = 45;</code>
+       * @return The domicileProvince.
+       */
+      public java.lang.String getDomicileProvince() {
+        java.lang.Object ref = domicileProvince_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileProvince_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍省(自治区,直辖市)
+       * </pre>
+       *
+       * <code>string domicileProvince = 45;</code>
+       * @return The bytes for domicileProvince.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileProvinceBytes() {
+        java.lang.Object ref = domicileProvince_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileProvince_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍省(自治区,直辖市)
+       * </pre>
+       *
+       * <code>string domicileProvince = 45;</code>
+       * @param value The domicileProvince to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileProvince(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileProvince_ = value;
+        bitField1_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍省(自治区,直辖市)
+       * </pre>
+       *
+       * <code>string domicileProvince = 45;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileProvince() {
+        domicileProvince_ = getDefaultInstance().getDomicileProvince();
+        bitField1_ = (bitField1_ & ~0x00001000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍省(自治区,直辖市)
+       * </pre>
+       *
+       * <code>string domicileProvince = 45;</code>
+       * @param value The bytes for domicileProvince to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileProvinceBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileProvince_ = value;
+        bitField1_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileCity_ = "";
+      /**
+       * <pre>
+       *户籍市(地区,州)
+       * </pre>
+       *
+       * <code>string domicileCity = 46;</code>
+       * @return The domicileCity.
+       */
+      public java.lang.String getDomicileCity() {
+        java.lang.Object ref = domicileCity_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileCity_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍市(地区,州)
+       * </pre>
+       *
+       * <code>string domicileCity = 46;</code>
+       * @return The bytes for domicileCity.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileCityBytes() {
+        java.lang.Object ref = domicileCity_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileCity_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍市(地区,州)
+       * </pre>
+       *
+       * <code>string domicileCity = 46;</code>
+       * @param value The domicileCity to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCity(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileCity_ = value;
+        bitField1_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍市(地区,州)
+       * </pre>
+       *
+       * <code>string domicileCity = 46;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileCity() {
+        domicileCity_ = getDefaultInstance().getDomicileCity();
+        bitField1_ = (bitField1_ & ~0x00002000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍市(地区,州)
+       * </pre>
+       *
+       * <code>string domicileCity = 46;</code>
+       * @param value The bytes for domicileCity to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCityBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileCity_ = value;
+        bitField1_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileCounty_ = "";
+      /**
+       * <pre>
+       *户籍县(区)
+       * </pre>
+       *
+       * <code>string domicileCounty = 47;</code>
+       * @return The domicileCounty.
+       */
+      public java.lang.String getDomicileCounty() {
+        java.lang.Object ref = domicileCounty_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileCounty_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍县(区)
+       * </pre>
+       *
+       * <code>string domicileCounty = 47;</code>
+       * @return The bytes for domicileCounty.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileCountyBytes() {
+        java.lang.Object ref = domicileCounty_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileCounty_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍县(区)
+       * </pre>
+       *
+       * <code>string domicileCounty = 47;</code>
+       * @param value The domicileCounty to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCounty(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileCounty_ = value;
+        bitField1_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍县(区)
+       * </pre>
+       *
+       * <code>string domicileCounty = 47;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileCounty() {
+        domicileCounty_ = getDefaultInstance().getDomicileCounty();
+        bitField1_ = (bitField1_ & ~0x00004000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍县(区)
+       * </pre>
+       *
+       * <code>string domicileCounty = 47;</code>
+       * @param value The bytes for domicileCounty to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCountyBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileCounty_ = value;
+        bitField1_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileVillage_ = "";
+      /**
+       * <pre>
+       *户籍乡(镇,街道办事处)
+       * </pre>
+       *
+       * <code>string domicileVillage = 48;</code>
+       * @return The domicileVillage.
+       */
+      public java.lang.String getDomicileVillage() {
+        java.lang.Object ref = domicileVillage_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileVillage_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍乡(镇,街道办事处)
+       * </pre>
+       *
+       * <code>string domicileVillage = 48;</code>
+       * @return The bytes for domicileVillage.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileVillageBytes() {
+        java.lang.Object ref = domicileVillage_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileVillage_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍乡(镇,街道办事处)
+       * </pre>
+       *
+       * <code>string domicileVillage = 48;</code>
+       * @param value The domicileVillage to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileVillage(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileVillage_ = value;
+        bitField1_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍乡(镇,街道办事处)
+       * </pre>
+       *
+       * <code>string domicileVillage = 48;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileVillage() {
+        domicileVillage_ = getDefaultInstance().getDomicileVillage();
+        bitField1_ = (bitField1_ & ~0x00008000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍乡(镇,街道办事处)
+       * </pre>
+       *
+       * <code>string domicileVillage = 48;</code>
+       * @param value The bytes for domicileVillage to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileVillageBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileVillage_ = value;
+        bitField1_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileHamlet_ = "";
+      /**
+       * <pre>
+       *户籍村(街,路,弄等)
+       * </pre>
+       *
+       * <code>string domicileHamlet = 49;</code>
+       * @return The domicileHamlet.
+       */
+      public java.lang.String getDomicileHamlet() {
+        java.lang.Object ref = domicileHamlet_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileHamlet_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍村(街,路,弄等)
+       * </pre>
+       *
+       * <code>string domicileHamlet = 49;</code>
+       * @return The bytes for domicileHamlet.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileHamletBytes() {
+        java.lang.Object ref = domicileHamlet_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileHamlet_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍村(街,路,弄等)
+       * </pre>
+       *
+       * <code>string domicileHamlet = 49;</code>
+       * @param value The domicileHamlet to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileHamlet(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileHamlet_ = value;
+        bitField1_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍村(街,路,弄等)
+       * </pre>
+       *
+       * <code>string domicileHamlet = 49;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileHamlet() {
+        domicileHamlet_ = getDefaultInstance().getDomicileHamlet();
+        bitField1_ = (bitField1_ & ~0x00010000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍村(街,路,弄等)
+       * </pre>
+       *
+       * <code>string domicileHamlet = 49;</code>
+       * @param value The bytes for domicileHamlet to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileHamletBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileHamlet_ = value;
+        bitField1_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileHouseNumber_ = "";
+      /**
+       * <pre>
+       *户籍门牌号
+       * </pre>
+       *
+       * <code>string domicileHouseNumber = 50;</code>
+       * @return The domicileHouseNumber.
+       */
+      public java.lang.String getDomicileHouseNumber() {
+        java.lang.Object ref = domicileHouseNumber_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileHouseNumber_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍门牌号
+       * </pre>
+       *
+       * <code>string domicileHouseNumber = 50;</code>
+       * @return The bytes for domicileHouseNumber.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileHouseNumberBytes() {
+        java.lang.Object ref = domicileHouseNumber_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileHouseNumber_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍门牌号
+       * </pre>
+       *
+       * <code>string domicileHouseNumber = 50;</code>
+       * @param value The domicileHouseNumber to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileHouseNumber(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileHouseNumber_ = value;
+        bitField1_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍门牌号
+       * </pre>
+       *
+       * <code>string domicileHouseNumber = 50;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileHouseNumber() {
+        domicileHouseNumber_ = getDefaultInstance().getDomicileHouseNumber();
+        bitField1_ = (bitField1_ & ~0x00020000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍门牌号
+       * </pre>
+       *
+       * <code>string domicileHouseNumber = 50;</code>
+       * @param value The bytes for domicileHouseNumber to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileHouseNumberBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileHouseNumber_ = value;
+        bitField1_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicilePostalCode_ = "";
+      /**
+       * <pre>
+       *户籍邮政编码
+       * </pre>
+       *
+       * <code>string domicilePostalCode = 51;</code>
+       * @return The domicilePostalCode.
+       */
+      public java.lang.String getDomicilePostalCode() {
+        java.lang.Object ref = domicilePostalCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicilePostalCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍邮政编码
+       * </pre>
+       *
+       * <code>string domicilePostalCode = 51;</code>
+       * @return The bytes for domicilePostalCode.
+       */
+      public com.google.protobuf.ByteString
+          getDomicilePostalCodeBytes() {
+        java.lang.Object ref = domicilePostalCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicilePostalCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍邮政编码
+       * </pre>
+       *
+       * <code>string domicilePostalCode = 51;</code>
+       * @param value The domicilePostalCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicilePostalCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicilePostalCode_ = value;
+        bitField1_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍邮政编码
+       * </pre>
+       *
+       * <code>string domicilePostalCode = 51;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicilePostalCode() {
+        domicilePostalCode_ = getDefaultInstance().getDomicilePostalCode();
+        bitField1_ = (bitField1_ & ~0x00040000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍邮政编码
+       * </pre>
+       *
+       * <code>string domicilePostalCode = 51;</code>
+       * @param value The bytes for domicilePostalCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicilePostalCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicilePostalCode_ = value;
+        bitField1_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object relationshipPatientId_ = "";
+      /**
+       * <pre>
+       *所属关系患者id
+       * </pre>
+       *
+       * <code>string relationshipPatientId = 52;</code>
+       * @return The relationshipPatientId.
+       */
+      public java.lang.String getRelationshipPatientId() {
+        java.lang.Object ref = relationshipPatientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          relationshipPatientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *所属关系患者id
+       * </pre>
+       *
+       * <code>string relationshipPatientId = 52;</code>
+       * @return The bytes for relationshipPatientId.
+       */
+      public com.google.protobuf.ByteString
+          getRelationshipPatientIdBytes() {
+        java.lang.Object ref = relationshipPatientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          relationshipPatientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *所属关系患者id
+       * </pre>
+       *
+       * <code>string relationshipPatientId = 52;</code>
+       * @param value The relationshipPatientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationshipPatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        relationshipPatientId_ = value;
+        bitField1_ |= 0x00080000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *所属关系患者id
+       * </pre>
+       *
+       * <code>string relationshipPatientId = 52;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRelationshipPatientId() {
+        relationshipPatientId_ = getDefaultInstance().getRelationshipPatientId();
+        bitField1_ = (bitField1_ & ~0x00080000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *所属关系患者id
+       * </pre>
+       *
+       * <code>string relationshipPatientId = 52;</code>
+       * @param value The bytes for relationshipPatientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationshipPatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        relationshipPatientId_ = value;
+        bitField1_ |= 0x00080000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object provinceId_ = "";
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string provinceId = 53;</code>
+       * @return The provinceId.
+       */
+      public java.lang.String getProvinceId() {
+        java.lang.Object ref = provinceId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          provinceId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string provinceId = 53;</code>
+       * @return The bytes for provinceId.
+       */
+      public com.google.protobuf.ByteString
+          getProvinceIdBytes() {
+        java.lang.Object ref = provinceId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          provinceId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string provinceId = 53;</code>
+       * @param value The provinceId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProvinceId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        provinceId_ = value;
+        bitField1_ |= 0x00100000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string provinceId = 53;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearProvinceId() {
+        provinceId_ = getDefaultInstance().getProvinceId();
+        bitField1_ = (bitField1_ & ~0x00100000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string provinceId = 53;</code>
+       * @param value The bytes for provinceId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProvinceIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        provinceId_ = value;
+        bitField1_ |= 0x00100000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object cityId_ = "";
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string cityId = 54;</code>
+       * @return The cityId.
+       */
+      public java.lang.String getCityId() {
+        java.lang.Object ref = cityId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          cityId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string cityId = 54;</code>
+       * @return The bytes for cityId.
+       */
+      public com.google.protobuf.ByteString
+          getCityIdBytes() {
+        java.lang.Object ref = cityId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          cityId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string cityId = 54;</code>
+       * @param value The cityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCityId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        cityId_ = value;
+        bitField1_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string cityId = 54;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCityId() {
+        cityId_ = getDefaultInstance().getCityId();
+        bitField1_ = (bitField1_ & ~0x00200000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string cityId = 54;</code>
+       * @param value The bytes for cityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCityIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        cityId_ = value;
+        bitField1_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object countyId_ = "";
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string countyId = 55;</code>
+       * @return The countyId.
+       */
+      public java.lang.String getCountyId() {
+        java.lang.Object ref = countyId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          countyId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string countyId = 55;</code>
+       * @return The bytes for countyId.
+       */
+      public com.google.protobuf.ByteString
+          getCountyIdBytes() {
+        java.lang.Object ref = countyId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          countyId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string countyId = 55;</code>
+       * @param value The countyId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCountyId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        countyId_ = value;
+        bitField1_ |= 0x00400000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string countyId = 55;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCountyId() {
+        countyId_ = getDefaultInstance().getCountyId();
+        bitField1_ = (bitField1_ & ~0x00400000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string countyId = 55;</code>
+       * @param value The bytes for countyId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCountyIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        countyId_ = value;
+        bitField1_ |= 0x00400000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileProvinceId_ = "";
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string domicileProvinceId = 56;</code>
+       * @return The domicileProvinceId.
+       */
+      public java.lang.String getDomicileProvinceId() {
+        java.lang.Object ref = domicileProvinceId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileProvinceId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string domicileProvinceId = 56;</code>
+       * @return The bytes for domicileProvinceId.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileProvinceIdBytes() {
+        java.lang.Object ref = domicileProvinceId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileProvinceId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string domicileProvinceId = 56;</code>
+       * @param value The domicileProvinceId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileProvinceId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileProvinceId_ = value;
+        bitField1_ |= 0x00800000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string domicileProvinceId = 56;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileProvinceId() {
+        domicileProvinceId_ = getDefaultInstance().getDomicileProvinceId();
+        bitField1_ = (bitField1_ & ~0x00800000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string domicileProvinceId = 56;</code>
+       * @param value The bytes for domicileProvinceId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileProvinceIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileProvinceId_ = value;
+        bitField1_ |= 0x00800000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileCityId_ = "";
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string domicileCityId = 57;</code>
+       * @return The domicileCityId.
+       */
+      public java.lang.String getDomicileCityId() {
+        java.lang.Object ref = domicileCityId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileCityId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string domicileCityId = 57;</code>
+       * @return The bytes for domicileCityId.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileCityIdBytes() {
+        java.lang.Object ref = domicileCityId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileCityId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string domicileCityId = 57;</code>
+       * @param value The domicileCityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCityId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileCityId_ = value;
+        bitField1_ |= 0x01000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string domicileCityId = 57;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileCityId() {
+        domicileCityId_ = getDefaultInstance().getDomicileCityId();
+        bitField1_ = (bitField1_ & ~0x01000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string domicileCityId = 57;</code>
+       * @param value The bytes for domicileCityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCityIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileCityId_ = value;
+        bitField1_ |= 0x01000000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileCountyId_ = "";
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string domicileCountyId = 58;</code>
+       * @return The domicileCountyId.
+       */
+      public java.lang.String getDomicileCountyId() {
+        java.lang.Object ref = domicileCountyId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileCountyId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string domicileCountyId = 58;</code>
+       * @return The bytes for domicileCountyId.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileCountyIdBytes() {
+        java.lang.Object ref = domicileCountyId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileCountyId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string domicileCountyId = 58;</code>
+       * @param value The domicileCountyId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCountyId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileCountyId_ = value;
+        bitField1_ |= 0x02000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string domicileCountyId = 58;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileCountyId() {
+        domicileCountyId_ = getDefaultInstance().getDomicileCountyId();
+        bitField1_ = (bitField1_ & ~0x02000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string domicileCountyId = 58;</code>
+       * @param value The bytes for domicileCountyId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCountyIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileCountyId_ = value;
+        bitField1_ |= 0x02000000;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -8423,6 +12839,558 @@ public final class MedicalRecordUserInfo {
 
   }
 
+  public interface RelationshipPatientIdRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.RelationshipPatientIdRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string relationshipPatientId = 1;</code>
+     * @return The relationshipPatientId.
+     */
+    java.lang.String getRelationshipPatientId();
+    /**
+     * <code>string relationshipPatientId = 1;</code>
+     * @return The bytes for relationshipPatientId.
+     */
+    com.google.protobuf.ByteString
+        getRelationshipPatientIdBytes();
+  }
+  /**
+   * Protobuf type {@code data.medical.RelationshipPatientIdRequest}
+   */
+  public static final class RelationshipPatientIdRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:data.medical.RelationshipPatientIdRequest)
+      RelationshipPatientIdRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use RelationshipPatientIdRequest.newBuilder() to construct.
+    private RelationshipPatientIdRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private RelationshipPatientIdRequest() {
+      relationshipPatientId_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new RelationshipPatientIdRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return data.medical.MedicalRecordUserInfo.internal_static_data_medical_RelationshipPatientIdRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return data.medical.MedicalRecordUserInfo.internal_static_data_medical_RelationshipPatientIdRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest.class, data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest.Builder.class);
+    }
+
+    public static final int RELATIONSHIPPATIENTID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object relationshipPatientId_ = "";
+    /**
+     * <code>string relationshipPatientId = 1;</code>
+     * @return The relationshipPatientId.
+     */
+    @java.lang.Override
+    public java.lang.String getRelationshipPatientId() {
+      java.lang.Object ref = relationshipPatientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        relationshipPatientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string relationshipPatientId = 1;</code>
+     * @return The bytes for relationshipPatientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRelationshipPatientIdBytes() {
+      java.lang.Object ref = relationshipPatientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        relationshipPatientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationshipPatientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, relationshipPatientId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationshipPatientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, relationshipPatientId_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest)) {
+        return super.equals(obj);
+      }
+      data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest other = (data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest) obj;
+
+      if (!getRelationshipPatientId()
+          .equals(other.getRelationshipPatientId())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + RELATIONSHIPPATIENTID_FIELD_NUMBER;
+      hash = (53 * hash) + getRelationshipPatientId().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code data.medical.RelationshipPatientIdRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:data.medical.RelationshipPatientIdRequest)
+        data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return data.medical.MedicalRecordUserInfo.internal_static_data_medical_RelationshipPatientIdRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return data.medical.MedicalRecordUserInfo.internal_static_data_medical_RelationshipPatientIdRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest.class, data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest.Builder.class);
+      }
+
+      // Construct using data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        relationshipPatientId_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return data.medical.MedicalRecordUserInfo.internal_static_data_medical_RelationshipPatientIdRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest getDefaultInstanceForType() {
+        return data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest build() {
+        data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest buildPartial() {
+        data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest result = new data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.relationshipPatientId_ = relationshipPatientId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest) {
+          return mergeFrom((data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest other) {
+        if (other == data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest.getDefaultInstance()) return this;
+        if (!other.getRelationshipPatientId().isEmpty()) {
+          relationshipPatientId_ = other.relationshipPatientId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                relationshipPatientId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object relationshipPatientId_ = "";
+      /**
+       * <code>string relationshipPatientId = 1;</code>
+       * @return The relationshipPatientId.
+       */
+      public java.lang.String getRelationshipPatientId() {
+        java.lang.Object ref = relationshipPatientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          relationshipPatientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string relationshipPatientId = 1;</code>
+       * @return The bytes for relationshipPatientId.
+       */
+      public com.google.protobuf.ByteString
+          getRelationshipPatientIdBytes() {
+        java.lang.Object ref = relationshipPatientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          relationshipPatientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string relationshipPatientId = 1;</code>
+       * @param value The relationshipPatientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationshipPatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        relationshipPatientId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string relationshipPatientId = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRelationshipPatientId() {
+        relationshipPatientId_ = getDefaultInstance().getRelationshipPatientId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string relationshipPatientId = 1;</code>
+       * @param value The bytes for relationshipPatientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationshipPatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        relationshipPatientId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:data.medical.RelationshipPatientIdRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:data.medical.RelationshipPatientIdRequest)
+    private static final data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest();
+    }
+
+    public static data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<RelationshipPatientIdRequest>
+        PARSER = new com.google.protobuf.AbstractParser<RelationshipPatientIdRequest>() {
+      @java.lang.Override
+      public RelationshipPatientIdRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<RelationshipPatientIdRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<RelationshipPatientIdRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface CreateTMedicalRecordUserInfoRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:data.medical.CreateTMedicalRecordUserInfoRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -9046,6 +14014,486 @@ public final class MedicalRecordUserInfo {
      */
     com.google.protobuf.ByteString
         getAddressBytes();
+
+    /**
+     * <pre>
+     *文化程度编码GB/T4658
+     * </pre>
+     *
+     * <code>string education = 32;</code>
+     * @return The education.
+     */
+    java.lang.String getEducation();
+    /**
+     * <pre>
+     *文化程度编码GB/T4658
+     * </pre>
+     *
+     * <code>string education = 32;</code>
+     * @return The bytes for education.
+     */
+    com.google.protobuf.ByteString
+        getEducationBytes();
+
+    /**
+     * <pre>
+     *出生地
+     * </pre>
+     *
+     * <code>string birthPlace = 33;</code>
+     * @return The birthPlace.
+     */
+    java.lang.String getBirthPlace();
+    /**
+     * <pre>
+     *出生地
+     * </pre>
+     *
+     * <code>string birthPlace = 33;</code>
+     * @return The bytes for birthPlace.
+     */
+    com.google.protobuf.ByteString
+        getBirthPlaceBytes();
+
+    /**
+     * <pre>
+     *籍贯
+     * </pre>
+     *
+     * <code>string hometown = 34;</code>
+     * @return The hometown.
+     */
+    java.lang.String getHometown();
+    /**
+     * <pre>
+     *籍贯
+     * </pre>
+     *
+     * <code>string hometown = 34;</code>
+     * @return The bytes for hometown.
+     */
+    com.google.protobuf.ByteString
+        getHometownBytes();
+
+    /**
+     * <pre>
+     *现地址
+     * </pre>
+     *
+     * <code>string currentAddress = 35;</code>
+     * @return The currentAddress.
+     */
+    java.lang.String getCurrentAddress();
+    /**
+     * <pre>
+     *现地址
+     * </pre>
+     *
+     * <code>string currentAddress = 35;</code>
+     * @return The bytes for currentAddress.
+     */
+    com.google.protobuf.ByteString
+        getCurrentAddressBytes();
+
+    /**
+     * <pre>
+     *现地址(补充)
+     * </pre>
+     *
+     * <code>string currentAddressAdd = 36;</code>
+     * @return The currentAddressAdd.
+     */
+    java.lang.String getCurrentAddressAdd();
+    /**
+     * <pre>
+     *现地址(补充)
+     * </pre>
+     *
+     * <code>string currentAddressAdd = 36;</code>
+     * @return The bytes for currentAddressAdd.
+     */
+    com.google.protobuf.ByteString
+        getCurrentAddressAddBytes();
+
+    /**
+     * <pre>
+     *户籍地址
+     * </pre>
+     *
+     * <code>string hometownAddress = 37;</code>
+     * @return The hometownAddress.
+     */
+    java.lang.String getHometownAddress();
+    /**
+     * <pre>
+     *户籍地址
+     * </pre>
+     *
+     * <code>string hometownAddress = 37;</code>
+     * @return The bytes for hometownAddress.
+     */
+    com.google.protobuf.ByteString
+        getHometownAddressBytes();
+
+    /**
+     * <pre>
+     *户籍地址（补充）
+     * </pre>
+     *
+     * <code>string hometownAddressAdd = 38;</code>
+     * @return The hometownAddressAdd.
+     */
+    java.lang.String getHometownAddressAdd();
+    /**
+     * <pre>
+     *户籍地址（补充）
+     * </pre>
+     *
+     * <code>string hometownAddressAdd = 38;</code>
+     * @return The bytes for hometownAddressAdd.
+     */
+    com.google.protobuf.ByteString
+        getHometownAddressAddBytes();
+
+    /**
+     * <pre>
+     *国籍
+     * </pre>
+     *
+     * <code>string nationality = 39;</code>
+     * @return The nationality.
+     */
+    java.lang.String getNationality();
+    /**
+     * <pre>
+     *国籍
+     * </pre>
+     *
+     * <code>string nationality = 39;</code>
+     * @return The bytes for nationality.
+     */
+    com.google.protobuf.ByteString
+        getNationalityBytes();
+
+    /**
+     * <pre>
+     *邮箱
+     * </pre>
+     *
+     * <code>string email = 40;</code>
+     * @return The email.
+     */
+    java.lang.String getEmail();
+    /**
+     * <pre>
+     *邮箱
+     * </pre>
+     *
+     * <code>string email = 40;</code>
+     * @return The bytes for email.
+     */
+    com.google.protobuf.ByteString
+        getEmailBytes();
+
+    /**
+     * <pre>
+     *关系编码GB/T4761
+     * </pre>
+     *
+     * <code>string relationship = 41;</code>
+     * @return The relationship.
+     */
+    java.lang.String getRelationship();
+    /**
+     * <pre>
+     *关系编码GB/T4761
+     * </pre>
+     *
+     * <code>string relationship = 41;</code>
+     * @return The bytes for relationship.
+     */
+    com.google.protobuf.ByteString
+        getRelationshipBytes();
+
+    /**
+     * <pre>
+     *户籍省(自治区,直辖市)
+     * </pre>
+     *
+     * <code>string domicileProvince = 42;</code>
+     * @return The domicileProvince.
+     */
+    java.lang.String getDomicileProvince();
+    /**
+     * <pre>
+     *户籍省(自治区,直辖市)
+     * </pre>
+     *
+     * <code>string domicileProvince = 42;</code>
+     * @return The bytes for domicileProvince.
+     */
+    com.google.protobuf.ByteString
+        getDomicileProvinceBytes();
+
+    /**
+     * <pre>
+     *户籍市(地区,州)
+     * </pre>
+     *
+     * <code>string domicileCity = 43;</code>
+     * @return The domicileCity.
+     */
+    java.lang.String getDomicileCity();
+    /**
+     * <pre>
+     *户籍市(地区,州)
+     * </pre>
+     *
+     * <code>string domicileCity = 43;</code>
+     * @return The bytes for domicileCity.
+     */
+    com.google.protobuf.ByteString
+        getDomicileCityBytes();
+
+    /**
+     * <pre>
+     *户籍县(区)
+     * </pre>
+     *
+     * <code>string domicileCounty = 44;</code>
+     * @return The domicileCounty.
+     */
+    java.lang.String getDomicileCounty();
+    /**
+     * <pre>
+     *户籍县(区)
+     * </pre>
+     *
+     * <code>string domicileCounty = 44;</code>
+     * @return The bytes for domicileCounty.
+     */
+    com.google.protobuf.ByteString
+        getDomicileCountyBytes();
+
+    /**
+     * <pre>
+     *户籍乡(镇,街道办事处)
+     * </pre>
+     *
+     * <code>string domicileVillage = 45;</code>
+     * @return The domicileVillage.
+     */
+    java.lang.String getDomicileVillage();
+    /**
+     * <pre>
+     *户籍乡(镇,街道办事处)
+     * </pre>
+     *
+     * <code>string domicileVillage = 45;</code>
+     * @return The bytes for domicileVillage.
+     */
+    com.google.protobuf.ByteString
+        getDomicileVillageBytes();
+
+    /**
+     * <pre>
+     *户籍村(街,路,弄等)
+     * </pre>
+     *
+     * <code>string domicileHamlet = 46;</code>
+     * @return The domicileHamlet.
+     */
+    java.lang.String getDomicileHamlet();
+    /**
+     * <pre>
+     *户籍村(街,路,弄等)
+     * </pre>
+     *
+     * <code>string domicileHamlet = 46;</code>
+     * @return The bytes for domicileHamlet.
+     */
+    com.google.protobuf.ByteString
+        getDomicileHamletBytes();
+
+    /**
+     * <pre>
+     *户籍门牌号
+     * </pre>
+     *
+     * <code>string domicileHouseNumber = 47;</code>
+     * @return The domicileHouseNumber.
+     */
+    java.lang.String getDomicileHouseNumber();
+    /**
+     * <pre>
+     *户籍门牌号
+     * </pre>
+     *
+     * <code>string domicileHouseNumber = 47;</code>
+     * @return The bytes for domicileHouseNumber.
+     */
+    com.google.protobuf.ByteString
+        getDomicileHouseNumberBytes();
+
+    /**
+     * <pre>
+     *户籍邮政编码
+     * </pre>
+     *
+     * <code>string domicilePostalCode = 48;</code>
+     * @return The domicilePostalCode.
+     */
+    java.lang.String getDomicilePostalCode();
+    /**
+     * <pre>
+     *户籍邮政编码
+     * </pre>
+     *
+     * <code>string domicilePostalCode = 48;</code>
+     * @return The bytes for domicilePostalCode.
+     */
+    com.google.protobuf.ByteString
+        getDomicilePostalCodeBytes();
+
+    /**
+     * <pre>
+     *所属关系患者id
+     * </pre>
+     *
+     * <code>string relationshipPatientId = 49;</code>
+     * @return The relationshipPatientId.
+     */
+    java.lang.String getRelationshipPatientId();
+    /**
+     * <pre>
+     *所属关系患者id
+     * </pre>
+     *
+     * <code>string relationshipPatientId = 49;</code>
+     * @return The bytes for relationshipPatientId.
+     */
+    com.google.protobuf.ByteString
+        getRelationshipPatientIdBytes();
+
+    /**
+     * <pre>
+     *省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string provinceId = 50;</code>
+     * @return The provinceId.
+     */
+    java.lang.String getProvinceId();
+    /**
+     * <pre>
+     *省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string provinceId = 50;</code>
+     * @return The bytes for provinceId.
+     */
+    com.google.protobuf.ByteString
+        getProvinceIdBytes();
+
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string cityId = 51;</code>
+     * @return The cityId.
+     */
+    java.lang.String getCityId();
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string cityId = 51;</code>
+     * @return The bytes for cityId.
+     */
+    com.google.protobuf.ByteString
+        getCityIdBytes();
+
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string countyId = 52;</code>
+     * @return The countyId.
+     */
+    java.lang.String getCountyId();
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string countyId = 52;</code>
+     * @return The bytes for countyId.
+     */
+    com.google.protobuf.ByteString
+        getCountyIdBytes();
+
+    /**
+     * <pre>
+     *省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string domicileProvinceId = 53;</code>
+     * @return The domicileProvinceId.
+     */
+    java.lang.String getDomicileProvinceId();
+    /**
+     * <pre>
+     *省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string domicileProvinceId = 53;</code>
+     * @return The bytes for domicileProvinceId.
+     */
+    com.google.protobuf.ByteString
+        getDomicileProvinceIdBytes();
+
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string domicileCityId = 54;</code>
+     * @return The domicileCityId.
+     */
+    java.lang.String getDomicileCityId();
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string domicileCityId = 54;</code>
+     * @return The bytes for domicileCityId.
+     */
+    com.google.protobuf.ByteString
+        getDomicileCityIdBytes();
+
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string domicileCountyId = 55;</code>
+     * @return The domicileCountyId.
+     */
+    java.lang.String getDomicileCountyId();
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string domicileCountyId = 55;</code>
+     * @return The bytes for domicileCountyId.
+     */
+    com.google.protobuf.ByteString
+        getDomicileCountyIdBytes();
   }
   /**
    * Protobuf type {@code data.medical.CreateTMedicalRecordUserInfoRequest}
@@ -9091,6 +14539,30 @@ public final class MedicalRecordUserInfo {
       outpatientNumber_ = "";
       inpatientNumber_ = "";
       address_ = "";
+      education_ = "";
+      birthPlace_ = "";
+      hometown_ = "";
+      currentAddress_ = "";
+      currentAddressAdd_ = "";
+      hometownAddress_ = "";
+      hometownAddressAdd_ = "";
+      nationality_ = "";
+      email_ = "";
+      relationship_ = "";
+      domicileProvince_ = "";
+      domicileCity_ = "";
+      domicileCounty_ = "";
+      domicileVillage_ = "";
+      domicileHamlet_ = "";
+      domicileHouseNumber_ = "";
+      domicilePostalCode_ = "";
+      relationshipPatientId_ = "";
+      provinceId_ = "";
+      cityId_ = "";
+      countyId_ = "";
+      domicileProvinceId_ = "";
+      domicileCityId_ = "";
+      domicileCountyId_ = "";
     }
 
     @java.lang.Override
@@ -10570,6 +16042,1134 @@ public final class MedicalRecordUserInfo {
       }
     }
 
+    public static final int EDUCATION_FIELD_NUMBER = 32;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object education_ = "";
+    /**
+     * <pre>
+     *文化程度编码GB/T4658
+     * </pre>
+     *
+     * <code>string education = 32;</code>
+     * @return The education.
+     */
+    @java.lang.Override
+    public java.lang.String getEducation() {
+      java.lang.Object ref = education_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        education_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *文化程度编码GB/T4658
+     * </pre>
+     *
+     * <code>string education = 32;</code>
+     * @return The bytes for education.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEducationBytes() {
+      java.lang.Object ref = education_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        education_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int BIRTHPLACE_FIELD_NUMBER = 33;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object birthPlace_ = "";
+    /**
+     * <pre>
+     *出生地
+     * </pre>
+     *
+     * <code>string birthPlace = 33;</code>
+     * @return The birthPlace.
+     */
+    @java.lang.Override
+    public java.lang.String getBirthPlace() {
+      java.lang.Object ref = birthPlace_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        birthPlace_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *出生地
+     * </pre>
+     *
+     * <code>string birthPlace = 33;</code>
+     * @return The bytes for birthPlace.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBirthPlaceBytes() {
+      java.lang.Object ref = birthPlace_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        birthPlace_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int HOMETOWN_FIELD_NUMBER = 34;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object hometown_ = "";
+    /**
+     * <pre>
+     *籍贯
+     * </pre>
+     *
+     * <code>string hometown = 34;</code>
+     * @return The hometown.
+     */
+    @java.lang.Override
+    public java.lang.String getHometown() {
+      java.lang.Object ref = hometown_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        hometown_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *籍贯
+     * </pre>
+     *
+     * <code>string hometown = 34;</code>
+     * @return The bytes for hometown.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getHometownBytes() {
+      java.lang.Object ref = hometown_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        hometown_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CURRENTADDRESS_FIELD_NUMBER = 35;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object currentAddress_ = "";
+    /**
+     * <pre>
+     *现地址
+     * </pre>
+     *
+     * <code>string currentAddress = 35;</code>
+     * @return The currentAddress.
+     */
+    @java.lang.Override
+    public java.lang.String getCurrentAddress() {
+      java.lang.Object ref = currentAddress_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        currentAddress_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *现地址
+     * </pre>
+     *
+     * <code>string currentAddress = 35;</code>
+     * @return The bytes for currentAddress.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCurrentAddressBytes() {
+      java.lang.Object ref = currentAddress_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        currentAddress_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CURRENTADDRESSADD_FIELD_NUMBER = 36;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object currentAddressAdd_ = "";
+    /**
+     * <pre>
+     *现地址(补充)
+     * </pre>
+     *
+     * <code>string currentAddressAdd = 36;</code>
+     * @return The currentAddressAdd.
+     */
+    @java.lang.Override
+    public java.lang.String getCurrentAddressAdd() {
+      java.lang.Object ref = currentAddressAdd_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        currentAddressAdd_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *现地址(补充)
+     * </pre>
+     *
+     * <code>string currentAddressAdd = 36;</code>
+     * @return The bytes for currentAddressAdd.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCurrentAddressAddBytes() {
+      java.lang.Object ref = currentAddressAdd_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        currentAddressAdd_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int HOMETOWNADDRESS_FIELD_NUMBER = 37;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object hometownAddress_ = "";
+    /**
+     * <pre>
+     *户籍地址
+     * </pre>
+     *
+     * <code>string hometownAddress = 37;</code>
+     * @return The hometownAddress.
+     */
+    @java.lang.Override
+    public java.lang.String getHometownAddress() {
+      java.lang.Object ref = hometownAddress_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        hometownAddress_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍地址
+     * </pre>
+     *
+     * <code>string hometownAddress = 37;</code>
+     * @return The bytes for hometownAddress.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getHometownAddressBytes() {
+      java.lang.Object ref = hometownAddress_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        hometownAddress_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int HOMETOWNADDRESSADD_FIELD_NUMBER = 38;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object hometownAddressAdd_ = "";
+    /**
+     * <pre>
+     *户籍地址（补充）
+     * </pre>
+     *
+     * <code>string hometownAddressAdd = 38;</code>
+     * @return The hometownAddressAdd.
+     */
+    @java.lang.Override
+    public java.lang.String getHometownAddressAdd() {
+      java.lang.Object ref = hometownAddressAdd_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        hometownAddressAdd_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍地址（补充）
+     * </pre>
+     *
+     * <code>string hometownAddressAdd = 38;</code>
+     * @return The bytes for hometownAddressAdd.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getHometownAddressAddBytes() {
+      java.lang.Object ref = hometownAddressAdd_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        hometownAddressAdd_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int NATIONALITY_FIELD_NUMBER = 39;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object nationality_ = "";
+    /**
+     * <pre>
+     *国籍
+     * </pre>
+     *
+     * <code>string nationality = 39;</code>
+     * @return The nationality.
+     */
+    @java.lang.Override
+    public java.lang.String getNationality() {
+      java.lang.Object ref = nationality_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        nationality_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *国籍
+     * </pre>
+     *
+     * <code>string nationality = 39;</code>
+     * @return The bytes for nationality.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNationalityBytes() {
+      java.lang.Object ref = nationality_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        nationality_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int EMAIL_FIELD_NUMBER = 40;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object email_ = "";
+    /**
+     * <pre>
+     *邮箱
+     * </pre>
+     *
+     * <code>string email = 40;</code>
+     * @return The email.
+     */
+    @java.lang.Override
+    public java.lang.String getEmail() {
+      java.lang.Object ref = email_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        email_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *邮箱
+     * </pre>
+     *
+     * <code>string email = 40;</code>
+     * @return The bytes for email.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEmailBytes() {
+      java.lang.Object ref = email_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        email_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int RELATIONSHIP_FIELD_NUMBER = 41;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object relationship_ = "";
+    /**
+     * <pre>
+     *关系编码GB/T4761
+     * </pre>
+     *
+     * <code>string relationship = 41;</code>
+     * @return The relationship.
+     */
+    @java.lang.Override
+    public java.lang.String getRelationship() {
+      java.lang.Object ref = relationship_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        relationship_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *关系编码GB/T4761
+     * </pre>
+     *
+     * <code>string relationship = 41;</code>
+     * @return The bytes for relationship.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRelationshipBytes() {
+      java.lang.Object ref = relationship_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        relationship_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILEPROVINCE_FIELD_NUMBER = 42;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileProvince_ = "";
+    /**
+     * <pre>
+     *户籍省(自治区,直辖市)
+     * </pre>
+     *
+     * <code>string domicileProvince = 42;</code>
+     * @return The domicileProvince.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileProvince() {
+      java.lang.Object ref = domicileProvince_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileProvince_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍省(自治区,直辖市)
+     * </pre>
+     *
+     * <code>string domicileProvince = 42;</code>
+     * @return The bytes for domicileProvince.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileProvinceBytes() {
+      java.lang.Object ref = domicileProvince_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileProvince_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILECITY_FIELD_NUMBER = 43;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileCity_ = "";
+    /**
+     * <pre>
+     *户籍市(地区,州)
+     * </pre>
+     *
+     * <code>string domicileCity = 43;</code>
+     * @return The domicileCity.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileCity() {
+      java.lang.Object ref = domicileCity_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileCity_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍市(地区,州)
+     * </pre>
+     *
+     * <code>string domicileCity = 43;</code>
+     * @return The bytes for domicileCity.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileCityBytes() {
+      java.lang.Object ref = domicileCity_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileCity_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILECOUNTY_FIELD_NUMBER = 44;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileCounty_ = "";
+    /**
+     * <pre>
+     *户籍县(区)
+     * </pre>
+     *
+     * <code>string domicileCounty = 44;</code>
+     * @return The domicileCounty.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileCounty() {
+      java.lang.Object ref = domicileCounty_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileCounty_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍县(区)
+     * </pre>
+     *
+     * <code>string domicileCounty = 44;</code>
+     * @return The bytes for domicileCounty.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileCountyBytes() {
+      java.lang.Object ref = domicileCounty_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileCounty_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILEVILLAGE_FIELD_NUMBER = 45;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileVillage_ = "";
+    /**
+     * <pre>
+     *户籍乡(镇,街道办事处)
+     * </pre>
+     *
+     * <code>string domicileVillage = 45;</code>
+     * @return The domicileVillage.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileVillage() {
+      java.lang.Object ref = domicileVillage_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileVillage_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍乡(镇,街道办事处)
+     * </pre>
+     *
+     * <code>string domicileVillage = 45;</code>
+     * @return The bytes for domicileVillage.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileVillageBytes() {
+      java.lang.Object ref = domicileVillage_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileVillage_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILEHAMLET_FIELD_NUMBER = 46;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileHamlet_ = "";
+    /**
+     * <pre>
+     *户籍村(街,路,弄等)
+     * </pre>
+     *
+     * <code>string domicileHamlet = 46;</code>
+     * @return The domicileHamlet.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileHamlet() {
+      java.lang.Object ref = domicileHamlet_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileHamlet_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍村(街,路,弄等)
+     * </pre>
+     *
+     * <code>string domicileHamlet = 46;</code>
+     * @return The bytes for domicileHamlet.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileHamletBytes() {
+      java.lang.Object ref = domicileHamlet_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileHamlet_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILEHOUSENUMBER_FIELD_NUMBER = 47;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileHouseNumber_ = "";
+    /**
+     * <pre>
+     *户籍门牌号
+     * </pre>
+     *
+     * <code>string domicileHouseNumber = 47;</code>
+     * @return The domicileHouseNumber.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileHouseNumber() {
+      java.lang.Object ref = domicileHouseNumber_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileHouseNumber_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍门牌号
+     * </pre>
+     *
+     * <code>string domicileHouseNumber = 47;</code>
+     * @return The bytes for domicileHouseNumber.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileHouseNumberBytes() {
+      java.lang.Object ref = domicileHouseNumber_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileHouseNumber_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILEPOSTALCODE_FIELD_NUMBER = 48;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicilePostalCode_ = "";
+    /**
+     * <pre>
+     *户籍邮政编码
+     * </pre>
+     *
+     * <code>string domicilePostalCode = 48;</code>
+     * @return The domicilePostalCode.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicilePostalCode() {
+      java.lang.Object ref = domicilePostalCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicilePostalCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍邮政编码
+     * </pre>
+     *
+     * <code>string domicilePostalCode = 48;</code>
+     * @return The bytes for domicilePostalCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicilePostalCodeBytes() {
+      java.lang.Object ref = domicilePostalCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicilePostalCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int RELATIONSHIPPATIENTID_FIELD_NUMBER = 49;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object relationshipPatientId_ = "";
+    /**
+     * <pre>
+     *所属关系患者id
+     * </pre>
+     *
+     * <code>string relationshipPatientId = 49;</code>
+     * @return The relationshipPatientId.
+     */
+    @java.lang.Override
+    public java.lang.String getRelationshipPatientId() {
+      java.lang.Object ref = relationshipPatientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        relationshipPatientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *所属关系患者id
+     * </pre>
+     *
+     * <code>string relationshipPatientId = 49;</code>
+     * @return The bytes for relationshipPatientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRelationshipPatientIdBytes() {
+      java.lang.Object ref = relationshipPatientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        relationshipPatientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PROVINCEID_FIELD_NUMBER = 50;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object provinceId_ = "";
+    /**
+     * <pre>
+     *省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string provinceId = 50;</code>
+     * @return The provinceId.
+     */
+    @java.lang.Override
+    public java.lang.String getProvinceId() {
+      java.lang.Object ref = provinceId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        provinceId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string provinceId = 50;</code>
+     * @return The bytes for provinceId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getProvinceIdBytes() {
+      java.lang.Object ref = provinceId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        provinceId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CITYID_FIELD_NUMBER = 51;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object cityId_ = "";
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string cityId = 51;</code>
+     * @return The cityId.
+     */
+    @java.lang.Override
+    public java.lang.String getCityId() {
+      java.lang.Object ref = cityId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        cityId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string cityId = 51;</code>
+     * @return The bytes for cityId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCityIdBytes() {
+      java.lang.Object ref = cityId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        cityId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int COUNTYID_FIELD_NUMBER = 52;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object countyId_ = "";
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string countyId = 52;</code>
+     * @return The countyId.
+     */
+    @java.lang.Override
+    public java.lang.String getCountyId() {
+      java.lang.Object ref = countyId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        countyId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string countyId = 52;</code>
+     * @return The bytes for countyId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCountyIdBytes() {
+      java.lang.Object ref = countyId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        countyId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILEPROVINCEID_FIELD_NUMBER = 53;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileProvinceId_ = "";
+    /**
+     * <pre>
+     *省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string domicileProvinceId = 53;</code>
+     * @return The domicileProvinceId.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileProvinceId() {
+      java.lang.Object ref = domicileProvinceId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileProvinceId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string domicileProvinceId = 53;</code>
+     * @return The bytes for domicileProvinceId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileProvinceIdBytes() {
+      java.lang.Object ref = domicileProvinceId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileProvinceId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILECITYID_FIELD_NUMBER = 54;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileCityId_ = "";
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string domicileCityId = 54;</code>
+     * @return The domicileCityId.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileCityId() {
+      java.lang.Object ref = domicileCityId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileCityId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string domicileCityId = 54;</code>
+     * @return The bytes for domicileCityId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileCityIdBytes() {
+      java.lang.Object ref = domicileCityId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileCityId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILECOUNTYID_FIELD_NUMBER = 55;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileCountyId_ = "";
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string domicileCountyId = 55;</code>
+     * @return The domicileCountyId.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileCountyId() {
+      java.lang.Object ref = domicileCountyId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileCountyId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string domicileCountyId = 55;</code>
+     * @return The bytes for domicileCountyId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileCountyIdBytes() {
+      java.lang.Object ref = domicileCountyId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileCountyId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -10677,6 +17277,78 @@ public final class MedicalRecordUserInfo {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(address_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 31, address_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(education_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 32, education_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthPlace_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 33, birthPlace_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hometown_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 34, hometown_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentAddress_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 35, currentAddress_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentAddressAdd_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 36, currentAddressAdd_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hometownAddress_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 37, hometownAddress_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hometownAddressAdd_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 38, hometownAddressAdd_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(nationality_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 39, nationality_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(email_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 40, email_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationship_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 41, relationship_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileProvince_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 42, domicileProvince_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCity_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 43, domicileCity_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCounty_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 44, domicileCounty_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileVillage_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 45, domicileVillage_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileHamlet_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 46, domicileHamlet_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileHouseNumber_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 47, domicileHouseNumber_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicilePostalCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 48, domicilePostalCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationshipPatientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 49, relationshipPatientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(provinceId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 50, provinceId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cityId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 51, cityId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(countyId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 52, countyId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileProvinceId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 53, domicileProvinceId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCityId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 54, domicileCityId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCountyId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 55, domicileCountyId_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -10779,6 +17451,78 @@ public final class MedicalRecordUserInfo {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(address_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(31, address_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(education_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(32, education_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthPlace_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(33, birthPlace_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hometown_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(34, hometown_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentAddress_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(35, currentAddress_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentAddressAdd_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(36, currentAddressAdd_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hometownAddress_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(37, hometownAddress_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hometownAddressAdd_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(38, hometownAddressAdd_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(nationality_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(39, nationality_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(email_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(40, email_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationship_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(41, relationship_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileProvince_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(42, domicileProvince_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCity_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(43, domicileCity_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCounty_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(44, domicileCounty_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileVillage_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(45, domicileVillage_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileHamlet_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(46, domicileHamlet_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileHouseNumber_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(47, domicileHouseNumber_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicilePostalCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(48, domicilePostalCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationshipPatientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(49, relationshipPatientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(provinceId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(50, provinceId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cityId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(51, cityId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(countyId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(52, countyId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileProvinceId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(53, domicileProvinceId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCityId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(54, domicileCityId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCountyId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(55, domicileCountyId_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -10856,6 +17600,54 @@ public final class MedicalRecordUserInfo {
           .equals(other.getInpatientNumber())) return false;
       if (!getAddress()
           .equals(other.getAddress())) return false;
+      if (!getEducation()
+          .equals(other.getEducation())) return false;
+      if (!getBirthPlace()
+          .equals(other.getBirthPlace())) return false;
+      if (!getHometown()
+          .equals(other.getHometown())) return false;
+      if (!getCurrentAddress()
+          .equals(other.getCurrentAddress())) return false;
+      if (!getCurrentAddressAdd()
+          .equals(other.getCurrentAddressAdd())) return false;
+      if (!getHometownAddress()
+          .equals(other.getHometownAddress())) return false;
+      if (!getHometownAddressAdd()
+          .equals(other.getHometownAddressAdd())) return false;
+      if (!getNationality()
+          .equals(other.getNationality())) return false;
+      if (!getEmail()
+          .equals(other.getEmail())) return false;
+      if (!getRelationship()
+          .equals(other.getRelationship())) return false;
+      if (!getDomicileProvince()
+          .equals(other.getDomicileProvince())) return false;
+      if (!getDomicileCity()
+          .equals(other.getDomicileCity())) return false;
+      if (!getDomicileCounty()
+          .equals(other.getDomicileCounty())) return false;
+      if (!getDomicileVillage()
+          .equals(other.getDomicileVillage())) return false;
+      if (!getDomicileHamlet()
+          .equals(other.getDomicileHamlet())) return false;
+      if (!getDomicileHouseNumber()
+          .equals(other.getDomicileHouseNumber())) return false;
+      if (!getDomicilePostalCode()
+          .equals(other.getDomicilePostalCode())) return false;
+      if (!getRelationshipPatientId()
+          .equals(other.getRelationshipPatientId())) return false;
+      if (!getProvinceId()
+          .equals(other.getProvinceId())) return false;
+      if (!getCityId()
+          .equals(other.getCityId())) return false;
+      if (!getCountyId()
+          .equals(other.getCountyId())) return false;
+      if (!getDomicileProvinceId()
+          .equals(other.getDomicileProvinceId())) return false;
+      if (!getDomicileCityId()
+          .equals(other.getDomicileCityId())) return false;
+      if (!getDomicileCountyId()
+          .equals(other.getDomicileCountyId())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -10929,6 +17721,54 @@ public final class MedicalRecordUserInfo {
       hash = (53 * hash) + getInpatientNumber().hashCode();
       hash = (37 * hash) + ADDRESS_FIELD_NUMBER;
       hash = (53 * hash) + getAddress().hashCode();
+      hash = (37 * hash) + EDUCATION_FIELD_NUMBER;
+      hash = (53 * hash) + getEducation().hashCode();
+      hash = (37 * hash) + BIRTHPLACE_FIELD_NUMBER;
+      hash = (53 * hash) + getBirthPlace().hashCode();
+      hash = (37 * hash) + HOMETOWN_FIELD_NUMBER;
+      hash = (53 * hash) + getHometown().hashCode();
+      hash = (37 * hash) + CURRENTADDRESS_FIELD_NUMBER;
+      hash = (53 * hash) + getCurrentAddress().hashCode();
+      hash = (37 * hash) + CURRENTADDRESSADD_FIELD_NUMBER;
+      hash = (53 * hash) + getCurrentAddressAdd().hashCode();
+      hash = (37 * hash) + HOMETOWNADDRESS_FIELD_NUMBER;
+      hash = (53 * hash) + getHometownAddress().hashCode();
+      hash = (37 * hash) + HOMETOWNADDRESSADD_FIELD_NUMBER;
+      hash = (53 * hash) + getHometownAddressAdd().hashCode();
+      hash = (37 * hash) + NATIONALITY_FIELD_NUMBER;
+      hash = (53 * hash) + getNationality().hashCode();
+      hash = (37 * hash) + EMAIL_FIELD_NUMBER;
+      hash = (53 * hash) + getEmail().hashCode();
+      hash = (37 * hash) + RELATIONSHIP_FIELD_NUMBER;
+      hash = (53 * hash) + getRelationship().hashCode();
+      hash = (37 * hash) + DOMICILEPROVINCE_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileProvince().hashCode();
+      hash = (37 * hash) + DOMICILECITY_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileCity().hashCode();
+      hash = (37 * hash) + DOMICILECOUNTY_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileCounty().hashCode();
+      hash = (37 * hash) + DOMICILEVILLAGE_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileVillage().hashCode();
+      hash = (37 * hash) + DOMICILEHAMLET_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileHamlet().hashCode();
+      hash = (37 * hash) + DOMICILEHOUSENUMBER_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileHouseNumber().hashCode();
+      hash = (37 * hash) + DOMICILEPOSTALCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicilePostalCode().hashCode();
+      hash = (37 * hash) + RELATIONSHIPPATIENTID_FIELD_NUMBER;
+      hash = (53 * hash) + getRelationshipPatientId().hashCode();
+      hash = (37 * hash) + PROVINCEID_FIELD_NUMBER;
+      hash = (53 * hash) + getProvinceId().hashCode();
+      hash = (37 * hash) + CITYID_FIELD_NUMBER;
+      hash = (53 * hash) + getCityId().hashCode();
+      hash = (37 * hash) + COUNTYID_FIELD_NUMBER;
+      hash = (53 * hash) + getCountyId().hashCode();
+      hash = (37 * hash) + DOMICILEPROVINCEID_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileProvinceId().hashCode();
+      hash = (37 * hash) + DOMICILECITYID_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileCityId().hashCode();
+      hash = (37 * hash) + DOMICILECOUNTYID_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileCountyId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -11060,6 +17900,7 @@ public final class MedicalRecordUserInfo {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        bitField1_ = 0;
         patientId_ = "";
         healthCode_ = "";
         idCardCode_ = "";
@@ -11091,6 +17932,30 @@ public final class MedicalRecordUserInfo {
         outpatientNumber_ = "";
         inpatientNumber_ = "";
         address_ = "";
+        education_ = "";
+        birthPlace_ = "";
+        hometown_ = "";
+        currentAddress_ = "";
+        currentAddressAdd_ = "";
+        hometownAddress_ = "";
+        hometownAddressAdd_ = "";
+        nationality_ = "";
+        email_ = "";
+        relationship_ = "";
+        domicileProvince_ = "";
+        domicileCity_ = "";
+        domicileCounty_ = "";
+        domicileVillage_ = "";
+        domicileHamlet_ = "";
+        domicileHouseNumber_ = "";
+        domicilePostalCode_ = "";
+        relationshipPatientId_ = "";
+        provinceId_ = "";
+        cityId_ = "";
+        countyId_ = "";
+        domicileProvinceId_ = "";
+        domicileCityId_ = "";
+        domicileCountyId_ = "";
         return this;
       }
 
@@ -11118,6 +17983,7 @@ public final class MedicalRecordUserInfo {
       public data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest buildPartial() {
         data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest result = new data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest(this);
         if (bitField0_ != 0) { buildPartial0(result); }
+        if (bitField1_ != 0) { buildPartial1(result); }
         onBuilt();
         return result;
       }
@@ -11216,6 +18082,82 @@ public final class MedicalRecordUserInfo {
         }
         if (((from_bitField0_ & 0x40000000) != 0)) {
           result.address_ = address_;
+        }
+        if (((from_bitField0_ & 0x80000000) != 0)) {
+          result.education_ = education_;
+        }
+      }
+
+      private void buildPartial1(data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest result) {
+        int from_bitField1_ = bitField1_;
+        if (((from_bitField1_ & 0x00000001) != 0)) {
+          result.birthPlace_ = birthPlace_;
+        }
+        if (((from_bitField1_ & 0x00000002) != 0)) {
+          result.hometown_ = hometown_;
+        }
+        if (((from_bitField1_ & 0x00000004) != 0)) {
+          result.currentAddress_ = currentAddress_;
+        }
+        if (((from_bitField1_ & 0x00000008) != 0)) {
+          result.currentAddressAdd_ = currentAddressAdd_;
+        }
+        if (((from_bitField1_ & 0x00000010) != 0)) {
+          result.hometownAddress_ = hometownAddress_;
+        }
+        if (((from_bitField1_ & 0x00000020) != 0)) {
+          result.hometownAddressAdd_ = hometownAddressAdd_;
+        }
+        if (((from_bitField1_ & 0x00000040) != 0)) {
+          result.nationality_ = nationality_;
+        }
+        if (((from_bitField1_ & 0x00000080) != 0)) {
+          result.email_ = email_;
+        }
+        if (((from_bitField1_ & 0x00000100) != 0)) {
+          result.relationship_ = relationship_;
+        }
+        if (((from_bitField1_ & 0x00000200) != 0)) {
+          result.domicileProvince_ = domicileProvince_;
+        }
+        if (((from_bitField1_ & 0x00000400) != 0)) {
+          result.domicileCity_ = domicileCity_;
+        }
+        if (((from_bitField1_ & 0x00000800) != 0)) {
+          result.domicileCounty_ = domicileCounty_;
+        }
+        if (((from_bitField1_ & 0x00001000) != 0)) {
+          result.domicileVillage_ = domicileVillage_;
+        }
+        if (((from_bitField1_ & 0x00002000) != 0)) {
+          result.domicileHamlet_ = domicileHamlet_;
+        }
+        if (((from_bitField1_ & 0x00004000) != 0)) {
+          result.domicileHouseNumber_ = domicileHouseNumber_;
+        }
+        if (((from_bitField1_ & 0x00008000) != 0)) {
+          result.domicilePostalCode_ = domicilePostalCode_;
+        }
+        if (((from_bitField1_ & 0x00010000) != 0)) {
+          result.relationshipPatientId_ = relationshipPatientId_;
+        }
+        if (((from_bitField1_ & 0x00020000) != 0)) {
+          result.provinceId_ = provinceId_;
+        }
+        if (((from_bitField1_ & 0x00040000) != 0)) {
+          result.cityId_ = cityId_;
+        }
+        if (((from_bitField1_ & 0x00080000) != 0)) {
+          result.countyId_ = countyId_;
+        }
+        if (((from_bitField1_ & 0x00100000) != 0)) {
+          result.domicileProvinceId_ = domicileProvinceId_;
+        }
+        if (((from_bitField1_ & 0x00200000) != 0)) {
+          result.domicileCityId_ = domicileCityId_;
+        }
+        if (((from_bitField1_ & 0x00400000) != 0)) {
+          result.domicileCountyId_ = domicileCountyId_;
         }
       }
 
@@ -11418,6 +18360,126 @@ public final class MedicalRecordUserInfo {
           bitField0_ |= 0x40000000;
           onChanged();
         }
+        if (!other.getEducation().isEmpty()) {
+          education_ = other.education_;
+          bitField0_ |= 0x80000000;
+          onChanged();
+        }
+        if (!other.getBirthPlace().isEmpty()) {
+          birthPlace_ = other.birthPlace_;
+          bitField1_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getHometown().isEmpty()) {
+          hometown_ = other.hometown_;
+          bitField1_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getCurrentAddress().isEmpty()) {
+          currentAddress_ = other.currentAddress_;
+          bitField1_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getCurrentAddressAdd().isEmpty()) {
+          currentAddressAdd_ = other.currentAddressAdd_;
+          bitField1_ |= 0x00000008;
+          onChanged();
+        }
+        if (!other.getHometownAddress().isEmpty()) {
+          hometownAddress_ = other.hometownAddress_;
+          bitField1_ |= 0x00000010;
+          onChanged();
+        }
+        if (!other.getHometownAddressAdd().isEmpty()) {
+          hometownAddressAdd_ = other.hometownAddressAdd_;
+          bitField1_ |= 0x00000020;
+          onChanged();
+        }
+        if (!other.getNationality().isEmpty()) {
+          nationality_ = other.nationality_;
+          bitField1_ |= 0x00000040;
+          onChanged();
+        }
+        if (!other.getEmail().isEmpty()) {
+          email_ = other.email_;
+          bitField1_ |= 0x00000080;
+          onChanged();
+        }
+        if (!other.getRelationship().isEmpty()) {
+          relationship_ = other.relationship_;
+          bitField1_ |= 0x00000100;
+          onChanged();
+        }
+        if (!other.getDomicileProvince().isEmpty()) {
+          domicileProvince_ = other.domicileProvince_;
+          bitField1_ |= 0x00000200;
+          onChanged();
+        }
+        if (!other.getDomicileCity().isEmpty()) {
+          domicileCity_ = other.domicileCity_;
+          bitField1_ |= 0x00000400;
+          onChanged();
+        }
+        if (!other.getDomicileCounty().isEmpty()) {
+          domicileCounty_ = other.domicileCounty_;
+          bitField1_ |= 0x00000800;
+          onChanged();
+        }
+        if (!other.getDomicileVillage().isEmpty()) {
+          domicileVillage_ = other.domicileVillage_;
+          bitField1_ |= 0x00001000;
+          onChanged();
+        }
+        if (!other.getDomicileHamlet().isEmpty()) {
+          domicileHamlet_ = other.domicileHamlet_;
+          bitField1_ |= 0x00002000;
+          onChanged();
+        }
+        if (!other.getDomicileHouseNumber().isEmpty()) {
+          domicileHouseNumber_ = other.domicileHouseNumber_;
+          bitField1_ |= 0x00004000;
+          onChanged();
+        }
+        if (!other.getDomicilePostalCode().isEmpty()) {
+          domicilePostalCode_ = other.domicilePostalCode_;
+          bitField1_ |= 0x00008000;
+          onChanged();
+        }
+        if (!other.getRelationshipPatientId().isEmpty()) {
+          relationshipPatientId_ = other.relationshipPatientId_;
+          bitField1_ |= 0x00010000;
+          onChanged();
+        }
+        if (!other.getProvinceId().isEmpty()) {
+          provinceId_ = other.provinceId_;
+          bitField1_ |= 0x00020000;
+          onChanged();
+        }
+        if (!other.getCityId().isEmpty()) {
+          cityId_ = other.cityId_;
+          bitField1_ |= 0x00040000;
+          onChanged();
+        }
+        if (!other.getCountyId().isEmpty()) {
+          countyId_ = other.countyId_;
+          bitField1_ |= 0x00080000;
+          onChanged();
+        }
+        if (!other.getDomicileProvinceId().isEmpty()) {
+          domicileProvinceId_ = other.domicileProvinceId_;
+          bitField1_ |= 0x00100000;
+          onChanged();
+        }
+        if (!other.getDomicileCityId().isEmpty()) {
+          domicileCityId_ = other.domicileCityId_;
+          bitField1_ |= 0x00200000;
+          onChanged();
+        }
+        if (!other.getDomicileCountyId().isEmpty()) {
+          domicileCountyId_ = other.domicileCountyId_;
+          bitField1_ |= 0x00400000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -11599,6 +18661,126 @@ public final class MedicalRecordUserInfo {
                 bitField0_ |= 0x40000000;
                 break;
               } // case 250
+              case 258: {
+                education_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x80000000;
+                break;
+              } // case 258
+              case 266: {
+                birthPlace_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000001;
+                break;
+              } // case 266
+              case 274: {
+                hometown_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000002;
+                break;
+              } // case 274
+              case 282: {
+                currentAddress_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000004;
+                break;
+              } // case 282
+              case 290: {
+                currentAddressAdd_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000008;
+                break;
+              } // case 290
+              case 298: {
+                hometownAddress_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000010;
+                break;
+              } // case 298
+              case 306: {
+                hometownAddressAdd_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000020;
+                break;
+              } // case 306
+              case 314: {
+                nationality_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000040;
+                break;
+              } // case 314
+              case 322: {
+                email_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000080;
+                break;
+              } // case 322
+              case 330: {
+                relationship_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000100;
+                break;
+              } // case 330
+              case 338: {
+                domicileProvince_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000200;
+                break;
+              } // case 338
+              case 346: {
+                domicileCity_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000400;
+                break;
+              } // case 346
+              case 354: {
+                domicileCounty_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000800;
+                break;
+              } // case 354
+              case 362: {
+                domicileVillage_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00001000;
+                break;
+              } // case 362
+              case 370: {
+                domicileHamlet_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00002000;
+                break;
+              } // case 370
+              case 378: {
+                domicileHouseNumber_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00004000;
+                break;
+              } // case 378
+              case 386: {
+                domicilePostalCode_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00008000;
+                break;
+              } // case 386
+              case 394: {
+                relationshipPatientId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00010000;
+                break;
+              } // case 394
+              case 402: {
+                provinceId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00020000;
+                break;
+              } // case 402
+              case 410: {
+                cityId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00040000;
+                break;
+              } // case 410
+              case 418: {
+                countyId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00080000;
+                break;
+              } // case 418
+              case 426: {
+                domicileProvinceId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00100000;
+                break;
+              } // case 426
+              case 434: {
+                domicileCityId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00200000;
+                break;
+              } // case 434
+              case 442: {
+                domicileCountyId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00400000;
+                break;
+              } // case 442
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -11615,6 +18797,7 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       private int bitField0_;
+      private int bitField1_;
 
       private java.lang.Object patientId_ = "";
       /**
@@ -14467,6 +21650,2214 @@ public final class MedicalRecordUserInfo {
         onChanged();
         return this;
       }
+
+      private java.lang.Object education_ = "";
+      /**
+       * <pre>
+       *文化程度编码GB/T4658
+       * </pre>
+       *
+       * <code>string education = 32;</code>
+       * @return The education.
+       */
+      public java.lang.String getEducation() {
+        java.lang.Object ref = education_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          education_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *文化程度编码GB/T4658
+       * </pre>
+       *
+       * <code>string education = 32;</code>
+       * @return The bytes for education.
+       */
+      public com.google.protobuf.ByteString
+          getEducationBytes() {
+        java.lang.Object ref = education_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          education_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *文化程度编码GB/T4658
+       * </pre>
+       *
+       * <code>string education = 32;</code>
+       * @param value The education to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEducation(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        education_ = value;
+        bitField0_ |= 0x80000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *文化程度编码GB/T4658
+       * </pre>
+       *
+       * <code>string education = 32;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEducation() {
+        education_ = getDefaultInstance().getEducation();
+        bitField0_ = (bitField0_ & ~0x80000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *文化程度编码GB/T4658
+       * </pre>
+       *
+       * <code>string education = 32;</code>
+       * @param value The bytes for education to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEducationBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        education_ = value;
+        bitField0_ |= 0x80000000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object birthPlace_ = "";
+      /**
+       * <pre>
+       *出生地
+       * </pre>
+       *
+       * <code>string birthPlace = 33;</code>
+       * @return The birthPlace.
+       */
+      public java.lang.String getBirthPlace() {
+        java.lang.Object ref = birthPlace_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          birthPlace_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *出生地
+       * </pre>
+       *
+       * <code>string birthPlace = 33;</code>
+       * @return The bytes for birthPlace.
+       */
+      public com.google.protobuf.ByteString
+          getBirthPlaceBytes() {
+        java.lang.Object ref = birthPlace_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          birthPlace_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *出生地
+       * </pre>
+       *
+       * <code>string birthPlace = 33;</code>
+       * @param value The birthPlace to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBirthPlace(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        birthPlace_ = value;
+        bitField1_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *出生地
+       * </pre>
+       *
+       * <code>string birthPlace = 33;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBirthPlace() {
+        birthPlace_ = getDefaultInstance().getBirthPlace();
+        bitField1_ = (bitField1_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *出生地
+       * </pre>
+       *
+       * <code>string birthPlace = 33;</code>
+       * @param value The bytes for birthPlace to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBirthPlaceBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        birthPlace_ = value;
+        bitField1_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object hometown_ = "";
+      /**
+       * <pre>
+       *籍贯
+       * </pre>
+       *
+       * <code>string hometown = 34;</code>
+       * @return The hometown.
+       */
+      public java.lang.String getHometown() {
+        java.lang.Object ref = hometown_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          hometown_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *籍贯
+       * </pre>
+       *
+       * <code>string hometown = 34;</code>
+       * @return The bytes for hometown.
+       */
+      public com.google.protobuf.ByteString
+          getHometownBytes() {
+        java.lang.Object ref = hometown_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          hometown_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *籍贯
+       * </pre>
+       *
+       * <code>string hometown = 34;</code>
+       * @param value The hometown to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHometown(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        hometown_ = value;
+        bitField1_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *籍贯
+       * </pre>
+       *
+       * <code>string hometown = 34;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHometown() {
+        hometown_ = getDefaultInstance().getHometown();
+        bitField1_ = (bitField1_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *籍贯
+       * </pre>
+       *
+       * <code>string hometown = 34;</code>
+       * @param value The bytes for hometown to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHometownBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        hometown_ = value;
+        bitField1_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object currentAddress_ = "";
+      /**
+       * <pre>
+       *现地址
+       * </pre>
+       *
+       * <code>string currentAddress = 35;</code>
+       * @return The currentAddress.
+       */
+      public java.lang.String getCurrentAddress() {
+        java.lang.Object ref = currentAddress_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          currentAddress_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *现地址
+       * </pre>
+       *
+       * <code>string currentAddress = 35;</code>
+       * @return The bytes for currentAddress.
+       */
+      public com.google.protobuf.ByteString
+          getCurrentAddressBytes() {
+        java.lang.Object ref = currentAddress_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          currentAddress_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *现地址
+       * </pre>
+       *
+       * <code>string currentAddress = 35;</code>
+       * @param value The currentAddress to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurrentAddress(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        currentAddress_ = value;
+        bitField1_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *现地址
+       * </pre>
+       *
+       * <code>string currentAddress = 35;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurrentAddress() {
+        currentAddress_ = getDefaultInstance().getCurrentAddress();
+        bitField1_ = (bitField1_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *现地址
+       * </pre>
+       *
+       * <code>string currentAddress = 35;</code>
+       * @param value The bytes for currentAddress to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurrentAddressBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        currentAddress_ = value;
+        bitField1_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object currentAddressAdd_ = "";
+      /**
+       * <pre>
+       *现地址(补充)
+       * </pre>
+       *
+       * <code>string currentAddressAdd = 36;</code>
+       * @return The currentAddressAdd.
+       */
+      public java.lang.String getCurrentAddressAdd() {
+        java.lang.Object ref = currentAddressAdd_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          currentAddressAdd_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *现地址(补充)
+       * </pre>
+       *
+       * <code>string currentAddressAdd = 36;</code>
+       * @return The bytes for currentAddressAdd.
+       */
+      public com.google.protobuf.ByteString
+          getCurrentAddressAddBytes() {
+        java.lang.Object ref = currentAddressAdd_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          currentAddressAdd_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *现地址(补充)
+       * </pre>
+       *
+       * <code>string currentAddressAdd = 36;</code>
+       * @param value The currentAddressAdd to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurrentAddressAdd(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        currentAddressAdd_ = value;
+        bitField1_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *现地址(补充)
+       * </pre>
+       *
+       * <code>string currentAddressAdd = 36;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurrentAddressAdd() {
+        currentAddressAdd_ = getDefaultInstance().getCurrentAddressAdd();
+        bitField1_ = (bitField1_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *现地址(补充)
+       * </pre>
+       *
+       * <code>string currentAddressAdd = 36;</code>
+       * @param value The bytes for currentAddressAdd to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurrentAddressAddBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        currentAddressAdd_ = value;
+        bitField1_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object hometownAddress_ = "";
+      /**
+       * <pre>
+       *户籍地址
+       * </pre>
+       *
+       * <code>string hometownAddress = 37;</code>
+       * @return The hometownAddress.
+       */
+      public java.lang.String getHometownAddress() {
+        java.lang.Object ref = hometownAddress_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          hometownAddress_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍地址
+       * </pre>
+       *
+       * <code>string hometownAddress = 37;</code>
+       * @return The bytes for hometownAddress.
+       */
+      public com.google.protobuf.ByteString
+          getHometownAddressBytes() {
+        java.lang.Object ref = hometownAddress_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          hometownAddress_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍地址
+       * </pre>
+       *
+       * <code>string hometownAddress = 37;</code>
+       * @param value The hometownAddress to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHometownAddress(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        hometownAddress_ = value;
+        bitField1_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍地址
+       * </pre>
+       *
+       * <code>string hometownAddress = 37;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHometownAddress() {
+        hometownAddress_ = getDefaultInstance().getHometownAddress();
+        bitField1_ = (bitField1_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍地址
+       * </pre>
+       *
+       * <code>string hometownAddress = 37;</code>
+       * @param value The bytes for hometownAddress to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHometownAddressBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        hometownAddress_ = value;
+        bitField1_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object hometownAddressAdd_ = "";
+      /**
+       * <pre>
+       *户籍地址（补充）
+       * </pre>
+       *
+       * <code>string hometownAddressAdd = 38;</code>
+       * @return The hometownAddressAdd.
+       */
+      public java.lang.String getHometownAddressAdd() {
+        java.lang.Object ref = hometownAddressAdd_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          hometownAddressAdd_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍地址（补充）
+       * </pre>
+       *
+       * <code>string hometownAddressAdd = 38;</code>
+       * @return The bytes for hometownAddressAdd.
+       */
+      public com.google.protobuf.ByteString
+          getHometownAddressAddBytes() {
+        java.lang.Object ref = hometownAddressAdd_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          hometownAddressAdd_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍地址（补充）
+       * </pre>
+       *
+       * <code>string hometownAddressAdd = 38;</code>
+       * @param value The hometownAddressAdd to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHometownAddressAdd(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        hometownAddressAdd_ = value;
+        bitField1_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍地址（补充）
+       * </pre>
+       *
+       * <code>string hometownAddressAdd = 38;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHometownAddressAdd() {
+        hometownAddressAdd_ = getDefaultInstance().getHometownAddressAdd();
+        bitField1_ = (bitField1_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍地址（补充）
+       * </pre>
+       *
+       * <code>string hometownAddressAdd = 38;</code>
+       * @param value The bytes for hometownAddressAdd to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHometownAddressAddBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        hometownAddressAdd_ = value;
+        bitField1_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object nationality_ = "";
+      /**
+       * <pre>
+       *国籍
+       * </pre>
+       *
+       * <code>string nationality = 39;</code>
+       * @return The nationality.
+       */
+      public java.lang.String getNationality() {
+        java.lang.Object ref = nationality_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          nationality_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *国籍
+       * </pre>
+       *
+       * <code>string nationality = 39;</code>
+       * @return The bytes for nationality.
+       */
+      public com.google.protobuf.ByteString
+          getNationalityBytes() {
+        java.lang.Object ref = nationality_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          nationality_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *国籍
+       * </pre>
+       *
+       * <code>string nationality = 39;</code>
+       * @param value The nationality to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNationality(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        nationality_ = value;
+        bitField1_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *国籍
+       * </pre>
+       *
+       * <code>string nationality = 39;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNationality() {
+        nationality_ = getDefaultInstance().getNationality();
+        bitField1_ = (bitField1_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *国籍
+       * </pre>
+       *
+       * <code>string nationality = 39;</code>
+       * @param value The bytes for nationality to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNationalityBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        nationality_ = value;
+        bitField1_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object email_ = "";
+      /**
+       * <pre>
+       *邮箱
+       * </pre>
+       *
+       * <code>string email = 40;</code>
+       * @return The email.
+       */
+      public java.lang.String getEmail() {
+        java.lang.Object ref = email_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          email_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *邮箱
+       * </pre>
+       *
+       * <code>string email = 40;</code>
+       * @return The bytes for email.
+       */
+      public com.google.protobuf.ByteString
+          getEmailBytes() {
+        java.lang.Object ref = email_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          email_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *邮箱
+       * </pre>
+       *
+       * <code>string email = 40;</code>
+       * @param value The email to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEmail(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        email_ = value;
+        bitField1_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *邮箱
+       * </pre>
+       *
+       * <code>string email = 40;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEmail() {
+        email_ = getDefaultInstance().getEmail();
+        bitField1_ = (bitField1_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *邮箱
+       * </pre>
+       *
+       * <code>string email = 40;</code>
+       * @param value The bytes for email to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEmailBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        email_ = value;
+        bitField1_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object relationship_ = "";
+      /**
+       * <pre>
+       *关系编码GB/T4761
+       * </pre>
+       *
+       * <code>string relationship = 41;</code>
+       * @return The relationship.
+       */
+      public java.lang.String getRelationship() {
+        java.lang.Object ref = relationship_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          relationship_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *关系编码GB/T4761
+       * </pre>
+       *
+       * <code>string relationship = 41;</code>
+       * @return The bytes for relationship.
+       */
+      public com.google.protobuf.ByteString
+          getRelationshipBytes() {
+        java.lang.Object ref = relationship_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          relationship_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *关系编码GB/T4761
+       * </pre>
+       *
+       * <code>string relationship = 41;</code>
+       * @param value The relationship to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationship(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        relationship_ = value;
+        bitField1_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *关系编码GB/T4761
+       * </pre>
+       *
+       * <code>string relationship = 41;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRelationship() {
+        relationship_ = getDefaultInstance().getRelationship();
+        bitField1_ = (bitField1_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *关系编码GB/T4761
+       * </pre>
+       *
+       * <code>string relationship = 41;</code>
+       * @param value The bytes for relationship to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationshipBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        relationship_ = value;
+        bitField1_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileProvince_ = "";
+      /**
+       * <pre>
+       *户籍省(自治区,直辖市)
+       * </pre>
+       *
+       * <code>string domicileProvince = 42;</code>
+       * @return The domicileProvince.
+       */
+      public java.lang.String getDomicileProvince() {
+        java.lang.Object ref = domicileProvince_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileProvince_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍省(自治区,直辖市)
+       * </pre>
+       *
+       * <code>string domicileProvince = 42;</code>
+       * @return The bytes for domicileProvince.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileProvinceBytes() {
+        java.lang.Object ref = domicileProvince_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileProvince_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍省(自治区,直辖市)
+       * </pre>
+       *
+       * <code>string domicileProvince = 42;</code>
+       * @param value The domicileProvince to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileProvince(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileProvince_ = value;
+        bitField1_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍省(自治区,直辖市)
+       * </pre>
+       *
+       * <code>string domicileProvince = 42;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileProvince() {
+        domicileProvince_ = getDefaultInstance().getDomicileProvince();
+        bitField1_ = (bitField1_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍省(自治区,直辖市)
+       * </pre>
+       *
+       * <code>string domicileProvince = 42;</code>
+       * @param value The bytes for domicileProvince to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileProvinceBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileProvince_ = value;
+        bitField1_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileCity_ = "";
+      /**
+       * <pre>
+       *户籍市(地区,州)
+       * </pre>
+       *
+       * <code>string domicileCity = 43;</code>
+       * @return The domicileCity.
+       */
+      public java.lang.String getDomicileCity() {
+        java.lang.Object ref = domicileCity_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileCity_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍市(地区,州)
+       * </pre>
+       *
+       * <code>string domicileCity = 43;</code>
+       * @return The bytes for domicileCity.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileCityBytes() {
+        java.lang.Object ref = domicileCity_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileCity_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍市(地区,州)
+       * </pre>
+       *
+       * <code>string domicileCity = 43;</code>
+       * @param value The domicileCity to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCity(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileCity_ = value;
+        bitField1_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍市(地区,州)
+       * </pre>
+       *
+       * <code>string domicileCity = 43;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileCity() {
+        domicileCity_ = getDefaultInstance().getDomicileCity();
+        bitField1_ = (bitField1_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍市(地区,州)
+       * </pre>
+       *
+       * <code>string domicileCity = 43;</code>
+       * @param value The bytes for domicileCity to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCityBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileCity_ = value;
+        bitField1_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileCounty_ = "";
+      /**
+       * <pre>
+       *户籍县(区)
+       * </pre>
+       *
+       * <code>string domicileCounty = 44;</code>
+       * @return The domicileCounty.
+       */
+      public java.lang.String getDomicileCounty() {
+        java.lang.Object ref = domicileCounty_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileCounty_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍县(区)
+       * </pre>
+       *
+       * <code>string domicileCounty = 44;</code>
+       * @return The bytes for domicileCounty.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileCountyBytes() {
+        java.lang.Object ref = domicileCounty_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileCounty_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍县(区)
+       * </pre>
+       *
+       * <code>string domicileCounty = 44;</code>
+       * @param value The domicileCounty to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCounty(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileCounty_ = value;
+        bitField1_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍县(区)
+       * </pre>
+       *
+       * <code>string domicileCounty = 44;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileCounty() {
+        domicileCounty_ = getDefaultInstance().getDomicileCounty();
+        bitField1_ = (bitField1_ & ~0x00000800);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍县(区)
+       * </pre>
+       *
+       * <code>string domicileCounty = 44;</code>
+       * @param value The bytes for domicileCounty to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCountyBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileCounty_ = value;
+        bitField1_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileVillage_ = "";
+      /**
+       * <pre>
+       *户籍乡(镇,街道办事处)
+       * </pre>
+       *
+       * <code>string domicileVillage = 45;</code>
+       * @return The domicileVillage.
+       */
+      public java.lang.String getDomicileVillage() {
+        java.lang.Object ref = domicileVillage_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileVillage_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍乡(镇,街道办事处)
+       * </pre>
+       *
+       * <code>string domicileVillage = 45;</code>
+       * @return The bytes for domicileVillage.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileVillageBytes() {
+        java.lang.Object ref = domicileVillage_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileVillage_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍乡(镇,街道办事处)
+       * </pre>
+       *
+       * <code>string domicileVillage = 45;</code>
+       * @param value The domicileVillage to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileVillage(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileVillage_ = value;
+        bitField1_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍乡(镇,街道办事处)
+       * </pre>
+       *
+       * <code>string domicileVillage = 45;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileVillage() {
+        domicileVillage_ = getDefaultInstance().getDomicileVillage();
+        bitField1_ = (bitField1_ & ~0x00001000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍乡(镇,街道办事处)
+       * </pre>
+       *
+       * <code>string domicileVillage = 45;</code>
+       * @param value The bytes for domicileVillage to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileVillageBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileVillage_ = value;
+        bitField1_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileHamlet_ = "";
+      /**
+       * <pre>
+       *户籍村(街,路,弄等)
+       * </pre>
+       *
+       * <code>string domicileHamlet = 46;</code>
+       * @return The domicileHamlet.
+       */
+      public java.lang.String getDomicileHamlet() {
+        java.lang.Object ref = domicileHamlet_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileHamlet_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍村(街,路,弄等)
+       * </pre>
+       *
+       * <code>string domicileHamlet = 46;</code>
+       * @return The bytes for domicileHamlet.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileHamletBytes() {
+        java.lang.Object ref = domicileHamlet_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileHamlet_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍村(街,路,弄等)
+       * </pre>
+       *
+       * <code>string domicileHamlet = 46;</code>
+       * @param value The domicileHamlet to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileHamlet(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileHamlet_ = value;
+        bitField1_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍村(街,路,弄等)
+       * </pre>
+       *
+       * <code>string domicileHamlet = 46;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileHamlet() {
+        domicileHamlet_ = getDefaultInstance().getDomicileHamlet();
+        bitField1_ = (bitField1_ & ~0x00002000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍村(街,路,弄等)
+       * </pre>
+       *
+       * <code>string domicileHamlet = 46;</code>
+       * @param value The bytes for domicileHamlet to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileHamletBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileHamlet_ = value;
+        bitField1_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileHouseNumber_ = "";
+      /**
+       * <pre>
+       *户籍门牌号
+       * </pre>
+       *
+       * <code>string domicileHouseNumber = 47;</code>
+       * @return The domicileHouseNumber.
+       */
+      public java.lang.String getDomicileHouseNumber() {
+        java.lang.Object ref = domicileHouseNumber_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileHouseNumber_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍门牌号
+       * </pre>
+       *
+       * <code>string domicileHouseNumber = 47;</code>
+       * @return The bytes for domicileHouseNumber.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileHouseNumberBytes() {
+        java.lang.Object ref = domicileHouseNumber_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileHouseNumber_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍门牌号
+       * </pre>
+       *
+       * <code>string domicileHouseNumber = 47;</code>
+       * @param value The domicileHouseNumber to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileHouseNumber(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileHouseNumber_ = value;
+        bitField1_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍门牌号
+       * </pre>
+       *
+       * <code>string domicileHouseNumber = 47;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileHouseNumber() {
+        domicileHouseNumber_ = getDefaultInstance().getDomicileHouseNumber();
+        bitField1_ = (bitField1_ & ~0x00004000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍门牌号
+       * </pre>
+       *
+       * <code>string domicileHouseNumber = 47;</code>
+       * @param value The bytes for domicileHouseNumber to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileHouseNumberBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileHouseNumber_ = value;
+        bitField1_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicilePostalCode_ = "";
+      /**
+       * <pre>
+       *户籍邮政编码
+       * </pre>
+       *
+       * <code>string domicilePostalCode = 48;</code>
+       * @return The domicilePostalCode.
+       */
+      public java.lang.String getDomicilePostalCode() {
+        java.lang.Object ref = domicilePostalCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicilePostalCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍邮政编码
+       * </pre>
+       *
+       * <code>string domicilePostalCode = 48;</code>
+       * @return The bytes for domicilePostalCode.
+       */
+      public com.google.protobuf.ByteString
+          getDomicilePostalCodeBytes() {
+        java.lang.Object ref = domicilePostalCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicilePostalCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍邮政编码
+       * </pre>
+       *
+       * <code>string domicilePostalCode = 48;</code>
+       * @param value The domicilePostalCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicilePostalCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicilePostalCode_ = value;
+        bitField1_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍邮政编码
+       * </pre>
+       *
+       * <code>string domicilePostalCode = 48;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicilePostalCode() {
+        domicilePostalCode_ = getDefaultInstance().getDomicilePostalCode();
+        bitField1_ = (bitField1_ & ~0x00008000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍邮政编码
+       * </pre>
+       *
+       * <code>string domicilePostalCode = 48;</code>
+       * @param value The bytes for domicilePostalCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicilePostalCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicilePostalCode_ = value;
+        bitField1_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object relationshipPatientId_ = "";
+      /**
+       * <pre>
+       *所属关系患者id
+       * </pre>
+       *
+       * <code>string relationshipPatientId = 49;</code>
+       * @return The relationshipPatientId.
+       */
+      public java.lang.String getRelationshipPatientId() {
+        java.lang.Object ref = relationshipPatientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          relationshipPatientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *所属关系患者id
+       * </pre>
+       *
+       * <code>string relationshipPatientId = 49;</code>
+       * @return The bytes for relationshipPatientId.
+       */
+      public com.google.protobuf.ByteString
+          getRelationshipPatientIdBytes() {
+        java.lang.Object ref = relationshipPatientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          relationshipPatientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *所属关系患者id
+       * </pre>
+       *
+       * <code>string relationshipPatientId = 49;</code>
+       * @param value The relationshipPatientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationshipPatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        relationshipPatientId_ = value;
+        bitField1_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *所属关系患者id
+       * </pre>
+       *
+       * <code>string relationshipPatientId = 49;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRelationshipPatientId() {
+        relationshipPatientId_ = getDefaultInstance().getRelationshipPatientId();
+        bitField1_ = (bitField1_ & ~0x00010000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *所属关系患者id
+       * </pre>
+       *
+       * <code>string relationshipPatientId = 49;</code>
+       * @param value The bytes for relationshipPatientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationshipPatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        relationshipPatientId_ = value;
+        bitField1_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object provinceId_ = "";
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string provinceId = 50;</code>
+       * @return The provinceId.
+       */
+      public java.lang.String getProvinceId() {
+        java.lang.Object ref = provinceId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          provinceId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string provinceId = 50;</code>
+       * @return The bytes for provinceId.
+       */
+      public com.google.protobuf.ByteString
+          getProvinceIdBytes() {
+        java.lang.Object ref = provinceId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          provinceId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string provinceId = 50;</code>
+       * @param value The provinceId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProvinceId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        provinceId_ = value;
+        bitField1_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string provinceId = 50;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearProvinceId() {
+        provinceId_ = getDefaultInstance().getProvinceId();
+        bitField1_ = (bitField1_ & ~0x00020000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string provinceId = 50;</code>
+       * @param value The bytes for provinceId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProvinceIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        provinceId_ = value;
+        bitField1_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object cityId_ = "";
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string cityId = 51;</code>
+       * @return The cityId.
+       */
+      public java.lang.String getCityId() {
+        java.lang.Object ref = cityId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          cityId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string cityId = 51;</code>
+       * @return The bytes for cityId.
+       */
+      public com.google.protobuf.ByteString
+          getCityIdBytes() {
+        java.lang.Object ref = cityId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          cityId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string cityId = 51;</code>
+       * @param value The cityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCityId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        cityId_ = value;
+        bitField1_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string cityId = 51;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCityId() {
+        cityId_ = getDefaultInstance().getCityId();
+        bitField1_ = (bitField1_ & ~0x00040000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string cityId = 51;</code>
+       * @param value The bytes for cityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCityIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        cityId_ = value;
+        bitField1_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object countyId_ = "";
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string countyId = 52;</code>
+       * @return The countyId.
+       */
+      public java.lang.String getCountyId() {
+        java.lang.Object ref = countyId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          countyId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string countyId = 52;</code>
+       * @return The bytes for countyId.
+       */
+      public com.google.protobuf.ByteString
+          getCountyIdBytes() {
+        java.lang.Object ref = countyId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          countyId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string countyId = 52;</code>
+       * @param value The countyId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCountyId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        countyId_ = value;
+        bitField1_ |= 0x00080000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string countyId = 52;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCountyId() {
+        countyId_ = getDefaultInstance().getCountyId();
+        bitField1_ = (bitField1_ & ~0x00080000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string countyId = 52;</code>
+       * @param value The bytes for countyId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCountyIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        countyId_ = value;
+        bitField1_ |= 0x00080000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileProvinceId_ = "";
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string domicileProvinceId = 53;</code>
+       * @return The domicileProvinceId.
+       */
+      public java.lang.String getDomicileProvinceId() {
+        java.lang.Object ref = domicileProvinceId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileProvinceId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string domicileProvinceId = 53;</code>
+       * @return The bytes for domicileProvinceId.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileProvinceIdBytes() {
+        java.lang.Object ref = domicileProvinceId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileProvinceId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string domicileProvinceId = 53;</code>
+       * @param value The domicileProvinceId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileProvinceId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileProvinceId_ = value;
+        bitField1_ |= 0x00100000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string domicileProvinceId = 53;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileProvinceId() {
+        domicileProvinceId_ = getDefaultInstance().getDomicileProvinceId();
+        bitField1_ = (bitField1_ & ~0x00100000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string domicileProvinceId = 53;</code>
+       * @param value The bytes for domicileProvinceId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileProvinceIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileProvinceId_ = value;
+        bitField1_ |= 0x00100000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileCityId_ = "";
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string domicileCityId = 54;</code>
+       * @return The domicileCityId.
+       */
+      public java.lang.String getDomicileCityId() {
+        java.lang.Object ref = domicileCityId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileCityId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string domicileCityId = 54;</code>
+       * @return The bytes for domicileCityId.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileCityIdBytes() {
+        java.lang.Object ref = domicileCityId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileCityId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string domicileCityId = 54;</code>
+       * @param value The domicileCityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCityId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileCityId_ = value;
+        bitField1_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string domicileCityId = 54;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileCityId() {
+        domicileCityId_ = getDefaultInstance().getDomicileCityId();
+        bitField1_ = (bitField1_ & ~0x00200000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string domicileCityId = 54;</code>
+       * @param value The bytes for domicileCityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCityIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileCityId_ = value;
+        bitField1_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileCountyId_ = "";
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string domicileCountyId = 55;</code>
+       * @return The domicileCountyId.
+       */
+      public java.lang.String getDomicileCountyId() {
+        java.lang.Object ref = domicileCountyId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileCountyId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string domicileCountyId = 55;</code>
+       * @return The bytes for domicileCountyId.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileCountyIdBytes() {
+        java.lang.Object ref = domicileCountyId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileCountyId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string domicileCountyId = 55;</code>
+       * @param value The domicileCountyId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCountyId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileCountyId_ = value;
+        bitField1_ |= 0x00400000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string domicileCountyId = 55;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileCountyId() {
+        domicileCountyId_ = getDefaultInstance().getDomicileCountyId();
+        bitField1_ = (bitField1_ & ~0x00400000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string domicileCountyId = 55;</code>
+       * @param value The bytes for domicileCountyId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCountyIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileCountyId_ = value;
+        bitField1_ |= 0x00400000;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -15660,6 +25051,486 @@ public final class MedicalRecordUserInfo {
      */
     com.google.protobuf.ByteString
         getAddressBytes();
+
+    /**
+     * <pre>
+     *文化程度编码GB/T4658
+     * </pre>
+     *
+     * <code>string education = 33;</code>
+     * @return The education.
+     */
+    java.lang.String getEducation();
+    /**
+     * <pre>
+     *文化程度编码GB/T4658
+     * </pre>
+     *
+     * <code>string education = 33;</code>
+     * @return The bytes for education.
+     */
+    com.google.protobuf.ByteString
+        getEducationBytes();
+
+    /**
+     * <pre>
+     *出生地
+     * </pre>
+     *
+     * <code>string birthPlace = 34;</code>
+     * @return The birthPlace.
+     */
+    java.lang.String getBirthPlace();
+    /**
+     * <pre>
+     *出生地
+     * </pre>
+     *
+     * <code>string birthPlace = 34;</code>
+     * @return The bytes for birthPlace.
+     */
+    com.google.protobuf.ByteString
+        getBirthPlaceBytes();
+
+    /**
+     * <pre>
+     *籍贯
+     * </pre>
+     *
+     * <code>string hometown = 35;</code>
+     * @return The hometown.
+     */
+    java.lang.String getHometown();
+    /**
+     * <pre>
+     *籍贯
+     * </pre>
+     *
+     * <code>string hometown = 35;</code>
+     * @return The bytes for hometown.
+     */
+    com.google.protobuf.ByteString
+        getHometownBytes();
+
+    /**
+     * <pre>
+     *现地址
+     * </pre>
+     *
+     * <code>string currentAddress = 36;</code>
+     * @return The currentAddress.
+     */
+    java.lang.String getCurrentAddress();
+    /**
+     * <pre>
+     *现地址
+     * </pre>
+     *
+     * <code>string currentAddress = 36;</code>
+     * @return The bytes for currentAddress.
+     */
+    com.google.protobuf.ByteString
+        getCurrentAddressBytes();
+
+    /**
+     * <pre>
+     *现地址(补充)
+     * </pre>
+     *
+     * <code>string currentAddressAdd = 37;</code>
+     * @return The currentAddressAdd.
+     */
+    java.lang.String getCurrentAddressAdd();
+    /**
+     * <pre>
+     *现地址(补充)
+     * </pre>
+     *
+     * <code>string currentAddressAdd = 37;</code>
+     * @return The bytes for currentAddressAdd.
+     */
+    com.google.protobuf.ByteString
+        getCurrentAddressAddBytes();
+
+    /**
+     * <pre>
+     *户籍地址
+     * </pre>
+     *
+     * <code>string hometownAddress = 38;</code>
+     * @return The hometownAddress.
+     */
+    java.lang.String getHometownAddress();
+    /**
+     * <pre>
+     *户籍地址
+     * </pre>
+     *
+     * <code>string hometownAddress = 38;</code>
+     * @return The bytes for hometownAddress.
+     */
+    com.google.protobuf.ByteString
+        getHometownAddressBytes();
+
+    /**
+     * <pre>
+     *户籍地址（补充）
+     * </pre>
+     *
+     * <code>string hometownAddressAdd = 39;</code>
+     * @return The hometownAddressAdd.
+     */
+    java.lang.String getHometownAddressAdd();
+    /**
+     * <pre>
+     *户籍地址（补充）
+     * </pre>
+     *
+     * <code>string hometownAddressAdd = 39;</code>
+     * @return The bytes for hometownAddressAdd.
+     */
+    com.google.protobuf.ByteString
+        getHometownAddressAddBytes();
+
+    /**
+     * <pre>
+     *国籍
+     * </pre>
+     *
+     * <code>string nationality = 40;</code>
+     * @return The nationality.
+     */
+    java.lang.String getNationality();
+    /**
+     * <pre>
+     *国籍
+     * </pre>
+     *
+     * <code>string nationality = 40;</code>
+     * @return The bytes for nationality.
+     */
+    com.google.protobuf.ByteString
+        getNationalityBytes();
+
+    /**
+     * <pre>
+     *邮箱
+     * </pre>
+     *
+     * <code>string email = 41;</code>
+     * @return The email.
+     */
+    java.lang.String getEmail();
+    /**
+     * <pre>
+     *邮箱
+     * </pre>
+     *
+     * <code>string email = 41;</code>
+     * @return The bytes for email.
+     */
+    com.google.protobuf.ByteString
+        getEmailBytes();
+
+    /**
+     * <pre>
+     *关系编码GB/T4761
+     * </pre>
+     *
+     * <code>string relationship = 42;</code>
+     * @return The relationship.
+     */
+    java.lang.String getRelationship();
+    /**
+     * <pre>
+     *关系编码GB/T4761
+     * </pre>
+     *
+     * <code>string relationship = 42;</code>
+     * @return The bytes for relationship.
+     */
+    com.google.protobuf.ByteString
+        getRelationshipBytes();
+
+    /**
+     * <pre>
+     *户籍省(自治区,直辖市)
+     * </pre>
+     *
+     * <code>string domicileProvince = 43;</code>
+     * @return The domicileProvince.
+     */
+    java.lang.String getDomicileProvince();
+    /**
+     * <pre>
+     *户籍省(自治区,直辖市)
+     * </pre>
+     *
+     * <code>string domicileProvince = 43;</code>
+     * @return The bytes for domicileProvince.
+     */
+    com.google.protobuf.ByteString
+        getDomicileProvinceBytes();
+
+    /**
+     * <pre>
+     *户籍市(地区,州)
+     * </pre>
+     *
+     * <code>string domicileCity = 44;</code>
+     * @return The domicileCity.
+     */
+    java.lang.String getDomicileCity();
+    /**
+     * <pre>
+     *户籍市(地区,州)
+     * </pre>
+     *
+     * <code>string domicileCity = 44;</code>
+     * @return The bytes for domicileCity.
+     */
+    com.google.protobuf.ByteString
+        getDomicileCityBytes();
+
+    /**
+     * <pre>
+     *户籍县(区)
+     * </pre>
+     *
+     * <code>string domicileCounty = 45;</code>
+     * @return The domicileCounty.
+     */
+    java.lang.String getDomicileCounty();
+    /**
+     * <pre>
+     *户籍县(区)
+     * </pre>
+     *
+     * <code>string domicileCounty = 45;</code>
+     * @return The bytes for domicileCounty.
+     */
+    com.google.protobuf.ByteString
+        getDomicileCountyBytes();
+
+    /**
+     * <pre>
+     *户籍乡(镇,街道办事处)
+     * </pre>
+     *
+     * <code>string domicileVillage = 46;</code>
+     * @return The domicileVillage.
+     */
+    java.lang.String getDomicileVillage();
+    /**
+     * <pre>
+     *户籍乡(镇,街道办事处)
+     * </pre>
+     *
+     * <code>string domicileVillage = 46;</code>
+     * @return The bytes for domicileVillage.
+     */
+    com.google.protobuf.ByteString
+        getDomicileVillageBytes();
+
+    /**
+     * <pre>
+     *户籍村(街,路,弄等)
+     * </pre>
+     *
+     * <code>string domicileHamlet = 47;</code>
+     * @return The domicileHamlet.
+     */
+    java.lang.String getDomicileHamlet();
+    /**
+     * <pre>
+     *户籍村(街,路,弄等)
+     * </pre>
+     *
+     * <code>string domicileHamlet = 47;</code>
+     * @return The bytes for domicileHamlet.
+     */
+    com.google.protobuf.ByteString
+        getDomicileHamletBytes();
+
+    /**
+     * <pre>
+     *户籍门牌号
+     * </pre>
+     *
+     * <code>string domicileHouseNumber = 48;</code>
+     * @return The domicileHouseNumber.
+     */
+    java.lang.String getDomicileHouseNumber();
+    /**
+     * <pre>
+     *户籍门牌号
+     * </pre>
+     *
+     * <code>string domicileHouseNumber = 48;</code>
+     * @return The bytes for domicileHouseNumber.
+     */
+    com.google.protobuf.ByteString
+        getDomicileHouseNumberBytes();
+
+    /**
+     * <pre>
+     *户籍邮政编码
+     * </pre>
+     *
+     * <code>string domicilePostalCode = 49;</code>
+     * @return The domicilePostalCode.
+     */
+    java.lang.String getDomicilePostalCode();
+    /**
+     * <pre>
+     *户籍邮政编码
+     * </pre>
+     *
+     * <code>string domicilePostalCode = 49;</code>
+     * @return The bytes for domicilePostalCode.
+     */
+    com.google.protobuf.ByteString
+        getDomicilePostalCodeBytes();
+
+    /**
+     * <pre>
+     *所属关系患者id
+     * </pre>
+     *
+     * <code>string relationshipPatientId = 50;</code>
+     * @return The relationshipPatientId.
+     */
+    java.lang.String getRelationshipPatientId();
+    /**
+     * <pre>
+     *所属关系患者id
+     * </pre>
+     *
+     * <code>string relationshipPatientId = 50;</code>
+     * @return The bytes for relationshipPatientId.
+     */
+    com.google.protobuf.ByteString
+        getRelationshipPatientIdBytes();
+
+    /**
+     * <pre>
+     *省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string provinceId = 51;</code>
+     * @return The provinceId.
+     */
+    java.lang.String getProvinceId();
+    /**
+     * <pre>
+     *省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string provinceId = 51;</code>
+     * @return The bytes for provinceId.
+     */
+    com.google.protobuf.ByteString
+        getProvinceIdBytes();
+
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string cityId = 52;</code>
+     * @return The cityId.
+     */
+    java.lang.String getCityId();
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string cityId = 52;</code>
+     * @return The bytes for cityId.
+     */
+    com.google.protobuf.ByteString
+        getCityIdBytes();
+
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string countyId = 53;</code>
+     * @return The countyId.
+     */
+    java.lang.String getCountyId();
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string countyId = 53;</code>
+     * @return The bytes for countyId.
+     */
+    com.google.protobuf.ByteString
+        getCountyIdBytes();
+
+    /**
+     * <pre>
+     *户籍省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string domicileProvinceId = 54;</code>
+     * @return The domicileProvinceId.
+     */
+    java.lang.String getDomicileProvinceId();
+    /**
+     * <pre>
+     *户籍省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string domicileProvinceId = 54;</code>
+     * @return The bytes for domicileProvinceId.
+     */
+    com.google.protobuf.ByteString
+        getDomicileProvinceIdBytes();
+
+    /**
+     * <pre>
+     *户籍市(地区,州) id
+     * </pre>
+     *
+     * <code>string domicileCityId = 55;</code>
+     * @return The domicileCityId.
+     */
+    java.lang.String getDomicileCityId();
+    /**
+     * <pre>
+     *户籍市(地区,州) id
+     * </pre>
+     *
+     * <code>string domicileCityId = 55;</code>
+     * @return The bytes for domicileCityId.
+     */
+    com.google.protobuf.ByteString
+        getDomicileCityIdBytes();
+
+    /**
+     * <pre>
+     *户籍县(区) id
+     * </pre>
+     *
+     * <code>string domicileCountyId = 56;</code>
+     * @return The domicileCountyId.
+     */
+    java.lang.String getDomicileCountyId();
+    /**
+     * <pre>
+     *户籍县(区) id
+     * </pre>
+     *
+     * <code>string domicileCountyId = 56;</code>
+     * @return The bytes for domicileCountyId.
+     */
+    com.google.protobuf.ByteString
+        getDomicileCountyIdBytes();
   }
   /**
    * Protobuf type {@code data.medical.UpdateTMedicalRecordUserInfoRequest}
@@ -15705,6 +25576,30 @@ public final class MedicalRecordUserInfo {
       outpatientNumber_ = "";
       inpatientNumber_ = "";
       address_ = "";
+      education_ = "";
+      birthPlace_ = "";
+      hometown_ = "";
+      currentAddress_ = "";
+      currentAddressAdd_ = "";
+      hometownAddress_ = "";
+      hometownAddressAdd_ = "";
+      nationality_ = "";
+      email_ = "";
+      relationship_ = "";
+      domicileProvince_ = "";
+      domicileCity_ = "";
+      domicileCounty_ = "";
+      domicileVillage_ = "";
+      domicileHamlet_ = "";
+      domicileHouseNumber_ = "";
+      domicilePostalCode_ = "";
+      relationshipPatientId_ = "";
+      provinceId_ = "";
+      cityId_ = "";
+      countyId_ = "";
+      domicileProvinceId_ = "";
+      domicileCityId_ = "";
+      domicileCountyId_ = "";
     }
 
     @java.lang.Override
@@ -17199,6 +27094,1134 @@ public final class MedicalRecordUserInfo {
       }
     }
 
+    public static final int EDUCATION_FIELD_NUMBER = 33;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object education_ = "";
+    /**
+     * <pre>
+     *文化程度编码GB/T4658
+     * </pre>
+     *
+     * <code>string education = 33;</code>
+     * @return The education.
+     */
+    @java.lang.Override
+    public java.lang.String getEducation() {
+      java.lang.Object ref = education_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        education_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *文化程度编码GB/T4658
+     * </pre>
+     *
+     * <code>string education = 33;</code>
+     * @return The bytes for education.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEducationBytes() {
+      java.lang.Object ref = education_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        education_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int BIRTHPLACE_FIELD_NUMBER = 34;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object birthPlace_ = "";
+    /**
+     * <pre>
+     *出生地
+     * </pre>
+     *
+     * <code>string birthPlace = 34;</code>
+     * @return The birthPlace.
+     */
+    @java.lang.Override
+    public java.lang.String getBirthPlace() {
+      java.lang.Object ref = birthPlace_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        birthPlace_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *出生地
+     * </pre>
+     *
+     * <code>string birthPlace = 34;</code>
+     * @return The bytes for birthPlace.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBirthPlaceBytes() {
+      java.lang.Object ref = birthPlace_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        birthPlace_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int HOMETOWN_FIELD_NUMBER = 35;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object hometown_ = "";
+    /**
+     * <pre>
+     *籍贯
+     * </pre>
+     *
+     * <code>string hometown = 35;</code>
+     * @return The hometown.
+     */
+    @java.lang.Override
+    public java.lang.String getHometown() {
+      java.lang.Object ref = hometown_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        hometown_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *籍贯
+     * </pre>
+     *
+     * <code>string hometown = 35;</code>
+     * @return The bytes for hometown.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getHometownBytes() {
+      java.lang.Object ref = hometown_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        hometown_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CURRENTADDRESS_FIELD_NUMBER = 36;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object currentAddress_ = "";
+    /**
+     * <pre>
+     *现地址
+     * </pre>
+     *
+     * <code>string currentAddress = 36;</code>
+     * @return The currentAddress.
+     */
+    @java.lang.Override
+    public java.lang.String getCurrentAddress() {
+      java.lang.Object ref = currentAddress_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        currentAddress_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *现地址
+     * </pre>
+     *
+     * <code>string currentAddress = 36;</code>
+     * @return The bytes for currentAddress.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCurrentAddressBytes() {
+      java.lang.Object ref = currentAddress_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        currentAddress_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CURRENTADDRESSADD_FIELD_NUMBER = 37;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object currentAddressAdd_ = "";
+    /**
+     * <pre>
+     *现地址(补充)
+     * </pre>
+     *
+     * <code>string currentAddressAdd = 37;</code>
+     * @return The currentAddressAdd.
+     */
+    @java.lang.Override
+    public java.lang.String getCurrentAddressAdd() {
+      java.lang.Object ref = currentAddressAdd_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        currentAddressAdd_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *现地址(补充)
+     * </pre>
+     *
+     * <code>string currentAddressAdd = 37;</code>
+     * @return The bytes for currentAddressAdd.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCurrentAddressAddBytes() {
+      java.lang.Object ref = currentAddressAdd_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        currentAddressAdd_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int HOMETOWNADDRESS_FIELD_NUMBER = 38;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object hometownAddress_ = "";
+    /**
+     * <pre>
+     *户籍地址
+     * </pre>
+     *
+     * <code>string hometownAddress = 38;</code>
+     * @return The hometownAddress.
+     */
+    @java.lang.Override
+    public java.lang.String getHometownAddress() {
+      java.lang.Object ref = hometownAddress_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        hometownAddress_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍地址
+     * </pre>
+     *
+     * <code>string hometownAddress = 38;</code>
+     * @return The bytes for hometownAddress.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getHometownAddressBytes() {
+      java.lang.Object ref = hometownAddress_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        hometownAddress_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int HOMETOWNADDRESSADD_FIELD_NUMBER = 39;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object hometownAddressAdd_ = "";
+    /**
+     * <pre>
+     *户籍地址（补充）
+     * </pre>
+     *
+     * <code>string hometownAddressAdd = 39;</code>
+     * @return The hometownAddressAdd.
+     */
+    @java.lang.Override
+    public java.lang.String getHometownAddressAdd() {
+      java.lang.Object ref = hometownAddressAdd_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        hometownAddressAdd_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍地址（补充）
+     * </pre>
+     *
+     * <code>string hometownAddressAdd = 39;</code>
+     * @return The bytes for hometownAddressAdd.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getHometownAddressAddBytes() {
+      java.lang.Object ref = hometownAddressAdd_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        hometownAddressAdd_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int NATIONALITY_FIELD_NUMBER = 40;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object nationality_ = "";
+    /**
+     * <pre>
+     *国籍
+     * </pre>
+     *
+     * <code>string nationality = 40;</code>
+     * @return The nationality.
+     */
+    @java.lang.Override
+    public java.lang.String getNationality() {
+      java.lang.Object ref = nationality_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        nationality_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *国籍
+     * </pre>
+     *
+     * <code>string nationality = 40;</code>
+     * @return The bytes for nationality.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNationalityBytes() {
+      java.lang.Object ref = nationality_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        nationality_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int EMAIL_FIELD_NUMBER = 41;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object email_ = "";
+    /**
+     * <pre>
+     *邮箱
+     * </pre>
+     *
+     * <code>string email = 41;</code>
+     * @return The email.
+     */
+    @java.lang.Override
+    public java.lang.String getEmail() {
+      java.lang.Object ref = email_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        email_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *邮箱
+     * </pre>
+     *
+     * <code>string email = 41;</code>
+     * @return The bytes for email.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEmailBytes() {
+      java.lang.Object ref = email_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        email_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int RELATIONSHIP_FIELD_NUMBER = 42;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object relationship_ = "";
+    /**
+     * <pre>
+     *关系编码GB/T4761
+     * </pre>
+     *
+     * <code>string relationship = 42;</code>
+     * @return The relationship.
+     */
+    @java.lang.Override
+    public java.lang.String getRelationship() {
+      java.lang.Object ref = relationship_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        relationship_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *关系编码GB/T4761
+     * </pre>
+     *
+     * <code>string relationship = 42;</code>
+     * @return The bytes for relationship.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRelationshipBytes() {
+      java.lang.Object ref = relationship_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        relationship_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILEPROVINCE_FIELD_NUMBER = 43;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileProvince_ = "";
+    /**
+     * <pre>
+     *户籍省(自治区,直辖市)
+     * </pre>
+     *
+     * <code>string domicileProvince = 43;</code>
+     * @return The domicileProvince.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileProvince() {
+      java.lang.Object ref = domicileProvince_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileProvince_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍省(自治区,直辖市)
+     * </pre>
+     *
+     * <code>string domicileProvince = 43;</code>
+     * @return The bytes for domicileProvince.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileProvinceBytes() {
+      java.lang.Object ref = domicileProvince_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileProvince_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILECITY_FIELD_NUMBER = 44;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileCity_ = "";
+    /**
+     * <pre>
+     *户籍市(地区,州)
+     * </pre>
+     *
+     * <code>string domicileCity = 44;</code>
+     * @return The domicileCity.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileCity() {
+      java.lang.Object ref = domicileCity_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileCity_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍市(地区,州)
+     * </pre>
+     *
+     * <code>string domicileCity = 44;</code>
+     * @return The bytes for domicileCity.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileCityBytes() {
+      java.lang.Object ref = domicileCity_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileCity_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILECOUNTY_FIELD_NUMBER = 45;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileCounty_ = "";
+    /**
+     * <pre>
+     *户籍县(区)
+     * </pre>
+     *
+     * <code>string domicileCounty = 45;</code>
+     * @return The domicileCounty.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileCounty() {
+      java.lang.Object ref = domicileCounty_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileCounty_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍县(区)
+     * </pre>
+     *
+     * <code>string domicileCounty = 45;</code>
+     * @return The bytes for domicileCounty.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileCountyBytes() {
+      java.lang.Object ref = domicileCounty_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileCounty_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILEVILLAGE_FIELD_NUMBER = 46;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileVillage_ = "";
+    /**
+     * <pre>
+     *户籍乡(镇,街道办事处)
+     * </pre>
+     *
+     * <code>string domicileVillage = 46;</code>
+     * @return The domicileVillage.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileVillage() {
+      java.lang.Object ref = domicileVillage_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileVillage_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍乡(镇,街道办事处)
+     * </pre>
+     *
+     * <code>string domicileVillage = 46;</code>
+     * @return The bytes for domicileVillage.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileVillageBytes() {
+      java.lang.Object ref = domicileVillage_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileVillage_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILEHAMLET_FIELD_NUMBER = 47;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileHamlet_ = "";
+    /**
+     * <pre>
+     *户籍村(街,路,弄等)
+     * </pre>
+     *
+     * <code>string domicileHamlet = 47;</code>
+     * @return The domicileHamlet.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileHamlet() {
+      java.lang.Object ref = domicileHamlet_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileHamlet_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍村(街,路,弄等)
+     * </pre>
+     *
+     * <code>string domicileHamlet = 47;</code>
+     * @return The bytes for domicileHamlet.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileHamletBytes() {
+      java.lang.Object ref = domicileHamlet_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileHamlet_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILEHOUSENUMBER_FIELD_NUMBER = 48;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileHouseNumber_ = "";
+    /**
+     * <pre>
+     *户籍门牌号
+     * </pre>
+     *
+     * <code>string domicileHouseNumber = 48;</code>
+     * @return The domicileHouseNumber.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileHouseNumber() {
+      java.lang.Object ref = domicileHouseNumber_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileHouseNumber_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍门牌号
+     * </pre>
+     *
+     * <code>string domicileHouseNumber = 48;</code>
+     * @return The bytes for domicileHouseNumber.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileHouseNumberBytes() {
+      java.lang.Object ref = domicileHouseNumber_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileHouseNumber_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILEPOSTALCODE_FIELD_NUMBER = 49;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicilePostalCode_ = "";
+    /**
+     * <pre>
+     *户籍邮政编码
+     * </pre>
+     *
+     * <code>string domicilePostalCode = 49;</code>
+     * @return The domicilePostalCode.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicilePostalCode() {
+      java.lang.Object ref = domicilePostalCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicilePostalCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍邮政编码
+     * </pre>
+     *
+     * <code>string domicilePostalCode = 49;</code>
+     * @return The bytes for domicilePostalCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicilePostalCodeBytes() {
+      java.lang.Object ref = domicilePostalCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicilePostalCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int RELATIONSHIPPATIENTID_FIELD_NUMBER = 50;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object relationshipPatientId_ = "";
+    /**
+     * <pre>
+     *所属关系患者id
+     * </pre>
+     *
+     * <code>string relationshipPatientId = 50;</code>
+     * @return The relationshipPatientId.
+     */
+    @java.lang.Override
+    public java.lang.String getRelationshipPatientId() {
+      java.lang.Object ref = relationshipPatientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        relationshipPatientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *所属关系患者id
+     * </pre>
+     *
+     * <code>string relationshipPatientId = 50;</code>
+     * @return The bytes for relationshipPatientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRelationshipPatientIdBytes() {
+      java.lang.Object ref = relationshipPatientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        relationshipPatientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PROVINCEID_FIELD_NUMBER = 51;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object provinceId_ = "";
+    /**
+     * <pre>
+     *省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string provinceId = 51;</code>
+     * @return The provinceId.
+     */
+    @java.lang.Override
+    public java.lang.String getProvinceId() {
+      java.lang.Object ref = provinceId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        provinceId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string provinceId = 51;</code>
+     * @return The bytes for provinceId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getProvinceIdBytes() {
+      java.lang.Object ref = provinceId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        provinceId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CITYID_FIELD_NUMBER = 52;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object cityId_ = "";
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string cityId = 52;</code>
+     * @return The cityId.
+     */
+    @java.lang.Override
+    public java.lang.String getCityId() {
+      java.lang.Object ref = cityId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        cityId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string cityId = 52;</code>
+     * @return The bytes for cityId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCityIdBytes() {
+      java.lang.Object ref = cityId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        cityId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int COUNTYID_FIELD_NUMBER = 53;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object countyId_ = "";
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string countyId = 53;</code>
+     * @return The countyId.
+     */
+    @java.lang.Override
+    public java.lang.String getCountyId() {
+      java.lang.Object ref = countyId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        countyId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string countyId = 53;</code>
+     * @return The bytes for countyId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCountyIdBytes() {
+      java.lang.Object ref = countyId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        countyId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILEPROVINCEID_FIELD_NUMBER = 54;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileProvinceId_ = "";
+    /**
+     * <pre>
+     *户籍省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string domicileProvinceId = 54;</code>
+     * @return The domicileProvinceId.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileProvinceId() {
+      java.lang.Object ref = domicileProvinceId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileProvinceId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string domicileProvinceId = 54;</code>
+     * @return The bytes for domicileProvinceId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileProvinceIdBytes() {
+      java.lang.Object ref = domicileProvinceId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileProvinceId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILECITYID_FIELD_NUMBER = 55;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileCityId_ = "";
+    /**
+     * <pre>
+     *户籍市(地区,州) id
+     * </pre>
+     *
+     * <code>string domicileCityId = 55;</code>
+     * @return The domicileCityId.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileCityId() {
+      java.lang.Object ref = domicileCityId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileCityId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍市(地区,州) id
+     * </pre>
+     *
+     * <code>string domicileCityId = 55;</code>
+     * @return The bytes for domicileCityId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileCityIdBytes() {
+      java.lang.Object ref = domicileCityId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileCityId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILECOUNTYID_FIELD_NUMBER = 56;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileCountyId_ = "";
+    /**
+     * <pre>
+     *户籍县(区) id
+     * </pre>
+     *
+     * <code>string domicileCountyId = 56;</code>
+     * @return The domicileCountyId.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileCountyId() {
+      java.lang.Object ref = domicileCountyId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileCountyId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *户籍县(区) id
+     * </pre>
+     *
+     * <code>string domicileCountyId = 56;</code>
+     * @return The bytes for domicileCountyId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileCountyIdBytes() {
+      java.lang.Object ref = domicileCountyId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileCountyId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -17309,6 +28332,78 @@ public final class MedicalRecordUserInfo {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(address_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 32, address_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(education_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 33, education_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthPlace_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 34, birthPlace_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hometown_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 35, hometown_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentAddress_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 36, currentAddress_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentAddressAdd_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 37, currentAddressAdd_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hometownAddress_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 38, hometownAddress_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hometownAddressAdd_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 39, hometownAddressAdd_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(nationality_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 40, nationality_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(email_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 41, email_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationship_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 42, relationship_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileProvince_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 43, domicileProvince_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCity_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 44, domicileCity_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCounty_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 45, domicileCounty_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileVillage_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 46, domicileVillage_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileHamlet_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 47, domicileHamlet_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileHouseNumber_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 48, domicileHouseNumber_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicilePostalCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 49, domicilePostalCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationshipPatientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 50, relationshipPatientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(provinceId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 51, provinceId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cityId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 52, cityId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(countyId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 53, countyId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileProvinceId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 54, domicileProvinceId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCityId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 55, domicileCityId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCountyId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 56, domicileCountyId_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -17415,6 +28510,78 @@ public final class MedicalRecordUserInfo {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(address_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(32, address_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(education_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(33, education_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthPlace_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(34, birthPlace_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hometown_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(35, hometown_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentAddress_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(36, currentAddress_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(currentAddressAdd_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(37, currentAddressAdd_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hometownAddress_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(38, hometownAddress_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hometownAddressAdd_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(39, hometownAddressAdd_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(nationality_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(40, nationality_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(email_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(41, email_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationship_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(42, relationship_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileProvince_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(43, domicileProvince_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCity_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(44, domicileCity_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCounty_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(45, domicileCounty_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileVillage_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(46, domicileVillage_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileHamlet_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(47, domicileHamlet_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileHouseNumber_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(48, domicileHouseNumber_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicilePostalCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(49, domicilePostalCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationshipPatientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(50, relationshipPatientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(provinceId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(51, provinceId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cityId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(52, cityId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(countyId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(53, countyId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileProvinceId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(54, domicileProvinceId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCityId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(55, domicileCityId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCountyId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(56, domicileCountyId_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -17494,6 +28661,54 @@ public final class MedicalRecordUserInfo {
           .equals(other.getInpatientNumber())) return false;
       if (!getAddress()
           .equals(other.getAddress())) return false;
+      if (!getEducation()
+          .equals(other.getEducation())) return false;
+      if (!getBirthPlace()
+          .equals(other.getBirthPlace())) return false;
+      if (!getHometown()
+          .equals(other.getHometown())) return false;
+      if (!getCurrentAddress()
+          .equals(other.getCurrentAddress())) return false;
+      if (!getCurrentAddressAdd()
+          .equals(other.getCurrentAddressAdd())) return false;
+      if (!getHometownAddress()
+          .equals(other.getHometownAddress())) return false;
+      if (!getHometownAddressAdd()
+          .equals(other.getHometownAddressAdd())) return false;
+      if (!getNationality()
+          .equals(other.getNationality())) return false;
+      if (!getEmail()
+          .equals(other.getEmail())) return false;
+      if (!getRelationship()
+          .equals(other.getRelationship())) return false;
+      if (!getDomicileProvince()
+          .equals(other.getDomicileProvince())) return false;
+      if (!getDomicileCity()
+          .equals(other.getDomicileCity())) return false;
+      if (!getDomicileCounty()
+          .equals(other.getDomicileCounty())) return false;
+      if (!getDomicileVillage()
+          .equals(other.getDomicileVillage())) return false;
+      if (!getDomicileHamlet()
+          .equals(other.getDomicileHamlet())) return false;
+      if (!getDomicileHouseNumber()
+          .equals(other.getDomicileHouseNumber())) return false;
+      if (!getDomicilePostalCode()
+          .equals(other.getDomicilePostalCode())) return false;
+      if (!getRelationshipPatientId()
+          .equals(other.getRelationshipPatientId())) return false;
+      if (!getProvinceId()
+          .equals(other.getProvinceId())) return false;
+      if (!getCityId()
+          .equals(other.getCityId())) return false;
+      if (!getCountyId()
+          .equals(other.getCountyId())) return false;
+      if (!getDomicileProvinceId()
+          .equals(other.getDomicileProvinceId())) return false;
+      if (!getDomicileCityId()
+          .equals(other.getDomicileCityId())) return false;
+      if (!getDomicileCountyId()
+          .equals(other.getDomicileCountyId())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -17570,6 +28785,54 @@ public final class MedicalRecordUserInfo {
       hash = (53 * hash) + getInpatientNumber().hashCode();
       hash = (37 * hash) + ADDRESS_FIELD_NUMBER;
       hash = (53 * hash) + getAddress().hashCode();
+      hash = (37 * hash) + EDUCATION_FIELD_NUMBER;
+      hash = (53 * hash) + getEducation().hashCode();
+      hash = (37 * hash) + BIRTHPLACE_FIELD_NUMBER;
+      hash = (53 * hash) + getBirthPlace().hashCode();
+      hash = (37 * hash) + HOMETOWN_FIELD_NUMBER;
+      hash = (53 * hash) + getHometown().hashCode();
+      hash = (37 * hash) + CURRENTADDRESS_FIELD_NUMBER;
+      hash = (53 * hash) + getCurrentAddress().hashCode();
+      hash = (37 * hash) + CURRENTADDRESSADD_FIELD_NUMBER;
+      hash = (53 * hash) + getCurrentAddressAdd().hashCode();
+      hash = (37 * hash) + HOMETOWNADDRESS_FIELD_NUMBER;
+      hash = (53 * hash) + getHometownAddress().hashCode();
+      hash = (37 * hash) + HOMETOWNADDRESSADD_FIELD_NUMBER;
+      hash = (53 * hash) + getHometownAddressAdd().hashCode();
+      hash = (37 * hash) + NATIONALITY_FIELD_NUMBER;
+      hash = (53 * hash) + getNationality().hashCode();
+      hash = (37 * hash) + EMAIL_FIELD_NUMBER;
+      hash = (53 * hash) + getEmail().hashCode();
+      hash = (37 * hash) + RELATIONSHIP_FIELD_NUMBER;
+      hash = (53 * hash) + getRelationship().hashCode();
+      hash = (37 * hash) + DOMICILEPROVINCE_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileProvince().hashCode();
+      hash = (37 * hash) + DOMICILECITY_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileCity().hashCode();
+      hash = (37 * hash) + DOMICILECOUNTY_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileCounty().hashCode();
+      hash = (37 * hash) + DOMICILEVILLAGE_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileVillage().hashCode();
+      hash = (37 * hash) + DOMICILEHAMLET_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileHamlet().hashCode();
+      hash = (37 * hash) + DOMICILEHOUSENUMBER_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileHouseNumber().hashCode();
+      hash = (37 * hash) + DOMICILEPOSTALCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicilePostalCode().hashCode();
+      hash = (37 * hash) + RELATIONSHIPPATIENTID_FIELD_NUMBER;
+      hash = (53 * hash) + getRelationshipPatientId().hashCode();
+      hash = (37 * hash) + PROVINCEID_FIELD_NUMBER;
+      hash = (53 * hash) + getProvinceId().hashCode();
+      hash = (37 * hash) + CITYID_FIELD_NUMBER;
+      hash = (53 * hash) + getCityId().hashCode();
+      hash = (37 * hash) + COUNTYID_FIELD_NUMBER;
+      hash = (53 * hash) + getCountyId().hashCode();
+      hash = (37 * hash) + DOMICILEPROVINCEID_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileProvinceId().hashCode();
+      hash = (37 * hash) + DOMICILECITYID_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileCityId().hashCode();
+      hash = (37 * hash) + DOMICILECOUNTYID_FIELD_NUMBER;
+      hash = (53 * hash) + getDomicileCountyId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -17701,6 +28964,7 @@ public final class MedicalRecordUserInfo {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        bitField1_ = 0;
         id_ = 0L;
         patientId_ = "";
         healthCode_ = "";
@@ -17733,6 +28997,30 @@ public final class MedicalRecordUserInfo {
         outpatientNumber_ = "";
         inpatientNumber_ = "";
         address_ = "";
+        education_ = "";
+        birthPlace_ = "";
+        hometown_ = "";
+        currentAddress_ = "";
+        currentAddressAdd_ = "";
+        hometownAddress_ = "";
+        hometownAddressAdd_ = "";
+        nationality_ = "";
+        email_ = "";
+        relationship_ = "";
+        domicileProvince_ = "";
+        domicileCity_ = "";
+        domicileCounty_ = "";
+        domicileVillage_ = "";
+        domicileHamlet_ = "";
+        domicileHouseNumber_ = "";
+        domicilePostalCode_ = "";
+        relationshipPatientId_ = "";
+        provinceId_ = "";
+        cityId_ = "";
+        countyId_ = "";
+        domicileProvinceId_ = "";
+        domicileCityId_ = "";
+        domicileCountyId_ = "";
         return this;
       }
 
@@ -17760,6 +29048,7 @@ public final class MedicalRecordUserInfo {
       public data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest buildPartial() {
         data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest result = new data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest(this);
         if (bitField0_ != 0) { buildPartial0(result); }
+        if (bitField1_ != 0) { buildPartial1(result); }
         onBuilt();
         return result;
       }
@@ -17861,6 +29150,82 @@ public final class MedicalRecordUserInfo {
         }
         if (((from_bitField0_ & 0x80000000) != 0)) {
           result.address_ = address_;
+        }
+      }
+
+      private void buildPartial1(data.medical.MedicalRecordUserInfo.UpdateTMedicalRecordUserInfoRequest result) {
+        int from_bitField1_ = bitField1_;
+        if (((from_bitField1_ & 0x00000001) != 0)) {
+          result.education_ = education_;
+        }
+        if (((from_bitField1_ & 0x00000002) != 0)) {
+          result.birthPlace_ = birthPlace_;
+        }
+        if (((from_bitField1_ & 0x00000004) != 0)) {
+          result.hometown_ = hometown_;
+        }
+        if (((from_bitField1_ & 0x00000008) != 0)) {
+          result.currentAddress_ = currentAddress_;
+        }
+        if (((from_bitField1_ & 0x00000010) != 0)) {
+          result.currentAddressAdd_ = currentAddressAdd_;
+        }
+        if (((from_bitField1_ & 0x00000020) != 0)) {
+          result.hometownAddress_ = hometownAddress_;
+        }
+        if (((from_bitField1_ & 0x00000040) != 0)) {
+          result.hometownAddressAdd_ = hometownAddressAdd_;
+        }
+        if (((from_bitField1_ & 0x00000080) != 0)) {
+          result.nationality_ = nationality_;
+        }
+        if (((from_bitField1_ & 0x00000100) != 0)) {
+          result.email_ = email_;
+        }
+        if (((from_bitField1_ & 0x00000200) != 0)) {
+          result.relationship_ = relationship_;
+        }
+        if (((from_bitField1_ & 0x00000400) != 0)) {
+          result.domicileProvince_ = domicileProvince_;
+        }
+        if (((from_bitField1_ & 0x00000800) != 0)) {
+          result.domicileCity_ = domicileCity_;
+        }
+        if (((from_bitField1_ & 0x00001000) != 0)) {
+          result.domicileCounty_ = domicileCounty_;
+        }
+        if (((from_bitField1_ & 0x00002000) != 0)) {
+          result.domicileVillage_ = domicileVillage_;
+        }
+        if (((from_bitField1_ & 0x00004000) != 0)) {
+          result.domicileHamlet_ = domicileHamlet_;
+        }
+        if (((from_bitField1_ & 0x00008000) != 0)) {
+          result.domicileHouseNumber_ = domicileHouseNumber_;
+        }
+        if (((from_bitField1_ & 0x00010000) != 0)) {
+          result.domicilePostalCode_ = domicilePostalCode_;
+        }
+        if (((from_bitField1_ & 0x00020000) != 0)) {
+          result.relationshipPatientId_ = relationshipPatientId_;
+        }
+        if (((from_bitField1_ & 0x00040000) != 0)) {
+          result.provinceId_ = provinceId_;
+        }
+        if (((from_bitField1_ & 0x00080000) != 0)) {
+          result.cityId_ = cityId_;
+        }
+        if (((from_bitField1_ & 0x00100000) != 0)) {
+          result.countyId_ = countyId_;
+        }
+        if (((from_bitField1_ & 0x00200000) != 0)) {
+          result.domicileProvinceId_ = domicileProvinceId_;
+        }
+        if (((from_bitField1_ & 0x00400000) != 0)) {
+          result.domicileCityId_ = domicileCityId_;
+        }
+        if (((from_bitField1_ & 0x00800000) != 0)) {
+          result.domicileCountyId_ = domicileCountyId_;
         }
       }
 
@@ -18066,6 +29431,126 @@ public final class MedicalRecordUserInfo {
           bitField0_ |= 0x80000000;
           onChanged();
         }
+        if (!other.getEducation().isEmpty()) {
+          education_ = other.education_;
+          bitField1_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getBirthPlace().isEmpty()) {
+          birthPlace_ = other.birthPlace_;
+          bitField1_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getHometown().isEmpty()) {
+          hometown_ = other.hometown_;
+          bitField1_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getCurrentAddress().isEmpty()) {
+          currentAddress_ = other.currentAddress_;
+          bitField1_ |= 0x00000008;
+          onChanged();
+        }
+        if (!other.getCurrentAddressAdd().isEmpty()) {
+          currentAddressAdd_ = other.currentAddressAdd_;
+          bitField1_ |= 0x00000010;
+          onChanged();
+        }
+        if (!other.getHometownAddress().isEmpty()) {
+          hometownAddress_ = other.hometownAddress_;
+          bitField1_ |= 0x00000020;
+          onChanged();
+        }
+        if (!other.getHometownAddressAdd().isEmpty()) {
+          hometownAddressAdd_ = other.hometownAddressAdd_;
+          bitField1_ |= 0x00000040;
+          onChanged();
+        }
+        if (!other.getNationality().isEmpty()) {
+          nationality_ = other.nationality_;
+          bitField1_ |= 0x00000080;
+          onChanged();
+        }
+        if (!other.getEmail().isEmpty()) {
+          email_ = other.email_;
+          bitField1_ |= 0x00000100;
+          onChanged();
+        }
+        if (!other.getRelationship().isEmpty()) {
+          relationship_ = other.relationship_;
+          bitField1_ |= 0x00000200;
+          onChanged();
+        }
+        if (!other.getDomicileProvince().isEmpty()) {
+          domicileProvince_ = other.domicileProvince_;
+          bitField1_ |= 0x00000400;
+          onChanged();
+        }
+        if (!other.getDomicileCity().isEmpty()) {
+          domicileCity_ = other.domicileCity_;
+          bitField1_ |= 0x00000800;
+          onChanged();
+        }
+        if (!other.getDomicileCounty().isEmpty()) {
+          domicileCounty_ = other.domicileCounty_;
+          bitField1_ |= 0x00001000;
+          onChanged();
+        }
+        if (!other.getDomicileVillage().isEmpty()) {
+          domicileVillage_ = other.domicileVillage_;
+          bitField1_ |= 0x00002000;
+          onChanged();
+        }
+        if (!other.getDomicileHamlet().isEmpty()) {
+          domicileHamlet_ = other.domicileHamlet_;
+          bitField1_ |= 0x00004000;
+          onChanged();
+        }
+        if (!other.getDomicileHouseNumber().isEmpty()) {
+          domicileHouseNumber_ = other.domicileHouseNumber_;
+          bitField1_ |= 0x00008000;
+          onChanged();
+        }
+        if (!other.getDomicilePostalCode().isEmpty()) {
+          domicilePostalCode_ = other.domicilePostalCode_;
+          bitField1_ |= 0x00010000;
+          onChanged();
+        }
+        if (!other.getRelationshipPatientId().isEmpty()) {
+          relationshipPatientId_ = other.relationshipPatientId_;
+          bitField1_ |= 0x00020000;
+          onChanged();
+        }
+        if (!other.getProvinceId().isEmpty()) {
+          provinceId_ = other.provinceId_;
+          bitField1_ |= 0x00040000;
+          onChanged();
+        }
+        if (!other.getCityId().isEmpty()) {
+          cityId_ = other.cityId_;
+          bitField1_ |= 0x00080000;
+          onChanged();
+        }
+        if (!other.getCountyId().isEmpty()) {
+          countyId_ = other.countyId_;
+          bitField1_ |= 0x00100000;
+          onChanged();
+        }
+        if (!other.getDomicileProvinceId().isEmpty()) {
+          domicileProvinceId_ = other.domicileProvinceId_;
+          bitField1_ |= 0x00200000;
+          onChanged();
+        }
+        if (!other.getDomicileCityId().isEmpty()) {
+          domicileCityId_ = other.domicileCityId_;
+          bitField1_ |= 0x00400000;
+          onChanged();
+        }
+        if (!other.getDomicileCountyId().isEmpty()) {
+          domicileCountyId_ = other.domicileCountyId_;
+          bitField1_ |= 0x00800000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -18252,6 +29737,126 @@ public final class MedicalRecordUserInfo {
                 bitField0_ |= 0x80000000;
                 break;
               } // case 258
+              case 266: {
+                education_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000001;
+                break;
+              } // case 266
+              case 274: {
+                birthPlace_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000002;
+                break;
+              } // case 274
+              case 282: {
+                hometown_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000004;
+                break;
+              } // case 282
+              case 290: {
+                currentAddress_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000008;
+                break;
+              } // case 290
+              case 298: {
+                currentAddressAdd_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000010;
+                break;
+              } // case 298
+              case 306: {
+                hometownAddress_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000020;
+                break;
+              } // case 306
+              case 314: {
+                hometownAddressAdd_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000040;
+                break;
+              } // case 314
+              case 322: {
+                nationality_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000080;
+                break;
+              } // case 322
+              case 330: {
+                email_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000100;
+                break;
+              } // case 330
+              case 338: {
+                relationship_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000200;
+                break;
+              } // case 338
+              case 346: {
+                domicileProvince_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000400;
+                break;
+              } // case 346
+              case 354: {
+                domicileCity_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000800;
+                break;
+              } // case 354
+              case 362: {
+                domicileCounty_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00001000;
+                break;
+              } // case 362
+              case 370: {
+                domicileVillage_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00002000;
+                break;
+              } // case 370
+              case 378: {
+                domicileHamlet_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00004000;
+                break;
+              } // case 378
+              case 386: {
+                domicileHouseNumber_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00008000;
+                break;
+              } // case 386
+              case 394: {
+                domicilePostalCode_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00010000;
+                break;
+              } // case 394
+              case 402: {
+                relationshipPatientId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00020000;
+                break;
+              } // case 402
+              case 410: {
+                provinceId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00040000;
+                break;
+              } // case 410
+              case 418: {
+                cityId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00080000;
+                break;
+              } // case 418
+              case 426: {
+                countyId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00100000;
+                break;
+              } // case 426
+              case 434: {
+                domicileProvinceId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00200000;
+                break;
+              } // case 434
+              case 442: {
+                domicileCityId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00400000;
+                break;
+              } // case 442
+              case 450: {
+                domicileCountyId_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00800000;
+                break;
+              } // case 450
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -18268,6 +29873,7 @@ public final class MedicalRecordUserInfo {
         return this;
       }
       private int bitField0_;
+      private int bitField1_;
 
       private long id_ ;
       /**
@@ -21164,6 +32770,2214 @@ public final class MedicalRecordUserInfo {
         onChanged();
         return this;
       }
+
+      private java.lang.Object education_ = "";
+      /**
+       * <pre>
+       *文化程度编码GB/T4658
+       * </pre>
+       *
+       * <code>string education = 33;</code>
+       * @return The education.
+       */
+      public java.lang.String getEducation() {
+        java.lang.Object ref = education_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          education_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *文化程度编码GB/T4658
+       * </pre>
+       *
+       * <code>string education = 33;</code>
+       * @return The bytes for education.
+       */
+      public com.google.protobuf.ByteString
+          getEducationBytes() {
+        java.lang.Object ref = education_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          education_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *文化程度编码GB/T4658
+       * </pre>
+       *
+       * <code>string education = 33;</code>
+       * @param value The education to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEducation(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        education_ = value;
+        bitField1_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *文化程度编码GB/T4658
+       * </pre>
+       *
+       * <code>string education = 33;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEducation() {
+        education_ = getDefaultInstance().getEducation();
+        bitField1_ = (bitField1_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *文化程度编码GB/T4658
+       * </pre>
+       *
+       * <code>string education = 33;</code>
+       * @param value The bytes for education to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEducationBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        education_ = value;
+        bitField1_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object birthPlace_ = "";
+      /**
+       * <pre>
+       *出生地
+       * </pre>
+       *
+       * <code>string birthPlace = 34;</code>
+       * @return The birthPlace.
+       */
+      public java.lang.String getBirthPlace() {
+        java.lang.Object ref = birthPlace_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          birthPlace_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *出生地
+       * </pre>
+       *
+       * <code>string birthPlace = 34;</code>
+       * @return The bytes for birthPlace.
+       */
+      public com.google.protobuf.ByteString
+          getBirthPlaceBytes() {
+        java.lang.Object ref = birthPlace_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          birthPlace_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *出生地
+       * </pre>
+       *
+       * <code>string birthPlace = 34;</code>
+       * @param value The birthPlace to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBirthPlace(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        birthPlace_ = value;
+        bitField1_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *出生地
+       * </pre>
+       *
+       * <code>string birthPlace = 34;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBirthPlace() {
+        birthPlace_ = getDefaultInstance().getBirthPlace();
+        bitField1_ = (bitField1_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *出生地
+       * </pre>
+       *
+       * <code>string birthPlace = 34;</code>
+       * @param value The bytes for birthPlace to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBirthPlaceBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        birthPlace_ = value;
+        bitField1_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object hometown_ = "";
+      /**
+       * <pre>
+       *籍贯
+       * </pre>
+       *
+       * <code>string hometown = 35;</code>
+       * @return The hometown.
+       */
+      public java.lang.String getHometown() {
+        java.lang.Object ref = hometown_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          hometown_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *籍贯
+       * </pre>
+       *
+       * <code>string hometown = 35;</code>
+       * @return The bytes for hometown.
+       */
+      public com.google.protobuf.ByteString
+          getHometownBytes() {
+        java.lang.Object ref = hometown_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          hometown_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *籍贯
+       * </pre>
+       *
+       * <code>string hometown = 35;</code>
+       * @param value The hometown to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHometown(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        hometown_ = value;
+        bitField1_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *籍贯
+       * </pre>
+       *
+       * <code>string hometown = 35;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHometown() {
+        hometown_ = getDefaultInstance().getHometown();
+        bitField1_ = (bitField1_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *籍贯
+       * </pre>
+       *
+       * <code>string hometown = 35;</code>
+       * @param value The bytes for hometown to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHometownBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        hometown_ = value;
+        bitField1_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object currentAddress_ = "";
+      /**
+       * <pre>
+       *现地址
+       * </pre>
+       *
+       * <code>string currentAddress = 36;</code>
+       * @return The currentAddress.
+       */
+      public java.lang.String getCurrentAddress() {
+        java.lang.Object ref = currentAddress_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          currentAddress_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *现地址
+       * </pre>
+       *
+       * <code>string currentAddress = 36;</code>
+       * @return The bytes for currentAddress.
+       */
+      public com.google.protobuf.ByteString
+          getCurrentAddressBytes() {
+        java.lang.Object ref = currentAddress_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          currentAddress_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *现地址
+       * </pre>
+       *
+       * <code>string currentAddress = 36;</code>
+       * @param value The currentAddress to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurrentAddress(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        currentAddress_ = value;
+        bitField1_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *现地址
+       * </pre>
+       *
+       * <code>string currentAddress = 36;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurrentAddress() {
+        currentAddress_ = getDefaultInstance().getCurrentAddress();
+        bitField1_ = (bitField1_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *现地址
+       * </pre>
+       *
+       * <code>string currentAddress = 36;</code>
+       * @param value The bytes for currentAddress to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurrentAddressBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        currentAddress_ = value;
+        bitField1_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object currentAddressAdd_ = "";
+      /**
+       * <pre>
+       *现地址(补充)
+       * </pre>
+       *
+       * <code>string currentAddressAdd = 37;</code>
+       * @return The currentAddressAdd.
+       */
+      public java.lang.String getCurrentAddressAdd() {
+        java.lang.Object ref = currentAddressAdd_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          currentAddressAdd_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *现地址(补充)
+       * </pre>
+       *
+       * <code>string currentAddressAdd = 37;</code>
+       * @return The bytes for currentAddressAdd.
+       */
+      public com.google.protobuf.ByteString
+          getCurrentAddressAddBytes() {
+        java.lang.Object ref = currentAddressAdd_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          currentAddressAdd_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *现地址(补充)
+       * </pre>
+       *
+       * <code>string currentAddressAdd = 37;</code>
+       * @param value The currentAddressAdd to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurrentAddressAdd(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        currentAddressAdd_ = value;
+        bitField1_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *现地址(补充)
+       * </pre>
+       *
+       * <code>string currentAddressAdd = 37;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurrentAddressAdd() {
+        currentAddressAdd_ = getDefaultInstance().getCurrentAddressAdd();
+        bitField1_ = (bitField1_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *现地址(补充)
+       * </pre>
+       *
+       * <code>string currentAddressAdd = 37;</code>
+       * @param value The bytes for currentAddressAdd to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurrentAddressAddBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        currentAddressAdd_ = value;
+        bitField1_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object hometownAddress_ = "";
+      /**
+       * <pre>
+       *户籍地址
+       * </pre>
+       *
+       * <code>string hometownAddress = 38;</code>
+       * @return The hometownAddress.
+       */
+      public java.lang.String getHometownAddress() {
+        java.lang.Object ref = hometownAddress_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          hometownAddress_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍地址
+       * </pre>
+       *
+       * <code>string hometownAddress = 38;</code>
+       * @return The bytes for hometownAddress.
+       */
+      public com.google.protobuf.ByteString
+          getHometownAddressBytes() {
+        java.lang.Object ref = hometownAddress_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          hometownAddress_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍地址
+       * </pre>
+       *
+       * <code>string hometownAddress = 38;</code>
+       * @param value The hometownAddress to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHometownAddress(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        hometownAddress_ = value;
+        bitField1_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍地址
+       * </pre>
+       *
+       * <code>string hometownAddress = 38;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHometownAddress() {
+        hometownAddress_ = getDefaultInstance().getHometownAddress();
+        bitField1_ = (bitField1_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍地址
+       * </pre>
+       *
+       * <code>string hometownAddress = 38;</code>
+       * @param value The bytes for hometownAddress to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHometownAddressBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        hometownAddress_ = value;
+        bitField1_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object hometownAddressAdd_ = "";
+      /**
+       * <pre>
+       *户籍地址（补充）
+       * </pre>
+       *
+       * <code>string hometownAddressAdd = 39;</code>
+       * @return The hometownAddressAdd.
+       */
+      public java.lang.String getHometownAddressAdd() {
+        java.lang.Object ref = hometownAddressAdd_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          hometownAddressAdd_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍地址（补充）
+       * </pre>
+       *
+       * <code>string hometownAddressAdd = 39;</code>
+       * @return The bytes for hometownAddressAdd.
+       */
+      public com.google.protobuf.ByteString
+          getHometownAddressAddBytes() {
+        java.lang.Object ref = hometownAddressAdd_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          hometownAddressAdd_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍地址（补充）
+       * </pre>
+       *
+       * <code>string hometownAddressAdd = 39;</code>
+       * @param value The hometownAddressAdd to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHometownAddressAdd(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        hometownAddressAdd_ = value;
+        bitField1_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍地址（补充）
+       * </pre>
+       *
+       * <code>string hometownAddressAdd = 39;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHometownAddressAdd() {
+        hometownAddressAdd_ = getDefaultInstance().getHometownAddressAdd();
+        bitField1_ = (bitField1_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍地址（补充）
+       * </pre>
+       *
+       * <code>string hometownAddressAdd = 39;</code>
+       * @param value The bytes for hometownAddressAdd to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHometownAddressAddBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        hometownAddressAdd_ = value;
+        bitField1_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object nationality_ = "";
+      /**
+       * <pre>
+       *国籍
+       * </pre>
+       *
+       * <code>string nationality = 40;</code>
+       * @return The nationality.
+       */
+      public java.lang.String getNationality() {
+        java.lang.Object ref = nationality_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          nationality_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *国籍
+       * </pre>
+       *
+       * <code>string nationality = 40;</code>
+       * @return The bytes for nationality.
+       */
+      public com.google.protobuf.ByteString
+          getNationalityBytes() {
+        java.lang.Object ref = nationality_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          nationality_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *国籍
+       * </pre>
+       *
+       * <code>string nationality = 40;</code>
+       * @param value The nationality to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNationality(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        nationality_ = value;
+        bitField1_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *国籍
+       * </pre>
+       *
+       * <code>string nationality = 40;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNationality() {
+        nationality_ = getDefaultInstance().getNationality();
+        bitField1_ = (bitField1_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *国籍
+       * </pre>
+       *
+       * <code>string nationality = 40;</code>
+       * @param value The bytes for nationality to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNationalityBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        nationality_ = value;
+        bitField1_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object email_ = "";
+      /**
+       * <pre>
+       *邮箱
+       * </pre>
+       *
+       * <code>string email = 41;</code>
+       * @return The email.
+       */
+      public java.lang.String getEmail() {
+        java.lang.Object ref = email_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          email_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *邮箱
+       * </pre>
+       *
+       * <code>string email = 41;</code>
+       * @return The bytes for email.
+       */
+      public com.google.protobuf.ByteString
+          getEmailBytes() {
+        java.lang.Object ref = email_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          email_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *邮箱
+       * </pre>
+       *
+       * <code>string email = 41;</code>
+       * @param value The email to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEmail(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        email_ = value;
+        bitField1_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *邮箱
+       * </pre>
+       *
+       * <code>string email = 41;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEmail() {
+        email_ = getDefaultInstance().getEmail();
+        bitField1_ = (bitField1_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *邮箱
+       * </pre>
+       *
+       * <code>string email = 41;</code>
+       * @param value The bytes for email to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEmailBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        email_ = value;
+        bitField1_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object relationship_ = "";
+      /**
+       * <pre>
+       *关系编码GB/T4761
+       * </pre>
+       *
+       * <code>string relationship = 42;</code>
+       * @return The relationship.
+       */
+      public java.lang.String getRelationship() {
+        java.lang.Object ref = relationship_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          relationship_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *关系编码GB/T4761
+       * </pre>
+       *
+       * <code>string relationship = 42;</code>
+       * @return The bytes for relationship.
+       */
+      public com.google.protobuf.ByteString
+          getRelationshipBytes() {
+        java.lang.Object ref = relationship_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          relationship_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *关系编码GB/T4761
+       * </pre>
+       *
+       * <code>string relationship = 42;</code>
+       * @param value The relationship to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationship(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        relationship_ = value;
+        bitField1_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *关系编码GB/T4761
+       * </pre>
+       *
+       * <code>string relationship = 42;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRelationship() {
+        relationship_ = getDefaultInstance().getRelationship();
+        bitField1_ = (bitField1_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *关系编码GB/T4761
+       * </pre>
+       *
+       * <code>string relationship = 42;</code>
+       * @param value The bytes for relationship to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationshipBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        relationship_ = value;
+        bitField1_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileProvince_ = "";
+      /**
+       * <pre>
+       *户籍省(自治区,直辖市)
+       * </pre>
+       *
+       * <code>string domicileProvince = 43;</code>
+       * @return The domicileProvince.
+       */
+      public java.lang.String getDomicileProvince() {
+        java.lang.Object ref = domicileProvince_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileProvince_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍省(自治区,直辖市)
+       * </pre>
+       *
+       * <code>string domicileProvince = 43;</code>
+       * @return The bytes for domicileProvince.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileProvinceBytes() {
+        java.lang.Object ref = domicileProvince_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileProvince_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍省(自治区,直辖市)
+       * </pre>
+       *
+       * <code>string domicileProvince = 43;</code>
+       * @param value The domicileProvince to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileProvince(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileProvince_ = value;
+        bitField1_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍省(自治区,直辖市)
+       * </pre>
+       *
+       * <code>string domicileProvince = 43;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileProvince() {
+        domicileProvince_ = getDefaultInstance().getDomicileProvince();
+        bitField1_ = (bitField1_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍省(自治区,直辖市)
+       * </pre>
+       *
+       * <code>string domicileProvince = 43;</code>
+       * @param value The bytes for domicileProvince to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileProvinceBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileProvince_ = value;
+        bitField1_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileCity_ = "";
+      /**
+       * <pre>
+       *户籍市(地区,州)
+       * </pre>
+       *
+       * <code>string domicileCity = 44;</code>
+       * @return The domicileCity.
+       */
+      public java.lang.String getDomicileCity() {
+        java.lang.Object ref = domicileCity_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileCity_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍市(地区,州)
+       * </pre>
+       *
+       * <code>string domicileCity = 44;</code>
+       * @return The bytes for domicileCity.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileCityBytes() {
+        java.lang.Object ref = domicileCity_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileCity_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍市(地区,州)
+       * </pre>
+       *
+       * <code>string domicileCity = 44;</code>
+       * @param value The domicileCity to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCity(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileCity_ = value;
+        bitField1_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍市(地区,州)
+       * </pre>
+       *
+       * <code>string domicileCity = 44;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileCity() {
+        domicileCity_ = getDefaultInstance().getDomicileCity();
+        bitField1_ = (bitField1_ & ~0x00000800);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍市(地区,州)
+       * </pre>
+       *
+       * <code>string domicileCity = 44;</code>
+       * @param value The bytes for domicileCity to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCityBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileCity_ = value;
+        bitField1_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileCounty_ = "";
+      /**
+       * <pre>
+       *户籍县(区)
+       * </pre>
+       *
+       * <code>string domicileCounty = 45;</code>
+       * @return The domicileCounty.
+       */
+      public java.lang.String getDomicileCounty() {
+        java.lang.Object ref = domicileCounty_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileCounty_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍县(区)
+       * </pre>
+       *
+       * <code>string domicileCounty = 45;</code>
+       * @return The bytes for domicileCounty.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileCountyBytes() {
+        java.lang.Object ref = domicileCounty_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileCounty_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍县(区)
+       * </pre>
+       *
+       * <code>string domicileCounty = 45;</code>
+       * @param value The domicileCounty to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCounty(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileCounty_ = value;
+        bitField1_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍县(区)
+       * </pre>
+       *
+       * <code>string domicileCounty = 45;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileCounty() {
+        domicileCounty_ = getDefaultInstance().getDomicileCounty();
+        bitField1_ = (bitField1_ & ~0x00001000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍县(区)
+       * </pre>
+       *
+       * <code>string domicileCounty = 45;</code>
+       * @param value The bytes for domicileCounty to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCountyBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileCounty_ = value;
+        bitField1_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileVillage_ = "";
+      /**
+       * <pre>
+       *户籍乡(镇,街道办事处)
+       * </pre>
+       *
+       * <code>string domicileVillage = 46;</code>
+       * @return The domicileVillage.
+       */
+      public java.lang.String getDomicileVillage() {
+        java.lang.Object ref = domicileVillage_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileVillage_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍乡(镇,街道办事处)
+       * </pre>
+       *
+       * <code>string domicileVillage = 46;</code>
+       * @return The bytes for domicileVillage.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileVillageBytes() {
+        java.lang.Object ref = domicileVillage_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileVillage_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍乡(镇,街道办事处)
+       * </pre>
+       *
+       * <code>string domicileVillage = 46;</code>
+       * @param value The domicileVillage to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileVillage(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileVillage_ = value;
+        bitField1_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍乡(镇,街道办事处)
+       * </pre>
+       *
+       * <code>string domicileVillage = 46;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileVillage() {
+        domicileVillage_ = getDefaultInstance().getDomicileVillage();
+        bitField1_ = (bitField1_ & ~0x00002000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍乡(镇,街道办事处)
+       * </pre>
+       *
+       * <code>string domicileVillage = 46;</code>
+       * @param value The bytes for domicileVillage to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileVillageBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileVillage_ = value;
+        bitField1_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileHamlet_ = "";
+      /**
+       * <pre>
+       *户籍村(街,路,弄等)
+       * </pre>
+       *
+       * <code>string domicileHamlet = 47;</code>
+       * @return The domicileHamlet.
+       */
+      public java.lang.String getDomicileHamlet() {
+        java.lang.Object ref = domicileHamlet_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileHamlet_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍村(街,路,弄等)
+       * </pre>
+       *
+       * <code>string domicileHamlet = 47;</code>
+       * @return The bytes for domicileHamlet.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileHamletBytes() {
+        java.lang.Object ref = domicileHamlet_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileHamlet_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍村(街,路,弄等)
+       * </pre>
+       *
+       * <code>string domicileHamlet = 47;</code>
+       * @param value The domicileHamlet to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileHamlet(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileHamlet_ = value;
+        bitField1_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍村(街,路,弄等)
+       * </pre>
+       *
+       * <code>string domicileHamlet = 47;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileHamlet() {
+        domicileHamlet_ = getDefaultInstance().getDomicileHamlet();
+        bitField1_ = (bitField1_ & ~0x00004000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍村(街,路,弄等)
+       * </pre>
+       *
+       * <code>string domicileHamlet = 47;</code>
+       * @param value The bytes for domicileHamlet to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileHamletBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileHamlet_ = value;
+        bitField1_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileHouseNumber_ = "";
+      /**
+       * <pre>
+       *户籍门牌号
+       * </pre>
+       *
+       * <code>string domicileHouseNumber = 48;</code>
+       * @return The domicileHouseNumber.
+       */
+      public java.lang.String getDomicileHouseNumber() {
+        java.lang.Object ref = domicileHouseNumber_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileHouseNumber_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍门牌号
+       * </pre>
+       *
+       * <code>string domicileHouseNumber = 48;</code>
+       * @return The bytes for domicileHouseNumber.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileHouseNumberBytes() {
+        java.lang.Object ref = domicileHouseNumber_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileHouseNumber_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍门牌号
+       * </pre>
+       *
+       * <code>string domicileHouseNumber = 48;</code>
+       * @param value The domicileHouseNumber to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileHouseNumber(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileHouseNumber_ = value;
+        bitField1_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍门牌号
+       * </pre>
+       *
+       * <code>string domicileHouseNumber = 48;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileHouseNumber() {
+        domicileHouseNumber_ = getDefaultInstance().getDomicileHouseNumber();
+        bitField1_ = (bitField1_ & ~0x00008000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍门牌号
+       * </pre>
+       *
+       * <code>string domicileHouseNumber = 48;</code>
+       * @param value The bytes for domicileHouseNumber to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileHouseNumberBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileHouseNumber_ = value;
+        bitField1_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicilePostalCode_ = "";
+      /**
+       * <pre>
+       *户籍邮政编码
+       * </pre>
+       *
+       * <code>string domicilePostalCode = 49;</code>
+       * @return The domicilePostalCode.
+       */
+      public java.lang.String getDomicilePostalCode() {
+        java.lang.Object ref = domicilePostalCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicilePostalCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍邮政编码
+       * </pre>
+       *
+       * <code>string domicilePostalCode = 49;</code>
+       * @return The bytes for domicilePostalCode.
+       */
+      public com.google.protobuf.ByteString
+          getDomicilePostalCodeBytes() {
+        java.lang.Object ref = domicilePostalCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicilePostalCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍邮政编码
+       * </pre>
+       *
+       * <code>string domicilePostalCode = 49;</code>
+       * @param value The domicilePostalCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicilePostalCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicilePostalCode_ = value;
+        bitField1_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍邮政编码
+       * </pre>
+       *
+       * <code>string domicilePostalCode = 49;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicilePostalCode() {
+        domicilePostalCode_ = getDefaultInstance().getDomicilePostalCode();
+        bitField1_ = (bitField1_ & ~0x00010000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍邮政编码
+       * </pre>
+       *
+       * <code>string domicilePostalCode = 49;</code>
+       * @param value The bytes for domicilePostalCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicilePostalCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicilePostalCode_ = value;
+        bitField1_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object relationshipPatientId_ = "";
+      /**
+       * <pre>
+       *所属关系患者id
+       * </pre>
+       *
+       * <code>string relationshipPatientId = 50;</code>
+       * @return The relationshipPatientId.
+       */
+      public java.lang.String getRelationshipPatientId() {
+        java.lang.Object ref = relationshipPatientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          relationshipPatientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *所属关系患者id
+       * </pre>
+       *
+       * <code>string relationshipPatientId = 50;</code>
+       * @return The bytes for relationshipPatientId.
+       */
+      public com.google.protobuf.ByteString
+          getRelationshipPatientIdBytes() {
+        java.lang.Object ref = relationshipPatientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          relationshipPatientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *所属关系患者id
+       * </pre>
+       *
+       * <code>string relationshipPatientId = 50;</code>
+       * @param value The relationshipPatientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationshipPatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        relationshipPatientId_ = value;
+        bitField1_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *所属关系患者id
+       * </pre>
+       *
+       * <code>string relationshipPatientId = 50;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRelationshipPatientId() {
+        relationshipPatientId_ = getDefaultInstance().getRelationshipPatientId();
+        bitField1_ = (bitField1_ & ~0x00020000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *所属关系患者id
+       * </pre>
+       *
+       * <code>string relationshipPatientId = 50;</code>
+       * @param value The bytes for relationshipPatientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationshipPatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        relationshipPatientId_ = value;
+        bitField1_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object provinceId_ = "";
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string provinceId = 51;</code>
+       * @return The provinceId.
+       */
+      public java.lang.String getProvinceId() {
+        java.lang.Object ref = provinceId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          provinceId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string provinceId = 51;</code>
+       * @return The bytes for provinceId.
+       */
+      public com.google.protobuf.ByteString
+          getProvinceIdBytes() {
+        java.lang.Object ref = provinceId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          provinceId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string provinceId = 51;</code>
+       * @param value The provinceId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProvinceId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        provinceId_ = value;
+        bitField1_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string provinceId = 51;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearProvinceId() {
+        provinceId_ = getDefaultInstance().getProvinceId();
+        bitField1_ = (bitField1_ & ~0x00040000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string provinceId = 51;</code>
+       * @param value The bytes for provinceId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProvinceIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        provinceId_ = value;
+        bitField1_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object cityId_ = "";
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string cityId = 52;</code>
+       * @return The cityId.
+       */
+      public java.lang.String getCityId() {
+        java.lang.Object ref = cityId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          cityId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string cityId = 52;</code>
+       * @return The bytes for cityId.
+       */
+      public com.google.protobuf.ByteString
+          getCityIdBytes() {
+        java.lang.Object ref = cityId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          cityId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string cityId = 52;</code>
+       * @param value The cityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCityId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        cityId_ = value;
+        bitField1_ |= 0x00080000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string cityId = 52;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCityId() {
+        cityId_ = getDefaultInstance().getCityId();
+        bitField1_ = (bitField1_ & ~0x00080000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string cityId = 52;</code>
+       * @param value The bytes for cityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCityIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        cityId_ = value;
+        bitField1_ |= 0x00080000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object countyId_ = "";
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string countyId = 53;</code>
+       * @return The countyId.
+       */
+      public java.lang.String getCountyId() {
+        java.lang.Object ref = countyId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          countyId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string countyId = 53;</code>
+       * @return The bytes for countyId.
+       */
+      public com.google.protobuf.ByteString
+          getCountyIdBytes() {
+        java.lang.Object ref = countyId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          countyId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string countyId = 53;</code>
+       * @param value The countyId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCountyId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        countyId_ = value;
+        bitField1_ |= 0x00100000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string countyId = 53;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCountyId() {
+        countyId_ = getDefaultInstance().getCountyId();
+        bitField1_ = (bitField1_ & ~0x00100000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string countyId = 53;</code>
+       * @param value The bytes for countyId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCountyIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        countyId_ = value;
+        bitField1_ |= 0x00100000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileProvinceId_ = "";
+      /**
+       * <pre>
+       *户籍省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string domicileProvinceId = 54;</code>
+       * @return The domicileProvinceId.
+       */
+      public java.lang.String getDomicileProvinceId() {
+        java.lang.Object ref = domicileProvinceId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileProvinceId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string domicileProvinceId = 54;</code>
+       * @return The bytes for domicileProvinceId.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileProvinceIdBytes() {
+        java.lang.Object ref = domicileProvinceId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileProvinceId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string domicileProvinceId = 54;</code>
+       * @param value The domicileProvinceId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileProvinceId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileProvinceId_ = value;
+        bitField1_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string domicileProvinceId = 54;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileProvinceId() {
+        domicileProvinceId_ = getDefaultInstance().getDomicileProvinceId();
+        bitField1_ = (bitField1_ & ~0x00200000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string domicileProvinceId = 54;</code>
+       * @param value The bytes for domicileProvinceId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileProvinceIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileProvinceId_ = value;
+        bitField1_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileCityId_ = "";
+      /**
+       * <pre>
+       *户籍市(地区,州) id
+       * </pre>
+       *
+       * <code>string domicileCityId = 55;</code>
+       * @return The domicileCityId.
+       */
+      public java.lang.String getDomicileCityId() {
+        java.lang.Object ref = domicileCityId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileCityId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍市(地区,州) id
+       * </pre>
+       *
+       * <code>string domicileCityId = 55;</code>
+       * @return The bytes for domicileCityId.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileCityIdBytes() {
+        java.lang.Object ref = domicileCityId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileCityId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍市(地区,州) id
+       * </pre>
+       *
+       * <code>string domicileCityId = 55;</code>
+       * @param value The domicileCityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCityId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileCityId_ = value;
+        bitField1_ |= 0x00400000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍市(地区,州) id
+       * </pre>
+       *
+       * <code>string domicileCityId = 55;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileCityId() {
+        domicileCityId_ = getDefaultInstance().getDomicileCityId();
+        bitField1_ = (bitField1_ & ~0x00400000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍市(地区,州) id
+       * </pre>
+       *
+       * <code>string domicileCityId = 55;</code>
+       * @param value The bytes for domicileCityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCityIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileCityId_ = value;
+        bitField1_ |= 0x00400000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object domicileCountyId_ = "";
+      /**
+       * <pre>
+       *户籍县(区) id
+       * </pre>
+       *
+       * <code>string domicileCountyId = 56;</code>
+       * @return The domicileCountyId.
+       */
+      public java.lang.String getDomicileCountyId() {
+        java.lang.Object ref = domicileCountyId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileCountyId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍县(区) id
+       * </pre>
+       *
+       * <code>string domicileCountyId = 56;</code>
+       * @return The bytes for domicileCountyId.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileCountyIdBytes() {
+        java.lang.Object ref = domicileCountyId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileCountyId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *户籍县(区) id
+       * </pre>
+       *
+       * <code>string domicileCountyId = 56;</code>
+       * @param value The domicileCountyId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCountyId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        domicileCountyId_ = value;
+        bitField1_ |= 0x00800000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍县(区) id
+       * </pre>
+       *
+       * <code>string domicileCountyId = 56;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDomicileCountyId() {
+        domicileCountyId_ = getDefaultInstance().getDomicileCountyId();
+        bitField1_ = (bitField1_ & ~0x00800000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *户籍县(区) id
+       * </pre>
+       *
+       * <code>string domicileCountyId = 56;</code>
+       * @param value The bytes for domicileCountyId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCountyIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileCountyId_ = value;
+        bitField1_ |= 0x00800000;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -21857,6 +35671,38 @@ public final class MedicalRecordUserInfo {
      */
     com.google.protobuf.ByteString
         getNameBytes();
+
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 9;</code>
+     * @return The phone.
+     */
+    java.lang.String getPhone();
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 9;</code>
+     * @return The bytes for phone.
+     */
+    com.google.protobuf.ByteString
+        getPhoneBytes();
+
+    /**
+     * <code>string searchBody = 10;</code>
+     * @return The searchBody.
+     */
+    java.lang.String getSearchBody();
+    /**
+     * <code>string searchBody = 10;</code>
+     * @return The bytes for searchBody.
+     */
+    com.google.protobuf.ByteString
+        getSearchBodyBytes();
   }
   /**
    * Protobuf type {@code data.medical.QueryTMedicalRecordUserInfoRequest}
@@ -21876,6 +35722,8 @@ public final class MedicalRecordUserInfo {
       endTime_ = "";
       idCardCode_ = "";
       name_ = "";
+      phone_ = "";
+      searchBody_ = "";
     }
 
     @java.lang.Override
@@ -22178,6 +36026,92 @@ public final class MedicalRecordUserInfo {
       }
     }
 
+    public static final int PHONE_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object phone_ = "";
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 9;</code>
+     * @return The phone.
+     */
+    @java.lang.Override
+    public java.lang.String getPhone() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phone_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 9;</code>
+     * @return The bytes for phone.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhoneBytes() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phone_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SEARCHBODY_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object searchBody_ = "";
+    /**
+     * <code>string searchBody = 10;</code>
+     * @return The searchBody.
+     */
+    @java.lang.Override
+    public java.lang.String getSearchBody() {
+      java.lang.Object ref = searchBody_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        searchBody_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string searchBody = 10;</code>
+     * @return The bytes for searchBody.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSearchBodyBytes() {
+      java.lang.Object ref = searchBody_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        searchBody_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -22216,6 +36150,12 @@ public final class MedicalRecordUserInfo {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, name_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, phone_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(searchBody_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, searchBody_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -22252,6 +36192,12 @@ public final class MedicalRecordUserInfo {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, name_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, phone_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(searchBody_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, searchBody_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -22283,6 +36229,10 @@ public final class MedicalRecordUserInfo {
           .equals(other.getIdCardCode())) return false;
       if (!getName()
           .equals(other.getName())) return false;
+      if (!getPhone()
+          .equals(other.getPhone())) return false;
+      if (!getSearchBody()
+          .equals(other.getSearchBody())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -22311,6 +36261,10 @@ public final class MedicalRecordUserInfo {
       hash = (53 * hash) + getIdCardCode().hashCode();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + PHONE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhone().hashCode();
+      hash = (37 * hash) + SEARCHBODY_FIELD_NUMBER;
+      hash = (53 * hash) + getSearchBody().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -22450,6 +36404,8 @@ public final class MedicalRecordUserInfo {
         pageSize_ = 0;
         idCardCode_ = "";
         name_ = "";
+        phone_ = "";
+        searchBody_ = "";
         return this;
       }
 
@@ -22506,6 +36462,12 @@ public final class MedicalRecordUserInfo {
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.name_ = name_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.phone_ = phone_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.searchBody_ = searchBody_;
         }
       }
 
@@ -22587,6 +36549,16 @@ public final class MedicalRecordUserInfo {
           bitField0_ |= 0x00000080;
           onChanged();
         }
+        if (!other.getPhone().isEmpty()) {
+          phone_ = other.phone_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
+        if (!other.getSearchBody().isEmpty()) {
+          searchBody_ = other.searchBody_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -22653,6 +36625,16 @@ public final class MedicalRecordUserInfo {
                 bitField0_ |= 0x00000080;
                 break;
               } // case 66
+              case 74: {
+                phone_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
+              case 82: {
+                searchBody_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -23258,6 +37240,170 @@ public final class MedicalRecordUserInfo {
         checkByteStringIsUtf8(value);
         name_ = value;
         bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object phone_ = "";
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 9;</code>
+       * @return The phone.
+       */
+      public java.lang.String getPhone() {
+        java.lang.Object ref = phone_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phone_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 9;</code>
+       * @return The bytes for phone.
+       */
+      public com.google.protobuf.ByteString
+          getPhoneBytes() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 9;</code>
+       * @param value The phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhone(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        phone_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhone() {
+        phone_ = getDefaultInstance().getPhone();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 9;</code>
+       * @param value The bytes for phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        phone_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object searchBody_ = "";
+      /**
+       * <code>string searchBody = 10;</code>
+       * @return The searchBody.
+       */
+      public java.lang.String getSearchBody() {
+        java.lang.Object ref = searchBody_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          searchBody_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string searchBody = 10;</code>
+       * @return The bytes for searchBody.
+       */
+      public com.google.protobuf.ByteString
+          getSearchBodyBytes() {
+        java.lang.Object ref = searchBody_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          searchBody_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string searchBody = 10;</code>
+       * @param value The searchBody to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSearchBody(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        searchBody_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string searchBody = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSearchBody() {
+        searchBody_ = getDefaultInstance().getSearchBody();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string searchBody = 10;</code>
+       * @param value The bytes for searchBody to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSearchBodyBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        searchBody_ = value;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -24313,6 +38459,11 @@ public final class MedicalRecordUserInfo {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_data_medical_UserInfoSubRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_RelationshipPatientIdRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_RelationshipPatientIdRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_data_medical_CreateTMedicalRecordUserInfoRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -24354,8 +38505,8 @@ public final class MedicalRecordUserInfo {
       "\n!data/TMedicalRecordUserInfo.proto\022\014dat" +
       "a.medical\032\034google/api/annotations.proto\"" +
       "M\n\023UserInfoSubResponse\0226\n\010userInfo\030\001 \001(\013" +
-      "2$.data.medical.TMedicalRecordUserInfo\"\274" +
-      "\005\n\026TMedicalRecordUserInfo\022\n\n\002id\030\001 \001(\003\022\021\n" +
+      "2$.data.medical.TMedicalRecordUserInfo\"\354" +
+      "\t\n\026TMedicalRecordUserInfo\022\n\n\002id\030\001 \001(\003\022\021\n" +
       "\tpatientId\030\002 \001(\t\022\022\n\nhealthCode\030\003 \001(\t\022\022\n\n" +
       "idCardCode\030\004 \001(\t\022\022\n\nidCardType\030\005 \001(\t\022\030\n\020" +
       "healthCardNumber\030\006 \001(\t\022\022\n\ninsureType\030\007 \001" +
@@ -24372,75 +38523,125 @@ public final class MedicalRecordUserInfo {
       "e\030\034 \001(\t\022\030\n\020archivesUserName\030\035 \001(\t\022\030\n\020out" +
       "patientNumber\030\036 \001(\t\022\027\n\017inpatientNumber\030\037" +
       " \001(\t\022\022\n\ncreateTime\030  \001(\t\022\022\n\nupdateTime\030!" +
-      " \001(\t\022\017\n\007address\030\" \001(\t\"A\n GetTMedicalReco" +
+      " \001(\t\022\017\n\007address\030\" \001(\t\022\021\n\teducation\030# \001(\t" +
+      "\022\022\n\nbirthPlace\030$ \001(\t\022\020\n\010hometown\030% \001(\t\022\026" +
+      "\n\016currentAddress\030& \001(\t\022\031\n\021currentAddress" +
+      "Add\030\' \001(\t\022\027\n\017hometownAddress\030( \001(\t\022\032\n\022ho" +
+      "metownAddressAdd\030) \001(\t\022\023\n\013nationality\030* " +
+      "\001(\t\022\r\n\005email\030+ \001(\t\022\024\n\014relationship\030, \001(\t" +
+      "\022\030\n\020domicileProvince\030- \001(\t\022\024\n\014domicileCi" +
+      "ty\030. \001(\t\022\026\n\016domicileCounty\030/ \001(\t\022\027\n\017domi" +
+      "cileVillage\0300 \001(\t\022\026\n\016domicileHamlet\0301 \001(" +
+      "\t\022\033\n\023domicileHouseNumber\0302 \001(\t\022\032\n\022domici" +
+      "lePostalCode\0303 \001(\t\022\035\n\025relationshipPatien" +
+      "tId\0304 \001(\t\022\022\n\nprovinceId\0305 \001(\t\022\016\n\006cityId\030" +
+      "6 \001(\t\022\020\n\010countyId\0307 \001(\t\022\032\n\022domicileProvi" +
+      "nceId\0308 \001(\t\022\026\n\016domicileCityId\0309 \001(\t\022\030\n\020d" +
+      "omicileCountyId\030: \001(\t\"A\n GetTMedicalReco" +
       "rdUserInfoRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatient" +
       "Id\030\002 \001(\t\"%\n\022UserInfoSubRequest\022\017\n\007thirdI" +
-      "d\030\001 \001(\t\"\225\005\n#CreateTMedicalRecordUserInfo" +
-      "Request\022\021\n\tpatientId\030\001 \001(\t\022\022\n\nhealthCode" +
-      "\030\002 \001(\t\022\022\n\nidCardCode\030\003 \001(\t\022\022\n\nidCardType" +
-      "\030\004 \001(\t\022\030\n\020healthCardNumber\030\005 \001(\t\022\022\n\ninsu" +
-      "reType\030\006 \001(\t\022\014\n\004name\030\007 \001(\t\022\020\n\010birthday\030\010" +
-      " \001(\t\022\013\n\003sex\030\t \001(\t\022\025\n\rmaritalStatus\030\n \001(\t" +
-      "\022\016\n\006nation\030\013 \001(\t\022\022\n\nemployment\030\014 \001(\t\022\023\n\013" +
-      "companyName\030\r \001(\t\022\024\n\014companyPhone\030\016 \001(\t\022" +
-      "\023\n\013addressType\030\017 \001(\t\022\020\n\010province\030\020 \001(\t\022\014" +
-      "\n\004city\030\021 \001(\t\022\016\n\006county\030\022 \001(\t\022\017\n\007village\030" +
-      "\023 \001(\t\022\016\n\006hamlet\030\024 \001(\t\022\023\n\013houseNumber\030\025 \001" +
-      "(\t\022\022\n\npostalCode\030\026 \001(\t\022\r\n\005phone\030\027 \001(\t\022\024\n" +
-      "\014contactsName\030\030 \001(\t\022\025\n\rcontactsPhone\030\031 \001" +
-      "(\t\022\024\n\014archivesDate\030\032 \001(\t\022\037\n\027medicalOrgan" +
-      "izationCode\030\033 \001(\t\022\030\n\020archivesUserName\030\034 " +
-      "\001(\t\022\030\n\020outpatientNumber\030\035 \001(\t\022\027\n\017inpatie" +
-      "ntNumber\030\036 \001(\t\022\017\n\007address\030\037 \001(\t\"6\n$Creat" +
-      "eTMedicalRecordUserInfoResponse\022\016\n\006resul" +
-      "t\030\001 \001(\005\"\241\005\n#UpdateTMedicalRecordUserInfo" +
-      "Request\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\022" +
-      "\n\nhealthCode\030\003 \001(\t\022\022\n\nidCardCode\030\004 \001(\t\022\022" +
-      "\n\nidCardType\030\005 \001(\t\022\030\n\020healthCardNumber\030\006" +
-      " \001(\t\022\022\n\ninsureType\030\007 \001(\t\022\014\n\004name\030\010 \001(\t\022\020" +
-      "\n\010birthday\030\t \001(\t\022\013\n\003sex\030\n \001(\t\022\025\n\rmarital" +
-      "Status\030\013 \001(\t\022\016\n\006nation\030\014 \001(\t\022\022\n\nemployme" +
-      "nt\030\r \001(\t\022\023\n\013companyName\030\016 \001(\t\022\024\n\014company" +
-      "Phone\030\017 \001(\t\022\023\n\013addressType\030\020 \001(\t\022\020\n\010prov" +
-      "ince\030\021 \001(\t\022\014\n\004city\030\022 \001(\t\022\016\n\006county\030\023 \001(\t" +
-      "\022\017\n\007village\030\024 \001(\t\022\016\n\006hamlet\030\025 \001(\t\022\023\n\013hou" +
-      "seNumber\030\026 \001(\t\022\022\n\npostalCode\030\027 \001(\t\022\r\n\005ph" +
-      "one\030\030 \001(\t\022\024\n\014contactsName\030\031 \001(\t\022\025\n\rconta" +
-      "ctsPhone\030\032 \001(\t\022\024\n\014archivesDate\030\033 \001(\t\022\037\n\027" +
-      "medicalOrganizationCode\030\034 \001(\t\022\030\n\020archive" +
-      "sUserName\030\035 \001(\t\022\030\n\020outpatientNumber\030\036 \001(" +
-      "\t\022\027\n\017inpatientNumber\030\037 \001(\t\022\017\n\007address\030  " +
-      "\001(\t\"6\n$UpdateTMedicalRecordUserInfoRespo" +
-      "nse\022\016\n\006result\030\001 \001(\005\"\254\001\n\"QueryTMedicalRec" +
-      "ordUserInfoRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatien" +
-      "tId\030\002 \001(\t\022\021\n\tstartTime\030\003 \001(\t\022\017\n\007endTime\030" +
-      "\004 \001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005" +
-      "\022\022\n\nidCardCode\030\007 \001(\t\022\014\n\004name\030\010 \001(\t\"g\n!Li" +
-      "stMedicalRecordUserInfoResponse\0223\n\005items" +
-      "\030\001 \003(\0132$.data.medical.TMedicalRecordUser" +
-      "Info\022\r\n\005count\030\002 \001(\0032\243\006\n\034MedicalRecordUse" +
-      "rInfoService\022\234\001\n\031GetTMedicalRecordUserIn" +
-      "fo\022..data.medical.GetTMedicalRecordUserI" +
-      "nfoRequest\032$.data.medical.TMedicalRecord" +
-      "UserInfo\")\202\323\344\223\002#\022!/v1/medical/record/use" +
-      "r/info/{id}\022\256\001\n\034CreateTMedicalRecordUser" +
-      "Info\0221.data.medical.CreateTMedicalRecord" +
-      "UserInfoRequest\0322.data.medical.CreateTMe" +
-      "dicalRecordUserInfoResponse\"\'\202\323\344\223\002!\"\034/v1" +
-      "/medical/record/user/info:\001*\022\256\001\n\034UpdateT" +
-      "MedicalRecordUserInfo\0221.data.medical.Upd" +
-      "ateTMedicalRecordUserInfoRequest\0322.data." +
-      "medical.UpdateTMedicalRecordUserInfoResp" +
-      "onse\"\'\202\323\344\223\002!\032\034/v1/medical/record/user/in" +
-      "fo:\001*\022\251\001\n\033QueryTMedicalRecordUserInfo\0220." +
-      "data.medical.QueryTMedicalRecordUserInfo" +
-      "Request\032/.data.medical.ListMedicalRecord" +
-      "UserInfoResponse\"\'\202\323\344\223\002!\"\034/v1/medical/re" +
-      "cord/user/list:\001*\022V\n\013subUserInfo\022 .data." +
-      "medical.UserInfoSubRequest\032!.data.medica" +
-      "l.UserInfoSubResponse\"\0000\001BM\n\014data.medica" +
-      "lB\025MedicalRecordUserInfoZ&gitlab.yzygs.c" +
-      "om/physician/idl/go/datab\006proto3"
+      "d\030\001 \001(\t\"=\n\034RelationshipPatientIdRequest\022" +
+      "\035\n\025relationshipPatientId\030\001 \001(\t\"\305\t\n#Creat" +
+      "eTMedicalRecordUserInfoRequest\022\021\n\tpatien" +
+      "tId\030\001 \001(\t\022\022\n\nhealthCode\030\002 \001(\t\022\022\n\nidCardC" +
+      "ode\030\003 \001(\t\022\022\n\nidCardType\030\004 \001(\t\022\030\n\020healthC" +
+      "ardNumber\030\005 \001(\t\022\022\n\ninsureType\030\006 \001(\t\022\014\n\004n" +
+      "ame\030\007 \001(\t\022\020\n\010birthday\030\010 \001(\t\022\013\n\003sex\030\t \001(\t" +
+      "\022\025\n\rmaritalStatus\030\n \001(\t\022\016\n\006nation\030\013 \001(\t\022" +
+      "\022\n\nemployment\030\014 \001(\t\022\023\n\013companyName\030\r \001(\t" +
+      "\022\024\n\014companyPhone\030\016 \001(\t\022\023\n\013addressType\030\017 " +
+      "\001(\t\022\020\n\010province\030\020 \001(\t\022\014\n\004city\030\021 \001(\t\022\016\n\006c" +
+      "ounty\030\022 \001(\t\022\017\n\007village\030\023 \001(\t\022\016\n\006hamlet\030\024" +
+      " \001(\t\022\023\n\013houseNumber\030\025 \001(\t\022\022\n\npostalCode\030" +
+      "\026 \001(\t\022\r\n\005phone\030\027 \001(\t\022\024\n\014contactsName\030\030 \001" +
+      "(\t\022\025\n\rcontactsPhone\030\031 \001(\t\022\024\n\014archivesDat" +
+      "e\030\032 \001(\t\022\037\n\027medicalOrganizationCode\030\033 \001(\t" +
+      "\022\030\n\020archivesUserName\030\034 \001(\t\022\030\n\020outpatient" +
+      "Number\030\035 \001(\t\022\027\n\017inpatientNumber\030\036 \001(\t\022\017\n" +
+      "\007address\030\037 \001(\t\022\021\n\teducation\030  \001(\t\022\022\n\nbir" +
+      "thPlace\030! \001(\t\022\020\n\010hometown\030\" \001(\t\022\026\n\016curre" +
+      "ntAddress\030# \001(\t\022\031\n\021currentAddressAdd\030$ \001" +
+      "(\t\022\027\n\017hometownAddress\030% \001(\t\022\032\n\022hometownA" +
+      "ddressAdd\030& \001(\t\022\023\n\013nationality\030\' \001(\t\022\r\n\005" +
+      "email\030( \001(\t\022\024\n\014relationship\030) \001(\t\022\030\n\020dom" +
+      "icileProvince\030* \001(\t\022\024\n\014domicileCity\030+ \001(" +
+      "\t\022\026\n\016domicileCounty\030, \001(\t\022\027\n\017domicileVil" +
+      "lage\030- \001(\t\022\026\n\016domicileHamlet\030. \001(\t\022\033\n\023do" +
+      "micileHouseNumber\030/ \001(\t\022\032\n\022domicilePosta" +
+      "lCode\0300 \001(\t\022\035\n\025relationshipPatientId\0301 \001" +
+      "(\t\022\022\n\nprovinceId\0302 \001(\t\022\016\n\006cityId\0303 \001(\t\022\020" +
+      "\n\010countyId\0304 \001(\t\022\032\n\022domicileProvinceId\0305" +
+      " \001(\t\022\026\n\016domicileCityId\0306 \001(\t\022\030\n\020domicile" +
+      "CountyId\0307 \001(\t\"6\n$CreateTMedicalRecordUs" +
+      "erInfoResponse\022\016\n\006result\030\001 \001(\005\"\321\t\n#Updat" +
+      "eTMedicalRecordUserInfoRequest\022\n\n\002id\030\001 \001" +
+      "(\003\022\021\n\tpatientId\030\002 \001(\t\022\022\n\nhealthCode\030\003 \001(" +
+      "\t\022\022\n\nidCardCode\030\004 \001(\t\022\022\n\nidCardType\030\005 \001(" +
+      "\t\022\030\n\020healthCardNumber\030\006 \001(\t\022\022\n\ninsureTyp" +
+      "e\030\007 \001(\t\022\014\n\004name\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\022" +
+      "\013\n\003sex\030\n \001(\t\022\025\n\rmaritalStatus\030\013 \001(\t\022\016\n\006n" +
+      "ation\030\014 \001(\t\022\022\n\nemployment\030\r \001(\t\022\023\n\013compa" +
+      "nyName\030\016 \001(\t\022\024\n\014companyPhone\030\017 \001(\t\022\023\n\013ad" +
+      "dressType\030\020 \001(\t\022\020\n\010province\030\021 \001(\t\022\014\n\004cit" +
+      "y\030\022 \001(\t\022\016\n\006county\030\023 \001(\t\022\017\n\007village\030\024 \001(\t" +
+      "\022\016\n\006hamlet\030\025 \001(\t\022\023\n\013houseNumber\030\026 \001(\t\022\022\n" +
+      "\npostalCode\030\027 \001(\t\022\r\n\005phone\030\030 \001(\t\022\024\n\014cont" +
+      "actsName\030\031 \001(\t\022\025\n\rcontactsPhone\030\032 \001(\t\022\024\n" +
+      "\014archivesDate\030\033 \001(\t\022\037\n\027medicalOrganizati" +
+      "onCode\030\034 \001(\t\022\030\n\020archivesUserName\030\035 \001(\t\022\030" +
+      "\n\020outpatientNumber\030\036 \001(\t\022\027\n\017inpatientNum" +
+      "ber\030\037 \001(\t\022\017\n\007address\030  \001(\t\022\021\n\teducation\030" +
+      "! \001(\t\022\022\n\nbirthPlace\030\" \001(\t\022\020\n\010hometown\030# " +
+      "\001(\t\022\026\n\016currentAddress\030$ \001(\t\022\031\n\021currentAd" +
+      "dressAdd\030% \001(\t\022\027\n\017hometownAddress\030& \001(\t\022" +
+      "\032\n\022hometownAddressAdd\030\' \001(\t\022\023\n\013nationali" +
+      "ty\030( \001(\t\022\r\n\005email\030) \001(\t\022\024\n\014relationship\030" +
+      "* \001(\t\022\030\n\020domicileProvince\030+ \001(\t\022\024\n\014domic" +
+      "ileCity\030, \001(\t\022\026\n\016domicileCounty\030- \001(\t\022\027\n" +
+      "\017domicileVillage\030. \001(\t\022\026\n\016domicileHamlet" +
+      "\030/ \001(\t\022\033\n\023domicileHouseNumber\0300 \001(\t\022\032\n\022d" +
+      "omicilePostalCode\0301 \001(\t\022\035\n\025relationshipP" +
+      "atientId\0302 \001(\t\022\022\n\nprovinceId\0303 \001(\t\022\016\n\006ci" +
+      "tyId\0304 \001(\t\022\020\n\010countyId\0305 \001(\t\022\032\n\022domicile" +
+      "ProvinceId\0306 \001(\t\022\026\n\016domicileCityId\0307 \001(\t" +
+      "\022\030\n\020domicileCountyId\0308 \001(\t\"6\n$UpdateTMed" +
+      "icalRecordUserInfoResponse\022\016\n\006result\030\001 \001" +
+      "(\005\"\317\001\n\"QueryTMedicalRecordUserInfoReques" +
+      "t\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\021\n\tstar" +
+      "tTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum\030" +
+      "\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\022\022\n\nidCardCode\030\007 " +
+      "\001(\t\022\014\n\004name\030\010 \001(\t\022\r\n\005phone\030\t \001(\t\022\022\n\nsear" +
+      "chBody\030\n \001(\t\"g\n!ListMedicalRecordUserInf" +
+      "oResponse\0223\n\005items\030\001 \003(\0132$.data.medical." +
+      "TMedicalRecordUserInfo\022\r\n\005count\030\002 \001(\0032\351\007" +
+      "\n\034MedicalRecordUserInfoService\022\234\001\n\031GetTM" +
+      "edicalRecordUserInfo\022..data.medical.GetT" +
+      "MedicalRecordUserInfoRequest\032$.data.medi" +
+      "cal.TMedicalRecordUserInfo\")\202\323\344\223\002#\022!/v1/" +
+      "medical/record/user/info/{id}\022\303\001\n\036GetTMe" +
+      "dicalRecordUserInfoByPid\022*.data.medical." +
+      "RelationshipPatientIdRequest\032/.data.medi" +
+      "cal.ListMedicalRecordUserInfoResponse\"D\202" +
+      "\323\344\223\002>\022</v1/medical/record/user/relations" +
+      "hip/{relationshipPatientId}\022\256\001\n\034CreateTM" +
+      "edicalRecordUserInfo\0221.data.medical.Crea" +
+      "teTMedicalRecordUserInfoRequest\0322.data.m" +
+      "edical.CreateTMedicalRecordUserInfoRespo" +
+      "nse\"\'\202\323\344\223\002!\"\034/v1/medical/record/user/inf" +
+      "o:\001*\022\256\001\n\034UpdateTMedicalRecordUserInfo\0221." +
+      "data.medical.UpdateTMedicalRecordUserInf" +
+      "oRequest\0322.data.medical.UpdateTMedicalRe" +
+      "cordUserInfoResponse\"\'\202\323\344\223\002!\032\034/v1/medica" +
+      "l/record/user/info:\001*\022\251\001\n\033QueryTMedicalR" +
+      "ecordUserInfo\0220.data.medical.QueryTMedic" +
+      "alRecordUserInfoRequest\032/.data.medical.L" +
+      "istMedicalRecordUserInfoResponse\"\'\202\323\344\223\002!" +
+      "\"\034/v1/medical/record/user/list:\001*\022V\n\013sub" +
+      "UserInfo\022 .data.medical.UserInfoSubReque" +
+      "st\032!.data.medical.UserInfoSubResponse\"\0000" +
+      "\001BM\n\014data.medicalB\025MedicalRecordUserInfo" +
+      "Z&gitlab.yzygs.com/physician/idl/go/data" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -24458,7 +38659,7 @@ public final class MedicalRecordUserInfo {
     internal_static_data_medical_TMedicalRecordUserInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TMedicalRecordUserInfo_descriptor,
-        new java.lang.String[] { "Id", "PatientId", "HealthCode", "IdCardCode", "IdCardType", "HealthCardNumber", "InsureType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "Village", "Hamlet", "HouseNumber", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", "CreateTime", "UpdateTime", "Address", });
+        new java.lang.String[] { "Id", "PatientId", "HealthCode", "IdCardCode", "IdCardType", "HealthCardNumber", "InsureType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "Village", "Hamlet", "HouseNumber", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", "CreateTime", "UpdateTime", "Address", "Education", "BirthPlace", "Hometown", "CurrentAddress", "CurrentAddressAdd", "HometownAddress", "HometownAddressAdd", "Nationality", "Email", "Relationship", "DomicileProvince", "DomicileCity", "DomicileCounty", "DomicileVillage", "DomicileHamlet", "DomicileHouseNumber", "DomicilePostalCode", "RelationshipPatientId", "ProvinceId", "CityId", "CountyId", "DomicileProvinceId", "DomicileCityId", "DomicileCountyId", });
     internal_static_data_medical_GetTMedicalRecordUserInfoRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_data_medical_GetTMedicalRecordUserInfoRequest_fieldAccessorTable = new
@@ -24471,38 +38672,44 @@ public final class MedicalRecordUserInfo {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UserInfoSubRequest_descriptor,
         new java.lang.String[] { "ThirdId", });
-    internal_static_data_medical_CreateTMedicalRecordUserInfoRequest_descriptor =
+    internal_static_data_medical_RelationshipPatientIdRequest_descriptor =
       getDescriptor().getMessageTypes().get(4);
+    internal_static_data_medical_RelationshipPatientIdRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_RelationshipPatientIdRequest_descriptor,
+        new java.lang.String[] { "RelationshipPatientId", });
+    internal_static_data_medical_CreateTMedicalRecordUserInfoRequest_descriptor =
+      getDescriptor().getMessageTypes().get(5);
     internal_static_data_medical_CreateTMedicalRecordUserInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CreateTMedicalRecordUserInfoRequest_descriptor,
-        new java.lang.String[] { "PatientId", "HealthCode", "IdCardCode", "IdCardType", "HealthCardNumber", "InsureType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "Village", "Hamlet", "HouseNumber", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", "Address", });
+        new java.lang.String[] { "PatientId", "HealthCode", "IdCardCode", "IdCardType", "HealthCardNumber", "InsureType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "Village", "Hamlet", "HouseNumber", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", "Address", "Education", "BirthPlace", "Hometown", "CurrentAddress", "CurrentAddressAdd", "HometownAddress", "HometownAddressAdd", "Nationality", "Email", "Relationship", "DomicileProvince", "DomicileCity", "DomicileCounty", "DomicileVillage", "DomicileHamlet", "DomicileHouseNumber", "DomicilePostalCode", "RelationshipPatientId", "ProvinceId", "CityId", "CountyId", "DomicileProvinceId", "DomicileCityId", "DomicileCountyId", });
     internal_static_data_medical_CreateTMedicalRecordUserInfoResponse_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_data_medical_CreateTMedicalRecordUserInfoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CreateTMedicalRecordUserInfoResponse_descriptor,
         new java.lang.String[] { "Result", });
     internal_static_data_medical_UpdateTMedicalRecordUserInfoRequest_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_data_medical_UpdateTMedicalRecordUserInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateTMedicalRecordUserInfoRequest_descriptor,
-        new java.lang.String[] { "Id", "PatientId", "HealthCode", "IdCardCode", "IdCardType", "HealthCardNumber", "InsureType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "Village", "Hamlet", "HouseNumber", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", "Address", });
+        new java.lang.String[] { "Id", "PatientId", "HealthCode", "IdCardCode", "IdCardType", "HealthCardNumber", "InsureType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "Village", "Hamlet", "HouseNumber", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", "Address", "Education", "BirthPlace", "Hometown", "CurrentAddress", "CurrentAddressAdd", "HometownAddress", "HometownAddressAdd", "Nationality", "Email", "Relationship", "DomicileProvince", "DomicileCity", "DomicileCounty", "DomicileVillage", "DomicileHamlet", "DomicileHouseNumber", "DomicilePostalCode", "RelationshipPatientId", "ProvinceId", "CityId", "CountyId", "DomicileProvinceId", "DomicileCityId", "DomicileCountyId", });
     internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateTMedicalRecordUserInfoResponse_descriptor,
         new java.lang.String[] { "Result", });
     internal_static_data_medical_QueryTMedicalRecordUserInfoRequest_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_data_medical_QueryTMedicalRecordUserInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_QueryTMedicalRecordUserInfoRequest_descriptor,
-        new java.lang.String[] { "Id", "PatientId", "StartTime", "EndTime", "PageNum", "PageSize", "IdCardCode", "Name", });
+        new java.lang.String[] { "Id", "PatientId", "StartTime", "EndTime", "PageNum", "PageSize", "IdCardCode", "Name", "Phone", "SearchBody", });
     internal_static_data_medical_ListMedicalRecordUserInfoResponse_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_data_medical_ListMedicalRecordUserInfoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListMedicalRecordUserInfoResponse_descriptor,

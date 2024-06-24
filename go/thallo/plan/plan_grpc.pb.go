@@ -39,6 +39,10 @@ type PlanServiceClient interface {
 	BatchChangeStatus(ctx context.Context, in *BatchChangePlanStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 分页查询机构下已启用的方案
 	GetAuthorizedPlanList(ctx context.Context, in *ExternalTreatmentPlanInfoReq, opts ...grpc.CallOption) (*ListPlanResponse, error)
+	// 外治屏上启用方案查询
+	AndroidPlanList(ctx context.Context, in *ExternalTreatmentPlanInfoAndroidReq, opts ...grpc.CallOption) (*ListPlanResponse, error)
+	// 获取启用的方案详情
+	GetEnablePlanList(ctx context.Context, in *GetEnablePlanListRequest, opts ...grpc.CallOption) (*GetEnablePlanListResponse, error)
 }
 
 type planServiceClient struct {
@@ -121,6 +125,24 @@ func (c *planServiceClient) GetAuthorizedPlanList(ctx context.Context, in *Exter
 	return out, nil
 }
 
+func (c *planServiceClient) AndroidPlanList(ctx context.Context, in *ExternalTreatmentPlanInfoAndroidReq, opts ...grpc.CallOption) (*ListPlanResponse, error) {
+	out := new(ListPlanResponse)
+	err := c.cc.Invoke(ctx, "/thallo.PlanService/AndroidPlanList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *planServiceClient) GetEnablePlanList(ctx context.Context, in *GetEnablePlanListRequest, opts ...grpc.CallOption) (*GetEnablePlanListResponse, error) {
+	out := new(GetEnablePlanListResponse)
+	err := c.cc.Invoke(ctx, "/thallo.PlanService/GetEnablePlanList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // PlanServiceServer is the server API for PlanService service.
 // All implementations must embed UnimplementedPlanServiceServer
 // for forward compatibility
@@ -141,6 +163,10 @@ type PlanServiceServer interface {
 	BatchChangeStatus(context.Context, *BatchChangePlanStatusRequest) (*emptypb.Empty, error)
 	// 分页查询机构下已启用的方案
 	GetAuthorizedPlanList(context.Context, *ExternalTreatmentPlanInfoReq) (*ListPlanResponse, error)
+	// 外治屏上启用方案查询
+	AndroidPlanList(context.Context, *ExternalTreatmentPlanInfoAndroidReq) (*ListPlanResponse, error)
+	// 获取启用的方案详情
+	GetEnablePlanList(context.Context, *GetEnablePlanListRequest) (*GetEnablePlanListResponse, error)
 	mustEmbedUnimplementedPlanServiceServer()
 }
 
@@ -171,6 +197,12 @@ func (UnimplementedPlanServiceServer) BatchChangeStatus(context.Context, *BatchC
 }
 func (UnimplementedPlanServiceServer) GetAuthorizedPlanList(context.Context, *ExternalTreatmentPlanInfoReq) (*ListPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetAuthorizedPlanList not implemented")
+}
+func (UnimplementedPlanServiceServer) AndroidPlanList(context.Context, *ExternalTreatmentPlanInfoAndroidReq) (*ListPlanResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method AndroidPlanList not implemented")
+}
+func (UnimplementedPlanServiceServer) GetEnablePlanList(context.Context, *GetEnablePlanListRequest) (*GetEnablePlanListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetEnablePlanList not implemented")
 }
 func (UnimplementedPlanServiceServer) mustEmbedUnimplementedPlanServiceServer() {}
 
@@ -329,6 +361,42 @@ func _PlanService_GetAuthorizedPlanList_Handler(srv interface{}, ctx context.Con
 	return interceptor(ctx, in, info, handler)
 }
 
+func _PlanService_AndroidPlanList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ExternalTreatmentPlanInfoAndroidReq)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PlanServiceServer).AndroidPlanList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.PlanService/AndroidPlanList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PlanServiceServer).AndroidPlanList(ctx, req.(*ExternalTreatmentPlanInfoAndroidReq))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _PlanService_GetEnablePlanList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetEnablePlanListRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PlanServiceServer).GetEnablePlanList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.PlanService/GetEnablePlanList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PlanServiceServer).GetEnablePlanList(ctx, req.(*GetEnablePlanListRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // PlanService_ServiceDesc is the grpc.ServiceDesc for PlanService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -367,6 +435,14 @@ var PlanService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetAuthorizedPlanList",
 			Handler:    _PlanService_GetAuthorizedPlanList_Handler,
+		},
+		{
+			MethodName: "AndroidPlanList",
+			Handler:    _PlanService_AndroidPlanList_Handler,
+		},
+		{
+			MethodName: "GetEnablePlanList",
+			Handler:    _PlanService_GetEnablePlanList_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

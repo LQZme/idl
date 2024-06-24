@@ -256,6 +256,54 @@ func (m *TMedicalRecordUserInfo) validate(all bool) error {
 
 	// no validation rules for Address
 
+	// no validation rules for Education
+
+	// no validation rules for BirthPlace
+
+	// no validation rules for Hometown
+
+	// no validation rules for CurrentAddress
+
+	// no validation rules for CurrentAddressAdd
+
+	// no validation rules for HometownAddress
+
+	// no validation rules for HometownAddressAdd
+
+	// no validation rules for Nationality
+
+	// no validation rules for Email
+
+	// no validation rules for Relationship
+
+	// no validation rules for DomicileProvince
+
+	// no validation rules for DomicileCity
+
+	// no validation rules for DomicileCounty
+
+	// no validation rules for DomicileVillage
+
+	// no validation rules for DomicileHamlet
+
+	// no validation rules for DomicileHouseNumber
+
+	// no validation rules for DomicilePostalCode
+
+	// no validation rules for RelationshipPatientId
+
+	// no validation rules for ProvinceId
+
+	// no validation rules for CityId
+
+	// no validation rules for CountyId
+
+	// no validation rules for DomicileProvinceId
+
+	// no validation rules for DomicileCityId
+
+	// no validation rules for DomicileCountyId
+
 	if len(errors) > 0 {
 		return TMedicalRecordUserInfoMultiError(errors)
 	}
@@ -549,6 +597,111 @@ var _ interface {
 	ErrorName() string
 } = UserInfoSubRequestValidationError{}
 
+// Validate checks the field values on RelationshipPatientIdRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *RelationshipPatientIdRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on RelationshipPatientIdRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// RelationshipPatientIdRequestMultiError, or nil if none found.
+func (m *RelationshipPatientIdRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *RelationshipPatientIdRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for RelationshipPatientId
+
+	if len(errors) > 0 {
+		return RelationshipPatientIdRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// RelationshipPatientIdRequestMultiError is an error wrapping multiple
+// validation errors returned by RelationshipPatientIdRequest.ValidateAll() if
+// the designated constraints aren't met.
+type RelationshipPatientIdRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m RelationshipPatientIdRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m RelationshipPatientIdRequestMultiError) AllErrors() []error { return m }
+
+// RelationshipPatientIdRequestValidationError is the validation error returned
+// by RelationshipPatientIdRequest.Validate if the designated constraints
+// aren't met.
+type RelationshipPatientIdRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e RelationshipPatientIdRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e RelationshipPatientIdRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e RelationshipPatientIdRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e RelationshipPatientIdRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e RelationshipPatientIdRequestValidationError) ErrorName() string {
+	return "RelationshipPatientIdRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e RelationshipPatientIdRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sRelationshipPatientIdRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = RelationshipPatientIdRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = RelationshipPatientIdRequestValidationError{}
+
 // Validate checks the field values on CreateTMedicalRecordUserInfoRequest with
 // the rules defined in the proto definition for this message. If any rules
 // are violated, the first error encountered is returned, or nil if there are
@@ -633,6 +786,54 @@ func (m *CreateTMedicalRecordUserInfoRequest) validate(all bool) error {
 	// no validation rules for InpatientNumber
 
 	// no validation rules for Address
+
+	// no validation rules for Education
+
+	// no validation rules for BirthPlace
+
+	// no validation rules for Hometown
+
+	// no validation rules for CurrentAddress
+
+	// no validation rules for CurrentAddressAdd
+
+	// no validation rules for HometownAddress
+
+	// no validation rules for HometownAddressAdd
+
+	// no validation rules for Nationality
+
+	// no validation rules for Email
+
+	// no validation rules for Relationship
+
+	// no validation rules for DomicileProvince
+
+	// no validation rules for DomicileCity
+
+	// no validation rules for DomicileCounty
+
+	// no validation rules for DomicileVillage
+
+	// no validation rules for DomicileHamlet
+
+	// no validation rules for DomicileHouseNumber
+
+	// no validation rules for DomicilePostalCode
+
+	// no validation rules for RelationshipPatientId
+
+	// no validation rules for ProvinceId
+
+	// no validation rules for CityId
+
+	// no validation rules for CountyId
+
+	// no validation rules for DomicileProvinceId
+
+	// no validation rules for DomicileCityId
+
+	// no validation rules for DomicileCountyId
 
 	if len(errors) > 0 {
 		return CreateTMedicalRecordUserInfoRequestMultiError(errors)
@@ -910,6 +1111,54 @@ func (m *UpdateTMedicalRecordUserInfoRequest) validate(all bool) error {
 
 	// no validation rules for Address
 
+	// no validation rules for Education
+
+	// no validation rules for BirthPlace
+
+	// no validation rules for Hometown
+
+	// no validation rules for CurrentAddress
+
+	// no validation rules for CurrentAddressAdd
+
+	// no validation rules for HometownAddress
+
+	// no validation rules for HometownAddressAdd
+
+	// no validation rules for Nationality
+
+	// no validation rules for Email
+
+	// no validation rules for Relationship
+
+	// no validation rules for DomicileProvince
+
+	// no validation rules for DomicileCity
+
+	// no validation rules for DomicileCounty
+
+	// no validation rules for DomicileVillage
+
+	// no validation rules for DomicileHamlet
+
+	// no validation rules for DomicileHouseNumber
+
+	// no validation rules for DomicilePostalCode
+
+	// no validation rules for RelationshipPatientId
+
+	// no validation rules for ProvinceId
+
+	// no validation rules for CityId
+
+	// no validation rules for CountyId
+
+	// no validation rules for DomicileProvinceId
+
+	// no validation rules for DomicileCityId
+
+	// no validation rules for DomicileCountyId
+
 	if len(errors) > 0 {
 		return UpdateTMedicalRecordUserInfoRequestMultiError(errors)
 	}
@@ -1137,6 +1386,10 @@ func (m *QueryTMedicalRecordUserInfoRequest) validate(all bool) error {
 	// no validation rules for IdCardCode
 
 	// no validation rules for Name
+
+	// no validation rules for Phone
+
+	// no validation rules for SearchBody
 
 	if len(errors) > 0 {
 		return QueryTMedicalRecordUserInfoRequestMultiError(errors)

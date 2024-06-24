@@ -1,0 +1,204 @@
+syntax = "proto3";
+
+package data.medical;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/data";
+option java_package = "data.medical";
+option java_outer_classname = "Charge";
+import "google/api/annotations.proto";
+
+//收费管理
+service ChargeService {
+  //通过orderId查询缴费单
+  rpc GetTCharge(GetTChargeRequest) returns (TCharge) {
+    option (google.api.http) = {
+      get: "/v1/charge"
+    };
+  };
+  // 创建收费单
+  rpc CreateTCharge(TCharge) returns (ChargeResponse) {
+    option (google.api.http) = {
+      post: "/v1/charge"
+      body: "*"
+    };
+  };
+  // 批量缴费
+  rpc PaymentTCharge(ListChargeRequest) returns (ChargeResponse) {
+    option (google.api.http) = {
+      put: "/v1/charge/payment"
+      body: "*"
+    };
+  };
+  // 分页查询缴费单
+  rpc QueryTChargeInfo(QueryTChargeRequest) returns (ListChargeResponse) {
+    option (google.api.http) = {
+      post: "/v1/charge/list"
+      body: "*"
+    };
+  };
+
+  //取消/退费
+   rpc RefundsTCharge(RefundsRequest) returns (ChargeResponse){
+     option (google.api.http) = {
+       get: "/v1/charge/refunds"
+     };
+   }
+
+  //打印凭条
+  rpc PrintingTCharge(PrintingTChargeRequest) returns (PrintingResponse){
+    option (google.api.http) = {
+      get: "/v1/charge/printing"
+    };
+  }
+}
+
+
+message RefundsRequest{
+  //订单id
+  string orderId = 1;
+  //1取消 2退款
+  int32 type = 2;
+}
+
+
+message GetTChargeRequest{
+  string orderId = 1;
+}
+
+message PrintingTChargeRequest{
+  string paymentId = 1;
+}
+
+
+message ChargeResponse{
+  //返回结果 1 成功 2 失败
+  int32 result = 1;
+  //成功/失败原因
+  string message = 2;
+  //缴费单id 支付成功有/失败没有
+  string orderId=3;
+}
+
+message PrintingResponse{
+  //缴费单列表
+  repeated TCharge charge = 1;
+  //姓名
+  string name = 2;
+  //就诊日期
+  string diagnosisDate = 3;
+  //合计金额
+  double totalAmount = 4;
+  //就诊号
+  string outpatientNumber = 5;
+  //支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费
+  int32 paymentSource = 6;
+  //支付时间 yyyy-mm-dd hh:mm:ss
+  string paymentDate = 7;
+  //收银员
+  string cashier = 8;
+}
+
+message TCharge {
+  //主键id
+  int64 id = 1;
+  //订单id
+  string orderId = 2;
+  //订单名称
+  string orderName = 3;
+  //零售金额
+  double retailAmount = 4;
+  //实收金额
+  double receivableAmount = 5;
+  //折让金额
+  double discountAmount = 6;
+  //支付状态 1 未收费、2 已收费、3 已退费、4 已取消
+  int32 paymentStatus = 7;
+  //支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费
+  int32 paymentSource = 8;
+  //支付时间 yyyy-mm-dd hh:mm:ss
+  string paymentDate = 9;
+  //订单类型 1 外治 2 处方 3检查
+  int32 orderType = 10;
+  //就诊号
+  string outpatientNumber = 11;
+  //收银员
+  string cashier = 12;
+  //备注
+  string remark =13;
+  //折扣
+  double discount = 14;
+  //支付id
+  string paymentId = 15;
+  //创建时间
+  string createTime = 16;
+  //更新时间
+  string updateTime = 17;
+  //三方业务id 处方就是处方单号 外治就是外治单号 检查就是检查单号
+  string thirdId = 18;
+
+}
+
+message QueryTChargeRequest {
+  //就诊号
+  string outpatientNumber = 1;
+  //姓名
+  string name = 2;
+  //手机号
+  string phone = 3;
+  //创建日期-开始时间 yyyy-MM-dd HH:mm:ss
+  string startTime = 4;
+  //创建日期-结束时间 yyyy-MM-dd HH:mm:ss
+  string endTime = 5;
+  //页数
+  int32 pageNum = 6;
+  //条数
+  int32 pageSize = 7;
+  //机构code
+  string code = 8;
+  //支付状态 1 未收费、2 已收费、3 已退费、4 已取消
+  int32 paymentStatus = 9;
+  //支付渠道 1现金 2支付宝 3银豹 4飞鹰平台 5其他收费
+  int32 paymentSource = 10;
+}
+
+message ListChargeRequest {
+  //list
+  repeated TCharge items =1 ;
+}
+
+message ListChargeResponse {
+  //分页列表
+ repeated pageList pageList =1 ;
+ //总数
+ int64 count = 2;
+}
+
+
+message pageList{
+
+  //病历
+  OutpatientItem outpatientItems = 1;
+
+  repeated TCharge items =2 ;
+}
+
+
+
+message OutpatientItem{
+
+  //就诊号
+  string outpatientNumber = 1;
+
+  //姓名
+  string name = 2;
+
+  //手机号
+  string phone =3 ;
+
+  //就诊科室
+  string departmentName = 4;
+
+  //就诊医生
+  string doctor = 5;
+}
+

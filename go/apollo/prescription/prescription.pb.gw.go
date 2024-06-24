@@ -15,6 +15,7 @@ import (
 
 	"github.com/grpc-ecosystem/grpc-gateway/v2/runtime"
 	"github.com/grpc-ecosystem/grpc-gateway/v2/utilities"
+	"gitlab.yzygs.com/physician/idl/go/gaea"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/grpclog"
@@ -32,7 +33,7 @@ var _ = utilities.NewDoubleArray
 var _ = metadata.Join
 
 func request_PrescriptionService_CreateUpdatePrescription_0(ctx context.Context, marshaler runtime.Marshaler, client PrescriptionServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq PrescriptionBasicAndDrugInfo
+	var protoReq gaea.PrescriptionCreateUpdateRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -49,7 +50,7 @@ func request_PrescriptionService_CreateUpdatePrescription_0(ctx context.Context,
 }
 
 func local_request_PrescriptionService_CreateUpdatePrescription_0(ctx context.Context, marshaler runtime.Marshaler, server PrescriptionServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq PrescriptionBasicAndDrugInfo
+	var protoReq gaea.PrescriptionCreateUpdateRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)

@@ -1,0 +1,450 @@
+syntax = "proto3";
+
+package apollo.system_rbac;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/system_rbac";
+option java_package = "apollo.system_rbac";
+option java_outer_classname = "SystemRBACClass";
+import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
+import "google/api/field_behavior.proto";
+import "validate/validate.proto";
+
+// Role 一般在角色的详情结构体中使用
+message Role {
+  int64 id = 1;
+  string code = 2;
+  string name = 3;
+
+  string create_time = 4;
+  string creator = 5;
+  string update_time = 6;
+  string updater = 7;
+
+  string org_code = 8;
+
+  message Action {
+    string code = 1;
+    string name = 2;
+    bool checked = 3; // 是否选择
+  }
+
+  message Resource {
+    string code = 1; // 资源code
+    string name = 2;
+    repeated Resource children = 3; // 下级资源
+    repeated Action actions = 4; // action code
+
+    bool checked = 5; // 是否选择
+  }
+
+  repeated Resource resource = 9;
+  bool status = 10;
+}
+
+// RoleItem 一般在角色列表中使用
+message RoleItem {
+  int64 id = 1; // 角色id
+  string code = 2; // 角色code
+  string name = 3; // 角色名称
+
+  string create_time = 4;
+  string creator = 5; // 角色的创建者
+  string update_time = 6;
+  string updater = 7; // 角色的更行者
+
+  string org_code = 8; // 机构code。如果为空可以认为是全局
+  bool status = 9;
+}
+
+// CreateRoleRequest 在创建角色的时候可以选择当前角色对应的资源。当前创建角色只能是全局的
+message CreateRoleRequest {
+  // 角色code（或者叫做key）。使用英文字符和阿拉伯数字
+  string code = 1 [
+    (google.api.field_behavior) = REQUIRED,
+    (validate.rules).string = {
+      pattern: "^[a-zA-Z]+([a-zA-Z_0-9]+)*$",
+      max_bytes: 8,
+    }
+  ];
+  // 结构code。默认为全局。当前版本非必填
+  string org_code = 2;
+  // 角色的name 建议使用中文来描述
+  string name = 3 [
+    (google.api.field_behavior) = REQUIRED,
+    (validate.rules).string = {
+      max_bytes: 8
+    }
+  ];
+
+  message Action {
+    // action的code
+    string code = 1;
+    // checked 是否选择
+    bool checked = 2;
+  }
+
+  message Resource {
+    string code = 1; // 资源code
+    repeated Resource children = 2; // 下级资源
+    repeated Action actions = 3; // action code
+
+    bool checked = 4; // 是否选择
+  }
+
+  // 角色关联的资源
+  repeated Resource resources = 4;
+}
+
+
+message DeleteRoleRequest {
+  string org_code = 1; // 机构code
+  string code = 2; // 角色code
+}
+
+
+message ListRolesRequest {
+  int64 page = 1; // 页码
+  int64 pageSize = 2; // 分页大小
+  string org_code = 3; // 组织code
+  string code = 4; // 角色code
+}
+
+message ListRolesResponse {
+  repeated RoleItem items = 1;
+  int64 total = 2;
+}
+
+message AssignRolesRequest {
+  string org_code = 1; // 确定是哪个机构添加
+  int64 user_id = 2; // 用户id
+  message Role {
+    string code = 1;
+    bool checked = 2; // 是否关联
+  }
+  repeated Role roles = 3; // 和用户发送关联的角色
+}
+
+message Resource {
+  int64 id = 1;
+  string code = 2;
+  string name = 3;
+  repeated Action actions = 4;
+
+  string create_time = 5;
+  string creator = 6;
+  string update_time = 7;
+  string updater = 8;
+
+  string org_code = 9;
+  repeated Resource children = 10;
+  bool status = 11;
+}
+
+message Action {
+  string  code = 1;
+  string name = 2;
+}
+
+message CreateResourceRequest {
+  string parent_code = 1; // 资源分组
+  string name = 2; // 资源名称
+  string code = 3; // 资源code
+
+  repeated Action actions = 4; // 动作
+  string root_code = 5; // 根节点code
+}
+
+message ListResourcesRequest {
+  int64 page = 1; // 页码
+  int64 pageSize = 2; // 分页大小
+  string org_code = 3; // 机构code
+  string code = 4; // 资源code
+}
+
+message ListResourceResponse {
+  repeated Resource items = 1;
+  int64 total = 2;
+}
+
+message EnableRoleRequest {
+  string org_code = 1;
+  string code = 2;
+  bool enabled = 3; // 角色启用还是禁止
+}
+
+message DeleteResourceRequest {
+  string code = 1;
+  string org_code = 2;
+}
+
+message EnableResourceRequest {
+  string code = 1;
+  string org_code = 2;
+  bool enabled = 3;
+}
+
+message GetPermissionsRequest {
+    string org_code = 1;
+    int64 user_id = 2;
+}
+
+// GetPermissionsResponse 这里的资源是没有check字段的
+message GetPermissionsResponse {
+  message Resource {
+    string code = 1; // 资源code
+    string name = 2;
+    repeated Resource children = 3; // 下级资源
+    repeated Action actions = 4; // action code
+  }
+  message Action {
+    string code = 1;
+    string name = 2;
+  }
+  repeated Resource resources = 1;
+}
+
+message UpdateRoleResourceRequest {
+  string org_code = 1;
+  string code = 2; // role code
+
+  message Action {
+    string code = 1;
+    bool checked = 2; // 是否选择
+  }
+
+  message Resource {
+    string code = 1; // 资源code
+    repeated Action actions = 3; // action code
+    bool check = 4;
+  }
+
+  // 操作的的资源
+  Resource resource = 3;
+}
+
+
+message GetRoleRequest {
+  string org_code = 1; // 组织code。默认是全局角色
+  string code = 2; // 角色code
+}
+
+message GetResourceRequest {
+  string code = 1; // 资源code
+  string org_code = 2; // 资源所属机构。目前非必填，默认为全局机构
+}
+
+message ListUsersRequest {
+  string org_code = 1; // 架构code。默认为全局
+  int64 page = 2;
+  int64 page_size = 3;
+  string query = 4; // 查询查询（用户名、昵称和手机号）
+}
+
+message ListUserResponse {
+  message Role {
+    string code = 1; // 角色code
+    string name = 2; // 角色名称
+    string org_code = 3; // 角色所属机构
+  }
+  message User {
+    int64 user_id = 1; // 用户id
+    string username = 2; // 用户名
+    string name = 3; // 用户昵称
+    repeated Role roles = 4; // 用户关联的角色
+    string create_time = 5; // 创建时间
+    string update_time = 6; // 更新时间
+  }
+  repeated User items = 1;
+  int64 total = 2;
+}
+
+message FetchUserRequest {
+  int64 user_id = 1; // 用户id
+  string org_code = 2; // 机构
+}
+
+
+message User {
+  int64 user_id = 1; // 用户id
+  string username = 2; // 用户名
+  string name = 3; // 用户昵称
+  message Role {
+    string code = 1;
+    string name = 2;
+  }
+  repeated Role roles = 4; // 用户关联的角色
+  string create_time = 5; // 创建时间
+  string update_time = 6; // 更新时间
+  string email = 7; // 用户邮箱
+  string phone = 8; // 用户手机号
+  string avatar = 9; // 用户头像
+  string profile = 10; // 用简介
+  int64 status = 11; // 用户状态
+
+  message Position {
+    int64 id = 1; // 职务id
+    string name = 2; //职务名称
+  }
+
+  message UserType {
+    int64 id = 1; // 用户类型id
+    string name = 2; // 用户类型名称
+  }
+
+  Position position = 12; // 用户职务
+  UserType user_type = 13; // 用户类型。医生etc
+  string id_number = 14; // 身份证号码
+  string address = 15; // 地址
+
+  message Clinic {
+    string code = 1; // 科室code
+    string name = 2; // 科室名称
+  }
+
+  Clinic clinic = 16;
+}
+
+message UpdateUserRequest {
+  int64 user_id = 1; // 用户id
+  string org_code = 2; // 机构code
+
+  string avatar = 9; // 用户头像
+  string profile = 10; // 用简介
+  int64 status = 11; // 用户状态
+
+  message Position {
+    int64 id = 1; // 职务id
+    string name = 2; //职务名称
+  }
+
+  message UserType {
+    int64 id = 1; // 用户类型id
+    string name = 2; // 用户类型名称
+  }
+
+  Position position = 12; // 用户职务
+  UserType user_type = 13; // 用户类型
+  string id_number = 14; // 身份证号码
+  string address = 15; // 地址
+}
+
+service SystemRBACService {
+  // CreateRole 创建角色。创建角色的时候可以选择当前角色对应的资源
+  rpc CreateRole(CreateRoleRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/system_rbac/roles"
+      body: "*"
+    };
+  };
+  // DeleteRole 删除角色
+  rpc DeleteRole(DeleteRoleRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/system_rbac/roles/{code}"
+    };
+  };
+  // UpdateRole 更新角色。和CreateRole接口的参数一致。org_code和role_code将组成唯一索引
+  rpc UpdateRole(CreateRoleRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/system_rbac/roles/{code}"
+      body: "*"
+    };
+  };
+  // UpdateRoleResourceRequest 取消角色和资源的关联
+  rpc UpdateRoleResource(UpdateRoleResourceRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/system_rbac/roles/{code}/resources"
+      body: "*"
+    };
+  };
+  // EnableRole 角色启停
+  rpc EnableRole(EnableRoleRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/system_rbac/roles/{code}/enable"
+      body: "*"
+    };
+  };
+  //
+  rpc GetRole(GetRoleRequest) returns(Role) {
+    option (google.api.http) = {
+      get: "/v1/system_rbac/roles/{code}"
+    };
+  };
+  // ListRoles 角色列表。如果不设置page和pageSize默认查询所有的角色
+  rpc ListRoles(ListRolesRequest) returns(ListRolesResponse) {
+    option (google.api.http) = {
+      get: "/v1/system_rbac/roles"
+    };
+  };
+  // AssignRoles 用户和角色关联
+  rpc AssignRoles(AssignRolesRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/system_rbac/users/{user_id}/roles"
+      body: "*"
+    };
+  };
+  // CreateResource 创建资源
+  rpc CreateResource(CreateResourceRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/system_rbac/resource"
+      body: "*"
+    };
+  };
+  // ListResources 资源列表
+  rpc ListResources(ListResourcesRequest) returns(ListResourceResponse) {
+    option (google.api.http) = {
+      get: "/v1/system_rbac/resource"
+    };
+  };
+  // DeleteResources 删除资源
+  rpc DeleteResources(DeleteResourceRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/system_rbac/resource/{code}"
+    };
+  };
+  // UpdateResource 更新资源
+  rpc UpdateResource(CreateResourceRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/system_rbac/resource/{code}"
+      body: "*"
+    };
+  };
+  // EnableResource 启停资源
+  rpc EnableResource(EnableResourceRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/v1/system_rbac/resource/enable"
+      body: "*"
+    };
+  };
+  // GetResource 获取资源详情
+  rpc GetResource(GetResourceRequest) returns(Resource) {
+    option (google.api.http) = {
+      get: "/v1/system_rbac/resource/{code}"
+    };
+  }
+  // GetPermissions 获取用户在指定机构下的资源
+  rpc GetPermissions(GetPermissionsRequest) returns(GetPermissionsResponse) {
+    option (google.api.http) = {
+      get: "/v1/system_rbac/users/{user_id}/organizations/{org_code}/permissions"
+    };
+  };
+  // ListUsers 用户列表
+  rpc ListUsers(ListUsersRequest) returns(ListUserResponse) {
+    option (google.api.http) = {
+      get: "/v1/system_rbac/users"
+    };
+  }
+  // FetchUser 获取用户详情
+  rpc FetchUser(FetchUserRequest) returns(User) {
+    option (google.api.http) = {
+      get: "/v1/system_rbac/org/{org_code}/users/{user_id}"
+    };
+  }
+  // UpdateUser 更新用户
+  rpc UpdateUser(UpdateUserRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/system_rbac/org/{org_code}/users/{user_id}"
+      body: "*"
+    };
+  }
+}

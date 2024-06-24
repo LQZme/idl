@@ -1,0 +1,123 @@
+syntax = "proto3";
+
+package hestia.mini_program;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/hestia/mini_program";
+
+import "data/TMedicalRecordUserInfo.proto";
+import "data/TInfraredMedicalReport.proto";
+import "device/check.proto";
+import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
+
+service MiniProgramService {
+
+    //小程序登录
+    rpc Login(LoginParams) returns (LoginResponse){
+      option (google.api.http) = {
+        post: "/v1/login"
+        body: "*"
+      };
+    }
+
+    //小程序登出
+    rpc LoginOut(google.protobuf.Empty) returns (google.protobuf.Empty){
+      option (google.api.http) = {
+        get: "/v1/login_out"
+      };
+    }
+
+    //获取用户信息
+    rpc UserInfo(UserInfoParams) returns (data.medical.TMedicalRecordUserInfo) {
+      option (google.api.http) = {
+        post: "/v1/user"
+        body: "*"
+      };
+    }
+
+    //获取检查列表
+    rpc QueryCheckList(device.ClinicCheckQueryDtoRequest) returns(device.CheckInfoListVoPageResponse) {
+      option (google.api.http) = {
+        get: "/v1/check_list"
+      };
+    }
+
+    //获取报告内容
+    rpc GetReportInfo(data.medical.GetListRequest) returns (data.medical.GetListResponse) {
+      option (google.api.http) = {
+        get: "/v1/report"
+      };
+    }
+
+    //获取票号余额
+    rpc GetTicket(GetTicketParams) returns (GetTicketResponse) {
+      option (google.api.http) = {
+        get: "/v1/ticket"
+      };
+    }
+
+    //获取可预约的机构
+    rpc GetMechanism(google.protobuf.Empty) returns(MechanismResponse) {
+      option (google.api.http) = {
+        get: "/v1/mechanism"
+      };
+    }
+
+}
+
+message LoginParams {
+   string auth_code = 1; //登录code
+   string phone_code =2; //获取手机code
+}
+
+message LoginResponse {
+  string token = 1;
+  int64 expire = 2;
+  string phone = 3;
+}
+
+message UserInfoParams {
+  string raw_data = 1;
+  string signature = 2;
+  string encrypted_data = 3;
+  string iv = 4;
+  string phone = 5;
+}
+
+message GetTicketParams {
+  string mechanism_code = 1; // 机构ID
+  string dept_id = 2; //科室ID
+  string select_data = 3; //选择时间
+}
+
+message GetTicketResponse {
+  repeated TicketInfo ticket_info = 1;
+}
+
+message TicketInfo {
+  string docker_code = 1; //医生code
+  string docker_name = 2; //医生名称
+  string postion = 3; //职务
+  string docker_desc =4; //医生描述
+  string docker_avatar =5; //用户头像
+  repeated TickerTimeInfo time_info = 6;
+  string period = 7; //时期，上午下午
+  int64 total_ticket =8; //剩余总票数
+  string registration_type_name = 9; //挂号类型
+  string room_name = 10; //诊室
+}
+
+message TickerTimeInfo {
+  string start_time = 1; //起始时间
+  string end_time = 2; //结束时间
+  int64 number = 3; //票数
+}
+
+message MechanismResponse {
+  repeated MechanismInfo mechanism_info = 1;
+}
+
+message MechanismInfo {
+  string mechanism_name = 1;
+  string mechanism_code = 2;
+}

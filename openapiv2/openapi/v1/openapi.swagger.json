@@ -955,6 +955,19 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "phone",
+            "description": "手机号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "searchBody",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -1745,6 +1758,102 @@
                 "address": {
                   "type": "string",
                   "title": "详细地址"
+                },
+                "education": {
+                  "type": "string",
+                  "title": "文化程度编码GB/T4658"
+                },
+                "birthPlace": {
+                  "type": "string",
+                  "title": "出生地"
+                },
+                "hometown": {
+                  "type": "string",
+                  "title": "籍贯"
+                },
+                "currentAddress": {
+                  "type": "string",
+                  "title": "现地址"
+                },
+                "currentAddressAdd": {
+                  "type": "string",
+                  "title": "现地址(补充)"
+                },
+                "hometownAddress": {
+                  "type": "string",
+                  "title": "户籍地址"
+                },
+                "hometownAddressAdd": {
+                  "type": "string",
+                  "title": "户籍地址（补充）"
+                },
+                "nationality": {
+                  "type": "string",
+                  "title": "国籍"
+                },
+                "email": {
+                  "type": "string",
+                  "title": "邮箱"
+                },
+                "relationship": {
+                  "type": "string",
+                  "title": "关系编码GB/T4761"
+                },
+                "domicileProvince": {
+                  "type": "string",
+                  "title": "户籍省(自治区,直辖市)"
+                },
+                "domicileCity": {
+                  "type": "string",
+                  "title": "户籍市(地区,州)"
+                },
+                "domicileCounty": {
+                  "type": "string",
+                  "title": "户籍县(区)"
+                },
+                "domicileVillage": {
+                  "type": "string",
+                  "title": "户籍乡(镇,街道办事处)"
+                },
+                "domicileHamlet": {
+                  "type": "string",
+                  "title": "户籍村(街,路,弄等)"
+                },
+                "domicileHouseNumber": {
+                  "type": "string",
+                  "title": "户籍门牌号"
+                },
+                "domicilePostalCode": {
+                  "type": "string",
+                  "title": "户籍邮政编码"
+                },
+                "relationshipPatientId": {
+                  "type": "string",
+                  "title": "所属关系患者id"
+                },
+                "provinceId": {
+                  "type": "string",
+                  "title": "省(自治区,直辖市) id"
+                },
+                "cityId": {
+                  "type": "string",
+                  "title": "市(地区,州) id"
+                },
+                "countyId": {
+                  "type": "string",
+                  "title": "县(区) id"
+                },
+                "domicileProvinceId": {
+                  "type": "string",
+                  "title": "户籍省(自治区,直辖市) id"
+                },
+                "domicileCityId": {
+                  "type": "string",
+                  "title": "户籍市(地区,州) id"
+                },
+                "domicileCountyId": {
+                  "type": "string",
+                  "title": "户籍县(区) id"
                 }
               }
             }
@@ -2222,6 +2331,149 @@
         }
       },
       "title": "检查记录信息"
+    },
+    "gaeaDrugInfo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "prescription_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "处方id"
+        },
+        "center_drug_id": {
+          "type": "string",
+          "title": "药材id(算法中台)"
+        },
+        "center_drug_name": {
+          "type": "string",
+          "title": "药材名称(算法中台)"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "quantity": {
+          "type": "string",
+          "format": "int64",
+          "title": "数量"
+        },
+        "machining_type": {
+          "type": "string",
+          "title": "加工类型, 中药材煎法id"
+        },
+        "max_limit_quantity": {
+          "type": "string",
+          "format": "int64",
+          "title": "最高限制数量"
+        },
+        "toxicity": {
+          "type": "string",
+          "format": "int64",
+          "title": "毒性 0无 1无毒 2小毒 3大毒 4有毒"
+        },
+        "price": {
+          "type": "string",
+          "title": "价格"
+        }
+      }
+    },
+    "gaeaPrescriptionCreateUpdateRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "medical_record_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历id"
+        },
+        "name": {
+          "type": "string",
+          "title": "处方名称"
+        },
+        "machining_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "加工类型，中药服法id"
+        },
+        "dosage_total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总剂数"
+        },
+        "daily_dosage": {
+          "type": "string",
+          "format": "int64",
+          "title": "每日剂数"
+        },
+        "daily_frequency": {
+          "type": "string",
+          "format": "int64",
+          "title": "分几次服用"
+        },
+        "desc": {
+          "type": "string",
+          "title": "处方说明"
+        },
+        "department_code": {
+          "type": "string",
+          "title": "科室编码"
+        },
+        "department_name": {
+          "type": "string",
+          "title": "科室名称"
+        },
+        "prescription_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "处方类型"
+        },
+        "prescription_doctor": {
+          "type": "string",
+          "title": "处方医生"
+        },
+        "prescription_state": {
+          "type": "integer",
+          "format": "int32",
+          "title": "处方状态"
+        },
+        "is_agent": {
+          "type": "integer",
+          "format": "int32",
+          "title": "是否代煎"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构代码"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "updater": {
+          "type": "string",
+          "title": "更新人"
+        },
+        "cost_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "费用类型"
+        },
+        "drugs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaDrugInfo"
+          },
+          "title": "药材信息列表"
+        }
+      }
     },
     "infrared_v2_algorithmConstitution": {
       "type": "object",
@@ -3170,6 +3422,102 @@
         "address": {
           "type": "string",
           "title": "详细地址"
+        },
+        "education": {
+          "type": "string",
+          "title": "文化程度编码GB/T4658"
+        },
+        "birthPlace": {
+          "type": "string",
+          "title": "出生地"
+        },
+        "hometown": {
+          "type": "string",
+          "title": "籍贯"
+        },
+        "currentAddress": {
+          "type": "string",
+          "title": "现地址"
+        },
+        "currentAddressAdd": {
+          "type": "string",
+          "title": "现地址(补充)"
+        },
+        "hometownAddress": {
+          "type": "string",
+          "title": "户籍地址"
+        },
+        "hometownAddressAdd": {
+          "type": "string",
+          "title": "户籍地址（补充）"
+        },
+        "nationality": {
+          "type": "string",
+          "title": "国籍"
+        },
+        "email": {
+          "type": "string",
+          "title": "邮箱"
+        },
+        "relationship": {
+          "type": "string",
+          "title": "关系编码GB/T4761"
+        },
+        "domicileProvince": {
+          "type": "string",
+          "title": "户籍省(自治区,直辖市)"
+        },
+        "domicileCity": {
+          "type": "string",
+          "title": "户籍市(地区,州)"
+        },
+        "domicileCounty": {
+          "type": "string",
+          "title": "户籍县(区)"
+        },
+        "domicileVillage": {
+          "type": "string",
+          "title": "户籍乡(镇,街道办事处)"
+        },
+        "domicileHamlet": {
+          "type": "string",
+          "title": "户籍村(街,路,弄等)"
+        },
+        "domicileHouseNumber": {
+          "type": "string",
+          "title": "户籍门牌号"
+        },
+        "domicilePostalCode": {
+          "type": "string",
+          "title": "户籍邮政编码"
+        },
+        "relationshipPatientId": {
+          "type": "string",
+          "title": "所属关系患者id"
+        },
+        "provinceId": {
+          "type": "string",
+          "title": "省(自治区,直辖市) id"
+        },
+        "cityId": {
+          "type": "string",
+          "title": "市(地区,州) id"
+        },
+        "countyId": {
+          "type": "string",
+          "title": "县(区) id"
+        },
+        "domicileProvinceId": {
+          "type": "string",
+          "title": "省(自治区,直辖市) id"
+        },
+        "domicileCityId": {
+          "type": "string",
+          "title": "市(地区,州) id"
+        },
+        "domicileCountyId": {
+          "type": "string",
+          "title": "县(区) id"
         }
       }
     },
@@ -4435,6 +4783,102 @@
         "address": {
           "type": "string",
           "title": "详细地址"
+        },
+        "education": {
+          "type": "string",
+          "title": "文化程度编码GB/T4658"
+        },
+        "birthPlace": {
+          "type": "string",
+          "title": "出生地"
+        },
+        "hometown": {
+          "type": "string",
+          "title": "籍贯"
+        },
+        "currentAddress": {
+          "type": "string",
+          "title": "现地址"
+        },
+        "currentAddressAdd": {
+          "type": "string",
+          "title": "现地址(补充)"
+        },
+        "hometownAddress": {
+          "type": "string",
+          "title": "户籍地址"
+        },
+        "hometownAddressAdd": {
+          "type": "string",
+          "title": "户籍地址（补充）"
+        },
+        "nationality": {
+          "type": "string",
+          "title": "国籍"
+        },
+        "email": {
+          "type": "string",
+          "title": "邮箱"
+        },
+        "relationship": {
+          "type": "string",
+          "title": "关系编码GB/T4761"
+        },
+        "domicileProvince": {
+          "type": "string",
+          "title": "户籍省(自治区,直辖市)"
+        },
+        "domicileCity": {
+          "type": "string",
+          "title": "户籍市(地区,州)"
+        },
+        "domicileCounty": {
+          "type": "string",
+          "title": "户籍县(区)"
+        },
+        "domicileVillage": {
+          "type": "string",
+          "title": "户籍乡(镇,街道办事处)"
+        },
+        "domicileHamlet": {
+          "type": "string",
+          "title": "户籍村(街,路,弄等)"
+        },
+        "domicileHouseNumber": {
+          "type": "string",
+          "title": "户籍门牌号"
+        },
+        "domicilePostalCode": {
+          "type": "string",
+          "title": "户籍邮政编码"
+        },
+        "relationshipPatientId": {
+          "type": "string",
+          "title": "所属关系患者id"
+        },
+        "provinceId": {
+          "type": "string",
+          "title": "省(自治区,直辖市) id"
+        },
+        "cityId": {
+          "type": "string",
+          "title": "市(地区,州) id"
+        },
+        "countyId": {
+          "type": "string",
+          "title": "县(区) id"
+        },
+        "domicileProvinceId": {
+          "type": "string",
+          "title": "省(自治区,直辖市) id"
+        },
+        "domicileCityId": {
+          "type": "string",
+          "title": "市(地区,州) id"
+        },
+        "domicileCountyId": {
+          "type": "string",
+          "title": "县(区) id"
         }
       }
     },
@@ -4709,9 +5153,10 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo"
+            "$ref": "#/definitions/gaeaPrescriptionCreateUpdateRequest"
           },
-          "title": "处方列表"
+          "description": "处方列表",
+          "title": "repeated apollo.prescription.PrescriptionBasicAndDrugInfo prescriptions = 2; // 处方列表"
         },
         "external_treatment_medical_advice": {
           "$ref": "#/definitions/thalloExternalTreatmentMedicalAdviceDetail",
@@ -4747,9 +5192,77 @@
           "type": "string",
           "title": "身份证号"
         },
+        "card_type": {
+          "type": "string",
+          "title": "证件类型"
+        },
+        "nation": {
+          "type": "string",
+          "title": "民族"
+        },
+        "marry_status": {
+          "type": "string",
+          "title": "婚姻状况"
+        },
+        "contact": {
+          "type": "string",
+          "title": "联系人"
+        },
+        "relationship": {
+          "type": "string",
+          "title": "关系"
+        },
+        "contact_phone": {
+          "type": "string",
+          "title": "联系人电话"
+        },
+        "education": {
+          "type": "string",
+          "title": "文化程度"
+        },
         "occupation": {
           "type": "string",
           "title": "职业"
+        },
+        "work_unit": {
+          "type": "string",
+          "title": "工作单位"
+        },
+        "birth_place": {
+          "type": "string",
+          "title": "出生地"
+        },
+        "hometown": {
+          "type": "string",
+          "title": "籍贯"
+        },
+        "current_address": {
+          "type": "string",
+          "title": "现地址"
+        },
+        "current_address_add": {
+          "type": "string",
+          "title": "现地址(补充)"
+        },
+        "hometown_address": {
+          "type": "string",
+          "title": "户籍地址"
+        },
+        "hometown_address_add": {
+          "type": "string",
+          "title": "户籍地址（补充）"
+        },
+        "address_type": {
+          "type": "string",
+          "title": "常住类型"
+        },
+        "nationality": {
+          "type": "string",
+          "title": "国籍"
+        },
+        "email": {
+          "type": "string",
+          "title": "邮箱"
         },
         "province": {
           "type": "string",
@@ -4804,117 +5317,6 @@
         }
       },
       "title": "患者表"
-    },
-    "prescriptionDrugInfo": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "prescription_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "处方id"
-        },
-        "his_drug_id": {
-          "type": "string",
-          "title": "药材id(his)"
-        },
-        "his_drug_name": {
-          "type": "string",
-          "title": "药材名称(his)"
-        },
-        "center_drug_id": {
-          "type": "string",
-          "title": "药材id(算法中台)"
-        },
-        "center_drug_name": {
-          "type": "string",
-          "title": "药材名称(算法中台)"
-        },
-        "unit": {
-          "type": "string",
-          "title": "单位"
-        },
-        "quantity": {
-          "type": "string",
-          "format": "int64",
-          "title": "数量"
-        },
-        "machining_type": {
-          "type": "string",
-          "title": "加工类型, 中药材煎法id"
-        },
-        "max_limit_quantity": {
-          "type": "string",
-          "format": "int64",
-          "title": "最高限制数量"
-        },
-        "toxicity": {
-          "type": "string",
-          "format": "int64",
-          "title": "毒性 0无 1无毒 2小毒 3大毒 4有毒"
-        }
-      },
-      "title": "处方药材信息表（关联表）"
-    },
-    "prescriptionPrescriptionBasicAndDrugInfo": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "medical_record_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "病历id"
-        },
-        "prescription_name": {
-          "type": "string",
-          "title": "处方名称"
-        },
-        "machining_type": {
-          "type": "string",
-          "title": "加工类型，中药服法id"
-        },
-        "dosage_total": {
-          "type": "string",
-          "format": "int64",
-          "title": "总剂数"
-        },
-        "daily_dosage": {
-          "type": "string",
-          "format": "int64",
-          "title": "每日剂数"
-        },
-        "daily_frequency": {
-          "type": "string",
-          "format": "int64",
-          "title": "分几次服用"
-        },
-        "desc": {
-          "type": "string",
-          "title": "处方说明"
-        },
-        "prescription_no": {
-          "type": "string",
-          "title": "处方编号"
-        },
-        "drugs": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/prescriptionDrugInfo"
-          },
-          "title": "药材信息列表"
-        },
-        "mechanism_code": {
-          "type": "string",
-          "title": "机构code"
-        }
-      }
     },
     "protobufAny": {
       "type": "object",

@@ -635,6 +635,68 @@ public final class OrderServiceGrpc {
     return getAndroidSelectListMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.OrderNoRequest,
+      thallo.ThalloOrderService.OrderCheckResponse> getOrderCheckMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "OrderCheck",
+      requestType = thallo.ThalloOrderService.OrderNoRequest.class,
+      responseType = thallo.ThalloOrderService.OrderCheckResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloOrderService.OrderNoRequest,
+      thallo.ThalloOrderService.OrderCheckResponse> getOrderCheckMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloOrderService.OrderNoRequest, thallo.ThalloOrderService.OrderCheckResponse> getOrderCheckMethod;
+    if ((getOrderCheckMethod = OrderServiceGrpc.getOrderCheckMethod) == null) {
+      synchronized (OrderServiceGrpc.class) {
+        if ((getOrderCheckMethod = OrderServiceGrpc.getOrderCheckMethod) == null) {
+          OrderServiceGrpc.getOrderCheckMethod = getOrderCheckMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloOrderService.OrderNoRequest, thallo.ThalloOrderService.OrderCheckResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "OrderCheck"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloOrderService.OrderNoRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloOrderService.OrderCheckResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OrderServiceMethodDescriptorSupplier("OrderCheck"))
+              .build();
+        }
+      }
+    }
+    return getOrderCheckMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloOrderService.OrderNoRequest,
+      com.google.protobuf.Empty> getCreatePaymentMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "createPayment",
+      requestType = thallo.ThalloOrderService.OrderNoRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloOrderService.OrderNoRequest,
+      com.google.protobuf.Empty> getCreatePaymentMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloOrderService.OrderNoRequest, com.google.protobuf.Empty> getCreatePaymentMethod;
+    if ((getCreatePaymentMethod = OrderServiceGrpc.getCreatePaymentMethod) == null) {
+      synchronized (OrderServiceGrpc.class) {
+        if ((getCreatePaymentMethod = OrderServiceGrpc.getCreatePaymentMethod) == null) {
+          OrderServiceGrpc.getCreatePaymentMethod = getCreatePaymentMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloOrderService.OrderNoRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "createPayment"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloOrderService.OrderNoRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new OrderServiceMethodDescriptorSupplier("createPayment"))
+              .build();
+        }
+      }
+    }
+    return getCreatePaymentMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -883,6 +945,26 @@ public final class OrderServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getAndroidSelectListMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 外治订单下是否存在执行中(及已完成)项目
+     * </pre>
+     */
+    public void orderCheck(thallo.ThalloOrderService.OrderNoRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloOrderService.OrderCheckResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getOrderCheckMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *手动生成缴费单
+     * </pre>
+     */
+    public void createPayment(thallo.ThalloOrderService.OrderNoRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreatePaymentMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -1025,6 +1107,20 @@ public final class OrderServiceGrpc {
                 thallo.ThalloOrderService.AndroidListRequest,
                 thallo.ThalloOrderService.AndroidListResponse>(
                   this, METHODID_ANDROID_SELECT_LIST)))
+          .addMethod(
+            getOrderCheckMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloOrderService.OrderNoRequest,
+                thallo.ThalloOrderService.OrderCheckResponse>(
+                  this, METHODID_ORDER_CHECK)))
+          .addMethod(
+            getCreatePaymentMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloOrderService.OrderNoRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_CREATE_PAYMENT)))
           .build();
     }
   }
@@ -1262,6 +1358,28 @@ public final class OrderServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getAndroidSelectListMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 外治订单下是否存在执行中(及已完成)项目
+     * </pre>
+     */
+    public void orderCheck(thallo.ThalloOrderService.OrderNoRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloOrderService.OrderCheckResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getOrderCheckMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *手动生成缴费单
+     * </pre>
+     */
+    public void createPayment(thallo.ThalloOrderService.OrderNoRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCreatePaymentMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -1476,6 +1594,26 @@ public final class OrderServiceGrpc {
     public thallo.ThalloOrderService.AndroidListResponse androidSelectList(thallo.ThalloOrderService.AndroidListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getAndroidSelectListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 外治订单下是否存在执行中(及已完成)项目
+     * </pre>
+     */
+    public thallo.ThalloOrderService.OrderCheckResponse orderCheck(thallo.ThalloOrderService.OrderNoRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getOrderCheckMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *手动生成缴费单
+     * </pre>
+     */
+    public com.google.protobuf.Empty createPayment(thallo.ThalloOrderService.OrderNoRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCreatePaymentMethod(), getCallOptions(), request);
     }
   }
 
@@ -1712,6 +1850,28 @@ public final class OrderServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getAndroidSelectListMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 外治订单下是否存在执行中(及已完成)项目
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloOrderService.OrderCheckResponse> orderCheck(
+        thallo.ThalloOrderService.OrderNoRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getOrderCheckMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *手动生成缴费单
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> createPayment(
+        thallo.ThalloOrderService.OrderNoRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCreatePaymentMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CREATE = 0;
@@ -1734,6 +1894,8 @@ public final class OrderServiceGrpc {
   private static final int METHODID_UPDATE_PHYSIOTHERAPISTS = 17;
   private static final int METHODID_CRON_JOB = 18;
   private static final int METHODID_ANDROID_SELECT_LIST = 19;
+  private static final int METHODID_ORDER_CHECK = 20;
+  private static final int METHODID_CREATE_PAYMENT = 21;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1832,6 +1994,14 @@ public final class OrderServiceGrpc {
           serviceImpl.androidSelectList((thallo.ThalloOrderService.AndroidListRequest) request,
               (io.grpc.stub.StreamObserver<thallo.ThalloOrderService.AndroidListResponse>) responseObserver);
           break;
+        case METHODID_ORDER_CHECK:
+          serviceImpl.orderCheck((thallo.ThalloOrderService.OrderNoRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloOrderService.OrderCheckResponse>) responseObserver);
+          break;
+        case METHODID_CREATE_PAYMENT:
+          serviceImpl.createPayment((thallo.ThalloOrderService.OrderNoRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
         default:
           throw new AssertionError();
       }
@@ -1913,6 +2083,8 @@ public final class OrderServiceGrpc {
               .addMethod(getUpdatePhysiotherapistsMethod())
               .addMethod(getCronJobMethod())
               .addMethod(getAndroidSelectListMethod())
+              .addMethod(getOrderCheckMethod())
+              .addMethod(getCreatePaymentMethod())
               .build();
         }
       }
