@@ -52,7 +52,7 @@ service AppointmentCheckInService {
   };
 
   // 修改预约的状态
-  rpc UpdateStatus(UpdateStatusRequest) returns(AppointmentCheckIn) {
+  rpc UpdateStatus(UpdateStatusRequest) returns(ListResponse) {
     option (google.api.http) = {
       put: "/v1/appointment_check_in"
       body: "*"
