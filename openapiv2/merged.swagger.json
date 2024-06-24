@@ -26639,6 +26639,10 @@
 		},
 		"doctor_scheduleAppointmentInfo": {
 			"properties": {
+				"classes_name": {
+					"title": "班次名称",
+					"type": "string"
+				},
 				"department_code": {
 					"title": "科室编码",
 					"type": "string"
