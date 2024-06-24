@@ -44798,6 +44798,7 @@
 		"perseusExternalTreatment": {
 			"properties": {
 				"code": {
+					"title": "外治编码",
 					"type": "string"
 				},
 				"desc": {
@@ -44810,13 +44811,18 @@
 					"type": "string"
 				},
 				"name": {
+					"title": "外治名称",
 					"type": "string"
+				},
+				"plan": {
+					"$ref": "#/definitions/thalloExternalTreatmentPlan"
 				},
 				"remark": {
 					"type": "string"
 				},
 				"type": {
 					"format": "int32",
+					"title": "外治类型",
 					"type": "integer"
 				}
 			},
