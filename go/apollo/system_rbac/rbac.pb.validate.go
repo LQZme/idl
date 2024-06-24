@@ -5106,7 +5106,7 @@ func (m *User_Clinic) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Id
+	// no validation rules for Code
 
 	// no validation rules for Name
 

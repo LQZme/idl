@@ -866,10 +866,10 @@
     "UserClinic": {
       "type": "object",
       "properties": {
-        "id": {
+        "code": {
           "type": "string",
           "format": "int64",
-          "title": "科室id"
+          "title": "科室code"
         },
         "name": {
           "type": "string",

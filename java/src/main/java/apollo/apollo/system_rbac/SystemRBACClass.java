@@ -39061,13 +39061,13 @@ public final class SystemRBACClass {
 
       /**
        * <pre>
-       * 科室id
+       * 科室code
        * </pre>
        *
-       * <code>int64 id = 1;</code>
-       * @return The id.
+       * <code>int64 code = 1;</code>
+       * @return The code.
        */
-      long getId();
+      long getCode();
 
       /**
        * <pre>
@@ -39125,19 +39125,19 @@ public final class SystemRBACClass {
                 apollo.system_rbac.SystemRBACClass.User.Clinic.class, apollo.system_rbac.SystemRBACClass.User.Clinic.Builder.class);
       }
 
-      public static final int ID_FIELD_NUMBER = 1;
-      private long id_ = 0L;
+      public static final int CODE_FIELD_NUMBER = 1;
+      private long code_ = 0L;
       /**
        * <pre>
-       * 科室id
+       * 科室code
        * </pre>
        *
-       * <code>int64 id = 1;</code>
-       * @return The id.
+       * <code>int64 code = 1;</code>
+       * @return The code.
        */
       @java.lang.Override
-      public long getId() {
-        return id_;
+      public long getCode() {
+        return code_;
       }
 
       public static final int NAME_FIELD_NUMBER = 2;
@@ -39201,8 +39201,8 @@ public final class SystemRBACClass {
       @java.lang.Override
       public void writeTo(com.google.protobuf.CodedOutputStream output)
                           throws java.io.IOException {
-        if (id_ != 0L) {
-          output.writeInt64(1, id_);
+        if (code_ != 0L) {
+          output.writeInt64(1, code_);
         }
         if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
           com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
@@ -39216,9 +39216,9 @@ public final class SystemRBACClass {
         if (size != -1) return size;
 
         size = 0;
-        if (id_ != 0L) {
+        if (code_ != 0L) {
           size += com.google.protobuf.CodedOutputStream
-            .computeInt64Size(1, id_);
+            .computeInt64Size(1, code_);
         }
         if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
           size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
@@ -39238,8 +39238,8 @@ public final class SystemRBACClass {
         }
         apollo.system_rbac.SystemRBACClass.User.Clinic other = (apollo.system_rbac.SystemRBACClass.User.Clinic) obj;
 
-        if (getId()
-            != other.getId()) return false;
+        if (getCode()
+            != other.getCode()) return false;
         if (!getName()
             .equals(other.getName())) return false;
         if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -39253,9 +39253,9 @@ public final class SystemRBACClass {
         }
         int hash = 41;
         hash = (19 * hash) + getDescriptor().hashCode();
-        hash = (37 * hash) + ID_FIELD_NUMBER;
+        hash = (37 * hash) + CODE_FIELD_NUMBER;
         hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-            getId());
+            getCode());
         hash = (37 * hash) + NAME_FIELD_NUMBER;
         hash = (53 * hash) + getName().hashCode();
         hash = (29 * hash) + getUnknownFields().hashCode();
@@ -39389,7 +39389,7 @@ public final class SystemRBACClass {
         public Builder clear() {
           super.clear();
           bitField0_ = 0;
-          id_ = 0L;
+          code_ = 0L;
           name_ = "";
           return this;
         }
@@ -39425,7 +39425,7 @@ public final class SystemRBACClass {
         private void buildPartial0(apollo.system_rbac.SystemRBACClass.User.Clinic result) {
           int from_bitField0_ = bitField0_;
           if (((from_bitField0_ & 0x00000001) != 0)) {
-            result.id_ = id_;
+            result.code_ = code_;
           }
           if (((from_bitField0_ & 0x00000002) != 0)) {
             result.name_ = name_;
@@ -39476,8 +39476,8 @@ public final class SystemRBACClass {
 
         public Builder mergeFrom(apollo.system_rbac.SystemRBACClass.User.Clinic other) {
           if (other == apollo.system_rbac.SystemRBACClass.User.Clinic.getDefaultInstance()) return this;
-          if (other.getId() != 0L) {
-            setId(other.getId());
+          if (other.getCode() != 0L) {
+            setCode(other.getCode());
           }
           if (!other.getName().isEmpty()) {
             name_ = other.name_;
@@ -39511,7 +39511,7 @@ public final class SystemRBACClass {
                   done = true;
                   break;
                 case 8: {
-                  id_ = input.readInt64();
+                  code_ = input.readInt64();
                   bitField0_ |= 0x00000001;
                   break;
                 } // case 8
@@ -39537,46 +39537,46 @@ public final class SystemRBACClass {
         }
         private int bitField0_;
 
-        private long id_ ;
+        private long code_ ;
         /**
          * <pre>
-         * 科室id
+         * 科室code
          * </pre>
          *
-         * <code>int64 id = 1;</code>
-         * @return The id.
+         * <code>int64 code = 1;</code>
+         * @return The code.
          */
         @java.lang.Override
-        public long getId() {
-          return id_;
+        public long getCode() {
+          return code_;
         }
         /**
          * <pre>
-         * 科室id
+         * 科室code
          * </pre>
          *
-         * <code>int64 id = 1;</code>
-         * @param value The id to set.
+         * <code>int64 code = 1;</code>
+         * @param value The code to set.
          * @return This builder for chaining.
          */
-        public Builder setId(long value) {
+        public Builder setCode(long value) {
 
-          id_ = value;
+          code_ = value;
           bitField0_ |= 0x00000001;
           onChanged();
           return this;
         }
         /**
          * <pre>
-         * 科室id
+         * 科室code
          * </pre>
          *
-         * <code>int64 id = 1;</code>
+         * <code>int64 code = 1;</code>
          * @return This builder for chaining.
          */
-        public Builder clearId() {
+        public Builder clearCode() {
           bitField0_ = (bitField0_ & ~0x00000001);
-          id_ = 0L;
+          code_ = 0L;
           onChanged();
           return this;
         }
@@ -46673,7 +46673,7 @@ public final class SystemRBACClass {
       "ac.ListUserResponse.Role\022\023\n\013create_time\030" +
       "\005 \001(\t\022\023\n\013update_time\030\006 \001(\t\"5\n\020FetchUserR" +
       "equest\022\017\n\007user_id\030\001 \001(\003\022\020\n\010org_code\030\002 \001(" +
-      "\t\"\262\004\n\004User\022\017\n\007user_id\030\001 \001(\003\022\020\n\010username\030" +
+      "\t\"\264\004\n\004User\022\017\n\007user_id\030\001 \001(\003\022\020\n\010username\030" +
       "\002 \001(\t\022\014\n\004name\030\003 \001(\t\022,\n\005roles\030\004 \003(\0132\035.apo" +
       "llo.system_rbac.User.Role\022\023\n\013create_time" +
       "\030\005 \001(\t\022\023\n\013update_time\030\006 \001(\t\022\r\n\005email\030\007 \001" +
@@ -46686,77 +46686,78 @@ public final class SystemRBACClass {
       "m_rbac.User.Clinic\032\"\n\004Role\022\014\n\004code\030\001 \001(\t" +
       "\022\014\n\004name\030\002 \001(\t\032$\n\010Position\022\n\n\002id\030\001 \001(\003\022\014" +
       "\n\004name\030\002 \001(\t\032$\n\010UserType\022\n\n\002id\030\001 \001(\003\022\014\n\004" +
-      "name\030\002 \001(\t\032\"\n\006Clinic\022\n\n\002id\030\001 \001(\003\022\014\n\004name" +
-      "\030\002 \001(\t\"\334\002\n\021UpdateUserRequest\022\017\n\007user_id\030" +
-      "\001 \001(\003\022\020\n\010org_code\030\002 \001(\t\022\016\n\006avatar\030\t \001(\t\022" +
-      "\017\n\007profile\030\n \001(\t\022\016\n\006status\030\013 \001(\003\022@\n\010posi" +
-      "tion\030\014 \001(\0132..apollo.system_rbac.UpdateUs" +
-      "erRequest.Position\022A\n\tuser_type\030\r \001(\0132.." +
-      "apollo.system_rbac.UpdateUserRequest.Use" +
-      "rType\022\021\n\tid_number\030\016 \001(\t\022\017\n\007address\030\017 \001(" +
-      "\t\032$\n\010Position\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\032" +
-      "$\n\010UserType\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(\t2\242\022" +
-      "\n\021SystemRBACService\022m\n\nCreateRole\022%.apol" +
-      "lo.system_rbac.CreateRoleRequest\032\026.googl" +
-      "e.protobuf.Empty\" \202\323\344\223\002\032\"\025/v1/system_rba" +
-      "c/roles:\001*\022q\n\nDeleteRole\022%.apollo.system" +
-      "_rbac.DeleteRoleRequest\032\026.google.protobu" +
-      "f.Empty\"$\202\323\344\223\002\036*\034/v1/system_rbac/roles/{" +
-      "code}\022t\n\nUpdateRole\022%.apollo.system_rbac" +
-      ".CreateRoleRequest\032\026.google.protobuf.Emp" +
-      "ty\"\'\202\323\344\223\002!\"\034/v1/system_rbac/roles/{code}" +
-      ":\001*\022\216\001\n\022UpdateRoleResource\022-.apollo.syst" +
-      "em_rbac.UpdateRoleResourceRequest\032\026.goog" +
-      "le.protobuf.Empty\"1\202\323\344\223\002+\"&/v1/system_rb" +
-      "ac/roles/{code}/resources:\001*\022{\n\nEnableRo" +
-      "le\022%.apollo.system_rbac.EnableRoleReques" +
-      "t\032\026.google.protobuf.Empty\".\202\323\344\223\002(\"#/v1/s" +
-      "ystem_rbac/roles/{code}/enable:\001*\022m\n\007Get" +
-      "Role\022\".apollo.system_rbac.GetRoleRequest" +
-      "\032\030.apollo.system_rbac.Role\"$\202\323\344\223\002\036\022\034/v1/" +
-      "system_rbac/roles/{code}\022w\n\tListRoles\022$." +
-      "apollo.system_rbac.ListRolesRequest\032%.ap" +
-      "ollo.system_rbac.ListRolesResponse\"\035\202\323\344\223" +
-      "\002\027\022\025/v1/system_rbac/roles\022\177\n\013AssignRoles" +
-      "\022&.apollo.system_rbac.AssignRolesRequest" +
-      "\032\026.google.protobuf.Empty\"0\202\323\344\223\002*\"%/v1/sy" +
-      "stem_rbac/users/{user_id}/roles:\001*\022x\n\016Cr" +
-      "eateResource\022).apollo.system_rbac.Create" +
-      "ResourceRequest\032\026.google.protobuf.Empty\"" +
-      "#\202\323\344\223\002\035\"\030/v1/system_rbac/resource:\001*\022\205\001\n" +
-      "\rListResources\022(.apollo.system_rbac.List" +
-      "ResourcesRequest\032(.apollo.system_rbac.Li" +
-      "stResourceResponse\" \202\323\344\223\002\032\022\030/v1/system_r" +
-      "bac/resource\022}\n\017DeleteResources\022).apollo" +
-      ".system_rbac.DeleteResourceRequest\032\026.goo" +
-      "gle.protobuf.Empty\"\'\202\323\344\223\002!*\037/v1/system_r" +
-      "bac/resource/{code}\022\177\n\016UpdateResource\022)." +
-      "apollo.system_rbac.CreateResourceRequest" +
-      "\032\026.google.protobuf.Empty\"*\202\323\344\223\002$\"\037/v1/sy" +
-      "stem_rbac/resource/{code}:\001*\022\177\n\016EnableRe" +
-      "source\022).apollo.system_rbac.EnableResour" +
-      "ceRequest\032\026.google.protobuf.Empty\"*\202\323\344\223\002" +
-      "$\"\037/v1/system_rbac/resource/enable:\001*\022|\n" +
-      "\013GetResource\022&.apollo.system_rbac.GetRes" +
-      "ourceRequest\032\034.apollo.system_rbac.Resour" +
-      "ce\"\'\202\323\344\223\002!\022\037/v1/system_rbac/resource/{co" +
-      "de}\022\265\001\n\016GetPermissions\022).apollo.system_r" +
-      "bac.GetPermissionsRequest\032*.apollo.syste" +
-      "m_rbac.GetPermissionsResponse\"L\202\323\344\223\002F\022D/" +
-      "v1/system_rbac/users/{user_id}/organizat" +
-      "ions/{org_code}/permissions\022v\n\tListUsers" +
-      "\022$.apollo.system_rbac.ListUsersRequest\032$" +
-      ".apollo.system_rbac.ListUserResponse\"\035\202\323" +
-      "\344\223\002\027\022\025/v1/system_rbac/users\022\203\001\n\tFetchUse" +
-      "r\022$.apollo.system_rbac.FetchUserRequest\032" +
-      "\030.apollo.system_rbac.User\"6\202\323\344\223\0020\022./v1/s" +
-      "ystem_rbac/org/{org_code}/users/{user_id" +
-      "}\022\206\001\n\nUpdateUser\022%.apollo.system_rbac.Up" +
-      "dateUserRequest\032\026.google.protobuf.Empty\"" +
-      "9\202\323\344\223\0023\032./v1/system_rbac/org/{org_code}/" +
-      "users/{user_id}:\001*B[\n\022apollo.system_rbac" +
-      "B\017SystemRBACClassZ4gitlab.yzygs.com/phys" +
-      "ician/idl/go/apollo/system_rbacb\006proto3"
+      "name\030\002 \001(\t\032$\n\006Clinic\022\014\n\004code\030\001 \001(\003\022\014\n\004na" +
+      "me\030\002 \001(\t\"\334\002\n\021UpdateUserRequest\022\017\n\007user_i" +
+      "d\030\001 \001(\003\022\020\n\010org_code\030\002 \001(\t\022\016\n\006avatar\030\t \001(" +
+      "\t\022\017\n\007profile\030\n \001(\t\022\016\n\006status\030\013 \001(\003\022@\n\010po" +
+      "sition\030\014 \001(\0132..apollo.system_rbac.Update" +
+      "UserRequest.Position\022A\n\tuser_type\030\r \001(\0132" +
+      "..apollo.system_rbac.UpdateUserRequest.U" +
+      "serType\022\021\n\tid_number\030\016 \001(\t\022\017\n\007address\030\017 " +
+      "\001(\t\032$\n\010Position\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(" +
+      "\t\032$\n\010UserType\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(\t2" +
+      "\242\022\n\021SystemRBACService\022m\n\nCreateRole\022%.ap" +
+      "ollo.system_rbac.CreateRoleRequest\032\026.goo" +
+      "gle.protobuf.Empty\" \202\323\344\223\002\032\"\025/v1/system_r" +
+      "bac/roles:\001*\022q\n\nDeleteRole\022%.apollo.syst" +
+      "em_rbac.DeleteRoleRequest\032\026.google.proto" +
+      "buf.Empty\"$\202\323\344\223\002\036*\034/v1/system_rbac/roles" +
+      "/{code}\022t\n\nUpdateRole\022%.apollo.system_rb" +
+      "ac.CreateRoleRequest\032\026.google.protobuf.E" +
+      "mpty\"\'\202\323\344\223\002!\"\034/v1/system_rbac/roles/{cod" +
+      "e}:\001*\022\216\001\n\022UpdateRoleResource\022-.apollo.sy" +
+      "stem_rbac.UpdateRoleResourceRequest\032\026.go" +
+      "ogle.protobuf.Empty\"1\202\323\344\223\002+\"&/v1/system_" +
+      "rbac/roles/{code}/resources:\001*\022{\n\nEnable" +
+      "Role\022%.apollo.system_rbac.EnableRoleRequ" +
+      "est\032\026.google.protobuf.Empty\".\202\323\344\223\002(\"#/v1" +
+      "/system_rbac/roles/{code}/enable:\001*\022m\n\007G" +
+      "etRole\022\".apollo.system_rbac.GetRoleReque" +
+      "st\032\030.apollo.system_rbac.Role\"$\202\323\344\223\002\036\022\034/v" +
+      "1/system_rbac/roles/{code}\022w\n\tListRoles\022" +
+      "$.apollo.system_rbac.ListRolesRequest\032%." +
+      "apollo.system_rbac.ListRolesResponse\"\035\202\323" +
+      "\344\223\002\027\022\025/v1/system_rbac/roles\022\177\n\013AssignRol" +
+      "es\022&.apollo.system_rbac.AssignRolesReque" +
+      "st\032\026.google.protobuf.Empty\"0\202\323\344\223\002*\"%/v1/" +
+      "system_rbac/users/{user_id}/roles:\001*\022x\n\016" +
+      "CreateResource\022).apollo.system_rbac.Crea" +
+      "teResourceRequest\032\026.google.protobuf.Empt" +
+      "y\"#\202\323\344\223\002\035\"\030/v1/system_rbac/resource:\001*\022\205" +
+      "\001\n\rListResources\022(.apollo.system_rbac.Li" +
+      "stResourcesRequest\032(.apollo.system_rbac." +
+      "ListResourceResponse\" \202\323\344\223\002\032\022\030/v1/system" +
+      "_rbac/resource\022}\n\017DeleteResources\022).apol" +
+      "lo.system_rbac.DeleteResourceRequest\032\026.g" +
+      "oogle.protobuf.Empty\"\'\202\323\344\223\002!*\037/v1/system" +
+      "_rbac/resource/{code}\022\177\n\016UpdateResource\022" +
+      ").apollo.system_rbac.CreateResourceReque" +
+      "st\032\026.google.protobuf.Empty\"*\202\323\344\223\002$\"\037/v1/" +
+      "system_rbac/resource/{code}:\001*\022\177\n\016Enable" +
+      "Resource\022).apollo.system_rbac.EnableReso" +
+      "urceRequest\032\026.google.protobuf.Empty\"*\202\323\344" +
+      "\223\002$\"\037/v1/system_rbac/resource/enable:\001*\022" +
+      "|\n\013GetResource\022&.apollo.system_rbac.GetR" +
+      "esourceRequest\032\034.apollo.system_rbac.Reso" +
+      "urce\"\'\202\323\344\223\002!\022\037/v1/system_rbac/resource/{" +
+      "code}\022\265\001\n\016GetPermissions\022).apollo.system" +
+      "_rbac.GetPermissionsRequest\032*.apollo.sys" +
+      "tem_rbac.GetPermissionsResponse\"L\202\323\344\223\002F\022" +
+      "D/v1/system_rbac/users/{user_id}/organiz" +
+      "ations/{org_code}/permissions\022v\n\tListUse" +
+      "rs\022$.apollo.system_rbac.ListUsersRequest" +
+      "\032$.apollo.system_rbac.ListUserResponse\"\035" +
+      "\202\323\344\223\002\027\022\025/v1/system_rbac/users\022\203\001\n\tFetchU" +
+      "ser\022$.apollo.system_rbac.FetchUserReques" +
+      "t\032\030.apollo.system_rbac.User\"6\202\323\344\223\0020\022./v1" +
+      "/system_rbac/org/{org_code}/users/{user_" +
+      "id}\022\206\001\n\nUpdateUser\022%.apollo.system_rbac." +
+      "UpdateUserRequest\032\026.google.protobuf.Empt" +
+      "y\"9\202\323\344\223\0023\032./v1/system_rbac/org/{org_code" +
+      "}/users/{user_id}:\001*B[\n\022apollo.system_rb" +
+      "acB\017SystemRBACClassZ4gitlab.yzygs.com/ph" +
+      "ysician/idl/go/apollo/system_rbacb\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -46999,7 +47000,7 @@ public final class SystemRBACClass {
     internal_static_apollo_system_rbac_User_Clinic_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_system_rbac_User_Clinic_descriptor,
-        new java.lang.String[] { "Id", "Name", });
+        new java.lang.String[] { "Code", "Name", });
     internal_static_apollo_system_rbac_UpdateUserRequest_descriptor =
       getDescriptor().getMessageTypes().get(24);
     internal_static_apollo_system_rbac_UpdateUserRequest_fieldAccessorTable = new

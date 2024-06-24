@@ -21380,9 +21380,9 @@
 		},
 		"UserClinic": {
 			"properties": {
-				"id": {
+				"code": {
 					"format": "int64",
-					"title": "科室id",
+					"title": "科室code",
 					"type": "string"
 				},
 				"name": {
