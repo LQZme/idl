@@ -19963,40 +19963,6 @@
 				]
 			}
 		},
-		"/v1/system_rbac/resource/enable": {
-			"post": {
-				"operationId": "SystemRBACService_EnableResource",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/system_rbacEnableResourceRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "EnableResource 启停资源",
-				"tags": [
-					"SystemRBACService"
-				]
-			}
-		},
 		"/v1/system_rbac/resource/{code}": {
 			"delete": {
 				"operationId": "SystemRBACService_DeleteResources",
@@ -20128,6 +20094,54 @@
 					}
 				},
 				"summary": "UpdateResource 更新资源",
+				"tags": [
+					"SystemRBACService"
+				]
+			}
+		},
+		"/v1/system_rbac/resource/{code}/enable": {
+			"post": {
+				"operationId": "SystemRBACService_EnableResource",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "code",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"enabled": {
+									"type": "boolean"
+								},
+								"org_code": {
+									"type": "string"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "EnableResource 启停资源",
 				"tags": [
 					"SystemRBACService"
 				]
@@ -47463,20 +47477,6 @@
 				},
 				"code": {
 					"title": "资源code",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"system_rbacEnableResourceRequest": {
-			"properties": {
-				"code": {
-					"type": "string"
-				},
-				"enabled": {
-					"type": "boolean"
-				},
-				"org_code": {
 					"type": "string"
 				}
 			},

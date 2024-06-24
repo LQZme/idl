@@ -46787,7 +46787,7 @@ public final class SystemRBACClass {
       "serType\022\021\n\tid_number\030\016 \001(\t\022\017\n\007address\030\017 " +
       "\001(\t\032$\n\010Position\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(" +
       "\t\032$\n\010UserType\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(\t2" +
-      "\242\022\n\021SystemRBACService\022m\n\nCreateRole\022%.ap" +
+      "\252\022\n\021SystemRBACService\022m\n\nCreateRole\022%.ap" +
       "ollo.system_rbac.CreateRoleRequest\032\026.goo" +
       "gle.protobuf.Empty\" \202\323\344\223\002\032\"\025/v1/system_r" +
       "bac/roles:\001*\022q\n\nDeleteRole\022%.apollo.syst" +
@@ -46824,31 +46824,31 @@ public final class SystemRBACClass {
       "_rbac/resource/{code}\022\177\n\016UpdateResource\022" +
       ").apollo.system_rbac.CreateResourceReque" +
       "st\032\026.google.protobuf.Empty\"*\202\323\344\223\002$\"\037/v1/" +
-      "system_rbac/resource/{code}:\001*\022\177\n\016Enable" +
-      "Resource\022).apollo.system_rbac.EnableReso" +
-      "urceRequest\032\026.google.protobuf.Empty\"*\202\323\344" +
-      "\223\002$\"\037/v1/system_rbac/resource/enable:\001*\022" +
-      "|\n\013GetResource\022&.apollo.system_rbac.GetR" +
-      "esourceRequest\032\034.apollo.system_rbac.Reso" +
-      "urce\"\'\202\323\344\223\002!\022\037/v1/system_rbac/resource/{" +
-      "code}\022\265\001\n\016GetPermissions\022).apollo.system" +
-      "_rbac.GetPermissionsRequest\032*.apollo.sys" +
-      "tem_rbac.GetPermissionsResponse\"L\202\323\344\223\002F\022" +
-      "D/v1/system_rbac/users/{user_id}/organiz" +
-      "ations/{org_code}/permissions\022v\n\tListUse" +
-      "rs\022$.apollo.system_rbac.ListUsersRequest" +
-      "\032$.apollo.system_rbac.ListUserResponse\"\035" +
-      "\202\323\344\223\002\027\022\025/v1/system_rbac/users\022\203\001\n\tFetchU" +
-      "ser\022$.apollo.system_rbac.FetchUserReques" +
-      "t\032\030.apollo.system_rbac.User\"6\202\323\344\223\0020\022./v1" +
-      "/system_rbac/org/{org_code}/users/{user_" +
-      "id}\022\206\001\n\nUpdateUser\022%.apollo.system_rbac." +
-      "UpdateUserRequest\032\026.google.protobuf.Empt" +
-      "y\"9\202\323\344\223\0023\032./v1/system_rbac/org/{org_code" +
-      "}/users/{user_id}:\001*B[\n\022apollo.system_rb" +
-      "acB\017SystemRBACClassZ4gitlab.yzygs.com/ph" +
-      "ysician/idl/go/apollo/system_rbacb\006proto" +
-      "3"
+      "system_rbac/resource/{code}:\001*\022\206\001\n\016Enabl" +
+      "eResource\022).apollo.system_rbac.EnableRes" +
+      "ourceRequest\032\026.google.protobuf.Empty\"1\202\323" +
+      "\344\223\002+\"&/v1/system_rbac/resource/{code}/en" +
+      "able:\001*\022|\n\013GetResource\022&.apollo.system_r" +
+      "bac.GetResourceRequest\032\034.apollo.system_r" +
+      "bac.Resource\"\'\202\323\344\223\002!\022\037/v1/system_rbac/re" +
+      "source/{code}\022\265\001\n\016GetPermissions\022).apoll" +
+      "o.system_rbac.GetPermissionsRequest\032*.ap" +
+      "ollo.system_rbac.GetPermissionsResponse\"" +
+      "L\202\323\344\223\002F\022D/v1/system_rbac/users/{user_id}" +
+      "/organizations/{org_code}/permissions\022v\n" +
+      "\tListUsers\022$.apollo.system_rbac.ListUser" +
+      "sRequest\032$.apollo.system_rbac.ListUserRe" +
+      "sponse\"\035\202\323\344\223\002\027\022\025/v1/system_rbac/users\022\203\001" +
+      "\n\tFetchUser\022$.apollo.system_rbac.FetchUs" +
+      "erRequest\032\030.apollo.system_rbac.User\"6\202\323\344" +
+      "\223\0020\022./v1/system_rbac/org/{org_code}/user" +
+      "s/{user_id}\022\206\001\n\nUpdateUser\022%.apollo.syst" +
+      "em_rbac.UpdateUserRequest\032\026.google.proto" +
+      "buf.Empty\"9\202\323\344\223\0023\032./v1/system_rbac/org/{" +
+      "org_code}/users/{user_id}:\001*B[\n\022apollo.s" +
+      "ystem_rbacB\017SystemRBACClassZ4gitlab.yzyg" +
+      "s.com/physician/idl/go/apollo/system_rba" +
+      "cb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
