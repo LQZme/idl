@@ -48,7 +48,7 @@ service MedicalAdviceService {
     };
   };
 
-  rpc CalculatePrice(SearchPlanRequest) returns (SearchPlanResponse) {
+  rpc CalculatePrice(CalculatePriceRequest) returns (CalculatePriceResponse) {
     option (google.api.http) = {
       post: "/v1/external_treatment_medical_advice/calculate/price"
       body: "*"
