@@ -26624,6 +26624,11 @@
 					"title": "挂号类型名称",
 					"type": "string"
 				},
+				"room_id": {
+					"format": "int64",
+					"title": "诊室id",
+					"type": "string"
+				},
 				"room_name": {
 					"title": "诊室名称",
 					"type": "string"
@@ -26642,6 +26647,10 @@
 				},
 				"stop_diagnosis_start_time": {
 					"title": "停诊开始时间",
+					"type": "string"
+				},
+				"updater": {
+					"title": "更新人",
 					"type": "string"
 				}
 			},

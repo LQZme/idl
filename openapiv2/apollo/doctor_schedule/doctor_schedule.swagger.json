@@ -731,6 +731,11 @@
           "type": "string",
           "title": "诊室名称"
         },
+        "room_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "诊室id"
+        },
         "registration_type_code": {
           "type": "string",
           "title": "挂号类型编码"
@@ -766,6 +771,10 @@
             "$ref": "#/definitions/doctor_scheduleDoctorScheduleClassShow"
           },
           "title": "排班班次列表"
+        },
+        "updater": {
+          "type": "string",
+          "title": "更新人"
         }
       }
     },
