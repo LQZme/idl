@@ -7266,6 +7266,38 @@
 				]
 			}
 		},
+		"/v1/doctor_schedule/room_quote": {
+			"get": {
+				"operationId": "DoctorScheduleService_RoomQuote",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "room_id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/doctor_scheduleRoomQuoteResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "诊室是否被引用",
+				"tags": [
+					"DoctorScheduleService"
+				]
+			}
+		},
 		"/v1/examination_medical_advice": {
 			"post": {
 				"operationId": "ExaminationMedicalAdviceService_CreateUpdate",
@@ -26375,6 +26407,11 @@
 					"title": "挂号类型名称",
 					"type": "string"
 				},
+				"room_id": {
+					"format": "int64",
+					"title": "诊室id",
+					"type": "string"
+				},
 				"room_name": {
 					"title": "诊室名称",
 					"type": "string"
@@ -26476,6 +26513,14 @@
 					"format": "int64",
 					"title": "可就诊人数",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"doctor_scheduleRoomQuoteResponse": {
+			"properties": {
+				"status": {
+					"type": "boolean"
 				}
 			},
 			"type": "object"

@@ -35,6 +35,8 @@ type DoctorScheduleServiceClient interface {
 	DashboardList(ctx context.Context, in *DashboardListRequest, opts ...grpc.CallOption) (*DashboardListResponse, error)
 	// 预约-排班信息
 	AppointmentList(ctx context.Context, in *AppointmentListRequest, opts ...grpc.CallOption) (*AppointmentListResponse, error)
+	// 诊室是否被引用
+	RoomQuote(ctx context.Context, in *RoomQuoteRequest, opts ...grpc.CallOption) (*RoomQuoteResponse, error)
 }
 
 type doctorScheduleServiceClient struct {
@@ -99,6 +101,15 @@ func (c *doctorScheduleServiceClient) AppointmentList(ctx context.Context, in *A
 	return out, nil
 }
 
+func (c *doctorScheduleServiceClient) RoomQuote(ctx context.Context, in *RoomQuoteRequest, opts ...grpc.CallOption) (*RoomQuoteResponse, error) {
+	out := new(RoomQuoteResponse)
+	err := c.cc.Invoke(ctx, "/apollo.doctor_schedule.DoctorScheduleService/RoomQuote", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // DoctorScheduleServiceServer is the server API for DoctorScheduleService service.
 // All implementations must embed UnimplementedDoctorScheduleServiceServer
 // for forward compatibility
@@ -115,6 +126,8 @@ type DoctorScheduleServiceServer interface {
 	DashboardList(context.Context, *DashboardListRequest) (*DashboardListResponse, error)
 	// 预约-排班信息
 	AppointmentList(context.Context, *AppointmentListRequest) (*AppointmentListResponse, error)
+	// 诊室是否被引用
+	RoomQuote(context.Context, *RoomQuoteRequest) (*RoomQuoteResponse, error)
 	mustEmbedUnimplementedDoctorScheduleServiceServer()
 }
 
@@ -139,6 +152,9 @@ func (UnimplementedDoctorScheduleServiceServer) DashboardList(context.Context, *
 }
 func (UnimplementedDoctorScheduleServiceServer) AppointmentList(context.Context, *AppointmentListRequest) (*AppointmentListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method AppointmentList not implemented")
+}
+func (UnimplementedDoctorScheduleServiceServer) RoomQuote(context.Context, *RoomQuoteRequest) (*RoomQuoteResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method RoomQuote not implemented")
 }
 func (UnimplementedDoctorScheduleServiceServer) mustEmbedUnimplementedDoctorScheduleServiceServer() {}
 
@@ -261,6 +277,24 @@ func _DoctorScheduleService_AppointmentList_Handler(srv interface{}, ctx context
 	return interceptor(ctx, in, info, handler)
 }
 
+func _DoctorScheduleService_RoomQuote_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(RoomQuoteRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(DoctorScheduleServiceServer).RoomQuote(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.doctor_schedule.DoctorScheduleService/RoomQuote",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(DoctorScheduleServiceServer).RoomQuote(ctx, req.(*RoomQuoteRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // DoctorScheduleService_ServiceDesc is the grpc.ServiceDesc for DoctorScheduleService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -291,6 +325,10 @@ var DoctorScheduleService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "AppointmentList",
 			Handler:    _DoctorScheduleService_AppointmentList_Handler,
+		},
+		{
+			MethodName: "RoomQuote",
+			Handler:    _DoctorScheduleService_RoomQuote_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
