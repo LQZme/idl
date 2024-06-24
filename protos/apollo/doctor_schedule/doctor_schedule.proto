@@ -181,6 +181,7 @@ message DoctorScheduleClassShow {
 message UpdateRequest {
   int64 id = 1;
   string room_name = 2; // 诊室名称
+  int64 room_id = 11; // 诊室id
   string registration_type_code = 3; // 挂号类型编码
   string registration_type_name = 8; // 挂号类型名称
   string detail = 9; // 详情
@@ -189,6 +190,7 @@ message UpdateRequest {
   string stop_diagnosis_start_time = 6; // 停诊开始时间
   string stop_diagnosis_end_time = 7; // 停诊结束时间
   repeated DoctorScheduleClassShow schedule_classes = 10; // 排班班次列表
+  string updater = 12; // 更新人
 }
 
 message DashboardListRequest {
