@@ -27,6 +27,8 @@ const _ = grpc.SupportPackageIsVersion7
 type MiniProgramServiceClient interface {
 	// 小程序登录
 	Login(ctx context.Context, in *LoginParams, opts ...grpc.CallOption) (*LoginResponse, error)
+	// 小程序登出
+	LoginOut(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取用户信息
 	UserInfo(ctx context.Context, in *UserInfoParams, opts ...grpc.CallOption) (*data.TMedicalRecordUserInfo, error)
 	// 获取检查列表
@@ -50,6 +52,15 @@ func NewMiniProgramServiceClient(cc grpc.ClientConnInterface) MiniProgramService
 func (c *miniProgramServiceClient) Login(ctx context.Context, in *LoginParams, opts ...grpc.CallOption) (*LoginResponse, error) {
 	out := new(LoginResponse)
 	err := c.cc.Invoke(ctx, "/hestia.mini_program.MiniProgramService/Login", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *miniProgramServiceClient) LoginOut(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/hestia.mini_program.MiniProgramService/LoginOut", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -107,6 +118,8 @@ func (c *miniProgramServiceClient) GetMechanism(ctx context.Context, in *emptypb
 type MiniProgramServiceServer interface {
 	// 小程序登录
 	Login(context.Context, *LoginParams) (*LoginResponse, error)
+	// 小程序登出
+	LoginOut(context.Context, *emptypb.Empty) (*emptypb.Empty, error)
 	// 获取用户信息
 	UserInfo(context.Context, *UserInfoParams) (*data.TMedicalRecordUserInfo, error)
 	// 获取检查列表
@@ -126,6 +139,9 @@ type UnimplementedMiniProgramServiceServer struct {
 
 func (UnimplementedMiniProgramServiceServer) Login(context.Context, *LoginParams) (*LoginResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Login not implemented")
+}
+func (UnimplementedMiniProgramServiceServer) LoginOut(context.Context, *emptypb.Empty) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method LoginOut not implemented")
 }
 func (UnimplementedMiniProgramServiceServer) UserInfo(context.Context, *UserInfoParams) (*data.TMedicalRecordUserInfo, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UserInfo not implemented")
@@ -169,6 +185,24 @@ func _MiniProgramService_Login_Handler(srv interface{}, ctx context.Context, dec
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(MiniProgramServiceServer).Login(ctx, req.(*LoginParams))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _MiniProgramService_LoginOut_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(emptypb.Empty)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MiniProgramServiceServer).LoginOut(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/hestia.mini_program.MiniProgramService/LoginOut",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MiniProgramServiceServer).LoginOut(ctx, req.(*emptypb.Empty))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -273,6 +307,10 @@ var MiniProgramService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Login",
 			Handler:    _MiniProgramService_Login_Handler,
+		},
+		{
+			MethodName: "LoginOut",
+			Handler:    _MiniProgramService_LoginOut_Handler,
 		},
 		{
 			MethodName: "UserInfo",

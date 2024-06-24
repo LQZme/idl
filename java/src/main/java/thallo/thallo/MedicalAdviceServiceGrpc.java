@@ -170,6 +170,37 @@ public final class MedicalAdviceServiceGrpc {
     return getSearchPlanMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloMedicalAdvice.CalculatePriceRequest,
+      thallo.ThalloMedicalAdvice.CalculatePriceResponse> getCalculatePriceMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CalculatePrice",
+      requestType = thallo.ThalloMedicalAdvice.CalculatePriceRequest.class,
+      responseType = thallo.ThalloMedicalAdvice.CalculatePriceResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloMedicalAdvice.CalculatePriceRequest,
+      thallo.ThalloMedicalAdvice.CalculatePriceResponse> getCalculatePriceMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloMedicalAdvice.CalculatePriceRequest, thallo.ThalloMedicalAdvice.CalculatePriceResponse> getCalculatePriceMethod;
+    if ((getCalculatePriceMethod = MedicalAdviceServiceGrpc.getCalculatePriceMethod) == null) {
+      synchronized (MedicalAdviceServiceGrpc.class) {
+        if ((getCalculatePriceMethod = MedicalAdviceServiceGrpc.getCalculatePriceMethod) == null) {
+          MedicalAdviceServiceGrpc.getCalculatePriceMethod = getCalculatePriceMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloMedicalAdvice.CalculatePriceRequest, thallo.ThalloMedicalAdvice.CalculatePriceResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CalculatePrice"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloMedicalAdvice.CalculatePriceRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloMedicalAdvice.CalculatePriceResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MedicalAdviceServiceMethodDescriptorSupplier("CalculatePrice"))
+              .build();
+        }
+      }
+    }
+    return getCalculatePriceMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -268,6 +299,13 @@ public final class MedicalAdviceServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSearchPlanMethod(), responseObserver);
     }
 
+    /**
+     */
+    public void calculatePrice(thallo.ThalloMedicalAdvice.CalculatePriceRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloMedicalAdvice.CalculatePriceResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCalculatePriceMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -305,6 +343,13 @@ public final class MedicalAdviceServiceGrpc {
                 thallo.ThalloMedicalAdvice.SearchPlanRequest,
                 thallo.ThalloMedicalAdvice.SearchPlanResponse>(
                   this, METHODID_SEARCH_PLAN)))
+          .addMethod(
+            getCalculatePriceMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloMedicalAdvice.CalculatePriceRequest,
+                thallo.ThalloMedicalAdvice.CalculatePriceResponse>(
+                  this, METHODID_CALCULATE_PRICE)))
           .build();
     }
   }
@@ -377,6 +422,14 @@ public final class MedicalAdviceServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getSearchPlanMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     */
+    public void calculatePrice(thallo.ThalloMedicalAdvice.CalculatePriceRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloMedicalAdvice.CalculatePriceResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCalculatePriceMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -441,6 +494,13 @@ public final class MedicalAdviceServiceGrpc {
     public thallo.ThalloMedicalAdvice.SearchPlanResponse searchPlan(thallo.ThalloMedicalAdvice.SearchPlanRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getSearchPlanMethod(), getCallOptions(), request);
+    }
+
+    /**
+     */
+    public thallo.ThalloMedicalAdvice.CalculatePriceResponse calculatePrice(thallo.ThalloMedicalAdvice.CalculatePriceRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCalculatePriceMethod(), getCallOptions(), request);
     }
   }
 
@@ -512,6 +572,14 @@ public final class MedicalAdviceServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getSearchPlanMethod(), getCallOptions()), request);
     }
+
+    /**
+     */
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloMedicalAdvice.CalculatePriceResponse> calculatePrice(
+        thallo.ThalloMedicalAdvice.CalculatePriceRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCalculatePriceMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CREATE_UPDATE = 0;
@@ -519,6 +587,7 @@ public final class MedicalAdviceServiceGrpc {
   private static final int METHODID_GET = 2;
   private static final int METHODID_GET_PLANS = 3;
   private static final int METHODID_SEARCH_PLAN = 4;
+  private static final int METHODID_CALCULATE_PRICE = 5;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -556,6 +625,10 @@ public final class MedicalAdviceServiceGrpc {
         case METHODID_SEARCH_PLAN:
           serviceImpl.searchPlan((thallo.ThalloMedicalAdvice.SearchPlanRequest) request,
               (io.grpc.stub.StreamObserver<thallo.ThalloMedicalAdvice.SearchPlanResponse>) responseObserver);
+          break;
+        case METHODID_CALCULATE_PRICE:
+          serviceImpl.calculatePrice((thallo.ThalloMedicalAdvice.CalculatePriceRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloMedicalAdvice.CalculatePriceResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -623,6 +696,7 @@ public final class MedicalAdviceServiceGrpc {
               .addMethod(getGetMethod())
               .addMethod(getGetPlansMethod())
               .addMethod(getSearchPlanMethod())
+              .addMethod(getCalculatePriceMethod())
               .build();
         }
       }

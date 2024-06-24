@@ -20,6 +20,13 @@ service MiniProgramService {
       };
     }
 
+    //小程序登出
+    rpc LoginOut(google.protobuf.Empty) returns (google.protobuf.Empty){
+      option (google.api.http) = {
+        get: "/v1/login_out"
+      };
+    }
+
     //获取用户信息
     rpc UserInfo(UserInfoParams) returns (data.medical.TMedicalRecordUserInfo) {
       option (google.api.http) = {

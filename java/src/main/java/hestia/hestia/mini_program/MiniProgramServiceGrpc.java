@@ -46,6 +46,37 @@ public final class MiniProgramServiceGrpc {
     return getLoginMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+      com.google.protobuf.Empty> getLoginOutMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "LoginOut",
+      requestType = com.google.protobuf.Empty.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+      com.google.protobuf.Empty> getLoginOutMethod() {
+    io.grpc.MethodDescriptor<com.google.protobuf.Empty, com.google.protobuf.Empty> getLoginOutMethod;
+    if ((getLoginOutMethod = MiniProgramServiceGrpc.getLoginOutMethod) == null) {
+      synchronized (MiniProgramServiceGrpc.class) {
+        if ((getLoginOutMethod = MiniProgramServiceGrpc.getLoginOutMethod) == null) {
+          MiniProgramServiceGrpc.getLoginOutMethod = getLoginOutMethod =
+              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "LoginOut"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new MiniProgramServiceMethodDescriptorSupplier("LoginOut"))
+              .build();
+        }
+      }
+    }
+    return getLoginOutMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<hestia.mini_program.MiniProgram.UserInfoParams,
       data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> getUserInfoMethod;
 
@@ -261,6 +292,16 @@ public final class MiniProgramServiceGrpc {
 
     /**
      * <pre>
+     *小程序登出
+     * </pre>
+     */
+    public void loginOut(com.google.protobuf.Empty request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getLoginOutMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      *获取用户信息
      * </pre>
      */
@@ -318,6 +359,13 @@ public final class MiniProgramServiceGrpc {
                 hestia.mini_program.MiniProgram.LoginParams,
                 hestia.mini_program.MiniProgram.LoginResponse>(
                   this, METHODID_LOGIN)))
+          .addMethod(
+            getLoginOutMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                com.google.protobuf.Empty,
+                com.google.protobuf.Empty>(
+                  this, METHODID_LOGIN_OUT)))
           .addMethod(
             getUserInfoMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -380,6 +428,17 @@ public final class MiniProgramServiceGrpc {
         io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.LoginResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getLoginMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *小程序登出
+     * </pre>
+     */
+    public void loginOut(com.google.protobuf.Empty request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getLoginOutMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -464,6 +523,16 @@ public final class MiniProgramServiceGrpc {
 
     /**
      * <pre>
+     *小程序登出
+     * </pre>
+     */
+    public com.google.protobuf.Empty loginOut(com.google.protobuf.Empty request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getLoginOutMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      *获取用户信息
      * </pre>
      */
@@ -540,6 +609,17 @@ public final class MiniProgramServiceGrpc {
 
     /**
      * <pre>
+     *小程序登出
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> loginOut(
+        com.google.protobuf.Empty request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getLoginOutMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      *获取用户信息
      * </pre>
      */
@@ -595,11 +675,12 @@ public final class MiniProgramServiceGrpc {
   }
 
   private static final int METHODID_LOGIN = 0;
-  private static final int METHODID_USER_INFO = 1;
-  private static final int METHODID_QUERY_CHECK_LIST = 2;
-  private static final int METHODID_GET_REPORT_INFO = 3;
-  private static final int METHODID_GET_TICKET = 4;
-  private static final int METHODID_GET_MECHANISM = 5;
+  private static final int METHODID_LOGIN_OUT = 1;
+  private static final int METHODID_USER_INFO = 2;
+  private static final int METHODID_QUERY_CHECK_LIST = 3;
+  private static final int METHODID_GET_REPORT_INFO = 4;
+  private static final int METHODID_GET_TICKET = 5;
+  private static final int METHODID_GET_MECHANISM = 6;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -621,6 +702,10 @@ public final class MiniProgramServiceGrpc {
         case METHODID_LOGIN:
           serviceImpl.login((hestia.mini_program.MiniProgram.LoginParams) request,
               (io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.LoginResponse>) responseObserver);
+          break;
+        case METHODID_LOGIN_OUT:
+          serviceImpl.loginOut((com.google.protobuf.Empty) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_USER_INFO:
           serviceImpl.userInfo((hestia.mini_program.MiniProgram.UserInfoParams) request,
@@ -704,6 +789,7 @@ public final class MiniProgramServiceGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new MiniProgramServiceFileDescriptorSupplier())
               .addMethod(getLoginMethod())
+              .addMethod(getLoginOutMethod())
               .addMethod(getUserInfoMethod())
               .addMethod(getQueryCheckListMethod())
               .addMethod(getGetReportInfoMethod())

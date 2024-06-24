@@ -5486,6 +5486,39 @@
 				]
 			}
 		},
+		"/v1/chargeList": {
+			"post": {
+				"operationId": "ChargeService_CreateTChargeList",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalListChargeRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalChargeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "批量创建收费单",
+				"tags": [
+					"ChargeService"
+				]
+			}
+		},
 		"/v1/check_dict": {
 			"get": {
 				"operationId": "CheckDictService_List",
@@ -6965,40 +6998,6 @@
 					}
 				},
 				"summary": "班次 启用、停用",
-				"tags": [
-					"DiagnosisClassesService"
-				]
-			}
-		},
-		"/v1/diagnosis_classes/reference_status/bath_change": {
-			"put": {
-				"operationId": "DiagnosisClassesService_BathChangeReferenceStatus",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/diagnosis_classesbatchChangeReferenceStatusRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "班次 引用状态批量修改",
 				"tags": [
 					"DiagnosisClassesService"
 				]
@@ -9059,6 +9058,38 @@
 					}
 				},
 				"summary": "保存外治方案",
+				"tags": [
+					"MedicalAdviceService"
+				]
+			}
+		},
+		"/v1/external_treatment_medical_advice/calculate/price": {
+			"post": {
+				"operationId": "MedicalAdviceService_CalculatePrice",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloCalculatePriceRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloCalculatePriceResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
 				"tags": [
 					"MedicalAdviceService"
 				]
@@ -12718,6 +12749,30 @@
 				]
 			}
 		},
+		"/v1/login_out": {
+			"get": {
+				"operationId": "MiniProgramService_LoginOut",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "小程序登出",
+				"tags": [
+					"MiniProgramService"
+				]
+			}
+		},
 		"/v1/mammary_risk": {
 			"get": {
 				"operationId": "MammaryDictService_MammaryRisk",
@@ -13264,6 +13319,37 @@
 				"summary": "获取机构配置项",
 				"tags": [
 					"MechanismConfigService"
+				]
+			}
+		},
+		"/v1/mechanism_info": {
+			"get": {
+				"operationId": "MechanismInfo_GetMechanismInfo",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "appointment",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mechanism_infoGetMechanismInfoResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"MechanismInfo"
 				]
 			}
 		},
@@ -15730,6 +15816,13 @@
 						"type": "string"
 					},
 					{
+						"description": "命名空间",
+						"in": "query",
+						"name": "namespace",
+						"required": false,
+						"type": "string"
+					},
+					{
 						"description": "科室属性code",
 						"in": "query",
 						"name": "department_attributes_code",
@@ -17133,11 +17226,10 @@
 					},
 					{
 						"description": "处方类型",
-						"format": "int32",
 						"in": "query",
 						"name": "prescription_type",
 						"required": false,
-						"type": "integer"
+						"type": "string"
 					},
 					{
 						"description": "机构code",
@@ -17155,11 +17247,10 @@
 					},
 					{
 						"description": "缴费状态",
-						"format": "int32",
 						"in": "query",
 						"name": "payment_state",
 						"required": false,
-						"type": "integer"
+						"type": "string"
 					},
 					{
 						"description": "处方状态",
@@ -26279,28 +26370,6 @@
 			},
 			"type": "object"
 		},
-		"diagnosis_classesbatchChangeReferenceStatusRequest": {
-			"properties": {
-				"ids": {
-					"items": {
-						"format": "int64",
-						"type": "string"
-					},
-					"title": "主键",
-					"type": "array"
-				},
-				"reference_status": {
-					"format": "int64",
-					"title": "班次状态 （1:启用；2:停用）",
-					"type": "string"
-				},
-				"updater": {
-					"title": "更新人",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"doctor_scheduleAppointmentInfo": {
 			"properties": {
 				"department_code": {
@@ -26454,10 +26523,9 @@
 		},
 		"doctor_scheduleDoctorInfo": {
 			"properties": {
-				"id": {
-					"format": "int32",
-					"title": "用户ID",
-					"type": "integer"
+				"code": {
+					"title": "医生账号",
+					"type": "string"
 				},
 				"name": {
 					"title": "用户名",
@@ -26473,7 +26541,7 @@
 				},
 				"visiting_status": {
 					"format": "int64",
-					"title": "出诊状态",
+					"title": "出诊状态 1出诊 -1未设置 -2停诊",
 					"type": "string"
 				}
 			},
@@ -30918,6 +30986,57 @@
 				"report_version_id": {
 					"format": "int64",
 					"title": "报告id",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mechanism_infoGetMechanismInfoResponse": {
+			"properties": {
+				"info": {
+					"items": {
+						"$ref": "#/definitions/mechanism_infoMechanismInfoItem",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"mechanism_infoMechanismInfoItem": {
+			"properties": {
+				"appointment": {
+					"format": "int64",
+					"title": "机构类型 1: 能预约； -1 不能预约",
+					"type": "string"
+				},
+				"create_time": {
+					"type": "string"
+				},
+				"creator": {
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"mechanism_type": {
+					"format": "int64",
+					"title": "机构类型 1: 医疗",
+					"type": "string"
+				},
+				"update_time": {
+					"type": "string"
+				},
+				"updater": {
 					"type": "string"
 				}
 			},
@@ -47607,6 +47726,36 @@
 				},
 				"physiotherapist": {
 					"title": "理疗师名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloCalculatePriceRequest": {
+			"properties": {
+				"mechanism_code": {
+					"title": "机构编码",
+					"type": "string"
+				},
+				"planTypeList": {
+					"items": {
+						"type": "string"
+					},
+					"title": "外治方案类型",
+					"type": "array"
+				},
+				"totalNum": {
+					"format": "int32",
+					"title": "数量",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"thalloCalculatePriceResponse": {
+			"properties": {
+				"price": {
+					"title": "价格",
 					"type": "string"
 				}
 			},

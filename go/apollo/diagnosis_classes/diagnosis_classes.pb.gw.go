@@ -295,7 +295,7 @@ func RegisterDiagnosisClassesServiceHandlerServer(ctx context.Context, mux *runt
 
 	})
 
-	mux.Handle("PUT", pattern_DiagnosisClassesService_BathChangeReferenceStatus_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_DiagnosisClassesService_BathChangeReferenceStatus_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -303,7 +303,7 @@ func RegisterDiagnosisClassesServiceHandlerServer(ctx context.Context, mux *runt
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.diagnosis_classes.DiagnosisClassesService/BathChangeReferenceStatus", runtime.WithHTTPPathPattern("/v1/diagnosis_classes/reference_status/bath_change"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.diagnosis_classes.DiagnosisClassesService/BathChangeReferenceStatus", runtime.WithHTTPPathPattern("/apollo.diagnosis_classes.DiagnosisClassesService/BathChangeReferenceStatus"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -480,13 +480,13 @@ func RegisterDiagnosisClassesServiceHandlerClient(ctx context.Context, mux *runt
 
 	})
 
-	mux.Handle("PUT", pattern_DiagnosisClassesService_BathChangeReferenceStatus_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("POST", pattern_DiagnosisClassesService_BathChangeReferenceStatus_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.diagnosis_classes.DiagnosisClassesService/BathChangeReferenceStatus", runtime.WithHTTPPathPattern("/v1/diagnosis_classes/reference_status/bath_change"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.diagnosis_classes.DiagnosisClassesService/BathChangeReferenceStatus", runtime.WithHTTPPathPattern("/apollo.diagnosis_classes.DiagnosisClassesService/BathChangeReferenceStatus"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -576,7 +576,7 @@ var (
 
 	pattern_DiagnosisClassesService_ChangeClassesStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "diagnosis_classes", "classes_status", "change"}, ""))
 
-	pattern_DiagnosisClassesService_BathChangeReferenceStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "diagnosis_classes", "reference_status", "bath_change"}, ""))
+	pattern_DiagnosisClassesService_BathChangeReferenceStatus_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.diagnosis_classes.DiagnosisClassesService", "BathChangeReferenceStatus"}, ""))
 
 	pattern_DiagnosisClassesService_Create_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"v1", "diagnosis_classes"}, ""))
 
