@@ -93,6 +93,8 @@ message CalculateTotalPriceRequest {
   repeated MedicamentInfo medicamentInfos = 3;
   // 总剂次
   int32 totalDosage = 4;
+  // 是否代煎 是否代煎 -1 否 1 是
+  int32 isAgent = 5;
 }
 
 message CalculateTotalPriceResponse{
@@ -160,6 +162,14 @@ message DetailRequest {
   string medicamentCode = 1;
   // 机构code
   string mechanismCode = 2;
+  // 药房Code
+  string departmentCode = 3;
+  // 页码
+  // @gotags: binding:"required"
+  int32 page = 4;
+  // 每页条数
+  // @gotags: binding:"required"
+  int32 pageSize = 5;
 }
 message MedicamentStockRequest {
   // 页码
@@ -328,6 +338,8 @@ message DetailResponse {
   string residueStock = 6;
   // 药品-药房详细信息 list
   repeated MedicamentDetailInfo infos = 7;
+  // 总条数
+  int32 total = 8;
 }
 
 message MedicamentDetailInfo {

@@ -2370,6 +2370,17 @@ public final class ExaminationMedicalAdviceOuterClass {
      */
     com.google.protobuf.ByteString
         getApplyDepartmentBytes();
+
+    /**
+     * <pre>
+     *  string western_medicine_diagnosis = 23; // 西医诊断
+     *  string chinese_medicine_diagnosis = 24; // 中医诊断
+     * </pre>
+     *
+     * <code>int32 InspectSource = 23;</code>
+     * @return The inspectSource.
+     */
+    int getInspectSource();
   }
   /**
    * <pre>
@@ -3173,6 +3184,22 @@ public final class ExaminationMedicalAdviceOuterClass {
       }
     }
 
+    public static final int INSPECTSOURCE_FIELD_NUMBER = 23;
+    private int inspectSource_ = 0;
+    /**
+     * <pre>
+     *  string western_medicine_diagnosis = 23; // 西医诊断
+     *  string chinese_medicine_diagnosis = 24; // 中医诊断
+     * </pre>
+     *
+     * <code>int32 InspectSource = 23;</code>
+     * @return The inspectSource.
+     */
+    @java.lang.Override
+    public int getInspectSource() {
+      return inspectSource_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3241,6 +3268,9 @@ public final class ExaminationMedicalAdviceOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applyDepartment_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 22, applyDepartment_);
       }
+      if (inspectSource_ != 0) {
+        output.writeInt32(23, inspectSource_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3307,6 +3337,10 @@ public final class ExaminationMedicalAdviceOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applyDepartment_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(22, applyDepartment_);
       }
+      if (inspectSource_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(23, inspectSource_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -3358,6 +3392,8 @@ public final class ExaminationMedicalAdviceOuterClass {
           .equals(other.getApplyDoctor())) return false;
       if (!getApplyDepartment()
           .equals(other.getApplyDepartment())) return false;
+      if (getInspectSource()
+          != other.getInspectSource()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3408,6 +3444,8 @@ public final class ExaminationMedicalAdviceOuterClass {
       hash = (53 * hash) + getApplyDoctor().hashCode();
       hash = (37 * hash) + APPLY_DEPARTMENT_FIELD_NUMBER;
       hash = (53 * hash) + getApplyDepartment().hashCode();
+      hash = (37 * hash) + INSPECTSOURCE_FIELD_NUMBER;
+      hash = (53 * hash) + getInspectSource();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3561,6 +3599,7 @@ public final class ExaminationMedicalAdviceOuterClass {
         outpatientNo_ = "";
         applyDoctor_ = "";
         applyDepartment_ = "";
+        inspectSource_ = 0;
         return this;
       }
 
@@ -3647,6 +3686,9 @@ public final class ExaminationMedicalAdviceOuterClass {
         }
         if (((from_bitField0_ & 0x00020000) != 0)) {
           result.applyDepartment_ = applyDepartment_;
+        }
+        if (((from_bitField0_ & 0x00040000) != 0)) {
+          result.inspectSource_ = inspectSource_;
         }
       }
 
@@ -3778,6 +3820,9 @@ public final class ExaminationMedicalAdviceOuterClass {
           bitField0_ |= 0x00020000;
           onChanged();
         }
+        if (other.getInspectSource() != 0) {
+          setInspectSource(other.getInspectSource());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3894,6 +3939,11 @@ public final class ExaminationMedicalAdviceOuterClass {
                 bitField0_ |= 0x00020000;
                 break;
               } // case 178
+              case 184: {
+                inspectSource_ = input.readInt32();
+                bitField0_ |= 0x00040000;
+                break;
+              } // case 184
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5412,6 +5462,53 @@ public final class ExaminationMedicalAdviceOuterClass {
         checkByteStringIsUtf8(value);
         applyDepartment_ = value;
         bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+
+      private int inspectSource_ ;
+      /**
+       * <pre>
+       *  string western_medicine_diagnosis = 23; // 西医诊断
+       *  string chinese_medicine_diagnosis = 24; // 中医诊断
+       * </pre>
+       *
+       * <code>int32 InspectSource = 23;</code>
+       * @return The inspectSource.
+       */
+      @java.lang.Override
+      public int getInspectSource() {
+        return inspectSource_;
+      }
+      /**
+       * <pre>
+       *  string western_medicine_diagnosis = 23; // 西医诊断
+       *  string chinese_medicine_diagnosis = 24; // 中医诊断
+       * </pre>
+       *
+       * <code>int32 InspectSource = 23;</code>
+       * @param value The inspectSource to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInspectSource(int value) {
+
+        inspectSource_ = value;
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *  string western_medicine_diagnosis = 23; // 西医诊断
+       *  string chinese_medicine_diagnosis = 24; // 中医诊断
+       * </pre>
+       *
+       * <code>int32 InspectSource = 23;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearInspectSource() {
+        bitField0_ = (bitField0_ & ~0x00040000);
+        inspectSource_ = 0;
         onChanged();
         return this;
       }
@@ -10141,7 +10238,7 @@ public final class ExaminationMedicalAdviceOuterClass {
       "ationMedicalAdvice\"q\n\016CreateResponse\022J\n\005" +
       "items\030\001 \003(\0132;.apollo.examination_medical" +
       "_advice.ExaminationMedicalAdvice\022\023\n\013upda" +
-      "te_time\030\002 \001(\t\"\233\003\n\030ExaminationMedicalAdvi" +
+      "te_time\030\002 \001(\t\"\262\003\n\030ExaminationMedicalAdvi" +
       "ce\022\n\n\002id\030\001 \001(\003\022\031\n\021medical_record_id\030\017 \001(" +
       "\003\022\030\n\020examination_code\030\002 \001(\t\022\030\n\020examinati" +
       "on_name\030\003 \001(\t\022\r\n\005total\030\004 \001(\003\022\014\n\004unit\030\005 \001" +
@@ -10151,32 +10248,33 @@ public final class ExaminationMedicalAdviceOuterClass {
       "ate_time\030\r \001(\t\022\023\n\013update_time\030\016 \001(\t\022\017\n\007c" +
       "reator\030\020 \001(\t\022\026\n\016examination_no\030\021 \001(\t\022\025\n\r" +
       "outpatient_no\030\024 \001(\t\022\024\n\014apply_doctor\030\025 \001(" +
-      "\t\022\030\n\020apply_department\030\026 \001(\t\"n\n\013GetRespon" +
-      "se\022J\n\005items\030\001 \003(\0132;.apollo.examination_m" +
-      "edical_advice.ExaminationMedicalAdvice\022\023" +
-      "\n\013update_time\030\002 \001(\t\"\'\n\nGetRequest\022\031\n\021med" +
-      "ical_record_id\030\001 \001(\003\"\033\n\007CheckID\022\020\n\010check" +
-      "_id\030\001 \001(\t\"e\n\016InspectionSite\022\n\n\002id\030\001 \001(\003\022" +
-      "\014\n\004site\030\002 \001(\t\022\017\n\007creator\030\003 \001(\t\022\023\n\013create" +
-      "_time\030\004 \001(\t\022\023\n\013update_time\030\005 \001(\t\"W\n\023GetS" +
-      "iteListResponse\022@\n\005items\030\001 \003(\01321.apollo." +
-      "examination_medical_advice.InspectionSit" +
-      "e\"\"\n\022GetSiteListRequest\022\014\n\004site\030\001 \001(\t2\300\003" +
-      "\n\037ExaminationMedicalAdviceService\022\230\001\n\006Cr" +
-      "eate\0220.apollo.examination_medical_advice" +
-      ".CreateRequest\0321.apollo.examination_medi" +
-      "cal_advice.CreateResponse\")\202\323\344\223\002#\"\036/v1/e" +
-      "xamination_medical_advice:\001*\022f\n\003Get\022-.ap" +
-      "ollo.examination_medical_advice.GetReque" +
-      "st\032..apollo.examination_medical_advice.G" +
-      "etResponse\"\000\022\231\001\n\013GetSiteList\0225.apollo.ex" +
-      "amination_medical_advice.GetSiteListRequ" +
-      "est\0326.apollo.examination_medical_advice." +
-      "GetSiteListResponse\"\033\202\323\344\223\002\025\022\023/v1/inspect" +
-      "ion_siteB\214\001\n!apollo.examination_medical_" +
-      "adviceB\"ExaminationMedicalAdviceOuterCla" +
-      "ssZCgitlab.yzygs.com/physician/idl/go/ap" +
-      "ollo/examination_medical_adviceb\006proto3"
+      "\t\022\030\n\020apply_department\030\026 \001(\t\022\025\n\rInspectSo" +
+      "urce\030\027 \001(\005\"n\n\013GetResponse\022J\n\005items\030\001 \003(\013" +
+      "2;.apollo.examination_medical_advice.Exa" +
+      "minationMedicalAdvice\022\023\n\013update_time\030\002 \001" +
+      "(\t\"\'\n\nGetRequest\022\031\n\021medical_record_id\030\001 " +
+      "\001(\003\"\033\n\007CheckID\022\020\n\010check_id\030\001 \001(\t\"e\n\016Insp" +
+      "ectionSite\022\n\n\002id\030\001 \001(\003\022\014\n\004site\030\002 \001(\t\022\017\n\007" +
+      "creator\030\003 \001(\t\022\023\n\013create_time\030\004 \001(\t\022\023\n\013up" +
+      "date_time\030\005 \001(\t\"W\n\023GetSiteListResponse\022@" +
+      "\n\005items\030\001 \003(\01321.apollo.examination_medic" +
+      "al_advice.InspectionSite\"\"\n\022GetSiteListR" +
+      "equest\022\014\n\004site\030\001 \001(\t2\300\003\n\037ExaminationMedi" +
+      "calAdviceService\022\230\001\n\006Create\0220.apollo.exa" +
+      "mination_medical_advice.CreateRequest\0321." +
+      "apollo.examination_medical_advice.Create" +
+      "Response\")\202\323\344\223\002#\"\036/v1/examination_medica" +
+      "l_advice:\001*\022f\n\003Get\022-.apollo.examination_" +
+      "medical_advice.GetRequest\032..apollo.exami" +
+      "nation_medical_advice.GetResponse\"\000\022\231\001\n\013" +
+      "GetSiteList\0225.apollo.examination_medical" +
+      "_advice.GetSiteListRequest\0326.apollo.exam" +
+      "ination_medical_advice.GetSiteListRespon" +
+      "se\"\033\202\323\344\223\002\025\022\023/v1/inspection_siteB\214\001\n!apol" +
+      "lo.examination_medical_adviceB\"Examinati" +
+      "onMedicalAdviceOuterClassZCgitlab.yzygs." +
+      "com/physician/idl/go/apollo/examination_" +
+      "medical_adviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10201,7 +10299,7 @@ public final class ExaminationMedicalAdviceOuterClass {
     internal_static_apollo_examination_medical_advice_ExaminationMedicalAdvice_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_examination_medical_advice_ExaminationMedicalAdvice_descriptor,
-        new java.lang.String[] { "Id", "MedicalRecordId", "ExaminationCode", "ExaminationName", "Total", "Unit", "Part", "DepartmentCode", "Department", "DiseaseConditionSummary", "Purpose", "CreateTime", "UpdateTime", "Creator", "ExaminationNo", "OutpatientNo", "ApplyDoctor", "ApplyDepartment", });
+        new java.lang.String[] { "Id", "MedicalRecordId", "ExaminationCode", "ExaminationName", "Total", "Unit", "Part", "DepartmentCode", "Department", "DiseaseConditionSummary", "Purpose", "CreateTime", "UpdateTime", "Creator", "ExaminationNo", "OutpatientNo", "ApplyDoctor", "ApplyDepartment", "InspectSource", });
     internal_static_apollo_examination_medical_advice_GetResponse_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_examination_medical_advice_GetResponse_fieldAccessorTable = new

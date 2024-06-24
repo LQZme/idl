@@ -221,40 +221,6 @@
         ]
       }
     },
-    "/v1/system_rbac/resource/enable": {
-      "post": {
-        "summary": "EnableResource 启停资源",
-        "operationId": "SystemRBACService_EnableResource",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "type": "object",
-              "properties": {}
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/system_rbacEnableResourceRequest"
-            }
-          }
-        ],
-        "tags": [
-          "SystemRBACService"
-        ]
-      }
-    },
     "/v1/system_rbac/resource/{code}": {
       "get": {
         "summary": "GetResource 获取资源详情",
@@ -381,6 +347,54 @@
                 "root_code": {
                   "type": "string",
                   "title": "根节点code"
+                }
+              }
+            }
+          }
+        ],
+        "tags": [
+          "SystemRBACService"
+        ]
+      }
+    },
+    "/v1/system_rbac/resource/{code}/enable": {
+      "post": {
+        "summary": "EnableResource 启停资源",
+        "operationId": "SystemRBACService_EnableResource",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "code",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "type": "object",
+              "properties": {
+                "org_code": {
+                  "type": "string"
+                },
+                "enabled": {
+                  "type": "boolean"
                 }
               }
             }
@@ -1187,20 +1201,6 @@
         "checked": {
           "type": "boolean",
           "title": "是否选择"
-        }
-      }
-    },
-    "system_rbacEnableResourceRequest": {
-      "type": "object",
-      "properties": {
-        "code": {
-          "type": "string"
-        },
-        "org_code": {
-          "type": "string"
-        },
-        "enabled": {
-          "type": "boolean"
         }
       }
     },

@@ -52,7 +52,7 @@ service AppointmentCheckInService {
   };
 
   // 修改预约的状态
-  rpc UpdateStatus(UpdateStatusRequest) returns(AppointmentCheckIn) {
+  rpc UpdateStatus(UpdateStatusRequest) returns(ListResponse) {
     option (google.api.http) = {
       put: "/v1/appointment_check_in"
       body: "*"
@@ -115,6 +115,9 @@ message AppointmentCheckIn {
   string consultation_room = 24; // 诊室
   string mechanism_code = 25; // 机构code
   string mechanism_name = 26; // 机构name
+  string register_id = 31; // 挂号人id
+  string register_name = 32; // 挂号人名称
+  string register_phone = 33; // 挂号人手机号
 }
 
 message CreateRequest {
@@ -141,7 +144,7 @@ message CreateRequest {
 }
 
 message UpdateStatusRequest {
-  string appointment_id = 1; // 预约号
+  repeated string appointment_id = 1; // 预约号
   int64 appointment_status = 2; // 预约状态：2签到 -1取消 3已停诊
   string creator = 3; // 创建人
   string updater = 4; // 更新人

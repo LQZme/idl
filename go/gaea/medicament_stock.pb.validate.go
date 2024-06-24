@@ -97,6 +97,8 @@ func (m *CalculateTotalPriceRequest) validate(all bool) error {
 
 	// no validation rules for TotalDosage
 
+	// no validation rules for IsAgent
+
 	if len(errors) > 0 {
 		return CalculateTotalPriceRequestMultiError(errors)
 	}
@@ -1117,6 +1119,12 @@ func (m *DetailRequest) validate(all bool) error {
 	// no validation rules for MedicamentCode
 
 	// no validation rules for MechanismCode
+
+	// no validation rules for DepartmentCode
+
+	// no validation rules for Page
+
+	// no validation rules for PageSize
 
 	if len(errors) > 0 {
 		return DetailRequestMultiError(errors)
@@ -2423,6 +2431,8 @@ func (m *DetailResponse) validate(all bool) error {
 		}
 
 	}
+
+	// no validation rules for Total
 
 	if len(errors) > 0 {
 		return DetailResponseMultiError(errors)

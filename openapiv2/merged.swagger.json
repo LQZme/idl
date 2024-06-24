@@ -1476,6 +1476,29 @@
 						"name": "mechanismCode",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "药房Code",
+						"in": "query",
+						"name": "departmentCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "页码\n@gotags: binding:\"required\"",
+						"format": "int32",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "每页条数\n@gotags: binding:\"required\"",
+						"format": "int32",
+						"in": "query",
+						"name": "pageSize",
+						"required": false,
+						"type": "integer"
 					}
 				],
 				"responses": {
@@ -4563,7 +4586,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/appointment_check_inAppointmentCheckIn"
+							"$ref": "#/definitions/appointment_check_inListResponse"
 						}
 					},
 					"default": {
@@ -5083,6 +5106,45 @@
 				"summary": "多诊合参接口",
 				"tags": [
 					"AssistedConsultationService"
+				]
+			}
+		},
+		"/v1/attributes_department_list": {
+			"get": {
+				"operationId": "DepartmentService_DepartmentAttributesGetDepartment",
+				"parameters": [
+					{
+						"description": "属性编码",
+						"in": "query",
+						"name": "attributes_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/departmentDepartmentListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "科室属性获取科室",
+				"tags": [
+					"DepartmentService"
 				]
 			}
 		},
@@ -18667,6 +18729,53 @@
 				]
 			}
 		},
+		"/v1/service_project": {
+			"get": {
+				"operationId": "ServiceProjectService_ServiceProjectByCode",
+				"parameters": [
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "服务类型 1外治2检查3问诊",
+						"format": "int64",
+						"in": "query",
+						"name": "service_type",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "类型编码",
+						"in": "query",
+						"name": "dict_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/service_projectServiceProjectDetailResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "机构code和检查code查询服务项目详情",
+				"tags": [
+					"ServiceProjectService"
+				]
+			}
+		},
 		"/v1/service_project_add": {
 			"post": {
 				"operationId": "ServiceProjectService_ServiceProjectAdd",
@@ -19901,40 +20010,6 @@
 				]
 			}
 		},
-		"/v1/system_rbac/resource/enable": {
-			"post": {
-				"operationId": "SystemRBACService_EnableResource",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/system_rbacEnableResourceRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "EnableResource 启停资源",
-				"tags": [
-					"SystemRBACService"
-				]
-			}
-		},
 		"/v1/system_rbac/resource/{code}": {
 			"delete": {
 				"operationId": "SystemRBACService_DeleteResources",
@@ -20066,6 +20141,54 @@
 					}
 				},
 				"summary": "UpdateResource 更新资源",
+				"tags": [
+					"SystemRBACService"
+				]
+			}
+		},
+		"/v1/system_rbac/resource/{code}/enable": {
+			"post": {
+				"operationId": "SystemRBACService_EnableResource",
+				"parameters": [
+					{
+						"in": "path",
+						"name": "code",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"enabled": {
+									"type": "boolean"
+								},
+								"org_code": {
+									"type": "string"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "EnableResource 启停资源",
 				"tags": [
 					"SystemRBACService"
 				]
@@ -23119,6 +23242,18 @@
 					"title": "价格",
 					"type": "number"
 				},
+				"register_id": {
+					"title": "挂号人id",
+					"type": "string"
+				},
+				"register_name": {
+					"title": "挂号人名称",
+					"type": "string"
+				},
+				"register_phone": {
+					"title": "挂号人手机号",
+					"type": "string"
+				},
 				"remark": {
 					"title": "说明",
 					"type": "string"
@@ -23254,8 +23389,11 @@
 		"appointment_check_inUpdateStatusRequest": {
 			"properties": {
 				"appointment_id": {
+					"items": {
+						"type": "string"
+					},
 					"title": "预约号",
-					"type": "string"
+					"type": "array"
 				},
 				"appointment_status": {
 					"format": "int64",
@@ -26644,10 +26782,6 @@
 		},
 		"doctor_scheduleDoctorInfo": {
 			"properties": {
-				"code": {
-					"title": "医生账号",
-					"type": "string"
-				},
 				"department_code": {
 					"title": "科室编码",
 					"type": "string"
@@ -26656,7 +26790,11 @@
 					"title": "科室名称",
 					"type": "string"
 				},
-				"name": {
+				"doctor_code": {
+					"title": "医生账号",
+					"type": "string"
+				},
+				"doctor_name": {
 					"title": "用户名",
 					"type": "string"
 				},
@@ -26975,6 +27113,12 @@
 		},
 		"examination_medical_adviceExaminationMedicalAdvice": {
 			"properties": {
+				"InspectSource": {
+					"description": "检查来源 1  快速问诊 2 病历开诊",
+					"format": "int32",
+					"title": "string western_medicine_diagnosis = 23; // 西医诊断\n string chinese_medicine_diagnosis = 24; // 中医诊断",
+					"type": "integer"
+				},
 				"apply_department": {
 					"title": "申请科室",
 					"type": "string"
@@ -28191,6 +28335,11 @@
 					"title": "药房Code",
 					"type": "string"
 				},
+				"isAgent": {
+					"format": "int32",
+					"title": "是否代煎 是否代煎 -1 否 1 是",
+					"type": "integer"
+				},
 				"mechanismCode": {
 					"title": "机构code",
 					"type": "string"
@@ -28326,6 +28475,11 @@
 				"residueStock": {
 					"title": "剩余库存",
 					"type": "string"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总条数",
+					"type": "integer"
 				},
 				"unit": {
 					"title": "单位",
@@ -47382,20 +47536,6 @@
 				},
 				"code": {
 					"title": "资源code",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"system_rbacEnableResourceRequest": {
-			"properties": {
-				"code": {
-					"type": "string"
-				},
-				"enabled": {
-					"type": "boolean"
-				},
-				"org_code": {
 					"type": "string"
 				}
 			},

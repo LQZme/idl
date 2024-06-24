@@ -147,6 +147,29 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "departmentCode",
+            "description": "药房Code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "page",
+            "description": "页码\n@gotags: binding:\"required\"",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "pageSize",
+            "description": "每页条数\n@gotags: binding:\"required\"",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
           }
         ],
         "tags": [
@@ -344,6 +367,11 @@
           "type": "integer",
           "format": "int32",
           "title": "总剂次"
+        },
+        "isAgent": {
+          "type": "integer",
+          "format": "int32",
+          "title": "是否代煎 是否代煎 -1 否 1 是"
         }
       }
     },
@@ -429,6 +457,11 @@
             "$ref": "#/definitions/gaeaMedicamentDetailInfo"
           },
           "title": "药品-药房详细信息 list"
+        },
+        "total": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总条数"
         }
       }
     },

@@ -50,6 +50,12 @@ service ServiceProjectService {
       get: "/v1/service_project_detail/{id}"
     };
   }
+  //机构code和检查code查询服务项目详情
+  rpc ServiceProjectByCode(ServiceProjectByCodeRequest) returns(ServiceProjectDetailResponse) {
+    option (google.api.http) = {
+      get: "/v1/service_project"
+    };
+  }
 
 
 }
@@ -137,4 +143,10 @@ message ServiceProjectDetailRequest {
 // 服务项目详情响应
 message ServiceProjectDetailResponse {
   service_project data = 1;
+}
+
+message ServiceProjectByCodeRequest {
+  string mechanism_code = 1; // 机构code
+  int64 service_type = 2; // 服务类型 1外治2检查3问诊
+  string dict_code = 3; // 类型编码
 }

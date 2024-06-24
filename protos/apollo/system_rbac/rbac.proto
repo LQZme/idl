@@ -412,7 +412,7 @@ service SystemRBACService {
   // EnableResource 启停资源
   rpc EnableResource(EnableResourceRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      post: "/v1/system_rbac/resource/enable"
+      post: "/v1/system_rbac/resource/{code}/enable"
       body: "*"
     };
   };
