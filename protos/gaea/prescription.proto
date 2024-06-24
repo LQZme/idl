@@ -25,7 +25,7 @@ service PrescriptionService {
   };
 
   // 获取处方列表
-  rpc GetPrescriptionList(PrescriptionDetailListRequest) returns(PrescriptionDetailListResponse) {
+  rpc GetPrescriptionList(PrescriptionListRequest) returns(PrescriptionListResponse) {
     option (google.api.http) = {
       get: "/v1/prescription"
     };
@@ -151,7 +151,7 @@ message DrugInfo {
   string price = 12;
 }
 
-message PrescriptionDetailListRequest {
+message PrescriptionListRequest {
   // 处方编号
   optional string prescription_no = 1;
   // 患者姓名
@@ -166,14 +166,38 @@ message PrescriptionDetailListRequest {
   optional string department_code = 6;
   // 缴费状态
   optional int32 payment_state = 7;
+  // 处方状态
+  int32 prescription_state = 8;
 
-  int32 page = 8;
-  int32 page_size = 9;
+  int32 page = 9;
+  int32 page_size = 10;
 }
 
-message PrescriptionDetailListResponse {
+message PrescriptionList {
+  int64 id = 1;
+  // 病历id
+  int64 medical_record_id = 2;
+  // 处方编号
+  string prescription_no = 3;
+  // 患者姓名
+  string patient_name = 4;
+  // 患者手机号
+  string patient_phone = 5;
+  // 处方类型
+  int32 prescription_type = 6;
+  // 开方医生
+  string prescription_doctor = 7;
+  // 处方状态
+  int32 prescription_state = 8;
+  // 缴费时间
+  string payment_time = 9;
+  // 缴费状态
+  int32 payment_state = 10;
+}
+
+message PrescriptionListResponse {
   int32 total = 1;
-  repeated PrescriptionInfo items = 2;
+  repeated PrescriptionList items = 2;
 }
 
 message PrescriptionCreateUpdateRequest {
