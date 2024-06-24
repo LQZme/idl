@@ -15730,6 +15730,13 @@
 						"type": "string"
 					},
 					{
+						"description": "命名空间",
+						"in": "query",
+						"name": "namespace",
+						"required": false,
+						"type": "string"
+					},
+					{
 						"description": "科室属性code",
 						"in": "query",
 						"name": "department_attributes_code",

@@ -897,6 +897,8 @@ func (m *MemberListByDepartmentAttributesRequest) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
+	// no validation rules for Namespace
+
 	// no validation rules for DepartmentAttributesCode
 
 	if len(errors) > 0 {

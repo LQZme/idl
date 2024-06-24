@@ -43,6 +43,13 @@
             "type": "string"
           },
           {
+            "name": "namespace",
+            "description": "命名空间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
             "name": "department_attributes_code",
             "description": "科室属性code",
             "in": "query",
