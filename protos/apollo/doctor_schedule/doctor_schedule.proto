@@ -145,8 +145,8 @@ message DoctorListResponse {
 }
 
 message DoctorInfo {
-  string code = 1;	// 医生账号
-  string name = 2;	// 用户名
+  string doctor_code = 1;	// 医生账号
+  string doctor_name = 2;	// 用户名
   string phone = 3;	// 手机号
   string postion = 4; // 职务
   string photo = 6; // 照片
