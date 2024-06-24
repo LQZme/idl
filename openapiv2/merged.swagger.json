@@ -29277,6 +29277,15 @@
 			},
 			"type": "object"
 		},
+		"gaeaPrescriptionCheckResponse": {
+			"properties": {
+				"result": {
+					"format": "int32",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
 		"gaeaPrescriptionCreateUpdateRequest": {
 			"properties": {
 				"cost_type": {

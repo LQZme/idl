@@ -372,6 +372,15 @@
         }
       }
     },
+    "gaeaPrescriptionCheckResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32"
+        }
+      }
+    },
     "gaeaPrescriptionCreateUpdateRequest": {
       "type": "object",
       "properties": {
