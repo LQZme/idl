@@ -868,7 +868,6 @@
       "properties": {
         "code": {
           "type": "string",
-          "format": "int64",
           "title": "科室code"
         },
         "name": {
