@@ -168,6 +168,30 @@
         ]
       }
     },
+    "/v1/login_out": {
+      "get": {
+        "summary": "小程序登出",
+        "operationId": "MiniProgramService_LoginOut",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "MiniProgramService"
+        ]
+      }
+    },
     "/v1/mechanism": {
       "get": {
         "summary": "获取可预约的机构",

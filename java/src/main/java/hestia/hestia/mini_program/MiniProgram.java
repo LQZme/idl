@@ -9215,25 +9215,27 @@ public final class MiniProgram {
       " \001(\003\"O\n\021MechanismResponse\022:\n\016mechanism_i" +
       "nfo\030\001 \003(\0132\".hestia.mini_program.Mechanis" +
       "mInfo\"?\n\rMechanismInfo\022\026\n\016mechanism_name" +
-      "\030\001 \001(\t\022\026\n\016mechanism_code\030\002 \001(\t2\220\005\n\022MiniP" +
+      "\030\001 \001(\t\022\026\n\016mechanism_code\030\002 \001(\t2\343\005\n\022MiniP" +
       "rogramService\022c\n\005Login\022 .hestia.mini_pro" +
       "gram.LoginParams\032\".hestia.mini_program.L" +
-      "oginResponse\"\024\202\323\344\223\002\016\"\t/v1/login:\001*\022j\n\010Us" +
-      "erInfo\022#.hestia.mini_program.UserInfoPar" +
-      "ams\032$.data.medical.TMedicalRecordUserInf" +
-      "o\"\023\202\323\344\223\002\r\"\010/v1/user:\001*\022q\n\016QueryCheckList" +
-      "\022\".device.ClinicCheckQueryDtoRequest\032#.d" +
-      "evice.CheckInfoListVoPageResponse\"\026\202\323\344\223\002" +
-      "\020\022\016/v1/check_list\022`\n\rGetReportInfo\022\034.dat" +
-      "a.medical.GetListRequest\032\035.data.medical." +
-      "GetListResponse\"\022\202\323\344\223\002\014\022\n/v1/report\022m\n\tG" +
-      "etTicket\022$.hestia.mini_program.GetTicket" +
-      "Params\032&.hestia.mini_program.GetTicketRe" +
-      "sponse\"\022\202\323\344\223\002\014\022\n/v1/ticket\022e\n\014GetMechani" +
-      "sm\022\026.google.protobuf.Empty\032&.hestia.mini" +
-      "_program.MechanismResponse\"\025\202\323\344\223\002\017\022\r/v1/" +
-      "mechanismB7Z5gitlab.yzygs.com/physician/" +
-      "idl/go/hestia/mini_programb\006proto3"
+      "oginResponse\"\024\202\323\344\223\002\016\"\t/v1/login:\001*\022Q\n\010Lo" +
+      "ginOut\022\026.google.protobuf.Empty\032\026.google." +
+      "protobuf.Empty\"\025\202\323\344\223\002\017\022\r/v1/login_out\022j\n" +
+      "\010UserInfo\022#.hestia.mini_program.UserInfo" +
+      "Params\032$.data.medical.TMedicalRecordUser" +
+      "Info\"\023\202\323\344\223\002\r\"\010/v1/user:\001*\022q\n\016QueryCheckL" +
+      "ist\022\".device.ClinicCheckQueryDtoRequest\032" +
+      "#.device.CheckInfoListVoPageResponse\"\026\202\323" +
+      "\344\223\002\020\022\016/v1/check_list\022`\n\rGetReportInfo\022\034." +
+      "data.medical.GetListRequest\032\035.data.medic" +
+      "al.GetListResponse\"\022\202\323\344\223\002\014\022\n/v1/report\022m" +
+      "\n\tGetTicket\022$.hestia.mini_program.GetTic" +
+      "ketParams\032&.hestia.mini_program.GetTicke" +
+      "tResponse\"\022\202\323\344\223\002\014\022\n/v1/ticket\022e\n\014GetMech" +
+      "anism\022\026.google.protobuf.Empty\032&.hestia.m" +
+      "ini_program.MechanismResponse\"\025\202\323\344\223\002\017\022\r/" +
+      "v1/mechanismB7Z5gitlab.yzygs.com/physici" +
+      "an/idl/go/hestia/mini_programb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
