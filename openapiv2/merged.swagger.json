@@ -49065,6 +49065,19 @@
 			},
 			"type": "object"
 		},
+		"thalloGetEnablePlanListResponse": {
+			"properties": {
+				"enableList": {
+					"items": {
+						"$ref": "#/definitions/thalloExternalTreatmentPlan",
+						"type": "object"
+					},
+					"title": "方案列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"thalloGetExecRecordResponse": {
 			"properties": {
 				"acupoints": {
