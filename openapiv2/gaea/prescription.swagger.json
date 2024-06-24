@@ -61,8 +61,7 @@
             "description": "处方类型",
             "in": "query",
             "required": false,
-            "type": "integer",
-            "format": "int32"
+            "type": "string"
           },
           {
             "name": "mechanism_code",
@@ -83,8 +82,7 @@
             "description": "缴费状态",
             "in": "query",
             "required": false,
-            "type": "integer",
-            "format": "int32"
+            "type": "string"
           },
           {
             "name": "prescription_state",

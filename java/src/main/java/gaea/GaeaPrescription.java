@@ -7733,7 +7733,7 @@ public final class GaeaPrescription {
      * 处方类型
      * </pre>
      *
-     * <code>optional int32 prescription_type = 4;</code>
+     * <code>optional string prescription_type = 4;</code>
      * @return Whether the prescriptionType field is set.
      */
     boolean hasPrescriptionType();
@@ -7742,10 +7742,20 @@ public final class GaeaPrescription {
      * 处方类型
      * </pre>
      *
-     * <code>optional int32 prescription_type = 4;</code>
+     * <code>optional string prescription_type = 4;</code>
      * @return The prescriptionType.
      */
-    int getPrescriptionType();
+    java.lang.String getPrescriptionType();
+    /**
+     * <pre>
+     * 处方类型
+     * </pre>
+     *
+     * <code>optional string prescription_type = 4;</code>
+     * @return The bytes for prescriptionType.
+     */
+    com.google.protobuf.ByteString
+        getPrescriptionTypeBytes();
 
     /**
      * <pre>
@@ -7810,7 +7820,7 @@ public final class GaeaPrescription {
      * 缴费状态
      * </pre>
      *
-     * <code>optional int32 payment_state = 7;</code>
+     * <code>optional string payment_state = 7;</code>
      * @return Whether the paymentState field is set.
      */
     boolean hasPaymentState();
@@ -7819,10 +7829,20 @@ public final class GaeaPrescription {
      * 缴费状态
      * </pre>
      *
-     * <code>optional int32 payment_state = 7;</code>
+     * <code>optional string payment_state = 7;</code>
      * @return The paymentState.
      */
-    int getPaymentState();
+    java.lang.String getPaymentState();
+    /**
+     * <pre>
+     * 缴费状态
+     * </pre>
+     *
+     * <code>optional string payment_state = 7;</code>
+     * @return The bytes for paymentState.
+     */
+    com.google.protobuf.ByteString
+        getPaymentStateBytes();
 
     /**
      * <pre>
@@ -7862,8 +7882,10 @@ public final class GaeaPrescription {
       prescriptionNo_ = "";
       patientName_ = "";
       patientPhone_ = "";
+      prescriptionType_ = "";
       mechanismCode_ = "";
       departmentCode_ = "";
+      paymentState_ = "";
     }
 
     @java.lang.Override
@@ -8065,13 +8087,14 @@ public final class GaeaPrescription {
     }
 
     public static final int PRESCRIPTION_TYPE_FIELD_NUMBER = 4;
-    private int prescriptionType_ = 0;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object prescriptionType_ = "";
     /**
      * <pre>
      * 处方类型
      * </pre>
      *
-     * <code>optional int32 prescription_type = 4;</code>
+     * <code>optional string prescription_type = 4;</code>
      * @return Whether the prescriptionType field is set.
      */
     @java.lang.Override
@@ -8083,12 +8106,43 @@ public final class GaeaPrescription {
      * 处方类型
      * </pre>
      *
-     * <code>optional int32 prescription_type = 4;</code>
+     * <code>optional string prescription_type = 4;</code>
      * @return The prescriptionType.
      */
     @java.lang.Override
-    public int getPrescriptionType() {
-      return prescriptionType_;
+    public java.lang.String getPrescriptionType() {
+      java.lang.Object ref = prescriptionType_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        prescriptionType_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 处方类型
+     * </pre>
+     *
+     * <code>optional string prescription_type = 4;</code>
+     * @return The bytes for prescriptionType.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPrescriptionTypeBytes() {
+      java.lang.Object ref = prescriptionType_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        prescriptionType_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int MECHANISM_CODE_FIELD_NUMBER = 5;
@@ -8210,13 +8264,14 @@ public final class GaeaPrescription {
     }
 
     public static final int PAYMENT_STATE_FIELD_NUMBER = 7;
-    private int paymentState_ = 0;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object paymentState_ = "";
     /**
      * <pre>
      * 缴费状态
      * </pre>
      *
-     * <code>optional int32 payment_state = 7;</code>
+     * <code>optional string payment_state = 7;</code>
      * @return Whether the paymentState field is set.
      */
     @java.lang.Override
@@ -8228,12 +8283,43 @@ public final class GaeaPrescription {
      * 缴费状态
      * </pre>
      *
-     * <code>optional int32 payment_state = 7;</code>
+     * <code>optional string payment_state = 7;</code>
      * @return The paymentState.
      */
     @java.lang.Override
-    public int getPaymentState() {
-      return paymentState_;
+    public java.lang.String getPaymentState() {
+      java.lang.Object ref = paymentState_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        paymentState_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 缴费状态
+     * </pre>
+     *
+     * <code>optional string payment_state = 7;</code>
+     * @return The bytes for paymentState.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPaymentStateBytes() {
+      java.lang.Object ref = paymentState_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        paymentState_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int PRESCRIPTION_STATE_FIELD_NUMBER = 8;
@@ -8297,7 +8383,7 @@ public final class GaeaPrescription {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, patientPhone_);
       }
       if (((bitField0_ & 0x00000008) != 0)) {
-        output.writeInt32(4, prescriptionType_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, prescriptionType_);
       }
       if (((bitField0_ & 0x00000010) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, mechanismCode_);
@@ -8306,7 +8392,7 @@ public final class GaeaPrescription {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, departmentCode_);
       }
       if (((bitField0_ & 0x00000040) != 0)) {
-        output.writeInt32(7, paymentState_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, paymentState_);
       }
       if (prescriptionState_ != 0) {
         output.writeInt32(8, prescriptionState_);
@@ -8336,8 +8422,7 @@ public final class GaeaPrescription {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, patientPhone_);
       }
       if (((bitField0_ & 0x00000008) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(4, prescriptionType_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, prescriptionType_);
       }
       if (((bitField0_ & 0x00000010) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, mechanismCode_);
@@ -8346,8 +8431,7 @@ public final class GaeaPrescription {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, departmentCode_);
       }
       if (((bitField0_ & 0x00000040) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(7, paymentState_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, paymentState_);
       }
       if (prescriptionState_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -8393,8 +8477,8 @@ public final class GaeaPrescription {
       }
       if (hasPrescriptionType() != other.hasPrescriptionType()) return false;
       if (hasPrescriptionType()) {
-        if (getPrescriptionType()
-            != other.getPrescriptionType()) return false;
+        if (!getPrescriptionType()
+            .equals(other.getPrescriptionType())) return false;
       }
       if (hasMechanismCode() != other.hasMechanismCode()) return false;
       if (hasMechanismCode()) {
@@ -8408,8 +8492,8 @@ public final class GaeaPrescription {
       }
       if (hasPaymentState() != other.hasPaymentState()) return false;
       if (hasPaymentState()) {
-        if (getPaymentState()
-            != other.getPaymentState()) return false;
+        if (!getPaymentState()
+            .equals(other.getPaymentState())) return false;
       }
       if (getPrescriptionState()
           != other.getPrescriptionState()) return false;
@@ -8442,7 +8526,7 @@ public final class GaeaPrescription {
       }
       if (hasPrescriptionType()) {
         hash = (37 * hash) + PRESCRIPTION_TYPE_FIELD_NUMBER;
-        hash = (53 * hash) + getPrescriptionType();
+        hash = (53 * hash) + getPrescriptionType().hashCode();
       }
       if (hasMechanismCode()) {
         hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
@@ -8454,7 +8538,7 @@ public final class GaeaPrescription {
       }
       if (hasPaymentState()) {
         hash = (37 * hash) + PAYMENT_STATE_FIELD_NUMBER;
-        hash = (53 * hash) + getPaymentState();
+        hash = (53 * hash) + getPaymentState().hashCode();
       }
       hash = (37 * hash) + PRESCRIPTION_STATE_FIELD_NUMBER;
       hash = (53 * hash) + getPrescriptionState();
@@ -8596,10 +8680,10 @@ public final class GaeaPrescription {
         prescriptionNo_ = "";
         patientName_ = "";
         patientPhone_ = "";
-        prescriptionType_ = 0;
+        prescriptionType_ = "";
         mechanismCode_ = "";
         departmentCode_ = "";
-        paymentState_ = 0;
+        paymentState_ = "";
         prescriptionState_ = 0;
         page_ = 0;
         pageSize_ = 0;
@@ -8737,7 +8821,9 @@ public final class GaeaPrescription {
           onChanged();
         }
         if (other.hasPrescriptionType()) {
-          setPrescriptionType(other.getPrescriptionType());
+          prescriptionType_ = other.prescriptionType_;
+          bitField0_ |= 0x00000008;
+          onChanged();
         }
         if (other.hasMechanismCode()) {
           mechanismCode_ = other.mechanismCode_;
@@ -8750,7 +8836,9 @@ public final class GaeaPrescription {
           onChanged();
         }
         if (other.hasPaymentState()) {
-          setPaymentState(other.getPaymentState());
+          paymentState_ = other.paymentState_;
+          bitField0_ |= 0x00000040;
+          onChanged();
         }
         if (other.getPrescriptionState() != 0) {
           setPrescriptionState(other.getPrescriptionState());
@@ -8802,11 +8890,11 @@ public final class GaeaPrescription {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
-              case 32: {
-                prescriptionType_ = input.readInt32();
+              case 34: {
+                prescriptionType_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 32
+              } // case 34
               case 42: {
                 mechanismCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000010;
@@ -8817,11 +8905,11 @@ public final class GaeaPrescription {
                 bitField0_ |= 0x00000020;
                 break;
               } // case 50
-              case 56: {
-                paymentState_ = input.readInt32();
+              case 58: {
+                paymentState_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 56
+              } // case 58
               case 64: {
                 prescriptionState_ = input.readInt32();
                 bitField0_ |= 0x00000080;
@@ -9163,16 +9251,15 @@ public final class GaeaPrescription {
         return this;
       }
 
-      private int prescriptionType_ ;
+      private java.lang.Object prescriptionType_ = "";
       /**
        * <pre>
        * 处方类型
        * </pre>
        *
-       * <code>optional int32 prescription_type = 4;</code>
+       * <code>optional string prescription_type = 4;</code>
        * @return Whether the prescriptionType field is set.
        */
-      @java.lang.Override
       public boolean hasPrescriptionType() {
         return ((bitField0_ & 0x00000008) != 0);
       }
@@ -9181,24 +9268,54 @@ public final class GaeaPrescription {
        * 处方类型
        * </pre>
        *
-       * <code>optional int32 prescription_type = 4;</code>
+       * <code>optional string prescription_type = 4;</code>
        * @return The prescriptionType.
        */
-      @java.lang.Override
-      public int getPrescriptionType() {
-        return prescriptionType_;
+      public java.lang.String getPrescriptionType() {
+        java.lang.Object ref = prescriptionType_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          prescriptionType_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        * 处方类型
        * </pre>
        *
-       * <code>optional int32 prescription_type = 4;</code>
+       * <code>optional string prescription_type = 4;</code>
+       * @return The bytes for prescriptionType.
+       */
+      public com.google.protobuf.ByteString
+          getPrescriptionTypeBytes() {
+        java.lang.Object ref = prescriptionType_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          prescriptionType_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 处方类型
+       * </pre>
+       *
+       * <code>optional string prescription_type = 4;</code>
        * @param value The prescriptionType to set.
        * @return This builder for chaining.
        */
-      public Builder setPrescriptionType(int value) {
-
+      public Builder setPrescriptionType(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         prescriptionType_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
@@ -9209,12 +9326,30 @@ public final class GaeaPrescription {
        * 处方类型
        * </pre>
        *
-       * <code>optional int32 prescription_type = 4;</code>
+       * <code>optional string prescription_type = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearPrescriptionType() {
+        prescriptionType_ = getDefaultInstance().getPrescriptionType();
         bitField0_ = (bitField0_ & ~0x00000008);
-        prescriptionType_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方类型
+       * </pre>
+       *
+       * <code>optional string prescription_type = 4;</code>
+       * @param value The bytes for prescriptionType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPrescriptionTypeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        prescriptionType_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -9425,16 +9560,15 @@ public final class GaeaPrescription {
         return this;
       }
 
-      private int paymentState_ ;
+      private java.lang.Object paymentState_ = "";
       /**
        * <pre>
        * 缴费状态
        * </pre>
        *
-       * <code>optional int32 payment_state = 7;</code>
+       * <code>optional string payment_state = 7;</code>
        * @return Whether the paymentState field is set.
        */
-      @java.lang.Override
       public boolean hasPaymentState() {
         return ((bitField0_ & 0x00000040) != 0);
       }
@@ -9443,24 +9577,54 @@ public final class GaeaPrescription {
        * 缴费状态
        * </pre>
        *
-       * <code>optional int32 payment_state = 7;</code>
+       * <code>optional string payment_state = 7;</code>
        * @return The paymentState.
        */
-      @java.lang.Override
-      public int getPaymentState() {
-        return paymentState_;
+      public java.lang.String getPaymentState() {
+        java.lang.Object ref = paymentState_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          paymentState_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        * 缴费状态
        * </pre>
        *
-       * <code>optional int32 payment_state = 7;</code>
+       * <code>optional string payment_state = 7;</code>
+       * @return The bytes for paymentState.
+       */
+      public com.google.protobuf.ByteString
+          getPaymentStateBytes() {
+        java.lang.Object ref = paymentState_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          paymentState_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 缴费状态
+       * </pre>
+       *
+       * <code>optional string payment_state = 7;</code>
        * @param value The paymentState to set.
        * @return This builder for chaining.
        */
-      public Builder setPaymentState(int value) {
-
+      public Builder setPaymentState(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         paymentState_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
@@ -9471,12 +9635,30 @@ public final class GaeaPrescription {
        * 缴费状态
        * </pre>
        *
-       * <code>optional int32 payment_state = 7;</code>
+       * <code>optional string payment_state = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearPaymentState() {
+        paymentState_ = getDefaultInstance().getPaymentState();
         bitField0_ = (bitField0_ & ~0x00000040);
-        paymentState_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 缴费状态
+       * </pre>
+       *
+       * <code>optional string payment_state = 7;</code>
+       * @param value The bytes for paymentState to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPaymentStateBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        paymentState_ = value;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -29285,9 +29467,9 @@ public final class GaeaPrescription {
       "ptionListRequest\022\034\n\017prescription_no\030\001 \001(" +
       "\tH\000\210\001\001\022\031\n\014patient_name\030\002 \001(\tH\001\210\001\001\022\032\n\rpat" +
       "ient_phone\030\003 \001(\tH\002\210\001\001\022\036\n\021prescription_ty" +
-      "pe\030\004 \001(\005H\003\210\001\001\022\033\n\016mechanism_code\030\005 \001(\tH\004\210" +
+      "pe\030\004 \001(\tH\003\210\001\001\022\033\n\016mechanism_code\030\005 \001(\tH\004\210" +
       "\001\001\022\034\n\017department_code\030\006 \001(\tH\005\210\001\001\022\032\n\rpaym" +
-      "ent_state\030\007 \001(\005H\006\210\001\001\022\032\n\022prescription_sta" +
+      "ent_state\030\007 \001(\tH\006\210\001\001\022\032\n\022prescription_sta" +
       "te\030\010 \001(\005\022\014\n\004page\030\t \001(\005\022\021\n\tpage_size\030\n \001(" +
       "\005B\022\n\020_prescription_noB\017\n\r_patient_nameB\020" +
       "\n\016_patient_phoneB\024\n\022_prescription_typeB\021" +

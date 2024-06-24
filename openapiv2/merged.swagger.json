@@ -17164,11 +17164,10 @@
 					},
 					{
 						"description": "处方类型",
-						"format": "int32",
 						"in": "query",
 						"name": "prescription_type",
 						"required": false,
-						"type": "integer"
+						"type": "string"
 					},
 					{
 						"description": "机构code",
@@ -17186,11 +17185,10 @@
 					},
 					{
 						"description": "缴费状态",
-						"format": "int32",
 						"in": "query",
 						"name": "payment_state",
 						"required": false,
-						"type": "integer"
+						"type": "string"
 					},
 					{
 						"description": "处方状态",
