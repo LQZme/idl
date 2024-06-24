@@ -51,6 +51,14 @@ service AppointmentCheckInService {
   rpc GetByDoctor(GetByDoctorRequest) returns(ListResponse) {};
 
   // 预约登记
+  rpc GetPatientInfo(data.medical.QueryTMedicalRecordUserInfoRequest) returns(GetPatientInfoResponse) {
+    option (google.api.http) = {
+      post: "/v1/appointment_check_in/get_patient_info"
+      body: "*"
+    };
+  };
+
+  // 预约登记
   rpc Create(CreateRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       post: "/v1/appointment_check_in"
@@ -215,4 +223,14 @@ message GetByDoctorRequest {
   string dept_id = 2; // 科室id
   repeated string doctor_code = 3; // 医生id
   string date = 4; // 生效日期
+}
+
+message GetPatientInfoResponse {
+  int64 total = 1; // 总数
+  repeated PatientList patient_list = 2; // 患者档案列表
+}
+
+message PatientList {
+  data.medical.TMedicalRecordUserInfo items = 1; // 患者档案信息
+  string visit_record = 2; // 就诊记录
 }
