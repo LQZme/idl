@@ -50,7 +50,7 @@ service AppointmentCheckInService {
   // 根据医生返回医生名下的预约信息
   rpc GetByDoctor(GetByDoctorRequest) returns(ListResponse) {};
 
-  // 预约登记
+  // 患者档案信息
   rpc GetPatientInfo(data.medical.QueryTMedicalRecordUserInfoRequest) returns(GetPatientInfoResponse) {
     option (google.api.http) = {
       post: "/v1/appointment_check_in/get_patient_info"
