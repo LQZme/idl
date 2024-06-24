@@ -22,7 +22,12 @@ service PatientService {
   // 获取患者详情
   rpc Get(GetRequest) returns(Patient) {};
   // 创建患者档案
-  rpc CreatePatientArchives(data.medical.CreateTMedicalRecordUserInfoRequest) returns(CreatePatientArchivesResponse) {};
+  rpc CreatePatientArchives(CreateUpdatePatientArchivesRequest) returns(CreatePatientArchivesResponse) {
+    option (google.api.http) = {
+            post: "/v1/patient/creat_update/archives"
+            body: "*"
+          };
+  };
 }
 
 service PatientRelationshipService {
@@ -200,7 +205,54 @@ message PatientResponse {
   string outpatient_no = 25; //门诊号
 }
 
-message CreatePatientArchivesResponse{
+message CreateUpdatePatientArchivesResponse{
   string patient_id = 1;//患者id
+}
+
+
+message CreateUpdatePatientArchivesRequest {
+  string id_card_code = 1;  //身份证号
+  string id_card_type = 2;  //身份证号类型 CV02.01.101
+  string name = 3;  //患者姓名
+  string birthday = 4;  //患者出生年月日 yyyy-MM-dd
+  string sex = 5;  //性别
+  string marital_status = 6;  //婚姻状况 GB/T2261.2
+  string nation = 7;  //民族GB/T3304
+  string employment = 8;  //职业GB/T2261.4
+  string company_name = 9;  //患者工作单位
+  string company_phone = 10;  //患者所在公司电话
+  string address_type = 11;  //地址类别代码CV02.01.205
+  string province = 12;  //省(自治区,直辖市)
+  string city = 13;  //市(地区,州)
+  string county = 14;  //县(区)
+  string postal_code = 15;  //邮政编码
+  string phone = 16;  //患者手机号
+  string contacts_name = 17;  //联系人姓名
+  string contacts_phone = 18;  //联系人手机号
+  string archives_date = 19;  //建档日期
+  string medical_organization_code = 20;  //建档医疗组织机构代码 WS218-2002
+  string archives_user_name = 21;  //建档者姓名
+  string outpatient_number = 22;  //门诊号
+  string inpatient_number = 23;  //住院号
+  string address = 24;  //详细地址
+  string education = 25;  //文化程度编码GB/T4658
+  string birth_place = 26;  //出生地
+  string hometown = 27;  //籍贯
+  string current_address_add  = 28;  //现地址(补充)
+  string hometown_address = 29;  //户籍地址
+  string hometown_address_add = 30;  //户籍地址（补充）
+  string nationality = 31;//国籍
+  string email = 32;  //邮箱
+  string relationship  = 33;  //关系编码GB/T4761
+  string domicile_province = 34;  //户籍省(自治区,直辖市)
+  string domicile_city = 35;  //户籍市(地区,州)
+  string domicile_county = 36;  //户籍县(区)
+  int64 province_id = 37;  //省(自治区,直辖市) id
+  int64 city_id = 38;  //市(地区,州) id
+  int64 county_id = 39;  //县(区) id
+  int64 domicile_province_id = 40;  //省(自治区,直辖市) id
+  int64 domicile_city_id = 41;  //市(地区,州) id
+  int64 domicile_county_id = 42;  //县(区) id
+  string patient_id = 43; //患者id
 }
 

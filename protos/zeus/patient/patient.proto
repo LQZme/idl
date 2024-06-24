@@ -34,20 +34,20 @@ service PatientService {
     };
   };
 
-  //新建患者档案
-  rpc CreatePatientArchives(CreatePatientArchivesRequest) returns (google.protobuf.Empty) {
-    option (google.api.http) = {
-      post: "/v1/patient/archives/creat"
-      body: "*"
-    };
-  };
-  //更新患者档案
-  rpc UpdatePatientArchives(UpdatePatientArchivesRequest) returns (google.protobuf.Empty) {
-    option (google.api.http) = {
-      post: "/v1/patient/archives/update"
-      body: "*"
-    };
-  };
+//  //新建患者档案
+//  rpc CreatePatientArchives(CreatePatientArchivesRequest) returns (google.protobuf.Empty) {
+//    option (google.api.http) = {
+//      post: "/v1/patient/archives/creat"
+//      body: "*"
+//    };
+//  };
+//  //更新患者档案
+//  rpc UpdatePatientArchives(UpdatePatientArchivesRequest) returns (google.protobuf.Empty) {
+//    option (google.api.http) = {
+//      post: "/v1/patient/archives/update"
+//      body: "*"
+//    };
+//  };
 }
 
 
