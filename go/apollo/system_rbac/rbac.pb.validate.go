@@ -1316,6 +1316,8 @@ func (m *CreateResourceRequest) validate(all bool) error {
 
 	}
 
+	// no validation rules for RootCode
+
 	if len(errors) > 0 {
 		return CreateResourceRequestMultiError(errors)
 	}
@@ -3037,6 +3039,35 @@ func (m *User) validate(all bool) error {
 	// no validation rules for IdNumber
 
 	// no validation rules for Address
+
+	if all {
+		switch v := interface{}(m.GetClinic()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, UserValidationError{
+					field:  "Clinic",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, UserValidationError{
+					field:  "Clinic",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetClinic()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return UserValidationError{
+				field:  "Clinic",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
 
 	if len(errors) > 0 {
 		return UserMultiError(errors)
@@ -5052,6 +5083,109 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = User_UserTypeValidationError{}
+
+// Validate checks the field values on User_Clinic with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *User_Clinic) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on User_Clinic with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in User_ClinicMultiError, or
+// nil if none found.
+func (m *User_Clinic) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *User_Clinic) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for Name
+
+	if len(errors) > 0 {
+		return User_ClinicMultiError(errors)
+	}
+
+	return nil
+}
+
+// User_ClinicMultiError is an error wrapping multiple validation errors
+// returned by User_Clinic.ValidateAll() if the designated constraints aren't met.
+type User_ClinicMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m User_ClinicMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m User_ClinicMultiError) AllErrors() []error { return m }
+
+// User_ClinicValidationError is the validation error returned by
+// User_Clinic.Validate if the designated constraints aren't met.
+type User_ClinicValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e User_ClinicValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e User_ClinicValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e User_ClinicValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e User_ClinicValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e User_ClinicValidationError) ErrorName() string { return "User_ClinicValidationError" }
+
+// Error satisfies the builtin error interface
+func (e User_ClinicValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sUser_Clinic.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = User_ClinicValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = User_ClinicValidationError{}
 
 // Validate checks the field values on UpdateUserRequest_Position with the
 // rules defined in the proto definition for this message. If any rules are

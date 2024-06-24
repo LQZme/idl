@@ -377,6 +377,10 @@
                     "$ref": "#/definitions/apollosystem_rbacAction"
                   },
                   "title": "动作"
+                },
+                "root_code": {
+                  "type": "string",
+                  "title": "根节点code"
                 }
               }
             }
@@ -859,6 +863,20 @@
     }
   },
   "definitions": {
+    "UserClinic": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "科室id"
+        },
+        "name": {
+          "type": "string",
+          "title": "科室名称"
+        }
+      }
+    },
     "apollosystem_rbacAction": {
       "type": "object",
       "properties": {
@@ -1026,6 +1044,9 @@
         "address": {
           "type": "string",
           "title": "地址"
+        },
+        "clinic": {
+          "$ref": "#/definitions/UserClinic"
         }
       }
     },
@@ -1091,6 +1112,10 @@
             "$ref": "#/definitions/apollosystem_rbacAction"
           },
           "title": "动作"
+        },
+        "root_code": {
+          "type": "string",
+          "title": "根节点code"
         }
       }
     },

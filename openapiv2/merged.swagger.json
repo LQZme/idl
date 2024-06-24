@@ -19857,6 +19857,10 @@
 								"parent_code": {
 									"title": "资源分组",
 									"type": "string"
+								},
+								"root_code": {
+									"title": "根节点code",
+									"type": "string"
 								}
 							},
 							"type": "object"
@@ -21374,6 +21378,20 @@
 			},
 			"type": "object"
 		},
+		"UserClinic": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"title": "科室id",
+					"type": "string"
+				},
+				"name": {
+					"title": "科室名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"agency_push_switchAgencyPushSwitch": {
 			"properties": {
 				"agency_code": {
@@ -22748,6 +22766,9 @@
 				"avatar": {
 					"title": "用户头像",
 					"type": "string"
+				},
+				"clinic": {
+					"$ref": "#/definitions/UserClinic"
 				},
 				"create_time": {
 					"title": "创建时间",
@@ -46977,6 +46998,10 @@
 				},
 				"parent_code": {
 					"title": "资源分组",
+					"type": "string"
+				},
+				"root_code": {
+					"title": "根节点code",
 					"type": "string"
 				}
 			},
