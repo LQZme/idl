@@ -23316,8 +23316,11 @@
 		"appointment_check_inUpdateStatusRequest": {
 			"properties": {
 				"appointment_id": {
+					"items": {
+						"type": "string"
+					},
 					"title": "预约号",
-					"type": "string"
+					"type": "array"
 				},
 				"appointment_status": {
 					"format": "int64",

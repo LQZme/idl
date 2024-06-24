@@ -738,10 +738,10 @@ type UpdateStatusRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	AppointmentId     string `protobuf:"bytes,1,opt,name=appointment_id,json=appointmentId,proto3" json:"appointment_id,omitempty"`              // 预约号
-	AppointmentStatus int64  `protobuf:"varint,2,opt,name=appointment_status,json=appointmentStatus,proto3" json:"appointment_status,omitempty"` // 预约状态：2签到 -1取消 3已停诊
-	Creator           string `protobuf:"bytes,3,opt,name=creator,proto3" json:"creator,omitempty"`                                               // 创建人
-	Updater           string `protobuf:"bytes,4,opt,name=updater,proto3" json:"updater,omitempty"`                                               // 更新人
+	AppointmentId     []string `protobuf:"bytes,1,rep,name=appointment_id,json=appointmentId,proto3" json:"appointment_id,omitempty"`              // 预约号
+	AppointmentStatus int64    `protobuf:"varint,2,opt,name=appointment_status,json=appointmentStatus,proto3" json:"appointment_status,omitempty"` // 预约状态：2签到 -1取消 3已停诊
+	Creator           string   `protobuf:"bytes,3,opt,name=creator,proto3" json:"creator,omitempty"`                                               // 创建人
+	Updater           string   `protobuf:"bytes,4,opt,name=updater,proto3" json:"updater,omitempty"`                                               // 更新人
 }
 
 func (x *UpdateStatusRequest) Reset() {
@@ -776,11 +776,11 @@ func (*UpdateStatusRequest) Descriptor() ([]byte, []int) {
 	return file_apollo_appointment_check_in_appointment_check_in_proto_rawDescGZIP(), []int{5}
 }
 
-func (x *UpdateStatusRequest) GetAppointmentId() string {
+func (x *UpdateStatusRequest) GetAppointmentId() []string {
 	if x != nil {
 		return x.AppointmentId
 	}
-	return ""
+	return nil
 }
 
 func (x *UpdateStatusRequest) GetAppointmentStatus() int64 {
@@ -1509,7 +1509,7 @@ var file_apollo_appointment_check_in_appointment_check_in_proto_rawDesc = []byte
 	0x09, 0x52, 0x0d, 0x6d, 0x65, 0x63, 0x68, 0x61, 0x6e, 0x69, 0x73, 0x6d, 0x4e, 0x61, 0x6d, 0x65,
 	0x22, 0x9f, 0x01, 0x0a, 0x13, 0x55, 0x70, 0x64, 0x61, 0x74, 0x65, 0x53, 0x74, 0x61, 0x74, 0x75,
 	0x73, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x12, 0x25, 0x0a, 0x0e, 0x61, 0x70, 0x70, 0x6f,
-	0x69, 0x6e, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x69, 0x64, 0x18, 0x01, 0x20, 0x01, 0x28, 0x09,
+	0x69, 0x6e, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x69, 0x64, 0x18, 0x01, 0x20, 0x03, 0x28, 0x09,
 	0x52, 0x0d, 0x61, 0x70, 0x70, 0x6f, 0x69, 0x6e, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x49, 0x64, 0x12,
 	0x2d, 0x0a, 0x12, 0x61, 0x70, 0x70, 0x6f, 0x69, 0x6e, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x73,
 	0x74, 0x61, 0x74, 0x75, 0x73, 0x18, 0x02, 0x20, 0x01, 0x28, 0x03, 0x52, 0x11, 0x61, 0x70, 0x70,

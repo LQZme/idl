@@ -798,8 +798,6 @@ func (m *UpdateStatusRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for AppointmentId
-
 	// no validation rules for AppointmentStatus
 
 	// no validation rules for Creator

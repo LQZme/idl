@@ -13310,20 +13310,41 @@ public final class AppointmentCheckInOuterClass {
      * 预约号
      * </pre>
      *
-     * <code>string appointment_id = 1;</code>
-     * @return The appointmentId.
+     * <code>repeated string appointment_id = 1;</code>
+     * @return A list containing the appointmentId.
      */
-    java.lang.String getAppointmentId();
+    java.util.List<java.lang.String>
+        getAppointmentIdList();
     /**
      * <pre>
      * 预约号
      * </pre>
      *
-     * <code>string appointment_id = 1;</code>
-     * @return The bytes for appointmentId.
+     * <code>repeated string appointment_id = 1;</code>
+     * @return The count of appointmentId.
+     */
+    int getAppointmentIdCount();
+    /**
+     * <pre>
+     * 预约号
+     * </pre>
+     *
+     * <code>repeated string appointment_id = 1;</code>
+     * @param index The index of the element to return.
+     * @return The appointmentId at the given index.
+     */
+    java.lang.String getAppointmentId(int index);
+    /**
+     * <pre>
+     * 预约号
+     * </pre>
+     *
+     * <code>repeated string appointment_id = 1;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the appointmentId at the given index.
      */
     com.google.protobuf.ByteString
-        getAppointmentIdBytes();
+        getAppointmentIdBytes(int index);
 
     /**
      * <pre>
@@ -13388,7 +13409,8 @@ public final class AppointmentCheckInOuterClass {
       super(builder);
     }
     private UpdateStatusRequest() {
-      appointmentId_ = "";
+      appointmentId_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
       creator_ = "";
       updater_ = "";
     }
@@ -13415,49 +13437,55 @@ public final class AppointmentCheckInOuterClass {
 
     public static final int APPOINTMENT_ID_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object appointmentId_ = "";
+    private com.google.protobuf.LazyStringArrayList appointmentId_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 预约号
      * </pre>
      *
-     * <code>string appointment_id = 1;</code>
-     * @return The appointmentId.
+     * <code>repeated string appointment_id = 1;</code>
+     * @return A list containing the appointmentId.
      */
-    @java.lang.Override
-    public java.lang.String getAppointmentId() {
-      java.lang.Object ref = appointmentId_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        appointmentId_ = s;
-        return s;
-      }
+    public com.google.protobuf.ProtocolStringList
+        getAppointmentIdList() {
+      return appointmentId_;
     }
     /**
      * <pre>
      * 预约号
      * </pre>
      *
-     * <code>string appointment_id = 1;</code>
-     * @return The bytes for appointmentId.
+     * <code>repeated string appointment_id = 1;</code>
+     * @return The count of appointmentId.
      */
-    @java.lang.Override
+    public int getAppointmentIdCount() {
+      return appointmentId_.size();
+    }
+    /**
+     * <pre>
+     * 预约号
+     * </pre>
+     *
+     * <code>repeated string appointment_id = 1;</code>
+     * @param index The index of the element to return.
+     * @return The appointmentId at the given index.
+     */
+    public java.lang.String getAppointmentId(int index) {
+      return appointmentId_.get(index);
+    }
+    /**
+     * <pre>
+     * 预约号
+     * </pre>
+     *
+     * <code>repeated string appointment_id = 1;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the appointmentId at the given index.
+     */
     public com.google.protobuf.ByteString
-        getAppointmentIdBytes() {
-      java.lang.Object ref = appointmentId_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        appointmentId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+        getAppointmentIdBytes(int index) {
+      return appointmentId_.getByteString(index);
     }
 
     public static final int APPOINTMENT_STATUS_FIELD_NUMBER = 2;
@@ -13583,8 +13611,8 @@ public final class AppointmentCheckInOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(appointmentId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, appointmentId_);
+      for (int i = 0; i < appointmentId_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, appointmentId_.getRaw(i));
       }
       if (appointmentStatus_ != 0L) {
         output.writeInt64(2, appointmentStatus_);
@@ -13604,8 +13632,13 @@ public final class AppointmentCheckInOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(appointmentId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, appointmentId_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < appointmentId_.size(); i++) {
+          dataSize += computeStringSizeNoTag(appointmentId_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getAppointmentIdList().size();
       }
       if (appointmentStatus_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -13632,8 +13665,8 @@ public final class AppointmentCheckInOuterClass {
       }
       zeus.appointment_check_in.AppointmentCheckInOuterClass.UpdateStatusRequest other = (zeus.appointment_check_in.AppointmentCheckInOuterClass.UpdateStatusRequest) obj;
 
-      if (!getAppointmentId()
-          .equals(other.getAppointmentId())) return false;
+      if (!getAppointmentIdList()
+          .equals(other.getAppointmentIdList())) return false;
       if (getAppointmentStatus()
           != other.getAppointmentStatus()) return false;
       if (!getCreator()
@@ -13651,8 +13684,10 @@ public final class AppointmentCheckInOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + APPOINTMENT_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getAppointmentId().hashCode();
+      if (getAppointmentIdCount() > 0) {
+        hash = (37 * hash) + APPOINTMENT_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getAppointmentIdList().hashCode();
+      }
       hash = (37 * hash) + APPOINTMENT_STATUS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getAppointmentStatus());
@@ -13791,7 +13826,8 @@ public final class AppointmentCheckInOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        appointmentId_ = "";
+        appointmentId_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         appointmentStatus_ = 0L;
         creator_ = "";
         updater_ = "";
@@ -13829,6 +13865,7 @@ public final class AppointmentCheckInOuterClass {
       private void buildPartial0(zeus.appointment_check_in.AppointmentCheckInOuterClass.UpdateStatusRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          appointmentId_.makeImmutable();
           result.appointmentId_ = appointmentId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -13886,9 +13923,14 @@ public final class AppointmentCheckInOuterClass {
 
       public Builder mergeFrom(zeus.appointment_check_in.AppointmentCheckInOuterClass.UpdateStatusRequest other) {
         if (other == zeus.appointment_check_in.AppointmentCheckInOuterClass.UpdateStatusRequest.getDefaultInstance()) return this;
-        if (!other.getAppointmentId().isEmpty()) {
-          appointmentId_ = other.appointmentId_;
-          bitField0_ |= 0x00000001;
+        if (!other.appointmentId_.isEmpty()) {
+          if (appointmentId_.isEmpty()) {
+            appointmentId_ = other.appointmentId_;
+            bitField0_ |= 0x00000001;
+          } else {
+            ensureAppointmentIdIsMutable();
+            appointmentId_.addAll(other.appointmentId_);
+          }
           onChanged();
         }
         if (other.getAppointmentStatus() != 0L) {
@@ -13931,8 +13973,9 @@ public final class AppointmentCheckInOuterClass {
                 done = true;
                 break;
               case 10: {
-                appointmentId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureAppointmentIdIsMutable();
+                appointmentId_.add(s);
                 break;
               } // case 10
               case 16: {
@@ -13967,61 +14010,78 @@ public final class AppointmentCheckInOuterClass {
       }
       private int bitField0_;
 
-      private java.lang.Object appointmentId_ = "";
-      /**
-       * <pre>
-       * 预约号
-       * </pre>
-       *
-       * <code>string appointment_id = 1;</code>
-       * @return The appointmentId.
-       */
-      public java.lang.String getAppointmentId() {
-        java.lang.Object ref = appointmentId_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          appointmentId_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
+      private com.google.protobuf.LazyStringArrayList appointmentId_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureAppointmentIdIsMutable() {
+        if (!appointmentId_.isModifiable()) {
+          appointmentId_ = new com.google.protobuf.LazyStringArrayList(appointmentId_);
         }
+        bitField0_ |= 0x00000001;
       }
       /**
        * <pre>
        * 预约号
        * </pre>
        *
-       * <code>string appointment_id = 1;</code>
-       * @return The bytes for appointmentId.
+       * <code>repeated string appointment_id = 1;</code>
+       * @return A list containing the appointmentId.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getAppointmentIdList() {
+        appointmentId_.makeImmutable();
+        return appointmentId_;
+      }
+      /**
+       * <pre>
+       * 预约号
+       * </pre>
+       *
+       * <code>repeated string appointment_id = 1;</code>
+       * @return The count of appointmentId.
+       */
+      public int getAppointmentIdCount() {
+        return appointmentId_.size();
+      }
+      /**
+       * <pre>
+       * 预约号
+       * </pre>
+       *
+       * <code>repeated string appointment_id = 1;</code>
+       * @param index The index of the element to return.
+       * @return The appointmentId at the given index.
+       */
+      public java.lang.String getAppointmentId(int index) {
+        return appointmentId_.get(index);
+      }
+      /**
+       * <pre>
+       * 预约号
+       * </pre>
+       *
+       * <code>repeated string appointment_id = 1;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the appointmentId at the given index.
        */
       public com.google.protobuf.ByteString
-          getAppointmentIdBytes() {
-        java.lang.Object ref = appointmentId_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          appointmentId_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
+          getAppointmentIdBytes(int index) {
+        return appointmentId_.getByteString(index);
       }
       /**
        * <pre>
        * 预约号
        * </pre>
        *
-       * <code>string appointment_id = 1;</code>
+       * <code>repeated string appointment_id = 1;</code>
+       * @param index The index to set the value at.
        * @param value The appointmentId to set.
        * @return This builder for chaining.
        */
       public Builder setAppointmentId(
-          java.lang.String value) {
+          int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        appointmentId_ = value;
+        ensureAppointmentIdIsMutable();
+        appointmentId_.set(index, value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -14031,12 +14091,16 @@ public final class AppointmentCheckInOuterClass {
        * 预约号
        * </pre>
        *
-       * <code>string appointment_id = 1;</code>
+       * <code>repeated string appointment_id = 1;</code>
+       * @param value The appointmentId to add.
        * @return This builder for chaining.
        */
-      public Builder clearAppointmentId() {
-        appointmentId_ = getDefaultInstance().getAppointmentId();
-        bitField0_ = (bitField0_ & ~0x00000001);
+      public Builder addAppointmentId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureAppointmentIdIsMutable();
+        appointmentId_.add(value);
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -14045,15 +14109,49 @@ public final class AppointmentCheckInOuterClass {
        * 预约号
        * </pre>
        *
-       * <code>string appointment_id = 1;</code>
-       * @param value The bytes for appointmentId to set.
+       * <code>repeated string appointment_id = 1;</code>
+       * @param values The appointmentId to add.
        * @return This builder for chaining.
        */
-      public Builder setAppointmentIdBytes(
+      public Builder addAllAppointmentId(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureAppointmentIdIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, appointmentId_);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 预约号
+       * </pre>
+       *
+       * <code>repeated string appointment_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAppointmentId() {
+        appointmentId_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000001);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 预约号
+       * </pre>
+       *
+       * <code>repeated string appointment_id = 1;</code>
+       * @param value The bytes of the appointmentId to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAppointmentIdBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        appointmentId_ = value;
+        ensureAppointmentIdIsMutable();
+        appointmentId_.add(value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -23732,7 +23830,7 @@ public final class AppointmentCheckInOuterClass {
       "\r \001(\t\022\031\n\021consultation_room\030\016 \001(\t\022\026\n\016mech" +
       "anism_code\030\017 \001(\t\022\026\n\016mechanism_name\030\020 \001(\t" +
       "\"k\n\023UpdateStatusRequest\022\026\n\016appointment_i" +
-      "d\030\001 \001(\t\022\032\n\022appointment_status\030\002 \001(\003\022\017\n\007c" +
+      "d\030\001 \003(\t\022\032\n\022appointment_status\030\002 \001(\003\022\017\n\007c" +
       "reator\030\003 \001(\t\022\017\n\007updater\030\004 \001(\t\"K\n\027Remaini" +
       "ngTicketsRequest\022\030\n\020appointment_date\030\001 \001" +
       "(\t\022\026\n\016mechanism_code\030\002 \001(\t\"b\n\030RemainingT" +

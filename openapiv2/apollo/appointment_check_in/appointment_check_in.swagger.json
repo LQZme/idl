@@ -692,7 +692,10 @@
       "type": "object",
       "properties": {
         "appointment_id": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
           "title": "预约号"
         },
         "appointment_status": {
