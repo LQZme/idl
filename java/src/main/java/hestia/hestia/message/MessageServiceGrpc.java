@@ -111,37 +111,6 @@ public final class MessageServiceGrpc {
     return getDeleteMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest,
-      com.google.protobuf.Empty> getDeleteWithBusinessMethod;
-
-  @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "DeleteWithBusiness",
-      requestType = hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest.class,
-      responseType = com.google.protobuf.Empty.class,
-      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest,
-      com.google.protobuf.Empty> getDeleteWithBusinessMethod() {
-    io.grpc.MethodDescriptor<hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest, com.google.protobuf.Empty> getDeleteWithBusinessMethod;
-    if ((getDeleteWithBusinessMethod = MessageServiceGrpc.getDeleteWithBusinessMethod) == null) {
-      synchronized (MessageServiceGrpc.class) {
-        if ((getDeleteWithBusinessMethod = MessageServiceGrpc.getDeleteWithBusinessMethod) == null) {
-          MessageServiceGrpc.getDeleteWithBusinessMethod = getDeleteWithBusinessMethod =
-              io.grpc.MethodDescriptor.<hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest, com.google.protobuf.Empty>newBuilder()
-              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "DeleteWithBusiness"))
-              .setSampledToLocalTracing(true)
-              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest.getDefaultInstance()))
-              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
-              .setSchemaDescriptor(new MessageServiceMethodDescriptorSupplier("DeleteWithBusiness"))
-              .build();
-        }
-      }
-    }
-    return getDeleteWithBusinessMethod;
-  }
-
   private static volatile io.grpc.MethodDescriptor<hestia.message.MessageOuterClass.ListMessageRequest,
       hestia.message.MessageOuterClass.ListMessageResponse> getListMethod;
 
@@ -235,6 +204,37 @@ public final class MessageServiceGrpc {
     return getGetMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<hestia.message.MessageOuterClass.CancelMessageRequest,
+      com.google.protobuf.Empty> getCancelMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "Cancel",
+      requestType = hestia.message.MessageOuterClass.CancelMessageRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<hestia.message.MessageOuterClass.CancelMessageRequest,
+      com.google.protobuf.Empty> getCancelMethod() {
+    io.grpc.MethodDescriptor<hestia.message.MessageOuterClass.CancelMessageRequest, com.google.protobuf.Empty> getCancelMethod;
+    if ((getCancelMethod = MessageServiceGrpc.getCancelMethod) == null) {
+      synchronized (MessageServiceGrpc.class) {
+        if ((getCancelMethod = MessageServiceGrpc.getCancelMethod) == null) {
+          MessageServiceGrpc.getCancelMethod = getCancelMethod =
+              io.grpc.MethodDescriptor.<hestia.message.MessageOuterClass.CancelMessageRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Cancel"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  hestia.message.MessageOuterClass.CancelMessageRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new MessageServiceMethodDescriptorSupplier("Cancel"))
+              .build();
+        }
+      }
+    }
+    return getCancelMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -318,16 +318,6 @@ public final class MessageServiceGrpc {
 
     /**
      * <pre>
-     * 删除消息-业务方
-     * </pre>
-     */
-    public void deleteWithBusiness(hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDeleteWithBusinessMethod(), responseObserver);
-    }
-
-    /**
-     * <pre>
      * 查询多条消息
      * </pre>
      */
@@ -356,6 +346,16 @@ public final class MessageServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 取消消息
+     * </pre>
+     */
+    public void cancel(hestia.message.MessageOuterClass.CancelMessageRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCancelMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -380,13 +380,6 @@ public final class MessageServiceGrpc {
                 com.google.protobuf.Empty>(
                   this, METHODID_DELETE)))
           .addMethod(
-            getDeleteWithBusinessMethod(),
-            io.grpc.stub.ServerCalls.asyncUnaryCall(
-              new MethodHandlers<
-                hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest,
-                com.google.protobuf.Empty>(
-                  this, METHODID_DELETE_WITH_BUSINESS)))
-          .addMethod(
             getListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
@@ -407,6 +400,13 @@ public final class MessageServiceGrpc {
                 hestia.message.MessageOuterClass.GetMessageRequest,
                 hestia.message.MessageOuterClass.Message>(
                   this, METHODID_GET)))
+          .addMethod(
+            getCancelMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                hestia.message.MessageOuterClass.CancelMessageRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_CANCEL)))
           .build();
     }
   }
@@ -463,17 +463,6 @@ public final class MessageServiceGrpc {
 
     /**
      * <pre>
-     * 删除消息-业务方
-     * </pre>
-     */
-    public void deleteWithBusiness(hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
-      io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getDeleteWithBusinessMethod(), getCallOptions()), request, responseObserver);
-    }
-
-    /**
-     * <pre>
      * 查询多条消息
      * </pre>
      */
@@ -503,6 +492,17 @@ public final class MessageServiceGrpc {
         io.grpc.stub.StreamObserver<hestia.message.MessageOuterClass.Message> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 取消消息
+     * </pre>
+     */
+    public void cancel(hestia.message.MessageOuterClass.CancelMessageRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCancelMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -555,16 +555,6 @@ public final class MessageServiceGrpc {
 
     /**
      * <pre>
-     * 删除消息-业务方
-     * </pre>
-     */
-    public com.google.protobuf.Empty deleteWithBusiness(hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest request) {
-      return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getDeleteWithBusinessMethod(), getCallOptions(), request);
-    }
-
-    /**
-     * <pre>
      * 查询多条消息
      * </pre>
      */
@@ -591,6 +581,16 @@ public final class MessageServiceGrpc {
     public hestia.message.MessageOuterClass.Message get(hestia.message.MessageOuterClass.GetMessageRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 取消消息
+     * </pre>
+     */
+    public com.google.protobuf.Empty cancel(hestia.message.MessageOuterClass.CancelMessageRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCancelMethod(), getCallOptions(), request);
     }
   }
 
@@ -646,17 +646,6 @@ public final class MessageServiceGrpc {
 
     /**
      * <pre>
-     * 删除消息-业务方
-     * </pre>
-     */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> deleteWithBusiness(
-        hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest request) {
-      return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getDeleteWithBusinessMethod(), getCallOptions()), request);
-    }
-
-    /**
-     * <pre>
      * 查询多条消息
      * </pre>
      */
@@ -687,15 +676,26 @@ public final class MessageServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 取消消息
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> cancel(
+        hestia.message.MessageOuterClass.CancelMessageRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCancelMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CREATE = 0;
   private static final int METHODID_UPDATE = 1;
   private static final int METHODID_DELETE = 2;
-  private static final int METHODID_DELETE_WITH_BUSINESS = 3;
-  private static final int METHODID_LIST = 4;
-  private static final int METHODID_MINI_HOME = 5;
-  private static final int METHODID_GET = 6;
+  private static final int METHODID_LIST = 3;
+  private static final int METHODID_MINI_HOME = 4;
+  private static final int METHODID_GET = 5;
+  private static final int METHODID_CANCEL = 6;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -726,10 +726,6 @@ public final class MessageServiceGrpc {
           serviceImpl.delete((hestia.message.MessageOuterClass.DeleteMessageRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
-        case METHODID_DELETE_WITH_BUSINESS:
-          serviceImpl.deleteWithBusiness((hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest) request,
-              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
-          break;
         case METHODID_LIST:
           serviceImpl.list((hestia.message.MessageOuterClass.ListMessageRequest) request,
               (io.grpc.stub.StreamObserver<hestia.message.MessageOuterClass.ListMessageResponse>) responseObserver);
@@ -741,6 +737,10 @@ public final class MessageServiceGrpc {
         case METHODID_GET:
           serviceImpl.get((hestia.message.MessageOuterClass.GetMessageRequest) request,
               (io.grpc.stub.StreamObserver<hestia.message.MessageOuterClass.Message>) responseObserver);
+          break;
+        case METHODID_CANCEL:
+          serviceImpl.cancel((hestia.message.MessageOuterClass.CancelMessageRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -806,10 +806,10 @@ public final class MessageServiceGrpc {
               .addMethod(getCreateMethod())
               .addMethod(getUpdateMethod())
               .addMethod(getDeleteMethod())
-              .addMethod(getDeleteWithBusinessMethod())
               .addMethod(getListMethod())
               .addMethod(getMiniHomeMethod())
               .addMethod(getGetMethod())
+              .addMethod(getCancelMethod())
               .build();
         }
       }

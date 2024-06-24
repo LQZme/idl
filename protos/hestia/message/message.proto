@@ -32,13 +32,6 @@ service MessageService {
     };
   };
 
-  // 删除消息-业务方
-  rpc DeleteWithBusiness(DeleteMessageWithBusinessRequest) returns(google.protobuf.Empty) {
-    option (google.api.http) = {
-      delete: "/v1/message"
-    };
-  };
-
   // 查询多条消息
   rpc List(ListMessageRequest) returns(ListMessageResponse) {
     option (google.api.http) = {
@@ -59,6 +52,9 @@ service MessageService {
       get: "/v1/message/{id}"
     };
   };
+
+  // 取消消息
+  rpc Cancel(CancelMessageRequest) returns(google.protobuf.Empty);
 }
 
 enum Type {
@@ -69,34 +65,34 @@ enum Type {
 
 message Message {
   int64 id = 1;
-  Type type = 2; // 消息类型
-  string user_id = 3; // 用户id
-  string title = 4; // 标题
-  string content = 5; // 内容
-  string notice_time = 6; // 通知时间
-  string send_time = 7; // 发送时间
-  string viewed_time = 8; // 查看时间
-  string extra = 9; // 扩展信息
-  string business_uuid = 10; // 业务方消息对应的uuid，取消消息发送时要用到
-  string deleted_time = 11; // 删除时间
-  string create_time = 12;
-  string update_time = 13;
+  string user_id = 2; // 用户id
+  string title = 3; // 标题
+  string content = 4; // 内容
+  string notice_time = 5; // 通知时间
+  string viewed_time = 6; // 查看时间
+  string create_time = 7;
+  string update_time = 8;
 }
 
-enum Action {
-  ADD = 0; // 新增消息
-  CANCEL = 1; // 取消发送某一条消息，此时MessageMQ只需要user_id、business_uuid字段
+message MessageSms {
+  int64 id = 1;
+  string user_id = 2; // 用户id
+  string content = 3; // 内容
+  string notice_time = 4; // 通知时间
+  string send_time = 5; // 发送时间
+  string template_code = 6; // 扩展信息
+  string create_time = 7;
+  string update_time = 8;
 }
 
 message MessageMQ {
-  Action action = 1;
-  Type type = 2; // 消息类型
-  string user_id = 3; // 用户id
-  string title = 4; // 消息标题
-  string content = 5; // 消息内容
-  string notice_time = 6; // 通知时间
-  string extra = 7; // 扩展信息
-  string business_uuid = 8; // 消息对应的业务费uuid，取消消息发送时要用到
+  Type type = 1; // 消息类型
+  string user_id = 2; // 用户id
+  string title = 3; // 消息标题
+  string content = 4; // 消息内容
+  string notice_time = 5; // 通知时间
+  string extra = 6; // 扩展信息
+  string business_uuid = 7; // 消息对应的业务费uuid，取消消息发送时要用到
 }
 
 message SMSExtra {
@@ -111,17 +107,6 @@ message DeleteMessageRequest {
   int64 id = 1;
 }
 
-message DeleteMessageWithBusinessRequest {
-  string user_id = 1;
-  string business_uuid = 2;
-}
-
-enum SendState {
-  S_NONE = 0; // 不添加send_time筛选条件
-  S_TRUE = 1; // 已发送
-  S_FALSE = 2; // 未发送
-}
-
 enum IsViewed {
   I_NONE = 0; // 不添加viewed_time筛选条件
   I_TRUE = 1; // 已查看
@@ -132,13 +117,11 @@ message ListMessageRequest {
   Type type = 1;
   uint32 page = 2; // 页码
   uint32 pageSize = 3; // 每页条数
-  SendState send = 4; // 筛选条件-send_time
-  string user_id = 5; // 筛选条件-用户id
-  string business_uuid = 6; // 筛选条件-业务方消息uuid
-  string notice_start_time = 7; // 通知时间筛选-开始时间
-  string notice_end_time = 8; // 通知时间筛选-开始时间
-  IsViewed is_viewed = 9; // 是否已查看
-  bool isUpdateViewed = 10; // 是否将查到的message更新为已查看
+  string user_id = 4; // 筛选条件-用户id
+  string notice_start_time = 5; // 通知时间筛选-开始时间
+  string notice_end_time = 6; // 通知时间筛选-开始时间
+  IsViewed is_viewed = 7; // 是否已查看
+  bool isUpdateViewed = 8; // 是否将查到的message更新为已查看
 }
 
 message ListMessageResponse {
@@ -153,4 +136,9 @@ message MiniHomeRequest {
 message MiniHomeResponse {
   int64 total_count = 1;
   int64 new_count = 2 ;
+}
+
+message CancelMessageRequest {
+  string user_id = 1;
+  string business_uuid = 2;
 }

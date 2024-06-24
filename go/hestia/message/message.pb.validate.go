@@ -58,8 +58,6 @@ func (m *Message) validate(all bool) error {
 
 	// no validation rules for Id
 
-	// no validation rules for Type
-
 	// no validation rules for UserId
 
 	// no validation rules for Title
@@ -68,15 +66,7 @@ func (m *Message) validate(all bool) error {
 
 	// no validation rules for NoticeTime
 
-	// no validation rules for SendTime
-
 	// no validation rules for ViewedTime
-
-	// no validation rules for Extra
-
-	// no validation rules for BusinessUuid
-
-	// no validation rules for DeletedTime
 
 	// no validation rules for CreateTime
 
@@ -159,6 +149,121 @@ var _ interface {
 	ErrorName() string
 } = MessageValidationError{}
 
+// Validate checks the field values on MessageSms with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *MessageSms) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MessageSms with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in MessageSmsMultiError, or
+// nil if none found.
+func (m *MessageSms) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MessageSms) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for UserId
+
+	// no validation rules for Content
+
+	// no validation rules for NoticeTime
+
+	// no validation rules for SendTime
+
+	// no validation rules for TemplateCode
+
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
+	if len(errors) > 0 {
+		return MessageSmsMultiError(errors)
+	}
+
+	return nil
+}
+
+// MessageSmsMultiError is an error wrapping multiple validation errors
+// returned by MessageSms.ValidateAll() if the designated constraints aren't met.
+type MessageSmsMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MessageSmsMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MessageSmsMultiError) AllErrors() []error { return m }
+
+// MessageSmsValidationError is the validation error returned by
+// MessageSms.Validate if the designated constraints aren't met.
+type MessageSmsValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MessageSmsValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MessageSmsValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MessageSmsValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MessageSmsValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MessageSmsValidationError) ErrorName() string { return "MessageSmsValidationError" }
+
+// Error satisfies the builtin error interface
+func (e MessageSmsValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMessageSms.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MessageSmsValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MessageSmsValidationError{}
+
 // Validate checks the field values on MessageMQ with the rules defined in the
 // proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
@@ -180,8 +285,6 @@ func (m *MessageMQ) validate(all bool) error {
 	}
 
 	var errors []error
-
-	// no validation rules for Action
 
 	// no validation rules for Type
 
@@ -583,115 +686,6 @@ var _ interface {
 	ErrorName() string
 } = DeleteMessageRequestValidationError{}
 
-// Validate checks the field values on DeleteMessageWithBusinessRequest with
-// the rules defined in the proto definition for this message. If any rules
-// are violated, the first error encountered is returned, or nil if there are
-// no violations.
-func (m *DeleteMessageWithBusinessRequest) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on DeleteMessageWithBusinessRequest with
-// the rules defined in the proto definition for this message. If any rules
-// are violated, the result is a list of violation errors wrapped in
-// DeleteMessageWithBusinessRequestMultiError, or nil if none found.
-func (m *DeleteMessageWithBusinessRequest) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *DeleteMessageWithBusinessRequest) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for UserId
-
-	// no validation rules for BusinessUuid
-
-	if len(errors) > 0 {
-		return DeleteMessageWithBusinessRequestMultiError(errors)
-	}
-
-	return nil
-}
-
-// DeleteMessageWithBusinessRequestMultiError is an error wrapping multiple
-// validation errors returned by
-// DeleteMessageWithBusinessRequest.ValidateAll() if the designated
-// constraints aren't met.
-type DeleteMessageWithBusinessRequestMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m DeleteMessageWithBusinessRequestMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m DeleteMessageWithBusinessRequestMultiError) AllErrors() []error { return m }
-
-// DeleteMessageWithBusinessRequestValidationError is the validation error
-// returned by DeleteMessageWithBusinessRequest.Validate if the designated
-// constraints aren't met.
-type DeleteMessageWithBusinessRequestValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e DeleteMessageWithBusinessRequestValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e DeleteMessageWithBusinessRequestValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e DeleteMessageWithBusinessRequestValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e DeleteMessageWithBusinessRequestValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e DeleteMessageWithBusinessRequestValidationError) ErrorName() string {
-	return "DeleteMessageWithBusinessRequestValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e DeleteMessageWithBusinessRequestValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sDeleteMessageWithBusinessRequest.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = DeleteMessageWithBusinessRequestValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = DeleteMessageWithBusinessRequestValidationError{}
-
 // Validate checks the field values on ListMessageRequest with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
@@ -720,11 +714,7 @@ func (m *ListMessageRequest) validate(all bool) error {
 
 	// no validation rules for PageSize
 
-	// no validation rules for Send
-
 	// no validation rules for UserId
-
-	// no validation rules for BusinessUuid
 
 	// no validation rules for NoticeStartTime
 
@@ -1157,3 +1147,109 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = MiniHomeResponseValidationError{}
+
+// Validate checks the field values on CancelMessageRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CancelMessageRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CancelMessageRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CancelMessageRequestMultiError, or nil if none found.
+func (m *CancelMessageRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CancelMessageRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for UserId
+
+	// no validation rules for BusinessUuid
+
+	if len(errors) > 0 {
+		return CancelMessageRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// CancelMessageRequestMultiError is an error wrapping multiple validation
+// errors returned by CancelMessageRequest.ValidateAll() if the designated
+// constraints aren't met.
+type CancelMessageRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CancelMessageRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CancelMessageRequestMultiError) AllErrors() []error { return m }
+
+// CancelMessageRequestValidationError is the validation error returned by
+// CancelMessageRequest.Validate if the designated constraints aren't met.
+type CancelMessageRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CancelMessageRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CancelMessageRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CancelMessageRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CancelMessageRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CancelMessageRequestValidationError) ErrorName() string {
+	return "CancelMessageRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CancelMessageRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCancelMessageRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CancelMessageRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CancelMessageRequestValidationError{}
