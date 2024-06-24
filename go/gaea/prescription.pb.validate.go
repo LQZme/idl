@@ -1720,7 +1720,7 @@ func (m *PrescriptionDrugDetail) validate(all bool) error {
 
 	// no validation rules for Name
 
-	// no validation rules for Batch
+	// no validation rules for BatchNo
 
 	// no validation rules for Quantity
 
@@ -1841,6 +1841,16 @@ func (m *PrescriptionDrugListResponse) validate(all bool) error {
 	// no validation rules for PrescriptionDoctor
 
 	// no validation rules for PaymentTime
+
+	// no validation rules for MachiningType
+
+	// no validation rules for DosageTotal
+
+	// no validation rules for DrugsTotal
+
+	// no validation rules for QuantityTotal
+
+	// no validation rules for PriceTotal
 
 	for idx, item := range m.GetDrugs() {
 		_, _ = idx, item

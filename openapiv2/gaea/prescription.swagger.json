@@ -485,7 +485,7 @@
         "name": {
           "type": "string"
         },
-        "batch": {
+        "batch_no": {
           "type": "string"
         },
         "quantity": {
@@ -521,6 +521,24 @@
           "type": "string"
         },
         "payment_time": {
+          "type": "string"
+        },
+        "machining_type": {
+          "type": "string"
+        },
+        "dosage_total": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "drugs_total": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "quantity_total": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "price_total": {
           "type": "string"
         },
         "drugs": {

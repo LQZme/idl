@@ -29289,7 +29289,7 @@
 		},
 		"gaeaPrescriptionDrugDetail": {
 			"properties": {
-				"batch": {
+				"batch_no": {
 					"type": "string"
 				},
 				"code": {
@@ -29317,12 +29317,23 @@
 		},
 		"gaeaPrescriptionDrugListResponse": {
 			"properties": {
+				"dosage_total": {
+					"format": "int32",
+					"type": "integer"
+				},
 				"drugs": {
 					"items": {
 						"$ref": "#/definitions/gaeaPrescriptionDrugDetail",
 						"type": "object"
 					},
 					"type": "array"
+				},
+				"drugs_total": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"machining_type": {
+					"type": "string"
 				},
 				"patient_age": {
 					"format": "int32",
@@ -29343,6 +29354,13 @@
 				},
 				"prescription_doctor": {
 					"type": "string"
+				},
+				"price_total": {
+					"type": "string"
+				},
+				"quantity_total": {
+					"format": "int32",
+					"type": "integer"
 				}
 			},
 			"type": "object"
