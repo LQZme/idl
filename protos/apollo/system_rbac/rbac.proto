@@ -152,6 +152,7 @@ message CreateResourceRequest {
   string code = 3; // 资源code
 
   repeated Action actions = 4; // 动作
+  string root_code = 5; // 根节点code
 }
 
 message ListResourcesRequest {
@@ -295,6 +296,13 @@ message User {
   UserType user_type = 13; // 用户类型。医生etc
   string id_number = 14; // 身份证号码
   string address = 15; // 地址
+
+  message Clinic {
+    int64 id = 1; // 科室id
+    string name = 2; // 科室名称
+  }
+
+  Clinic clinic = 16;
 }
 
 message UpdateUserRequest {
