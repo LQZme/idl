@@ -16055,7 +16055,6 @@
 				"operationId": "MessageService_DeleteWithBusiness",
 				"parameters": [
 					{
-						"format": "int64",
 						"in": "query",
 						"name": "user_id",
 						"required": false,
@@ -16135,7 +16134,6 @@
 					},
 					{
 						"description": "筛选条件-用户id",
-						"format": "int64",
 						"in": "query",
 						"name": "user_id",
 						"required": false,
@@ -16174,6 +16172,13 @@
 						"name": "is_viewed",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "是否将查到的message更新为已查看",
+						"in": "query",
+						"name": "isUpdateViewed",
+						"required": false,
+						"type": "boolean"
 					}
 				],
 				"responses": {
@@ -16232,7 +16237,6 @@
 				"operationId": "MessageService_MiniHome",
 				"parameters": [
 					{
-						"format": "int64",
 						"in": "query",
 						"name": "user_id",
 						"required": false,
@@ -16376,7 +16380,6 @@
 									"type": "string"
 								},
 								"user_id": {
-									"format": "int64",
 									"title": "用户id",
 									"type": "string"
 								},
@@ -32045,6 +32048,11 @@
 					"title": "检查定量结果计量单位",
 					"type": "string"
 				},
+				"inspectSource": {
+					"format": "int32",
+					"title": "检查来源 1  快速问诊 2 病历开诊",
+					"type": "integer"
+				},
 				"inspectStatus": {
 					"format": "int32",
 					"title": "检查状态0待检查 10已检查",
@@ -36703,6 +36711,11 @@
 					"title": "检查定量结果计量单位",
 					"type": "string"
 				},
+				"inspectSource": {
+					"format": "int32",
+					"title": "检查来源 1  快速问诊 2 病历开诊",
+					"type": "integer"
+				},
 				"inspectStatus": {
 					"format": "int32",
 					"title": "检查状态0待检查 10已检查",
@@ -40069,6 +40082,11 @@
 				"inspectResultUnit": {
 					"title": "检查定量结果计量单位",
 					"type": "string"
+				},
+				"inspectSource": {
+					"format": "int32",
+					"title": "检查来源 1  快速问诊 2 病历开诊",
+					"type": "integer"
 				},
 				"inspectStatus": {
 					"format": "int32",
@@ -43516,7 +43534,6 @@
 					"type": "string"
 				},
 				"user_id": {
-					"format": "int64",
 					"title": "用户id",
 					"type": "string"
 				},

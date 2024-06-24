@@ -452,6 +452,8 @@ func (m *TMedicalRecordInspect) validate(all bool) error {
 
 	// no validation rules for Birthday
 
+	// no validation rules for InspectSource
+
 	if len(errors) > 0 {
 		return TMedicalRecordInspectMultiError(errors)
 	}
@@ -924,6 +926,8 @@ func (m *CreateTMedicalRecordInspectRequest) validate(all bool) error {
 
 	// no validation rules for Birthday
 
+	// no validation rules for InspectSource
+
 	if len(errors) > 0 {
 		return CreateTMedicalRecordInspectRequestMultiError(errors)
 	}
@@ -1293,6 +1297,8 @@ func (m *UpdateTMedicalRecordInspectRequest) validate(all bool) error {
 	// no validation rules for InspectStatus
 
 	// no validation rules for Birthday
+
+	// no validation rules for InspectSource
 
 	if len(errors) > 0 {
 		return UpdateTMedicalRecordInspectRequestMultiError(errors)
