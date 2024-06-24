@@ -29,6 +29,10 @@ type MemberServiceClient interface {
 	MemberListByDepartmentAttributes(ctx context.Context, in *MemberListByDepartmentAttributesRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 用户绑定科室和类型
 	MemberBindDepartmentAndType(ctx context.Context, in *MemberBindDepartmentAndTypeRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 用户类别列表
+	MemberTypeList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*MemberTypeListResponse, error)
+	// 用户职位列表
+	MemberPostList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*MemberPostListResponse, error)
 }
 
 type memberServiceClient struct {
@@ -66,6 +70,24 @@ func (c *memberServiceClient) MemberBindDepartmentAndType(ctx context.Context, i
 	return out, nil
 }
 
+func (c *memberServiceClient) MemberTypeList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*MemberTypeListResponse, error) {
+	out := new(MemberTypeListResponse)
+	err := c.cc.Invoke(ctx, "/apollo.member.MemberService/MemberTypeList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *memberServiceClient) MemberPostList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*MemberPostListResponse, error) {
+	out := new(MemberPostListResponse)
+	err := c.cc.Invoke(ctx, "/apollo.member.MemberService/MemberPostList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // MemberServiceServer is the server API for MemberService service.
 // All implementations must embed UnimplementedMemberServiceServer
 // for forward compatibility
@@ -76,6 +98,10 @@ type MemberServiceServer interface {
 	MemberListByDepartmentAttributes(context.Context, *MemberListByDepartmentAttributesRequest) (*ListResponse, error)
 	// 用户绑定科室和类型
 	MemberBindDepartmentAndType(context.Context, *MemberBindDepartmentAndTypeRequest) (*emptypb.Empty, error)
+	// 用户类别列表
+	MemberTypeList(context.Context, *emptypb.Empty) (*MemberTypeListResponse, error)
+	// 用户职位列表
+	MemberPostList(context.Context, *emptypb.Empty) (*MemberPostListResponse, error)
 	mustEmbedUnimplementedMemberServiceServer()
 }
 
@@ -91,6 +117,12 @@ func (UnimplementedMemberServiceServer) MemberListByDepartmentAttributes(context
 }
 func (UnimplementedMemberServiceServer) MemberBindDepartmentAndType(context.Context, *MemberBindDepartmentAndTypeRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MemberBindDepartmentAndType not implemented")
+}
+func (UnimplementedMemberServiceServer) MemberTypeList(context.Context, *emptypb.Empty) (*MemberTypeListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method MemberTypeList not implemented")
+}
+func (UnimplementedMemberServiceServer) MemberPostList(context.Context, *emptypb.Empty) (*MemberPostListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method MemberPostList not implemented")
 }
 func (UnimplementedMemberServiceServer) mustEmbedUnimplementedMemberServiceServer() {}
 
@@ -159,6 +191,42 @@ func _MemberService_MemberBindDepartmentAndType_Handler(srv interface{}, ctx con
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MemberService_MemberTypeList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(emptypb.Empty)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MemberServiceServer).MemberTypeList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.member.MemberService/MemberTypeList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MemberServiceServer).MemberTypeList(ctx, req.(*emptypb.Empty))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _MemberService_MemberPostList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(emptypb.Empty)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MemberServiceServer).MemberPostList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.member.MemberService/MemberPostList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MemberServiceServer).MemberPostList(ctx, req.(*emptypb.Empty))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // MemberService_ServiceDesc is the grpc.ServiceDesc for MemberService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -177,6 +245,14 @@ var MemberService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "MemberBindDepartmentAndType",
 			Handler:    _MemberService_MemberBindDepartmentAndType_Handler,
+		},
+		{
+			MethodName: "MemberTypeList",
+			Handler:    _MemberService_MemberTypeList_Handler,
+		},
+		{
+			MethodName: "MemberPostList",
+			Handler:    _MemberService_MemberPostList_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

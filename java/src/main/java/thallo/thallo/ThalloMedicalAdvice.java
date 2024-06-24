@@ -20,10 +20,30 @@ public final class ThalloMedicalAdvice {
 
     /**
      * <pre>
+     *机构编码
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     *机构编码
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+
+    /**
+     * <pre>
      *外治方案类型
      * </pre>
      *
-     * <code>repeated string planTypeList = 1;</code>
+     * <code>repeated string planTypeList = 2;</code>
      * @return A list containing the planTypeList.
      */
     java.util.List<java.lang.String>
@@ -33,7 +53,7 @@ public final class ThalloMedicalAdvice {
      *外治方案类型
      * </pre>
      *
-     * <code>repeated string planTypeList = 1;</code>
+     * <code>repeated string planTypeList = 2;</code>
      * @return The count of planTypeList.
      */
     int getPlanTypeListCount();
@@ -42,7 +62,7 @@ public final class ThalloMedicalAdvice {
      *外治方案类型
      * </pre>
      *
-     * <code>repeated string planTypeList = 1;</code>
+     * <code>repeated string planTypeList = 2;</code>
      * @param index The index of the element to return.
      * @return The planTypeList at the given index.
      */
@@ -52,7 +72,7 @@ public final class ThalloMedicalAdvice {
      *外治方案类型
      * </pre>
      *
-     * <code>repeated string planTypeList = 1;</code>
+     * <code>repeated string planTypeList = 2;</code>
      * @param index The index of the value to return.
      * @return The bytes of the planTypeList at the given index.
      */
@@ -64,7 +84,7 @@ public final class ThalloMedicalAdvice {
      *数量
      * </pre>
      *
-     * <code>int32 totalNum = 2;</code>
+     * <code>int32 totalNum = 3;</code>
      * @return The totalNum.
      */
     int getTotalNum();
@@ -82,6 +102,7 @@ public final class ThalloMedicalAdvice {
       super(builder);
     }
     private CalculatePriceRequest() {
+      mechanismCode_ = "";
       planTypeList_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
     }
@@ -106,7 +127,54 @@ public final class ThalloMedicalAdvice {
               thallo.ThalloMedicalAdvice.CalculatePriceRequest.class, thallo.ThalloMedicalAdvice.CalculatePriceRequest.Builder.class);
     }
 
-    public static final int PLANTYPELIST_FIELD_NUMBER = 1;
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     *机构编码
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *机构编码
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PLANTYPELIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList planTypeList_ =
         com.google.protobuf.LazyStringArrayList.emptyList();
@@ -115,7 +183,7 @@ public final class ThalloMedicalAdvice {
      *外治方案类型
      * </pre>
      *
-     * <code>repeated string planTypeList = 1;</code>
+     * <code>repeated string planTypeList = 2;</code>
      * @return A list containing the planTypeList.
      */
     public com.google.protobuf.ProtocolStringList
@@ -127,7 +195,7 @@ public final class ThalloMedicalAdvice {
      *外治方案类型
      * </pre>
      *
-     * <code>repeated string planTypeList = 1;</code>
+     * <code>repeated string planTypeList = 2;</code>
      * @return The count of planTypeList.
      */
     public int getPlanTypeListCount() {
@@ -138,7 +206,7 @@ public final class ThalloMedicalAdvice {
      *外治方案类型
      * </pre>
      *
-     * <code>repeated string planTypeList = 1;</code>
+     * <code>repeated string planTypeList = 2;</code>
      * @param index The index of the element to return.
      * @return The planTypeList at the given index.
      */
@@ -150,7 +218,7 @@ public final class ThalloMedicalAdvice {
      *外治方案类型
      * </pre>
      *
-     * <code>repeated string planTypeList = 1;</code>
+     * <code>repeated string planTypeList = 2;</code>
      * @param index The index of the value to return.
      * @return The bytes of the planTypeList at the given index.
      */
@@ -159,14 +227,14 @@ public final class ThalloMedicalAdvice {
       return planTypeList_.getByteString(index);
     }
 
-    public static final int TOTALNUM_FIELD_NUMBER = 2;
+    public static final int TOTALNUM_FIELD_NUMBER = 3;
     private int totalNum_ = 0;
     /**
      * <pre>
      *数量
      * </pre>
      *
-     * <code>int32 totalNum = 2;</code>
+     * <code>int32 totalNum = 3;</code>
      * @return The totalNum.
      */
     @java.lang.Override
@@ -188,11 +256,14 @@ public final class ThalloMedicalAdvice {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, mechanismCode_);
+      }
       for (int i = 0; i < planTypeList_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, planTypeList_.getRaw(i));
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, planTypeList_.getRaw(i));
       }
       if (totalNum_ != 0) {
-        output.writeInt32(2, totalNum_);
+        output.writeInt32(3, totalNum_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -203,6 +274,9 @@ public final class ThalloMedicalAdvice {
       if (size != -1) return size;
 
       size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, mechanismCode_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < planTypeList_.size(); i++) {
@@ -213,7 +287,7 @@ public final class ThalloMedicalAdvice {
       }
       if (totalNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, totalNum_);
+          .computeInt32Size(3, totalNum_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -230,6 +304,8 @@ public final class ThalloMedicalAdvice {
       }
       thallo.ThalloMedicalAdvice.CalculatePriceRequest other = (thallo.ThalloMedicalAdvice.CalculatePriceRequest) obj;
 
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
       if (!getPlanTypeListList()
           .equals(other.getPlanTypeListList())) return false;
       if (getTotalNum()
@@ -245,6 +321,8 @@ public final class ThalloMedicalAdvice {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
       if (getPlanTypeListCount() > 0) {
         hash = (37 * hash) + PLANTYPELIST_FIELD_NUMBER;
         hash = (53 * hash) + getPlanTypeListList().hashCode();
@@ -382,6 +460,7 @@ public final class ThalloMedicalAdvice {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        mechanismCode_ = "";
         planTypeList_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
         totalNum_ = 0;
@@ -419,10 +498,13 @@ public final class ThalloMedicalAdvice {
       private void buildPartial0(thallo.ThalloMedicalAdvice.CalculatePriceRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           planTypeList_.makeImmutable();
           result.planTypeList_ = planTypeList_;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.totalNum_ = totalNum_;
         }
       }
@@ -471,10 +553,15 @@ public final class ThalloMedicalAdvice {
 
       public Builder mergeFrom(thallo.ThalloMedicalAdvice.CalculatePriceRequest other) {
         if (other == thallo.ThalloMedicalAdvice.CalculatePriceRequest.getDefaultInstance()) return this;
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
         if (!other.planTypeList_.isEmpty()) {
           if (planTypeList_.isEmpty()) {
             planTypeList_ = other.planTypeList_;
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000002;
           } else {
             ensurePlanTypeListIsMutable();
             planTypeList_.addAll(other.planTypeList_);
@@ -511,16 +598,21 @@ public final class ThalloMedicalAdvice {
                 done = true;
                 break;
               case 10: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
                 java.lang.String s = input.readStringRequireUtf8();
                 ensurePlanTypeListIsMutable();
                 planTypeList_.add(s);
                 break;
-              } // case 10
-              case 16: {
+              } // case 18
+              case 24: {
                 totalNum_ = input.readInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 16
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -538,20 +630,112 @@ public final class ThalloMedicalAdvice {
       }
       private int bitField0_;
 
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       *机构编码
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构编码
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构编码
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构编码
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构编码
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.LazyStringArrayList planTypeList_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
       private void ensurePlanTypeListIsMutable() {
         if (!planTypeList_.isModifiable()) {
           planTypeList_ = new com.google.protobuf.LazyStringArrayList(planTypeList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
       }
       /**
        * <pre>
        *外治方案类型
        * </pre>
        *
-       * <code>repeated string planTypeList = 1;</code>
+       * <code>repeated string planTypeList = 2;</code>
        * @return A list containing the planTypeList.
        */
       public com.google.protobuf.ProtocolStringList
@@ -564,7 +748,7 @@ public final class ThalloMedicalAdvice {
        *外治方案类型
        * </pre>
        *
-       * <code>repeated string planTypeList = 1;</code>
+       * <code>repeated string planTypeList = 2;</code>
        * @return The count of planTypeList.
        */
       public int getPlanTypeListCount() {
@@ -575,7 +759,7 @@ public final class ThalloMedicalAdvice {
        *外治方案类型
        * </pre>
        *
-       * <code>repeated string planTypeList = 1;</code>
+       * <code>repeated string planTypeList = 2;</code>
        * @param index The index of the element to return.
        * @return The planTypeList at the given index.
        */
@@ -587,7 +771,7 @@ public final class ThalloMedicalAdvice {
        *外治方案类型
        * </pre>
        *
-       * <code>repeated string planTypeList = 1;</code>
+       * <code>repeated string planTypeList = 2;</code>
        * @param index The index of the value to return.
        * @return The bytes of the planTypeList at the given index.
        */
@@ -600,7 +784,7 @@ public final class ThalloMedicalAdvice {
        *外治方案类型
        * </pre>
        *
-       * <code>repeated string planTypeList = 1;</code>
+       * <code>repeated string planTypeList = 2;</code>
        * @param index The index to set the value at.
        * @param value The planTypeList to set.
        * @return This builder for chaining.
@@ -610,7 +794,7 @@ public final class ThalloMedicalAdvice {
         if (value == null) { throw new NullPointerException(); }
         ensurePlanTypeListIsMutable();
         planTypeList_.set(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -619,7 +803,7 @@ public final class ThalloMedicalAdvice {
        *外治方案类型
        * </pre>
        *
-       * <code>repeated string planTypeList = 1;</code>
+       * <code>repeated string planTypeList = 2;</code>
        * @param value The planTypeList to add.
        * @return This builder for chaining.
        */
@@ -628,7 +812,7 @@ public final class ThalloMedicalAdvice {
         if (value == null) { throw new NullPointerException(); }
         ensurePlanTypeListIsMutable();
         planTypeList_.add(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -637,7 +821,7 @@ public final class ThalloMedicalAdvice {
        *外治方案类型
        * </pre>
        *
-       * <code>repeated string planTypeList = 1;</code>
+       * <code>repeated string planTypeList = 2;</code>
        * @param values The planTypeList to add.
        * @return This builder for chaining.
        */
@@ -646,7 +830,7 @@ public final class ThalloMedicalAdvice {
         ensurePlanTypeListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, planTypeList_);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -655,13 +839,13 @@ public final class ThalloMedicalAdvice {
        *外治方案类型
        * </pre>
        *
-       * <code>repeated string planTypeList = 1;</code>
+       * <code>repeated string planTypeList = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearPlanTypeList() {
         planTypeList_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000001);;
+        bitField0_ = (bitField0_ & ~0x00000002);;
         onChanged();
         return this;
       }
@@ -670,7 +854,7 @@ public final class ThalloMedicalAdvice {
        *外治方案类型
        * </pre>
        *
-       * <code>repeated string planTypeList = 1;</code>
+       * <code>repeated string planTypeList = 2;</code>
        * @param value The bytes of the planTypeList to add.
        * @return This builder for chaining.
        */
@@ -680,7 +864,7 @@ public final class ThalloMedicalAdvice {
         checkByteStringIsUtf8(value);
         ensurePlanTypeListIsMutable();
         planTypeList_.add(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -691,7 +875,7 @@ public final class ThalloMedicalAdvice {
        *数量
        * </pre>
        *
-       * <code>int32 totalNum = 2;</code>
+       * <code>int32 totalNum = 3;</code>
        * @return The totalNum.
        */
       @java.lang.Override
@@ -703,14 +887,14 @@ public final class ThalloMedicalAdvice {
        *数量
        * </pre>
        *
-       * <code>int32 totalNum = 2;</code>
+       * <code>int32 totalNum = 3;</code>
        * @param value The totalNum to set.
        * @return This builder for chaining.
        */
       public Builder setTotalNum(int value) {
 
         totalNum_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -719,11 +903,11 @@ public final class ThalloMedicalAdvice {
        *数量
        * </pre>
        *
-       * <code>int32 totalNum = 2;</code>
+       * <code>int32 totalNum = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearTotalNum() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         totalNum_ = 0;
         onChanged();
         return this;
@@ -16976,76 +17160,76 @@ public final class ThalloMedicalAdvice {
       "\n/thallo/medicaladvice/MedicalAdviceServ" +
       "ice.proto\022\006thallo\032\033google/protobuf/empty" +
       ".proto\032\034google/api/annotations.proto\032\026th" +
-      "allo/plan/plan.proto\"?\n\025CalculatePriceRe" +
-      "quest\022\024\n\014planTypeList\030\001 \003(\t\022\020\n\010totalNum\030" +
-      "\002 \001(\005\"\'\n\026CalculatePriceResponse\022\r\n\005price" +
-      "\030\001 \001(\t\"@\n\021SearchPlanRequest\022\023\n\013search_bo" +
-      "dy\030\001 \001(\t\022\026\n\016mechanism_code\030\002 \001(\t\"B\n\022Sear" +
-      "chPlanResponse\022,\n\005items\030\001 \003(\0132\035.thallo.E" +
-      "xternalTreatmentPlan\"J\n\017GetPlansRequest\022" +
-      "\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\026\n\016mech" +
-      "anism_code\030\003 \001(\t\"O\n\020GetPlansResponse\022\r\n\005" +
-      "total\030\001 \001(\005\022,\n\005items\030\002 \003(\0132\035.thallo.Exte" +
-      "rnalTreatmentPlan\"\220\001\n\024CreateUpdateRespon" +
-      "se\022<\n\006detail\030\001 \001(\0132,.thallo.ExternalTrea" +
-      "tmentMedicalAdviceDetail\022\023\n\013create_time\030" +
-      "\002 \001(\t\022\023\n\013update_time\030\003 \001(\t\022\020\n\010exec_ids\030\004" +
-      " \003(\005\"\222\004\n$ExternalTreatmentMedicalAdviceD" +
-      "etail\022\n\n\002id\030\001 \001(\005\022\031\n\021medical_record_id\030\002" +
-      " \001(\005\022\022\n\npatient_id\030\003 \001(\t\022\021\n\tdept_name\030\004 " +
-      "\001(\t\022\023\n\013doctor_name\030\005 \001(\t\022\027\n\017chief_compla" +
-      "int\030\006 \001(\t\022\025\n\rsyndrome_type\030\007 \001(\t\022\"\n\032west" +
-      "ern_medicine_diagnosis\030\010 \001(\t\022\"\n\032chinese_" +
-      "medicine_diagnosis\030\t \001(\t\022\014\n\004ward\030\n \001(\t\022\024" +
-      "\n\014hospital_bed\030\014 \001(\t\022\026\n\016medical_advice\030\r" +
-      " \001(\t\022\r\n\005price\030\016 \001(\005\0222\n\010projects\030\033 \003(\0132 ." +
-      "thallo.ExternalTreatmentProject\022\014\n\004name\030" +
-      "\017 \001(\t\022\r\n\005phone\030\022 \001(\t\022\016\n\006gender\030\020 \001(\005\022\017\n\007" +
-      "id_card\030\032 \001(\t\022\020\n\010birthday\030\021 \001(\t\022\023\n\013creat" +
-      "e_time\030\034 \001(\t\022\024\n\014inpatient_id\030\031 \001(\t\022\025\n\rou" +
-      "tpatient_id\030\026 \001(\t\"\230\001\n\036ExternalTreatmentM" +
-      "edicalAdvice\022\n\n\002id\030\001 \001(\005\022\031\n\021medical_reco" +
-      "rd_id\030\002 \001(\005\022\026\n\016medical_advice\030\003 \001(\t\022\r\n\005p" +
-      "rice\030\004 \001(\005\022\023\n\013create_time\030\005 \001(\t\022\023\n\013updat" +
-      "e_time\030\006 \001(\t\"\377\001\n\030ExternalTreatmentProjec" +
-      "t\022\n\n\002id\030\001 \001(\005\022,\n$external_treatment_medi" +
-      "cal_advice_id\030\002 \001(\005\022\024\n\014project_name\030\003 \001(" +
-      "\t\022\021\n\tfrequency\030\004 \001(\t\022\014\n\004days\030\005 \001(\005\022\r\n\005to" +
-      "tal\030\006 \001(\005\0227\n\007details\030\007 \003(\0132&.thallo.Exte" +
-      "rnalTreatmentProjectDetail\022*\n\tmaterials\030" +
-      "\010 \003(\0132\027.thallo.ProjectMaterial\"{\n\036Extern" +
-      "alTreatmentProjectDetail\022\n\n\002id\030\001 \001(\005\022\022\n\n" +
-      "project_id\030\002 \001(\t\022\024\n\014project_name\030\003 \001(\t\022\020" +
-      "\n\010hos_code\030\006 \001(\t\022\021\n\tplan_info\030\007 \001(\t\"\233\001\n\017" +
-      "ProjectMaterial\022\n\n\002id\030\001 \001(\005\022%\n\035external_" +
-      "treatment_project_id\030\002 \001(\005\022\014\n\004code\030\003 \001(\t" +
-      "\022\014\n\004name\030\004 \001(\t\022\014\n\004type\030\005 \001(\t\022\016\n\006dosage\030\006" +
-      " \001(\005\022\r\n\005total\030\007 \001(\005\022\014\n\004unit\030\010 \001(\t\"\033\n\rDel" +
-      "eteRequest\022\n\n\002id\030\001 \001(\005\"\'\n\nGetRequest\022\031\n\021" +
-      "medical_record_id\030\001 \001(\0052\242\006\n\024MedicalAdvic" +
-      "eService\022\214\001\n\014CreateUpdate\022,.thallo.Exter" +
-      "nalTreatmentMedicalAdviceDetail\032\034.thallo" +
-      ".CreateUpdateResponse\"0\202\323\344\223\002*\"%/v1/exter" +
-      "nal_treatment_medical_advice:\001*\022k\n\006Delet" +
-      "e\022\025.thallo.DeleteRequest\032\026.google.protob" +
-      "uf.Empty\"2\202\323\344\223\002,**/v1/external_treatment" +
-      "_medical_advice/{id}\022\212\001\n\003Get\022\022.thallo.Ge" +
-      "tRequest\032,.thallo.ExternalTreatmentMedic" +
-      "alAdviceDetail\"A\202\323\344\223\002;\0229/v1/external_tre" +
-      "atment_medical_advice/{medical_record_id" +
-      "}\022r\n\010GetPlans\022\027.thallo.GetPlansRequest\032\030" +
-      ".thallo.GetPlansResponse\"3\202\323\344\223\002-\022+/v1/ex" +
-      "ternal_treatment_medical_advice/plans\022y\n" +
-      "\nSearchPlan\022\031.thallo.SearchPlanRequest\032\032" +
-      ".thallo.SearchPlanResponse\"4\202\323\344\223\002.\022,/v1/" +
-      "external_treatment_medical_advice/search" +
-      "\022\221\001\n\016CalculatePrice\022\035.thallo.CalculatePr" +
-      "iceRequest\032\036.thallo.CalculatePriceRespon" +
-      "se\"@\202\323\344\223\002:\"5/v1/external_treatment_medic" +
-      "al_advice/calculate/price:\001*BU\n\006thalloB\023" +
-      "ThalloMedicalAdviceZ6gitlab.yzygs.com/ph" +
-      "ysician/idl/go/thallo/medicaladviceb\006pro" +
-      "to3"
+      "allo/plan/plan.proto\"W\n\025CalculatePriceRe" +
+      "quest\022\026\n\016mechanism_code\030\001 \001(\t\022\024\n\014planTyp" +
+      "eList\030\002 \003(\t\022\020\n\010totalNum\030\003 \001(\005\"\'\n\026Calcula" +
+      "tePriceResponse\022\r\n\005price\030\001 \001(\t\"@\n\021Search" +
+      "PlanRequest\022\023\n\013search_body\030\001 \001(\t\022\026\n\016mech" +
+      "anism_code\030\002 \001(\t\"B\n\022SearchPlanResponse\022," +
+      "\n\005items\030\001 \003(\0132\035.thallo.ExternalTreatment" +
+      "Plan\"J\n\017GetPlansRequest\022\014\n\004page\030\001 \001(\005\022\021\n" +
+      "\tpage_size\030\002 \001(\005\022\026\n\016mechanism_code\030\003 \001(\t" +
+      "\"O\n\020GetPlansResponse\022\r\n\005total\030\001 \001(\005\022,\n\005i" +
+      "tems\030\002 \003(\0132\035.thallo.ExternalTreatmentPla" +
+      "n\"\220\001\n\024CreateUpdateResponse\022<\n\006detail\030\001 \001" +
+      "(\0132,.thallo.ExternalTreatmentMedicalAdvi" +
+      "ceDetail\022\023\n\013create_time\030\002 \001(\t\022\023\n\013update_" +
+      "time\030\003 \001(\t\022\020\n\010exec_ids\030\004 \003(\005\"\222\004\n$Externa" +
+      "lTreatmentMedicalAdviceDetail\022\n\n\002id\030\001 \001(" +
+      "\005\022\031\n\021medical_record_id\030\002 \001(\005\022\022\n\npatient_" +
+      "id\030\003 \001(\t\022\021\n\tdept_name\030\004 \001(\t\022\023\n\013doctor_na" +
+      "me\030\005 \001(\t\022\027\n\017chief_complaint\030\006 \001(\t\022\025\n\rsyn" +
+      "drome_type\030\007 \001(\t\022\"\n\032western_medicine_dia" +
+      "gnosis\030\010 \001(\t\022\"\n\032chinese_medicine_diagnos" +
+      "is\030\t \001(\t\022\014\n\004ward\030\n \001(\t\022\024\n\014hospital_bed\030\014" +
+      " \001(\t\022\026\n\016medical_advice\030\r \001(\t\022\r\n\005price\030\016 " +
+      "\001(\005\0222\n\010projects\030\033 \003(\0132 .thallo.ExternalT" +
+      "reatmentProject\022\014\n\004name\030\017 \001(\t\022\r\n\005phone\030\022" +
+      " \001(\t\022\016\n\006gender\030\020 \001(\005\022\017\n\007id_card\030\032 \001(\t\022\020\n" +
+      "\010birthday\030\021 \001(\t\022\023\n\013create_time\030\034 \001(\t\022\024\n\014" +
+      "inpatient_id\030\031 \001(\t\022\025\n\routpatient_id\030\026 \001(" +
+      "\t\"\230\001\n\036ExternalTreatmentMedicalAdvice\022\n\n\002" +
+      "id\030\001 \001(\005\022\031\n\021medical_record_id\030\002 \001(\005\022\026\n\016m" +
+      "edical_advice\030\003 \001(\t\022\r\n\005price\030\004 \001(\005\022\023\n\013cr" +
+      "eate_time\030\005 \001(\t\022\023\n\013update_time\030\006 \001(\t\"\377\001\n" +
+      "\030ExternalTreatmentProject\022\n\n\002id\030\001 \001(\005\022,\n" +
+      "$external_treatment_medical_advice_id\030\002 " +
+      "\001(\005\022\024\n\014project_name\030\003 \001(\t\022\021\n\tfrequency\030\004" +
+      " \001(\t\022\014\n\004days\030\005 \001(\005\022\r\n\005total\030\006 \001(\005\0227\n\007det" +
+      "ails\030\007 \003(\0132&.thallo.ExternalTreatmentPro" +
+      "jectDetail\022*\n\tmaterials\030\010 \003(\0132\027.thallo.P" +
+      "rojectMaterial\"{\n\036ExternalTreatmentProje" +
+      "ctDetail\022\n\n\002id\030\001 \001(\005\022\022\n\nproject_id\030\002 \001(\t" +
+      "\022\024\n\014project_name\030\003 \001(\t\022\020\n\010hos_code\030\006 \001(\t" +
+      "\022\021\n\tplan_info\030\007 \001(\t\"\233\001\n\017ProjectMaterial\022" +
+      "\n\n\002id\030\001 \001(\005\022%\n\035external_treatment_projec" +
+      "t_id\030\002 \001(\005\022\014\n\004code\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\014" +
+      "\n\004type\030\005 \001(\t\022\016\n\006dosage\030\006 \001(\005\022\r\n\005total\030\007 " +
+      "\001(\005\022\014\n\004unit\030\010 \001(\t\"\033\n\rDeleteRequest\022\n\n\002id" +
+      "\030\001 \001(\005\"\'\n\nGetRequest\022\031\n\021medical_record_i" +
+      "d\030\001 \001(\0052\242\006\n\024MedicalAdviceService\022\214\001\n\014Cre" +
+      "ateUpdate\022,.thallo.ExternalTreatmentMedi" +
+      "calAdviceDetail\032\034.thallo.CreateUpdateRes" +
+      "ponse\"0\202\323\344\223\002*\"%/v1/external_treatment_me" +
+      "dical_advice:\001*\022k\n\006Delete\022\025.thallo.Delet" +
+      "eRequest\032\026.google.protobuf.Empty\"2\202\323\344\223\002," +
+      "**/v1/external_treatment_medical_advice/" +
+      "{id}\022\212\001\n\003Get\022\022.thallo.GetRequest\032,.thall" +
+      "o.ExternalTreatmentMedicalAdviceDetail\"A" +
+      "\202\323\344\223\002;\0229/v1/external_treatment_medical_a" +
+      "dvice/{medical_record_id}\022r\n\010GetPlans\022\027." +
+      "thallo.GetPlansRequest\032\030.thallo.GetPlans" +
+      "Response\"3\202\323\344\223\002-\022+/v1/external_treatment" +
+      "_medical_advice/plans\022y\n\nSearchPlan\022\031.th" +
+      "allo.SearchPlanRequest\032\032.thallo.SearchPl" +
+      "anResponse\"4\202\323\344\223\002.\022,/v1/external_treatme" +
+      "nt_medical_advice/search\022\221\001\n\016CalculatePr" +
+      "ice\022\035.thallo.CalculatePriceRequest\032\036.tha" +
+      "llo.CalculatePriceResponse\"@\202\323\344\223\002:\"5/v1/" +
+      "external_treatment_medical_advice/calcul" +
+      "ate/price:\001*BU\n\006thalloB\023ThalloMedicalAdv" +
+      "iceZ6gitlab.yzygs.com/physician/idl/go/t" +
+      "hallo/medicaladviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -17059,7 +17243,7 @@ public final class ThalloMedicalAdvice {
     internal_static_thallo_CalculatePriceRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_CalculatePriceRequest_descriptor,
-        new java.lang.String[] { "PlanTypeList", "TotalNum", });
+        new java.lang.String[] { "MechanismCode", "PlanTypeList", "TotalNum", });
     internal_static_thallo_CalculatePriceResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_thallo_CalculatePriceResponse_fieldAccessorTable = new

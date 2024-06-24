@@ -115,7 +115,6 @@ message DepartmentListRequest {
 message AttributeData {
   string code = 1; // 属性编码
   string name = 2; // 属性名称
-  bool  tag = 3; // 属性状态
 }
 
 message DepartmentItem {

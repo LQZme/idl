@@ -147,8 +147,6 @@ message DrugInfo {
   int64 max_limit_quantity = 10;
   // 毒性 0无 1无毒 2小毒 3大毒 4有毒
   int64 toxicity = 11;
-  // 价格
-  string price = 12;
 }
 
 message PrescriptionListRequest {
@@ -319,8 +317,9 @@ message PrescriptionGetPrintDataRequest {
 
 message PrescriptionPrintDrug {
   string drug_name = 1;
-  int32 quantity = 2;
+  string quantity = 2;
   string unit = 3;
+  string price = 4;
 }
 
 message PrescriptionGetPrintDataResponse {
@@ -337,8 +336,9 @@ message PrescriptionGetPrintDataResponse {
   string chinese_diagnosis = 11;
   string prescription_desc = 12;
   int32 total_dosage = 13;
-  string audit_user = 14;
-  string dispense_user = 15;
+  string total_price = 14;
+  string audit_user = 15;
+  string dispense_user = 16;
 
-  repeated PrescriptionPrintDrug drugs = 16;
+  repeated PrescriptionPrintDrug drugs = 20;
 }

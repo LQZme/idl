@@ -5486,6 +5486,39 @@
 				]
 			}
 		},
+		"/v1/chargeList": {
+			"post": {
+				"operationId": "ChargeService_CreateTChargeList",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalListChargeRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalChargeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "批量创建收费单",
+				"tags": [
+					"ChargeService"
+				]
+			}
+		},
 		"/v1/check_dict": {
 			"get": {
 				"operationId": "CheckDictService_List",
@@ -6975,7 +7008,7 @@
 				"operationId": "DoctorScheduleService_ScheduleList",
 				"parameters": [
 					{
-						"description": "医生id",
+						"description": "医生账号",
 						"in": "query",
 						"name": "doctor_code",
 						"required": false,
@@ -7198,9 +7231,23 @@
 						"type": "string"
 					},
 					{
+						"description": "医生账号",
+						"in": "query",
+						"name": "doctor_code",
+						"required": false,
+						"type": "string"
+					},
+					{
 						"description": "科室名称",
 						"in": "query",
 						"name": "department_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "科室编码",
+						"in": "query",
+						"name": "department_code",
 						"required": false,
 						"type": "string"
 					},
@@ -15856,22 +15903,6 @@
 				"operationId": "MemberService_MemberList",
 				"parameters": [
 					{
-						"description": "页码",
-						"format": "int32",
-						"in": "query",
-						"name": "page",
-						"required": false,
-						"type": "integer"
-					},
-					{
-						"description": "每页数量",
-						"format": "int32",
-						"in": "query",
-						"name": "pageSize",
-						"required": false,
-						"type": "integer"
-					},
-					{
 						"description": "用户名",
 						"in": "query",
 						"name": "username",
@@ -15929,6 +15960,52 @@
 					}
 				},
 				"summary": "获取机构下用户列表",
+				"tags": [
+					"MemberService"
+				]
+			}
+		},
+		"/v1/member/post_list": {
+			"get": {
+				"operationId": "MemberService_MemberPostList",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/memberMemberPostListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "用户职位列表",
+				"tags": [
+					"MemberService"
+				]
+			}
+		},
+		"/v1/member/type_list": {
+			"get": {
+				"operationId": "MemberService_MemberTypeList",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/memberMemberTypeListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "用户类别列表",
 				"tags": [
 					"MemberService"
 				]
@@ -21576,6 +21653,10 @@
 					"title": "价格",
 					"type": "number"
 				},
+				"register_info": {
+					"$ref": "#/definitions/medicalTMedicalRecordUserInfo",
+					"title": "挂号人"
+				},
 				"remark": {
 					"title": "说明",
 					"type": "string"
@@ -23015,6 +23096,11 @@
 				"postion": {
 					"title": "职务",
 					"type": "string"
+				},
+				"price": {
+					"format": "float",
+					"title": "价格",
+					"type": "number"
 				},
 				"registration_type_code": {
 					"title": "挂号类型编码",
@@ -24532,10 +24618,6 @@
 				"name": {
 					"title": "属性名称",
 					"type": "string"
-				},
-				"tag": {
-					"title": "属性状态",
-					"type": "boolean"
 				}
 			},
 			"title": "属性结构",
@@ -26396,14 +26478,6 @@
 		},
 		"doctor_scheduleCreateRequest": {
 			"properties": {
-				"plans": {
-					"items": {
-						"$ref": "#/definitions/doctor_scheduleDoctorSchedulePlan",
-						"type": "object"
-					},
-					"title": "具体计划列表",
-					"type": "array"
-				},
 				"schedule_basic_info": {
 					"$ref": "#/definitions/doctor_scheduleDoctorSchedule",
 					"title": "排班基本信息"
@@ -26494,12 +26568,24 @@
 					"title": "医生账号",
 					"type": "string"
 				},
+				"department_code": {
+					"title": "科室编码",
+					"type": "string"
+				},
+				"department_name": {
+					"title": "科室名称",
+					"type": "string"
+				},
 				"name": {
 					"title": "用户名",
 					"type": "string"
 				},
 				"phone": {
 					"title": "手机号",
+					"type": "string"
+				},
+				"photo": {
+					"title": "照片",
 					"type": "string"
 				},
 				"postion": {
@@ -26641,45 +26727,6 @@
 			},
 			"type": "object"
 		},
-		"doctor_scheduleDoctorSchedulePlan": {
-			"properties": {
-				"create_time": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"creator": {
-					"title": "创建人",
-					"type": "string"
-				},
-				"detail": {
-					"title": "详情",
-					"type": "string"
-				},
-				"doctor_schedule_id": {
-					"format": "int64",
-					"title": "排班表id",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"update_time": {
-					"title": "更新时间",
-					"type": "string"
-				},
-				"updater": {
-					"title": "更新人",
-					"type": "string"
-				},
-				"week": {
-					"title": "星期",
-					"type": "string"
-				}
-			},
-			"title": "医生排班-具体计划表",
-			"type": "object"
-		},
 		"doctor_schedulePlanInfo": {
 			"properties": {
 				"end_time": {
@@ -26746,6 +26793,13 @@
 		},
 		"doctor_scheduleUpdateRequest": {
 			"properties": {
+				"appointment_ids": {
+					"items": {
+						"type": "string"
+					},
+					"title": "预约id列表",
+					"type": "array"
+				},
 				"detail": {
 					"title": "详情",
 					"type": "string"
@@ -28228,10 +28282,6 @@
 					"title": "处方id",
 					"type": "string"
 				},
-				"price": {
-					"title": "价格",
-					"type": "string"
-				},
 				"quantity": {
 					"format": "int64",
 					"title": "数量",
@@ -29431,6 +29481,9 @@
 				"total_dosage": {
 					"format": "int32",
 					"type": "integer"
+				},
+				"total_price": {
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -29688,9 +29741,11 @@
 				"drug_name": {
 					"type": "string"
 				},
+				"price": {
+					"type": "string"
+				},
 				"quantity": {
-					"format": "int32",
-					"type": "integer"
+					"type": "string"
 				},
 				"unit": {
 					"type": "string"
@@ -43125,11 +43180,6 @@
 					},
 					"title": "用户列表",
 					"type": "array"
-				},
-				"total": {
-					"format": "int32",
-					"title": "总数",
-					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -43231,6 +43281,80 @@
 				"username": {
 					"title": "用户username",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"memberMemberPost": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"title": "职位ID",
+					"type": "string"
+				},
+				"post_code": {
+					"title": "职位code",
+					"type": "string"
+				},
+				"post_name": {
+					"title": "职位名称",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态",
+					"type": "string"
+				}
+			},
+			"title": "用户职位表",
+			"type": "object"
+		},
+		"memberMemberPostListResponse": {
+			"properties": {
+				"member_posts": {
+					"items": {
+						"$ref": "#/definitions/memberMemberPost",
+						"type": "object"
+					},
+					"title": "用户职位列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"memberMemberType": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"title": "类别ID",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态",
+					"type": "string"
+				},
+				"type_code": {
+					"title": "类别code",
+					"type": "string"
+				},
+				"type_name": {
+					"title": "类别名称",
+					"type": "string"
+				}
+			},
+			"title": "用户类别表",
+			"type": "object"
+		},
+		"memberMemberTypeListResponse": {
+			"properties": {
+				"member_types": {
+					"items": {
+						"$ref": "#/definitions/memberMemberType",
+						"type": "object"
+					},
+					"title": "用户类型列表",
+					"type": "array"
 				}
 			},
 			"type": "object"
@@ -44684,6 +44808,7 @@
 		"perseusExternalTreatment": {
 			"properties": {
 				"code": {
+					"title": "外治编码",
 					"type": "string"
 				},
 				"desc": {
@@ -44696,13 +44821,18 @@
 					"type": "string"
 				},
 				"name": {
+					"title": "外治名称",
 					"type": "string"
+				},
+				"plan": {
+					"$ref": "#/definitions/thalloExternalTreatmentPlan"
 				},
 				"remark": {
 					"type": "string"
 				},
 				"type": {
 					"format": "int32",
+					"title": "外治类型",
 					"type": "integer"
 				}
 			},
@@ -47700,6 +47830,10 @@
 		},
 		"thalloCalculatePriceRequest": {
 			"properties": {
+				"mechanism_code": {
+					"title": "机构编码",
+					"type": "string"
+				},
 				"planTypeList": {
 					"items": {
 						"type": "string"

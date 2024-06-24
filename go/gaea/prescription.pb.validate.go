@@ -273,8 +273,6 @@ func (m *DrugInfo) validate(all bool) error {
 
 	// no validation rules for Toxicity
 
-	// no validation rules for Price
-
 	if len(errors) > 0 {
 		return DrugInfoMultiError(errors)
 	}
@@ -2458,6 +2456,8 @@ func (m *PrescriptionPrintDrug) validate(all bool) error {
 
 	// no validation rules for Unit
 
+	// no validation rules for Price
+
 	if len(errors) > 0 {
 		return PrescriptionPrintDrugMultiError(errors)
 	}
@@ -2586,6 +2586,8 @@ func (m *PrescriptionGetPrintDataResponse) validate(all bool) error {
 	// no validation rules for PrescriptionDesc
 
 	// no validation rules for TotalDosage
+
+	// no validation rules for TotalPrice
 
 	// no validation rules for AuditUser
 

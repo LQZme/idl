@@ -607,6 +607,35 @@ func (m *CreateRequest) validate(all bool) error {
 	// no validation rules for AppointmentId
 
 	if all {
+		switch v := interface{}(m.GetRegisterInfo()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, CreateRequestValidationError{
+					field:  "RegisterInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, CreateRequestValidationError{
+					field:  "RegisterInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetRegisterInfo()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return CreateRequestValidationError{
+				field:  "RegisterInfo",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	if all {
 		switch v := interface{}(m.GetPatientInfo()).(type) {
 		case interface{ ValidateAll() error }:
 			if err := v.ValidateAll(); err != nil {
@@ -1170,6 +1199,8 @@ func (m *AppointmentList) validate(all bool) error {
 	// no validation rules for DeptId
 
 	// no validation rules for DeptName
+
+	// no validation rules for Price
 
 	if len(errors) > 0 {
 		return AppointmentListMultiError(errors)
