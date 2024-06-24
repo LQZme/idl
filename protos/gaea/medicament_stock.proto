@@ -338,6 +338,8 @@ message DetailResponse {
   string residueStock = 6;
   // 药品-药房详细信息 list
   repeated MedicamentDetailInfo infos = 7;
+  // 总条数
+  int32 total = 8;
 }
 
 message MedicamentDetailInfo {
