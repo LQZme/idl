@@ -26343,10 +26343,9 @@
 		},
 		"doctor_scheduleDoctorInfo": {
 			"properties": {
-				"id": {
-					"format": "int32",
-					"title": "用户ID",
-					"type": "integer"
+				"code": {
+					"title": "医生账号",
+					"type": "string"
 				},
 				"name": {
 					"title": "用户名",
@@ -26362,7 +26361,7 @@
 				},
 				"visiting_status": {
 					"format": "int64",
-					"title": "出诊状态",
+					"title": "出诊状态 1出诊 -1未设置 -2停诊",
 					"type": "string"
 				}
 			},
