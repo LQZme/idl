@@ -298,7 +298,7 @@ message User {
   string address = 15; // 地址
 
   message Clinic {
-    int64 code = 1; // 科室code
+    string code = 1; // 科室code
     string name = 2; // 科室名称
   }
 
