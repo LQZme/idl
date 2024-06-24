@@ -59,6 +59,18 @@ service PrescriptionService {
       get: "/v1/prescription/print/{id}"
     };
   };
+
+  // 处方单是否进行到调配(及已发药)阶段
+  rpc PrescriptionCheck(PrescriptionNoRequest) returns(PrescriptionCheckResponse) {};
+}
+
+message PrescriptionNoRequest{
+  //订单编码
+  string orderNo = 1 ;
+}
+
+message PrescriptionCheckResponse{
+  int32 result = 1;
 }
 
 message PrescriptionInfo {
@@ -289,7 +301,7 @@ message PrescriptionDrugListResponse {
   string payment_time = 6;
   string machining_type = 7;
   int32 dosage_total = 8;
-  int32 drugs_total =9;
+  int32 drugs_total = 9;
   int32 quantity_total = 10;
   string price_total = 11;
 
