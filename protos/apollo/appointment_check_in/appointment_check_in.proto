@@ -141,7 +141,7 @@ message CreateRequest {
 }
 
 message UpdateStatusRequest {
-  string appointment_id = 1; // 预约号
+  repeated string appointment_id = 1; // 预约号
   int64 appointment_status = 2; // 预约状态：2签到 -1取消 3已停诊
   string creator = 3; // 创建人
   string updater = 4; // 更新人
