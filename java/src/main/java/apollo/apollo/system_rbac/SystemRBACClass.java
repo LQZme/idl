@@ -39064,10 +39064,20 @@ public final class SystemRBACClass {
        * 科室code
        * </pre>
        *
-       * <code>int64 code = 1;</code>
+       * <code>string code = 1;</code>
        * @return The code.
        */
-      long getCode();
+      java.lang.String getCode();
+      /**
+       * <pre>
+       * 科室code
+       * </pre>
+       *
+       * <code>string code = 1;</code>
+       * @return The bytes for code.
+       */
+      com.google.protobuf.ByteString
+          getCodeBytes();
 
       /**
        * <pre>
@@ -39102,6 +39112,7 @@ public final class SystemRBACClass {
         super(builder);
       }
       private Clinic() {
+        code_ = "";
         name_ = "";
       }
 
@@ -39126,18 +39137,50 @@ public final class SystemRBACClass {
       }
 
       public static final int CODE_FIELD_NUMBER = 1;
-      private long code_ = 0L;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object code_ = "";
       /**
        * <pre>
        * 科室code
        * </pre>
        *
-       * <code>int64 code = 1;</code>
+       * <code>string code = 1;</code>
        * @return The code.
        */
       @java.lang.Override
-      public long getCode() {
-        return code_;
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        }
+      }
+      /**
+       * <pre>
+       * 科室code
+       * </pre>
+       *
+       * <code>string code = 1;</code>
+       * @return The bytes for code.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
       }
 
       public static final int NAME_FIELD_NUMBER = 2;
@@ -39201,8 +39244,8 @@ public final class SystemRBACClass {
       @java.lang.Override
       public void writeTo(com.google.protobuf.CodedOutputStream output)
                           throws java.io.IOException {
-        if (code_ != 0L) {
-          output.writeInt64(1, code_);
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 1, code_);
         }
         if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
           com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
@@ -39216,9 +39259,8 @@ public final class SystemRBACClass {
         if (size != -1) return size;
 
         size = 0;
-        if (code_ != 0L) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeInt64Size(1, code_);
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, code_);
         }
         if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
           size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
@@ -39238,8 +39280,8 @@ public final class SystemRBACClass {
         }
         apollo.system_rbac.SystemRBACClass.User.Clinic other = (apollo.system_rbac.SystemRBACClass.User.Clinic) obj;
 
-        if (getCode()
-            != other.getCode()) return false;
+        if (!getCode()
+            .equals(other.getCode())) return false;
         if (!getName()
             .equals(other.getName())) return false;
         if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -39254,8 +39296,7 @@ public final class SystemRBACClass {
         int hash = 41;
         hash = (19 * hash) + getDescriptor().hashCode();
         hash = (37 * hash) + CODE_FIELD_NUMBER;
-        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-            getCode());
+        hash = (53 * hash) + getCode().hashCode();
         hash = (37 * hash) + NAME_FIELD_NUMBER;
         hash = (53 * hash) + getName().hashCode();
         hash = (29 * hash) + getUnknownFields().hashCode();
@@ -39389,7 +39430,7 @@ public final class SystemRBACClass {
         public Builder clear() {
           super.clear();
           bitField0_ = 0;
-          code_ = 0L;
+          code_ = "";
           name_ = "";
           return this;
         }
@@ -39476,8 +39517,10 @@ public final class SystemRBACClass {
 
         public Builder mergeFrom(apollo.system_rbac.SystemRBACClass.User.Clinic other) {
           if (other == apollo.system_rbac.SystemRBACClass.User.Clinic.getDefaultInstance()) return this;
-          if (other.getCode() != 0L) {
-            setCode(other.getCode());
+          if (!other.getCode().isEmpty()) {
+            code_ = other.code_;
+            bitField0_ |= 0x00000001;
+            onChanged();
           }
           if (!other.getName().isEmpty()) {
             name_ = other.name_;
@@ -39510,11 +39553,11 @@ public final class SystemRBACClass {
                 case 0:
                   done = true;
                   break;
-                case 8: {
-                  code_ = input.readInt64();
+                case 10: {
+                  code_ = input.readStringRequireUtf8();
                   bitField0_ |= 0x00000001;
                   break;
-                } // case 8
+                } // case 10
                 case 18: {
                   name_ = input.readStringRequireUtf8();
                   bitField0_ |= 0x00000002;
@@ -39537,30 +39580,60 @@ public final class SystemRBACClass {
         }
         private int bitField0_;
 
-        private long code_ ;
+        private java.lang.Object code_ = "";
         /**
          * <pre>
          * 科室code
          * </pre>
          *
-         * <code>int64 code = 1;</code>
+         * <code>string code = 1;</code>
          * @return The code.
          */
-        @java.lang.Override
-        public long getCode() {
-          return code_;
+        public java.lang.String getCode() {
+          java.lang.Object ref = code_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            code_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
         }
         /**
          * <pre>
          * 科室code
          * </pre>
          *
-         * <code>int64 code = 1;</code>
+         * <code>string code = 1;</code>
+         * @return The bytes for code.
+         */
+        public com.google.protobuf.ByteString
+            getCodeBytes() {
+          java.lang.Object ref = code_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            code_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <pre>
+         * 科室code
+         * </pre>
+         *
+         * <code>string code = 1;</code>
          * @param value The code to set.
          * @return This builder for chaining.
          */
-        public Builder setCode(long value) {
-
+        public Builder setCode(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
           code_ = value;
           bitField0_ |= 0x00000001;
           onChanged();
@@ -39571,12 +39644,30 @@ public final class SystemRBACClass {
          * 科室code
          * </pre>
          *
-         * <code>int64 code = 1;</code>
+         * <code>string code = 1;</code>
          * @return This builder for chaining.
          */
         public Builder clearCode() {
+          code_ = getDefaultInstance().getCode();
           bitField0_ = (bitField0_ & ~0x00000001);
-          code_ = 0L;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * 科室code
+         * </pre>
+         *
+         * <code>string code = 1;</code>
+         * @param value The bytes for code to set.
+         * @return This builder for chaining.
+         */
+        public Builder setCodeBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          code_ = value;
+          bitField0_ |= 0x00000001;
           onChanged();
           return this;
         }
@@ -46686,7 +46777,7 @@ public final class SystemRBACClass {
       "m_rbac.User.Clinic\032\"\n\004Role\022\014\n\004code\030\001 \001(\t" +
       "\022\014\n\004name\030\002 \001(\t\032$\n\010Position\022\n\n\002id\030\001 \001(\003\022\014" +
       "\n\004name\030\002 \001(\t\032$\n\010UserType\022\n\n\002id\030\001 \001(\003\022\014\n\004" +
-      "name\030\002 \001(\t\032$\n\006Clinic\022\014\n\004code\030\001 \001(\003\022\014\n\004na" +
+      "name\030\002 \001(\t\032$\n\006Clinic\022\014\n\004code\030\001 \001(\t\022\014\n\004na" +
       "me\030\002 \001(\t\"\334\002\n\021UpdateUserRequest\022\017\n\007user_i" +
       "d\030\001 \001(\003\022\020\n\010org_code\030\002 \001(\t\022\016\n\006avatar\030\t \001(" +
       "\t\022\017\n\007profile\030\n \001(\t\022\016\n\006status\030\013 \001(\003\022@\n\010po" +
