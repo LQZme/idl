@@ -4742,68 +4742,10 @@
 				"operationId": "AppointmentCheckInService_List",
 				"parameters": [
 					{
-						"description": "页数",
-						"format": "int64",
-						"in": "query",
-						"name": "page",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "页大小",
-						"format": "int64",
-						"in": "query",
-						"name": "page_size",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "患者姓名",
-						"in": "query",
-						"name": "patient_name",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "手机号",
-						"in": "query",
-						"name": "phone",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "就诊科室id",
-						"in": "query",
-						"name": "dept_id",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "开始时间",
-						"in": "query",
-						"name": "start_time",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "结束时间",
-						"in": "query",
-						"name": "end_time",
-						"required": false,
-						"type": "string"
-					},
-					{
 						"description": "预约状态：0全部 1已预约 2已签到 -1已取消",
 						"format": "int64",
 						"in": "query",
 						"name": "appointment_status",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "机构code",
-						"in": "query",
-						"name": "mechanism_code",
 						"required": false,
 						"type": "string"
 					},
@@ -4830,6 +4772,46 @@
 					}
 				},
 				"summary": "查询预约列表",
+				"tags": [
+					"AppointmentCheckInService"
+				]
+			}
+		},
+		"/v1/appointment_check_in/list_own": {
+			"get": {
+				"operationId": "AppointmentCheckInService_ListOwn",
+				"parameters": [
+					{
+						"description": "预约状态：0全部 1已预约 2已签到 -1已取消",
+						"format": "int64",
+						"in": "query",
+						"name": "appointment_status",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "患者id",
+						"in": "query",
+						"name": "patient_id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/appointment_check_inListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "查询我的预约列表",
 				"tags": [
 					"AppointmentCheckInService"
 				]
@@ -18729,6 +18711,53 @@
 				]
 			}
 		},
+		"/v1/service_project": {
+			"get": {
+				"operationId": "ServiceProjectService_ServiceProjectByCode",
+				"parameters": [
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "服务类型 1外治2检查3问诊",
+						"format": "int64",
+						"in": "query",
+						"name": "service_type",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "类型编码",
+						"in": "query",
+						"name": "dict_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/service_projectServiceProjectDetailResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "机构code和检查code查询服务项目详情",
+				"tags": [
+					"ServiceProjectService"
+				]
+			}
+		},
 		"/v1/service_project_add": {
 			"post": {
 				"operationId": "ServiceProjectService_ServiceProjectAdd",
@@ -21776,6 +21805,10 @@
 					"title": "预计到诊时间段",
 					"type": "string"
 				},
+				"is_fuzhen": {
+					"title": "是否复诊",
+					"type": "boolean"
+				},
 				"mechanism_code": {
 					"title": "机构code",
 					"type": "string"
@@ -23195,6 +23228,18 @@
 					"title": "价格",
 					"type": "number"
 				},
+				"register_id": {
+					"title": "挂号人id",
+					"type": "string"
+				},
+				"register_name": {
+					"title": "挂号人名称",
+					"type": "string"
+				},
+				"register_phone": {
+					"title": "挂号人手机号",
+					"type": "string"
+				},
 				"remark": {
 					"title": "说明",
 					"type": "string"
@@ -23225,6 +23270,10 @@
 		},
 		"appointment_check_inAppointmentList": {
 			"properties": {
+				"classes_name": {
+					"title": "班次名称",
+					"type": "string"
+				},
 				"dept_id": {
 					"title": "科室id",
 					"type": "string"
@@ -23258,16 +23307,16 @@
 					"title": "价格",
 					"type": "number"
 				},
-				"registration_type_code": {
-					"title": "挂号类型编码",
-					"type": "string"
-				},
-				"registration_type_name": {
-					"title": "挂号类型名称",
-					"type": "string"
-				},
 				"room_name": {
 					"title": "诊室名称",
+					"type": "string"
+				},
+				"service_item_code": {
+					"title": "服务项目编码",
+					"type": "string"
+				},
+				"service_item_name": {
+					"title": "服务项目名称",
 					"type": "string"
 				}
 			},
@@ -26580,6 +26629,10 @@
 		},
 		"doctor_scheduleAppointmentInfo": {
 			"properties": {
+				"classes_name": {
+					"title": "班次名称",
+					"type": "string"
+				},
 				"department_code": {
 					"title": "科室编码",
 					"type": "string"

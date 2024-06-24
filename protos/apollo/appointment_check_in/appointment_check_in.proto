@@ -19,6 +19,13 @@ service AppointmentCheckInService {
     };
   };
 
+  // 查询我的预约列表
+  rpc ListOwn(ListOwnRequest) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/appointment_check_in/list_own"
+    };
+  };
+
   // 是否被预约（直接停诊）
   rpc IsAppointmentDirect(IsAppointmentDirectRequest) returns(ListResponse) {
     option (google.api.http) = {
@@ -73,6 +80,11 @@ message ListRequest {
   string patient_id = 10; // 患者id
 }
 
+message ListOwnRequest {
+  int64 appointment_status = 1; // 预约状态：0全部 1已预约 2已签到 -1已取消
+  string patient_id = 2; // 患者id
+}
+
 message ListResponse {
   int64 total = 1; // 总数
   repeated AppointmentInfo appointment_info = 2; // 患者预约信息
@@ -115,6 +127,9 @@ message AppointmentCheckIn {
   string consultation_room = 24; // 诊室
   string mechanism_code = 25; // 机构code
   string mechanism_name = 26; // 机构name
+  string register_id = 31; // 挂号人id
+  string register_name = 32; // 挂号人名称
+  string register_phone = 33; // 挂号人手机号
 }
 
 message CreateRequest {
@@ -138,6 +153,7 @@ message CreateRequest {
   string consultation_room = 14; // 诊室
   string mechanism_code = 15; // 机构code
   string mechanism_name = 16; // 机构name
+  bool is_fuzhen = 21; // 是否复诊
 }
 
 message UpdateStatusRequest {
@@ -161,12 +177,13 @@ message AppointmentList {
   string doctor_name = 2; // 医生姓名
   string postion = 3; // 职务
   string room_name = 4; // 诊室名称
-  string registration_type_code = 5; // 挂号类型编码
-  string registration_type_name = 6; // 挂号类型名称
+  string service_item_code = 5; // 服务项目编码
+  string service_item_name = 6; // 服务项目名称
   repeated PlanList plan = 7; // 具体计划
   string dept_id = 8; // 科室id
   string dept_name = 9; // 科室名称
   float price = 10; // 价格
+  string classes_name = 11; // 班次名称
 }
 
 message PlanList {

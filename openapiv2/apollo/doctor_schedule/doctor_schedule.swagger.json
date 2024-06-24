@@ -361,6 +361,10 @@
           "type": "string",
           "title": "科室编码"
         },
+        "classes_name": {
+          "type": "string",
+          "title": "班次名称"
+        },
         "plan": {
           "type": "array",
           "items": {
