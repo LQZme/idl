@@ -11680,11 +11680,19 @@ public final class ShoulderServiceClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     *外治编码
+     * </pre>
+     *
      * <code>string code = 1;</code>
      * @return The code.
      */
     java.lang.String getCode();
     /**
+     * <pre>
+     *外治编码
+     * </pre>
+     *
      * <code>string code = 1;</code>
      * @return The bytes for code.
      */
@@ -11692,11 +11700,19 @@ public final class ShoulderServiceClass {
         getCodeBytes();
 
     /**
+     * <pre>
+     *外治名称
+     * </pre>
+     *
      * <code>string name = 2;</code>
      * @return The name.
      */
     java.lang.String getName();
     /**
+     * <pre>
+     *外治名称
+     * </pre>
+     *
      * <code>string name = 2;</code>
      * @return The bytes for name.
      */
@@ -11728,6 +11744,10 @@ public final class ShoulderServiceClass {
         getMainAcupointBytes();
 
     /**
+     * <pre>
+     *外治类型
+     * </pre>
+     *
      * <code>int32 type = 5;</code>
      * @return The type.
      */
@@ -11756,6 +11776,21 @@ public final class ShoulderServiceClass {
      */
     com.google.protobuf.ByteString
         getMatchingAcupointBytes();
+
+    /**
+     * <code>.thallo.ExternalTreatmentPlan plan = 8;</code>
+     * @return Whether the plan field is set.
+     */
+    boolean hasPlan();
+    /**
+     * <code>.thallo.ExternalTreatmentPlan plan = 8;</code>
+     * @return The plan.
+     */
+    thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan getPlan();
+    /**
+     * <code>.thallo.ExternalTreatmentPlan plan = 8;</code>
+     */
+    thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder getPlanOrBuilder();
   }
   /**
    * Protobuf type {@code perseus.ExternalTreatment}
@@ -11802,6 +11837,10 @@ public final class ShoulderServiceClass {
     @SuppressWarnings("serial")
     private volatile java.lang.Object code_ = "";
     /**
+     * <pre>
+     *外治编码
+     * </pre>
+     *
      * <code>string code = 1;</code>
      * @return The code.
      */
@@ -11819,6 +11858,10 @@ public final class ShoulderServiceClass {
       }
     }
     /**
+     * <pre>
+     *外治编码
+     * </pre>
+     *
      * <code>string code = 1;</code>
      * @return The bytes for code.
      */
@@ -11841,6 +11884,10 @@ public final class ShoulderServiceClass {
     @SuppressWarnings("serial")
     private volatile java.lang.Object name_ = "";
     /**
+     * <pre>
+     *外治名称
+     * </pre>
+     *
      * <code>string name = 2;</code>
      * @return The name.
      */
@@ -11858,6 +11905,10 @@ public final class ShoulderServiceClass {
       }
     }
     /**
+     * <pre>
+     *外治名称
+     * </pre>
+     *
      * <code>string name = 2;</code>
      * @return The bytes for name.
      */
@@ -11957,6 +12008,10 @@ public final class ShoulderServiceClass {
     public static final int TYPE_FIELD_NUMBER = 5;
     private int type_ = 0;
     /**
+     * <pre>
+     *外治类型
+     * </pre>
+     *
      * <code>int32 type = 5;</code>
      * @return The type.
      */
@@ -12043,6 +12098,32 @@ public final class ShoulderServiceClass {
       }
     }
 
+    public static final int PLAN_FIELD_NUMBER = 8;
+    private thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan plan_;
+    /**
+     * <code>.thallo.ExternalTreatmentPlan plan = 8;</code>
+     * @return Whether the plan field is set.
+     */
+    @java.lang.Override
+    public boolean hasPlan() {
+      return plan_ != null;
+    }
+    /**
+     * <code>.thallo.ExternalTreatmentPlan plan = 8;</code>
+     * @return The plan.
+     */
+    @java.lang.Override
+    public thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan getPlan() {
+      return plan_ == null ? thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.getDefaultInstance() : plan_;
+    }
+    /**
+     * <code>.thallo.ExternalTreatmentPlan plan = 8;</code>
+     */
+    @java.lang.Override
+    public thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder getPlanOrBuilder() {
+      return plan_ == null ? thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.getDefaultInstance() : plan_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -12078,6 +12159,9 @@ public final class ShoulderServiceClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(matchingAcupoint_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, matchingAcupoint_);
       }
+      if (plan_ != null) {
+        output.writeMessage(8, getPlan());
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -12109,6 +12193,10 @@ public final class ShoulderServiceClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(matchingAcupoint_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, matchingAcupoint_);
       }
+      if (plan_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(8, getPlan());
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -12138,6 +12226,11 @@ public final class ShoulderServiceClass {
           .equals(other.getRemark())) return false;
       if (!getMatchingAcupoint()
           .equals(other.getMatchingAcupoint())) return false;
+      if (hasPlan() != other.hasPlan()) return false;
+      if (hasPlan()) {
+        if (!getPlan()
+            .equals(other.getPlan())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -12163,6 +12256,10 @@ public final class ShoulderServiceClass {
       hash = (53 * hash) + getRemark().hashCode();
       hash = (37 * hash) + MATCHING_ACUPOINT_FIELD_NUMBER;
       hash = (53 * hash) + getMatchingAcupoint().hashCode();
+      if (hasPlan()) {
+        hash = (37 * hash) + PLAN_FIELD_NUMBER;
+        hash = (53 * hash) + getPlan().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -12301,6 +12398,11 @@ public final class ShoulderServiceClass {
         type_ = 0;
         remark_ = "";
         matchingAcupoint_ = "";
+        plan_ = null;
+        if (planBuilder_ != null) {
+          planBuilder_.dispose();
+          planBuilder_ = null;
+        }
         return this;
       }
 
@@ -12354,6 +12456,11 @@ public final class ShoulderServiceClass {
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.matchingAcupoint_ = matchingAcupoint_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.plan_ = planBuilder_ == null
+              ? plan_
+              : planBuilder_.build();
         }
       }
 
@@ -12434,6 +12541,9 @@ public final class ShoulderServiceClass {
           bitField0_ |= 0x00000040;
           onChanged();
         }
+        if (other.hasPlan()) {
+          mergePlan(other.getPlan());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -12495,6 +12605,13 @@ public final class ShoulderServiceClass {
                 bitField0_ |= 0x00000040;
                 break;
               } // case 58
+              case 66: {
+                input.readMessage(
+                    getPlanFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -12514,6 +12631,10 @@ public final class ShoulderServiceClass {
 
       private java.lang.Object code_ = "";
       /**
+       * <pre>
+       *外治编码
+       * </pre>
+       *
        * <code>string code = 1;</code>
        * @return The code.
        */
@@ -12530,6 +12651,10 @@ public final class ShoulderServiceClass {
         }
       }
       /**
+       * <pre>
+       *外治编码
+       * </pre>
+       *
        * <code>string code = 1;</code>
        * @return The bytes for code.
        */
@@ -12547,6 +12672,10 @@ public final class ShoulderServiceClass {
         }
       }
       /**
+       * <pre>
+       *外治编码
+       * </pre>
+       *
        * <code>string code = 1;</code>
        * @param value The code to set.
        * @return This builder for chaining.
@@ -12560,6 +12689,10 @@ public final class ShoulderServiceClass {
         return this;
       }
       /**
+       * <pre>
+       *外治编码
+       * </pre>
+       *
        * <code>string code = 1;</code>
        * @return This builder for chaining.
        */
@@ -12570,6 +12703,10 @@ public final class ShoulderServiceClass {
         return this;
       }
       /**
+       * <pre>
+       *外治编码
+       * </pre>
+       *
        * <code>string code = 1;</code>
        * @param value The bytes for code to set.
        * @return This builder for chaining.
@@ -12586,6 +12723,10 @@ public final class ShoulderServiceClass {
 
       private java.lang.Object name_ = "";
       /**
+       * <pre>
+       *外治名称
+       * </pre>
+       *
        * <code>string name = 2;</code>
        * @return The name.
        */
@@ -12602,6 +12743,10 @@ public final class ShoulderServiceClass {
         }
       }
       /**
+       * <pre>
+       *外治名称
+       * </pre>
+       *
        * <code>string name = 2;</code>
        * @return The bytes for name.
        */
@@ -12619,6 +12764,10 @@ public final class ShoulderServiceClass {
         }
       }
       /**
+       * <pre>
+       *外治名称
+       * </pre>
+       *
        * <code>string name = 2;</code>
        * @param value The name to set.
        * @return This builder for chaining.
@@ -12632,6 +12781,10 @@ public final class ShoulderServiceClass {
         return this;
       }
       /**
+       * <pre>
+       *外治名称
+       * </pre>
+       *
        * <code>string name = 2;</code>
        * @return This builder for chaining.
        */
@@ -12642,6 +12795,10 @@ public final class ShoulderServiceClass {
         return this;
       }
       /**
+       * <pre>
+       *外治名称
+       * </pre>
+       *
        * <code>string name = 2;</code>
        * @param value The bytes for name to set.
        * @return This builder for chaining.
@@ -12802,6 +12959,10 @@ public final class ShoulderServiceClass {
 
       private int type_ ;
       /**
+       * <pre>
+       *外治类型
+       * </pre>
+       *
        * <code>int32 type = 5;</code>
        * @return The type.
        */
@@ -12810,6 +12971,10 @@ public final class ShoulderServiceClass {
         return type_;
       }
       /**
+       * <pre>
+       *外治类型
+       * </pre>
+       *
        * <code>int32 type = 5;</code>
        * @param value The type to set.
        * @return This builder for chaining.
@@ -12822,6 +12987,10 @@ public final class ShoulderServiceClass {
         return this;
       }
       /**
+       * <pre>
+       *外治类型
+       * </pre>
+       *
        * <code>int32 type = 5;</code>
        * @return This builder for chaining.
        */
@@ -12974,6 +13143,125 @@ public final class ShoulderServiceClass {
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
+      }
+
+      private thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan plan_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder> planBuilder_;
+      /**
+       * <code>.thallo.ExternalTreatmentPlan plan = 8;</code>
+       * @return Whether the plan field is set.
+       */
+      public boolean hasPlan() {
+        return ((bitField0_ & 0x00000080) != 0);
+      }
+      /**
+       * <code>.thallo.ExternalTreatmentPlan plan = 8;</code>
+       * @return The plan.
+       */
+      public thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan getPlan() {
+        if (planBuilder_ == null) {
+          return plan_ == null ? thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.getDefaultInstance() : plan_;
+        } else {
+          return planBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.thallo.ExternalTreatmentPlan plan = 8;</code>
+       */
+      public Builder setPlan(thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan value) {
+        if (planBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          plan_ = value;
+        } else {
+          planBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.thallo.ExternalTreatmentPlan plan = 8;</code>
+       */
+      public Builder setPlan(
+          thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder builderForValue) {
+        if (planBuilder_ == null) {
+          plan_ = builderForValue.build();
+        } else {
+          planBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.thallo.ExternalTreatmentPlan plan = 8;</code>
+       */
+      public Builder mergePlan(thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan value) {
+        if (planBuilder_ == null) {
+          if (((bitField0_ & 0x00000080) != 0) &&
+            plan_ != null &&
+            plan_ != thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.getDefaultInstance()) {
+            getPlanBuilder().mergeFrom(value);
+          } else {
+            plan_ = value;
+          }
+        } else {
+          planBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.thallo.ExternalTreatmentPlan plan = 8;</code>
+       */
+      public Builder clearPlan() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        plan_ = null;
+        if (planBuilder_ != null) {
+          planBuilder_.dispose();
+          planBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.thallo.ExternalTreatmentPlan plan = 8;</code>
+       */
+      public thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder getPlanBuilder() {
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return getPlanFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.thallo.ExternalTreatmentPlan plan = 8;</code>
+       */
+      public thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder getPlanOrBuilder() {
+        if (planBuilder_ != null) {
+          return planBuilder_.getMessageOrBuilder();
+        } else {
+          return plan_ == null ?
+              thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.getDefaultInstance() : plan_;
+        }
+      }
+      /**
+       * <code>.thallo.ExternalTreatmentPlan plan = 8;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder> 
+          getPlanFieldBuilder() {
+        if (planBuilder_ == null) {
+          planBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder>(
+                  getPlan(),
+                  getParentForChildren(),
+                  isClean());
+          plan_ = null;
+        }
+        return planBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -16187,45 +16475,46 @@ public final class ShoulderServiceClass {
       "name\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t\022\020\n\010quantity\030\004 \001" +
       "(\005\"V\n\rTreatmentPlan\022E\n\032granular_prescrip" +
       "tion_info\030\001 \001(\0132!.perseus.GranularPrescr" +
-      "iptionInfo\"\215\001\n\021ExternalTreatment\022\014\n\004code" +
+      "iptionInfo\"\272\001\n\021ExternalTreatment\022\014\n\004code" +
       "\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004desc\030\003 \001(\t\022\025\n\rma" +
       "in_acupoint\030\004 \001(\t\022\014\n\004type\030\005 \001(\005\022\016\n\006remar" +
-      "k\030\006 \001(\t\022\031\n\021matching_acupoint\030\007 \001(\t\"#\n\004Si" +
-      "gn\022\014\n\004item\030\001 \001(\t\022\r\n\005yType\030\002 \001(\t\"$\n\004West\022" +
-      "\014\n\004item\030\001 \001(\t\022\016\n\006result\030\002 \001(\t\"7\n\007CHNItem" +
-      "\022\014\n\004item\030\001 \001(\t\022\020\n\010syndrome\030\002 \001(\t\022\014\n\004name" +
-      "\030\003 \001(\t\"5\n\010WestItem\022\014\n\004item\030\001 \001(\t\022\r\n\005cycl" +
-      "e\030\002 \001(\005\022\014\n\004name\030\003 \001(\t2\322\010\n\017ShoulderServic" +
-      "e\022n\n\rpainLabelList\022\033.perseus.painLabelLi" +
-      "stQuery\032#.perseus.painLabelListQueryResp" +
-      "onse\"\033\202\323\344\223\002\025\022\023/v1/pain/label/list\022s\n\016Ins" +
-      "pectRecords\022\033.perseus.painLabelListQuery" +
-      "\032\".perseus.ShoulderInspectVOResponse\" \202\323" +
-      "\344\223\002\032\022\030/inquiry/inspect/records\022\200\001\n\017SaveI" +
-      "nspectList\022(.perseus.ShoulderInspectAddR" +
-      "eqDTORequest\032\035.perseus.ShoulderFlagRespo" +
-      "nse\"$\202\323\344\223\002\036\"\031/inquiry/inspect/saveList:\001" +
-      "*\022x\n\016SuggestInspect\022\033.perseus.painLabelL" +
-      "istQuery\032\".perseus.ShoulderInspectVOResp" +
-      "onse\"%\202\323\344\223\002\037\022\035/inquiry/inspect/algo/sugg" +
-      "est\022y\n\020DiagnosisRecords\022\033.perseus.painLa" +
-      "belListQuery\032$.perseus.ShoulderDiagnosis" +
-      "VOResponse\"\"\202\323\344\223\002\034\022\032/inquiry/diagnosis/r" +
-      "ecords\022\177\n\021SaveDiagnosisList\022#.perseus.Sh" +
-      "oulderDiagnosisAddReqDTO\032\035.perseus.Shoul" +
-      "derFlagResponse\"&\202\323\344\223\002 \"\033/inquiry/diagno" +
-      "sis/saveList:\001*\022~\n\020SuggestDiagnosis\022\033.pe" +
-      "rseus.painLabelListQuery\032$.perseus.Shoul" +
-      "derDiagnosisVOResponse\"\'\202\323\344\223\002!\022\037/inquiry" +
-      "/diagnosis/algo/suggest\022m\n\014TreatRecords\022" +
-      "\033.perseus.painLabelListQuery\032 .perseus.S" +
-      "houlderTreatVOResponse\"\036\202\323\344\223\002\030\022\026/inquiry" +
-      "/treat/records\022r\n\027DeleteByMedicalRecordI" +
-      "d\022\033.perseus.painLabelListQuery\032\035.perseus" +
-      ".ShoulderFlagResponse\"\033\202\323\344\223\002\025\022\023/inquiry/" +
-      "delete/allBJ\n\007perseusB\024ShoulderServiceCl" +
-      "assZ)gitlab.yzygs.com/physician/idl/go/p" +
-      "erseusb\006proto3"
+      "k\030\006 \001(\t\022\031\n\021matching_acupoint\030\007 \001(\t\022+\n\004pl" +
+      "an\030\010 \001(\0132\035.thallo.ExternalTreatmentPlan\"" +
+      "#\n\004Sign\022\014\n\004item\030\001 \001(\t\022\r\n\005yType\030\002 \001(\t\"$\n\004" +
+      "West\022\014\n\004item\030\001 \001(\t\022\016\n\006result\030\002 \001(\t\"7\n\007CH" +
+      "NItem\022\014\n\004item\030\001 \001(\t\022\020\n\010syndrome\030\002 \001(\t\022\014\n" +
+      "\004name\030\003 \001(\t\"5\n\010WestItem\022\014\n\004item\030\001 \001(\t\022\r\n" +
+      "\005cycle\030\002 \001(\005\022\014\n\004name\030\003 \001(\t2\322\010\n\017ShoulderS" +
+      "ervice\022n\n\rpainLabelList\022\033.perseus.painLa" +
+      "belListQuery\032#.perseus.painLabelListQuer" +
+      "yResponse\"\033\202\323\344\223\002\025\022\023/v1/pain/label/list\022s" +
+      "\n\016InspectRecords\022\033.perseus.painLabelList" +
+      "Query\032\".perseus.ShoulderInspectVORespons" +
+      "e\" \202\323\344\223\002\032\022\030/inquiry/inspect/records\022\200\001\n\017" +
+      "SaveInspectList\022(.perseus.ShoulderInspec" +
+      "tAddReqDTORequest\032\035.perseus.ShoulderFlag" +
+      "Response\"$\202\323\344\223\002\036\"\031/inquiry/inspect/saveL" +
+      "ist:\001*\022x\n\016SuggestInspect\022\033.perseus.painL" +
+      "abelListQuery\032\".perseus.ShoulderInspectV" +
+      "OResponse\"%\202\323\344\223\002\037\022\035/inquiry/inspect/algo" +
+      "/suggest\022y\n\020DiagnosisRecords\022\033.perseus.p" +
+      "ainLabelListQuery\032$.perseus.ShoulderDiag" +
+      "nosisVOResponse\"\"\202\323\344\223\002\034\022\032/inquiry/diagno" +
+      "sis/records\022\177\n\021SaveDiagnosisList\022#.perse" +
+      "us.ShoulderDiagnosisAddReqDTO\032\035.perseus." +
+      "ShoulderFlagResponse\"&\202\323\344\223\002 \"\033/inquiry/d" +
+      "iagnosis/saveList:\001*\022~\n\020SuggestDiagnosis" +
+      "\022\033.perseus.painLabelListQuery\032$.perseus." +
+      "ShoulderDiagnosisVOResponse\"\'\202\323\344\223\002!\022\037/in" +
+      "quiry/diagnosis/algo/suggest\022m\n\014TreatRec" +
+      "ords\022\033.perseus.painLabelListQuery\032 .pers" +
+      "eus.ShoulderTreatVOResponse\"\036\202\323\344\223\002\030\022\026/in" +
+      "quiry/treat/records\022r\n\027DeleteByMedicalRe" +
+      "cordId\022\033.perseus.painLabelListQuery\032\035.pe" +
+      "rseus.ShoulderFlagResponse\"\033\202\323\344\223\002\025\022\023/inq" +
+      "uiry/delete/allBJ\n\007perseusB\024ShoulderServ" +
+      "iceClassZ)gitlab.yzygs.com/physician/idl" +
+      "/go/perseusb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -16312,7 +16601,7 @@ public final class ShoulderServiceClass {
     internal_static_perseus_ExternalTreatment_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_perseus_ExternalTreatment_descriptor,
-        new java.lang.String[] { "Code", "Name", "Desc", "MainAcupoint", "Type", "Remark", "MatchingAcupoint", });
+        new java.lang.String[] { "Code", "Name", "Desc", "MainAcupoint", "Type", "Remark", "MatchingAcupoint", "Plan", });
     internal_static_perseus_Sign_descriptor =
       getDescriptor().getMessageTypes().get(13);
     internal_static_perseus_Sign_fieldAccessorTable = new

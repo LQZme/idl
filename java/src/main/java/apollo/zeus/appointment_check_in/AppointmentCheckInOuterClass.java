@@ -9286,6 +9286,33 @@ public final class AppointmentCheckInOuterClass {
 
     /**
      * <pre>
+     * 挂号人
+     * </pre>
+     *
+     * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+     * @return Whether the registerInfo field is set.
+     */
+    boolean hasRegisterInfo();
+    /**
+     * <pre>
+     * 挂号人
+     * </pre>
+     *
+     * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+     * @return The registerInfo.
+     */
+    data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo getRegisterInfo();
+    /**
+     * <pre>
+     * 挂号人
+     * </pre>
+     *
+     * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+     */
+    data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder getRegisterInfoOrBuilder();
+
+    /**
+     * <pre>
      * 患者信息
      * </pre>
      *
@@ -9701,6 +9728,44 @@ public final class AppointmentCheckInOuterClass {
     @java.lang.Override
     public long getAppointmentId() {
       return appointmentId_;
+    }
+
+    public static final int REGISTER_INFO_FIELD_NUMBER = 20;
+    private data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo registerInfo_;
+    /**
+     * <pre>
+     * 挂号人
+     * </pre>
+     *
+     * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+     * @return Whether the registerInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasRegisterInfo() {
+      return registerInfo_ != null;
+    }
+    /**
+     * <pre>
+     * 挂号人
+     * </pre>
+     *
+     * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+     * @return The registerInfo.
+     */
+    @java.lang.Override
+    public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo getRegisterInfo() {
+      return registerInfo_ == null ? data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance() : registerInfo_;
+    }
+    /**
+     * <pre>
+     * 挂号人
+     * </pre>
+     *
+     * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+     */
+    @java.lang.Override
+    public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder getRegisterInfoOrBuilder() {
+      return registerInfo_ == null ? data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance() : registerInfo_;
     }
 
     public static final int PATIENT_INFO_FIELD_NUMBER = 2;
@@ -10579,6 +10644,9 @@ public final class AppointmentCheckInOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(serviceItemName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 19, serviceItemName_);
       }
+      if (registerInfo_ != null) {
+        output.writeMessage(20, getRegisterInfo());
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -10648,6 +10716,10 @@ public final class AppointmentCheckInOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(serviceItemName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(19, serviceItemName_);
       }
+      if (registerInfo_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(20, getRegisterInfo());
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -10665,6 +10737,11 @@ public final class AppointmentCheckInOuterClass {
 
       if (getAppointmentId()
           != other.getAppointmentId()) return false;
+      if (hasRegisterInfo() != other.hasRegisterInfo()) return false;
+      if (hasRegisterInfo()) {
+        if (!getRegisterInfo()
+            .equals(other.getRegisterInfo())) return false;
+      }
       if (hasPatientInfo() != other.hasPatientInfo()) return false;
       if (hasPatientInfo()) {
         if (!getPatientInfo()
@@ -10719,6 +10796,10 @@ public final class AppointmentCheckInOuterClass {
       hash = (37 * hash) + APPOINTMENT_ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getAppointmentId());
+      if (hasRegisterInfo()) {
+        hash = (37 * hash) + REGISTER_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getRegisterInfo().hashCode();
+      }
       if (hasPatientInfo()) {
         hash = (37 * hash) + PATIENT_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getPatientInfo().hashCode();
@@ -10890,6 +10971,11 @@ public final class AppointmentCheckInOuterClass {
         super.clear();
         bitField0_ = 0;
         appointmentId_ = 0L;
+        registerInfo_ = null;
+        if (registerInfoBuilder_ != null) {
+          registerInfoBuilder_.dispose();
+          registerInfoBuilder_ = null;
+        }
         patientInfo_ = null;
         if (patientInfoBuilder_ != null) {
           patientInfoBuilder_.dispose();
@@ -10949,59 +11035,64 @@ public final class AppointmentCheckInOuterClass {
           result.appointmentId_ = appointmentId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.registerInfo_ = registerInfoBuilder_ == null
+              ? registerInfo_
+              : registerInfoBuilder_.build();
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.patientInfo_ = patientInfoBuilder_ == null
               ? patientInfo_
               : patientInfoBuilder_.build();
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.expectedArrivalTime_ = expectedArrivalTime_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.deptId_ = deptId_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000020) != 0)) {
           result.deptName_ = deptName_;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.doctorCode_ = doctorCode_;
         }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
+        if (((from_bitField0_ & 0x00000080) != 0)) {
           result.doctorName_ = doctorName_;
         }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
+        if (((from_bitField0_ & 0x00000100) != 0)) {
           result.serviceItemCode_ = serviceItemCode_;
         }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
+        if (((from_bitField0_ & 0x00000200) != 0)) {
           result.serviceItemName_ = serviceItemName_;
         }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
+        if (((from_bitField0_ & 0x00000400) != 0)) {
           result.price_ = price_;
         }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
+        if (((from_bitField0_ & 0x00000800) != 0)) {
           result.creator_ = creator_;
         }
-        if (((from_bitField0_ & 0x00000800) != 0)) {
+        if (((from_bitField0_ & 0x00001000) != 0)) {
           result.updater_ = updater_;
         }
-        if (((from_bitField0_ & 0x00001000) != 0)) {
+        if (((from_bitField0_ & 0x00002000) != 0)) {
           result.costStrategy_ = costStrategy_;
         }
-        if (((from_bitField0_ & 0x00002000) != 0)) {
+        if (((from_bitField0_ & 0x00004000) != 0)) {
           result.patientSource_ = patientSource_;
         }
-        if (((from_bitField0_ & 0x00004000) != 0)) {
+        if (((from_bitField0_ & 0x00008000) != 0)) {
           result.expectedArrivalTimePeriod_ = expectedArrivalTimePeriod_;
         }
-        if (((from_bitField0_ & 0x00008000) != 0)) {
+        if (((from_bitField0_ & 0x00010000) != 0)) {
           result.remark_ = remark_;
         }
-        if (((from_bitField0_ & 0x00010000) != 0)) {
+        if (((from_bitField0_ & 0x00020000) != 0)) {
           result.consultationRoom_ = consultationRoom_;
         }
-        if (((from_bitField0_ & 0x00020000) != 0)) {
+        if (((from_bitField0_ & 0x00040000) != 0)) {
           result.mechanismCode_ = mechanismCode_;
         }
-        if (((from_bitField0_ & 0x00040000) != 0)) {
+        if (((from_bitField0_ & 0x00080000) != 0)) {
           result.mechanismName_ = mechanismName_;
         }
       }
@@ -11053,42 +11144,45 @@ public final class AppointmentCheckInOuterClass {
         if (other.getAppointmentId() != 0L) {
           setAppointmentId(other.getAppointmentId());
         }
+        if (other.hasRegisterInfo()) {
+          mergeRegisterInfo(other.getRegisterInfo());
+        }
         if (other.hasPatientInfo()) {
           mergePatientInfo(other.getPatientInfo());
         }
         if (!other.getExpectedArrivalTime().isEmpty()) {
           expectedArrivalTime_ = other.expectedArrivalTime_;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         if (!other.getDeptId().isEmpty()) {
           deptId_ = other.deptId_;
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         if (!other.getDeptName().isEmpty()) {
           deptName_ = other.deptName_;
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000020;
           onChanged();
         }
         if (!other.getDoctorCode().isEmpty()) {
           doctorCode_ = other.doctorCode_;
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000040;
           onChanged();
         }
         if (!other.getDoctorName().isEmpty()) {
           doctorName_ = other.doctorName_;
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000080;
           onChanged();
         }
         if (!other.getServiceItemCode().isEmpty()) {
           serviceItemCode_ = other.serviceItemCode_;
-          bitField0_ |= 0x00000080;
+          bitField0_ |= 0x00000100;
           onChanged();
         }
         if (!other.getServiceItemName().isEmpty()) {
           serviceItemName_ = other.serviceItemName_;
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00000200;
           onChanged();
         }
         if (other.getPrice() != 0F) {
@@ -11096,47 +11190,47 @@ public final class AppointmentCheckInOuterClass {
         }
         if (!other.getCreator().isEmpty()) {
           creator_ = other.creator_;
-          bitField0_ |= 0x00000400;
+          bitField0_ |= 0x00000800;
           onChanged();
         }
         if (!other.getUpdater().isEmpty()) {
           updater_ = other.updater_;
-          bitField0_ |= 0x00000800;
+          bitField0_ |= 0x00001000;
           onChanged();
         }
         if (!other.getCostStrategy().isEmpty()) {
           costStrategy_ = other.costStrategy_;
-          bitField0_ |= 0x00001000;
+          bitField0_ |= 0x00002000;
           onChanged();
         }
         if (!other.getPatientSource().isEmpty()) {
           patientSource_ = other.patientSource_;
-          bitField0_ |= 0x00002000;
+          bitField0_ |= 0x00004000;
           onChanged();
         }
         if (!other.getExpectedArrivalTimePeriod().isEmpty()) {
           expectedArrivalTimePeriod_ = other.expectedArrivalTimePeriod_;
-          bitField0_ |= 0x00004000;
+          bitField0_ |= 0x00008000;
           onChanged();
         }
         if (!other.getRemark().isEmpty()) {
           remark_ = other.remark_;
-          bitField0_ |= 0x00008000;
+          bitField0_ |= 0x00010000;
           onChanged();
         }
         if (!other.getConsultationRoom().isEmpty()) {
           consultationRoom_ = other.consultationRoom_;
-          bitField0_ |= 0x00010000;
+          bitField0_ |= 0x00020000;
           onChanged();
         }
         if (!other.getMechanismCode().isEmpty()) {
           mechanismCode_ = other.mechanismCode_;
-          bitField0_ |= 0x00020000;
+          bitField0_ |= 0x00040000;
           onChanged();
         }
         if (!other.getMechanismName().isEmpty()) {
           mechanismName_ = other.mechanismName_;
-          bitField0_ |= 0x00040000;
+          bitField0_ |= 0x00080000;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -11174,94 +11268,101 @@ public final class AppointmentCheckInOuterClass {
                 input.readMessage(
                     getPatientInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 18
               case 26: {
                 expectedArrivalTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 26
               case 34: {
                 deptId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 34
               case 42: {
                 doctorName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 42
               case 50: {
                 serviceItemCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 50
               case 61: {
                 price_ = input.readFloat();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 61
               case 66: {
                 creator_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00000800;
                 break;
               } // case 66
               case 74: {
                 updater_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000800;
+                bitField0_ |= 0x00001000;
                 break;
               } // case 74
               case 82: {
                 costStrategy_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00001000;
+                bitField0_ |= 0x00002000;
                 break;
               } // case 82
               case 90: {
                 patientSource_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00002000;
+                bitField0_ |= 0x00004000;
                 break;
               } // case 90
               case 98: {
                 expectedArrivalTimePeriod_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00004000;
+                bitField0_ |= 0x00008000;
                 break;
               } // case 98
               case 106: {
                 remark_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00008000;
+                bitField0_ |= 0x00010000;
                 break;
               } // case 106
               case 114: {
                 consultationRoom_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00010000;
+                bitField0_ |= 0x00020000;
                 break;
               } // case 114
               case 122: {
                 mechanismCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00020000;
+                bitField0_ |= 0x00040000;
                 break;
               } // case 122
               case 130: {
                 mechanismName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00040000;
+                bitField0_ |= 0x00080000;
                 break;
               } // case 130
               case 138: {
                 deptName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 138
               case 146: {
                 doctorCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 146
               case 154: {
                 serviceItemName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 154
+              case 162: {
+                input.readMessage(
+                    getRegisterInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 162
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -11311,6 +11412,161 @@ public final class AppointmentCheckInOuterClass {
         return this;
       }
 
+      private data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo registerInfo_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder> registerInfoBuilder_;
+      /**
+       * <pre>
+       * 挂号人
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+       * @return Whether the registerInfo field is set.
+       */
+      public boolean hasRegisterInfo() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <pre>
+       * 挂号人
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+       * @return The registerInfo.
+       */
+      public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo getRegisterInfo() {
+        if (registerInfoBuilder_ == null) {
+          return registerInfo_ == null ? data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance() : registerInfo_;
+        } else {
+          return registerInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       * 挂号人
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+       */
+      public Builder setRegisterInfo(data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo value) {
+        if (registerInfoBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          registerInfo_ = value;
+        } else {
+          registerInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 挂号人
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+       */
+      public Builder setRegisterInfo(
+          data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder builderForValue) {
+        if (registerInfoBuilder_ == null) {
+          registerInfo_ = builderForValue.build();
+        } else {
+          registerInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 挂号人
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+       */
+      public Builder mergeRegisterInfo(data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo value) {
+        if (registerInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0) &&
+            registerInfo_ != null &&
+            registerInfo_ != data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance()) {
+            getRegisterInfoBuilder().mergeFrom(value);
+          } else {
+            registerInfo_ = value;
+          }
+        } else {
+          registerInfoBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 挂号人
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+       */
+      public Builder clearRegisterInfo() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        registerInfo_ = null;
+        if (registerInfoBuilder_ != null) {
+          registerInfoBuilder_.dispose();
+          registerInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 挂号人
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+       */
+      public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder getRegisterInfoBuilder() {
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return getRegisterInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       * 挂号人
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+       */
+      public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder getRegisterInfoOrBuilder() {
+        if (registerInfoBuilder_ != null) {
+          return registerInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return registerInfo_ == null ?
+              data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance() : registerInfo_;
+        }
+      }
+      /**
+       * <pre>
+       * 挂号人
+       * </pre>
+       *
+       * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder> 
+          getRegisterInfoFieldBuilder() {
+        if (registerInfoBuilder_ == null) {
+          registerInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder>(
+                  getRegisterInfo(),
+                  getParentForChildren(),
+                  isClean());
+          registerInfo_ = null;
+        }
+        return registerInfoBuilder_;
+      }
+
       private data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo patientInfo_;
       private com.google.protobuf.SingleFieldBuilderV3<
           data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder> patientInfoBuilder_;
@@ -11323,7 +11579,7 @@ public final class AppointmentCheckInOuterClass {
        * @return Whether the patientInfo field is set.
        */
       public boolean hasPatientInfo() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
        * <pre>
@@ -11356,7 +11612,7 @@ public final class AppointmentCheckInOuterClass {
         } else {
           patientInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -11374,7 +11630,7 @@ public final class AppointmentCheckInOuterClass {
         } else {
           patientInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -11387,7 +11643,7 @@ public final class AppointmentCheckInOuterClass {
        */
       public Builder mergePatientInfo(data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo value) {
         if (patientInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             patientInfo_ != null &&
             patientInfo_ != data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance()) {
             getPatientInfoBuilder().mergeFrom(value);
@@ -11397,7 +11653,7 @@ public final class AppointmentCheckInOuterClass {
         } else {
           patientInfoBuilder_.mergeFrom(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -11409,7 +11665,7 @@ public final class AppointmentCheckInOuterClass {
        * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
        */
       public Builder clearPatientInfo() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         patientInfo_ = null;
         if (patientInfoBuilder_ != null) {
           patientInfoBuilder_.dispose();
@@ -11426,7 +11682,7 @@ public final class AppointmentCheckInOuterClass {
        * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
        */
       public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder getPatientInfoBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return getPatientInfoFieldBuilder().getBuilder();
       }
@@ -11521,7 +11777,7 @@ public final class AppointmentCheckInOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         expectedArrivalTime_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -11535,7 +11791,7 @@ public final class AppointmentCheckInOuterClass {
        */
       public Builder clearExpectedArrivalTime() {
         expectedArrivalTime_ = getDefaultInstance().getExpectedArrivalTime();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -11553,7 +11809,7 @@ public final class AppointmentCheckInOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         expectedArrivalTime_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -11613,7 +11869,7 @@ public final class AppointmentCheckInOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         deptId_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -11627,7 +11883,7 @@ public final class AppointmentCheckInOuterClass {
        */
       public Builder clearDeptId() {
         deptId_ = getDefaultInstance().getDeptId();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
@@ -11645,7 +11901,7 @@ public final class AppointmentCheckInOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         deptId_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -11705,7 +11961,7 @@ public final class AppointmentCheckInOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         deptName_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -11719,7 +11975,7 @@ public final class AppointmentCheckInOuterClass {
        */
       public Builder clearDeptName() {
         deptName_ = getDefaultInstance().getDeptName();
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
@@ -11737,7 +11993,7 @@ public final class AppointmentCheckInOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         deptName_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -11797,7 +12053,7 @@ public final class AppointmentCheckInOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         doctorCode_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -11811,7 +12067,7 @@ public final class AppointmentCheckInOuterClass {
        */
       public Builder clearDoctorCode() {
         doctorCode_ = getDefaultInstance().getDoctorCode();
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
@@ -11829,7 +12085,7 @@ public final class AppointmentCheckInOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         doctorCode_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -11889,7 +12145,7 @@ public final class AppointmentCheckInOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         doctorName_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -11903,7 +12159,7 @@ public final class AppointmentCheckInOuterClass {
        */
       public Builder clearDoctorName() {
         doctorName_ = getDefaultInstance().getDoctorName();
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
       }
@@ -11921,7 +12177,7 @@ public final class AppointmentCheckInOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         doctorName_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -11981,7 +12237,7 @@ public final class AppointmentCheckInOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         serviceItemCode_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -11995,7 +12251,7 @@ public final class AppointmentCheckInOuterClass {
        */
       public Builder clearServiceItemCode() {
         serviceItemCode_ = getDefaultInstance().getServiceItemCode();
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
@@ -12013,7 +12269,7 @@ public final class AppointmentCheckInOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         serviceItemCode_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -12073,7 +12329,7 @@ public final class AppointmentCheckInOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         serviceItemName_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -12087,7 +12343,7 @@ public final class AppointmentCheckInOuterClass {
        */
       public Builder clearServiceItemName() {
         serviceItemName_ = getDefaultInstance().getServiceItemName();
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
@@ -12105,7 +12361,7 @@ public final class AppointmentCheckInOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         serviceItemName_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -12135,7 +12391,7 @@ public final class AppointmentCheckInOuterClass {
       public Builder setPrice(float value) {
 
         price_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -12148,7 +12404,7 @@ public final class AppointmentCheckInOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearPrice() {
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000400);
         price_ = 0F;
         onChanged();
         return this;
@@ -12209,7 +12465,7 @@ public final class AppointmentCheckInOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         creator_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -12223,7 +12479,7 @@ public final class AppointmentCheckInOuterClass {
        */
       public Builder clearCreator() {
         creator_ = getDefaultInstance().getCreator();
-        bitField0_ = (bitField0_ & ~0x00000400);
+        bitField0_ = (bitField0_ & ~0x00000800);
         onChanged();
         return this;
       }
@@ -12241,7 +12497,7 @@ public final class AppointmentCheckInOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         creator_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -12301,7 +12557,7 @@ public final class AppointmentCheckInOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         updater_ = value;
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -12315,7 +12571,7 @@ public final class AppointmentCheckInOuterClass {
        */
       public Builder clearUpdater() {
         updater_ = getDefaultInstance().getUpdater();
-        bitField0_ = (bitField0_ & ~0x00000800);
+        bitField0_ = (bitField0_ & ~0x00001000);
         onChanged();
         return this;
       }
@@ -12333,7 +12589,7 @@ public final class AppointmentCheckInOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         updater_ = value;
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -12393,7 +12649,7 @@ public final class AppointmentCheckInOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         costStrategy_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -12407,7 +12663,7 @@ public final class AppointmentCheckInOuterClass {
        */
       public Builder clearCostStrategy() {
         costStrategy_ = getDefaultInstance().getCostStrategy();
-        bitField0_ = (bitField0_ & ~0x00001000);
+        bitField0_ = (bitField0_ & ~0x00002000);
         onChanged();
         return this;
       }
@@ -12425,7 +12681,7 @@ public final class AppointmentCheckInOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         costStrategy_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -12485,7 +12741,7 @@ public final class AppointmentCheckInOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         patientSource_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -12499,7 +12755,7 @@ public final class AppointmentCheckInOuterClass {
        */
       public Builder clearPatientSource() {
         patientSource_ = getDefaultInstance().getPatientSource();
-        bitField0_ = (bitField0_ & ~0x00002000);
+        bitField0_ = (bitField0_ & ~0x00004000);
         onChanged();
         return this;
       }
@@ -12517,7 +12773,7 @@ public final class AppointmentCheckInOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         patientSource_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -12577,7 +12833,7 @@ public final class AppointmentCheckInOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         expectedArrivalTimePeriod_ = value;
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -12591,7 +12847,7 @@ public final class AppointmentCheckInOuterClass {
        */
       public Builder clearExpectedArrivalTimePeriod() {
         expectedArrivalTimePeriod_ = getDefaultInstance().getExpectedArrivalTimePeriod();
-        bitField0_ = (bitField0_ & ~0x00004000);
+        bitField0_ = (bitField0_ & ~0x00008000);
         onChanged();
         return this;
       }
@@ -12609,7 +12865,7 @@ public final class AppointmentCheckInOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         expectedArrivalTimePeriod_ = value;
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -12669,7 +12925,7 @@ public final class AppointmentCheckInOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         remark_ = value;
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00010000;
         onChanged();
         return this;
       }
@@ -12683,7 +12939,7 @@ public final class AppointmentCheckInOuterClass {
        */
       public Builder clearRemark() {
         remark_ = getDefaultInstance().getRemark();
-        bitField0_ = (bitField0_ & ~0x00008000);
+        bitField0_ = (bitField0_ & ~0x00010000);
         onChanged();
         return this;
       }
@@ -12701,7 +12957,7 @@ public final class AppointmentCheckInOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         remark_ = value;
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00010000;
         onChanged();
         return this;
       }
@@ -12761,7 +13017,7 @@ public final class AppointmentCheckInOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         consultationRoom_ = value;
-        bitField0_ |= 0x00010000;
+        bitField0_ |= 0x00020000;
         onChanged();
         return this;
       }
@@ -12775,7 +13031,7 @@ public final class AppointmentCheckInOuterClass {
        */
       public Builder clearConsultationRoom() {
         consultationRoom_ = getDefaultInstance().getConsultationRoom();
-        bitField0_ = (bitField0_ & ~0x00010000);
+        bitField0_ = (bitField0_ & ~0x00020000);
         onChanged();
         return this;
       }
@@ -12793,7 +13049,7 @@ public final class AppointmentCheckInOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         consultationRoom_ = value;
-        bitField0_ |= 0x00010000;
+        bitField0_ |= 0x00020000;
         onChanged();
         return this;
       }
@@ -12853,7 +13109,7 @@ public final class AppointmentCheckInOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         mechanismCode_ = value;
-        bitField0_ |= 0x00020000;
+        bitField0_ |= 0x00040000;
         onChanged();
         return this;
       }
@@ -12867,7 +13123,7 @@ public final class AppointmentCheckInOuterClass {
        */
       public Builder clearMechanismCode() {
         mechanismCode_ = getDefaultInstance().getMechanismCode();
-        bitField0_ = (bitField0_ & ~0x00020000);
+        bitField0_ = (bitField0_ & ~0x00040000);
         onChanged();
         return this;
       }
@@ -12885,7 +13141,7 @@ public final class AppointmentCheckInOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         mechanismCode_ = value;
-        bitField0_ |= 0x00020000;
+        bitField0_ |= 0x00040000;
         onChanged();
         return this;
       }
@@ -12945,7 +13201,7 @@ public final class AppointmentCheckInOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         mechanismName_ = value;
-        bitField0_ |= 0x00040000;
+        bitField0_ |= 0x00080000;
         onChanged();
         return this;
       }
@@ -12959,7 +13215,7 @@ public final class AppointmentCheckInOuterClass {
        */
       public Builder clearMechanismName() {
         mechanismName_ = getDefaultInstance().getMechanismName();
-        bitField0_ = (bitField0_ & ~0x00040000);
+        bitField0_ = (bitField0_ & ~0x00080000);
         onChanged();
         return this;
       }
@@ -12977,7 +13233,7 @@ public final class AppointmentCheckInOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         mechanismName_ = value;
-        bitField0_ |= 0x00040000;
+        bitField0_ |= 0x00080000;
         onChanged();
         return this;
       }
@@ -15967,6 +16223,16 @@ public final class AppointmentCheckInOuterClass {
      */
     com.google.protobuf.ByteString
         getDeptNameBytes();
+
+    /**
+     * <pre>
+     * 价格
+     * </pre>
+     *
+     * <code>float price = 10;</code>
+     * @return The price.
+     */
+    float getPrice();
   }
   /**
    * Protobuf type {@code apollo.appointment_check_in.AppointmentList}
@@ -16449,6 +16715,21 @@ public final class AppointmentCheckInOuterClass {
       }
     }
 
+    public static final int PRICE_FIELD_NUMBER = 10;
+    private float price_ = 0F;
+    /**
+     * <pre>
+     * 价格
+     * </pre>
+     *
+     * <code>float price = 10;</code>
+     * @return The price.
+     */
+    @java.lang.Override
+    public float getPrice() {
+      return price_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -16490,6 +16771,9 @@ public final class AppointmentCheckInOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, deptName_);
       }
+      if (java.lang.Float.floatToRawIntBits(price_) != 0) {
+        output.writeFloat(10, price_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -16527,6 +16811,10 @@ public final class AppointmentCheckInOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, deptName_);
       }
+      if (java.lang.Float.floatToRawIntBits(price_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(10, price_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -16560,6 +16848,9 @@ public final class AppointmentCheckInOuterClass {
           .equals(other.getDeptId())) return false;
       if (!getDeptName()
           .equals(other.getDeptName())) return false;
+      if (java.lang.Float.floatToIntBits(getPrice())
+          != java.lang.Float.floatToIntBits(
+              other.getPrice())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -16591,6 +16882,9 @@ public final class AppointmentCheckInOuterClass {
       hash = (53 * hash) + getDeptId().hashCode();
       hash = (37 * hash) + DEPT_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getDeptName().hashCode();
+      hash = (37 * hash) + PRICE_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getPrice());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -16737,6 +17031,7 @@ public final class AppointmentCheckInOuterClass {
         bitField0_ = (bitField0_ & ~0x00000040);
         deptId_ = "";
         deptName_ = "";
+        price_ = 0F;
         return this;
       }
 
@@ -16806,6 +17101,9 @@ public final class AppointmentCheckInOuterClass {
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.deptName_ = deptName_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.price_ = price_;
         }
       }
 
@@ -16919,6 +17217,9 @@ public final class AppointmentCheckInOuterClass {
           bitField0_ |= 0x00000100;
           onChanged();
         }
+        if (other.getPrice() != 0F) {
+          setPrice(other.getPrice());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -16998,6 +17299,11 @@ public final class AppointmentCheckInOuterClass {
                 bitField0_ |= 0x00000100;
                 break;
               } // case 74
+              case 85: {
+                price_ = input.readFloat();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 85
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -18059,6 +18365,50 @@ public final class AppointmentCheckInOuterClass {
         checkByteStringIsUtf8(value);
         deptName_ = value;
         bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private float price_ ;
+      /**
+       * <pre>
+       * 价格
+       * </pre>
+       *
+       * <code>float price = 10;</code>
+       * @return The price.
+       */
+      @java.lang.Override
+      public float getPrice() {
+        return price_;
+      }
+      /**
+       * <pre>
+       * 价格
+       * </pre>
+       *
+       * <code>float price = 10;</code>
+       * @param value The price to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPrice(float value) {
+
+        price_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 价格
+       * </pre>
+       *
+       * <code>float price = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPrice() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        price_ = 0F;
         onChanged();
         return this;
       }
@@ -23367,76 +23717,78 @@ public final class AppointmentCheckInOuterClass {
       "pected_end_time\030\026 \001(\t\022\017\n\007weekday\030\035 \001(\t\022\016" +
       "\n\006remark\030\027 \001(\t\022\031\n\021consultation_room\030\030 \001(" +
       "\t\022\026\n\016mechanism_code\030\031 \001(\t\022\026\n\016mechanism_n" +
-      "ame\030\032 \001(\t\"\347\003\n\rCreateRequest\022\026\n\016appointme" +
-      "nt_id\030\001 \001(\003\022:\n\014patient_info\030\002 \001(\0132$.data" +
-      ".medical.TMedicalRecordUserInfo\022\035\n\025expec" +
-      "ted_arrival_time\030\003 \001(\t\022\017\n\007dept_id\030\004 \001(\t\022" +
-      "\021\n\tdept_name\030\021 \001(\t\022\023\n\013doctor_code\030\022 \001(\t\022" +
-      "\023\n\013doctor_name\030\005 \001(\t\022\031\n\021service_item_cod" +
-      "e\030\006 \001(\t\022\031\n\021service_item_name\030\023 \001(\t\022\r\n\005pr" +
-      "ice\030\007 \001(\002\022\017\n\007creator\030\010 \001(\t\022\017\n\007updater\030\t " +
-      "\001(\t\022\025\n\rcost_strategy\030\n \001(\t\022\026\n\016patient_so" +
-      "urce\030\013 \001(\t\022$\n\034expected_arrival_time_peri" +
-      "od\030\014 \001(\t\022\016\n\006remark\030\r \001(\t\022\031\n\021consultation" +
-      "_room\030\016 \001(\t\022\026\n\016mechanism_code\030\017 \001(\t\022\026\n\016m" +
-      "echanism_name\030\020 \001(\t\"k\n\023UpdateStatusReque" +
-      "st\022\026\n\016appointment_id\030\001 \001(\t\022\032\n\022appointmen" +
-      "t_status\030\002 \001(\003\022\017\n\007creator\030\003 \001(\t\022\017\n\007updat" +
-      "er\030\004 \001(\t\"K\n\027RemainingTicketsRequest\022\030\n\020a" +
-      "ppointment_date\030\001 \001(\t\022\026\n\016mechanism_code\030" +
-      "\002 \001(\t\"b\n\030RemainingTicketsResponse\022F\n\020app" +
-      "ointment_list\030\001 \003(\0132,.apollo.appointment" +
-      "_check_in.AppointmentList\"\370\001\n\017Appointmen" +
-      "tList\022\023\n\013doctor_code\030\001 \001(\t\022\023\n\013doctor_nam" +
-      "e\030\002 \001(\t\022\017\n\007postion\030\003 \001(\t\022\021\n\troom_name\030\004 " +
-      "\001(\t\022\036\n\026registration_type_code\030\005 \001(\t\022\036\n\026r" +
-      "egistration_type_name\030\006 \001(\t\0223\n\004plan\030\007 \003(" +
-      "\0132%.apollo.appointment_check_in.PlanList" +
-      "\022\017\n\007dept_id\030\010 \001(\t\022\021\n\tdept_name\030\t \001(\t\"]\n\010" +
-      "PlanList\022\023\n\013time_period\030\001 \001(\t\022\r\n\005total\030\002" +
-      " \001(\003\022\016\n\006usable\030\003 \001(\003\022\035\n\025stop_diagnosis_s" +
-      "tatus\030\004 \001(\010\"\224\001\n\032IsAppointmentDirectReque" +
-      "st\022\026\n\016mechanism_code\030\001 \001(\t\022\017\n\007dept_id\030\002 " +
-      "\001(\t\022\023\n\013doctor_code\030\003 \001(\t\022\034\n\024effective_st" +
-      "art_time\030\004 \001(\t\022\032\n\022effective_end_time\030\005 \001" +
-      "(\t\"\246\001\n\036IsAppointmentSchedulingRequest\022\026\n" +
-      "\016mechanism_code\030\001 \001(\t\022\017\n\007dept_id\030\002 \001(\t\022\023" +
-      "\n\013doctor_code\030\003 \001(\t\022\026\n\016effective_date\030\004 " +
-      "\001(\t\022\035\n\025effective_time_period\030\005 \003(\t\022\017\n\007we" +
-      "ekday\030\006 \003(\t\"`\n\022GetByDoctorRequest\022\026\n\016mec" +
+      "ame\030\032 \001(\t\"\244\004\n\rCreateRequest\022\026\n\016appointme" +
+      "nt_id\030\001 \001(\003\022;\n\rregister_info\030\024 \001(\0132$.dat" +
+      "a.medical.TMedicalRecordUserInfo\022:\n\014pati" +
+      "ent_info\030\002 \001(\0132$.data.medical.TMedicalRe" +
+      "cordUserInfo\022\035\n\025expected_arrival_time\030\003 " +
+      "\001(\t\022\017\n\007dept_id\030\004 \001(\t\022\021\n\tdept_name\030\021 \001(\t\022" +
+      "\023\n\013doctor_code\030\022 \001(\t\022\023\n\013doctor_name\030\005 \001(" +
+      "\t\022\031\n\021service_item_code\030\006 \001(\t\022\031\n\021service_" +
+      "item_name\030\023 \001(\t\022\r\n\005price\030\007 \001(\002\022\017\n\007creato" +
+      "r\030\010 \001(\t\022\017\n\007updater\030\t \001(\t\022\025\n\rcost_strateg" +
+      "y\030\n \001(\t\022\026\n\016patient_source\030\013 \001(\t\022$\n\034expec" +
+      "ted_arrival_time_period\030\014 \001(\t\022\016\n\006remark\030" +
+      "\r \001(\t\022\031\n\021consultation_room\030\016 \001(\t\022\026\n\016mech" +
+      "anism_code\030\017 \001(\t\022\026\n\016mechanism_name\030\020 \001(\t" +
+      "\"k\n\023UpdateStatusRequest\022\026\n\016appointment_i" +
+      "d\030\001 \001(\t\022\032\n\022appointment_status\030\002 \001(\003\022\017\n\007c" +
+      "reator\030\003 \001(\t\022\017\n\007updater\030\004 \001(\t\"K\n\027Remaini" +
+      "ngTicketsRequest\022\030\n\020appointment_date\030\001 \001" +
+      "(\t\022\026\n\016mechanism_code\030\002 \001(\t\"b\n\030RemainingT" +
+      "icketsResponse\022F\n\020appointment_list\030\001 \003(\013" +
+      "2,.apollo.appointment_check_in.Appointme" +
+      "ntList\"\207\002\n\017AppointmentList\022\023\n\013doctor_cod" +
+      "e\030\001 \001(\t\022\023\n\013doctor_name\030\002 \001(\t\022\017\n\007postion\030" +
+      "\003 \001(\t\022\021\n\troom_name\030\004 \001(\t\022\036\n\026registration" +
+      "_type_code\030\005 \001(\t\022\036\n\026registration_type_na" +
+      "me\030\006 \001(\t\0223\n\004plan\030\007 \003(\0132%.apollo.appointm" +
+      "ent_check_in.PlanList\022\017\n\007dept_id\030\010 \001(\t\022\021" +
+      "\n\tdept_name\030\t \001(\t\022\r\n\005price\030\n \001(\002\"]\n\010Plan" +
+      "List\022\023\n\013time_period\030\001 \001(\t\022\r\n\005total\030\002 \001(\003" +
+      "\022\016\n\006usable\030\003 \001(\003\022\035\n\025stop_diagnosis_statu" +
+      "s\030\004 \001(\010\"\224\001\n\032IsAppointmentDirectRequest\022\026" +
+      "\n\016mechanism_code\030\001 \001(\t\022\017\n\007dept_id\030\002 \001(\t\022" +
+      "\023\n\013doctor_code\030\003 \001(\t\022\034\n\024effective_start_" +
+      "time\030\004 \001(\t\022\032\n\022effective_end_time\030\005 \001(\t\"\246" +
+      "\001\n\036IsAppointmentSchedulingRequest\022\026\n\016mec" +
       "hanism_code\030\001 \001(\t\022\017\n\007dept_id\030\002 \001(\t\022\023\n\013do" +
-      "ctor_code\030\003 \003(\t\022\014\n\004date\030\004 \001(\t2\303\010\n\031Appoin" +
-      "tmentCheckInService\022\202\001\n\004List\022(.apollo.ap" +
-      "pointment_check_in.ListRequest\032).apollo." +
-      "appointment_check_in.ListResponse\"%\202\323\344\223\002" +
-      "\037\022\035/v1/appointment_check_in/list\022\261\001\n\023IsA" +
-      "ppointmentDirect\0227.apollo.appointment_ch" +
-      "eck_in.IsAppointmentDirectRequest\032).apol" +
-      "lo.appointment_check_in.ListResponse\"6\202\323" +
-      "\344\223\0020\022./v1/appointment_check_in/is_appoin" +
-      "tment_direct\022\275\001\n\027IsAppointmentScheduling" +
-      "\022;.apollo.appointment_check_in.IsAppoint" +
-      "mentSchedulingRequest\032).apollo.appointme" +
-      "nt_check_in.ListResponse\":\202\323\344\223\0024\0222/v1/ap" +
-      "pointment_check_in/is_appointment_schedu" +
-      "ling\022\263\001\n\020RemainingTickets\0224.apollo.appoi" +
-      "ntment_check_in.RemainingTicketsRequest\032" +
-      "5.apollo.appointment_check_in.RemainingT" +
-      "icketsResponse\"2\202\323\344\223\002,\022*/v1/appointment_" +
-      "check_in/remaining_tickets\022k\n\013GetByDocto" +
-      "r\022/.apollo.appointment_check_in.GetByDoc" +
-      "torRequest\032).apollo.appointment_check_in" +
-      ".ListResponse\"\000\022q\n\006Create\022*.apollo.appoi" +
-      "ntment_check_in.CreateRequest\032\026.google.p" +
-      "rotobuf.Empty\"#\202\323\344\223\002\035\"\030/v1/appointment_c" +
-      "heck_in:\001*\022\226\001\n\014UpdateStatus\0220.apollo.app" +
-      "ointment_check_in.UpdateStatusRequest\032/." +
-      "apollo.appointment_check_in.AppointmentC" +
-      "heckIn\"#\202\323\344\223\002\035\032\030/v1/appointment_check_in" +
-      ":\001*Bx\n\031zeus.appointment_check_inB\034Appoin" +
-      "tmentCheckInOuterClassZ=gitlab.yzygs.com" +
-      "/physician/idl/go/apollo/appointment_che" +
-      "ck_inb\006proto3"
+      "ctor_code\030\003 \001(\t\022\026\n\016effective_date\030\004 \001(\t\022" +
+      "\035\n\025effective_time_period\030\005 \003(\t\022\017\n\007weekda" +
+      "y\030\006 \003(\t\"`\n\022GetByDoctorRequest\022\026\n\016mechani" +
+      "sm_code\030\001 \001(\t\022\017\n\007dept_id\030\002 \001(\t\022\023\n\013doctor" +
+      "_code\030\003 \003(\t\022\014\n\004date\030\004 \001(\t2\303\010\n\031Appointmen" +
+      "tCheckInService\022\202\001\n\004List\022(.apollo.appoin" +
+      "tment_check_in.ListRequest\032).apollo.appo" +
+      "intment_check_in.ListResponse\"%\202\323\344\223\002\037\022\035/" +
+      "v1/appointment_check_in/list\022\261\001\n\023IsAppoi" +
+      "ntmentDirect\0227.apollo.appointment_check_" +
+      "in.IsAppointmentDirectRequest\032).apollo.a" +
+      "ppointment_check_in.ListResponse\"6\202\323\344\223\0020" +
+      "\022./v1/appointment_check_in/is_appointmen" +
+      "t_direct\022\275\001\n\027IsAppointmentScheduling\022;.a" +
+      "pollo.appointment_check_in.IsAppointment" +
+      "SchedulingRequest\032).apollo.appointment_c" +
+      "heck_in.ListResponse\":\202\323\344\223\0024\0222/v1/appoin" +
+      "tment_check_in/is_appointment_scheduling" +
+      "\022\263\001\n\020RemainingTickets\0224.apollo.appointme" +
+      "nt_check_in.RemainingTicketsRequest\0325.ap" +
+      "ollo.appointment_check_in.RemainingTicke" +
+      "tsResponse\"2\202\323\344\223\002,\022*/v1/appointment_chec" +
+      "k_in/remaining_tickets\022k\n\013GetByDoctor\022/." +
+      "apollo.appointment_check_in.GetByDoctorR" +
+      "equest\032).apollo.appointment_check_in.Lis" +
+      "tResponse\"\000\022q\n\006Create\022*.apollo.appointme" +
+      "nt_check_in.CreateRequest\032\026.google.proto" +
+      "buf.Empty\"#\202\323\344\223\002\035\"\030/v1/appointment_check" +
+      "_in:\001*\022\226\001\n\014UpdateStatus\0220.apollo.appoint" +
+      "ment_check_in.UpdateStatusRequest\032/.apol" +
+      "lo.appointment_check_in.AppointmentCheck" +
+      "In\"#\202\323\344\223\002\035\032\030/v1/appointment_check_in:\001*B" +
+      "x\n\031zeus.appointment_check_inB\034Appointmen" +
+      "tCheckInOuterClassZ=gitlab.yzygs.com/phy" +
+      "sician/idl/go/apollo/appointment_check_i" +
+      "nb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -23476,7 +23828,7 @@ public final class AppointmentCheckInOuterClass {
     internal_static_apollo_appointment_check_in_CreateRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_appointment_check_in_CreateRequest_descriptor,
-        new java.lang.String[] { "AppointmentId", "PatientInfo", "ExpectedArrivalTime", "DeptId", "DeptName", "DoctorCode", "DoctorName", "ServiceItemCode", "ServiceItemName", "Price", "Creator", "Updater", "CostStrategy", "PatientSource", "ExpectedArrivalTimePeriod", "Remark", "ConsultationRoom", "MechanismCode", "MechanismName", });
+        new java.lang.String[] { "AppointmentId", "RegisterInfo", "PatientInfo", "ExpectedArrivalTime", "DeptId", "DeptName", "DoctorCode", "DoctorName", "ServiceItemCode", "ServiceItemName", "Price", "Creator", "Updater", "CostStrategy", "PatientSource", "ExpectedArrivalTimePeriod", "Remark", "ConsultationRoom", "MechanismCode", "MechanismName", });
     internal_static_apollo_appointment_check_in_UpdateStatusRequest_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_appointment_check_in_UpdateStatusRequest_fieldAccessorTable = new
@@ -23500,7 +23852,7 @@ public final class AppointmentCheckInOuterClass {
     internal_static_apollo_appointment_check_in_AppointmentList_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_appointment_check_in_AppointmentList_descriptor,
-        new java.lang.String[] { "DoctorCode", "DoctorName", "Postion", "RoomName", "RegistrationTypeCode", "RegistrationTypeName", "Plan", "DeptId", "DeptName", });
+        new java.lang.String[] { "DoctorCode", "DoctorName", "Postion", "RoomName", "RegistrationTypeCode", "RegistrationTypeName", "Plan", "DeptId", "DeptName", "Price", });
     internal_static_apollo_appointment_check_in_PlanList_descriptor =
       getDescriptor().getMessageTypes().get(9);
     internal_static_apollo_appointment_check_in_PlanList_fieldAccessorTable = new

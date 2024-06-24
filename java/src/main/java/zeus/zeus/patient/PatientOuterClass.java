@@ -26947,7 +26947,7 @@ public final class PatientOuterClass {
       "_method_name\030& \001(\t\022\033\n\023tmc_use_method_nam" +
       "e\030\' \001(\t\"a\n\024MedicalRecordInspect\0229\n\014inspe" +
       "ct_info\030\001 \001(\0132#.data.medical.TMedicalRec" +
-      "ordInspect\022\016\n\006status\030\002 \001(\0032\220\005\n\016PatientSe" +
+      "ordInspect\022\016\n\006status\030\002 \001(\0032\253\006\n\016PatientSe" +
       "rvice\022l\n\013PatientList\022 .zeus.patient.Pati" +
       "entListRequest\032!.zeus.patient.PatientLis" +
       "tResponse\"\030\202\323\344\223\002\022\022\020/v1/patient/list\022\266\001\n\033" +
@@ -26964,9 +26964,13 @@ public final class PatientOuterClass {
       "hives\0220.zeus.patient.CreateUpdatePatient" +
       "ArchivesRequest\032\026.google.protobuf.Empty\"" +
       ",\202\323\344\223\002&\"!/v1/patient/archives/creat_upda" +
-      "te:\001*BQ\n\014zeus.patientB\021PatientOuterClass" +
-      "Z.gitlab.yzygs.com/physician/idl/go/zeus" +
-      "/patientb\006proto3"
+      "te:\001*\022\230\001\n\026GetPatientArchivesInfo\022..data." +
+      "medical.GetTMedicalRecordUserInfoRequest" +
+      "\032$.data.medical.TMedicalRecordUserInfo\"(" +
+      "\202\323\344\223\002\"\022 /v1/patient/archives/{patientId}" +
+      "BQ\n\014zeus.patientB\021PatientOuterClassZ.git" +
+      "lab.yzygs.com/physician/idl/go/zeus/pati" +
+      "entb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

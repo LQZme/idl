@@ -369,10 +369,15 @@
           "type": "string",
           "format": "int64",
           "title": "毒性 0无 1无毒 2小毒 3大毒 4有毒"
-        },
-        "price": {
-          "type": "string",
-          "title": "价格"
+        }
+      }
+    },
+    "gaeaPrescriptionCheckResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32"
         }
       }
     },
@@ -605,6 +610,9 @@
         "total_dosage": {
           "type": "integer",
           "format": "int32"
+        },
+        "total_price": {
+          "type": "string"
         },
         "audit_user": {
           "type": "string"
@@ -876,10 +884,12 @@
           "type": "string"
         },
         "quantity": {
-          "type": "integer",
-          "format": "int32"
+          "type": "string"
         },
         "unit": {
+          "type": "string"
+        },
+        "price": {
           "type": "string"
         }
       }

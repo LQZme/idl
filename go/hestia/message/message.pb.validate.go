@@ -732,6 +732,8 @@ func (m *ListMessageRequest) validate(all bool) error {
 
 	// no validation rules for IsViewed
 
+	// no validation rules for IsUpdateViewed
+
 	if len(errors) > 0 {
 		return ListMessageRequestMultiError(errors)
 	}

@@ -37,6 +37,8 @@ type PrescriptionServiceClient interface {
 	GetOperationRecord(ctx context.Context, in *PrescriptionGetOperationRecordRequest, opts ...grpc.CallOption) (*PrescriptionGetOperationRecordResponse, error)
 	// 获取处方单打印数据
 	GetPrintData(ctx context.Context, in *PrescriptionGetPrintDataRequest, opts ...grpc.CallOption) (*PrescriptionGetPrintDataResponse, error)
+	// 处方单是否进行到调配(及已发药)阶段
+	PrescriptionCheck(ctx context.Context, in *PrescriptionNoRequest, opts ...grpc.CallOption) (*PrescriptionCheckResponse, error)
 }
 
 type prescriptionServiceClient struct {
@@ -110,6 +112,15 @@ func (c *prescriptionServiceClient) GetPrintData(ctx context.Context, in *Prescr
 	return out, nil
 }
 
+func (c *prescriptionServiceClient) PrescriptionCheck(ctx context.Context, in *PrescriptionNoRequest, opts ...grpc.CallOption) (*PrescriptionCheckResponse, error) {
+	out := new(PrescriptionCheckResponse)
+	err := c.cc.Invoke(ctx, "/gaea.PrescriptionService/PrescriptionCheck", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // PrescriptionServiceServer is the server API for PrescriptionService service.
 // All implementations must embed UnimplementedPrescriptionServiceServer
 // for forward compatibility
@@ -128,6 +139,8 @@ type PrescriptionServiceServer interface {
 	GetOperationRecord(context.Context, *PrescriptionGetOperationRecordRequest) (*PrescriptionGetOperationRecordResponse, error)
 	// 获取处方单打印数据
 	GetPrintData(context.Context, *PrescriptionGetPrintDataRequest) (*PrescriptionGetPrintDataResponse, error)
+	// 处方单是否进行到调配(及已发药)阶段
+	PrescriptionCheck(context.Context, *PrescriptionNoRequest) (*PrescriptionCheckResponse, error)
 	mustEmbedUnimplementedPrescriptionServiceServer()
 }
 
@@ -155,6 +168,9 @@ func (UnimplementedPrescriptionServiceServer) GetOperationRecord(context.Context
 }
 func (UnimplementedPrescriptionServiceServer) GetPrintData(context.Context, *PrescriptionGetPrintDataRequest) (*PrescriptionGetPrintDataResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetPrintData not implemented")
+}
+func (UnimplementedPrescriptionServiceServer) PrescriptionCheck(context.Context, *PrescriptionNoRequest) (*PrescriptionCheckResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method PrescriptionCheck not implemented")
 }
 func (UnimplementedPrescriptionServiceServer) mustEmbedUnimplementedPrescriptionServiceServer() {}
 
@@ -295,6 +311,24 @@ func _PrescriptionService_GetPrintData_Handler(srv interface{}, ctx context.Cont
 	return interceptor(ctx, in, info, handler)
 }
 
+func _PrescriptionService_PrescriptionCheck_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(PrescriptionNoRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PrescriptionServiceServer).PrescriptionCheck(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/gaea.PrescriptionService/PrescriptionCheck",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PrescriptionServiceServer).PrescriptionCheck(ctx, req.(*PrescriptionNoRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // PrescriptionService_ServiceDesc is the grpc.ServiceDesc for PrescriptionService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -329,6 +363,10 @@ var PrescriptionService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetPrintData",
 			Handler:    _PrescriptionService_GetPrintData_Handler,
+		},
+		{
+			MethodName: "PrescriptionCheck",
+			Handler:    _PrescriptionService_PrescriptionCheck_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

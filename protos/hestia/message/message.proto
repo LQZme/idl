@@ -70,7 +70,7 @@ enum Type {
 message Message {
   int64 id = 1;
   Type type = 2; // 消息类型
-  int64 user_id = 3; // 用户id
+  string user_id = 3; // 用户id
   string title = 4; // 标题
   string content = 5; // 内容
   string notice_time = 6; // 通知时间
@@ -91,7 +91,7 @@ enum Action {
 message MessageMQ {
   Action action = 1;
   Type type = 2; // 消息类型
-  int64 user_id = 3; // 用户id
+  string user_id = 3; // 用户id
   string title = 4; // 消息标题
   string content = 5; // 消息内容
   string notice_time = 6; // 通知时间
@@ -112,7 +112,7 @@ message DeleteMessageRequest {
 }
 
 message DeleteMessageWithBusinessRequest {
-  int64 user_id = 1;
+  string user_id = 1;
   string business_uuid = 2;
 }
 
@@ -133,11 +133,12 @@ message ListMessageRequest {
   uint32 page = 2; // 页码
   uint32 pageSize = 3; // 每页条数
   SendState send = 4; // 筛选条件-send_time
-  int64 user_id = 5; // 筛选条件-用户id
+  string user_id = 5; // 筛选条件-用户id
   string business_uuid = 6; // 筛选条件-业务方消息uuid
   string notice_start_time = 7; // 通知时间筛选-开始时间
   string notice_end_time = 8; // 通知时间筛选-开始时间
   IsViewed is_viewed = 9; // 是否已查看
+  bool isUpdateViewed = 10; // 是否将查到的message更新为已查看
 }
 
 message ListMessageResponse {
@@ -146,7 +147,7 @@ message ListMessageResponse {
 }
 
 message MiniHomeRequest {
-  int64 user_id = 1;
+  string user_id = 1;
 }
 
 message MiniHomeResponse {

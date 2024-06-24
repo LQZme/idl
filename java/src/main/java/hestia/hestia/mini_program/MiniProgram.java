@@ -4450,40 +4450,40 @@ public final class MiniProgram {
      *医生code
      * </pre>
      *
-     * <code>string docker_code = 1;</code>
-     * @return The dockerCode.
+     * <code>string doctor_code = 1;</code>
+     * @return The doctorCode.
      */
-    java.lang.String getDockerCode();
+    java.lang.String getDoctorCode();
     /**
      * <pre>
      *医生code
      * </pre>
      *
-     * <code>string docker_code = 1;</code>
-     * @return The bytes for dockerCode.
+     * <code>string doctor_code = 1;</code>
+     * @return The bytes for doctorCode.
      */
     com.google.protobuf.ByteString
-        getDockerCodeBytes();
+        getDoctorCodeBytes();
 
     /**
      * <pre>
      *医生名称
      * </pre>
      *
-     * <code>string docker_name = 2;</code>
-     * @return The dockerName.
+     * <code>string doctor_name = 2;</code>
+     * @return The doctorName.
      */
-    java.lang.String getDockerName();
+    java.lang.String getDoctorName();
     /**
      * <pre>
      *医生名称
      * </pre>
      *
-     * <code>string docker_name = 2;</code>
-     * @return The bytes for dockerName.
+     * <code>string doctor_name = 2;</code>
+     * @return The bytes for doctorName.
      */
     com.google.protobuf.ByteString
-        getDockerNameBytes();
+        getDoctorNameBytes();
 
     /**
      * <pre>
@@ -4510,40 +4510,40 @@ public final class MiniProgram {
      *医生描述
      * </pre>
      *
-     * <code>string docker_desc = 4;</code>
-     * @return The dockerDesc.
+     * <code>string doctor_desc = 4;</code>
+     * @return The doctorDesc.
      */
-    java.lang.String getDockerDesc();
+    java.lang.String getDoctorDesc();
     /**
      * <pre>
      *医生描述
      * </pre>
      *
-     * <code>string docker_desc = 4;</code>
-     * @return The bytes for dockerDesc.
+     * <code>string doctor_desc = 4;</code>
+     * @return The bytes for doctorDesc.
      */
     com.google.protobuf.ByteString
-        getDockerDescBytes();
+        getDoctorDescBytes();
 
     /**
      * <pre>
      *用户头像
      * </pre>
      *
-     * <code>string docker_avatar = 5;</code>
-     * @return The dockerAvatar.
+     * <code>string doctor_avatar = 5;</code>
+     * @return The doctorAvatar.
      */
-    java.lang.String getDockerAvatar();
+    java.lang.String getDoctorAvatar();
     /**
      * <pre>
      *用户头像
      * </pre>
      *
-     * <code>string docker_avatar = 5;</code>
-     * @return The bytes for dockerAvatar.
+     * <code>string doctor_avatar = 5;</code>
+     * @return The bytes for doctorAvatar.
      */
     com.google.protobuf.ByteString
-        getDockerAvatarBytes();
+        getDoctorAvatarBytes();
 
     /**
      * <code>repeated .hestia.mini_program.TickerTimeInfo time_info = 6;</code>
@@ -4652,11 +4652,11 @@ public final class MiniProgram {
       super(builder);
     }
     private TicketInfo() {
-      dockerCode_ = "";
-      dockerName_ = "";
+      doctorCode_ = "";
+      doctorName_ = "";
       postion_ = "";
-      dockerDesc_ = "";
-      dockerAvatar_ = "";
+      doctorDesc_ = "";
+      doctorAvatar_ = "";
       timeInfo_ = java.util.Collections.emptyList();
       period_ = "";
       registrationTypeName_ = "";
@@ -4683,27 +4683,27 @@ public final class MiniProgram {
               hestia.mini_program.MiniProgram.TicketInfo.class, hestia.mini_program.MiniProgram.TicketInfo.Builder.class);
     }
 
-    public static final int DOCKER_CODE_FIELD_NUMBER = 1;
+    public static final int DOCTOR_CODE_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object dockerCode_ = "";
+    private volatile java.lang.Object doctorCode_ = "";
     /**
      * <pre>
      *医生code
      * </pre>
      *
-     * <code>string docker_code = 1;</code>
-     * @return The dockerCode.
+     * <code>string doctor_code = 1;</code>
+     * @return The doctorCode.
      */
     @java.lang.Override
-    public java.lang.String getDockerCode() {
-      java.lang.Object ref = dockerCode_;
+    public java.lang.String getDoctorCode() {
+      java.lang.Object ref = doctorCode_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        dockerCode_ = s;
+        doctorCode_ = s;
         return s;
       }
     }
@@ -4712,45 +4712,45 @@ public final class MiniProgram {
      *医生code
      * </pre>
      *
-     * <code>string docker_code = 1;</code>
-     * @return The bytes for dockerCode.
+     * <code>string doctor_code = 1;</code>
+     * @return The bytes for doctorCode.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getDockerCodeBytes() {
-      java.lang.Object ref = dockerCode_;
+        getDoctorCodeBytes() {
+      java.lang.Object ref = doctorCode_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        dockerCode_ = b;
+        doctorCode_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int DOCKER_NAME_FIELD_NUMBER = 2;
+    public static final int DOCTOR_NAME_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object dockerName_ = "";
+    private volatile java.lang.Object doctorName_ = "";
     /**
      * <pre>
      *医生名称
      * </pre>
      *
-     * <code>string docker_name = 2;</code>
-     * @return The dockerName.
+     * <code>string doctor_name = 2;</code>
+     * @return The doctorName.
      */
     @java.lang.Override
-    public java.lang.String getDockerName() {
-      java.lang.Object ref = dockerName_;
+    public java.lang.String getDoctorName() {
+      java.lang.Object ref = doctorName_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        dockerName_ = s;
+        doctorName_ = s;
         return s;
       }
     }
@@ -4759,18 +4759,18 @@ public final class MiniProgram {
      *医生名称
      * </pre>
      *
-     * <code>string docker_name = 2;</code>
-     * @return The bytes for dockerName.
+     * <code>string doctor_name = 2;</code>
+     * @return The bytes for doctorName.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getDockerNameBytes() {
-      java.lang.Object ref = dockerName_;
+        getDoctorNameBytes() {
+      java.lang.Object ref = doctorName_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        dockerName_ = b;
+        doctorName_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -4824,27 +4824,27 @@ public final class MiniProgram {
       }
     }
 
-    public static final int DOCKER_DESC_FIELD_NUMBER = 4;
+    public static final int DOCTOR_DESC_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object dockerDesc_ = "";
+    private volatile java.lang.Object doctorDesc_ = "";
     /**
      * <pre>
      *医生描述
      * </pre>
      *
-     * <code>string docker_desc = 4;</code>
-     * @return The dockerDesc.
+     * <code>string doctor_desc = 4;</code>
+     * @return The doctorDesc.
      */
     @java.lang.Override
-    public java.lang.String getDockerDesc() {
-      java.lang.Object ref = dockerDesc_;
+    public java.lang.String getDoctorDesc() {
+      java.lang.Object ref = doctorDesc_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        dockerDesc_ = s;
+        doctorDesc_ = s;
         return s;
       }
     }
@@ -4853,45 +4853,45 @@ public final class MiniProgram {
      *医生描述
      * </pre>
      *
-     * <code>string docker_desc = 4;</code>
-     * @return The bytes for dockerDesc.
+     * <code>string doctor_desc = 4;</code>
+     * @return The bytes for doctorDesc.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getDockerDescBytes() {
-      java.lang.Object ref = dockerDesc_;
+        getDoctorDescBytes() {
+      java.lang.Object ref = doctorDesc_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        dockerDesc_ = b;
+        doctorDesc_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int DOCKER_AVATAR_FIELD_NUMBER = 5;
+    public static final int DOCTOR_AVATAR_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object dockerAvatar_ = "";
+    private volatile java.lang.Object doctorAvatar_ = "";
     /**
      * <pre>
      *用户头像
      * </pre>
      *
-     * <code>string docker_avatar = 5;</code>
-     * @return The dockerAvatar.
+     * <code>string doctor_avatar = 5;</code>
+     * @return The doctorAvatar.
      */
     @java.lang.Override
-    public java.lang.String getDockerAvatar() {
-      java.lang.Object ref = dockerAvatar_;
+    public java.lang.String getDoctorAvatar() {
+      java.lang.Object ref = doctorAvatar_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        dockerAvatar_ = s;
+        doctorAvatar_ = s;
         return s;
       }
     }
@@ -4900,18 +4900,18 @@ public final class MiniProgram {
      *用户头像
      * </pre>
      *
-     * <code>string docker_avatar = 5;</code>
-     * @return The bytes for dockerAvatar.
+     * <code>string doctor_avatar = 5;</code>
+     * @return The bytes for doctorAvatar.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getDockerAvatarBytes() {
-      java.lang.Object ref = dockerAvatar_;
+        getDoctorAvatarBytes() {
+      java.lang.Object ref = doctorAvatar_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        dockerAvatar_ = b;
+        doctorAvatar_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -5129,20 +5129,20 @@ public final class MiniProgram {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dockerCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, dockerCode_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, doctorCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dockerName_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, dockerName_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, doctorName_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(postion_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, postion_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dockerDesc_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, dockerDesc_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorDesc_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, doctorDesc_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dockerAvatar_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, dockerAvatar_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorAvatar_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, doctorAvatar_);
       }
       for (int i = 0; i < timeInfo_.size(); i++) {
         output.writeMessage(6, timeInfo_.get(i));
@@ -5168,20 +5168,20 @@ public final class MiniProgram {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dockerCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, dockerCode_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, doctorCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dockerName_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, dockerName_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, doctorName_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(postion_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, postion_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dockerDesc_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, dockerDesc_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorDesc_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, doctorDesc_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dockerAvatar_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, dockerAvatar_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorAvatar_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, doctorAvatar_);
       }
       for (int i = 0; i < timeInfo_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
@@ -5215,16 +5215,16 @@ public final class MiniProgram {
       }
       hestia.mini_program.MiniProgram.TicketInfo other = (hestia.mini_program.MiniProgram.TicketInfo) obj;
 
-      if (!getDockerCode()
-          .equals(other.getDockerCode())) return false;
-      if (!getDockerName()
-          .equals(other.getDockerName())) return false;
+      if (!getDoctorCode()
+          .equals(other.getDoctorCode())) return false;
+      if (!getDoctorName()
+          .equals(other.getDoctorName())) return false;
       if (!getPostion()
           .equals(other.getPostion())) return false;
-      if (!getDockerDesc()
-          .equals(other.getDockerDesc())) return false;
-      if (!getDockerAvatar()
-          .equals(other.getDockerAvatar())) return false;
+      if (!getDoctorDesc()
+          .equals(other.getDoctorDesc())) return false;
+      if (!getDoctorAvatar()
+          .equals(other.getDoctorAvatar())) return false;
       if (!getTimeInfoList()
           .equals(other.getTimeInfoList())) return false;
       if (!getPeriod()
@@ -5246,16 +5246,16 @@ public final class MiniProgram {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + DOCKER_CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getDockerCode().hashCode();
-      hash = (37 * hash) + DOCKER_NAME_FIELD_NUMBER;
-      hash = (53 * hash) + getDockerName().hashCode();
+      hash = (37 * hash) + DOCTOR_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDoctorCode().hashCode();
+      hash = (37 * hash) + DOCTOR_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getDoctorName().hashCode();
       hash = (37 * hash) + POSTION_FIELD_NUMBER;
       hash = (53 * hash) + getPostion().hashCode();
-      hash = (37 * hash) + DOCKER_DESC_FIELD_NUMBER;
-      hash = (53 * hash) + getDockerDesc().hashCode();
-      hash = (37 * hash) + DOCKER_AVATAR_FIELD_NUMBER;
-      hash = (53 * hash) + getDockerAvatar().hashCode();
+      hash = (37 * hash) + DOCTOR_DESC_FIELD_NUMBER;
+      hash = (53 * hash) + getDoctorDesc().hashCode();
+      hash = (37 * hash) + DOCTOR_AVATAR_FIELD_NUMBER;
+      hash = (53 * hash) + getDoctorAvatar().hashCode();
       if (getTimeInfoCount() > 0) {
         hash = (37 * hash) + TIME_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getTimeInfoList().hashCode();
@@ -5400,11 +5400,11 @@ public final class MiniProgram {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        dockerCode_ = "";
-        dockerName_ = "";
+        doctorCode_ = "";
+        doctorName_ = "";
         postion_ = "";
-        dockerDesc_ = "";
-        dockerAvatar_ = "";
+        doctorDesc_ = "";
+        doctorAvatar_ = "";
         if (timeInfoBuilder_ == null) {
           timeInfo_ = java.util.Collections.emptyList();
         } else {
@@ -5463,19 +5463,19 @@ public final class MiniProgram {
       private void buildPartial0(hestia.mini_program.MiniProgram.TicketInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.dockerCode_ = dockerCode_;
+          result.doctorCode_ = doctorCode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.dockerName_ = dockerName_;
+          result.doctorName_ = doctorName_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.postion_ = postion_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.dockerDesc_ = dockerDesc_;
+          result.doctorDesc_ = doctorDesc_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.dockerAvatar_ = dockerAvatar_;
+          result.doctorAvatar_ = doctorAvatar_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.period_ = period_;
@@ -5535,13 +5535,13 @@ public final class MiniProgram {
 
       public Builder mergeFrom(hestia.mini_program.MiniProgram.TicketInfo other) {
         if (other == hestia.mini_program.MiniProgram.TicketInfo.getDefaultInstance()) return this;
-        if (!other.getDockerCode().isEmpty()) {
-          dockerCode_ = other.dockerCode_;
+        if (!other.getDoctorCode().isEmpty()) {
+          doctorCode_ = other.doctorCode_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getDockerName().isEmpty()) {
-          dockerName_ = other.dockerName_;
+        if (!other.getDoctorName().isEmpty()) {
+          doctorName_ = other.doctorName_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
@@ -5550,13 +5550,13 @@ public final class MiniProgram {
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (!other.getDockerDesc().isEmpty()) {
-          dockerDesc_ = other.dockerDesc_;
+        if (!other.getDoctorDesc().isEmpty()) {
+          doctorDesc_ = other.doctorDesc_;
           bitField0_ |= 0x00000008;
           onChanged();
         }
-        if (!other.getDockerAvatar().isEmpty()) {
-          dockerAvatar_ = other.dockerAvatar_;
+        if (!other.getDoctorAvatar().isEmpty()) {
+          doctorAvatar_ = other.doctorAvatar_;
           bitField0_ |= 0x00000010;
           onChanged();
         }
@@ -5631,12 +5631,12 @@ public final class MiniProgram {
                 done = true;
                 break;
               case 10: {
-                dockerCode_ = input.readStringRequireUtf8();
+                doctorCode_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
-                dockerName_ = input.readStringRequireUtf8();
+                doctorName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
@@ -5646,12 +5646,12 @@ public final class MiniProgram {
                 break;
               } // case 26
               case 34: {
-                dockerDesc_ = input.readStringRequireUtf8();
+                doctorDesc_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
               case 42: {
-                dockerAvatar_ = input.readStringRequireUtf8();
+                doctorAvatar_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000010;
                 break;
               } // case 42
@@ -5705,22 +5705,22 @@ public final class MiniProgram {
       }
       private int bitField0_;
 
-      private java.lang.Object dockerCode_ = "";
+      private java.lang.Object doctorCode_ = "";
       /**
        * <pre>
        *医生code
        * </pre>
        *
-       * <code>string docker_code = 1;</code>
-       * @return The dockerCode.
+       * <code>string doctor_code = 1;</code>
+       * @return The doctorCode.
        */
-      public java.lang.String getDockerCode() {
-        java.lang.Object ref = dockerCode_;
+      public java.lang.String getDoctorCode() {
+        java.lang.Object ref = doctorCode_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          dockerCode_ = s;
+          doctorCode_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -5731,17 +5731,17 @@ public final class MiniProgram {
        *医生code
        * </pre>
        *
-       * <code>string docker_code = 1;</code>
-       * @return The bytes for dockerCode.
+       * <code>string doctor_code = 1;</code>
+       * @return The bytes for doctorCode.
        */
       public com.google.protobuf.ByteString
-          getDockerCodeBytes() {
-        java.lang.Object ref = dockerCode_;
+          getDoctorCodeBytes() {
+        java.lang.Object ref = doctorCode_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          dockerCode_ = b;
+          doctorCode_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -5752,14 +5752,14 @@ public final class MiniProgram {
        *医生code
        * </pre>
        *
-       * <code>string docker_code = 1;</code>
-       * @param value The dockerCode to set.
+       * <code>string doctor_code = 1;</code>
+       * @param value The doctorCode to set.
        * @return This builder for chaining.
        */
-      public Builder setDockerCode(
+      public Builder setDoctorCode(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        dockerCode_ = value;
+        doctorCode_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -5769,11 +5769,11 @@ public final class MiniProgram {
        *医生code
        * </pre>
        *
-       * <code>string docker_code = 1;</code>
+       * <code>string doctor_code = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDockerCode() {
-        dockerCode_ = getDefaultInstance().getDockerCode();
+      public Builder clearDoctorCode() {
+        doctorCode_ = getDefaultInstance().getDoctorCode();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -5783,36 +5783,36 @@ public final class MiniProgram {
        *医生code
        * </pre>
        *
-       * <code>string docker_code = 1;</code>
-       * @param value The bytes for dockerCode to set.
+       * <code>string doctor_code = 1;</code>
+       * @param value The bytes for doctorCode to set.
        * @return This builder for chaining.
        */
-      public Builder setDockerCodeBytes(
+      public Builder setDoctorCodeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        dockerCode_ = value;
+        doctorCode_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
 
-      private java.lang.Object dockerName_ = "";
+      private java.lang.Object doctorName_ = "";
       /**
        * <pre>
        *医生名称
        * </pre>
        *
-       * <code>string docker_name = 2;</code>
-       * @return The dockerName.
+       * <code>string doctor_name = 2;</code>
+       * @return The doctorName.
        */
-      public java.lang.String getDockerName() {
-        java.lang.Object ref = dockerName_;
+      public java.lang.String getDoctorName() {
+        java.lang.Object ref = doctorName_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          dockerName_ = s;
+          doctorName_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -5823,17 +5823,17 @@ public final class MiniProgram {
        *医生名称
        * </pre>
        *
-       * <code>string docker_name = 2;</code>
-       * @return The bytes for dockerName.
+       * <code>string doctor_name = 2;</code>
+       * @return The bytes for doctorName.
        */
       public com.google.protobuf.ByteString
-          getDockerNameBytes() {
-        java.lang.Object ref = dockerName_;
+          getDoctorNameBytes() {
+        java.lang.Object ref = doctorName_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          dockerName_ = b;
+          doctorName_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -5844,14 +5844,14 @@ public final class MiniProgram {
        *医生名称
        * </pre>
        *
-       * <code>string docker_name = 2;</code>
-       * @param value The dockerName to set.
+       * <code>string doctor_name = 2;</code>
+       * @param value The doctorName to set.
        * @return This builder for chaining.
        */
-      public Builder setDockerName(
+      public Builder setDoctorName(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        dockerName_ = value;
+        doctorName_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -5861,11 +5861,11 @@ public final class MiniProgram {
        *医生名称
        * </pre>
        *
-       * <code>string docker_name = 2;</code>
+       * <code>string doctor_name = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDockerName() {
-        dockerName_ = getDefaultInstance().getDockerName();
+      public Builder clearDoctorName() {
+        doctorName_ = getDefaultInstance().getDoctorName();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -5875,15 +5875,15 @@ public final class MiniProgram {
        *医生名称
        * </pre>
        *
-       * <code>string docker_name = 2;</code>
-       * @param value The bytes for dockerName to set.
+       * <code>string doctor_name = 2;</code>
+       * @param value The bytes for doctorName to set.
        * @return This builder for chaining.
        */
-      public Builder setDockerNameBytes(
+      public Builder setDoctorNameBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        dockerName_ = value;
+        doctorName_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -5981,22 +5981,22 @@ public final class MiniProgram {
         return this;
       }
 
-      private java.lang.Object dockerDesc_ = "";
+      private java.lang.Object doctorDesc_ = "";
       /**
        * <pre>
        *医生描述
        * </pre>
        *
-       * <code>string docker_desc = 4;</code>
-       * @return The dockerDesc.
+       * <code>string doctor_desc = 4;</code>
+       * @return The doctorDesc.
        */
-      public java.lang.String getDockerDesc() {
-        java.lang.Object ref = dockerDesc_;
+      public java.lang.String getDoctorDesc() {
+        java.lang.Object ref = doctorDesc_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          dockerDesc_ = s;
+          doctorDesc_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -6007,17 +6007,17 @@ public final class MiniProgram {
        *医生描述
        * </pre>
        *
-       * <code>string docker_desc = 4;</code>
-       * @return The bytes for dockerDesc.
+       * <code>string doctor_desc = 4;</code>
+       * @return The bytes for doctorDesc.
        */
       public com.google.protobuf.ByteString
-          getDockerDescBytes() {
-        java.lang.Object ref = dockerDesc_;
+          getDoctorDescBytes() {
+        java.lang.Object ref = doctorDesc_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          dockerDesc_ = b;
+          doctorDesc_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -6028,14 +6028,14 @@ public final class MiniProgram {
        *医生描述
        * </pre>
        *
-       * <code>string docker_desc = 4;</code>
-       * @param value The dockerDesc to set.
+       * <code>string doctor_desc = 4;</code>
+       * @param value The doctorDesc to set.
        * @return This builder for chaining.
        */
-      public Builder setDockerDesc(
+      public Builder setDoctorDesc(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        dockerDesc_ = value;
+        doctorDesc_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
@@ -6045,11 +6045,11 @@ public final class MiniProgram {
        *医生描述
        * </pre>
        *
-       * <code>string docker_desc = 4;</code>
+       * <code>string doctor_desc = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDockerDesc() {
-        dockerDesc_ = getDefaultInstance().getDockerDesc();
+      public Builder clearDoctorDesc() {
+        doctorDesc_ = getDefaultInstance().getDoctorDesc();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
@@ -6059,36 +6059,36 @@ public final class MiniProgram {
        *医生描述
        * </pre>
        *
-       * <code>string docker_desc = 4;</code>
-       * @param value The bytes for dockerDesc to set.
+       * <code>string doctor_desc = 4;</code>
+       * @param value The bytes for doctorDesc to set.
        * @return This builder for chaining.
        */
-      public Builder setDockerDescBytes(
+      public Builder setDoctorDescBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        dockerDesc_ = value;
+        doctorDesc_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
 
-      private java.lang.Object dockerAvatar_ = "";
+      private java.lang.Object doctorAvatar_ = "";
       /**
        * <pre>
        *用户头像
        * </pre>
        *
-       * <code>string docker_avatar = 5;</code>
-       * @return The dockerAvatar.
+       * <code>string doctor_avatar = 5;</code>
+       * @return The doctorAvatar.
        */
-      public java.lang.String getDockerAvatar() {
-        java.lang.Object ref = dockerAvatar_;
+      public java.lang.String getDoctorAvatar() {
+        java.lang.Object ref = doctorAvatar_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          dockerAvatar_ = s;
+          doctorAvatar_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -6099,17 +6099,17 @@ public final class MiniProgram {
        *用户头像
        * </pre>
        *
-       * <code>string docker_avatar = 5;</code>
-       * @return The bytes for dockerAvatar.
+       * <code>string doctor_avatar = 5;</code>
+       * @return The bytes for doctorAvatar.
        */
       public com.google.protobuf.ByteString
-          getDockerAvatarBytes() {
-        java.lang.Object ref = dockerAvatar_;
+          getDoctorAvatarBytes() {
+        java.lang.Object ref = doctorAvatar_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          dockerAvatar_ = b;
+          doctorAvatar_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -6120,14 +6120,14 @@ public final class MiniProgram {
        *用户头像
        * </pre>
        *
-       * <code>string docker_avatar = 5;</code>
-       * @param value The dockerAvatar to set.
+       * <code>string doctor_avatar = 5;</code>
+       * @param value The doctorAvatar to set.
        * @return This builder for chaining.
        */
-      public Builder setDockerAvatar(
+      public Builder setDoctorAvatar(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        dockerAvatar_ = value;
+        doctorAvatar_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
@@ -6137,11 +6137,11 @@ public final class MiniProgram {
        *用户头像
        * </pre>
        *
-       * <code>string docker_avatar = 5;</code>
+       * <code>string doctor_avatar = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDockerAvatar() {
-        dockerAvatar_ = getDefaultInstance().getDockerAvatar();
+      public Builder clearDoctorAvatar() {
+        doctorAvatar_ = getDefaultInstance().getDoctorAvatar();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
@@ -6151,15 +6151,15 @@ public final class MiniProgram {
        *用户头像
        * </pre>
        *
-       * <code>string docker_avatar = 5;</code>
-       * @param value The bytes for dockerAvatar to set.
+       * <code>string doctor_avatar = 5;</code>
+       * @param value The bytes for doctorAvatar to set.
        * @return This builder for chaining.
        */
-      public Builder setDockerAvatarBytes(
+      public Builder setDoctorAvatarBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        dockerAvatar_ = value;
+        doctorAvatar_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
@@ -9204,9 +9204,9 @@ public final class MiniProgram {
       "dept_id\030\002 \001(\t\022\023\n\013select_data\030\003 \001(\t\"I\n\021Ge" +
       "tTicketResponse\0224\n\013ticket_info\030\001 \003(\0132\037.h" +
       "estia.mini_program.TicketInfo\"\204\002\n\nTicket" +
-      "Info\022\023\n\013docker_code\030\001 \001(\t\022\023\n\013docker_name" +
-      "\030\002 \001(\t\022\017\n\007postion\030\003 \001(\t\022\023\n\013docker_desc\030\004" +
-      " \001(\t\022\025\n\rdocker_avatar\030\005 \001(\t\0226\n\ttime_info" +
+      "Info\022\023\n\013doctor_code\030\001 \001(\t\022\023\n\013doctor_name" +
+      "\030\002 \001(\t\022\017\n\007postion\030\003 \001(\t\022\023\n\013doctor_desc\030\004" +
+      " \001(\t\022\025\n\rdoctor_avatar\030\005 \001(\t\0226\n\ttime_info" +
       "\030\006 \003(\0132#.hestia.mini_program.TickerTimeI" +
       "nfo\022\016\n\006period\030\007 \001(\t\022\024\n\014total_ticket\030\010 \001(" +
       "\003\022\036\n\026registration_type_name\030\t \001(\t\022\021\n\troo" +
@@ -9281,7 +9281,7 @@ public final class MiniProgram {
     internal_static_hestia_mini_program_TicketInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_mini_program_TicketInfo_descriptor,
-        new java.lang.String[] { "DockerCode", "DockerName", "Postion", "DockerDesc", "DockerAvatar", "TimeInfo", "Period", "TotalTicket", "RegistrationTypeName", "RoomName", });
+        new java.lang.String[] { "DoctorCode", "DoctorName", "Postion", "DoctorDesc", "DoctorAvatar", "TimeInfo", "Period", "TotalTicket", "RegistrationTypeName", "RoomName", });
     internal_static_hestia_mini_program_TickerTimeInfo_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_hestia_mini_program_TickerTimeInfo_fieldAccessorTable = new

@@ -224,6 +224,9 @@ message TMedicalRecordInspect {
 
   // 生日
   string birthday = 80;
+
+  //检查来源 1  快速问诊 2 病历开诊
+  int32 inspectSource = 81;
 }
 
 
@@ -401,6 +404,9 @@ message CreateTMedicalRecordInspectRequest {
 
   // 生日
   string birthday = 78;
+
+  //检查来源 1  快速问诊 2 病历开诊
+  int32 inspectSource = 79;
 }
 
 message CreateTMedicalRecordInspectResponse {
@@ -577,6 +583,10 @@ message UpdateTMedicalRecordInspectRequest {
 
   // 生日
   string birthday = 79;
+
+
+  //检查来源 1  快速问诊 2 病历开诊
+  int32 inspectSource = 80;
 
 }
 
