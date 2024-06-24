@@ -42,7 +42,7 @@ type PlanServiceClient interface {
 	// 外治屏上启用方案查询
 	AndroidPlanList(ctx context.Context, in *ExternalTreatmentPlanInfoAndroidReq, opts ...grpc.CallOption) (*ListPlanResponse, error)
 	// 获取启用的方案详情
-	GetEnablePlanList(ctx context.Context, in *GetPlanByCodeRequest, opts ...grpc.CallOption) (*GetEnablePlanListResponse, error)
+	GetEnablePlanList(ctx context.Context, in *GetEnablePlanListRequest, opts ...grpc.CallOption) (*GetEnablePlanListResponse, error)
 }
 
 type planServiceClient struct {
@@ -134,7 +134,7 @@ func (c *planServiceClient) AndroidPlanList(ctx context.Context, in *ExternalTre
 	return out, nil
 }
 
-func (c *planServiceClient) GetEnablePlanList(ctx context.Context, in *GetPlanByCodeRequest, opts ...grpc.CallOption) (*GetEnablePlanListResponse, error) {
+func (c *planServiceClient) GetEnablePlanList(ctx context.Context, in *GetEnablePlanListRequest, opts ...grpc.CallOption) (*GetEnablePlanListResponse, error) {
 	out := new(GetEnablePlanListResponse)
 	err := c.cc.Invoke(ctx, "/thallo.PlanService/GetEnablePlanList", in, out, opts...)
 	if err != nil {
@@ -166,7 +166,7 @@ type PlanServiceServer interface {
 	// 外治屏上启用方案查询
 	AndroidPlanList(context.Context, *ExternalTreatmentPlanInfoAndroidReq) (*ListPlanResponse, error)
 	// 获取启用的方案详情
-	GetEnablePlanList(context.Context, *GetPlanByCodeRequest) (*GetEnablePlanListResponse, error)
+	GetEnablePlanList(context.Context, *GetEnablePlanListRequest) (*GetEnablePlanListResponse, error)
 	mustEmbedUnimplementedPlanServiceServer()
 }
 
@@ -201,7 +201,7 @@ func (UnimplementedPlanServiceServer) GetAuthorizedPlanList(context.Context, *Ex
 func (UnimplementedPlanServiceServer) AndroidPlanList(context.Context, *ExternalTreatmentPlanInfoAndroidReq) (*ListPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method AndroidPlanList not implemented")
 }
-func (UnimplementedPlanServiceServer) GetEnablePlanList(context.Context, *GetPlanByCodeRequest) (*GetEnablePlanListResponse, error) {
+func (UnimplementedPlanServiceServer) GetEnablePlanList(context.Context, *GetEnablePlanListRequest) (*GetEnablePlanListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetEnablePlanList not implemented")
 }
 func (UnimplementedPlanServiceServer) mustEmbedUnimplementedPlanServiceServer() {}
@@ -380,7 +380,7 @@ func _PlanService_AndroidPlanList_Handler(srv interface{}, ctx context.Context, 
 }
 
 func _PlanService_GetEnablePlanList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(GetPlanByCodeRequest)
+	in := new(GetEnablePlanListRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -392,7 +392,7 @@ func _PlanService_GetEnablePlanList_Handler(srv interface{}, ctx context.Context
 		FullMethod: "/thallo.PlanService/GetEnablePlanList",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(PlanServiceServer).GetEnablePlanList(ctx, req.(*GetPlanByCodeRequest))
+		return srv.(PlanServiceServer).GetEnablePlanList(ctx, req.(*GetEnablePlanListRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

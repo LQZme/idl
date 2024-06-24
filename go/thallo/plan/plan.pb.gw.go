@@ -396,7 +396,7 @@ func local_request_PlanService_AndroidPlanList_0(ctx context.Context, marshaler 
 }
 
 func request_PlanService_GetEnablePlanList_0(ctx context.Context, marshaler runtime.Marshaler, client PlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq GetPlanByCodeRequest
+	var protoReq GetEnablePlanListRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -413,7 +413,7 @@ func request_PlanService_GetEnablePlanList_0(ctx context.Context, marshaler runt
 }
 
 func local_request_PlanService_GetEnablePlanList_0(ctx context.Context, marshaler runtime.Marshaler, server PlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq GetPlanByCodeRequest
+	var protoReq GetEnablePlanListRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)

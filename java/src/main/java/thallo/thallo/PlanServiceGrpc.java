@@ -294,27 +294,27 @@ public final class PlanServiceGrpc {
     return getAndroidPlanListMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.GetPlanByCodeRequest,
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest,
       thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse> getGetEnablePlanListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "GetEnablePlanList",
-      requestType = thallo.ThalloExternalTreatmentPlan.GetPlanByCodeRequest.class,
+      requestType = thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest.class,
       responseType = thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.GetPlanByCodeRequest,
+  public static io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest,
       thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse> getGetEnablePlanListMethod() {
-    io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.GetPlanByCodeRequest, thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse> getGetEnablePlanListMethod;
+    io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest, thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse> getGetEnablePlanListMethod;
     if ((getGetEnablePlanListMethod = PlanServiceGrpc.getGetEnablePlanListMethod) == null) {
       synchronized (PlanServiceGrpc.class) {
         if ((getGetEnablePlanListMethod = PlanServiceGrpc.getGetEnablePlanListMethod) == null) {
           PlanServiceGrpc.getGetEnablePlanListMethod = getGetEnablePlanListMethod =
-              io.grpc.MethodDescriptor.<thallo.ThalloExternalTreatmentPlan.GetPlanByCodeRequest, thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest, thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetEnablePlanList"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  thallo.ThalloExternalTreatmentPlan.GetPlanByCodeRequest.getDefaultInstance()))
+                  thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse.getDefaultInstance()))
               .setSchemaDescriptor(new PlanServiceMethodDescriptorSupplier("GetEnablePlanList"))
@@ -468,7 +468,7 @@ public final class PlanServiceGrpc {
      * 获取启用的方案详情
      * </pre>
      */
-    public void getEnablePlanList(thallo.ThalloExternalTreatmentPlan.GetPlanByCodeRequest request,
+    public void getEnablePlanList(thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest request,
         io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetEnablePlanListMethod(), responseObserver);
     }
@@ -542,7 +542,7 @@ public final class PlanServiceGrpc {
             getGetEnablePlanListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                thallo.ThalloExternalTreatmentPlan.GetPlanByCodeRequest,
+                thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest,
                 thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse>(
                   this, METHODID_GET_ENABLE_PLAN_LIST)))
           .build();
@@ -667,7 +667,7 @@ public final class PlanServiceGrpc {
      * 获取启用的方案详情
      * </pre>
      */
-    public void getEnablePlanList(thallo.ThalloExternalTreatmentPlan.GetPlanByCodeRequest request,
+    public void getEnablePlanList(thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest request,
         io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetEnablePlanListMethod(), getCallOptions()), request, responseObserver);
@@ -783,7 +783,7 @@ public final class PlanServiceGrpc {
      * 获取启用的方案详情
      * </pre>
      */
-    public thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse getEnablePlanList(thallo.ThalloExternalTreatmentPlan.GetPlanByCodeRequest request) {
+    public thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse getEnablePlanList(thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetEnablePlanListMethod(), getCallOptions(), request);
     }
@@ -908,7 +908,7 @@ public final class PlanServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse> getEnablePlanList(
-        thallo.ThalloExternalTreatmentPlan.GetPlanByCodeRequest request) {
+        thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetEnablePlanListMethod(), getCallOptions()), request);
     }
@@ -979,7 +979,7 @@ public final class PlanServiceGrpc {
               (io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.ListPlanResponse>) responseObserver);
           break;
         case METHODID_GET_ENABLE_PLAN_LIST:
-          serviceImpl.getEnablePlanList((thallo.ThalloExternalTreatmentPlan.GetPlanByCodeRequest) request,
+          serviceImpl.getEnablePlanList((thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest) request,
               (io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse>) responseObserver);
           break;
         default:

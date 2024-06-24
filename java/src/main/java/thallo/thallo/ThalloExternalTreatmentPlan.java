@@ -39573,7 +39573,7 @@ public final class ThalloExternalTreatmentPlan {
       "\n\006status\030\005 \001(\005\022\017\n\007creator\030\006 \001(\t\022\026\n\016mecha" +
       "nism_code\030\007 \001(\t\022\016\n\006source\030\010 \001(\005\"O\n\020ListP" +
       "lanResponse\022\r\n\005total\030\001 \001(\005\022,\n\005items\030\002 \003(" +
-      "\0132\035.thallo.ExternalTreatmentPlan2\227\t\n\013Pla" +
+      "\0132\035.thallo.ExternalTreatmentPlan2\233\t\n\013Pla" +
       "nService\022^\n\004List\022\027.thallo.ListPlanReques" +
       "t\032\030.thallo.ListPlanResponse\"#\202\323\344\223\002\035\022\033/v1" +
       "/external_treatment_plan\022y\n\tGetByCode\022\034." +
@@ -39601,11 +39601,11 @@ public final class ThalloExternalTreatmentPlan {
       "\n\017AndroidPlanList\022+.thallo.ExternalTreat" +
       "mentPlanInfoAndroidReq\032\030.thallo.ListPlan" +
       "Response\" \202\323\344\223\002\032\"\025/v1/android/plan/list:" +
-      "\001*\022V\n\021GetEnablePlanList\022\034.thallo.GetPlan" +
-      "ByCodeRequest\032!.thallo.GetEnablePlanList" +
-      "Response\"\000BT\n\006thalloB\033ThalloExternalTrea" +
-      "tmentPlanZ-gitlab.yzygs.com/physician/id" +
-      "l/go/thallo/planb\006proto3"
+      "\001*\022Z\n\021GetEnablePlanList\022 .thallo.GetEnab" +
+      "lePlanListRequest\032!.thallo.GetEnablePlan" +
+      "ListResponse\"\000BT\n\006thalloB\033ThalloExternal" +
+      "TreatmentPlanZ-gitlab.yzygs.com/physicia" +
+      "n/idl/go/thallo/planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
