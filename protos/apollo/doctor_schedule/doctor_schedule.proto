@@ -143,11 +143,11 @@ message DoctorListResponse {
 }
 
 message DoctorInfo {
-  int32 id = 1;	// 用户ID
+  string code = 1;	// 医生账号
   string name = 2;	// 用户名
   string phone = 3;	// 手机号
   string postion = 4; // 职务
-  int64 visiting_status = 5; // 出诊状态
+  int64 visiting_status = 5; // 出诊状态 1出诊 -1未设置 -2停诊
 }
 
 message ScheduleListRequest {
