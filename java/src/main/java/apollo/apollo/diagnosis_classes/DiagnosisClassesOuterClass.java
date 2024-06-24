@@ -10439,32 +10439,44 @@ public final class DiagnosisClassesOuterClass {
 
     /**
      * <pre>
-     * 主键
+     *班次codes
      * </pre>
      *
-     * <code>repeated int64 ids = 1;</code>
-     * @return A list containing the ids.
+     * <code>repeated string class_codes = 1;</code>
+     * @return A list containing the classCodes.
      */
-    java.util.List<java.lang.Long> getIdsList();
+    java.util.List<java.lang.String>
+        getClassCodesList();
     /**
      * <pre>
-     * 主键
+     *班次codes
      * </pre>
      *
-     * <code>repeated int64 ids = 1;</code>
-     * @return The count of ids.
+     * <code>repeated string class_codes = 1;</code>
+     * @return The count of classCodes.
      */
-    int getIdsCount();
+    int getClassCodesCount();
     /**
      * <pre>
-     * 主键
+     *班次codes
      * </pre>
      *
-     * <code>repeated int64 ids = 1;</code>
+     * <code>repeated string class_codes = 1;</code>
      * @param index The index of the element to return.
-     * @return The ids at the given index.
+     * @return The classCodes at the given index.
      */
-    long getIds(int index);
+    java.lang.String getClassCodes(int index);
+    /**
+     * <pre>
+     *班次codes
+     * </pre>
+     *
+     * <code>repeated string class_codes = 1;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the classCodes at the given index.
+     */
+    com.google.protobuf.ByteString
+        getClassCodesBytes(int index);
 
     /**
      * <pre>
@@ -10509,7 +10521,8 @@ public final class DiagnosisClassesOuterClass {
       super(builder);
     }
     private batchChangeReferenceStatusRequest() {
-      ids_ = emptyLongList();
+      classCodes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
       updater_ = "";
     }
 
@@ -10533,46 +10546,58 @@ public final class DiagnosisClassesOuterClass {
               apollo.diagnosis_classes.DiagnosisClassesOuterClass.batchChangeReferenceStatusRequest.class, apollo.diagnosis_classes.DiagnosisClassesOuterClass.batchChangeReferenceStatusRequest.Builder.class);
     }
 
-    public static final int IDS_FIELD_NUMBER = 1;
+    public static final int CLASS_CODES_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList ids_;
+    private com.google.protobuf.LazyStringArrayList classCodes_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
-     * 主键
+     *班次codes
      * </pre>
      *
-     * <code>repeated int64 ids = 1;</code>
-     * @return A list containing the ids.
+     * <code>repeated string class_codes = 1;</code>
+     * @return A list containing the classCodes.
      */
-    @java.lang.Override
-    public java.util.List<java.lang.Long>
-        getIdsList() {
-      return ids_;
+    public com.google.protobuf.ProtocolStringList
+        getClassCodesList() {
+      return classCodes_;
     }
     /**
      * <pre>
-     * 主键
+     *班次codes
      * </pre>
      *
-     * <code>repeated int64 ids = 1;</code>
-     * @return The count of ids.
+     * <code>repeated string class_codes = 1;</code>
+     * @return The count of classCodes.
      */
-    public int getIdsCount() {
-      return ids_.size();
+    public int getClassCodesCount() {
+      return classCodes_.size();
     }
     /**
      * <pre>
-     * 主键
+     *班次codes
      * </pre>
      *
-     * <code>repeated int64 ids = 1;</code>
+     * <code>repeated string class_codes = 1;</code>
      * @param index The index of the element to return.
-     * @return The ids at the given index.
+     * @return The classCodes at the given index.
      */
-    public long getIds(int index) {
-      return ids_.getLong(index);
+    public java.lang.String getClassCodes(int index) {
+      return classCodes_.get(index);
     }
-    private int idsMemoizedSerializedSize = -1;
+    /**
+     * <pre>
+     *班次codes
+     * </pre>
+     *
+     * <code>repeated string class_codes = 1;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the classCodes at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getClassCodesBytes(int index) {
+      return classCodes_.getByteString(index);
+    }
 
     public static final int REFERENCE_STATUS_FIELD_NUMBER = 2;
     private long referenceStatus_ = 0L;
@@ -10650,13 +10675,8 @@ public final class DiagnosisClassesOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      getSerializedSize();
-      if (getIdsList().size() > 0) {
-        output.writeUInt32NoTag(10);
-        output.writeUInt32NoTag(idsMemoizedSerializedSize);
-      }
-      for (int i = 0; i < ids_.size(); i++) {
-        output.writeInt64NoTag(ids_.getLong(i));
+      for (int i = 0; i < classCodes_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, classCodes_.getRaw(i));
       }
       if (referenceStatus_ != 0L) {
         output.writeInt64(2, referenceStatus_);
@@ -10675,17 +10695,11 @@ public final class DiagnosisClassesOuterClass {
       size = 0;
       {
         int dataSize = 0;
-        for (int i = 0; i < ids_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeInt64SizeNoTag(ids_.getLong(i));
+        for (int i = 0; i < classCodes_.size(); i++) {
+          dataSize += computeStringSizeNoTag(classCodes_.getRaw(i));
         }
         size += dataSize;
-        if (!getIdsList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        idsMemoizedSerializedSize = dataSize;
+        size += 1 * getClassCodesList().size();
       }
       if (referenceStatus_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -10709,8 +10723,8 @@ public final class DiagnosisClassesOuterClass {
       }
       apollo.diagnosis_classes.DiagnosisClassesOuterClass.batchChangeReferenceStatusRequest other = (apollo.diagnosis_classes.DiagnosisClassesOuterClass.batchChangeReferenceStatusRequest) obj;
 
-      if (!getIdsList()
-          .equals(other.getIdsList())) return false;
+      if (!getClassCodesList()
+          .equals(other.getClassCodesList())) return false;
       if (getReferenceStatus()
           != other.getReferenceStatus()) return false;
       if (!getUpdater()
@@ -10726,9 +10740,9 @@ public final class DiagnosisClassesOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getIdsCount() > 0) {
-        hash = (37 * hash) + IDS_FIELD_NUMBER;
-        hash = (53 * hash) + getIdsList().hashCode();
+      if (getClassCodesCount() > 0) {
+        hash = (37 * hash) + CLASS_CODES_FIELD_NUMBER;
+        hash = (53 * hash) + getClassCodesList().hashCode();
       }
       hash = (37 * hash) + REFERENCE_STATUS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
@@ -10866,7 +10880,8 @@ public final class DiagnosisClassesOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        ids_ = emptyLongList();
+        classCodes_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         referenceStatus_ = 0L;
         updater_ = "";
         return this;
@@ -10895,22 +10910,17 @@ public final class DiagnosisClassesOuterClass {
       @java.lang.Override
       public apollo.diagnosis_classes.DiagnosisClassesOuterClass.batchChangeReferenceStatusRequest buildPartial() {
         apollo.diagnosis_classes.DiagnosisClassesOuterClass.batchChangeReferenceStatusRequest result = new apollo.diagnosis_classes.DiagnosisClassesOuterClass.batchChangeReferenceStatusRequest(this);
-        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartialRepeatedFields(apollo.diagnosis_classes.DiagnosisClassesOuterClass.batchChangeReferenceStatusRequest result) {
-        if (((bitField0_ & 0x00000001) != 0)) {
-          ids_.makeImmutable();
-          bitField0_ = (bitField0_ & ~0x00000001);
-        }
-        result.ids_ = ids_;
-      }
-
       private void buildPartial0(apollo.diagnosis_classes.DiagnosisClassesOuterClass.batchChangeReferenceStatusRequest result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          classCodes_.makeImmutable();
+          result.classCodes_ = classCodes_;
+        }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.referenceStatus_ = referenceStatus_;
         }
@@ -10963,13 +10973,13 @@ public final class DiagnosisClassesOuterClass {
 
       public Builder mergeFrom(apollo.diagnosis_classes.DiagnosisClassesOuterClass.batchChangeReferenceStatusRequest other) {
         if (other == apollo.diagnosis_classes.DiagnosisClassesOuterClass.batchChangeReferenceStatusRequest.getDefaultInstance()) return this;
-        if (!other.ids_.isEmpty()) {
-          if (ids_.isEmpty()) {
-            ids_ = other.ids_;
-            bitField0_ = (bitField0_ & ~0x00000001);
+        if (!other.classCodes_.isEmpty()) {
+          if (classCodes_.isEmpty()) {
+            classCodes_ = other.classCodes_;
+            bitField0_ |= 0x00000001;
           } else {
-            ensureIdsIsMutable();
-            ids_.addAll(other.ids_);
+            ensureClassCodesIsMutable();
+            classCodes_.addAll(other.classCodes_);
           }
           onChanged();
         }
@@ -11007,20 +11017,10 @@ public final class DiagnosisClassesOuterClass {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                long v = input.readInt64();
-                ensureIdsIsMutable();
-                ids_.addLong(v);
-                break;
-              } // case 8
               case 10: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureIdsIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  ids_.addLong(input.readInt64());
-                }
-                input.popLimit(limit);
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureClassCodesIsMutable();
+                classCodes_.add(s);
                 break;
               } // case 10
               case 16: {
@@ -11050,111 +11050,149 @@ public final class DiagnosisClassesOuterClass {
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.LongList ids_ = emptyLongList();
-      private void ensureIdsIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          ids_ = mutableCopy(ids_);
-          bitField0_ |= 0x00000001;
+      private com.google.protobuf.LazyStringArrayList classCodes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureClassCodesIsMutable() {
+        if (!classCodes_.isModifiable()) {
+          classCodes_ = new com.google.protobuf.LazyStringArrayList(classCodes_);
         }
+        bitField0_ |= 0x00000001;
       }
       /**
        * <pre>
-       * 主键
+       *班次codes
        * </pre>
        *
-       * <code>repeated int64 ids = 1;</code>
-       * @return A list containing the ids.
+       * <code>repeated string class_codes = 1;</code>
+       * @return A list containing the classCodes.
        */
-      public java.util.List<java.lang.Long>
-          getIdsList() {
-        return ((bitField0_ & 0x00000001) != 0) ?
-                 java.util.Collections.unmodifiableList(ids_) : ids_;
+      public com.google.protobuf.ProtocolStringList
+          getClassCodesList() {
+        classCodes_.makeImmutable();
+        return classCodes_;
       }
       /**
        * <pre>
-       * 主键
+       *班次codes
        * </pre>
        *
-       * <code>repeated int64 ids = 1;</code>
-       * @return The count of ids.
+       * <code>repeated string class_codes = 1;</code>
+       * @return The count of classCodes.
        */
-      public int getIdsCount() {
-        return ids_.size();
+      public int getClassCodesCount() {
+        return classCodes_.size();
       }
       /**
        * <pre>
-       * 主键
+       *班次codes
        * </pre>
        *
-       * <code>repeated int64 ids = 1;</code>
+       * <code>repeated string class_codes = 1;</code>
        * @param index The index of the element to return.
-       * @return The ids at the given index.
+       * @return The classCodes at the given index.
        */
-      public long getIds(int index) {
-        return ids_.getLong(index);
+      public java.lang.String getClassCodes(int index) {
+        return classCodes_.get(index);
       }
       /**
        * <pre>
-       * 主键
+       *班次codes
        * </pre>
        *
-       * <code>repeated int64 ids = 1;</code>
+       * <code>repeated string class_codes = 1;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the classCodes at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getClassCodesBytes(int index) {
+        return classCodes_.getByteString(index);
+      }
+      /**
+       * <pre>
+       *班次codes
+       * </pre>
+       *
+       * <code>repeated string class_codes = 1;</code>
        * @param index The index to set the value at.
-       * @param value The ids to set.
+       * @param value The classCodes to set.
        * @return This builder for chaining.
        */
-      public Builder setIds(
-          int index, long value) {
-
-        ensureIdsIsMutable();
-        ids_.setLong(index, value);
+      public Builder setClassCodes(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureClassCodesIsMutable();
+        classCodes_.set(index, value);
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 主键
+       *班次codes
        * </pre>
        *
-       * <code>repeated int64 ids = 1;</code>
-       * @param value The ids to add.
+       * <code>repeated string class_codes = 1;</code>
+       * @param value The classCodes to add.
        * @return This builder for chaining.
        */
-      public Builder addIds(long value) {
-
-        ensureIdsIsMutable();
-        ids_.addLong(value);
+      public Builder addClassCodes(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureClassCodesIsMutable();
+        classCodes_.add(value);
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 主键
+       *班次codes
        * </pre>
        *
-       * <code>repeated int64 ids = 1;</code>
-       * @param values The ids to add.
+       * <code>repeated string class_codes = 1;</code>
+       * @param values The classCodes to add.
        * @return This builder for chaining.
        */
-      public Builder addAllIds(
-          java.lang.Iterable<? extends java.lang.Long> values) {
-        ensureIdsIsMutable();
+      public Builder addAllClassCodes(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureClassCodesIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, ids_);
+            values, classCodes_);
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 主键
+       *班次codes
        * </pre>
        *
-       * <code>repeated int64 ids = 1;</code>
+       * <code>repeated string class_codes = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIds() {
-        ids_ = emptyLongList();
-        bitField0_ = (bitField0_ & ~0x00000001);
+      public Builder clearClassCodes() {
+        classCodes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000001);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *班次codes
+       * </pre>
+       *
+       * <code>repeated string class_codes = 1;</code>
+       * @param value The bytes of the classCodes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addClassCodesBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensureClassCodesIsMutable();
+        classCodes_.add(value);
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -11441,34 +11479,32 @@ public final class DiagnosisClassesOuterClass {
       "l\030\001 \001(\003\0229\n\005items\030\002 \003(\0132*.apollo.diagnosi" +
       "s_classes.DiagnosisClasses\"Q\n\032ChangeClas" +
       "sesStatusRequest\022\n\n\002id\030\001 \001(\003\022\026\n\016classes_" +
-      "status\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t\"[\n!batchCh" +
-      "angeReferenceStatusRequest\022\013\n\003ids\030\001 \003(\003\022" +
-      "\030\n\020reference_status\030\002 \001(\003\022\017\n\007updater\030\003 \001" +
-      "(\t2\307\006\n\027DiagnosisClassesService\022\202\001\n\004List\022" +
-      ",.apollo.diagnosis_classes.ListClassesRe" +
-      "quest\032-.apollo.diagnosis_classes.ListCla" +
-      "ssesResponse\"\035\202\323\344\223\002\027\022\025/v1/diagnosis_clas" +
-      "ses\022\233\001\n\023ChangeClassesStatus\0224.apollo.dia" +
-      "gnosis_classes.ChangeClassesStatusReques" +
-      "t\032\026.google.protobuf.Empty\"6\202\323\344\223\0020\032+/v1/d" +
-      "iagnosis_classes/classes_status/change:\001" +
-      "*\022\257\001\n\031BathChangeReferenceStatus\022;.apollo" +
-      ".diagnosis_classes.batchChangeReferenceS" +
-      "tatusRequest\032\026.google.protobuf.Empty\"=\202\323" +
-      "\344\223\0027\0322/v1/diagnosis_classes/reference_st" +
-      "atus/bath_change:\001*\022r\n\006Create\022..apollo.d" +
-      "iagnosis_classes.CreateClassesRequest\032\026." +
-      "google.protobuf.Empty\" \202\323\344\223\002\032\"\025/v1/diagn" +
-      "osis_classes:\001*\022r\n\006Update\022..apollo.diagn" +
-      "osis_classes.UpdateClassesRequest\032\026.goog" +
-      "le.protobuf.Empty\" \202\323\344\223\002\032\032\025/v1/diagnosis" +
-      "_classes:\001*\022o\n\006Delete\022..apollo.diagnosis" +
-      "_classes.DeleteClassesRequest\032\026.google.p" +
-      "rotobuf.Empty\"\035\202\323\344\223\002\027*\025/v1/diagnosis_cla" +
-      "ssesBr\n\030apollo.diagnosis_classesB\032Diagno" +
-      "sisClassesOuterClassZ:gitlab.yzygs.com/p" +
-      "hysician/idl/go/apollo/diagnosis_classes" +
-      "b\006proto3"
+      "status\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t\"c\n!batchCh" +
+      "angeReferenceStatusRequest\022\023\n\013class_code" +
+      "s\030\001 \003(\t\022\030\n\020reference_status\030\002 \001(\003\022\017\n\007upd" +
+      "ater\030\003 \001(\t2\211\006\n\027DiagnosisClassesService\022\202" +
+      "\001\n\004List\022,.apollo.diagnosis_classes.ListC" +
+      "lassesRequest\032-.apollo.diagnosis_classes" +
+      ".ListClassesResponse\"\035\202\323\344\223\002\027\022\025/v1/diagno" +
+      "sis_classes\022\233\001\n\023ChangeClassesStatus\0224.ap" +
+      "ollo.diagnosis_classes.ChangeClassesStat" +
+      "usRequest\032\026.google.protobuf.Empty\"6\202\323\344\223\002" +
+      "0\032+/v1/diagnosis_classes/classes_status/" +
+      "change:\001*\022r\n\031BathChangeReferenceStatus\022;" +
+      ".apollo.diagnosis_classes.batchChangeRef" +
+      "erenceStatusRequest\032\026.google.protobuf.Em" +
+      "pty\"\000\022r\n\006Create\022..apollo.diagnosis_class" +
+      "es.CreateClassesRequest\032\026.google.protobu" +
+      "f.Empty\" \202\323\344\223\002\032\"\025/v1/diagnosis_classes:\001" +
+      "*\022r\n\006Update\022..apollo.diagnosis_classes.U" +
+      "pdateClassesRequest\032\026.google.protobuf.Em" +
+      "pty\" \202\323\344\223\002\032\032\025/v1/diagnosis_classes:\001*\022o\n" +
+      "\006Delete\022..apollo.diagnosis_classes.Delet" +
+      "eClassesRequest\032\026.google.protobuf.Empty\"" +
+      "\035\202\323\344\223\002\027*\025/v1/diagnosis_classesBr\n\030apollo" +
+      ".diagnosis_classesB\032DiagnosisClassesOute" +
+      "rClassZ:gitlab.yzygs.com/physician/idl/g" +
+      "o/apollo/diagnosis_classesb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11523,7 +11559,7 @@ public final class DiagnosisClassesOuterClass {
     internal_static_apollo_diagnosis_classes_batchChangeReferenceStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_diagnosis_classes_batchChangeReferenceStatusRequest_descriptor,
-        new java.lang.String[] { "Ids", "ReferenceStatus", "Updater", });
+        new java.lang.String[] { "ClassCodes", "ReferenceStatus", "Updater", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

@@ -6970,40 +6970,6 @@
 				]
 			}
 		},
-		"/v1/diagnosis_classes/reference_status/bath_change": {
-			"put": {
-				"operationId": "DiagnosisClassesService_BathChangeReferenceStatus",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/diagnosis_classesbatchChangeReferenceStatusRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "班次 引用状态批量修改",
-				"tags": [
-					"DiagnosisClassesService"
-				]
-			}
-		},
 		"/v1/doctor_schedule": {
 			"get": {
 				"operationId": "DoctorScheduleService_ScheduleList",
@@ -26303,28 +26269,6 @@
 				},
 				"work_end_time": {
 					"title": "工作截止时间",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"diagnosis_classesbatchChangeReferenceStatusRequest": {
-			"properties": {
-				"ids": {
-					"items": {
-						"format": "int64",
-						"type": "string"
-					},
-					"title": "主键",
-					"type": "array"
-				},
-				"reference_status": {
-					"format": "int64",
-					"title": "班次状态 （1:启用；2:停用）",
-					"type": "string"
-				},
-				"updater": {
-					"title": "更新人",
 					"type": "string"
 				}
 			},
