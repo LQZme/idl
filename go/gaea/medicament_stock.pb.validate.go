@@ -1120,6 +1120,12 @@ func (m *DetailRequest) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
+	// no validation rules for DepartmentCode
+
+	// no validation rules for Page
+
+	// no validation rules for PageSize
+
 	if len(errors) > 0 {
 		return DetailRequestMultiError(errors)
 	}

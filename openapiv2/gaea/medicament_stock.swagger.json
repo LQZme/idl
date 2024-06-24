@@ -147,6 +147,29 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "departmentCode",
+            "description": "药房Code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "page",
+            "description": "页码\n@gotags: binding:\"required\"",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "pageSize",
+            "description": "每页条数\n@gotags: binding:\"required\"",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
           }
         ],
         "tags": [
