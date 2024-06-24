@@ -115,6 +115,9 @@ message AppointmentCheckIn {
   string consultation_room = 24; // 诊室
   string mechanism_code = 25; // 机构code
   string mechanism_name = 26; // 机构name
+  string register_id = 31; // 挂号人id
+  string register_name = 32; // 挂号人名称
+  string register_phone = 33; // 挂号人手机号
 }
 
 message CreateRequest {
