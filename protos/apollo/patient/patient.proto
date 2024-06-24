@@ -22,12 +22,7 @@ service PatientService {
   // 获取患者详情
   rpc Get(GetRequest) returns(Patient) {};
   // 创建患者档案
-  rpc CreatePatientArchives(CreateUpdatePatientArchivesRequest) returns(CreateUpdatePatientArchivesResponse) {
-    option (google.api.http) = {
-            post: "/v1/patient/creat_update/archives"
-            body: "*"
-          };
-  };
+  rpc CreatePatientArchives(CreateUpdatePatientArchivesRequest) returns(CreateUpdatePatientArchivesResponse) {};
 }
 
 service PatientRelationshipService {
