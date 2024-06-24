@@ -397,10 +397,6 @@ func (m *ListRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Page
-
-	// no validation rules for PageSize
-
 	// no validation rules for Username
 
 	// no validation rules for Mobile
@@ -638,8 +634,6 @@ func (m *ListResponse) validate(all bool) error {
 	}
 
 	var errors []error
-
-	// no validation rules for Total
 
 	for idx, item := range m.GetMembers() {
 		_, _ = idx, item

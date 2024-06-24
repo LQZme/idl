@@ -304,10 +304,6 @@
         "name": {
           "type": "string",
           "title": "属性名称"
-        },
-        "tag": {
-          "type": "boolean",
-          "title": "属性状态"
         }
       },
       "title": "属性结构"

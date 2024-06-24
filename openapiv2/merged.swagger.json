@@ -15889,22 +15889,6 @@
 				"operationId": "MemberService_MemberList",
 				"parameters": [
 					{
-						"description": "页码",
-						"format": "int32",
-						"in": "query",
-						"name": "page",
-						"required": false,
-						"type": "integer"
-					},
-					{
-						"description": "每页数量",
-						"format": "int32",
-						"in": "query",
-						"name": "pageSize",
-						"required": false,
-						"type": "integer"
-					},
-					{
 						"description": "用户名",
 						"in": "query",
 						"name": "username",
@@ -24565,10 +24549,6 @@
 				"name": {
 					"title": "属性名称",
 					"type": "string"
-				},
-				"tag": {
-					"title": "属性状态",
-					"type": "boolean"
 				}
 			},
 			"title": "属性结构",
@@ -43158,11 +43138,6 @@
 					},
 					"title": "用户列表",
 					"type": "array"
-				},
-				"total": {
-					"format": "int32",
-					"title": "总数",
-					"type": "integer"
 				}
 			},
 			"type": "object"
