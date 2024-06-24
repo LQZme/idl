@@ -33,6 +33,7 @@ type MedicalAdviceServiceClient interface {
 	GetPlans(ctx context.Context, in *GetPlansRequest, opts ...grpc.CallOption) (*GetPlansResponse, error)
 	// 搜索外治方案
 	SearchPlan(ctx context.Context, in *SearchPlanRequest, opts ...grpc.CallOption) (*SearchPlanResponse, error)
+	CalculatePrice(ctx context.Context, in *SearchPlanRequest, opts ...grpc.CallOption) (*SearchPlanResponse, error)
 }
 
 type medicalAdviceServiceClient struct {
@@ -88,6 +89,15 @@ func (c *medicalAdviceServiceClient) SearchPlan(ctx context.Context, in *SearchP
 	return out, nil
 }
 
+func (c *medicalAdviceServiceClient) CalculatePrice(ctx context.Context, in *SearchPlanRequest, opts ...grpc.CallOption) (*SearchPlanResponse, error) {
+	out := new(SearchPlanResponse)
+	err := c.cc.Invoke(ctx, "/thallo.MedicalAdviceService/CalculatePrice", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // MedicalAdviceServiceServer is the server API for MedicalAdviceService service.
 // All implementations must embed UnimplementedMedicalAdviceServiceServer
 // for forward compatibility
@@ -102,6 +112,7 @@ type MedicalAdviceServiceServer interface {
 	GetPlans(context.Context, *GetPlansRequest) (*GetPlansResponse, error)
 	// 搜索外治方案
 	SearchPlan(context.Context, *SearchPlanRequest) (*SearchPlanResponse, error)
+	CalculatePrice(context.Context, *SearchPlanRequest) (*SearchPlanResponse, error)
 	mustEmbedUnimplementedMedicalAdviceServiceServer()
 }
 
@@ -123,6 +134,9 @@ func (UnimplementedMedicalAdviceServiceServer) GetPlans(context.Context, *GetPla
 }
 func (UnimplementedMedicalAdviceServiceServer) SearchPlan(context.Context, *SearchPlanRequest) (*SearchPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method SearchPlan not implemented")
+}
+func (UnimplementedMedicalAdviceServiceServer) CalculatePrice(context.Context, *SearchPlanRequest) (*SearchPlanResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CalculatePrice not implemented")
 }
 func (UnimplementedMedicalAdviceServiceServer) mustEmbedUnimplementedMedicalAdviceServiceServer() {}
 
@@ -227,6 +241,24 @@ func _MedicalAdviceService_SearchPlan_Handler(srv interface{}, ctx context.Conte
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MedicalAdviceService_CalculatePrice_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(SearchPlanRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MedicalAdviceServiceServer).CalculatePrice(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.MedicalAdviceService/CalculatePrice",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MedicalAdviceServiceServer).CalculatePrice(ctx, req.(*SearchPlanRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // MedicalAdviceService_ServiceDesc is the grpc.ServiceDesc for MedicalAdviceService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -253,6 +285,10 @@ var MedicalAdviceService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "SearchPlan",
 			Handler:    _MedicalAdviceService_SearchPlan_Handler,
+		},
+		{
+			MethodName: "CalculatePrice",
+			Handler:    _MedicalAdviceService_CalculatePrice_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

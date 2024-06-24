@@ -35,6 +35,214 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on CalculatePriceRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CalculatePriceRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CalculatePriceRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CalculatePriceRequestMultiError, or nil if none found.
+func (m *CalculatePriceRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CalculatePriceRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for TotalNum
+
+	if len(errors) > 0 {
+		return CalculatePriceRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// CalculatePriceRequestMultiError is an error wrapping multiple validation
+// errors returned by CalculatePriceRequest.ValidateAll() if the designated
+// constraints aren't met.
+type CalculatePriceRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CalculatePriceRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CalculatePriceRequestMultiError) AllErrors() []error { return m }
+
+// CalculatePriceRequestValidationError is the validation error returned by
+// CalculatePriceRequest.Validate if the designated constraints aren't met.
+type CalculatePriceRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CalculatePriceRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CalculatePriceRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CalculatePriceRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CalculatePriceRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CalculatePriceRequestValidationError) ErrorName() string {
+	return "CalculatePriceRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CalculatePriceRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCalculatePriceRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CalculatePriceRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CalculatePriceRequestValidationError{}
+
+// Validate checks the field values on CalculatePriceResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CalculatePriceResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CalculatePriceResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CalculatePriceResponseMultiError, or nil if none found.
+func (m *CalculatePriceResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CalculatePriceResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Price
+
+	if len(errors) > 0 {
+		return CalculatePriceResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// CalculatePriceResponseMultiError is an error wrapping multiple validation
+// errors returned by CalculatePriceResponse.ValidateAll() if the designated
+// constraints aren't met.
+type CalculatePriceResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CalculatePriceResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CalculatePriceResponseMultiError) AllErrors() []error { return m }
+
+// CalculatePriceResponseValidationError is the validation error returned by
+// CalculatePriceResponse.Validate if the designated constraints aren't met.
+type CalculatePriceResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CalculatePriceResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CalculatePriceResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CalculatePriceResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CalculatePriceResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CalculatePriceResponseValidationError) ErrorName() string {
+	return "CalculatePriceResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CalculatePriceResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCalculatePriceResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CalculatePriceResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CalculatePriceResponseValidationError{}
+
 // Validate checks the field values on SearchPlanRequest with the rules defined
 // in the proto definition for this message. If any rules are violated, the
 // first error encountered is returned, or nil if there are no violations.

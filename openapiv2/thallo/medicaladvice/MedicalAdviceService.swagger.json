@@ -49,6 +49,43 @@
         ]
       }
     },
+    "/v1/external_treatment_medical_advice/calculate/price": {
+      "get": {
+        "operationId": "MedicalAdviceService_CalculatePrice",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloSearchPlanResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "search_body",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MedicalAdviceService"
+        ]
+      }
+    },
     "/v1/external_treatment_medical_advice/plans": {
       "get": {
         "summary": "获取可执行的方案列表",
