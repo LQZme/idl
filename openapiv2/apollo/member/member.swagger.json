@@ -162,6 +162,52 @@
           "MemberService"
         ]
       }
+    },
+    "/v1/member/post_list": {
+      "get": {
+        "summary": "用户职位列表",
+        "operationId": "MemberService_MemberPostList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/memberMemberPostListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "MemberService"
+        ]
+      }
+    },
+    "/v1/member/type_list": {
+      "get": {
+        "summary": "用户类别列表",
+        "operationId": "MemberService_MemberTypeList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/memberMemberTypeListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "MemberService"
+        ]
+      }
     }
   },
   "definitions": {
@@ -276,6 +322,80 @@
           "type": "string",
           "format": "int64",
           "title": "状态"
+        }
+      }
+    },
+    "memberMemberPost": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "职位ID"
+        },
+        "post_name": {
+          "type": "string",
+          "title": "职位名称"
+        },
+        "post_code": {
+          "type": "string",
+          "title": "职位code"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态"
+        }
+      },
+      "title": "用户职位表"
+    },
+    "memberMemberPostListResponse": {
+      "type": "object",
+      "properties": {
+        "member_posts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/memberMemberPost"
+          },
+          "title": "用户职位列表"
+        }
+      }
+    },
+    "memberMemberType": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "类别ID"
+        },
+        "type_name": {
+          "type": "string",
+          "title": "类别名称"
+        },
+        "type_code": {
+          "type": "string",
+          "title": "类别code"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态"
+        }
+      },
+      "title": "用户类别表"
+    },
+    "memberMemberTypeListResponse": {
+      "type": "object",
+      "properties": {
+        "member_types": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/memberMemberType"
+          },
+          "title": "用户类型列表"
         }
       }
     },

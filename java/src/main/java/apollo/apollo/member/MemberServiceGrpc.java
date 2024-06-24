@@ -108,6 +108,68 @@ public final class MemberServiceGrpc {
     return getMemberBindDepartmentAndTypeMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+      apollo.member.MemberClass.MemberTypeListResponse> getMemberTypeListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "MemberTypeList",
+      requestType = com.google.protobuf.Empty.class,
+      responseType = apollo.member.MemberClass.MemberTypeListResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+      apollo.member.MemberClass.MemberTypeListResponse> getMemberTypeListMethod() {
+    io.grpc.MethodDescriptor<com.google.protobuf.Empty, apollo.member.MemberClass.MemberTypeListResponse> getMemberTypeListMethod;
+    if ((getMemberTypeListMethod = MemberServiceGrpc.getMemberTypeListMethod) == null) {
+      synchronized (MemberServiceGrpc.class) {
+        if ((getMemberTypeListMethod = MemberServiceGrpc.getMemberTypeListMethod) == null) {
+          MemberServiceGrpc.getMemberTypeListMethod = getMemberTypeListMethod =
+              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, apollo.member.MemberClass.MemberTypeListResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "MemberTypeList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.member.MemberClass.MemberTypeListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MemberServiceMethodDescriptorSupplier("MemberTypeList"))
+              .build();
+        }
+      }
+    }
+    return getMemberTypeListMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+      apollo.member.MemberClass.MemberPostListResponse> getMemberPostListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "MemberPostList",
+      requestType = com.google.protobuf.Empty.class,
+      responseType = apollo.member.MemberClass.MemberPostListResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
+      apollo.member.MemberClass.MemberPostListResponse> getMemberPostListMethod() {
+    io.grpc.MethodDescriptor<com.google.protobuf.Empty, apollo.member.MemberClass.MemberPostListResponse> getMemberPostListMethod;
+    if ((getMemberPostListMethod = MemberServiceGrpc.getMemberPostListMethod) == null) {
+      synchronized (MemberServiceGrpc.class) {
+        if ((getMemberPostListMethod = MemberServiceGrpc.getMemberPostListMethod) == null) {
+          MemberServiceGrpc.getMemberPostListMethod = getMemberPostListMethod =
+              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, apollo.member.MemberClass.MemberPostListResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "MemberPostList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.member.MemberClass.MemberPostListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MemberServiceMethodDescriptorSupplier("MemberPostList"))
+              .build();
+        }
+      }
+    }
+    return getMemberPostListMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -186,6 +248,26 @@ public final class MemberServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getMemberBindDepartmentAndTypeMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 用户类别列表
+     * </pre>
+     */
+    public void memberTypeList(com.google.protobuf.Empty request,
+        io.grpc.stub.StreamObserver<apollo.member.MemberClass.MemberTypeListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getMemberTypeListMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 用户职位列表
+     * </pre>
+     */
+    public void memberPostList(com.google.protobuf.Empty request,
+        io.grpc.stub.StreamObserver<apollo.member.MemberClass.MemberPostListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getMemberPostListMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -209,6 +291,20 @@ public final class MemberServiceGrpc {
                 apollo.member.MemberClass.MemberBindDepartmentAndTypeRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_MEMBER_BIND_DEPARTMENT_AND_TYPE)))
+          .addMethod(
+            getMemberTypeListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                com.google.protobuf.Empty,
+                apollo.member.MemberClass.MemberTypeListResponse>(
+                  this, METHODID_MEMBER_TYPE_LIST)))
+          .addMethod(
+            getMemberPostListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                com.google.protobuf.Empty,
+                apollo.member.MemberClass.MemberPostListResponse>(
+                  this, METHODID_MEMBER_POST_LIST)))
           .build();
     }
   }
@@ -259,6 +355,28 @@ public final class MemberServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getMemberBindDepartmentAndTypeMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 用户类别列表
+     * </pre>
+     */
+    public void memberTypeList(com.google.protobuf.Empty request,
+        io.grpc.stub.StreamObserver<apollo.member.MemberClass.MemberTypeListResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getMemberTypeListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 用户职位列表
+     * </pre>
+     */
+    public void memberPostList(com.google.protobuf.Empty request,
+        io.grpc.stub.StreamObserver<apollo.member.MemberClass.MemberPostListResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getMemberPostListMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -303,6 +421,26 @@ public final class MemberServiceGrpc {
     public com.google.protobuf.Empty memberBindDepartmentAndType(apollo.member.MemberClass.MemberBindDepartmentAndTypeRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getMemberBindDepartmentAndTypeMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 用户类别列表
+     * </pre>
+     */
+    public apollo.member.MemberClass.MemberTypeListResponse memberTypeList(com.google.protobuf.Empty request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getMemberTypeListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 用户职位列表
+     * </pre>
+     */
+    public apollo.member.MemberClass.MemberPostListResponse memberPostList(com.google.protobuf.Empty request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getMemberPostListMethod(), getCallOptions(), request);
     }
   }
 
@@ -352,11 +490,35 @@ public final class MemberServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getMemberBindDepartmentAndTypeMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 用户类别列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.member.MemberClass.MemberTypeListResponse> memberTypeList(
+        com.google.protobuf.Empty request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getMemberTypeListMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 用户职位列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.member.MemberClass.MemberPostListResponse> memberPostList(
+        com.google.protobuf.Empty request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getMemberPostListMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_MEMBER_LIST = 0;
   private static final int METHODID_MEMBER_LIST_BY_DEPARTMENT_ATTRIBUTES = 1;
   private static final int METHODID_MEMBER_BIND_DEPARTMENT_AND_TYPE = 2;
+  private static final int METHODID_MEMBER_TYPE_LIST = 3;
+  private static final int METHODID_MEMBER_POST_LIST = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -386,6 +548,14 @@ public final class MemberServiceGrpc {
         case METHODID_MEMBER_BIND_DEPARTMENT_AND_TYPE:
           serviceImpl.memberBindDepartmentAndType((apollo.member.MemberClass.MemberBindDepartmentAndTypeRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_MEMBER_TYPE_LIST:
+          serviceImpl.memberTypeList((com.google.protobuf.Empty) request,
+              (io.grpc.stub.StreamObserver<apollo.member.MemberClass.MemberTypeListResponse>) responseObserver);
+          break;
+        case METHODID_MEMBER_POST_LIST:
+          serviceImpl.memberPostList((com.google.protobuf.Empty) request,
+              (io.grpc.stub.StreamObserver<apollo.member.MemberClass.MemberPostListResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -451,6 +621,8 @@ public final class MemberServiceGrpc {
               .addMethod(getMemberListMethod())
               .addMethod(getMemberListByDepartmentAttributesMethod())
               .addMethod(getMemberBindDepartmentAndTypeMethod())
+              .addMethod(getMemberTypeListMethod())
+              .addMethod(getMemberPostListMethod())
               .build();
         }
       }

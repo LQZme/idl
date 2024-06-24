@@ -15965,6 +15965,52 @@
 				]
 			}
 		},
+		"/v1/member/post_list": {
+			"get": {
+				"operationId": "MemberService_MemberPostList",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/memberMemberPostListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "用户职位列表",
+				"tags": [
+					"MemberService"
+				]
+			}
+		},
+		"/v1/member/type_list": {
+			"get": {
+				"operationId": "MemberService_MemberTypeList",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/memberMemberTypeListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "用户类别列表",
+				"tags": [
+					"MemberService"
+				]
+			}
+		},
 		"/v1/menu/opt/list": {
 			"get": {
 				"operationId": "MenuOptInfoService_menuOptList",
@@ -43217,6 +43263,80 @@
 				"username": {
 					"title": "用户username",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"memberMemberPost": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"title": "职位ID",
+					"type": "string"
+				},
+				"post_code": {
+					"title": "职位code",
+					"type": "string"
+				},
+				"post_name": {
+					"title": "职位名称",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态",
+					"type": "string"
+				}
+			},
+			"title": "用户职位表",
+			"type": "object"
+		},
+		"memberMemberPostListResponse": {
+			"properties": {
+				"member_posts": {
+					"items": {
+						"$ref": "#/definitions/memberMemberPost",
+						"type": "object"
+					},
+					"title": "用户职位列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"memberMemberType": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"title": "类别ID",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态",
+					"type": "string"
+				},
+				"type_code": {
+					"title": "类别code",
+					"type": "string"
+				},
+				"type_name": {
+					"title": "类别名称",
+					"type": "string"
+				}
+			},
+			"title": "用户类别表",
+			"type": "object"
+		},
+		"memberMemberTypeListResponse": {
+			"properties": {
+				"member_types": {
+					"items": {
+						"$ref": "#/definitions/memberMemberType",
+						"type": "object"
+					},
+					"title": "用户类型列表",
+					"type": "array"
 				}
 			},
 			"type": "object"
