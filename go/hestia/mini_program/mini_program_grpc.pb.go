@@ -30,7 +30,7 @@ type MiniProgramServiceClient interface {
 	// 小程序登出
 	LoginOut(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取用户信息
-	UserInfo(ctx context.Context, in *UserInfoParams, opts ...grpc.CallOption) (*data.TMedicalRecordUserInfo, error)
+	UserInfo(ctx context.Context, in *UserInfoParams, opts ...grpc.CallOption) (*UserInfoResponse, error)
 	// 获取检查列表
 	QueryCheckList(ctx context.Context, in *device.ClinicCheckQueryDtoRequest, opts ...grpc.CallOption) (*device.CheckInfoListVoPageResponse, error)
 	// 获取报告内容
@@ -67,8 +67,8 @@ func (c *miniProgramServiceClient) LoginOut(ctx context.Context, in *emptypb.Emp
 	return out, nil
 }
 
-func (c *miniProgramServiceClient) UserInfo(ctx context.Context, in *UserInfoParams, opts ...grpc.CallOption) (*data.TMedicalRecordUserInfo, error) {
-	out := new(data.TMedicalRecordUserInfo)
+func (c *miniProgramServiceClient) UserInfo(ctx context.Context, in *UserInfoParams, opts ...grpc.CallOption) (*UserInfoResponse, error) {
+	out := new(UserInfoResponse)
 	err := c.cc.Invoke(ctx, "/hestia.mini_program.MiniProgramService/UserInfo", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -121,7 +121,7 @@ type MiniProgramServiceServer interface {
 	// 小程序登出
 	LoginOut(context.Context, *emptypb.Empty) (*emptypb.Empty, error)
 	// 获取用户信息
-	UserInfo(context.Context, *UserInfoParams) (*data.TMedicalRecordUserInfo, error)
+	UserInfo(context.Context, *UserInfoParams) (*UserInfoResponse, error)
 	// 获取检查列表
 	QueryCheckList(context.Context, *device.ClinicCheckQueryDtoRequest) (*device.CheckInfoListVoPageResponse, error)
 	// 获取报告内容
@@ -143,7 +143,7 @@ func (UnimplementedMiniProgramServiceServer) Login(context.Context, *LoginParams
 func (UnimplementedMiniProgramServiceServer) LoginOut(context.Context, *emptypb.Empty) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method LoginOut not implemented")
 }
-func (UnimplementedMiniProgramServiceServer) UserInfo(context.Context, *UserInfoParams) (*data.TMedicalRecordUserInfo, error) {
+func (UnimplementedMiniProgramServiceServer) UserInfo(context.Context, *UserInfoParams) (*UserInfoResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UserInfo not implemented")
 }
 func (UnimplementedMiniProgramServiceServer) QueryCheckList(context.Context, *device.ClinicCheckQueryDtoRequest) (*device.CheckInfoListVoPageResponse, error) {
