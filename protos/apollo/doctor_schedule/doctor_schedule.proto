@@ -244,6 +244,7 @@ message AppointmentInfo {
   string registration_type_name = 6; // 挂号类型名称
   string department_name = 8; // 科室名称
   string department_code = 9; // 科室编码
+  string classes_name = 10; // 班次名称
   repeated PlanInfo plan = 7; // 具体计划
 }
 
