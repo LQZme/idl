@@ -1,0 +1,132 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "apollo/mechanism_info/mechanism_info.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "MechanismInfo"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/mechanism_info": {
+      "get": {
+        "operationId": "MechanismInfo_GetMechanismInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/mechanism_infoGetMechanismInfoResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "appointment",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "MechanismInfo"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "mechanism_infoGetMechanismInfoResponse": {
+      "type": "object",
+      "properties": {
+        "info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_infoMechanismInfoInfo"
+          }
+        }
+      }
+    },
+    "mechanism_infoMechanismInfoInfo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "mechanism_type": {
+          "type": "string",
+          "format": "int64",
+          "title": "机构类型 1: 医疗"
+        },
+        "appointment": {
+          "type": "string",
+          "format": "int64",
+          "title": "机构类型 1: 能预约； -1 不能预约"
+        },
+        "creator": {
+          "type": "string"
+        },
+        "create_time": {
+          "type": "string"
+        },
+        "updater": {
+          "type": "string"
+        },
+        "update_time": {
+          "type": "string"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

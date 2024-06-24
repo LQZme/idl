@@ -9031,28 +9031,23 @@
 			}
 		},
 		"/v1/external_treatment_medical_advice/calculate/price": {
-			"get": {
+			"post": {
 				"operationId": "MedicalAdviceService_CalculatePrice",
 				"parameters": [
 					{
-						"in": "query",
-						"name": "search_body",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "机构code",
-						"in": "query",
-						"name": "mechanism_code",
-						"required": false,
-						"type": "string"
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloCalculatePriceRequest"
+						}
 					}
 				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/thalloSearchPlanResponse"
+							"$ref": "#/definitions/thalloCalculatePriceResponse"
 						}
 					},
 					"default": {
@@ -13291,6 +13286,37 @@
 				"summary": "获取机构配置项",
 				"tags": [
 					"MechanismConfigService"
+				]
+			}
+		},
+		"/v1/mechanism_info": {
+			"get": {
+				"operationId": "MechanismInfo_GetMechanismInfo",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "appointment",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mechanism_infoGetMechanismInfoResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"MechanismInfo"
 				]
 			}
 		},
@@ -30932,6 +30958,57 @@
 			},
 			"type": "object"
 		},
+		"mechanism_infoGetMechanismInfoResponse": {
+			"properties": {
+				"info": {
+					"items": {
+						"$ref": "#/definitions/mechanism_infoMechanismInfoInfo",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"mechanism_infoMechanismInfoInfo": {
+			"properties": {
+				"appointment": {
+					"format": "int64",
+					"title": "机构类型 1: 能预约； -1 不能预约",
+					"type": "string"
+				},
+				"create_time": {
+					"type": "string"
+				},
+				"creator": {
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"mechanism_type": {
+					"format": "int64",
+					"title": "机构类型 1: 医疗",
+					"type": "string"
+				},
+				"update_time": {
+					"type": "string"
+				},
+				"updater": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"mechanism_model_configConfigItems": {
 			"properties": {
 				"config_code": {
@@ -47616,6 +47693,32 @@
 				},
 				"physiotherapist": {
 					"title": "理疗师名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloCalculatePriceRequest": {
+			"properties": {
+				"planTypeList": {
+					"items": {
+						"type": "string"
+					},
+					"title": "外治方案类型",
+					"type": "array"
+				},
+				"totalNum": {
+					"format": "int32",
+					"title": "数量",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"thalloCalculatePriceResponse": {
+			"properties": {
+				"price": {
+					"title": "价格",
 					"type": "string"
 				}
 			},

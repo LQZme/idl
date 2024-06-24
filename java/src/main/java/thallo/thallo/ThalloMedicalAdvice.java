@@ -17022,7 +17022,7 @@ public final class ThalloMedicalAdvice {
       "\022\014\n\004name\030\004 \001(\t\022\014\n\004type\030\005 \001(\t\022\016\n\006dosage\030\006" +
       " \001(\005\022\r\n\005total\030\007 \001(\005\022\014\n\004unit\030\010 \001(\t\"\033\n\rDel" +
       "eteRequest\022\n\n\002id\030\001 \001(\005\"\'\n\nGetRequest\022\031\n\021" +
-      "medical_record_id\030\001 \001(\0052\227\006\n\024MedicalAdvic" +
+      "medical_record_id\030\001 \001(\0052\242\006\n\024MedicalAdvic" +
       "eService\022\214\001\n\014CreateUpdate\022,.thallo.Exter" +
       "nalTreatmentMedicalAdviceDetail\032\034.thallo" +
       ".CreateUpdateResponse\"0\202\323\344\223\002*\"%/v1/exter" +
@@ -17039,12 +17039,13 @@ public final class ThalloMedicalAdvice {
       "\nSearchPlan\022\031.thallo.SearchPlanRequest\032\032" +
       ".thallo.SearchPlanResponse\"4\202\323\344\223\002.\022,/v1/" +
       "external_treatment_medical_advice/search" +
-      "\022\206\001\n\016CalculatePrice\022\031.thallo.SearchPlanR" +
-      "equest\032\032.thallo.SearchPlanResponse\"=\202\323\344\223" +
-      "\0027\0225/v1/external_treatment_medical_advic" +
-      "e/calculate/priceBU\n\006thalloB\023ThalloMedic" +
-      "alAdviceZ6gitlab.yzygs.com/physician/idl" +
-      "/go/thallo/medicaladviceb\006proto3"
+      "\022\221\001\n\016CalculatePrice\022\035.thallo.CalculatePr" +
+      "iceRequest\032\036.thallo.CalculatePriceRespon" +
+      "se\"@\202\323\344\223\002:\"5/v1/external_treatment_medic" +
+      "al_advice/calculate/price:\001*BU\n\006thalloB\023" +
+      "ThalloMedicalAdviceZ6gitlab.yzygs.com/ph" +
+      "ysician/idl/go/thallo/medicaladviceb\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
