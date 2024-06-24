@@ -16,45 +16,6 @@
     "application/json"
   ],
   "paths": {
-    "/v1/attributes_department_list": {
-      "get": {
-        "summary": "科室属性获取科室",
-        "operationId": "DepartmentService_DepartmentAttributesGetDepartment",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/departmentDepartmentListResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "attributes_code",
-            "description": "属性编码",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "mechanism_code",
-            "description": "机构code",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          }
-        ],
-        "tags": [
-          "DepartmentService"
-        ]
-      }
-    },
     "/v1/department": {
       "get": {
         "summary": "获取科室列表",
@@ -118,6 +79,13 @@
             "required": false,
             "type": "string",
             "format": "int64"
+          },
+          {
+            "name": "attributes_code",
+            "description": "属性编码 ,传属性编码科室id不生效",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [

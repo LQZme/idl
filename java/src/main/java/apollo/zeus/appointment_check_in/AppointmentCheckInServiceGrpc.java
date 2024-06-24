@@ -46,27 +46,27 @@ public final class AppointmentCheckInServiceGrpc {
     return getListMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListRequest,
+  private static volatile io.grpc.MethodDescriptor<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest,
       zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse> getListOwnMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "ListOwn",
-      requestType = zeus.appointment_check_in.AppointmentCheckInOuterClass.ListRequest.class,
+      requestType = zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest.class,
       responseType = zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListRequest,
+  public static io.grpc.MethodDescriptor<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest,
       zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse> getListOwnMethod() {
-    io.grpc.MethodDescriptor<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListRequest, zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse> getListOwnMethod;
+    io.grpc.MethodDescriptor<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest, zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse> getListOwnMethod;
     if ((getListOwnMethod = AppointmentCheckInServiceGrpc.getListOwnMethod) == null) {
       synchronized (AppointmentCheckInServiceGrpc.class) {
         if ((getListOwnMethod = AppointmentCheckInServiceGrpc.getListOwnMethod) == null) {
           AppointmentCheckInServiceGrpc.getListOwnMethod = getListOwnMethod =
-              io.grpc.MethodDescriptor.<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListRequest, zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse>newBuilder()
+              io.grpc.MethodDescriptor.<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest, zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ListOwn"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  zeus.appointment_check_in.AppointmentCheckInOuterClass.ListRequest.getDefaultInstance()))
+                  zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse.getDefaultInstance()))
               .setSchemaDescriptor(new AppointmentCheckInServiceMethodDescriptorSupplier("ListOwn"))
@@ -326,7 +326,7 @@ public final class AppointmentCheckInServiceGrpc {
      * 查询我的预约列表
      * </pre>
      */
-    public void listOwn(zeus.appointment_check_in.AppointmentCheckInOuterClass.ListRequest request,
+    public void listOwn(zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest request,
         io.grpc.stub.StreamObserver<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListOwnMethod(), responseObserver);
     }
@@ -404,7 +404,7 @@ public final class AppointmentCheckInServiceGrpc {
             getListOwnMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                zeus.appointment_check_in.AppointmentCheckInOuterClass.ListRequest,
+                zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest,
                 zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse>(
                   this, METHODID_LIST_OWN)))
           .addMethod(
@@ -483,7 +483,7 @@ public final class AppointmentCheckInServiceGrpc {
      * 查询我的预约列表
      * </pre>
      */
-    public void listOwn(zeus.appointment_check_in.AppointmentCheckInOuterClass.ListRequest request,
+    public void listOwn(zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest request,
         io.grpc.stub.StreamObserver<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListOwnMethod(), getCallOptions()), request, responseObserver);
@@ -585,7 +585,7 @@ public final class AppointmentCheckInServiceGrpc {
      * 查询我的预约列表
      * </pre>
      */
-    public zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse listOwn(zeus.appointment_check_in.AppointmentCheckInOuterClass.ListRequest request) {
+    public zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse listOwn(zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getListOwnMethod(), getCallOptions(), request);
     }
@@ -682,7 +682,7 @@ public final class AppointmentCheckInServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse> listOwn(
-        zeus.appointment_check_in.AppointmentCheckInOuterClass.ListRequest request) {
+        zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getListOwnMethod(), getCallOptions()), request);
     }
@@ -785,7 +785,7 @@ public final class AppointmentCheckInServiceGrpc {
               (io.grpc.stub.StreamObserver<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse>) responseObserver);
           break;
         case METHODID_LIST_OWN:
-          serviceImpl.listOwn((zeus.appointment_check_in.AppointmentCheckInOuterClass.ListRequest) request,
+          serviceImpl.listOwn((zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest) request,
               (io.grpc.stub.StreamObserver<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse>) responseObserver);
           break;
         case METHODID_IS_APPOINTMENT_DIRECT:

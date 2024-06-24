@@ -57,7 +57,23 @@ func (m *ListRequest) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for Page
+
+	// no validation rules for PageSize
+
+	// no validation rules for PatientName
+
+	// no validation rules for Phone
+
+	// no validation rules for DeptId
+
+	// no validation rules for StartTime
+
+	// no validation rules for EndTime
+
 	// no validation rules for AppointmentStatus
+
+	// no validation rules for MechanismCode
 
 	// no validation rules for PatientId
 
@@ -137,6 +153,110 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ListRequestValidationError{}
+
+// Validate checks the field values on ListOwnRequest with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *ListOwnRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ListOwnRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in ListOwnRequestMultiError,
+// or nil if none found.
+func (m *ListOwnRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ListOwnRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for AppointmentStatus
+
+	// no validation rules for PatientId
+
+	if len(errors) > 0 {
+		return ListOwnRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// ListOwnRequestMultiError is an error wrapping multiple validation errors
+// returned by ListOwnRequest.ValidateAll() if the designated constraints
+// aren't met.
+type ListOwnRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ListOwnRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ListOwnRequestMultiError) AllErrors() []error { return m }
+
+// ListOwnRequestValidationError is the validation error returned by
+// ListOwnRequest.Validate if the designated constraints aren't met.
+type ListOwnRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ListOwnRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ListOwnRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ListOwnRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ListOwnRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ListOwnRequestValidationError) ErrorName() string { return "ListOwnRequestValidationError" }
+
+// Error satisfies the builtin error interface
+func (e ListOwnRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sListOwnRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ListOwnRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ListOwnRequestValidationError{}
 
 // Validate checks the field values on ListResponse with the rules defined in
 // the proto definition for this message. If any rules are violated, the first

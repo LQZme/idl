@@ -72,7 +72,7 @@ var (
 )
 
 func request_AppointmentCheckInService_ListOwn_0(ctx context.Context, marshaler runtime.Marshaler, client AppointmentCheckInServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ListRequest
+	var protoReq ListOwnRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -88,7 +88,7 @@ func request_AppointmentCheckInService_ListOwn_0(ctx context.Context, marshaler 
 }
 
 func local_request_AppointmentCheckInService_ListOwn_0(ctx context.Context, marshaler runtime.Marshaler, server AppointmentCheckInServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ListRequest
+	var protoReq ListOwnRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
