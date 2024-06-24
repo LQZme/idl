@@ -1384,6 +1384,8 @@ func (m *PrescriptionUpdateStateRequest) validate(all bool) error {
 
 	// no validation rules for Creator
 
+	// no validation rules for RejectReason
+
 	if len(errors) > 0 {
 		return PrescriptionUpdateStateRequestMultiError(errors)
 	}

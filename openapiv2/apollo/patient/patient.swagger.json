@@ -156,13 +156,12 @@
     }
   },
   "definitions": {
-    "medicalCreateTMedicalRecordUserInfoResponse": {
+    "patientCreatePatientArchivesResponse": {
       "type": "object",
       "properties": {
-        "result": {
-          "type": "integer",
-          "format": "int32",
-          "title": "创建结果"
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
         }
       }
     },
@@ -219,7 +218,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/patientPatientRelationship"
+            "$ref": "#/definitions/patientPatientRelationshipInfo"
           },
           "title": "患者关系列表"
         }
@@ -388,7 +387,7 @@
       },
       "title": "患者表"
     },
-    "patientPatientRelationship": {
+    "patientPatientRelationshipInfo": {
       "type": "object",
       "properties": {
         "id": {
@@ -415,6 +414,11 @@
         "birthday": {
           "type": "string",
           "title": "生日（出生日期）"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64",
+          "title": "年龄"
         },
         "patient_id": {
           "type": "string",
@@ -444,8 +448,7 @@
           "type": "string",
           "title": "更新时间"
         }
-      },
-      "title": "患者关系表"
+      }
     },
     "patientPatientResponse": {
       "type": "object",

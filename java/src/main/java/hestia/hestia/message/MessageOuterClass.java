@@ -9871,7 +9871,7 @@ public final class MessageOuterClass {
       "MS\020\002*\035\n\006Action\022\007\n\003ADD\020\000\022\n\n\006CANCEL\020\001*0\n\tS" +
       "endState\022\n\n\006S_NONE\020\000\022\n\n\006S_TRUE\020\001\022\013\n\007S_FA" +
       "LSE\020\002*/\n\010IsViewed\022\n\n\006I_NONE\020\000\022\n\n\006I_TRUE\020" +
-      "\001\022\013\n\007I_FALSE\020\0022\277\005\n\016MessageService\022R\n\006Cre" +
+      "\001\022\013\n\007I_FALSE\020\0022\304\005\n\016MessageService\022R\n\006Cre" +
       "ate\022\027.hestia.message.Message\032\027.hestia.me" +
       "ssage.Message\"\026\202\323\344\223\002\020\"\013/v1/message:\001*\022V\n" +
       "\006Update\022\027.hestia.message.Message\032\026.googl" +
@@ -9884,14 +9884,14 @@ public final class MessageOuterClass {
       "\023\202\323\344\223\002\r*\013/v1/message\022d\n\004List\022\".hestia.me" +
       "ssage.ListMessageRequest\032#.hestia.messag" +
       "e.ListMessageResponse\"\023\202\323\344\223\002\r\022\013/v1/messa" +
-      "ge\022g\n\010MiniHome\022\037.hestia.message.MiniHome" +
+      "ge\022l\n\010MiniHome\022\037.hestia.message.MiniHome" +
       "Request\032 .hestia.message.MiniHomeRespons" +
-      "e\"\030\202\323\344\223\002\022\022\020/v1/message/home\022[\n\003Get\022!.hes" +
-      "tia.message.GetMessageRequest\032\027.hestia.m" +
-      "essage.Message\"\030\202\323\344\223\002\022\022\020/v1/message/{id}" +
-      "BU\n\016hestia.messageB\021MessageOuterClassZ0g" +
-      "itlab.yzygs.com/physician/idl/go/hestia/" +
-      "messageb\006proto3"
+      "e\"\035\202\323\344\223\002\027\022\025/v1/message-mini-home\022[\n\003Get\022" +
+      "!.hestia.message.GetMessageRequest\032\027.hes" +
+      "tia.message.Message\"\030\202\323\344\223\002\022\022\020/v1/message" +
+      "/{id}BU\n\016hestia.messageB\021MessageOuterCla" +
+      "ssZ0gitlab.yzygs.com/physician/idl/go/he" +
+      "stia/messageb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -22,7 +22,7 @@ service PatientService {
   // 获取患者详情
   rpc Get(GetRequest) returns(Patient) {};
   // 创建患者档案
-  rpc CreatePatientArchives(data.medical.CreateTMedicalRecordUserInfoRequest) returns(data.medical.CreateTMedicalRecordUserInfoResponse) {};
+  rpc CreatePatientArchives(data.medical.CreateTMedicalRecordUserInfoRequest) returns(CreatePatientArchivesResponse) {};
 }
 
 service PatientRelationshipService {
@@ -115,6 +115,23 @@ message PatientRelationship {
 }
 
 
+message PatientRelationshipInfo {
+  int64 id = 1;
+  string name = 2; // 姓名
+  string phone = 3; // 手机号
+  int64 gender = 4; // 性别, 1男 2女
+  string id_card = 5; // 身份证号
+  string birthday = 6; // 生日（出生日期）
+  int64  age = 7;// 年龄
+  string patient_id = 8; // 患者ID
+  string sup_patient_id = 9; // 从属上级患者ID
+  string relationship = 10; // 关系
+  string creator = 11; // 创建人
+  string create_time = 12; // 创建时间
+  string updater = 13; // 修改人
+  string update_time = 14; // 更新时间
+}
+
 message CreateRelationshipRequest {
   string name = 1; // 姓名
   string phone = 2; // 手机号
@@ -146,7 +163,7 @@ message ListPatientRelationshipRequest{
 
 message ListPatientRelationshipResponse{
   int64 total = 1;
-  repeated PatientRelationship items = 2; //患者关系列表
+  repeated PatientRelationshipInfo items = 2; //患者关系列表
 }
 
 message ListRequest {
@@ -181,5 +198,9 @@ message PatientResponse {
   string patient_id = 24; //患者ID
   int64 age = 7; // 年龄
   string outpatient_no = 25; //门诊号
+}
+
+message CreatePatientArchivesResponse{
+  string patient_id = 1;//患者id
 }
 

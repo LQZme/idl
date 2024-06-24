@@ -1121,7 +1121,7 @@ func (m *AppointmentList) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for DoctorId
+	// no validation rules for DoctorCode
 
 	// no validation rules for DoctorName
 

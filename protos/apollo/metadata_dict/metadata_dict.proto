@@ -33,7 +33,7 @@ message MetadataDict {
   string letter_value = 5; // 元数据字母值
   string meaning = 6; // 元数据值含义
   string caption = 7; // 元数据值说明
-  int32 status = 8; // 状态 1启用 -1停用
+  int64 status = 8; // 状态 1启用 -1停用
   string pinyin_mf = 9; // 拼音声母
   string pinyin = 10; // 拼音全拼
   string creator = 11; // 创建人

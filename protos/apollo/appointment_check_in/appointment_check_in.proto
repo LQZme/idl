@@ -94,7 +94,7 @@ message AppointmentCheckIn {
   string phone = 6; // 手机号
   string dept_id = 27; // 就诊科室id
   string dept_name = 7; // 就诊科室名称
-  string doctor_code = 28; // 医生code
+  string doctor_code = 28; // 医生id
   string doctor_name = 8; // 医生名称
   string service_item_code = 9; // 服务项目编码
   string service_item_name = 30; // 服务项目名称
@@ -123,7 +123,7 @@ message CreateRequest {
   string expected_arrival_time = 3; // 预计到诊时间
   string dept_id = 4; // 就诊科室id
   string dept_name = 17; // 就诊科室名称
-  string doctor_code = 18; // 就诊医生code
+  string doctor_code = 18; // 就诊医生id
   string doctor_name = 5; // 就诊医生名称
   string service_item_code = 6; // 服务项目编码
   string service_item_name = 19; // 服务项目名称
@@ -156,7 +156,7 @@ message RemainingTicketsResponse {
 }
 
 message AppointmentList {
-  string doctor_id = 1; // 医生id
+  string doctor_code = 1; // 医生id
   string doctor_name = 2; // 医生姓名
   string postion = 3; // 职务
   string room_name = 4; // 诊室名称
@@ -185,7 +185,7 @@ message IsAppointmentDirectRequest {
 message IsAppointmentSchedulingRequest {
   string mechanism_code = 1; // 机构code
   string dept_id = 2; // 科室id
-  string doctor_code = 3; // 医生code
+  string doctor_code = 3; // 医生id
   string effective_date = 4; // 生效日期
   repeated string effective_time_period = 5; // 生效时间段
   repeated string weekday = 6; // 周几
@@ -194,6 +194,6 @@ message IsAppointmentSchedulingRequest {
 message GetByDoctorRequest {
   string mechanism_code = 1; // 机构code
   string dept_id = 2; // 科室id
-  repeated string doctor_code = 3; // 医生code
+  repeated string doctor_code = 3; // 医生id
   string date = 4; // 生效日期
 }

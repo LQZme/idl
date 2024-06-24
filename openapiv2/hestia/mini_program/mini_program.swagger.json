@@ -1839,9 +1839,9 @@
     "mini_programTicketInfo": {
       "type": "object",
       "properties": {
-        "docker_id": {
+        "docker_code": {
           "type": "string",
-          "title": "医生ID"
+          "title": "医生code"
         },
         "docker_name": {
           "type": "string",
@@ -1872,6 +1872,7 @@
         },
         "total_ticket": {
           "type": "string",
+          "format": "int64",
           "title": "剩余总票数"
         },
         "registration_type_name": {

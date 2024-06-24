@@ -176,7 +176,7 @@
           },
           {
             "name": "doctor_code",
-            "description": "医生code",
+            "description": "医生id",
             "in": "query",
             "required": false,
             "type": "string"
@@ -393,7 +393,7 @@
         },
         "doctor_code": {
           "type": "string",
-          "title": "就诊医生code"
+          "title": "就诊医生id"
         },
         "doctor_name": {
           "type": "string",
@@ -493,7 +493,7 @@
         },
         "doctor_code": {
           "type": "string",
-          "title": "医生code"
+          "title": "医生id"
         },
         "doctor_name": {
           "type": "string",
@@ -583,7 +583,7 @@
     "appointment_check_inAppointmentList": {
       "type": "object",
       "properties": {
-        "doctor_id": {
+        "doctor_code": {
           "type": "string",
           "title": "医生id"
         },

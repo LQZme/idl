@@ -618,7 +618,7 @@ func (m *TicketInfo) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for DockerId
+	// no validation rules for DockerCode
 
 	// no validation rules for DockerName
 

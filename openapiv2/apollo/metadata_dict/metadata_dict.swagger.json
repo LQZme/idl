@@ -104,8 +104,8 @@
           "title": "元数据值说明"
         },
         "status": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
+          "format": "int64",
           "title": "状态 1启用 -1停用"
         },
         "pinyin_mf": {

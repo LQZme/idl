@@ -63,7 +63,7 @@ func (m *DoctorSchedule) validate(all bool) error {
 
 	// no validation rules for MechanismName
 
-	// no validation rules for DoctorId
+	// no validation rules for DoctorCode
 
 	// no validation rules for DoctorName
 
@@ -449,7 +449,7 @@ func (m *DoctorSchedulePlanDetail) validate(all bool) error {
 
 	// no validation rules for MechanismName
 
-	// no validation rules for DoctorId
+	// no validation rules for DoctorCode
 
 	// no validation rules for DoctorName
 
@@ -934,7 +934,7 @@ func (m *ScheduleListRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for DoctorId
+	// no validation rules for DoctorCode
 
 	// no validation rules for DepartmentCode
 
@@ -2045,7 +2045,7 @@ func (m *DashboardItem) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for DoctorId
+	// no validation rules for DoctorCode
 
 	// no validation rules for DoctorName
 
@@ -2571,7 +2571,7 @@ func (m *AppointmentInfo) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for DoctorId
+	// no validation rules for DoctorCode
 
 	// no validation rules for DoctorName
 
