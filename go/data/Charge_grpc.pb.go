@@ -26,6 +26,8 @@ type ChargeServiceClient interface {
 	GetTCharge(ctx context.Context, in *GetTChargeRequest, opts ...grpc.CallOption) (*TCharge, error)
 	// 创建收费单
 	CreateTCharge(ctx context.Context, in *TCharge, opts ...grpc.CallOption) (*ChargeResponse, error)
+	// 批量创建收费单
+	CreateTChargeList(ctx context.Context, in *ListChargeRequest, opts ...grpc.CallOption) (*ChargeResponse, error)
 	// 批量缴费
 	PaymentTCharge(ctx context.Context, in *ListChargeRequest, opts ...grpc.CallOption) (*ChargeResponse, error)
 	// 分页查询缴费单
@@ -56,6 +58,15 @@ func (c *chargeServiceClient) GetTCharge(ctx context.Context, in *GetTChargeRequ
 func (c *chargeServiceClient) CreateTCharge(ctx context.Context, in *TCharge, opts ...grpc.CallOption) (*ChargeResponse, error) {
 	out := new(ChargeResponse)
 	err := c.cc.Invoke(ctx, "/data.medical.ChargeService/CreateTCharge", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *chargeServiceClient) CreateTChargeList(ctx context.Context, in *ListChargeRequest, opts ...grpc.CallOption) (*ChargeResponse, error) {
+	out := new(ChargeResponse)
+	err := c.cc.Invoke(ctx, "/data.medical.ChargeService/CreateTChargeList", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -106,6 +117,8 @@ type ChargeServiceServer interface {
 	GetTCharge(context.Context, *GetTChargeRequest) (*TCharge, error)
 	// 创建收费单
 	CreateTCharge(context.Context, *TCharge) (*ChargeResponse, error)
+	// 批量创建收费单
+	CreateTChargeList(context.Context, *ListChargeRequest) (*ChargeResponse, error)
 	// 批量缴费
 	PaymentTCharge(context.Context, *ListChargeRequest) (*ChargeResponse, error)
 	// 分页查询缴费单
@@ -126,6 +139,9 @@ func (UnimplementedChargeServiceServer) GetTCharge(context.Context, *GetTChargeR
 }
 func (UnimplementedChargeServiceServer) CreateTCharge(context.Context, *TCharge) (*ChargeResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateTCharge not implemented")
+}
+func (UnimplementedChargeServiceServer) CreateTChargeList(context.Context, *ListChargeRequest) (*ChargeResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateTChargeList not implemented")
 }
 func (UnimplementedChargeServiceServer) PaymentTCharge(context.Context, *ListChargeRequest) (*ChargeResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method PaymentTCharge not implemented")
@@ -184,6 +200,24 @@ func _ChargeService_CreateTCharge_Handler(srv interface{}, ctx context.Context, 
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(ChargeServiceServer).CreateTCharge(ctx, req.(*TCharge))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _ChargeService_CreateTChargeList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ListChargeRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ChargeServiceServer).CreateTChargeList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/data.medical.ChargeService/CreateTChargeList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ChargeServiceServer).CreateTChargeList(ctx, req.(*ListChargeRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -274,6 +308,10 @@ var ChargeService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "CreateTCharge",
 			Handler:    _ChargeService_CreateTCharge_Handler,
+		},
+		{
+			MethodName: "CreateTChargeList",
+			Handler:    _ChargeService_CreateTChargeList_Handler,
 		},
 		{
 			MethodName: "PaymentTCharge",

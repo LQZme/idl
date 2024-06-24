@@ -5486,6 +5486,39 @@
 				]
 			}
 		},
+		"/v1/chargeList": {
+			"post": {
+				"operationId": "ChargeService_CreateTChargeList",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalListChargeRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalChargeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "批量创建收费单",
+				"tags": [
+					"ChargeService"
+				]
+			}
+		},
 		"/v1/check_dict": {
 			"get": {
 				"operationId": "CheckDictService_List",

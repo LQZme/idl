@@ -214,6 +214,39 @@
           "ChargeService"
         ]
       }
+    },
+    "/v1/chargeList": {
+      "post": {
+        "summary": "批量创建收费单",
+        "operationId": "ChargeService_CreateTChargeList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalChargeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalListChargeRequest"
+            }
+          }
+        ],
+        "tags": [
+          "ChargeService"
+        ]
+      }
     }
   },
   "definitions": {

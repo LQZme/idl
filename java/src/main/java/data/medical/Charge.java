@@ -13869,25 +13869,28 @@ public final class Charge {
       "ical.TCharge\"o\n\016OutpatientItem\022\030\n\020outpat" +
       "ientNumber\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030" +
       "\003 \001(\t\022\026\n\016departmentName\030\004 \001(\t\022\016\n\006doctor\030" +
-      "\005 \001(\t2\213\005\n\rChargeService\022X\n\nGetTCharge\022\037." +
+      "\005 \001(\t2\372\005\n\rChargeService\022X\n\nGetTCharge\022\037." +
       "data.medical.GetTChargeRequest\032\025.data.me" +
       "dical.TCharge\"\022\202\323\344\223\002\014\022\n/v1/charge\022[\n\rCre" +
       "ateTCharge\022\025.data.medical.TCharge\032\034.data" +
       ".medical.ChargeResponse\"\025\202\323\344\223\002\017\"\n/v1/cha" +
-      "rge:\001*\022n\n\016PaymentTCharge\022\037.data.medical." +
-      "ListChargeRequest\032\034.data.medical.ChargeR" +
-      "esponse\"\035\202\323\344\223\002\027\032\022/v1/charge/payment:\001*\022s" +
-      "\n\020QueryTChargeInfo\022!.data.medical.QueryT" +
-      "ChargeRequest\032 .data.medical.ListChargeR" +
-      "esponse\"\032\202\323\344\223\002\024\"\017/v1/charge/list:\001*\022h\n\016R" +
-      "efundsTCharge\022\034.data.medical.RefundsRequ" +
-      "est\032\034.data.medical.ChargeResponse\"\032\202\323\344\223\002" +
-      "\024\022\022/v1/charge/refunds\022t\n\017PrintingTCharge" +
-      "\022$.data.medical.PrintingTChargeRequest\032\036" +
-      ".data.medical.PrintingResponse\"\033\202\323\344\223\002\025\022\023" +
-      "/v1/charge/printingB>\n\014data.medicalB\006Cha" +
-      "rgeZ&gitlab.yzygs.com/physician/idl/go/d" +
-      "atab\006proto3"
+      "rge:\001*\022m\n\021CreateTChargeList\022\037.data.medic" +
+      "al.ListChargeRequest\032\034.data.medical.Char" +
+      "geResponse\"\031\202\323\344\223\002\023\"\016/v1/chargeList:\001*\022n\n" +
+      "\016PaymentTCharge\022\037.data.medical.ListCharg" +
+      "eRequest\032\034.data.medical.ChargeResponse\"\035" +
+      "\202\323\344\223\002\027\032\022/v1/charge/payment:\001*\022s\n\020QueryTC" +
+      "hargeInfo\022!.data.medical.QueryTChargeReq" +
+      "uest\032 .data.medical.ListChargeResponse\"\032" +
+      "\202\323\344\223\002\024\"\017/v1/charge/list:\001*\022h\n\016RefundsTCh" +
+      "arge\022\034.data.medical.RefundsRequest\032\034.dat" +
+      "a.medical.ChargeResponse\"\032\202\323\344\223\002\024\022\022/v1/ch" +
+      "arge/refunds\022t\n\017PrintingTCharge\022$.data.m" +
+      "edical.PrintingTChargeRequest\032\036.data.med" +
+      "ical.PrintingResponse\"\033\202\323\344\223\002\025\022\023/v1/charg" +
+      "e/printingB>\n\014data.medicalB\006ChargeZ&gitl" +
+      "ab.yzygs.com/physician/idl/go/datab\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

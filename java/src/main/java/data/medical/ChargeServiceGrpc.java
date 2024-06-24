@@ -81,6 +81,37 @@ public final class ChargeServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<data.medical.Charge.ListChargeRequest,
+      data.medical.Charge.ChargeResponse> getCreateTChargeListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CreateTChargeList",
+      requestType = data.medical.Charge.ListChargeRequest.class,
+      responseType = data.medical.Charge.ChargeResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.Charge.ListChargeRequest,
+      data.medical.Charge.ChargeResponse> getCreateTChargeListMethod() {
+    io.grpc.MethodDescriptor<data.medical.Charge.ListChargeRequest, data.medical.Charge.ChargeResponse> getCreateTChargeListMethod;
+    if ((getCreateTChargeListMethod = ChargeServiceGrpc.getCreateTChargeListMethod) == null) {
+      synchronized (ChargeServiceGrpc.class) {
+        if ((getCreateTChargeListMethod = ChargeServiceGrpc.getCreateTChargeListMethod) == null) {
+          ChargeServiceGrpc.getCreateTChargeListMethod = getCreateTChargeListMethod =
+              io.grpc.MethodDescriptor.<data.medical.Charge.ListChargeRequest, data.medical.Charge.ChargeResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateTChargeList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.Charge.ListChargeRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.Charge.ChargeResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new ChargeServiceMethodDescriptorSupplier("CreateTChargeList"))
+              .build();
+        }
+      }
+    }
+    return getCreateTChargeListMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<data.medical.Charge.ListChargeRequest,
       data.medical.Charge.ChargeResponse> getPaymentTChargeMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
@@ -277,6 +308,16 @@ public final class ChargeServiceGrpc {
 
     /**
      * <pre>
+     *批量创建收费单
+     * </pre>
+     */
+    public void createTChargeList(data.medical.Charge.ListChargeRequest request,
+        io.grpc.stub.StreamObserver<data.medical.Charge.ChargeResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateTChargeListMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 批量缴费
      * </pre>
      */
@@ -331,6 +372,13 @@ public final class ChargeServiceGrpc {
                 data.medical.Charge.TCharge,
                 data.medical.Charge.ChargeResponse>(
                   this, METHODID_CREATE_TCHARGE)))
+          .addMethod(
+            getCreateTChargeListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.Charge.ListChargeRequest,
+                data.medical.Charge.ChargeResponse>(
+                  this, METHODID_CREATE_TCHARGE_LIST)))
           .addMethod(
             getPaymentTChargeMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -400,6 +448,17 @@ public final class ChargeServiceGrpc {
         io.grpc.stub.StreamObserver<data.medical.Charge.ChargeResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateTChargeMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *批量创建收费单
+     * </pre>
+     */
+    public void createTChargeList(data.medical.Charge.ListChargeRequest request,
+        io.grpc.stub.StreamObserver<data.medical.Charge.ChargeResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCreateTChargeListMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -486,6 +545,16 @@ public final class ChargeServiceGrpc {
 
     /**
      * <pre>
+     *批量创建收费单
+     * </pre>
+     */
+    public data.medical.Charge.ChargeResponse createTChargeList(data.medical.Charge.ListChargeRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCreateTChargeListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      * 批量缴费
      * </pre>
      */
@@ -566,6 +635,17 @@ public final class ChargeServiceGrpc {
 
     /**
      * <pre>
+     *批量创建收费单
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.Charge.ChargeResponse> createTChargeList(
+        data.medical.Charge.ListChargeRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCreateTChargeListMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 批量缴费
      * </pre>
      */
@@ -611,10 +691,11 @@ public final class ChargeServiceGrpc {
 
   private static final int METHODID_GET_TCHARGE = 0;
   private static final int METHODID_CREATE_TCHARGE = 1;
-  private static final int METHODID_PAYMENT_TCHARGE = 2;
-  private static final int METHODID_QUERY_TCHARGE_INFO = 3;
-  private static final int METHODID_REFUNDS_TCHARGE = 4;
-  private static final int METHODID_PRINTING_TCHARGE = 5;
+  private static final int METHODID_CREATE_TCHARGE_LIST = 2;
+  private static final int METHODID_PAYMENT_TCHARGE = 3;
+  private static final int METHODID_QUERY_TCHARGE_INFO = 4;
+  private static final int METHODID_REFUNDS_TCHARGE = 5;
+  private static final int METHODID_PRINTING_TCHARGE = 6;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -639,6 +720,10 @@ public final class ChargeServiceGrpc {
           break;
         case METHODID_CREATE_TCHARGE:
           serviceImpl.createTCharge((data.medical.Charge.TCharge) request,
+              (io.grpc.stub.StreamObserver<data.medical.Charge.ChargeResponse>) responseObserver);
+          break;
+        case METHODID_CREATE_TCHARGE_LIST:
+          serviceImpl.createTChargeList((data.medical.Charge.ListChargeRequest) request,
               (io.grpc.stub.StreamObserver<data.medical.Charge.ChargeResponse>) responseObserver);
           break;
         case METHODID_PAYMENT_TCHARGE:
@@ -720,6 +805,7 @@ public final class ChargeServiceGrpc {
               .setSchemaDescriptor(new ChargeServiceFileDescriptorSupplier())
               .addMethod(getGetTChargeMethod())
               .addMethod(getCreateTChargeMethod())
+              .addMethod(getCreateTChargeListMethod())
               .addMethod(getPaymentTChargeMethod())
               .addMethod(getQueryTChargeInfoMethod())
               .addMethod(getRefundsTChargeMethod())
