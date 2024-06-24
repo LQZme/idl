@@ -75,7 +75,7 @@ message ListRequest {
 	string department_name = 5; 		// 科室名称
 	string department_code = 6; 		// 科室code
 	string mechanism_code = 7; 		// 机构code
-	repeated string usernames = 8; //用户用户名
+	string namespace = 8; //命名空间
 }
 
 message MemberItem {
