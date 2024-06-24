@@ -273,8 +273,6 @@ func (m *DrugInfo) validate(all bool) error {
 
 	// no validation rules for Toxicity
 
-	// no validation rules for Price
-
 	if len(errors) > 0 {
 		return DrugInfoMultiError(errors)
 	}

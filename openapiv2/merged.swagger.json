@@ -28282,10 +28282,6 @@
 					"title": "处方id",
 					"type": "string"
 				},
-				"price": {
-					"title": "价格",
-					"type": "string"
-				},
 				"quantity": {
 					"format": "int64",
 					"title": "数量",
