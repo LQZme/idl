@@ -19548,6 +19548,116 @@
 				]
 			}
 		},
+		"/v1/system_rbac/org/{org_code}/users/{user_id}": {
+			"get": {
+				"operationId": "SystemRBACService_FetchUser",
+				"parameters": [
+					{
+						"description": "机构",
+						"in": "path",
+						"name": "org_code",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"description": "用户id",
+						"format": "int64",
+						"in": "path",
+						"name": "user_id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/apollosystem_rbacUser"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "FetchUser 获取用户详情",
+				"tags": [
+					"SystemRBACService"
+				]
+			},
+			"put": {
+				"operationId": "SystemRBACService_UpdateUser",
+				"parameters": [
+					{
+						"description": "机构code",
+						"in": "path",
+						"name": "org_code",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"description": "用户id",
+						"format": "int64",
+						"in": "path",
+						"name": "user_id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"avatar": {
+									"title": "用户头像",
+									"type": "string"
+								},
+								"position": {
+									"$ref": "#/definitions/system_rbacUpdateUserRequestPosition",
+									"title": "用户职务"
+								},
+								"profile": {
+									"title": "用简介",
+									"type": "string"
+								},
+								"status": {
+									"format": "int64",
+									"title": "用户状态",
+									"type": "string"
+								},
+								"user_type": {
+									"$ref": "#/definitions/system_rbacUpdateUserRequestUserType",
+									"title": "用户类型"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "UpdateUser 更新用户",
+				"tags": [
+					"SystemRBACService"
+				]
+			}
+		},
 		"/v1/system_rbac/resource": {
 			"get": {
 				"operationId": "SystemRBACService_ListResources",
@@ -19967,7 +20077,7 @@
 				"operationId": "SystemRBACService_UpdateRole",
 				"parameters": [
 					{
-						"description": "角色code（或者叫做key）",
+						"description": "角色code（或者叫做key）。使用英文字符和阿拉伯数字",
 						"in": "path",
 						"name": "code",
 						"required": true,
@@ -19980,11 +20090,11 @@
 						"schema": {
 							"properties": {
 								"name": {
-									"title": "角色的name",
+									"title": "角色的name 建议使用中文来描述",
 									"type": "string"
 								},
 								"org_code": {
-									"title": "结构code。如果是全局的角色可以不用填",
+									"title": "结构code。默认为全局。当前版本非必填",
 									"type": "string"
 								},
 								"resources": {
@@ -19996,6 +20106,9 @@
 									"type": "array"
 								}
 							},
+							"required": [
+								"name"
+							],
 							"title": "CreateRoleRequest 在创建角色的时候可以选择当前角色对应的资源。当前创建角色只能是全局的",
 							"type": "object"
 						}
@@ -21125,40 +21238,6 @@
 				},
 				"name": {
 					"title": "名称",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"ListUserResponseUser": {
-			"properties": {
-				"create_time": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"name": {
-					"title": "用户昵称",
-					"type": "string"
-				},
-				"roles": {
-					"items": {
-						"$ref": "#/definitions/system_rbacListUserResponseRole",
-						"type": "object"
-					},
-					"title": "用户关联的角色",
-					"type": "array"
-				},
-				"update_time": {
-					"title": "更新时间",
-					"type": "string"
-				},
-				"user_id": {
-					"format": "int64",
-					"title": "用户id",
-					"type": "string"
-				},
-				"username": {
-					"title": "用户名",
 					"type": "string"
 				}
 			},
@@ -22685,6 +22764,68 @@
 				}
 			},
 			"title": "Role 一般在角色的详情结构体中使用",
+			"type": "object"
+		},
+		"apollosystem_rbacUser": {
+			"properties": {
+				"avatar": {
+					"title": "用户头像",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"email": {
+					"title": "用户邮箱",
+					"type": "string"
+				},
+				"name": {
+					"title": "用户昵称",
+					"type": "string"
+				},
+				"phone": {
+					"title": "用户手机号",
+					"type": "string"
+				},
+				"position": {
+					"$ref": "#/definitions/system_rbacUserPosition",
+					"title": "用户职务"
+				},
+				"profile": {
+					"title": "用简介",
+					"type": "string"
+				},
+				"roles": {
+					"items": {
+						"$ref": "#/definitions/apollosystem_rbacRole",
+						"type": "object"
+					},
+					"title": "用户关联的角色",
+					"type": "array"
+				},
+				"status": {
+					"format": "int64",
+					"title": "用户状态",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"user_id": {
+					"format": "int64",
+					"title": "用户id",
+					"type": "string"
+				},
+				"user_type": {
+					"$ref": "#/definitions/system_rbacUserUserType"
+				},
+				"username": {
+					"title": "用户名",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"appointment_check_inAppointmentCheckIn": {
@@ -46996,15 +47137,15 @@
 		"system_rbacCreateRoleRequest": {
 			"properties": {
 				"code": {
-					"title": "角色code（或者叫做key）",
+					"title": "角色code（或者叫做key）。使用英文字符和阿拉伯数字",
 					"type": "string"
 				},
 				"name": {
-					"title": "角色的name",
+					"title": "角色的name 建议使用中文来描述",
 					"type": "string"
 				},
 				"org_code": {
-					"title": "结构code。如果是全局的角色可以不用填",
+					"title": "结构code。默认为全局。当前版本非必填",
 					"type": "string"
 				},
 				"resources": {
@@ -47016,13 +47157,17 @@
 					"type": "array"
 				}
 			},
+			"required": [
+				"code",
+				"name"
+			],
 			"title": "CreateRoleRequest 在创建角色的时候可以选择当前角色对应的资源。当前创建角色只能是全局的",
 			"type": "object"
 		},
 		"system_rbacCreateRoleRequestAction": {
 			"properties": {
 				"checked": {
-					"title": "是否选择",
+					"title": "checked 是否选择",
 					"type": "boolean"
 				},
 				"code": {
@@ -47163,7 +47308,7 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/ListUserResponseUser",
+						"$ref": "#/definitions/system_rbacListUserResponseUser",
 						"type": "object"
 					},
 					"type": "array"
@@ -47187,6 +47332,40 @@
 				},
 				"org_code": {
 					"title": "角色所属机构",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacListUserResponseUser": {
+			"properties": {
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"name": {
+					"title": "用户昵称",
+					"type": "string"
+				},
+				"roles": {
+					"items": {
+						"$ref": "#/definitions/system_rbacListUserResponseRole",
+						"type": "object"
+					},
+					"title": "用户关联的角色",
+					"type": "array"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"user_id": {
+					"format": "int64",
+					"title": "用户id",
+					"type": "string"
+				},
+				"username": {
+					"title": "用户名",
 					"type": "string"
 				}
 			},
@@ -47306,6 +47485,62 @@
 				},
 				"code": {
 					"title": "资源code",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacUpdateUserRequestPosition": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"title": "职务id",
+					"type": "string"
+				},
+				"name": {
+					"title": "职务名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacUpdateUserRequestUserType": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"title": "用户类型id",
+					"type": "string"
+				},
+				"name": {
+					"title": "用户类型名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacUserPosition": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"title": "职务id",
+					"type": "string"
+				},
+				"name": {
+					"title": "职务名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacUserUserType": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"title": "用户类型id",
+					"type": "string"
+				},
+				"name": {
+					"title": "用户类型名称",
 					"type": "string"
 				}
 			},
