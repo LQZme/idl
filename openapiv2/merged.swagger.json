@@ -26559,6 +26559,14 @@
 					"title": "医生账号",
 					"type": "string"
 				},
+				"department_code": {
+					"title": "科室编码",
+					"type": "string"
+				},
+				"department_name": {
+					"title": "科室名称",
+					"type": "string"
+				},
 				"name": {
 					"title": "用户名",
 					"type": "string"

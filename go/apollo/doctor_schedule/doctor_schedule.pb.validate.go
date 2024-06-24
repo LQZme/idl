@@ -841,6 +841,10 @@ func (m *DoctorInfo) validate(all bool) error {
 
 	// no validation rules for Photo
 
+	// no validation rules for DepartmentCode
+
+	// no validation rules for DepartmentName
+
 	// no validation rules for VisitingStatus
 
 	if len(errors) > 0 {

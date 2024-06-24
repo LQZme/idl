@@ -492,6 +492,14 @@
           "type": "string",
           "title": "照片"
         },
+        "department_code": {
+          "type": "string",
+          "title": "科室编码"
+        },
+        "department_name": {
+          "type": "string",
+          "title": "科室名称"
+        },
         "visiting_status": {
           "type": "string",
           "format": "int64",
