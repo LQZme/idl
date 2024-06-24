@@ -97,6 +97,8 @@ func (m *CalculateTotalPriceRequest) validate(all bool) error {
 
 	// no validation rules for TotalDosage
 
+	// no validation rules for IsAgent
+
 	if len(errors) > 0 {
 		return CalculateTotalPriceRequestMultiError(errors)
 	}

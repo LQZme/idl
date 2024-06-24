@@ -5086,6 +5086,45 @@
 				]
 			}
 		},
+		"/v1/attributes_department_list": {
+			"get": {
+				"operationId": "DepartmentService_DepartmentAttributesGetDepartment",
+				"parameters": [
+					{
+						"description": "属性编码",
+						"in": "query",
+						"name": "attributes_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/departmentDepartmentListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "科室属性获取科室",
+				"tags": [
+					"DepartmentService"
+				]
+			}
+		},
 		"/v1/body_position": {
 			"get": {
 				"operationId": "BodyPositionService_List",
@@ -26644,10 +26683,6 @@
 		},
 		"doctor_scheduleDoctorInfo": {
 			"properties": {
-				"code": {
-					"title": "医生账号",
-					"type": "string"
-				},
 				"department_code": {
 					"title": "科室编码",
 					"type": "string"
@@ -26656,7 +26691,11 @@
 					"title": "科室名称",
 					"type": "string"
 				},
-				"name": {
+				"doctor_code": {
+					"title": "医生账号",
+					"type": "string"
+				},
+				"doctor_name": {
 					"title": "用户名",
 					"type": "string"
 				},
@@ -28190,6 +28229,11 @@
 				"departmentCode": {
 					"title": "药房Code",
 					"type": "string"
+				},
+				"isAgent": {
+					"format": "int32",
+					"title": "是否代煎 是否代煎 -1 否 1 是",
+					"type": "integer"
 				},
 				"mechanismCode": {
 					"title": "机构code",
