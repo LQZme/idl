@@ -502,6 +502,12 @@ func (m *AppointmentCheckIn) validate(all bool) error {
 
 	// no validation rules for MechanismName
 
+	// no validation rules for RegisterId
+
+	// no validation rules for RegisterName
+
+	// no validation rules for RegisterPhone
+
 	if len(errors) > 0 {
 		return AppointmentCheckInMultiError(errors)
 	}

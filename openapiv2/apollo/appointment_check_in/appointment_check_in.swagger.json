@@ -580,6 +580,18 @@
         "mechanism_name": {
           "type": "string",
           "title": "机构name"
+        },
+        "register_id": {
+          "type": "string",
+          "title": "挂号人id"
+        },
+        "register_name": {
+          "type": "string",
+          "title": "挂号人名称"
+        },
+        "register_phone": {
+          "type": "string",
+          "title": "挂号人手机号"
         }
       },
       "title": "预约签到表"

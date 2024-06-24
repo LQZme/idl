@@ -23242,6 +23242,18 @@
 					"title": "价格",
 					"type": "number"
 				},
+				"register_id": {
+					"title": "挂号人id",
+					"type": "string"
+				},
+				"register_name": {
+					"title": "挂号人名称",
+					"type": "string"
+				},
+				"register_phone": {
+					"title": "挂号人手机号",
+					"type": "string"
+				},
 				"remark": {
 					"title": "说明",
 					"type": "string"
