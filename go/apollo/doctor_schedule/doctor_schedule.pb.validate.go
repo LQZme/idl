@@ -585,7 +585,11 @@ func (m *DoctorListRequest) validate(all bool) error {
 
 	// no validation rules for DoctorName
 
+	// no validation rules for DoctorCode
+
 	// no validation rules for DepartmentName
+
+	// no validation rules for DepartmentCode
 
 	// no validation rules for MechanismCode
 
@@ -834,6 +838,8 @@ func (m *DoctorInfo) validate(all bool) error {
 	// no validation rules for Phone
 
 	// no validation rules for Postion
+
+	// no validation rules for Photo
 
 	// no validation rules for VisitingStatus
 
@@ -1399,40 +1405,6 @@ func (m *CreateRequest) validate(all bool) error {
 			if err := v.Validate(); err != nil {
 				return CreateRequestValidationError{
 					field:  fmt.Sprintf("ScheduleClasses[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	for idx, item := range m.GetPlans() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, CreateRequestValidationError{
-						field:  fmt.Sprintf("Plans[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, CreateRequestValidationError{
-						field:  fmt.Sprintf("Plans[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return CreateRequestValidationError{
-					field:  fmt.Sprintf("Plans[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}

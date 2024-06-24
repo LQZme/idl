@@ -37,7 +37,7 @@
         "parameters": [
           {
             "name": "doctor_code",
-            "description": "医生id",
+            "description": "医生账号",
             "in": "query",
             "required": false,
             "type": "string"
@@ -259,8 +259,22 @@
             "type": "string"
           },
           {
+            "name": "doctor_code",
+            "description": "医生账号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
             "name": "department_name",
             "description": "科室名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "department_code",
+            "description": "科室编码",
             "in": "query",
             "required": false,
             "type": "string"
@@ -383,14 +397,6 @@
             "$ref": "#/definitions/doctor_scheduleDoctorScheduleClassShow"
           },
           "title": "排班班次列表"
-        },
-        "plans": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/doctor_scheduleDoctorSchedulePlan"
-          },
-          "title": "具体计划列表"
         }
       }
     },
@@ -481,6 +487,10 @@
         "postion": {
           "type": "string",
           "title": "职务"
+        },
+        "photo": {
+          "type": "string",
+          "title": "照片"
         },
         "visiting_status": {
           "type": "string",
@@ -616,45 +626,6 @@
         }
       }
     },
-    "doctor_scheduleDoctorSchedulePlan": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "doctor_schedule_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "排班表id"
-        },
-        "week": {
-          "type": "string",
-          "title": "星期"
-        },
-        "detail": {
-          "type": "string",
-          "title": "详情"
-        },
-        "create_time": {
-          "type": "string",
-          "title": "创建时间"
-        },
-        "creator": {
-          "type": "string",
-          "title": "创建人"
-        },
-        "update_time": {
-          "type": "string",
-          "title": "更新时间"
-        },
-        "updater": {
-          "type": "string",
-          "title": "更新人"
-        }
-      },
-      "title": "医生排班-具体计划表"
-    },
     "doctor_schedulePlanInfo": {
       "type": "object",
       "properties": {
@@ -774,6 +745,13 @@
         "updater": {
           "type": "string",
           "title": "更新人"
+        },
+        "appointment_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "预约id列表"
         }
       }
     },

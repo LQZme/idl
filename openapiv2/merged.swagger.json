@@ -7008,7 +7008,7 @@
 				"operationId": "DoctorScheduleService_ScheduleList",
 				"parameters": [
 					{
-						"description": "医生id",
+						"description": "医生账号",
 						"in": "query",
 						"name": "doctor_code",
 						"required": false,
@@ -7231,9 +7231,23 @@
 						"type": "string"
 					},
 					{
+						"description": "医生账号",
+						"in": "query",
+						"name": "doctor_code",
+						"required": false,
+						"type": "string"
+					},
+					{
 						"description": "科室名称",
 						"in": "query",
 						"name": "department_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "科室编码",
+						"in": "query",
+						"name": "department_code",
 						"required": false,
 						"type": "string"
 					},
@@ -26409,14 +26423,6 @@
 		},
 		"doctor_scheduleCreateRequest": {
 			"properties": {
-				"plans": {
-					"items": {
-						"$ref": "#/definitions/doctor_scheduleDoctorSchedulePlan",
-						"type": "object"
-					},
-					"title": "具体计划列表",
-					"type": "array"
-				},
 				"schedule_basic_info": {
 					"$ref": "#/definitions/doctor_scheduleDoctorSchedule",
 					"title": "排班基本信息"
@@ -26513,6 +26519,10 @@
 				},
 				"phone": {
 					"title": "手机号",
+					"type": "string"
+				},
+				"photo": {
+					"title": "照片",
 					"type": "string"
 				},
 				"postion": {
@@ -26654,45 +26664,6 @@
 			},
 			"type": "object"
 		},
-		"doctor_scheduleDoctorSchedulePlan": {
-			"properties": {
-				"create_time": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"creator": {
-					"title": "创建人",
-					"type": "string"
-				},
-				"detail": {
-					"title": "详情",
-					"type": "string"
-				},
-				"doctor_schedule_id": {
-					"format": "int64",
-					"title": "排班表id",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"update_time": {
-					"title": "更新时间",
-					"type": "string"
-				},
-				"updater": {
-					"title": "更新人",
-					"type": "string"
-				},
-				"week": {
-					"title": "星期",
-					"type": "string"
-				}
-			},
-			"title": "医生排班-具体计划表",
-			"type": "object"
-		},
 		"doctor_schedulePlanInfo": {
 			"properties": {
 				"end_time": {
@@ -26759,6 +26730,13 @@
 		},
 		"doctor_scheduleUpdateRequest": {
 			"properties": {
+				"appointment_ids": {
+					"items": {
+						"type": "string"
+					},
+					"title": "预约id列表",
+					"type": "array"
+				},
 				"detail": {
 					"title": "详情",
 					"type": "string"
