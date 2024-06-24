@@ -25,6 +25,8 @@ service MedicalRecordService {
   rpc GetMedicalRecord(GetMedicalRecordRequest) returns(MedicalRecord) {};
   // 根据门诊流水号获取详情
   rpc GetByOutpatientNo(GetByOutpatientNoRequest) returns(MedicalRecord) {};
+  // 根据患者id获取详情
+  rpc GetByPatientId(GetByPatientIdRequest) returns(MedicalRecord) {};
 }
 
 message GetMedicalRecordRequest {
@@ -33,6 +35,10 @@ message GetMedicalRecordRequest {
 
 message GetByOutpatientNoRequest {
   string outpatient_no = 1; // 门诊流水号
+}
+
+message GetByPatientIdRequest {
+  string patient_id = 1; // 患者id
 }
 
 message CreateMedicalRecordRequest {
