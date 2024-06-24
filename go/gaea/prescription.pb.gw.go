@@ -122,7 +122,7 @@ var (
 )
 
 func request_PrescriptionService_GetPrescriptionList_0(ctx context.Context, marshaler runtime.Marshaler, client PrescriptionServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq PrescriptionDetailListRequest
+	var protoReq PrescriptionListRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -138,7 +138,7 @@ func request_PrescriptionService_GetPrescriptionList_0(ctx context.Context, mars
 }
 
 func local_request_PrescriptionService_GetPrescriptionList_0(ctx context.Context, marshaler runtime.Marshaler, server PrescriptionServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq PrescriptionDetailListRequest
+	var protoReq PrescriptionListRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {

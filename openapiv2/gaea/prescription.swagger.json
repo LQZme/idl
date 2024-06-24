@@ -24,7 +24,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/gaeaPrescriptionDetailListResponse"
+              "$ref": "#/definitions/gaeaPrescriptionListResponse"
             }
           },
           "default": {
@@ -81,6 +81,14 @@
           {
             "name": "payment_state",
             "description": "缴费状态",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "prescription_state",
+            "description": "处方状态",
             "in": "query",
             "required": false,
             "type": "integer",
@@ -464,22 +472,6 @@
         }
       }
     },
-    "gaeaPrescriptionDetailListResponse": {
-      "type": "object",
-      "properties": {
-        "total": {
-          "type": "integer",
-          "format": "int32"
-        },
-        "items": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/gaeaPrescriptionInfo"
-          }
-        }
-      }
-    },
     "gaeaPrescriptionDrugDetail": {
       "type": "object",
       "properties": {
@@ -775,6 +767,71 @@
             "$ref": "#/definitions/gaeaDrugInfo"
           },
           "title": "药材信息列表"
+        }
+      }
+    },
+    "gaeaPrescriptionList": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "medical_record_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历id"
+        },
+        "prescription_no": {
+          "type": "string",
+          "title": "处方编号"
+        },
+        "patient_name": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "patient_phone": {
+          "type": "string",
+          "title": "患者手机号"
+        },
+        "prescription_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "处方类型"
+        },
+        "prescription_doctor": {
+          "type": "string",
+          "title": "开方医生"
+        },
+        "prescription_state": {
+          "type": "integer",
+          "format": "int32",
+          "title": "处方状态"
+        },
+        "payment_time": {
+          "type": "string",
+          "title": "缴费时间"
+        },
+        "payment_state": {
+          "type": "integer",
+          "format": "int32",
+          "title": "缴费状态"
+        }
+      }
+    },
+    "gaeaPrescriptionListResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaPrescriptionList"
+          }
         }
       }
     },
