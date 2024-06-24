@@ -8,7 +8,6 @@ package patient
 
 import (
 	context "context"
-	data "gitlab.yzygs.com/physician/idl/go/data"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -30,8 +29,8 @@ type PatientServiceClient interface {
 	List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 获取患者详情
 	Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*Patient, error)
-	// 创建患者档案
-	CreatePatientArchives(ctx context.Context, in *data.CreateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*CreatePatientArchivesResponse, error)
+	// 创建/更新患者档案
+	CreateUpdatePatientArchives(ctx context.Context, in *CreateUpdatePatientArchivesRequest, opts ...grpc.CallOption) (*CreateUpdatePatientArchivesResponse, error)
 }
 
 type patientServiceClient struct {
@@ -69,9 +68,9 @@ func (c *patientServiceClient) Get(ctx context.Context, in *GetRequest, opts ...
 	return out, nil
 }
 
-func (c *patientServiceClient) CreatePatientArchives(ctx context.Context, in *data.CreateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*CreatePatientArchivesResponse, error) {
-	out := new(CreatePatientArchivesResponse)
-	err := c.cc.Invoke(ctx, "/apollo.patient.PatientService/CreatePatientArchives", in, out, opts...)
+func (c *patientServiceClient) CreateUpdatePatientArchives(ctx context.Context, in *CreateUpdatePatientArchivesRequest, opts ...grpc.CallOption) (*CreateUpdatePatientArchivesResponse, error) {
+	out := new(CreateUpdatePatientArchivesResponse)
+	err := c.cc.Invoke(ctx, "/apollo.patient.PatientService/CreateUpdatePatientArchives", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -88,8 +87,8 @@ type PatientServiceServer interface {
 	List(context.Context, *ListRequest) (*ListResponse, error)
 	// 获取患者详情
 	Get(context.Context, *GetRequest) (*Patient, error)
-	// 创建患者档案
-	CreatePatientArchives(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*CreatePatientArchivesResponse, error)
+	// 创建/更新患者档案
+	CreateUpdatePatientArchives(context.Context, *CreateUpdatePatientArchivesRequest) (*CreateUpdatePatientArchivesResponse, error)
 	mustEmbedUnimplementedPatientServiceServer()
 }
 
@@ -106,8 +105,8 @@ func (UnimplementedPatientServiceServer) List(context.Context, *ListRequest) (*L
 func (UnimplementedPatientServiceServer) Get(context.Context, *GetRequest) (*Patient, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
 }
-func (UnimplementedPatientServiceServer) CreatePatientArchives(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*CreatePatientArchivesResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method CreatePatientArchives not implemented")
+func (UnimplementedPatientServiceServer) CreateUpdatePatientArchives(context.Context, *CreateUpdatePatientArchivesRequest) (*CreateUpdatePatientArchivesResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdatePatientArchives not implemented")
 }
 func (UnimplementedPatientServiceServer) mustEmbedUnimplementedPatientServiceServer() {}
 
@@ -176,20 +175,20 @@ func _PatientService_Get_Handler(srv interface{}, ctx context.Context, dec func(
 	return interceptor(ctx, in, info, handler)
 }
 
-func _PatientService_CreatePatientArchives_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(data.CreateTMedicalRecordUserInfoRequest)
+func _PatientService_CreateUpdatePatientArchives_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CreateUpdatePatientArchivesRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(PatientServiceServer).CreatePatientArchives(ctx, in)
+		return srv.(PatientServiceServer).CreateUpdatePatientArchives(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/apollo.patient.PatientService/CreatePatientArchives",
+		FullMethod: "/apollo.patient.PatientService/CreateUpdatePatientArchives",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(PatientServiceServer).CreatePatientArchives(ctx, req.(*data.CreateTMedicalRecordUserInfoRequest))
+		return srv.(PatientServiceServer).CreateUpdatePatientArchives(ctx, req.(*CreateUpdatePatientArchivesRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -214,8 +213,8 @@ var PatientService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _PatientService_Get_Handler,
 		},
 		{
-			MethodName: "CreatePatientArchives",
-			Handler:    _PatientService_CreatePatientArchives_Handler,
+			MethodName: "CreateUpdatePatientArchives",
+			Handler:    _PatientService_CreateUpdatePatientArchives_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

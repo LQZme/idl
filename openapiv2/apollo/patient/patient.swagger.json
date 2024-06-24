@@ -156,15 +156,6 @@
     }
   },
   "definitions": {
-    "patientCreatePatientArchivesResponse": {
-      "type": "object",
-      "properties": {
-        "patient_id": {
-          "type": "string",
-          "title": "患者id"
-        }
-      }
-    },
     "patientCreateRelationshipRequest": {
       "type": "object",
       "properties": {
@@ -204,6 +195,15 @@
         "creator": {
           "type": "string",
           "title": "创建人"
+        }
+      }
+    },
+    "patientCreateUpdatePatientArchivesResponse": {
+      "type": "object",
+      "properties": {
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
         }
       }
     },
