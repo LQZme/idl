@@ -831,9 +831,9 @@ func (m *DoctorInfo) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Code
+	// no validation rules for DoctorCode
 
-	// no validation rules for Name
+	// no validation rules for DoctorName
 
 	// no validation rules for Phone
 
