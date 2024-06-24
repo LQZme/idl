@@ -233,4 +233,5 @@ message GetPatientInfoResponse {
 message PatientList {
   data.medical.TMedicalRecordUserInfo items = 1; // 患者档案信息
   string visit_record = 2; // 就诊记录
+  int64 age = 3; // 年龄
 }
