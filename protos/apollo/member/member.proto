@@ -11,10 +11,16 @@ import "google/api/annotations.proto";
 import "validate/validate.proto";
 
 service MemberService {
-	// 获取用户列表
+	// 获取机构下用户列表
 	rpc MemberList (ListRequest) returns (ListResponse) {
 		option (google.api.http) = {
 			get: "/v1/member/list"
+		};
+	};
+	// 获取机构下科室属性用户列表
+	rpc MemberListByDepartmentAttributes (MemberListByDepartmentAttributesRequest) returns (ListResponse) {
+		option (google.api.http) = {
+			get: "/v1/member/attributes_list"
 		};
 	};
 
@@ -69,12 +75,7 @@ message ListRequest {
 	string department_name = 5; 		// 科室名称
 	string department_code = 6; 		// 科室code
 	string mechanism_code = 7; 		// 机构code
-	repeated string usernames = 8; //用户用户名s
-}
-
-message DepartmentAttributes {
-	string attributes_code = 3; // 属性编码
-	string attributes_name = 4; // 属性名称
+	repeated string usernames = 8; //用户用户名
 }
 
 message MemberItem {
@@ -92,7 +93,6 @@ message MemberItem {
 	string member_avatar = 12;	// 用户头像
 	string remark = 13;	// 用户简介
 	int64 status = 14;	// 状态
-	repeated DepartmentAttributes department_attributes = 15; // 科室属性
 }
 
 
@@ -109,6 +109,11 @@ message MemberBindDepartmentAndTypeRequest {
 	string member_avatar = 5;	// 用户头像
 	string remark = 6;	// 用户简介
 	string mechanism_code = 7; // 机构code
+}
+
+message MemberListByDepartmentAttributesRequest {
+	string mechanism_code = 1; // 机构code
+	string department_attributes_code = 2; // 科室属性code
 }
 
 
