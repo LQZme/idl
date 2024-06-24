@@ -61,6 +61,7 @@ message ExaminationMedicalAdvice {
   string apply_department = 22; //申请科室
 //  string western_medicine_diagnosis = 23; // 西医诊断
 //  string chinese_medicine_diagnosis = 24; // 中医诊断
+  int32 InspectSource = 23; //检查来源 1  快速问诊 2 病历开诊
 }
 
 message GetResponse {
