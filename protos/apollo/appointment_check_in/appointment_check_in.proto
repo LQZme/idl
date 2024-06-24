@@ -8,6 +8,7 @@ option java_outer_classname = "AppointmentCheckInOuterClass";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "apollo/medical_record/medical_record.proto";
+import "apollo/doctor_schedule/doctor_schedule.proto";
 import "data/TMedicalRecordUserInfo.proto";
 
 service AppointmentCheckInService {
@@ -18,12 +19,29 @@ service AppointmentCheckInService {
     };
   };
 
+  // 是否被预约（直接停诊）
+  rpc IsAppointmentDirect(IsAppointmentDirectRequest) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/appointment_check_in/is_appointment_direct"
+    };
+  };
+
+  // 是否被预约（修改班次时停诊）
+  rpc IsAppointmentScheduling(IsAppointmentSchedulingRequest) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/appointment_check_in/is_appointment_scheduling"
+    };
+  };
+
   // 获取余票
   rpc RemainingTickets(RemainingTicketsRequest) returns(RemainingTicketsResponse) {
     option (google.api.http) = {
       get: "/v1/appointment_check_in/remaining_tickets"
     };
   };
+
+  // 根据医生返回医生名下的预约信息
+  rpc GetByDoctor(GetByDoctorRequest) returns(ListResponse) {};
 
   // 预约登记
   rpc Create(CreateRequest) returns(google.protobuf.Empty) {
@@ -76,11 +94,12 @@ message AppointmentCheckIn {
   string phone = 6; // 手机号
   string dept_id = 27; // 就诊科室id
   string dept_name = 7; // 就诊科室名称
-  string doctor_code = 28; // 医生code
+  string doctor_code = 28; // 医生id
   string doctor_name = 8; // 医生名称
-  string service_item = 9; // 服务项目
+  string service_item_code = 9; // 服务项目编码
+  string service_item_name = 30; // 服务项目名称
   float price = 10; // 价格
-  int64 appointment_status = 12; // 预约状态：1已预约 2已签到 -1已取消
+  int64 appointment_status = 12; // 预约状态：1已预约 2已签到 -1已取消 3已停诊
   string check_in_time = 13; // 签到时间
   string check_in_people = 14; // 签到人
   string creator = 15; // 创建人
@@ -91,6 +110,7 @@ message AppointmentCheckIn {
   string patient_source = 21; // 患者来源
   string expected_start_time = 11; // 预计就诊开始时间
   string expected_end_time = 22; // 预计就诊结束时间
+  string weekday = 29; // 周几
   string remark = 23; // 说明
   string consultation_room = 24; // 诊室
   string mechanism_code = 25; // 机构code
@@ -103,9 +123,10 @@ message CreateRequest {
   string expected_arrival_time = 3; // 预计到诊时间
   string dept_id = 4; // 就诊科室id
   string dept_name = 17; // 就诊科室名称
-  string doctor_code = 18; // 就诊医生code
+  string doctor_code = 18; // 就诊医生id
   string doctor_name = 5; // 就诊医生名称
-  string service_item = 6; // 服务项目
+  string service_item_code = 6; // 服务项目编码
+  string service_item_name = 19; // 服务项目名称
   float price = 7; // 价格
   string creator = 8; // 创建人
   string updater = 9; // 更新人
@@ -120,15 +141,59 @@ message CreateRequest {
 
 message UpdateStatusRequest {
   string appointment_id = 1; // 预约号
-  int64 appointment_status = 2; // 预约状态：2签到 -1取消
+  int64 appointment_status = 2; // 预约状态：2签到 -1取消 3已停诊
   string creator = 3; // 创建人
   string updater = 4; // 更新人
 }
 
 message RemainingTicketsRequest {
   string appointment_date = 1; // 预约日期
+  string mechanism_code = 2; // 机构code
 }
 
 message RemainingTicketsResponse {
-  // todo:等逯秋志定义好排班信息直接用 排班信息
+  repeated AppointmentList appointment_list = 1; // 排班信息
+}
+
+message AppointmentList {
+  string doctor_code = 1; // 医生id
+  string doctor_name = 2; // 医生姓名
+  string postion = 3; // 职务
+  string room_name = 4; // 诊室名称
+  string registration_type_code = 5; // 挂号类型编码
+  string registration_type_name = 6; // 挂号类型名称
+  repeated PlanList plan = 7; // 具体计划
+  string dept_id = 8; // 科室id
+  string dept_name = 9; // 科室名称
+}
+
+message PlanList {
+  string time_period = 1; // 时间段
+  int64 total = 2; // 可就诊总人数
+  int64 usable = 3; // 可就诊人数
+  bool stop_diagnosis_status = 4; // 停诊状态
+}
+
+message IsAppointmentDirectRequest {
+  string mechanism_code = 1; // 机构code
+  string dept_id = 2; // 科室id
+  string doctor_code = 3; // 医生code
+  string effective_start_time = 4; // 生效开始时间
+  string effective_end_time = 5; // 生效结束时间
+}
+
+message IsAppointmentSchedulingRequest {
+  string mechanism_code = 1; // 机构code
+  string dept_id = 2; // 科室id
+  string doctor_code = 3; // 医生id
+  string effective_date = 4; // 生效日期
+  repeated string effective_time_period = 5; // 生效时间段
+  repeated string weekday = 6; // 周几
+}
+
+message GetByDoctorRequest {
+  string mechanism_code = 1; // 机构code
+  string dept_id = 2; // 科室id
+  repeated string doctor_code = 3; // 医生id
+  string date = 4; // 生效日期
 }

@@ -20,6 +20,13 @@ service MiniProgramService {
       };
     }
 
+    //小程序登出
+    rpc LoginOut(google.protobuf.Empty) returns (google.protobuf.Empty){
+      option (google.api.http) = {
+        get: "/v1/login_out"
+      };
+    }
+
     //获取用户信息
     rpc UserInfo(UserInfoParams) returns (data.medical.TMedicalRecordUserInfo) {
       option (google.api.http) = {
@@ -55,6 +62,7 @@ service MiniProgramService {
         get: "/v1/mechanism"
       };
     }
+
 }
 
 message LoginParams {
@@ -82,20 +90,19 @@ message GetTicketParams {
   string select_data = 3; //选择时间
 }
 
-
 message GetTicketResponse {
   repeated TicketInfo ticket_info = 1;
 }
 
 message TicketInfo {
-  string docker_id = 1; //医生ID
+  string docker_code = 1; //医生code
   string docker_name = 2; //医生名称
   string postion = 3; //职务
   string docker_desc =4; //医生描述
   string docker_avatar =5; //用户头像
   repeated TickerTimeInfo time_info = 6;
   string period = 7; //时期，上午下午
-  string total_ticket =8; //剩余总票数
+  int64 total_ticket =8; //剩余总票数
   string registration_type_name = 9; //挂号类型
   string room_name = 10; //诊室
 }
@@ -103,7 +110,7 @@ message TicketInfo {
 message TickerTimeInfo {
   string start_time = 1; //起始时间
   string end_time = 2; //结束时间
-  string number = 3; //票
+  int64 number = 3; //票数
 }
 
 message MechanismResponse {

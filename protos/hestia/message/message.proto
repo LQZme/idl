@@ -33,7 +33,7 @@ service MessageService {
   };
 
   // 删除消息-业务方
-  rpc DeleteWithBusiness(DeleteMessageFromBusinessRequest) returns(google.protobuf.Empty) {
+  rpc DeleteWithBusiness(DeleteMessageWithBusinessRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       delete: "/v1/message"
     };
@@ -46,6 +46,13 @@ service MessageService {
     };
   };
 
+  // 小程序首页-消息部分
+  rpc MiniHome(MiniHomeRequest) returns(MiniHomeResponse) {
+    option (google.api.http) = {
+      get: "/v1/message-mini-home"
+    };
+  };
+
   // 查询消息
   rpc Get(GetMessageRequest) returns(Message) {
     option (google.api.http) = {
@@ -55,8 +62,9 @@ service MessageService {
 }
 
 enum Type {
-  INTERNAL = 0; // 站内信
-  SMS = 1; // 短信
+  NONE = 0; // 无类型，筛选时用到，表示type不加where条件
+  INTERNAL = 1; // 站内信
+  SMS = 2; // 短信
 }
 
 message Message {
@@ -99,28 +107,45 @@ message DeleteMessageRequest {
   int64 id = 1;
 }
 
-message DeleteMessageFromBusinessRequest {
+message DeleteMessageWithBusinessRequest {
   int64 user_id = 1;
   string business_uuid = 2;
 }
 
 enum SendState {
-  NONE = 0; // 不添加send_time筛选条件
-  TRUE = 1; // 已发送
-  FALSE = 2; // 未发送
+  S_NONE = 0; // 不添加send_time筛选条件
+  S_TRUE = 1; // 已发送
+  S_FALSE = 2; // 未发送
+}
+
+enum IsViewed {
+  I_NONE = 0; // 不添加viewed_time筛选条件
+  I_TRUE = 1; // 已查看
+  I_FALSE = 2; // 未查看
 }
 
 message ListMessageRequest {
-  uint32 page = 1; // 页码
-  uint32 pageSize = 2; // 每页条数
-  SendState send = 3; // 筛选条件-send_time
-  int64 user_id = 4; // 筛选条件-用户id
-  string business_uuid = 5; // 筛选条件-业务方消息uuid
-  string notice_start_time = 6; // 通知时间筛选-开始时间
-  string notice_end_time = 7; // 通知时间筛选-开始时间
+  Type type = 1;
+  uint32 page = 2; // 页码
+  uint32 pageSize = 3; // 每页条数
+  SendState send = 4; // 筛选条件-send_time
+  int64 user_id = 5; // 筛选条件-用户id
+  string business_uuid = 6; // 筛选条件-业务方消息uuid
+  string notice_start_time = 7; // 通知时间筛选-开始时间
+  string notice_end_time = 8; // 通知时间筛选-开始时间
+  IsViewed is_viewed = 9; // 是否已查看
 }
 
 message ListMessageResponse {
   int64 total = 1;
   repeated Message items = 2;
+}
+
+message MiniHomeRequest {
+  int64 user_id = 1;
+}
+
+message MiniHomeResponse {
+  int64 total_count = 1;
+  int64 new_count = 2 ;
 }

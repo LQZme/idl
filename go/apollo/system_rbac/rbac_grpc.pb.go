@@ -52,6 +52,12 @@ type SystemRBACServiceClient interface {
 	GetResource(ctx context.Context, in *GetResourceRequest, opts ...grpc.CallOption) (*Resource, error)
 	// GetPermissions 获取用户在指定机构下的资源
 	GetPermissions(ctx context.Context, in *GetPermissionsRequest, opts ...grpc.CallOption) (*GetPermissionsResponse, error)
+	// ListUsers 用户列表
+	ListUsers(ctx context.Context, in *ListUsersRequest, opts ...grpc.CallOption) (*ListUserResponse, error)
+	// FetchUser 获取用户详情
+	FetchUser(ctx context.Context, in *FetchUserRequest, opts ...grpc.CallOption) (*User, error)
+	// UpdateUser 更新用户
+	UpdateUser(ctx context.Context, in *UpdateUserRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type systemRBACServiceClient struct {
@@ -197,6 +203,33 @@ func (c *systemRBACServiceClient) GetPermissions(ctx context.Context, in *GetPer
 	return out, nil
 }
 
+func (c *systemRBACServiceClient) ListUsers(ctx context.Context, in *ListUsersRequest, opts ...grpc.CallOption) (*ListUserResponse, error) {
+	out := new(ListUserResponse)
+	err := c.cc.Invoke(ctx, "/apollo.system_rbac.SystemRBACService/ListUsers", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *systemRBACServiceClient) FetchUser(ctx context.Context, in *FetchUserRequest, opts ...grpc.CallOption) (*User, error) {
+	out := new(User)
+	err := c.cc.Invoke(ctx, "/apollo.system_rbac.SystemRBACService/FetchUser", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *systemRBACServiceClient) UpdateUser(ctx context.Context, in *UpdateUserRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/apollo.system_rbac.SystemRBACService/UpdateUser", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // SystemRBACServiceServer is the server API for SystemRBACService service.
 // All implementations must embed UnimplementedSystemRBACServiceServer
 // for forward compatibility
@@ -230,6 +263,12 @@ type SystemRBACServiceServer interface {
 	GetResource(context.Context, *GetResourceRequest) (*Resource, error)
 	// GetPermissions 获取用户在指定机构下的资源
 	GetPermissions(context.Context, *GetPermissionsRequest) (*GetPermissionsResponse, error)
+	// ListUsers 用户列表
+	ListUsers(context.Context, *ListUsersRequest) (*ListUserResponse, error)
+	// FetchUser 获取用户详情
+	FetchUser(context.Context, *FetchUserRequest) (*User, error)
+	// UpdateUser 更新用户
+	UpdateUser(context.Context, *UpdateUserRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedSystemRBACServiceServer()
 }
 
@@ -281,6 +320,15 @@ func (UnimplementedSystemRBACServiceServer) GetResource(context.Context, *GetRes
 }
 func (UnimplementedSystemRBACServiceServer) GetPermissions(context.Context, *GetPermissionsRequest) (*GetPermissionsResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetPermissions not implemented")
+}
+func (UnimplementedSystemRBACServiceServer) ListUsers(context.Context, *ListUsersRequest) (*ListUserResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ListUsers not implemented")
+}
+func (UnimplementedSystemRBACServiceServer) FetchUser(context.Context, *FetchUserRequest) (*User, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method FetchUser not implemented")
+}
+func (UnimplementedSystemRBACServiceServer) UpdateUser(context.Context, *UpdateUserRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UpdateUser not implemented")
 }
 func (UnimplementedSystemRBACServiceServer) mustEmbedUnimplementedSystemRBACServiceServer() {}
 
@@ -565,6 +613,60 @@ func _SystemRBACService_GetPermissions_Handler(srv interface{}, ctx context.Cont
 	return interceptor(ctx, in, info, handler)
 }
 
+func _SystemRBACService_ListUsers_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ListUsersRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(SystemRBACServiceServer).ListUsers(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.system_rbac.SystemRBACService/ListUsers",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(SystemRBACServiceServer).ListUsers(ctx, req.(*ListUsersRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _SystemRBACService_FetchUser_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(FetchUserRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(SystemRBACServiceServer).FetchUser(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.system_rbac.SystemRBACService/FetchUser",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(SystemRBACServiceServer).FetchUser(ctx, req.(*FetchUserRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _SystemRBACService_UpdateUser_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(UpdateUserRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(SystemRBACServiceServer).UpdateUser(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.system_rbac.SystemRBACService/UpdateUser",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(SystemRBACServiceServer).UpdateUser(ctx, req.(*UpdateUserRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // SystemRBACService_ServiceDesc is the grpc.ServiceDesc for SystemRBACService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -631,6 +733,18 @@ var SystemRBACService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetPermissions",
 			Handler:    _SystemRBACService_GetPermissions_Handler,
+		},
+		{
+			MethodName: "ListUsers",
+			Handler:    _SystemRBACService_ListUsers_Handler,
+		},
+		{
+			MethodName: "FetchUser",
+			Handler:    _SystemRBACService_FetchUser_Handler,
+		},
+		{
+			MethodName: "UpdateUser",
+			Handler:    _SystemRBACService_UpdateUser_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

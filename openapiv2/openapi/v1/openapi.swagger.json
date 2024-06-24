@@ -962,6 +962,12 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "searchBody",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -2338,14 +2344,6 @@
           "format": "int64",
           "title": "处方id"
         },
-        "his_drug_id": {
-          "type": "string",
-          "title": "药材id(his)"
-        },
-        "his_drug_name": {
-          "type": "string",
-          "title": "药材名称(his)"
-        },
         "center_drug_id": {
           "type": "string",
           "title": "药材id(算法中台)"
@@ -2423,13 +2421,9 @@
           "type": "string",
           "title": "处方说明"
         },
-        "prescription_no": {
-          "type": "string",
-          "title": "处方编号"
-        },
         "department_code": {
           "type": "string",
-          "title": "科室科室编码"
+          "title": "科室编码"
         },
         "department_name": {
           "type": "string",
@@ -2443,14 +2437,6 @@
         "prescription_doctor": {
           "type": "string",
           "title": "处方医生"
-        },
-        "patient_name": {
-          "type": "string",
-          "title": "患者姓名"
-        },
-        "patient_phone": {
-          "type": "string",
-          "title": "患者手机号"
         },
         "prescription_state": {
           "type": "integer",
@@ -2473,6 +2459,11 @@
         "updater": {
           "type": "string",
           "title": "更新人"
+        },
+        "cost_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "费用类型"
         },
         "drugs": {
           "type": "array",

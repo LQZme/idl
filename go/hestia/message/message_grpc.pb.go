@@ -30,9 +30,11 @@ type MessageServiceClient interface {
 	// 删除消息
 	Delete(ctx context.Context, in *DeleteMessageRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 删除消息-业务方
-	DeleteWithBusiness(ctx context.Context, in *DeleteMessageFromBusinessRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	DeleteWithBusiness(ctx context.Context, in *DeleteMessageWithBusinessRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 查询多条消息
 	List(ctx context.Context, in *ListMessageRequest, opts ...grpc.CallOption) (*ListMessageResponse, error)
+	// 小程序首页-消息部分
+	MiniHome(ctx context.Context, in *MiniHomeRequest, opts ...grpc.CallOption) (*MiniHomeResponse, error)
 	// 查询消息
 	Get(ctx context.Context, in *GetMessageRequest, opts ...grpc.CallOption) (*Message, error)
 }
@@ -72,7 +74,7 @@ func (c *messageServiceClient) Delete(ctx context.Context, in *DeleteMessageRequ
 	return out, nil
 }
 
-func (c *messageServiceClient) DeleteWithBusiness(ctx context.Context, in *DeleteMessageFromBusinessRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *messageServiceClient) DeleteWithBusiness(ctx context.Context, in *DeleteMessageWithBusinessRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/hestia.message.MessageService/DeleteWithBusiness", in, out, opts...)
 	if err != nil {
@@ -84,6 +86,15 @@ func (c *messageServiceClient) DeleteWithBusiness(ctx context.Context, in *Delet
 func (c *messageServiceClient) List(ctx context.Context, in *ListMessageRequest, opts ...grpc.CallOption) (*ListMessageResponse, error) {
 	out := new(ListMessageResponse)
 	err := c.cc.Invoke(ctx, "/hestia.message.MessageService/List", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *messageServiceClient) MiniHome(ctx context.Context, in *MiniHomeRequest, opts ...grpc.CallOption) (*MiniHomeResponse, error) {
+	out := new(MiniHomeResponse)
+	err := c.cc.Invoke(ctx, "/hestia.message.MessageService/MiniHome", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -110,9 +121,11 @@ type MessageServiceServer interface {
 	// 删除消息
 	Delete(context.Context, *DeleteMessageRequest) (*emptypb.Empty, error)
 	// 删除消息-业务方
-	DeleteWithBusiness(context.Context, *DeleteMessageFromBusinessRequest) (*emptypb.Empty, error)
+	DeleteWithBusiness(context.Context, *DeleteMessageWithBusinessRequest) (*emptypb.Empty, error)
 	// 查询多条消息
 	List(context.Context, *ListMessageRequest) (*ListMessageResponse, error)
+	// 小程序首页-消息部分
+	MiniHome(context.Context, *MiniHomeRequest) (*MiniHomeResponse, error)
 	// 查询消息
 	Get(context.Context, *GetMessageRequest) (*Message, error)
 	mustEmbedUnimplementedMessageServiceServer()
@@ -131,11 +144,14 @@ func (UnimplementedMessageServiceServer) Update(context.Context, *Message) (*emp
 func (UnimplementedMessageServiceServer) Delete(context.Context, *DeleteMessageRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Delete not implemented")
 }
-func (UnimplementedMessageServiceServer) DeleteWithBusiness(context.Context, *DeleteMessageFromBusinessRequest) (*emptypb.Empty, error) {
+func (UnimplementedMessageServiceServer) DeleteWithBusiness(context.Context, *DeleteMessageWithBusinessRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method DeleteWithBusiness not implemented")
 }
 func (UnimplementedMessageServiceServer) List(context.Context, *ListMessageRequest) (*ListMessageResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
+}
+func (UnimplementedMessageServiceServer) MiniHome(context.Context, *MiniHomeRequest) (*MiniHomeResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method MiniHome not implemented")
 }
 func (UnimplementedMessageServiceServer) Get(context.Context, *GetMessageRequest) (*Message, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
@@ -208,7 +224,7 @@ func _MessageService_Delete_Handler(srv interface{}, ctx context.Context, dec fu
 }
 
 func _MessageService_DeleteWithBusiness_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(DeleteMessageFromBusinessRequest)
+	in := new(DeleteMessageWithBusinessRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -220,7 +236,7 @@ func _MessageService_DeleteWithBusiness_Handler(srv interface{}, ctx context.Con
 		FullMethod: "/hestia.message.MessageService/DeleteWithBusiness",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MessageServiceServer).DeleteWithBusiness(ctx, req.(*DeleteMessageFromBusinessRequest))
+		return srv.(MessageServiceServer).DeleteWithBusiness(ctx, req.(*DeleteMessageWithBusinessRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -239,6 +255,24 @@ func _MessageService_List_Handler(srv interface{}, ctx context.Context, dec func
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(MessageServiceServer).List(ctx, req.(*ListMessageRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _MessageService_MiniHome_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(MiniHomeRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MessageServiceServer).MiniHome(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/hestia.message.MessageService/MiniHome",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MessageServiceServer).MiniHome(ctx, req.(*MiniHomeRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -287,6 +321,10 @@ var MessageService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "List",
 			Handler:    _MessageService_List_Handler,
+		},
+		{
+			MethodName: "MiniHome",
+			Handler:    _MessageService_MiniHome_Handler,
 		},
 		{
 			MethodName: "Get",

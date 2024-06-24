@@ -4930,6 +4930,26 @@ public final class ServiceProjectClass {
      * @return The status.
      */
     long getStatus();
+
+    /**
+     * <pre>
+     *修改人
+     * </pre>
+     *
+     * <code>string updater = 3;</code>
+     * @return The updater.
+     */
+    java.lang.String getUpdater();
+    /**
+     * <pre>
+     *修改人
+     * </pre>
+     *
+     * <code>string updater = 3;</code>
+     * @return The bytes for updater.
+     */
+    com.google.protobuf.ByteString
+        getUpdaterBytes();
   }
   /**
    * <pre>
@@ -4948,6 +4968,7 @@ public final class ServiceProjectClass {
       super(builder);
     }
     private ServiceProjectChangeStatusRequest() {
+      updater_ = "";
     }
 
     @java.lang.Override
@@ -4996,6 +5017,53 @@ public final class ServiceProjectClass {
       return status_;
     }
 
+    public static final int UPDATER_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object updater_ = "";
+    /**
+     * <pre>
+     *修改人
+     * </pre>
+     *
+     * <code>string updater = 3;</code>
+     * @return The updater.
+     */
+    @java.lang.Override
+    public java.lang.String getUpdater() {
+      java.lang.Object ref = updater_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        updater_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *修改人
+     * </pre>
+     *
+     * <code>string updater = 3;</code>
+     * @return The bytes for updater.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUpdaterBytes() {
+      java.lang.Object ref = updater_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        updater_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -5016,6 +5084,9 @@ public final class ServiceProjectClass {
       if (status_ != 0L) {
         output.writeInt64(2, status_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, updater_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -5032,6 +5103,9 @@ public final class ServiceProjectClass {
       if (status_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(2, status_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, updater_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -5052,6 +5126,8 @@ public final class ServiceProjectClass {
           != other.getId()) return false;
       if (getStatus()
           != other.getStatus()) return false;
+      if (!getUpdater()
+          .equals(other.getUpdater())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5069,6 +5145,8 @@ public final class ServiceProjectClass {
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getStatus());
+      hash = (37 * hash) + UPDATER_FIELD_NUMBER;
+      hash = (53 * hash) + getUpdater().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5206,6 +5284,7 @@ public final class ServiceProjectClass {
         bitField0_ = 0;
         id_ = 0L;
         status_ = 0L;
+        updater_ = "";
         return this;
       }
 
@@ -5244,6 +5323,9 @@ public final class ServiceProjectClass {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.status_ = status_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.updater_ = updater_;
         }
       }
 
@@ -5297,6 +5379,11 @@ public final class ServiceProjectClass {
         if (other.getStatus() != 0L) {
           setStatus(other.getStatus());
         }
+        if (!other.getUpdater().isEmpty()) {
+          updater_ = other.updater_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -5333,6 +5420,11 @@ public final class ServiceProjectClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
+              case 26: {
+                updater_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5422,6 +5514,98 @@ public final class ServiceProjectClass {
       public Builder clearStatus() {
         bitField0_ = (bitField0_ & ~0x00000002);
         status_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object updater_ = "";
+      /**
+       * <pre>
+       *修改人
+       * </pre>
+       *
+       * <code>string updater = 3;</code>
+       * @return The updater.
+       */
+      public java.lang.String getUpdater() {
+        java.lang.Object ref = updater_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          updater_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *修改人
+       * </pre>
+       *
+       * <code>string updater = 3;</code>
+       * @return The bytes for updater.
+       */
+      public com.google.protobuf.ByteString
+          getUpdaterBytes() {
+        java.lang.Object ref = updater_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          updater_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *修改人
+       * </pre>
+       *
+       * <code>string updater = 3;</code>
+       * @param value The updater to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdater(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        updater_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *修改人
+       * </pre>
+       *
+       * <code>string updater = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUpdater() {
+        updater_ = getDefaultInstance().getUpdater();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *修改人
+       * </pre>
+       *
+       * <code>string updater = 3;</code>
+       * @param value The bytes for updater to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdaterBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        updater_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -5598,10 +5782,10 @@ public final class ServiceProjectClass {
      *价格
      * </pre>
      *
-     * <code>float price = 7;</code>
+     * <code>double price = 7;</code>
      * @return The price.
      */
-    float getPrice();
+    double getPrice();
 
     /**
      * <pre>
@@ -5622,6 +5806,26 @@ public final class ServiceProjectClass {
      */
     com.google.protobuf.ByteString
         getRemarkBytes();
+
+    /**
+     * <pre>
+     *创建人
+     * </pre>
+     *
+     * <code>string creator = 9;</code>
+     * @return The creator.
+     */
+    java.lang.String getCreator();
+    /**
+     * <pre>
+     *创建人
+     * </pre>
+     *
+     * <code>string creator = 9;</code>
+     * @return The bytes for creator.
+     */
+    com.google.protobuf.ByteString
+        getCreatorBytes();
   }
   /**
    * <pre>
@@ -5645,6 +5849,7 @@ public final class ServiceProjectClass {
       dictName_ = "";
       serviceName_ = "";
       remark_ = "";
+      creator_ = "";
     }
 
     @java.lang.Override
@@ -5886,17 +6091,17 @@ public final class ServiceProjectClass {
     }
 
     public static final int PRICE_FIELD_NUMBER = 7;
-    private float price_ = 0F;
+    private double price_ = 0D;
     /**
      * <pre>
      *价格
      * </pre>
      *
-     * <code>float price = 7;</code>
+     * <code>double price = 7;</code>
      * @return The price.
      */
     @java.lang.Override
-    public float getPrice() {
+    public double getPrice() {
       return price_;
     }
 
@@ -5947,6 +6152,53 @@ public final class ServiceProjectClass {
       }
     }
 
+    public static final int CREATOR_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object creator_ = "";
+    /**
+     * <pre>
+     *创建人
+     * </pre>
+     *
+     * <code>string creator = 9;</code>
+     * @return The creator.
+     */
+    @java.lang.Override
+    public java.lang.String getCreator() {
+      java.lang.Object ref = creator_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        creator_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *创建人
+     * </pre>
+     *
+     * <code>string creator = 9;</code>
+     * @return The bytes for creator.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCreatorBytes() {
+      java.lang.Object ref = creator_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        creator_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -5979,11 +6231,14 @@ public final class ServiceProjectClass {
       if (cureMinute_ != 0L) {
         output.writeInt64(6, cureMinute_);
       }
-      if (java.lang.Float.floatToRawIntBits(price_) != 0) {
-        output.writeFloat(7, price_);
+      if (java.lang.Double.doubleToRawLongBits(price_) != 0) {
+        output.writeDouble(7, price_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, remark_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, creator_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -6014,12 +6269,15 @@ public final class ServiceProjectClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(6, cureMinute_);
       }
-      if (java.lang.Float.floatToRawIntBits(price_) != 0) {
+      if (java.lang.Double.doubleToRawLongBits(price_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(7, price_);
+          .computeDoubleSize(7, price_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, remark_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, creator_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -6048,11 +6306,13 @@ public final class ServiceProjectClass {
           .equals(other.getServiceName())) return false;
       if (getCureMinute()
           != other.getCureMinute()) return false;
-      if (java.lang.Float.floatToIntBits(getPrice())
-          != java.lang.Float.floatToIntBits(
+      if (java.lang.Double.doubleToLongBits(getPrice())
+          != java.lang.Double.doubleToLongBits(
               other.getPrice())) return false;
       if (!getRemark()
           .equals(other.getRemark())) return false;
+      if (!getCreator()
+          .equals(other.getCreator())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -6079,10 +6339,12 @@ public final class ServiceProjectClass {
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getCureMinute());
       hash = (37 * hash) + PRICE_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getPrice());
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getPrice()));
       hash = (37 * hash) + REMARK_FIELD_NUMBER;
       hash = (53 * hash) + getRemark().hashCode();
+      hash = (37 * hash) + CREATOR_FIELD_NUMBER;
+      hash = (53 * hash) + getCreator().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -6224,8 +6486,9 @@ public final class ServiceProjectClass {
         dictName_ = "";
         serviceName_ = "";
         cureMinute_ = 0L;
-        price_ = 0F;
+        price_ = 0D;
         remark_ = "";
+        creator_ = "";
         return this;
       }
 
@@ -6282,6 +6545,9 @@ public final class ServiceProjectClass {
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.remark_ = remark_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.creator_ = creator_;
         }
       }
 
@@ -6355,12 +6621,17 @@ public final class ServiceProjectClass {
         if (other.getCureMinute() != 0L) {
           setCureMinute(other.getCureMinute());
         }
-        if (other.getPrice() != 0F) {
+        if (other.getPrice() != 0D) {
           setPrice(other.getPrice());
         }
         if (!other.getRemark().isEmpty()) {
           remark_ = other.remark_;
           bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        if (!other.getCreator().isEmpty()) {
+          creator_ = other.creator_;
+          bitField0_ |= 0x00000100;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -6419,16 +6690,21 @@ public final class ServiceProjectClass {
                 bitField0_ |= 0x00000020;
                 break;
               } // case 48
-              case 61: {
-                price_ = input.readFloat();
+              case 57: {
+                price_ = input.readDouble();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 61
+              } // case 57
               case 66: {
                 remark_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000080;
                 break;
               } // case 66
+              case 74: {
+                creator_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6902,17 +7178,17 @@ public final class ServiceProjectClass {
         return this;
       }
 
-      private float price_ ;
+      private double price_ ;
       /**
        * <pre>
        *价格
        * </pre>
        *
-       * <code>float price = 7;</code>
+       * <code>double price = 7;</code>
        * @return The price.
        */
       @java.lang.Override
-      public float getPrice() {
+      public double getPrice() {
         return price_;
       }
       /**
@@ -6920,11 +7196,11 @@ public final class ServiceProjectClass {
        *价格
        * </pre>
        *
-       * <code>float price = 7;</code>
+       * <code>double price = 7;</code>
        * @param value The price to set.
        * @return This builder for chaining.
        */
-      public Builder setPrice(float value) {
+      public Builder setPrice(double value) {
 
         price_ = value;
         bitField0_ |= 0x00000040;
@@ -6936,12 +7212,12 @@ public final class ServiceProjectClass {
        *价格
        * </pre>
        *
-       * <code>float price = 7;</code>
+       * <code>double price = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearPrice() {
         bitField0_ = (bitField0_ & ~0x00000040);
-        price_ = 0F;
+        price_ = 0D;
         onChanged();
         return this;
       }
@@ -7034,6 +7310,98 @@ public final class ServiceProjectClass {
         checkByteStringIsUtf8(value);
         remark_ = value;
         bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object creator_ = "";
+      /**
+       * <pre>
+       *创建人
+       * </pre>
+       *
+       * <code>string creator = 9;</code>
+       * @return The creator.
+       */
+      public java.lang.String getCreator() {
+        java.lang.Object ref = creator_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          creator_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建人
+       * </pre>
+       *
+       * <code>string creator = 9;</code>
+       * @return The bytes for creator.
+       */
+      public com.google.protobuf.ByteString
+          getCreatorBytes() {
+        java.lang.Object ref = creator_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          creator_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *创建人
+       * </pre>
+       *
+       * <code>string creator = 9;</code>
+       * @param value The creator to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreator(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        creator_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建人
+       * </pre>
+       *
+       * <code>string creator = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreator() {
+        creator_ = getDefaultInstance().getCreator();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *创建人
+       * </pre>
+       *
+       * <code>string creator = 9;</code>
+       * @param value The bytes for creator to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreatorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        creator_ = value;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -7240,6 +7608,26 @@ public final class ServiceProjectClass {
      */
     com.google.protobuf.ByteString
         getRemarkBytes();
+
+    /**
+     * <pre>
+     *修改人
+     * </pre>
+     *
+     * <code>string updater = 10;</code>
+     * @return The updater.
+     */
+    java.lang.String getUpdater();
+    /**
+     * <pre>
+     *修改人
+     * </pre>
+     *
+     * <code>string updater = 10;</code>
+     * @return The bytes for updater.
+     */
+    com.google.protobuf.ByteString
+        getUpdaterBytes();
   }
   /**
    * <pre>
@@ -7263,6 +7651,7 @@ public final class ServiceProjectClass {
       dictName_ = "";
       serviceName_ = "";
       remark_ = "";
+      updater_ = "";
     }
 
     @java.lang.Override
@@ -7576,6 +7965,53 @@ public final class ServiceProjectClass {
       }
     }
 
+    public static final int UPDATER_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object updater_ = "";
+    /**
+     * <pre>
+     *修改人
+     * </pre>
+     *
+     * <code>string updater = 10;</code>
+     * @return The updater.
+     */
+    @java.lang.Override
+    public java.lang.String getUpdater() {
+      java.lang.Object ref = updater_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        updater_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *修改人
+     * </pre>
+     *
+     * <code>string updater = 10;</code>
+     * @return The bytes for updater.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUpdaterBytes() {
+      java.lang.Object ref = updater_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        updater_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -7617,6 +8053,9 @@ public final class ServiceProjectClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, remark_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, updater_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -7657,6 +8096,9 @@ public final class ServiceProjectClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, remark_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, updater_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -7691,6 +8133,8 @@ public final class ServiceProjectClass {
               other.getPrice())) return false;
       if (!getRemark()
           .equals(other.getRemark())) return false;
+      if (!getUpdater()
+          .equals(other.getUpdater())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -7724,6 +8168,8 @@ public final class ServiceProjectClass {
           getPrice());
       hash = (37 * hash) + REMARK_FIELD_NUMBER;
       hash = (53 * hash) + getRemark().hashCode();
+      hash = (37 * hash) + UPDATER_FIELD_NUMBER;
+      hash = (53 * hash) + getUpdater().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -7868,6 +8314,7 @@ public final class ServiceProjectClass {
         cureMinute_ = 0L;
         price_ = 0F;
         remark_ = "";
+        updater_ = "";
         return this;
       }
 
@@ -7927,6 +8374,9 @@ public final class ServiceProjectClass {
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.remark_ = remark_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.updater_ = updater_;
         }
       }
 
@@ -8011,6 +8461,11 @@ public final class ServiceProjectClass {
           bitField0_ |= 0x00000100;
           onChanged();
         }
+        if (!other.getUpdater().isEmpty()) {
+          updater_ = other.updater_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -8082,6 +8537,11 @@ public final class ServiceProjectClass {
                 bitField0_ |= 0x00000100;
                 break;
               } // case 74
+              case 82: {
+                updater_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -8719,6 +9179,98 @@ public final class ServiceProjectClass {
         checkByteStringIsUtf8(value);
         remark_ = value;
         bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object updater_ = "";
+      /**
+       * <pre>
+       *修改人
+       * </pre>
+       *
+       * <code>string updater = 10;</code>
+       * @return The updater.
+       */
+      public java.lang.String getUpdater() {
+        java.lang.Object ref = updater_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          updater_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *修改人
+       * </pre>
+       *
+       * <code>string updater = 10;</code>
+       * @return The bytes for updater.
+       */
+      public com.google.protobuf.ByteString
+          getUpdaterBytes() {
+        java.lang.Object ref = updater_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          updater_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *修改人
+       * </pre>
+       *
+       * <code>string updater = 10;</code>
+       * @param value The updater to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdater(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        updater_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *修改人
+       * </pre>
+       *
+       * <code>string updater = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUpdater() {
+        updater_ = getDefaultInstance().getUpdater();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *修改人
+       * </pre>
+       *
+       * <code>string updater = 10;</code>
+       * @param value The bytes for updater to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdaterBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        updater_ = value;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -10436,49 +10988,50 @@ public final class ServiceProjectClass {
       "ct_name\030\006 \001(\t\022\024\n\014service_name\030\007 \001(\t\022\016\n\006s" +
       "tatus\030\010 \001(\003\"b\n\032ServiceProjectListRespons" +
       "e\0225\n\004data\030\001 \003(\0132\'.apollo.service_project" +
-      ".service_project\022\r\n\005total\030\002 \001(\003\"?\n!Servi" +
+      ".service_project\022\r\n\005total\030\002 \001(\003\"P\n!Servi" +
       "ceProjectChangeStatusRequest\022\n\n\002id\030\001 \001(\003" +
-      "\022\016\n\006status\030\002 \001(\003\"\270\001\n\030ServiceProjectAddRe" +
-      "quest\022\026\n\016mechanism_code\030\001 \001(\t\022\024\n\014service" +
-      "_type\030\002 \001(\003\022\021\n\tdict_code\030\003 \001(\t\022\021\n\tdict_n" +
-      "ame\030\004 \001(\t\022\024\n\014service_name\030\005 \001(\t\022\023\n\013cure_" +
-      "minute\030\006 \001(\003\022\r\n\005price\030\007 \001(\002\022\016\n\006remark\030\010 " +
-      "\001(\t\"\307\001\n\033ServiceProjectUpdateRequest\022\n\n\002i" +
-      "d\030\001 \001(\003\022\026\n\016mechanism_code\030\002 \001(\t\022\024\n\014servi" +
-      "ce_type\030\003 \001(\003\022\021\n\tdict_code\030\004 \001(\t\022\021\n\tdict" +
-      "_name\030\005 \001(\t\022\024\n\014service_name\030\006 \001(\t\022\023\n\013cur" +
-      "e_minute\030\007 \001(\003\022\r\n\005price\030\010 \001(\002\022\016\n\006remark\030" +
-      "\t \001(\t\")\n\033ServiceProjectDeleteRequest\022\n\n\002" +
-      "id\030\001 \001(\003\")\n\033ServiceProjectDetailRequest\022" +
-      "\n\n\002id\030\001 \001(\003\"U\n\034ServiceProjectDetailRespo" +
-      "nse\0225\n\004data\030\001 \001(\0132\'.apollo.service_proje" +
-      "ct.service_project2\247\007\n\025ServiceProjectSer" +
-      "vice\022\235\001\n\022ServiceProjectList\0221.apollo.ser" +
-      "vice_project.ServiceProjectListRequest\0322" +
+      "\022\016\n\006status\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t\"\311\001\n\030Se" +
+      "rviceProjectAddRequest\022\026\n\016mechanism_code" +
+      "\030\001 \001(\t\022\024\n\014service_type\030\002 \001(\003\022\021\n\tdict_cod" +
+      "e\030\003 \001(\t\022\021\n\tdict_name\030\004 \001(\t\022\024\n\014service_na" +
+      "me\030\005 \001(\t\022\023\n\013cure_minute\030\006 \001(\003\022\r\n\005price\030\007" +
+      " \001(\001\022\016\n\006remark\030\010 \001(\t\022\017\n\007creator\030\t \001(\t\"\330\001" +
+      "\n\033ServiceProjectUpdateRequest\022\n\n\002id\030\001 \001(" +
+      "\003\022\026\n\016mechanism_code\030\002 \001(\t\022\024\n\014service_typ" +
+      "e\030\003 \001(\003\022\021\n\tdict_code\030\004 \001(\t\022\021\n\tdict_name\030" +
+      "\005 \001(\t\022\024\n\014service_name\030\006 \001(\t\022\023\n\013cure_minu" +
+      "te\030\007 \001(\003\022\r\n\005price\030\010 \001(\002\022\016\n\006remark\030\t \001(\t\022" +
+      "\017\n\007updater\030\n \001(\t\")\n\033ServiceProjectDelete" +
+      "Request\022\n\n\002id\030\001 \001(\003\")\n\033ServiceProjectDet" +
+      "ailRequest\022\n\n\002id\030\001 \001(\003\"U\n\034ServiceProject" +
+      "DetailResponse\0225\n\004data\030\001 \001(\0132\'.apollo.se" +
+      "rvice_project.service_project2\247\007\n\025Servic" +
+      "eProjectService\022\235\001\n\022ServiceProjectList\0221" +
       ".apollo.service_project.ServiceProjectLi" +
-      "stResponse\" \202\323\344\223\002\032\022\030/v1/service_project_" +
-      "list\022\233\001\n\032ServiceProjectChangeStatus\0229.ap" +
-      "ollo.service_project.ServiceProjectChang" +
-      "eStatusRequest\032\026.google.protobuf.Empty\"*" +
-      "\202\323\344\223\002$\032\037/v1/service_project_change/{id}:" +
-      "\001*\022\201\001\n\021ServiceProjectAdd\0220.apollo.servic" +
-      "e_project.ServiceProjectAddRequest\032\026.goo" +
-      "gle.protobuf.Empty\"\"\202\323\344\223\002\034\"\027/v1/service_" +
-      "project_add:\001*\022\217\001\n\024ServiceProjectUpdate\022" +
-      "3.apollo.service_project.ServiceProjectU" +
-      "pdateRequest\032\026.google.protobuf.Empty\"*\202\323" +
-      "\344\223\002$\032\037/v1/service_project_update/{id}:\001*" +
-      "\022\214\001\n\024ServiceProjectDelete\0223.apollo.servi" +
-      "ce_project.ServiceProjectDeleteRequest\032\026" +
-      ".google.protobuf.Empty\"\'\202\323\344\223\002!*\037/v1/serv" +
-      "ice_project_delete/{id}\022\252\001\n\024ServiceProje" +
-      "ctDetail\0223.apollo.service_project.Servic" +
-      "eProjectDetailRequest\0324.apollo.service_p" +
-      "roject.ServiceProjectDetailResponse\"\'\202\323\344" +
-      "\223\002!\022\037/v1/service_project_detail/{id}Bg\n\026" +
-      "apollo.service_projectB\023ServiceProjectCl" +
-      "assZ8gitlab.yzygs.com/physician/idl/go/a" +
-      "pollo/service_projectb\006proto3"
+      "stRequest\0322.apollo.service_project.Servi" +
+      "ceProjectListResponse\" \202\323\344\223\002\032\022\030/v1/servi" +
+      "ce_project_list\022\233\001\n\032ServiceProjectChange" +
+      "Status\0229.apollo.service_project.ServiceP" +
+      "rojectChangeStatusRequest\032\026.google.proto" +
+      "buf.Empty\"*\202\323\344\223\002$\032\037/v1/service_project_c" +
+      "hange/{id}:\001*\022\201\001\n\021ServiceProjectAdd\0220.ap" +
+      "ollo.service_project.ServiceProjectAddRe" +
+      "quest\032\026.google.protobuf.Empty\"\"\202\323\344\223\002\034\"\027/" +
+      "v1/service_project_add:\001*\022\217\001\n\024ServicePro" +
+      "jectUpdate\0223.apollo.service_project.Serv" +
+      "iceProjectUpdateRequest\032\026.google.protobu" +
+      "f.Empty\"*\202\323\344\223\002$\032\037/v1/service_project_upd" +
+      "ate/{id}:\001*\022\214\001\n\024ServiceProjectDelete\0223.a" +
+      "pollo.service_project.ServiceProjectDele" +
+      "teRequest\032\026.google.protobuf.Empty\"\'\202\323\344\223\002" +
+      "!*\037/v1/service_project_delete/{id}\022\252\001\n\024S" +
+      "erviceProjectDetail\0223.apollo.service_pro" +
+      "ject.ServiceProjectDetailRequest\0324.apoll" +
+      "o.service_project.ServiceProjectDetailRe" +
+      "sponse\"\'\202\323\344\223\002!\022\037/v1/service_project_deta" +
+      "il/{id}Bg\n\026apollo.service_projectB\023Servi" +
+      "ceProjectClassZ8gitlab.yzygs.com/physici" +
+      "an/idl/go/apollo/service_projectb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10511,19 +11064,19 @@ public final class ServiceProjectClass {
     internal_static_apollo_service_project_ServiceProjectChangeStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_service_project_ServiceProjectChangeStatusRequest_descriptor,
-        new java.lang.String[] { "Id", "Status", });
+        new java.lang.String[] { "Id", "Status", "Updater", });
     internal_static_apollo_service_project_ServiceProjectAddRequest_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_service_project_ServiceProjectAddRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_service_project_ServiceProjectAddRequest_descriptor,
-        new java.lang.String[] { "MechanismCode", "ServiceType", "DictCode", "DictName", "ServiceName", "CureMinute", "Price", "Remark", });
+        new java.lang.String[] { "MechanismCode", "ServiceType", "DictCode", "DictName", "ServiceName", "CureMinute", "Price", "Remark", "Creator", });
     internal_static_apollo_service_project_ServiceProjectUpdateRequest_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_service_project_ServiceProjectUpdateRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_service_project_ServiceProjectUpdateRequest_descriptor,
-        new java.lang.String[] { "Id", "MechanismCode", "ServiceType", "DictCode", "DictName", "ServiceName", "CureMinute", "Price", "Remark", });
+        new java.lang.String[] { "Id", "MechanismCode", "ServiceType", "DictCode", "DictName", "ServiceName", "CureMinute", "Price", "Remark", "Updater", });
     internal_static_apollo_service_project_ServiceProjectDeleteRequest_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_service_project_ServiceProjectDeleteRequest_fieldAccessorTable = new

@@ -88,6 +88,10 @@
                   "type": "string",
                   "format": "int64",
                   "title": "状态， 1启用  -1停用"
+                },
+                "updater": {
+                  "type": "string",
+                  "title": "修改人"
                 }
               },
               "title": "服务项目启用、停用请求"
@@ -317,6 +321,10 @@
                 "remark": {
                   "type": "string",
                   "title": "描述"
+                },
+                "updater": {
+                  "type": "string",
+                  "title": "修改人"
                 }
               },
               "title": "服务项目修改请求"
@@ -389,12 +397,16 @@
         },
         "price": {
           "type": "number",
-          "format": "float",
+          "format": "double",
           "title": "价格"
         },
         "remark": {
           "type": "string",
           "title": "描述"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
         }
       },
       "title": "服务项目新增请求"

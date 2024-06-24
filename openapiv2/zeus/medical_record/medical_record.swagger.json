@@ -526,14 +526,6 @@
           "format": "int64",
           "title": "处方id"
         },
-        "his_drug_id": {
-          "type": "string",
-          "title": "药材id(his)"
-        },
-        "his_drug_name": {
-          "type": "string",
-          "title": "药材名称(his)"
-        },
         "center_drug_id": {
           "type": "string",
           "title": "药材id(算法中台)"
@@ -611,13 +603,9 @@
           "type": "string",
           "title": "处方说明"
         },
-        "prescription_no": {
-          "type": "string",
-          "title": "处方编号"
-        },
         "department_code": {
           "type": "string",
-          "title": "科室科室编码"
+          "title": "科室编码"
         },
         "department_name": {
           "type": "string",
@@ -631,14 +619,6 @@
         "prescription_doctor": {
           "type": "string",
           "title": "处方医生"
-        },
-        "patient_name": {
-          "type": "string",
-          "title": "患者姓名"
-        },
-        "patient_phone": {
-          "type": "string",
-          "title": "患者手机号"
         },
         "prescription_state": {
           "type": "integer",
@@ -661,6 +641,11 @@
         "updater": {
           "type": "string",
           "title": "更新人"
+        },
+        "cost_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "费用类型"
         },
         "drugs": {
           "type": "array",
@@ -744,14 +729,6 @@
           "type": "string",
           "title": "处方医生"
         },
-        "patient_name": {
-          "type": "string",
-          "title": "患者姓名"
-        },
-        "patient_phone": {
-          "type": "string",
-          "title": "患者手机号"
-        },
         "payment_time": {
           "type": "string",
           "title": "缴费时间"
@@ -760,6 +737,14 @@
           "type": "integer",
           "format": "int32",
           "title": "缴费状态"
+        },
+        "payment_order_no": {
+          "type": "string",
+          "title": "缴费单号"
+        },
+        "payment_msg": {
+          "type": "string",
+          "title": "缴费信息"
         },
         "prescription_state": {
           "type": "integer",
@@ -783,13 +768,34 @@
           "type": "string",
           "title": "驳回人"
         },
-        "creator": {
-          "type": "string",
-          "title": "创建人"
+        "cost_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "费用类型"
         },
-        "updater": {
+        "audit_user": {
           "type": "string",
-          "title": "更新人"
+          "title": "审核人"
+        },
+        "audit_time": {
+          "type": "string",
+          "title": "审核时间"
+        },
+        "dispense_user": {
+          "type": "string",
+          "title": "调配人"
+        },
+        "dispense_time": {
+          "type": "string",
+          "title": "调配时间"
+        },
+        "deliver_user": {
+          "type": "string",
+          "title": "发药人"
+        },
+        "deliver_time": {
+          "type": "string",
+          "title": "发药时间"
         },
         "drugs": {
           "type": "array",

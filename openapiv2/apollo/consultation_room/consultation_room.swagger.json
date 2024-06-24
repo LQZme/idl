@@ -76,6 +76,37 @@
           "ConsultationRoomService"
         ]
       },
+      "delete": {
+        "summary": "删除诊室",
+        "operationId": "ConsultationRoomService_Delete",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "ConsultationRoomService"
+        ]
+      },
       "post": {
         "summary": "创建诊室",
         "operationId": "ConsultationRoomService_Create",
@@ -83,7 +114,8 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/consultation_roomConsultationRoom"
+              "type": "object",
+              "properties": {}
             }
           },
           "default": {
@@ -99,7 +131,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/consultation_roomConsultationRoom"
+              "$ref": "#/definitions/consultation_roomCreateConsultationRoomRequest"
             }
           }
         ],
@@ -114,7 +146,8 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/consultation_roomConsultationRoom"
+              "type": "object",
+              "properties": {}
             }
           },
           "default": {
@@ -130,7 +163,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/consultation_roomConsultationRoom"
+              "$ref": "#/definitions/consultation_roomUpdateConsultationRoomRequest"
             }
           }
         ],
@@ -234,6 +267,28 @@
       },
       "title": "诊室表"
     },
+    "consultation_roomCreateConsultationRoomRequest": {
+      "type": "object",
+      "properties": {
+        "room_name": {
+          "type": "string",
+          "title": "诊室名称"
+        },
+        "room_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "诊室状态 （1:启用；2:停用）"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "creator": {
+          "type": "string",
+          "title": "操作人"
+        }
+      }
+    },
     "consultation_roomListRoomResponse": {
       "type": "object",
       "properties": {
@@ -248,6 +303,28 @@
             "$ref": "#/definitions/consultation_roomConsultationRoom"
           },
           "title": "诊室列表"
+        }
+      }
+    },
+    "consultation_roomUpdateConsultationRoomRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "room_name": {
+          "type": "string",
+          "title": "诊室名称"
+        },
+        "room_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "诊室状态 （1:启用；2:停用）"
+        },
+        "updater": {
+          "type": "string",
+          "title": "修改人"
         }
       }
     },

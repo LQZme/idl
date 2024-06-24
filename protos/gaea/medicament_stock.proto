@@ -48,6 +48,111 @@ service MedicamentStockService {
       get: "/medicamentStock/info"
     };
   }
+
+  // 校验药品库存情况
+  rpc CheckStock(CheckStockRequest) returns(CheckStockResponse) {
+    option (google.api.http) = {
+      post: "/medicamentStock/check"
+      body: "*"
+    };
+  }
+
+  // 占用库存
+  rpc OccupyStock(OccupyStockRequest) returns(OccupyStockResponse) {
+    option (google.api.http) = {
+      post: "/medicamentStock/occupy"
+      body: "*"
+    };
+  }
+
+  // 释放药品库存占用
+  rpc ReleaseStock(ReleaseStockRequest) returns(ReleaseStockResponse) {
+    option (google.api.http) = {
+      post: "/medicamentStock/release"
+      body: "*"
+    };
+  }
+
+  // 计算开方时药品总金额
+  rpc CalculateTotalPrice(CalculateTotalPriceRequest) returns(CalculateTotalPriceResponse) {
+    option (google.api.http) = {
+      post: "/medicamentStock/totalPrice"
+      body: "*"
+    };
+  }
+
+
+}
+
+message CalculateTotalPriceRequest {
+  // 药房Code
+  string departmentCode = 1;
+  // 机构code
+  string mechanismCode = 2;
+  // 药品信息
+  repeated MedicamentInfo medicamentInfos = 3;
+  // 总剂次
+  int32 totalDosage = 4;
+}
+
+message CalculateTotalPriceResponse{
+  // 总金额
+  string totalPrice = 1;
+}
+
+message CheckStockRequest {
+  // 药房Code
+  string departmentCode = 1;
+  // 机构code
+  string mechanismCode = 2;
+  // 药品信息
+  repeated MedicamentInfo medicamentInfos = 3;
+}
+
+message MedicamentInfo{
+  // 药品编码
+  string medicamentCode = 1;
+  // 占用数量
+  int32 occupyQuantity = 2;
+}
+
+message CheckStockResponse{
+  // 药品名称
+  string medicamentName = 1;
+  // 药品编码
+  string medicamentCode = 2;
+  // 可用数量
+  int32 availableQuantity = 3;
+}
+
+message OccupyStockRequest {
+  // 药房Code
+  string departmentCode = 1;
+  // 机构code
+  string mechanismCode = 2;
+  // 处方单号
+  string prescriptionNo = 3;
+  // 药品信息
+  repeated MedicamentInfo medicamentInfos = 4;
+}
+
+message OccupyStockResponse{
+  // 占用是否成功
+  bool flag = 1;
+}
+
+message ReleaseStockRequest {
+  // 药房Code
+  string departmentCode = 1;
+  // 机构code
+  string mechanismCode = 2;
+  // 处方单号
+  string prescriptionNo = 3;
+}
+
+message ReleaseStockResponse{
+  // 释放是否成功
+  bool flag = 1;
 }
 
 message DetailRequest {

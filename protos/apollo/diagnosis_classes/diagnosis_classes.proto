@@ -13,7 +13,7 @@ service DiagnosisClassesService {
   // 获取班次列表
   rpc List(ListClassesRequest) returns(ListClassesResponse) {
     option (google.api.http) = {
-      get: "/v1/diagnosis_classes/list"
+      get: "/v1/diagnosis_classes"
     };
   };
   // 班次 启用、停用
@@ -25,25 +25,27 @@ service DiagnosisClassesService {
   };
 
   // 班次 引用状态批量修改
-  rpc BathChangeReferenceStatus(batchChangeReferenceStatusRequest) returns(google.protobuf.Empty){
-    option (google.api.http) = {
-      put: "/v1/diagnosis_classes/reference_status/bath_change"
-      body: "*"
-    };
-  };
+  rpc BathChangeReferenceStatus(batchChangeReferenceStatusRequest) returns(google.protobuf.Empty){};
 
   // 创建 班次
-  rpc Create(DiagnosisClasses) returns(DiagnosisClasses) {
+  rpc Create(CreateClassesRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      post: "/v1/diagnosis_classes/create"
+      post: "/v1/diagnosis_classes"
       body: "*"
     };
   };
   // 更新 班次
-  rpc Update(DiagnosisClasses) returns(DiagnosisClasses) {
+  rpc Update(UpdateClassesRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      put: "/v1/diagnosis_classes/update"
+      put: "/v1/diagnosis_classes"
       body: "*"
+    };
+  };
+
+  // 删除 班次
+  rpc Delete(DeleteClassesRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/diagnosis_classes"
     };
   };
 }
@@ -64,15 +66,49 @@ message DiagnosisClasses {
   int64 classes_status = 10; // 班次状态 （1:启用；2:停用）
   int64 reference_status = 11; // 引用状态 （1:引用；2:未引用）
   string mechanism_code = 12; // 机构code
-  string creator = 13; // 操作人
-  string create_time = 14; // 创建时间
-  string updater = 15; // 修改人
-  string update_time = 16; // 更新时间
+  string classes_plan = 13; //班次计划
+  string creator = 14; // 操作人
+  string create_time = 15; // 创建时间
+  string updater = 16; // 修改人
+  string update_time = 17; // 更新时间
+}
+
+
+message CreateClassesRequest {
+  string classes_name = 1; //  班次名称
+  string work_begin_time = 2; // 工作开始时间
+  string work_end_time = 3; // 工作截止时间
+  string rest_begin_time = 4; // 休息开始时间
+  string rest_end_time = 5; // 休息截止时间
+  int64 diagnosis_cost = 6; // 单时间段诊断时间
+  int64 diagnosis_nums = 7; // 单时间段诊断人数
+  int64 classes_status = 8; // 班次状态 （1:启用；2:停用）
+  string mechanism_code = 9; // 机构code
+  string classes_plan = 10; //班次计划
+  string creator = 11; // 操作人
+}
+
+
+message UpdateClassesRequest {
+  int64 id = 1;
+  string classes_name = 2; //  班次名称
+  string work_begin_time = 3; // 工作开始时间
+  string work_end_time = 4; // 工作截止时间
+  string rest_begin_time = 5; // 休息开始时间
+  string rest_end_time = 6; // 休息截止时间
+  int64 diagnosis_cost = 7; // 单时间段诊断时间
+  int64 diagnosis_nums = 8; // 单时间段诊断人数
+  string classes_plan = 9; //班次计划
+  string updater = 10; // 操作人
+}
+
+message DeleteClassesRequest{
+  int64 id = 1;
 }
 
 message ListClassesRequest{
-  string room_name = 1; // 诊室名称
-  int32 room_status = 2; // 诊室状态 （1:启用；2:停用）
+  string classes_name = 1; // 班次名称
+  int32 classes_status = 2; // 班次启用状态 （1:启用；2:停用）
   string mechanism_code = 3; // 机构code
   int64 page = 4;
   int64 page_size = 5;
@@ -84,12 +120,12 @@ message ListClassesResponse{
 
 message ChangeClassesStatusRequest{
   int64 id = 1; // 主键
-  int64 room_status = 2; // 班次状态 （1:启用；2:停用）
+  int64 classes_status = 2; // 班次状态 （1:启用；2:停用）
   string updater = 3; //更新人
 }
 
 message batchChangeReferenceStatusRequest{
-  repeated int64 ids = 1; // 主键
+  repeated string class_codes = 1; //班次codes
   int64 reference_status = 2; // 班次状态 （1:启用；2:停用）
   string updater = 3; //更新人
 }

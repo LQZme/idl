@@ -24,15 +24,15 @@ service PrescriptionService {
     };
   };
 
-  // 获取处方明列表
-  rpc DetailList(PrescriptionDetailListRequest) returns(PrescriptionDetailListResponse) {
+  // 获取处方列表
+  rpc GetPrescriptionList(PrescriptionListRequest) returns(PrescriptionListResponse) {
     option (google.api.http) = {
       get: "/v1/prescription"
     };
   };
 
-  // 根据id获取药材列表
-  rpc DrugList(PrescriptionDrugListRequest) returns(PrescriptionDrugListResponse) {
+  // 根据处方id获取药材列表
+  rpc GetDrugList(PrescriptionDrugListRequest) returns(PrescriptionDrugListResponse) {
     option (google.api.http) = {
       get: "/v1/prescription/drug/{id}"
     };
@@ -82,7 +82,7 @@ message PrescriptionInfo {
   // 机构code
   string mechanism_code = 11;
   // 创建时间
-  string create_time = 12; 
+  string create_time = 12;
   // 更新时间
   string update_time = 13;
   // 科室科室编码
@@ -93,14 +93,14 @@ message PrescriptionInfo {
   int32 prescription_type = 16;
   // 处方医生
   string prescription_doctor = 17;
-  // 患者姓名
-  string patient_name = 18;
-  // 患者手机号
-  string patient_phone = 19;
   // 缴费时间
   string payment_time = 20;
   // 缴费状态
   int32 payment_state = 21;
+  // 缴费单号
+  string payment_order_no = 42;
+  // 缴费信息
+  string payment_msg = 43;
   // 处方状态
   int32 prescription_state = 22;
   // 是否代煎
@@ -111,63 +111,93 @@ message PrescriptionInfo {
   string reject_time = 25;
   // 驳回人
   string reject_user = 26;
-  // 创建人
-  string creator = 27;
-  // 更新人
-  string updater = 28;
+  // 费用类型
+  int32 cost_type = 34;
+  // 审核人
+  string audit_user = 35;
+  // 审核时间
+  string audit_time = 36;
+  // 调配人
+  string dispense_user = 37;
+  // 调配时间
+  string dispense_time = 38;
+  // 发药人
+  string deliver_user = 39;
+  // 发药时间
+  string deliver_time = 40;
   // 药材信息列表
-  repeated DrugInfo drugs = 40;
+  repeated DrugInfo drugs = 41;
 }
 
 message DrugInfo {
   int64 id = 1;
   // 处方id
-  int64 prescription_id = 2; 
-  // 药材id(his)
-  string his_drug_id = 3; 
-  // 药材名称(his)
-  string his_drug_name = 4; 
+  int64 prescription_id = 2;
   // 药材id(算法中台)
   string center_drug_id = 5;
   // 药材名称(算法中台)
-  string center_drug_name = 6; 
+  string center_drug_name = 6;
   // 单位
-  string unit = 7; 
+  string unit = 7;
   // 数量
-  int64 quantity = 8; 
+  int64 quantity = 8;
   // 加工类型, 中药材煎法id
-  string machining_type = 9; 
+  string machining_type = 9;
   // 最高限制数量
-  int64 max_limit_quantity = 10; 
+  int64 max_limit_quantity = 10;
   // 毒性 0无 1无毒 2小毒 3大毒 4有毒
-  int64 toxicity = 11; 
+  int64 toxicity = 11;
   // 价格
   string price = 12;
 }
 
-message PrescriptionDetailListRequest {
+message PrescriptionListRequest {
   // 处方编号
-  string prescription_no = 1;
+  optional string prescription_no = 1;
   // 患者姓名
-  string patient_name = 2;
+  optional string patient_name = 2;
   // 患者手机号
-  string patient_phone = 3;
+  optional string patient_phone = 3;
   // 处方类型
-  int32 prescription_type = 4;
+  optional string prescription_type = 4;
   // 机构code
-  string mechanism_code = 5;
+  optional string mechanism_code = 5;
   // 科室科室编码
-  string department_code = 6;
+  optional string department_code = 6;
   // 缴费状态
-  int32 payment_state = 7;
+  optional string payment_state = 7;
+  // 处方状态
+  int32 prescription_state = 8;
 
-  int32 page = 8;
-  int32 page_size = 9;
+  int32 page = 9;
+  int32 page_size = 10;
 }
 
-message PrescriptionDetailListResponse {
+message PrescriptionList {
+  int64 id = 1;
+  // 病历id
+  int64 medical_record_id = 2;
+  // 处方编号
+  string prescription_no = 3;
+  // 患者姓名
+  string patient_name = 4;
+  // 患者手机号
+  string patient_phone = 5;
+  // 处方类型
+  int32 prescription_type = 6;
+  // 开方医生
+  string prescription_doctor = 7;
+  // 处方状态
+  int32 prescription_state = 8;
+  // 缴费时间
+  string payment_time = 9;
+  // 缴费状态
+  int32 payment_state = 10;
+}
+
+message PrescriptionListResponse {
   int32 total = 1;
-  repeated PrescriptionInfo items = 2;
+  repeated PrescriptionList items = 2;
 }
 
 message PrescriptionCreateUpdateRequest {
@@ -186,9 +216,7 @@ message PrescriptionCreateUpdateRequest {
   int64 daily_frequency = 7;
   // 处方说明
   string desc = 8;
-  // 处方编号
-  string prescription_no = 10;
-  // 科室科室编码
+  // 科室编码
   string department_code = 14;
   // 科室名称
   string department_name = 15;
@@ -196,20 +224,18 @@ message PrescriptionCreateUpdateRequest {
   int32 prescription_type = 16;
   // 处方医生
   string prescription_doctor = 17;
-  // 患者姓名
-  string patient_name = 18;
-  // 患者手机号
-  string patient_phone = 19;
   // 处方状态
-  int32 prescription_state = 22;
+  int32 prescription_state = 23;
   // 是否代煎
-  int32 is_agent = 23;
+  int32 is_agent = 24;
   // 机构代码
-  string mechanism_code = 24;
+  string mechanism_code = 25;
   // 创建人
-  string creator = 25;
+  string creator = 26;
   // 更新人
   string updater = 27;
+  // 费用类型
+  int32 cost_type = 34;
   // 药材信息列表
   repeated DrugInfo drugs = 40;
 }
@@ -227,7 +253,7 @@ message PrescriptionDeleteResponse {
 }
 
 message PrescriptionGetRequest {
-  string medical_record_id = 1;
+  int32 medical_record_id = 1;
 }
 
 message PrescriptionGetResponse {
@@ -239,6 +265,7 @@ message PrescriptionUpdateStateRequest {
   int32 id = 1;
   int32 state = 2;
   string creator = 3;
+  string reject_reason = 4;
 }
 
 message PrescriptionDrugListRequest {
@@ -249,21 +276,26 @@ message PrescriptionDrugDetail {
   int32 prescription_id = 1;
   string code = 2;
   string name = 3;
-  string batch = 4;
+  string batch_no = 4;
   int32 quantity = 5;
   string unit = 6;
   string price = 7;
 }
 
 message PrescriptionDrugListResponse {
-  string name = 1;
-  int32 gender = 2;
-  int32 age = 3;
-  string phone = 4;
+  string patient_name = 1;
+  int32 patient_gender = 2;
+  int32 patient_age = 3;
+  string patient_phone = 4;
   string prescription_doctor = 5;
   string payment_time = 6;
+  string machining_type = 7;
+  int32 dosage_total = 8;
+  int32 drugs_total =9;
+  int32 quantity_total = 10;
+  string price_total = 11;
 
-  repeated PrescriptionDrugDetail drugs = 7;
+  repeated PrescriptionDrugDetail drugs = 12;
 }
 
 message PrescriptionGetOperationRecordRequest {
@@ -285,6 +317,28 @@ message PrescriptionGetPrintDataRequest {
   int32 id = 1;
 }
 
+message PrescriptionPrintDrug {
+  string drug_name = 1;
+  int32 quantity = 2;
+  string unit = 3;
+}
+
 message PrescriptionGetPrintDataResponse {
   string prescription_no = 1;
+  string prescription_time = 2;
+  string outpatient_id = 3;
+  string inpatient_id = 4;
+  int32 cost_type = 5;
+  string department_name = 6;
+  string patient_name = 7;
+  int32 patient_gender = 8;
+  int32 patient_age = 9;
+  string patient_address = 10;
+  string chinese_diagnosis = 11;
+  string prescription_desc = 12;
+  int32 total_dosage = 13;
+  string audit_user = 14;
+  string dispense_user = 15;
+
+  repeated PrescriptionPrintDrug drugs = 16;
 }

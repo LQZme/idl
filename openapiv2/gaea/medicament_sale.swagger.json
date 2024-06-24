@@ -1,0 +1,357 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "gaea/medicament_sale.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "MedicamentSaleService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/sale_batch/getSaleTypeList": {
+      "get": {
+        "summary": "出库类型列表",
+        "operationId": "MedicamentSaleService_GetSaleTypeList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaSaleTypeListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "tags": [
+          "MedicamentSaleService"
+        ]
+      }
+    },
+    "/v1/sale_batch/getSingle": {
+      "get": {
+        "summary": "获取单个记录",
+        "operationId": "MedicamentSaleService_GetSingle",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaMedicamentSaleAllVOResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "MedicamentSaleService"
+        ]
+      }
+    },
+    "/v1/sale_batch/queryPage": {
+      "post": {
+        "summary": "出库列表单分页查询接口",
+        "operationId": "MedicamentSaleService_QueryPage",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaMedicamentSaleBatchPageResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/gaeaMedicamentSaleBatchPageRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicamentSaleService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "gaeaMedicamentSaleAllVOResponse": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "saleBatchNo": {
+          "type": "string",
+          "title": "出库单号"
+        },
+        "type": {
+          "type": "string",
+          "title": "类型"
+        },
+        "typeName": {
+          "type": "string",
+          "title": "类型名称"
+        },
+        "departmentCode": {
+          "type": "string",
+          "title": "药房code"
+        },
+        "departmentName": {
+          "type": "string",
+          "title": "药房name"
+        },
+        "creator": {
+          "type": "string",
+          "title": "出库人"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "出库时间"
+        },
+        "detailList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaMedicamentSaleDetailVOResponse"
+          },
+          "title": "集合列表"
+        }
+      }
+    },
+    "gaeaMedicamentSaleBatchPageRequest": {
+      "type": "object",
+      "properties": {
+        "page": {
+          "type": "integer",
+          "format": "int32",
+          "title": "分页参数"
+        },
+        "page_size": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "saleBatchNo": {
+          "type": "string",
+          "title": "入库单号"
+        },
+        "departmentCode": {
+          "type": "string",
+          "title": "药房code"
+        },
+        "mechanismCode": {
+          "type": "string",
+          "title": "机构编号"
+        },
+        "beginTime": {
+          "type": "string",
+          "title": "开始时间"
+        },
+        "endTime": {
+          "type": "string",
+          "title": "结束时间"
+        },
+        "creator": {
+          "type": "string",
+          "title": "出库人"
+        },
+        "type": {
+          "type": "string",
+          "title": "出库类型"
+        }
+      }
+    },
+    "gaeaMedicamentSaleBatchPageResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总数"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaMedicamentSaleBatchVOResponse"
+          },
+          "title": "集合列表"
+        }
+      }
+    },
+    "gaeaMedicamentSaleBatchVOResponse": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "saleBatchNo": {
+          "type": "string",
+          "title": "出库单号"
+        },
+        "type": {
+          "type": "string",
+          "title": "类型"
+        },
+        "typeName": {
+          "type": "string",
+          "title": "类型名称"
+        },
+        "departmentCode": {
+          "type": "string",
+          "title": "药房code"
+        },
+        "departmentName": {
+          "type": "string",
+          "title": "药房name"
+        },
+        "creator": {
+          "type": "string",
+          "title": "出库人"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "入库时间"
+        }
+      }
+    },
+    "gaeaMedicamentSaleDetailVOResponse": {
+      "type": "object",
+      "properties": {
+        "medicamentCode": {
+          "type": "string",
+          "title": "药品code"
+        },
+        "medicamentName": {
+          "type": "string",
+          "title": "药品name"
+        },
+        "batchNo": {
+          "type": "string",
+          "title": "批次号"
+        },
+        "producer": {
+          "type": "string",
+          "title": "生产厂家"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "originPlace": {
+          "type": "string",
+          "title": "产地"
+        },
+        "totalQuantity": {
+          "type": "string",
+          "title": "数量"
+        },
+        "unitBuyingPrice": {
+          "type": "string",
+          "title": "单位进价"
+        },
+        "totalBuyingPrice": {
+          "type": "string",
+          "title": "进价总额"
+        },
+        "unitSalePrice": {
+          "type": "string",
+          "title": "单位售价"
+        },
+        "productionDate": {
+          "type": "string",
+          "title": "生产日期"
+        },
+        "expirationDate": {
+          "type": "string",
+          "title": "有效期至"
+        }
+      }
+    },
+    "gaeaSaleTypeListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaSaleTypeVOResponse"
+          },
+          "title": "集合列表"
+        }
+      }
+    },
+    "gaeaSaleTypeVOResponse": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

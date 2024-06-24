@@ -446,6 +446,8 @@ func (m *ServiceProjectChangeStatusRequest) validate(all bool) error {
 
 	// no validation rules for Status
 
+	// no validation rules for Updater
+
 	if len(errors) > 0 {
 		return ServiceProjectChangeStatusRequestMultiError(errors)
 	}
@@ -566,6 +568,8 @@ func (m *ServiceProjectAddRequest) validate(all bool) error {
 
 	// no validation rules for Remark
 
+	// no validation rules for Creator
+
 	if len(errors) > 0 {
 		return ServiceProjectAddRequestMultiError(errors)
 	}
@@ -685,6 +689,8 @@ func (m *ServiceProjectUpdateRequest) validate(all bool) error {
 	// no validation rules for Price
 
 	// no validation rules for Remark
+
+	// no validation rules for Updater
 
 	if len(errors) > 0 {
 		return ServiceProjectUpdateRequestMultiError(errors)

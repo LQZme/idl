@@ -35,6 +35,1063 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on CalculateTotalPriceRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CalculateTotalPriceRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CalculateTotalPriceRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CalculateTotalPriceRequestMultiError, or nil if none found.
+func (m *CalculateTotalPriceRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CalculateTotalPriceRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for DepartmentCode
+
+	// no validation rules for MechanismCode
+
+	for idx, item := range m.GetMedicamentInfos() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, CalculateTotalPriceRequestValidationError{
+						field:  fmt.Sprintf("MedicamentInfos[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, CalculateTotalPriceRequestValidationError{
+						field:  fmt.Sprintf("MedicamentInfos[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return CalculateTotalPriceRequestValidationError{
+					field:  fmt.Sprintf("MedicamentInfos[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	// no validation rules for TotalDosage
+
+	if len(errors) > 0 {
+		return CalculateTotalPriceRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// CalculateTotalPriceRequestMultiError is an error wrapping multiple
+// validation errors returned by CalculateTotalPriceRequest.ValidateAll() if
+// the designated constraints aren't met.
+type CalculateTotalPriceRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CalculateTotalPriceRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CalculateTotalPriceRequestMultiError) AllErrors() []error { return m }
+
+// CalculateTotalPriceRequestValidationError is the validation error returned
+// by CalculateTotalPriceRequest.Validate if the designated constraints aren't met.
+type CalculateTotalPriceRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CalculateTotalPriceRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CalculateTotalPriceRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CalculateTotalPriceRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CalculateTotalPriceRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CalculateTotalPriceRequestValidationError) ErrorName() string {
+	return "CalculateTotalPriceRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CalculateTotalPriceRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCalculateTotalPriceRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CalculateTotalPriceRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CalculateTotalPriceRequestValidationError{}
+
+// Validate checks the field values on CalculateTotalPriceResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CalculateTotalPriceResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CalculateTotalPriceResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CalculateTotalPriceResponseMultiError, or nil if none found.
+func (m *CalculateTotalPriceResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CalculateTotalPriceResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for TotalPrice
+
+	if len(errors) > 0 {
+		return CalculateTotalPriceResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// CalculateTotalPriceResponseMultiError is an error wrapping multiple
+// validation errors returned by CalculateTotalPriceResponse.ValidateAll() if
+// the designated constraints aren't met.
+type CalculateTotalPriceResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CalculateTotalPriceResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CalculateTotalPriceResponseMultiError) AllErrors() []error { return m }
+
+// CalculateTotalPriceResponseValidationError is the validation error returned
+// by CalculateTotalPriceResponse.Validate if the designated constraints
+// aren't met.
+type CalculateTotalPriceResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CalculateTotalPriceResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CalculateTotalPriceResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CalculateTotalPriceResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CalculateTotalPriceResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CalculateTotalPriceResponseValidationError) ErrorName() string {
+	return "CalculateTotalPriceResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CalculateTotalPriceResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCalculateTotalPriceResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CalculateTotalPriceResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CalculateTotalPriceResponseValidationError{}
+
+// Validate checks the field values on CheckStockRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *CheckStockRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CheckStockRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CheckStockRequestMultiError, or nil if none found.
+func (m *CheckStockRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CheckStockRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for DepartmentCode
+
+	// no validation rules for MechanismCode
+
+	for idx, item := range m.GetMedicamentInfos() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, CheckStockRequestValidationError{
+						field:  fmt.Sprintf("MedicamentInfos[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, CheckStockRequestValidationError{
+						field:  fmt.Sprintf("MedicamentInfos[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return CheckStockRequestValidationError{
+					field:  fmt.Sprintf("MedicamentInfos[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return CheckStockRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// CheckStockRequestMultiError is an error wrapping multiple validation errors
+// returned by CheckStockRequest.ValidateAll() if the designated constraints
+// aren't met.
+type CheckStockRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CheckStockRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CheckStockRequestMultiError) AllErrors() []error { return m }
+
+// CheckStockRequestValidationError is the validation error returned by
+// CheckStockRequest.Validate if the designated constraints aren't met.
+type CheckStockRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CheckStockRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CheckStockRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CheckStockRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CheckStockRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CheckStockRequestValidationError) ErrorName() string {
+	return "CheckStockRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CheckStockRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCheckStockRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CheckStockRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CheckStockRequestValidationError{}
+
+// Validate checks the field values on MedicamentInfo with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *MedicamentInfo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MedicamentInfo with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in MedicamentInfoMultiError,
+// or nil if none found.
+func (m *MedicamentInfo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MedicamentInfo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MedicamentCode
+
+	// no validation rules for OccupyQuantity
+
+	if len(errors) > 0 {
+		return MedicamentInfoMultiError(errors)
+	}
+
+	return nil
+}
+
+// MedicamentInfoMultiError is an error wrapping multiple validation errors
+// returned by MedicamentInfo.ValidateAll() if the designated constraints
+// aren't met.
+type MedicamentInfoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MedicamentInfoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MedicamentInfoMultiError) AllErrors() []error { return m }
+
+// MedicamentInfoValidationError is the validation error returned by
+// MedicamentInfo.Validate if the designated constraints aren't met.
+type MedicamentInfoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MedicamentInfoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MedicamentInfoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MedicamentInfoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MedicamentInfoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MedicamentInfoValidationError) ErrorName() string { return "MedicamentInfoValidationError" }
+
+// Error satisfies the builtin error interface
+func (e MedicamentInfoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMedicamentInfo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MedicamentInfoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MedicamentInfoValidationError{}
+
+// Validate checks the field values on CheckStockResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CheckStockResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CheckStockResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CheckStockResponseMultiError, or nil if none found.
+func (m *CheckStockResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CheckStockResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MedicamentName
+
+	// no validation rules for MedicamentCode
+
+	// no validation rules for AvailableQuantity
+
+	if len(errors) > 0 {
+		return CheckStockResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// CheckStockResponseMultiError is an error wrapping multiple validation errors
+// returned by CheckStockResponse.ValidateAll() if the designated constraints
+// aren't met.
+type CheckStockResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CheckStockResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CheckStockResponseMultiError) AllErrors() []error { return m }
+
+// CheckStockResponseValidationError is the validation error returned by
+// CheckStockResponse.Validate if the designated constraints aren't met.
+type CheckStockResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CheckStockResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CheckStockResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CheckStockResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CheckStockResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CheckStockResponseValidationError) ErrorName() string {
+	return "CheckStockResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CheckStockResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCheckStockResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CheckStockResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CheckStockResponseValidationError{}
+
+// Validate checks the field values on OccupyStockRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *OccupyStockRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on OccupyStockRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// OccupyStockRequestMultiError, or nil if none found.
+func (m *OccupyStockRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *OccupyStockRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for DepartmentCode
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for PrescriptionNo
+
+	for idx, item := range m.GetMedicamentInfos() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, OccupyStockRequestValidationError{
+						field:  fmt.Sprintf("MedicamentInfos[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, OccupyStockRequestValidationError{
+						field:  fmt.Sprintf("MedicamentInfos[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return OccupyStockRequestValidationError{
+					field:  fmt.Sprintf("MedicamentInfos[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return OccupyStockRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// OccupyStockRequestMultiError is an error wrapping multiple validation errors
+// returned by OccupyStockRequest.ValidateAll() if the designated constraints
+// aren't met.
+type OccupyStockRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m OccupyStockRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m OccupyStockRequestMultiError) AllErrors() []error { return m }
+
+// OccupyStockRequestValidationError is the validation error returned by
+// OccupyStockRequest.Validate if the designated constraints aren't met.
+type OccupyStockRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e OccupyStockRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e OccupyStockRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e OccupyStockRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e OccupyStockRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e OccupyStockRequestValidationError) ErrorName() string {
+	return "OccupyStockRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e OccupyStockRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sOccupyStockRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = OccupyStockRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = OccupyStockRequestValidationError{}
+
+// Validate checks the field values on OccupyStockResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *OccupyStockResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on OccupyStockResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// OccupyStockResponseMultiError, or nil if none found.
+func (m *OccupyStockResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *OccupyStockResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Flag
+
+	if len(errors) > 0 {
+		return OccupyStockResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// OccupyStockResponseMultiError is an error wrapping multiple validation
+// errors returned by OccupyStockResponse.ValidateAll() if the designated
+// constraints aren't met.
+type OccupyStockResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m OccupyStockResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m OccupyStockResponseMultiError) AllErrors() []error { return m }
+
+// OccupyStockResponseValidationError is the validation error returned by
+// OccupyStockResponse.Validate if the designated constraints aren't met.
+type OccupyStockResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e OccupyStockResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e OccupyStockResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e OccupyStockResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e OccupyStockResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e OccupyStockResponseValidationError) ErrorName() string {
+	return "OccupyStockResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e OccupyStockResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sOccupyStockResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = OccupyStockResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = OccupyStockResponseValidationError{}
+
+// Validate checks the field values on ReleaseStockRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ReleaseStockRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ReleaseStockRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ReleaseStockRequestMultiError, or nil if none found.
+func (m *ReleaseStockRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ReleaseStockRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for DepartmentCode
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for PrescriptionNo
+
+	if len(errors) > 0 {
+		return ReleaseStockRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// ReleaseStockRequestMultiError is an error wrapping multiple validation
+// errors returned by ReleaseStockRequest.ValidateAll() if the designated
+// constraints aren't met.
+type ReleaseStockRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ReleaseStockRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ReleaseStockRequestMultiError) AllErrors() []error { return m }
+
+// ReleaseStockRequestValidationError is the validation error returned by
+// ReleaseStockRequest.Validate if the designated constraints aren't met.
+type ReleaseStockRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ReleaseStockRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ReleaseStockRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ReleaseStockRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ReleaseStockRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ReleaseStockRequestValidationError) ErrorName() string {
+	return "ReleaseStockRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ReleaseStockRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sReleaseStockRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ReleaseStockRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ReleaseStockRequestValidationError{}
+
+// Validate checks the field values on ReleaseStockResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ReleaseStockResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ReleaseStockResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ReleaseStockResponseMultiError, or nil if none found.
+func (m *ReleaseStockResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ReleaseStockResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Flag
+
+	if len(errors) > 0 {
+		return ReleaseStockResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// ReleaseStockResponseMultiError is an error wrapping multiple validation
+// errors returned by ReleaseStockResponse.ValidateAll() if the designated
+// constraints aren't met.
+type ReleaseStockResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ReleaseStockResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ReleaseStockResponseMultiError) AllErrors() []error { return m }
+
+// ReleaseStockResponseValidationError is the validation error returned by
+// ReleaseStockResponse.Validate if the designated constraints aren't met.
+type ReleaseStockResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ReleaseStockResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ReleaseStockResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ReleaseStockResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ReleaseStockResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ReleaseStockResponseValidationError) ErrorName() string {
+	return "ReleaseStockResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ReleaseStockResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sReleaseStockResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ReleaseStockResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ReleaseStockResponseValidationError{}
+
 // Validate checks the field values on DetailRequest with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
