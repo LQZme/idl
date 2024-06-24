@@ -160,13 +160,17 @@ message TreatmentPlan {
 }
 
 message ExternalTreatment {
+  //外治编码
   string code = 1;
+  //外治名称
   string name = 2;
   string desc = 3;
   string main_acupoint = 4;
+  //外治类型
   int32 type = 5;
   string remark = 6;
   string matching_acupoint = 7;
+  thallo.ExternalTreatmentPlan plan = 8;
 }
 
 
