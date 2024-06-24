@@ -4602,6 +4602,39 @@
 				]
 			}
 		},
+		"/v1/appointment_check_in/get_patient_info": {
+			"post": {
+				"operationId": "AppointmentCheckInService_GetPatientInfo",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalQueryTMedicalRecordUserInfoRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/appointment_check_inGetPatientInfoResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "患者档案信息",
+				"tags": [
+					"AppointmentCheckInService"
+				]
+			}
+		},
 		"/v1/appointment_check_in/is_appointment_direct": {
 			"get": {
 				"operationId": "AppointmentCheckInService_IsAppointmentDirect",
@@ -23348,6 +23381,24 @@
 			},
 			"type": "object"
 		},
+		"appointment_check_inGetPatientInfoResponse": {
+			"properties": {
+				"patient_list": {
+					"items": {
+						"$ref": "#/definitions/appointment_check_inPatientList",
+						"type": "object"
+					},
+					"title": "患者档案列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"appointment_check_inListResponse": {
 			"properties": {
 				"appointment_info": {
@@ -23361,6 +23412,19 @@
 				"total": {
 					"format": "int64",
 					"title": "总数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"appointment_check_inPatientList": {
+			"properties": {
+				"items": {
+					"$ref": "#/definitions/medicalTMedicalRecordUserInfo",
+					"title": "患者档案信息"
+				},
+				"visit_record": {
+					"title": "就诊记录",
 					"type": "string"
 				}
 			},
