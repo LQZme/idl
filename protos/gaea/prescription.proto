@@ -276,7 +276,7 @@ message PrescriptionDrugDetail {
   int32 prescription_id = 1;
   string code = 2;
   string name = 3;
-  string batch = 4;
+  string batch_no = 4;
   int32 quantity = 5;
   string unit = 6;
   string price = 7;
@@ -289,8 +289,13 @@ message PrescriptionDrugListResponse {
   string patient_phone = 4;
   string prescription_doctor = 5;
   string payment_time = 6;
+  string machining_type = 7;
+  int32 dosage_total = 8;
+  int32 drugs_total =9;
+  int32 quantity_total = 10;
+  string price_total = 11;
 
-  repeated PrescriptionDrugDetail drugs = 7;
+  repeated PrescriptionDrugDetail drugs = 12;
 }
 
 message PrescriptionGetOperationRecordRequest {
