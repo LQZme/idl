@@ -47,6 +47,12 @@ service DoctorScheduleService {
       get: "/v1/doctor_schedule/appointment"
     };
   }
+  // 诊室是否被引用
+  rpc RoomQuote(RoomQuoteRequest) returns(RoomQuoteResponse) {
+    option (google.api.http) = {
+      get: "/v1/doctor_schedule/room_quote"
+    };
+  }
 }
 
 
@@ -62,6 +68,7 @@ message DoctorSchedule {
   string postion = 8; // 职务
   string phone = 9; // 联系方式
   string room_name = 10; // 诊室名称
+  int64 room_id = 22; // 诊室id
   string registration_type_code = 11; // 挂号类型编码
   string registration_type_name = 20; // 挂号类型名称
   string effective_start_time = 12; // 起效开始时间
@@ -239,4 +246,13 @@ message PlanInfo {
   string end_time = 2; // 结束时间
   int64 total = 3; // 可就诊人数
   bool stop_diagnosis_status = 4; // 停诊状态
+}
+
+message RoomQuoteRequest {
+  int64 room_id = 1;
+}
+
+
+message RoomQuoteResponse {
+  bool status = 1;
 }
