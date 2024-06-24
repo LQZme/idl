@@ -201,6 +201,37 @@ public final class DoctorScheduleServiceGrpc {
     return getAppointmentListMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteRequest,
+      apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteResponse> getRoomQuoteMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "RoomQuote",
+      requestType = apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteRequest.class,
+      responseType = apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteRequest,
+      apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteResponse> getRoomQuoteMethod() {
+    io.grpc.MethodDescriptor<apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteRequest, apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteResponse> getRoomQuoteMethod;
+    if ((getRoomQuoteMethod = DoctorScheduleServiceGrpc.getRoomQuoteMethod) == null) {
+      synchronized (DoctorScheduleServiceGrpc.class) {
+        if ((getRoomQuoteMethod = DoctorScheduleServiceGrpc.getRoomQuoteMethod) == null) {
+          DoctorScheduleServiceGrpc.getRoomQuoteMethod = getRoomQuoteMethod =
+              io.grpc.MethodDescriptor.<apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteRequest, apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "RoomQuote"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new DoctorScheduleServiceMethodDescriptorSupplier("RoomQuote"))
+              .build();
+        }
+      }
+    }
+    return getRoomQuoteMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -309,6 +340,16 @@ public final class DoctorScheduleServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getAppointmentListMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 诊室是否被引用
+     * </pre>
+     */
+    public void roomQuote(apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteRequest request,
+        io.grpc.stub.StreamObserver<apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getRoomQuoteMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -353,6 +394,13 @@ public final class DoctorScheduleServiceGrpc {
                 apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListRequest,
                 apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListResponse>(
                   this, METHODID_APPOINTMENT_LIST)))
+          .addMethod(
+            getRoomQuoteMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteRequest,
+                apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteResponse>(
+                  this, METHODID_ROOM_QUOTE)))
           .build();
     }
   }
@@ -436,6 +484,17 @@ public final class DoctorScheduleServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getAppointmentListMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 诊室是否被引用
+     * </pre>
+     */
+    public void roomQuote(apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteRequest request,
+        io.grpc.stub.StreamObserver<apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getRoomQuoteMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -510,6 +569,16 @@ public final class DoctorScheduleServiceGrpc {
     public apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListResponse appointmentList(apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getAppointmentListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 诊室是否被引用
+     * </pre>
+     */
+    public apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteResponse roomQuote(apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getRoomQuoteMethod(), getCallOptions(), request);
     }
   }
 
@@ -592,6 +661,17 @@ public final class DoctorScheduleServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getAppointmentListMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 诊室是否被引用
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteResponse> roomQuote(
+        apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getRoomQuoteMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_SCHEDULE_LIST = 0;
@@ -600,6 +680,7 @@ public final class DoctorScheduleServiceGrpc {
   private static final int METHODID_UPDATE = 3;
   private static final int METHODID_DASHBOARD_LIST = 4;
   private static final int METHODID_APPOINTMENT_LIST = 5;
+  private static final int METHODID_ROOM_QUOTE = 6;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -641,6 +722,10 @@ public final class DoctorScheduleServiceGrpc {
         case METHODID_APPOINTMENT_LIST:
           serviceImpl.appointmentList((apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListRequest) request,
               (io.grpc.stub.StreamObserver<apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListResponse>) responseObserver);
+          break;
+        case METHODID_ROOM_QUOTE:
+          serviceImpl.roomQuote((apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -709,6 +794,7 @@ public final class DoctorScheduleServiceGrpc {
               .addMethod(getUpdateMethod())
               .addMethod(getDashboardListMethod())
               .addMethod(getAppointmentListMethod())
+              .addMethod(getRoomQuoteMethod())
               .build();
         }
       }

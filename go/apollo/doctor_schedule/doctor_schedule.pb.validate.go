@@ -77,6 +77,8 @@ func (m *DoctorSchedule) validate(all bool) error {
 
 	// no validation rules for RoomName
 
+	// no validation rules for RoomId
+
 	// no validation rules for RegistrationTypeCode
 
 	// no validation rules for RegistrationTypeName
@@ -2805,3 +2807,209 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = PlanInfoValidationError{}
+
+// Validate checks the field values on RoomQuoteRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *RoomQuoteRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on RoomQuoteRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// RoomQuoteRequestMultiError, or nil if none found.
+func (m *RoomQuoteRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *RoomQuoteRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for RoomId
+
+	if len(errors) > 0 {
+		return RoomQuoteRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// RoomQuoteRequestMultiError is an error wrapping multiple validation errors
+// returned by RoomQuoteRequest.ValidateAll() if the designated constraints
+// aren't met.
+type RoomQuoteRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m RoomQuoteRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m RoomQuoteRequestMultiError) AllErrors() []error { return m }
+
+// RoomQuoteRequestValidationError is the validation error returned by
+// RoomQuoteRequest.Validate if the designated constraints aren't met.
+type RoomQuoteRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e RoomQuoteRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e RoomQuoteRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e RoomQuoteRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e RoomQuoteRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e RoomQuoteRequestValidationError) ErrorName() string { return "RoomQuoteRequestValidationError" }
+
+// Error satisfies the builtin error interface
+func (e RoomQuoteRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sRoomQuoteRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = RoomQuoteRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = RoomQuoteRequestValidationError{}
+
+// Validate checks the field values on RoomQuoteResponse with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *RoomQuoteResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on RoomQuoteResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// RoomQuoteResponseMultiError, or nil if none found.
+func (m *RoomQuoteResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *RoomQuoteResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Status
+
+	if len(errors) > 0 {
+		return RoomQuoteResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// RoomQuoteResponseMultiError is an error wrapping multiple validation errors
+// returned by RoomQuoteResponse.ValidateAll() if the designated constraints
+// aren't met.
+type RoomQuoteResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m RoomQuoteResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m RoomQuoteResponseMultiError) AllErrors() []error { return m }
+
+// RoomQuoteResponseValidationError is the validation error returned by
+// RoomQuoteResponse.Validate if the designated constraints aren't met.
+type RoomQuoteResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e RoomQuoteResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e RoomQuoteResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e RoomQuoteResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e RoomQuoteResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e RoomQuoteResponseValidationError) ErrorName() string {
+	return "RoomQuoteResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e RoomQuoteResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sRoomQuoteResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = RoomQuoteResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = RoomQuoteResponseValidationError{}

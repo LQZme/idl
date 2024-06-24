@@ -277,6 +277,38 @@
           "DoctorScheduleService"
         ]
       }
+    },
+    "/v1/doctor_schedule/room_quote": {
+      "get": {
+        "summary": "诊室是否被引用",
+        "operationId": "DoctorScheduleService_RoomQuote",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/doctor_scheduleRoomQuoteResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "room_id",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "DoctorScheduleService"
+        ]
+      }
     }
   },
   "definitions": {
@@ -513,6 +545,11 @@
           "type": "string",
           "title": "诊室名称"
         },
+        "room_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "诊室id"
+        },
         "registration_type_code": {
           "type": "string",
           "title": "挂号类型编码"
@@ -638,6 +675,14 @@
         "stop_diagnosis_status": {
           "type": "boolean",
           "title": "停诊状态"
+        }
+      }
+    },
+    "doctor_scheduleRoomQuoteResponse": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "boolean"
         }
       }
     },
