@@ -1476,6 +1476,29 @@
 						"name": "mechanismCode",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "药房Code",
+						"in": "query",
+						"name": "departmentCode",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "页码\n@gotags: binding:\"required\"",
+						"format": "int32",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "每页条数\n@gotags: binding:\"required\"",
+						"format": "int32",
+						"in": "query",
+						"name": "pageSize",
+						"required": false,
+						"type": "integer"
 					}
 				],
 				"responses": {
@@ -27014,6 +27037,12 @@
 		},
 		"examination_medical_adviceExaminationMedicalAdvice": {
 			"properties": {
+				"InspectSource": {
+					"description": "检查来源 1  快速问诊 2 病历开诊",
+					"format": "int32",
+					"title": "string western_medicine_diagnosis = 23; // 西医诊断\n string chinese_medicine_diagnosis = 24; // 中医诊断",
+					"type": "integer"
+				},
 				"apply_department": {
 					"title": "申请科室",
 					"type": "string"
