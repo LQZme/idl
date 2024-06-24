@@ -267,6 +267,8 @@ func (m *GetByPatientIdRequest) validate(all bool) error {
 
 	// no validation rules for PatientId
 
+	// no validation rules for MechanismCode
+
 	if len(errors) > 0 {
 		return GetByPatientIdRequestMultiError(errors)
 	}
