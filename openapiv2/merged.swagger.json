@@ -16223,7 +16223,7 @@
 					{
 						"description": "是否将查到的message更新为已查看",
 						"in": "query",
-						"name": "isUpdateViewed",
+						"name": "is_update_viewed",
 						"required": false,
 						"type": "boolean"
 					}
@@ -16388,6 +16388,10 @@
 						"required": true,
 						"schema": {
 							"properties": {
+								"business_uuid": {
+									"title": "业务方id",
+									"type": "string"
+								},
 								"content": {
 									"title": "内容",
 									"type": "string"
@@ -43630,6 +43634,14 @@
 			},
 			"type": "object"
 		},
+		"messageIsCancelResponse": {
+			"properties": {
+				"is_canceled": {
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
 		"messageIsViewed": {
 			"default": "I_NONE",
 			"enum": [
@@ -43658,6 +43670,10 @@
 		},
 		"messageMessage": {
 			"properties": {
+				"business_uuid": {
+					"title": "业务方id",
+					"type": "string"
+				},
 				"content": {
 					"title": "内容",
 					"type": "string"

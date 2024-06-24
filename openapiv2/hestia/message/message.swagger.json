@@ -99,7 +99,7 @@
             "default": "I_NONE"
           },
           {
-            "name": "isUpdateViewed",
+            "name": "is_update_viewed",
             "description": "是否将查到的message更新为已查看",
             "in": "query",
             "required": false,
@@ -288,6 +288,10 @@
                   "type": "string",
                   "title": "查看时间"
                 },
+                "business_uuid": {
+                  "type": "string",
+                  "title": "业务方id"
+                },
                 "create_time": {
                   "type": "string"
                 },
@@ -314,6 +318,14 @@
       ],
       "default": "NONE",
       "title": "- NONE: 无类型，筛选时用到，表示type不加where条件\n - INTERNAL: 站内信\n - SMS: 短信"
+    },
+    "messageIsCancelResponse": {
+      "type": "object",
+      "properties": {
+        "is_canceled": {
+          "type": "boolean"
+        }
+      }
     },
     "messageIsViewed": {
       "type": "string",
@@ -367,6 +379,10 @@
         "viewed_time": {
           "type": "string",
           "title": "查看时间"
+        },
+        "business_uuid": {
+          "type": "string",
+          "title": "业务方id"
         },
         "create_time": {
           "type": "string"

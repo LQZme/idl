@@ -204,27 +204,27 @@ public final class MessageServiceGrpc {
     return getGetMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<hestia.message.MessageOuterClass.CancelMessageRequest,
+  private static volatile io.grpc.MethodDescriptor<hestia.message.MessageOuterClass.CancelMessage,
       com.google.protobuf.Empty> getCancelMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "Cancel",
-      requestType = hestia.message.MessageOuterClass.CancelMessageRequest.class,
+      requestType = hestia.message.MessageOuterClass.CancelMessage.class,
       responseType = com.google.protobuf.Empty.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<hestia.message.MessageOuterClass.CancelMessageRequest,
+  public static io.grpc.MethodDescriptor<hestia.message.MessageOuterClass.CancelMessage,
       com.google.protobuf.Empty> getCancelMethod() {
-    io.grpc.MethodDescriptor<hestia.message.MessageOuterClass.CancelMessageRequest, com.google.protobuf.Empty> getCancelMethod;
+    io.grpc.MethodDescriptor<hestia.message.MessageOuterClass.CancelMessage, com.google.protobuf.Empty> getCancelMethod;
     if ((getCancelMethod = MessageServiceGrpc.getCancelMethod) == null) {
       synchronized (MessageServiceGrpc.class) {
         if ((getCancelMethod = MessageServiceGrpc.getCancelMethod) == null) {
           MessageServiceGrpc.getCancelMethod = getCancelMethod =
-              io.grpc.MethodDescriptor.<hestia.message.MessageOuterClass.CancelMessageRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<hestia.message.MessageOuterClass.CancelMessage, com.google.protobuf.Empty>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Cancel"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  hestia.message.MessageOuterClass.CancelMessageRequest.getDefaultInstance()))
+                  hestia.message.MessageOuterClass.CancelMessage.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   com.google.protobuf.Empty.getDefaultInstance()))
               .setSchemaDescriptor(new MessageServiceMethodDescriptorSupplier("Cancel"))
@@ -233,6 +233,68 @@ public final class MessageServiceGrpc {
       }
     }
     return getCancelMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<hestia.message.MessageOuterClass.IsCancelRequest,
+      hestia.message.MessageOuterClass.IsCancelResponse> getIsCancelMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "IsCancel",
+      requestType = hestia.message.MessageOuterClass.IsCancelRequest.class,
+      responseType = hestia.message.MessageOuterClass.IsCancelResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<hestia.message.MessageOuterClass.IsCancelRequest,
+      hestia.message.MessageOuterClass.IsCancelResponse> getIsCancelMethod() {
+    io.grpc.MethodDescriptor<hestia.message.MessageOuterClass.IsCancelRequest, hestia.message.MessageOuterClass.IsCancelResponse> getIsCancelMethod;
+    if ((getIsCancelMethod = MessageServiceGrpc.getIsCancelMethod) == null) {
+      synchronized (MessageServiceGrpc.class) {
+        if ((getIsCancelMethod = MessageServiceGrpc.getIsCancelMethod) == null) {
+          MessageServiceGrpc.getIsCancelMethod = getIsCancelMethod =
+              io.grpc.MethodDescriptor.<hestia.message.MessageOuterClass.IsCancelRequest, hestia.message.MessageOuterClass.IsCancelResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "IsCancel"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  hestia.message.MessageOuterClass.IsCancelRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  hestia.message.MessageOuterClass.IsCancelResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MessageServiceMethodDescriptorSupplier("IsCancel"))
+              .build();
+        }
+      }
+    }
+    return getIsCancelMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<hestia.message.MessageOuterClass.MessageSms,
+      com.google.protobuf.Empty> getCreateMessageSmsMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CreateMessageSms",
+      requestType = hestia.message.MessageOuterClass.MessageSms.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<hestia.message.MessageOuterClass.MessageSms,
+      com.google.protobuf.Empty> getCreateMessageSmsMethod() {
+    io.grpc.MethodDescriptor<hestia.message.MessageOuterClass.MessageSms, com.google.protobuf.Empty> getCreateMessageSmsMethod;
+    if ((getCreateMessageSmsMethod = MessageServiceGrpc.getCreateMessageSmsMethod) == null) {
+      synchronized (MessageServiceGrpc.class) {
+        if ((getCreateMessageSmsMethod = MessageServiceGrpc.getCreateMessageSmsMethod) == null) {
+          MessageServiceGrpc.getCreateMessageSmsMethod = getCreateMessageSmsMethod =
+              io.grpc.MethodDescriptor.<hestia.message.MessageOuterClass.MessageSms, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateMessageSms"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  hestia.message.MessageOuterClass.MessageSms.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new MessageServiceMethodDescriptorSupplier("CreateMessageSms"))
+              .build();
+        }
+      }
+    }
+    return getCreateMessageSmsMethod;
   }
 
   /**
@@ -351,9 +413,29 @@ public final class MessageServiceGrpc {
      * 取消消息
      * </pre>
      */
-    public void cancel(hestia.message.MessageOuterClass.CancelMessageRequest request,
+    public void cancel(hestia.message.MessageOuterClass.CancelMessage request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCancelMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 判断消息是否取消
+     * </pre>
+     */
+    public void isCancel(hestia.message.MessageOuterClass.IsCancelRequest request,
+        io.grpc.stub.StreamObserver<hestia.message.MessageOuterClass.IsCancelResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getIsCancelMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 创建短信消息发送记录
+     * </pre>
+     */
+    public void createMessageSms(hestia.message.MessageOuterClass.MessageSms request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateMessageSmsMethod(), responseObserver);
     }
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
@@ -404,9 +486,23 @@ public final class MessageServiceGrpc {
             getCancelMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                hestia.message.MessageOuterClass.CancelMessageRequest,
+                hestia.message.MessageOuterClass.CancelMessage,
                 com.google.protobuf.Empty>(
                   this, METHODID_CANCEL)))
+          .addMethod(
+            getIsCancelMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                hestia.message.MessageOuterClass.IsCancelRequest,
+                hestia.message.MessageOuterClass.IsCancelResponse>(
+                  this, METHODID_IS_CANCEL)))
+          .addMethod(
+            getCreateMessageSmsMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                hestia.message.MessageOuterClass.MessageSms,
+                com.google.protobuf.Empty>(
+                  this, METHODID_CREATE_MESSAGE_SMS)))
           .build();
     }
   }
@@ -499,10 +595,32 @@ public final class MessageServiceGrpc {
      * 取消消息
      * </pre>
      */
-    public void cancel(hestia.message.MessageOuterClass.CancelMessageRequest request,
+    public void cancel(hestia.message.MessageOuterClass.CancelMessage request,
         io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCancelMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 判断消息是否取消
+     * </pre>
+     */
+    public void isCancel(hestia.message.MessageOuterClass.IsCancelRequest request,
+        io.grpc.stub.StreamObserver<hestia.message.MessageOuterClass.IsCancelResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getIsCancelMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 创建短信消息发送记录
+     * </pre>
+     */
+    public void createMessageSms(hestia.message.MessageOuterClass.MessageSms request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCreateMessageSmsMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -588,9 +706,29 @@ public final class MessageServiceGrpc {
      * 取消消息
      * </pre>
      */
-    public com.google.protobuf.Empty cancel(hestia.message.MessageOuterClass.CancelMessageRequest request) {
+    public com.google.protobuf.Empty cancel(hestia.message.MessageOuterClass.CancelMessage request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCancelMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 判断消息是否取消
+     * </pre>
+     */
+    public hestia.message.MessageOuterClass.IsCancelResponse isCancel(hestia.message.MessageOuterClass.IsCancelRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getIsCancelMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 创建短信消息发送记录
+     * </pre>
+     */
+    public com.google.protobuf.Empty createMessageSms(hestia.message.MessageOuterClass.MessageSms request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCreateMessageSmsMethod(), getCallOptions(), request);
     }
   }
 
@@ -683,9 +821,31 @@ public final class MessageServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> cancel(
-        hestia.message.MessageOuterClass.CancelMessageRequest request) {
+        hestia.message.MessageOuterClass.CancelMessage request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCancelMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 判断消息是否取消
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<hestia.message.MessageOuterClass.IsCancelResponse> isCancel(
+        hestia.message.MessageOuterClass.IsCancelRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getIsCancelMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 创建短信消息发送记录
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> createMessageSms(
+        hestia.message.MessageOuterClass.MessageSms request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCreateMessageSmsMethod(), getCallOptions()), request);
     }
   }
 
@@ -696,6 +856,8 @@ public final class MessageServiceGrpc {
   private static final int METHODID_MINI_HOME = 4;
   private static final int METHODID_GET = 5;
   private static final int METHODID_CANCEL = 6;
+  private static final int METHODID_IS_CANCEL = 7;
+  private static final int METHODID_CREATE_MESSAGE_SMS = 8;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -739,7 +901,15 @@ public final class MessageServiceGrpc {
               (io.grpc.stub.StreamObserver<hestia.message.MessageOuterClass.Message>) responseObserver);
           break;
         case METHODID_CANCEL:
-          serviceImpl.cancel((hestia.message.MessageOuterClass.CancelMessageRequest) request,
+          serviceImpl.cancel((hestia.message.MessageOuterClass.CancelMessage) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_IS_CANCEL:
+          serviceImpl.isCancel((hestia.message.MessageOuterClass.IsCancelRequest) request,
+              (io.grpc.stub.StreamObserver<hestia.message.MessageOuterClass.IsCancelResponse>) responseObserver);
+          break;
+        case METHODID_CREATE_MESSAGE_SMS:
+          serviceImpl.createMessageSms((hestia.message.MessageOuterClass.MessageSms) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         default:
@@ -810,6 +980,8 @@ public final class MessageServiceGrpc {
               .addMethod(getMiniHomeMethod())
               .addMethod(getGetMethod())
               .addMethod(getCancelMethod())
+              .addMethod(getIsCancelMethod())
+              .addMethod(getCreateMessageSmsMethod())
               .build();
         }
       }

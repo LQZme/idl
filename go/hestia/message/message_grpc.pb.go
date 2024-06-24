@@ -36,7 +36,11 @@ type MessageServiceClient interface {
 	// 查询消息
 	Get(ctx context.Context, in *GetMessageRequest, opts ...grpc.CallOption) (*Message, error)
 	// 取消消息
-	Cancel(ctx context.Context, in *CancelMessageRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	Cancel(ctx context.Context, in *CancelMessage, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 判断消息是否取消
+	IsCancel(ctx context.Context, in *IsCancelRequest, opts ...grpc.CallOption) (*IsCancelResponse, error)
+	// 创建短信消息发送记录
+	CreateMessageSms(ctx context.Context, in *MessageSms, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type messageServiceClient struct {
@@ -101,9 +105,27 @@ func (c *messageServiceClient) Get(ctx context.Context, in *GetMessageRequest, o
 	return out, nil
 }
 
-func (c *messageServiceClient) Cancel(ctx context.Context, in *CancelMessageRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *messageServiceClient) Cancel(ctx context.Context, in *CancelMessage, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/hestia.message.MessageService/Cancel", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *messageServiceClient) IsCancel(ctx context.Context, in *IsCancelRequest, opts ...grpc.CallOption) (*IsCancelResponse, error) {
+	out := new(IsCancelResponse)
+	err := c.cc.Invoke(ctx, "/hestia.message.MessageService/IsCancel", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *messageServiceClient) CreateMessageSms(ctx context.Context, in *MessageSms, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/hestia.message.MessageService/CreateMessageSms", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -127,7 +149,11 @@ type MessageServiceServer interface {
 	// 查询消息
 	Get(context.Context, *GetMessageRequest) (*Message, error)
 	// 取消消息
-	Cancel(context.Context, *CancelMessageRequest) (*emptypb.Empty, error)
+	Cancel(context.Context, *CancelMessage) (*emptypb.Empty, error)
+	// 判断消息是否取消
+	IsCancel(context.Context, *IsCancelRequest) (*IsCancelResponse, error)
+	// 创建短信消息发送记录
+	CreateMessageSms(context.Context, *MessageSms) (*emptypb.Empty, error)
 	mustEmbedUnimplementedMessageServiceServer()
 }
 
@@ -153,8 +179,14 @@ func (UnimplementedMessageServiceServer) MiniHome(context.Context, *MiniHomeRequ
 func (UnimplementedMessageServiceServer) Get(context.Context, *GetMessageRequest) (*Message, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Get not implemented")
 }
-func (UnimplementedMessageServiceServer) Cancel(context.Context, *CancelMessageRequest) (*emptypb.Empty, error) {
+func (UnimplementedMessageServiceServer) Cancel(context.Context, *CancelMessage) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Cancel not implemented")
+}
+func (UnimplementedMessageServiceServer) IsCancel(context.Context, *IsCancelRequest) (*IsCancelResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method IsCancel not implemented")
+}
+func (UnimplementedMessageServiceServer) CreateMessageSms(context.Context, *MessageSms) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateMessageSms not implemented")
 }
 func (UnimplementedMessageServiceServer) mustEmbedUnimplementedMessageServiceServer() {}
 
@@ -278,7 +310,7 @@ func _MessageService_Get_Handler(srv interface{}, ctx context.Context, dec func(
 }
 
 func _MessageService_Cancel_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(CancelMessageRequest)
+	in := new(CancelMessage)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -290,7 +322,43 @@ func _MessageService_Cancel_Handler(srv interface{}, ctx context.Context, dec fu
 		FullMethod: "/hestia.message.MessageService/Cancel",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MessageServiceServer).Cancel(ctx, req.(*CancelMessageRequest))
+		return srv.(MessageServiceServer).Cancel(ctx, req.(*CancelMessage))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _MessageService_IsCancel_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(IsCancelRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MessageServiceServer).IsCancel(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/hestia.message.MessageService/IsCancel",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MessageServiceServer).IsCancel(ctx, req.(*IsCancelRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _MessageService_CreateMessageSms_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(MessageSms)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MessageServiceServer).CreateMessageSms(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/hestia.message.MessageService/CreateMessageSms",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MessageServiceServer).CreateMessageSms(ctx, req.(*MessageSms))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -329,6 +397,14 @@ var MessageService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Cancel",
 			Handler:    _MessageService_Cancel_Handler,
+		},
+		{
+			MethodName: "IsCancel",
+			Handler:    _MessageService_IsCancel_Handler,
+		},
+		{
+			MethodName: "CreateMessageSms",
+			Handler:    _MessageService_CreateMessageSms_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
