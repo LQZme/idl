@@ -23,8 +23,10 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type MemberServiceClient interface {
-	// 获取用户列表
+	// 获取机构下用户列表
 	MemberList(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
+	// 获取机构下科室属性用户列表
+	MemberListByDepartmentAttributes(ctx context.Context, in *MemberListByDepartmentAttributesRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 用户绑定科室和类型
 	MemberBindDepartmentAndType(ctx context.Context, in *MemberBindDepartmentAndTypeRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
@@ -46,6 +48,15 @@ func (c *memberServiceClient) MemberList(ctx context.Context, in *ListRequest, o
 	return out, nil
 }
 
+func (c *memberServiceClient) MemberListByDepartmentAttributes(ctx context.Context, in *MemberListByDepartmentAttributesRequest, opts ...grpc.CallOption) (*ListResponse, error) {
+	out := new(ListResponse)
+	err := c.cc.Invoke(ctx, "/apollo.member.MemberService/MemberListByDepartmentAttributes", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *memberServiceClient) MemberBindDepartmentAndType(ctx context.Context, in *MemberBindDepartmentAndTypeRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/apollo.member.MemberService/MemberBindDepartmentAndType", in, out, opts...)
@@ -59,8 +70,10 @@ func (c *memberServiceClient) MemberBindDepartmentAndType(ctx context.Context, i
 // All implementations must embed UnimplementedMemberServiceServer
 // for forward compatibility
 type MemberServiceServer interface {
-	// 获取用户列表
+	// 获取机构下用户列表
 	MemberList(context.Context, *ListRequest) (*ListResponse, error)
+	// 获取机构下科室属性用户列表
+	MemberListByDepartmentAttributes(context.Context, *MemberListByDepartmentAttributesRequest) (*ListResponse, error)
 	// 用户绑定科室和类型
 	MemberBindDepartmentAndType(context.Context, *MemberBindDepartmentAndTypeRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedMemberServiceServer()
@@ -72,6 +85,9 @@ type UnimplementedMemberServiceServer struct {
 
 func (UnimplementedMemberServiceServer) MemberList(context.Context, *ListRequest) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MemberList not implemented")
+}
+func (UnimplementedMemberServiceServer) MemberListByDepartmentAttributes(context.Context, *MemberListByDepartmentAttributesRequest) (*ListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method MemberListByDepartmentAttributes not implemented")
 }
 func (UnimplementedMemberServiceServer) MemberBindDepartmentAndType(context.Context, *MemberBindDepartmentAndTypeRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MemberBindDepartmentAndType not implemented")
@@ -107,6 +123,24 @@ func _MemberService_MemberList_Handler(srv interface{}, ctx context.Context, dec
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MemberService_MemberListByDepartmentAttributes_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(MemberListByDepartmentAttributesRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MemberServiceServer).MemberListByDepartmentAttributes(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.member.MemberService/MemberListByDepartmentAttributes",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MemberServiceServer).MemberListByDepartmentAttributes(ctx, req.(*MemberListByDepartmentAttributesRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _MemberService_MemberBindDepartmentAndType_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(MemberBindDepartmentAndTypeRequest)
 	if err := dec(in); err != nil {
@@ -135,6 +169,10 @@ var MemberService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "MemberList",
 			Handler:    _MemberService_MemberList_Handler,
+		},
+		{
+			MethodName: "MemberListByDepartmentAttributes",
+			Handler:    _MemberService_MemberListByDepartmentAttributes_Handler,
 		},
 		{
 			MethodName: "MemberBindDepartmentAndType",

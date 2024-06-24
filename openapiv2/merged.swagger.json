@@ -15718,6 +15718,45 @@
 				]
 			}
 		},
+		"/v1/member/attributes_list": {
+			"get": {
+				"operationId": "MemberService_MemberListByDepartmentAttributes",
+				"parameters": [
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "科室属性code",
+						"in": "query",
+						"name": "department_attributes_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/memberListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取机构下科室属性用户列表",
+				"tags": [
+					"MemberService"
+				]
+			}
+		},
 		"/v1/member/bind/department/type": {
 			"post": {
 				"operationId": "MemberService_MemberBindDepartmentAndType",
@@ -15809,7 +15848,7 @@
 					},
 					{
 						"collectionFormat": "multi",
-						"description": "用户用户名s",
+						"description": "用户用户名",
 						"in": "query",
 						"items": {
 							"type": "string"
@@ -15833,7 +15872,7 @@
 						}
 					}
 				},
-				"summary": "获取用户列表",
+				"summary": "获取机构下用户列表",
 				"tags": [
 					"MemberService"
 				]
@@ -42804,19 +42843,6 @@
 			"title": "中药服法表",
 			"type": "object"
 		},
-		"memberDepartmentAttributes": {
-			"properties": {
-				"attributes_code": {
-					"title": "属性编码",
-					"type": "string"
-				},
-				"attributes_name": {
-					"title": "属性名称",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"memberListResponse": {
 			"properties": {
 				"members": {
@@ -42873,14 +42899,6 @@
 		},
 		"memberMemberItem": {
 			"properties": {
-				"department_attributes": {
-					"items": {
-						"$ref": "#/definitions/memberDepartmentAttributes",
-						"type": "object"
-					},
-					"title": "科室属性",
-					"type": "array"
-				},
 				"department_code": {
 					"title": "科室code",
 					"type": "string"

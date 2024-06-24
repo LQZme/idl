@@ -46,6 +46,37 @@ public final class MemberServiceGrpc {
     return getMemberListMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.member.MemberClass.MemberListByDepartmentAttributesRequest,
+      apollo.member.MemberClass.ListResponse> getMemberListByDepartmentAttributesMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "MemberListByDepartmentAttributes",
+      requestType = apollo.member.MemberClass.MemberListByDepartmentAttributesRequest.class,
+      responseType = apollo.member.MemberClass.ListResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.member.MemberClass.MemberListByDepartmentAttributesRequest,
+      apollo.member.MemberClass.ListResponse> getMemberListByDepartmentAttributesMethod() {
+    io.grpc.MethodDescriptor<apollo.member.MemberClass.MemberListByDepartmentAttributesRequest, apollo.member.MemberClass.ListResponse> getMemberListByDepartmentAttributesMethod;
+    if ((getMemberListByDepartmentAttributesMethod = MemberServiceGrpc.getMemberListByDepartmentAttributesMethod) == null) {
+      synchronized (MemberServiceGrpc.class) {
+        if ((getMemberListByDepartmentAttributesMethod = MemberServiceGrpc.getMemberListByDepartmentAttributesMethod) == null) {
+          MemberServiceGrpc.getMemberListByDepartmentAttributesMethod = getMemberListByDepartmentAttributesMethod =
+              io.grpc.MethodDescriptor.<apollo.member.MemberClass.MemberListByDepartmentAttributesRequest, apollo.member.MemberClass.ListResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "MemberListByDepartmentAttributes"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.member.MemberClass.MemberListByDepartmentAttributesRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.member.MemberClass.ListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MemberServiceMethodDescriptorSupplier("MemberListByDepartmentAttributes"))
+              .build();
+        }
+      }
+    }
+    return getMemberListByDepartmentAttributesMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<apollo.member.MemberClass.MemberBindDepartmentAndTypeRequest,
       com.google.protobuf.Empty> getMemberBindDepartmentAndTypeMethod;
 
@@ -127,12 +158,22 @@ public final class MemberServiceGrpc {
 
     /**
      * <pre>
-     * 获取用户列表
+     * 获取机构下用户列表
      * </pre>
      */
     public void memberList(apollo.member.MemberClass.ListRequest request,
         io.grpc.stub.StreamObserver<apollo.member.MemberClass.ListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getMemberListMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 获取机构下科室属性用户列表
+     * </pre>
+     */
+    public void memberListByDepartmentAttributes(apollo.member.MemberClass.MemberListByDepartmentAttributesRequest request,
+        io.grpc.stub.StreamObserver<apollo.member.MemberClass.ListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getMemberListByDepartmentAttributesMethod(), responseObserver);
     }
 
     /**
@@ -154,6 +195,13 @@ public final class MemberServiceGrpc {
                 apollo.member.MemberClass.ListRequest,
                 apollo.member.MemberClass.ListResponse>(
                   this, METHODID_MEMBER_LIST)))
+          .addMethod(
+            getMemberListByDepartmentAttributesMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.member.MemberClass.MemberListByDepartmentAttributesRequest,
+                apollo.member.MemberClass.ListResponse>(
+                  this, METHODID_MEMBER_LIST_BY_DEPARTMENT_ATTRIBUTES)))
           .addMethod(
             getMemberBindDepartmentAndTypeMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -181,13 +229,24 @@ public final class MemberServiceGrpc {
 
     /**
      * <pre>
-     * 获取用户列表
+     * 获取机构下用户列表
      * </pre>
      */
     public void memberList(apollo.member.MemberClass.ListRequest request,
         io.grpc.stub.StreamObserver<apollo.member.MemberClass.ListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getMemberListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 获取机构下科室属性用户列表
+     * </pre>
+     */
+    public void memberListByDepartmentAttributes(apollo.member.MemberClass.MemberListByDepartmentAttributesRequest request,
+        io.grpc.stub.StreamObserver<apollo.member.MemberClass.ListResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getMemberListByDepartmentAttributesMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -218,12 +277,22 @@ public final class MemberServiceGrpc {
 
     /**
      * <pre>
-     * 获取用户列表
+     * 获取机构下用户列表
      * </pre>
      */
     public apollo.member.MemberClass.ListResponse memberList(apollo.member.MemberClass.ListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getMemberListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 获取机构下科室属性用户列表
+     * </pre>
+     */
+    public apollo.member.MemberClass.ListResponse memberListByDepartmentAttributes(apollo.member.MemberClass.MemberListByDepartmentAttributesRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getMemberListByDepartmentAttributesMethod(), getCallOptions(), request);
     }
 
     /**
@@ -253,13 +322,24 @@ public final class MemberServiceGrpc {
 
     /**
      * <pre>
-     * 获取用户列表
+     * 获取机构下用户列表
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.member.MemberClass.ListResponse> memberList(
         apollo.member.MemberClass.ListRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getMemberListMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 获取机构下科室属性用户列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.member.MemberClass.ListResponse> memberListByDepartmentAttributes(
+        apollo.member.MemberClass.MemberListByDepartmentAttributesRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getMemberListByDepartmentAttributesMethod(), getCallOptions()), request);
     }
 
     /**
@@ -275,7 +355,8 @@ public final class MemberServiceGrpc {
   }
 
   private static final int METHODID_MEMBER_LIST = 0;
-  private static final int METHODID_MEMBER_BIND_DEPARTMENT_AND_TYPE = 1;
+  private static final int METHODID_MEMBER_LIST_BY_DEPARTMENT_ATTRIBUTES = 1;
+  private static final int METHODID_MEMBER_BIND_DEPARTMENT_AND_TYPE = 2;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -296,6 +377,10 @@ public final class MemberServiceGrpc {
       switch (methodId) {
         case METHODID_MEMBER_LIST:
           serviceImpl.memberList((apollo.member.MemberClass.ListRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.member.MemberClass.ListResponse>) responseObserver);
+          break;
+        case METHODID_MEMBER_LIST_BY_DEPARTMENT_ATTRIBUTES:
+          serviceImpl.memberListByDepartmentAttributes((apollo.member.MemberClass.MemberListByDepartmentAttributesRequest) request,
               (io.grpc.stub.StreamObserver<apollo.member.MemberClass.ListResponse>) responseObserver);
           break;
         case METHODID_MEMBER_BIND_DEPARTMENT_AND_TYPE:
@@ -364,6 +449,7 @@ public final class MemberServiceGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new MemberServiceFileDescriptorSupplier())
               .addMethod(getMemberListMethod())
+              .addMethod(getMemberListByDepartmentAttributesMethod())
               .addMethod(getMemberBindDepartmentAndTypeMethod())
               .build();
         }

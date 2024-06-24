@@ -16,6 +16,45 @@
     "application/json"
   ],
   "paths": {
+    "/v1/member/attributes_list": {
+      "get": {
+        "summary": "获取机构下科室属性用户列表",
+        "operationId": "MemberService_MemberListByDepartmentAttributes",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/memberListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "department_attributes_code",
+            "description": "科室属性code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MemberService"
+        ]
+      }
+    },
     "/v1/member/bind/department/type": {
       "post": {
         "summary": "用户绑定科室和类型",
@@ -52,7 +91,7 @@
     },
     "/v1/member/list": {
       "get": {
-        "summary": "获取用户列表",
+        "summary": "获取机构下用户列表",
         "operationId": "MemberService_MemberList",
         "responses": {
           "200": {
@@ -122,7 +161,7 @@
           },
           {
             "name": "usernames",
-            "description": "用户用户名s",
+            "description": "用户用户名",
             "in": "query",
             "required": false,
             "type": "array",
@@ -139,19 +178,6 @@
     }
   },
   "definitions": {
-    "memberDepartmentAttributes": {
-      "type": "object",
-      "properties": {
-        "attributes_code": {
-          "type": "string",
-          "title": "属性编码"
-        },
-        "attributes_name": {
-          "type": "string",
-          "title": "属性名称"
-        }
-      }
-    },
     "memberListResponse": {
       "type": "object",
       "properties": {
@@ -268,14 +294,6 @@
           "type": "string",
           "format": "int64",
           "title": "状态"
-        },
-        "department_attributes": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/memberDepartmentAttributes"
-          },
-          "title": "科室属性"
         }
       }
     },

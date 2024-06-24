@@ -488,112 +488,6 @@ var _ interface {
 	ErrorName() string
 } = ListRequestValidationError{}
 
-// Validate checks the field values on DepartmentAttributes with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *DepartmentAttributes) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on DepartmentAttributes with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// DepartmentAttributesMultiError, or nil if none found.
-func (m *DepartmentAttributes) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *DepartmentAttributes) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for AttributesCode
-
-	// no validation rules for AttributesName
-
-	if len(errors) > 0 {
-		return DepartmentAttributesMultiError(errors)
-	}
-
-	return nil
-}
-
-// DepartmentAttributesMultiError is an error wrapping multiple validation
-// errors returned by DepartmentAttributes.ValidateAll() if the designated
-// constraints aren't met.
-type DepartmentAttributesMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m DepartmentAttributesMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m DepartmentAttributesMultiError) AllErrors() []error { return m }
-
-// DepartmentAttributesValidationError is the validation error returned by
-// DepartmentAttributes.Validate if the designated constraints aren't met.
-type DepartmentAttributesValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e DepartmentAttributesValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e DepartmentAttributesValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e DepartmentAttributesValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e DepartmentAttributesValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e DepartmentAttributesValidationError) ErrorName() string {
-	return "DepartmentAttributesValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e DepartmentAttributesValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sDepartmentAttributes.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = DepartmentAttributesValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = DepartmentAttributesValidationError{}
-
 // Validate checks the field values on MemberItem with the rules defined in the
 // proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
@@ -643,40 +537,6 @@ func (m *MemberItem) validate(all bool) error {
 	// no validation rules for Remark
 
 	// no validation rules for Status
-
-	for idx, item := range m.GetDepartmentAttributes() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, MemberItemValidationError{
-						field:  fmt.Sprintf("DepartmentAttributes[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, MemberItemValidationError{
-						field:  fmt.Sprintf("DepartmentAttributes[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return MemberItemValidationError{
-					field:  fmt.Sprintf("DepartmentAttributes[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
 
 	if len(errors) > 0 {
 		return MemberItemMultiError(errors)
@@ -1008,3 +868,113 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = MemberBindDepartmentAndTypeRequestValidationError{}
+
+// Validate checks the field values on MemberListByDepartmentAttributesRequest
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the first error encountered is returned, or nil if
+// there are no violations.
+func (m *MemberListByDepartmentAttributesRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on
+// MemberListByDepartmentAttributesRequest with the rules defined in the proto
+// definition for this message. If any rules are violated, the result is a
+// list of violation errors wrapped in
+// MemberListByDepartmentAttributesRequestMultiError, or nil if none found.
+func (m *MemberListByDepartmentAttributesRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MemberListByDepartmentAttributesRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for DepartmentAttributesCode
+
+	if len(errors) > 0 {
+		return MemberListByDepartmentAttributesRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// MemberListByDepartmentAttributesRequestMultiError is an error wrapping
+// multiple validation errors returned by
+// MemberListByDepartmentAttributesRequest.ValidateAll() if the designated
+// constraints aren't met.
+type MemberListByDepartmentAttributesRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MemberListByDepartmentAttributesRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MemberListByDepartmentAttributesRequestMultiError) AllErrors() []error { return m }
+
+// MemberListByDepartmentAttributesRequestValidationError is the validation
+// error returned by MemberListByDepartmentAttributesRequest.Validate if the
+// designated constraints aren't met.
+type MemberListByDepartmentAttributesRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MemberListByDepartmentAttributesRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MemberListByDepartmentAttributesRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MemberListByDepartmentAttributesRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MemberListByDepartmentAttributesRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MemberListByDepartmentAttributesRequestValidationError) ErrorName() string {
+	return "MemberListByDepartmentAttributesRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e MemberListByDepartmentAttributesRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMemberListByDepartmentAttributesRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MemberListByDepartmentAttributesRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MemberListByDepartmentAttributesRequestValidationError{}
