@@ -116,22 +116,6 @@
         },
         "parameters": [
           {
-            "name": "page",
-            "description": "页码",
-            "in": "query",
-            "required": false,
-            "type": "integer",
-            "format": "int32"
-          },
-          {
-            "name": "pageSize",
-            "description": "每页数量",
-            "in": "query",
-            "required": false,
-            "type": "integer",
-            "format": "int32"
-          },
-          {
             "name": "username",
             "description": "用户名",
             "in": "query",
@@ -184,11 +168,6 @@
     "memberListResponse": {
       "type": "object",
       "properties": {
-        "total": {
-          "type": "integer",
-          "format": "int32",
-          "title": "总数"
-        },
         "members": {
           "type": "array",
           "items": {

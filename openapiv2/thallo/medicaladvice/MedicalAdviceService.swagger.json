@@ -50,13 +50,13 @@
       }
     },
     "/v1/external_treatment_medical_advice/calculate/price": {
-      "get": {
+      "post": {
         "operationId": "MedicalAdviceService_CalculatePrice",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/thalloSearchPlanResponse"
+              "$ref": "#/definitions/thalloCalculatePriceResponse"
             }
           },
           "default": {
@@ -68,17 +68,12 @@
         },
         "parameters": [
           {
-            "name": "search_body",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "mechanism_code",
-            "description": "机构code",
-            "in": "query",
-            "required": false,
-            "type": "string"
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/thalloCalculatePriceRequest"
+            }
           }
         ],
         "tags": [
@@ -262,6 +257,36 @@
             "type": "object",
             "$ref": "#/definitions/protobufAny"
           }
+        }
+      }
+    },
+    "thalloCalculatePriceRequest": {
+      "type": "object",
+      "properties": {
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构编码"
+        },
+        "planTypeList": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "外治方案类型"
+        },
+        "totalNum": {
+          "type": "integer",
+          "format": "int32",
+          "title": "数量"
+        }
+      }
+    },
+    "thalloCalculatePriceResponse": {
+      "type": "object",
+      "properties": {
+        "price": {
+          "type": "string",
+          "title": "价格"
         }
       }
     },

@@ -99,6 +99,10 @@ message MessageMQ {
   string business_uuid = 8; // 消息对应的业务费uuid，取消消息发送时要用到
 }
 
+message SMSExtra {
+  string template_code = 1; // 短信模板编码
+}
+
 message GetMessageRequest {
   int64 id = 1;
 }

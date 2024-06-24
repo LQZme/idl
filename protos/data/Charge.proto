@@ -22,6 +22,13 @@ service ChargeService {
       body: "*"
     };
   };
+  //批量创建收费单
+  rpc CreateTChargeList(ListChargeRequest) returns (ChargeResponse) {
+    option (google.api.http) = {
+      post: "/v1/chargeList"
+      body: "*"
+    };
+  };
   // 批量缴费
   rpc PaymentTCharge(ListChargeRequest) returns (ChargeResponse) {
     option (google.api.http) = {
@@ -97,6 +104,7 @@ message PrintingResponse{
   //收银员
   string cashier = 8;
 }
+
 
 message TCharge {
   //主键id

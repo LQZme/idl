@@ -33,7 +33,7 @@ type MedicalAdviceServiceClient interface {
 	GetPlans(ctx context.Context, in *GetPlansRequest, opts ...grpc.CallOption) (*GetPlansResponse, error)
 	// 搜索外治方案
 	SearchPlan(ctx context.Context, in *SearchPlanRequest, opts ...grpc.CallOption) (*SearchPlanResponse, error)
-	CalculatePrice(ctx context.Context, in *SearchPlanRequest, opts ...grpc.CallOption) (*SearchPlanResponse, error)
+	CalculatePrice(ctx context.Context, in *CalculatePriceRequest, opts ...grpc.CallOption) (*CalculatePriceResponse, error)
 }
 
 type medicalAdviceServiceClient struct {
@@ -89,8 +89,8 @@ func (c *medicalAdviceServiceClient) SearchPlan(ctx context.Context, in *SearchP
 	return out, nil
 }
 
-func (c *medicalAdviceServiceClient) CalculatePrice(ctx context.Context, in *SearchPlanRequest, opts ...grpc.CallOption) (*SearchPlanResponse, error) {
-	out := new(SearchPlanResponse)
+func (c *medicalAdviceServiceClient) CalculatePrice(ctx context.Context, in *CalculatePriceRequest, opts ...grpc.CallOption) (*CalculatePriceResponse, error) {
+	out := new(CalculatePriceResponse)
 	err := c.cc.Invoke(ctx, "/thallo.MedicalAdviceService/CalculatePrice", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -112,7 +112,7 @@ type MedicalAdviceServiceServer interface {
 	GetPlans(context.Context, *GetPlansRequest) (*GetPlansResponse, error)
 	// 搜索外治方案
 	SearchPlan(context.Context, *SearchPlanRequest) (*SearchPlanResponse, error)
-	CalculatePrice(context.Context, *SearchPlanRequest) (*SearchPlanResponse, error)
+	CalculatePrice(context.Context, *CalculatePriceRequest) (*CalculatePriceResponse, error)
 	mustEmbedUnimplementedMedicalAdviceServiceServer()
 }
 
@@ -135,7 +135,7 @@ func (UnimplementedMedicalAdviceServiceServer) GetPlans(context.Context, *GetPla
 func (UnimplementedMedicalAdviceServiceServer) SearchPlan(context.Context, *SearchPlanRequest) (*SearchPlanResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method SearchPlan not implemented")
 }
-func (UnimplementedMedicalAdviceServiceServer) CalculatePrice(context.Context, *SearchPlanRequest) (*SearchPlanResponse, error) {
+func (UnimplementedMedicalAdviceServiceServer) CalculatePrice(context.Context, *CalculatePriceRequest) (*CalculatePriceResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CalculatePrice not implemented")
 }
 func (UnimplementedMedicalAdviceServiceServer) mustEmbedUnimplementedMedicalAdviceServiceServer() {}
@@ -242,7 +242,7 @@ func _MedicalAdviceService_SearchPlan_Handler(srv interface{}, ctx context.Conte
 }
 
 func _MedicalAdviceService_CalculatePrice_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(SearchPlanRequest)
+	in := new(CalculatePriceRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -254,7 +254,7 @@ func _MedicalAdviceService_CalculatePrice_Handler(srv interface{}, ctx context.C
 		FullMethod: "/thallo.MedicalAdviceService/CalculatePrice",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MedicalAdviceServiceServer).CalculatePrice(ctx, req.(*SearchPlanRequest))
+		return srv.(MedicalAdviceServiceServer).CalculatePrice(ctx, req.(*CalculatePriceRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

@@ -57,6 +57,8 @@ func (m *CalculatePriceRequest) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for MechanismCode
+
 	// no validation rules for TotalNum
 
 	if len(errors) > 0 {
