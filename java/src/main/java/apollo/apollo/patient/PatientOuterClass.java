@@ -31035,33 +31035,32 @@ public final class PatientOuterClass {
       "d\030& \001(\003\022\021\n\tcounty_id\030\' \001(\003\022\034\n\024domicile_p" +
       "rovince_id\030( \001(\003\022\030\n\020domicile_city_id\030) \001" +
       "(\003\022\032\n\022domicile_county_id\030* \001(\003\022\022\n\npatien" +
-      "t_id\030+ \001(\t2\233\003\n\016PatientService\022B\n\014CreateU" +
+      "t_id\030+ \001(\t2\357\002\n\016PatientService\022B\n\014CreateU" +
       "pdate\022\027.apollo.patient.Patient\032\027.apollo." +
       "patient.Patient\"\000\022V\n\004List\022\033.apollo.patie" +
       "nt.ListRequest\032\034.apollo.patient.ListResp" +
       "onse\"\023\202\323\344\223\002\r\022\013/v1/patient\022<\n\003Get\022\032.apoll" +
       "o.patient.GetRequest\032\027.apollo.patient.Pa" +
-      "tient\"\000\022\256\001\n\025CreatePatientArchives\0222.apol" +
+      "tient\"\000\022\202\001\n\025CreatePatientArchives\0222.apol" +
       "lo.patient.CreateUpdatePatientArchivesRe" +
       "quest\0323.apollo.patient.CreateUpdatePatie" +
-      "ntArchivesResponse\",\202\323\344\223\002&\"!/v1/patient/" +
-      "creat_update/archives:\001*2\220\004\n\032PatientRela" +
-      "tionshipService\022G\n\006Create\022#.apollo.patie" +
-      "nt.PatientRelationship\032\026.google.protobuf" +
-      ".Empty\"\000\022\203\001\n\031CreatePatientRelationship\022)" +
-      ".apollo.patient.CreateRelationshipReques" +
-      "t\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035\"\030/v1/p" +
-      "atient/relationship:\001*\022\203\001\n\031UpdatePatient" +
-      "Relationship\022).apollo.patient.UpdateRela" +
-      "tionshipRequest\032\026.google.protobuf.Empty\"" +
-      "#\202\323\344\223\002\035\032\030/v1/patient/relationship:\001*\022\234\001\n" +
-      "\027ListPatientRelationship\022..apollo.patien" +
-      "t.ListPatientRelationshipRequest\032/.apoll" +
-      "o.patient.ListPatientRelationshipRespons" +
-      "e\" \202\323\344\223\002\032\022\030/v1/patient/relationshipBU\n\016a" +
-      "pollo.patientB\021PatientOuterClassZ0gitlab" +
-      ".yzygs.com/physician/idl/go/apollo/patie" +
-      "ntb\006proto3"
+      "ntArchivesResponse\"\0002\220\004\n\032PatientRelation" +
+      "shipService\022G\n\006Create\022#.apollo.patient.P" +
+      "atientRelationship\032\026.google.protobuf.Emp" +
+      "ty\"\000\022\203\001\n\031CreatePatientRelationship\022).apo" +
+      "llo.patient.CreateRelationshipRequest\032\026." +
+      "google.protobuf.Empty\"#\202\323\344\223\002\035\"\030/v1/patie" +
+      "nt/relationship:\001*\022\203\001\n\031UpdatePatientRela" +
+      "tionship\022).apollo.patient.UpdateRelation" +
+      "shipRequest\032\026.google.protobuf.Empty\"#\202\323\344" +
+      "\223\002\035\032\030/v1/patient/relationship:\001*\022\234\001\n\027Lis" +
+      "tPatientRelationship\022..apollo.patient.Li" +
+      "stPatientRelationshipRequest\032/.apollo.pa" +
+      "tient.ListPatientRelationshipResponse\" \202" +
+      "\323\344\223\002\032\022\030/v1/patient/relationshipBU\n\016apoll" +
+      "o.patientB\021PatientOuterClassZ0gitlab.yzy" +
+      "gs.com/physician/idl/go/apollo/patientb\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

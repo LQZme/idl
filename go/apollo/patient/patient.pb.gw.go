@@ -396,7 +396,7 @@ func RegisterPatientServiceHandlerServer(ctx context.Context, mux *runtime.Serve
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.patient.PatientService/CreatePatientArchives", runtime.WithHTTPPathPattern("/v1/patient/creat_update/archives"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.patient.PatientService/CreatePatientArchives", runtime.WithHTTPPathPattern("/apollo.patient.PatientService/CreatePatientArchives"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -635,7 +635,7 @@ func RegisterPatientServiceHandlerClient(ctx context.Context, mux *runtime.Serve
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.patient.PatientService/CreatePatientArchives", runtime.WithHTTPPathPattern("/v1/patient/creat_update/archives"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.patient.PatientService/CreatePatientArchives", runtime.WithHTTPPathPattern("/apollo.patient.PatientService/CreatePatientArchives"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -661,7 +661,7 @@ var (
 
 	pattern_PatientService_Get_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.patient.PatientService", "Get"}, ""))
 
-	pattern_PatientService_CreatePatientArchives_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "patient", "creat_update", "archives"}, ""))
+	pattern_PatientService_CreatePatientArchives_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"apollo.patient.PatientService", "CreatePatientArchives"}, ""))
 )
 
 var (

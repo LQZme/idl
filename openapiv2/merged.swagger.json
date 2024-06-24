@@ -16744,9 +16744,9 @@
 				]
 			}
 		},
-		"/v1/patient/creat_update/archives": {
+		"/v1/patient/archives/creat_update": {
 			"post": {
-				"operationId": "PatientService_CreatePatientArchives",
+				"operationId": "PatientService_CreateUpdatePatientArchives",
 				"parameters": [
 					{
 						"in": "body",
@@ -16761,7 +16761,8 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/patientCreateUpdatePatientArchivesResponse"
+							"properties": {},
+							"type": "object"
 						}
 					},
 					"default": {
@@ -16771,7 +16772,7 @@
 						}
 					}
 				},
-				"summary": "创建患者档案",
+				"summary": "新建患者档案",
 				"tags": [
 					"PatientService"
 				]
