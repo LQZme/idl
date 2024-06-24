@@ -1564,60 +1564,60 @@ public final class MiniProgram {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string raw_data = 1;</code>
+     * <code>string raw_data = 1 [(.validate.rules) = { ... }</code>
      * @return The rawData.
      */
     java.lang.String getRawData();
     /**
-     * <code>string raw_data = 1;</code>
+     * <code>string raw_data = 1 [(.validate.rules) = { ... }</code>
      * @return The bytes for rawData.
      */
     com.google.protobuf.ByteString
         getRawDataBytes();
 
     /**
-     * <code>string signature = 2;</code>
+     * <code>string signature = 2 [(.validate.rules) = { ... }</code>
      * @return The signature.
      */
     java.lang.String getSignature();
     /**
-     * <code>string signature = 2;</code>
+     * <code>string signature = 2 [(.validate.rules) = { ... }</code>
      * @return The bytes for signature.
      */
     com.google.protobuf.ByteString
         getSignatureBytes();
 
     /**
-     * <code>string encrypted_data = 3;</code>
+     * <code>string encrypted_data = 3 [(.validate.rules) = { ... }</code>
      * @return The encryptedData.
      */
     java.lang.String getEncryptedData();
     /**
-     * <code>string encrypted_data = 3;</code>
+     * <code>string encrypted_data = 3 [(.validate.rules) = { ... }</code>
      * @return The bytes for encryptedData.
      */
     com.google.protobuf.ByteString
         getEncryptedDataBytes();
 
     /**
-     * <code>string iv = 4;</code>
+     * <code>string iv = 4 [(.validate.rules) = { ... }</code>
      * @return The iv.
      */
     java.lang.String getIv();
     /**
-     * <code>string iv = 4;</code>
+     * <code>string iv = 4 [(.validate.rules) = { ... }</code>
      * @return The bytes for iv.
      */
     com.google.protobuf.ByteString
         getIvBytes();
 
     /**
-     * <code>string phone = 5;</code>
+     * <code>string phone = 5 [(.validate.rules) = { ... }</code>
      * @return The phone.
      */
     java.lang.String getPhone();
     /**
-     * <code>string phone = 5;</code>
+     * <code>string phone = 5 [(.validate.rules) = { ... }</code>
      * @return The bytes for phone.
      */
     com.google.protobuf.ByteString
@@ -1667,7 +1667,7 @@ public final class MiniProgram {
     @SuppressWarnings("serial")
     private volatile java.lang.Object rawData_ = "";
     /**
-     * <code>string raw_data = 1;</code>
+     * <code>string raw_data = 1 [(.validate.rules) = { ... }</code>
      * @return The rawData.
      */
     @java.lang.Override
@@ -1684,7 +1684,7 @@ public final class MiniProgram {
       }
     }
     /**
-     * <code>string raw_data = 1;</code>
+     * <code>string raw_data = 1 [(.validate.rules) = { ... }</code>
      * @return The bytes for rawData.
      */
     @java.lang.Override
@@ -1706,7 +1706,7 @@ public final class MiniProgram {
     @SuppressWarnings("serial")
     private volatile java.lang.Object signature_ = "";
     /**
-     * <code>string signature = 2;</code>
+     * <code>string signature = 2 [(.validate.rules) = { ... }</code>
      * @return The signature.
      */
     @java.lang.Override
@@ -1723,7 +1723,7 @@ public final class MiniProgram {
       }
     }
     /**
-     * <code>string signature = 2;</code>
+     * <code>string signature = 2 [(.validate.rules) = { ... }</code>
      * @return The bytes for signature.
      */
     @java.lang.Override
@@ -1745,7 +1745,7 @@ public final class MiniProgram {
     @SuppressWarnings("serial")
     private volatile java.lang.Object encryptedData_ = "";
     /**
-     * <code>string encrypted_data = 3;</code>
+     * <code>string encrypted_data = 3 [(.validate.rules) = { ... }</code>
      * @return The encryptedData.
      */
     @java.lang.Override
@@ -1762,7 +1762,7 @@ public final class MiniProgram {
       }
     }
     /**
-     * <code>string encrypted_data = 3;</code>
+     * <code>string encrypted_data = 3 [(.validate.rules) = { ... }</code>
      * @return The bytes for encryptedData.
      */
     @java.lang.Override
@@ -1784,7 +1784,7 @@ public final class MiniProgram {
     @SuppressWarnings("serial")
     private volatile java.lang.Object iv_ = "";
     /**
-     * <code>string iv = 4;</code>
+     * <code>string iv = 4 [(.validate.rules) = { ... }</code>
      * @return The iv.
      */
     @java.lang.Override
@@ -1801,7 +1801,7 @@ public final class MiniProgram {
       }
     }
     /**
-     * <code>string iv = 4;</code>
+     * <code>string iv = 4 [(.validate.rules) = { ... }</code>
      * @return The bytes for iv.
      */
     @java.lang.Override
@@ -1823,7 +1823,7 @@ public final class MiniProgram {
     @SuppressWarnings("serial")
     private volatile java.lang.Object phone_ = "";
     /**
-     * <code>string phone = 5;</code>
+     * <code>string phone = 5 [(.validate.rules) = { ... }</code>
      * @return The phone.
      */
     @java.lang.Override
@@ -1840,7 +1840,7 @@ public final class MiniProgram {
       }
     }
     /**
-     * <code>string phone = 5;</code>
+     * <code>string phone = 5 [(.validate.rules) = { ... }</code>
      * @return The bytes for phone.
      */
     @java.lang.Override
@@ -2282,7 +2282,7 @@ public final class MiniProgram {
 
       private java.lang.Object rawData_ = "";
       /**
-       * <code>string raw_data = 1;</code>
+       * <code>string raw_data = 1 [(.validate.rules) = { ... }</code>
        * @return The rawData.
        */
       public java.lang.String getRawData() {
@@ -2298,7 +2298,7 @@ public final class MiniProgram {
         }
       }
       /**
-       * <code>string raw_data = 1;</code>
+       * <code>string raw_data = 1 [(.validate.rules) = { ... }</code>
        * @return The bytes for rawData.
        */
       public com.google.protobuf.ByteString
@@ -2315,7 +2315,7 @@ public final class MiniProgram {
         }
       }
       /**
-       * <code>string raw_data = 1;</code>
+       * <code>string raw_data = 1 [(.validate.rules) = { ... }</code>
        * @param value The rawData to set.
        * @return This builder for chaining.
        */
@@ -2328,7 +2328,7 @@ public final class MiniProgram {
         return this;
       }
       /**
-       * <code>string raw_data = 1;</code>
+       * <code>string raw_data = 1 [(.validate.rules) = { ... }</code>
        * @return This builder for chaining.
        */
       public Builder clearRawData() {
@@ -2338,7 +2338,7 @@ public final class MiniProgram {
         return this;
       }
       /**
-       * <code>string raw_data = 1;</code>
+       * <code>string raw_data = 1 [(.validate.rules) = { ... }</code>
        * @param value The bytes for rawData to set.
        * @return This builder for chaining.
        */
@@ -2354,7 +2354,7 @@ public final class MiniProgram {
 
       private java.lang.Object signature_ = "";
       /**
-       * <code>string signature = 2;</code>
+       * <code>string signature = 2 [(.validate.rules) = { ... }</code>
        * @return The signature.
        */
       public java.lang.String getSignature() {
@@ -2370,7 +2370,7 @@ public final class MiniProgram {
         }
       }
       /**
-       * <code>string signature = 2;</code>
+       * <code>string signature = 2 [(.validate.rules) = { ... }</code>
        * @return The bytes for signature.
        */
       public com.google.protobuf.ByteString
@@ -2387,7 +2387,7 @@ public final class MiniProgram {
         }
       }
       /**
-       * <code>string signature = 2;</code>
+       * <code>string signature = 2 [(.validate.rules) = { ... }</code>
        * @param value The signature to set.
        * @return This builder for chaining.
        */
@@ -2400,7 +2400,7 @@ public final class MiniProgram {
         return this;
       }
       /**
-       * <code>string signature = 2;</code>
+       * <code>string signature = 2 [(.validate.rules) = { ... }</code>
        * @return This builder for chaining.
        */
       public Builder clearSignature() {
@@ -2410,7 +2410,7 @@ public final class MiniProgram {
         return this;
       }
       /**
-       * <code>string signature = 2;</code>
+       * <code>string signature = 2 [(.validate.rules) = { ... }</code>
        * @param value The bytes for signature to set.
        * @return This builder for chaining.
        */
@@ -2426,7 +2426,7 @@ public final class MiniProgram {
 
       private java.lang.Object encryptedData_ = "";
       /**
-       * <code>string encrypted_data = 3;</code>
+       * <code>string encrypted_data = 3 [(.validate.rules) = { ... }</code>
        * @return The encryptedData.
        */
       public java.lang.String getEncryptedData() {
@@ -2442,7 +2442,7 @@ public final class MiniProgram {
         }
       }
       /**
-       * <code>string encrypted_data = 3;</code>
+       * <code>string encrypted_data = 3 [(.validate.rules) = { ... }</code>
        * @return The bytes for encryptedData.
        */
       public com.google.protobuf.ByteString
@@ -2459,7 +2459,7 @@ public final class MiniProgram {
         }
       }
       /**
-       * <code>string encrypted_data = 3;</code>
+       * <code>string encrypted_data = 3 [(.validate.rules) = { ... }</code>
        * @param value The encryptedData to set.
        * @return This builder for chaining.
        */
@@ -2472,7 +2472,7 @@ public final class MiniProgram {
         return this;
       }
       /**
-       * <code>string encrypted_data = 3;</code>
+       * <code>string encrypted_data = 3 [(.validate.rules) = { ... }</code>
        * @return This builder for chaining.
        */
       public Builder clearEncryptedData() {
@@ -2482,7 +2482,7 @@ public final class MiniProgram {
         return this;
       }
       /**
-       * <code>string encrypted_data = 3;</code>
+       * <code>string encrypted_data = 3 [(.validate.rules) = { ... }</code>
        * @param value The bytes for encryptedData to set.
        * @return This builder for chaining.
        */
@@ -2498,7 +2498,7 @@ public final class MiniProgram {
 
       private java.lang.Object iv_ = "";
       /**
-       * <code>string iv = 4;</code>
+       * <code>string iv = 4 [(.validate.rules) = { ... }</code>
        * @return The iv.
        */
       public java.lang.String getIv() {
@@ -2514,7 +2514,7 @@ public final class MiniProgram {
         }
       }
       /**
-       * <code>string iv = 4;</code>
+       * <code>string iv = 4 [(.validate.rules) = { ... }</code>
        * @return The bytes for iv.
        */
       public com.google.protobuf.ByteString
@@ -2531,7 +2531,7 @@ public final class MiniProgram {
         }
       }
       /**
-       * <code>string iv = 4;</code>
+       * <code>string iv = 4 [(.validate.rules) = { ... }</code>
        * @param value The iv to set.
        * @return This builder for chaining.
        */
@@ -2544,7 +2544,7 @@ public final class MiniProgram {
         return this;
       }
       /**
-       * <code>string iv = 4;</code>
+       * <code>string iv = 4 [(.validate.rules) = { ... }</code>
        * @return This builder for chaining.
        */
       public Builder clearIv() {
@@ -2554,7 +2554,7 @@ public final class MiniProgram {
         return this;
       }
       /**
-       * <code>string iv = 4;</code>
+       * <code>string iv = 4 [(.validate.rules) = { ... }</code>
        * @param value The bytes for iv to set.
        * @return This builder for chaining.
        */
@@ -2570,7 +2570,7 @@ public final class MiniProgram {
 
       private java.lang.Object phone_ = "";
       /**
-       * <code>string phone = 5;</code>
+       * <code>string phone = 5 [(.validate.rules) = { ... }</code>
        * @return The phone.
        */
       public java.lang.String getPhone() {
@@ -2586,7 +2586,7 @@ public final class MiniProgram {
         }
       }
       /**
-       * <code>string phone = 5;</code>
+       * <code>string phone = 5 [(.validate.rules) = { ... }</code>
        * @return The bytes for phone.
        */
       public com.google.protobuf.ByteString
@@ -2603,7 +2603,7 @@ public final class MiniProgram {
         }
       }
       /**
-       * <code>string phone = 5;</code>
+       * <code>string phone = 5 [(.validate.rules) = { ... }</code>
        * @param value The phone to set.
        * @return This builder for chaining.
        */
@@ -2616,7 +2616,7 @@ public final class MiniProgram {
         return this;
       }
       /**
-       * <code>string phone = 5;</code>
+       * <code>string phone = 5 [(.validate.rules) = { ... }</code>
        * @return This builder for chaining.
        */
       public Builder clearPhone() {
@@ -2626,7 +2626,7 @@ public final class MiniProgram {
         return this;
       }
       /**
-       * <code>string phone = 5;</code>
+       * <code>string phone = 5 [(.validate.rules) = { ... }</code>
        * @param value The bytes for phone to set.
        * @return This builder for chaining.
        */
@@ -9194,48 +9194,50 @@ public final class MiniProgram {
       "rdUserInfo.proto\032!data/TInfraredMedicalR" +
       "eport.proto\032\022device/check.proto\032\034google/" +
       "api/annotations.proto\032\033google/protobuf/e" +
-      "mpty.proto\"4\n\013LoginParams\022\021\n\tauth_code\030\001" +
-      " \001(\t\022\022\n\nphone_code\030\002 \001(\t\"=\n\rLoginRespons" +
-      "e\022\r\n\005token\030\001 \001(\t\022\016\n\006expire\030\002 \001(\003\022\r\n\005phon" +
-      "e\030\003 \001(\t\"h\n\016UserInfoParams\022\020\n\010raw_data\030\001 " +
-      "\001(\t\022\021\n\tsignature\030\002 \001(\t\022\026\n\016encrypted_data" +
-      "\030\003 \001(\t\022\n\n\002iv\030\004 \001(\t\022\r\n\005phone\030\005 \001(\t\"O\n\017Get" +
-      "TicketParams\022\026\n\016mechanism_code\030\001 \001(\t\022\017\n\007" +
-      "dept_id\030\002 \001(\t\022\023\n\013select_data\030\003 \001(\t\"I\n\021Ge" +
-      "tTicketResponse\0224\n\013ticket_info\030\001 \003(\0132\037.h" +
-      "estia.mini_program.TicketInfo\"\204\002\n\nTicket" +
-      "Info\022\023\n\013doctor_code\030\001 \001(\t\022\023\n\013doctor_name" +
-      "\030\002 \001(\t\022\017\n\007postion\030\003 \001(\t\022\023\n\013doctor_desc\030\004" +
-      " \001(\t\022\025\n\rdoctor_avatar\030\005 \001(\t\0226\n\ttime_info" +
-      "\030\006 \003(\0132#.hestia.mini_program.TickerTimeI" +
-      "nfo\022\016\n\006period\030\007 \001(\t\022\024\n\014total_ticket\030\010 \001(" +
-      "\003\022\036\n\026registration_type_name\030\t \001(\t\022\021\n\troo" +
-      "m_name\030\n \001(\t\"F\n\016TickerTimeInfo\022\022\n\nstart_" +
-      "time\030\001 \001(\t\022\020\n\010end_time\030\002 \001(\t\022\016\n\006number\030\003" +
-      " \001(\003\"O\n\021MechanismResponse\022:\n\016mechanism_i" +
-      "nfo\030\001 \003(\0132\".hestia.mini_program.Mechanis" +
-      "mInfo\"?\n\rMechanismInfo\022\026\n\016mechanism_name" +
-      "\030\001 \001(\t\022\026\n\016mechanism_code\030\002 \001(\t2\343\005\n\022MiniP" +
-      "rogramService\022c\n\005Login\022 .hestia.mini_pro" +
-      "gram.LoginParams\032\".hestia.mini_program.L" +
-      "oginResponse\"\024\202\323\344\223\002\016\"\t/v1/login:\001*\022Q\n\010Lo" +
-      "ginOut\022\026.google.protobuf.Empty\032\026.google." +
-      "protobuf.Empty\"\025\202\323\344\223\002\017\022\r/v1/login_out\022j\n" +
-      "\010UserInfo\022#.hestia.mini_program.UserInfo" +
-      "Params\032$.data.medical.TMedicalRecordUser" +
-      "Info\"\023\202\323\344\223\002\r\"\010/v1/user:\001*\022q\n\016QueryCheckL" +
-      "ist\022\".device.ClinicCheckQueryDtoRequest\032" +
-      "#.device.CheckInfoListVoPageResponse\"\026\202\323" +
-      "\344\223\002\020\022\016/v1/check_list\022`\n\rGetReportInfo\022\034." +
-      "data.medical.GetListRequest\032\035.data.medic" +
-      "al.GetListResponse\"\022\202\323\344\223\002\014\022\n/v1/report\022m" +
-      "\n\tGetTicket\022$.hestia.mini_program.GetTic" +
-      "ketParams\032&.hestia.mini_program.GetTicke" +
-      "tResponse\"\022\202\323\344\223\002\014\022\n/v1/ticket\022e\n\014GetMech" +
-      "anism\022\026.google.protobuf.Empty\032&.hestia.m" +
-      "ini_program.MechanismResponse\"\025\202\323\344\223\002\017\022\r/" +
-      "v1/mechanismB7Z5gitlab.yzygs.com/physici" +
-      "an/idl/go/hestia/mini_programb\006proto3"
+      "mpty.proto\032\027validate/validate.proto\"4\n\013L" +
+      "oginParams\022\021\n\tauth_code\030\001 \001(\t\022\022\n\nphone_c" +
+      "ode\030\002 \001(\t\"=\n\rLoginResponse\022\r\n\005token\030\001 \001(" +
+      "\t\022\016\n\006expire\030\002 \001(\003\022\r\n\005phone\030\003 \001(\t\"\225\001\n\016Use" +
+      "rInfoParams\022\031\n\010raw_data\030\001 \001(\tB\007\372B\004r\002\020\001\022\032" +
+      "\n\tsignature\030\002 \001(\tB\007\372B\004r\002\020\001\022\037\n\016encrypted_" +
+      "data\030\003 \001(\tB\007\372B\004r\002\020\001\022\023\n\002iv\030\004 \001(\tB\007\372B\004r\002\020\001" +
+      "\022\026\n\005phone\030\005 \001(\tB\007\372B\004r\002\020\001\"O\n\017GetTicketPar" +
+      "ams\022\026\n\016mechanism_code\030\001 \001(\t\022\017\n\007dept_id\030\002" +
+      " \001(\t\022\023\n\013select_data\030\003 \001(\t\"I\n\021GetTicketRe" +
+      "sponse\0224\n\013ticket_info\030\001 \003(\0132\037.hestia.min" +
+      "i_program.TicketInfo\"\204\002\n\nTicketInfo\022\023\n\013d" +
+      "octor_code\030\001 \001(\t\022\023\n\013doctor_name\030\002 \001(\t\022\017\n" +
+      "\007postion\030\003 \001(\t\022\023\n\013doctor_desc\030\004 \001(\t\022\025\n\rd" +
+      "octor_avatar\030\005 \001(\t\0226\n\ttime_info\030\006 \003(\0132#." +
+      "hestia.mini_program.TickerTimeInfo\022\016\n\006pe" +
+      "riod\030\007 \001(\t\022\024\n\014total_ticket\030\010 \001(\003\022\036\n\026regi" +
+      "stration_type_name\030\t \001(\t\022\021\n\troom_name\030\n " +
+      "\001(\t\"F\n\016TickerTimeInfo\022\022\n\nstart_time\030\001 \001(" +
+      "\t\022\020\n\010end_time\030\002 \001(\t\022\016\n\006number\030\003 \001(\003\"O\n\021M" +
+      "echanismResponse\022:\n\016mechanism_info\030\001 \003(\013" +
+      "2\".hestia.mini_program.MechanismInfo\"?\n\r" +
+      "MechanismInfo\022\026\n\016mechanism_name\030\001 \001(\t\022\026\n" +
+      "\016mechanism_code\030\002 \001(\t2\343\005\n\022MiniProgramSer" +
+      "vice\022c\n\005Login\022 .hestia.mini_program.Logi" +
+      "nParams\032\".hestia.mini_program.LoginRespo" +
+      "nse\"\024\202\323\344\223\002\016\"\t/v1/login:\001*\022Q\n\010LoginOut\022\026." +
+      "google.protobuf.Empty\032\026.google.protobuf." +
+      "Empty\"\025\202\323\344\223\002\017\022\r/v1/login_out\022j\n\010UserInfo" +
+      "\022#.hestia.mini_program.UserInfoParams\032$." +
+      "data.medical.TMedicalRecordUserInfo\"\023\202\323\344" +
+      "\223\002\r\"\010/v1/user:\001*\022q\n\016QueryCheckList\022\".dev" +
+      "ice.ClinicCheckQueryDtoRequest\032#.device." +
+      "CheckInfoListVoPageResponse\"\026\202\323\344\223\002\020\022\016/v1" +
+      "/check_list\022`\n\rGetReportInfo\022\034.data.medi" +
+      "cal.GetListRequest\032\035.data.medical.GetLis" +
+      "tResponse\"\022\202\323\344\223\002\014\022\n/v1/report\022m\n\tGetTick" +
+      "et\022$.hestia.mini_program.GetTicketParams" +
+      "\032&.hestia.mini_program.GetTicketResponse" +
+      "\"\022\202\323\344\223\002\014\022\n/v1/ticket\022e\n\014GetMechanism\022\026.g" +
+      "oogle.protobuf.Empty\032&.hestia.mini_progr" +
+      "am.MechanismResponse\"\025\202\323\344\223\002\017\022\r/v1/mechan" +
+      "ismB7Z5gitlab.yzygs.com/physician/idl/go" +
+      "/hestia/mini_programb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -9245,6 +9247,7 @@ public final class MiniProgram {
           device.Check.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
           com.google.protobuf.EmptyProto.getDescriptor(),
+          io.envoyproxy.pgv.validate.Validate.getDescriptor(),
         });
     internal_static_hestia_mini_program_LoginParams_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -9303,6 +9306,7 @@ public final class MiniProgram {
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
+    registry.add(io.envoyproxy.pgv.validate.Validate.rules);
     com.google.protobuf.Descriptors.FileDescriptor
         .internalUpdateFileDescriptor(descriptor, registry);
     data.medical.MedicalRecordUserInfo.getDescriptor();
@@ -9310,6 +9314,7 @@ public final class MiniProgram {
     device.Check.getDescriptor();
     com.google.api.AnnotationsProto.getDescriptor();
     com.google.protobuf.EmptyProto.getDescriptor();
+    io.envoyproxy.pgv.validate.Validate.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

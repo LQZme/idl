@@ -266,15 +266,60 @@ func (m *UserInfoParams) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for RawData
+	if utf8.RuneCountInString(m.GetRawData()) < 1 {
+		err := UserInfoParamsValidationError{
+			field:  "RawData",
+			reason: "value length must be at least 1 runes",
+		}
+		if !all {
+			return err
+		}
+		errors = append(errors, err)
+	}
 
-	// no validation rules for Signature
+	if utf8.RuneCountInString(m.GetSignature()) < 1 {
+		err := UserInfoParamsValidationError{
+			field:  "Signature",
+			reason: "value length must be at least 1 runes",
+		}
+		if !all {
+			return err
+		}
+		errors = append(errors, err)
+	}
 
-	// no validation rules for EncryptedData
+	if utf8.RuneCountInString(m.GetEncryptedData()) < 1 {
+		err := UserInfoParamsValidationError{
+			field:  "EncryptedData",
+			reason: "value length must be at least 1 runes",
+		}
+		if !all {
+			return err
+		}
+		errors = append(errors, err)
+	}
 
-	// no validation rules for Iv
+	if utf8.RuneCountInString(m.GetIv()) < 1 {
+		err := UserInfoParamsValidationError{
+			field:  "Iv",
+			reason: "value length must be at least 1 runes",
+		}
+		if !all {
+			return err
+		}
+		errors = append(errors, err)
+	}
 
-	// no validation rules for Phone
+	if utf8.RuneCountInString(m.GetPhone()) < 1 {
+		err := UserInfoParamsValidationError{
+			field:  "Phone",
+			reason: "value length must be at least 1 runes",
+		}
+		if !all {
+			return err
+		}
+		errors = append(errors, err)
+	}
 
 	if len(errors) > 0 {
 		return UserInfoParamsMultiError(errors)
