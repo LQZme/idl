@@ -68,6 +68,8 @@ func (m *Message) validate(all bool) error {
 
 	// no validation rules for ViewedTime
 
+	// no validation rules for BusinessUuid
+
 	// no validation rules for CreateTime
 
 	// no validation rules for UpdateTime
@@ -182,6 +184,8 @@ func (m *MessageSms) validate(all bool) error {
 	// no validation rules for SendTime
 
 	// no validation rules for TemplateCode
+
+	// no validation rules for BusinessUuid
 
 	// no validation rules for CreateTime
 
@@ -1148,46 +1152,52 @@ var _ interface {
 	ErrorName() string
 } = MiniHomeResponseValidationError{}
 
-// Validate checks the field values on CancelMessageRequest with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *CancelMessageRequest) Validate() error {
+// Validate checks the field values on CancelMessage with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *CancelMessage) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on CancelMessageRequest with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// CancelMessageRequestMultiError, or nil if none found.
-func (m *CancelMessageRequest) ValidateAll() error {
+// ValidateAll checks the field values on CancelMessage with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in CancelMessageMultiError, or
+// nil if none found.
+func (m *CancelMessage) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *CancelMessageRequest) validate(all bool) error {
+func (m *CancelMessage) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
 
 	var errors []error
 
+	// no validation rules for Id
+
 	// no validation rules for UserId
 
 	// no validation rules for BusinessUuid
 
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
 	if len(errors) > 0 {
-		return CancelMessageRequestMultiError(errors)
+		return CancelMessageMultiError(errors)
 	}
 
 	return nil
 }
 
-// CancelMessageRequestMultiError is an error wrapping multiple validation
-// errors returned by CancelMessageRequest.ValidateAll() if the designated
-// constraints aren't met.
-type CancelMessageRequestMultiError []error
+// CancelMessageMultiError is an error wrapping multiple validation errors
+// returned by CancelMessage.ValidateAll() if the designated constraints
+// aren't met.
+type CancelMessageMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m CancelMessageRequestMultiError) Error() string {
+func (m CancelMessageMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -1196,11 +1206,11 @@ func (m CancelMessageRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m CancelMessageRequestMultiError) AllErrors() []error { return m }
+func (m CancelMessageMultiError) AllErrors() []error { return m }
 
-// CancelMessageRequestValidationError is the validation error returned by
-// CancelMessageRequest.Validate if the designated constraints aren't met.
-type CancelMessageRequestValidationError struct {
+// CancelMessageValidationError is the validation error returned by
+// CancelMessage.Validate if the designated constraints aren't met.
+type CancelMessageValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -1208,24 +1218,22 @@ type CancelMessageRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e CancelMessageRequestValidationError) Field() string { return e.field }
+func (e CancelMessageValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e CancelMessageRequestValidationError) Reason() string { return e.reason }
+func (e CancelMessageValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e CancelMessageRequestValidationError) Cause() error { return e.cause }
+func (e CancelMessageValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e CancelMessageRequestValidationError) Key() bool { return e.key }
+func (e CancelMessageValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e CancelMessageRequestValidationError) ErrorName() string {
-	return "CancelMessageRequestValidationError"
-}
+func (e CancelMessageValidationError) ErrorName() string { return "CancelMessageValidationError" }
 
 // Error satisfies the builtin error interface
-func (e CancelMessageRequestValidationError) Error() string {
+func (e CancelMessageValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -1237,14 +1245,14 @@ func (e CancelMessageRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sCancelMessageRequest.%s: %s%s",
+		"invalid %sCancelMessage.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = CancelMessageRequestValidationError{}
+var _ error = CancelMessageValidationError{}
 
 var _ interface {
 	Field() string
@@ -1252,4 +1260,210 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = CancelMessageRequestValidationError{}
+} = CancelMessageValidationError{}
+
+// Validate checks the field values on IsCancelRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *IsCancelRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on IsCancelRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// IsCancelRequestMultiError, or nil if none found.
+func (m *IsCancelRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *IsCancelRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for UserId
+
+	// no validation rules for BusinessUuid
+
+	if len(errors) > 0 {
+		return IsCancelRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// IsCancelRequestMultiError is an error wrapping multiple validation errors
+// returned by IsCancelRequest.ValidateAll() if the designated constraints
+// aren't met.
+type IsCancelRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m IsCancelRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m IsCancelRequestMultiError) AllErrors() []error { return m }
+
+// IsCancelRequestValidationError is the validation error returned by
+// IsCancelRequest.Validate if the designated constraints aren't met.
+type IsCancelRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e IsCancelRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e IsCancelRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e IsCancelRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e IsCancelRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e IsCancelRequestValidationError) ErrorName() string { return "IsCancelRequestValidationError" }
+
+// Error satisfies the builtin error interface
+func (e IsCancelRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sIsCancelRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = IsCancelRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = IsCancelRequestValidationError{}
+
+// Validate checks the field values on IsCancelResponse with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *IsCancelResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on IsCancelResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// IsCancelResponseMultiError, or nil if none found.
+func (m *IsCancelResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *IsCancelResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for IsCanceled
+
+	if len(errors) > 0 {
+		return IsCancelResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// IsCancelResponseMultiError is an error wrapping multiple validation errors
+// returned by IsCancelResponse.ValidateAll() if the designated constraints
+// aren't met.
+type IsCancelResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m IsCancelResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m IsCancelResponseMultiError) AllErrors() []error { return m }
+
+// IsCancelResponseValidationError is the validation error returned by
+// IsCancelResponse.Validate if the designated constraints aren't met.
+type IsCancelResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e IsCancelResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e IsCancelResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e IsCancelResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e IsCancelResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e IsCancelResponseValidationError) ErrorName() string { return "IsCancelResponseValidationError" }
+
+// Error satisfies the builtin error interface
+func (e IsCancelResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sIsCancelResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = IsCancelResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = IsCancelResponseValidationError{}
