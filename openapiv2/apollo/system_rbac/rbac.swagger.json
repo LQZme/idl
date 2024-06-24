@@ -116,6 +116,14 @@
                 "user_type": {
                   "$ref": "#/definitions/system_rbacUpdateUserRequestUserType",
                   "title": "用户类型"
+                },
+                "id_number": {
+                  "type": "string",
+                  "title": "身份证号码"
+                },
+                "address": {
+                  "type": "string",
+                  "title": "地址"
                 }
               }
             }
@@ -369,6 +377,10 @@
                     "$ref": "#/definitions/apollosystem_rbacAction"
                   },
                   "title": "动作"
+                },
+                "root_code": {
+                  "type": "string",
+                  "title": "根节点code"
                 }
               }
             }
@@ -851,6 +863,19 @@
     }
   },
   "definitions": {
+    "UserClinic": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "科室code"
+        },
+        "name": {
+          "type": "string",
+          "title": "科室名称"
+        }
+      }
+    },
     "apollosystem_rbacAction": {
       "type": "object",
       "properties": {
@@ -970,7 +995,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/apollosystem_rbacRole"
+            "$ref": "#/definitions/system_rbacUserRole"
           },
           "title": "用户关联的角色"
         },
@@ -1008,7 +1033,19 @@
           "title": "用户职务"
         },
         "user_type": {
-          "$ref": "#/definitions/system_rbacUserUserType"
+          "$ref": "#/definitions/system_rbacUserUserType",
+          "title": "用户类型。医生etc"
+        },
+        "id_number": {
+          "type": "string",
+          "title": "身份证号码"
+        },
+        "address": {
+          "type": "string",
+          "title": "地址"
+        },
+        "clinic": {
+          "$ref": "#/definitions/UserClinic"
         }
       }
     },
@@ -1074,6 +1111,10 @@
             "$ref": "#/definitions/apollosystem_rbacAction"
           },
           "title": "动作"
+        },
+        "root_code": {
+          "type": "string",
+          "title": "根节点code"
         }
       }
     },
@@ -1472,6 +1513,17 @@
         "name": {
           "type": "string",
           "title": "职务名称"
+        }
+      }
+    },
+    "system_rbacUserRole": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
         }
       }
     },

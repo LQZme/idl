@@ -152,6 +152,7 @@ message CreateResourceRequest {
   string code = 3; // 资源code
 
   repeated Action actions = 4; // 动作
+  string root_code = 5; // 根节点code
 }
 
 message ListResourcesRequest {
@@ -268,6 +269,10 @@ message User {
   int64 user_id = 1; // 用户id
   string username = 2; // 用户名
   string name = 3; // 用户昵称
+  message Role {
+    string code = 1;
+    string name = 2;
+  }
   repeated Role roles = 4; // 用户关联的角色
   string create_time = 5; // 创建时间
   string update_time = 6; // 更新时间
@@ -288,7 +293,16 @@ message User {
   }
 
   Position position = 12; // 用户职务
-  UserType user_type = 13;
+  UserType user_type = 13; // 用户类型。医生etc
+  string id_number = 14; // 身份证号码
+  string address = 15; // 地址
+
+  message Clinic {
+    string code = 1; // 科室code
+    string name = 2; // 科室名称
+  }
+
+  Clinic clinic = 16;
 }
 
 message UpdateUserRequest {
@@ -311,6 +325,8 @@ message UpdateUserRequest {
 
   Position position = 12; // 用户职务
   UserType user_type = 13; // 用户类型
+  string id_number = 14; // 身份证号码
+  string address = 15; // 地址
 }
 
 service SystemRBACService {
