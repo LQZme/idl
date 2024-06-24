@@ -94,19 +94,6 @@ message GetEnablePlanListResponse {
   repeated ExternalTreatmentPlan enableList = 1;
 }
 
-message ListPlanRequest {
-  int32 page = 1;
-  int32 page_size = 2;
-  // 机构code
-  string mechanism_code = 3;
-  // 方案名称
-  string plan_name = 4;
-  // 方案类型
-  int32 type = 5;
-  // 创建人
-  string creator = 6;
-}
-
 message ExternalTreatmentPlanInfoAndroidReq {
   int32 page = 1;
   int32 page_size = 2;
