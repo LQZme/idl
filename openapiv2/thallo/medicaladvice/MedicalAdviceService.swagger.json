@@ -263,6 +263,10 @@
     "thalloCalculatePriceRequest": {
       "type": "object",
       "properties": {
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构编码"
+        },
         "planTypeList": {
           "type": "array",
           "items": {

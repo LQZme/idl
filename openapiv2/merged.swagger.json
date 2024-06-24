@@ -47700,6 +47700,10 @@
 		},
 		"thalloCalculatePriceRequest": {
 			"properties": {
+				"mechanism_code": {
+					"title": "机构编码",
+					"type": "string"
+				},
 				"planTypeList": {
 					"items": {
 						"type": "string"

@@ -274,6 +274,107 @@ var _ interface {
 	ErrorName() string
 } = MessageMQValidationError{}
 
+// Validate checks the field values on SMSExtra with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *SMSExtra) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SMSExtra with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in SMSExtraMultiError, or nil
+// if none found.
+func (m *SMSExtra) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SMSExtra) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for TemplateCode
+
+	if len(errors) > 0 {
+		return SMSExtraMultiError(errors)
+	}
+
+	return nil
+}
+
+// SMSExtraMultiError is an error wrapping multiple validation errors returned
+// by SMSExtra.ValidateAll() if the designated constraints aren't met.
+type SMSExtraMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SMSExtraMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SMSExtraMultiError) AllErrors() []error { return m }
+
+// SMSExtraValidationError is the validation error returned by
+// SMSExtra.Validate if the designated constraints aren't met.
+type SMSExtraValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SMSExtraValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SMSExtraValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SMSExtraValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SMSExtraValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SMSExtraValidationError) ErrorName() string { return "SMSExtraValidationError" }
+
+// Error satisfies the builtin error interface
+func (e SMSExtraValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSMSExtra.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SMSExtraValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SMSExtraValidationError{}
+
 // Validate checks the field values on GetMessageRequest with the rules defined
 // in the proto definition for this message. If any rules are violated, the
 // first error encountered is returned, or nil if there are no violations.
