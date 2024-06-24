@@ -54,7 +54,12 @@ service MessageService {
   };
 
   // 取消消息
-  rpc Cancel(CancelMessageRequest) returns(google.protobuf.Empty);
+  rpc Cancel(CancelMessage) returns(google.protobuf.Empty);
+  // 判断消息是否取消
+  rpc IsCancel(IsCancelRequest) returns(IsCancelResponse);
+
+  // 创建短信消息发送记录
+  rpc CreateMessageSms(MessageSms) returns(google.protobuf.Empty);
 }
 
 enum Type {
@@ -70,8 +75,9 @@ message Message {
   string content = 4; // 内容
   string notice_time = 5; // 通知时间
   string viewed_time = 6; // 查看时间
-  string create_time = 7;
-  string update_time = 8;
+  string business_uuid = 7; // 业务方id
+  string create_time = 8;
+  string update_time = 9;
 }
 
 message MessageSms {
@@ -81,8 +87,9 @@ message MessageSms {
   string notice_time = 4; // 通知时间
   string send_time = 5; // 发送时间
   string template_code = 6; // 扩展信息
-  string create_time = 7;
-  string update_time = 8;
+  string business_uuid = 7; // 业务方id
+  string create_time = 8;
+  string update_time = 9;
 }
 
 message MessageMQ {
@@ -121,7 +128,7 @@ message ListMessageRequest {
   string notice_start_time = 5; // 通知时间筛选-开始时间
   string notice_end_time = 6; // 通知时间筛选-开始时间
   IsViewed is_viewed = 7; // 是否已查看
-  bool isUpdateViewed = 8; // 是否将查到的message更新为已查看
+  bool is_update_viewed = 8; // 是否将查到的message更新为已查看
 }
 
 message ListMessageResponse {
@@ -138,7 +145,19 @@ message MiniHomeResponse {
   int64 new_count = 2 ;
 }
 
-message CancelMessageRequest {
+message CancelMessage {
+  int64 id = 1;
+  string user_id = 2;
+  string business_uuid = 3;
+  string create_time = 4;
+  string update_time = 5;
+}
+
+message IsCancelRequest {
   string user_id = 1;
   string business_uuid = 2;
+}
+
+message IsCancelResponse {
+  bool is_canceled = 1;
 }
