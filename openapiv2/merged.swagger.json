@@ -21097,7 +21097,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/mini_programUserInfoResponse"
+							"$ref": "#/definitions/medicalTMedicalRecordUserInfo"
 						}
 					},
 					"default": {
@@ -43946,18 +43946,6 @@
 				},
 				"signature": {
 					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"mini_programUserInfoResponse": {
-			"properties": {
-				"age": {
-					"format": "int64",
-					"type": "string"
-				},
-				"user_info": {
-					"$ref": "#/definitions/medicalTMedicalRecordUserInfo"
 				}
 			},
 			"type": "object"
