@@ -20,10 +20,10 @@ message GetMechanismInfoParams {
 }
 
 message GetMechanismInfoResponse {
-  repeated MechanismInfoInfo info = 1;
+  repeated MechanismInfoItem info = 1;
 }
 
-message MechanismInfoInfo {
+message MechanismInfoItem {
   int64 id = 1;
   string mechanism_name =2; //机构名称
   string mechanism_code = 3; //机构code
