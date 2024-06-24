@@ -457,6 +457,11 @@
             "$ref": "#/definitions/gaeaMedicamentDetailInfo"
           },
           "title": "药品-药房详细信息 list"
+        },
+        "total": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总条数"
         }
       }
     },

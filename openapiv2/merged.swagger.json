@@ -28400,6 +28400,11 @@
 					"title": "剩余库存",
 					"type": "string"
 				},
+				"total": {
+					"format": "int32",
+					"title": "总条数",
+					"type": "integer"
+				},
 				"unit": {
 					"title": "单位",
 					"type": "string"

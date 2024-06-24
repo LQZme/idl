@@ -24566,6 +24566,16 @@ public final class MedicamentStock {
      */
     gaea.MedicamentStock.MedicamentDetailInfoOrBuilder getInfosOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     * 总条数
+     * </pre>
+     *
+     * <code>int32 total = 8;</code>
+     * @return The total.
+     */
+    int getTotal();
   }
   /**
    * Protobuf type {@code gaea.DetailResponse}
@@ -24952,6 +24962,21 @@ public final class MedicamentStock {
       return infos_.get(index);
     }
 
+    public static final int TOTAL_FIELD_NUMBER = 8;
+    private int total_ = 0;
+    /**
+     * <pre>
+     * 总条数
+     * </pre>
+     *
+     * <code>int32 total = 8;</code>
+     * @return The total.
+     */
+    @java.lang.Override
+    public int getTotal() {
+      return total_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -24987,6 +25012,9 @@ public final class MedicamentStock {
       for (int i = 0; i < infos_.size(); i++) {
         output.writeMessage(7, infos_.get(i));
       }
+      if (total_ != 0) {
+        output.writeInt32(8, total_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -25018,6 +25046,10 @@ public final class MedicamentStock {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(7, infos_.get(i));
       }
+      if (total_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(8, total_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -25047,6 +25079,8 @@ public final class MedicamentStock {
           .equals(other.getResidueStock())) return false;
       if (!getInfosList()
           .equals(other.getInfosList())) return false;
+      if (getTotal()
+          != other.getTotal()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -25074,6 +25108,8 @@ public final class MedicamentStock {
         hash = (37 * hash) + INFOS_FIELD_NUMBER;
         hash = (53 * hash) + getInfosList().hashCode();
       }
+      hash = (37 * hash) + TOTAL_FIELD_NUMBER;
+      hash = (53 * hash) + getTotal();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -25218,6 +25254,7 @@ public final class MedicamentStock {
           infosBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000040);
+        total_ = 0;
         return this;
       }
 
@@ -25281,6 +25318,9 @@ public final class MedicamentStock {
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.residueStock_ = residueStock_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.total_ = total_;
         }
       }
 
@@ -25384,6 +25424,9 @@ public final class MedicamentStock {
             }
           }
         }
+        if (other.getTotal() != 0) {
+          setTotal(other.getTotal());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -25453,6 +25496,11 @@ public final class MedicamentStock {
                 }
                 break;
               } // case 58
+              case 64: {
+                total_ = input.readInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -26332,6 +26380,50 @@ public final class MedicamentStock {
           infos_ = null;
         }
         return infosBuilder_;
+      }
+
+      private int total_ ;
+      /**
+       * <pre>
+       * 总条数
+       * </pre>
+       *
+       * <code>int32 total = 8;</code>
+       * @return The total.
+       */
+      @java.lang.Override
+      public int getTotal() {
+        return total_;
+      }
+      /**
+       * <pre>
+       * 总条数
+       * </pre>
+       *
+       * <code>int32 total = 8;</code>
+       * @param value The total to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTotal(int value) {
+
+        total_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 总条数
+       * </pre>
+       *
+       * <code>int32 total = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTotal() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        total_ = 0;
+        onChanged();
+        return this;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -28451,44 +28543,44 @@ public final class MedicamentStock {
       "icamentName\030\010 \001(\t\022\031\n\021medicamentTypeStr\030\t" +
       " \001(\t\022\026\n\016medicamentType\030\n \001(\t\"R\n\026Statisti" +
       "csListResponse\022\r\n\005total\030\001 \001(\005\022)\n\005items\030\002" +
-      " \003(\0132\032.gaea.InventorySummaryItem\"\302\001\n\016Det" +
+      " \003(\0132\032.gaea.InventorySummaryItem\"\321\001\n\016Det" +
       "ailResponse\022\026\n\016medicamentCode\030\001 \001(\t\022\026\n\016m" +
       "edicamentName\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t\022\026\n\016med" +
       "icamentType\030\004 \001(\t\022\031\n\021medicamentTypeStr\030\005" +
       " \001(\t\022\024\n\014residueStock\030\006 \001(\t\022)\n\005infos\030\007 \003(" +
-      "\0132\032.gaea.MedicamentDetailInfo\"\265\001\n\024Medica" +
-      "mentDetailInfo\022\017\n\007typeStr\030\001 \001(\t\022\013\n\003num\030\002" +
-      " \001(\t\022\026\n\016departmentName\030\003 \001(\t\022\022\n\ncreateTi" +
-      "me\030\004 \001(\t\022\017\n\007batchNo\030\005 \001(\t\022\022\n\noddNumbers\030" +
-      "\006 \001(\t\022\027\n\017unitBuyingPrice\030\007 \001(\t\022\025\n\runitSa" +
-      "lePrice\030\010 \001(\t2\363\007\n\026MedicamentStockService" +
-      "\022l\n\016GetInboundList\022\034.gaea.MedicamentStoc" +
-      "kRequest\032\031.gaea.InboundListResponse\"!\202\323\344" +
-      "\223\002\033\"\026/medicamentStock/inPut:\001*\022o\n\017GetOut" +
-      "boundList\022\034.gaea.MedicamentStockRequest\032" +
-      "\032.gaea.OutboundListResponse\"\"\202\323\344\223\002\034\"\027/me" +
-      "dicamentStock/outPut:\001*\022m\n\016GetInvalidLis" +
-      "t\022\034.gaea.MedicamentStockRequest\032\031.gaea.I" +
-      "nvalidListResponse\"\"\202\323\344\223\002\034\"\027/medicamentS" +
-      "tock/expire:\001*\022w\n\021GetStatisticsList\022\034.ga" +
-      "ea.MedicamentStockRequest\032\034.gaea.Statist" +
-      "icsListResponse\"&\202\323\344\223\002 \"\033/medicamentStoc" +
-      "k/statistics:\001*\022U\n\tGetDetail\022\023.gaea.Deta" +
-      "ilRequest\032\024.gaea.DetailResponse\"\035\202\323\344\223\002\027\022" +
-      "\025/medicamentStock/info\022b\n\nCheckStock\022\027.g" +
-      "aea.CheckStockRequest\032\030.gaea.CheckStockR" +
-      "esponse\"!\202\323\344\223\002\033\"\026/medicamentStock/check:" +
-      "\001*\022f\n\013OccupyStock\022\030.gaea.OccupyStockRequ" +
-      "est\032\031.gaea.OccupyStockResponse\"\"\202\323\344\223\002\034\"\027" +
-      "/medicamentStock/occupy:\001*\022j\n\014ReleaseSto" +
-      "ck\022\031.gaea.ReleaseStockRequest\032\032.gaea.Rel" +
-      "easeStockResponse\"#\202\323\344\223\002\035\"\030/medicamentSt" +
-      "ock/release:\001*\022\202\001\n\023CalculateTotalPrice\022 " +
-      ".gaea.CalculateTotalPriceRequest\032!.gaea." +
-      "CalculateTotalPriceResponse\"&\202\323\344\223\002 \"\033/me" +
-      "dicamentStock/totalPrice:\001*B?\n\004gaeaB\017Med" +
-      "icamentStockZ&gitlab.yzygs.com/physician" +
-      "/idl/go/gaeab\006proto3"
+      "\0132\032.gaea.MedicamentDetailInfo\022\r\n\005total\030\010" +
+      " \001(\005\"\265\001\n\024MedicamentDetailInfo\022\017\n\007typeStr" +
+      "\030\001 \001(\t\022\013\n\003num\030\002 \001(\t\022\026\n\016departmentName\030\003 " +
+      "\001(\t\022\022\n\ncreateTime\030\004 \001(\t\022\017\n\007batchNo\030\005 \001(\t" +
+      "\022\022\n\noddNumbers\030\006 \001(\t\022\027\n\017unitBuyingPrice\030" +
+      "\007 \001(\t\022\025\n\runitSalePrice\030\010 \001(\t2\363\007\n\026Medicam" +
+      "entStockService\022l\n\016GetInboundList\022\034.gaea" +
+      ".MedicamentStockRequest\032\031.gaea.InboundLi" +
+      "stResponse\"!\202\323\344\223\002\033\"\026/medicamentStock/inP" +
+      "ut:\001*\022o\n\017GetOutboundList\022\034.gaea.Medicame" +
+      "ntStockRequest\032\032.gaea.OutboundListRespon" +
+      "se\"\"\202\323\344\223\002\034\"\027/medicamentStock/outPut:\001*\022m" +
+      "\n\016GetInvalidList\022\034.gaea.MedicamentStockR" +
+      "equest\032\031.gaea.InvalidListResponse\"\"\202\323\344\223\002" +
+      "\034\"\027/medicamentStock/expire:\001*\022w\n\021GetStat" +
+      "isticsList\022\034.gaea.MedicamentStockRequest" +
+      "\032\034.gaea.StatisticsListResponse\"&\202\323\344\223\002 \"\033" +
+      "/medicamentStock/statistics:\001*\022U\n\tGetDet" +
+      "ail\022\023.gaea.DetailRequest\032\024.gaea.DetailRe" +
+      "sponse\"\035\202\323\344\223\002\027\022\025/medicamentStock/info\022b\n" +
+      "\nCheckStock\022\027.gaea.CheckStockRequest\032\030.g" +
+      "aea.CheckStockResponse\"!\202\323\344\223\002\033\"\026/medicam" +
+      "entStock/check:\001*\022f\n\013OccupyStock\022\030.gaea." +
+      "OccupyStockRequest\032\031.gaea.OccupyStockRes" +
+      "ponse\"\"\202\323\344\223\002\034\"\027/medicamentStock/occupy:\001" +
+      "*\022j\n\014ReleaseStock\022\031.gaea.ReleaseStockReq" +
+      "uest\032\032.gaea.ReleaseStockResponse\"#\202\323\344\223\002\035" +
+      "\"\030/medicamentStock/release:\001*\022\202\001\n\023Calcul" +
+      "ateTotalPrice\022 .gaea.CalculateTotalPrice" +
+      "Request\032!.gaea.CalculateTotalPriceRespon" +
+      "se\"&\202\323\344\223\002 \"\033/medicamentStock/totalPrice:" +
+      "\001*B?\n\004gaeaB\017MedicamentStockZ&gitlab.yzyg" +
+      "s.com/physician/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -28615,7 +28707,7 @@ public final class MedicamentStock {
     internal_static_gaea_DetailResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_DetailResponse_descriptor,
-        new java.lang.String[] { "MedicamentCode", "MedicamentName", "Unit", "MedicamentType", "MedicamentTypeStr", "ResidueStock", "Infos", });
+        new java.lang.String[] { "MedicamentCode", "MedicamentName", "Unit", "MedicamentType", "MedicamentTypeStr", "ResidueStock", "Infos", "Total", });
     internal_static_gaea_MedicamentDetailInfo_descriptor =
       getDescriptor().getMessageTypes().get(20);
     internal_static_gaea_MedicamentDetailInfo_fieldAccessorTable = new
