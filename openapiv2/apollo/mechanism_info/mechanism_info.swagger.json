@@ -56,12 +56,12 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/mechanism_infoMechanismInfoInfo"
+            "$ref": "#/definitions/mechanism_infoMechanismInfoItem"
           }
         }
       }
     },
-    "mechanism_infoMechanismInfoInfo": {
+    "mechanism_infoMechanismInfoItem": {
       "type": "object",
       "properties": {
         "id": {

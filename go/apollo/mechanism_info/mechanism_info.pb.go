@@ -73,7 +73,7 @@ type GetMechanismInfoResponse struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Info []*MechanismInfoInfo `protobuf:"bytes,1,rep,name=info,proto3" json:"info,omitempty"`
+	Info []*MechanismInfoItem `protobuf:"bytes,1,rep,name=info,proto3" json:"info,omitempty"`
 }
 
 func (x *GetMechanismInfoResponse) Reset() {
@@ -108,14 +108,14 @@ func (*GetMechanismInfoResponse) Descriptor() ([]byte, []int) {
 	return file_apollo_mechanism_info_mechanism_info_proto_rawDescGZIP(), []int{1}
 }
 
-func (x *GetMechanismInfoResponse) GetInfo() []*MechanismInfoInfo {
+func (x *GetMechanismInfoResponse) GetInfo() []*MechanismInfoItem {
 	if x != nil {
 		return x.Info
 	}
 	return nil
 }
 
-type MechanismInfoInfo struct {
+type MechanismInfoItem struct {
 	state         protoimpl.MessageState
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
@@ -131,8 +131,8 @@ type MechanismInfoInfo struct {
 	UpdateTime    string `protobuf:"bytes,9,opt,name=update_time,json=updateTime,proto3" json:"update_time,omitempty"`
 }
 
-func (x *MechanismInfoInfo) Reset() {
-	*x = MechanismInfoInfo{}
+func (x *MechanismInfoItem) Reset() {
+	*x = MechanismInfoItem{}
 	if protoimpl.UnsafeEnabled {
 		mi := &file_apollo_mechanism_info_mechanism_info_proto_msgTypes[2]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
@@ -140,13 +140,13 @@ func (x *MechanismInfoInfo) Reset() {
 	}
 }
 
-func (x *MechanismInfoInfo) String() string {
+func (x *MechanismInfoItem) String() string {
 	return protoimpl.X.MessageStringOf(x)
 }
 
-func (*MechanismInfoInfo) ProtoMessage() {}
+func (*MechanismInfoItem) ProtoMessage() {}
 
-func (x *MechanismInfoInfo) ProtoReflect() protoreflect.Message {
+func (x *MechanismInfoItem) ProtoReflect() protoreflect.Message {
 	mi := &file_apollo_mechanism_info_mechanism_info_proto_msgTypes[2]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
@@ -158,68 +158,68 @@ func (x *MechanismInfoInfo) ProtoReflect() protoreflect.Message {
 	return mi.MessageOf(x)
 }
 
-// Deprecated: Use MechanismInfoInfo.ProtoReflect.Descriptor instead.
-func (*MechanismInfoInfo) Descriptor() ([]byte, []int) {
+// Deprecated: Use MechanismInfoItem.ProtoReflect.Descriptor instead.
+func (*MechanismInfoItem) Descriptor() ([]byte, []int) {
 	return file_apollo_mechanism_info_mechanism_info_proto_rawDescGZIP(), []int{2}
 }
 
-func (x *MechanismInfoInfo) GetId() int64 {
+func (x *MechanismInfoItem) GetId() int64 {
 	if x != nil {
 		return x.Id
 	}
 	return 0
 }
 
-func (x *MechanismInfoInfo) GetMechanismName() string {
+func (x *MechanismInfoItem) GetMechanismName() string {
 	if x != nil {
 		return x.MechanismName
 	}
 	return ""
 }
 
-func (x *MechanismInfoInfo) GetMechanismCode() string {
+func (x *MechanismInfoItem) GetMechanismCode() string {
 	if x != nil {
 		return x.MechanismCode
 	}
 	return ""
 }
 
-func (x *MechanismInfoInfo) GetMechanismType() int64 {
+func (x *MechanismInfoItem) GetMechanismType() int64 {
 	if x != nil {
 		return x.MechanismType
 	}
 	return 0
 }
 
-func (x *MechanismInfoInfo) GetAppointment() int64 {
+func (x *MechanismInfoItem) GetAppointment() int64 {
 	if x != nil {
 		return x.Appointment
 	}
 	return 0
 }
 
-func (x *MechanismInfoInfo) GetCreator() string {
+func (x *MechanismInfoItem) GetCreator() string {
 	if x != nil {
 		return x.Creator
 	}
 	return ""
 }
 
-func (x *MechanismInfoInfo) GetCreateTime() string {
+func (x *MechanismInfoItem) GetCreateTime() string {
 	if x != nil {
 		return x.CreateTime
 	}
 	return ""
 }
 
-func (x *MechanismInfoInfo) GetUpdater() string {
+func (x *MechanismInfoItem) GetUpdater() string {
 	if x != nil {
 		return x.Updater
 	}
 	return ""
 }
 
-func (x *MechanismInfoInfo) GetUpdateTime() string {
+func (x *MechanismInfoItem) GetUpdateTime() string {
 	if x != nil {
 		return x.UpdateTime
 	}
@@ -243,9 +243,9 @@ var file_apollo_mechanism_info_mechanism_info_proto_rawDesc = []byte{
 	0x6f, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x12, 0x3c, 0x0a, 0x04, 0x69, 0x6e, 0x66,
 	0x6f, 0x18, 0x01, 0x20, 0x03, 0x28, 0x0b, 0x32, 0x28, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f,
 	0x2e, 0x6d, 0x65, 0x63, 0x68, 0x61, 0x6e, 0x69, 0x73, 0x6d, 0x5f, 0x69, 0x6e, 0x66, 0x6f, 0x2e,
-	0x4d, 0x65, 0x63, 0x68, 0x61, 0x6e, 0x69, 0x73, 0x6d, 0x49, 0x6e, 0x66, 0x6f, 0x49, 0x6e, 0x66,
-	0x6f, 0x52, 0x04, 0x69, 0x6e, 0x66, 0x6f, 0x22, 0xb0, 0x02, 0x0a, 0x11, 0x4d, 0x65, 0x63, 0x68,
-	0x61, 0x6e, 0x69, 0x73, 0x6d, 0x49, 0x6e, 0x66, 0x6f, 0x49, 0x6e, 0x66, 0x6f, 0x12, 0x0e, 0x0a,
+	0x4d, 0x65, 0x63, 0x68, 0x61, 0x6e, 0x69, 0x73, 0x6d, 0x49, 0x6e, 0x66, 0x6f, 0x49, 0x74, 0x65,
+	0x6d, 0x52, 0x04, 0x69, 0x6e, 0x66, 0x6f, 0x22, 0xb0, 0x02, 0x0a, 0x11, 0x4d, 0x65, 0x63, 0x68,
+	0x61, 0x6e, 0x69, 0x73, 0x6d, 0x49, 0x6e, 0x66, 0x6f, 0x49, 0x74, 0x65, 0x6d, 0x12, 0x0e, 0x0a,
 	0x02, 0x69, 0x64, 0x18, 0x01, 0x20, 0x01, 0x28, 0x03, 0x52, 0x02, 0x69, 0x64, 0x12, 0x25, 0x0a,
 	0x0e, 0x6d, 0x65, 0x63, 0x68, 0x61, 0x6e, 0x69, 0x73, 0x6d, 0x5f, 0x6e, 0x61, 0x6d, 0x65, 0x18,
 	0x02, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0d, 0x6d, 0x65, 0x63, 0x68, 0x61, 0x6e, 0x69, 0x73, 0x6d,
@@ -299,10 +299,10 @@ var file_apollo_mechanism_info_mechanism_info_proto_msgTypes = make([]protoimpl.
 var file_apollo_mechanism_info_mechanism_info_proto_goTypes = []interface{}{
 	(*GetMechanismInfoParams)(nil),   // 0: apollo.mechanism_info.GetMechanismInfoParams
 	(*GetMechanismInfoResponse)(nil), // 1: apollo.mechanism_info.GetMechanismInfoResponse
-	(*MechanismInfoInfo)(nil),        // 2: apollo.mechanism_info.MechanismInfoInfo
+	(*MechanismInfoItem)(nil),        // 2: apollo.mechanism_info.MechanismInfoItem
 }
 var file_apollo_mechanism_info_mechanism_info_proto_depIdxs = []int32{
-	2, // 0: apollo.mechanism_info.GetMechanismInfoResponse.info:type_name -> apollo.mechanism_info.MechanismInfoInfo
+	2, // 0: apollo.mechanism_info.GetMechanismInfoResponse.info:type_name -> apollo.mechanism_info.MechanismInfoItem
 	0, // 1: apollo.mechanism_info.MechanismInfo.GetMechanismInfo:input_type -> apollo.mechanism_info.GetMechanismInfoParams
 	1, // 2: apollo.mechanism_info.MechanismInfo.GetMechanismInfo:output_type -> apollo.mechanism_info.GetMechanismInfoResponse
 	2, // [2:3] is the sub-list for method output_type
@@ -343,7 +343,7 @@ func file_apollo_mechanism_info_mechanism_info_proto_init() {
 			}
 		}
 		file_apollo_mechanism_info_mechanism_info_proto_msgTypes[2].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*MechanismInfoInfo); i {
+			switch v := v.(*MechanismInfoItem); i {
 			case 0:
 				return &v.state
 			case 1:

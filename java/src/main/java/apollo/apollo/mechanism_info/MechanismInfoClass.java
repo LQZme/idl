@@ -496,27 +496,27 @@ public final class MechanismInfoClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
-    java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo> 
+    java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> 
         getInfoList();
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
-    apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo getInfo(int index);
+    apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem getInfo(int index);
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
     int getInfoCount();
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
-    java.util.List<? extends apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfoOrBuilder> 
+    java.util.List<? extends apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder> 
         getInfoOrBuilderList();
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
-    apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfoOrBuilder getInfoOrBuilder(
+    apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder getInfoOrBuilder(
         int index);
   }
   /**
@@ -557,41 +557,41 @@ public final class MechanismInfoClass {
 
     public static final int INFO_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo> info_;
+    private java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> info_;
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo> getInfoList() {
+    public java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> getInfoList() {
       return info_;
     }
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfoOrBuilder> 
+    public java.util.List<? extends apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder> 
         getInfoOrBuilderList() {
       return info_;
     }
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
     @java.lang.Override
     public int getInfoCount() {
       return info_.size();
     }
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
     @java.lang.Override
-    public apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo getInfo(int index) {
+    public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem getInfo(int index) {
       return info_.get(index);
     }
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
     @java.lang.Override
-    public apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfoOrBuilder getInfoOrBuilder(
+    public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder getInfoOrBuilder(
         int index) {
       return info_.get(index);
     }
@@ -941,9 +941,9 @@ public final class MechanismInfoClass {
                 done = true;
                 break;
               case 10: {
-                apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo m =
+                apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem m =
                     input.readMessage(
-                        apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo.parser(),
+                        apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.parser(),
                         extensionRegistry);
                 if (infoBuilder_ == null) {
                   ensureInfoIsMutable();
@@ -970,22 +970,22 @@ public final class MechanismInfoClass {
       }
       private int bitField0_;
 
-      private java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo> info_ =
+      private java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> info_ =
         java.util.Collections.emptyList();
       private void ensureInfoIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          info_ = new java.util.ArrayList<apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo>(info_);
+          info_ = new java.util.ArrayList<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem>(info_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo, apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo.Builder, apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfoOrBuilder> infoBuilder_;
+          apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder> infoBuilder_;
 
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo> getInfoList() {
+      public java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> getInfoList() {
         if (infoBuilder_ == null) {
           return java.util.Collections.unmodifiableList(info_);
         } else {
@@ -993,7 +993,7 @@ public final class MechanismInfoClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public int getInfoCount() {
         if (infoBuilder_ == null) {
@@ -1003,9 +1003,9 @@ public final class MechanismInfoClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo getInfo(int index) {
+      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem getInfo(int index) {
         if (infoBuilder_ == null) {
           return info_.get(index);
         } else {
@@ -1013,10 +1013,10 @@ public final class MechanismInfoClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public Builder setInfo(
-          int index, apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo value) {
+          int index, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem value) {
         if (infoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -1030,10 +1030,10 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public Builder setInfo(
-          int index, apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo.Builder builderForValue) {
+          int index, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder builderForValue) {
         if (infoBuilder_ == null) {
           ensureInfoIsMutable();
           info_.set(index, builderForValue.build());
@@ -1044,9 +1044,9 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public Builder addInfo(apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo value) {
+      public Builder addInfo(apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem value) {
         if (infoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -1060,10 +1060,10 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public Builder addInfo(
-          int index, apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo value) {
+          int index, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem value) {
         if (infoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -1077,10 +1077,10 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public Builder addInfo(
-          apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo.Builder builderForValue) {
+          apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder builderForValue) {
         if (infoBuilder_ == null) {
           ensureInfoIsMutable();
           info_.add(builderForValue.build());
@@ -1091,10 +1091,10 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public Builder addInfo(
-          int index, apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo.Builder builderForValue) {
+          int index, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder builderForValue) {
         if (infoBuilder_ == null) {
           ensureInfoIsMutable();
           info_.add(index, builderForValue.build());
@@ -1105,10 +1105,10 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public Builder addAllInfo(
-          java.lang.Iterable<? extends apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo> values) {
+          java.lang.Iterable<? extends apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> values) {
         if (infoBuilder_ == null) {
           ensureInfoIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -1120,7 +1120,7 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public Builder clearInfo() {
         if (infoBuilder_ == null) {
@@ -1133,7 +1133,7 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public Builder removeInfo(int index) {
         if (infoBuilder_ == null) {
@@ -1146,16 +1146,16 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo.Builder getInfoBuilder(
+      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder getInfoBuilder(
           int index) {
         return getInfoFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfoOrBuilder getInfoOrBuilder(
+      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder getInfoOrBuilder(
           int index) {
         if (infoBuilder_ == null) {
           return info_.get(index);  } else {
@@ -1163,9 +1163,9 @@ public final class MechanismInfoClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public java.util.List<? extends apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfoOrBuilder> 
+      public java.util.List<? extends apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder> 
            getInfoOrBuilderList() {
         if (infoBuilder_ != null) {
           return infoBuilder_.getMessageOrBuilderList();
@@ -1174,33 +1174,33 @@ public final class MechanismInfoClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo.Builder addInfoBuilder() {
+      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder addInfoBuilder() {
         return getInfoFieldBuilder().addBuilder(
-            apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo.getDefaultInstance());
+            apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo.Builder addInfoBuilder(
+      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder addInfoBuilder(
           int index) {
         return getInfoFieldBuilder().addBuilder(
-            index, apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo.getDefaultInstance());
+            index, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfoInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo.Builder> 
+      public java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder> 
            getInfoBuilderList() {
         return getInfoFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo, apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo.Builder, apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfoOrBuilder> 
+          apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder> 
           getInfoFieldBuilder() {
         if (infoBuilder_ == null) {
           infoBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo, apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo.Builder, apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfoOrBuilder>(
+              apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder>(
                   info_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -1273,8 +1273,8 @@ public final class MechanismInfoClass {
 
   }
 
-  public interface MechanismInfoInfoOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.mechanism_info.MechanismInfoInfo)
+  public interface MechanismInfoItemOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.mechanism_info.MechanismInfoItem)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -1392,18 +1392,18 @@ public final class MechanismInfoClass {
         getUpdateTimeBytes();
   }
   /**
-   * Protobuf type {@code apollo.mechanism_info.MechanismInfoInfo}
+   * Protobuf type {@code apollo.mechanism_info.MechanismInfoItem}
    */
-  public static final class MechanismInfoInfo extends
+  public static final class MechanismInfoItem extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.mechanism_info.MechanismInfoInfo)
-      MechanismInfoInfoOrBuilder {
+      // @@protoc_insertion_point(message_implements:apollo.mechanism_info.MechanismInfoItem)
+      MechanismInfoItemOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use MechanismInfoInfo.newBuilder() to construct.
-    private MechanismInfoInfo(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use MechanismInfoItem.newBuilder() to construct.
+    private MechanismInfoItem(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private MechanismInfoInfo() {
+    private MechanismInfoItem() {
       mechanismName_ = "";
       mechanismCode_ = "";
       creator_ = "";
@@ -1416,20 +1416,20 @@ public final class MechanismInfoClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new MechanismInfoInfo();
+      return new MechanismInfoItem();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.mechanism_info.MechanismInfoClass.internal_static_apollo_mechanism_info_MechanismInfoInfo_descriptor;
+      return apollo.mechanism_info.MechanismInfoClass.internal_static_apollo_mechanism_info_MechanismInfoItem_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.mechanism_info.MechanismInfoClass.internal_static_apollo_mechanism_info_MechanismInfoInfo_fieldAccessorTable
+      return apollo.mechanism_info.MechanismInfoClass.internal_static_apollo_mechanism_info_MechanismInfoItem_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo.class, apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo.Builder.class);
+              apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.class, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder.class);
     }
 
     public static final int ID_FIELD_NUMBER = 1;
@@ -1813,10 +1813,10 @@ public final class MechanismInfoClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo)) {
+      if (!(obj instanceof apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem)) {
         return super.equals(obj);
       }
-      apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo other = (apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo) obj;
+      apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem other = (apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem) obj;
 
       if (getId()
           != other.getId()) return false;
@@ -1873,44 +1873,44 @@ public final class MechanismInfoClass {
       return hash;
     }
 
-    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo parseFrom(
+    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo parseFrom(
+    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo parseFrom(
+    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo parseFrom(
+    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo parseFrom(byte[] data)
+    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo parseFrom(
+    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo parseFrom(java.io.InputStream input)
+    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo parseFrom(
+    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -1918,26 +1918,26 @@ public final class MechanismInfoClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo parseDelimitedFrom(java.io.InputStream input)
+    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo parseDelimitedFrom(
+    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo parseFrom(
+    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo parseFrom(
+    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -1950,7 +1950,7 @@ public final class MechanismInfoClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo prototype) {
+    public static Builder newBuilder(apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -1966,26 +1966,26 @@ public final class MechanismInfoClass {
       return builder;
     }
     /**
-     * Protobuf type {@code apollo.mechanism_info.MechanismInfoInfo}
+     * Protobuf type {@code apollo.mechanism_info.MechanismInfoItem}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.mechanism_info.MechanismInfoInfo)
-        apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfoOrBuilder {
+        // @@protoc_insertion_point(builder_implements:apollo.mechanism_info.MechanismInfoItem)
+        apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.mechanism_info.MechanismInfoClass.internal_static_apollo_mechanism_info_MechanismInfoInfo_descriptor;
+        return apollo.mechanism_info.MechanismInfoClass.internal_static_apollo_mechanism_info_MechanismInfoItem_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.mechanism_info.MechanismInfoClass.internal_static_apollo_mechanism_info_MechanismInfoInfo_fieldAccessorTable
+        return apollo.mechanism_info.MechanismInfoClass.internal_static_apollo_mechanism_info_MechanismInfoItem_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo.class, apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo.Builder.class);
+                apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.class, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder.class);
       }
 
-      // Construct using apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo.newBuilder()
+      // Construct using apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.newBuilder()
       private Builder() {
 
       }
@@ -2014,17 +2014,17 @@ public final class MechanismInfoClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.mechanism_info.MechanismInfoClass.internal_static_apollo_mechanism_info_MechanismInfoInfo_descriptor;
+        return apollo.mechanism_info.MechanismInfoClass.internal_static_apollo_mechanism_info_MechanismInfoItem_descriptor;
       }
 
       @java.lang.Override
-      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo getDefaultInstanceForType() {
-        return apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo.getDefaultInstance();
+      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem getDefaultInstanceForType() {
+        return apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.getDefaultInstance();
       }
 
       @java.lang.Override
-      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo build() {
-        apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo result = buildPartial();
+      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem build() {
+        apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -2032,14 +2032,14 @@ public final class MechanismInfoClass {
       }
 
       @java.lang.Override
-      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo buildPartial() {
-        apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo result = new apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo(this);
+      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem buildPartial() {
+        apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem result = new apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo result) {
+      private void buildPartial0(apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.id_ = id_;
@@ -2104,16 +2104,16 @@ public final class MechanismInfoClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo) {
-          return mergeFrom((apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo)other);
+        if (other instanceof apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem) {
+          return mergeFrom((apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo other) {
-        if (other == apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo.getDefaultInstance()) return this;
+      public Builder mergeFrom(apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem other) {
+        if (other == apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.getDefaultInstance()) return this;
         if (other.getId() != 0L) {
           setId(other.getId());
         }
@@ -2845,23 +2845,23 @@ public final class MechanismInfoClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:apollo.mechanism_info.MechanismInfoInfo)
+      // @@protoc_insertion_point(builder_scope:apollo.mechanism_info.MechanismInfoItem)
     }
 
-    // @@protoc_insertion_point(class_scope:apollo.mechanism_info.MechanismInfoInfo)
-    private static final apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:apollo.mechanism_info.MechanismInfoItem)
+    private static final apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo();
+      DEFAULT_INSTANCE = new apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem();
     }
 
-    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo getDefaultInstance() {
+    public static apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<MechanismInfoInfo>
-        PARSER = new com.google.protobuf.AbstractParser<MechanismInfoInfo>() {
+    private static final com.google.protobuf.Parser<MechanismInfoItem>
+        PARSER = new com.google.protobuf.AbstractParser<MechanismInfoItem>() {
       @java.lang.Override
-      public MechanismInfoInfo parsePartialFrom(
+      public MechanismInfoItem parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -2880,17 +2880,17 @@ public final class MechanismInfoClass {
       }
     };
 
-    public static com.google.protobuf.Parser<MechanismInfoInfo> parser() {
+    public static com.google.protobuf.Parser<MechanismInfoItem> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<MechanismInfoInfo> getParserForType() {
+    public com.google.protobuf.Parser<MechanismInfoItem> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public apollo.mechanism_info.MechanismInfoClass.MechanismInfoInfo getDefaultInstanceForType() {
+    public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -2907,10 +2907,10 @@ public final class MechanismInfoClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_mechanism_info_GetMechanismInfoResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_mechanism_info_MechanismInfoInfo_descriptor;
+    internal_static_apollo_mechanism_info_MechanismInfoItem_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_mechanism_info_MechanismInfoInfo_fieldAccessorTable;
+      internal_static_apollo_mechanism_info_MechanismInfoItem_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -2925,8 +2925,8 @@ public final class MechanismInfoClass {
       "annotations.proto\"-\n\026GetMechanismInfoPar" +
       "ams\022\023\n\013appointment\030\001 \001(\003\"R\n\030GetMechanism" +
       "InfoResponse\0226\n\004info\030\001 \003(\0132(.apollo.mech" +
-      "anism_info.MechanismInfoInfo\"\310\001\n\021Mechani" +
-      "smInfoInfo\022\n\n\002id\030\001 \001(\003\022\026\n\016mechanism_name" +
+      "anism_info.MechanismInfoItem\"\310\001\n\021Mechani" +
+      "smInfoItem\022\n\n\002id\030\001 \001(\003\022\026\n\016mechanism_name" +
       "\030\002 \001(\t\022\026\n\016mechanism_code\030\003 \001(\t\022\026\n\016mechan" +
       "ism_type\030\004 \001(\003\022\023\n\013appointment\030\005 \001(\003\022\017\n\007c" +
       "reator\030\006 \001(\t\022\023\n\013create_time\030\007 \001(\t\022\017\n\007upd" +
@@ -2956,11 +2956,11 @@ public final class MechanismInfoClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_info_GetMechanismInfoResponse_descriptor,
         new java.lang.String[] { "Info", });
-    internal_static_apollo_mechanism_info_MechanismInfoInfo_descriptor =
+    internal_static_apollo_mechanism_info_MechanismInfoItem_descriptor =
       getDescriptor().getMessageTypes().get(2);
-    internal_static_apollo_mechanism_info_MechanismInfoInfo_fieldAccessorTable = new
+    internal_static_apollo_mechanism_info_MechanismInfoItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_mechanism_info_MechanismInfoInfo_descriptor,
+        internal_static_apollo_mechanism_info_MechanismInfoItem_descriptor,
         new java.lang.String[] { "Id", "MechanismName", "MechanismCode", "MechanismType", "Appointment", "Creator", "CreateTime", "Updater", "UpdateTime", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();

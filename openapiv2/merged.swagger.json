@@ -30962,7 +30962,7 @@
 			"properties": {
 				"info": {
 					"items": {
-						"$ref": "#/definitions/mechanism_infoMechanismInfoInfo",
+						"$ref": "#/definitions/mechanism_infoMechanismInfoItem",
 						"type": "object"
 					},
 					"type": "array"
@@ -30970,7 +30970,7 @@
 			},
 			"type": "object"
 		},
-		"mechanism_infoMechanismInfoInfo": {
+		"mechanism_infoMechanismInfoItem": {
 			"properties": {
 				"appointment": {
 					"format": "int64",
