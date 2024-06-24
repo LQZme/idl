@@ -16055,7 +16055,6 @@
 				"operationId": "MessageService_DeleteWithBusiness",
 				"parameters": [
 					{
-						"format": "int64",
 						"in": "query",
 						"name": "user_id",
 						"required": false,
@@ -16135,7 +16134,6 @@
 					},
 					{
 						"description": "筛选条件-用户id",
-						"format": "int64",
 						"in": "query",
 						"name": "user_id",
 						"required": false,
@@ -16174,6 +16172,13 @@
 						"name": "is_viewed",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "是否将查到的message更新为已查看",
+						"in": "query",
+						"name": "isUpdateViewed",
+						"required": false,
+						"type": "boolean"
 					}
 				],
 				"responses": {
@@ -16232,7 +16237,6 @@
 				"operationId": "MessageService_MiniHome",
 				"parameters": [
 					{
-						"format": "int64",
 						"in": "query",
 						"name": "user_id",
 						"required": false,
@@ -16376,7 +16380,6 @@
 									"type": "string"
 								},
 								"user_id": {
-									"format": "int64",
 									"title": "用户id",
 									"type": "string"
 								},
@@ -43516,7 +43519,6 @@
 					"type": "string"
 				},
 				"user_id": {
-					"format": "int64",
 					"title": "用户id",
 					"type": "string"
 				},

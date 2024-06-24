@@ -595,10 +595,20 @@ public final class MessageOuterClass {
      * 用户id
      * </pre>
      *
-     * <code>int64 user_id = 3;</code>
+     * <code>string user_id = 3;</code>
      * @return The userId.
      */
-    long getUserId();
+    java.lang.String getUserId();
+    /**
+     * <pre>
+     * 用户id
+     * </pre>
+     *
+     * <code>string user_id = 3;</code>
+     * @return The bytes for userId.
+     */
+    com.google.protobuf.ByteString
+        getUserIdBytes();
 
     /**
      * <pre>
@@ -798,6 +808,7 @@ public final class MessageOuterClass {
     }
     private Message() {
       type_ = 0;
+      userId_ = "";
       title_ = "";
       content_ = "";
       noticeTime_ = "";
@@ -868,18 +879,50 @@ public final class MessageOuterClass {
     }
 
     public static final int USER_ID_FIELD_NUMBER = 3;
-    private long userId_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object userId_ = "";
     /**
      * <pre>
      * 用户id
      * </pre>
      *
-     * <code>int64 user_id = 3;</code>
+     * <code>string user_id = 3;</code>
      * @return The userId.
      */
     @java.lang.Override
-    public long getUserId() {
-      return userId_;
+    public java.lang.String getUserId() {
+      java.lang.Object ref = userId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        userId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 用户id
+     * </pre>
+     *
+     * <code>string user_id = 3;</code>
+     * @return The bytes for userId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUserIdBytes() {
+      java.lang.Object ref = userId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        userId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int TITLE_FIELD_NUMBER = 4;
@@ -1356,8 +1399,8 @@ public final class MessageOuterClass {
       if (type_ != hestia.message.MessageOuterClass.Type.NONE.getNumber()) {
         output.writeEnum(2, type_);
       }
-      if (userId_ != 0L) {
-        output.writeInt64(3, userId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, userId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(title_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, title_);
@@ -1406,9 +1449,8 @@ public final class MessageOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(2, type_);
       }
-      if (userId_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(3, userId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, userId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(title_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, title_);
@@ -1458,8 +1500,8 @@ public final class MessageOuterClass {
       if (getId()
           != other.getId()) return false;
       if (type_ != other.type_) return false;
-      if (getUserId()
-          != other.getUserId()) return false;
+      if (!getUserId()
+          .equals(other.getUserId())) return false;
       if (!getTitle()
           .equals(other.getTitle())) return false;
       if (!getContent()
@@ -1497,8 +1539,7 @@ public final class MessageOuterClass {
       hash = (37 * hash) + TYPE_FIELD_NUMBER;
       hash = (53 * hash) + type_;
       hash = (37 * hash) + USER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getUserId());
+      hash = (53 * hash) + getUserId().hashCode();
       hash = (37 * hash) + TITLE_FIELD_NUMBER;
       hash = (53 * hash) + getTitle().hashCode();
       hash = (37 * hash) + CONTENT_FIELD_NUMBER;
@@ -1652,7 +1693,7 @@ public final class MessageOuterClass {
         bitField0_ = 0;
         id_ = 0L;
         type_ = 0;
-        userId_ = 0L;
+        userId_ = "";
         title_ = "";
         content_ = "";
         noticeTime_ = "";
@@ -1787,8 +1828,10 @@ public final class MessageOuterClass {
         if (other.type_ != 0) {
           setTypeValue(other.getTypeValue());
         }
-        if (other.getUserId() != 0L) {
-          setUserId(other.getUserId());
+        if (!other.getUserId().isEmpty()) {
+          userId_ = other.userId_;
+          bitField0_ |= 0x00000004;
+          onChanged();
         }
         if (!other.getTitle().isEmpty()) {
           title_ = other.title_;
@@ -1876,11 +1919,11 @@ public final class MessageOuterClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
-              case 24: {
-                userId_ = input.readInt64();
+              case 26: {
+                userId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
+              } // case 26
               case 34: {
                 title_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
@@ -2053,30 +2096,60 @@ public final class MessageOuterClass {
         return this;
       }
 
-      private long userId_ ;
+      private java.lang.Object userId_ = "";
       /**
        * <pre>
        * 用户id
        * </pre>
        *
-       * <code>int64 user_id = 3;</code>
+       * <code>string user_id = 3;</code>
        * @return The userId.
        */
-      @java.lang.Override
-      public long getUserId() {
-        return userId_;
+      public java.lang.String getUserId() {
+        java.lang.Object ref = userId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          userId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        * 用户id
        * </pre>
        *
-       * <code>int64 user_id = 3;</code>
+       * <code>string user_id = 3;</code>
+       * @return The bytes for userId.
+       */
+      public com.google.protobuf.ByteString
+          getUserIdBytes() {
+        java.lang.Object ref = userId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          userId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 用户id
+       * </pre>
+       *
+       * <code>string user_id = 3;</code>
        * @param value The userId to set.
        * @return This builder for chaining.
        */
-      public Builder setUserId(long value) {
-
+      public Builder setUserId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         userId_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
@@ -2087,12 +2160,30 @@ public final class MessageOuterClass {
        * 用户id
        * </pre>
        *
-       * <code>int64 user_id = 3;</code>
+       * <code>string user_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearUserId() {
+        userId_ = getDefaultInstance().getUserId();
         bitField0_ = (bitField0_ & ~0x00000004);
-        userId_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户id
+       * </pre>
+       *
+       * <code>string user_id = 3;</code>
+       * @param value The bytes for userId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        userId_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -3079,10 +3170,20 @@ public final class MessageOuterClass {
      * 用户id
      * </pre>
      *
-     * <code>int64 user_id = 3;</code>
+     * <code>string user_id = 3;</code>
      * @return The userId.
      */
-    long getUserId();
+    java.lang.String getUserId();
+    /**
+     * <pre>
+     * 用户id
+     * </pre>
+     *
+     * <code>string user_id = 3;</code>
+     * @return The bytes for userId.
+     */
+    com.google.protobuf.ByteString
+        getUserIdBytes();
 
     /**
      * <pre>
@@ -3199,6 +3300,7 @@ public final class MessageOuterClass {
     private MessageMQ() {
       action_ = 0;
       type_ = 0;
+      userId_ = "";
       title_ = "";
       content_ = "";
       noticeTime_ = "";
@@ -3271,18 +3373,50 @@ public final class MessageOuterClass {
     }
 
     public static final int USER_ID_FIELD_NUMBER = 3;
-    private long userId_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object userId_ = "";
     /**
      * <pre>
      * 用户id
      * </pre>
      *
-     * <code>int64 user_id = 3;</code>
+     * <code>string user_id = 3;</code>
      * @return The userId.
      */
     @java.lang.Override
-    public long getUserId() {
-      return userId_;
+    public java.lang.String getUserId() {
+      java.lang.Object ref = userId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        userId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 用户id
+     * </pre>
+     *
+     * <code>string user_id = 3;</code>
+     * @return The bytes for userId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUserIdBytes() {
+      java.lang.Object ref = userId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        userId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int TITLE_FIELD_NUMBER = 4;
@@ -3540,8 +3674,8 @@ public final class MessageOuterClass {
       if (type_ != hestia.message.MessageOuterClass.Type.NONE.getNumber()) {
         output.writeEnum(2, type_);
       }
-      if (userId_ != 0L) {
-        output.writeInt64(3, userId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, userId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(title_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, title_);
@@ -3575,9 +3709,8 @@ public final class MessageOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(2, type_);
       }
-      if (userId_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(3, userId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, userId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(title_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, title_);
@@ -3611,8 +3744,8 @@ public final class MessageOuterClass {
 
       if (action_ != other.action_) return false;
       if (type_ != other.type_) return false;
-      if (getUserId()
-          != other.getUserId()) return false;
+      if (!getUserId()
+          .equals(other.getUserId())) return false;
       if (!getTitle()
           .equals(other.getTitle())) return false;
       if (!getContent()
@@ -3639,8 +3772,7 @@ public final class MessageOuterClass {
       hash = (37 * hash) + TYPE_FIELD_NUMBER;
       hash = (53 * hash) + type_;
       hash = (37 * hash) + USER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getUserId());
+      hash = (53 * hash) + getUserId().hashCode();
       hash = (37 * hash) + TITLE_FIELD_NUMBER;
       hash = (53 * hash) + getTitle().hashCode();
       hash = (37 * hash) + CONTENT_FIELD_NUMBER;
@@ -3784,7 +3916,7 @@ public final class MessageOuterClass {
         bitField0_ = 0;
         action_ = 0;
         type_ = 0;
-        userId_ = 0L;
+        userId_ = "";
         title_ = "";
         content_ = "";
         noticeTime_ = "";
@@ -3899,8 +4031,10 @@ public final class MessageOuterClass {
         if (other.type_ != 0) {
           setTypeValue(other.getTypeValue());
         }
-        if (other.getUserId() != 0L) {
-          setUserId(other.getUserId());
+        if (!other.getUserId().isEmpty()) {
+          userId_ = other.userId_;
+          bitField0_ |= 0x00000004;
+          onChanged();
         }
         if (!other.getTitle().isEmpty()) {
           title_ = other.title_;
@@ -3963,11 +4097,11 @@ public final class MessageOuterClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
-              case 24: {
-                userId_ = input.readInt64();
+              case 26: {
+                userId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 24
+              } // case 26
               case 34: {
                 title_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
@@ -4136,30 +4270,60 @@ public final class MessageOuterClass {
         return this;
       }
 
-      private long userId_ ;
+      private java.lang.Object userId_ = "";
       /**
        * <pre>
        * 用户id
        * </pre>
        *
-       * <code>int64 user_id = 3;</code>
+       * <code>string user_id = 3;</code>
        * @return The userId.
        */
-      @java.lang.Override
-      public long getUserId() {
-        return userId_;
+      public java.lang.String getUserId() {
+        java.lang.Object ref = userId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          userId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        * 用户id
        * </pre>
        *
-       * <code>int64 user_id = 3;</code>
+       * <code>string user_id = 3;</code>
+       * @return The bytes for userId.
+       */
+      public com.google.protobuf.ByteString
+          getUserIdBytes() {
+        java.lang.Object ref = userId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          userId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 用户id
+       * </pre>
+       *
+       * <code>string user_id = 3;</code>
        * @param value The userId to set.
        * @return This builder for chaining.
        */
-      public Builder setUserId(long value) {
-
+      public Builder setUserId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         userId_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
@@ -4170,12 +4334,30 @@ public final class MessageOuterClass {
        * 用户id
        * </pre>
        *
-       * <code>int64 user_id = 3;</code>
+       * <code>string user_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearUserId() {
+        userId_ = getDefaultInstance().getUserId();
         bitField0_ = (bitField0_ & ~0x00000004);
-        userId_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户id
+       * </pre>
+       *
+       * <code>string user_id = 3;</code>
+       * @param value The bytes for userId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        userId_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -6250,10 +6432,16 @@ public final class MessageOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int64 user_id = 1;</code>
+     * <code>string user_id = 1;</code>
      * @return The userId.
      */
-    long getUserId();
+    java.lang.String getUserId();
+    /**
+     * <code>string user_id = 1;</code>
+     * @return The bytes for userId.
+     */
+    com.google.protobuf.ByteString
+        getUserIdBytes();
 
     /**
      * <code>string business_uuid = 2;</code>
@@ -6280,6 +6468,7 @@ public final class MessageOuterClass {
       super(builder);
     }
     private DeleteMessageWithBusinessRequest() {
+      userId_ = "";
       businessUuid_ = "";
     }
 
@@ -6304,14 +6493,42 @@ public final class MessageOuterClass {
     }
 
     public static final int USER_ID_FIELD_NUMBER = 1;
-    private long userId_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object userId_ = "";
     /**
-     * <code>int64 user_id = 1;</code>
+     * <code>string user_id = 1;</code>
      * @return The userId.
      */
     @java.lang.Override
-    public long getUserId() {
-      return userId_;
+    public java.lang.String getUserId() {
+      java.lang.Object ref = userId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        userId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string user_id = 1;</code>
+     * @return The bytes for userId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUserIdBytes() {
+      java.lang.Object ref = userId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        userId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int BUSINESS_UUID_FIELD_NUMBER = 2;
@@ -6367,8 +6584,8 @@ public final class MessageOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (userId_ != 0L) {
-        output.writeInt64(1, userId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, userId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(businessUuid_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, businessUuid_);
@@ -6382,9 +6599,8 @@ public final class MessageOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (userId_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, userId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, userId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(businessUuid_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, businessUuid_);
@@ -6404,8 +6620,8 @@ public final class MessageOuterClass {
       }
       hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest other = (hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest) obj;
 
-      if (getUserId()
-          != other.getUserId()) return false;
+      if (!getUserId()
+          .equals(other.getUserId())) return false;
       if (!getBusinessUuid()
           .equals(other.getBusinessUuid())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -6420,8 +6636,7 @@ public final class MessageOuterClass {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + USER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getUserId());
+      hash = (53 * hash) + getUserId().hashCode();
       hash = (37 * hash) + BUSINESS_UUID_FIELD_NUMBER;
       hash = (53 * hash) + getBusinessUuid().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -6555,7 +6770,7 @@ public final class MessageOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        userId_ = 0L;
+        userId_ = "";
         businessUuid_ = "";
         return this;
       }
@@ -6642,8 +6857,10 @@ public final class MessageOuterClass {
 
       public Builder mergeFrom(hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest other) {
         if (other == hestia.message.MessageOuterClass.DeleteMessageWithBusinessRequest.getDefaultInstance()) return this;
-        if (other.getUserId() != 0L) {
-          setUserId(other.getUserId());
+        if (!other.getUserId().isEmpty()) {
+          userId_ = other.userId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
         }
         if (!other.getBusinessUuid().isEmpty()) {
           businessUuid_ = other.businessUuid_;
@@ -6676,11 +6893,11 @@ public final class MessageOuterClass {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                userId_ = input.readInt64();
+              case 10: {
+                userId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 10
               case 18: {
                 businessUuid_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
@@ -6703,34 +6920,74 @@ public final class MessageOuterClass {
       }
       private int bitField0_;
 
-      private long userId_ ;
+      private java.lang.Object userId_ = "";
       /**
-       * <code>int64 user_id = 1;</code>
+       * <code>string user_id = 1;</code>
        * @return The userId.
        */
-      @java.lang.Override
-      public long getUserId() {
-        return userId_;
+      public java.lang.String getUserId() {
+        java.lang.Object ref = userId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          userId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>int64 user_id = 1;</code>
+       * <code>string user_id = 1;</code>
+       * @return The bytes for userId.
+       */
+      public com.google.protobuf.ByteString
+          getUserIdBytes() {
+        java.lang.Object ref = userId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          userId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string user_id = 1;</code>
        * @param value The userId to set.
        * @return This builder for chaining.
        */
-      public Builder setUserId(long value) {
-
+      public Builder setUserId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         userId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>int64 user_id = 1;</code>
+       * <code>string user_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearUserId() {
+        userId_ = getDefaultInstance().getUserId();
         bitField0_ = (bitField0_ & ~0x00000001);
-        userId_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string user_id = 1;</code>
+       * @param value The bytes for userId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        userId_ = value;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -6929,10 +7186,20 @@ public final class MessageOuterClass {
      * 筛选条件-用户id
      * </pre>
      *
-     * <code>int64 user_id = 5;</code>
+     * <code>string user_id = 5;</code>
      * @return The userId.
      */
-    long getUserId();
+    java.lang.String getUserId();
+    /**
+     * <pre>
+     * 筛选条件-用户id
+     * </pre>
+     *
+     * <code>string user_id = 5;</code>
+     * @return The bytes for userId.
+     */
+    com.google.protobuf.ByteString
+        getUserIdBytes();
 
     /**
      * <pre>
@@ -7012,6 +7279,16 @@ public final class MessageOuterClass {
      * @return The isViewed.
      */
     hestia.message.MessageOuterClass.IsViewed getIsViewed();
+
+    /**
+     * <pre>
+     * 是否将查到的message更新为已查看
+     * </pre>
+     *
+     * <code>bool isUpdateViewed = 10;</code>
+     * @return The isUpdateViewed.
+     */
+    boolean getIsUpdateViewed();
   }
   /**
    * Protobuf type {@code hestia.message.ListMessageRequest}
@@ -7028,6 +7305,7 @@ public final class MessageOuterClass {
     private ListMessageRequest() {
       type_ = 0;
       send_ = 0;
+      userId_ = "";
       businessUuid_ = "";
       noticeStartTime_ = "";
       noticeEndTime_ = "";
@@ -7129,18 +7407,50 @@ public final class MessageOuterClass {
     }
 
     public static final int USER_ID_FIELD_NUMBER = 5;
-    private long userId_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object userId_ = "";
     /**
      * <pre>
      * 筛选条件-用户id
      * </pre>
      *
-     * <code>int64 user_id = 5;</code>
+     * <code>string user_id = 5;</code>
      * @return The userId.
      */
     @java.lang.Override
-    public long getUserId() {
-      return userId_;
+    public java.lang.String getUserId() {
+      java.lang.Object ref = userId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        userId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 筛选条件-用户id
+     * </pre>
+     *
+     * <code>string user_id = 5;</code>
+     * @return The bytes for userId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUserIdBytes() {
+      java.lang.Object ref = userId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        userId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int BUSINESS_UUID_FIELD_NUMBER = 6;
@@ -7310,6 +7620,21 @@ public final class MessageOuterClass {
       return result == null ? hestia.message.MessageOuterClass.IsViewed.UNRECOGNIZED : result;
     }
 
+    public static final int ISUPDATEVIEWED_FIELD_NUMBER = 10;
+    private boolean isUpdateViewed_ = false;
+    /**
+     * <pre>
+     * 是否将查到的message更新为已查看
+     * </pre>
+     *
+     * <code>bool isUpdateViewed = 10;</code>
+     * @return The isUpdateViewed.
+     */
+    @java.lang.Override
+    public boolean getIsUpdateViewed() {
+      return isUpdateViewed_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -7336,8 +7661,8 @@ public final class MessageOuterClass {
       if (send_ != hestia.message.MessageOuterClass.SendState.S_NONE.getNumber()) {
         output.writeEnum(4, send_);
       }
-      if (userId_ != 0L) {
-        output.writeInt64(5, userId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, userId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(businessUuid_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, businessUuid_);
@@ -7350,6 +7675,9 @@ public final class MessageOuterClass {
       }
       if (isViewed_ != hestia.message.MessageOuterClass.IsViewed.I_NONE.getNumber()) {
         output.writeEnum(9, isViewed_);
+      }
+      if (isUpdateViewed_ != false) {
+        output.writeBool(10, isUpdateViewed_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -7376,9 +7704,8 @@ public final class MessageOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(4, send_);
       }
-      if (userId_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(5, userId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, userId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(businessUuid_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, businessUuid_);
@@ -7392,6 +7719,10 @@ public final class MessageOuterClass {
       if (isViewed_ != hestia.message.MessageOuterClass.IsViewed.I_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(9, isViewed_);
+      }
+      if (isUpdateViewed_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(10, isUpdateViewed_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -7414,8 +7745,8 @@ public final class MessageOuterClass {
       if (getPageSize()
           != other.getPageSize()) return false;
       if (send_ != other.send_) return false;
-      if (getUserId()
-          != other.getUserId()) return false;
+      if (!getUserId()
+          .equals(other.getUserId())) return false;
       if (!getBusinessUuid()
           .equals(other.getBusinessUuid())) return false;
       if (!getNoticeStartTime()
@@ -7423,6 +7754,8 @@ public final class MessageOuterClass {
       if (!getNoticeEndTime()
           .equals(other.getNoticeEndTime())) return false;
       if (isViewed_ != other.isViewed_) return false;
+      if (getIsUpdateViewed()
+          != other.getIsUpdateViewed()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -7443,8 +7776,7 @@ public final class MessageOuterClass {
       hash = (37 * hash) + SEND_FIELD_NUMBER;
       hash = (53 * hash) + send_;
       hash = (37 * hash) + USER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getUserId());
+      hash = (53 * hash) + getUserId().hashCode();
       hash = (37 * hash) + BUSINESS_UUID_FIELD_NUMBER;
       hash = (53 * hash) + getBusinessUuid().hashCode();
       hash = (37 * hash) + NOTICE_START_TIME_FIELD_NUMBER;
@@ -7453,6 +7785,9 @@ public final class MessageOuterClass {
       hash = (53 * hash) + getNoticeEndTime().hashCode();
       hash = (37 * hash) + IS_VIEWED_FIELD_NUMBER;
       hash = (53 * hash) + isViewed_;
+      hash = (37 * hash) + ISUPDATEVIEWED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsUpdateViewed());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -7588,11 +7923,12 @@ public final class MessageOuterClass {
         page_ = 0;
         pageSize_ = 0;
         send_ = 0;
-        userId_ = 0L;
+        userId_ = "";
         businessUuid_ = "";
         noticeStartTime_ = "";
         noticeEndTime_ = "";
         isViewed_ = 0;
+        isUpdateViewed_ = false;
         return this;
       }
 
@@ -7653,6 +7989,9 @@ public final class MessageOuterClass {
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.isViewed_ = isViewed_;
         }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.isUpdateViewed_ = isUpdateViewed_;
+        }
       }
 
       @java.lang.Override
@@ -7711,8 +8050,10 @@ public final class MessageOuterClass {
         if (other.send_ != 0) {
           setSendValue(other.getSendValue());
         }
-        if (other.getUserId() != 0L) {
-          setUserId(other.getUserId());
+        if (!other.getUserId().isEmpty()) {
+          userId_ = other.userId_;
+          bitField0_ |= 0x00000010;
+          onChanged();
         }
         if (!other.getBusinessUuid().isEmpty()) {
           businessUuid_ = other.businessUuid_;
@@ -7731,6 +8072,9 @@ public final class MessageOuterClass {
         }
         if (other.isViewed_ != 0) {
           setIsViewedValue(other.getIsViewedValue());
+        }
+        if (other.getIsUpdateViewed() != false) {
+          setIsUpdateViewed(other.getIsUpdateViewed());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -7778,11 +8122,11 @@ public final class MessageOuterClass {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
-              case 40: {
-                userId_ = input.readInt64();
+              case 42: {
+                userId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 40
+              } // case 42
               case 50: {
                 businessUuid_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000020;
@@ -7803,6 +8147,11 @@ public final class MessageOuterClass {
                 bitField0_ |= 0x00000100;
                 break;
               } // case 72
+              case 80: {
+                isUpdateViewed_ = input.readBool();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -8034,30 +8383,60 @@ public final class MessageOuterClass {
         return this;
       }
 
-      private long userId_ ;
+      private java.lang.Object userId_ = "";
       /**
        * <pre>
        * 筛选条件-用户id
        * </pre>
        *
-       * <code>int64 user_id = 5;</code>
+       * <code>string user_id = 5;</code>
        * @return The userId.
        */
-      @java.lang.Override
-      public long getUserId() {
-        return userId_;
+      public java.lang.String getUserId() {
+        java.lang.Object ref = userId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          userId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        * 筛选条件-用户id
        * </pre>
        *
-       * <code>int64 user_id = 5;</code>
+       * <code>string user_id = 5;</code>
+       * @return The bytes for userId.
+       */
+      public com.google.protobuf.ByteString
+          getUserIdBytes() {
+        java.lang.Object ref = userId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          userId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 筛选条件-用户id
+       * </pre>
+       *
+       * <code>string user_id = 5;</code>
        * @param value The userId to set.
        * @return This builder for chaining.
        */
-      public Builder setUserId(long value) {
-
+      public Builder setUserId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         userId_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
@@ -8068,12 +8447,30 @@ public final class MessageOuterClass {
        * 筛选条件-用户id
        * </pre>
        *
-       * <code>int64 user_id = 5;</code>
+       * <code>string user_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearUserId() {
+        userId_ = getDefaultInstance().getUserId();
         bitField0_ = (bitField0_ & ~0x00000010);
-        userId_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 筛选条件-用户id
+       * </pre>
+       *
+       * <code>string user_id = 5;</code>
+       * @param value The bytes for userId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        userId_ = value;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -8423,6 +8820,50 @@ public final class MessageOuterClass {
       public Builder clearIsViewed() {
         bitField0_ = (bitField0_ & ~0x00000100);
         isViewed_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isUpdateViewed_ ;
+      /**
+       * <pre>
+       * 是否将查到的message更新为已查看
+       * </pre>
+       *
+       * <code>bool isUpdateViewed = 10;</code>
+       * @return The isUpdateViewed.
+       */
+      @java.lang.Override
+      public boolean getIsUpdateViewed() {
+        return isUpdateViewed_;
+      }
+      /**
+       * <pre>
+       * 是否将查到的message更新为已查看
+       * </pre>
+       *
+       * <code>bool isUpdateViewed = 10;</code>
+       * @param value The isUpdateViewed to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsUpdateViewed(boolean value) {
+
+        isUpdateViewed_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 是否将查到的message更新为已查看
+       * </pre>
+       *
+       * <code>bool isUpdateViewed = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsUpdateViewed() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        isUpdateViewed_ = false;
         onChanged();
         return this;
       }
@@ -9350,10 +9791,16 @@ public final class MessageOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int64 user_id = 1;</code>
+     * <code>string user_id = 1;</code>
      * @return The userId.
      */
-    long getUserId();
+    java.lang.String getUserId();
+    /**
+     * <code>string user_id = 1;</code>
+     * @return The bytes for userId.
+     */
+    com.google.protobuf.ByteString
+        getUserIdBytes();
   }
   /**
    * Protobuf type {@code hestia.message.MiniHomeRequest}
@@ -9368,6 +9815,7 @@ public final class MessageOuterClass {
       super(builder);
     }
     private MiniHomeRequest() {
+      userId_ = "";
     }
 
     @java.lang.Override
@@ -9391,14 +9839,42 @@ public final class MessageOuterClass {
     }
 
     public static final int USER_ID_FIELD_NUMBER = 1;
-    private long userId_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object userId_ = "";
     /**
-     * <code>int64 user_id = 1;</code>
+     * <code>string user_id = 1;</code>
      * @return The userId.
      */
     @java.lang.Override
-    public long getUserId() {
-      return userId_;
+    public java.lang.String getUserId() {
+      java.lang.Object ref = userId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        userId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string user_id = 1;</code>
+     * @return The bytes for userId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUserIdBytes() {
+      java.lang.Object ref = userId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        userId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -9415,8 +9891,8 @@ public final class MessageOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (userId_ != 0L) {
-        output.writeInt64(1, userId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, userId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -9427,9 +9903,8 @@ public final class MessageOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (userId_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, userId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(userId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, userId_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -9446,8 +9921,8 @@ public final class MessageOuterClass {
       }
       hestia.message.MessageOuterClass.MiniHomeRequest other = (hestia.message.MessageOuterClass.MiniHomeRequest) obj;
 
-      if (getUserId()
-          != other.getUserId()) return false;
+      if (!getUserId()
+          .equals(other.getUserId())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -9460,8 +9935,7 @@ public final class MessageOuterClass {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + USER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getUserId());
+      hash = (53 * hash) + getUserId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -9593,7 +10067,7 @@ public final class MessageOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        userId_ = 0L;
+        userId_ = "";
         return this;
       }
 
@@ -9676,8 +10150,10 @@ public final class MessageOuterClass {
 
       public Builder mergeFrom(hestia.message.MessageOuterClass.MiniHomeRequest other) {
         if (other == hestia.message.MessageOuterClass.MiniHomeRequest.getDefaultInstance()) return this;
-        if (other.getUserId() != 0L) {
-          setUserId(other.getUserId());
+        if (!other.getUserId().isEmpty()) {
+          userId_ = other.userId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -9705,11 +10181,11 @@ public final class MessageOuterClass {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                userId_ = input.readInt64();
+              case 10: {
+                userId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 10
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -9727,34 +10203,74 @@ public final class MessageOuterClass {
       }
       private int bitField0_;
 
-      private long userId_ ;
+      private java.lang.Object userId_ = "";
       /**
-       * <code>int64 user_id = 1;</code>
+       * <code>string user_id = 1;</code>
        * @return The userId.
        */
-      @java.lang.Override
-      public long getUserId() {
-        return userId_;
+      public java.lang.String getUserId() {
+        java.lang.Object ref = userId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          userId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>int64 user_id = 1;</code>
+       * <code>string user_id = 1;</code>
+       * @return The bytes for userId.
+       */
+      public com.google.protobuf.ByteString
+          getUserIdBytes() {
+        java.lang.Object ref = userId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          userId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string user_id = 1;</code>
        * @param value The userId to set.
        * @return This builder for chaining.
        */
-      public Builder setUserId(long value) {
-
+      public Builder setUserId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         userId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>int64 user_id = 1;</code>
+       * <code>string user_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearUserId() {
+        userId_ = getDefaultInstance().getUserId();
         bitField0_ = (bitField0_ & ~0x00000001);
-        userId_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string user_id = 1;</code>
+       * @param value The bytes for userId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        userId_ = value;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -10435,7 +10951,7 @@ public final class MessageOuterClass {
       "essage\032\033google/protobuf/empty.proto\032\034goo" +
       "gle/api/annotations.proto\"\215\002\n\007Message\022\n\n" +
       "\002id\030\001 \001(\003\022\"\n\004type\030\002 \001(\0162\024.hestia.message" +
-      ".Type\022\017\n\007user_id\030\003 \001(\003\022\r\n\005title\030\004 \001(\t\022\017\n" +
+      ".Type\022\017\n\007user_id\030\003 \001(\t\022\r\n\005title\030\004 \001(\t\022\017\n" +
       "\007content\030\005 \001(\t\022\023\n\013notice_time\030\006 \001(\t\022\021\n\ts" +
       "end_time\030\007 \001(\t\022\023\n\013viewed_time\030\010 \001(\t\022\r\n\005e" +
       "xtra\030\t \001(\t\022\025\n\rbusiness_uuid\030\n \001(\t\022\024\n\014del" +
@@ -10443,49 +10959,49 @@ public final class MessageOuterClass {
       "update_time\030\r \001(\t\"\303\001\n\tMessageMQ\022&\n\006actio" +
       "n\030\001 \001(\0162\026.hestia.message.Action\022\"\n\004type\030" +
       "\002 \001(\0162\024.hestia.message.Type\022\017\n\007user_id\030\003" +
-      " \001(\003\022\r\n\005title\030\004 \001(\t\022\017\n\007content\030\005 \001(\t\022\023\n\013" +
+      " \001(\t\022\r\n\005title\030\004 \001(\t\022\017\n\007content\030\005 \001(\t\022\023\n\013" +
       "notice_time\030\006 \001(\t\022\r\n\005extra\030\007 \001(\t\022\025\n\rbusi" +
       "ness_uuid\030\010 \001(\t\"!\n\010SMSExtra\022\025\n\rtemplate_" +
       "code\030\001 \001(\t\"\037\n\021GetMessageRequest\022\n\n\002id\030\001 " +
       "\001(\003\"\"\n\024DeleteMessageRequest\022\n\n\002id\030\001 \001(\003\"" +
       "J\n DeleteMessageWithBusinessRequest\022\017\n\007u" +
-      "ser_id\030\001 \001(\003\022\025\n\rbusiness_uuid\030\002 \001(\t\"\212\002\n\022" +
+      "ser_id\030\001 \001(\t\022\025\n\rbusiness_uuid\030\002 \001(\t\"\242\002\n\022" +
       "ListMessageRequest\022\"\n\004type\030\001 \001(\0162\024.hesti" +
       "a.message.Type\022\014\n\004page\030\002 \001(\r\022\020\n\010pageSize" +
       "\030\003 \001(\r\022\'\n\004send\030\004 \001(\0162\031.hestia.message.Se" +
-      "ndState\022\017\n\007user_id\030\005 \001(\003\022\025\n\rbusiness_uui" +
+      "ndState\022\017\n\007user_id\030\005 \001(\t\022\025\n\rbusiness_uui" +
       "d\030\006 \001(\t\022\031\n\021notice_start_time\030\007 \001(\t\022\027\n\017no" +
       "tice_end_time\030\010 \001(\t\022+\n\tis_viewed\030\t \001(\0162\030" +
-      ".hestia.message.IsViewed\"L\n\023ListMessageR" +
-      "esponse\022\r\n\005total\030\001 \001(\003\022&\n\005items\030\002 \003(\0132\027." +
-      "hestia.message.Message\"\"\n\017MiniHomeReques" +
-      "t\022\017\n\007user_id\030\001 \001(\003\":\n\020MiniHomeResponse\022\023" +
-      "\n\013total_count\030\001 \001(\003\022\021\n\tnew_count\030\002 \001(\003*\'" +
-      "\n\004Type\022\010\n\004NONE\020\000\022\014\n\010INTERNAL\020\001\022\007\n\003SMS\020\002*" +
-      "\035\n\006Action\022\007\n\003ADD\020\000\022\n\n\006CANCEL\020\001*0\n\tSendSt" +
-      "ate\022\n\n\006S_NONE\020\000\022\n\n\006S_TRUE\020\001\022\013\n\007S_FALSE\020\002" +
-      "*/\n\010IsViewed\022\n\n\006I_NONE\020\000\022\n\n\006I_TRUE\020\001\022\013\n\007" +
-      "I_FALSE\020\0022\304\005\n\016MessageService\022R\n\006Create\022\027" +
-      ".hestia.message.Message\032\027.hestia.message" +
-      ".Message\"\026\202\323\344\223\002\020\"\013/v1/message:\001*\022V\n\006Upda" +
-      "te\022\027.hestia.message.Message\032\026.google.pro" +
-      "tobuf.Empty\"\033\202\323\344\223\002\025\032\020/v1/message/{id}:\001*" +
-      "\022`\n\006Delete\022$.hestia.message.DeleteMessag" +
-      "eRequest\032\026.google.protobuf.Empty\"\030\202\323\344\223\002\022" +
-      "*\020/v1/message/{id}\022s\n\022DeleteWithBusiness" +
-      "\0220.hestia.message.DeleteMessageWithBusin" +
-      "essRequest\032\026.google.protobuf.Empty\"\023\202\323\344\223" +
-      "\002\r*\013/v1/message\022d\n\004List\022\".hestia.message" +
-      ".ListMessageRequest\032#.hestia.message.Lis" +
-      "tMessageResponse\"\023\202\323\344\223\002\r\022\013/v1/message\022l\n" +
-      "\010MiniHome\022\037.hestia.message.MiniHomeReque" +
-      "st\032 .hestia.message.MiniHomeResponse\"\035\202\323" +
-      "\344\223\002\027\022\025/v1/message-mini-home\022[\n\003Get\022!.hes" +
-      "tia.message.GetMessageRequest\032\027.hestia.m" +
-      "essage.Message\"\030\202\323\344\223\002\022\022\020/v1/message/{id}" +
-      "BU\n\016hestia.messageB\021MessageOuterClassZ0g" +
-      "itlab.yzygs.com/physician/idl/go/hestia/" +
-      "messageb\006proto3"
+      ".hestia.message.IsViewed\022\026\n\016isUpdateView" +
+      "ed\030\n \001(\010\"L\n\023ListMessageResponse\022\r\n\005total" +
+      "\030\001 \001(\003\022&\n\005items\030\002 \003(\0132\027.hestia.message.M" +
+      "essage\"\"\n\017MiniHomeRequest\022\017\n\007user_id\030\001 \001" +
+      "(\t\":\n\020MiniHomeResponse\022\023\n\013total_count\030\001 " +
+      "\001(\003\022\021\n\tnew_count\030\002 \001(\003*\'\n\004Type\022\010\n\004NONE\020\000" +
+      "\022\014\n\010INTERNAL\020\001\022\007\n\003SMS\020\002*\035\n\006Action\022\007\n\003ADD" +
+      "\020\000\022\n\n\006CANCEL\020\001*0\n\tSendState\022\n\n\006S_NONE\020\000\022" +
+      "\n\n\006S_TRUE\020\001\022\013\n\007S_FALSE\020\002*/\n\010IsViewed\022\n\n\006" +
+      "I_NONE\020\000\022\n\n\006I_TRUE\020\001\022\013\n\007I_FALSE\020\0022\304\005\n\016Me" +
+      "ssageService\022R\n\006Create\022\027.hestia.message." +
+      "Message\032\027.hestia.message.Message\"\026\202\323\344\223\002\020" +
+      "\"\013/v1/message:\001*\022V\n\006Update\022\027.hestia.mess" +
+      "age.Message\032\026.google.protobuf.Empty\"\033\202\323\344" +
+      "\223\002\025\032\020/v1/message/{id}:\001*\022`\n\006Delete\022$.hes" +
+      "tia.message.DeleteMessageRequest\032\026.googl" +
+      "e.protobuf.Empty\"\030\202\323\344\223\002\022*\020/v1/message/{i" +
+      "d}\022s\n\022DeleteWithBusiness\0220.hestia.messag" +
+      "e.DeleteMessageWithBusinessRequest\032\026.goo" +
+      "gle.protobuf.Empty\"\023\202\323\344\223\002\r*\013/v1/message\022" +
+      "d\n\004List\022\".hestia.message.ListMessageRequ" +
+      "est\032#.hestia.message.ListMessageResponse" +
+      "\"\023\202\323\344\223\002\r\022\013/v1/message\022l\n\010MiniHome\022\037.hest" +
+      "ia.message.MiniHomeRequest\032 .hestia.mess" +
+      "age.MiniHomeResponse\"\035\202\323\344\223\002\027\022\025/v1/messag" +
+      "e-mini-home\022[\n\003Get\022!.hestia.message.GetM" +
+      "essageRequest\032\027.hestia.message.Message\"\030" +
+      "\202\323\344\223\002\022\022\020/v1/message/{id}BU\n\016hestia.messa" +
+      "geB\021MessageOuterClassZ0gitlab.yzygs.com/" +
+      "physician/idl/go/hestia/messageb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10534,7 +11050,7 @@ public final class MessageOuterClass {
     internal_static_hestia_message_ListMessageRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_message_ListMessageRequest_descriptor,
-        new java.lang.String[] { "Type", "Page", "PageSize", "Send", "UserId", "BusinessUuid", "NoticeStartTime", "NoticeEndTime", "IsViewed", });
+        new java.lang.String[] { "Type", "Page", "PageSize", "Send", "UserId", "BusinessUuid", "NoticeStartTime", "NoticeEndTime", "IsViewed", "IsUpdateViewed", });
     internal_static_hestia_message_ListMessageResponse_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_hestia_message_ListMessageResponse_fieldAccessorTable = new

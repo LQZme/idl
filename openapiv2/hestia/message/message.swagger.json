@@ -82,8 +82,7 @@
             "description": "筛选条件-用户id",
             "in": "query",
             "required": false,
-            "type": "string",
-            "format": "int64"
+            "type": "string"
           },
           {
             "name": "business_uuid",
@@ -118,6 +117,13 @@
               "I_FALSE"
             ],
             "default": "I_NONE"
+          },
+          {
+            "name": "isUpdateViewed",
+            "description": "是否将查到的message更新为已查看",
+            "in": "query",
+            "required": false,
+            "type": "boolean"
           }
         ],
         "tags": [
@@ -147,8 +153,7 @@
             "name": "user_id",
             "in": "query",
             "required": false,
-            "type": "string",
-            "format": "int64"
+            "type": "string"
           },
           {
             "name": "business_uuid",
@@ -216,8 +221,7 @@
             "name": "user_id",
             "in": "query",
             "required": false,
-            "type": "string",
-            "format": "int64"
+            "type": "string"
           }
         ],
         "tags": [
@@ -326,7 +330,6 @@
                 },
                 "user_id": {
                   "type": "string",
-                  "format": "int64",
                   "title": "用户id"
                 },
                 "title": {
@@ -427,7 +430,6 @@
         },
         "user_id": {
           "type": "string",
-          "format": "int64",
           "title": "用户id"
         },
         "title": {
