@@ -15847,15 +15847,11 @@
 						"type": "string"
 					},
 					{
-						"collectionFormat": "multi",
-						"description": "用户用户名",
+						"description": "命名空间",
 						"in": "query",
-						"items": {
-							"type": "string"
-						},
-						"name": "usernames",
+						"name": "namespace",
 						"required": false,
-						"type": "array"
+						"type": "string"
 					}
 				],
 				"responses": {

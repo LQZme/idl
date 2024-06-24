@@ -317,14 +317,14 @@ type ListRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Page           int32    `protobuf:"varint,1,opt,name=page,proto3" json:"page,omitempty"`                                          // 页码
-	PageSize       int32    `protobuf:"varint,2,opt,name=pageSize,proto3" json:"pageSize,omitempty"`                                  // 每页数量
-	Username       string   `protobuf:"bytes,3,opt,name=username,proto3" json:"username,omitempty"`                                   // 用户名
-	Mobile         string   `protobuf:"bytes,4,opt,name=mobile,proto3" json:"mobile,omitempty"`                                       // 手机号
-	DepartmentName string   `protobuf:"bytes,5,opt,name=department_name,json=departmentName,proto3" json:"department_name,omitempty"` // 科室名称
-	DepartmentCode string   `protobuf:"bytes,6,opt,name=department_code,json=departmentCode,proto3" json:"department_code,omitempty"` // 科室code
-	MechanismCode  string   `protobuf:"bytes,7,opt,name=mechanism_code,json=mechanismCode,proto3" json:"mechanism_code,omitempty"`    // 机构code
-	Usernames      []string `protobuf:"bytes,8,rep,name=usernames,proto3" json:"usernames,omitempty"`                                 //用户用户名
+	Page           int32  `protobuf:"varint,1,opt,name=page,proto3" json:"page,omitempty"`                                          // 页码
+	PageSize       int32  `protobuf:"varint,2,opt,name=pageSize,proto3" json:"pageSize,omitempty"`                                  // 每页数量
+	Username       string `protobuf:"bytes,3,opt,name=username,proto3" json:"username,omitempty"`                                   // 用户名
+	Mobile         string `protobuf:"bytes,4,opt,name=mobile,proto3" json:"mobile,omitempty"`                                       // 手机号
+	DepartmentName string `protobuf:"bytes,5,opt,name=department_name,json=departmentName,proto3" json:"department_name,omitempty"` // 科室名称
+	DepartmentCode string `protobuf:"bytes,6,opt,name=department_code,json=departmentCode,proto3" json:"department_code,omitempty"` // 科室code
+	MechanismCode  string `protobuf:"bytes,7,opt,name=mechanism_code,json=mechanismCode,proto3" json:"mechanism_code,omitempty"`    // 机构code
+	Namespace      string `protobuf:"bytes,8,opt,name=namespace,proto3" json:"namespace,omitempty"`                                 //命名空间
 }
 
 func (x *ListRequest) Reset() {
@@ -408,11 +408,11 @@ func (x *ListRequest) GetMechanismCode() string {
 	return ""
 }
 
-func (x *ListRequest) GetUsernames() []string {
+func (x *ListRequest) GetNamespace() string {
 	if x != nil {
-		return x.Usernames
+		return x.Namespace
 	}
-	return nil
+	return ""
 }
 
 type MemberItem struct {
@@ -840,8 +840,8 @@ var file_apollo_member_member_proto_rawDesc = []byte{
 	0x6e, 0x74, 0x43, 0x6f, 0x64, 0x65, 0x12, 0x25, 0x0a, 0x0e, 0x6d, 0x65, 0x63, 0x68, 0x61, 0x6e,
 	0x69, 0x73, 0x6d, 0x5f, 0x63, 0x6f, 0x64, 0x65, 0x18, 0x07, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0d,
 	0x6d, 0x65, 0x63, 0x68, 0x61, 0x6e, 0x69, 0x73, 0x6d, 0x43, 0x6f, 0x64, 0x65, 0x12, 0x1c, 0x0a,
-	0x09, 0x75, 0x73, 0x65, 0x72, 0x6e, 0x61, 0x6d, 0x65, 0x73, 0x18, 0x08, 0x20, 0x03, 0x28, 0x09,
-	0x52, 0x09, 0x75, 0x73, 0x65, 0x72, 0x6e, 0x61, 0x6d, 0x65, 0x73, 0x22, 0xc1, 0x03, 0x0a, 0x0a,
+	0x09, 0x6e, 0x61, 0x6d, 0x65, 0x73, 0x70, 0x61, 0x63, 0x65, 0x18, 0x08, 0x20, 0x01, 0x28, 0x09,
+	0x52, 0x09, 0x6e, 0x61, 0x6d, 0x65, 0x73, 0x70, 0x61, 0x63, 0x65, 0x22, 0xc1, 0x03, 0x0a, 0x0a,
 	0x4d, 0x65, 0x6d, 0x62, 0x65, 0x72, 0x49, 0x74, 0x65, 0x6d, 0x12, 0x10, 0x0a, 0x03, 0x75, 0x69,
 	0x64, 0x18, 0x01, 0x20, 0x01, 0x28, 0x03, 0x52, 0x03, 0x75, 0x69, 0x64, 0x12, 0x1a, 0x0a, 0x08,
 	0x75, 0x73, 0x65, 0x72, 0x6e, 0x61, 0x6d, 0x65, 0x18, 0x02, 0x20, 0x01, 0x28, 0x09, 0x52, 0x08,

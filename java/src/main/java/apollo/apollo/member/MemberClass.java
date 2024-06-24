@@ -4421,44 +4421,23 @@ public final class MemberClass {
 
     /**
      * <pre>
-     *用户用户名
+     *命名空间
      * </pre>
      *
-     * <code>repeated string usernames = 8;</code>
-     * @return A list containing the usernames.
+     * <code>string namespace = 8;</code>
+     * @return The namespace.
      */
-    java.util.List<java.lang.String>
-        getUsernamesList();
+    java.lang.String getNamespace();
     /**
      * <pre>
-     *用户用户名
+     *命名空间
      * </pre>
      *
-     * <code>repeated string usernames = 8;</code>
-     * @return The count of usernames.
-     */
-    int getUsernamesCount();
-    /**
-     * <pre>
-     *用户用户名
-     * </pre>
-     *
-     * <code>repeated string usernames = 8;</code>
-     * @param index The index of the element to return.
-     * @return The usernames at the given index.
-     */
-    java.lang.String getUsernames(int index);
-    /**
-     * <pre>
-     *用户用户名
-     * </pre>
-     *
-     * <code>repeated string usernames = 8;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the usernames at the given index.
+     * <code>string namespace = 8;</code>
+     * @return The bytes for namespace.
      */
     com.google.protobuf.ByteString
-        getUsernamesBytes(int index);
+        getNamespaceBytes();
   }
   /**
    * Protobuf type {@code apollo.member.ListRequest}
@@ -4478,8 +4457,7 @@ public final class MemberClass {
       departmentName_ = "";
       departmentCode_ = "";
       mechanismCode_ = "";
-      usernames_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+      namespace_ = "";
     }
 
     @java.lang.Override
@@ -4767,57 +4745,51 @@ public final class MemberClass {
       }
     }
 
-    public static final int USERNAMES_FIELD_NUMBER = 8;
+    public static final int NAMESPACE_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList usernames_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+    private volatile java.lang.Object namespace_ = "";
     /**
      * <pre>
-     *用户用户名
+     *命名空间
      * </pre>
      *
-     * <code>repeated string usernames = 8;</code>
-     * @return A list containing the usernames.
+     * <code>string namespace = 8;</code>
+     * @return The namespace.
      */
-    public com.google.protobuf.ProtocolStringList
-        getUsernamesList() {
-      return usernames_;
+    @java.lang.Override
+    public java.lang.String getNamespace() {
+      java.lang.Object ref = namespace_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        namespace_ = s;
+        return s;
+      }
     }
     /**
      * <pre>
-     *用户用户名
+     *命名空间
      * </pre>
      *
-     * <code>repeated string usernames = 8;</code>
-     * @return The count of usernames.
+     * <code>string namespace = 8;</code>
+     * @return The bytes for namespace.
      */
-    public int getUsernamesCount() {
-      return usernames_.size();
-    }
-    /**
-     * <pre>
-     *用户用户名
-     * </pre>
-     *
-     * <code>repeated string usernames = 8;</code>
-     * @param index The index of the element to return.
-     * @return The usernames at the given index.
-     */
-    public java.lang.String getUsernames(int index) {
-      return usernames_.get(index);
-    }
-    /**
-     * <pre>
-     *用户用户名
-     * </pre>
-     *
-     * <code>repeated string usernames = 8;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the usernames at the given index.
-     */
+    @java.lang.Override
     public com.google.protobuf.ByteString
-        getUsernamesBytes(int index) {
-      return usernames_.getByteString(index);
+        getNamespaceBytes() {
+      java.lang.Object ref = namespace_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        namespace_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -4855,8 +4827,8 @@ public final class MemberClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, mechanismCode_);
       }
-      for (int i = 0; i < usernames_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, usernames_.getRaw(i));
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(namespace_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, namespace_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -4890,13 +4862,8 @@ public final class MemberClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, mechanismCode_);
       }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < usernames_.size(); i++) {
-          dataSize += computeStringSizeNoTag(usernames_.getRaw(i));
-        }
-        size += dataSize;
-        size += 1 * getUsernamesList().size();
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(namespace_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, namespace_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -4927,8 +4894,8 @@ public final class MemberClass {
           .equals(other.getDepartmentCode())) return false;
       if (!getMechanismCode()
           .equals(other.getMechanismCode())) return false;
-      if (!getUsernamesList()
-          .equals(other.getUsernamesList())) return false;
+      if (!getNamespace()
+          .equals(other.getNamespace())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -4954,10 +4921,8 @@ public final class MemberClass {
       hash = (53 * hash) + getDepartmentCode().hashCode();
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
-      if (getUsernamesCount() > 0) {
-        hash = (37 * hash) + USERNAMES_FIELD_NUMBER;
-        hash = (53 * hash) + getUsernamesList().hashCode();
-      }
+      hash = (37 * hash) + NAMESPACE_FIELD_NUMBER;
+      hash = (53 * hash) + getNamespace().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5096,8 +5061,7 @@ public final class MemberClass {
         departmentName_ = "";
         departmentCode_ = "";
         mechanismCode_ = "";
-        usernames_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
+        namespace_ = "";
         return this;
       }
 
@@ -5153,8 +5117,7 @@ public final class MemberClass {
           result.mechanismCode_ = mechanismCode_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          usernames_.makeImmutable();
-          result.usernames_ = usernames_;
+          result.namespace_ = namespace_;
         }
       }
 
@@ -5233,14 +5196,9 @@ public final class MemberClass {
           bitField0_ |= 0x00000040;
           onChanged();
         }
-        if (!other.usernames_.isEmpty()) {
-          if (usernames_.isEmpty()) {
-            usernames_ = other.usernames_;
-            bitField0_ |= 0x00000080;
-          } else {
-            ensureUsernamesIsMutable();
-            usernames_.addAll(other.usernames_);
-          }
+        if (!other.getNamespace().isEmpty()) {
+          namespace_ = other.namespace_;
+          bitField0_ |= 0x00000080;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -5305,9 +5263,8 @@ public final class MemberClass {
                 break;
               } // case 58
               case 66: {
-                java.lang.String s = input.readStringRequireUtf8();
-                ensureUsernamesIsMutable();
-                usernames_.add(s);
+                namespace_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
                 break;
               } // case 66
               default: {
@@ -5875,148 +5832,93 @@ public final class MemberClass {
         return this;
       }
 
-      private com.google.protobuf.LazyStringArrayList usernames_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureUsernamesIsMutable() {
-        if (!usernames_.isModifiable()) {
-          usernames_ = new com.google.protobuf.LazyStringArrayList(usernames_);
+      private java.lang.Object namespace_ = "";
+      /**
+       * <pre>
+       *命名空间
+       * </pre>
+       *
+       * <code>string namespace = 8;</code>
+       * @return The namespace.
+       */
+      public java.lang.String getNamespace() {
+        java.lang.Object ref = namespace_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          namespace_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
         }
-        bitField0_ |= 0x00000080;
       }
       /**
        * <pre>
-       *用户用户名
+       *命名空间
        * </pre>
        *
-       * <code>repeated string usernames = 8;</code>
-       * @return A list containing the usernames.
-       */
-      public com.google.protobuf.ProtocolStringList
-          getUsernamesList() {
-        usernames_.makeImmutable();
-        return usernames_;
-      }
-      /**
-       * <pre>
-       *用户用户名
-       * </pre>
-       *
-       * <code>repeated string usernames = 8;</code>
-       * @return The count of usernames.
-       */
-      public int getUsernamesCount() {
-        return usernames_.size();
-      }
-      /**
-       * <pre>
-       *用户用户名
-       * </pre>
-       *
-       * <code>repeated string usernames = 8;</code>
-       * @param index The index of the element to return.
-       * @return The usernames at the given index.
-       */
-      public java.lang.String getUsernames(int index) {
-        return usernames_.get(index);
-      }
-      /**
-       * <pre>
-       *用户用户名
-       * </pre>
-       *
-       * <code>repeated string usernames = 8;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the usernames at the given index.
+       * <code>string namespace = 8;</code>
+       * @return The bytes for namespace.
        */
       public com.google.protobuf.ByteString
-          getUsernamesBytes(int index) {
-        return usernames_.getByteString(index);
+          getNamespaceBytes() {
+        java.lang.Object ref = namespace_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          namespace_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
       }
       /**
        * <pre>
-       *用户用户名
+       *命名空间
        * </pre>
        *
-       * <code>repeated string usernames = 8;</code>
-       * @param index The index to set the value at.
-       * @param value The usernames to set.
+       * <code>string namespace = 8;</code>
+       * @param value The namespace to set.
        * @return This builder for chaining.
        */
-      public Builder setUsernames(
-          int index, java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        ensureUsernamesIsMutable();
-        usernames_.set(index, value);
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *用户用户名
-       * </pre>
-       *
-       * <code>repeated string usernames = 8;</code>
-       * @param value The usernames to add.
-       * @return This builder for chaining.
-       */
-      public Builder addUsernames(
+      public Builder setNamespace(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureUsernamesIsMutable();
-        usernames_.add(value);
+        namespace_ = value;
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *用户用户名
+       *命名空间
        * </pre>
        *
-       * <code>repeated string usernames = 8;</code>
-       * @param values The usernames to add.
+       * <code>string namespace = 8;</code>
        * @return This builder for chaining.
        */
-      public Builder addAllUsernames(
-          java.lang.Iterable<java.lang.String> values) {
-        ensureUsernamesIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, usernames_);
-        bitField0_ |= 0x00000080;
+      public Builder clearNamespace() {
+        namespace_ = getDefaultInstance().getNamespace();
+        bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *用户用户名
+       *命名空间
        * </pre>
        *
-       * <code>repeated string usernames = 8;</code>
+       * <code>string namespace = 8;</code>
+       * @param value The bytes for namespace to set.
        * @return This builder for chaining.
        */
-      public Builder clearUsernames() {
-        usernames_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000080);;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *用户用户名
-       * </pre>
-       *
-       * <code>repeated string usernames = 8;</code>
-       * @param value The bytes of the usernames to add.
-       * @return This builder for chaining.
-       */
-      public Builder addUsernamesBytes(
+      public Builder setNamespaceBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        ensureUsernamesIsMutable();
-        usernames_.add(value);
+        namespace_ = value;
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
@@ -11945,8 +11847,8 @@ public final class MemberClass {
       "\254\001\n\013ListRequest\022\014\n\004page\030\001 \001(\005\022\020\n\010pageSiz" +
       "e\030\002 \001(\005\022\020\n\010username\030\003 \001(\t\022\016\n\006mobile\030\004 \001(" +
       "\t\022\027\n\017department_name\030\005 \001(\t\022\027\n\017department" +
-      "_code\030\006 \001(\t\022\026\n\016mechanism_code\030\007 \001(\t\022\021\n\tu" +
-      "sernames\030\010 \003(\t\"\244\002\n\nMemberItem\022\013\n\003uid\030\001 \001" +
+      "_code\030\006 \001(\t\022\026\n\016mechanism_code\030\007 \001(\t\022\021\n\tn" +
+      "amespace\030\010 \001(\t\"\244\002\n\nMemberItem\022\013\n\003uid\030\001 \001" +
       "(\003\022\020\n\010username\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\r\n\005em" +
       "ail\030\004 \001(\t\022\r\n\005phone\030\005 \001(\t\022\026\n\016member_type_" +
       "id\030\006 \001(\003\022\030\n\020member_type_name\030\007 \001(\t\022\026\n\016me" +
@@ -12008,7 +11910,7 @@ public final class MemberClass {
     internal_static_apollo_member_ListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_member_ListRequest_descriptor,
-        new java.lang.String[] { "Page", "PageSize", "Username", "Mobile", "DepartmentName", "DepartmentCode", "MechanismCode", "Usernames", });
+        new java.lang.String[] { "Page", "PageSize", "Username", "Mobile", "DepartmentName", "DepartmentCode", "MechanismCode", "Namespace", });
     internal_static_apollo_member_MemberItem_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_member_MemberItem_fieldAccessorTable = new

@@ -160,15 +160,11 @@
             "type": "string"
           },
           {
-            "name": "usernames",
-            "description": "用户用户名",
+            "name": "namespace",
+            "description": "命名空间",
             "in": "query",
             "required": false,
-            "type": "array",
-            "items": {
-              "type": "string"
-            },
-            "collectionFormat": "multi"
+            "type": "string"
           }
         ],
         "tags": [
