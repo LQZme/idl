@@ -36,7 +36,7 @@ type AppointmentCheckInServiceClient interface {
 	// 预约登记
 	Create(ctx context.Context, in *CreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 修改预约的状态
-	UpdateStatus(ctx context.Context, in *UpdateStatusRequest, opts ...grpc.CallOption) (*AppointmentCheckIn, error)
+	UpdateStatus(ctx context.Context, in *UpdateStatusRequest, opts ...grpc.CallOption) (*ListResponse, error)
 }
 
 type appointmentCheckInServiceClient struct {
@@ -101,8 +101,8 @@ func (c *appointmentCheckInServiceClient) Create(ctx context.Context, in *Create
 	return out, nil
 }
 
-func (c *appointmentCheckInServiceClient) UpdateStatus(ctx context.Context, in *UpdateStatusRequest, opts ...grpc.CallOption) (*AppointmentCheckIn, error) {
-	out := new(AppointmentCheckIn)
+func (c *appointmentCheckInServiceClient) UpdateStatus(ctx context.Context, in *UpdateStatusRequest, opts ...grpc.CallOption) (*ListResponse, error) {
+	out := new(ListResponse)
 	err := c.cc.Invoke(ctx, "/apollo.appointment_check_in.AppointmentCheckInService/UpdateStatus", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -127,7 +127,7 @@ type AppointmentCheckInServiceServer interface {
 	// 预约登记
 	Create(context.Context, *CreateRequest) (*emptypb.Empty, error)
 	// 修改预约的状态
-	UpdateStatus(context.Context, *UpdateStatusRequest) (*AppointmentCheckIn, error)
+	UpdateStatus(context.Context, *UpdateStatusRequest) (*ListResponse, error)
 	mustEmbedUnimplementedAppointmentCheckInServiceServer()
 }
 
@@ -153,7 +153,7 @@ func (UnimplementedAppointmentCheckInServiceServer) GetByDoctor(context.Context,
 func (UnimplementedAppointmentCheckInServiceServer) Create(context.Context, *CreateRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
 }
-func (UnimplementedAppointmentCheckInServiceServer) UpdateStatus(context.Context, *UpdateStatusRequest) (*AppointmentCheckIn, error) {
+func (UnimplementedAppointmentCheckInServiceServer) UpdateStatus(context.Context, *UpdateStatusRequest) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdateStatus not implemented")
 }
 func (UnimplementedAppointmentCheckInServiceServer) mustEmbedUnimplementedAppointmentCheckInServiceServer() {

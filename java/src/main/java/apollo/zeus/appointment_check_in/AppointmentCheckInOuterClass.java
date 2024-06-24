@@ -23855,7 +23855,7 @@ public final class AppointmentCheckInOuterClass {
       "\035\n\025effective_time_period\030\005 \003(\t\022\017\n\007weekda" +
       "y\030\006 \003(\t\"`\n\022GetByDoctorRequest\022\026\n\016mechani" +
       "sm_code\030\001 \001(\t\022\017\n\007dept_id\030\002 \001(\t\022\023\n\013doctor" +
-      "_code\030\003 \003(\t\022\014\n\004date\030\004 \001(\t2\303\010\n\031Appointmen" +
+      "_code\030\003 \003(\t\022\014\n\004date\030\004 \001(\t2\275\010\n\031Appointmen" +
       "tCheckInService\022\202\001\n\004List\022(.apollo.appoin" +
       "tment_check_in.ListRequest\032).apollo.appo" +
       "intment_check_in.ListResponse\"%\202\323\344\223\002\037\022\035/" +
@@ -23879,14 +23879,14 @@ public final class AppointmentCheckInOuterClass {
       "tResponse\"\000\022q\n\006Create\022*.apollo.appointme" +
       "nt_check_in.CreateRequest\032\026.google.proto" +
       "buf.Empty\"#\202\323\344\223\002\035\"\030/v1/appointment_check" +
-      "_in:\001*\022\226\001\n\014UpdateStatus\0220.apollo.appoint" +
-      "ment_check_in.UpdateStatusRequest\032/.apol" +
-      "lo.appointment_check_in.AppointmentCheck" +
-      "In\"#\202\323\344\223\002\035\032\030/v1/appointment_check_in:\001*B" +
-      "x\n\031zeus.appointment_check_inB\034Appointmen" +
-      "tCheckInOuterClassZ=gitlab.yzygs.com/phy" +
-      "sician/idl/go/apollo/appointment_check_i" +
-      "nb\006proto3"
+      "_in:\001*\022\220\001\n\014UpdateStatus\0220.apollo.appoint" +
+      "ment_check_in.UpdateStatusRequest\032).apol" +
+      "lo.appointment_check_in.ListResponse\"#\202\323" +
+      "\344\223\002\035\032\030/v1/appointment_check_in:\001*Bx\n\031zeu" +
+      "s.appointment_check_inB\034AppointmentCheck" +
+      "InOuterClassZ=gitlab.yzygs.com/physician" +
+      "/idl/go/apollo/appointment_check_inb\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
