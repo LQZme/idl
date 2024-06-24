@@ -1651,6 +1651,8 @@ func (m *UpdateRequest) validate(all bool) error {
 
 	// no validation rules for RoomName
 
+	// no validation rules for RoomId
+
 	// no validation rules for RegistrationTypeCode
 
 	// no validation rules for RegistrationTypeName
@@ -1698,6 +1700,8 @@ func (m *UpdateRequest) validate(all bool) error {
 		}
 
 	}
+
+	// no validation rules for Updater
 
 	if len(errors) > 0 {
 		return UpdateRequestMultiError(errors)
