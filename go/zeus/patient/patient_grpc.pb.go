@@ -11,7 +11,6 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
-	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -29,10 +28,6 @@ type PatientServiceClient interface {
 	OutpatientMedicalRecordList(ctx context.Context, in *OutpatientMedicalRecordListRequest, opts ...grpc.CallOption) (*OutpatientMedicalRecordListResponse, error)
 	// 获取患者门诊病历详情
 	OutpatientMedicalRecordInfo(ctx context.Context, in *OutpatientMedicalRecordInfoRequest, opts ...grpc.CallOption) (*OutpatientMedicalRecord, error)
-	// 新建患者档案
-	CreatePatientArchives(ctx context.Context, in *CreatePatientArchivesRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
-	// 更新患者档案
-	UpdatePatientArchives(ctx context.Context, in *UpdatePatientArchivesRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type patientServiceClient struct {
@@ -70,24 +65,6 @@ func (c *patientServiceClient) OutpatientMedicalRecordInfo(ctx context.Context, 
 	return out, nil
 }
 
-func (c *patientServiceClient) CreatePatientArchives(ctx context.Context, in *CreatePatientArchivesRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/zeus.patient.PatientService/CreatePatientArchives", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *patientServiceClient) UpdatePatientArchives(ctx context.Context, in *UpdatePatientArchivesRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/zeus.patient.PatientService/UpdatePatientArchives", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
 // PatientServiceServer is the server API for PatientService service.
 // All implementations must embed UnimplementedPatientServiceServer
 // for forward compatibility
@@ -98,10 +75,6 @@ type PatientServiceServer interface {
 	OutpatientMedicalRecordList(context.Context, *OutpatientMedicalRecordListRequest) (*OutpatientMedicalRecordListResponse, error)
 	// 获取患者门诊病历详情
 	OutpatientMedicalRecordInfo(context.Context, *OutpatientMedicalRecordInfoRequest) (*OutpatientMedicalRecord, error)
-	// 新建患者档案
-	CreatePatientArchives(context.Context, *CreatePatientArchivesRequest) (*emptypb.Empty, error)
-	// 更新患者档案
-	UpdatePatientArchives(context.Context, *UpdatePatientArchivesRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedPatientServiceServer()
 }
 
@@ -117,12 +90,6 @@ func (UnimplementedPatientServiceServer) OutpatientMedicalRecordList(context.Con
 }
 func (UnimplementedPatientServiceServer) OutpatientMedicalRecordInfo(context.Context, *OutpatientMedicalRecordInfoRequest) (*OutpatientMedicalRecord, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method OutpatientMedicalRecordInfo not implemented")
-}
-func (UnimplementedPatientServiceServer) CreatePatientArchives(context.Context, *CreatePatientArchivesRequest) (*emptypb.Empty, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method CreatePatientArchives not implemented")
-}
-func (UnimplementedPatientServiceServer) UpdatePatientArchives(context.Context, *UpdatePatientArchivesRequest) (*emptypb.Empty, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method UpdatePatientArchives not implemented")
 }
 func (UnimplementedPatientServiceServer) mustEmbedUnimplementedPatientServiceServer() {}
 
@@ -191,42 +158,6 @@ func _PatientService_OutpatientMedicalRecordInfo_Handler(srv interface{}, ctx co
 	return interceptor(ctx, in, info, handler)
 }
 
-func _PatientService_CreatePatientArchives_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(CreatePatientArchivesRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(PatientServiceServer).CreatePatientArchives(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/zeus.patient.PatientService/CreatePatientArchives",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(PatientServiceServer).CreatePatientArchives(ctx, req.(*CreatePatientArchivesRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _PatientService_UpdatePatientArchives_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(UpdatePatientArchivesRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(PatientServiceServer).UpdatePatientArchives(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/zeus.patient.PatientService/UpdatePatientArchives",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(PatientServiceServer).UpdatePatientArchives(ctx, req.(*UpdatePatientArchivesRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
 // PatientService_ServiceDesc is the grpc.ServiceDesc for PatientService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -245,14 +176,6 @@ var PatientService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "OutpatientMedicalRecordInfo",
 			Handler:    _PatientService_OutpatientMedicalRecordInfo_Handler,
-		},
-		{
-			MethodName: "CreatePatientArchives",
-			Handler:    _PatientService_CreatePatientArchives_Handler,
-		},
-		{
-			MethodName: "UpdatePatientArchives",
-			Handler:    _PatientService_UpdatePatientArchives_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

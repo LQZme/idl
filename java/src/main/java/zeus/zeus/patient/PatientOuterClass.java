@@ -34567,7 +34567,7 @@ public final class PatientOuterClass {
       "od_name\030& \001(\t\022\033\n\023tmc_use_method_name\030\' \001" +
       "(\t\"a\n\024MedicalRecordInspect\0229\n\014inspect_in" +
       "fo\030\001 \001(\0132#.data.medical.TMedicalRecordIn" +
-      "spect\022\016\n\006status\030\002 \001(\0032\203\006\n\016PatientService" +
+      "spect\022\016\n\006status\030\002 \001(\0032\370\003\n\016PatientService" +
       "\022l\n\013PatientList\022 .zeus.patient.PatientLi" +
       "stRequest\032!.zeus.patient.PatientListResp" +
       "onse\"\030\202\323\344\223\002\022\022\020/v1/patient/list\022\266\001\n\033Outpa" +
@@ -34580,16 +34580,9 @@ public final class PatientOuterClass {
       "RecordInfoRequest\032%.zeus.patient.Outpati" +
       "entMedicalRecord\"F\202\323\344\223\002@\022>/v1/outpatient" +
       "/medical_record/{patient_id}/{medical_re" +
-      "cord_id}\022\202\001\n\025CreatePatientArchives\022*.zeu" +
-      "s.patient.CreatePatientArchivesRequest\032\026" +
-      ".google.protobuf.Empty\"%\202\323\344\223\002\037\"\032/v1/pati" +
-      "ent/archives/creat:\001*\022\203\001\n\025UpdatePatientA" +
-      "rchives\022*.zeus.patient.UpdatePatientArch" +
-      "ivesRequest\032\026.google.protobuf.Empty\"&\202\323\344" +
-      "\223\002 \"\033/v1/patient/archives/update:\001*BQ\n\014z" +
-      "eus.patientB\021PatientOuterClassZ.gitlab.y" +
-      "zygs.com/physician/idl/go/zeus/patientb\006" +
-      "proto3"
+      "cord_id}BQ\n\014zeus.patientB\021PatientOuterCl" +
+      "assZ.gitlab.yzygs.com/physician/idl/go/z" +
+      "eus/patientb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
