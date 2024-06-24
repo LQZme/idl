@@ -618,15 +618,15 @@ func (m *TicketInfo) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for DockerCode
+	// no validation rules for DoctorCode
 
-	// no validation rules for DockerName
+	// no validation rules for DoctorName
 
 	// no validation rules for Postion
 
-	// no validation rules for DockerDesc
+	// no validation rules for DoctorDesc
 
-	// no validation rules for DockerAvatar
+	// no validation rules for DoctorAvatar
 
 	for idx, item := range m.GetTimeInfo() {
 		_, _ = idx, item

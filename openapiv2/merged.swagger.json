@@ -43618,19 +43618,19 @@
 		},
 		"mini_programTicketInfo": {
 			"properties": {
-				"docker_avatar": {
+				"doctor_avatar": {
 					"title": "用户头像",
 					"type": "string"
 				},
-				"docker_code": {
+				"doctor_code": {
 					"title": "医生code",
 					"type": "string"
 				},
-				"docker_desc": {
+				"doctor_desc": {
 					"title": "医生描述",
 					"type": "string"
 				},
-				"docker_name": {
+				"doctor_name": {
 					"title": "医生名称",
 					"type": "string"
 				},
