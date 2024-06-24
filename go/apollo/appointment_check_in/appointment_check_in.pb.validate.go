@@ -2021,6 +2021,8 @@ func (m *PatientList) validate(all bool) error {
 
 	// no validation rules for VisitRecord
 
+	// no validation rules for Age
+
 	if len(errors) > 0 {
 		return PatientListMultiError(errors)
 	}

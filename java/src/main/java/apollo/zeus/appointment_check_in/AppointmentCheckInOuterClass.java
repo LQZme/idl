@@ -26261,6 +26261,16 @@ public final class AppointmentCheckInOuterClass {
      */
     com.google.protobuf.ByteString
         getVisitRecordBytes();
+
+    /**
+     * <pre>
+     * 年龄
+     * </pre>
+     *
+     * <code>int64 age = 3;</code>
+     * @return The age.
+     */
+    long getAge();
   }
   /**
    * Protobuf type {@code apollo.appointment_check_in.PatientList}
@@ -26383,6 +26393,21 @@ public final class AppointmentCheckInOuterClass {
       }
     }
 
+    public static final int AGE_FIELD_NUMBER = 3;
+    private long age_ = 0L;
+    /**
+     * <pre>
+     * 年龄
+     * </pre>
+     *
+     * <code>int64 age = 3;</code>
+     * @return The age.
+     */
+    @java.lang.Override
+    public long getAge() {
+      return age_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -26403,6 +26428,9 @@ public final class AppointmentCheckInOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(visitRecord_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, visitRecord_);
       }
+      if (age_ != 0L) {
+        output.writeInt64(3, age_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -26418,6 +26446,10 @@ public final class AppointmentCheckInOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(visitRecord_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, visitRecord_);
+      }
+      if (age_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(3, age_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -26441,6 +26473,8 @@ public final class AppointmentCheckInOuterClass {
       }
       if (!getVisitRecord()
           .equals(other.getVisitRecord())) return false;
+      if (getAge()
+          != other.getAge()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -26458,6 +26492,9 @@ public final class AppointmentCheckInOuterClass {
       }
       hash = (37 * hash) + VISIT_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + getVisitRecord().hashCode();
+      hash = (37 * hash) + AGE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAge());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -26595,6 +26632,7 @@ public final class AppointmentCheckInOuterClass {
           itemsBuilder_ = null;
         }
         visitRecord_ = "";
+        age_ = 0L;
         return this;
       }
 
@@ -26635,6 +26673,9 @@ public final class AppointmentCheckInOuterClass {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.visitRecord_ = visitRecord_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.age_ = age_;
         }
       }
 
@@ -26690,6 +26731,9 @@ public final class AppointmentCheckInOuterClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (other.getAge() != 0L) {
+          setAge(other.getAge());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -26728,6 +26772,11 @@ public final class AppointmentCheckInOuterClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
+              case 24: {
+                age_ = input.readInt64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -26991,6 +27040,50 @@ public final class AppointmentCheckInOuterClass {
         onChanged();
         return this;
       }
+
+      private long age_ ;
+      /**
+       * <pre>
+       * 年龄
+       * </pre>
+       *
+       * <code>int64 age = 3;</code>
+       * @return The age.
+       */
+      @java.lang.Override
+      public long getAge() {
+        return age_;
+      }
+      /**
+       * <pre>
+       * 年龄
+       * </pre>
+       *
+       * <code>int64 age = 3;</code>
+       * @param value The age to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAge(long value) {
+
+        age_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 年龄
+       * </pre>
+       *
+       * <code>int64 age = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAge() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        age_ = 0L;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -27225,48 +27318,48 @@ public final class AppointmentCheckInOuterClass {
       "octor_code\030\003 \003(\t\022\014\n\004date\030\004 \001(\t\"g\n\026GetPat" +
       "ientInfoResponse\022\r\n\005total\030\001 \001(\003\022>\n\014patie" +
       "nt_list\030\002 \003(\0132(.apollo.appointment_check" +
-      "_in.PatientList\"X\n\013PatientList\0223\n\005items\030" +
+      "_in.PatientList\"e\n\013PatientList\0223\n\005items\030" +
       "\001 \001(\0132$.data.medical.TMedicalRecordUserI" +
-      "nfo\022\024\n\014visit_record\030\002 \001(\t2\374\n\n\031Appointmen" +
-      "tCheckInService\022\202\001\n\004List\022(.apollo.appoin" +
-      "tment_check_in.ListRequest\032).apollo.appo" +
-      "intment_check_in.ListResponse\"%\202\323\344\223\002\037\022\035/" +
-      "v1/appointment_check_in/list\022\214\001\n\007ListOwn" +
-      "\022+.apollo.appointment_check_in.ListOwnRe" +
+      "nfo\022\024\n\014visit_record\030\002 \001(\t\022\013\n\003age\030\003 \001(\0032\374" +
+      "\n\n\031AppointmentCheckInService\022\202\001\n\004List\022(." +
+      "apollo.appointment_check_in.ListRequest\032" +
+      ").apollo.appointment_check_in.ListRespon" +
+      "se\"%\202\323\344\223\002\037\022\035/v1/appointment_check_in/lis" +
+      "t\022\214\001\n\007ListOwn\022+.apollo.appointment_check" +
+      "_in.ListOwnRequest\032).apollo.appointment_" +
+      "check_in.ListResponse\")\202\323\344\223\002#\022!/v1/appoi" +
+      "ntment_check_in/list_own\022\261\001\n\023IsAppointme" +
+      "ntDirect\0227.apollo.appointment_check_in.I" +
+      "sAppointmentDirectRequest\032).apollo.appoi" +
+      "ntment_check_in.ListResponse\"6\202\323\344\223\0020\022./v" +
+      "1/appointment_check_in/is_appointment_di" +
+      "rect\022\275\001\n\027IsAppointmentScheduling\022;.apoll" +
+      "o.appointment_check_in.IsAppointmentSche" +
+      "dulingRequest\032).apollo.appointment_check" +
+      "_in.ListResponse\":\202\323\344\223\0024\0222/v1/appointmen" +
+      "t_check_in/is_appointment_scheduling\022\263\001\n" +
+      "\020RemainingTickets\0224.apollo.appointment_c" +
+      "heck_in.RemainingTicketsRequest\0325.apollo" +
+      ".appointment_check_in.RemainingTicketsRe" +
+      "sponse\"2\202\323\344\223\002,\022*/v1/appointment_check_in" +
+      "/remaining_tickets\022k\n\013GetByDoctor\022/.apol" +
+      "lo.appointment_check_in.GetByDoctorReque" +
+      "st\032).apollo.appointment_check_in.ListRes" +
+      "ponse\"\000\022\255\001\n\016GetPatientInfo\0220.data.medica" +
+      "l.QueryTMedicalRecordUserInfoRequest\0323.a" +
+      "pollo.appointment_check_in.GetPatientInf" +
+      "oResponse\"4\202\323\344\223\002.\")/v1/appointment_check" +
+      "_in/get_patient_info:\001*\022q\n\006Create\022*.apol" +
+      "lo.appointment_check_in.CreateRequest\032\026." +
+      "google.protobuf.Empty\"#\202\323\344\223\002\035\"\030/v1/appoi" +
+      "ntment_check_in:\001*\022\220\001\n\014UpdateStatus\0220.ap" +
+      "ollo.appointment_check_in.UpdateStatusRe" +
       "quest\032).apollo.appointment_check_in.List" +
-      "Response\")\202\323\344\223\002#\022!/v1/appointment_check_" +
-      "in/list_own\022\261\001\n\023IsAppointmentDirect\0227.ap" +
-      "ollo.appointment_check_in.IsAppointmentD" +
-      "irectRequest\032).apollo.appointment_check_" +
-      "in.ListResponse\"6\202\323\344\223\0020\022./v1/appointment" +
-      "_check_in/is_appointment_direct\022\275\001\n\027IsAp" +
-      "pointmentScheduling\022;.apollo.appointment" +
-      "_check_in.IsAppointmentSchedulingRequest" +
-      "\032).apollo.appointment_check_in.ListRespo" +
-      "nse\":\202\323\344\223\0024\0222/v1/appointment_check_in/is" +
-      "_appointment_scheduling\022\263\001\n\020RemainingTic" +
-      "kets\0224.apollo.appointment_check_in.Remai" +
-      "ningTicketsRequest\0325.apollo.appointment_" +
-      "check_in.RemainingTicketsResponse\"2\202\323\344\223\002" +
-      ",\022*/v1/appointment_check_in/remaining_ti" +
-      "ckets\022k\n\013GetByDoctor\022/.apollo.appointmen" +
-      "t_check_in.GetByDoctorRequest\032).apollo.a" +
-      "ppointment_check_in.ListResponse\"\000\022\255\001\n\016G" +
-      "etPatientInfo\0220.data.medical.QueryTMedic" +
-      "alRecordUserInfoRequest\0323.apollo.appoint" +
-      "ment_check_in.GetPatientInfoResponse\"4\202\323" +
-      "\344\223\002.\")/v1/appointment_check_in/get_patie" +
-      "nt_info:\001*\022q\n\006Create\022*.apollo.appointmen" +
-      "t_check_in.CreateRequest\032\026.google.protob" +
-      "uf.Empty\"#\202\323\344\223\002\035\"\030/v1/appointment_check_" +
-      "in:\001*\022\220\001\n\014UpdateStatus\0220.apollo.appointm" +
-      "ent_check_in.UpdateStatusRequest\032).apoll" +
-      "o.appointment_check_in.ListResponse\"#\202\323\344" +
-      "\223\002\035\032\030/v1/appointment_check_in:\001*Bx\n\031zeus" +
-      ".appointment_check_inB\034AppointmentCheckI" +
-      "nOuterClassZ=gitlab.yzygs.com/physician/" +
-      "idl/go/apollo/appointment_check_inb\006prot" +
-      "o3"
+      "Response\"#\202\323\344\223\002\035\032\030/v1/appointment_check_" +
+      "in:\001*Bx\n\031zeus.appointment_check_inB\034Appo" +
+      "intmentCheckInOuterClassZ=gitlab.yzygs.c" +
+      "om/physician/idl/go/apollo/appointment_c" +
+      "heck_inb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -27372,7 +27465,7 @@ public final class AppointmentCheckInOuterClass {
     internal_static_apollo_appointment_check_in_PatientList_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_appointment_check_in_PatientList_descriptor,
-        new java.lang.String[] { "Items", "VisitRecord", });
+        new java.lang.String[] { "Items", "VisitRecord", "Age", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

@@ -23343,6 +23343,11 @@
 		},
 		"appointment_check_inPatientList": {
 			"properties": {
+				"age": {
+					"format": "int64",
+					"title": "年龄",
+					"type": "string"
+				},
 				"items": {
 					"$ref": "#/definitions/medicalTMedicalRecordUserInfo",
 					"title": "患者档案信息"
