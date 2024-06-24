@@ -8,6 +8,7 @@ package patient
 
 import (
 	context "context"
+	data "gitlab.yzygs.com/physician/idl/go/data"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -31,6 +32,8 @@ type PatientServiceClient interface {
 	OutpatientMedicalRecordInfo(ctx context.Context, in *OutpatientMedicalRecordInfoRequest, opts ...grpc.CallOption) (*OutpatientMedicalRecord, error)
 	// 新建患者档案
 	CreateUpdatePatientArchives(ctx context.Context, in *CreateUpdatePatientArchivesRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 通过患者id获取患者基本信息数据
+	GetPatientArchivesInfo(ctx context.Context, in *data.GetTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.TMedicalRecordUserInfo, error)
 }
 
 type patientServiceClient struct {
@@ -77,6 +80,15 @@ func (c *patientServiceClient) CreateUpdatePatientArchives(ctx context.Context, 
 	return out, nil
 }
 
+func (c *patientServiceClient) GetPatientArchivesInfo(ctx context.Context, in *data.GetTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.TMedicalRecordUserInfo, error) {
+	out := new(data.TMedicalRecordUserInfo)
+	err := c.cc.Invoke(ctx, "/zeus.patient.PatientService/GetPatientArchivesInfo", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // PatientServiceServer is the server API for PatientService service.
 // All implementations must embed UnimplementedPatientServiceServer
 // for forward compatibility
@@ -89,6 +101,8 @@ type PatientServiceServer interface {
 	OutpatientMedicalRecordInfo(context.Context, *OutpatientMedicalRecordInfoRequest) (*OutpatientMedicalRecord, error)
 	// 新建患者档案
 	CreateUpdatePatientArchives(context.Context, *CreateUpdatePatientArchivesRequest) (*emptypb.Empty, error)
+	// 通过患者id获取患者基本信息数据
+	GetPatientArchivesInfo(context.Context, *data.GetTMedicalRecordUserInfoRequest) (*data.TMedicalRecordUserInfo, error)
 	mustEmbedUnimplementedPatientServiceServer()
 }
 
@@ -107,6 +121,9 @@ func (UnimplementedPatientServiceServer) OutpatientMedicalRecordInfo(context.Con
 }
 func (UnimplementedPatientServiceServer) CreateUpdatePatientArchives(context.Context, *CreateUpdatePatientArchivesRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdatePatientArchives not implemented")
+}
+func (UnimplementedPatientServiceServer) GetPatientArchivesInfo(context.Context, *data.GetTMedicalRecordUserInfoRequest) (*data.TMedicalRecordUserInfo, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetPatientArchivesInfo not implemented")
 }
 func (UnimplementedPatientServiceServer) mustEmbedUnimplementedPatientServiceServer() {}
 
@@ -193,6 +210,24 @@ func _PatientService_CreateUpdatePatientArchives_Handler(srv interface{}, ctx co
 	return interceptor(ctx, in, info, handler)
 }
 
+func _PatientService_GetPatientArchivesInfo_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(data.GetTMedicalRecordUserInfoRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PatientServiceServer).GetPatientArchivesInfo(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.patient.PatientService/GetPatientArchivesInfo",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PatientServiceServer).GetPatientArchivesInfo(ctx, req.(*data.GetTMedicalRecordUserInfoRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // PatientService_ServiceDesc is the grpc.ServiceDesc for PatientService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -215,6 +250,10 @@ var PatientService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "CreateUpdatePatientArchives",
 			Handler:    _PatientService_CreateUpdatePatientArchives_Handler,
+		},
+		{
+			MethodName: "GetPatientArchivesInfo",
+			Handler:    _PatientService_GetPatientArchivesInfo_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

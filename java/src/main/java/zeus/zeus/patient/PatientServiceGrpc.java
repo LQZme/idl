@@ -139,6 +139,37 @@ public final class PatientServiceGrpc {
     return getCreateUpdatePatientArchivesMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest,
+      data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> getGetPatientArchivesInfoMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetPatientArchivesInfo",
+      requestType = data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest.class,
+      responseType = data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest,
+      data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> getGetPatientArchivesInfoMethod() {
+    io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> getGetPatientArchivesInfoMethod;
+    if ((getGetPatientArchivesInfoMethod = PatientServiceGrpc.getGetPatientArchivesInfoMethod) == null) {
+      synchronized (PatientServiceGrpc.class) {
+        if ((getGetPatientArchivesInfoMethod = PatientServiceGrpc.getGetPatientArchivesInfoMethod) == null) {
+          PatientServiceGrpc.getGetPatientArchivesInfoMethod = getGetPatientArchivesInfoMethod =
+              io.grpc.MethodDescriptor.<data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetPatientArchivesInfo"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance()))
+              .setSchemaDescriptor(new PatientServiceMethodDescriptorSupplier("GetPatientArchivesInfo"))
+              .build();
+        }
+      }
+    }
+    return getGetPatientArchivesInfoMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -227,6 +258,16 @@ public final class PatientServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateUpdatePatientArchivesMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     *通过患者id获取患者基本信息数据
+     * </pre>
+     */
+    public void getPatientArchivesInfo(data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetPatientArchivesInfoMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -257,6 +298,13 @@ public final class PatientServiceGrpc {
                 zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_CREATE_UPDATE_PATIENT_ARCHIVES)))
+          .addMethod(
+            getGetPatientArchivesInfoMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest,
+                data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo>(
+                  this, METHODID_GET_PATIENT_ARCHIVES_INFO)))
           .build();
     }
   }
@@ -318,6 +366,17 @@ public final class PatientServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateUpdatePatientArchivesMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     *通过患者id获取患者基本信息数据
+     * </pre>
+     */
+    public void getPatientArchivesInfo(data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetPatientArchivesInfoMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -372,6 +431,16 @@ public final class PatientServiceGrpc {
     public com.google.protobuf.Empty createUpdatePatientArchives(zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateUpdatePatientArchivesMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *通过患者id获取患者基本信息数据
+     * </pre>
+     */
+    public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo getPatientArchivesInfo(data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetPatientArchivesInfoMethod(), getCallOptions(), request);
     }
   }
 
@@ -432,12 +501,24 @@ public final class PatientServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateUpdatePatientArchivesMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     *通过患者id获取患者基本信息数据
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> getPatientArchivesInfo(
+        data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetPatientArchivesInfoMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_PATIENT_LIST = 0;
   private static final int METHODID_OUTPATIENT_MEDICAL_RECORD_LIST = 1;
   private static final int METHODID_OUTPATIENT_MEDICAL_RECORD_INFO = 2;
   private static final int METHODID_CREATE_UPDATE_PATIENT_ARCHIVES = 3;
+  private static final int METHODID_GET_PATIENT_ARCHIVES_INFO = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -471,6 +552,10 @@ public final class PatientServiceGrpc {
         case METHODID_CREATE_UPDATE_PATIENT_ARCHIVES:
           serviceImpl.createUpdatePatientArchives((zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_GET_PATIENT_ARCHIVES_INFO:
+          serviceImpl.getPatientArchivesInfo((data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -537,6 +622,7 @@ public final class PatientServiceGrpc {
               .addMethod(getOutpatientMedicalRecordListMethod())
               .addMethod(getOutpatientMedicalRecordInfoMethod())
               .addMethod(getCreateUpdatePatientArchivesMethod())
+              .addMethod(getGetPatientArchivesInfoMethod())
               .build();
         }
       }
