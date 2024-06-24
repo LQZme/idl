@@ -79,6 +79,32 @@ service PlanService {
       body: "*"
     };
   };
+
+  // 获取启用的方案详情
+  rpc GetEnablePlanList(GetPlanByCodeRequest) returns (GetEnablePlanListResponse){};
+}
+
+message GetEnablePlanListRequest {
+  //编码
+  repeated string planCodeList = 1;
+}
+
+message GetEnablePlanListResponse {
+  // 方案列表
+  repeated ExternalTreatmentPlan enableList = 1;
+}
+
+message ListPlanRequest {
+  int32 page = 1;
+  int32 page_size = 2;
+  // 机构code
+  string mechanism_code = 3;
+  // 方案名称
+  string plan_name = 4;
+  // 方案类型
+  int32 type = 5;
+  // 创建人
+  string creator = 6;
 }
 
 message ExternalTreatmentPlanInfoAndroidReq {
@@ -106,6 +132,8 @@ message GetPlanByCodeRequest {
   // 项目编码
   string plan_code = 1;
 }
+
+
 
 message ExternalTreatmentPlanInfoReq {
   int32 page = 1;
@@ -371,3 +399,4 @@ message ListPlanResponse {
   // 方案列表
   repeated ExternalTreatmentPlan items = 2;
 }
+
