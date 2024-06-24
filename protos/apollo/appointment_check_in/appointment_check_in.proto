@@ -119,6 +119,7 @@ message AppointmentCheckIn {
 
 message CreateRequest {
   int64 appointment_id = 1;
+  data.medical.TMedicalRecordUserInfo register_info = 20; // 挂号人
   data.medical.TMedicalRecordUserInfo patient_info = 2; // 患者信息
   string expected_arrival_time = 3; // 预计到诊时间
   string dept_id = 4; // 就诊科室id
@@ -165,6 +166,7 @@ message AppointmentList {
   repeated PlanList plan = 7; // 具体计划
   string dept_id = 8; // 科室id
   string dept_name = 9; // 科室名称
+  float price = 10; // 价格
 }
 
 message PlanList {
