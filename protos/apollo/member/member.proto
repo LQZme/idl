@@ -18,6 +18,14 @@ service MemberService {
 		};
 	};
 
+	// 用户绑定科室和类型
+	rpc MemberBindDepartmentAndType (MemberBindDepartmentAndTypeRequest) returns (google.protobuf.Empty) {
+		option (google.api.http) = {
+			post: "/v1/member/bind/department/type"
+			body: "*"
+		};
+	};
+
 }
 
 // 用户类别表
@@ -43,13 +51,14 @@ message MemberPost {
 //用户关系表
 message MemberRelation {
 	int64 id = 1;	// 关系ID
-	int64 member_id = 2;	// 用户ID
-	int64 member_type_id = 3;	// 用户类型ID
-	int64 member_post_id = 4;	// 职务ID
-	string department_code = 5;	// 科室
-	string member_avatar = 6;	// 用户头像
-	string remark = 7;	// 用户简介
-	int64 status = 8;	// 状态
+	string mechanism_code = 2; // 机构code
+	int64 member_id = 3;	// 用户ID
+	int64 member_type_id = 4;	// 用户类型ID
+	int64 member_post_id = 5;	// 职务ID
+	string department_code = 6;	// 科室
+	string member_avatar = 7;	// 用户头像
+	string remark = 8;	// 用户简介
+	int64 status = 9;	// 状态
 }
 
 message ListRequest {
@@ -89,6 +98,16 @@ message MemberItem {
 message ListResponse {
 	int32 total = 1;	// 总数
 	repeated MemberItem members = 2;	// 用户列表
+}
+
+message MemberBindDepartmentAndTypeRequest {
+	int64 member_id = 1;	// 用户ID
+	int64 member_type_id = 2;	// 用户类型ID
+	int64 member_post_id = 3;	// 用户职务ID
+	string department_code = 4;	// 科室code
+	string member_avatar = 5;	// 用户头像
+	string remark = 6;	// 用户简介
+	string mechanism_code = 7; // 机构code
 }
 
 
