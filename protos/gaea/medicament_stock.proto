@@ -162,6 +162,14 @@ message DetailRequest {
   string medicamentCode = 1;
   // 机构code
   string mechanismCode = 2;
+  // 药房Code
+  string departmentCode = 3;
+  // 页码
+  // @gotags: binding:"required"
+  int32 page = 4;
+  // 每页条数
+  // @gotags: binding:"required"
+  int32 pageSize = 5;
 }
 message MedicamentStockRequest {
   // 页码
