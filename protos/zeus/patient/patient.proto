@@ -42,6 +42,13 @@ service PatientService {
     };
   };
 
+  //通过患者id获取患者基本信息数据
+  rpc GetPatientArchivesInfo(data.medical.GetTMedicalRecordUserInfoRequest) returns (data.medical.TMedicalRecordUserInfo) {
+    option (google.api.http) = {
+      get: "/v1/patient/archives/{patientId}"
+    };
+  };
+
 }
 
 
