@@ -20,7 +20,7 @@ service AppointmentCheckInService {
   };
 
   // 查询我的预约列表
-  rpc ListOwn(ListRequest) returns(ListResponse) {
+  rpc ListOwn(ListOwnRequest) returns(ListResponse) {
     option (google.api.http) = {
       get: "/v1/appointment_check_in/list_own"
     };
@@ -68,6 +68,19 @@ service AppointmentCheckInService {
 }
 
 message ListRequest {
+  int64 page = 1; // 页数
+  int64 page_size = 2; // 页大小
+  string patient_name = 3; // 患者姓名
+  string phone = 4; // 手机号
+  string dept_id = 5; // 就诊科室id
+  string start_time = 6; // 开始时间
+  string end_time = 7; // 结束时间
+  int64 appointment_status = 8; // 预约状态：0全部 1已预约 2已签到 -1已取消
+  string mechanism_code = 9; // 机构code
+  string patient_id = 10; // 患者id
+}
+
+message ListOwnRequest {
   int64 appointment_status = 1; // 预约状态：0全部 1已预约 2已签到 -1已取消
   string patient_id = 2; // 患者id
 }
