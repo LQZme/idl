@@ -35,6 +35,244 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on GetEnablePlanListRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetEnablePlanListRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetEnablePlanListRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetEnablePlanListRequestMultiError, or nil if none found.
+func (m *GetEnablePlanListRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetEnablePlanListRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if len(errors) > 0 {
+		return GetEnablePlanListRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetEnablePlanListRequestMultiError is an error wrapping multiple validation
+// errors returned by GetEnablePlanListRequest.ValidateAll() if the designated
+// constraints aren't met.
+type GetEnablePlanListRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetEnablePlanListRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetEnablePlanListRequestMultiError) AllErrors() []error { return m }
+
+// GetEnablePlanListRequestValidationError is the validation error returned by
+// GetEnablePlanListRequest.Validate if the designated constraints aren't met.
+type GetEnablePlanListRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetEnablePlanListRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetEnablePlanListRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetEnablePlanListRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetEnablePlanListRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetEnablePlanListRequestValidationError) ErrorName() string {
+	return "GetEnablePlanListRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetEnablePlanListRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetEnablePlanListRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetEnablePlanListRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetEnablePlanListRequestValidationError{}
+
+// Validate checks the field values on GetEnablePlanListResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetEnablePlanListResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetEnablePlanListResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetEnablePlanListResponseMultiError, or nil if none found.
+func (m *GetEnablePlanListResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetEnablePlanListResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetEnableList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, GetEnablePlanListResponseValidationError{
+						field:  fmt.Sprintf("EnableList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, GetEnablePlanListResponseValidationError{
+						field:  fmt.Sprintf("EnableList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return GetEnablePlanListResponseValidationError{
+					field:  fmt.Sprintf("EnableList[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return GetEnablePlanListResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetEnablePlanListResponseMultiError is an error wrapping multiple validation
+// errors returned by GetEnablePlanListResponse.ValidateAll() if the
+// designated constraints aren't met.
+type GetEnablePlanListResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetEnablePlanListResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetEnablePlanListResponseMultiError) AllErrors() []error { return m }
+
+// GetEnablePlanListResponseValidationError is the validation error returned by
+// GetEnablePlanListResponse.Validate if the designated constraints aren't met.
+type GetEnablePlanListResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetEnablePlanListResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetEnablePlanListResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetEnablePlanListResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetEnablePlanListResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetEnablePlanListResponseValidationError) ErrorName() string {
+	return "GetEnablePlanListResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetEnablePlanListResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetEnablePlanListResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetEnablePlanListResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetEnablePlanListResponseValidationError{}
+
 // Validate checks the field values on ExternalTreatmentPlanInfoAndroidReq with
 // the rules defined in the proto definition for this message. If any rules
 // are violated, the first error encountered is returned, or nil if there are

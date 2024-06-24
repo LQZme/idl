@@ -965,6 +965,19 @@
       },
       "title": "生命能量5s疗法和九象5S特色调理"
     },
+    "thalloGetEnablePlanListResponse": {
+      "type": "object",
+      "properties": {
+        "enableList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloExternalTreatmentPlan"
+          },
+          "title": "方案列表"
+        }
+      }
+    },
     "thalloListPlanResponse": {
       "type": "object",
       "properties": {

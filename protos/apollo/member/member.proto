@@ -113,7 +113,8 @@ message MemberBindDepartmentAndTypeRequest {
 
 message MemberListByDepartmentAttributesRequest {
 	string mechanism_code = 1; // 机构code
-	string department_attributes_code = 2; // 科室属性code
+	string namespace = 2; //命名空间
+	string department_attributes_code = 3; // 科室属性code
 }
 
 

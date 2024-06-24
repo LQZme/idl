@@ -15730,6 +15730,13 @@
 						"type": "string"
 					},
 					{
+						"description": "命名空间",
+						"in": "query",
+						"name": "namespace",
+						"required": false,
+						"type": "string"
+					},
+					{
 						"description": "科室属性code",
 						"in": "query",
 						"name": "department_attributes_code",
@@ -49060,6 +49067,19 @@
 						"$ref": "#/definitions/GetAuthTypeResponseGetAuthTypeList",
 						"type": "object"
 					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"thalloGetEnablePlanListResponse": {
+			"properties": {
+				"enableList": {
+					"items": {
+						"$ref": "#/definitions/thalloExternalTreatmentPlan",
+						"type": "object"
+					},
+					"title": "方案列表",
 					"type": "array"
 				}
 			},
