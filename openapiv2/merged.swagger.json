@@ -29485,6 +29485,9 @@
 				"total_dosage": {
 					"format": "int32",
 					"type": "integer"
+				},
+				"total_price": {
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -29742,9 +29745,11 @@
 				"drug_name": {
 					"type": "string"
 				},
+				"price": {
+					"type": "string"
+				},
 				"quantity": {
-					"format": "int32",
-					"type": "integer"
+					"type": "string"
 				},
 				"unit": {
 					"type": "string"

@@ -606,6 +606,9 @@
           "type": "integer",
           "format": "int32"
         },
+        "total_price": {
+          "type": "string"
+        },
         "audit_user": {
           "type": "string"
         },
@@ -876,10 +879,12 @@
           "type": "string"
         },
         "quantity": {
-          "type": "integer",
-          "format": "int32"
+          "type": "string"
         },
         "unit": {
+          "type": "string"
+        },
+        "price": {
           "type": "string"
         }
       }
