@@ -6970,40 +6970,6 @@
 				]
 			}
 		},
-		"/v1/diagnosis_classes/reference_status/bath_change": {
-			"put": {
-				"operationId": "DiagnosisClassesService_BathChangeReferenceStatus",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/diagnosis_classesbatchChangeReferenceStatusRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "班次 引用状态批量修改",
-				"tags": [
-					"DiagnosisClassesService"
-				]
-			}
-		},
 		"/v1/doctor_schedule": {
 			"get": {
 				"operationId": "DoctorScheduleService_ScheduleList",
@@ -9059,6 +9025,43 @@
 					}
 				},
 				"summary": "保存外治方案",
+				"tags": [
+					"MedicalAdviceService"
+				]
+			}
+		},
+		"/v1/external_treatment_medical_advice/calculate/price": {
+			"get": {
+				"operationId": "MedicalAdviceService_CalculatePrice",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "search_body",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloSearchPlanResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
 				"tags": [
 					"MedicalAdviceService"
 				]
@@ -12718,6 +12721,30 @@
 				]
 			}
 		},
+		"/v1/login_out": {
+			"get": {
+				"operationId": "MiniProgramService_LoginOut",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "小程序登出",
+				"tags": [
+					"MiniProgramService"
+				]
+			}
+		},
 		"/v1/mammary_risk": {
 			"get": {
 				"operationId": "MammaryDictService_MammaryRisk",
@@ -15730,6 +15757,13 @@
 						"type": "string"
 					},
 					{
+						"description": "命名空间",
+						"in": "query",
+						"name": "namespace",
+						"required": false,
+						"type": "string"
+					},
+					{
 						"description": "科室属性code",
 						"in": "query",
 						"name": "department_attributes_code",
@@ -15847,15 +15881,11 @@
 						"type": "string"
 					},
 					{
-						"collectionFormat": "multi",
-						"description": "用户用户名",
+						"description": "命名空间",
 						"in": "query",
-						"items": {
-							"type": "string"
-						},
-						"name": "usernames",
+						"name": "namespace",
 						"required": false,
-						"type": "array"
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -16815,16 +16845,16 @@
 				]
 			}
 		},
-		"/v1/patient/archives/creat": {
+		"/v1/patient/archives/creat_update": {
 			"post": {
-				"operationId": "PatientService_CreatePatientArchives",
+				"operationId": "PatientService_CreateUpdatePatientArchives",
 				"parameters": [
 					{
 						"in": "body",
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/patientCreatePatientArchivesRequest"
+							"$ref": "#/definitions/patientCreateUpdatePatientArchivesRequest"
 						}
 					}
 				],
@@ -16844,40 +16874,6 @@
 					}
 				},
 				"summary": "新建患者档案",
-				"tags": [
-					"PatientService"
-				]
-			}
-		},
-		"/v1/patient/archives/update": {
-			"post": {
-				"operationId": "PatientService_UpdatePatientArchives",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/patientUpdatePatientArchivesRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "更新患者档案",
 				"tags": [
 					"PatientService"
 				]
@@ -17171,11 +17167,10 @@
 					},
 					{
 						"description": "处方类型",
-						"format": "int32",
 						"in": "query",
 						"name": "prescription_type",
 						"required": false,
-						"type": "integer"
+						"type": "string"
 					},
 					{
 						"description": "机构code",
@@ -17193,9 +17188,16 @@
 					},
 					{
 						"description": "缴费状态",
-						"format": "int32",
 						"in": "query",
 						"name": "payment_state",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "处方状态",
+						"format": "int32",
+						"in": "query",
+						"name": "prescription_state",
 						"required": false,
 						"type": "integer"
 					},
@@ -17218,7 +17220,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/gaeaPrescriptionDetailListResponse"
+							"$ref": "#/definitions/gaeaPrescriptionListResponse"
 						}
 					},
 					"default": {
@@ -19548,6 +19550,116 @@
 				]
 			}
 		},
+		"/v1/system_rbac/org/{org_code}/users/{user_id}": {
+			"get": {
+				"operationId": "SystemRBACService_FetchUser",
+				"parameters": [
+					{
+						"description": "机构",
+						"in": "path",
+						"name": "org_code",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"description": "用户id",
+						"format": "int64",
+						"in": "path",
+						"name": "user_id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/apollosystem_rbacUser"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "FetchUser 获取用户详情",
+				"tags": [
+					"SystemRBACService"
+				]
+			},
+			"put": {
+				"operationId": "SystemRBACService_UpdateUser",
+				"parameters": [
+					{
+						"description": "机构code",
+						"in": "path",
+						"name": "org_code",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"description": "用户id",
+						"format": "int64",
+						"in": "path",
+						"name": "user_id",
+						"required": true,
+						"type": "string"
+					},
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"properties": {
+								"avatar": {
+									"title": "用户头像",
+									"type": "string"
+								},
+								"position": {
+									"$ref": "#/definitions/system_rbacUpdateUserRequestPosition",
+									"title": "用户职务"
+								},
+								"profile": {
+									"title": "用简介",
+									"type": "string"
+								},
+								"status": {
+									"format": "int64",
+									"title": "用户状态",
+									"type": "string"
+								},
+								"user_type": {
+									"$ref": "#/definitions/system_rbacUpdateUserRequestUserType",
+									"title": "用户类型"
+								}
+							},
+							"type": "object"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "UpdateUser 更新用户",
+				"tags": [
+					"SystemRBACService"
+				]
+			}
+		},
 		"/v1/system_rbac/resource": {
 			"get": {
 				"operationId": "SystemRBACService_ListResources",
@@ -19967,7 +20079,7 @@
 				"operationId": "SystemRBACService_UpdateRole",
 				"parameters": [
 					{
-						"description": "角色code（或者叫做key）",
+						"description": "角色code（或者叫做key）。使用英文字符和阿拉伯数字",
 						"in": "path",
 						"name": "code",
 						"required": true,
@@ -19980,11 +20092,11 @@
 						"schema": {
 							"properties": {
 								"name": {
-									"title": "角色的name",
+									"title": "角色的name 建议使用中文来描述",
 									"type": "string"
 								},
 								"org_code": {
-									"title": "结构code。如果是全局的角色可以不用填",
+									"title": "结构code。默认为全局。当前版本非必填",
 									"type": "string"
 								},
 								"resources": {
@@ -19996,6 +20108,9 @@
 									"type": "array"
 								}
 							},
+							"required": [
+								"name"
+							],
 							"title": "CreateRoleRequest 在创建角色的时候可以选择当前角色对应的资源。当前创建角色只能是全局的",
 							"type": "object"
 						}
@@ -21125,40 +21240,6 @@
 				},
 				"name": {
 					"title": "名称",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"ListUserResponseUser": {
-			"properties": {
-				"create_time": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"name": {
-					"title": "用户昵称",
-					"type": "string"
-				},
-				"roles": {
-					"items": {
-						"$ref": "#/definitions/system_rbacListUserResponseRole",
-						"type": "object"
-					},
-					"title": "用户关联的角色",
-					"type": "array"
-				},
-				"update_time": {
-					"title": "更新时间",
-					"type": "string"
-				},
-				"user_id": {
-					"format": "int64",
-					"title": "用户id",
-					"type": "string"
-				},
-				"username": {
-					"title": "用户名",
 					"type": "string"
 				}
 			},
@@ -22685,6 +22766,68 @@
 				}
 			},
 			"title": "Role 一般在角色的详情结构体中使用",
+			"type": "object"
+		},
+		"apollosystem_rbacUser": {
+			"properties": {
+				"avatar": {
+					"title": "用户头像",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"email": {
+					"title": "用户邮箱",
+					"type": "string"
+				},
+				"name": {
+					"title": "用户昵称",
+					"type": "string"
+				},
+				"phone": {
+					"title": "用户手机号",
+					"type": "string"
+				},
+				"position": {
+					"$ref": "#/definitions/system_rbacUserPosition",
+					"title": "用户职务"
+				},
+				"profile": {
+					"title": "用简介",
+					"type": "string"
+				},
+				"roles": {
+					"items": {
+						"$ref": "#/definitions/apollosystem_rbacRole",
+						"type": "object"
+					},
+					"title": "用户关联的角色",
+					"type": "array"
+				},
+				"status": {
+					"format": "int64",
+					"title": "用户状态",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"user_id": {
+					"format": "int64",
+					"title": "用户id",
+					"type": "string"
+				},
+				"user_type": {
+					"$ref": "#/definitions/system_rbacUserUserType"
+				},
+				"username": {
+					"title": "用户名",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"appointment_check_inAppointmentCheckIn": {
@@ -26168,28 +26311,6 @@
 			},
 			"type": "object"
 		},
-		"diagnosis_classesbatchChangeReferenceStatusRequest": {
-			"properties": {
-				"ids": {
-					"items": {
-						"format": "int64",
-						"type": "string"
-					},
-					"title": "主键",
-					"type": "array"
-				},
-				"reference_status": {
-					"format": "int64",
-					"title": "班次状态 （1:启用；2:停用）",
-					"type": "string"
-				},
-				"updater": {
-					"title": "更新人",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"doctor_scheduleAppointmentInfo": {
 			"properties": {
 				"department_code": {
@@ -29137,25 +29258,9 @@
 			},
 			"type": "object"
 		},
-		"gaeaPrescriptionDetailListResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/gaeaPrescriptionInfo",
-						"type": "object"
-					},
-					"type": "array"
-				},
-				"total": {
-					"format": "int32",
-					"type": "integer"
-				}
-			},
-			"type": "object"
-		},
 		"gaeaPrescriptionDrugDetail": {
 			"properties": {
-				"batch": {
+				"batch_no": {
 					"type": "string"
 				},
 				"code": {
@@ -29183,12 +29288,23 @@
 		},
 		"gaeaPrescriptionDrugListResponse": {
 			"properties": {
+				"dosage_total": {
+					"format": "int32",
+					"type": "integer"
+				},
 				"drugs": {
 					"items": {
 						"$ref": "#/definitions/gaeaPrescriptionDrugDetail",
 						"type": "object"
 					},
 					"type": "array"
+				},
+				"drugs_total": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"machining_type": {
+					"type": "string"
 				},
 				"patient_age": {
 					"format": "int32",
@@ -29209,6 +29325,13 @@
 				},
 				"prescription_doctor": {
 					"type": "string"
+				},
+				"price_total": {
+					"type": "string"
+				},
+				"quantity_total": {
+					"format": "int32",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -29447,6 +29570,71 @@
 				"update_time": {
 					"title": "更新时间",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaPrescriptionList": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"medical_record_id": {
+					"format": "int64",
+					"title": "病历id",
+					"type": "string"
+				},
+				"patient_name": {
+					"title": "患者姓名",
+					"type": "string"
+				},
+				"patient_phone": {
+					"title": "患者手机号",
+					"type": "string"
+				},
+				"payment_state": {
+					"format": "int32",
+					"title": "缴费状态",
+					"type": "integer"
+				},
+				"payment_time": {
+					"title": "缴费时间",
+					"type": "string"
+				},
+				"prescription_doctor": {
+					"title": "开方医生",
+					"type": "string"
+				},
+				"prescription_no": {
+					"title": "处方编号",
+					"type": "string"
+				},
+				"prescription_state": {
+					"format": "int32",
+					"title": "处方状态",
+					"type": "integer"
+				},
+				"prescription_type": {
+					"format": "int32",
+					"title": "处方类型",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaPrescriptionListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/gaeaPrescriptionList",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -43563,194 +43751,6 @@
 			},
 			"type": "object"
 		},
-		"patientCreatePatientArchivesRequest": {
-			"properties": {
-				"address": {
-					"title": "详细地址",
-					"type": "string"
-				},
-				"addressType": {
-					"title": "地址类别代码CV02.01.205",
-					"type": "string"
-				},
-				"archivesDate": {
-					"title": "建档日期",
-					"type": "string"
-				},
-				"archivesUserName": {
-					"title": "建档者姓名",
-					"type": "string"
-				},
-				"birthPlace": {
-					"title": "出生地",
-					"type": "string"
-				},
-				"birthday": {
-					"title": "患者出生年月日 yyyy-MM-dd",
-					"type": "string"
-				},
-				"city": {
-					"title": "市(地区,州)",
-					"type": "string"
-				},
-				"cityId": {
-					"format": "int64",
-					"title": "市(地区,州) id",
-					"type": "string"
-				},
-				"companyName": {
-					"title": "患者工作单位",
-					"type": "string"
-				},
-				"companyPhone": {
-					"title": "患者所在公司电话(包括国际国内区号,和分机号)",
-					"type": "string"
-				},
-				"contactsName": {
-					"title": "联系人姓名",
-					"type": "string"
-				},
-				"contactsPhone": {
-					"title": "联系人手机号",
-					"type": "string"
-				},
-				"county": {
-					"title": "县(区)",
-					"type": "string"
-				},
-				"countyId": {
-					"format": "int64",
-					"title": "县(区) id",
-					"type": "string"
-				},
-				"currentAddressAdd": {
-					"title": "现地址(补充)",
-					"type": "string"
-				},
-				"domicileCity": {
-					"title": "户籍市(地区,州)",
-					"type": "string"
-				},
-				"domicileCityId": {
-					"format": "int64",
-					"title": "市(地区,州) id",
-					"type": "string"
-				},
-				"domicileCounty": {
-					"title": "户籍县(区)",
-					"type": "string"
-				},
-				"domicileCountyId": {
-					"format": "int64",
-					"title": "县(区) id",
-					"type": "string"
-				},
-				"domicileProvince": {
-					"title": "户籍省(自治区,直辖市)",
-					"type": "string"
-				},
-				"domicileProvinceId": {
-					"format": "int64",
-					"title": "省(自治区,直辖市) id",
-					"type": "string"
-				},
-				"education": {
-					"title": "文化程度编码GB/T4658",
-					"type": "string"
-				},
-				"email": {
-					"title": "邮箱",
-					"type": "string"
-				},
-				"employment": {
-					"title": "职业GB/T2261.4",
-					"type": "string"
-				},
-				"hometown": {
-					"title": "籍贯",
-					"type": "string"
-				},
-				"hometownAddress": {
-					"title": "户籍地址",
-					"type": "string"
-				},
-				"hometownAddressAdd": {
-					"title": "户籍地址（补充）",
-					"type": "string"
-				},
-				"idCardCode": {
-					"title": "身份证号",
-					"type": "string"
-				},
-				"idCardType": {
-					"title": "身份证号类型 CV02.01.101",
-					"type": "string"
-				},
-				"inpatientNumber": {
-					"title": "住院号",
-					"type": "string"
-				},
-				"maritalStatus": {
-					"title": "婚姻状况 GB/T2261.2",
-					"type": "string"
-				},
-				"medicalOrganizationCode": {
-					"title": "建档医疗组织机构代码 WS218-2002",
-					"type": "string"
-				},
-				"name": {
-					"title": "患者姓名",
-					"type": "string"
-				},
-				"nation": {
-					"title": "民族GB/T3304",
-					"type": "string"
-				},
-				"nationality": {
-					"title": "国籍",
-					"type": "string"
-				},
-				"outpatientNumber": {
-					"title": "门诊号",
-					"type": "string"
-				},
-				"phone": {
-					"title": "患者手机号",
-					"type": "string"
-				},
-				"postalCode": {
-					"title": "邮政编码",
-					"type": "string"
-				},
-				"province": {
-					"title": "省(自治区,直辖市)",
-					"type": "string"
-				},
-				"provinceId": {
-					"format": "int64",
-					"title": "省(自治区,直辖市) id",
-					"type": "string"
-				},
-				"relationship": {
-					"title": "关系编码GB/T4761",
-					"type": "string"
-				},
-				"sex": {
-					"title": "性别 GB/T 2261.1",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"patientCreatePatientArchivesResponse": {
-			"properties": {
-				"patient_id": {
-					"title": "患者id",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"patientCreateRelationshipRequest": {
 			"properties": {
 				"birthday": {
@@ -43788,6 +43788,198 @@
 				},
 				"sup_patient_id": {
 					"title": "从属上级患者ID",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"patientCreateUpdatePatientArchivesRequest": {
+			"properties": {
+				"address": {
+					"title": "详细地址",
+					"type": "string"
+				},
+				"address_type": {
+					"title": "地址类别代码CV02.01.205",
+					"type": "string"
+				},
+				"archives_date": {
+					"title": "建档日期",
+					"type": "string"
+				},
+				"archives_user_name": {
+					"title": "建档者姓名",
+					"type": "string"
+				},
+				"birth_place": {
+					"title": "出生地",
+					"type": "string"
+				},
+				"birthday": {
+					"title": "患者出生年月日 yyyy-MM-dd",
+					"type": "string"
+				},
+				"city": {
+					"title": "市(地区,州)",
+					"type": "string"
+				},
+				"city_id": {
+					"format": "int64",
+					"title": "市(地区,州) id",
+					"type": "string"
+				},
+				"company_name": {
+					"title": "患者工作单位",
+					"type": "string"
+				},
+				"company_phone": {
+					"title": "患者所在公司电话",
+					"type": "string"
+				},
+				"contacts_name": {
+					"title": "联系人姓名",
+					"type": "string"
+				},
+				"contacts_phone": {
+					"title": "联系人手机号",
+					"type": "string"
+				},
+				"county": {
+					"title": "县(区)",
+					"type": "string"
+				},
+				"county_id": {
+					"format": "int64",
+					"title": "县(区) id",
+					"type": "string"
+				},
+				"current_address_add": {
+					"title": "现地址(补充)",
+					"type": "string"
+				},
+				"domicile_city": {
+					"title": "户籍市(地区,州)",
+					"type": "string"
+				},
+				"domicile_city_id": {
+					"format": "int64",
+					"title": "市(地区,州) id",
+					"type": "string"
+				},
+				"domicile_county": {
+					"title": "户籍县(区)",
+					"type": "string"
+				},
+				"domicile_county_id": {
+					"format": "int64",
+					"title": "县(区) id",
+					"type": "string"
+				},
+				"domicile_province": {
+					"title": "户籍省(自治区,直辖市)",
+					"type": "string"
+				},
+				"domicile_province_id": {
+					"format": "int64",
+					"title": "省(自治区,直辖市) id",
+					"type": "string"
+				},
+				"education": {
+					"title": "文化程度编码GB/T4658",
+					"type": "string"
+				},
+				"email": {
+					"title": "邮箱",
+					"type": "string"
+				},
+				"employment": {
+					"title": "职业GB/T2261.4",
+					"type": "string"
+				},
+				"hometown": {
+					"title": "籍贯",
+					"type": "string"
+				},
+				"hometown_address": {
+					"title": "户籍地址",
+					"type": "string"
+				},
+				"hometown_address_add": {
+					"title": "户籍地址（补充）",
+					"type": "string"
+				},
+				"id_card_code": {
+					"title": "身份证号",
+					"type": "string"
+				},
+				"id_card_type": {
+					"title": "身份证号类型 CV02.01.101",
+					"type": "string"
+				},
+				"inpatient_number": {
+					"title": "住院号",
+					"type": "string"
+				},
+				"marital_status": {
+					"title": "婚姻状况 GB/T2261.2",
+					"type": "string"
+				},
+				"medical_organization_code": {
+					"title": "建档医疗组织机构代码 WS218-2002",
+					"type": "string"
+				},
+				"name": {
+					"title": "患者姓名",
+					"type": "string"
+				},
+				"nation": {
+					"title": "民族GB/T3304",
+					"type": "string"
+				},
+				"nationality": {
+					"title": "国籍",
+					"type": "string"
+				},
+				"outpatient_number": {
+					"title": "门诊号",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"phone": {
+					"title": "患者手机号",
+					"type": "string"
+				},
+				"postal_code": {
+					"title": "邮政编码",
+					"type": "string"
+				},
+				"province": {
+					"title": "省(自治区,直辖市)",
+					"type": "string"
+				},
+				"province_id": {
+					"format": "int64",
+					"title": "省(自治区,直辖市) id",
+					"type": "string"
+				},
+				"relationship": {
+					"title": "关系编码GB/T4761",
+					"type": "string"
+				},
+				"sex": {
+					"title": "性别",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"patientCreateUpdatePatientArchivesResponse": {
+			"properties": {
+				"patient_id": {
+					"title": "患者id",
 					"type": "string"
 				}
 			},
@@ -44287,189 +44479,6 @@
 				"province_id": {
 					"format": "int64",
 					"title": "省id",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"patientUpdatePatientArchivesRequest": {
-			"properties": {
-				"address": {
-					"title": "详细地址",
-					"type": "string"
-				},
-				"addressType": {
-					"title": "地址类别代码CV02.01.205",
-					"type": "string"
-				},
-				"archivesDate": {
-					"title": "建档日期",
-					"type": "string"
-				},
-				"archivesUserName": {
-					"title": "建档者姓名",
-					"type": "string"
-				},
-				"birthPlace": {
-					"title": "出生地",
-					"type": "string"
-				},
-				"birthday": {
-					"title": "患者出生年月日 yyyy-MM-dd",
-					"type": "string"
-				},
-				"city": {
-					"title": "市(地区,州)",
-					"type": "string"
-				},
-				"cityId": {
-					"format": "int64",
-					"title": "市(地区,州) id",
-					"type": "string"
-				},
-				"companyName": {
-					"title": "患者工作单位",
-					"type": "string"
-				},
-				"companyPhone": {
-					"title": "患者所在公司电话(包括国际国内区号,和分机号)",
-					"type": "string"
-				},
-				"contactsName": {
-					"title": "联系人姓名",
-					"type": "string"
-				},
-				"contactsPhone": {
-					"title": "联系人手机号",
-					"type": "string"
-				},
-				"county": {
-					"title": "县(区)",
-					"type": "string"
-				},
-				"countyId": {
-					"format": "int64",
-					"title": "县(区) id",
-					"type": "string"
-				},
-				"currentAddressAdd": {
-					"title": "现地址(补充)",
-					"type": "string"
-				},
-				"domicileCity": {
-					"title": "户籍市(地区,州)",
-					"type": "string"
-				},
-				"domicileCityId": {
-					"format": "int64",
-					"title": "市(地区,州) id",
-					"type": "string"
-				},
-				"domicileCounty": {
-					"title": "户籍县(区)",
-					"type": "string"
-				},
-				"domicileCountyId": {
-					"format": "int64",
-					"title": "县(区) id",
-					"type": "string"
-				},
-				"domicileProvince": {
-					"title": "户籍省(自治区,直辖市)",
-					"type": "string"
-				},
-				"domicileProvinceId": {
-					"format": "int64",
-					"title": "省(自治区,直辖市) id",
-					"type": "string"
-				},
-				"education": {
-					"title": "文化程度编码GB/T4658",
-					"type": "string"
-				},
-				"email": {
-					"title": "邮箱",
-					"type": "string"
-				},
-				"employment": {
-					"title": "职业GB/T2261.4",
-					"type": "string"
-				},
-				"hometown": {
-					"title": "籍贯",
-					"type": "string"
-				},
-				"hometownAddress": {
-					"title": "户籍地址",
-					"type": "string"
-				},
-				"hometownAddressAdd": {
-					"title": "户籍地址（补充）",
-					"type": "string"
-				},
-				"idCardCode": {
-					"title": "身份证号",
-					"type": "string"
-				},
-				"idCardType": {
-					"title": "身份证号类型 CV02.01.101",
-					"type": "string"
-				},
-				"inpatientNumber": {
-					"title": "住院号",
-					"type": "string"
-				},
-				"maritalStatus": {
-					"title": "婚姻状况 GB/T2261.2",
-					"type": "string"
-				},
-				"medicalOrganizationCode": {
-					"title": "建档医疗组织机构代码 WS218-2002",
-					"type": "string"
-				},
-				"name": {
-					"title": "患者姓名",
-					"type": "string"
-				},
-				"nation": {
-					"title": "民族GB/T3304",
-					"type": "string"
-				},
-				"nationality": {
-					"title": "国籍",
-					"type": "string"
-				},
-				"outpatientNumber": {
-					"title": "门诊号",
-					"type": "string"
-				},
-				"patient_id": {
-					"title": "患者id",
-					"type": "string"
-				},
-				"phone": {
-					"title": "患者手机号",
-					"type": "string"
-				},
-				"postalCode": {
-					"title": "邮政编码",
-					"type": "string"
-				},
-				"province": {
-					"title": "省(自治区,直辖市)",
-					"type": "string"
-				},
-				"provinceId": {
-					"format": "int64",
-					"title": "省(自治区,直辖市) id",
-					"type": "string"
-				},
-				"relationship": {
-					"title": "关系编码GB/T4761",
-					"type": "string"
-				},
-				"sex": {
-					"title": "性别 GB/T 2261.1",
 					"type": "string"
 				}
 			},
@@ -46995,15 +47004,15 @@
 		"system_rbacCreateRoleRequest": {
 			"properties": {
 				"code": {
-					"title": "角色code（或者叫做key）",
+					"title": "角色code（或者叫做key）。使用英文字符和阿拉伯数字",
 					"type": "string"
 				},
 				"name": {
-					"title": "角色的name",
+					"title": "角色的name 建议使用中文来描述",
 					"type": "string"
 				},
 				"org_code": {
-					"title": "结构code。如果是全局的角色可以不用填",
+					"title": "结构code。默认为全局。当前版本非必填",
 					"type": "string"
 				},
 				"resources": {
@@ -47015,13 +47024,17 @@
 					"type": "array"
 				}
 			},
+			"required": [
+				"code",
+				"name"
+			],
 			"title": "CreateRoleRequest 在创建角色的时候可以选择当前角色对应的资源。当前创建角色只能是全局的",
 			"type": "object"
 		},
 		"system_rbacCreateRoleRequestAction": {
 			"properties": {
 				"checked": {
-					"title": "是否选择",
+					"title": "checked 是否选择",
 					"type": "boolean"
 				},
 				"code": {
@@ -47162,7 +47175,7 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/ListUserResponseUser",
+						"$ref": "#/definitions/system_rbacListUserResponseUser",
 						"type": "object"
 					},
 					"type": "array"
@@ -47186,6 +47199,40 @@
 				},
 				"org_code": {
 					"title": "角色所属机构",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacListUserResponseUser": {
+			"properties": {
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"name": {
+					"title": "用户昵称",
+					"type": "string"
+				},
+				"roles": {
+					"items": {
+						"$ref": "#/definitions/system_rbacListUserResponseRole",
+						"type": "object"
+					},
+					"title": "用户关联的角色",
+					"type": "array"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"user_id": {
+					"format": "int64",
+					"title": "用户id",
+					"type": "string"
+				},
+				"username": {
+					"title": "用户名",
 					"type": "string"
 				}
 			},
@@ -47305,6 +47352,62 @@
 				},
 				"code": {
 					"title": "资源code",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacUpdateUserRequestPosition": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"title": "职务id",
+					"type": "string"
+				},
+				"name": {
+					"title": "职务名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacUpdateUserRequestUserType": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"title": "用户类型id",
+					"type": "string"
+				},
+				"name": {
+					"title": "用户类型名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacUserPosition": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"title": "职务id",
+					"type": "string"
+				},
+				"name": {
+					"title": "职务名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacUserUserType": {
+			"properties": {
+				"id": {
+					"format": "int64",
+					"title": "用户类型id",
+					"type": "string"
+				},
+				"name": {
+					"title": "用户类型名称",
 					"type": "string"
 				}
 			},
@@ -48966,6 +49069,19 @@
 						"$ref": "#/definitions/GetAuthTypeResponseGetAuthTypeList",
 						"type": "object"
 					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"thalloGetEnablePlanListResponse": {
+			"properties": {
+				"enableList": {
+					"items": {
+						"$ref": "#/definitions/thalloExternalTreatmentPlan",
+						"type": "object"
+					},
+					"title": "方案列表",
 					"type": "array"
 				}
 			},

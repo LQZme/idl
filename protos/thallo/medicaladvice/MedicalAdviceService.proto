@@ -11,7 +11,7 @@ import "google/api/annotations.proto";
 import "thallo/plan/plan.proto";
 
 service MedicalAdviceService {
-  
+
   // 保存外治方案
   rpc CreateUpdate(ExternalTreatmentMedicalAdviceDetail) returns(CreateUpdateResponse) {
     option (google.api.http) = {
@@ -19,34 +19,53 @@ service MedicalAdviceService {
       body: "*"
     };
   };
-  
+
   // 删除外治方案
   rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       delete: "/v1/external_treatment_medical_advice/{id}"
     };
   };
-  
+
   // 获取外治方案
   rpc Get(GetRequest) returns(ExternalTreatmentMedicalAdviceDetail) {
     option (google.api.http) = {
       get: "/v1/external_treatment_medical_advice/{medical_record_id}"
     };
   };
-  
+
   // 获取可执行的方案列表
   rpc GetPlans(GetPlansRequest) returns (GetPlansResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_medical_advice/plans"
     };
   };
-  
+
   // 搜索外治方案
   rpc SearchPlan(SearchPlanRequest) returns (SearchPlanResponse) {
     option (google.api.http) = {
       get: "/v1/external_treatment_medical_advice/search"
     };
   };
+
+  rpc CalculatePrice(CalculatePriceRequest) returns (CalculatePriceResponse) {
+    option (google.api.http) = {
+      post: "/v1/external_treatment_medical_advice/calculate/price"
+      body: "*"
+    };
+  };
+}
+
+message CalculatePriceRequest{
+  //外治方案类型
+  repeated string planTypeList = 1;
+  //数量
+  int32 totalNum = 2;
+}
+
+message CalculatePriceResponse{
+  //价格
+  string price = 1;
 }
 
 message SearchPlanRequest {
@@ -116,7 +135,7 @@ message ExternalTreatmentMedicalAdviceDetail {
   int32  gender = 16; // 性别, 1男 2女
   string id_card = 26; //身份证号
   string birthday = 17; // 生日
-  string create_time =28; // 创建时间
+  string create_time = 28; // 创建时间
   string inpatient_id = 25; //住院ID
   string outpatient_id = 22; //门诊号
 }

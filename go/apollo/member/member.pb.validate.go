@@ -411,6 +411,8 @@ func (m *ListRequest) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
+	// no validation rules for Namespace
+
 	if len(errors) > 0 {
 		return ListRequestMultiError(errors)
 	}
@@ -894,6 +896,8 @@ func (m *MemberListByDepartmentAttributesRequest) validate(all bool) error {
 	var errors []error
 
 	// no validation rules for MechanismCode
+
+	// no validation rules for Namespace
 
 	// no validation rules for DepartmentAttributesCode
 

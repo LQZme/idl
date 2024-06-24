@@ -25,12 +25,7 @@ service DiagnosisClassesService {
   };
 
   // 班次 引用状态批量修改
-  rpc BathChangeReferenceStatus(batchChangeReferenceStatusRequest) returns(google.protobuf.Empty){
-    option (google.api.http) = {
-      put: "/v1/diagnosis_classes/reference_status/bath_change"
-      body: "*"
-    };
-  };
+  rpc BathChangeReferenceStatus(batchChangeReferenceStatusRequest) returns(google.protobuf.Empty){};
 
   // 创建 班次
   rpc Create(CreateClassesRequest) returns(google.protobuf.Empty) {
@@ -130,7 +125,7 @@ message ChangeClassesStatusRequest{
 }
 
 message batchChangeReferenceStatusRequest{
-  repeated int64 ids = 1; // 主键
+  repeated string class_codes = 1; //班次codes
   int64 reference_status = 2; // 班次状态 （1:启用；2:停用）
   string updater = 3; //更新人
 }

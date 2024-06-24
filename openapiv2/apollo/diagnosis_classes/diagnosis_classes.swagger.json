@@ -205,40 +205,6 @@
           "DiagnosisClassesService"
         ]
       }
-    },
-    "/v1/diagnosis_classes/reference_status/bath_change": {
-      "put": {
-        "summary": "班次 引用状态批量修改",
-        "operationId": "DiagnosisClassesService_BathChangeReferenceStatus",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "type": "object",
-              "properties": {}
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/diagnosis_classesbatchChangeReferenceStatusRequest"
-            }
-          }
-        ],
-        "tags": [
-          "DiagnosisClassesService"
-        ]
-      }
     }
   },
   "definitions": {
@@ -453,28 +419,6 @@
         "updater": {
           "type": "string",
           "title": "操作人"
-        }
-      }
-    },
-    "diagnosis_classesbatchChangeReferenceStatusRequest": {
-      "type": "object",
-      "properties": {
-        "ids": {
-          "type": "array",
-          "items": {
-            "type": "string",
-            "format": "int64"
-          },
-          "title": "主键"
-        },
-        "reference_status": {
-          "type": "string",
-          "format": "int64",
-          "title": "班次状态 （1:启用；2:停用）"
-        },
-        "updater": {
-          "type": "string",
-          "title": "更新人"
         }
       }
     },

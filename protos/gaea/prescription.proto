@@ -25,7 +25,7 @@ service PrescriptionService {
   };
 
   // 获取处方列表
-  rpc GetPrescriptionList(PrescriptionDetailListRequest) returns(PrescriptionDetailListResponse) {
+  rpc GetPrescriptionList(PrescriptionListRequest) returns(PrescriptionListResponse) {
     option (google.api.http) = {
       get: "/v1/prescription"
     };
@@ -151,7 +151,7 @@ message DrugInfo {
   string price = 12;
 }
 
-message PrescriptionDetailListRequest {
+message PrescriptionListRequest {
   // 处方编号
   optional string prescription_no = 1;
   // 患者姓名
@@ -159,21 +159,45 @@ message PrescriptionDetailListRequest {
   // 患者手机号
   optional string patient_phone = 3;
   // 处方类型
-  optional int32 prescription_type = 4;
+  optional string prescription_type = 4;
   // 机构code
   optional string mechanism_code = 5;
   // 科室科室编码
   optional string department_code = 6;
   // 缴费状态
-  optional int32 payment_state = 7;
+  optional string payment_state = 7;
+  // 处方状态
+  int32 prescription_state = 8;
 
-  int32 page = 8;
-  int32 page_size = 9;
+  int32 page = 9;
+  int32 page_size = 10;
 }
 
-message PrescriptionDetailListResponse {
+message PrescriptionList {
+  int64 id = 1;
+  // 病历id
+  int64 medical_record_id = 2;
+  // 处方编号
+  string prescription_no = 3;
+  // 患者姓名
+  string patient_name = 4;
+  // 患者手机号
+  string patient_phone = 5;
+  // 处方类型
+  int32 prescription_type = 6;
+  // 开方医生
+  string prescription_doctor = 7;
+  // 处方状态
+  int32 prescription_state = 8;
+  // 缴费时间
+  string payment_time = 9;
+  // 缴费状态
+  int32 payment_state = 10;
+}
+
+message PrescriptionListResponse {
   int32 total = 1;
-  repeated PrescriptionInfo items = 2;
+  repeated PrescriptionList items = 2;
 }
 
 message PrescriptionCreateUpdateRequest {
@@ -252,7 +276,7 @@ message PrescriptionDrugDetail {
   int32 prescription_id = 1;
   string code = 2;
   string name = 3;
-  string batch = 4;
+  string batch_no = 4;
   int32 quantity = 5;
   string unit = 6;
   string price = 7;
@@ -265,8 +289,13 @@ message PrescriptionDrugListResponse {
   string patient_phone = 4;
   string prescription_doctor = 5;
   string payment_time = 6;
+  string machining_type = 7;
+  int32 dosage_total = 8;
+  int32 drugs_total =9;
+  int32 quantity_total = 10;
+  string price_total = 11;
 
-  repeated PrescriptionDrugDetail drugs = 7;
+  repeated PrescriptionDrugDetail drugs = 12;
 }
 
 message PrescriptionGetOperationRecordRequest {

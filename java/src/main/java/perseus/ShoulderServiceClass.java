@@ -16156,75 +16156,76 @@ public final class ShoulderServiceClass {
       "\n\026perseus/Shoulder.proto\022\007perseus\032\034googl" +
       "e/api/annotations.proto\032\033google/protobuf" +
       "/empty.proto\032\036google/protobuf/wrappers.p" +
-      "roto\"-\n\022painLabelListQuery\022\027\n\017medicalRec" +
-      "ordId\030\001 \001(\005\"m\n\032painLabelListQueryRespons" +
-      "e\022\013\n\003ask\030\001 \001(\010\022\017\n\007observe\030\002 \001(\005\022\r\n\005touch" +
-      "\030\003 \001(\010\022\017\n\007inspect\030\004 \001(\010\022\021\n\tdiagnosis\030\005 \001" +
-      "(\010\"v\n\031ShoulderInspectVOResponse\022\027\n\017medic" +
-      "alRecordId\030\001 \001(\005\022\037\n\010signList\030\002 \003(\0132\r.per" +
-      "seus.Sign\022\037\n\010westList\030\003 \003(\0132\r.perseus.We" +
-      "st\"|\n\037ShoulderInspectAddReqDTORequest\022\027\n" +
-      "\017medicalRecordId\030\001 \001(\005\022\037\n\010signList\030\002 \003(\013" +
-      "2\r.perseus.Sign\022\037\n\010westList\030\003 \003(\0132\r.pers" +
-      "eus.West\"\221\001\n\033ShoulderDiagnosisVOResponse" +
-      "\022\027\n\017medicalRecordId\030\001 \001(\005\022\021\n\tcheckType\030\002" +
-      " \001(\t\022!\n\007CHNList\030\003 \003(\0132\020.perseus.CHNItem\022" +
-      "#\n\010westList\030\004 \003(\0132\021.perseus.WestItem\"\220\001\n" +
-      "\032ShoulderDiagnosisAddReqDTO\022\027\n\017medicalRe" +
-      "cordId\030\001 \001(\005\022\021\n\tcheckType\030\002 \001(\t\022!\n\007CHNLi" +
-      "st\030\003 \003(\0132\020.perseus.CHNItem\022#\n\010westList\030\004" +
-      " \003(\0132\021.perseus.WestItem\"$\n\024ShoulderFlagR" +
-      "esponse\022\014\n\004flag\030\001 \001(\010\"}\n\027ShoulderTreatVO" +
-      "Response\022*\n\014disease_info\030\001 \003(\0132\024.perseus" +
-      ".DiseaseInfo\0226\n\022external_treatment\030\002 \003(\013" +
-      "2\032.perseus.ExternalTreatment\"i\n\013DiseaseI" +
-      "nfo\022\024\n\014symptom_code\030\001 \001(\t\022\024\n\014symptom_nam" +
-      "e\030\002 \001(\t\022.\n\016treatment_plan\030\003 \003(\0132\026.perseu" +
-      "s.TreatmentPlan\"Q\n\030GranularPrescriptionI" +
-      "nfo\022\014\n\004name\030\001 \001(\t\022\'\n\004data\030\002 \003(\0132\031.perseu" +
-      "s.PrescriptionData\"N\n\020PrescriptionData\022\014" +
-      "\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t" +
-      "\022\020\n\010quantity\030\004 \001(\005\"V\n\rTreatmentPlan\022E\n\032g" +
-      "ranular_prescription_info\030\001 \001(\0132!.perseu" +
-      "s.GranularPrescriptionInfo\"\215\001\n\021ExternalT" +
-      "reatment\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004" +
-      "desc\030\003 \001(\t\022\025\n\rmain_acupoint\030\004 \001(\t\022\014\n\004typ" +
-      "e\030\005 \001(\005\022\016\n\006remark\030\006 \001(\t\022\031\n\021matching_acup" +
-      "oint\030\007 \001(\t\"#\n\004Sign\022\014\n\004item\030\001 \001(\t\022\r\n\005yTyp" +
-      "e\030\002 \001(\t\"$\n\004West\022\014\n\004item\030\001 \001(\t\022\016\n\006result\030" +
-      "\002 \001(\t\"7\n\007CHNItem\022\014\n\004item\030\001 \001(\t\022\020\n\010syndro" +
-      "me\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\"5\n\010WestItem\022\014\n\004it" +
-      "em\030\001 \001(\t\022\r\n\005cycle\030\002 \001(\005\022\014\n\004name\030\003 \001(\t2\322\010" +
-      "\n\017ShoulderService\022n\n\rpainLabelList\022\033.per" +
-      "seus.painLabelListQuery\032#.perseus.painLa" +
-      "belListQueryResponse\"\033\202\323\344\223\002\025\022\023/v1/pain/l" +
-      "abel/list\022s\n\016InspectRecords\022\033.perseus.pa" +
-      "inLabelListQuery\032\".perseus.ShoulderInspe" +
-      "ctVOResponse\" \202\323\344\223\002\032\022\030/inquiry/inspect/r" +
-      "ecords\022\200\001\n\017SaveInspectList\022(.perseus.Sho" +
-      "ulderInspectAddReqDTORequest\032\035.perseus.S" +
-      "houlderFlagResponse\"$\202\323\344\223\002\036\"\031/inquiry/in" +
-      "spect/saveList:\001*\022x\n\016SuggestInspect\022\033.pe" +
-      "rseus.painLabelListQuery\032\".perseus.Shoul" +
-      "derInspectVOResponse\"%\202\323\344\223\002\037\022\035/inquiry/i" +
-      "nspect/algo/suggest\022y\n\020DiagnosisRecords\022" +
-      "\033.perseus.painLabelListQuery\032$.perseus.S" +
-      "houlderDiagnosisVOResponse\"\"\202\323\344\223\002\034\022\032/inq" +
-      "uiry/diagnosis/records\022\177\n\021SaveDiagnosisL" +
-      "ist\022#.perseus.ShoulderDiagnosisAddReqDTO" +
-      "\032\035.perseus.ShoulderFlagResponse\"&\202\323\344\223\002 \"" +
-      "\033/inquiry/diagnosis/saveList:\001*\022~\n\020Sugge" +
-      "stDiagnosis\022\033.perseus.painLabelListQuery" +
-      "\032$.perseus.ShoulderDiagnosisVOResponse\"\'" +
-      "\202\323\344\223\002!\022\037/inquiry/diagnosis/algo/suggest\022" +
-      "m\n\014TreatRecords\022\033.perseus.painLabelListQ" +
-      "uery\032 .perseus.ShoulderTreatVOResponse\"\036" +
-      "\202\323\344\223\002\030\022\026/inquiry/treat/records\022r\n\027Delete" +
-      "ByMedicalRecordId\022\033.perseus.painLabelLis" +
-      "tQuery\032\035.perseus.ShoulderFlagResponse\"\033\202" +
-      "\323\344\223\002\025\022\023/inquiry/delete/allBJ\n\007perseusB\024S" +
-      "houlderServiceClassZ)gitlab.yzygs.com/ph" +
-      "ysician/idl/go/perseusb\006proto3"
+      "roto\032\026thallo/plan/plan.proto\"-\n\022painLabe" +
+      "lListQuery\022\027\n\017medicalRecordId\030\001 \001(\005\"m\n\032p" +
+      "ainLabelListQueryResponse\022\013\n\003ask\030\001 \001(\010\022\017" +
+      "\n\007observe\030\002 \001(\005\022\r\n\005touch\030\003 \001(\010\022\017\n\007inspec" +
+      "t\030\004 \001(\010\022\021\n\tdiagnosis\030\005 \001(\010\"v\n\031ShoulderIn" +
+      "spectVOResponse\022\027\n\017medicalRecordId\030\001 \001(\005" +
+      "\022\037\n\010signList\030\002 \003(\0132\r.perseus.Sign\022\037\n\010wes" +
+      "tList\030\003 \003(\0132\r.perseus.West\"|\n\037ShoulderIn" +
+      "spectAddReqDTORequest\022\027\n\017medicalRecordId" +
+      "\030\001 \001(\005\022\037\n\010signList\030\002 \003(\0132\r.perseus.Sign\022" +
+      "\037\n\010westList\030\003 \003(\0132\r.perseus.West\"\221\001\n\033Sho" +
+      "ulderDiagnosisVOResponse\022\027\n\017medicalRecor" +
+      "dId\030\001 \001(\005\022\021\n\tcheckType\030\002 \001(\t\022!\n\007CHNList\030" +
+      "\003 \003(\0132\020.perseus.CHNItem\022#\n\010westList\030\004 \003(" +
+      "\0132\021.perseus.WestItem\"\220\001\n\032ShoulderDiagnos" +
+      "isAddReqDTO\022\027\n\017medicalRecordId\030\001 \001(\005\022\021\n\t" +
+      "checkType\030\002 \001(\t\022!\n\007CHNList\030\003 \003(\0132\020.perse" +
+      "us.CHNItem\022#\n\010westList\030\004 \003(\0132\021.perseus.W" +
+      "estItem\"$\n\024ShoulderFlagResponse\022\014\n\004flag\030" +
+      "\001 \001(\010\"}\n\027ShoulderTreatVOResponse\022*\n\014dise" +
+      "ase_info\030\001 \003(\0132\024.perseus.DiseaseInfo\0226\n\022" +
+      "external_treatment\030\002 \003(\0132\032.perseus.Exter" +
+      "nalTreatment\"i\n\013DiseaseInfo\022\024\n\014symptom_c" +
+      "ode\030\001 \001(\t\022\024\n\014symptom_name\030\002 \001(\t\022.\n\016treat" +
+      "ment_plan\030\003 \003(\0132\026.perseus.TreatmentPlan\"" +
+      "Q\n\030GranularPrescriptionInfo\022\014\n\004name\030\001 \001(" +
+      "\t\022\'\n\004data\030\002 \003(\0132\031.perseus.PrescriptionDa" +
+      "ta\"N\n\020PrescriptionData\022\014\n\004code\030\001 \001(\t\022\014\n\004" +
+      "name\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t\022\020\n\010quantity\030\004 \001" +
+      "(\005\"V\n\rTreatmentPlan\022E\n\032granular_prescrip" +
+      "tion_info\030\001 \001(\0132!.perseus.GranularPrescr" +
+      "iptionInfo\"\215\001\n\021ExternalTreatment\022\014\n\004code" +
+      "\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004desc\030\003 \001(\t\022\025\n\rma" +
+      "in_acupoint\030\004 \001(\t\022\014\n\004type\030\005 \001(\005\022\016\n\006remar" +
+      "k\030\006 \001(\t\022\031\n\021matching_acupoint\030\007 \001(\t\"#\n\004Si" +
+      "gn\022\014\n\004item\030\001 \001(\t\022\r\n\005yType\030\002 \001(\t\"$\n\004West\022" +
+      "\014\n\004item\030\001 \001(\t\022\016\n\006result\030\002 \001(\t\"7\n\007CHNItem" +
+      "\022\014\n\004item\030\001 \001(\t\022\020\n\010syndrome\030\002 \001(\t\022\014\n\004name" +
+      "\030\003 \001(\t\"5\n\010WestItem\022\014\n\004item\030\001 \001(\t\022\r\n\005cycl" +
+      "e\030\002 \001(\005\022\014\n\004name\030\003 \001(\t2\322\010\n\017ShoulderServic" +
+      "e\022n\n\rpainLabelList\022\033.perseus.painLabelLi" +
+      "stQuery\032#.perseus.painLabelListQueryResp" +
+      "onse\"\033\202\323\344\223\002\025\022\023/v1/pain/label/list\022s\n\016Ins" +
+      "pectRecords\022\033.perseus.painLabelListQuery" +
+      "\032\".perseus.ShoulderInspectVOResponse\" \202\323" +
+      "\344\223\002\032\022\030/inquiry/inspect/records\022\200\001\n\017SaveI" +
+      "nspectList\022(.perseus.ShoulderInspectAddR" +
+      "eqDTORequest\032\035.perseus.ShoulderFlagRespo" +
+      "nse\"$\202\323\344\223\002\036\"\031/inquiry/inspect/saveList:\001" +
+      "*\022x\n\016SuggestInspect\022\033.perseus.painLabelL" +
+      "istQuery\032\".perseus.ShoulderInspectVOResp" +
+      "onse\"%\202\323\344\223\002\037\022\035/inquiry/inspect/algo/sugg" +
+      "est\022y\n\020DiagnosisRecords\022\033.perseus.painLa" +
+      "belListQuery\032$.perseus.ShoulderDiagnosis" +
+      "VOResponse\"\"\202\323\344\223\002\034\022\032/inquiry/diagnosis/r" +
+      "ecords\022\177\n\021SaveDiagnosisList\022#.perseus.Sh" +
+      "oulderDiagnosisAddReqDTO\032\035.perseus.Shoul" +
+      "derFlagResponse\"&\202\323\344\223\002 \"\033/inquiry/diagno" +
+      "sis/saveList:\001*\022~\n\020SuggestDiagnosis\022\033.pe" +
+      "rseus.painLabelListQuery\032$.perseus.Shoul" +
+      "derDiagnosisVOResponse\"\'\202\323\344\223\002!\022\037/inquiry" +
+      "/diagnosis/algo/suggest\022m\n\014TreatRecords\022" +
+      "\033.perseus.painLabelListQuery\032 .perseus.S" +
+      "houlderTreatVOResponse\"\036\202\323\344\223\002\030\022\026/inquiry" +
+      "/treat/records\022r\n\027DeleteByMedicalRecordI" +
+      "d\022\033.perseus.painLabelListQuery\032\035.perseus" +
+      ".ShoulderFlagResponse\"\033\202\323\344\223\002\025\022\023/inquiry/" +
+      "delete/allBJ\n\007perseusB\024ShoulderServiceCl" +
+      "assZ)gitlab.yzygs.com/physician/idl/go/p" +
+      "erseusb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -16232,6 +16233,7 @@ public final class ShoulderServiceClass {
           com.google.api.AnnotationsProto.getDescriptor(),
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.protobuf.WrappersProto.getDescriptor(),
+          thallo.ThalloExternalTreatmentPlan.getDescriptor(),
         });
     internal_static_perseus_painLabelListQuery_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -16343,6 +16345,7 @@ public final class ShoulderServiceClass {
     com.google.api.AnnotationsProto.getDescriptor();
     com.google.protobuf.EmptyProto.getDescriptor();
     com.google.protobuf.WrappersProto.getDescriptor();
+    thallo.ThalloExternalTreatmentPlan.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)
