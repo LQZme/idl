@@ -21653,6 +21653,10 @@
 					"title": "价格",
 					"type": "number"
 				},
+				"register_info": {
+					"$ref": "#/definitions/medicalTMedicalRecordUserInfo",
+					"title": "挂号人"
+				},
 				"remark": {
 					"title": "说明",
 					"type": "string"
@@ -23092,6 +23096,11 @@
 				"postion": {
 					"title": "职务",
 					"type": "string"
+				},
+				"price": {
+					"format": "float",
+					"title": "价格",
+					"type": "number"
 				},
 				"registration_type_code": {
 					"title": "挂号类型编码",
