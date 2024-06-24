@@ -15686,6 +15686,40 @@
 				]
 			}
 		},
+		"/v1/member/bind/department/type": {
+			"post": {
+				"operationId": "MemberService_MemberBindDepartmentAndType",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/memberMemberBindDepartmentAndTypeRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "用户绑定科室和类型",
+				"tags": [
+					"MemberService"
+				]
+			}
+		},
 		"/v1/member/list": {
 			"get": {
 				"operationId": "MemberService_MemberList",
@@ -42752,6 +42786,42 @@
 					"format": "int32",
 					"title": "总数",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"memberMemberBindDepartmentAndTypeRequest": {
+			"properties": {
+				"department_code": {
+					"title": "科室code",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"member_avatar": {
+					"title": "用户头像",
+					"type": "string"
+				},
+				"member_id": {
+					"format": "int64",
+					"title": "用户ID",
+					"type": "string"
+				},
+				"member_post_id": {
+					"format": "int64",
+					"title": "用户职务ID",
+					"type": "string"
+				},
+				"member_type_id": {
+					"format": "int64",
+					"title": "用户类型ID",
+					"type": "string"
+				},
+				"remark": {
+					"title": "用户简介",
+					"type": "string"
 				}
 			},
 			"type": "object"

@@ -11,6 +11,7 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
+	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -24,6 +25,8 @@ const _ = grpc.SupportPackageIsVersion7
 type MemberServiceClient interface {
 	// 获取用户列表
 	MemberList(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
+	// 用户绑定科室和类型
+	MemberBindDepartmentAndType(ctx context.Context, in *MemberBindDepartmentAndTypeRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type memberServiceClient struct {
@@ -43,12 +46,23 @@ func (c *memberServiceClient) MemberList(ctx context.Context, in *ListRequest, o
 	return out, nil
 }
 
+func (c *memberServiceClient) MemberBindDepartmentAndType(ctx context.Context, in *MemberBindDepartmentAndTypeRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/apollo.member.MemberService/MemberBindDepartmentAndType", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // MemberServiceServer is the server API for MemberService service.
 // All implementations must embed UnimplementedMemberServiceServer
 // for forward compatibility
 type MemberServiceServer interface {
 	// 获取用户列表
 	MemberList(context.Context, *ListRequest) (*ListResponse, error)
+	// 用户绑定科室和类型
+	MemberBindDepartmentAndType(context.Context, *MemberBindDepartmentAndTypeRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedMemberServiceServer()
 }
 
@@ -58,6 +72,9 @@ type UnimplementedMemberServiceServer struct {
 
 func (UnimplementedMemberServiceServer) MemberList(context.Context, *ListRequest) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MemberList not implemented")
+}
+func (UnimplementedMemberServiceServer) MemberBindDepartmentAndType(context.Context, *MemberBindDepartmentAndTypeRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method MemberBindDepartmentAndType not implemented")
 }
 func (UnimplementedMemberServiceServer) mustEmbedUnimplementedMemberServiceServer() {}
 
@@ -90,6 +107,24 @@ func _MemberService_MemberList_Handler(srv interface{}, ctx context.Context, dec
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MemberService_MemberBindDepartmentAndType_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(MemberBindDepartmentAndTypeRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MemberServiceServer).MemberBindDepartmentAndType(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.member.MemberService/MemberBindDepartmentAndType",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MemberServiceServer).MemberBindDepartmentAndType(ctx, req.(*MemberBindDepartmentAndTypeRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // MemberService_ServiceDesc is the grpc.ServiceDesc for MemberService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -100,6 +135,10 @@ var MemberService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "MemberList",
 			Handler:    _MemberService_MemberList_Handler,
+		},
+		{
+			MethodName: "MemberBindDepartmentAndType",
+			Handler:    _MemberService_MemberBindDepartmentAndType_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
