@@ -70,6 +70,7 @@ message CalculatePriceResponse{
   string price = 1;
 }
 
+
 message SearchPlanRequest {
   string search_body = 1;
   // 机构code
