@@ -39,6 +39,7 @@ message GetByOutpatientNoRequest {
 
 message GetByPatientIdRequest {
   string patient_id = 1; // 患者id
+  string mechanism_code = 2; // 机构code
 }
 
 message CreateMedicalRecordRequest {
