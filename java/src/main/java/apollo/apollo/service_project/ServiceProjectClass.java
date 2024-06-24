@@ -10916,6 +10916,871 @@ public final class ServiceProjectClass {
 
   }
 
+  public interface ServiceProjectByCodeRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.service_project.ServiceProjectByCodeRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+
+    /**
+     * <pre>
+     * 服务类型 1外治2检查3问诊
+     * </pre>
+     *
+     * <code>int64 service_type = 2;</code>
+     * @return The serviceType.
+     */
+    long getServiceType();
+
+    /**
+     * <pre>
+     * 类型编码
+     * </pre>
+     *
+     * <code>string dict_code = 3;</code>
+     * @return The dictCode.
+     */
+    java.lang.String getDictCode();
+    /**
+     * <pre>
+     * 类型编码
+     * </pre>
+     *
+     * <code>string dict_code = 3;</code>
+     * @return The bytes for dictCode.
+     */
+    com.google.protobuf.ByteString
+        getDictCodeBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.service_project.ServiceProjectByCodeRequest}
+   */
+  public static final class ServiceProjectByCodeRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.service_project.ServiceProjectByCodeRequest)
+      ServiceProjectByCodeRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use ServiceProjectByCodeRequest.newBuilder() to construct.
+    private ServiceProjectByCodeRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private ServiceProjectByCodeRequest() {
+      mechanismCode_ = "";
+      dictCode_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new ServiceProjectByCodeRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.service_project.ServiceProjectClass.internal_static_apollo_service_project_ServiceProjectByCodeRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.service_project.ServiceProjectClass.internal_static_apollo_service_project_ServiceProjectByCodeRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest.class, apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest.Builder.class);
+    }
+
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SERVICE_TYPE_FIELD_NUMBER = 2;
+    private long serviceType_ = 0L;
+    /**
+     * <pre>
+     * 服务类型 1外治2检查3问诊
+     * </pre>
+     *
+     * <code>int64 service_type = 2;</code>
+     * @return The serviceType.
+     */
+    @java.lang.Override
+    public long getServiceType() {
+      return serviceType_;
+    }
+
+    public static final int DICT_CODE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object dictCode_ = "";
+    /**
+     * <pre>
+     * 类型编码
+     * </pre>
+     *
+     * <code>string dict_code = 3;</code>
+     * @return The dictCode.
+     */
+    @java.lang.Override
+    public java.lang.String getDictCode() {
+      java.lang.Object ref = dictCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        dictCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 类型编码
+     * </pre>
+     *
+     * <code>string dict_code = 3;</code>
+     * @return The bytes for dictCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDictCodeBytes() {
+      java.lang.Object ref = dictCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        dictCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, mechanismCode_);
+      }
+      if (serviceType_ != 0L) {
+        output.writeInt64(2, serviceType_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dictCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, dictCode_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, mechanismCode_);
+      }
+      if (serviceType_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, serviceType_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dictCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, dictCode_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest)) {
+        return super.equals(obj);
+      }
+      apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest other = (apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest) obj;
+
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (getServiceType()
+          != other.getServiceType()) return false;
+      if (!getDictCode()
+          .equals(other.getDictCode())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (37 * hash) + SERVICE_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getServiceType());
+      hash = (37 * hash) + DICT_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDictCode().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.service_project.ServiceProjectByCodeRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.service_project.ServiceProjectByCodeRequest)
+        apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.service_project.ServiceProjectClass.internal_static_apollo_service_project_ServiceProjectByCodeRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.service_project.ServiceProjectClass.internal_static_apollo_service_project_ServiceProjectByCodeRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest.class, apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest.Builder.class);
+      }
+
+      // Construct using apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        mechanismCode_ = "";
+        serviceType_ = 0L;
+        dictCode_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.service_project.ServiceProjectClass.internal_static_apollo_service_project_ServiceProjectByCodeRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest getDefaultInstanceForType() {
+        return apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest build() {
+        apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest buildPartial() {
+        apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest result = new apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.serviceType_ = serviceType_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.dictCode_ = dictCode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest) {
+          return mergeFrom((apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest other) {
+        if (other == apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest.getDefaultInstance()) return this;
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (other.getServiceType() != 0L) {
+          setServiceType(other.getServiceType());
+        }
+        if (!other.getDictCode().isEmpty()) {
+          dictCode_ = other.dictCode_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 16: {
+                serviceType_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 26: {
+                dictCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private long serviceType_ ;
+      /**
+       * <pre>
+       * 服务类型 1外治2检查3问诊
+       * </pre>
+       *
+       * <code>int64 service_type = 2;</code>
+       * @return The serviceType.
+       */
+      @java.lang.Override
+      public long getServiceType() {
+        return serviceType_;
+      }
+      /**
+       * <pre>
+       * 服务类型 1外治2检查3问诊
+       * </pre>
+       *
+       * <code>int64 service_type = 2;</code>
+       * @param value The serviceType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setServiceType(long value) {
+
+        serviceType_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 服务类型 1外治2检查3问诊
+       * </pre>
+       *
+       * <code>int64 service_type = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearServiceType() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        serviceType_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object dictCode_ = "";
+      /**
+       * <pre>
+       * 类型编码
+       * </pre>
+       *
+       * <code>string dict_code = 3;</code>
+       * @return The dictCode.
+       */
+      public java.lang.String getDictCode() {
+        java.lang.Object ref = dictCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          dictCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 类型编码
+       * </pre>
+       *
+       * <code>string dict_code = 3;</code>
+       * @return The bytes for dictCode.
+       */
+      public com.google.protobuf.ByteString
+          getDictCodeBytes() {
+        java.lang.Object ref = dictCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          dictCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 类型编码
+       * </pre>
+       *
+       * <code>string dict_code = 3;</code>
+       * @param value The dictCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDictCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        dictCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 类型编码
+       * </pre>
+       *
+       * <code>string dict_code = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDictCode() {
+        dictCode_ = getDefaultInstance().getDictCode();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 类型编码
+       * </pre>
+       *
+       * <code>string dict_code = 3;</code>
+       * @param value The bytes for dictCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDictCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        dictCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.service_project.ServiceProjectByCodeRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.service_project.ServiceProjectByCodeRequest)
+    private static final apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest();
+    }
+
+    public static apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<ServiceProjectByCodeRequest>
+        PARSER = new com.google.protobuf.AbstractParser<ServiceProjectByCodeRequest>() {
+      @java.lang.Override
+      public ServiceProjectByCodeRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<ServiceProjectByCodeRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<ServiceProjectByCodeRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_service_project_service_project_descriptor;
   private static final 
@@ -10961,6 +11826,11 @@ public final class ServiceProjectClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_service_project_ServiceProjectDetailResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_service_project_ServiceProjectByCodeRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_service_project_ServiceProjectByCodeRequest_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -11005,33 +11875,40 @@ public final class ServiceProjectClass {
       "Request\022\n\n\002id\030\001 \001(\003\")\n\033ServiceProjectDet" +
       "ailRequest\022\n\n\002id\030\001 \001(\003\"U\n\034ServiceProject" +
       "DetailResponse\0225\n\004data\030\001 \001(\0132\'.apollo.se" +
-      "rvice_project.service_project2\247\007\n\025Servic" +
-      "eProjectService\022\235\001\n\022ServiceProjectList\0221" +
-      ".apollo.service_project.ServiceProjectLi" +
-      "stRequest\0322.apollo.service_project.Servi" +
-      "ceProjectListResponse\" \202\323\344\223\002\032\022\030/v1/servi" +
-      "ce_project_list\022\233\001\n\032ServiceProjectChange" +
-      "Status\0229.apollo.service_project.ServiceP" +
-      "rojectChangeStatusRequest\032\026.google.proto" +
-      "buf.Empty\"*\202\323\344\223\002$\032\037/v1/service_project_c" +
-      "hange/{id}:\001*\022\201\001\n\021ServiceProjectAdd\0220.ap" +
-      "ollo.service_project.ServiceProjectAddRe" +
-      "quest\032\026.google.protobuf.Empty\"\"\202\323\344\223\002\034\"\027/" +
-      "v1/service_project_add:\001*\022\217\001\n\024ServicePro" +
-      "jectUpdate\0223.apollo.service_project.Serv" +
-      "iceProjectUpdateRequest\032\026.google.protobu" +
-      "f.Empty\"*\202\323\344\223\002$\032\037/v1/service_project_upd" +
-      "ate/{id}:\001*\022\214\001\n\024ServiceProjectDelete\0223.a" +
-      "pollo.service_project.ServiceProjectDele" +
-      "teRequest\032\026.google.protobuf.Empty\"\'\202\323\344\223\002" +
-      "!*\037/v1/service_project_delete/{id}\022\252\001\n\024S" +
-      "erviceProjectDetail\0223.apollo.service_pro" +
-      "ject.ServiceProjectDetailRequest\0324.apoll" +
-      "o.service_project.ServiceProjectDetailRe" +
-      "sponse\"\'\202\323\344\223\002!\022\037/v1/service_project_deta" +
-      "il/{id}Bg\n\026apollo.service_projectB\023Servi" +
-      "ceProjectClassZ8gitlab.yzygs.com/physici" +
-      "an/idl/go/apollo/service_projectb\006proto3"
+      "rvice_project.service_project\"^\n\033Service" +
+      "ProjectByCodeRequest\022\026\n\016mechanism_code\030\001" +
+      " \001(\t\022\024\n\014service_type\030\002 \001(\003\022\021\n\tdict_code\030" +
+      "\003 \001(\t2\310\010\n\025ServiceProjectService\022\235\001\n\022Serv" +
+      "iceProjectList\0221.apollo.service_project." +
+      "ServiceProjectListRequest\0322.apollo.servi" +
+      "ce_project.ServiceProjectListResponse\" \202" +
+      "\323\344\223\002\032\022\030/v1/service_project_list\022\233\001\n\032Serv" +
+      "iceProjectChangeStatus\0229.apollo.service_" +
+      "project.ServiceProjectChangeStatusReques" +
+      "t\032\026.google.protobuf.Empty\"*\202\323\344\223\002$\032\037/v1/s" +
+      "ervice_project_change/{id}:\001*\022\201\001\n\021Servic" +
+      "eProjectAdd\0220.apollo.service_project.Ser" +
+      "viceProjectAddRequest\032\026.google.protobuf." +
+      "Empty\"\"\202\323\344\223\002\034\"\027/v1/service_project_add:\001" +
+      "*\022\217\001\n\024ServiceProjectUpdate\0223.apollo.serv" +
+      "ice_project.ServiceProjectUpdateRequest\032" +
+      "\026.google.protobuf.Empty\"*\202\323\344\223\002$\032\037/v1/ser" +
+      "vice_project_update/{id}:\001*\022\214\001\n\024ServiceP" +
+      "rojectDelete\0223.apollo.service_project.Se" +
+      "rviceProjectDeleteRequest\032\026.google.proto" +
+      "buf.Empty\"\'\202\323\344\223\002!*\037/v1/service_project_d" +
+      "elete/{id}\022\252\001\n\024ServiceProjectDetail\0223.ap" +
+      "ollo.service_project.ServiceProjectDetai" +
+      "lRequest\0324.apollo.service_project.Servic" +
+      "eProjectDetailResponse\"\'\202\323\344\223\002!\022\037/v1/serv" +
+      "ice_project_detail/{id}\022\236\001\n\024ServiceProje" +
+      "ctByCode\0223.apollo.service_project.Servic" +
+      "eProjectByCodeRequest\0324.apollo.service_p" +
+      "roject.ServiceProjectDetailResponse\"\033\202\323\344" +
+      "\223\002\025\022\023/v1/service_projectBg\n\026apollo.servi" +
+      "ce_projectB\023ServiceProjectClassZ8gitlab." +
+      "yzygs.com/physician/idl/go/apollo/servic" +
+      "e_projectb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11095,6 +11972,12 @@ public final class ServiceProjectClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_service_project_ServiceProjectDetailResponse_descriptor,
         new java.lang.String[] { "Data", });
+    internal_static_apollo_service_project_ServiceProjectByCodeRequest_descriptor =
+      getDescriptor().getMessageTypes().get(9);
+    internal_static_apollo_service_project_ServiceProjectByCodeRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_service_project_ServiceProjectByCodeRequest_descriptor,
+        new java.lang.String[] { "MechanismCode", "ServiceType", "DictCode", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

@@ -16,6 +16,53 @@
     "application/json"
   ],
   "paths": {
+    "/v1/service_project": {
+      "get": {
+        "summary": "机构code和检查code查询服务项目详情",
+        "operationId": "ServiceProjectService_ServiceProjectByCode",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/service_projectServiceProjectDetailResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "service_type",
+            "description": "服务类型 1外治2检查3问诊",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "dict_code",
+            "description": "类型编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "ServiceProjectService"
+        ]
+      }
+    },
     "/v1/service_project_add": {
       "post": {
         "summary": "服务项目新增",

@@ -18729,6 +18729,53 @@
 				]
 			}
 		},
+		"/v1/service_project": {
+			"get": {
+				"operationId": "ServiceProjectService_ServiceProjectByCode",
+				"parameters": [
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "服务类型 1外治2检查3问诊",
+						"format": "int64",
+						"in": "query",
+						"name": "service_type",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "类型编码",
+						"in": "query",
+						"name": "dict_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/service_projectServiceProjectDetailResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "机构code和检查code查询服务项目详情",
+				"tags": [
+					"ServiceProjectService"
+				]
+			}
+		},
 		"/v1/service_project_add": {
 			"post": {
 				"operationId": "ServiceProjectService_ServiceProjectAdd",
