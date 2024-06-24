@@ -109,34 +109,34 @@ public final class PatientServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest,
-      apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse> getCreatePatientArchivesMethod;
+      apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse> getCreateUpdatePatientArchivesMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "CreatePatientArchives",
+      fullMethodName = SERVICE_NAME + '/' + "CreateUpdatePatientArchives",
       requestType = apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest.class,
       responseType = apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest,
-      apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse> getCreatePatientArchivesMethod() {
-    io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest, apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse> getCreatePatientArchivesMethod;
-    if ((getCreatePatientArchivesMethod = PatientServiceGrpc.getCreatePatientArchivesMethod) == null) {
+      apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse> getCreateUpdatePatientArchivesMethod() {
+    io.grpc.MethodDescriptor<apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest, apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse> getCreateUpdatePatientArchivesMethod;
+    if ((getCreateUpdatePatientArchivesMethod = PatientServiceGrpc.getCreateUpdatePatientArchivesMethod) == null) {
       synchronized (PatientServiceGrpc.class) {
-        if ((getCreatePatientArchivesMethod = PatientServiceGrpc.getCreatePatientArchivesMethod) == null) {
-          PatientServiceGrpc.getCreatePatientArchivesMethod = getCreatePatientArchivesMethod =
+        if ((getCreateUpdatePatientArchivesMethod = PatientServiceGrpc.getCreateUpdatePatientArchivesMethod) == null) {
+          PatientServiceGrpc.getCreateUpdatePatientArchivesMethod = getCreateUpdatePatientArchivesMethod =
               io.grpc.MethodDescriptor.<apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest, apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreatePatientArchives"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateUpdatePatientArchives"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new PatientServiceMethodDescriptorSupplier("CreatePatientArchives"))
+              .setSchemaDescriptor(new PatientServiceMethodDescriptorSupplier("CreateUpdatePatientArchives"))
               .build();
         }
       }
     }
-    return getCreatePatientArchivesMethod;
+    return getCreateUpdatePatientArchivesMethod;
   }
 
   /**
@@ -219,12 +219,12 @@ public final class PatientServiceGrpc {
 
     /**
      * <pre>
-     * 创建患者档案
+     * 创建/更新患者档案
      * </pre>
      */
-    public void createPatientArchives(apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest request,
+    public void createUpdatePatientArchives(apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest request,
         io.grpc.stub.StreamObserver<apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreatePatientArchivesMethod(), responseObserver);
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateUpdatePatientArchivesMethod(), responseObserver);
     }
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
@@ -251,12 +251,12 @@ public final class PatientServiceGrpc {
                 apollo.patient.PatientOuterClass.Patient>(
                   this, METHODID_GET)))
           .addMethod(
-            getCreatePatientArchivesMethod(),
+            getCreateUpdatePatientArchivesMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest,
                 apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse>(
-                  this, METHODID_CREATE_PATIENT_ARCHIVES)))
+                  this, METHODID_CREATE_UPDATE_PATIENT_ARCHIVES)))
           .build();
     }
   }
@@ -310,13 +310,13 @@ public final class PatientServiceGrpc {
 
     /**
      * <pre>
-     * 创建患者档案
+     * 创建/更新患者档案
      * </pre>
      */
-    public void createPatientArchives(apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest request,
+    public void createUpdatePatientArchives(apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest request,
         io.grpc.stub.StreamObserver<apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getCreatePatientArchivesMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getCreateUpdatePatientArchivesMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -366,12 +366,12 @@ public final class PatientServiceGrpc {
 
     /**
      * <pre>
-     * 创建患者档案
+     * 创建/更新患者档案
      * </pre>
      */
-    public apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse createPatientArchives(apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest request) {
+    public apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse createUpdatePatientArchives(apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getCreatePatientArchivesMethod(), getCallOptions(), request);
+          getChannel(), getCreateUpdatePatientArchivesMethod(), getCallOptions(), request);
     }
   }
 
@@ -424,20 +424,20 @@ public final class PatientServiceGrpc {
 
     /**
      * <pre>
-     * 创建患者档案
+     * 创建/更新患者档案
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse> createPatientArchives(
+    public com.google.common.util.concurrent.ListenableFuture<apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse> createUpdatePatientArchives(
         apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getCreatePatientArchivesMethod(), getCallOptions()), request);
+          getChannel().newCall(getCreateUpdatePatientArchivesMethod(), getCallOptions()), request);
     }
   }
 
   private static final int METHODID_CREATE_UPDATE = 0;
   private static final int METHODID_LIST = 1;
   private static final int METHODID_GET = 2;
-  private static final int METHODID_CREATE_PATIENT_ARCHIVES = 3;
+  private static final int METHODID_CREATE_UPDATE_PATIENT_ARCHIVES = 3;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -468,8 +468,8 @@ public final class PatientServiceGrpc {
           serviceImpl.get((apollo.patient.PatientOuterClass.GetRequest) request,
               (io.grpc.stub.StreamObserver<apollo.patient.PatientOuterClass.Patient>) responseObserver);
           break;
-        case METHODID_CREATE_PATIENT_ARCHIVES:
-          serviceImpl.createPatientArchives((apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest) request,
+        case METHODID_CREATE_UPDATE_PATIENT_ARCHIVES:
+          serviceImpl.createUpdatePatientArchives((apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest) request,
               (io.grpc.stub.StreamObserver<apollo.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse>) responseObserver);
           break;
         default:
@@ -536,7 +536,7 @@ public final class PatientServiceGrpc {
               .addMethod(getCreateUpdateMethod())
               .addMethod(getListMethod())
               .addMethod(getGetMethod())
-              .addMethod(getCreatePatientArchivesMethod())
+              .addMethod(getCreateUpdatePatientArchivesMethod())
               .build();
         }
       }
