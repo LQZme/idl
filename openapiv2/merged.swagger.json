@@ -32048,6 +32048,11 @@
 					"title": "检查定量结果计量单位",
 					"type": "string"
 				},
+				"inspectSource": {
+					"format": "int32",
+					"title": "检查来源 1  快速问诊 2 病历开诊",
+					"type": "integer"
+				},
 				"inspectStatus": {
 					"format": "int32",
 					"title": "检查状态0待检查 10已检查",
@@ -36706,6 +36711,11 @@
 					"title": "检查定量结果计量单位",
 					"type": "string"
 				},
+				"inspectSource": {
+					"format": "int32",
+					"title": "检查来源 1  快速问诊 2 病历开诊",
+					"type": "integer"
+				},
 				"inspectStatus": {
 					"format": "int32",
 					"title": "检查状态0待检查 10已检查",
@@ -40072,6 +40082,11 @@
 				"inspectResultUnit": {
 					"title": "检查定量结果计量单位",
 					"type": "string"
+				},
+				"inspectSource": {
+					"format": "int32",
+					"title": "检查来源 1  快速问诊 2 病历开诊",
+					"type": "integer"
 				},
 				"inspectStatus": {
 					"format": "int32",
