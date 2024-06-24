@@ -50,7 +50,8 @@ service MedicalAdviceService {
 
   rpc CalculatePrice(SearchPlanRequest) returns (SearchPlanResponse) {
     option (google.api.http) = {
-      get: "/v1/external_treatment_medical_advice/calculate/price"
+      post: "/v1/external_treatment_medical_advice/calculate/price"
+      body: "*"
     };
   };
 }
