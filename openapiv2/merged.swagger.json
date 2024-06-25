@@ -4741,17 +4741,6 @@
 						"name": "effective_time_period",
 						"required": false,
 						"type": "array"
-					},
-					{
-						"collectionFormat": "multi",
-						"description": "周几",
-						"in": "query",
-						"items": {
-							"type": "string"
-						},
-						"name": "weekday",
-						"required": false,
-						"type": "array"
 					}
 				],
 				"responses": {
@@ -25761,6 +25750,10 @@
 				},
 				"remark": {
 					"title": "检查部位备注",
+					"type": "string"
+				},
+				"score": {
+					"title": "检查得分",
 					"type": "string"
 				},
 				"tmcDiseaseName": {

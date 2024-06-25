@@ -412,6 +412,8 @@ message CheckRecordVo {
     optional  string projectName = 36;
     //content 脑卒中/乳腺初始化结构数据
     optional  string content = 37;
+    //检查得分
+    optional string score = 38;
 }
 // 设备检查创建实体
 message CreateCheckRecordInsertDtoRequest {
