@@ -15529,6 +15529,46 @@ public final class PatientOuterClass {
      * @return The pageSize.
      */
     long getPageSize();
+
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 3;</code>
+     * @return The phone.
+     */
+    java.lang.String getPhone();
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 3;</code>
+     * @return The bytes for phone.
+     */
+    com.google.protobuf.ByteString
+        getPhoneBytes();
+
+    /**
+     * <pre>
+     *关系
+     * </pre>
+     *
+     * <code>string relationship = 4;</code>
+     * @return The relationship.
+     */
+    java.lang.String getRelationship();
+    /**
+     * <pre>
+     *关系
+     * </pre>
+     *
+     * <code>string relationship = 4;</code>
+     * @return The bytes for relationship.
+     */
+    com.google.protobuf.ByteString
+        getRelationshipBytes();
   }
   /**
    * Protobuf type {@code apollo.patient.ListPatientRelationshipRequest}
@@ -15543,6 +15583,8 @@ public final class PatientOuterClass {
       super(builder);
     }
     private ListPatientRelationshipRequest() {
+      phone_ = "";
+      relationship_ = "";
     }
 
     @java.lang.Override
@@ -15587,6 +15629,100 @@ public final class PatientOuterClass {
       return pageSize_;
     }
 
+    public static final int PHONE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object phone_ = "";
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 3;</code>
+     * @return The phone.
+     */
+    @java.lang.Override
+    public java.lang.String getPhone() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phone_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 3;</code>
+     * @return The bytes for phone.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhoneBytes() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phone_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int RELATIONSHIP_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object relationship_ = "";
+    /**
+     * <pre>
+     *关系
+     * </pre>
+     *
+     * <code>string relationship = 4;</code>
+     * @return The relationship.
+     */
+    @java.lang.Override
+    public java.lang.String getRelationship() {
+      java.lang.Object ref = relationship_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        relationship_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *关系
+     * </pre>
+     *
+     * <code>string relationship = 4;</code>
+     * @return The bytes for relationship.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRelationshipBytes() {
+      java.lang.Object ref = relationship_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        relationship_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -15607,6 +15743,12 @@ public final class PatientOuterClass {
       if (pageSize_ != 0L) {
         output.writeInt64(2, pageSize_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, phone_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationship_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, relationship_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -15623,6 +15765,12 @@ public final class PatientOuterClass {
       if (pageSize_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(2, pageSize_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, phone_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationship_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, relationship_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -15643,6 +15791,10 @@ public final class PatientOuterClass {
           != other.getPage()) return false;
       if (getPageSize()
           != other.getPageSize()) return false;
+      if (!getPhone()
+          .equals(other.getPhone())) return false;
+      if (!getRelationship()
+          .equals(other.getRelationship())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -15660,6 +15812,10 @@ public final class PatientOuterClass {
       hash = (37 * hash) + PAGE_SIZE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getPageSize());
+      hash = (37 * hash) + PHONE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhone().hashCode();
+      hash = (37 * hash) + RELATIONSHIP_FIELD_NUMBER;
+      hash = (53 * hash) + getRelationship().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -15793,6 +15949,8 @@ public final class PatientOuterClass {
         bitField0_ = 0;
         page_ = 0L;
         pageSize_ = 0L;
+        phone_ = "";
+        relationship_ = "";
         return this;
       }
 
@@ -15831,6 +15989,12 @@ public final class PatientOuterClass {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.pageSize_ = pageSize_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.phone_ = phone_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.relationship_ = relationship_;
         }
       }
 
@@ -15884,6 +16048,16 @@ public final class PatientOuterClass {
         if (other.getPageSize() != 0L) {
           setPageSize(other.getPageSize());
         }
+        if (!other.getPhone().isEmpty()) {
+          phone_ = other.phone_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getRelationship().isEmpty()) {
+          relationship_ = other.relationship_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -15920,6 +16094,16 @@ public final class PatientOuterClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
+              case 26: {
+                phone_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                relationship_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -15997,6 +16181,190 @@ public final class PatientOuterClass {
       public Builder clearPageSize() {
         bitField0_ = (bitField0_ & ~0x00000002);
         pageSize_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object phone_ = "";
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 3;</code>
+       * @return The phone.
+       */
+      public java.lang.String getPhone() {
+        java.lang.Object ref = phone_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phone_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 3;</code>
+       * @return The bytes for phone.
+       */
+      public com.google.protobuf.ByteString
+          getPhoneBytes() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 3;</code>
+       * @param value The phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhone(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        phone_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhone() {
+        phone_ = getDefaultInstance().getPhone();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 3;</code>
+       * @param value The bytes for phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        phone_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object relationship_ = "";
+      /**
+       * <pre>
+       *关系
+       * </pre>
+       *
+       * <code>string relationship = 4;</code>
+       * @return The relationship.
+       */
+      public java.lang.String getRelationship() {
+        java.lang.Object ref = relationship_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          relationship_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *关系
+       * </pre>
+       *
+       * <code>string relationship = 4;</code>
+       * @return The bytes for relationship.
+       */
+      public com.google.protobuf.ByteString
+          getRelationshipBytes() {
+        java.lang.Object ref = relationship_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          relationship_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *关系
+       * </pre>
+       *
+       * <code>string relationship = 4;</code>
+       * @param value The relationship to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationship(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        relationship_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *关系
+       * </pre>
+       *
+       * <code>string relationship = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRelationship() {
+        relationship_ = getDefaultInstance().getRelationship();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *关系
+       * </pre>
+       *
+       * <code>string relationship = 4;</code>
+       * @param value The bytes for relationship to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationshipBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        relationship_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -30992,75 +31360,76 @@ public final class PatientOuterClass {
       " \001(\003\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\016\n\006gen" +
       "der\030\004 \001(\003\022\017\n\007id_card\030\005 \001(\t\022\020\n\010birthday\030\006" +
       " \001(\t\022\022\n\npatient_id\030\007 \001(\t\022\024\n\014relationship" +
-      "\030\010 \001(\t\022\017\n\007updater\030\t \001(\t\"A\n\036ListPatientRe" +
+      "\030\010 \001(\t\022\017\n\007updater\030\t \001(\t\"f\n\036ListPatientRe" +
       "lationshipRequest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_" +
-      "size\030\002 \001(\003\"h\n\037ListPatientRelationshipRes" +
-      "ponse\022\r\n\005total\030\001 \001(\003\0226\n\005items\030\002 \003(\0132\'.ap" +
-      "ollo.patient.PatientRelationshipInfo\"\035\n\013" +
-      "ListRequest\022\016\n\006filter\030\001 \001(\t\"A\n\014ListRespo" +
-      "nse\0221\n\010patients\030\001 \003(\0132\037.apollo.patient.P" +
-      "atientResponse\" \n\nGetRequest\022\022\n\npatient_" +
-      "id\030\001 \001(\t\"\351\002\n\017PatientResponse\022\014\n\004name\030\002 \001" +
-      "(\t\022\r\n\005phone\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\017\n\007id_" +
-      "card\030\005 \001(\t\022\022\n\noccupation\030\006 \001(\t\022\020\n\010provin" +
-      "ce\030\013 \001(\t\022\014\n\004city\030\014 \001(\t\022\016\n\006county\030\r \001(\t\022\023" +
-      "\n\013province_id\030\016 \001(\003\022\017\n\007city_id\030\017 \001(\003\022\021\n\t" +
-      "county_id\030\020 \001(\003\022\017\n\007address\030\010 \001(\t\022\020\n\010birt" +
-      "hday\030\t \001(\t\022\023\n\013create_time\030\n \001(\t\022\025\n\routpa" +
-      "tient_id\030\026 \001(\t\022\024\n\014inpatient_id\030\027 \001(\t\022\022\n\n" +
-      "patient_id\030\030 \001(\t\022\013\n\003age\030\007 \001(\003\022\025\n\routpati" +
-      "ent_no\030\031 \001(\t\"9\n#CreateUpdatePatientArchi" +
-      "vesResponse\022\022\n\npatient_id\030\001 \001(\t\"\320\007\n\"Crea" +
-      "teUpdatePatientArchivesRequest\022\024\n\014id_car" +
-      "d_code\030\001 \001(\t\022\024\n\014id_card_type\030\002 \001(\t\022\014\n\004na" +
-      "me\030\003 \001(\t\022\020\n\010birthday\030\004 \001(\t\022\013\n\003sex\030\005 \001(\t\022" +
-      "\026\n\016marital_status\030\006 \001(\t\022\016\n\006nation\030\007 \001(\t\022" +
-      "\022\n\nemployment\030\010 \001(\t\022\024\n\014company_name\030\t \001(" +
-      "\t\022\025\n\rcompany_phone\030\n \001(\t\022\024\n\014address_type" +
-      "\030\013 \001(\t\022\020\n\010province\030\014 \001(\t\022\014\n\004city\030\r \001(\t\022\016" +
-      "\n\006county\030\016 \001(\t\022\023\n\013postal_code\030\017 \001(\t\022\r\n\005p" +
-      "hone\030\020 \001(\t\022\025\n\rcontacts_name\030\021 \001(\t\022\026\n\016con" +
-      "tacts_phone\030\022 \001(\t\022\025\n\rarchives_date\030\023 \001(\t" +
-      "\022!\n\031medical_organization_code\030\024 \001(\t\022\032\n\022a" +
-      "rchives_user_name\030\025 \001(\t\022\031\n\021outpatient_nu" +
-      "mber\030\026 \001(\t\022\030\n\020inpatient_number\030\027 \001(\t\022\017\n\007" +
-      "address\030\030 \001(\t\022\021\n\teducation\030\031 \001(\t\022\023\n\013birt" +
-      "h_place\030\032 \001(\t\022\020\n\010hometown\030\033 \001(\t\022\033\n\023curre" +
-      "nt_address_add\030\034 \001(\t\022\030\n\020hometown_address" +
-      "\030\035 \001(\t\022\034\n\024hometown_address_add\030\036 \001(\t\022\023\n\013" +
-      "nationality\030\037 \001(\t\022\r\n\005email\030  \001(\t\022\024\n\014rela" +
-      "tionship\030! \001(\t\022\031\n\021domicile_province\030\" \001(" +
-      "\t\022\025\n\rdomicile_city\030# \001(\t\022\027\n\017domicile_cou" +
-      "nty\030$ \001(\t\022\023\n\013province_id\030% \001(\003\022\017\n\007city_i" +
-      "d\030& \001(\003\022\021\n\tcounty_id\030\' \001(\003\022\034\n\024domicile_p" +
-      "rovince_id\030( \001(\003\022\030\n\020domicile_city_id\030) \001" +
-      "(\003\022\032\n\022domicile_county_id\030* \001(\003\022\022\n\npatien" +
-      "t_id\030+ \001(\t2\365\002\n\016PatientService\022B\n\014CreateU" +
-      "pdate\022\027.apollo.patient.Patient\032\027.apollo." +
-      "patient.Patient\"\000\022V\n\004List\022\033.apollo.patie" +
-      "nt.ListRequest\032\034.apollo.patient.ListResp" +
-      "onse\"\023\202\323\344\223\002\r\022\013/v1/patient\022<\n\003Get\022\032.apoll" +
-      "o.patient.GetRequest\032\027.apollo.patient.Pa" +
-      "tient\"\000\022\210\001\n\033CreateUpdatePatientArchives\022" +
-      "2.apollo.patient.CreateUpdatePatientArch" +
-      "ivesRequest\0323.apollo.patient.CreateUpdat" +
-      "ePatientArchivesResponse\"\0002\220\004\n\032PatientRe" +
-      "lationshipService\022G\n\006Create\022#.apollo.pat" +
-      "ient.PatientRelationship\032\026.google.protob" +
-      "uf.Empty\"\000\022\203\001\n\031CreatePatientRelationship" +
-      "\022).apollo.patient.CreateRelationshipRequ" +
-      "est\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035\"\030/v1" +
-      "/patient/relationship:\001*\022\203\001\n\031UpdatePatie" +
-      "ntRelationship\022).apollo.patient.UpdateRe" +
-      "lationshipRequest\032\026.google.protobuf.Empt" +
-      "y\"#\202\323\344\223\002\035\032\030/v1/patient/relationship:\001*\022\234" +
-      "\001\n\027ListPatientRelationship\022..apollo.pati" +
-      "ent.ListPatientRelationshipRequest\032/.apo" +
-      "llo.patient.ListPatientRelationshipRespo" +
-      "nse\" \202\323\344\223\002\032\022\030/v1/patient/relationshipBU\n" +
-      "\016apollo.patientB\021PatientOuterClassZ0gitl" +
-      "ab.yzygs.com/physician/idl/go/apollo/pat" +
-      "ientb\006proto3"
+      "size\030\002 \001(\003\022\r\n\005phone\030\003 \001(\t\022\024\n\014relationshi" +
+      "p\030\004 \001(\t\"h\n\037ListPatientRelationshipRespon" +
+      "se\022\r\n\005total\030\001 \001(\003\0226\n\005items\030\002 \003(\0132\'.apoll" +
+      "o.patient.PatientRelationshipInfo\"\035\n\013Lis" +
+      "tRequest\022\016\n\006filter\030\001 \001(\t\"A\n\014ListResponse" +
+      "\0221\n\010patients\030\001 \003(\0132\037.apollo.patient.Pati" +
+      "entResponse\" \n\nGetRequest\022\022\n\npatient_id\030" +
+      "\001 \001(\t\"\351\002\n\017PatientResponse\022\014\n\004name\030\002 \001(\t\022" +
+      "\r\n\005phone\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\017\n\007id_car" +
+      "d\030\005 \001(\t\022\022\n\noccupation\030\006 \001(\t\022\020\n\010province\030" +
+      "\013 \001(\t\022\014\n\004city\030\014 \001(\t\022\016\n\006county\030\r \001(\t\022\023\n\013p" +
+      "rovince_id\030\016 \001(\003\022\017\n\007city_id\030\017 \001(\003\022\021\n\tcou" +
+      "nty_id\030\020 \001(\003\022\017\n\007address\030\010 \001(\t\022\020\n\010birthda" +
+      "y\030\t \001(\t\022\023\n\013create_time\030\n \001(\t\022\025\n\routpatie" +
+      "nt_id\030\026 \001(\t\022\024\n\014inpatient_id\030\027 \001(\t\022\022\n\npat" +
+      "ient_id\030\030 \001(\t\022\013\n\003age\030\007 \001(\003\022\025\n\routpatient" +
+      "_no\030\031 \001(\t\"9\n#CreateUpdatePatientArchives" +
+      "Response\022\022\n\npatient_id\030\001 \001(\t\"\320\007\n\"CreateU" +
+      "pdatePatientArchivesRequest\022\024\n\014id_card_c" +
+      "ode\030\001 \001(\t\022\024\n\014id_card_type\030\002 \001(\t\022\014\n\004name\030" +
+      "\003 \001(\t\022\020\n\010birthday\030\004 \001(\t\022\013\n\003sex\030\005 \001(\t\022\026\n\016" +
+      "marital_status\030\006 \001(\t\022\016\n\006nation\030\007 \001(\t\022\022\n\n" +
+      "employment\030\010 \001(\t\022\024\n\014company_name\030\t \001(\t\022\025" +
+      "\n\rcompany_phone\030\n \001(\t\022\024\n\014address_type\030\013 " +
+      "\001(\t\022\020\n\010province\030\014 \001(\t\022\014\n\004city\030\r \001(\t\022\016\n\006c" +
+      "ounty\030\016 \001(\t\022\023\n\013postal_code\030\017 \001(\t\022\r\n\005phon" +
+      "e\030\020 \001(\t\022\025\n\rcontacts_name\030\021 \001(\t\022\026\n\016contac" +
+      "ts_phone\030\022 \001(\t\022\025\n\rarchives_date\030\023 \001(\t\022!\n" +
+      "\031medical_organization_code\030\024 \001(\t\022\032\n\022arch" +
+      "ives_user_name\030\025 \001(\t\022\031\n\021outpatient_numbe" +
+      "r\030\026 \001(\t\022\030\n\020inpatient_number\030\027 \001(\t\022\017\n\007add" +
+      "ress\030\030 \001(\t\022\021\n\teducation\030\031 \001(\t\022\023\n\013birth_p" +
+      "lace\030\032 \001(\t\022\020\n\010hometown\030\033 \001(\t\022\033\n\023current_" +
+      "address_add\030\034 \001(\t\022\030\n\020hometown_address\030\035 " +
+      "\001(\t\022\034\n\024hometown_address_add\030\036 \001(\t\022\023\n\013nat" +
+      "ionality\030\037 \001(\t\022\r\n\005email\030  \001(\t\022\024\n\014relatio" +
+      "nship\030! \001(\t\022\031\n\021domicile_province\030\" \001(\t\022\025" +
+      "\n\rdomicile_city\030# \001(\t\022\027\n\017domicile_county" +
+      "\030$ \001(\t\022\023\n\013province_id\030% \001(\003\022\017\n\007city_id\030&" +
+      " \001(\003\022\021\n\tcounty_id\030\' \001(\003\022\034\n\024domicile_prov" +
+      "ince_id\030( \001(\003\022\030\n\020domicile_city_id\030) \001(\003\022" +
+      "\032\n\022domicile_county_id\030* \001(\003\022\022\n\npatient_i" +
+      "d\030+ \001(\t2\365\002\n\016PatientService\022B\n\014CreateUpda" +
+      "te\022\027.apollo.patient.Patient\032\027.apollo.pat" +
+      "ient.Patient\"\000\022V\n\004List\022\033.apollo.patient." +
+      "ListRequest\032\034.apollo.patient.ListRespons" +
+      "e\"\023\202\323\344\223\002\r\022\013/v1/patient\022<\n\003Get\022\032.apollo.p" +
+      "atient.GetRequest\032\027.apollo.patient.Patie" +
+      "nt\"\000\022\210\001\n\033CreateUpdatePatientArchives\0222.a" +
+      "pollo.patient.CreateUpdatePatientArchive" +
+      "sRequest\0323.apollo.patient.CreateUpdatePa" +
+      "tientArchivesResponse\"\0002\220\004\n\032PatientRelat" +
+      "ionshipService\022G\n\006Create\022#.apollo.patien" +
+      "t.PatientRelationship\032\026.google.protobuf." +
+      "Empty\"\000\022\203\001\n\031CreatePatientRelationship\022)." +
+      "apollo.patient.CreateRelationshipRequest" +
+      "\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035\"\030/v1/pa" +
+      "tient/relationship:\001*\022\203\001\n\031UpdatePatientR" +
+      "elationship\022).apollo.patient.UpdateRelat" +
+      "ionshipRequest\032\026.google.protobuf.Empty\"#" +
+      "\202\323\344\223\002\035\032\030/v1/patient/relationship:\001*\022\234\001\n\027" +
+      "ListPatientRelationship\022..apollo.patient" +
+      ".ListPatientRelationshipRequest\032/.apollo" +
+      ".patient.ListPatientRelationshipResponse" +
+      "\" \202\323\344\223\002\032\022\030/v1/patient/relationshipBU\n\016ap" +
+      "ollo.patientB\021PatientOuterClassZ0gitlab." +
+      "yzygs.com/physician/idl/go/apollo/patien" +
+      "tb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -31104,7 +31473,7 @@ public final class PatientOuterClass {
     internal_static_apollo_patient_ListPatientRelationshipRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_patient_ListPatientRelationshipRequest_descriptor,
-        new java.lang.String[] { "Page", "PageSize", });
+        new java.lang.String[] { "Page", "PageSize", "Phone", "Relationship", });
     internal_static_apollo_patient_ListPatientRelationshipResponse_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_patient_ListPatientRelationshipResponse_fieldAccessorTable = new

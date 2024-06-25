@@ -59,6 +59,8 @@ func (m *GetMechanismInfoParams) validate(all bool) error {
 
 	// no validation rules for Appointment
 
+	// no validation rules for Name
+
 	if len(errors) > 0 {
 		return GetMechanismInfoParamsMultiError(errors)
 	}

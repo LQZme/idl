@@ -142,4 +142,5 @@ message MedicalRecord {
   string hospital_bed = 53; //病床号
   string department = 55; //科室
   string chief_complaint_keyword = 56;
+  string four_diagnosis = 57; // 中医四诊
 }

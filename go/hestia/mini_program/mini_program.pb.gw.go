@@ -15,6 +15,7 @@ import (
 
 	"github.com/grpc-ecosystem/grpc-gateway/v2/runtime"
 	"github.com/grpc-ecosystem/grpc-gateway/v2/utilities"
+	"gitlab.yzygs.com/physician/idl/go/apollo/mechanism_info"
 	"gitlab.yzygs.com/physician/idl/go/data"
 	"gitlab.yzygs.com/physician/idl/go/device"
 	"google.golang.org/grpc"
@@ -228,9 +229,20 @@ func local_request_MiniProgramService_GetTicket_0(ctx context.Context, marshaler
 
 }
 
+var (
+	filter_MiniProgramService_GetMechanism_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
+)
+
 func request_MiniProgramService_GetMechanism_0(ctx context.Context, marshaler runtime.Marshaler, client MiniProgramServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq emptypb.Empty
+	var protoReq mechanism_info.GetMechanismInfoParams
 	var metadata runtime.ServerMetadata
+
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_MiniProgramService_GetMechanism_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
 
 	msg, err := client.GetMechanism(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
@@ -238,8 +250,15 @@ func request_MiniProgramService_GetMechanism_0(ctx context.Context, marshaler ru
 }
 
 func local_request_MiniProgramService_GetMechanism_0(ctx context.Context, marshaler runtime.Marshaler, server MiniProgramServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq emptypb.Empty
+	var protoReq mechanism_info.GetMechanismInfoParams
 	var metadata runtime.ServerMetadata
+
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_MiniProgramService_GetMechanism_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
 
 	msg, err := server.GetMechanism(ctx, &protoReq)
 	return msg, metadata, err

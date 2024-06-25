@@ -23,6 +23,18 @@ public final class MechanismInfoClass {
      * @return The appointment.
      */
     long getAppointment();
+
+    /**
+     * <code>string name = 2;</code>
+     * @return The name.
+     */
+    java.lang.String getName();
+    /**
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
   }
   /**
    * Protobuf type {@code apollo.mechanism_info.GetMechanismInfoParams}
@@ -37,6 +49,7 @@ public final class MechanismInfoClass {
       super(builder);
     }
     private GetMechanismInfoParams() {
+      name_ = "";
     }
 
     @java.lang.Override
@@ -70,6 +83,45 @@ public final class MechanismInfoClass {
       return appointment_;
     }
 
+    public static final int NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    /**
+     * <code>string name = 2;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string name = 2;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -87,6 +139,9 @@ public final class MechanismInfoClass {
       if (appointment_ != 0L) {
         output.writeInt64(1, appointment_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -99,6 +154,9 @@ public final class MechanismInfoClass {
       if (appointment_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(1, appointment_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -117,6 +175,8 @@ public final class MechanismInfoClass {
 
       if (getAppointment()
           != other.getAppointment()) return false;
+      if (!getName()
+          .equals(other.getName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -131,6 +191,8 @@ public final class MechanismInfoClass {
       hash = (37 * hash) + APPOINTMENT_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getAppointment());
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -263,6 +325,7 @@ public final class MechanismInfoClass {
         super.clear();
         bitField0_ = 0;
         appointment_ = 0L;
+        name_ = "";
         return this;
       }
 
@@ -298,6 +361,9 @@ public final class MechanismInfoClass {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.appointment_ = appointment_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.name_ = name_;
         }
       }
 
@@ -348,6 +414,11 @@ public final class MechanismInfoClass {
         if (other.getAppointment() != 0L) {
           setAppointment(other.getAppointment());
         }
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -379,6 +450,11 @@ public final class MechanismInfoClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
+              case 18: {
+                name_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -424,6 +500,78 @@ public final class MechanismInfoClass {
       public Builder clearAppointment() {
         bitField0_ = (bitField0_ & ~0x00000001);
         appointment_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object name_ = "";
+      /**
+       * <code>string name = 2;</code>
+       * @return The name.
+       */
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string name = 2;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string name = 2;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        name_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        name_ = getDefaultInstance().getName();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 2;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -2922,22 +3070,22 @@ public final class MechanismInfoClass {
     java.lang.String[] descriptorData = {
       "\n*apollo/mechanism_info/mechanism_info.p" +
       "roto\022\025apollo.mechanism_info\032\034google/api/" +
-      "annotations.proto\"-\n\026GetMechanismInfoPar" +
-      "ams\022\023\n\013appointment\030\001 \001(\003\"R\n\030GetMechanism" +
-      "InfoResponse\0226\n\004info\030\001 \003(\0132(.apollo.mech" +
-      "anism_info.MechanismInfoItem\"\310\001\n\021Mechani" +
-      "smInfoItem\022\n\n\002id\030\001 \001(\003\022\026\n\016mechanism_name" +
-      "\030\002 \001(\t\022\026\n\016mechanism_code\030\003 \001(\t\022\026\n\016mechan" +
-      "ism_type\030\004 \001(\003\022\023\n\013appointment\030\005 \001(\003\022\017\n\007c" +
-      "reator\030\006 \001(\t\022\023\n\013create_time\030\007 \001(\t\022\017\n\007upd" +
-      "ater\030\010 \001(\t\022\023\n\013update_time\030\t \001(\t2\240\001\n\rMech" +
-      "anismInfo\022\216\001\n\020GetMechanismInfo\022-.apollo." +
-      "mechanism_info.GetMechanismInfoParams\032/." +
-      "apollo.mechanism_info.GetMechanismInfoRe" +
-      "sponse\"\032\202\323\344\223\002\024\022\022/v1/mechanism_infoBd\n\025ap" +
-      "ollo.mechanism_infoB\022MechanismInfoClassZ" +
-      "7gitlab.yzygs.com/physician/idl/go/apoll" +
-      "o/mechanism_infob\006proto3"
+      "annotations.proto\";\n\026GetMechanismInfoPar" +
+      "ams\022\023\n\013appointment\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\"R" +
+      "\n\030GetMechanismInfoResponse\0226\n\004info\030\001 \003(\013" +
+      "2(.apollo.mechanism_info.MechanismInfoIt" +
+      "em\"\310\001\n\021MechanismInfoItem\022\n\n\002id\030\001 \001(\003\022\026\n\016" +
+      "mechanism_name\030\002 \001(\t\022\026\n\016mechanism_code\030\003" +
+      " \001(\t\022\026\n\016mechanism_type\030\004 \001(\003\022\023\n\013appointm" +
+      "ent\030\005 \001(\003\022\017\n\007creator\030\006 \001(\t\022\023\n\013create_tim" +
+      "e\030\007 \001(\t\022\017\n\007updater\030\010 \001(\t\022\023\n\013update_time\030" +
+      "\t \001(\t2\240\001\n\rMechanismInfo\022\216\001\n\020GetMechanism" +
+      "Info\022-.apollo.mechanism_info.GetMechanis" +
+      "mInfoParams\032/.apollo.mechanism_info.GetM" +
+      "echanismInfoResponse\"\032\202\323\344\223\002\024\022\022/v1/mechan" +
+      "ism_infoBd\n\025apollo.mechanism_infoB\022Mecha" +
+      "nismInfoClassZ7gitlab.yzygs.com/physicia" +
+      "n/idl/go/apollo/mechanism_infob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2949,7 +3097,7 @@ public final class MechanismInfoClass {
     internal_static_apollo_mechanism_info_GetMechanismInfoParams_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_info_GetMechanismInfoParams_descriptor,
-        new java.lang.String[] { "Appointment", });
+        new java.lang.String[] { "Appointment", "Name", });
     internal_static_apollo_mechanism_info_GetMechanismInfoResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_mechanism_info_GetMechanismInfoResponse_fieldAccessorTable = new

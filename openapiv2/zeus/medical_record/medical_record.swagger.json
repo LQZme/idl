@@ -1089,6 +1089,10 @@
         },
         "chief_complaint_keyword": {
           "type": "string"
+        },
+        "four_diagnosis": {
+          "type": "string",
+          "title": "中医四诊"
         }
       },
       "title": "病历"
@@ -1375,6 +1379,10 @@
             "format": "int32"
           },
           "title": "执行id列表(project detail id)"
+        },
+        "price": {
+          "type": "string",
+          "title": "价格"
         }
       }
     },

@@ -8,6 +8,7 @@ package mini_program
 
 import (
 	context "context"
+	mechanism_info "gitlab.yzygs.com/physician/idl/go/apollo/mechanism_info"
 	data "gitlab.yzygs.com/physician/idl/go/data"
 	device "gitlab.yzygs.com/physician/idl/go/device"
 	grpc "google.golang.org/grpc"
@@ -38,7 +39,7 @@ type MiniProgramServiceClient interface {
 	// 获取票号余额
 	GetTicket(ctx context.Context, in *GetTicketParams, opts ...grpc.CallOption) (*GetTicketResponse, error)
 	// 获取可预约的机构
-	GetMechanism(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*MechanismResponse, error)
+	GetMechanism(ctx context.Context, in *mechanism_info.GetMechanismInfoParams, opts ...grpc.CallOption) (*mechanism_info.GetMechanismInfoResponse, error)
 }
 
 type miniProgramServiceClient struct {
@@ -103,8 +104,8 @@ func (c *miniProgramServiceClient) GetTicket(ctx context.Context, in *GetTicketP
 	return out, nil
 }
 
-func (c *miniProgramServiceClient) GetMechanism(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*MechanismResponse, error) {
-	out := new(MechanismResponse)
+func (c *miniProgramServiceClient) GetMechanism(ctx context.Context, in *mechanism_info.GetMechanismInfoParams, opts ...grpc.CallOption) (*mechanism_info.GetMechanismInfoResponse, error) {
+	out := new(mechanism_info.GetMechanismInfoResponse)
 	err := c.cc.Invoke(ctx, "/hestia.mini_program.MiniProgramService/GetMechanism", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -129,7 +130,7 @@ type MiniProgramServiceServer interface {
 	// 获取票号余额
 	GetTicket(context.Context, *GetTicketParams) (*GetTicketResponse, error)
 	// 获取可预约的机构
-	GetMechanism(context.Context, *emptypb.Empty) (*MechanismResponse, error)
+	GetMechanism(context.Context, *mechanism_info.GetMechanismInfoParams) (*mechanism_info.GetMechanismInfoResponse, error)
 	mustEmbedUnimplementedMiniProgramServiceServer()
 }
 
@@ -155,7 +156,7 @@ func (UnimplementedMiniProgramServiceServer) GetReportInfo(context.Context, *dat
 func (UnimplementedMiniProgramServiceServer) GetTicket(context.Context, *GetTicketParams) (*GetTicketResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetTicket not implemented")
 }
-func (UnimplementedMiniProgramServiceServer) GetMechanism(context.Context, *emptypb.Empty) (*MechanismResponse, error) {
+func (UnimplementedMiniProgramServiceServer) GetMechanism(context.Context, *mechanism_info.GetMechanismInfoParams) (*mechanism_info.GetMechanismInfoResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetMechanism not implemented")
 }
 func (UnimplementedMiniProgramServiceServer) mustEmbedUnimplementedMiniProgramServiceServer() {}
@@ -280,7 +281,7 @@ func _MiniProgramService_GetTicket_Handler(srv interface{}, ctx context.Context,
 }
 
 func _MiniProgramService_GetMechanism_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(emptypb.Empty)
+	in := new(mechanism_info.GetMechanismInfoParams)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -292,7 +293,7 @@ func _MiniProgramService_GetMechanism_Handler(srv interface{}, ctx context.Conte
 		FullMethod: "/hestia.mini_program.MiniProgramService/GetMechanism",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MiniProgramServiceServer).GetMechanism(ctx, req.(*emptypb.Empty))
+		return srv.(MiniProgramServiceServer).GetMechanism(ctx, req.(*mechanism_info.GetMechanismInfoParams))
 	}
 	return interceptor(ctx, in, info, handler)
 }

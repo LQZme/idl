@@ -822,11 +822,11 @@ type MemberListByDepartmentRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	MechanismCode  string `protobuf:"bytes,1,opt,name=mechanism_code,json=mechanismCode,proto3" json:"mechanism_code,omitempty"`    // 机构code
-	Namespace      string `protobuf:"bytes,2,opt,name=namespace,proto3" json:"namespace,omitempty"`                                 //命名空间
-	DepartmentCode string `protobuf:"bytes,3,opt,name=department_code,json=departmentCode,proto3" json:"department_code,omitempty"` // 科室code
-	Page           int64  `protobuf:"varint,4,opt,name=page,proto3" json:"page,omitempty"`
-	PageSize       int64  `protobuf:"varint,5,opt,name=page_size,json=pageSize,proto3" json:"page_size,omitempty"`
+	MechanismCode  string   `protobuf:"bytes,1,opt,name=mechanism_code,json=mechanismCode,proto3" json:"mechanism_code,omitempty"`    // 机构code
+	Namespace      string   `protobuf:"bytes,2,opt,name=namespace,proto3" json:"namespace,omitempty"`                                 //命名空间
+	DepartmentCode []string `protobuf:"bytes,3,rep,name=department_code,json=departmentCode,proto3" json:"department_code,omitempty"` // 科室code
+	Page           int64    `protobuf:"varint,4,opt,name=page,proto3" json:"page,omitempty"`
+	PageSize       int64    `protobuf:"varint,5,opt,name=page_size,json=pageSize,proto3" json:"page_size,omitempty"`
 }
 
 func (x *MemberListByDepartmentRequest) Reset() {
@@ -875,11 +875,11 @@ func (x *MemberListByDepartmentRequest) GetNamespace() string {
 	return ""
 }
 
-func (x *MemberListByDepartmentRequest) GetDepartmentCode() string {
+func (x *MemberListByDepartmentRequest) GetDepartmentCode() []string {
 	if x != nil {
 		return x.DepartmentCode
 	}
-	return ""
+	return nil
 }
 
 func (x *MemberListByDepartmentRequest) GetPage() int64 {
@@ -1090,7 +1090,7 @@ var file_apollo_member_member_proto_rawDesc = []byte{
 	0x69, 0x73, 0x6d, 0x43, 0x6f, 0x64, 0x65, 0x12, 0x1c, 0x0a, 0x09, 0x6e, 0x61, 0x6d, 0x65, 0x73,
 	0x70, 0x61, 0x63, 0x65, 0x18, 0x02, 0x20, 0x01, 0x28, 0x09, 0x52, 0x09, 0x6e, 0x61, 0x6d, 0x65,
 	0x73, 0x70, 0x61, 0x63, 0x65, 0x12, 0x27, 0x0a, 0x0f, 0x64, 0x65, 0x70, 0x61, 0x72, 0x74, 0x6d,
-	0x65, 0x6e, 0x74, 0x5f, 0x63, 0x6f, 0x64, 0x65, 0x18, 0x03, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0e,
+	0x65, 0x6e, 0x74, 0x5f, 0x63, 0x6f, 0x64, 0x65, 0x18, 0x03, 0x20, 0x03, 0x28, 0x09, 0x52, 0x0e,
 	0x64, 0x65, 0x70, 0x61, 0x72, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x43, 0x6f, 0x64, 0x65, 0x12, 0x12,
 	0x0a, 0x04, 0x70, 0x61, 0x67, 0x65, 0x18, 0x04, 0x20, 0x01, 0x28, 0x03, 0x52, 0x04, 0x70, 0x61,
 	0x67, 0x65, 0x12, 0x1b, 0x0a, 0x09, 0x70, 0x61, 0x67, 0x65, 0x5f, 0x73, 0x69, 0x7a, 0x65, 0x18,

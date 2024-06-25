@@ -12916,11 +12916,26 @@
 		"/v1/mechanism": {
 			"get": {
 				"operationId": "MiniProgramService_GetMechanism",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "appointment",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
+					}
+				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/mini_programMechanismResponse"
+							"$ref": "#/definitions/mechanism_infoGetMechanismInfoResponse"
 						}
 					},
 					"default": {
@@ -13447,6 +13462,12 @@
 						"format": "int64",
 						"in": "query",
 						"name": "appointment",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "name",
 						"required": false,
 						"type": "string"
 					}
@@ -16020,11 +16041,15 @@
 						"type": "string"
 					},
 					{
+						"collectionFormat": "multi",
 						"description": "科室code",
 						"in": "query",
+						"items": {
+							"type": "string"
+						},
 						"name": "department_code",
 						"required": false,
-						"type": "string"
+						"type": "array"
 					},
 					{
 						"format": "int64",
@@ -17289,6 +17314,20 @@
 						"format": "int64",
 						"in": "query",
 						"name": "page_size",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "手机号",
+						"in": "query",
+						"name": "phone",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "关系",
+						"in": "query",
+						"name": "relationship",
 						"required": false,
 						"type": "string"
 					}
@@ -19905,6 +19944,10 @@
 									"title": "用户头像",
 									"type": "string"
 								},
+								"clinic": {
+									"$ref": "#/definitions/system_rbacUpdateUserRequestClinic",
+									"title": "科室"
+								},
 								"id_number": {
 									"title": "身份证号码",
 									"type": "string"
@@ -21713,19 +21756,6 @@
 			},
 			"type": "object"
 		},
-		"UserClinic": {
-			"properties": {
-				"code": {
-					"title": "科室code",
-					"type": "string"
-				},
-				"name": {
-					"title": "科室名称",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"agency_push_switchAgencyPushSwitch": {
 			"properties": {
 				"agency_code": {
@@ -23005,6 +23035,10 @@
 				"code": {
 					"type": "string"
 				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
 				"name": {
 					"type": "string"
 				}
@@ -23110,7 +23144,7 @@
 					"type": "string"
 				},
 				"clinic": {
-					"$ref": "#/definitions/UserClinic"
+					"$ref": "#/definitions/system_rbacUserClinic"
 				},
 				"create_time": {
 					"title": "创建时间",
@@ -42985,6 +43019,10 @@
 					"title": "家族史",
 					"type": "string"
 				},
+				"four_diagnosis": {
+					"title": "中医四诊",
+					"type": "string"
+				},
 				"gender": {
 					"format": "int64",
 					"title": "性别, 1男 2女",
@@ -43952,29 +43990,6 @@
 				},
 				"token": {
 					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"mini_programMechanismInfo": {
-			"properties": {
-				"mechanism_code": {
-					"type": "string"
-				},
-				"mechanism_name": {
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"mini_programMechanismResponse": {
-			"properties": {
-				"mechanism_info": {
-					"items": {
-						"$ref": "#/definitions/mini_programMechanismInfo",
-						"type": "object"
-					},
-					"type": "array"
 				}
 			},
 			"type": "object"
@@ -47825,6 +47840,10 @@
 				"code": {
 					"type": "string"
 				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
 				"name": {
 					"type": "string"
 				}
@@ -47897,6 +47916,10 @@
 					"title": "资源code",
 					"type": "string"
 				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
 				"name": {
 					"type": "string"
 				}
@@ -47935,6 +47958,19 @@
 			},
 			"type": "object"
 		},
+		"system_rbacUpdateUserRequestClinic": {
+			"properties": {
+				"code": {
+					"title": "科室code",
+					"type": "string"
+				},
+				"name": {
+					"title": "科室名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"system_rbacUpdateUserRequestPosition": {
 			"properties": {
 				"id": {
@@ -47958,6 +47994,19 @@
 				},
 				"name": {
 					"title": "用户类型名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacUserClinic": {
+			"properties": {
+				"code": {
+					"title": "科室code",
+					"type": "string"
+				},
+				"name": {
+					"title": "科室名称",
 					"type": "string"
 				}
 			},
@@ -48353,6 +48402,10 @@
 					},
 					"title": "执行id列表(project detail id)",
 					"type": "array"
+				},
+				"price": {
+					"title": "价格",
+					"type": "string"
 				},
 				"update_time": {
 					"title": "更新时间",
