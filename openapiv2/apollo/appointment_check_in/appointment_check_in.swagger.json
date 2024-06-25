@@ -528,6 +528,10 @@
         "is_fuzhen": {
           "type": "boolean",
           "title": "是否复诊"
+        },
+        "classes_name": {
+          "type": "string",
+          "title": "班次名称"
         }
       }
     },

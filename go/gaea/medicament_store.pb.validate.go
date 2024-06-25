@@ -1333,22 +1333,22 @@ var _ interface {
 	ErrorName() string
 } = DrugTypeVOResponseValidationError{}
 
-// Validate checks the field values on ValidateResponse with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// first error encountered is returned, or nil if there are no violations.
-func (m *ValidateResponse) Validate() error {
+// Validate checks the field values on SaveResponse with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *SaveResponse) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on ValidateResponse with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// ValidateResponseMultiError, or nil if none found.
-func (m *ValidateResponse) ValidateAll() error {
+// ValidateAll checks the field values on SaveResponse with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in SaveResponseMultiError, or
+// nil if none found.
+func (m *SaveResponse) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *ValidateResponse) validate(all bool) error {
+func (m *SaveResponse) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -1364,7 +1364,7 @@ func (m *ValidateResponse) validate(all bool) error {
 			switch v := interface{}(item).(type) {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, ValidateResponseValidationError{
+					errors = append(errors, SaveResponseValidationError{
 						field:  fmt.Sprintf("Items[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -1372,7 +1372,7 @@ func (m *ValidateResponse) validate(all bool) error {
 				}
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
-					errors = append(errors, ValidateResponseValidationError{
+					errors = append(errors, SaveResponseValidationError{
 						field:  fmt.Sprintf("Items[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -1381,7 +1381,7 @@ func (m *ValidateResponse) validate(all bool) error {
 			}
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				return ValidateResponseValidationError{
+				return SaveResponseValidationError{
 					field:  fmt.Sprintf("Items[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -1392,19 +1392,18 @@ func (m *ValidateResponse) validate(all bool) error {
 	}
 
 	if len(errors) > 0 {
-		return ValidateResponseMultiError(errors)
+		return SaveResponseMultiError(errors)
 	}
 
 	return nil
 }
 
-// ValidateResponseMultiError is an error wrapping multiple validation errors
-// returned by ValidateResponse.ValidateAll() if the designated constraints
-// aren't met.
-type ValidateResponseMultiError []error
+// SaveResponseMultiError is an error wrapping multiple validation errors
+// returned by SaveResponse.ValidateAll() if the designated constraints aren't met.
+type SaveResponseMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m ValidateResponseMultiError) Error() string {
+func (m SaveResponseMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -1413,11 +1412,11 @@ func (m ValidateResponseMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m ValidateResponseMultiError) AllErrors() []error { return m }
+func (m SaveResponseMultiError) AllErrors() []error { return m }
 
-// ValidateResponseValidationError is the validation error returned by
-// ValidateResponse.Validate if the designated constraints aren't met.
-type ValidateResponseValidationError struct {
+// SaveResponseValidationError is the validation error returned by
+// SaveResponse.Validate if the designated constraints aren't met.
+type SaveResponseValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -1425,22 +1424,22 @@ type ValidateResponseValidationError struct {
 }
 
 // Field function returns field value.
-func (e ValidateResponseValidationError) Field() string { return e.field }
+func (e SaveResponseValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e ValidateResponseValidationError) Reason() string { return e.reason }
+func (e SaveResponseValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e ValidateResponseValidationError) Cause() error { return e.cause }
+func (e SaveResponseValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e ValidateResponseValidationError) Key() bool { return e.key }
+func (e SaveResponseValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e ValidateResponseValidationError) ErrorName() string { return "ValidateResponseValidationError" }
+func (e SaveResponseValidationError) ErrorName() string { return "SaveResponseValidationError" }
 
 // Error satisfies the builtin error interface
-func (e ValidateResponseValidationError) Error() string {
+func (e SaveResponseValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -1452,14 +1451,14 @@ func (e ValidateResponseValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sValidateResponse.%s: %s%s",
+		"invalid %sSaveResponse.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = ValidateResponseValidationError{}
+var _ error = SaveResponseValidationError{}
 
 var _ interface {
 	Field() string
@@ -1467,24 +1466,24 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = ValidateResponseValidationError{}
+} = SaveResponseValidationError{}
 
-// Validate checks the field values on ValidateItem with the rules defined in
-// the proto definition for this message. If any rules are violated, the first
+// Validate checks the field values on SaveItem with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
-func (m *ValidateItem) Validate() error {
+func (m *SaveItem) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on ValidateItem with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in ValidateItemMultiError, or
-// nil if none found.
-func (m *ValidateItem) ValidateAll() error {
+// ValidateAll checks the field values on SaveItem with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in SaveItemMultiError, or nil
+// if none found.
+func (m *SaveItem) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *ValidateItem) validate(all bool) error {
+func (m *SaveItem) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -1506,18 +1505,18 @@ func (m *ValidateItem) validate(all bool) error {
 	// no validation rules for ExpirationDate
 
 	if len(errors) > 0 {
-		return ValidateItemMultiError(errors)
+		return SaveItemMultiError(errors)
 	}
 
 	return nil
 }
 
-// ValidateItemMultiError is an error wrapping multiple validation errors
-// returned by ValidateItem.ValidateAll() if the designated constraints aren't met.
-type ValidateItemMultiError []error
+// SaveItemMultiError is an error wrapping multiple validation errors returned
+// by SaveItem.ValidateAll() if the designated constraints aren't met.
+type SaveItemMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m ValidateItemMultiError) Error() string {
+func (m SaveItemMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -1526,11 +1525,11 @@ func (m ValidateItemMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m ValidateItemMultiError) AllErrors() []error { return m }
+func (m SaveItemMultiError) AllErrors() []error { return m }
 
-// ValidateItemValidationError is the validation error returned by
-// ValidateItem.Validate if the designated constraints aren't met.
-type ValidateItemValidationError struct {
+// SaveItemValidationError is the validation error returned by
+// SaveItem.Validate if the designated constraints aren't met.
+type SaveItemValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -1538,22 +1537,22 @@ type ValidateItemValidationError struct {
 }
 
 // Field function returns field value.
-func (e ValidateItemValidationError) Field() string { return e.field }
+func (e SaveItemValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e ValidateItemValidationError) Reason() string { return e.reason }
+func (e SaveItemValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e ValidateItemValidationError) Cause() error { return e.cause }
+func (e SaveItemValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e ValidateItemValidationError) Key() bool { return e.key }
+func (e SaveItemValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e ValidateItemValidationError) ErrorName() string { return "ValidateItemValidationError" }
+func (e SaveItemValidationError) ErrorName() string { return "SaveItemValidationError" }
 
 // Error satisfies the builtin error interface
-func (e ValidateItemValidationError) Error() string {
+func (e SaveItemValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -1565,14 +1564,14 @@ func (e ValidateItemValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sValidateItem.%s: %s%s",
+		"invalid %sSaveItem.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = ValidateItemValidationError{}
+var _ error = SaveItemValidationError{}
 
 var _ interface {
 	Field() string
@@ -1580,4 +1579,4 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = ValidateItemValidationError{}
+} = SaveItemValidationError{}

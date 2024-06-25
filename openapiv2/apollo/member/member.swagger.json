@@ -175,6 +175,13 @@
             "required": false,
             "type": "string",
             "format": "int64"
+          },
+          {
+            "name": "department_attributes_code",
+            "description": "科室属性code",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -414,11 +421,11 @@
     "memberMemberListByDepartmentResponse": {
       "type": "object",
       "properties": {
-        "member_relations": {
+        "members": {
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/memberMemberRelation"
+            "$ref": "#/definitions/memberMemberItem"
           },
           "title": "用户关系列表"
         },
@@ -465,53 +472,6 @@
           "title": "用户职位列表"
         }
       }
-    },
-    "memberMemberRelation": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64",
-          "title": "关系ID"
-        },
-        "mechanism_code": {
-          "type": "string",
-          "title": "机构code"
-        },
-        "member_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "用户ID"
-        },
-        "member_type_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "用户类型ID"
-        },
-        "member_post_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "职务ID"
-        },
-        "department_code": {
-          "type": "string",
-          "title": "科室"
-        },
-        "member_avatar": {
-          "type": "string",
-          "title": "用户头像"
-        },
-        "remark": {
-          "type": "string",
-          "title": "用户简介"
-        },
-        "status": {
-          "type": "string",
-          "format": "int64",
-          "title": "状态"
-        }
-      },
-      "title": "用户关系表"
     },
     "memberMemberType": {
       "type": "object",

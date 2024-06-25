@@ -148,9 +148,10 @@ message MemberListByDepartmentRequest {
 	string department_name = 6;	// 科室名称
 	int64 page = 7;
 	int64 page_size = 8;
+	string department_attributes_code = 9; // 科室属性code
 }
 
 message MemberListByDepartmentResponse {
-	repeated MemberRelation member_relations = 1;	// 用户关系列表
+	repeated MemberItem members  = 1;	// 用户关系列表
 	int64 total = 2;	// 总数
 }

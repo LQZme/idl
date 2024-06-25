@@ -201,6 +201,37 @@ public final class MiniProgramServiceGrpc {
     return getGetTicketMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<hestia.mini_program.MiniProgram.GetDateRangeTicketParams,
+      hestia.mini_program.MiniProgram.GetDateRangeTicketResponse> getGetDateRangeTicketMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetDateRangeTicket",
+      requestType = hestia.mini_program.MiniProgram.GetDateRangeTicketParams.class,
+      responseType = hestia.mini_program.MiniProgram.GetDateRangeTicketResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<hestia.mini_program.MiniProgram.GetDateRangeTicketParams,
+      hestia.mini_program.MiniProgram.GetDateRangeTicketResponse> getGetDateRangeTicketMethod() {
+    io.grpc.MethodDescriptor<hestia.mini_program.MiniProgram.GetDateRangeTicketParams, hestia.mini_program.MiniProgram.GetDateRangeTicketResponse> getGetDateRangeTicketMethod;
+    if ((getGetDateRangeTicketMethod = MiniProgramServiceGrpc.getGetDateRangeTicketMethod) == null) {
+      synchronized (MiniProgramServiceGrpc.class) {
+        if ((getGetDateRangeTicketMethod = MiniProgramServiceGrpc.getGetDateRangeTicketMethod) == null) {
+          MiniProgramServiceGrpc.getGetDateRangeTicketMethod = getGetDateRangeTicketMethod =
+              io.grpc.MethodDescriptor.<hestia.mini_program.MiniProgram.GetDateRangeTicketParams, hestia.mini_program.MiniProgram.GetDateRangeTicketResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetDateRangeTicket"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  hestia.mini_program.MiniProgram.GetDateRangeTicketParams.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  hestia.mini_program.MiniProgram.GetDateRangeTicketResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MiniProgramServiceMethodDescriptorSupplier("GetDateRangeTicket"))
+              .build();
+        }
+      }
+    }
+    return getGetDateRangeTicketMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoParams,
       apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoResponse> getGetMechanismMethod;
 
@@ -342,6 +373,16 @@ public final class MiniProgramServiceGrpc {
 
     /**
      * <pre>
+     *获取时间段的余票
+     * </pre>
+     */
+    public void getDateRangeTicket(hestia.mini_program.MiniProgram.GetDateRangeTicketParams request,
+        io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.GetDateRangeTicketResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetDateRangeTicketMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      *获取可预约的机构
      * </pre>
      */
@@ -394,6 +435,13 @@ public final class MiniProgramServiceGrpc {
                 hestia.mini_program.MiniProgram.GetTicketParams,
                 hestia.mini_program.MiniProgram.GetTicketResponse>(
                   this, METHODID_GET_TICKET)))
+          .addMethod(
+            getGetDateRangeTicketMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                hestia.mini_program.MiniProgram.GetDateRangeTicketParams,
+                hestia.mini_program.MiniProgram.GetDateRangeTicketResponse>(
+                  this, METHODID_GET_DATE_RANGE_TICKET)))
           .addMethod(
             getGetMechanismMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -487,6 +535,17 @@ public final class MiniProgramServiceGrpc {
 
     /**
      * <pre>
+     *获取时间段的余票
+     * </pre>
+     */
+    public void getDateRangeTicket(hestia.mini_program.MiniProgram.GetDateRangeTicketParams request,
+        io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.GetDateRangeTicketResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetDateRangeTicketMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      *获取可预约的机构
      * </pre>
      */
@@ -569,6 +628,16 @@ public final class MiniProgramServiceGrpc {
     public hestia.mini_program.MiniProgram.GetTicketResponse getTicket(hestia.mini_program.MiniProgram.GetTicketParams request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetTicketMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *获取时间段的余票
+     * </pre>
+     */
+    public hestia.mini_program.MiniProgram.GetDateRangeTicketResponse getDateRangeTicket(hestia.mini_program.MiniProgram.GetDateRangeTicketParams request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetDateRangeTicketMethod(), getCallOptions(), request);
     }
 
     /**
@@ -664,6 +733,17 @@ public final class MiniProgramServiceGrpc {
 
     /**
      * <pre>
+     *获取时间段的余票
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<hestia.mini_program.MiniProgram.GetDateRangeTicketResponse> getDateRangeTicket(
+        hestia.mini_program.MiniProgram.GetDateRangeTicketParams request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetDateRangeTicketMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      *获取可预约的机构
      * </pre>
      */
@@ -680,7 +760,8 @@ public final class MiniProgramServiceGrpc {
   private static final int METHODID_QUERY_CHECK_LIST = 3;
   private static final int METHODID_GET_REPORT_INFO = 4;
   private static final int METHODID_GET_TICKET = 5;
-  private static final int METHODID_GET_MECHANISM = 6;
+  private static final int METHODID_GET_DATE_RANGE_TICKET = 6;
+  private static final int METHODID_GET_MECHANISM = 7;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -722,6 +803,10 @@ public final class MiniProgramServiceGrpc {
         case METHODID_GET_TICKET:
           serviceImpl.getTicket((hestia.mini_program.MiniProgram.GetTicketParams) request,
               (io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.GetTicketResponse>) responseObserver);
+          break;
+        case METHODID_GET_DATE_RANGE_TICKET:
+          serviceImpl.getDateRangeTicket((hestia.mini_program.MiniProgram.GetDateRangeTicketParams) request,
+              (io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.GetDateRangeTicketResponse>) responseObserver);
           break;
         case METHODID_GET_MECHANISM:
           serviceImpl.getMechanism((apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoParams) request,
@@ -794,6 +879,7 @@ public final class MiniProgramServiceGrpc {
               .addMethod(getQueryCheckListMethod())
               .addMethod(getGetReportInfoMethod())
               .addMethod(getGetTicketMethod())
+              .addMethod(getGetDateRangeTicketMethod())
               .addMethod(getGetMechanismMethod())
               .build();
         }

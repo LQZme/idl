@@ -119,6 +119,11 @@ message MedicamentInfo{
 }
 
 message CheckStockResponse{
+  // 超出库存的药品信息
+ repeated CheckStockItem items = 1;
+}
+
+message CheckStockItem {
   // 药品名称
   string medicamentName = 1;
   // 药品编码

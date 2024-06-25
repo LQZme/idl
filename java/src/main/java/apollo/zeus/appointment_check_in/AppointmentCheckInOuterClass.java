@@ -10917,6 +10917,26 @@ public final class AppointmentCheckInOuterClass {
      * @return The isFuzhen.
      */
     boolean getIsFuzhen();
+
+    /**
+     * <pre>
+     * 班次名称
+     * </pre>
+     *
+     * <code>string classes_name = 22;</code>
+     * @return The classesName.
+     */
+    java.lang.String getClassesName();
+    /**
+     * <pre>
+     * 班次名称
+     * </pre>
+     *
+     * <code>string classes_name = 22;</code>
+     * @return The bytes for classesName.
+     */
+    com.google.protobuf.ByteString
+        getClassesNameBytes();
   }
   /**
    * Protobuf type {@code apollo.appointment_check_in.CreateRequest}
@@ -10947,6 +10967,7 @@ public final class AppointmentCheckInOuterClass {
       consultationRoom_ = "";
       mechanismCode_ = "";
       mechanismName_ = "";
+      classesName_ = "";
     }
 
     @java.lang.Override
@@ -11838,6 +11859,53 @@ public final class AppointmentCheckInOuterClass {
       return isFuzhen_;
     }
 
+    public static final int CLASSES_NAME_FIELD_NUMBER = 22;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object classesName_ = "";
+    /**
+     * <pre>
+     * 班次名称
+     * </pre>
+     *
+     * <code>string classes_name = 22;</code>
+     * @return The classesName.
+     */
+    @java.lang.Override
+    public java.lang.String getClassesName() {
+      java.lang.Object ref = classesName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        classesName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 班次名称
+     * </pre>
+     *
+     * <code>string classes_name = 22;</code>
+     * @return The bytes for classesName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getClassesNameBytes() {
+      java.lang.Object ref = classesName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        classesName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -11914,6 +11982,9 @@ public final class AppointmentCheckInOuterClass {
       }
       if (isFuzhen_ != false) {
         output.writeBool(21, isFuzhen_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(classesName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 22, classesName_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -11992,6 +12063,9 @@ public final class AppointmentCheckInOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(21, isFuzhen_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(classesName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(22, classesName_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -12056,6 +12130,8 @@ public final class AppointmentCheckInOuterClass {
           .equals(other.getMechanismName())) return false;
       if (getIsFuzhen()
           != other.getIsFuzhen()) return false;
+      if (!getClassesName()
+          .equals(other.getClassesName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -12116,6 +12192,8 @@ public final class AppointmentCheckInOuterClass {
       hash = (37 * hash) + IS_FUZHEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsFuzhen());
+      hash = (37 * hash) + CLASSES_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getClassesName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -12276,6 +12354,7 @@ public final class AppointmentCheckInOuterClass {
         mechanismCode_ = "";
         mechanismName_ = "";
         isFuzhen_ = false;
+        classesName_ = "";
         return this;
       }
 
@@ -12375,6 +12454,9 @@ public final class AppointmentCheckInOuterClass {
         }
         if (((from_bitField0_ & 0x00100000) != 0)) {
           result.isFuzhen_ = isFuzhen_;
+        }
+        if (((from_bitField0_ & 0x00200000) != 0)) {
+          result.classesName_ = classesName_;
         }
       }
 
@@ -12517,6 +12599,11 @@ public final class AppointmentCheckInOuterClass {
         if (other.getIsFuzhen() != false) {
           setIsFuzhen(other.getIsFuzhen());
         }
+        if (!other.getClassesName().isEmpty()) {
+          classesName_ = other.classesName_;
+          bitField0_ |= 0x00200000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -12652,6 +12739,11 @@ public final class AppointmentCheckInOuterClass {
                 bitField0_ |= 0x00100000;
                 break;
               } // case 168
+              case 178: {
+                classesName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00200000;
+                break;
+              } // case 178
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -14567,6 +14659,98 @@ public final class AppointmentCheckInOuterClass {
       public Builder clearIsFuzhen() {
         bitField0_ = (bitField0_ & ~0x00100000);
         isFuzhen_ = false;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object classesName_ = "";
+      /**
+       * <pre>
+       * 班次名称
+       * </pre>
+       *
+       * <code>string classes_name = 22;</code>
+       * @return The classesName.
+       */
+      public java.lang.String getClassesName() {
+        java.lang.Object ref = classesName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          classesName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 班次名称
+       * </pre>
+       *
+       * <code>string classes_name = 22;</code>
+       * @return The bytes for classesName.
+       */
+      public com.google.protobuf.ByteString
+          getClassesNameBytes() {
+        java.lang.Object ref = classesName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          classesName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 班次名称
+       * </pre>
+       *
+       * <code>string classes_name = 22;</code>
+       * @param value The classesName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClassesName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        classesName_ = value;
+        bitField0_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 班次名称
+       * </pre>
+       *
+       * <code>string classes_name = 22;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearClassesName() {
+        classesName_ = getDefaultInstance().getClassesName();
+        bitField0_ = (bitField0_ & ~0x00200000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 班次名称
+       * </pre>
+       *
+       * <code>string classes_name = 22;</code>
+       * @param value The bytes for classesName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClassesNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        classesName_ = value;
+        bitField0_ |= 0x00200000;
         onChanged();
         return this;
       }
@@ -27274,7 +27458,7 @@ public final class AppointmentCheckInOuterClass {
       "\022\031\n\021consultation_room\030\030 \001(\t\022\026\n\016mechanism" +
       "_code\030\031 \001(\t\022\026\n\016mechanism_name\030\032 \001(\t\022\023\n\013r" +
       "egister_id\030\037 \001(\t\022\025\n\rregister_name\030  \001(\t\022" +
-      "\026\n\016register_phone\030! \001(\t\"\267\004\n\rCreateReques" +
+      "\026\n\016register_phone\030! \001(\t\"\315\004\n\rCreateReques" +
       "t\022\026\n\016appointment_id\030\001 \001(\003\022;\n\rregister_in" +
       "fo\030\024 \001(\0132$.data.medical.TMedicalRecordUs" +
       "erInfo\022:\n\014patient_info\030\002 \001(\0132$.data.medi" +
@@ -27288,78 +27472,78 @@ public final class AppointmentCheckInOuterClass {
       "\013 \001(\t\022$\n\034expected_arrival_time_period\030\014 " +
       "\001(\t\022\016\n\006remark\030\r \001(\t\022\031\n\021consultation_room" +
       "\030\016 \001(\t\022\026\n\016mechanism_code\030\017 \001(\t\022\026\n\016mechan" +
-      "ism_name\030\020 \001(\t\022\021\n\tis_fuzhen\030\025 \001(\010\"k\n\023Upd" +
-      "ateStatusRequest\022\026\n\016appointment_id\030\001 \003(\t" +
-      "\022\032\n\022appointment_status\030\002 \001(\003\022\017\n\007creator\030" +
-      "\003 \001(\t\022\017\n\007updater\030\004 \001(\t\"K\n\027RemainingTicke" +
-      "tsRequest\022\030\n\020appointment_date\030\001 \001(\t\022\026\n\016m" +
-      "echanism_code\030\002 \001(\t\"b\n\030RemainingTicketsR" +
-      "esponse\022F\n\020appointment_list\030\001 \003(\0132,.apol" +
-      "lo.appointment_check_in.AppointmentList\"" +
-      "\223\002\n\017AppointmentList\022\023\n\013doctor_code\030\001 \001(\t" +
-      "\022\023\n\013doctor_name\030\002 \001(\t\022\017\n\007postion\030\003 \001(\t\022\021" +
-      "\n\troom_name\030\004 \001(\t\022\031\n\021service_item_code\030\005" +
-      " \001(\t\022\031\n\021service_item_name\030\006 \001(\t\0223\n\004plan\030" +
-      "\007 \003(\0132%.apollo.appointment_check_in.Plan" +
-      "List\022\017\n\007dept_id\030\010 \001(\t\022\021\n\tdept_name\030\t \001(\t" +
-      "\022\r\n\005price\030\n \001(\002\022\024\n\014classes_name\030\013 \001(\t\"]\n" +
-      "\010PlanList\022\023\n\013time_period\030\001 \001(\t\022\r\n\005total\030" +
-      "\002 \001(\003\022\016\n\006usable\030\003 \001(\003\022\035\n\025stop_diagnosis_" +
-      "status\030\004 \001(\010\"\224\001\n\032IsAppointmentDirectRequ" +
-      "est\022\026\n\016mechanism_code\030\001 \001(\t\022\017\n\007dept_id\030\002" +
-      " \001(\t\022\023\n\013doctor_code\030\003 \001(\t\022\034\n\024effective_s" +
-      "tart_time\030\004 \001(\t\022\032\n\022effective_end_time\030\005 " +
-      "\001(\t\"\246\001\n\036IsAppointmentSchedulingRequest\022\026" +
-      "\n\016mechanism_code\030\001 \001(\t\022\017\n\007dept_id\030\002 \001(\t\022" +
-      "\023\n\013doctor_code\030\003 \001(\t\022\026\n\016effective_date\030\004" +
-      " \001(\t\022\035\n\025effective_time_period\030\005 \003(\t\022\017\n\007w" +
-      "eekday\030\006 \003(\t\"`\n\022GetByDoctorRequest\022\026\n\016me" +
-      "chanism_code\030\001 \001(\t\022\017\n\007dept_id\030\002 \001(\t\022\023\n\013d" +
-      "octor_code\030\003 \003(\t\022\014\n\004date\030\004 \001(\t\"g\n\026GetPat" +
-      "ientInfoResponse\022\r\n\005total\030\001 \001(\003\022>\n\014patie" +
-      "nt_list\030\002 \003(\0132(.apollo.appointment_check" +
-      "_in.PatientList\"e\n\013PatientList\0223\n\005items\030" +
-      "\001 \001(\0132$.data.medical.TMedicalRecordUserI" +
-      "nfo\022\024\n\014visit_record\030\002 \001(\t\022\013\n\003age\030\003 \001(\0032\374" +
-      "\n\n\031AppointmentCheckInService\022\202\001\n\004List\022(." +
-      "apollo.appointment_check_in.ListRequest\032" +
-      ").apollo.appointment_check_in.ListRespon" +
-      "se\"%\202\323\344\223\002\037\022\035/v1/appointment_check_in/lis" +
-      "t\022\214\001\n\007ListOwn\022+.apollo.appointment_check" +
-      "_in.ListOwnRequest\032).apollo.appointment_" +
-      "check_in.ListResponse\")\202\323\344\223\002#\022!/v1/appoi" +
-      "ntment_check_in/list_own\022\261\001\n\023IsAppointme" +
-      "ntDirect\0227.apollo.appointment_check_in.I" +
-      "sAppointmentDirectRequest\032).apollo.appoi" +
-      "ntment_check_in.ListResponse\"6\202\323\344\223\0020\022./v" +
-      "1/appointment_check_in/is_appointment_di" +
-      "rect\022\275\001\n\027IsAppointmentScheduling\022;.apoll" +
-      "o.appointment_check_in.IsAppointmentSche" +
-      "dulingRequest\032).apollo.appointment_check" +
-      "_in.ListResponse\":\202\323\344\223\0024\0222/v1/appointmen" +
-      "t_check_in/is_appointment_scheduling\022\263\001\n" +
-      "\020RemainingTickets\0224.apollo.appointment_c" +
-      "heck_in.RemainingTicketsRequest\0325.apollo" +
-      ".appointment_check_in.RemainingTicketsRe" +
-      "sponse\"2\202\323\344\223\002,\022*/v1/appointment_check_in" +
-      "/remaining_tickets\022k\n\013GetByDoctor\022/.apol" +
-      "lo.appointment_check_in.GetByDoctorReque" +
-      "st\032).apollo.appointment_check_in.ListRes" +
-      "ponse\"\000\022\255\001\n\016GetPatientInfo\0220.data.medica" +
-      "l.QueryTMedicalRecordUserInfoRequest\0323.a" +
-      "pollo.appointment_check_in.GetPatientInf" +
-      "oResponse\"4\202\323\344\223\002.\")/v1/appointment_check" +
-      "_in/get_patient_info:\001*\022q\n\006Create\022*.apol" +
-      "lo.appointment_check_in.CreateRequest\032\026." +
-      "google.protobuf.Empty\"#\202\323\344\223\002\035\"\030/v1/appoi" +
-      "ntment_check_in:\001*\022\220\001\n\014UpdateStatus\0220.ap" +
-      "ollo.appointment_check_in.UpdateStatusRe" +
-      "quest\032).apollo.appointment_check_in.List" +
-      "Response\"#\202\323\344\223\002\035\032\030/v1/appointment_check_" +
-      "in:\001*Bx\n\031zeus.appointment_check_inB\034Appo" +
-      "intmentCheckInOuterClassZ=gitlab.yzygs.c" +
-      "om/physician/idl/go/apollo/appointment_c" +
-      "heck_inb\006proto3"
+      "ism_name\030\020 \001(\t\022\021\n\tis_fuzhen\030\025 \001(\010\022\024\n\014cla" +
+      "sses_name\030\026 \001(\t\"k\n\023UpdateStatusRequest\022\026" +
+      "\n\016appointment_id\030\001 \003(\t\022\032\n\022appointment_st" +
+      "atus\030\002 \001(\003\022\017\n\007creator\030\003 \001(\t\022\017\n\007updater\030\004" +
+      " \001(\t\"K\n\027RemainingTicketsRequest\022\030\n\020appoi" +
+      "ntment_date\030\001 \001(\t\022\026\n\016mechanism_code\030\002 \001(" +
+      "\t\"b\n\030RemainingTicketsResponse\022F\n\020appoint" +
+      "ment_list\030\001 \003(\0132,.apollo.appointment_che" +
+      "ck_in.AppointmentList\"\223\002\n\017AppointmentLis" +
+      "t\022\023\n\013doctor_code\030\001 \001(\t\022\023\n\013doctor_name\030\002 " +
+      "\001(\t\022\017\n\007postion\030\003 \001(\t\022\021\n\troom_name\030\004 \001(\t\022" +
+      "\031\n\021service_item_code\030\005 \001(\t\022\031\n\021service_it" +
+      "em_name\030\006 \001(\t\0223\n\004plan\030\007 \003(\0132%.apollo.app" +
+      "ointment_check_in.PlanList\022\017\n\007dept_id\030\010 " +
+      "\001(\t\022\021\n\tdept_name\030\t \001(\t\022\r\n\005price\030\n \001(\002\022\024\n" +
+      "\014classes_name\030\013 \001(\t\"]\n\010PlanList\022\023\n\013time_" +
+      "period\030\001 \001(\t\022\r\n\005total\030\002 \001(\003\022\016\n\006usable\030\003 " +
+      "\001(\003\022\035\n\025stop_diagnosis_status\030\004 \001(\010\"\224\001\n\032I" +
+      "sAppointmentDirectRequest\022\026\n\016mechanism_c" +
+      "ode\030\001 \001(\t\022\017\n\007dept_id\030\002 \001(\t\022\023\n\013doctor_cod" +
+      "e\030\003 \001(\t\022\034\n\024effective_start_time\030\004 \001(\t\022\032\n" +
+      "\022effective_end_time\030\005 \001(\t\"\246\001\n\036IsAppointm" +
+      "entSchedulingRequest\022\026\n\016mechanism_code\030\001" +
+      " \001(\t\022\017\n\007dept_id\030\002 \001(\t\022\023\n\013doctor_code\030\003 \001" +
+      "(\t\022\026\n\016effective_date\030\004 \001(\t\022\035\n\025effective_" +
+      "time_period\030\005 \003(\t\022\017\n\007weekday\030\006 \003(\t\"`\n\022Ge" +
+      "tByDoctorRequest\022\026\n\016mechanism_code\030\001 \001(\t" +
+      "\022\017\n\007dept_id\030\002 \001(\t\022\023\n\013doctor_code\030\003 \003(\t\022\014" +
+      "\n\004date\030\004 \001(\t\"g\n\026GetPatientInfoResponse\022\r" +
+      "\n\005total\030\001 \001(\003\022>\n\014patient_list\030\002 \003(\0132(.ap" +
+      "ollo.appointment_check_in.PatientList\"e\n" +
+      "\013PatientList\0223\n\005items\030\001 \001(\0132$.data.medic" +
+      "al.TMedicalRecordUserInfo\022\024\n\014visit_recor" +
+      "d\030\002 \001(\t\022\013\n\003age\030\003 \001(\0032\374\n\n\031AppointmentChec" +
+      "kInService\022\202\001\n\004List\022(.apollo.appointment" +
+      "_check_in.ListRequest\032).apollo.appointme" +
+      "nt_check_in.ListResponse\"%\202\323\344\223\002\037\022\035/v1/ap" +
+      "pointment_check_in/list\022\214\001\n\007ListOwn\022+.ap" +
+      "ollo.appointment_check_in.ListOwnRequest" +
+      "\032).apollo.appointment_check_in.ListRespo" +
+      "nse\")\202\323\344\223\002#\022!/v1/appointment_check_in/li" +
+      "st_own\022\261\001\n\023IsAppointmentDirect\0227.apollo." +
+      "appointment_check_in.IsAppointmentDirect" +
+      "Request\032).apollo.appointment_check_in.Li" +
+      "stResponse\"6\202\323\344\223\0020\022./v1/appointment_chec" +
+      "k_in/is_appointment_direct\022\275\001\n\027IsAppoint" +
+      "mentScheduling\022;.apollo.appointment_chec" +
+      "k_in.IsAppointmentSchedulingRequest\032).ap" +
+      "ollo.appointment_check_in.ListResponse\":" +
+      "\202\323\344\223\0024\0222/v1/appointment_check_in/is_appo" +
+      "intment_scheduling\022\263\001\n\020RemainingTickets\022" +
+      "4.apollo.appointment_check_in.RemainingT" +
+      "icketsRequest\0325.apollo.appointment_check" +
+      "_in.RemainingTicketsResponse\"2\202\323\344\223\002,\022*/v" +
+      "1/appointment_check_in/remaining_tickets" +
+      "\022k\n\013GetByDoctor\022/.apollo.appointment_che" +
+      "ck_in.GetByDoctorRequest\032).apollo.appoin" +
+      "tment_check_in.ListResponse\"\000\022\255\001\n\016GetPat" +
+      "ientInfo\0220.data.medical.QueryTMedicalRec" +
+      "ordUserInfoRequest\0323.apollo.appointment_" +
+      "check_in.GetPatientInfoResponse\"4\202\323\344\223\002.\"" +
+      ")/v1/appointment_check_in/get_patient_in" +
+      "fo:\001*\022q\n\006Create\022*.apollo.appointment_che" +
+      "ck_in.CreateRequest\032\026.google.protobuf.Em" +
+      "pty\"#\202\323\344\223\002\035\"\030/v1/appointment_check_in:\001*" +
+      "\022\220\001\n\014UpdateStatus\0220.apollo.appointment_c" +
+      "heck_in.UpdateStatusRequest\032).apollo.app" +
+      "ointment_check_in.ListResponse\"#\202\323\344\223\002\035\032\030" +
+      "/v1/appointment_check_in:\001*Bx\n\031zeus.appo" +
+      "intment_check_inB\034AppointmentCheckInOute" +
+      "rClassZ=gitlab.yzygs.com/physician/idl/g" +
+      "o/apollo/appointment_check_inb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -27405,7 +27589,7 @@ public final class AppointmentCheckInOuterClass {
     internal_static_apollo_appointment_check_in_CreateRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_appointment_check_in_CreateRequest_descriptor,
-        new java.lang.String[] { "AppointmentId", "RegisterInfo", "PatientInfo", "ExpectedArrivalTime", "DeptId", "DeptName", "DoctorCode", "DoctorName", "ServiceItemCode", "ServiceItemName", "Price", "Creator", "Updater", "CostStrategy", "PatientSource", "ExpectedArrivalTimePeriod", "Remark", "ConsultationRoom", "MechanismCode", "MechanismName", "IsFuzhen", });
+        new java.lang.String[] { "AppointmentId", "RegisterInfo", "PatientInfo", "ExpectedArrivalTime", "DeptId", "DeptName", "DoctorCode", "DoctorName", "ServiceItemCode", "ServiceItemName", "Price", "Creator", "Updater", "CostStrategy", "PatientSource", "ExpectedArrivalTimePeriod", "Remark", "ConsultationRoom", "MechanismCode", "MechanismName", "IsFuzhen", "ClassesName", });
     internal_static_apollo_appointment_check_in_UpdateStatusRequest_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_appointment_check_in_UpdateStatusRequest_fieldAccessorTable = new

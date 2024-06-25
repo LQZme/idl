@@ -35440,6 +35440,1317 @@ public final class DoctorSchedulingClass {
 
   }
 
+  public interface DirectStopDiagnosisRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.doctor_schedule.DirectStopDiagnosisRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    long getId();
+
+    /**
+     * <pre>
+     * 停诊开始时间
+     * </pre>
+     *
+     * <code>string stop_diagnosis_start_time = 2;</code>
+     * @return The stopDiagnosisStartTime.
+     */
+    java.lang.String getStopDiagnosisStartTime();
+    /**
+     * <pre>
+     * 停诊开始时间
+     * </pre>
+     *
+     * <code>string stop_diagnosis_start_time = 2;</code>
+     * @return The bytes for stopDiagnosisStartTime.
+     */
+    com.google.protobuf.ByteString
+        getStopDiagnosisStartTimeBytes();
+
+    /**
+     * <pre>
+     * 停诊结束时间
+     * </pre>
+     *
+     * <code>string stop_diagnosis_end_time = 3;</code>
+     * @return The stopDiagnosisEndTime.
+     */
+    java.lang.String getStopDiagnosisEndTime();
+    /**
+     * <pre>
+     * 停诊结束时间
+     * </pre>
+     *
+     * <code>string stop_diagnosis_end_time = 3;</code>
+     * @return The bytes for stopDiagnosisEndTime.
+     */
+    com.google.protobuf.ByteString
+        getStopDiagnosisEndTimeBytes();
+
+    /**
+     * <pre>
+     * 更新人
+     * </pre>
+     *
+     * <code>string updater = 4;</code>
+     * @return The updater.
+     */
+    java.lang.String getUpdater();
+    /**
+     * <pre>
+     * 更新人
+     * </pre>
+     *
+     * <code>string updater = 4;</code>
+     * @return The bytes for updater.
+     */
+    com.google.protobuf.ByteString
+        getUpdaterBytes();
+
+    /**
+     * <pre>
+     * 预约id列表
+     * </pre>
+     *
+     * <code>repeated string appointment_ids = 5;</code>
+     * @return A list containing the appointmentIds.
+     */
+    java.util.List<java.lang.String>
+        getAppointmentIdsList();
+    /**
+     * <pre>
+     * 预约id列表
+     * </pre>
+     *
+     * <code>repeated string appointment_ids = 5;</code>
+     * @return The count of appointmentIds.
+     */
+    int getAppointmentIdsCount();
+    /**
+     * <pre>
+     * 预约id列表
+     * </pre>
+     *
+     * <code>repeated string appointment_ids = 5;</code>
+     * @param index The index of the element to return.
+     * @return The appointmentIds at the given index.
+     */
+    java.lang.String getAppointmentIds(int index);
+    /**
+     * <pre>
+     * 预约id列表
+     * </pre>
+     *
+     * <code>repeated string appointment_ids = 5;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the appointmentIds at the given index.
+     */
+    com.google.protobuf.ByteString
+        getAppointmentIdsBytes(int index);
+  }
+  /**
+   * Protobuf type {@code apollo.doctor_schedule.DirectStopDiagnosisRequest}
+   */
+  public static final class DirectStopDiagnosisRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.doctor_schedule.DirectStopDiagnosisRequest)
+      DirectStopDiagnosisRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use DirectStopDiagnosisRequest.newBuilder() to construct.
+    private DirectStopDiagnosisRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private DirectStopDiagnosisRequest() {
+      stopDiagnosisStartTime_ = "";
+      stopDiagnosisEndTime_ = "";
+      updater_ = "";
+      appointmentIds_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new DirectStopDiagnosisRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.doctor_schedule.DoctorSchedulingClass.internal_static_apollo_doctor_schedule_DirectStopDiagnosisRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.doctor_schedule.DoctorSchedulingClass.internal_static_apollo_doctor_schedule_DirectStopDiagnosisRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest.class, apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest.Builder.class);
+    }
+
+    public static final int ID_FIELD_NUMBER = 1;
+    private long id_ = 0L;
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public long getId() {
+      return id_;
+    }
+
+    public static final int STOP_DIAGNOSIS_START_TIME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object stopDiagnosisStartTime_ = "";
+    /**
+     * <pre>
+     * 停诊开始时间
+     * </pre>
+     *
+     * <code>string stop_diagnosis_start_time = 2;</code>
+     * @return The stopDiagnosisStartTime.
+     */
+    @java.lang.Override
+    public java.lang.String getStopDiagnosisStartTime() {
+      java.lang.Object ref = stopDiagnosisStartTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        stopDiagnosisStartTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 停诊开始时间
+     * </pre>
+     *
+     * <code>string stop_diagnosis_start_time = 2;</code>
+     * @return The bytes for stopDiagnosisStartTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getStopDiagnosisStartTimeBytes() {
+      java.lang.Object ref = stopDiagnosisStartTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        stopDiagnosisStartTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int STOP_DIAGNOSIS_END_TIME_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object stopDiagnosisEndTime_ = "";
+    /**
+     * <pre>
+     * 停诊结束时间
+     * </pre>
+     *
+     * <code>string stop_diagnosis_end_time = 3;</code>
+     * @return The stopDiagnosisEndTime.
+     */
+    @java.lang.Override
+    public java.lang.String getStopDiagnosisEndTime() {
+      java.lang.Object ref = stopDiagnosisEndTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        stopDiagnosisEndTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 停诊结束时间
+     * </pre>
+     *
+     * <code>string stop_diagnosis_end_time = 3;</code>
+     * @return The bytes for stopDiagnosisEndTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getStopDiagnosisEndTimeBytes() {
+      java.lang.Object ref = stopDiagnosisEndTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        stopDiagnosisEndTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int UPDATER_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object updater_ = "";
+    /**
+     * <pre>
+     * 更新人
+     * </pre>
+     *
+     * <code>string updater = 4;</code>
+     * @return The updater.
+     */
+    @java.lang.Override
+    public java.lang.String getUpdater() {
+      java.lang.Object ref = updater_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        updater_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 更新人
+     * </pre>
+     *
+     * <code>string updater = 4;</code>
+     * @return The bytes for updater.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUpdaterBytes() {
+      java.lang.Object ref = updater_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        updater_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int APPOINTMENT_IDS_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList appointmentIds_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <pre>
+     * 预约id列表
+     * </pre>
+     *
+     * <code>repeated string appointment_ids = 5;</code>
+     * @return A list containing the appointmentIds.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getAppointmentIdsList() {
+      return appointmentIds_;
+    }
+    /**
+     * <pre>
+     * 预约id列表
+     * </pre>
+     *
+     * <code>repeated string appointment_ids = 5;</code>
+     * @return The count of appointmentIds.
+     */
+    public int getAppointmentIdsCount() {
+      return appointmentIds_.size();
+    }
+    /**
+     * <pre>
+     * 预约id列表
+     * </pre>
+     *
+     * <code>repeated string appointment_ids = 5;</code>
+     * @param index The index of the element to return.
+     * @return The appointmentIds at the given index.
+     */
+    public java.lang.String getAppointmentIds(int index) {
+      return appointmentIds_.get(index);
+    }
+    /**
+     * <pre>
+     * 预约id列表
+     * </pre>
+     *
+     * <code>repeated string appointment_ids = 5;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the appointmentIds at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getAppointmentIdsBytes(int index) {
+      return appointmentIds_.getByteString(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (id_ != 0L) {
+        output.writeInt64(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(stopDiagnosisStartTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, stopDiagnosisStartTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(stopDiagnosisEndTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, stopDiagnosisEndTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, updater_);
+      }
+      for (int i = 0; i < appointmentIds_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, appointmentIds_.getRaw(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (id_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(stopDiagnosisStartTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, stopDiagnosisStartTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(stopDiagnosisEndTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, stopDiagnosisEndTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, updater_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < appointmentIds_.size(); i++) {
+          dataSize += computeStringSizeNoTag(appointmentIds_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getAppointmentIdsList().size();
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest)) {
+        return super.equals(obj);
+      }
+      apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest other = (apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest) obj;
+
+      if (getId()
+          != other.getId()) return false;
+      if (!getStopDiagnosisStartTime()
+          .equals(other.getStopDiagnosisStartTime())) return false;
+      if (!getStopDiagnosisEndTime()
+          .equals(other.getStopDiagnosisEndTime())) return false;
+      if (!getUpdater()
+          .equals(other.getUpdater())) return false;
+      if (!getAppointmentIdsList()
+          .equals(other.getAppointmentIdsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
+      hash = (37 * hash) + STOP_DIAGNOSIS_START_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getStopDiagnosisStartTime().hashCode();
+      hash = (37 * hash) + STOP_DIAGNOSIS_END_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getStopDiagnosisEndTime().hashCode();
+      hash = (37 * hash) + UPDATER_FIELD_NUMBER;
+      hash = (53 * hash) + getUpdater().hashCode();
+      if (getAppointmentIdsCount() > 0) {
+        hash = (37 * hash) + APPOINTMENT_IDS_FIELD_NUMBER;
+        hash = (53 * hash) + getAppointmentIdsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.doctor_schedule.DirectStopDiagnosisRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.doctor_schedule.DirectStopDiagnosisRequest)
+        apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.doctor_schedule.DoctorSchedulingClass.internal_static_apollo_doctor_schedule_DirectStopDiagnosisRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.doctor_schedule.DoctorSchedulingClass.internal_static_apollo_doctor_schedule_DirectStopDiagnosisRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest.class, apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest.Builder.class);
+      }
+
+      // Construct using apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        id_ = 0L;
+        stopDiagnosisStartTime_ = "";
+        stopDiagnosisEndTime_ = "";
+        updater_ = "";
+        appointmentIds_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.doctor_schedule.DoctorSchedulingClass.internal_static_apollo_doctor_schedule_DirectStopDiagnosisRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest getDefaultInstanceForType() {
+        return apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest build() {
+        apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest buildPartial() {
+        apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest result = new apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.stopDiagnosisStartTime_ = stopDiagnosisStartTime_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.stopDiagnosisEndTime_ = stopDiagnosisEndTime_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.updater_ = updater_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          appointmentIds_.makeImmutable();
+          result.appointmentIds_ = appointmentIds_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest) {
+          return mergeFrom((apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest other) {
+        if (other == apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest.getDefaultInstance()) return this;
+        if (other.getId() != 0L) {
+          setId(other.getId());
+        }
+        if (!other.getStopDiagnosisStartTime().isEmpty()) {
+          stopDiagnosisStartTime_ = other.stopDiagnosisStartTime_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getStopDiagnosisEndTime().isEmpty()) {
+          stopDiagnosisEndTime_ = other.stopDiagnosisEndTime_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getUpdater().isEmpty()) {
+          updater_ = other.updater_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (!other.appointmentIds_.isEmpty()) {
+          if (appointmentIds_.isEmpty()) {
+            appointmentIds_ = other.appointmentIds_;
+            bitField0_ |= 0x00000010;
+          } else {
+            ensureAppointmentIdsIsMutable();
+            appointmentIds_.addAll(other.appointmentIds_);
+          }
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                id_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                stopDiagnosisStartTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                stopDiagnosisEndTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                updater_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 42: {
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureAppointmentIdsIsMutable();
+                appointmentIds_.add(s);
+                break;
+              } // case 42
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long id_ ;
+      /**
+       * <code>int64 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public long getId() {
+        return id_;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(long value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object stopDiagnosisStartTime_ = "";
+      /**
+       * <pre>
+       * 停诊开始时间
+       * </pre>
+       *
+       * <code>string stop_diagnosis_start_time = 2;</code>
+       * @return The stopDiagnosisStartTime.
+       */
+      public java.lang.String getStopDiagnosisStartTime() {
+        java.lang.Object ref = stopDiagnosisStartTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          stopDiagnosisStartTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 停诊开始时间
+       * </pre>
+       *
+       * <code>string stop_diagnosis_start_time = 2;</code>
+       * @return The bytes for stopDiagnosisStartTime.
+       */
+      public com.google.protobuf.ByteString
+          getStopDiagnosisStartTimeBytes() {
+        java.lang.Object ref = stopDiagnosisStartTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          stopDiagnosisStartTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 停诊开始时间
+       * </pre>
+       *
+       * <code>string stop_diagnosis_start_time = 2;</code>
+       * @param value The stopDiagnosisStartTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStopDiagnosisStartTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        stopDiagnosisStartTime_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 停诊开始时间
+       * </pre>
+       *
+       * <code>string stop_diagnosis_start_time = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStopDiagnosisStartTime() {
+        stopDiagnosisStartTime_ = getDefaultInstance().getStopDiagnosisStartTime();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 停诊开始时间
+       * </pre>
+       *
+       * <code>string stop_diagnosis_start_time = 2;</code>
+       * @param value The bytes for stopDiagnosisStartTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStopDiagnosisStartTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        stopDiagnosisStartTime_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object stopDiagnosisEndTime_ = "";
+      /**
+       * <pre>
+       * 停诊结束时间
+       * </pre>
+       *
+       * <code>string stop_diagnosis_end_time = 3;</code>
+       * @return The stopDiagnosisEndTime.
+       */
+      public java.lang.String getStopDiagnosisEndTime() {
+        java.lang.Object ref = stopDiagnosisEndTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          stopDiagnosisEndTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 停诊结束时间
+       * </pre>
+       *
+       * <code>string stop_diagnosis_end_time = 3;</code>
+       * @return The bytes for stopDiagnosisEndTime.
+       */
+      public com.google.protobuf.ByteString
+          getStopDiagnosisEndTimeBytes() {
+        java.lang.Object ref = stopDiagnosisEndTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          stopDiagnosisEndTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 停诊结束时间
+       * </pre>
+       *
+       * <code>string stop_diagnosis_end_time = 3;</code>
+       * @param value The stopDiagnosisEndTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStopDiagnosisEndTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        stopDiagnosisEndTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 停诊结束时间
+       * </pre>
+       *
+       * <code>string stop_diagnosis_end_time = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStopDiagnosisEndTime() {
+        stopDiagnosisEndTime_ = getDefaultInstance().getStopDiagnosisEndTime();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 停诊结束时间
+       * </pre>
+       *
+       * <code>string stop_diagnosis_end_time = 3;</code>
+       * @param value The bytes for stopDiagnosisEndTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStopDiagnosisEndTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        stopDiagnosisEndTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object updater_ = "";
+      /**
+       * <pre>
+       * 更新人
+       * </pre>
+       *
+       * <code>string updater = 4;</code>
+       * @return The updater.
+       */
+      public java.lang.String getUpdater() {
+        java.lang.Object ref = updater_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          updater_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 更新人
+       * </pre>
+       *
+       * <code>string updater = 4;</code>
+       * @return The bytes for updater.
+       */
+      public com.google.protobuf.ByteString
+          getUpdaterBytes() {
+        java.lang.Object ref = updater_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          updater_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 更新人
+       * </pre>
+       *
+       * <code>string updater = 4;</code>
+       * @param value The updater to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdater(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        updater_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 更新人
+       * </pre>
+       *
+       * <code>string updater = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUpdater() {
+        updater_ = getDefaultInstance().getUpdater();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 更新人
+       * </pre>
+       *
+       * <code>string updater = 4;</code>
+       * @param value The bytes for updater to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdaterBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        updater_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.LazyStringArrayList appointmentIds_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureAppointmentIdsIsMutable() {
+        if (!appointmentIds_.isModifiable()) {
+          appointmentIds_ = new com.google.protobuf.LazyStringArrayList(appointmentIds_);
+        }
+        bitField0_ |= 0x00000010;
+      }
+      /**
+       * <pre>
+       * 预约id列表
+       * </pre>
+       *
+       * <code>repeated string appointment_ids = 5;</code>
+       * @return A list containing the appointmentIds.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getAppointmentIdsList() {
+        appointmentIds_.makeImmutable();
+        return appointmentIds_;
+      }
+      /**
+       * <pre>
+       * 预约id列表
+       * </pre>
+       *
+       * <code>repeated string appointment_ids = 5;</code>
+       * @return The count of appointmentIds.
+       */
+      public int getAppointmentIdsCount() {
+        return appointmentIds_.size();
+      }
+      /**
+       * <pre>
+       * 预约id列表
+       * </pre>
+       *
+       * <code>repeated string appointment_ids = 5;</code>
+       * @param index The index of the element to return.
+       * @return The appointmentIds at the given index.
+       */
+      public java.lang.String getAppointmentIds(int index) {
+        return appointmentIds_.get(index);
+      }
+      /**
+       * <pre>
+       * 预约id列表
+       * </pre>
+       *
+       * <code>repeated string appointment_ids = 5;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the appointmentIds at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getAppointmentIdsBytes(int index) {
+        return appointmentIds_.getByteString(index);
+      }
+      /**
+       * <pre>
+       * 预约id列表
+       * </pre>
+       *
+       * <code>repeated string appointment_ids = 5;</code>
+       * @param index The index to set the value at.
+       * @param value The appointmentIds to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAppointmentIds(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureAppointmentIdsIsMutable();
+        appointmentIds_.set(index, value);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 预约id列表
+       * </pre>
+       *
+       * <code>repeated string appointment_ids = 5;</code>
+       * @param value The appointmentIds to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAppointmentIds(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureAppointmentIdsIsMutable();
+        appointmentIds_.add(value);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 预约id列表
+       * </pre>
+       *
+       * <code>repeated string appointment_ids = 5;</code>
+       * @param values The appointmentIds to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllAppointmentIds(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureAppointmentIdsIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, appointmentIds_);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 预约id列表
+       * </pre>
+       *
+       * <code>repeated string appointment_ids = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAppointmentIds() {
+        appointmentIds_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000010);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 预约id列表
+       * </pre>
+       *
+       * <code>repeated string appointment_ids = 5;</code>
+       * @param value The bytes of the appointmentIds to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAppointmentIdsBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensureAppointmentIdsIsMutable();
+        appointmentIds_.add(value);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.doctor_schedule.DirectStopDiagnosisRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.doctor_schedule.DirectStopDiagnosisRequest)
+    private static final apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest();
+    }
+
+    public static apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<DirectStopDiagnosisRequest>
+        PARSER = new com.google.protobuf.AbstractParser<DirectStopDiagnosisRequest>() {
+      @java.lang.Override
+      public DirectStopDiagnosisRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<DirectStopDiagnosisRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<DirectStopDiagnosisRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_doctor_schedule_DoctorSchedule_descriptor;
   private static final 
@@ -35555,6 +36866,11 @@ public final class DoctorSchedulingClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_doctor_schedule_RoomQuoteResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_doctor_schedule_DirectStopDiagnosisRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_doctor_schedule_DirectStopDiagnosisRequest_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -35664,34 +36980,41 @@ public final class DoctorSchedulingClass {
       "\022\020\n\010end_time\030\002 \001(\t\022\r\n\005total\030\003 \001(\003\022\035\n\025sto" +
       "p_diagnosis_status\030\004 \001(\010\"#\n\020RoomQuoteReq" +
       "uest\022\017\n\007room_id\030\001 \001(\003\"#\n\021RoomQuoteRespon" +
-      "se\022\016\n\006status\030\001 \001(\0102\273\007\n\025DoctorScheduleSer" +
-      "vice\022\206\001\n\014ScheduleList\022+.apollo.doctor_sc" +
-      "hedule.ScheduleListRequest\032,.apollo.doct" +
-      "or_schedule.ScheduleListResponse\"\033\202\323\344\223\002\025" +
-      "\022\023/v1/doctor_schedule\022\207\001\n\nDoctorList\022).a" +
-      "pollo.doctor_schedule.DoctorListRequest\032" +
-      "*.apollo.doctor_schedule.DoctorListRespo" +
-      "nse\"\"\202\323\344\223\002\034\022\032/v1/doctor_schedule/doctor\022" +
-      "g\n\006Create\022%.apollo.doctor_schedule.Creat" +
-      "eRequest\032\026.google.protobuf.Empty\"\036\202\323\344\223\002\030" +
-      "\"\023/v1/doctor_schedule:\001*\022g\n\006Update\022%.apo" +
-      "llo.doctor_schedule.UpdateRequest\032\026.goog" +
-      "le.protobuf.Empty\"\036\202\323\344\223\002\030\032\023/v1/doctor_sc" +
-      "hedule:\001*\022\223\001\n\rDashboardList\022,.apollo.doc" +
-      "tor_schedule.DashboardListRequest\032-.apol" +
-      "lo.doctor_schedule.DashboardListResponse" +
-      "\"%\202\323\344\223\002\037\022\035/v1/doctor_schedule/dashboard\022" +
-      "\233\001\n\017AppointmentList\022..apollo.doctor_sche" +
-      "dule.AppointmentListRequest\032/.apollo.doc" +
-      "tor_schedule.AppointmentListResponse\"\'\202\323" +
-      "\344\223\002!\022\037/v1/doctor_schedule/appointment\022\210\001" +
-      "\n\tRoomQuote\022(.apollo.doctor_schedule.Roo" +
-      "mQuoteRequest\032).apollo.doctor_schedule.R" +
-      "oomQuoteResponse\"&\202\323\344\223\002 \022\036/v1/doctor_sch" +
-      "edule/room_quoteBi\n\026apollo.doctor_schedu" +
-      "leB\025DoctorSchedulingClassZ8gitlab.yzygs." +
-      "com/physician/idl/go/apollo/doctor_sched" +
-      "uleb\006proto3"
+      "se\022\016\n\006status\030\001 \001(\010\"\226\001\n\032DirectStopDiagnos" +
+      "isRequest\022\n\n\002id\030\001 \001(\003\022!\n\031stop_diagnosis_" +
+      "start_time\030\002 \001(\t\022\037\n\027stop_diagnosis_end_t" +
+      "ime\030\003 \001(\t\022\017\n\007updater\030\004 \001(\t\022\027\n\017appointmen" +
+      "t_ids\030\005 \003(\t2\325\010\n\025DoctorScheduleService\022\206\001" +
+      "\n\014ScheduleList\022+.apollo.doctor_schedule." +
+      "ScheduleListRequest\032,.apollo.doctor_sche" +
+      "dule.ScheduleListResponse\"\033\202\323\344\223\002\025\022\023/v1/d" +
+      "octor_schedule\022\207\001\n\nDoctorList\022).apollo.d" +
+      "octor_schedule.DoctorListRequest\032*.apoll" +
+      "o.doctor_schedule.DoctorListResponse\"\"\202\323" +
+      "\344\223\002\034\022\032/v1/doctor_schedule/doctor\022g\n\006Crea" +
+      "te\022%.apollo.doctor_schedule.CreateReques" +
+      "t\032\026.google.protobuf.Empty\"\036\202\323\344\223\002\030\"\023/v1/d" +
+      "octor_schedule:\001*\022g\n\006Update\022%.apollo.doc" +
+      "tor_schedule.UpdateRequest\032\026.google.prot" +
+      "obuf.Empty\"\036\202\323\344\223\002\030\032\023/v1/doctor_schedule:" +
+      "\001*\022\227\001\n\023DirectStopDiagnosis\0222.apollo.doct" +
+      "or_schedule.DirectStopDiagnosisRequest\032\026" +
+      ".google.protobuf.Empty\"4\202\323\344\223\002.\032)/v1/doct" +
+      "or_schedule/direct_stop_diagnosis:\001*\022\223\001\n" +
+      "\rDashboardList\022,.apollo.doctor_schedule." +
+      "DashboardListRequest\032-.apollo.doctor_sch" +
+      "edule.DashboardListResponse\"%\202\323\344\223\002\037\022\035/v1" +
+      "/doctor_schedule/dashboard\022\233\001\n\017Appointme" +
+      "ntList\022..apollo.doctor_schedule.Appointm" +
+      "entListRequest\032/.apollo.doctor_schedule." +
+      "AppointmentListResponse\"\'\202\323\344\223\002!\022\037/v1/doc" +
+      "tor_schedule/appointment\022\210\001\n\tRoomQuote\022(" +
+      ".apollo.doctor_schedule.RoomQuoteRequest" +
+      "\032).apollo.doctor_schedule.RoomQuoteRespo" +
+      "nse\"&\202\323\344\223\002 \022\036/v1/doctor_schedule/room_qu" +
+      "oteBi\n\026apollo.doctor_scheduleB\025DoctorSch" +
+      "edulingClassZ8gitlab.yzygs.com/physician" +
+      "/idl/go/apollo/doctor_scheduleb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -35837,6 +37160,12 @@ public final class DoctorSchedulingClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_doctor_schedule_RoomQuoteResponse_descriptor,
         new java.lang.String[] { "Status", });
+    internal_static_apollo_doctor_schedule_DirectStopDiagnosisRequest_descriptor =
+      getDescriptor().getMessageTypes().get(23);
+    internal_static_apollo_doctor_schedule_DirectStopDiagnosisRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_doctor_schedule_DirectStopDiagnosisRequest_descriptor,
+        new java.lang.String[] { "Id", "StopDiagnosisStartTime", "StopDiagnosisEndTime", "Updater", "AppointmentIds", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

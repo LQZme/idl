@@ -810,6 +810,8 @@ func (m *CreateRequest) validate(all bool) error {
 
 	// no validation rules for IsFuzhen
 
+	// no validation rules for ClassesName
+
 	if len(errors) > 0 {
 		return CreateRequestMultiError(errors)
 	}
