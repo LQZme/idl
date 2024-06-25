@@ -7903,7 +7903,7 @@ public final class MedicalRecordOuterClass {
       "tion.CreateUpdateResponse\022G\n!external_tr" +
       "eatment_medical_advice\030\003 \001(\0132\034.thallo.Cr" +
       "eateUpdateResponse\022(\n\007patient\030\004 \001(\0132\027.ap" +
-      "ollo.patient.Patient2\232\006\n\024MedicalRecordSe" +
+      "ollo.patient.Patient2\202\007\n\024MedicalRecordSe" +
       "rvice\022\215\001\n\023CreateMedicalRecord\0221.apollo.m" +
       "edical_record.CreateMedicalRecordRequest" +
       "\032$.apollo.medical_record.MedicalRecord\"\035" +
@@ -7923,10 +7923,12 @@ public final class MedicalRecordOuterClass {
       "List\0222.apollo.medical_record.GetMedicalR" +
       "ecordListRequest\0323.apollo.medical_record" +
       ".GetMedicalRecordListResponse\"\032\202\323\344\223\002\024\022\022/" +
-      "v1/medical_recordBe\n\023zeus.medical_record" +
-      "B\027MedicalRecordOuterClassZ5gitlab.yzygs." +
-      "com/physician/idl/go/zeus/medical_record" +
-      "b\006proto3"
+      "v1/medical_record\022f\n\016GetByPatientId\022,.ap" +
+      "ollo.medical_record.GetByPatientIdReques" +
+      "t\032$.apollo.medical_record.MedicalRecord\"" +
+      "\000Be\n\023zeus.medical_recordB\027MedicalRecordO" +
+      "uterClassZ5gitlab.yzygs.com/physician/id" +
+      "l/go/zeus/medical_recordb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

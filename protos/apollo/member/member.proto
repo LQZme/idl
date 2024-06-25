@@ -11,12 +11,20 @@ import "google/api/annotations.proto";
 import "validate/validate.proto";
 
 service MemberService {
-	// 获取机构下用户列表
+	// 获取机构下所有用户列表
 	rpc MemberList (ListRequest) returns (ListResponse) {
 		option (google.api.http) = {
 			get: "/v1/member/list"
 		};
 	};
+
+	// 获取机构下绑定科室的用户列表
+	rpc MemberListByDepartment (MemberListByDepartmentRequest) returns (MemberListByDepartmentResponse) {
+		option (google.api.http) = {
+			get: "/v1/member/department_list"
+		};
+	};
+
 	// 获取机构下科室属性用户列表
 	rpc MemberListByDepartmentAttributes (MemberListByDepartmentAttributesRequest) returns (ListResponse) {
 		option (google.api.http) = {
@@ -131,3 +139,15 @@ message MemberPostListResponse {
 	repeated MemberPost member_posts = 1;	// 用户职位列表
 }
 
+message MemberListByDepartmentRequest {
+	string mechanism_code = 1; // 机构code
+	string namespace = 2; //命名空间
+	repeated string department_code = 3; // 科室code
+	int64 page = 4;
+	int64 page_size = 5;
+}
+
+message MemberListByDepartmentResponse {
+	repeated MemberRelation member_relations = 1;	// 用户关系列表
+	int64 total = 2;	// 总数
+}

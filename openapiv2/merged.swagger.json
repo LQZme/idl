@@ -4602,6 +4602,39 @@
 				]
 			}
 		},
+		"/v1/appointment_check_in/get_patient_info": {
+			"post": {
+				"operationId": "AppointmentCheckInService_GetPatientInfo",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalQueryTMedicalRecordUserInfoRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/appointment_check_inGetPatientInfoResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "患者档案信息",
+				"tags": [
+					"AppointmentCheckInService"
+				]
+			}
+		},
 		"/v1/appointment_check_in/is_appointment_direct": {
 			"get": {
 				"operationId": "AppointmentCheckInService_IsAppointmentDirect",
@@ -15968,6 +16001,70 @@
 				]
 			}
 		},
+		"/v1/member/department_list": {
+			"get": {
+				"operationId": "MemberService_MemberListByDepartment",
+				"parameters": [
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "命名空间",
+						"in": "query",
+						"name": "namespace",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"collectionFormat": "multi",
+						"description": "科室code",
+						"in": "query",
+						"items": {
+							"type": "string"
+						},
+						"name": "department_code",
+						"required": false,
+						"type": "array"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/memberMemberListByDepartmentResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取机构下绑定科室的用户列表",
+				"tags": [
+					"MemberService"
+				]
+			}
+		},
 		"/v1/member/list": {
 			"get": {
 				"operationId": "MemberService_MemberList",
@@ -16029,7 +16126,7 @@
 						}
 					}
 				},
-				"summary": "获取机构下用户列表",
+				"summary": "获取机构下所有用户列表",
 				"tags": [
 					"MemberService"
 				]
@@ -16121,42 +16218,6 @@
 			}
 		},
 		"/v1/message": {
-			"delete": {
-				"operationId": "MessageService_DeleteWithBusiness",
-				"parameters": [
-					{
-						"in": "query",
-						"name": "user_id",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"in": "query",
-						"name": "business_uuid",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "删除消息-业务方",
-				"tags": [
-					"MessageService"
-				]
-			},
 			"get": {
 				"operationId": "MessageService_List",
 				"parameters": [
@@ -16190,29 +16251,9 @@
 						"type": "integer"
 					},
 					{
-						"default": "S_NONE",
-						"description": "筛选条件-send_time\n\n - S_NONE: 不添加send_time筛选条件\n - S_TRUE: 已发送\n - S_FALSE: 未发送",
-						"enum": [
-							"S_NONE",
-							"S_TRUE",
-							"S_FALSE"
-						],
-						"in": "query",
-						"name": "send",
-						"required": false,
-						"type": "string"
-					},
-					{
 						"description": "筛选条件-用户id",
 						"in": "query",
 						"name": "user_id",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "筛选条件-业务方消息uuid",
-						"in": "query",
-						"name": "business_uuid",
 						"required": false,
 						"type": "string"
 					},
@@ -16246,7 +16287,7 @@
 					{
 						"description": "是否将查到的message更新为已查看",
 						"in": "query",
-						"name": "isUpdateViewed",
+						"name": "is_update_viewed",
 						"required": false,
 						"type": "boolean"
 					}
@@ -16412,7 +16453,7 @@
 						"schema": {
 							"properties": {
 								"business_uuid": {
-									"title": "业务方消息对应的uuid，取消消息发送时要用到",
+									"title": "业务方id",
 									"type": "string"
 								},
 								"content": {
@@ -16422,29 +16463,13 @@
 								"create_time": {
 									"type": "string"
 								},
-								"deleted_time": {
-									"title": "删除时间",
-									"type": "string"
-								},
-								"extra": {
-									"title": "扩展信息",
-									"type": "string"
-								},
 								"notice_time": {
 									"title": "通知时间",
-									"type": "string"
-								},
-								"send_time": {
-									"title": "发送时间",
 									"type": "string"
 								},
 								"title": {
 									"title": "标题",
 									"type": "string"
-								},
-								"type": {
-									"$ref": "#/definitions/hestiamessageType",
-									"title": "消息类型"
 								},
 								"update_time": {
 									"type": "string"
@@ -17268,6 +17293,20 @@
 						"format": "int64",
 						"in": "query",
 						"name": "page_size",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "手机号",
+						"in": "query",
+						"name": "phone",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "关系",
+						"in": "query",
+						"name": "relationship",
 						"required": false,
 						"type": "string"
 					}
@@ -19884,6 +19923,10 @@
 									"title": "用户头像",
 									"type": "string"
 								},
+								"clinic": {
+									"$ref": "#/definitions/system_rbacUpdateUserRequestClinic",
+									"title": "科室"
+								},
 								"id_number": {
 									"title": "身份证号码",
 									"type": "string"
@@ -21692,19 +21735,6 @@
 			},
 			"type": "object"
 		},
-		"UserClinic": {
-			"properties": {
-				"code": {
-					"title": "科室code",
-					"type": "string"
-				},
-				"name": {
-					"title": "科室名称",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"agency_push_switchAgencyPushSwitch": {
 			"properties": {
 				"agency_code": {
@@ -22984,6 +23014,10 @@
 				"code": {
 					"type": "string"
 				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
 				"name": {
 					"type": "string"
 				}
@@ -23089,7 +23123,7 @@
 					"type": "string"
 				},
 				"clinic": {
-					"$ref": "#/definitions/UserClinic"
+					"$ref": "#/definitions/system_rbacUserClinic"
 				},
 				"create_time": {
 					"title": "创建时间",
@@ -23348,6 +23382,24 @@
 			},
 			"type": "object"
 		},
+		"appointment_check_inGetPatientInfoResponse": {
+			"properties": {
+				"patient_list": {
+					"items": {
+						"$ref": "#/definitions/appointment_check_inPatientList",
+						"type": "object"
+					},
+					"title": "患者档案列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"appointment_check_inListResponse": {
 			"properties": {
 				"appointment_info": {
@@ -23361,6 +23413,24 @@
 				"total": {
 					"format": "int64",
 					"title": "总数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"appointment_check_inPatientList": {
+			"properties": {
+				"age": {
+					"format": "int64",
+					"title": "年龄",
+					"type": "string"
+				},
+				"items": {
+					"$ref": "#/definitions/medicalTMedicalRecordUserInfo",
+					"title": "患者档案信息"
+				},
+				"visit_record": {
+					"title": "就诊记录",
 					"type": "string"
 				}
 			},
@@ -42928,6 +42998,10 @@
 					"title": "家族史",
 					"type": "string"
 				},
+				"four_diagnosis": {
+					"title": "中医四诊",
+					"type": "string"
+				},
 				"gender": {
 					"format": "int64",
 					"title": "性别, 1男 2女",
@@ -43563,6 +43637,24 @@
 			},
 			"type": "object"
 		},
+		"memberMemberListByDepartmentResponse": {
+			"properties": {
+				"member_relations": {
+					"items": {
+						"$ref": "#/definitions/memberMemberRelation",
+						"type": "object"
+					},
+					"title": "用户关系列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"memberMemberPost": {
 			"properties": {
 				"id": {
@@ -43598,6 +43690,53 @@
 					"type": "array"
 				}
 			},
+			"type": "object"
+		},
+		"memberMemberRelation": {
+			"properties": {
+				"department_code": {
+					"title": "科室",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"title": "关系ID",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"member_avatar": {
+					"title": "用户头像",
+					"type": "string"
+				},
+				"member_id": {
+					"format": "int64",
+					"title": "用户ID",
+					"type": "string"
+				},
+				"member_post_id": {
+					"format": "int64",
+					"title": "职务ID",
+					"type": "string"
+				},
+				"member_type_id": {
+					"format": "int64",
+					"title": "用户类型ID",
+					"type": "string"
+				},
+				"remark": {
+					"title": "用户简介",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态",
+					"type": "string"
+				}
+			},
+			"title": "用户关系表",
 			"type": "object"
 		},
 		"memberMemberType": {
@@ -43637,6 +43776,14 @@
 			},
 			"type": "object"
 		},
+		"messageIsCancelResponse": {
+			"properties": {
+				"is_canceled": {
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
 		"messageIsViewed": {
 			"default": "I_NONE",
 			"enum": [
@@ -43666,7 +43813,7 @@
 		"messageMessage": {
 			"properties": {
 				"business_uuid": {
-					"title": "业务方消息对应的uuid，取消消息发送时要用到",
+					"title": "业务方id",
 					"type": "string"
 				},
 				"content": {
@@ -43674,14 +43821,6 @@
 					"type": "string"
 				},
 				"create_time": {
-					"type": "string"
-				},
-				"deleted_time": {
-					"title": "删除时间",
-					"type": "string"
-				},
-				"extra": {
-					"title": "扩展信息",
 					"type": "string"
 				},
 				"id": {
@@ -43692,17 +43831,9 @@
 					"title": "通知时间",
 					"type": "string"
 				},
-				"send_time": {
-					"title": "发送时间",
-					"type": "string"
-				},
 				"title": {
 					"title": "标题",
 					"type": "string"
-				},
-				"type": {
-					"$ref": "#/definitions/hestiamessageType",
-					"title": "消息类型"
 				},
 				"update_time": {
 					"type": "string"
@@ -43730,16 +43861,6 @@
 				}
 			},
 			"type": "object"
-		},
-		"messageSendState": {
-			"default": "S_NONE",
-			"enum": [
-				"S_NONE",
-				"S_TRUE",
-				"S_FALSE"
-			],
-			"title": "- S_NONE: 不添加send_time筛选条件\n - S_TRUE: 已发送\n - S_FALSE: 未发送",
-			"type": "string"
 		},
 		"metadata_dictListResponse": {
 			"properties": {
@@ -47721,6 +47842,10 @@
 				"code": {
 					"type": "string"
 				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
 				"name": {
 					"type": "string"
 				}
@@ -47793,6 +47918,10 @@
 					"title": "资源code",
 					"type": "string"
 				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
 				"name": {
 					"type": "string"
 				}
@@ -47831,6 +47960,19 @@
 			},
 			"type": "object"
 		},
+		"system_rbacUpdateUserRequestClinic": {
+			"properties": {
+				"code": {
+					"title": "科室code",
+					"type": "string"
+				},
+				"name": {
+					"title": "科室名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"system_rbacUpdateUserRequestPosition": {
 			"properties": {
 				"id": {
@@ -47854,6 +47996,19 @@
 				},
 				"name": {
 					"title": "用户类型名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacUserClinic": {
+			"properties": {
+				"code": {
+					"title": "科室code",
+					"type": "string"
+				},
+				"name": {
+					"title": "科室名称",
 					"type": "string"
 				}
 			},
