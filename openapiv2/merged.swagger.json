@@ -25752,6 +25752,10 @@
 					"title": "检查部位备注",
 					"type": "string"
 				},
+				"score": {
+					"title": "检查得分",
+					"type": "string"
+				},
 				"tmcDiseaseName": {
 					"title": "中医诊断",
 					"type": "string"

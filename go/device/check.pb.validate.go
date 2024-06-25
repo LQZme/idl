@@ -1815,6 +1815,10 @@ func (m *CheckRecordVo) validate(all bool) error {
 		// no validation rules for Content
 	}
 
+	if m.Score != nil {
+		// no validation rules for Score
+	}
+
 	if len(errors) > 0 {
 		return CheckRecordVoMultiError(errors)
 	}
