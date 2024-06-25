@@ -75,15 +75,8 @@ message MemberRelation {
 	string member_avatar = 7;	// 用户头像
 	string remark = 8;	// 用户简介
 	int64 status = 9;	// 状态
-}
-
-message ListRequest {
-	string username = 1; 		// 用户名
-	string mobile = 2; 		// 手机号
-	string department_name = 3; 		// 科室名称
-	string department_code = 4; 		// 科室code
-	string mechanism_code = 5; 		// 机构code
-	string namespace = 6; //命名空间
+	string id_card = 10;    //身份证
+	string address = 11;  //地址
 }
 
 message MemberItem {
@@ -101,6 +94,8 @@ message MemberItem {
 	string member_avatar = 12;	// 用户头像
 	string remark = 13;	// 用户简介
 	int64 status = 14;	// 状态
+	string id_card = 15;    //身份证
+	string address = 16;  //地址
 }
 
 
@@ -116,6 +111,8 @@ message MemberBindDepartmentAndTypeRequest {
 	string member_avatar = 5;	// 用户头像
 	string remark = 6;	// 用户简介
 	string mechanism_code = 7; // 机构code
+	string id_card = 8;    //身份证
+	string address = 9;  //地址
 }
 
 message MemberListByDepartmentAttributesRequest {
