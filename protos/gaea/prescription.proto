@@ -24,6 +24,8 @@ service PrescriptionService {
     };
   };
 
+
+
   // 获取处方列表
   rpc GetPrescriptionList(PrescriptionListRequest) returns(PrescriptionListResponse) {
     option (google.api.http) = {
@@ -60,10 +62,53 @@ service PrescriptionService {
     };
   };
 
+  // 缴费单使用打印
+  rpc GetPaymentOrderPrintData(PaymentOrderPrintDataRequest) returns(PaymentOrderPrintDataResponse) {
+    option (google.api.http) = {
+      get: "/v1/payment/prescription/print/{prescription_no}"
+    };
+  };
+
   // 处方单是否进行到调配(及已发药)阶段
   rpc PrescriptionCheck(PrescriptionNoRequest) returns(PrescriptionCheckResponse) {
 
   };
+}
+
+message PaymentOrderPrintDataRequest{
+  //缴费单编号
+  string prescription_no = 1;
+}
+
+message PaymentOrderPrintDataResponse{
+  // 病历id
+  int64 medical_record_id = 1;
+  // 处方列表
+  repeated PaymentOrderPrintDataList items = 2;
+
+  message PaymentOrderPrintDataList{
+    int64 id = 10;
+    // 病历id
+    int64 medical_record_id = 1;
+    // 处方名称
+    string prescription_name = 2;
+    // 加工类型，中药服法id
+    string machining_type = 4;
+    // 总剂数
+    int64 dosage_total = 5;
+    // 每日剂数
+    int64 daily_dosage = 6;
+    // 分几次服用
+    int64 daily_frequency = 7;
+    // 处方说明
+    string desc = 8;
+    // 处方编号
+    string prescription_no = 11;
+    // 药材信息列表
+    repeated DrugInfo drugs = 9;
+    // 机构code
+    string mechanism_code = 12;
+  }
 }
 
 message PrescriptionNoRequest{
