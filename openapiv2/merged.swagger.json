@@ -16124,6 +16124,13 @@
 						"name": "page_size",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "科室属性code",
+						"in": "query",
+						"name": "department_attributes_code",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
