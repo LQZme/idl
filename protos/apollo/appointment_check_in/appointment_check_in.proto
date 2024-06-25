@@ -162,6 +162,7 @@ message CreateRequest {
   string mechanism_code = 15; // 机构code
   string mechanism_name = 16; // 机构name
   bool is_fuzhen = 21; // 是否复诊
+  string classes_name = 22; // 班次名称
 }
 
 message UpdateStatusRequest {
