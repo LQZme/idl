@@ -170,6 +170,37 @@ public final class MedicalRecordServiceGrpc {
     return getGetMedicalRecordListMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.medical_record.MedicalRecordOuterClass.GetByPatientIdRequest,
+      apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> getGetByPatientIdMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetByPatientId",
+      requestType = apollo.medical_record.MedicalRecordOuterClass.GetByPatientIdRequest.class,
+      responseType = apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.medical_record.MedicalRecordOuterClass.GetByPatientIdRequest,
+      apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> getGetByPatientIdMethod() {
+    io.grpc.MethodDescriptor<apollo.medical_record.MedicalRecordOuterClass.GetByPatientIdRequest, apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> getGetByPatientIdMethod;
+    if ((getGetByPatientIdMethod = MedicalRecordServiceGrpc.getGetByPatientIdMethod) == null) {
+      synchronized (MedicalRecordServiceGrpc.class) {
+        if ((getGetByPatientIdMethod = MedicalRecordServiceGrpc.getGetByPatientIdMethod) == null) {
+          MedicalRecordServiceGrpc.getGetByPatientIdMethod = getGetByPatientIdMethod =
+              io.grpc.MethodDescriptor.<apollo.medical_record.MedicalRecordOuterClass.GetByPatientIdRequest, apollo.medical_record.MedicalRecordOuterClass.MedicalRecord>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetByPatientId"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.medical_record.MedicalRecordOuterClass.GetByPatientIdRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.medical_record.MedicalRecordOuterClass.MedicalRecord.getDefaultInstance()))
+              .setSchemaDescriptor(new MedicalRecordServiceMethodDescriptorSupplier("GetByPatientId"))
+              .build();
+        }
+      }
+    }
+    return getGetByPatientIdMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -268,6 +299,16 @@ public final class MedicalRecordServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetMedicalRecordListMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 根据患者id获取详情
+     * </pre>
+     */
+    public void getByPatientId(apollo.medical_record.MedicalRecordOuterClass.GetByPatientIdRequest request,
+        io.grpc.stub.StreamObserver<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetByPatientIdMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -305,6 +346,13 @@ public final class MedicalRecordServiceGrpc {
                 apollo.medical_record.MedicalRecordOuterClass.GetMedicalRecordListRequest,
                 apollo.medical_record.MedicalRecordOuterClass.GetMedicalRecordListResponse>(
                   this, METHODID_GET_MEDICAL_RECORD_LIST)))
+          .addMethod(
+            getGetByPatientIdMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.medical_record.MedicalRecordOuterClass.GetByPatientIdRequest,
+                apollo.medical_record.MedicalRecordOuterClass.MedicalRecord>(
+                  this, METHODID_GET_BY_PATIENT_ID)))
           .build();
     }
   }
@@ -377,6 +425,17 @@ public final class MedicalRecordServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetMedicalRecordListMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 根据患者id获取详情
+     * </pre>
+     */
+    public void getByPatientId(apollo.medical_record.MedicalRecordOuterClass.GetByPatientIdRequest request,
+        io.grpc.stub.StreamObserver<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetByPatientIdMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -441,6 +500,16 @@ public final class MedicalRecordServiceGrpc {
     public apollo.medical_record.MedicalRecordOuterClass.GetMedicalRecordListResponse getMedicalRecordList(apollo.medical_record.MedicalRecordOuterClass.GetMedicalRecordListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetMedicalRecordListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 根据患者id获取详情
+     * </pre>
+     */
+    public apollo.medical_record.MedicalRecordOuterClass.MedicalRecord getByPatientId(apollo.medical_record.MedicalRecordOuterClass.GetByPatientIdRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetByPatientIdMethod(), getCallOptions(), request);
     }
   }
 
@@ -512,6 +581,17 @@ public final class MedicalRecordServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetMedicalRecordListMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 根据患者id获取详情
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord> getByPatientId(
+        apollo.medical_record.MedicalRecordOuterClass.GetByPatientIdRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetByPatientIdMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CREATE_MEDICAL_RECORD = 0;
@@ -519,6 +599,7 @@ public final class MedicalRecordServiceGrpc {
   private static final int METHODID_GET_MEDICAL_RECORD = 2;
   private static final int METHODID_GET_BY_OUTPATIENT_NO = 3;
   private static final int METHODID_GET_MEDICAL_RECORD_LIST = 4;
+  private static final int METHODID_GET_BY_PATIENT_ID = 5;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -556,6 +637,10 @@ public final class MedicalRecordServiceGrpc {
         case METHODID_GET_MEDICAL_RECORD_LIST:
           serviceImpl.getMedicalRecordList((apollo.medical_record.MedicalRecordOuterClass.GetMedicalRecordListRequest) request,
               (io.grpc.stub.StreamObserver<apollo.medical_record.MedicalRecordOuterClass.GetMedicalRecordListResponse>) responseObserver);
+          break;
+        case METHODID_GET_BY_PATIENT_ID:
+          serviceImpl.getByPatientId((apollo.medical_record.MedicalRecordOuterClass.GetByPatientIdRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.medical_record.MedicalRecordOuterClass.MedicalRecord>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -623,6 +708,7 @@ public final class MedicalRecordServiceGrpc {
               .addMethod(getGetMedicalRecordMethod())
               .addMethod(getGetByOutpatientNoMethod())
               .addMethod(getGetMedicalRecordListMethod())
+              .addMethod(getGetByPatientIdMethod())
               .build();
         }
       }

@@ -19,6 +19,13 @@ service AppointmentCheckInService {
     };
   };
 
+  // 查询我的预约列表
+  rpc ListOwn(ListOwnRequest) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/appointment_check_in/list_own"
+    };
+  };
+
   // 是否被预约（直接停诊）
   rpc IsAppointmentDirect(IsAppointmentDirectRequest) returns(ListResponse) {
     option (google.api.http) = {
@@ -42,6 +49,14 @@ service AppointmentCheckInService {
 
   // 根据医生返回医生名下的预约信息
   rpc GetByDoctor(GetByDoctorRequest) returns(ListResponse) {};
+
+  // 患者档案信息
+  rpc GetPatientInfo(data.medical.QueryTMedicalRecordUserInfoRequest) returns(GetPatientInfoResponse) {
+    option (google.api.http) = {
+      post: "/v1/appointment_check_in/get_patient_info"
+      body: "*"
+    };
+  };
 
   // 预约登记
   rpc Create(CreateRequest) returns(google.protobuf.Empty) {
@@ -71,6 +86,11 @@ message ListRequest {
   int64 appointment_status = 8; // 预约状态：0全部 1已预约 2已签到 -1已取消
   string mechanism_code = 9; // 机构code
   string patient_id = 10; // 患者id
+}
+
+message ListOwnRequest {
+  int64 appointment_status = 1; // 预约状态：0全部 1已预约 2已签到 -1已取消
+  string patient_id = 2; // 患者id
 }
 
 message ListResponse {
@@ -141,6 +161,7 @@ message CreateRequest {
   string consultation_room = 14; // 诊室
   string mechanism_code = 15; // 机构code
   string mechanism_name = 16; // 机构name
+  bool is_fuzhen = 21; // 是否复诊
 }
 
 message UpdateStatusRequest {
@@ -202,4 +223,15 @@ message GetByDoctorRequest {
   string dept_id = 2; // 科室id
   repeated string doctor_code = 3; // 医生id
   string date = 4; // 生效日期
+}
+
+message GetPatientInfoResponse {
+  int64 total = 1; // 总数
+  repeated PatientList patient_list = 2; // 患者档案列表
+}
+
+message PatientList {
+  data.medical.TMedicalRecordUserInfo items = 1; // 患者档案信息
+  string visit_record = 2; // 就诊记录
+  int64 age = 3; // 年龄
 }

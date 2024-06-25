@@ -46,6 +46,37 @@ public final class AppointmentCheckInServiceGrpc {
     return getListMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest,
+      zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse> getListOwnMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ListOwn",
+      requestType = zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest.class,
+      responseType = zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest,
+      zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse> getListOwnMethod() {
+    io.grpc.MethodDescriptor<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest, zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse> getListOwnMethod;
+    if ((getListOwnMethod = AppointmentCheckInServiceGrpc.getListOwnMethod) == null) {
+      synchronized (AppointmentCheckInServiceGrpc.class) {
+        if ((getListOwnMethod = AppointmentCheckInServiceGrpc.getListOwnMethod) == null) {
+          AppointmentCheckInServiceGrpc.getListOwnMethod = getListOwnMethod =
+              io.grpc.MethodDescriptor.<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest, zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ListOwn"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new AppointmentCheckInServiceMethodDescriptorSupplier("ListOwn"))
+              .build();
+        }
+      }
+    }
+    return getListOwnMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<zeus.appointment_check_in.AppointmentCheckInOuterClass.IsAppointmentDirectRequest,
       zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse> getIsAppointmentDirectMethod;
 
@@ -170,6 +201,37 @@ public final class AppointmentCheckInServiceGrpc {
     return getGetByDoctorMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest,
+      zeus.appointment_check_in.AppointmentCheckInOuterClass.GetPatientInfoResponse> getGetPatientInfoMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetPatientInfo",
+      requestType = data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest.class,
+      responseType = zeus.appointment_check_in.AppointmentCheckInOuterClass.GetPatientInfoResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest,
+      zeus.appointment_check_in.AppointmentCheckInOuterClass.GetPatientInfoResponse> getGetPatientInfoMethod() {
+    io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest, zeus.appointment_check_in.AppointmentCheckInOuterClass.GetPatientInfoResponse> getGetPatientInfoMethod;
+    if ((getGetPatientInfoMethod = AppointmentCheckInServiceGrpc.getGetPatientInfoMethod) == null) {
+      synchronized (AppointmentCheckInServiceGrpc.class) {
+        if ((getGetPatientInfoMethod = AppointmentCheckInServiceGrpc.getGetPatientInfoMethod) == null) {
+          AppointmentCheckInServiceGrpc.getGetPatientInfoMethod = getGetPatientInfoMethod =
+              io.grpc.MethodDescriptor.<data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest, zeus.appointment_check_in.AppointmentCheckInOuterClass.GetPatientInfoResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetPatientInfo"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  zeus.appointment_check_in.AppointmentCheckInOuterClass.GetPatientInfoResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new AppointmentCheckInServiceMethodDescriptorSupplier("GetPatientInfo"))
+              .build();
+        }
+      }
+    }
+    return getGetPatientInfoMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<zeus.appointment_check_in.AppointmentCheckInOuterClass.CreateRequest,
       com.google.protobuf.Empty> getCreateMethod;
 
@@ -292,6 +354,16 @@ public final class AppointmentCheckInServiceGrpc {
 
     /**
      * <pre>
+     * 查询我的预约列表
+     * </pre>
+     */
+    public void listOwn(zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest request,
+        io.grpc.stub.StreamObserver<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListOwnMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 是否被预约（直接停诊）
      * </pre>
      */
@@ -332,6 +404,16 @@ public final class AppointmentCheckInServiceGrpc {
 
     /**
      * <pre>
+     * 患者档案信息
+     * </pre>
+     */
+    public void getPatientInfo(data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest request,
+        io.grpc.stub.StreamObserver<zeus.appointment_check_in.AppointmentCheckInOuterClass.GetPatientInfoResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetPatientInfoMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 预约登记
      * </pre>
      */
@@ -360,6 +442,13 @@ public final class AppointmentCheckInServiceGrpc {
                 zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse>(
                   this, METHODID_LIST)))
           .addMethod(
+            getListOwnMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest,
+                zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse>(
+                  this, METHODID_LIST_OWN)))
+          .addMethod(
             getIsAppointmentDirectMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
@@ -387,6 +476,13 @@ public final class AppointmentCheckInServiceGrpc {
                 zeus.appointment_check_in.AppointmentCheckInOuterClass.GetByDoctorRequest,
                 zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse>(
                   this, METHODID_GET_BY_DOCTOR)))
+          .addMethod(
+            getGetPatientInfoMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest,
+                zeus.appointment_check_in.AppointmentCheckInOuterClass.GetPatientInfoResponse>(
+                  this, METHODID_GET_PATIENT_INFO)))
           .addMethod(
             getCreateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -432,6 +528,17 @@ public final class AppointmentCheckInServiceGrpc {
 
     /**
      * <pre>
+     * 查询我的预约列表
+     * </pre>
+     */
+    public void listOwn(zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest request,
+        io.grpc.stub.StreamObserver<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getListOwnMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      * 是否被预约（直接停诊）
      * </pre>
      */
@@ -472,6 +579,17 @@ public final class AppointmentCheckInServiceGrpc {
         io.grpc.stub.StreamObserver<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetByDoctorMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 患者档案信息
+     * </pre>
+     */
+    public void getPatientInfo(data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest request,
+        io.grpc.stub.StreamObserver<zeus.appointment_check_in.AppointmentCheckInOuterClass.GetPatientInfoResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetPatientInfoMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -523,6 +641,16 @@ public final class AppointmentCheckInServiceGrpc {
 
     /**
      * <pre>
+     * 查询我的预约列表
+     * </pre>
+     */
+    public zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse listOwn(zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getListOwnMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      * 是否被预约（直接停诊）
      * </pre>
      */
@@ -559,6 +687,16 @@ public final class AppointmentCheckInServiceGrpc {
     public zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse getByDoctor(zeus.appointment_check_in.AppointmentCheckInOuterClass.GetByDoctorRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetByDoctorMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 患者档案信息
+     * </pre>
+     */
+    public zeus.appointment_check_in.AppointmentCheckInOuterClass.GetPatientInfoResponse getPatientInfo(data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetPatientInfoMethod(), getCallOptions(), request);
     }
 
     /**
@@ -609,6 +747,17 @@ public final class AppointmentCheckInServiceGrpc {
 
     /**
      * <pre>
+     * 查询我的预约列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse> listOwn(
+        zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getListOwnMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 是否被预约（直接停诊）
      * </pre>
      */
@@ -653,6 +802,17 @@ public final class AppointmentCheckInServiceGrpc {
 
     /**
      * <pre>
+     * 患者档案信息
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<zeus.appointment_check_in.AppointmentCheckInOuterClass.GetPatientInfoResponse> getPatientInfo(
+        data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetPatientInfoMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 预约登记
      * </pre>
      */
@@ -675,12 +835,14 @@ public final class AppointmentCheckInServiceGrpc {
   }
 
   private static final int METHODID_LIST = 0;
-  private static final int METHODID_IS_APPOINTMENT_DIRECT = 1;
-  private static final int METHODID_IS_APPOINTMENT_SCHEDULING = 2;
-  private static final int METHODID_REMAINING_TICKETS = 3;
-  private static final int METHODID_GET_BY_DOCTOR = 4;
-  private static final int METHODID_CREATE = 5;
-  private static final int METHODID_UPDATE_STATUS = 6;
+  private static final int METHODID_LIST_OWN = 1;
+  private static final int METHODID_IS_APPOINTMENT_DIRECT = 2;
+  private static final int METHODID_IS_APPOINTMENT_SCHEDULING = 3;
+  private static final int METHODID_REMAINING_TICKETS = 4;
+  private static final int METHODID_GET_BY_DOCTOR = 5;
+  private static final int METHODID_GET_PATIENT_INFO = 6;
+  private static final int METHODID_CREATE = 7;
+  private static final int METHODID_UPDATE_STATUS = 8;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -703,6 +865,10 @@ public final class AppointmentCheckInServiceGrpc {
           serviceImpl.list((zeus.appointment_check_in.AppointmentCheckInOuterClass.ListRequest) request,
               (io.grpc.stub.StreamObserver<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse>) responseObserver);
           break;
+        case METHODID_LIST_OWN:
+          serviceImpl.listOwn((zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest) request,
+              (io.grpc.stub.StreamObserver<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse>) responseObserver);
+          break;
         case METHODID_IS_APPOINTMENT_DIRECT:
           serviceImpl.isAppointmentDirect((zeus.appointment_check_in.AppointmentCheckInOuterClass.IsAppointmentDirectRequest) request,
               (io.grpc.stub.StreamObserver<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse>) responseObserver);
@@ -718,6 +884,10 @@ public final class AppointmentCheckInServiceGrpc {
         case METHODID_GET_BY_DOCTOR:
           serviceImpl.getByDoctor((zeus.appointment_check_in.AppointmentCheckInOuterClass.GetByDoctorRequest) request,
               (io.grpc.stub.StreamObserver<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse>) responseObserver);
+          break;
+        case METHODID_GET_PATIENT_INFO:
+          serviceImpl.getPatientInfo((data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest) request,
+              (io.grpc.stub.StreamObserver<zeus.appointment_check_in.AppointmentCheckInOuterClass.GetPatientInfoResponse>) responseObserver);
           break;
         case METHODID_CREATE:
           serviceImpl.create((zeus.appointment_check_in.AppointmentCheckInOuterClass.CreateRequest) request,
@@ -789,10 +959,12 @@ public final class AppointmentCheckInServiceGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new AppointmentCheckInServiceFileDescriptorSupplier())
               .addMethod(getListMethod())
+              .addMethod(getListOwnMethod())
               .addMethod(getIsAppointmentDirectMethod())
               .addMethod(getIsAppointmentSchedulingMethod())
               .addMethod(getRemainingTicketsMethod())
               .addMethod(getGetByDoctorMethod())
+              .addMethod(getGetPatientInfoMethod())
               .addMethod(getCreateMethod())
               .addMethod(getUpdateStatusMethod())
               .build();

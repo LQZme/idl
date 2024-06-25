@@ -48,6 +48,9 @@ service MedicalRecordService {
       get: "/v1/medical_record"
     };
   };
+
+  // 根据患者id获取详情
+  rpc GetByPatientId(apollo.medical_record.GetByPatientIdRequest) returns(apollo.medical_record.MedicalRecord) {};
 }
 
 message CreateMedicalRecordRequest {

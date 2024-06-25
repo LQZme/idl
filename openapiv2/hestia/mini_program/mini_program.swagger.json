@@ -300,7 +300,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/mini_programUserInfoResponse"
+              "$ref": "#/definitions/medicalTMedicalRecordUserInfo"
             }
           },
           "default": {
@@ -1931,18 +1931,6 @@
         },
         "phone": {
           "type": "string"
-        }
-      }
-    },
-    "mini_programUserInfoResponse": {
-      "type": "object",
-      "properties": {
-        "user_info": {
-          "$ref": "#/definitions/medicalTMedicalRecordUserInfo"
-        },
-        "age": {
-          "type": "string",
-          "format": "int64"
         }
       }
     },

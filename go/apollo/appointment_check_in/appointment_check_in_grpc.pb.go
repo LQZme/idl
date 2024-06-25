@@ -8,6 +8,7 @@ package appointment_check_in
 
 import (
 	context "context"
+	data "gitlab.yzygs.com/physician/idl/go/data"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -25,6 +26,8 @@ const _ = grpc.SupportPackageIsVersion7
 type AppointmentCheckInServiceClient interface {
 	// 查询预约列表
 	List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
+	// 查询我的预约列表
+	ListOwn(ctx context.Context, in *ListOwnRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 是否被预约（直接停诊）
 	IsAppointmentDirect(ctx context.Context, in *IsAppointmentDirectRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 是否被预约（修改班次时停诊）
@@ -33,6 +36,8 @@ type AppointmentCheckInServiceClient interface {
 	RemainingTickets(ctx context.Context, in *RemainingTicketsRequest, opts ...grpc.CallOption) (*RemainingTicketsResponse, error)
 	// 根据医生返回医生名下的预约信息
 	GetByDoctor(ctx context.Context, in *GetByDoctorRequest, opts ...grpc.CallOption) (*ListResponse, error)
+	// 患者档案信息
+	GetPatientInfo(ctx context.Context, in *data.QueryTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*GetPatientInfoResponse, error)
 	// 预约登记
 	Create(ctx context.Context, in *CreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 修改预约的状态
@@ -50,6 +55,15 @@ func NewAppointmentCheckInServiceClient(cc grpc.ClientConnInterface) Appointment
 func (c *appointmentCheckInServiceClient) List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error) {
 	out := new(ListResponse)
 	err := c.cc.Invoke(ctx, "/apollo.appointment_check_in.AppointmentCheckInService/List", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *appointmentCheckInServiceClient) ListOwn(ctx context.Context, in *ListOwnRequest, opts ...grpc.CallOption) (*ListResponse, error) {
+	out := new(ListResponse)
+	err := c.cc.Invoke(ctx, "/apollo.appointment_check_in.AppointmentCheckInService/ListOwn", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -92,6 +106,15 @@ func (c *appointmentCheckInServiceClient) GetByDoctor(ctx context.Context, in *G
 	return out, nil
 }
 
+func (c *appointmentCheckInServiceClient) GetPatientInfo(ctx context.Context, in *data.QueryTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*GetPatientInfoResponse, error) {
+	out := new(GetPatientInfoResponse)
+	err := c.cc.Invoke(ctx, "/apollo.appointment_check_in.AppointmentCheckInService/GetPatientInfo", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *appointmentCheckInServiceClient) Create(ctx context.Context, in *CreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/apollo.appointment_check_in.AppointmentCheckInService/Create", in, out, opts...)
@@ -116,6 +139,8 @@ func (c *appointmentCheckInServiceClient) UpdateStatus(ctx context.Context, in *
 type AppointmentCheckInServiceServer interface {
 	// 查询预约列表
 	List(context.Context, *ListRequest) (*ListResponse, error)
+	// 查询我的预约列表
+	ListOwn(context.Context, *ListOwnRequest) (*ListResponse, error)
 	// 是否被预约（直接停诊）
 	IsAppointmentDirect(context.Context, *IsAppointmentDirectRequest) (*ListResponse, error)
 	// 是否被预约（修改班次时停诊）
@@ -124,6 +149,8 @@ type AppointmentCheckInServiceServer interface {
 	RemainingTickets(context.Context, *RemainingTicketsRequest) (*RemainingTicketsResponse, error)
 	// 根据医生返回医生名下的预约信息
 	GetByDoctor(context.Context, *GetByDoctorRequest) (*ListResponse, error)
+	// 患者档案信息
+	GetPatientInfo(context.Context, *data.QueryTMedicalRecordUserInfoRequest) (*GetPatientInfoResponse, error)
 	// 预约登记
 	Create(context.Context, *CreateRequest) (*emptypb.Empty, error)
 	// 修改预约的状态
@@ -138,6 +165,9 @@ type UnimplementedAppointmentCheckInServiceServer struct {
 func (UnimplementedAppointmentCheckInServiceServer) List(context.Context, *ListRequest) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
+func (UnimplementedAppointmentCheckInServiceServer) ListOwn(context.Context, *ListOwnRequest) (*ListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ListOwn not implemented")
+}
 func (UnimplementedAppointmentCheckInServiceServer) IsAppointmentDirect(context.Context, *IsAppointmentDirectRequest) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method IsAppointmentDirect not implemented")
 }
@@ -149,6 +179,9 @@ func (UnimplementedAppointmentCheckInServiceServer) RemainingTickets(context.Con
 }
 func (UnimplementedAppointmentCheckInServiceServer) GetByDoctor(context.Context, *GetByDoctorRequest) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetByDoctor not implemented")
+}
+func (UnimplementedAppointmentCheckInServiceServer) GetPatientInfo(context.Context, *data.QueryTMedicalRecordUserInfoRequest) (*GetPatientInfoResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetPatientInfo not implemented")
 }
 func (UnimplementedAppointmentCheckInServiceServer) Create(context.Context, *CreateRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
@@ -184,6 +217,24 @@ func _AppointmentCheckInService_List_Handler(srv interface{}, ctx context.Contex
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(AppointmentCheckInServiceServer).List(ctx, req.(*ListRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _AppointmentCheckInService_ListOwn_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ListOwnRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(AppointmentCheckInServiceServer).ListOwn(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.appointment_check_in.AppointmentCheckInService/ListOwn",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(AppointmentCheckInServiceServer).ListOwn(ctx, req.(*ListOwnRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -260,6 +311,24 @@ func _AppointmentCheckInService_GetByDoctor_Handler(srv interface{}, ctx context
 	return interceptor(ctx, in, info, handler)
 }
 
+func _AppointmentCheckInService_GetPatientInfo_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(data.QueryTMedicalRecordUserInfoRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(AppointmentCheckInServiceServer).GetPatientInfo(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.appointment_check_in.AppointmentCheckInService/GetPatientInfo",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(AppointmentCheckInServiceServer).GetPatientInfo(ctx, req.(*data.QueryTMedicalRecordUserInfoRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _AppointmentCheckInService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(CreateRequest)
 	if err := dec(in); err != nil {
@@ -308,6 +377,10 @@ var AppointmentCheckInService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _AppointmentCheckInService_List_Handler,
 		},
 		{
+			MethodName: "ListOwn",
+			Handler:    _AppointmentCheckInService_ListOwn_Handler,
+		},
+		{
 			MethodName: "IsAppointmentDirect",
 			Handler:    _AppointmentCheckInService_IsAppointmentDirect_Handler,
 		},
@@ -322,6 +395,10 @@ var AppointmentCheckInService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetByDoctor",
 			Handler:    _AppointmentCheckInService_GetByDoctor_Handler,
+		},
+		{
+			MethodName: "GetPatientInfo",
+			Handler:    _AppointmentCheckInService_GetPatientInfo_Handler,
 		},
 		{
 			MethodName: "Create",

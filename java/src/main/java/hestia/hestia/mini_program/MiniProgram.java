@@ -1564,60 +1564,60 @@ public final class MiniProgram {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string raw_data = 1;</code>
+     * <code>string raw_data = 1 [(.validate.rules) = { ... }</code>
      * @return The rawData.
      */
     java.lang.String getRawData();
     /**
-     * <code>string raw_data = 1;</code>
+     * <code>string raw_data = 1 [(.validate.rules) = { ... }</code>
      * @return The bytes for rawData.
      */
     com.google.protobuf.ByteString
         getRawDataBytes();
 
     /**
-     * <code>string signature = 2;</code>
+     * <code>string signature = 2 [(.validate.rules) = { ... }</code>
      * @return The signature.
      */
     java.lang.String getSignature();
     /**
-     * <code>string signature = 2;</code>
+     * <code>string signature = 2 [(.validate.rules) = { ... }</code>
      * @return The bytes for signature.
      */
     com.google.protobuf.ByteString
         getSignatureBytes();
 
     /**
-     * <code>string encrypted_data = 3;</code>
+     * <code>string encrypted_data = 3 [(.validate.rules) = { ... }</code>
      * @return The encryptedData.
      */
     java.lang.String getEncryptedData();
     /**
-     * <code>string encrypted_data = 3;</code>
+     * <code>string encrypted_data = 3 [(.validate.rules) = { ... }</code>
      * @return The bytes for encryptedData.
      */
     com.google.protobuf.ByteString
         getEncryptedDataBytes();
 
     /**
-     * <code>string iv = 4;</code>
+     * <code>string iv = 4 [(.validate.rules) = { ... }</code>
      * @return The iv.
      */
     java.lang.String getIv();
     /**
-     * <code>string iv = 4;</code>
+     * <code>string iv = 4 [(.validate.rules) = { ... }</code>
      * @return The bytes for iv.
      */
     com.google.protobuf.ByteString
         getIvBytes();
 
     /**
-     * <code>string phone = 5;</code>
+     * <code>string phone = 5 [(.validate.rules) = { ... }</code>
      * @return The phone.
      */
     java.lang.String getPhone();
     /**
-     * <code>string phone = 5;</code>
+     * <code>string phone = 5 [(.validate.rules) = { ... }</code>
      * @return The bytes for phone.
      */
     com.google.protobuf.ByteString
@@ -1667,7 +1667,7 @@ public final class MiniProgram {
     @SuppressWarnings("serial")
     private volatile java.lang.Object rawData_ = "";
     /**
-     * <code>string raw_data = 1;</code>
+     * <code>string raw_data = 1 [(.validate.rules) = { ... }</code>
      * @return The rawData.
      */
     @java.lang.Override
@@ -1684,7 +1684,7 @@ public final class MiniProgram {
       }
     }
     /**
-     * <code>string raw_data = 1;</code>
+     * <code>string raw_data = 1 [(.validate.rules) = { ... }</code>
      * @return The bytes for rawData.
      */
     @java.lang.Override
@@ -1706,7 +1706,7 @@ public final class MiniProgram {
     @SuppressWarnings("serial")
     private volatile java.lang.Object signature_ = "";
     /**
-     * <code>string signature = 2;</code>
+     * <code>string signature = 2 [(.validate.rules) = { ... }</code>
      * @return The signature.
      */
     @java.lang.Override
@@ -1723,7 +1723,7 @@ public final class MiniProgram {
       }
     }
     /**
-     * <code>string signature = 2;</code>
+     * <code>string signature = 2 [(.validate.rules) = { ... }</code>
      * @return The bytes for signature.
      */
     @java.lang.Override
@@ -1745,7 +1745,7 @@ public final class MiniProgram {
     @SuppressWarnings("serial")
     private volatile java.lang.Object encryptedData_ = "";
     /**
-     * <code>string encrypted_data = 3;</code>
+     * <code>string encrypted_data = 3 [(.validate.rules) = { ... }</code>
      * @return The encryptedData.
      */
     @java.lang.Override
@@ -1762,7 +1762,7 @@ public final class MiniProgram {
       }
     }
     /**
-     * <code>string encrypted_data = 3;</code>
+     * <code>string encrypted_data = 3 [(.validate.rules) = { ... }</code>
      * @return The bytes for encryptedData.
      */
     @java.lang.Override
@@ -1784,7 +1784,7 @@ public final class MiniProgram {
     @SuppressWarnings("serial")
     private volatile java.lang.Object iv_ = "";
     /**
-     * <code>string iv = 4;</code>
+     * <code>string iv = 4 [(.validate.rules) = { ... }</code>
      * @return The iv.
      */
     @java.lang.Override
@@ -1801,7 +1801,7 @@ public final class MiniProgram {
       }
     }
     /**
-     * <code>string iv = 4;</code>
+     * <code>string iv = 4 [(.validate.rules) = { ... }</code>
      * @return The bytes for iv.
      */
     @java.lang.Override
@@ -1823,7 +1823,7 @@ public final class MiniProgram {
     @SuppressWarnings("serial")
     private volatile java.lang.Object phone_ = "";
     /**
-     * <code>string phone = 5;</code>
+     * <code>string phone = 5 [(.validate.rules) = { ... }</code>
      * @return The phone.
      */
     @java.lang.Override
@@ -1840,7 +1840,7 @@ public final class MiniProgram {
       }
     }
     /**
-     * <code>string phone = 5;</code>
+     * <code>string phone = 5 [(.validate.rules) = { ... }</code>
      * @return The bytes for phone.
      */
     @java.lang.Override
@@ -2282,7 +2282,7 @@ public final class MiniProgram {
 
       private java.lang.Object rawData_ = "";
       /**
-       * <code>string raw_data = 1;</code>
+       * <code>string raw_data = 1 [(.validate.rules) = { ... }</code>
        * @return The rawData.
        */
       public java.lang.String getRawData() {
@@ -2298,7 +2298,7 @@ public final class MiniProgram {
         }
       }
       /**
-       * <code>string raw_data = 1;</code>
+       * <code>string raw_data = 1 [(.validate.rules) = { ... }</code>
        * @return The bytes for rawData.
        */
       public com.google.protobuf.ByteString
@@ -2315,7 +2315,7 @@ public final class MiniProgram {
         }
       }
       /**
-       * <code>string raw_data = 1;</code>
+       * <code>string raw_data = 1 [(.validate.rules) = { ... }</code>
        * @param value The rawData to set.
        * @return This builder for chaining.
        */
@@ -2328,7 +2328,7 @@ public final class MiniProgram {
         return this;
       }
       /**
-       * <code>string raw_data = 1;</code>
+       * <code>string raw_data = 1 [(.validate.rules) = { ... }</code>
        * @return This builder for chaining.
        */
       public Builder clearRawData() {
@@ -2338,7 +2338,7 @@ public final class MiniProgram {
         return this;
       }
       /**
-       * <code>string raw_data = 1;</code>
+       * <code>string raw_data = 1 [(.validate.rules) = { ... }</code>
        * @param value The bytes for rawData to set.
        * @return This builder for chaining.
        */
@@ -2354,7 +2354,7 @@ public final class MiniProgram {
 
       private java.lang.Object signature_ = "";
       /**
-       * <code>string signature = 2;</code>
+       * <code>string signature = 2 [(.validate.rules) = { ... }</code>
        * @return The signature.
        */
       public java.lang.String getSignature() {
@@ -2370,7 +2370,7 @@ public final class MiniProgram {
         }
       }
       /**
-       * <code>string signature = 2;</code>
+       * <code>string signature = 2 [(.validate.rules) = { ... }</code>
        * @return The bytes for signature.
        */
       public com.google.protobuf.ByteString
@@ -2387,7 +2387,7 @@ public final class MiniProgram {
         }
       }
       /**
-       * <code>string signature = 2;</code>
+       * <code>string signature = 2 [(.validate.rules) = { ... }</code>
        * @param value The signature to set.
        * @return This builder for chaining.
        */
@@ -2400,7 +2400,7 @@ public final class MiniProgram {
         return this;
       }
       /**
-       * <code>string signature = 2;</code>
+       * <code>string signature = 2 [(.validate.rules) = { ... }</code>
        * @return This builder for chaining.
        */
       public Builder clearSignature() {
@@ -2410,7 +2410,7 @@ public final class MiniProgram {
         return this;
       }
       /**
-       * <code>string signature = 2;</code>
+       * <code>string signature = 2 [(.validate.rules) = { ... }</code>
        * @param value The bytes for signature to set.
        * @return This builder for chaining.
        */
@@ -2426,7 +2426,7 @@ public final class MiniProgram {
 
       private java.lang.Object encryptedData_ = "";
       /**
-       * <code>string encrypted_data = 3;</code>
+       * <code>string encrypted_data = 3 [(.validate.rules) = { ... }</code>
        * @return The encryptedData.
        */
       public java.lang.String getEncryptedData() {
@@ -2442,7 +2442,7 @@ public final class MiniProgram {
         }
       }
       /**
-       * <code>string encrypted_data = 3;</code>
+       * <code>string encrypted_data = 3 [(.validate.rules) = { ... }</code>
        * @return The bytes for encryptedData.
        */
       public com.google.protobuf.ByteString
@@ -2459,7 +2459,7 @@ public final class MiniProgram {
         }
       }
       /**
-       * <code>string encrypted_data = 3;</code>
+       * <code>string encrypted_data = 3 [(.validate.rules) = { ... }</code>
        * @param value The encryptedData to set.
        * @return This builder for chaining.
        */
@@ -2472,7 +2472,7 @@ public final class MiniProgram {
         return this;
       }
       /**
-       * <code>string encrypted_data = 3;</code>
+       * <code>string encrypted_data = 3 [(.validate.rules) = { ... }</code>
        * @return This builder for chaining.
        */
       public Builder clearEncryptedData() {
@@ -2482,7 +2482,7 @@ public final class MiniProgram {
         return this;
       }
       /**
-       * <code>string encrypted_data = 3;</code>
+       * <code>string encrypted_data = 3 [(.validate.rules) = { ... }</code>
        * @param value The bytes for encryptedData to set.
        * @return This builder for chaining.
        */
@@ -2498,7 +2498,7 @@ public final class MiniProgram {
 
       private java.lang.Object iv_ = "";
       /**
-       * <code>string iv = 4;</code>
+       * <code>string iv = 4 [(.validate.rules) = { ... }</code>
        * @return The iv.
        */
       public java.lang.String getIv() {
@@ -2514,7 +2514,7 @@ public final class MiniProgram {
         }
       }
       /**
-       * <code>string iv = 4;</code>
+       * <code>string iv = 4 [(.validate.rules) = { ... }</code>
        * @return The bytes for iv.
        */
       public com.google.protobuf.ByteString
@@ -2531,7 +2531,7 @@ public final class MiniProgram {
         }
       }
       /**
-       * <code>string iv = 4;</code>
+       * <code>string iv = 4 [(.validate.rules) = { ... }</code>
        * @param value The iv to set.
        * @return This builder for chaining.
        */
@@ -2544,7 +2544,7 @@ public final class MiniProgram {
         return this;
       }
       /**
-       * <code>string iv = 4;</code>
+       * <code>string iv = 4 [(.validate.rules) = { ... }</code>
        * @return This builder for chaining.
        */
       public Builder clearIv() {
@@ -2554,7 +2554,7 @@ public final class MiniProgram {
         return this;
       }
       /**
-       * <code>string iv = 4;</code>
+       * <code>string iv = 4 [(.validate.rules) = { ... }</code>
        * @param value The bytes for iv to set.
        * @return This builder for chaining.
        */
@@ -2570,7 +2570,7 @@ public final class MiniProgram {
 
       private java.lang.Object phone_ = "";
       /**
-       * <code>string phone = 5;</code>
+       * <code>string phone = 5 [(.validate.rules) = { ... }</code>
        * @return The phone.
        */
       public java.lang.String getPhone() {
@@ -2586,7 +2586,7 @@ public final class MiniProgram {
         }
       }
       /**
-       * <code>string phone = 5;</code>
+       * <code>string phone = 5 [(.validate.rules) = { ... }</code>
        * @return The bytes for phone.
        */
       public com.google.protobuf.ByteString
@@ -2603,7 +2603,7 @@ public final class MiniProgram {
         }
       }
       /**
-       * <code>string phone = 5;</code>
+       * <code>string phone = 5 [(.validate.rules) = { ... }</code>
        * @param value The phone to set.
        * @return This builder for chaining.
        */
@@ -2616,7 +2616,7 @@ public final class MiniProgram {
         return this;
       }
       /**
-       * <code>string phone = 5;</code>
+       * <code>string phone = 5 [(.validate.rules) = { ... }</code>
        * @return This builder for chaining.
        */
       public Builder clearPhone() {
@@ -2626,7 +2626,7 @@ public final class MiniProgram {
         return this;
       }
       /**
-       * <code>string phone = 5;</code>
+       * <code>string phone = 5 [(.validate.rules) = { ... }</code>
        * @param value The bytes for phone to set.
        * @return This builder for chaining.
        */
@@ -2698,679 +2698,6 @@ public final class MiniProgram {
 
     @java.lang.Override
     public hestia.mini_program.MiniProgram.UserInfoParams getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
-  }
-
-  public interface UserInfoResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:hestia.mini_program.UserInfoResponse)
-      com.google.protobuf.MessageOrBuilder {
-
-    /**
-     * <code>.data.medical.TMedicalRecordUserInfo user_info = 1;</code>
-     * @return Whether the userInfo field is set.
-     */
-    boolean hasUserInfo();
-    /**
-     * <code>.data.medical.TMedicalRecordUserInfo user_info = 1;</code>
-     * @return The userInfo.
-     */
-    data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo getUserInfo();
-    /**
-     * <code>.data.medical.TMedicalRecordUserInfo user_info = 1;</code>
-     */
-    data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder getUserInfoOrBuilder();
-
-    /**
-     * <code>int64 age = 2;</code>
-     * @return The age.
-     */
-    long getAge();
-  }
-  /**
-   * Protobuf type {@code hestia.mini_program.UserInfoResponse}
-   */
-  public static final class UserInfoResponse extends
-      com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:hestia.mini_program.UserInfoResponse)
-      UserInfoResponseOrBuilder {
-  private static final long serialVersionUID = 0L;
-    // Use UserInfoResponse.newBuilder() to construct.
-    private UserInfoResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
-      super(builder);
-    }
-    private UserInfoResponse() {
-    }
-
-    @java.lang.Override
-    @SuppressWarnings({"unused"})
-    protected java.lang.Object newInstance(
-        UnusedPrivateParameter unused) {
-      return new UserInfoResponse();
-    }
-
-    public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_UserInfoResponse_descriptor;
-    }
-
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_UserInfoResponse_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              hestia.mini_program.MiniProgram.UserInfoResponse.class, hestia.mini_program.MiniProgram.UserInfoResponse.Builder.class);
-    }
-
-    public static final int USER_INFO_FIELD_NUMBER = 1;
-    private data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo userInfo_;
-    /**
-     * <code>.data.medical.TMedicalRecordUserInfo user_info = 1;</code>
-     * @return Whether the userInfo field is set.
-     */
-    @java.lang.Override
-    public boolean hasUserInfo() {
-      return userInfo_ != null;
-    }
-    /**
-     * <code>.data.medical.TMedicalRecordUserInfo user_info = 1;</code>
-     * @return The userInfo.
-     */
-    @java.lang.Override
-    public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo getUserInfo() {
-      return userInfo_ == null ? data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance() : userInfo_;
-    }
-    /**
-     * <code>.data.medical.TMedicalRecordUserInfo user_info = 1;</code>
-     */
-    @java.lang.Override
-    public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder getUserInfoOrBuilder() {
-      return userInfo_ == null ? data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance() : userInfo_;
-    }
-
-    public static final int AGE_FIELD_NUMBER = 2;
-    private long age_ = 0L;
-    /**
-     * <code>int64 age = 2;</code>
-     * @return The age.
-     */
-    @java.lang.Override
-    public long getAge() {
-      return age_;
-    }
-
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
-
-      memoizedIsInitialized = 1;
-      return true;
-    }
-
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      if (userInfo_ != null) {
-        output.writeMessage(1, getUserInfo());
-      }
-      if (age_ != 0L) {
-        output.writeInt64(2, age_);
-      }
-      getUnknownFields().writeTo(output);
-    }
-
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      if (userInfo_ != null) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getUserInfo());
-      }
-      if (age_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(2, age_);
-      }
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof hestia.mini_program.MiniProgram.UserInfoResponse)) {
-        return super.equals(obj);
-      }
-      hestia.mini_program.MiniProgram.UserInfoResponse other = (hestia.mini_program.MiniProgram.UserInfoResponse) obj;
-
-      if (hasUserInfo() != other.hasUserInfo()) return false;
-      if (hasUserInfo()) {
-        if (!getUserInfo()
-            .equals(other.getUserInfo())) return false;
-      }
-      if (getAge()
-          != other.getAge()) return false;
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasUserInfo()) {
-        hash = (37 * hash) + USER_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getUserInfo().hashCode();
-      }
-      hash = (37 * hash) + AGE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getAge());
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static hestia.mini_program.MiniProgram.UserInfoResponse parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static hestia.mini_program.MiniProgram.UserInfoResponse parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static hestia.mini_program.MiniProgram.UserInfoResponse parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static hestia.mini_program.MiniProgram.UserInfoResponse parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static hestia.mini_program.MiniProgram.UserInfoResponse parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static hestia.mini_program.MiniProgram.UserInfoResponse parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static hestia.mini_program.MiniProgram.UserInfoResponse parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static hestia.mini_program.MiniProgram.UserInfoResponse parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static hestia.mini_program.MiniProgram.UserInfoResponse parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static hestia.mini_program.MiniProgram.UserInfoResponse parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static hestia.mini_program.MiniProgram.UserInfoResponse parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input);
-    }
-    public static hestia.mini_program.MiniProgram.UserInfoResponse parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessageV3
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(hestia.mini_program.MiniProgram.UserInfoResponse prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * Protobuf type {@code hestia.mini_program.UserInfoResponse}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:hestia.mini_program.UserInfoResponse)
-        hestia.mini_program.MiniProgram.UserInfoResponseOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_UserInfoResponse_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_UserInfoResponse_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                hestia.mini_program.MiniProgram.UserInfoResponse.class, hestia.mini_program.MiniProgram.UserInfoResponse.Builder.class);
-      }
-
-      // Construct using hestia.mini_program.MiniProgram.UserInfoResponse.newBuilder()
-      private Builder() {
-
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
-        super(parent);
-
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        bitField0_ = 0;
-        userInfo_ = null;
-        if (userInfoBuilder_ != null) {
-          userInfoBuilder_.dispose();
-          userInfoBuilder_ = null;
-        }
-        age_ = 0L;
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return hestia.mini_program.MiniProgram.internal_static_hestia_mini_program_UserInfoResponse_descriptor;
-      }
-
-      @java.lang.Override
-      public hestia.mini_program.MiniProgram.UserInfoResponse getDefaultInstanceForType() {
-        return hestia.mini_program.MiniProgram.UserInfoResponse.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public hestia.mini_program.MiniProgram.UserInfoResponse build() {
-        hestia.mini_program.MiniProgram.UserInfoResponse result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public hestia.mini_program.MiniProgram.UserInfoResponse buildPartial() {
-        hestia.mini_program.MiniProgram.UserInfoResponse result = new hestia.mini_program.MiniProgram.UserInfoResponse(this);
-        if (bitField0_ != 0) { buildPartial0(result); }
-        onBuilt();
-        return result;
-      }
-
-      private void buildPartial0(hestia.mini_program.MiniProgram.UserInfoResponse result) {
-        int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.userInfo_ = userInfoBuilder_ == null
-              ? userInfo_
-              : userInfoBuilder_.build();
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.age_ = age_;
-        }
-      }
-
-      @java.lang.Override
-      public Builder clone() {
-        return super.clone();
-      }
-      @java.lang.Override
-      public Builder setField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.setField(field, value);
-      }
-      @java.lang.Override
-      public Builder clearField(
-          com.google.protobuf.Descriptors.FieldDescriptor field) {
-        return super.clearField(field);
-      }
-      @java.lang.Override
-      public Builder clearOneof(
-          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
-        return super.clearOneof(oneof);
-      }
-      @java.lang.Override
-      public Builder setRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          int index, java.lang.Object value) {
-        return super.setRepeatedField(field, index, value);
-      }
-      @java.lang.Override
-      public Builder addRepeatedField(
-          com.google.protobuf.Descriptors.FieldDescriptor field,
-          java.lang.Object value) {
-        return super.addRepeatedField(field, value);
-      }
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof hestia.mini_program.MiniProgram.UserInfoResponse) {
-          return mergeFrom((hestia.mini_program.MiniProgram.UserInfoResponse)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(hestia.mini_program.MiniProgram.UserInfoResponse other) {
-        if (other == hestia.mini_program.MiniProgram.UserInfoResponse.getDefaultInstance()) return this;
-        if (other.hasUserInfo()) {
-          mergeUserInfo(other.getUserInfo());
-        }
-        if (other.getAge() != 0L) {
-          setAge(other.getAge());
-        }
-        this.mergeUnknownFields(other.getUnknownFields());
-        onChanged();
-        return this;
-      }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        if (extensionRegistry == null) {
-          throw new java.lang.NullPointerException();
-        }
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              case 10: {
-                input.readMessage(
-                    getUserInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 10
-              case 16: {
-                age_ = input.readInt64();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
-        return this;
-      }
-      private int bitField0_;
-
-      private data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo userInfo_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder> userInfoBuilder_;
-      /**
-       * <code>.data.medical.TMedicalRecordUserInfo user_info = 1;</code>
-       * @return Whether the userInfo field is set.
-       */
-      public boolean hasUserInfo() {
-        return ((bitField0_ & 0x00000001) != 0);
-      }
-      /**
-       * <code>.data.medical.TMedicalRecordUserInfo user_info = 1;</code>
-       * @return The userInfo.
-       */
-      public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo getUserInfo() {
-        if (userInfoBuilder_ == null) {
-          return userInfo_ == null ? data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance() : userInfo_;
-        } else {
-          return userInfoBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.data.medical.TMedicalRecordUserInfo user_info = 1;</code>
-       */
-      public Builder setUserInfo(data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo value) {
-        if (userInfoBuilder_ == null) {
-          if (value == null) {
-            throw new NullPointerException();
-          }
-          userInfo_ = value;
-        } else {
-          userInfoBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.data.medical.TMedicalRecordUserInfo user_info = 1;</code>
-       */
-      public Builder setUserInfo(
-          data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder builderForValue) {
-        if (userInfoBuilder_ == null) {
-          userInfo_ = builderForValue.build();
-        } else {
-          userInfoBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.data.medical.TMedicalRecordUserInfo user_info = 1;</code>
-       */
-      public Builder mergeUserInfo(data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo value) {
-        if (userInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            userInfo_ != null &&
-            userInfo_ != data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance()) {
-            getUserInfoBuilder().mergeFrom(value);
-          } else {
-            userInfo_ = value;
-          }
-        } else {
-          userInfoBuilder_.mergeFrom(value);
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.data.medical.TMedicalRecordUserInfo user_info = 1;</code>
-       */
-      public Builder clearUserInfo() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        userInfo_ = null;
-        if (userInfoBuilder_ != null) {
-          userInfoBuilder_.dispose();
-          userInfoBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.data.medical.TMedicalRecordUserInfo user_info = 1;</code>
-       */
-      public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder getUserInfoBuilder() {
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return getUserInfoFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.data.medical.TMedicalRecordUserInfo user_info = 1;</code>
-       */
-      public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder getUserInfoOrBuilder() {
-        if (userInfoBuilder_ != null) {
-          return userInfoBuilder_.getMessageOrBuilder();
-        } else {
-          return userInfo_ == null ?
-              data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance() : userInfo_;
-        }
-      }
-      /**
-       * <code>.data.medical.TMedicalRecordUserInfo user_info = 1;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilderV3<
-          data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder> 
-          getUserInfoFieldBuilder() {
-        if (userInfoBuilder_ == null) {
-          userInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder>(
-                  getUserInfo(),
-                  getParentForChildren(),
-                  isClean());
-          userInfo_ = null;
-        }
-        return userInfoBuilder_;
-      }
-
-      private long age_ ;
-      /**
-       * <code>int64 age = 2;</code>
-       * @return The age.
-       */
-      @java.lang.Override
-      public long getAge() {
-        return age_;
-      }
-      /**
-       * <code>int64 age = 2;</code>
-       * @param value The age to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAge(long value) {
-
-        age_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int64 age = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAge() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        age_ = 0L;
-        onChanged();
-        return this;
-      }
-      @java.lang.Override
-      public final Builder setUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.setUnknownFields(unknownFields);
-      }
-
-      @java.lang.Override
-      public final Builder mergeUnknownFields(
-          final com.google.protobuf.UnknownFieldSet unknownFields) {
-        return super.mergeUnknownFields(unknownFields);
-      }
-
-
-      // @@protoc_insertion_point(builder_scope:hestia.mini_program.UserInfoResponse)
-    }
-
-    // @@protoc_insertion_point(class_scope:hestia.mini_program.UserInfoResponse)
-    private static final hestia.mini_program.MiniProgram.UserInfoResponse DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new hestia.mini_program.MiniProgram.UserInfoResponse();
-    }
-
-    public static hestia.mini_program.MiniProgram.UserInfoResponse getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<UserInfoResponse>
-        PARSER = new com.google.protobuf.AbstractParser<UserInfoResponse>() {
-      @java.lang.Override
-      public UserInfoResponse parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<UserInfoResponse> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<UserInfoResponse> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public hestia.mini_program.MiniProgram.UserInfoResponse getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -9824,11 +9151,6 @@ public final class MiniProgram {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_hestia_mini_program_UserInfoParams_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_hestia_mini_program_UserInfoResponse_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_hestia_mini_program_UserInfoResponse_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_hestia_mini_program_GetTicketParams_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -9872,51 +9194,50 @@ public final class MiniProgram {
       "rdUserInfo.proto\032!data/TInfraredMedicalR" +
       "eport.proto\032\022device/check.proto\032\034google/" +
       "api/annotations.proto\032\033google/protobuf/e" +
-      "mpty.proto\"4\n\013LoginParams\022\021\n\tauth_code\030\001" +
-      " \001(\t\022\022\n\nphone_code\030\002 \001(\t\"=\n\rLoginRespons" +
-      "e\022\r\n\005token\030\001 \001(\t\022\016\n\006expire\030\002 \001(\003\022\r\n\005phon" +
-      "e\030\003 \001(\t\"h\n\016UserInfoParams\022\020\n\010raw_data\030\001 " +
-      "\001(\t\022\021\n\tsignature\030\002 \001(\t\022\026\n\016encrypted_data" +
-      "\030\003 \001(\t\022\n\n\002iv\030\004 \001(\t\022\r\n\005phone\030\005 \001(\t\"X\n\020Use" +
-      "rInfoResponse\0227\n\tuser_info\030\001 \001(\0132$.data." +
-      "medical.TMedicalRecordUserInfo\022\013\n\003age\030\002 " +
-      "\001(\003\"O\n\017GetTicketParams\022\026\n\016mechanism_code" +
-      "\030\001 \001(\t\022\017\n\007dept_id\030\002 \001(\t\022\023\n\013select_data\030\003" +
-      " \001(\t\"I\n\021GetTicketResponse\0224\n\013ticket_info" +
-      "\030\001 \003(\0132\037.hestia.mini_program.TicketInfo\"" +
-      "\204\002\n\nTicketInfo\022\023\n\013doctor_code\030\001 \001(\t\022\023\n\013d" +
-      "octor_name\030\002 \001(\t\022\017\n\007postion\030\003 \001(\t\022\023\n\013doc" +
-      "tor_desc\030\004 \001(\t\022\025\n\rdoctor_avatar\030\005 \001(\t\0226\n" +
-      "\ttime_info\030\006 \003(\0132#.hestia.mini_program.T" +
-      "ickerTimeInfo\022\016\n\006period\030\007 \001(\t\022\024\n\014total_t" +
-      "icket\030\010 \001(\003\022\036\n\026registration_type_name\030\t " +
-      "\001(\t\022\021\n\troom_name\030\n \001(\t\"F\n\016TickerTimeInfo" +
-      "\022\022\n\nstart_time\030\001 \001(\t\022\020\n\010end_time\030\002 \001(\t\022\016" +
-      "\n\006number\030\003 \001(\003\"O\n\021MechanismResponse\022:\n\016m" +
-      "echanism_info\030\001 \003(\0132\".hestia.mini_progra" +
-      "m.MechanismInfo\"?\n\rMechanismInfo\022\026\n\016mech" +
-      "anism_name\030\001 \001(\t\022\026\n\016mechanism_code\030\002 \001(\t" +
-      "2\344\005\n\022MiniProgramService\022c\n\005Login\022 .hesti" +
-      "a.mini_program.LoginParams\032\".hestia.mini" +
-      "_program.LoginResponse\"\024\202\323\344\223\002\016\"\t/v1/logi" +
-      "n:\001*\022Q\n\010LoginOut\022\026.google.protobuf.Empty" +
-      "\032\026.google.protobuf.Empty\"\025\202\323\344\223\002\017\022\r/v1/lo" +
-      "gin_out\022k\n\010UserInfo\022#.hestia.mini_progra" +
-      "m.UserInfoParams\032%.hestia.mini_program.U" +
-      "serInfoResponse\"\023\202\323\344\223\002\r\"\010/v1/user:\001*\022q\n\016" +
-      "QueryCheckList\022\".device.ClinicCheckQuery" +
-      "DtoRequest\032#.device.CheckInfoListVoPageR" +
-      "esponse\"\026\202\323\344\223\002\020\022\016/v1/check_list\022`\n\rGetRe" +
-      "portInfo\022\034.data.medical.GetListRequest\032\035" +
-      ".data.medical.GetListResponse\"\022\202\323\344\223\002\014\022\n/" +
-      "v1/report\022m\n\tGetTicket\022$.hestia.mini_pro" +
-      "gram.GetTicketParams\032&.hestia.mini_progr" +
-      "am.GetTicketResponse\"\022\202\323\344\223\002\014\022\n/v1/ticket" +
-      "\022e\n\014GetMechanism\022\026.google.protobuf.Empty" +
-      "\032&.hestia.mini_program.MechanismResponse" +
-      "\"\025\202\323\344\223\002\017\022\r/v1/mechanismB7Z5gitlab.yzygs." +
-      "com/physician/idl/go/hestia/mini_program" +
-      "b\006proto3"
+      "mpty.proto\032\027validate/validate.proto\"4\n\013L" +
+      "oginParams\022\021\n\tauth_code\030\001 \001(\t\022\022\n\nphone_c" +
+      "ode\030\002 \001(\t\"=\n\rLoginResponse\022\r\n\005token\030\001 \001(" +
+      "\t\022\016\n\006expire\030\002 \001(\003\022\r\n\005phone\030\003 \001(\t\"\225\001\n\016Use" +
+      "rInfoParams\022\031\n\010raw_data\030\001 \001(\tB\007\372B\004r\002\020\001\022\032" +
+      "\n\tsignature\030\002 \001(\tB\007\372B\004r\002\020\001\022\037\n\016encrypted_" +
+      "data\030\003 \001(\tB\007\372B\004r\002\020\001\022\023\n\002iv\030\004 \001(\tB\007\372B\004r\002\020\001" +
+      "\022\026\n\005phone\030\005 \001(\tB\007\372B\004r\002\020\001\"O\n\017GetTicketPar" +
+      "ams\022\026\n\016mechanism_code\030\001 \001(\t\022\017\n\007dept_id\030\002" +
+      " \001(\t\022\023\n\013select_data\030\003 \001(\t\"I\n\021GetTicketRe" +
+      "sponse\0224\n\013ticket_info\030\001 \003(\0132\037.hestia.min" +
+      "i_program.TicketInfo\"\204\002\n\nTicketInfo\022\023\n\013d" +
+      "octor_code\030\001 \001(\t\022\023\n\013doctor_name\030\002 \001(\t\022\017\n" +
+      "\007postion\030\003 \001(\t\022\023\n\013doctor_desc\030\004 \001(\t\022\025\n\rd" +
+      "octor_avatar\030\005 \001(\t\0226\n\ttime_info\030\006 \003(\0132#." +
+      "hestia.mini_program.TickerTimeInfo\022\016\n\006pe" +
+      "riod\030\007 \001(\t\022\024\n\014total_ticket\030\010 \001(\003\022\036\n\026regi" +
+      "stration_type_name\030\t \001(\t\022\021\n\troom_name\030\n " +
+      "\001(\t\"F\n\016TickerTimeInfo\022\022\n\nstart_time\030\001 \001(" +
+      "\t\022\020\n\010end_time\030\002 \001(\t\022\016\n\006number\030\003 \001(\003\"O\n\021M" +
+      "echanismResponse\022:\n\016mechanism_info\030\001 \003(\013" +
+      "2\".hestia.mini_program.MechanismInfo\"?\n\r" +
+      "MechanismInfo\022\026\n\016mechanism_name\030\001 \001(\t\022\026\n" +
+      "\016mechanism_code\030\002 \001(\t2\343\005\n\022MiniProgramSer" +
+      "vice\022c\n\005Login\022 .hestia.mini_program.Logi" +
+      "nParams\032\".hestia.mini_program.LoginRespo" +
+      "nse\"\024\202\323\344\223\002\016\"\t/v1/login:\001*\022Q\n\010LoginOut\022\026." +
+      "google.protobuf.Empty\032\026.google.protobuf." +
+      "Empty\"\025\202\323\344\223\002\017\022\r/v1/login_out\022j\n\010UserInfo" +
+      "\022#.hestia.mini_program.UserInfoParams\032$." +
+      "data.medical.TMedicalRecordUserInfo\"\023\202\323\344" +
+      "\223\002\r\"\010/v1/user:\001*\022q\n\016QueryCheckList\022\".dev" +
+      "ice.ClinicCheckQueryDtoRequest\032#.device." +
+      "CheckInfoListVoPageResponse\"\026\202\323\344\223\002\020\022\016/v1" +
+      "/check_list\022`\n\rGetReportInfo\022\034.data.medi" +
+      "cal.GetListRequest\032\035.data.medical.GetLis" +
+      "tResponse\"\022\202\323\344\223\002\014\022\n/v1/report\022m\n\tGetTick" +
+      "et\022$.hestia.mini_program.GetTicketParams" +
+      "\032&.hestia.mini_program.GetTicketResponse" +
+      "\"\022\202\323\344\223\002\014\022\n/v1/ticket\022e\n\014GetMechanism\022\026.g" +
+      "oogle.protobuf.Empty\032&.hestia.mini_progr" +
+      "am.MechanismResponse\"\025\202\323\344\223\002\017\022\r/v1/mechan" +
+      "ismB7Z5gitlab.yzygs.com/physician/idl/go" +
+      "/hestia/mini_programb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -9926,6 +9247,7 @@ public final class MiniProgram {
           device.Check.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
           com.google.protobuf.EmptyProto.getDescriptor(),
+          io.envoyproxy.pgv.validate.Validate.getDescriptor(),
         });
     internal_static_hestia_mini_program_LoginParams_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -9945,44 +9267,38 @@ public final class MiniProgram {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_mini_program_UserInfoParams_descriptor,
         new java.lang.String[] { "RawData", "Signature", "EncryptedData", "Iv", "Phone", });
-    internal_static_hestia_mini_program_UserInfoResponse_descriptor =
-      getDescriptor().getMessageTypes().get(3);
-    internal_static_hestia_mini_program_UserInfoResponse_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_hestia_mini_program_UserInfoResponse_descriptor,
-        new java.lang.String[] { "UserInfo", "Age", });
     internal_static_hestia_mini_program_GetTicketParams_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_hestia_mini_program_GetTicketParams_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_mini_program_GetTicketParams_descriptor,
         new java.lang.String[] { "MechanismCode", "DeptId", "SelectData", });
     internal_static_hestia_mini_program_GetTicketResponse_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_hestia_mini_program_GetTicketResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_mini_program_GetTicketResponse_descriptor,
         new java.lang.String[] { "TicketInfo", });
     internal_static_hestia_mini_program_TicketInfo_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_hestia_mini_program_TicketInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_mini_program_TicketInfo_descriptor,
         new java.lang.String[] { "DoctorCode", "DoctorName", "Postion", "DoctorDesc", "DoctorAvatar", "TimeInfo", "Period", "TotalTicket", "RegistrationTypeName", "RoomName", });
     internal_static_hestia_mini_program_TickerTimeInfo_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_hestia_mini_program_TickerTimeInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_mini_program_TickerTimeInfo_descriptor,
         new java.lang.String[] { "StartTime", "EndTime", "Number", });
     internal_static_hestia_mini_program_MechanismResponse_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_hestia_mini_program_MechanismResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_mini_program_MechanismResponse_descriptor,
         new java.lang.String[] { "MechanismInfo", });
     internal_static_hestia_mini_program_MechanismInfo_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_hestia_mini_program_MechanismInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_mini_program_MechanismInfo_descriptor,
@@ -9990,6 +9306,7 @@ public final class MiniProgram {
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
+    registry.add(io.envoyproxy.pgv.validate.Validate.rules);
     com.google.protobuf.Descriptors.FileDescriptor
         .internalUpdateFileDescriptor(descriptor, registry);
     data.medical.MedicalRecordUserInfo.getDescriptor();
@@ -9997,6 +9314,7 @@ public final class MiniProgram {
     device.Check.getDescriptor();
     com.google.api.AnnotationsProto.getDescriptor();
     com.google.protobuf.EmptyProto.getDescriptor();
+    io.envoyproxy.pgv.validate.Validate.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)
