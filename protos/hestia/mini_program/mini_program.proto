@@ -7,6 +7,7 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/hestia/mini_program";
 import "data/TMedicalRecordUserInfo.proto";
 import "data/TInfraredMedicalReport.proto";
 import "device/check.proto";
+import "apollo/mechanism_info/mechanism_info.proto";
 import "google/api/annotations.proto";
 import "google/protobuf/empty.proto";
 import "validate/validate.proto";
@@ -59,7 +60,7 @@ service MiniProgramService {
     }
 
     //获取可预约的机构
-    rpc GetMechanism(GetMechanismParams) returns(MechanismResponse) {
+    rpc GetMechanism(apollo.mechanism_info.GetMechanismInfoParams) returns(apollo.mechanism_info.GetMechanismInfoResponse) {
       option (google.api.http) = {
         get: "/v1/mechanism"
       };
@@ -115,23 +116,3 @@ message TickerTimeInfo {
   int64 number = 3; //票数
 }
 
-message GetMechanismParams {
-  string name = 1;
-  int64 appointment = 2;
-}
-
-message MechanismResponse {
-  repeated MechanismInfo mechanism_info = 1;
-}
-
-message MechanismInfo {
-  int64 id = 1;
-  string mechanism_name = 2;
-  string mechanism_code = 3;
-  int64 mechanism_type = 4; //'机构类型 1: 医疗',
-  int64 appointment = 5; //'机构类型 1: 能预约； -1 不能预约',
-  string creator = 6;
-  string create_time = 7;
-  string updater = 8;
-  string update_time = 9;
-}
