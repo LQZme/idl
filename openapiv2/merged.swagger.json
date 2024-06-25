@@ -3364,6 +3364,10 @@
 									"title": "初诊标志代码 1 初诊 2 复诊",
 									"type": "integer"
 								},
+								"manualObservations": {
+									"title": "手工输入 中医\"四诊\"观察结果",
+									"type": "string"
+								},
 								"maritalEmr": {
 									"title": "婚育史",
 									"type": "string"
@@ -12916,11 +12920,26 @@
 		"/v1/mechanism": {
 			"get": {
 				"operationId": "MiniProgramService_GetMechanism",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "appointment",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
+					}
+				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/mini_programMechanismResponse"
+							"$ref": "#/definitions/mechanism_infoGetMechanismInfoResponse"
 						}
 					},
 					"default": {
@@ -13447,6 +13466,12 @@
 						"format": "int64",
 						"in": "query",
 						"name": "appointment",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "name",
 						"required": false,
 						"type": "string"
 					}
@@ -16031,6 +16056,28 @@
 						"type": "array"
 					},
 					{
+						"description": "用户ID",
+						"format": "int64",
+						"in": "query",
+						"name": "member_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "用户名称模糊搜索",
+						"in": "query",
+						"name": "member_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "科室名称",
+						"in": "query",
+						"name": "department_name",
+						"required": false,
+						"type": "string"
+					},
+					{
 						"format": "int64",
 						"in": "query",
 						"name": "page",
@@ -17295,6 +17342,20 @@
 						"name": "page_size",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "手机号",
+						"in": "query",
+						"name": "phone",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "关系",
+						"in": "query",
+						"name": "relationship",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -17378,6 +17439,38 @@
 				"summary": "更新患者关系（小程序）",
 				"tags": [
 					"PatientRelationshipService"
+				]
+			}
+		},
+		"/v1/payment/prescription/print/{prescription_no}": {
+			"get": {
+				"operationId": "PrescriptionService_GetPaymentOrderPrintData",
+				"parameters": [
+					{
+						"description": "缴费单编号",
+						"in": "path",
+						"name": "prescription_no",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaPaymentOrderPrintDataResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "缴费单使用打印",
+				"tags": [
+					"PrescriptionService"
 				]
 			}
 		},
@@ -17492,8 +17585,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"properties": {},
-							"type": "object"
+							"$ref": "#/definitions/gaeaPrescriptionCreateUpdateResponse"
 						}
 					},
 					"default": {
@@ -17669,35 +17761,16 @@
 				]
 			}
 		},
-		"/v1/prescription/state/{id}": {
+		"/v1/prescription/state": {
 			"put": {
 				"operationId": "PrescriptionService_UpdateState",
 				"parameters": [
-					{
-						"format": "int32",
-						"in": "path",
-						"name": "id",
-						"required": true,
-						"type": "integer"
-					},
 					{
 						"in": "body",
 						"name": "body",
 						"required": true,
 						"schema": {
-							"properties": {
-								"creator": {
-									"type": "string"
-								},
-								"reject_reason": {
-									"type": "string"
-								},
-								"state": {
-									"format": "int32",
-									"type": "integer"
-								}
-							},
-							"type": "object"
+							"$ref": "#/definitions/gaeaPrescriptionUpdateStateRequest"
 						}
 					}
 				],
@@ -17705,8 +17778,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"properties": {},
-							"type": "object"
+							"$ref": "#/definitions/gaeaPrescriptionUpdateStateResponse"
 						}
 					},
 					"default": {
@@ -29550,6 +29622,63 @@
 			},
 			"type": "object"
 		},
+		"gaeaPaymentOrderPrintDataResponse": {
+			"properties": {
+				"daily_dosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"daily_frequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"dosage_total": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/gaeaDrugInfo",
+						"type": "object"
+					},
+					"title": "药材信息列表",
+					"type": "array"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"machining_type": {
+					"title": "加工类型，中药服法id",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"medical_record_id": {
+					"format": "int64",
+					"title": "病历id",
+					"type": "string"
+				},
+				"prescription_name": {
+					"title": "处方名称",
+					"type": "string"
+				},
+				"prescription_no": {
+					"title": "处方编号",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"gaeaPrescriptionCheckResponse": {
 			"properties": {
 				"result": {
@@ -29653,12 +29782,29 @@
 			},
 			"type": "object"
 		},
+		"gaeaPrescriptionCreateUpdateResponse": {
+			"properties": {
+				"create_time": {
+					"type": "string"
+				},
+				"detail": {
+					"$ref": "#/definitions/gaeaPrescriptionInfo"
+				},
+				"update_time": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"gaeaPrescriptionDrugDetail": {
 			"properties": {
 				"batch_no": {
 					"type": "string"
 				},
 				"code": {
+					"type": "string"
+				},
+				"machining_type": {
 					"type": "string"
 				},
 				"name": {
@@ -29802,6 +29948,9 @@
 					"type": "integer"
 				},
 				"total_price": {
+					"type": "string"
+				},
+				"western_diagnosis": {
 					"type": "string"
 				}
 			},
@@ -29965,6 +30114,10 @@
 					"title": "驳回人",
 					"type": "string"
 				},
+				"total_price": {
+					"title": "总价",
+					"type": "string"
+				},
 				"update_time": {
 					"title": "更新时间",
 					"type": "string"
@@ -30067,6 +30220,33 @@
 					"type": "string"
 				},
 				"unit": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaPrescriptionUpdateStateRequest": {
+			"properties": {
+				"creator": {
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"reject_reason": {
+					"type": "string"
+				},
+				"state": {
+					"format": "int32",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaPrescriptionUpdateStateResponse": {
+			"properties": {
+				"err_msg": {
 					"type": "string"
 				}
 			},
@@ -33103,6 +33283,10 @@
 					"format": "int32",
 					"title": "初诊标志代码 1 初诊 2 复诊",
 					"type": "integer"
+				},
+				"manualObservations": {
+					"title": "手工输入 中医\"四诊\"观察结果",
+					"type": "string"
 				},
 				"maritalEmr": {
 					"title": "婚育史",
@@ -37293,6 +37477,10 @@
 					"title": "初诊标志代码 1 初诊 2 复诊",
 					"type": "integer"
 				},
+				"manualObservations": {
+					"title": "手工输入 中医\"四诊\"观察结果",
+					"type": "string"
+				},
 				"maritalEmr": {
 					"title": "婚育史",
 					"type": "string"
@@ -41149,6 +41337,10 @@
 					"title": "初诊标志代码 1 初诊 2 复诊",
 					"type": "integer"
 				},
+				"manualObservations": {
+					"title": "手工输入 中医\"四诊\"观察结果",
+					"type": "string"
+				},
 				"maritalEmr": {
 					"title": "婚育史",
 					"type": "string"
@@ -42984,6 +43176,10 @@
 					"title": "家族史",
 					"type": "string"
 				},
+				"four_diagnosis": {
+					"title": "中医四诊",
+					"type": "string"
+				},
 				"gender": {
 					"format": "int64",
 					"title": "性别, 1男 2女",
@@ -43951,29 +44147,6 @@
 				},
 				"token": {
 					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"mini_programMechanismInfo": {
-			"properties": {
-				"mechanism_code": {
-					"type": "string"
-				},
-				"mechanism_name": {
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"mini_programMechanismResponse": {
-			"properties": {
-				"mechanism_info": {
-					"items": {
-						"$ref": "#/definitions/mini_programMechanismInfo",
-						"type": "object"
-					},
-					"type": "array"
 				}
 			},
 			"type": "object"
@@ -48387,6 +48560,10 @@
 					"title": "执行id列表(project detail id)",
 					"type": "array"
 				},
+				"price": {
+					"title": "价格",
+					"type": "string"
+				},
 				"update_time": {
 					"title": "更新时间",
 					"type": "string"
@@ -48854,6 +49031,9 @@
 					"title": "住院ID",
 					"type": "string"
 				},
+				"mechanism_code": {
+					"type": "string"
+				},
 				"medical_advice": {
 					"title": "医嘱事项",
 					"type": "string"
@@ -48880,9 +49060,8 @@
 					"type": "string"
 				},
 				"price": {
-					"format": "int32",
 					"title": "总价(分)",
-					"type": "integer"
+					"type": "string"
 				},
 				"projects": {
 					"items": {

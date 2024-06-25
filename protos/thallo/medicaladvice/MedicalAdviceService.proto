@@ -102,6 +102,8 @@ message CreateUpdateResponse {
   string update_time = 3;
   // 执行id列表(project detail id)
   repeated int32 exec_ids = 4;
+  //价格
+  string price = 5;
 }
 
 message ExternalTreatmentMedicalAdviceDetail {
@@ -129,7 +131,7 @@ message ExternalTreatmentMedicalAdviceDetail {
   // 医嘱事项
   string medical_advice = 13;
   // 总价(分)
-  int32 price = 14;
+  string price = 14;
   // 外治项目列表
   repeated ExternalTreatmentProject projects = 27;
 
@@ -141,6 +143,8 @@ message ExternalTreatmentMedicalAdviceDetail {
   string create_time = 28; // 创建时间
   string inpatient_id = 25; //住院ID
   string outpatient_id = 22; //门诊号
+
+  string mechanism_code = 29;
 }
 
 

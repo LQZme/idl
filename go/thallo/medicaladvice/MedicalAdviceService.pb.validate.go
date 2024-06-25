@@ -784,6 +784,8 @@ func (m *CreateUpdateResponse) validate(all bool) error {
 
 	// no validation rules for UpdateTime
 
+	// no validation rules for Price
+
 	if len(errors) > 0 {
 		return CreateUpdateResponseMultiError(errors)
 	}
@@ -962,6 +964,8 @@ func (m *ExternalTreatmentMedicalAdviceDetail) validate(all bool) error {
 	// no validation rules for InpatientId
 
 	// no validation rules for OutpatientId
+
+	// no validation rules for MechanismCode
 
 	if len(errors) > 0 {
 		return ExternalTreatmentMedicalAdviceDetailMultiError(errors)

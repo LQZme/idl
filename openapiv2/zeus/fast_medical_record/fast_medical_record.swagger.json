@@ -493,6 +493,10 @@
           "type": "string",
           "title": "发药时间"
         },
+        "total_price": {
+          "type": "string",
+          "title": "总价"
+        },
         "drugs": {
           "type": "array",
           "items": {
@@ -765,6 +769,10 @@
         },
         "chief_complaint_keyword": {
           "type": "string"
+        },
+        "four_diagnosis": {
+          "type": "string",
+          "title": "中医四诊"
         }
       },
       "title": "病历"
@@ -969,6 +977,10 @@
             "format": "int32"
           },
           "title": "执行id列表(project detail id)"
+        },
+        "price": {
+          "type": "string",
+          "title": "价格"
         }
       }
     },
@@ -1025,8 +1037,7 @@
           "title": "医嘱事项"
         },
         "price": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "总价(分)"
         },
         "projects": {
@@ -1069,6 +1080,9 @@
         "outpatient_id": {
           "type": "string",
           "title": "门诊号"
+        },
+        "mechanism_code": {
+          "type": "string"
         }
       }
     },

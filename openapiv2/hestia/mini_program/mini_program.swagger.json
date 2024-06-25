@@ -200,7 +200,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/mini_programMechanismResponse"
+              "$ref": "#/definitions/mechanism_infoGetMechanismInfoResponse"
             }
           },
           "default": {
@@ -210,6 +210,21 @@
             }
           }
         },
+        "parameters": [
+          {
+            "name": "appointment",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "name",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
         "tags": [
           "MiniProgramService"
         ]
@@ -825,6 +840,57 @@
             "format": "double"
           },
           "title": "index0为x轴 1为y轴"
+        }
+      }
+    },
+    "mechanism_infoGetMechanismInfoResponse": {
+      "type": "object",
+      "properties": {
+        "info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mechanism_infoMechanismInfoItem"
+          }
+        }
+      }
+    },
+    "mechanism_infoMechanismInfoItem": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "mechanism_type": {
+          "type": "string",
+          "format": "int64",
+          "title": "机构类型 1: 医疗"
+        },
+        "appointment": {
+          "type": "string",
+          "format": "int64",
+          "title": "机构类型 1: 能预约； -1 不能预约"
+        },
+        "creator": {
+          "type": "string"
+        },
+        "create_time": {
+          "type": "string"
+        },
+        "updater": {
+          "type": "string"
+        },
+        "update_time": {
+          "type": "string"
         }
       }
     },
@@ -1821,29 +1887,6 @@
         },
         "phone": {
           "type": "string"
-        }
-      }
-    },
-    "mini_programMechanismInfo": {
-      "type": "object",
-      "properties": {
-        "mechanism_name": {
-          "type": "string"
-        },
-        "mechanism_code": {
-          "type": "string"
-        }
-      }
-    },
-    "mini_programMechanismResponse": {
-      "type": "object",
-      "properties": {
-        "mechanism_info": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/mini_programMechanismInfo"
-          }
         }
       }
     },

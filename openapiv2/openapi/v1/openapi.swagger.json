@@ -1553,6 +1553,10 @@
                 "bedRoom": {
                   "type": "string",
                   "title": "床号"
+                },
+                "manualObservations": {
+                  "type": "string",
+                  "title": "手工输入 中医\"四诊\"观察结果"
                 }
               }
             }
@@ -3284,6 +3288,10 @@
         "bedRoom": {
           "type": "string",
           "title": "床号"
+        },
+        "manualObservations": {
+          "type": "string",
+          "title": "手工输入 中医\"四诊\"观察结果"
         }
       }
     },
@@ -4647,6 +4655,10 @@
         "bedRoom": {
           "type": "string",
           "title": "床号"
+        },
+        "manualObservations": {
+          "type": "string",
+          "title": "手工输入 中医\"四诊\"观察结果"
         }
       }
     },
@@ -5139,6 +5151,10 @@
         },
         "chief_complaint_keyword": {
           "type": "string"
+        },
+        "four_diagnosis": {
+          "type": "string",
+          "title": "中医四诊"
         }
       },
       "title": "病历"
@@ -5466,8 +5482,7 @@
           "title": "医嘱事项"
         },
         "price": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "总价(分)"
         },
         "projects": {
@@ -5510,6 +5525,9 @@
         "outpatient_id": {
           "type": "string",
           "title": "门诊号"
+        },
+        "mechanism_code": {
+          "type": "string"
         }
       }
     },

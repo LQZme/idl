@@ -727,6 +727,10 @@ func (m *ListPatientRelationshipRequest) validate(all bool) error {
 
 	// no validation rules for PageSize
 
+	// no validation rules for Phone
+
+	// no validation rules for Relationship
+
 	if len(errors) > 0 {
 		return ListPatientRelationshipRequestMultiError(errors)
 	}

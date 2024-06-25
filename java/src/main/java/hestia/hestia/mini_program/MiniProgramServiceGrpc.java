@@ -201,29 +201,29 @@ public final class MiniProgramServiceGrpc {
     return getGetTicketMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<com.google.protobuf.Empty,
-      hestia.mini_program.MiniProgram.MechanismResponse> getGetMechanismMethod;
+  private static volatile io.grpc.MethodDescriptor<apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoParams,
+      apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoResponse> getGetMechanismMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "GetMechanism",
-      requestType = com.google.protobuf.Empty.class,
-      responseType = hestia.mini_program.MiniProgram.MechanismResponse.class,
+      requestType = apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoParams.class,
+      responseType = apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<com.google.protobuf.Empty,
-      hestia.mini_program.MiniProgram.MechanismResponse> getGetMechanismMethod() {
-    io.grpc.MethodDescriptor<com.google.protobuf.Empty, hestia.mini_program.MiniProgram.MechanismResponse> getGetMechanismMethod;
+  public static io.grpc.MethodDescriptor<apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoParams,
+      apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoResponse> getGetMechanismMethod() {
+    io.grpc.MethodDescriptor<apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoParams, apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoResponse> getGetMechanismMethod;
     if ((getGetMechanismMethod = MiniProgramServiceGrpc.getGetMechanismMethod) == null) {
       synchronized (MiniProgramServiceGrpc.class) {
         if ((getGetMechanismMethod = MiniProgramServiceGrpc.getGetMechanismMethod) == null) {
           MiniProgramServiceGrpc.getGetMechanismMethod = getGetMechanismMethod =
-              io.grpc.MethodDescriptor.<com.google.protobuf.Empty, hestia.mini_program.MiniProgram.MechanismResponse>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoParams, apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetMechanism"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
+                  apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoParams.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  hestia.mini_program.MiniProgram.MechanismResponse.getDefaultInstance()))
+                  apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoResponse.getDefaultInstance()))
               .setSchemaDescriptor(new MiniProgramServiceMethodDescriptorSupplier("GetMechanism"))
               .build();
         }
@@ -345,8 +345,8 @@ public final class MiniProgramServiceGrpc {
      *获取可预约的机构
      * </pre>
      */
-    public void getMechanism(com.google.protobuf.Empty request,
-        io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.MechanismResponse> responseObserver) {
+    public void getMechanism(apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoParams request,
+        io.grpc.stub.StreamObserver<apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetMechanismMethod(), responseObserver);
     }
 
@@ -398,8 +398,8 @@ public final class MiniProgramServiceGrpc {
             getGetMechanismMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                com.google.protobuf.Empty,
-                hestia.mini_program.MiniProgram.MechanismResponse>(
+                apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoParams,
+                apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoResponse>(
                   this, METHODID_GET_MECHANISM)))
           .build();
     }
@@ -490,8 +490,8 @@ public final class MiniProgramServiceGrpc {
      *获取可预约的机构
      * </pre>
      */
-    public void getMechanism(com.google.protobuf.Empty request,
-        io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.MechanismResponse> responseObserver) {
+    public void getMechanism(apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoParams request,
+        io.grpc.stub.StreamObserver<apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetMechanismMethod(), getCallOptions()), request, responseObserver);
     }
@@ -576,7 +576,7 @@ public final class MiniProgramServiceGrpc {
      *获取可预约的机构
      * </pre>
      */
-    public hestia.mini_program.MiniProgram.MechanismResponse getMechanism(com.google.protobuf.Empty request) {
+    public apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoResponse getMechanism(apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoParams request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetMechanismMethod(), getCallOptions(), request);
     }
@@ -667,8 +667,8 @@ public final class MiniProgramServiceGrpc {
      *获取可预约的机构
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<hestia.mini_program.MiniProgram.MechanismResponse> getMechanism(
-        com.google.protobuf.Empty request) {
+    public com.google.common.util.concurrent.ListenableFuture<apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoResponse> getMechanism(
+        apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoParams request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetMechanismMethod(), getCallOptions()), request);
     }
@@ -724,8 +724,8 @@ public final class MiniProgramServiceGrpc {
               (io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.GetTicketResponse>) responseObserver);
           break;
         case METHODID_GET_MECHANISM:
-          serviceImpl.getMechanism((com.google.protobuf.Empty) request,
-              (io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.MechanismResponse>) responseObserver);
+          serviceImpl.getMechanism((apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoParams) request,
+              (io.grpc.stub.StreamObserver<apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
