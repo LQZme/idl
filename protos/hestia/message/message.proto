@@ -104,6 +104,7 @@ message MessageMQ {
 
 message SMSExtra {
   string template_code = 1; // 短信模板编码
+  string template_params = 2; // 模板变量
 }
 
 message GetMessageRequest {
