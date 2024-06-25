@@ -16113,7 +16113,7 @@
 				]
 			}
 		},
-		"/v1/member/department_list": {
+		"/v1/member/list": {
 			"get": {
 				"operationId": "MemberService_MemberListByDepartment",
 				"parameters": [
@@ -16177,73 +16177,6 @@
 						"description": "A successful response.",
 						"schema": {
 							"$ref": "#/definitions/memberMemberListByDepartmentResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "获取机构下绑定科室的用户列表",
-				"tags": [
-					"MemberService"
-				]
-			}
-		},
-		"/v1/member/list": {
-			"get": {
-				"operationId": "MemberService_MemberList",
-				"parameters": [
-					{
-						"description": "用户名",
-						"in": "query",
-						"name": "username",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "手机号",
-						"in": "query",
-						"name": "mobile",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "科室名称",
-						"in": "query",
-						"name": "department_name",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "科室code",
-						"in": "query",
-						"name": "department_code",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "机构code",
-						"in": "query",
-						"name": "mechanism_code",
-						"required": false,
-						"type": "string"
-					},
-					{
-						"description": "命名空间",
-						"in": "query",
-						"name": "namespace",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/memberListResponse"
 						}
 					},
 					"default": {

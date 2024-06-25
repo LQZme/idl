@@ -96,9 +96,9 @@
         ]
       }
     },
-    "/v1/member/department_list": {
+    "/v1/member/list": {
       "get": {
-        "summary": "获取机构下绑定科室的用户列表",
+        "summary": "获取机构下所有用户列表",
         "operationId": "MemberService_MemberListByDepartment",
         "responses": {
           "200": {
@@ -165,73 +165,6 @@
           {
             "name": "department_attributes_code",
             "description": "科室属性code",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          }
-        ],
-        "tags": [
-          "MemberService"
-        ]
-      }
-    },
-    "/v1/member/list": {
-      "get": {
-        "summary": "获取机构下所有用户列表",
-        "operationId": "MemberService_MemberList",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/memberListResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "username",
-            "description": "用户名",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "mobile",
-            "description": "手机号",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "department_name",
-            "description": "科室名称",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "department_code",
-            "description": "科室code",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "mechanism_code",
-            "description": "机构code",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "namespace",
-            "description": "命名空间",
             "in": "query",
             "required": false,
             "type": "string"

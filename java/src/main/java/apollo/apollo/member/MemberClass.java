@@ -15446,29 +15446,26 @@ public final class MemberClass {
       "name\030\006 \001(\t\022\"\n\032department_attributes_code" +
       "\030\t \001(\t\"L\n\036MemberListByDepartmentResponse" +
       "\022*\n\007members\030\001 \003(\0132\031.apollo.member.Member" +
-      "Item2\236\006\n\rMemberService\022^\n\nMemberList\022\032.a" +
-      "pollo.member.ListRequest\032\033.apollo.member" +
-      ".ListResponse\"\027\202\323\344\223\002\021\022\017/v1/member/list\022\231" +
-      "\001\n\026MemberListByDepartment\022,.apollo.membe" +
-      "r.MemberListByDepartmentRequest\032-.apollo" +
-      ".member.MemberListByDepartmentResponse\"\"" +
-      "\202\323\344\223\002\034\022\032/v1/member/department_list\022\233\001\n M" +
-      "emberListByDepartmentAttributes\0226.apollo" +
-      ".member.MemberListByDepartmentAttributes" +
-      "Request\032\033.apollo.member.ListResponse\"\"\202\323" +
-      "\344\223\002\034\022\032/v1/member/attributes_list\022\224\001\n\033Mem" +
-      "berBindDepartmentAndType\0221.apollo.member" +
-      ".MemberBindDepartmentAndTypeRequest\032\026.go" +
-      "ogle.protobuf.Empty\"*\202\323\344\223\002$\"\037/v1/member/" +
-      "bind/department/type:\001*\022m\n\016MemberTypeLis" +
-      "t\022\026.google.protobuf.Empty\032%.apollo.membe" +
-      "r.MemberTypeListResponse\"\034\202\323\344\223\002\026\022\024/v1/me" +
-      "mber/type_list\022m\n\016MemberPostList\022\026.googl" +
-      "e.protobuf.Empty\032%.apollo.member.MemberP" +
-      "ostListResponse\"\034\202\323\344\223\002\026\022\024/v1/member/post" +
-      "_listBM\n\rapollo.memberB\013MemberClassZ/git" +
-      "lab.yzygs.com/physician/idl/go/apollo/me" +
-      "mberb\006proto3"
+      "Item2\263\005\n\rMemberService\022\216\001\n\026MemberListByD" +
+      "epartment\022,.apollo.member.MemberListByDe" +
+      "partmentRequest\032-.apollo.member.MemberLi" +
+      "stByDepartmentResponse\"\027\202\323\344\223\002\021\022\017/v1/memb" +
+      "er/list\022\233\001\n MemberListByDepartmentAttrib" +
+      "utes\0226.apollo.member.MemberListByDepartm" +
+      "entAttributesRequest\032\033.apollo.member.Lis" +
+      "tResponse\"\"\202\323\344\223\002\034\022\032/v1/member/attributes" +
+      "_list\022\224\001\n\033MemberBindDepartmentAndType\0221." +
+      "apollo.member.MemberBindDepartmentAndTyp" +
+      "eRequest\032\026.google.protobuf.Empty\"*\202\323\344\223\002$" +
+      "\"\037/v1/member/bind/department/type:\001*\022m\n\016" +
+      "MemberTypeList\022\026.google.protobuf.Empty\032%" +
+      ".apollo.member.MemberTypeListResponse\"\034\202" +
+      "\323\344\223\002\026\022\024/v1/member/type_list\022m\n\016MemberPos" +
+      "tList\022\026.google.protobuf.Empty\032%.apollo.m" +
+      "ember.MemberPostListResponse\"\034\202\323\344\223\002\026\022\024/v" +
+      "1/member/post_listBM\n\rapollo.memberB\013Mem" +
+      "berClassZ/gitlab.yzygs.com/physician/idl" +
+      "/go/apollo/memberb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
