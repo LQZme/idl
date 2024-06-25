@@ -353,14 +353,6 @@
             "type": "string"
           },
           "title": "属性编码"
-        },
-        "id_card": {
-          "type": "string",
-          "title": "身份证"
-        },
-        "address": {
-          "type": "string",
-          "title": "地址"
         }
       },
       "title": "科室新增请求"
@@ -531,14 +523,6 @@
         "updater": {
           "type": "string",
           "title": "修改人"
-        },
-        "id_card": {
-          "type": "string",
-          "title": "身份证"
-        },
-        "address": {
-          "type": "string",
-          "title": "地址"
         }
       },
       "title": "科室修改请求"

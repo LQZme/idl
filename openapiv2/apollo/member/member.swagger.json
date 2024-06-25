@@ -262,6 +262,14 @@
         "mechanism_code": {
           "type": "string",
           "title": "机构code"
+        },
+        "id_card": {
+          "type": "string",
+          "title": "身份证"
+        },
+        "address": {
+          "type": "string",
+          "title": "地址"
         }
       }
     },
@@ -327,6 +335,14 @@
           "type": "string",
           "format": "int64",
           "title": "状态"
+        },
+        "id_card": {
+          "type": "string",
+          "title": "身份证"
+        },
+        "address": {
+          "type": "string",
+          "title": "地址"
         }
       }
     },
