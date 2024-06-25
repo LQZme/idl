@@ -43922,9 +43922,9 @@
 		},
 		"memberMemberListByDepartmentResponse": {
 			"properties": {
-				"member_relations": {
+				"members": {
 					"items": {
-						"$ref": "#/definitions/memberMemberRelation",
+						"$ref": "#/definitions/memberMemberItem",
 						"type": "object"
 					},
 					"title": "用户关系列表",
@@ -43973,53 +43973,6 @@
 					"type": "array"
 				}
 			},
-			"type": "object"
-		},
-		"memberMemberRelation": {
-			"properties": {
-				"department_code": {
-					"title": "科室",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"title": "关系ID",
-					"type": "string"
-				},
-				"mechanism_code": {
-					"title": "机构code",
-					"type": "string"
-				},
-				"member_avatar": {
-					"title": "用户头像",
-					"type": "string"
-				},
-				"member_id": {
-					"format": "int64",
-					"title": "用户ID",
-					"type": "string"
-				},
-				"member_post_id": {
-					"format": "int64",
-					"title": "职务ID",
-					"type": "string"
-				},
-				"member_type_id": {
-					"format": "int64",
-					"title": "用户类型ID",
-					"type": "string"
-				},
-				"remark": {
-					"title": "用户简介",
-					"type": "string"
-				},
-				"status": {
-					"format": "int64",
-					"title": "状态",
-					"type": "string"
-				}
-			},
-			"title": "用户关系表",
 			"type": "object"
 		},
 		"memberMemberType": {
