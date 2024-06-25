@@ -64,25 +64,7 @@ message Patient {
   string phone = 3; // 手机号
   int64 gender = 4; // 性别, 1男 2女
   string id_card = 5; // 身份证号
-  string card_type = 25; //证件类型
-  string nation = 26; //民族
-  string marry_status = 27; //婚姻状况
-  string contact = 28; //联系人
-  string relationship  = 30; //关系
-  string contact_phone = 32; //联系人电话
-  string education = 29; //文化程度
   string occupation = 6; // 职业
-  string work_unit = 34; //工作单位
-  string birth_place = 35; //出生地
-  string hometown = 36; //籍贯
-  string current_address = 37; //现地址
-  string current_address_add  = 38; //现地址(补充)
-  string hometown_address = 39; //户籍地址
-  string hometown_address_add = 40; //户籍地址（补充）
-  string address_type = 41; //常住类型
-  string nationality = 42; //国籍
-  string email = 43; //邮箱
-
   string province = 11; // 省
   string city = 12; // 市
   string county = 13; // 县
