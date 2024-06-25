@@ -152,6 +152,6 @@ message MemberListByDepartmentRequest {
 }
 
 message MemberListByDepartmentResponse {
-	repeated MemberRelation member_relations = 1;	// 用户关系列表
+	repeated MemberItem members  = 1;	// 用户关系列表
 	int64 total = 2;	// 总数
 }
