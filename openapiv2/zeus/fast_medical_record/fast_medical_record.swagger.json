@@ -493,6 +493,10 @@
           "type": "string",
           "title": "发药时间"
         },
+        "total_price": {
+          "type": "string",
+          "title": "总价"
+        },
         "drugs": {
           "type": "array",
           "items": {
@@ -973,10 +977,6 @@
             "format": "int32"
           },
           "title": "执行id列表(project detail id)"
-        },
-        "price": {
-          "type": "string",
-          "title": "价格"
         }
       }
     },
@@ -1033,8 +1033,7 @@
           "title": "医嘱事项"
         },
         "price": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "总价(分)"
         },
         "projects": {
@@ -1077,6 +1076,9 @@
         "outpatient_id": {
           "type": "string",
           "title": "门诊号"
+        },
+        "mechanism_code": {
+          "type": "string"
         }
       }
     },
@@ -1115,14 +1117,20 @@
           "items": {
             "type": "object",
             "$ref": "#/definitions/thalloExternalTreatmentProjectDetail"
-          }
+          },
+          "title": "组合明细"
         },
         "materials": {
           "type": "array",
           "items": {
             "type": "object",
             "$ref": "#/definitions/thalloProjectMaterial"
-          }
+          },
+          "title": "耗材"
+        },
+        "price": {
+          "type": "string",
+          "title": "价格"
         }
       },
       "title": "外治项目表"

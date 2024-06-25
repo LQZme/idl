@@ -31,6 +31,8 @@ type DoctorScheduleServiceClient interface {
 	Create(ctx context.Context, in *CreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 修改排班
 	Update(ctx context.Context, in *UpdateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 直接停诊
+	DirectStopDiagnosis(ctx context.Context, in *DirectStopDiagnosisRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 看板列表
 	DashboardList(ctx context.Context, in *DashboardListRequest, opts ...grpc.CallOption) (*DashboardListResponse, error)
 	// 预约-排班信息
@@ -83,6 +85,15 @@ func (c *doctorScheduleServiceClient) Update(ctx context.Context, in *UpdateRequ
 	return out, nil
 }
 
+func (c *doctorScheduleServiceClient) DirectStopDiagnosis(ctx context.Context, in *DirectStopDiagnosisRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/apollo.doctor_schedule.DoctorScheduleService/DirectStopDiagnosis", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *doctorScheduleServiceClient) DashboardList(ctx context.Context, in *DashboardListRequest, opts ...grpc.CallOption) (*DashboardListResponse, error) {
 	out := new(DashboardListResponse)
 	err := c.cc.Invoke(ctx, "/apollo.doctor_schedule.DoctorScheduleService/DashboardList", in, out, opts...)
@@ -122,6 +133,8 @@ type DoctorScheduleServiceServer interface {
 	Create(context.Context, *CreateRequest) (*emptypb.Empty, error)
 	// 修改排班
 	Update(context.Context, *UpdateRequest) (*emptypb.Empty, error)
+	// 直接停诊
+	DirectStopDiagnosis(context.Context, *DirectStopDiagnosisRequest) (*emptypb.Empty, error)
 	// 看板列表
 	DashboardList(context.Context, *DashboardListRequest) (*DashboardListResponse, error)
 	// 预约-排班信息
@@ -146,6 +159,9 @@ func (UnimplementedDoctorScheduleServiceServer) Create(context.Context, *CreateR
 }
 func (UnimplementedDoctorScheduleServiceServer) Update(context.Context, *UpdateRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Update not implemented")
+}
+func (UnimplementedDoctorScheduleServiceServer) DirectStopDiagnosis(context.Context, *DirectStopDiagnosisRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method DirectStopDiagnosis not implemented")
 }
 func (UnimplementedDoctorScheduleServiceServer) DashboardList(context.Context, *DashboardListRequest) (*DashboardListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method DashboardList not implemented")
@@ -241,6 +257,24 @@ func _DoctorScheduleService_Update_Handler(srv interface{}, ctx context.Context,
 	return interceptor(ctx, in, info, handler)
 }
 
+func _DoctorScheduleService_DirectStopDiagnosis_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(DirectStopDiagnosisRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(DoctorScheduleServiceServer).DirectStopDiagnosis(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.doctor_schedule.DoctorScheduleService/DirectStopDiagnosis",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(DoctorScheduleServiceServer).DirectStopDiagnosis(ctx, req.(*DirectStopDiagnosisRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _DoctorScheduleService_DashboardList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(DashboardListRequest)
 	if err := dec(in); err != nil {
@@ -317,6 +351,10 @@ var DoctorScheduleService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Update",
 			Handler:    _DoctorScheduleService_Update_Handler,
+		},
+		{
+			MethodName: "DirectStopDiagnosis",
+			Handler:    _DoctorScheduleService_DirectStopDiagnosis_Handler,
 		},
 		{
 			MethodName: "DashboardList",

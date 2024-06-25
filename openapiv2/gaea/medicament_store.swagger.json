@@ -112,41 +112,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "type": "object",
-              "properties": {}
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/gaeaMedicamentStoreBatchAddRequest"
-            }
-          }
-        ],
-        "tags": [
-          "MedicamentStoreService"
-        ]
-      }
-    },
-    "/v1/store_batch/validate": {
-      "post": {
-        "summary": "校验接口  判断入库明细中相同机构，药房，批次编号，药品code,厂家，产地的有效期是否一致 不一致返回库里的有效期",
-        "operationId": "MedicamentStoreService_Validate",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/gaeaValidateResponse"
+              "$ref": "#/definitions/gaeaSaveResponse"
             }
           },
           "default": {
@@ -478,7 +444,7 @@
         }
       }
     },
-    "gaeaValidateItem": {
+    "gaeaSaveItem": {
       "type": "object",
       "properties": {
         "mechanismCode": {
@@ -511,7 +477,7 @@
         }
       }
     },
-    "gaeaValidateResponse": {
+    "gaeaSaveResponse": {
       "type": "object",
       "properties": {
         "success": {
@@ -522,7 +488,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/gaeaValidateItem"
+            "$ref": "#/definitions/gaeaSaveItem"
           }
         }
       }

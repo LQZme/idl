@@ -143,11 +143,12 @@ message MemberListByDepartmentRequest {
 	string mechanism_code = 1; // 机构code
 	string namespace = 2; //命名空间
 	repeated string department_code = 3; // 科室code
-	int64 page = 4;
-	int64 page_size = 5;
+	int64 member_id = 4;	// 用户ID
+	string member_name = 5;	// 用户名称模糊搜索
+	string department_name = 6;	// 科室名称
+	string department_attributes_code = 9; // 科室属性code
 }
 
 message MemberListByDepartmentResponse {
 	repeated MemberRelation member_relations = 1;	// 用户关系列表
-	int64 total = 2;	// 总数
 }
