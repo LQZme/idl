@@ -363,6 +363,7 @@ message PrescriptionGetPrintDataResponse {
   string total_price = 14;
   string audit_user = 15;
   string dispense_user = 16;
+  string western_diagnosis = 17;
 
   repeated PrescriptionPrintDrug drugs = 20;
 }
