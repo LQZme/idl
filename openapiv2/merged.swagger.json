@@ -21750,63 +21750,6 @@
 			},
 			"type": "object"
 		},
-		"PaymentOrderPrintDataResponsePaymentOrderPrintDataList": {
-			"properties": {
-				"daily_dosage": {
-					"format": "int64",
-					"title": "每日剂数",
-					"type": "string"
-				},
-				"daily_frequency": {
-					"format": "int64",
-					"title": "分几次服用",
-					"type": "string"
-				},
-				"desc": {
-					"title": "处方说明",
-					"type": "string"
-				},
-				"dosage_total": {
-					"format": "int64",
-					"title": "总剂数",
-					"type": "string"
-				},
-				"drugs": {
-					"items": {
-						"$ref": "#/definitions/gaeaDrugInfo",
-						"type": "object"
-					},
-					"title": "药材信息列表",
-					"type": "array"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"machining_type": {
-					"title": "加工类型，中药服法id",
-					"type": "string"
-				},
-				"mechanism_code": {
-					"title": "机构code",
-					"type": "string"
-				},
-				"medical_record_id": {
-					"format": "int64",
-					"title": "病历id",
-					"type": "string"
-				},
-				"prescription_name": {
-					"title": "处方名称",
-					"type": "string"
-				},
-				"prescription_no": {
-					"title": "处方编号",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"SurveyQuestionCreateRequestAnswerData": {
 			"properties": {
 				"answer_content": {
@@ -29681,17 +29624,56 @@
 		},
 		"gaeaPaymentOrderPrintDataResponse": {
 			"properties": {
-				"items": {
+				"daily_dosage": {
+					"format": "int64",
+					"title": "每日剂数",
+					"type": "string"
+				},
+				"daily_frequency": {
+					"format": "int64",
+					"title": "分几次服用",
+					"type": "string"
+				},
+				"desc": {
+					"title": "处方说明",
+					"type": "string"
+				},
+				"dosage_total": {
+					"format": "int64",
+					"title": "总剂数",
+					"type": "string"
+				},
+				"drugs": {
 					"items": {
-						"$ref": "#/definitions/PaymentOrderPrintDataResponsePaymentOrderPrintDataList",
+						"$ref": "#/definitions/gaeaDrugInfo",
 						"type": "object"
 					},
-					"title": "处方列表",
+					"title": "药材信息列表",
 					"type": "array"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"machining_type": {
+					"title": "加工类型，中药服法id",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
 				},
 				"medical_record_id": {
 					"format": "int64",
 					"title": "病历id",
+					"type": "string"
+				},
+				"prescription_name": {
+					"title": "处方名称",
+					"type": "string"
+				},
+				"prescription_no": {
+					"title": "处方编号",
 					"type": "string"
 				}
 			},
