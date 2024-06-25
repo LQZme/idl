@@ -54,6 +54,12 @@ service DoctorScheduleService {
       get: "/v1/doctor_schedule/appointment"
     };
   }
+  // 时间段预约排班信息
+  rpc RangeAppointmentList(RangeAppointmentListRequest) returns(RangeAppointmentListResponse) {
+    option (google.api.http) = {
+      get: "/v1/doctor_schedule/range_appointment"
+    };
+  }
   // 诊室是否被引用
   rpc RoomQuote(RoomQuoteRequest) returns(RoomQuoteResponse) {
     option (google.api.http) = {
@@ -278,4 +284,20 @@ message DirectStopDiagnosisRequest {
   string stop_diagnosis_end_time = 3; // 停诊结束时间
   string updater = 4; // 更新人
   repeated string appointment_ids = 5; // 预约id列表
+}
+
+message RangeAppointmentListRequest {
+  string start_date = 1;// 开始日期
+  string end_date = 2;// 结束日期
+  string mechanism_code = 3; // 机构编码
+  string department_code = 4; // 科室编码
+}
+
+message RangeAppointmentListResponse {
+  repeated RangeAppointmentItem items = 1;
+}
+
+message RangeAppointmentItem {
+  string date = 1; // 日期
+  int64 total = 2; // 总数
 }

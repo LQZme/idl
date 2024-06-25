@@ -3105,3 +3105,357 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = DirectStopDiagnosisRequestValidationError{}
+
+// Validate checks the field values on RangeAppointmentListRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *RangeAppointmentListRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on RangeAppointmentListRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// RangeAppointmentListRequestMultiError, or nil if none found.
+func (m *RangeAppointmentListRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *RangeAppointmentListRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for StartDate
+
+	// no validation rules for EndDate
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for DepartmentCode
+
+	if len(errors) > 0 {
+		return RangeAppointmentListRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// RangeAppointmentListRequestMultiError is an error wrapping multiple
+// validation errors returned by RangeAppointmentListRequest.ValidateAll() if
+// the designated constraints aren't met.
+type RangeAppointmentListRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m RangeAppointmentListRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m RangeAppointmentListRequestMultiError) AllErrors() []error { return m }
+
+// RangeAppointmentListRequestValidationError is the validation error returned
+// by RangeAppointmentListRequest.Validate if the designated constraints
+// aren't met.
+type RangeAppointmentListRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e RangeAppointmentListRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e RangeAppointmentListRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e RangeAppointmentListRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e RangeAppointmentListRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e RangeAppointmentListRequestValidationError) ErrorName() string {
+	return "RangeAppointmentListRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e RangeAppointmentListRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sRangeAppointmentListRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = RangeAppointmentListRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = RangeAppointmentListRequestValidationError{}
+
+// Validate checks the field values on RangeAppointmentListResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *RangeAppointmentListResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on RangeAppointmentListResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// RangeAppointmentListResponseMultiError, or nil if none found.
+func (m *RangeAppointmentListResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *RangeAppointmentListResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, RangeAppointmentListResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, RangeAppointmentListResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return RangeAppointmentListResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return RangeAppointmentListResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// RangeAppointmentListResponseMultiError is an error wrapping multiple
+// validation errors returned by RangeAppointmentListResponse.ValidateAll() if
+// the designated constraints aren't met.
+type RangeAppointmentListResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m RangeAppointmentListResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m RangeAppointmentListResponseMultiError) AllErrors() []error { return m }
+
+// RangeAppointmentListResponseValidationError is the validation error returned
+// by RangeAppointmentListResponse.Validate if the designated constraints
+// aren't met.
+type RangeAppointmentListResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e RangeAppointmentListResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e RangeAppointmentListResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e RangeAppointmentListResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e RangeAppointmentListResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e RangeAppointmentListResponseValidationError) ErrorName() string {
+	return "RangeAppointmentListResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e RangeAppointmentListResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sRangeAppointmentListResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = RangeAppointmentListResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = RangeAppointmentListResponseValidationError{}
+
+// Validate checks the field values on RangeAppointmentItem with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *RangeAppointmentItem) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on RangeAppointmentItem with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// RangeAppointmentItemMultiError, or nil if none found.
+func (m *RangeAppointmentItem) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *RangeAppointmentItem) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Date
+
+	// no validation rules for Total
+
+	if len(errors) > 0 {
+		return RangeAppointmentItemMultiError(errors)
+	}
+
+	return nil
+}
+
+// RangeAppointmentItemMultiError is an error wrapping multiple validation
+// errors returned by RangeAppointmentItem.ValidateAll() if the designated
+// constraints aren't met.
+type RangeAppointmentItemMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m RangeAppointmentItemMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m RangeAppointmentItemMultiError) AllErrors() []error { return m }
+
+// RangeAppointmentItemValidationError is the validation error returned by
+// RangeAppointmentItem.Validate if the designated constraints aren't met.
+type RangeAppointmentItemValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e RangeAppointmentItemValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e RangeAppointmentItemValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e RangeAppointmentItemValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e RangeAppointmentItemValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e RangeAppointmentItemValidationError) ErrorName() string {
+	return "RangeAppointmentItemValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e RangeAppointmentItemValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sRangeAppointmentItem.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = RangeAppointmentItemValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = RangeAppointmentItemValidationError{}
