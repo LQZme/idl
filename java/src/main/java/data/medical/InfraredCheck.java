@@ -7606,6 +7606,23 @@ public final class InfraredCheck {
      */
     com.google.protobuf.ByteString
         getContentBytes();
+
+    /**
+     * <code>optional string score = 35;</code>
+     * @return Whether the score field is set.
+     */
+    boolean hasScore();
+    /**
+     * <code>optional string score = 35;</code>
+     * @return The score.
+     */
+    java.lang.String getScore();
+    /**
+     * <code>optional string score = 35;</code>
+     * @return The bytes for score.
+     */
+    com.google.protobuf.ByteString
+        getScoreBytes();
   }
   /**
    * <pre>
@@ -7654,6 +7671,7 @@ public final class InfraredCheck {
       diseaseAbstract_ = "";
       remark_ = "";
       content_ = "";
+      score_ = "";
     }
 
     @java.lang.Override
@@ -9556,6 +9574,53 @@ public final class InfraredCheck {
       }
     }
 
+    public static final int SCORE_FIELD_NUMBER = 35;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object score_ = "";
+    /**
+     * <code>optional string score = 35;</code>
+     * @return Whether the score field is set.
+     */
+    @java.lang.Override
+    public boolean hasScore() {
+      return ((bitField1_ & 0x00000004) != 0);
+    }
+    /**
+     * <code>optional string score = 35;</code>
+     * @return The score.
+     */
+    @java.lang.Override
+    public java.lang.String getScore() {
+      java.lang.Object ref = score_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        score_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>optional string score = 35;</code>
+     * @return The bytes for score.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getScoreBytes() {
+      java.lang.Object ref = score_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        score_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -9672,6 +9737,9 @@ public final class InfraredCheck {
       if (((bitField1_ & 0x00000002) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 34, content_);
       }
+      if (((bitField1_ & 0x00000004) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 35, score_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -9786,6 +9854,9 @@ public final class InfraredCheck {
       }
       if (((bitField1_ & 0x00000002) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(34, content_);
+      }
+      if (((bitField1_ & 0x00000004) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(35, score_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -9972,6 +10043,11 @@ public final class InfraredCheck {
         if (!getContent()
             .equals(other.getContent())) return false;
       }
+      if (hasScore() != other.hasScore()) return false;
+      if (hasScore()) {
+        if (!getScore()
+            .equals(other.getScore())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -10122,6 +10198,10 @@ public final class InfraredCheck {
       if (hasContent()) {
         hash = (37 * hash) + CONTENT_FIELD_NUMBER;
         hash = (53 * hash) + getContent().hashCode();
+      }
+      if (hasScore()) {
+        hash = (37 * hash) + SCORE_FIELD_NUMBER;
+        hash = (53 * hash) + getScore().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -10293,6 +10373,7 @@ public final class InfraredCheck {
         diseaseAbstract_ = "";
         remark_ = "";
         content_ = "";
+        score_ = "";
         return this;
       }
 
@@ -10469,6 +10550,10 @@ public final class InfraredCheck {
         if (((from_bitField1_ & 0x00000002) != 0)) {
           result.content_ = content_;
           to_bitField1_ |= 0x00000002;
+        }
+        if (((from_bitField1_ & 0x00000004) != 0)) {
+          result.score_ = score_;
+          to_bitField1_ |= 0x00000004;
         }
         result.bitField1_ |= to_bitField1_;
       }
@@ -10679,6 +10764,11 @@ public final class InfraredCheck {
           bitField1_ |= 0x00000002;
           onChanged();
         }
+        if (other.hasScore()) {
+          score_ = other.score_;
+          bitField1_ |= 0x00000004;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -10875,6 +10965,11 @@ public final class InfraredCheck {
                 bitField1_ |= 0x00000002;
                 break;
               } // case 274
+              case 282: {
+                score_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000004;
+                break;
+              } // case 282
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -14203,6 +14298,85 @@ public final class InfraredCheck {
         checkByteStringIsUtf8(value);
         content_ = value;
         bitField1_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object score_ = "";
+      /**
+       * <code>optional string score = 35;</code>
+       * @return Whether the score field is set.
+       */
+      public boolean hasScore() {
+        return ((bitField1_ & 0x00000004) != 0);
+      }
+      /**
+       * <code>optional string score = 35;</code>
+       * @return The score.
+       */
+      public java.lang.String getScore() {
+        java.lang.Object ref = score_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          score_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>optional string score = 35;</code>
+       * @return The bytes for score.
+       */
+      public com.google.protobuf.ByteString
+          getScoreBytes() {
+        java.lang.Object ref = score_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          score_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>optional string score = 35;</code>
+       * @param value The score to set.
+       * @return This builder for chaining.
+       */
+      public Builder setScore(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        score_ = value;
+        bitField1_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional string score = 35;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearScore() {
+        score_ = getDefaultInstance().getScore();
+        bitField1_ = (bitField1_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>optional string score = 35;</code>
+       * @param value The bytes for score to set.
+       * @return This builder for chaining.
+       */
+      public Builder setScoreBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        score_ = value;
+        bitField1_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -26169,7 +26343,7 @@ public final class InfraredCheck {
       "gB\014\n\n_temPosDevB\014\n\n_temNegDevB\013\n\t_temRan" +
       "ge\"o\n\023EnvironParamRequest\022\014\n\004type\030\001 \001(\003\022" +
       "\020\n\010typeText\030\002 \001(\t\022\021\n\tparamName\030\003 \001(\t\022\022\n\n" +
-      "paramValue\030\004 \001(\t\022\021\n\tasDefault\030\005 \001(\010\"\363\013\n\r" +
+      "paramValue\030\004 \001(\t\022\021\n\tasDefault\030\005 \001(\010\"\221\014\n\r" +
       "CheckRecordVo\022\017\n\002id\030\001 \001(\003H\000\210\001\001\022\027\n\nclinic" +
       "Code\030\002 \001(\tH\001\210\001\001\022\026\n\tpatientId\030\003 \001(\tH\002\210\001\001\022" +
       "\024\n\007checkId\030\004 \001(\tH\003\210\001\001\022\024\n\007visitNo\030\005 \001(\tH\004" +
@@ -26193,83 +26367,83 @@ public final class InfraredCheck {
       "\001\022\033\n\016tmcDiseaseName\030\035 \001(\tH\035\210\001\001\022 \n\023wester" +
       "nMedicineName\030\036 \001(\tH\036\210\001\001\022\034\n\017diseaseAbstr" +
       "act\030\037 \001(\tH\037\210\001\001\022\023\n\006remark\030  \001(\tH \210\001\001\022\024\n\007c" +
-      "ontent\030\" \001(\tH!\210\001\001B\005\n\003_idB\r\n\013_clinicCodeB" +
-      "\014\n\n_patientIdB\n\n\010_checkIdB\n\n\010_visitNoB\013\n" +
-      "\t_usernameB\010\n\006_phoneB\t\n\007_genderB\006\n\004_ageB" +
-      "\022\n\020_inspectTypeCodeB\025\n\023_inspectProjectCo" +
-      "deB\025\n\023_inspectProjectNameB\016\n\014_checkStatu" +
-      "sB\022\n\020_applicationTimeB\014\n\n_checkTimeB\014\n\n_" +
-      "aliasCodeB\014\n\n_aliasNameB\017\n\r_errorMessage" +
-      "B\r\n\013_clinicNameB\022\n\020_inspectTypeNameB\023\n\021_" +
-      "outpatientNumberB\022\n\020_inpatientNumberB\023\n\021" +
-      "_hospitalAreaNameB\014\n\n_bedNumberB\037\n\035_insp" +
-      "ectMedicalDepartmentNameB\033\n\031_inspectMedi" +
-      "calDoctorNameB\030\n\026_medicalDepartmentNameB" +
-      "\024\n\022_medicalDoctorNameB\014\n\n_objectiveB\021\n\017_" +
-      "tmcDiseaseNameB\026\n\024_westernMedicineNameB\022" +
-      "\n\020_diseaseAbstractB\t\n\007_remarkB\n\n\010_conten" +
-      "t\".\n\034CreateTInfraredCheckResponse\022\016\n\006res" +
-      "ult\030\001 \001(\t\"\260\005\n\025InfraredCheckResponse\022\n\n\002i" +
-      "d\030\001 \001(\003\022\r\n\005msgId\030\002 \001(\t\022\027\n\017temperaturesUr" +
-      "l\030\003 \001(\t\022\024\n\014grayscaleUrl\030\004 \001(\t\022\020\n\010imageUr" +
-      "l\030\005 \001(\t\022\022\n\nimageWidth\030\006 \001(\003\022\023\n\013imageHeig" +
-      "ht\030\007 \001(\003\022\024\n\014positionType\030\010 \001(\t\022\024\n\014positi" +
-      "onName\030\t \001(\t\022\022\n\ncreateTime\030\n \001(\t\022\036\n\026temp" +
-      "eratureCoefficient\030\013 \001(\003\022\020\n\010uniqueId\030\014 \001" +
-      "(\t\022\027\n\017acquisitionTime\030\r \001(\t\0228\n\renvironPa" +
-      "rams\030\016 \003(\0132!.data.medical.EnvironParamRe" +
-      "quest\022\023\n\006temMax\030\017 \001(\001H\000\210\001\001\022\023\n\006temMin\030\020 \001" +
-      "(\001H\001\210\001\001\022\024\n\007grayMax\030\021 \001(\005H\002\210\001\001\022\024\n\007grayMin" +
-      "\030\022 \001(\005H\003\210\001\001\022\023\n\006temAvg\030\023 \001(\001H\004\210\001\001\022\026\n\ttemP" +
-      "osDev\030\024 \001(\001H\005\210\001\001\022\026\n\ttemNegDev\030\025 \001(\001H\006\210\001\001" +
-      "\022\025\n\010temRange\030\026 \001(\001H\007\210\001\001\022\022\n\ndeviceName\030\027 " +
-      "\001(\t\022\022\n\nwarmWindow\030\030 \001(\t\022\021\n\twarmWidth\030\031 \001" +
-      "(\tB\t\n\007_temMaxB\t\n\007_temMinB\n\n\010_grayMaxB\n\n\010" +
-      "_grayMinB\t\n\007_temAvgB\014\n\n_temPosDevB\014\n\n_te" +
-      "mNegDevB\013\n\t_temRange\"`\n\031ListInfraredChec" +
-      "kResponse\022C\n\026infraredCheckResponses\030\001 \003(" +
-      "\0132#.data.medical.InfraredCheckResponse\"W" +
-      "\n\037ListInfraredCheckRecordResponse\0224\n\017che" +
-      "ckRecordList\030\001 \003(\0132\033.data.medical.CheckR" +
-      "ecordVo\"-\n\032InfraredCheckFinishRequest\022\017\n" +
-      "\007checkId\030\001 \001(\t\"-\n\033InfraredCheckFinishRes" +
-      "ponse\022\016\n\006result\030\001 \001(\t\"\211\001\n\033UpdateTInfrare" +
-      "dCheckRequest\022\017\n\007checkId\030\001 \001(\t\022\024\n\014positi" +
-      "onType\030\002 \001(\t\022\n\n\002id\030\003 \001(\003\022\020\n\010imageUrl\030\004 \001" +
-      "(\t\022\022\n\nwarmWindow\030\005 \001(\t\022\021\n\twarmWidth\030\006 \001(" +
-      "\t\".\n\034UpdateTInfraredCheckResponse\022\016\n\006res" +
-      "ult\030\001 \001(\t\"g\n\026InfraredCheckImageInfo\022\024\n\014p" +
-      "ositionType\030\001 \001(\t\022\020\n\010imageUrl\030\002 \001(\t\022\022\n\nw" +
-      "armWindow\030\003 \001(\t\022\021\n\twarmWidth\030\004 \001(\t\"l\n Up" +
-      "dateBatchTInfraredCheckRequest\022\017\n\007checkI" +
-      "d\030\001 \001(\t\0227\n\timageList\030\002 \003(\0132$.data.medica" +
-      "l.InfraredCheckImageInfo2\256\007\n\024InfraredChe" +
-      "ckService\022\212\001\n\021GetTInfraredCheck\022&.data.m" +
-      "edical.GetTInfraredCheckRequest\032\'.data.m" +
-      "edical.ListInfraredCheckResponse\"$\202\323\344\223\002\036" +
-      "\022\034/v1/infrared/check/{checkId}\022\214\001\n\024Creat" +
-      "eTInfraredCheck\022).data.medical.CreateTIn" +
-      "fraredCheckRequest\032*.data.medical.Create" +
-      "TInfraredCheckResponse\"\035\202\323\344\223\002\027\"\022/v1/infr" +
-      "ared/check:\001*\022\223\001\n\024UpdateTInfraredCheck\022)" +
-      ".data.medical.UpdateTInfraredCheckReques" +
-      "t\032*.data.medical.UpdateTInfraredCheckRes" +
-      "ponse\"$\202\323\344\223\002\036\"\031/v1/infrared/check/update" +
-      ":\001*\022\243\001\n\031UpdateBatchTInfraredCheck\022..data" +
-      ".medical.UpdateBatchTInfraredCheckReques" +
-      "t\032*.data.medical.UpdateTInfraredCheckRes" +
-      "ponse\"*\202\323\344\223\002$\"\037/v1/infrared/check/update" +
-      "/batch:\001*\022\235\001\n\031NotifyInfraredCheckFinish\022" +
-      "(.data.medical.InfraredCheckFinishReques" +
-      "t\032).data.medical.InfraredCheckFinishResp" +
-      "onse\"+\202\323\344\223\002%\" /v1/infrared/check/notify/" +
-      "finish:\001*\022\235\001\n\027GetTInfraredCheckRecord\022&." +
-      "data.medical.GetTInfraredCheckRequest\032-." +
-      "data.medical.ListInfraredCheckRecordResp" +
-      "onse\"+\202\323\344\223\002%\022#/v1/infrared/check/record/" +
-      "{checkId}BE\n\014data.medicalB\rInfraredCheck" +
-      "Z&gitlab.yzygs.com/physician/idl/go/data" +
-      "b\006proto3"
+      "ontent\030\" \001(\tH!\210\001\001\022\022\n\005score\030# \001(\tH\"\210\001\001B\005\n" +
+      "\003_idB\r\n\013_clinicCodeB\014\n\n_patientIdB\n\n\010_ch" +
+      "eckIdB\n\n\010_visitNoB\013\n\t_usernameB\010\n\006_phone" +
+      "B\t\n\007_genderB\006\n\004_ageB\022\n\020_inspectTypeCodeB" +
+      "\025\n\023_inspectProjectCodeB\025\n\023_inspectProjec" +
+      "tNameB\016\n\014_checkStatusB\022\n\020_applicationTim" +
+      "eB\014\n\n_checkTimeB\014\n\n_aliasCodeB\014\n\n_aliasN" +
+      "ameB\017\n\r_errorMessageB\r\n\013_clinicNameB\022\n\020_" +
+      "inspectTypeNameB\023\n\021_outpatientNumberB\022\n\020" +
+      "_inpatientNumberB\023\n\021_hospitalAreaNameB\014\n" +
+      "\n_bedNumberB\037\n\035_inspectMedicalDepartment" +
+      "NameB\033\n\031_inspectMedicalDoctorNameB\030\n\026_me" +
+      "dicalDepartmentNameB\024\n\022_medicalDoctorNam" +
+      "eB\014\n\n_objectiveB\021\n\017_tmcDiseaseNameB\026\n\024_w" +
+      "esternMedicineNameB\022\n\020_diseaseAbstractB\t" +
+      "\n\007_remarkB\n\n\010_contentB\010\n\006_score\".\n\034Creat" +
+      "eTInfraredCheckResponse\022\016\n\006result\030\001 \001(\t\"" +
+      "\260\005\n\025InfraredCheckResponse\022\n\n\002id\030\001 \001(\003\022\r\n" +
+      "\005msgId\030\002 \001(\t\022\027\n\017temperaturesUrl\030\003 \001(\t\022\024\n" +
+      "\014grayscaleUrl\030\004 \001(\t\022\020\n\010imageUrl\030\005 \001(\t\022\022\n" +
+      "\nimageWidth\030\006 \001(\003\022\023\n\013imageHeight\030\007 \001(\003\022\024" +
+      "\n\014positionType\030\010 \001(\t\022\024\n\014positionName\030\t \001" +
+      "(\t\022\022\n\ncreateTime\030\n \001(\t\022\036\n\026temperatureCoe" +
+      "fficient\030\013 \001(\003\022\020\n\010uniqueId\030\014 \001(\t\022\027\n\017acqu" +
+      "isitionTime\030\r \001(\t\0228\n\renvironParams\030\016 \003(\013" +
+      "2!.data.medical.EnvironParamRequest\022\023\n\006t" +
+      "emMax\030\017 \001(\001H\000\210\001\001\022\023\n\006temMin\030\020 \001(\001H\001\210\001\001\022\024\n" +
+      "\007grayMax\030\021 \001(\005H\002\210\001\001\022\024\n\007grayMin\030\022 \001(\005H\003\210\001" +
+      "\001\022\023\n\006temAvg\030\023 \001(\001H\004\210\001\001\022\026\n\ttemPosDev\030\024 \001(" +
+      "\001H\005\210\001\001\022\026\n\ttemNegDev\030\025 \001(\001H\006\210\001\001\022\025\n\010temRan" +
+      "ge\030\026 \001(\001H\007\210\001\001\022\022\n\ndeviceName\030\027 \001(\t\022\022\n\nwar" +
+      "mWindow\030\030 \001(\t\022\021\n\twarmWidth\030\031 \001(\tB\t\n\007_tem" +
+      "MaxB\t\n\007_temMinB\n\n\010_grayMaxB\n\n\010_grayMinB\t" +
+      "\n\007_temAvgB\014\n\n_temPosDevB\014\n\n_temNegDevB\013\n" +
+      "\t_temRange\"`\n\031ListInfraredCheckResponse\022" +
+      "C\n\026infraredCheckResponses\030\001 \003(\0132#.data.m" +
+      "edical.InfraredCheckResponse\"W\n\037ListInfr" +
+      "aredCheckRecordResponse\0224\n\017checkRecordLi" +
+      "st\030\001 \003(\0132\033.data.medical.CheckRecordVo\"-\n" +
+      "\032InfraredCheckFinishRequest\022\017\n\007checkId\030\001" +
+      " \001(\t\"-\n\033InfraredCheckFinishResponse\022\016\n\006r" +
+      "esult\030\001 \001(\t\"\211\001\n\033UpdateTInfraredCheckRequ" +
+      "est\022\017\n\007checkId\030\001 \001(\t\022\024\n\014positionType\030\002 \001" +
+      "(\t\022\n\n\002id\030\003 \001(\003\022\020\n\010imageUrl\030\004 \001(\t\022\022\n\nwarm" +
+      "Window\030\005 \001(\t\022\021\n\twarmWidth\030\006 \001(\t\".\n\034Updat" +
+      "eTInfraredCheckResponse\022\016\n\006result\030\001 \001(\t\"" +
+      "g\n\026InfraredCheckImageInfo\022\024\n\014positionTyp" +
+      "e\030\001 \001(\t\022\020\n\010imageUrl\030\002 \001(\t\022\022\n\nwarmWindow\030" +
+      "\003 \001(\t\022\021\n\twarmWidth\030\004 \001(\t\"l\n UpdateBatchT" +
+      "InfraredCheckRequest\022\017\n\007checkId\030\001 \001(\t\0227\n" +
+      "\timageList\030\002 \003(\0132$.data.medical.Infrared" +
+      "CheckImageInfo2\256\007\n\024InfraredCheckService\022" +
+      "\212\001\n\021GetTInfraredCheck\022&.data.medical.Get" +
+      "TInfraredCheckRequest\032\'.data.medical.Lis" +
+      "tInfraredCheckResponse\"$\202\323\344\223\002\036\022\034/v1/infr" +
+      "ared/check/{checkId}\022\214\001\n\024CreateTInfrared" +
+      "Check\022).data.medical.CreateTInfraredChec" +
+      "kRequest\032*.data.medical.CreateTInfraredC" +
+      "heckResponse\"\035\202\323\344\223\002\027\"\022/v1/infrared/check" +
+      ":\001*\022\223\001\n\024UpdateTInfraredCheck\022).data.medi" +
+      "cal.UpdateTInfraredCheckRequest\032*.data.m" +
+      "edical.UpdateTInfraredCheckResponse\"$\202\323\344" +
+      "\223\002\036\"\031/v1/infrared/check/update:\001*\022\243\001\n\031Up" +
+      "dateBatchTInfraredCheck\022..data.medical.U" +
+      "pdateBatchTInfraredCheckRequest\032*.data.m" +
+      "edical.UpdateTInfraredCheckResponse\"*\202\323\344" +
+      "\223\002$\"\037/v1/infrared/check/update/batch:\001*\022" +
+      "\235\001\n\031NotifyInfraredCheckFinish\022(.data.med" +
+      "ical.InfraredCheckFinishRequest\032).data.m" +
+      "edical.InfraredCheckFinishResponse\"+\202\323\344\223" +
+      "\002%\" /v1/infrared/check/notify/finish:\001*\022" +
+      "\235\001\n\027GetTInfraredCheckRecord\022&.data.medic" +
+      "al.GetTInfraredCheckRequest\032-.data.medic" +
+      "al.ListInfraredCheckRecordResponse\"+\202\323\344\223" +
+      "\002%\022#/v1/infrared/check/record/{checkId}B" +
+      "E\n\014data.medicalB\rInfraredCheckZ&gitlab.y" +
+      "zygs.com/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -26299,7 +26473,7 @@ public final class InfraredCheck {
     internal_static_data_medical_CheckRecordVo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CheckRecordVo_descriptor,
-        new java.lang.String[] { "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "InspectTypeCode", "InspectProjectCode", "InspectProjectName", "CheckStatus", "ApplicationTime", "CheckTime", "AliasCode", "AliasName", "ErrorMessage", "ClinicName", "InspectTypeName", "OutpatientNumber", "InpatientNumber", "HospitalAreaName", "BedNumber", "InspectMedicalDepartmentName", "InspectMedicalDoctorName", "MedicalDepartmentName", "MedicalDoctorName", "Objective", "TmcDiseaseName", "WesternMedicineName", "DiseaseAbstract", "Remark", "Content", "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "InspectTypeCode", "InspectProjectCode", "InspectProjectName", "CheckStatus", "ApplicationTime", "CheckTime", "AliasCode", "AliasName", "ErrorMessage", "ClinicName", "InspectTypeName", "OutpatientNumber", "InpatientNumber", "HospitalAreaName", "BedNumber", "InspectMedicalDepartmentName", "InspectMedicalDoctorName", "MedicalDepartmentName", "MedicalDoctorName", "Objective", "TmcDiseaseName", "WesternMedicineName", "DiseaseAbstract", "Remark", "Content", });
+        new java.lang.String[] { "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "InspectTypeCode", "InspectProjectCode", "InspectProjectName", "CheckStatus", "ApplicationTime", "CheckTime", "AliasCode", "AliasName", "ErrorMessage", "ClinicName", "InspectTypeName", "OutpatientNumber", "InpatientNumber", "HospitalAreaName", "BedNumber", "InspectMedicalDepartmentName", "InspectMedicalDoctorName", "MedicalDepartmentName", "MedicalDoctorName", "Objective", "TmcDiseaseName", "WesternMedicineName", "DiseaseAbstract", "Remark", "Content", "Score", "Id", "ClinicCode", "PatientId", "CheckId", "VisitNo", "Username", "Phone", "Gender", "Age", "InspectTypeCode", "InspectProjectCode", "InspectProjectName", "CheckStatus", "ApplicationTime", "CheckTime", "AliasCode", "AliasName", "ErrorMessage", "ClinicName", "InspectTypeName", "OutpatientNumber", "InpatientNumber", "HospitalAreaName", "BedNumber", "InspectMedicalDepartmentName", "InspectMedicalDoctorName", "MedicalDepartmentName", "MedicalDoctorName", "Objective", "TmcDiseaseName", "WesternMedicineName", "DiseaseAbstract", "Remark", "Content", "Score", });
     internal_static_data_medical_CreateTInfraredCheckResponse_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_data_medical_CreateTInfraredCheckResponse_fieldAccessorTable = new

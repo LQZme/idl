@@ -25048,6 +25048,9 @@
 					"title": "检查部位备注",
 					"type": "string"
 				},
+				"score": {
+					"type": "string"
+				},
 				"tmcDiseaseName": {
 					"title": "中医诊断",
 					"type": "string"
@@ -32132,6 +32135,9 @@
 				},
 				"remark": {
 					"title": "检查部位备注",
+					"type": "string"
+				},
+				"score": {
 					"type": "string"
 				},
 				"tmcDiseaseName": {
