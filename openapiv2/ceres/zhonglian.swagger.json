@@ -669,8 +669,7 @@
           "title": "医嘱事项"
         },
         "price": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "总价(分)"
         },
         "projects": {
