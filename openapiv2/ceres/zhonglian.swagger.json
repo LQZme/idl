@@ -712,6 +712,9 @@
         "outpatient_id": {
           "type": "string",
           "title": "门诊号"
+        },
+        "mechanism_code": {
+          "type": "string"
         }
       }
     },

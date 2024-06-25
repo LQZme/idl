@@ -965,6 +965,8 @@ func (m *ExternalTreatmentMedicalAdviceDetail) validate(all bool) error {
 
 	// no validation rules for OutpatientId
 
+	// no validation rules for MechanismCode
+
 	if len(errors) > 0 {
 		return ExternalTreatmentMedicalAdviceDetailMultiError(errors)
 	}

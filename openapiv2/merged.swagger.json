@@ -48941,6 +48941,9 @@
 					"title": "住院ID",
 					"type": "string"
 				},
+				"mechanism_code": {
+					"type": "string"
+				},
 				"medical_advice": {
 					"title": "医嘱事项",
 					"type": "string"
