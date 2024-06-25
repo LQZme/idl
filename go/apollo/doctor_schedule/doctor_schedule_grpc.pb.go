@@ -37,6 +37,8 @@ type DoctorScheduleServiceClient interface {
 	DashboardList(ctx context.Context, in *DashboardListRequest, opts ...grpc.CallOption) (*DashboardListResponse, error)
 	// 预约-排班信息
 	AppointmentList(ctx context.Context, in *AppointmentListRequest, opts ...grpc.CallOption) (*AppointmentListResponse, error)
+	// 时间段预约排班信息
+	RangeAppointmentList(ctx context.Context, in *RangeAppointmentListRequest, opts ...grpc.CallOption) (*RangeAppointmentListResponse, error)
 	// 诊室是否被引用
 	RoomQuote(ctx context.Context, in *RoomQuoteRequest, opts ...grpc.CallOption) (*RoomQuoteResponse, error)
 }
@@ -112,6 +114,15 @@ func (c *doctorScheduleServiceClient) AppointmentList(ctx context.Context, in *A
 	return out, nil
 }
 
+func (c *doctorScheduleServiceClient) RangeAppointmentList(ctx context.Context, in *RangeAppointmentListRequest, opts ...grpc.CallOption) (*RangeAppointmentListResponse, error) {
+	out := new(RangeAppointmentListResponse)
+	err := c.cc.Invoke(ctx, "/apollo.doctor_schedule.DoctorScheduleService/RangeAppointmentList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *doctorScheduleServiceClient) RoomQuote(ctx context.Context, in *RoomQuoteRequest, opts ...grpc.CallOption) (*RoomQuoteResponse, error) {
 	out := new(RoomQuoteResponse)
 	err := c.cc.Invoke(ctx, "/apollo.doctor_schedule.DoctorScheduleService/RoomQuote", in, out, opts...)
@@ -139,6 +150,8 @@ type DoctorScheduleServiceServer interface {
 	DashboardList(context.Context, *DashboardListRequest) (*DashboardListResponse, error)
 	// 预约-排班信息
 	AppointmentList(context.Context, *AppointmentListRequest) (*AppointmentListResponse, error)
+	// 时间段预约排班信息
+	RangeAppointmentList(context.Context, *RangeAppointmentListRequest) (*RangeAppointmentListResponse, error)
 	// 诊室是否被引用
 	RoomQuote(context.Context, *RoomQuoteRequest) (*RoomQuoteResponse, error)
 	mustEmbedUnimplementedDoctorScheduleServiceServer()
@@ -168,6 +181,9 @@ func (UnimplementedDoctorScheduleServiceServer) DashboardList(context.Context, *
 }
 func (UnimplementedDoctorScheduleServiceServer) AppointmentList(context.Context, *AppointmentListRequest) (*AppointmentListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method AppointmentList not implemented")
+}
+func (UnimplementedDoctorScheduleServiceServer) RangeAppointmentList(context.Context, *RangeAppointmentListRequest) (*RangeAppointmentListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method RangeAppointmentList not implemented")
 }
 func (UnimplementedDoctorScheduleServiceServer) RoomQuote(context.Context, *RoomQuoteRequest) (*RoomQuoteResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method RoomQuote not implemented")
@@ -311,6 +327,24 @@ func _DoctorScheduleService_AppointmentList_Handler(srv interface{}, ctx context
 	return interceptor(ctx, in, info, handler)
 }
 
+func _DoctorScheduleService_RangeAppointmentList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(RangeAppointmentListRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(DoctorScheduleServiceServer).RangeAppointmentList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.doctor_schedule.DoctorScheduleService/RangeAppointmentList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(DoctorScheduleServiceServer).RangeAppointmentList(ctx, req.(*RangeAppointmentListRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _DoctorScheduleService_RoomQuote_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(RoomQuoteRequest)
 	if err := dec(in); err != nil {
@@ -363,6 +397,10 @@ var DoctorScheduleService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "AppointmentList",
 			Handler:    _DoctorScheduleService_AppointmentList_Handler,
+		},
+		{
+			MethodName: "RangeAppointmentList",
+			Handler:    _DoctorScheduleService_RangeAppointmentList_Handler,
 		},
 		{
 			MethodName: "RoomQuote",

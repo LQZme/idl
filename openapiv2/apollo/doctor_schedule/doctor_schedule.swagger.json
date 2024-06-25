@@ -326,6 +326,59 @@
         ]
       }
     },
+    "/v1/doctor_schedule/range_appointment": {
+      "get": {
+        "summary": "时间段预约排班信息",
+        "operationId": "DoctorScheduleService_RangeAppointmentList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/doctor_scheduleRangeAppointmentListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "start_date",
+            "description": "开始日期",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "end_date",
+            "description": "结束日期",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "department_code",
+            "description": "科室编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "DoctorScheduleService"
+        ]
+      }
+    },
     "/v1/doctor_schedule/room_quote": {
       "get": {
         "summary": "诊室是否被引用",
@@ -719,6 +772,32 @@
         "stop_diagnosis_status": {
           "type": "boolean",
           "title": "停诊状态"
+        }
+      }
+    },
+    "doctor_scheduleRangeAppointmentItem": {
+      "type": "object",
+      "properties": {
+        "date": {
+          "type": "string",
+          "title": "日期"
+        },
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
+        }
+      }
+    },
+    "doctor_scheduleRangeAppointmentListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/doctor_scheduleRangeAppointmentItem"
+          }
         }
       }
     },

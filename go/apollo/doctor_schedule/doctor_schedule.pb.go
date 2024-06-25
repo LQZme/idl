@@ -2073,6 +2073,179 @@ func (x *DirectStopDiagnosisRequest) GetAppointmentIds() []string {
 	return nil
 }
 
+type RangeAppointmentListRequest struct {
+	state         protoimpl.MessageState
+	sizeCache     protoimpl.SizeCache
+	unknownFields protoimpl.UnknownFields
+
+	StartDate      string `protobuf:"bytes,1,opt,name=start_date,json=startDate,proto3" json:"start_date,omitempty"`                // 开始日期
+	EndDate        string `protobuf:"bytes,2,opt,name=end_date,json=endDate,proto3" json:"end_date,omitempty"`                      // 结束日期
+	MechanismCode  string `protobuf:"bytes,3,opt,name=mechanism_code,json=mechanismCode,proto3" json:"mechanism_code,omitempty"`    // 机构编码
+	DepartmentCode string `protobuf:"bytes,4,opt,name=department_code,json=departmentCode,proto3" json:"department_code,omitempty"` // 科室编码
+}
+
+func (x *RangeAppointmentListRequest) Reset() {
+	*x = RangeAppointmentListRequest{}
+	if protoimpl.UnsafeEnabled {
+		mi := &file_apollo_doctor_schedule_doctor_schedule_proto_msgTypes[24]
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		ms.StoreMessageInfo(mi)
+	}
+}
+
+func (x *RangeAppointmentListRequest) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*RangeAppointmentListRequest) ProtoMessage() {}
+
+func (x *RangeAppointmentListRequest) ProtoReflect() protoreflect.Message {
+	mi := &file_apollo_doctor_schedule_doctor_schedule_proto_msgTypes[24]
+	if protoimpl.UnsafeEnabled && x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use RangeAppointmentListRequest.ProtoReflect.Descriptor instead.
+func (*RangeAppointmentListRequest) Descriptor() ([]byte, []int) {
+	return file_apollo_doctor_schedule_doctor_schedule_proto_rawDescGZIP(), []int{24}
+}
+
+func (x *RangeAppointmentListRequest) GetStartDate() string {
+	if x != nil {
+		return x.StartDate
+	}
+	return ""
+}
+
+func (x *RangeAppointmentListRequest) GetEndDate() string {
+	if x != nil {
+		return x.EndDate
+	}
+	return ""
+}
+
+func (x *RangeAppointmentListRequest) GetMechanismCode() string {
+	if x != nil {
+		return x.MechanismCode
+	}
+	return ""
+}
+
+func (x *RangeAppointmentListRequest) GetDepartmentCode() string {
+	if x != nil {
+		return x.DepartmentCode
+	}
+	return ""
+}
+
+type RangeAppointmentListResponse struct {
+	state         protoimpl.MessageState
+	sizeCache     protoimpl.SizeCache
+	unknownFields protoimpl.UnknownFields
+
+	Items []*RangeAppointmentItem `protobuf:"bytes,1,rep,name=items,proto3" json:"items,omitempty"`
+}
+
+func (x *RangeAppointmentListResponse) Reset() {
+	*x = RangeAppointmentListResponse{}
+	if protoimpl.UnsafeEnabled {
+		mi := &file_apollo_doctor_schedule_doctor_schedule_proto_msgTypes[25]
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		ms.StoreMessageInfo(mi)
+	}
+}
+
+func (x *RangeAppointmentListResponse) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*RangeAppointmentListResponse) ProtoMessage() {}
+
+func (x *RangeAppointmentListResponse) ProtoReflect() protoreflect.Message {
+	mi := &file_apollo_doctor_schedule_doctor_schedule_proto_msgTypes[25]
+	if protoimpl.UnsafeEnabled && x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use RangeAppointmentListResponse.ProtoReflect.Descriptor instead.
+func (*RangeAppointmentListResponse) Descriptor() ([]byte, []int) {
+	return file_apollo_doctor_schedule_doctor_schedule_proto_rawDescGZIP(), []int{25}
+}
+
+func (x *RangeAppointmentListResponse) GetItems() []*RangeAppointmentItem {
+	if x != nil {
+		return x.Items
+	}
+	return nil
+}
+
+type RangeAppointmentItem struct {
+	state         protoimpl.MessageState
+	sizeCache     protoimpl.SizeCache
+	unknownFields protoimpl.UnknownFields
+
+	Date  string `protobuf:"bytes,1,opt,name=date,proto3" json:"date,omitempty"`    // 日期
+	Total int64  `protobuf:"varint,2,opt,name=total,proto3" json:"total,omitempty"` // 总数
+}
+
+func (x *RangeAppointmentItem) Reset() {
+	*x = RangeAppointmentItem{}
+	if protoimpl.UnsafeEnabled {
+		mi := &file_apollo_doctor_schedule_doctor_schedule_proto_msgTypes[26]
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		ms.StoreMessageInfo(mi)
+	}
+}
+
+func (x *RangeAppointmentItem) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*RangeAppointmentItem) ProtoMessage() {}
+
+func (x *RangeAppointmentItem) ProtoReflect() protoreflect.Message {
+	mi := &file_apollo_doctor_schedule_doctor_schedule_proto_msgTypes[26]
+	if protoimpl.UnsafeEnabled && x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use RangeAppointmentItem.ProtoReflect.Descriptor instead.
+func (*RangeAppointmentItem) Descriptor() ([]byte, []int) {
+	return file_apollo_doctor_schedule_doctor_schedule_proto_rawDescGZIP(), []int{26}
+}
+
+func (x *RangeAppointmentItem) GetDate() string {
+	if x != nil {
+		return x.Date
+	}
+	return ""
+}
+
+func (x *RangeAppointmentItem) GetTotal() int64 {
+	if x != nil {
+		return x.Total
+	}
+	return 0
+}
+
 var File_apollo_doctor_schedule_doctor_schedule_proto protoreflect.FileDescriptor
 
 var file_apollo_doctor_schedule_doctor_schedule_proto_rawDesc = []byte{
@@ -2447,7 +2620,28 @@ var file_apollo_doctor_schedule_doctor_schedule_proto_rawDesc = []byte{
 	0x74, 0x65, 0x72, 0x18, 0x04, 0x20, 0x01, 0x28, 0x09, 0x52, 0x07, 0x75, 0x70, 0x64, 0x61, 0x74,
 	0x65, 0x72, 0x12, 0x27, 0x0a, 0x0f, 0x61, 0x70, 0x70, 0x6f, 0x69, 0x6e, 0x74, 0x6d, 0x65, 0x6e,
 	0x74, 0x5f, 0x69, 0x64, 0x73, 0x18, 0x05, 0x20, 0x03, 0x28, 0x09, 0x52, 0x0e, 0x61, 0x70, 0x70,
-	0x6f, 0x69, 0x6e, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x49, 0x64, 0x73, 0x32, 0xd5, 0x08, 0x0a, 0x15,
+	0x6f, 0x69, 0x6e, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x49, 0x64, 0x73, 0x22, 0xa7, 0x01, 0x0a, 0x1b,
+	0x52, 0x61, 0x6e, 0x67, 0x65, 0x41, 0x70, 0x70, 0x6f, 0x69, 0x6e, 0x74, 0x6d, 0x65, 0x6e, 0x74,
+	0x4c, 0x69, 0x73, 0x74, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x12, 0x1d, 0x0a, 0x0a, 0x73,
+	0x74, 0x61, 0x72, 0x74, 0x5f, 0x64, 0x61, 0x74, 0x65, 0x18, 0x01, 0x20, 0x01, 0x28, 0x09, 0x52,
+	0x09, 0x73, 0x74, 0x61, 0x72, 0x74, 0x44, 0x61, 0x74, 0x65, 0x12, 0x19, 0x0a, 0x08, 0x65, 0x6e,
+	0x64, 0x5f, 0x64, 0x61, 0x74, 0x65, 0x18, 0x02, 0x20, 0x01, 0x28, 0x09, 0x52, 0x07, 0x65, 0x6e,
+	0x64, 0x44, 0x61, 0x74, 0x65, 0x12, 0x25, 0x0a, 0x0e, 0x6d, 0x65, 0x63, 0x68, 0x61, 0x6e, 0x69,
+	0x73, 0x6d, 0x5f, 0x63, 0x6f, 0x64, 0x65, 0x18, 0x03, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0d, 0x6d,
+	0x65, 0x63, 0x68, 0x61, 0x6e, 0x69, 0x73, 0x6d, 0x43, 0x6f, 0x64, 0x65, 0x12, 0x27, 0x0a, 0x0f,
+	0x64, 0x65, 0x70, 0x61, 0x72, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x63, 0x6f, 0x64, 0x65, 0x18,
+	0x04, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0e, 0x64, 0x65, 0x70, 0x61, 0x72, 0x74, 0x6d, 0x65, 0x6e,
+	0x74, 0x43, 0x6f, 0x64, 0x65, 0x22, 0x62, 0x0a, 0x1c, 0x52, 0x61, 0x6e, 0x67, 0x65, 0x41, 0x70,
+	0x70, 0x6f, 0x69, 0x6e, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x4c, 0x69, 0x73, 0x74, 0x52, 0x65, 0x73,
+	0x70, 0x6f, 0x6e, 0x73, 0x65, 0x12, 0x42, 0x0a, 0x05, 0x69, 0x74, 0x65, 0x6d, 0x73, 0x18, 0x01,
+	0x20, 0x03, 0x28, 0x0b, 0x32, 0x2c, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x64, 0x6f,
+	0x63, 0x74, 0x6f, 0x72, 0x5f, 0x73, 0x63, 0x68, 0x65, 0x64, 0x75, 0x6c, 0x65, 0x2e, 0x52, 0x61,
+	0x6e, 0x67, 0x65, 0x41, 0x70, 0x70, 0x6f, 0x69, 0x6e, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x49, 0x74,
+	0x65, 0x6d, 0x52, 0x05, 0x69, 0x74, 0x65, 0x6d, 0x73, 0x22, 0x40, 0x0a, 0x14, 0x52, 0x61, 0x6e,
+	0x67, 0x65, 0x41, 0x70, 0x70, 0x6f, 0x69, 0x6e, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x49, 0x74, 0x65,
+	0x6d, 0x12, 0x12, 0x0a, 0x04, 0x64, 0x61, 0x74, 0x65, 0x18, 0x01, 0x20, 0x01, 0x28, 0x09, 0x52,
+	0x04, 0x64, 0x61, 0x74, 0x65, 0x12, 0x14, 0x0a, 0x05, 0x74, 0x6f, 0x74, 0x61, 0x6c, 0x18, 0x02,
+	0x20, 0x01, 0x28, 0x03, 0x52, 0x05, 0x74, 0x6f, 0x74, 0x61, 0x6c, 0x32, 0x88, 0x0a, 0x0a, 0x15,
 	0x44, 0x6f, 0x63, 0x74, 0x6f, 0x72, 0x53, 0x63, 0x68, 0x65, 0x64, 0x75, 0x6c, 0x65, 0x53, 0x65,
 	0x72, 0x76, 0x69, 0x63, 0x65, 0x12, 0x86, 0x01, 0x0a, 0x0c, 0x53, 0x63, 0x68, 0x65, 0x64, 0x75,
 	0x6c, 0x65, 0x4c, 0x69, 0x73, 0x74, 0x12, 0x2b, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e,
@@ -2508,23 +2702,34 @@ var file_apollo_doctor_schedule_doctor_schedule_proto_rawDesc = []byte{
 	0x65, 0x6e, 0x74, 0x4c, 0x69, 0x73, 0x74, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x22,
 	0x27, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x21, 0x12, 0x1f, 0x2f, 0x76, 0x31, 0x2f, 0x64, 0x6f, 0x63,
 	0x74, 0x6f, 0x72, 0x5f, 0x73, 0x63, 0x68, 0x65, 0x64, 0x75, 0x6c, 0x65, 0x2f, 0x61, 0x70, 0x70,
-	0x6f, 0x69, 0x6e, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x12, 0x88, 0x01, 0x0a, 0x09, 0x52, 0x6f, 0x6f,
-	0x6d, 0x51, 0x75, 0x6f, 0x74, 0x65, 0x12, 0x28, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e,
+	0x6f, 0x69, 0x6e, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x12, 0xb0, 0x01, 0x0a, 0x14, 0x52, 0x61, 0x6e,
+	0x67, 0x65, 0x41, 0x70, 0x70, 0x6f, 0x69, 0x6e, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x4c, 0x69, 0x73,
+	0x74, 0x12, 0x33, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x64, 0x6f, 0x63, 0x74, 0x6f,
+	0x72, 0x5f, 0x73, 0x63, 0x68, 0x65, 0x64, 0x75, 0x6c, 0x65, 0x2e, 0x52, 0x61, 0x6e, 0x67, 0x65,
+	0x41, 0x70, 0x70, 0x6f, 0x69, 0x6e, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x4c, 0x69, 0x73, 0x74, 0x52,
+	0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x1a, 0x34, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e,
 	0x64, 0x6f, 0x63, 0x74, 0x6f, 0x72, 0x5f, 0x73, 0x63, 0x68, 0x65, 0x64, 0x75, 0x6c, 0x65, 0x2e,
-	0x52, 0x6f, 0x6f, 0x6d, 0x51, 0x75, 0x6f, 0x74, 0x65, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74,
-	0x1a, 0x29, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x64, 0x6f, 0x63, 0x74, 0x6f, 0x72,
-	0x5f, 0x73, 0x63, 0x68, 0x65, 0x64, 0x75, 0x6c, 0x65, 0x2e, 0x52, 0x6f, 0x6f, 0x6d, 0x51, 0x75,
-	0x6f, 0x74, 0x65, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x22, 0x26, 0x82, 0xd3, 0xe4,
-	0x93, 0x02, 0x20, 0x12, 0x1e, 0x2f, 0x76, 0x31, 0x2f, 0x64, 0x6f, 0x63, 0x74, 0x6f, 0x72, 0x5f,
-	0x73, 0x63, 0x68, 0x65, 0x64, 0x75, 0x6c, 0x65, 0x2f, 0x72, 0x6f, 0x6f, 0x6d, 0x5f, 0x71, 0x75,
-	0x6f, 0x74, 0x65, 0x42, 0x69, 0x0a, 0x16, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x64, 0x6f,
-	0x63, 0x74, 0x6f, 0x72, 0x5f, 0x73, 0x63, 0x68, 0x65, 0x64, 0x75, 0x6c, 0x65, 0x42, 0x15, 0x44,
-	0x6f, 0x63, 0x74, 0x6f, 0x72, 0x53, 0x63, 0x68, 0x65, 0x64, 0x75, 0x6c, 0x69, 0x6e, 0x67, 0x43,
-	0x6c, 0x61, 0x73, 0x73, 0x5a, 0x38, 0x67, 0x69, 0x74, 0x6c, 0x61, 0x62, 0x2e, 0x79, 0x7a, 0x79,
-	0x67, 0x73, 0x2e, 0x63, 0x6f, 0x6d, 0x2f, 0x70, 0x68, 0x79, 0x73, 0x69, 0x63, 0x69, 0x61, 0x6e,
-	0x2f, 0x69, 0x64, 0x6c, 0x2f, 0x67, 0x6f, 0x2f, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2f, 0x64,
-	0x6f, 0x63, 0x74, 0x6f, 0x72, 0x5f, 0x73, 0x63, 0x68, 0x65, 0x64, 0x75, 0x6c, 0x65, 0x62, 0x06,
-	0x70, 0x72, 0x6f, 0x74, 0x6f, 0x33,
+	0x52, 0x61, 0x6e, 0x67, 0x65, 0x41, 0x70, 0x70, 0x6f, 0x69, 0x6e, 0x74, 0x6d, 0x65, 0x6e, 0x74,
+	0x4c, 0x69, 0x73, 0x74, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x22, 0x2d, 0x82, 0xd3,
+	0xe4, 0x93, 0x02, 0x27, 0x12, 0x25, 0x2f, 0x76, 0x31, 0x2f, 0x64, 0x6f, 0x63, 0x74, 0x6f, 0x72,
+	0x5f, 0x73, 0x63, 0x68, 0x65, 0x64, 0x75, 0x6c, 0x65, 0x2f, 0x72, 0x61, 0x6e, 0x67, 0x65, 0x5f,
+	0x61, 0x70, 0x70, 0x6f, 0x69, 0x6e, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x12, 0x88, 0x01, 0x0a, 0x09,
+	0x52, 0x6f, 0x6f, 0x6d, 0x51, 0x75, 0x6f, 0x74, 0x65, 0x12, 0x28, 0x2e, 0x61, 0x70, 0x6f, 0x6c,
+	0x6c, 0x6f, 0x2e, 0x64, 0x6f, 0x63, 0x74, 0x6f, 0x72, 0x5f, 0x73, 0x63, 0x68, 0x65, 0x64, 0x75,
+	0x6c, 0x65, 0x2e, 0x52, 0x6f, 0x6f, 0x6d, 0x51, 0x75, 0x6f, 0x74, 0x65, 0x52, 0x65, 0x71, 0x75,
+	0x65, 0x73, 0x74, 0x1a, 0x29, 0x2e, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f, 0x2e, 0x64, 0x6f, 0x63,
+	0x74, 0x6f, 0x72, 0x5f, 0x73, 0x63, 0x68, 0x65, 0x64, 0x75, 0x6c, 0x65, 0x2e, 0x52, 0x6f, 0x6f,
+	0x6d, 0x51, 0x75, 0x6f, 0x74, 0x65, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x22, 0x26,
+	0x82, 0xd3, 0xe4, 0x93, 0x02, 0x20, 0x12, 0x1e, 0x2f, 0x76, 0x31, 0x2f, 0x64, 0x6f, 0x63, 0x74,
+	0x6f, 0x72, 0x5f, 0x73, 0x63, 0x68, 0x65, 0x64, 0x75, 0x6c, 0x65, 0x2f, 0x72, 0x6f, 0x6f, 0x6d,
+	0x5f, 0x71, 0x75, 0x6f, 0x74, 0x65, 0x42, 0x69, 0x0a, 0x16, 0x61, 0x70, 0x6f, 0x6c, 0x6c, 0x6f,
+	0x2e, 0x64, 0x6f, 0x63, 0x74, 0x6f, 0x72, 0x5f, 0x73, 0x63, 0x68, 0x65, 0x64, 0x75, 0x6c, 0x65,
+	0x42, 0x15, 0x44, 0x6f, 0x63, 0x74, 0x6f, 0x72, 0x53, 0x63, 0x68, 0x65, 0x64, 0x75, 0x6c, 0x69,
+	0x6e, 0x67, 0x43, 0x6c, 0x61, 0x73, 0x73, 0x5a, 0x38, 0x67, 0x69, 0x74, 0x6c, 0x61, 0x62, 0x2e,
+	0x79, 0x7a, 0x79, 0x67, 0x73, 0x2e, 0x63, 0x6f, 0x6d, 0x2f, 0x70, 0x68, 0x79, 0x73, 0x69, 0x63,
+	0x69, 0x61, 0x6e, 0x2f, 0x69, 0x64, 0x6c, 0x2f, 0x67, 0x6f, 0x2f, 0x61, 0x70, 0x6f, 0x6c, 0x6c,
+	0x6f, 0x2f, 0x64, 0x6f, 0x63, 0x74, 0x6f, 0x72, 0x5f, 0x73, 0x63, 0x68, 0x65, 0x64, 0x75, 0x6c,
+	0x65, 0x62, 0x06, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x33,
 }
 
 var (
@@ -2539,33 +2744,36 @@ func file_apollo_doctor_schedule_doctor_schedule_proto_rawDescGZIP() []byte {
 	return file_apollo_doctor_schedule_doctor_schedule_proto_rawDescData
 }
 
-var file_apollo_doctor_schedule_doctor_schedule_proto_msgTypes = make([]protoimpl.MessageInfo, 24)
+var file_apollo_doctor_schedule_doctor_schedule_proto_msgTypes = make([]protoimpl.MessageInfo, 27)
 var file_apollo_doctor_schedule_doctor_schedule_proto_goTypes = []interface{}{
-	(*DoctorSchedule)(nil),             // 0: apollo.doctor_schedule.DoctorSchedule
-	(*DoctorScheduleClass)(nil),        // 1: apollo.doctor_schedule.DoctorScheduleClass
-	(*DoctorSchedulePlan)(nil),         // 2: apollo.doctor_schedule.DoctorSchedulePlan
-	(*DoctorSchedulePlanDetail)(nil),   // 3: apollo.doctor_schedule.DoctorSchedulePlanDetail
-	(*DoctorListRequest)(nil),          // 4: apollo.doctor_schedule.DoctorListRequest
-	(*DoctorListResponse)(nil),         // 5: apollo.doctor_schedule.DoctorListResponse
-	(*DoctorInfo)(nil),                 // 6: apollo.doctor_schedule.DoctorInfo
-	(*ScheduleListRequest)(nil),        // 7: apollo.doctor_schedule.ScheduleListRequest
-	(*ScheduleListResponse)(nil),       // 8: apollo.doctor_schedule.ScheduleListResponse
-	(*ScheduleShow)(nil),               // 9: apollo.doctor_schedule.ScheduleShow
-	(*CreateRequest)(nil),              // 10: apollo.doctor_schedule.CreateRequest
-	(*DoctorScheduleClassShow)(nil),    // 11: apollo.doctor_schedule.DoctorScheduleClassShow
-	(*UpdateRequest)(nil),              // 12: apollo.doctor_schedule.UpdateRequest
-	(*DashboardListRequest)(nil),       // 13: apollo.doctor_schedule.DashboardListRequest
-	(*DashboardListResponse)(nil),      // 14: apollo.doctor_schedule.DashboardListResponse
-	(*DashboardItem)(nil),              // 15: apollo.doctor_schedule.DashboardItem
-	(*DashboardScheduleInfo)(nil),      // 16: apollo.doctor_schedule.DashboardScheduleInfo
-	(*AppointmentListRequest)(nil),     // 17: apollo.doctor_schedule.AppointmentListRequest
-	(*AppointmentListResponse)(nil),    // 18: apollo.doctor_schedule.AppointmentListResponse
-	(*AppointmentInfo)(nil),            // 19: apollo.doctor_schedule.AppointmentInfo
-	(*PlanInfo)(nil),                   // 20: apollo.doctor_schedule.PlanInfo
-	(*RoomQuoteRequest)(nil),           // 21: apollo.doctor_schedule.RoomQuoteRequest
-	(*RoomQuoteResponse)(nil),          // 22: apollo.doctor_schedule.RoomQuoteResponse
-	(*DirectStopDiagnosisRequest)(nil), // 23: apollo.doctor_schedule.DirectStopDiagnosisRequest
-	(*emptypb.Empty)(nil),              // 24: google.protobuf.Empty
+	(*DoctorSchedule)(nil),               // 0: apollo.doctor_schedule.DoctorSchedule
+	(*DoctorScheduleClass)(nil),          // 1: apollo.doctor_schedule.DoctorScheduleClass
+	(*DoctorSchedulePlan)(nil),           // 2: apollo.doctor_schedule.DoctorSchedulePlan
+	(*DoctorSchedulePlanDetail)(nil),     // 3: apollo.doctor_schedule.DoctorSchedulePlanDetail
+	(*DoctorListRequest)(nil),            // 4: apollo.doctor_schedule.DoctorListRequest
+	(*DoctorListResponse)(nil),           // 5: apollo.doctor_schedule.DoctorListResponse
+	(*DoctorInfo)(nil),                   // 6: apollo.doctor_schedule.DoctorInfo
+	(*ScheduleListRequest)(nil),          // 7: apollo.doctor_schedule.ScheduleListRequest
+	(*ScheduleListResponse)(nil),         // 8: apollo.doctor_schedule.ScheduleListResponse
+	(*ScheduleShow)(nil),                 // 9: apollo.doctor_schedule.ScheduleShow
+	(*CreateRequest)(nil),                // 10: apollo.doctor_schedule.CreateRequest
+	(*DoctorScheduleClassShow)(nil),      // 11: apollo.doctor_schedule.DoctorScheduleClassShow
+	(*UpdateRequest)(nil),                // 12: apollo.doctor_schedule.UpdateRequest
+	(*DashboardListRequest)(nil),         // 13: apollo.doctor_schedule.DashboardListRequest
+	(*DashboardListResponse)(nil),        // 14: apollo.doctor_schedule.DashboardListResponse
+	(*DashboardItem)(nil),                // 15: apollo.doctor_schedule.DashboardItem
+	(*DashboardScheduleInfo)(nil),        // 16: apollo.doctor_schedule.DashboardScheduleInfo
+	(*AppointmentListRequest)(nil),       // 17: apollo.doctor_schedule.AppointmentListRequest
+	(*AppointmentListResponse)(nil),      // 18: apollo.doctor_schedule.AppointmentListResponse
+	(*AppointmentInfo)(nil),              // 19: apollo.doctor_schedule.AppointmentInfo
+	(*PlanInfo)(nil),                     // 20: apollo.doctor_schedule.PlanInfo
+	(*RoomQuoteRequest)(nil),             // 21: apollo.doctor_schedule.RoomQuoteRequest
+	(*RoomQuoteResponse)(nil),            // 22: apollo.doctor_schedule.RoomQuoteResponse
+	(*DirectStopDiagnosisRequest)(nil),   // 23: apollo.doctor_schedule.DirectStopDiagnosisRequest
+	(*RangeAppointmentListRequest)(nil),  // 24: apollo.doctor_schedule.RangeAppointmentListRequest
+	(*RangeAppointmentListResponse)(nil), // 25: apollo.doctor_schedule.RangeAppointmentListResponse
+	(*RangeAppointmentItem)(nil),         // 26: apollo.doctor_schedule.RangeAppointmentItem
+	(*emptypb.Empty)(nil),                // 27: google.protobuf.Empty
 }
 var file_apollo_doctor_schedule_doctor_schedule_proto_depIdxs = []int32{
 	6,  // 0: apollo.doctor_schedule.DoctorListResponse.items:type_name -> apollo.doctor_schedule.DoctorInfo
@@ -2580,27 +2788,30 @@ var file_apollo_doctor_schedule_doctor_schedule_proto_depIdxs = []int32{
 	20, // 9: apollo.doctor_schedule.DashboardScheduleInfo.stop_diagnosis_infos:type_name -> apollo.doctor_schedule.PlanInfo
 	19, // 10: apollo.doctor_schedule.AppointmentListResponse.items:type_name -> apollo.doctor_schedule.AppointmentInfo
 	20, // 11: apollo.doctor_schedule.AppointmentInfo.plan:type_name -> apollo.doctor_schedule.PlanInfo
-	7,  // 12: apollo.doctor_schedule.DoctorScheduleService.ScheduleList:input_type -> apollo.doctor_schedule.ScheduleListRequest
-	4,  // 13: apollo.doctor_schedule.DoctorScheduleService.DoctorList:input_type -> apollo.doctor_schedule.DoctorListRequest
-	10, // 14: apollo.doctor_schedule.DoctorScheduleService.Create:input_type -> apollo.doctor_schedule.CreateRequest
-	12, // 15: apollo.doctor_schedule.DoctorScheduleService.Update:input_type -> apollo.doctor_schedule.UpdateRequest
-	23, // 16: apollo.doctor_schedule.DoctorScheduleService.DirectStopDiagnosis:input_type -> apollo.doctor_schedule.DirectStopDiagnosisRequest
-	13, // 17: apollo.doctor_schedule.DoctorScheduleService.DashboardList:input_type -> apollo.doctor_schedule.DashboardListRequest
-	17, // 18: apollo.doctor_schedule.DoctorScheduleService.AppointmentList:input_type -> apollo.doctor_schedule.AppointmentListRequest
-	21, // 19: apollo.doctor_schedule.DoctorScheduleService.RoomQuote:input_type -> apollo.doctor_schedule.RoomQuoteRequest
-	8,  // 20: apollo.doctor_schedule.DoctorScheduleService.ScheduleList:output_type -> apollo.doctor_schedule.ScheduleListResponse
-	5,  // 21: apollo.doctor_schedule.DoctorScheduleService.DoctorList:output_type -> apollo.doctor_schedule.DoctorListResponse
-	24, // 22: apollo.doctor_schedule.DoctorScheduleService.Create:output_type -> google.protobuf.Empty
-	24, // 23: apollo.doctor_schedule.DoctorScheduleService.Update:output_type -> google.protobuf.Empty
-	24, // 24: apollo.doctor_schedule.DoctorScheduleService.DirectStopDiagnosis:output_type -> google.protobuf.Empty
-	14, // 25: apollo.doctor_schedule.DoctorScheduleService.DashboardList:output_type -> apollo.doctor_schedule.DashboardListResponse
-	18, // 26: apollo.doctor_schedule.DoctorScheduleService.AppointmentList:output_type -> apollo.doctor_schedule.AppointmentListResponse
-	22, // 27: apollo.doctor_schedule.DoctorScheduleService.RoomQuote:output_type -> apollo.doctor_schedule.RoomQuoteResponse
-	20, // [20:28] is the sub-list for method output_type
-	12, // [12:20] is the sub-list for method input_type
-	12, // [12:12] is the sub-list for extension type_name
-	12, // [12:12] is the sub-list for extension extendee
-	0,  // [0:12] is the sub-list for field type_name
+	26, // 12: apollo.doctor_schedule.RangeAppointmentListResponse.items:type_name -> apollo.doctor_schedule.RangeAppointmentItem
+	7,  // 13: apollo.doctor_schedule.DoctorScheduleService.ScheduleList:input_type -> apollo.doctor_schedule.ScheduleListRequest
+	4,  // 14: apollo.doctor_schedule.DoctorScheduleService.DoctorList:input_type -> apollo.doctor_schedule.DoctorListRequest
+	10, // 15: apollo.doctor_schedule.DoctorScheduleService.Create:input_type -> apollo.doctor_schedule.CreateRequest
+	12, // 16: apollo.doctor_schedule.DoctorScheduleService.Update:input_type -> apollo.doctor_schedule.UpdateRequest
+	23, // 17: apollo.doctor_schedule.DoctorScheduleService.DirectStopDiagnosis:input_type -> apollo.doctor_schedule.DirectStopDiagnosisRequest
+	13, // 18: apollo.doctor_schedule.DoctorScheduleService.DashboardList:input_type -> apollo.doctor_schedule.DashboardListRequest
+	17, // 19: apollo.doctor_schedule.DoctorScheduleService.AppointmentList:input_type -> apollo.doctor_schedule.AppointmentListRequest
+	24, // 20: apollo.doctor_schedule.DoctorScheduleService.RangeAppointmentList:input_type -> apollo.doctor_schedule.RangeAppointmentListRequest
+	21, // 21: apollo.doctor_schedule.DoctorScheduleService.RoomQuote:input_type -> apollo.doctor_schedule.RoomQuoteRequest
+	8,  // 22: apollo.doctor_schedule.DoctorScheduleService.ScheduleList:output_type -> apollo.doctor_schedule.ScheduleListResponse
+	5,  // 23: apollo.doctor_schedule.DoctorScheduleService.DoctorList:output_type -> apollo.doctor_schedule.DoctorListResponse
+	27, // 24: apollo.doctor_schedule.DoctorScheduleService.Create:output_type -> google.protobuf.Empty
+	27, // 25: apollo.doctor_schedule.DoctorScheduleService.Update:output_type -> google.protobuf.Empty
+	27, // 26: apollo.doctor_schedule.DoctorScheduleService.DirectStopDiagnosis:output_type -> google.protobuf.Empty
+	14, // 27: apollo.doctor_schedule.DoctorScheduleService.DashboardList:output_type -> apollo.doctor_schedule.DashboardListResponse
+	18, // 28: apollo.doctor_schedule.DoctorScheduleService.AppointmentList:output_type -> apollo.doctor_schedule.AppointmentListResponse
+	25, // 29: apollo.doctor_schedule.DoctorScheduleService.RangeAppointmentList:output_type -> apollo.doctor_schedule.RangeAppointmentListResponse
+	22, // 30: apollo.doctor_schedule.DoctorScheduleService.RoomQuote:output_type -> apollo.doctor_schedule.RoomQuoteResponse
+	22, // [22:31] is the sub-list for method output_type
+	13, // [13:22] is the sub-list for method input_type
+	13, // [13:13] is the sub-list for extension type_name
+	13, // [13:13] is the sub-list for extension extendee
+	0,  // [0:13] is the sub-list for field type_name
 }
 
 func init() { file_apollo_doctor_schedule_doctor_schedule_proto_init() }
@@ -2897,6 +3108,42 @@ func file_apollo_doctor_schedule_doctor_schedule_proto_init() {
 				return nil
 			}
 		}
+		file_apollo_doctor_schedule_doctor_schedule_proto_msgTypes[24].Exporter = func(v interface{}, i int) interface{} {
+			switch v := v.(*RangeAppointmentListRequest); i {
+			case 0:
+				return &v.state
+			case 1:
+				return &v.sizeCache
+			case 2:
+				return &v.unknownFields
+			default:
+				return nil
+			}
+		}
+		file_apollo_doctor_schedule_doctor_schedule_proto_msgTypes[25].Exporter = func(v interface{}, i int) interface{} {
+			switch v := v.(*RangeAppointmentListResponse); i {
+			case 0:
+				return &v.state
+			case 1:
+				return &v.sizeCache
+			case 2:
+				return &v.unknownFields
+			default:
+				return nil
+			}
+		}
+		file_apollo_doctor_schedule_doctor_schedule_proto_msgTypes[26].Exporter = func(v interface{}, i int) interface{} {
+			switch v := v.(*RangeAppointmentItem); i {
+			case 0:
+				return &v.state
+			case 1:
+				return &v.sizeCache
+			case 2:
+				return &v.unknownFields
+			default:
+				return nil
+			}
+		}
 	}
 	type x struct{}
 	out := protoimpl.TypeBuilder{
@@ -2904,7 +3151,7 @@ func file_apollo_doctor_schedule_doctor_schedule_proto_init() {
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
 			RawDescriptor: file_apollo_doctor_schedule_doctor_schedule_proto_rawDesc,
 			NumEnums:      0,
-			NumMessages:   24,
+			NumMessages:   27,
 			NumExtensions: 0,
 			NumServices:   1,
 		},
