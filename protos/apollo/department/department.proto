@@ -63,6 +63,13 @@ service DepartmentService {
     };
   }
 
+  // 科室属性获取科室
+  rpc attributesDepartmentList(attributesDepartmentListRequest) returns(DepartmentListResponse) {
+    option (google.api.http) = {
+      get: "/v1/attributes_department_list"
+    };
+  }
+
 }
 
 
@@ -184,4 +191,10 @@ message DepartmentStatusRequest {
   int64 id = 1; // 科室id
   int64 status = 2; //状态， 1启用  -1停用
   string updater = 3; //修改人
+}
+
+// 科室属性获取科室请求
+message attributesDepartmentListRequest {
+  string attributes_code = 1; // 属性编码
+  string mechanism_code = 2; // 机构code
 }
