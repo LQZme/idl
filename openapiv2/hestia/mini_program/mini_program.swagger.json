@@ -230,6 +230,59 @@
         ]
       }
     },
+    "/v1/range/ticket": {
+      "get": {
+        "summary": "获取时间段的余票",
+        "operationId": "MiniProgramService_GetDateRangeTicket",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/mini_programGetDateRangeTicketResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanism_code",
+            "description": "机构ID",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "department_code",
+            "description": "科室ID",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "start_time",
+            "description": "开始时间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "end_time",
+            "description": "结束时间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MiniProgramService"
+        ]
+      }
+    },
     "/v1/report": {
       "get": {
         "summary": "获取报告内容",
@@ -288,7 +341,7 @@
             "type": "string"
           },
           {
-            "name": "dept_id",
+            "name": "department_code",
             "description": "科室ID",
             "in": "query",
             "required": false,
@@ -1847,6 +1900,30 @@
         "domicileCountyId": {
           "type": "string",
           "title": "县(区) id"
+        }
+      }
+    },
+    "mini_programDateRestTicket": {
+      "type": "object",
+      "properties": {
+        "date": {
+          "type": "string"
+        },
+        "is_rest": {
+          "type": "boolean",
+          "title": "是否有余票"
+        }
+      }
+    },
+    "mini_programGetDateRangeTicketResponse": {
+      "type": "object",
+      "properties": {
+        "rest_ticket": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/mini_programDateRestTicket"
+          }
         }
       }
     },

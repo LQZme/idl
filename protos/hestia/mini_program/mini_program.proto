@@ -59,6 +59,13 @@ service MiniProgramService {
       };
     }
 
+    //获取时间段的余票
+    rpc GetDateRangeTicket(GetDateRangeTicketParams) returns (GetDateRangeTicketResponse) {
+      option (google.api.http) = {
+        get: "/v1/range/ticket"
+      };
+    }
+
     //获取可预约的机构
     rpc GetMechanism(apollo.mechanism_info.GetMechanismInfoParams) returns(apollo.mechanism_info.GetMechanismInfoResponse) {
       option (google.api.http) = {
@@ -89,7 +96,7 @@ message UserInfoParams {
 
 message GetTicketParams {
   string mechanism_code = 1; // 机构ID
-  string dept_id = 2; //科室ID
+  string department_code = 2; //科室ID
   string select_data = 3; //选择时间
 }
 
@@ -116,3 +123,18 @@ message TickerTimeInfo {
   int64 number = 3; //票数
 }
 
+message GetDateRangeTicketParams {
+  string mechanism_code = 1; // 机构ID
+  string department_code = 2; //科室ID
+  string start_time = 3; //开始时间
+  string end_time = 4; //结束时间
+}
+
+message GetDateRangeTicketResponse {
+  repeated DateRestTicket rest_ticket = 1;
+}
+
+message DateRestTicket {
+  string date = 1;
+  bool is_rest = 2; //是否有余票
+}

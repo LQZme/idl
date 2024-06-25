@@ -16112,6 +16112,20 @@
 						"type": "string"
 					},
 					{
+						"format": "int64",
+						"in": "query",
+						"name": "page",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "string"
+					},
+					{
 						"description": "科室属性code",
 						"in": "query",
 						"name": "department_attributes_code",
@@ -18156,6 +18170,59 @@
 				"summary": "治疗推荐",
 				"tags": [
 					"QiboConsultationService"
+				]
+			}
+		},
+		"/v1/range/ticket": {
+			"get": {
+				"operationId": "MiniProgramService_GetDateRangeTicket",
+				"parameters": [
+					{
+						"description": "机构ID",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "科室ID",
+						"in": "query",
+						"name": "department_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "开始时间",
+						"in": "query",
+						"name": "start_time",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "结束时间",
+						"in": "query",
+						"name": "end_time",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mini_programGetDateRangeTicketResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取时间段的余票",
+				"tags": [
+					"MiniProgramService"
 				]
 			}
 		},
@@ -20929,7 +20996,7 @@
 					{
 						"description": "科室ID",
 						"in": "query",
-						"name": "dept_id",
+						"name": "department_code",
 						"required": false,
 						"type": "string"
 					},
@@ -43849,6 +43916,11 @@
 					},
 					"title": "用户关系列表",
 					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总数",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -44129,6 +44201,30 @@
 				}
 			},
 			"title": "元数据字典表",
+			"type": "object"
+		},
+		"mini_programDateRestTicket": {
+			"properties": {
+				"date": {
+					"type": "string"
+				},
+				"is_rest": {
+					"title": "是否有余票",
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"mini_programGetDateRangeTicketResponse": {
+			"properties": {
+				"rest_ticket": {
+					"items": {
+						"$ref": "#/definitions/mini_programDateRestTicket",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
 			"type": "object"
 		},
 		"mini_programGetTicketResponse": {
@@ -48580,10 +48676,6 @@
 					"title": "执行id列表(project detail id)",
 					"type": "array"
 				},
-				"price": {
-					"title": "价格",
-					"type": "string"
-				},
 				"update_time": {
 					"title": "更新时间",
 					"type": "string"
@@ -49618,6 +49710,7 @@
 						"$ref": "#/definitions/thalloExternalTreatmentProjectDetail",
 						"type": "object"
 					},
+					"title": "组合明细",
 					"type": "array"
 				},
 				"external_treatment_medical_advice_id": {
@@ -49638,7 +49731,12 @@
 						"$ref": "#/definitions/thalloProjectMaterial",
 						"type": "object"
 					},
+					"title": "耗材",
 					"type": "array"
+				},
+				"price": {
+					"title": "价格",
+					"type": "string"
 				},
 				"project_name": {
 					"title": "项目名称",

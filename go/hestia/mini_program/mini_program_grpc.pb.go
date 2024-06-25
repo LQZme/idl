@@ -38,6 +38,8 @@ type MiniProgramServiceClient interface {
 	GetReportInfo(ctx context.Context, in *data.GetListRequest, opts ...grpc.CallOption) (*data.GetListResponse, error)
 	// 获取票号余额
 	GetTicket(ctx context.Context, in *GetTicketParams, opts ...grpc.CallOption) (*GetTicketResponse, error)
+	// 获取时间段的余票
+	GetDateRangeTicket(ctx context.Context, in *GetDateRangeTicketParams, opts ...grpc.CallOption) (*GetDateRangeTicketResponse, error)
 	// 获取可预约的机构
 	GetMechanism(ctx context.Context, in *mechanism_info.GetMechanismInfoParams, opts ...grpc.CallOption) (*mechanism_info.GetMechanismInfoResponse, error)
 }
@@ -104,6 +106,15 @@ func (c *miniProgramServiceClient) GetTicket(ctx context.Context, in *GetTicketP
 	return out, nil
 }
 
+func (c *miniProgramServiceClient) GetDateRangeTicket(ctx context.Context, in *GetDateRangeTicketParams, opts ...grpc.CallOption) (*GetDateRangeTicketResponse, error) {
+	out := new(GetDateRangeTicketResponse)
+	err := c.cc.Invoke(ctx, "/hestia.mini_program.MiniProgramService/GetDateRangeTicket", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *miniProgramServiceClient) GetMechanism(ctx context.Context, in *mechanism_info.GetMechanismInfoParams, opts ...grpc.CallOption) (*mechanism_info.GetMechanismInfoResponse, error) {
 	out := new(mechanism_info.GetMechanismInfoResponse)
 	err := c.cc.Invoke(ctx, "/hestia.mini_program.MiniProgramService/GetMechanism", in, out, opts...)
@@ -129,6 +140,8 @@ type MiniProgramServiceServer interface {
 	GetReportInfo(context.Context, *data.GetListRequest) (*data.GetListResponse, error)
 	// 获取票号余额
 	GetTicket(context.Context, *GetTicketParams) (*GetTicketResponse, error)
+	// 获取时间段的余票
+	GetDateRangeTicket(context.Context, *GetDateRangeTicketParams) (*GetDateRangeTicketResponse, error)
 	// 获取可预约的机构
 	GetMechanism(context.Context, *mechanism_info.GetMechanismInfoParams) (*mechanism_info.GetMechanismInfoResponse, error)
 	mustEmbedUnimplementedMiniProgramServiceServer()
@@ -155,6 +168,9 @@ func (UnimplementedMiniProgramServiceServer) GetReportInfo(context.Context, *dat
 }
 func (UnimplementedMiniProgramServiceServer) GetTicket(context.Context, *GetTicketParams) (*GetTicketResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetTicket not implemented")
+}
+func (UnimplementedMiniProgramServiceServer) GetDateRangeTicket(context.Context, *GetDateRangeTicketParams) (*GetDateRangeTicketResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetDateRangeTicket not implemented")
 }
 func (UnimplementedMiniProgramServiceServer) GetMechanism(context.Context, *mechanism_info.GetMechanismInfoParams) (*mechanism_info.GetMechanismInfoResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetMechanism not implemented")
@@ -280,6 +296,24 @@ func _MiniProgramService_GetTicket_Handler(srv interface{}, ctx context.Context,
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MiniProgramService_GetDateRangeTicket_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetDateRangeTicketParams)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MiniProgramServiceServer).GetDateRangeTicket(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/hestia.mini_program.MiniProgramService/GetDateRangeTicket",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MiniProgramServiceServer).GetDateRangeTicket(ctx, req.(*GetDateRangeTicketParams))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _MiniProgramService_GetMechanism_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(mechanism_info.GetMechanismInfoParams)
 	if err := dec(in); err != nil {
@@ -328,6 +362,10 @@ var MiniProgramService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetTicket",
 			Handler:    _MiniProgramService_GetTicket_Handler,
+		},
+		{
+			MethodName: "GetDateRangeTicket",
+			Handler:    _MiniProgramService_GetDateRangeTicket_Handler,
 		},
 		{
 			MethodName: "GetMechanism",
