@@ -16052,6 +16052,28 @@
 						"type": "array"
 					},
 					{
+						"description": "用户ID",
+						"format": "int64",
+						"in": "query",
+						"name": "member_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "用户名称模糊搜索",
+						"in": "query",
+						"name": "member_name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "科室名称",
+						"in": "query",
+						"name": "department_name",
+						"required": false,
+						"type": "string"
+					},
+					{
 						"format": "int64",
 						"in": "query",
 						"name": "page",

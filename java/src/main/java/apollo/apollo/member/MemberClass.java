@@ -12826,13 +12826,63 @@ public final class MemberClass {
         getDepartmentCodeBytes(int index);
 
     /**
-     * <code>int64 page = 4;</code>
+     * <pre>
+     * 用户ID
+     * </pre>
+     *
+     * <code>int64 member_id = 4;</code>
+     * @return The memberId.
+     */
+    long getMemberId();
+
+    /**
+     * <pre>
+     * 用户名称模糊搜索
+     * </pre>
+     *
+     * <code>string member_name = 5;</code>
+     * @return The memberName.
+     */
+    java.lang.String getMemberName();
+    /**
+     * <pre>
+     * 用户名称模糊搜索
+     * </pre>
+     *
+     * <code>string member_name = 5;</code>
+     * @return The bytes for memberName.
+     */
+    com.google.protobuf.ByteString
+        getMemberNameBytes();
+
+    /**
+     * <pre>
+     * 科室名称
+     * </pre>
+     *
+     * <code>string department_name = 6;</code>
+     * @return The departmentName.
+     */
+    java.lang.String getDepartmentName();
+    /**
+     * <pre>
+     * 科室名称
+     * </pre>
+     *
+     * <code>string department_name = 6;</code>
+     * @return The bytes for departmentName.
+     */
+    com.google.protobuf.ByteString
+        getDepartmentNameBytes();
+
+    /**
+     * <code>int64 page = 7;</code>
      * @return The page.
      */
     long getPage();
 
     /**
-     * <code>int64 page_size = 5;</code>
+     * <code>int64 page_size = 8;</code>
      * @return The pageSize.
      */
     long getPageSize();
@@ -12854,6 +12904,8 @@ public final class MemberClass {
       namespace_ = "";
       departmentCode_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
+      memberName_ = "";
+      departmentName_ = "";
     }
 
     @java.lang.Override
@@ -13023,10 +13075,119 @@ public final class MemberClass {
       return departmentCode_.getByteString(index);
     }
 
-    public static final int PAGE_FIELD_NUMBER = 4;
+    public static final int MEMBER_ID_FIELD_NUMBER = 4;
+    private long memberId_ = 0L;
+    /**
+     * <pre>
+     * 用户ID
+     * </pre>
+     *
+     * <code>int64 member_id = 4;</code>
+     * @return The memberId.
+     */
+    @java.lang.Override
+    public long getMemberId() {
+      return memberId_;
+    }
+
+    public static final int MEMBER_NAME_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object memberName_ = "";
+    /**
+     * <pre>
+     * 用户名称模糊搜索
+     * </pre>
+     *
+     * <code>string member_name = 5;</code>
+     * @return The memberName.
+     */
+    @java.lang.Override
+    public java.lang.String getMemberName() {
+      java.lang.Object ref = memberName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        memberName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 用户名称模糊搜索
+     * </pre>
+     *
+     * <code>string member_name = 5;</code>
+     * @return The bytes for memberName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMemberNameBytes() {
+      java.lang.Object ref = memberName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        memberName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DEPARTMENT_NAME_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object departmentName_ = "";
+    /**
+     * <pre>
+     * 科室名称
+     * </pre>
+     *
+     * <code>string department_name = 6;</code>
+     * @return The departmentName.
+     */
+    @java.lang.Override
+    public java.lang.String getDepartmentName() {
+      java.lang.Object ref = departmentName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        departmentName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 科室名称
+     * </pre>
+     *
+     * <code>string department_name = 6;</code>
+     * @return The bytes for departmentName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDepartmentNameBytes() {
+      java.lang.Object ref = departmentName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        departmentName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PAGE_FIELD_NUMBER = 7;
     private long page_ = 0L;
     /**
-     * <code>int64 page = 4;</code>
+     * <code>int64 page = 7;</code>
      * @return The page.
      */
     @java.lang.Override
@@ -13034,10 +13195,10 @@ public final class MemberClass {
       return page_;
     }
 
-    public static final int PAGE_SIZE_FIELD_NUMBER = 5;
+    public static final int PAGE_SIZE_FIELD_NUMBER = 8;
     private long pageSize_ = 0L;
     /**
-     * <code>int64 page_size = 5;</code>
+     * <code>int64 page_size = 8;</code>
      * @return The pageSize.
      */
     @java.lang.Override
@@ -13068,11 +13229,20 @@ public final class MemberClass {
       for (int i = 0; i < departmentCode_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, departmentCode_.getRaw(i));
       }
+      if (memberId_ != 0L) {
+        output.writeInt64(4, memberId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(memberName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, memberName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(departmentName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, departmentName_);
+      }
       if (page_ != 0L) {
-        output.writeInt64(4, page_);
+        output.writeInt64(7, page_);
       }
       if (pageSize_ != 0L) {
-        output.writeInt64(5, pageSize_);
+        output.writeInt64(8, pageSize_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -13097,13 +13267,23 @@ public final class MemberClass {
         size += dataSize;
         size += 1 * getDepartmentCodeList().size();
       }
+      if (memberId_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(4, memberId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(memberName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, memberName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(departmentName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, departmentName_);
+      }
       if (page_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(4, page_);
+          .computeInt64Size(7, page_);
       }
       if (pageSize_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(5, pageSize_);
+          .computeInt64Size(8, pageSize_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -13126,6 +13306,12 @@ public final class MemberClass {
           .equals(other.getNamespace())) return false;
       if (!getDepartmentCodeList()
           .equals(other.getDepartmentCodeList())) return false;
+      if (getMemberId()
+          != other.getMemberId()) return false;
+      if (!getMemberName()
+          .equals(other.getMemberName())) return false;
+      if (!getDepartmentName()
+          .equals(other.getDepartmentName())) return false;
       if (getPage()
           != other.getPage()) return false;
       if (getPageSize()
@@ -13149,6 +13335,13 @@ public final class MemberClass {
         hash = (37 * hash) + DEPARTMENT_CODE_FIELD_NUMBER;
         hash = (53 * hash) + getDepartmentCodeList().hashCode();
       }
+      hash = (37 * hash) + MEMBER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getMemberId());
+      hash = (37 * hash) + MEMBER_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getMemberName().hashCode();
+      hash = (37 * hash) + DEPARTMENT_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getDepartmentName().hashCode();
       hash = (37 * hash) + PAGE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getPage());
@@ -13290,6 +13483,9 @@ public final class MemberClass {
         namespace_ = "";
         departmentCode_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
+        memberId_ = 0L;
+        memberName_ = "";
+        departmentName_ = "";
         page_ = 0L;
         pageSize_ = 0L;
         return this;
@@ -13336,9 +13532,18 @@ public final class MemberClass {
           result.departmentCode_ = departmentCode_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.page_ = page_;
+          result.memberId_ = memberId_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.memberName_ = memberName_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.departmentName_ = departmentName_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.page_ = page_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
           result.pageSize_ = pageSize_;
         }
       }
@@ -13407,6 +13612,19 @@ public final class MemberClass {
           }
           onChanged();
         }
+        if (other.getMemberId() != 0L) {
+          setMemberId(other.getMemberId());
+        }
+        if (!other.getMemberName().isEmpty()) {
+          memberName_ = other.memberName_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        if (!other.getDepartmentName().isEmpty()) {
+          departmentName_ = other.departmentName_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
         if (other.getPage() != 0L) {
           setPage(other.getPage());
         }
@@ -13456,15 +13674,30 @@ public final class MemberClass {
                 break;
               } // case 26
               case 32: {
-                page_ = input.readInt64();
+                memberId_ = input.readInt64();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
-              case 40: {
-                pageSize_ = input.readInt64();
+              case 42: {
+                memberName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 40
+              } // case 42
+              case 50: {
+                departmentName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
+              case 56: {
+                page_ = input.readInt64();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
+              case 64: {
+                pageSize_ = input.readInt64();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -13813,9 +14046,237 @@ public final class MemberClass {
         return this;
       }
 
+      private long memberId_ ;
+      /**
+       * <pre>
+       * 用户ID
+       * </pre>
+       *
+       * <code>int64 member_id = 4;</code>
+       * @return The memberId.
+       */
+      @java.lang.Override
+      public long getMemberId() {
+        return memberId_;
+      }
+      /**
+       * <pre>
+       * 用户ID
+       * </pre>
+       *
+       * <code>int64 member_id = 4;</code>
+       * @param value The memberId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMemberId(long value) {
+
+        memberId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户ID
+       * </pre>
+       *
+       * <code>int64 member_id = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMemberId() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        memberId_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object memberName_ = "";
+      /**
+       * <pre>
+       * 用户名称模糊搜索
+       * </pre>
+       *
+       * <code>string member_name = 5;</code>
+       * @return The memberName.
+       */
+      public java.lang.String getMemberName() {
+        java.lang.Object ref = memberName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          memberName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 用户名称模糊搜索
+       * </pre>
+       *
+       * <code>string member_name = 5;</code>
+       * @return The bytes for memberName.
+       */
+      public com.google.protobuf.ByteString
+          getMemberNameBytes() {
+        java.lang.Object ref = memberName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          memberName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 用户名称模糊搜索
+       * </pre>
+       *
+       * <code>string member_name = 5;</code>
+       * @param value The memberName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMemberName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        memberName_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户名称模糊搜索
+       * </pre>
+       *
+       * <code>string member_name = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMemberName() {
+        memberName_ = getDefaultInstance().getMemberName();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 用户名称模糊搜索
+       * </pre>
+       *
+       * <code>string member_name = 5;</code>
+       * @param value The bytes for memberName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMemberNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        memberName_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object departmentName_ = "";
+      /**
+       * <pre>
+       * 科室名称
+       * </pre>
+       *
+       * <code>string department_name = 6;</code>
+       * @return The departmentName.
+       */
+      public java.lang.String getDepartmentName() {
+        java.lang.Object ref = departmentName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          departmentName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 科室名称
+       * </pre>
+       *
+       * <code>string department_name = 6;</code>
+       * @return The bytes for departmentName.
+       */
+      public com.google.protobuf.ByteString
+          getDepartmentNameBytes() {
+        java.lang.Object ref = departmentName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          departmentName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 科室名称
+       * </pre>
+       *
+       * <code>string department_name = 6;</code>
+       * @param value The departmentName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDepartmentName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        departmentName_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 科室名称
+       * </pre>
+       *
+       * <code>string department_name = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDepartmentName() {
+        departmentName_ = getDefaultInstance().getDepartmentName();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 科室名称
+       * </pre>
+       *
+       * <code>string department_name = 6;</code>
+       * @param value The bytes for departmentName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDepartmentNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        departmentName_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
       private long page_ ;
       /**
-       * <code>int64 page = 4;</code>
+       * <code>int64 page = 7;</code>
        * @return The page.
        */
       @java.lang.Override
@@ -13823,23 +14284,23 @@ public final class MemberClass {
         return page_;
       }
       /**
-       * <code>int64 page = 4;</code>
+       * <code>int64 page = 7;</code>
        * @param value The page to set.
        * @return This builder for chaining.
        */
       public Builder setPage(long value) {
 
         page_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>int64 page = 4;</code>
+       * <code>int64 page = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearPage() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000040);
         page_ = 0L;
         onChanged();
         return this;
@@ -13847,7 +14308,7 @@ public final class MemberClass {
 
       private long pageSize_ ;
       /**
-       * <code>int64 page_size = 5;</code>
+       * <code>int64 page_size = 8;</code>
        * @return The pageSize.
        */
       @java.lang.Override
@@ -13855,23 +14316,23 @@ public final class MemberClass {
         return pageSize_;
       }
       /**
-       * <code>int64 page_size = 5;</code>
+       * <code>int64 page_size = 8;</code>
        * @param value The pageSize to set.
        * @return This builder for chaining.
        */
       public Builder setPageSize(long value) {
 
         pageSize_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>int64 page_size = 5;</code>
+       * <code>int64 page_size = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearPageSize() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000080);
         pageSize_ = 0L;
         onChanged();
         return this;
@@ -15033,35 +15494,36 @@ public final class MemberClass {
       "/\n\014member_types\030\001 \003(\0132\031.apollo.member.Me" +
       "mberType\"I\n\026MemberPostListResponse\022/\n\014me" +
       "mber_posts\030\001 \003(\0132\031.apollo.member.MemberP" +
-      "ost\"\204\001\n\035MemberListByDepartmentRequest\022\026\n" +
+      "ost\"\305\001\n\035MemberListByDepartmentRequest\022\026\n" +
       "\016mechanism_code\030\001 \001(\t\022\021\n\tnamespace\030\002 \001(\t" +
-      "\022\027\n\017department_code\030\003 \003(\t\022\014\n\004page\030\004 \001(\003\022" +
-      "\021\n\tpage_size\030\005 \001(\003\"h\n\036MemberListByDepart" +
-      "mentResponse\0227\n\020member_relations\030\001 \003(\0132\035" +
-      ".apollo.member.MemberRelation\022\r\n\005total\030\002" +
-      " \001(\0032\236\006\n\rMemberService\022^\n\nMemberList\022\032.a" +
-      "pollo.member.ListRequest\032\033.apollo.member" +
-      ".ListResponse\"\027\202\323\344\223\002\021\022\017/v1/member/list\022\231" +
-      "\001\n\026MemberListByDepartment\022,.apollo.membe" +
-      "r.MemberListByDepartmentRequest\032-.apollo" +
-      ".member.MemberListByDepartmentResponse\"\"" +
-      "\202\323\344\223\002\034\022\032/v1/member/department_list\022\233\001\n M" +
-      "emberListByDepartmentAttributes\0226.apollo" +
-      ".member.MemberListByDepartmentAttributes" +
-      "Request\032\033.apollo.member.ListResponse\"\"\202\323" +
-      "\344\223\002\034\022\032/v1/member/attributes_list\022\224\001\n\033Mem" +
-      "berBindDepartmentAndType\0221.apollo.member" +
-      ".MemberBindDepartmentAndTypeRequest\032\026.go" +
-      "ogle.protobuf.Empty\"*\202\323\344\223\002$\"\037/v1/member/" +
-      "bind/department/type:\001*\022m\n\016MemberTypeLis" +
-      "t\022\026.google.protobuf.Empty\032%.apollo.membe" +
-      "r.MemberTypeListResponse\"\034\202\323\344\223\002\026\022\024/v1/me" +
-      "mber/type_list\022m\n\016MemberPostList\022\026.googl" +
-      "e.protobuf.Empty\032%.apollo.member.MemberP" +
-      "ostListResponse\"\034\202\323\344\223\002\026\022\024/v1/member/post" +
-      "_listBM\n\rapollo.memberB\013MemberClassZ/git" +
-      "lab.yzygs.com/physician/idl/go/apollo/me" +
-      "mberb\006proto3"
+      "\022\027\n\017department_code\030\003 \003(\t\022\021\n\tmember_id\030\004" +
+      " \001(\003\022\023\n\013member_name\030\005 \001(\t\022\027\n\017department_" +
+      "name\030\006 \001(\t\022\014\n\004page\030\007 \001(\003\022\021\n\tpage_size\030\010 " +
+      "\001(\003\"h\n\036MemberListByDepartmentResponse\0227\n" +
+      "\020member_relations\030\001 \003(\0132\035.apollo.member." +
+      "MemberRelation\022\r\n\005total\030\002 \001(\0032\236\006\n\rMember" +
+      "Service\022^\n\nMemberList\022\032.apollo.member.Li" +
+      "stRequest\032\033.apollo.member.ListResponse\"\027" +
+      "\202\323\344\223\002\021\022\017/v1/member/list\022\231\001\n\026MemberListBy" +
+      "Department\022,.apollo.member.MemberListByD" +
+      "epartmentRequest\032-.apollo.member.MemberL" +
+      "istByDepartmentResponse\"\"\202\323\344\223\002\034\022\032/v1/mem" +
+      "ber/department_list\022\233\001\n MemberListByDepa" +
+      "rtmentAttributes\0226.apollo.member.MemberL" +
+      "istByDepartmentAttributesRequest\032\033.apoll" +
+      "o.member.ListResponse\"\"\202\323\344\223\002\034\022\032/v1/membe" +
+      "r/attributes_list\022\224\001\n\033MemberBindDepartme" +
+      "ntAndType\0221.apollo.member.MemberBindDepa" +
+      "rtmentAndTypeRequest\032\026.google.protobuf.E" +
+      "mpty\"*\202\323\344\223\002$\"\037/v1/member/bind/department" +
+      "/type:\001*\022m\n\016MemberTypeList\022\026.google.prot" +
+      "obuf.Empty\032%.apollo.member.MemberTypeLis" +
+      "tResponse\"\034\202\323\344\223\002\026\022\024/v1/member/type_list\022" +
+      "m\n\016MemberPostList\022\026.google.protobuf.Empt" +
+      "y\032%.apollo.member.MemberPostListResponse" +
+      "\"\034\202\323\344\223\002\026\022\024/v1/member/post_listBM\n\rapollo" +
+      ".memberB\013MemberClassZ/gitlab.yzygs.com/p" +
+      "hysician/idl/go/apollo/memberb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -15136,7 +15598,7 @@ public final class MemberClass {
     internal_static_apollo_member_MemberListByDepartmentRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_member_MemberListByDepartmentRequest_descriptor,
-        new java.lang.String[] { "MechanismCode", "Namespace", "DepartmentCode", "Page", "PageSize", });
+        new java.lang.String[] { "MechanismCode", "Namespace", "DepartmentCode", "MemberId", "MemberName", "DepartmentName", "Page", "PageSize", });
     internal_static_apollo_member_MemberListByDepartmentResponse_descriptor =
       getDescriptor().getMessageTypes().get(11);
     internal_static_apollo_member_MemberListByDepartmentResponse_fieldAccessorTable = new
