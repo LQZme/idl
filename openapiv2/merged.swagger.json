@@ -4741,17 +4741,6 @@
 						"name": "effective_time_period",
 						"required": false,
 						"type": "array"
-					},
-					{
-						"collectionFormat": "multi",
-						"description": "周几",
-						"in": "query",
-						"items": {
-							"type": "string"
-						},
-						"name": "weekday",
-						"required": false,
-						"type": "array"
 					}
 				],
 				"responses": {
