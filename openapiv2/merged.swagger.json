@@ -16125,13 +16125,6 @@
 						"type": "string"
 					},
 					{
-						"description": "命名空间",
-						"in": "query",
-						"name": "namespace",
-						"required": false,
-						"type": "string"
-					},
-					{
 						"collectionFormat": "multi",
 						"description": "科室code",
 						"in": "query",

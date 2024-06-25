@@ -1265,8 +1265,6 @@ func (m *MemberListByDepartmentRequest) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
-	// no validation rules for Namespace
-
 	// no validation rules for MemberId
 
 	// no validation rules for MemberName
