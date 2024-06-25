@@ -35,6 +35,250 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on PaymentOrderPrintDataRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *PaymentOrderPrintDataRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PaymentOrderPrintDataRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// PaymentOrderPrintDataRequestMultiError, or nil if none found.
+func (m *PaymentOrderPrintDataRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PaymentOrderPrintDataRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for PrescriptionNo
+
+	if len(errors) > 0 {
+		return PaymentOrderPrintDataRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// PaymentOrderPrintDataRequestMultiError is an error wrapping multiple
+// validation errors returned by PaymentOrderPrintDataRequest.ValidateAll() if
+// the designated constraints aren't met.
+type PaymentOrderPrintDataRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PaymentOrderPrintDataRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PaymentOrderPrintDataRequestMultiError) AllErrors() []error { return m }
+
+// PaymentOrderPrintDataRequestValidationError is the validation error returned
+// by PaymentOrderPrintDataRequest.Validate if the designated constraints
+// aren't met.
+type PaymentOrderPrintDataRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PaymentOrderPrintDataRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PaymentOrderPrintDataRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PaymentOrderPrintDataRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PaymentOrderPrintDataRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PaymentOrderPrintDataRequestValidationError) ErrorName() string {
+	return "PaymentOrderPrintDataRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e PaymentOrderPrintDataRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPaymentOrderPrintDataRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PaymentOrderPrintDataRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PaymentOrderPrintDataRequestValidationError{}
+
+// Validate checks the field values on PaymentOrderPrintDataResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *PaymentOrderPrintDataResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PaymentOrderPrintDataResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// PaymentOrderPrintDataResponseMultiError, or nil if none found.
+func (m *PaymentOrderPrintDataResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PaymentOrderPrintDataResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MedicalRecordId
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, PaymentOrderPrintDataResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, PaymentOrderPrintDataResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return PaymentOrderPrintDataResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return PaymentOrderPrintDataResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// PaymentOrderPrintDataResponseMultiError is an error wrapping multiple
+// validation errors returned by PaymentOrderPrintDataResponse.ValidateAll()
+// if the designated constraints aren't met.
+type PaymentOrderPrintDataResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PaymentOrderPrintDataResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PaymentOrderPrintDataResponseMultiError) AllErrors() []error { return m }
+
+// PaymentOrderPrintDataResponseValidationError is the validation error
+// returned by PaymentOrderPrintDataResponse.Validate if the designated
+// constraints aren't met.
+type PaymentOrderPrintDataResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PaymentOrderPrintDataResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PaymentOrderPrintDataResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PaymentOrderPrintDataResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PaymentOrderPrintDataResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PaymentOrderPrintDataResponseValidationError) ErrorName() string {
+	return "PaymentOrderPrintDataResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e PaymentOrderPrintDataResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPaymentOrderPrintDataResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PaymentOrderPrintDataResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PaymentOrderPrintDataResponseValidationError{}
+
 // Validate checks the field values on PrescriptionNoRequest with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
@@ -3058,3 +3302,175 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = PrescriptionGetPrintDataResponseValidationError{}
+
+// Validate checks the field values on
+// PaymentOrderPrintDataResponse_PaymentOrderPrintDataList with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *PaymentOrderPrintDataResponse_PaymentOrderPrintDataList) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on
+// PaymentOrderPrintDataResponse_PaymentOrderPrintDataList with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// PaymentOrderPrintDataResponse_PaymentOrderPrintDataListMultiError, or nil
+// if none found.
+func (m *PaymentOrderPrintDataResponse_PaymentOrderPrintDataList) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PaymentOrderPrintDataResponse_PaymentOrderPrintDataList) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for MedicalRecordId
+
+	// no validation rules for PrescriptionName
+
+	// no validation rules for MachiningType
+
+	// no validation rules for DosageTotal
+
+	// no validation rules for DailyDosage
+
+	// no validation rules for DailyFrequency
+
+	// no validation rules for Desc
+
+	// no validation rules for PrescriptionNo
+
+	for idx, item := range m.GetDrugs() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, PaymentOrderPrintDataResponse_PaymentOrderPrintDataListValidationError{
+						field:  fmt.Sprintf("Drugs[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, PaymentOrderPrintDataResponse_PaymentOrderPrintDataListValidationError{
+						field:  fmt.Sprintf("Drugs[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return PaymentOrderPrintDataResponse_PaymentOrderPrintDataListValidationError{
+					field:  fmt.Sprintf("Drugs[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	// no validation rules for MechanismCode
+
+	if len(errors) > 0 {
+		return PaymentOrderPrintDataResponse_PaymentOrderPrintDataListMultiError(errors)
+	}
+
+	return nil
+}
+
+// PaymentOrderPrintDataResponse_PaymentOrderPrintDataListMultiError is an
+// error wrapping multiple validation errors returned by
+// PaymentOrderPrintDataResponse_PaymentOrderPrintDataList.ValidateAll() if
+// the designated constraints aren't met.
+type PaymentOrderPrintDataResponse_PaymentOrderPrintDataListMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PaymentOrderPrintDataResponse_PaymentOrderPrintDataListMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PaymentOrderPrintDataResponse_PaymentOrderPrintDataListMultiError) AllErrors() []error {
+	return m
+}
+
+// PaymentOrderPrintDataResponse_PaymentOrderPrintDataListValidationError is
+// the validation error returned by
+// PaymentOrderPrintDataResponse_PaymentOrderPrintDataList.Validate if the
+// designated constraints aren't met.
+type PaymentOrderPrintDataResponse_PaymentOrderPrintDataListValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PaymentOrderPrintDataResponse_PaymentOrderPrintDataListValidationError) Field() string {
+	return e.field
+}
+
+// Reason function returns reason value.
+func (e PaymentOrderPrintDataResponse_PaymentOrderPrintDataListValidationError) Reason() string {
+	return e.reason
+}
+
+// Cause function returns cause value.
+func (e PaymentOrderPrintDataResponse_PaymentOrderPrintDataListValidationError) Cause() error {
+	return e.cause
+}
+
+// Key function returns key value.
+func (e PaymentOrderPrintDataResponse_PaymentOrderPrintDataListValidationError) Key() bool {
+	return e.key
+}
+
+// ErrorName returns error name.
+func (e PaymentOrderPrintDataResponse_PaymentOrderPrintDataListValidationError) ErrorName() string {
+	return "PaymentOrderPrintDataResponse_PaymentOrderPrintDataListValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e PaymentOrderPrintDataResponse_PaymentOrderPrintDataListValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPaymentOrderPrintDataResponse_PaymentOrderPrintDataList.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PaymentOrderPrintDataResponse_PaymentOrderPrintDataListValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PaymentOrderPrintDataResponse_PaymentOrderPrintDataListValidationError{}

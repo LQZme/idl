@@ -16,6 +16,38 @@
     "application/json"
   ],
   "paths": {
+    "/v1/payment/prescription/print/{prescription_no}": {
+      "get": {
+        "summary": "缴费单使用打印",
+        "operationId": "PrescriptionService_GetPaymentOrderPrintData",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaPaymentOrderPrintDataResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "prescription_no",
+            "description": "缴费单编号",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "PrescriptionService"
+        ]
+      }
+    },
     "/v1/prescription": {
       "get": {
         "summary": "获取处方列表",
@@ -306,6 +338,63 @@
     }
   },
   "definitions": {
+    "PaymentOrderPrintDataResponsePaymentOrderPrintDataList": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "medical_record_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历id"
+        },
+        "prescription_name": {
+          "type": "string",
+          "title": "处方名称"
+        },
+        "machining_type": {
+          "type": "string",
+          "title": "加工类型，中药服法id"
+        },
+        "dosage_total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总剂数"
+        },
+        "daily_dosage": {
+          "type": "string",
+          "format": "int64",
+          "title": "每日剂数"
+        },
+        "daily_frequency": {
+          "type": "string",
+          "format": "int64",
+          "title": "分几次服用"
+        },
+        "desc": {
+          "type": "string",
+          "title": "处方说明"
+        },
+        "prescription_no": {
+          "type": "string",
+          "title": "处方编号"
+        },
+        "drugs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaDrugInfo"
+          },
+          "title": "药材信息列表"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        }
+      }
+    },
     "gaeaDrugInfo": {
       "type": "object",
       "properties": {
@@ -348,6 +437,24 @@
           "type": "string",
           "format": "int64",
           "title": "毒性 0无 1无毒 2小毒 3大毒 4有毒"
+        }
+      }
+    },
+    "gaeaPaymentOrderPrintDataResponse": {
+      "type": "object",
+      "properties": {
+        "medical_record_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历id"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/PaymentOrderPrintDataResponsePaymentOrderPrintDataList"
+          },
+          "title": "处方列表"
         }
       }
     },
