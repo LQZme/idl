@@ -21910,6 +21910,10 @@
 					"format": "int64",
 					"type": "string"
 				},
+				"classes_name": {
+					"title": "班次名称",
+					"type": "string"
+				},
 				"consultation_room": {
 					"title": "诊室",
 					"type": "string"
