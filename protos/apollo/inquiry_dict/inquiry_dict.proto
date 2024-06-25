@@ -9,7 +9,7 @@ import "google/api/annotations.proto";
 import "google/protobuf/empty.proto";
 
 service InquiryDictService {
-  // 获取方案列表
+  // 问询字典列表
   rpc List(google.protobuf.Empty) returns(InquiryDictResponse) {
     option (google.api.http) = {
       get: "/v1/check_dict"
@@ -17,6 +17,7 @@ service InquiryDictService {
   };
 }
 
+// 问询字典表
 message InquiryDict {
   int64   id = 8;
   string  inquiry_code = 1;       //唯一标识
