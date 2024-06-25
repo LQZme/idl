@@ -19909,6 +19909,10 @@
 									"title": "用户头像",
 									"type": "string"
 								},
+								"clinic": {
+									"$ref": "#/definitions/system_rbacUpdateUserRequestClinic",
+									"title": "科室"
+								},
 								"id_number": {
 									"title": "身份证号码",
 									"type": "string"
@@ -21717,19 +21721,6 @@
 			},
 			"type": "object"
 		},
-		"UserClinic": {
-			"properties": {
-				"code": {
-					"title": "科室code",
-					"type": "string"
-				},
-				"name": {
-					"title": "科室名称",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"agency_push_switchAgencyPushSwitch": {
 			"properties": {
 				"agency_code": {
@@ -23009,6 +23000,10 @@
 				"code": {
 					"type": "string"
 				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
 				"name": {
 					"type": "string"
 				}
@@ -23114,7 +23109,7 @@
 					"type": "string"
 				},
 				"clinic": {
-					"$ref": "#/definitions/UserClinic"
+					"$ref": "#/definitions/system_rbacUserClinic"
 				},
 				"create_time": {
 					"title": "创建时间",
@@ -47829,6 +47824,10 @@
 				"code": {
 					"type": "string"
 				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
 				"name": {
 					"type": "string"
 				}
@@ -47901,6 +47900,10 @@
 					"title": "资源code",
 					"type": "string"
 				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
 				"name": {
 					"type": "string"
 				}
@@ -47939,6 +47942,19 @@
 			},
 			"type": "object"
 		},
+		"system_rbacUpdateUserRequestClinic": {
+			"properties": {
+				"code": {
+					"title": "科室code",
+					"type": "string"
+				},
+				"name": {
+					"title": "科室名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"system_rbacUpdateUserRequestPosition": {
 			"properties": {
 				"id": {
@@ -47962,6 +47978,19 @@
 				},
 				"name": {
 					"title": "用户类型名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"system_rbacUserClinic": {
+			"properties": {
+				"code": {
+					"title": "科室code",
+					"type": "string"
+				},
+				"name": {
+					"title": "科室名称",
 					"type": "string"
 				}
 			},

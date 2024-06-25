@@ -1177,6 +1177,8 @@ func (m *Action) validate(all bool) error {
 
 	// no validation rules for Name
 
+	// no validation rules for Id
+
 	if len(errors) > 0 {
 		return ActionMultiError(errors)
 	}
@@ -3240,6 +3242,35 @@ func (m *UpdateUserRequest) validate(all bool) error {
 
 	// no validation rules for Address
 
+	if all {
+		switch v := interface{}(m.GetClinic()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, UpdateUserRequestValidationError{
+					field:  "Clinic",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, UpdateUserRequestValidationError{
+					field:  "Clinic",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetClinic()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return UpdateUserRequestValidationError{
+				field:  "Clinic",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
 	if len(errors) > 0 {
 		return UpdateUserRequestMultiError(errors)
 	}
@@ -3347,6 +3378,8 @@ func (m *Role_Action) validate(all bool) error {
 	// no validation rules for Name
 
 	// no validation rules for Checked
+
+	// no validation rules for Id
 
 	if len(errors) > 0 {
 		return Role_ActionMultiError(errors)
@@ -3520,6 +3553,8 @@ func (m *Role_Resource) validate(all bool) error {
 	}
 
 	// no validation rules for Checked
+
+	// no validation rules for Id
 
 	if len(errors) > 0 {
 		return Role_ResourceMultiError(errors)
@@ -5398,3 +5433,109 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = UpdateUserRequest_UserTypeValidationError{}
+
+// Validate checks the field values on UpdateUserRequest_Clinic with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *UpdateUserRequest_Clinic) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on UpdateUserRequest_Clinic with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// UpdateUserRequest_ClinicMultiError, or nil if none found.
+func (m *UpdateUserRequest_Clinic) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *UpdateUserRequest_Clinic) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Code
+
+	// no validation rules for Name
+
+	if len(errors) > 0 {
+		return UpdateUserRequest_ClinicMultiError(errors)
+	}
+
+	return nil
+}
+
+// UpdateUserRequest_ClinicMultiError is an error wrapping multiple validation
+// errors returned by UpdateUserRequest_Clinic.ValidateAll() if the designated
+// constraints aren't met.
+type UpdateUserRequest_ClinicMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m UpdateUserRequest_ClinicMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m UpdateUserRequest_ClinicMultiError) AllErrors() []error { return m }
+
+// UpdateUserRequest_ClinicValidationError is the validation error returned by
+// UpdateUserRequest_Clinic.Validate if the designated constraints aren't met.
+type UpdateUserRequest_ClinicValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e UpdateUserRequest_ClinicValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e UpdateUserRequest_ClinicValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e UpdateUserRequest_ClinicValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e UpdateUserRequest_ClinicValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e UpdateUserRequest_ClinicValidationError) ErrorName() string {
+	return "UpdateUserRequest_ClinicValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e UpdateUserRequest_ClinicValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sUpdateUserRequest_Clinic.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = UpdateUserRequest_ClinicValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = UpdateUserRequest_ClinicValidationError{}
