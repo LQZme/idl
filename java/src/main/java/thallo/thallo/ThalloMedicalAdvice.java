@@ -6349,10 +6349,20 @@ public final class ThalloMedicalAdvice {
      * 总价(分)
      * </pre>
      *
-     * <code>int32 price = 14;</code>
+     * <code>string price = 14;</code>
      * @return The price.
      */
-    int getPrice();
+    java.lang.String getPrice();
+    /**
+     * <pre>
+     * 总价(分)
+     * </pre>
+     *
+     * <code>string price = 14;</code>
+     * @return The bytes for price.
+     */
+    com.google.protobuf.ByteString
+        getPriceBytes();
 
     /**
      * <pre>
@@ -6571,6 +6581,7 @@ public final class ThalloMedicalAdvice {
       ward_ = "";
       hospitalBed_ = "";
       medicalAdvice_ = "";
+      price_ = "";
       projects_ = java.util.Collections.emptyList();
       name_ = "";
       phone_ = "";
@@ -7098,18 +7109,50 @@ public final class ThalloMedicalAdvice {
     }
 
     public static final int PRICE_FIELD_NUMBER = 14;
-    private int price_ = 0;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object price_ = "";
     /**
      * <pre>
      * 总价(分)
      * </pre>
      *
-     * <code>int32 price = 14;</code>
+     * <code>string price = 14;</code>
      * @return The price.
      */
     @java.lang.Override
-    public int getPrice() {
-      return price_;
+    public java.lang.String getPrice() {
+      java.lang.Object ref = price_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        price_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 总价(分)
+     * </pre>
+     *
+     * <code>string price = 14;</code>
+     * @return The bytes for price.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPriceBytes() {
+      java.lang.Object ref = price_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        price_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int PROJECTS_FIELD_NUMBER = 27;
@@ -7567,8 +7610,8 @@ public final class ThalloMedicalAdvice {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalAdvice_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 13, medicalAdvice_);
       }
-      if (price_ != 0) {
-        output.writeInt32(14, price_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(price_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, price_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 15, name_);
@@ -7644,9 +7687,8 @@ public final class ThalloMedicalAdvice {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalAdvice_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, medicalAdvice_);
       }
-      if (price_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, price_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(price_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, price_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, name_);
@@ -7716,8 +7758,8 @@ public final class ThalloMedicalAdvice {
           .equals(other.getHospitalBed())) return false;
       if (!getMedicalAdvice()
           .equals(other.getMedicalAdvice())) return false;
-      if (getPrice()
-          != other.getPrice()) return false;
+      if (!getPrice()
+          .equals(other.getPrice())) return false;
       if (!getProjectsList()
           .equals(other.getProjectsList())) return false;
       if (!getName()
@@ -7772,7 +7814,7 @@ public final class ThalloMedicalAdvice {
       hash = (37 * hash) + MEDICAL_ADVICE_FIELD_NUMBER;
       hash = (53 * hash) + getMedicalAdvice().hashCode();
       hash = (37 * hash) + PRICE_FIELD_NUMBER;
-      hash = (53 * hash) + getPrice();
+      hash = (53 * hash) + getPrice().hashCode();
       if (getProjectsCount() > 0) {
         hash = (37 * hash) + PROJECTS_FIELD_NUMBER;
         hash = (53 * hash) + getProjectsList().hashCode();
@@ -7936,7 +7978,7 @@ public final class ThalloMedicalAdvice {
         ward_ = "";
         hospitalBed_ = "";
         medicalAdvice_ = "";
-        price_ = 0;
+        price_ = "";
         if (projectsBuilder_ == null) {
           projects_ = java.util.Collections.emptyList();
         } else {
@@ -8163,8 +8205,10 @@ public final class ThalloMedicalAdvice {
           bitField0_ |= 0x00000800;
           onChanged();
         }
-        if (other.getPrice() != 0) {
-          setPrice(other.getPrice());
+        if (!other.getPrice().isEmpty()) {
+          price_ = other.price_;
+          bitField0_ |= 0x00001000;
+          onChanged();
         }
         if (projectsBuilder_ == null) {
           if (!other.projects_.isEmpty()) {
@@ -8316,11 +8360,11 @@ public final class ThalloMedicalAdvice {
                 bitField0_ |= 0x00000800;
                 break;
               } // case 106
-              case 112: {
-                price_ = input.readInt32();
+              case 114: {
+                price_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00001000;
                 break;
-              } // case 112
+              } // case 114
               case 122: {
                 name_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00004000;
@@ -9387,30 +9431,60 @@ public final class ThalloMedicalAdvice {
         return this;
       }
 
-      private int price_ ;
+      private java.lang.Object price_ = "";
       /**
        * <pre>
        * 总价(分)
        * </pre>
        *
-       * <code>int32 price = 14;</code>
+       * <code>string price = 14;</code>
        * @return The price.
        */
-      @java.lang.Override
-      public int getPrice() {
-        return price_;
+      public java.lang.String getPrice() {
+        java.lang.Object ref = price_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          price_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        * 总价(分)
        * </pre>
        *
-       * <code>int32 price = 14;</code>
+       * <code>string price = 14;</code>
+       * @return The bytes for price.
+       */
+      public com.google.protobuf.ByteString
+          getPriceBytes() {
+        java.lang.Object ref = price_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          price_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 总价(分)
+       * </pre>
+       *
+       * <code>string price = 14;</code>
        * @param value The price to set.
        * @return This builder for chaining.
        */
-      public Builder setPrice(int value) {
-
+      public Builder setPrice(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         price_ = value;
         bitField0_ |= 0x00001000;
         onChanged();
@@ -9421,12 +9495,30 @@ public final class ThalloMedicalAdvice {
        * 总价(分)
        * </pre>
        *
-       * <code>int32 price = 14;</code>
+       * <code>string price = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearPrice() {
+        price_ = getDefaultInstance().getPrice();
         bitField0_ = (bitField0_ & ~0x00001000);
-        price_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 总价(分)
+       * </pre>
+       *
+       * <code>string price = 14;</code>
+       * @param value The bytes for price to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPriceBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        price_ = value;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -17367,7 +17459,7 @@ public final class ThalloMedicalAdvice {
       "rn_medicine_diagnosis\030\010 \001(\t\022\"\n\032chinese_m" +
       "edicine_diagnosis\030\t \001(\t\022\014\n\004ward\030\n \001(\t\022\024\n" +
       "\014hospital_bed\030\014 \001(\t\022\026\n\016medical_advice\030\r " +
-      "\001(\t\022\r\n\005price\030\016 \001(\005\0222\n\010projects\030\033 \003(\0132 .t" +
+      "\001(\t\022\r\n\005price\030\016 \001(\t\0222\n\010projects\030\033 \003(\0132 .t" +
       "hallo.ExternalTreatmentProject\022\014\n\004name\030\017" +
       " \001(\t\022\r\n\005phone\030\022 \001(\t\022\016\n\006gender\030\020 \001(\005\022\017\n\007i" +
       "d_card\030\032 \001(\t\022\020\n\010birthday\030\021 \001(\t\022\023\n\013create" +
