@@ -82,7 +82,7 @@ message ServiceProjectListRequest {
   int64 page_size = 2; // 每页数量
   string mechanism_code = 3; // 机构code
   int64 service_type = 4; // 服务类型 1外治2检查3问诊
-  string dict_code = 5; // 类型编码
+  repeated string dict_code = 5; // 类型编码
   string dict_name = 6; // 类型名称
   string service_name = 7; // 服务名称
   int64 status = 8; //状态， 1启用  -1停用
