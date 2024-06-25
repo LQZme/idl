@@ -81,6 +81,10 @@ func (m *Department) validate(all bool) error {
 
 	// no validation rules for UpdateTime
 
+	// no validation rules for IdCard
+
+	// no validation rules for Address
+
 	if len(errors) > 0 {
 		return DepartmentMultiError(errors)
 	}
@@ -937,6 +941,10 @@ func (m *DepartmentAddRequest) validate(all bool) error {
 
 	// no validation rules for Remark
 
+	// no validation rules for IdCard
+
+	// no validation rules for Address
+
 	if len(errors) > 0 {
 		return DepartmentAddRequestMultiError(errors)
 	}
@@ -1052,6 +1060,10 @@ func (m *DepartmentUpdateRequest) validate(all bool) error {
 	// no validation rules for Remark
 
 	// no validation rules for Updater
+
+	// no validation rules for IdCard
+
+	// no validation rules for Address
 
 	if len(errors) > 0 {
 		return DepartmentUpdateRequestMultiError(errors)

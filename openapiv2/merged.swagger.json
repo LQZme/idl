@@ -25054,6 +25054,10 @@
 		},
 		"departmentDepartmentAddRequest": {
 			"properties": {
+				"address": {
+					"title": "地址",
+					"type": "string"
+				},
 				"attributes_code": {
 					"items": {
 						"type": "string"
@@ -25071,6 +25075,10 @@
 				},
 				"department_name": {
 					"title": "科室名称",
+					"type": "string"
+				},
+				"id_card": {
+					"title": "身份证",
 					"type": "string"
 				},
 				"img": {
@@ -25224,6 +25232,10 @@
 		},
 		"departmentDepartmentUpdateRequest": {
 			"properties": {
+				"address": {
+					"title": "地址",
+					"type": "string"
+				},
 				"attributes_code": {
 					"items": {
 						"type": "string"
@@ -25241,6 +25253,10 @@
 				},
 				"id": {
 					"format": "int64",
+					"type": "string"
+				},
+				"id_card": {
+					"title": "身份证",
 					"type": "string"
 				},
 				"img": {
