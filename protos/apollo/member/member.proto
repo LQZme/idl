@@ -12,16 +12,9 @@ import "validate/validate.proto";
 
 service MemberService {
 	// 获取机构下所有用户列表
-	rpc MemberList (ListRequest) returns (ListResponse) {
-		option (google.api.http) = {
-			get: "/v1/member/list"
-		};
-	};
-
-	// 获取机构下绑定科室的用户列表
 	rpc MemberListByDepartment (MemberListByDepartmentRequest) returns (MemberListByDepartmentResponse) {
 		option (google.api.http) = {
-			get: "/v1/member/department_list"
+			get: "/v1/member/list"
 		};
 	};
 
