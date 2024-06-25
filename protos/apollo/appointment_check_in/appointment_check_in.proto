@@ -50,6 +50,9 @@ service AppointmentCheckInService {
   // 根据医生返回医生名下的预约信息
   rpc GetByDoctor(GetByDoctorRequest) returns(ListResponse) {};
 
+  // 根据范围日期返回已预约的总数
+  rpc GetTicketByRangeDate(GetTicketByRangeDateRequest) returns(GetTicketByRangeDateResponse) {};
+
   // 患者档案信息
   rpc GetPatientInfo(data.medical.QueryTMedicalRecordUserInfoRequest) returns(GetPatientInfoResponse) {
     option (google.api.http) = {
@@ -235,4 +238,20 @@ message PatientList {
   data.medical.TMedicalRecordUserInfo items = 1; // 患者档案信息
   string visit_record = 2; // 就诊记录
   int64 age = 3; // 年龄
+}
+
+message GetTicketByRangeDateRequest {
+  string start_date = 1; // 开始日期
+  string end_date = 2; // 结束日期
+  string mechanism_code = 3; // 机构code
+  string dept_id = 4; // 科室id
+}
+
+message GetTicketByRangeDateResponse {
+  repeated AppointmentTickets appointment_tickets = 1; // 已预约的数量
+}
+
+message AppointmentTickets {
+  string date = 1; // 日期
+  int64 appointment_count = 2; // 已预约的数量
 }
