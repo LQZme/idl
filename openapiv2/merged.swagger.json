@@ -12916,11 +12916,26 @@
 		"/v1/mechanism": {
 			"get": {
 				"operationId": "MiniProgramService_GetMechanism",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "appointment",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
+					}
+				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/mini_programMechanismResponse"
+							"$ref": "#/definitions/mechanism_infoGetMechanismInfoResponse"
 						}
 					},
 					"default": {
@@ -13447,6 +13462,12 @@
 						"format": "int64",
 						"in": "query",
 						"name": "appointment",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"in": "query",
+						"name": "name",
 						"required": false,
 						"type": "string"
 					}
@@ -43969,29 +43990,6 @@
 				},
 				"token": {
 					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"mini_programMechanismInfo": {
-			"properties": {
-				"mechanism_code": {
-					"type": "string"
-				},
-				"mechanism_name": {
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"mini_programMechanismResponse": {
-			"properties": {
-				"mechanism_info": {
-					"items": {
-						"$ref": "#/definitions/mini_programMechanismInfo",
-						"type": "object"
-					},
-					"type": "array"
 				}
 			},
 			"type": "object"
