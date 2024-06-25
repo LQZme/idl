@@ -33,7 +33,9 @@ type PatientServiceClient interface {
 	// 新建患者档案
 	CreateUpdatePatientArchives(ctx context.Context, in *CreateUpdatePatientArchivesRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 通过患者id获取患者基本信息数据
-	GetPatientArchivesInfo(ctx context.Context, in *data.GetTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.TMedicalRecordUserInfo, error)
+	GetPatientArchivesInfo(ctx context.Context, in *data.GetTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*PatientArchives, error)
+	// 获取患者档案列表
+	ListPatientArchives(ctx context.Context, in *ListPatientArchivesRequest, opts ...grpc.CallOption) (*LisPatientArchivesResponse, error)
 }
 
 type patientServiceClient struct {
@@ -80,9 +82,18 @@ func (c *patientServiceClient) CreateUpdatePatientArchives(ctx context.Context, 
 	return out, nil
 }
 
-func (c *patientServiceClient) GetPatientArchivesInfo(ctx context.Context, in *data.GetTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.TMedicalRecordUserInfo, error) {
-	out := new(data.TMedicalRecordUserInfo)
+func (c *patientServiceClient) GetPatientArchivesInfo(ctx context.Context, in *data.GetTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*PatientArchives, error) {
+	out := new(PatientArchives)
 	err := c.cc.Invoke(ctx, "/zeus.patient.PatientService/GetPatientArchivesInfo", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *patientServiceClient) ListPatientArchives(ctx context.Context, in *ListPatientArchivesRequest, opts ...grpc.CallOption) (*LisPatientArchivesResponse, error) {
+	out := new(LisPatientArchivesResponse)
+	err := c.cc.Invoke(ctx, "/zeus.patient.PatientService/ListPatientArchives", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -102,7 +113,9 @@ type PatientServiceServer interface {
 	// 新建患者档案
 	CreateUpdatePatientArchives(context.Context, *CreateUpdatePatientArchivesRequest) (*emptypb.Empty, error)
 	// 通过患者id获取患者基本信息数据
-	GetPatientArchivesInfo(context.Context, *data.GetTMedicalRecordUserInfoRequest) (*data.TMedicalRecordUserInfo, error)
+	GetPatientArchivesInfo(context.Context, *data.GetTMedicalRecordUserInfoRequest) (*PatientArchives, error)
+	// 获取患者档案列表
+	ListPatientArchives(context.Context, *ListPatientArchivesRequest) (*LisPatientArchivesResponse, error)
 	mustEmbedUnimplementedPatientServiceServer()
 }
 
@@ -122,8 +135,11 @@ func (UnimplementedPatientServiceServer) OutpatientMedicalRecordInfo(context.Con
 func (UnimplementedPatientServiceServer) CreateUpdatePatientArchives(context.Context, *CreateUpdatePatientArchivesRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdatePatientArchives not implemented")
 }
-func (UnimplementedPatientServiceServer) GetPatientArchivesInfo(context.Context, *data.GetTMedicalRecordUserInfoRequest) (*data.TMedicalRecordUserInfo, error) {
+func (UnimplementedPatientServiceServer) GetPatientArchivesInfo(context.Context, *data.GetTMedicalRecordUserInfoRequest) (*PatientArchives, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetPatientArchivesInfo not implemented")
+}
+func (UnimplementedPatientServiceServer) ListPatientArchives(context.Context, *ListPatientArchivesRequest) (*LisPatientArchivesResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ListPatientArchives not implemented")
 }
 func (UnimplementedPatientServiceServer) mustEmbedUnimplementedPatientServiceServer() {}
 
@@ -228,6 +244,24 @@ func _PatientService_GetPatientArchivesInfo_Handler(srv interface{}, ctx context
 	return interceptor(ctx, in, info, handler)
 }
 
+func _PatientService_ListPatientArchives_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ListPatientArchivesRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PatientServiceServer).ListPatientArchives(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.patient.PatientService/ListPatientArchives",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PatientServiceServer).ListPatientArchives(ctx, req.(*ListPatientArchivesRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // PatientService_ServiceDesc is the grpc.ServiceDesc for PatientService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -254,6 +288,10 @@ var PatientService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetPatientArchivesInfo",
 			Handler:    _PatientService_GetPatientArchivesInfo_Handler,
+		},
+		{
+			MethodName: "ListPatientArchives",
+			Handler:    _PatientService_ListPatientArchives_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
