@@ -19333,8 +19333,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"properties": {},
-							"type": "object"
+							"$ref": "#/definitions/gaeaSaveResponse"
 						}
 					},
 					"default": {
@@ -19345,39 +19344,6 @@
 					}
 				},
 				"summary": "药品入库接口",
-				"tags": [
-					"MedicamentStoreService"
-				]
-			}
-		},
-		"/v1/store_batch/validate": {
-			"post": {
-				"operationId": "MedicamentStoreService_Validate",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/gaeaMedicamentStoreBatchAddRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/gaeaValidateResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "校验接口  判断入库明细中相同机构，药房，批次编号，药品code,厂家，产地的有效期是否一致 不一致返回库里的有效期",
 				"tags": [
 					"MedicamentStoreService"
 				]
@@ -30410,6 +30376,55 @@
 			},
 			"type": "object"
 		},
+		"gaeaSaveItem": {
+			"properties": {
+				"batchNo": {
+					"title": "批次号",
+					"type": "string"
+				},
+				"departmentCode": {
+					"title": "药房code",
+					"type": "string"
+				},
+				"expirationDate": {
+					"title": "有效期至",
+					"type": "string"
+				},
+				"mechanismCode": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"medicamentCode": {
+					"title": "药品code",
+					"type": "string"
+				},
+				"originPlace": {
+					"title": "产地",
+					"type": "string"
+				},
+				"producer": {
+					"title": "生产厂家",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaSaveResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/gaeaSaveItem",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"success": {
+					"title": "是否校验通过标识 true 通过 false 不通过",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"gaeaStatisticsListResponse": {
 			"properties": {
 				"items": {
@@ -30555,55 +30570,6 @@
 					"format": "int32",
 					"title": "总条数",
 					"type": "integer"
-				}
-			},
-			"type": "object"
-		},
-		"gaeaValidateItem": {
-			"properties": {
-				"batchNo": {
-					"title": "批次号",
-					"type": "string"
-				},
-				"departmentCode": {
-					"title": "药房code",
-					"type": "string"
-				},
-				"expirationDate": {
-					"title": "有效期至",
-					"type": "string"
-				},
-				"mechanismCode": {
-					"title": "机构code",
-					"type": "string"
-				},
-				"medicamentCode": {
-					"title": "药品code",
-					"type": "string"
-				},
-				"originPlace": {
-					"title": "产地",
-					"type": "string"
-				},
-				"producer": {
-					"title": "生产厂家",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"gaeaValidateResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/gaeaValidateItem",
-						"type": "object"
-					},
-					"type": "array"
-				},
-				"success": {
-					"title": "是否校验通过标识 true 通过 false 不通过",
-					"type": "string"
 				}
 			},
 			"type": "object"
