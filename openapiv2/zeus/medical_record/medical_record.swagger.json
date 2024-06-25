@@ -1379,6 +1379,10 @@
             "format": "int32"
           },
           "title": "执行id列表(project detail id)"
+        },
+        "price": {
+          "type": "string",
+          "title": "价格"
         }
       }
     },
