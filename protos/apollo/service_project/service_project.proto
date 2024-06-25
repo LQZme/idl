@@ -56,8 +56,6 @@ service ServiceProjectService {
       get: "/v1/service_project"
     };
   }
-
-
 }
 
 // 服务项目表

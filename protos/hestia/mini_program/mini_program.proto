@@ -115,6 +115,7 @@ message TicketInfo {
   int64 total_ticket =8; //剩余总票数
   string registration_type_name = 9; //挂号类型
   string room_name = 10; //诊室
+  float price = 11; //价格
 }
 
 message TickerTimeInfo {
