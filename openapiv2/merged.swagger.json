@@ -30102,6 +30102,9 @@
 					"format": "int32",
 					"type": "integer"
 				},
+				"deliver_user": {
+					"type": "string"
+				},
 				"department_name": {
 					"type": "string"
 				},

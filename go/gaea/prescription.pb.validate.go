@@ -3205,6 +3205,8 @@ func (m *PrescriptionGetPrintDataResponse) validate(all bool) error {
 
 	// no validation rules for WesternDiagnosis
 
+	// no validation rules for DeliverUser
+
 	for idx, item := range m.GetDrugs() {
 		_, _ = idx, item
 

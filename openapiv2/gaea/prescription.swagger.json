@@ -708,6 +708,9 @@
         "western_diagnosis": {
           "type": "string"
         },
+        "deliver_user": {
+          "type": "string"
+        },
         "drugs": {
           "type": "array",
           "items": {
