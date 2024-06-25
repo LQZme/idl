@@ -12,7 +12,7 @@ service InquiryDictService {
   // 问询字典列表
   rpc List(google.protobuf.Empty) returns(InquiryDictResponse) {
     option (google.api.http) = {
-      get: "/v1/check_dict"
+      get: "/v1/inquiry_dict"
     };
   };
 }
