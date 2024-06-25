@@ -39,7 +39,7 @@ service PrescriptionService {
   };
 
   // 更新处方状态
-  rpc UpdateState(PrescriptionUpdateStateRequest) returns(google.protobuf.Empty) {
+  rpc UpdateState(PrescriptionUpdateStateRequest) returns(PrescriptionUpdateStateResponse) {
     option (google.api.http) = {
       put: "/v1/prescription/state"
       body: "*"
@@ -286,7 +286,7 @@ message PrescriptionUpdateStateRequest {
 }
 
 message PrescriptionUpdateStateResponse {
-
+  string err_msg = 1;
 }
 
 message PrescriptionDrugListRequest {
