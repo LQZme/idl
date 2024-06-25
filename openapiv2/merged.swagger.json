@@ -12645,6 +12645,29 @@
 				]
 			}
 		},
+		"/v1/inquiry_dict": {
+			"get": {
+				"operationId": "InquiryDictService_List",
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/inquiry_dictInquiryDictResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "问询字典列表",
+				"tags": [
+					"InquiryDictService"
+				]
+			}
+		},
 		"/v1/inspection_item": {
 			"get": {
 				"operationId": "InspectionItemService_List",
@@ -31213,6 +31236,53 @@
 				"region_name": {
 					"title": "区域名称",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"inquiry_dictInquiryDict": {
+			"properties": {
+				"enable": {
+					"format": "int64",
+					"title": "状态 1开启 -1停用",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"inquiry_code": {
+					"title": "唯一标识",
+					"type": "string"
+				},
+				"inquiry_name": {
+					"title": "检查名称",
+					"type": "string"
+				},
+				"operation_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"operator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				}
+			},
+			"title": "问询字典表",
+			"type": "object"
+		},
+		"inquiry_dictInquiryDictResponse": {
+			"properties": {
+				"item": {
+					"items": {
+						"$ref": "#/definitions/inquiry_dictInquiryDict",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
