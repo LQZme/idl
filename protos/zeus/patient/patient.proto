@@ -53,7 +53,7 @@ service PatientService {
   //获取患者档案列表
   rpc ListPatientArchives(ListPatientArchivesRequest) returns (LisPatientArchivesResponse) {
     option (google.api.http) = {
-      get: "/v1/patient/archives/{patientId}"
+      get: "/v1/patient/archives/list"
     };
   };
 }
