@@ -45211,20 +45211,8 @@
 					"title": "详细住址",
 					"type": "string"
 				},
-				"address_type": {
-					"title": "常住类型",
-					"type": "string"
-				},
-				"birth_place": {
-					"title": "出生地",
-					"type": "string"
-				},
 				"birthday": {
 					"title": "生日（出生日期）",
-					"type": "string"
-				},
-				"card_type": {
-					"title": "证件类型",
 					"type": "string"
 				},
 				"city": {
@@ -45234,14 +45222,6 @@
 				"city_id": {
 					"format": "int64",
 					"title": "市id",
-					"type": "string"
-				},
-				"contact": {
-					"title": "联系人",
-					"type": "string"
-				},
-				"contact_phone": {
-					"title": "联系人电话",
 					"type": "string"
 				},
 				"county": {
@@ -45257,37 +45237,9 @@
 					"title": "创建时间",
 					"type": "string"
 				},
-				"current_address": {
-					"title": "现地址",
-					"type": "string"
-				},
-				"current_address_add": {
-					"title": "现地址(补充)",
-					"type": "string"
-				},
-				"education": {
-					"title": "文化程度",
-					"type": "string"
-				},
-				"email": {
-					"title": "邮箱",
-					"type": "string"
-				},
 				"gender": {
 					"format": "int64",
 					"title": "性别, 1男 2女",
-					"type": "string"
-				},
-				"hometown": {
-					"title": "籍贯",
-					"type": "string"
-				},
-				"hometown_address": {
-					"title": "户籍地址",
-					"type": "string"
-				},
-				"hometown_address_add": {
-					"title": "户籍地址（补充）",
 					"type": "string"
 				},
 				"id": {
@@ -45302,20 +45254,8 @@
 					"title": "住院ID",
 					"type": "string"
 				},
-				"marry_status": {
-					"title": "婚姻状况",
-					"type": "string"
-				},
 				"name": {
 					"title": "姓名",
-					"type": "string"
-				},
-				"nation": {
-					"title": "民族",
-					"type": "string"
-				},
-				"nationality": {
-					"title": "国籍",
 					"type": "string"
 				},
 				"occupation": {
@@ -45341,14 +45281,6 @@
 				"province_id": {
 					"format": "int64",
 					"title": "省id",
-					"type": "string"
-				},
-				"relationship": {
-					"title": "关系",
-					"type": "string"
-				},
-				"work_unit": {
-					"title": "工作单位",
 					"type": "string"
 				}
 			},
