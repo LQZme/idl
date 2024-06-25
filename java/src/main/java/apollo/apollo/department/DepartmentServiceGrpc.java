@@ -232,27 +232,27 @@ public final class DepartmentServiceGrpc {
     return getDepartmentAttributesListMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<apollo.department.DepartmentClass.attributesDepartmentListRequest,
+  private static volatile io.grpc.MethodDescriptor<apollo.department.DepartmentClass.AttributesDepartmentListRequest,
       apollo.department.DepartmentClass.DepartmentListResponse> getAttributesDepartmentListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "AttributesDepartmentList",
-      requestType = apollo.department.DepartmentClass.attributesDepartmentListRequest.class,
+      requestType = apollo.department.DepartmentClass.AttributesDepartmentListRequest.class,
       responseType = apollo.department.DepartmentClass.DepartmentListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<apollo.department.DepartmentClass.attributesDepartmentListRequest,
+  public static io.grpc.MethodDescriptor<apollo.department.DepartmentClass.AttributesDepartmentListRequest,
       apollo.department.DepartmentClass.DepartmentListResponse> getAttributesDepartmentListMethod() {
-    io.grpc.MethodDescriptor<apollo.department.DepartmentClass.attributesDepartmentListRequest, apollo.department.DepartmentClass.DepartmentListResponse> getAttributesDepartmentListMethod;
+    io.grpc.MethodDescriptor<apollo.department.DepartmentClass.AttributesDepartmentListRequest, apollo.department.DepartmentClass.DepartmentListResponse> getAttributesDepartmentListMethod;
     if ((getAttributesDepartmentListMethod = DepartmentServiceGrpc.getAttributesDepartmentListMethod) == null) {
       synchronized (DepartmentServiceGrpc.class) {
         if ((getAttributesDepartmentListMethod = DepartmentServiceGrpc.getAttributesDepartmentListMethod) == null) {
           DepartmentServiceGrpc.getAttributesDepartmentListMethod = getAttributesDepartmentListMethod =
-              io.grpc.MethodDescriptor.<apollo.department.DepartmentClass.attributesDepartmentListRequest, apollo.department.DepartmentClass.DepartmentListResponse>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.department.DepartmentClass.AttributesDepartmentListRequest, apollo.department.DepartmentClass.DepartmentListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "AttributesDepartmentList"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.department.DepartmentClass.attributesDepartmentListRequest.getDefaultInstance()))
+                  apollo.department.DepartmentClass.AttributesDepartmentListRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.department.DepartmentClass.DepartmentListResponse.getDefaultInstance()))
               .setSchemaDescriptor(new DepartmentServiceMethodDescriptorSupplier("AttributesDepartmentList"))
@@ -386,7 +386,7 @@ public final class DepartmentServiceGrpc {
      * 科室属性获取科室
      * </pre>
      */
-    public void attributesDepartmentList(apollo.department.DepartmentClass.attributesDepartmentListRequest request,
+    public void attributesDepartmentList(apollo.department.DepartmentClass.AttributesDepartmentListRequest request,
         io.grpc.stub.StreamObserver<apollo.department.DepartmentClass.DepartmentListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getAttributesDepartmentListMethod(), responseObserver);
     }
@@ -446,7 +446,7 @@ public final class DepartmentServiceGrpc {
             getAttributesDepartmentListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                apollo.department.DepartmentClass.attributesDepartmentListRequest,
+                apollo.department.DepartmentClass.AttributesDepartmentListRequest,
                 apollo.department.DepartmentClass.DepartmentListResponse>(
                   this, METHODID_ATTRIBUTES_DEPARTMENT_LIST)))
           .build();
@@ -549,7 +549,7 @@ public final class DepartmentServiceGrpc {
      * 科室属性获取科室
      * </pre>
      */
-    public void attributesDepartmentList(apollo.department.DepartmentClass.attributesDepartmentListRequest request,
+    public void attributesDepartmentList(apollo.department.DepartmentClass.AttributesDepartmentListRequest request,
         io.grpc.stub.StreamObserver<apollo.department.DepartmentClass.DepartmentListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getAttributesDepartmentListMethod(), getCallOptions()), request, responseObserver);
@@ -645,7 +645,7 @@ public final class DepartmentServiceGrpc {
      * 科室属性获取科室
      * </pre>
      */
-    public apollo.department.DepartmentClass.DepartmentListResponse attributesDepartmentList(apollo.department.DepartmentClass.attributesDepartmentListRequest request) {
+    public apollo.department.DepartmentClass.DepartmentListResponse attributesDepartmentList(apollo.department.DepartmentClass.AttributesDepartmentListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getAttributesDepartmentListMethod(), getCallOptions(), request);
     }
@@ -748,7 +748,7 @@ public final class DepartmentServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.department.DepartmentClass.DepartmentListResponse> attributesDepartmentList(
-        apollo.department.DepartmentClass.attributesDepartmentListRequest request) {
+        apollo.department.DepartmentClass.AttributesDepartmentListRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getAttributesDepartmentListMethod(), getCallOptions()), request);
     }
@@ -809,7 +809,7 @@ public final class DepartmentServiceGrpc {
               (io.grpc.stub.StreamObserver<apollo.department.DepartmentClass.DepartmentAttributesListResponse>) responseObserver);
           break;
         case METHODID_ATTRIBUTES_DEPARTMENT_LIST:
-          serviceImpl.attributesDepartmentList((apollo.department.DepartmentClass.attributesDepartmentListRequest) request,
+          serviceImpl.attributesDepartmentList((apollo.department.DepartmentClass.AttributesDepartmentListRequest) request,
               (io.grpc.stub.StreamObserver<apollo.department.DepartmentClass.DepartmentListResponse>) responseObserver);
           break;
         default:

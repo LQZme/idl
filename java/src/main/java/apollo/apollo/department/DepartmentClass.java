@@ -17211,8 +17211,8 @@ public final class DepartmentClass {
 
   }
 
-  public interface attributesDepartmentListRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.department.attributesDepartmentListRequest)
+  public interface AttributesDepartmentListRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.department.AttributesDepartmentListRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -17260,18 +17260,18 @@ public final class DepartmentClass {
    * 科室属性获取科室请求
    * </pre>
    *
-   * Protobuf type {@code apollo.department.attributesDepartmentListRequest}
+   * Protobuf type {@code apollo.department.AttributesDepartmentListRequest}
    */
-  public static final class attributesDepartmentListRequest extends
+  public static final class AttributesDepartmentListRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.department.attributesDepartmentListRequest)
-      attributesDepartmentListRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:apollo.department.AttributesDepartmentListRequest)
+      AttributesDepartmentListRequestOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use attributesDepartmentListRequest.newBuilder() to construct.
-    private attributesDepartmentListRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use AttributesDepartmentListRequest.newBuilder() to construct.
+    private AttributesDepartmentListRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private attributesDepartmentListRequest() {
+    private AttributesDepartmentListRequest() {
       attributesCode_ = "";
       mechanismCode_ = "";
     }
@@ -17280,20 +17280,20 @@ public final class DepartmentClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new attributesDepartmentListRequest();
+      return new AttributesDepartmentListRequest();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.department.DepartmentClass.internal_static_apollo_department_attributesDepartmentListRequest_descriptor;
+      return apollo.department.DepartmentClass.internal_static_apollo_department_AttributesDepartmentListRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.department.DepartmentClass.internal_static_apollo_department_attributesDepartmentListRequest_fieldAccessorTable
+      return apollo.department.DepartmentClass.internal_static_apollo_department_AttributesDepartmentListRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              apollo.department.DepartmentClass.attributesDepartmentListRequest.class, apollo.department.DepartmentClass.attributesDepartmentListRequest.Builder.class);
+              apollo.department.DepartmentClass.AttributesDepartmentListRequest.class, apollo.department.DepartmentClass.AttributesDepartmentListRequest.Builder.class);
     }
 
     public static final int ATTRIBUTES_CODE_FIELD_NUMBER = 1;
@@ -17435,10 +17435,10 @@ public final class DepartmentClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof apollo.department.DepartmentClass.attributesDepartmentListRequest)) {
+      if (!(obj instanceof apollo.department.DepartmentClass.AttributesDepartmentListRequest)) {
         return super.equals(obj);
       }
-      apollo.department.DepartmentClass.attributesDepartmentListRequest other = (apollo.department.DepartmentClass.attributesDepartmentListRequest) obj;
+      apollo.department.DepartmentClass.AttributesDepartmentListRequest other = (apollo.department.DepartmentClass.AttributesDepartmentListRequest) obj;
 
       if (!getAttributesCode()
           .equals(other.getAttributesCode())) return false;
@@ -17464,44 +17464,44 @@ public final class DepartmentClass {
       return hash;
     }
 
-    public static apollo.department.DepartmentClass.attributesDepartmentListRequest parseFrom(
+    public static apollo.department.DepartmentClass.AttributesDepartmentListRequest parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.department.DepartmentClass.attributesDepartmentListRequest parseFrom(
+    public static apollo.department.DepartmentClass.AttributesDepartmentListRequest parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.department.DepartmentClass.attributesDepartmentListRequest parseFrom(
+    public static apollo.department.DepartmentClass.AttributesDepartmentListRequest parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.department.DepartmentClass.attributesDepartmentListRequest parseFrom(
+    public static apollo.department.DepartmentClass.AttributesDepartmentListRequest parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.department.DepartmentClass.attributesDepartmentListRequest parseFrom(byte[] data)
+    public static apollo.department.DepartmentClass.AttributesDepartmentListRequest parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.department.DepartmentClass.attributesDepartmentListRequest parseFrom(
+    public static apollo.department.DepartmentClass.AttributesDepartmentListRequest parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.department.DepartmentClass.attributesDepartmentListRequest parseFrom(java.io.InputStream input)
+    public static apollo.department.DepartmentClass.AttributesDepartmentListRequest parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.department.DepartmentClass.attributesDepartmentListRequest parseFrom(
+    public static apollo.department.DepartmentClass.AttributesDepartmentListRequest parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -17509,26 +17509,26 @@ public final class DepartmentClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static apollo.department.DepartmentClass.attributesDepartmentListRequest parseDelimitedFrom(java.io.InputStream input)
+    public static apollo.department.DepartmentClass.AttributesDepartmentListRequest parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static apollo.department.DepartmentClass.attributesDepartmentListRequest parseDelimitedFrom(
+    public static apollo.department.DepartmentClass.AttributesDepartmentListRequest parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static apollo.department.DepartmentClass.attributesDepartmentListRequest parseFrom(
+    public static apollo.department.DepartmentClass.AttributesDepartmentListRequest parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.department.DepartmentClass.attributesDepartmentListRequest parseFrom(
+    public static apollo.department.DepartmentClass.AttributesDepartmentListRequest parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -17541,7 +17541,7 @@ public final class DepartmentClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(apollo.department.DepartmentClass.attributesDepartmentListRequest prototype) {
+    public static Builder newBuilder(apollo.department.DepartmentClass.AttributesDepartmentListRequest prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -17561,26 +17561,26 @@ public final class DepartmentClass {
      * 科室属性获取科室请求
      * </pre>
      *
-     * Protobuf type {@code apollo.department.attributesDepartmentListRequest}
+     * Protobuf type {@code apollo.department.AttributesDepartmentListRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.department.attributesDepartmentListRequest)
-        apollo.department.DepartmentClass.attributesDepartmentListRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:apollo.department.AttributesDepartmentListRequest)
+        apollo.department.DepartmentClass.AttributesDepartmentListRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.department.DepartmentClass.internal_static_apollo_department_attributesDepartmentListRequest_descriptor;
+        return apollo.department.DepartmentClass.internal_static_apollo_department_AttributesDepartmentListRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.department.DepartmentClass.internal_static_apollo_department_attributesDepartmentListRequest_fieldAccessorTable
+        return apollo.department.DepartmentClass.internal_static_apollo_department_AttributesDepartmentListRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                apollo.department.DepartmentClass.attributesDepartmentListRequest.class, apollo.department.DepartmentClass.attributesDepartmentListRequest.Builder.class);
+                apollo.department.DepartmentClass.AttributesDepartmentListRequest.class, apollo.department.DepartmentClass.AttributesDepartmentListRequest.Builder.class);
       }
 
-      // Construct using apollo.department.DepartmentClass.attributesDepartmentListRequest.newBuilder()
+      // Construct using apollo.department.DepartmentClass.AttributesDepartmentListRequest.newBuilder()
       private Builder() {
 
       }
@@ -17602,17 +17602,17 @@ public final class DepartmentClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.department.DepartmentClass.internal_static_apollo_department_attributesDepartmentListRequest_descriptor;
+        return apollo.department.DepartmentClass.internal_static_apollo_department_AttributesDepartmentListRequest_descriptor;
       }
 
       @java.lang.Override
-      public apollo.department.DepartmentClass.attributesDepartmentListRequest getDefaultInstanceForType() {
-        return apollo.department.DepartmentClass.attributesDepartmentListRequest.getDefaultInstance();
+      public apollo.department.DepartmentClass.AttributesDepartmentListRequest getDefaultInstanceForType() {
+        return apollo.department.DepartmentClass.AttributesDepartmentListRequest.getDefaultInstance();
       }
 
       @java.lang.Override
-      public apollo.department.DepartmentClass.attributesDepartmentListRequest build() {
-        apollo.department.DepartmentClass.attributesDepartmentListRequest result = buildPartial();
+      public apollo.department.DepartmentClass.AttributesDepartmentListRequest build() {
+        apollo.department.DepartmentClass.AttributesDepartmentListRequest result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -17620,14 +17620,14 @@ public final class DepartmentClass {
       }
 
       @java.lang.Override
-      public apollo.department.DepartmentClass.attributesDepartmentListRequest buildPartial() {
-        apollo.department.DepartmentClass.attributesDepartmentListRequest result = new apollo.department.DepartmentClass.attributesDepartmentListRequest(this);
+      public apollo.department.DepartmentClass.AttributesDepartmentListRequest buildPartial() {
+        apollo.department.DepartmentClass.AttributesDepartmentListRequest result = new apollo.department.DepartmentClass.AttributesDepartmentListRequest(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(apollo.department.DepartmentClass.attributesDepartmentListRequest result) {
+      private void buildPartial0(apollo.department.DepartmentClass.AttributesDepartmentListRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.attributesCode_ = attributesCode_;
@@ -17671,16 +17671,16 @@ public final class DepartmentClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.department.DepartmentClass.attributesDepartmentListRequest) {
-          return mergeFrom((apollo.department.DepartmentClass.attributesDepartmentListRequest)other);
+        if (other instanceof apollo.department.DepartmentClass.AttributesDepartmentListRequest) {
+          return mergeFrom((apollo.department.DepartmentClass.AttributesDepartmentListRequest)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(apollo.department.DepartmentClass.attributesDepartmentListRequest other) {
-        if (other == apollo.department.DepartmentClass.attributesDepartmentListRequest.getDefaultInstance()) return this;
+      public Builder mergeFrom(apollo.department.DepartmentClass.AttributesDepartmentListRequest other) {
+        if (other == apollo.department.DepartmentClass.AttributesDepartmentListRequest.getDefaultInstance()) return this;
         if (!other.getAttributesCode().isEmpty()) {
           attributesCode_ = other.attributesCode_;
           bitField0_ |= 0x00000001;
@@ -17940,23 +17940,23 @@ public final class DepartmentClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:apollo.department.attributesDepartmentListRequest)
+      // @@protoc_insertion_point(builder_scope:apollo.department.AttributesDepartmentListRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:apollo.department.attributesDepartmentListRequest)
-    private static final apollo.department.DepartmentClass.attributesDepartmentListRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:apollo.department.AttributesDepartmentListRequest)
+    private static final apollo.department.DepartmentClass.AttributesDepartmentListRequest DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new apollo.department.DepartmentClass.attributesDepartmentListRequest();
+      DEFAULT_INSTANCE = new apollo.department.DepartmentClass.AttributesDepartmentListRequest();
     }
 
-    public static apollo.department.DepartmentClass.attributesDepartmentListRequest getDefaultInstance() {
+    public static apollo.department.DepartmentClass.AttributesDepartmentListRequest getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<attributesDepartmentListRequest>
-        PARSER = new com.google.protobuf.AbstractParser<attributesDepartmentListRequest>() {
+    private static final com.google.protobuf.Parser<AttributesDepartmentListRequest>
+        PARSER = new com.google.protobuf.AbstractParser<AttributesDepartmentListRequest>() {
       @java.lang.Override
-      public attributesDepartmentListRequest parsePartialFrom(
+      public AttributesDepartmentListRequest parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -17975,17 +17975,17 @@ public final class DepartmentClass {
       }
     };
 
-    public static com.google.protobuf.Parser<attributesDepartmentListRequest> parser() {
+    public static com.google.protobuf.Parser<AttributesDepartmentListRequest> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<attributesDepartmentListRequest> getParserForType() {
+    public com.google.protobuf.Parser<AttributesDepartmentListRequest> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public apollo.department.DepartmentClass.attributesDepartmentListRequest getDefaultInstanceForType() {
+    public apollo.department.DepartmentClass.AttributesDepartmentListRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -18057,10 +18057,10 @@ public final class DepartmentClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_department_DepartmentStatusRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_department_attributesDepartmentListRequest_descriptor;
+    internal_static_apollo_department_AttributesDepartmentListRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_department_attributesDepartmentListRequest_fieldAccessorTable;
+      internal_static_apollo_department_AttributesDepartmentListRequest_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -18117,7 +18117,7 @@ public final class DepartmentClass {
       "\'.apollo.department.DepartmentAttributes" +
       "\"%\n\027DepartmentDetailRequest\022\n\n\002id\030\001 \001(\003\"" +
       "F\n\027DepartmentStatusRequest\022\n\n\002id\030\001 \001(\003\022\016" +
-      "\n\006status\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t\"R\n\037attri" +
+      "\n\006status\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t\"R\n\037Attri" +
       "butesDepartmentListRequest\022\027\n\017attributes" +
       "_code\030\001 \001(\t\022\026\n\016mechanism_code\030\002 \001(\t2\232\010\n\021" +
       "DepartmentService\022}\n\016DepartmentList\022(.ap" +
@@ -18143,7 +18143,7 @@ public final class DepartmentClass {
       "pollo.department.DepartmentAttributesLis" +
       "tResponse\"!\202\323\344\223\002\033\022\031/v1/department_attrib" +
       "utes\022\241\001\n\030AttributesDepartmentList\0222.apol" +
-      "lo.department.attributesDepartmentListRe" +
+      "lo.department.AttributesDepartmentListRe" +
       "quest\032).apollo.department.DepartmentList" +
       "Response\"&\202\323\344\223\002 \022\036/v1/attributes_departm" +
       "ent_listBY\n\021apollo.departmentB\017Departmen" +
@@ -18236,11 +18236,11 @@ public final class DepartmentClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_department_DepartmentStatusRequest_descriptor,
         new java.lang.String[] { "Id", "Status", "Updater", });
-    internal_static_apollo_department_attributesDepartmentListRequest_descriptor =
+    internal_static_apollo_department_AttributesDepartmentListRequest_descriptor =
       getDescriptor().getMessageTypes().get(13);
-    internal_static_apollo_department_attributesDepartmentListRequest_fieldAccessorTable = new
+    internal_static_apollo_department_AttributesDepartmentListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_department_attributesDepartmentListRequest_descriptor,
+        internal_static_apollo_department_AttributesDepartmentListRequest_descriptor,
         new java.lang.String[] { "AttributesCode", "MechanismCode", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
