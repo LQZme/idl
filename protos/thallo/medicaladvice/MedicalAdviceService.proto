@@ -131,7 +131,7 @@ message ExternalTreatmentMedicalAdviceDetail {
   // 医嘱事项
   string medical_advice = 13;
   // 总价(分)
-  int32 price = 14;
+  string price = 14;
   // 外治项目列表
   repeated ExternalTreatmentProject projects = 27;
 
