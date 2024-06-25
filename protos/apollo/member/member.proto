@@ -134,7 +134,6 @@ message MemberPostListResponse {
 
 message MemberListByDepartmentRequest {
 	string mechanism_code = 1; // 机构code
-	string namespace = 2; //命名空间
 	repeated string department_code = 3; // 科室code
 	int64 member_id = 4;	// 用户ID
 	string member_name = 5;	// 用户名称模糊搜索
