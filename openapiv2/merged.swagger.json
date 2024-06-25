@@ -42984,6 +42984,10 @@
 					"title": "家族史",
 					"type": "string"
 				},
+				"four_diagnosis": {
+					"title": "中医四诊",
+					"type": "string"
+				},
 				"gender": {
 					"format": "int64",
 					"title": "性别, 1男 2女",
