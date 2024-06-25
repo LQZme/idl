@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+package apollo.inquiry_dict;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/inquiry_dict";
+option java_package = "apollo.inquiry_dict";
+option java_outer_classname = "InquiryDictClass";
+import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
+
+service InquiryDictService {
+  // 获取方案列表
+  rpc List(google.protobuf.Empty) returns(InquiryDictResponse) {
+    option (google.api.http) = {
+      get: "/v1/check_dict"
+    };
+  };
+}
+
+message InquiryDict {
+  int64   id = 8;
+  string  inquiry_code = 1;       //唯一标识
+  int64   enable = 2;           // 状态 1开启 -1停用
+  string  inquiry_name = 3;       // 检查名称
+  string  remark = 4;           //备注
+  string  operator = 5;         //创建人
+  string  operation_time = 6;   //创建时间
+}
+message InquiryDictResponse {
+  repeated InquiryDict item = 1;
+}
