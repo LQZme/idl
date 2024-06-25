@@ -37,6 +37,8 @@ type DepartmentServiceClient interface {
 	DepartmentStatus(ctx context.Context, in *DepartmentStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 科室属性列表
 	DepartmentAttributesList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*DepartmentAttributesListResponse, error)
+	// 科室属性获取科室
+	AttributesDepartmentList(ctx context.Context, in *AttributesDepartmentListRequest, opts ...grpc.CallOption) (*DepartmentListResponse, error)
 }
 
 type departmentServiceClient struct {
@@ -110,6 +112,15 @@ func (c *departmentServiceClient) DepartmentAttributesList(ctx context.Context, 
 	return out, nil
 }
 
+func (c *departmentServiceClient) AttributesDepartmentList(ctx context.Context, in *AttributesDepartmentListRequest, opts ...grpc.CallOption) (*DepartmentListResponse, error) {
+	out := new(DepartmentListResponse)
+	err := c.cc.Invoke(ctx, "/apollo.department.DepartmentService/AttributesDepartmentList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // DepartmentServiceServer is the server API for DepartmentService service.
 // All implementations must embed UnimplementedDepartmentServiceServer
 // for forward compatibility
@@ -128,6 +139,8 @@ type DepartmentServiceServer interface {
 	DepartmentStatus(context.Context, *DepartmentStatusRequest) (*emptypb.Empty, error)
 	// 科室属性列表
 	DepartmentAttributesList(context.Context, *emptypb.Empty) (*DepartmentAttributesListResponse, error)
+	// 科室属性获取科室
+	AttributesDepartmentList(context.Context, *AttributesDepartmentListRequest) (*DepartmentListResponse, error)
 	mustEmbedUnimplementedDepartmentServiceServer()
 }
 
@@ -155,6 +168,9 @@ func (UnimplementedDepartmentServiceServer) DepartmentStatus(context.Context, *D
 }
 func (UnimplementedDepartmentServiceServer) DepartmentAttributesList(context.Context, *emptypb.Empty) (*DepartmentAttributesListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method DepartmentAttributesList not implemented")
+}
+func (UnimplementedDepartmentServiceServer) AttributesDepartmentList(context.Context, *AttributesDepartmentListRequest) (*DepartmentListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method AttributesDepartmentList not implemented")
 }
 func (UnimplementedDepartmentServiceServer) mustEmbedUnimplementedDepartmentServiceServer() {}
 
@@ -295,6 +311,24 @@ func _DepartmentService_DepartmentAttributesList_Handler(srv interface{}, ctx co
 	return interceptor(ctx, in, info, handler)
 }
 
+func _DepartmentService_AttributesDepartmentList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(AttributesDepartmentListRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(DepartmentServiceServer).AttributesDepartmentList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.department.DepartmentService/AttributesDepartmentList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(DepartmentServiceServer).AttributesDepartmentList(ctx, req.(*AttributesDepartmentListRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // DepartmentService_ServiceDesc is the grpc.ServiceDesc for DepartmentService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -329,6 +363,10 @@ var DepartmentService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "DepartmentAttributesList",
 			Handler:    _DepartmentService_DepartmentAttributesList_Handler,
+		},
+		{
+			MethodName: "AttributesDepartmentList",
+			Handler:    _DepartmentService_AttributesDepartmentList_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
