@@ -10713,7 +10713,7 @@ public final class AppointmentCheckInOuterClass {
      * 挂号人
      * </pre>
      *
-     * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+     * <code>.zeus.patient.PatientArchives register_info = 20;</code>
      * @return Whether the registerInfo field is set.
      */
     boolean hasRegisterInfo();
@@ -10722,25 +10722,25 @@ public final class AppointmentCheckInOuterClass {
      * 挂号人
      * </pre>
      *
-     * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+     * <code>.zeus.patient.PatientArchives register_info = 20;</code>
      * @return The registerInfo.
      */
-    data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo getRegisterInfo();
+    zeus.patient.PatientOuterClass.PatientArchives getRegisterInfo();
     /**
      * <pre>
      * 挂号人
      * </pre>
      *
-     * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+     * <code>.zeus.patient.PatientArchives register_info = 20;</code>
      */
-    data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder getRegisterInfoOrBuilder();
+    zeus.patient.PatientOuterClass.PatientArchivesOrBuilder getRegisterInfoOrBuilder();
 
     /**
      * <pre>
      * 患者信息
      * </pre>
      *
-     * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
+     * <code>.zeus.patient.PatientArchives patient_info = 2;</code>
      * @return Whether the patientInfo field is set.
      */
     boolean hasPatientInfo();
@@ -10749,18 +10749,18 @@ public final class AppointmentCheckInOuterClass {
      * 患者信息
      * </pre>
      *
-     * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
+     * <code>.zeus.patient.PatientArchives patient_info = 2;</code>
      * @return The patientInfo.
      */
-    data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo getPatientInfo();
+    zeus.patient.PatientOuterClass.PatientArchives getPatientInfo();
     /**
      * <pre>
      * 患者信息
      * </pre>
      *
-     * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
+     * <code>.zeus.patient.PatientArchives patient_info = 2;</code>
      */
-    data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder getPatientInfoOrBuilder();
+    zeus.patient.PatientOuterClass.PatientArchivesOrBuilder getPatientInfoOrBuilder();
 
     /**
      * <pre>
@@ -11186,13 +11186,13 @@ public final class AppointmentCheckInOuterClass {
     }
 
     public static final int REGISTER_INFO_FIELD_NUMBER = 20;
-    private data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo registerInfo_;
+    private zeus.patient.PatientOuterClass.PatientArchives registerInfo_;
     /**
      * <pre>
      * 挂号人
      * </pre>
      *
-     * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+     * <code>.zeus.patient.PatientArchives register_info = 20;</code>
      * @return Whether the registerInfo field is set.
      */
     @java.lang.Override
@@ -11204,33 +11204,33 @@ public final class AppointmentCheckInOuterClass {
      * 挂号人
      * </pre>
      *
-     * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+     * <code>.zeus.patient.PatientArchives register_info = 20;</code>
      * @return The registerInfo.
      */
     @java.lang.Override
-    public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo getRegisterInfo() {
-      return registerInfo_ == null ? data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance() : registerInfo_;
+    public zeus.patient.PatientOuterClass.PatientArchives getRegisterInfo() {
+      return registerInfo_ == null ? zeus.patient.PatientOuterClass.PatientArchives.getDefaultInstance() : registerInfo_;
     }
     /**
      * <pre>
      * 挂号人
      * </pre>
      *
-     * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+     * <code>.zeus.patient.PatientArchives register_info = 20;</code>
      */
     @java.lang.Override
-    public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder getRegisterInfoOrBuilder() {
-      return registerInfo_ == null ? data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance() : registerInfo_;
+    public zeus.patient.PatientOuterClass.PatientArchivesOrBuilder getRegisterInfoOrBuilder() {
+      return registerInfo_ == null ? zeus.patient.PatientOuterClass.PatientArchives.getDefaultInstance() : registerInfo_;
     }
 
     public static final int PATIENT_INFO_FIELD_NUMBER = 2;
-    private data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo patientInfo_;
+    private zeus.patient.PatientOuterClass.PatientArchives patientInfo_;
     /**
      * <pre>
      * 患者信息
      * </pre>
      *
-     * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
+     * <code>.zeus.patient.PatientArchives patient_info = 2;</code>
      * @return Whether the patientInfo field is set.
      */
     @java.lang.Override
@@ -11242,23 +11242,23 @@ public final class AppointmentCheckInOuterClass {
      * 患者信息
      * </pre>
      *
-     * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
+     * <code>.zeus.patient.PatientArchives patient_info = 2;</code>
      * @return The patientInfo.
      */
     @java.lang.Override
-    public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo getPatientInfo() {
-      return patientInfo_ == null ? data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance() : patientInfo_;
+    public zeus.patient.PatientOuterClass.PatientArchives getPatientInfo() {
+      return patientInfo_ == null ? zeus.patient.PatientOuterClass.PatientArchives.getDefaultInstance() : patientInfo_;
     }
     /**
      * <pre>
      * 患者信息
      * </pre>
      *
-     * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
+     * <code>.zeus.patient.PatientArchives patient_info = 2;</code>
      */
     @java.lang.Override
-    public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder getPatientInfoOrBuilder() {
-      return patientInfo_ == null ? data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance() : patientInfo_;
+    public zeus.patient.PatientOuterClass.PatientArchivesOrBuilder getPatientInfoOrBuilder() {
+      return patientInfo_ == null ? zeus.patient.PatientOuterClass.PatientArchives.getDefaultInstance() : patientInfo_;
     }
 
     public static final int EXPECTED_ARRIVAL_TIME_FIELD_NUMBER = 3;
@@ -12977,15 +12977,15 @@ public final class AppointmentCheckInOuterClass {
         return this;
       }
 
-      private data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo registerInfo_;
+      private zeus.patient.PatientOuterClass.PatientArchives registerInfo_;
       private com.google.protobuf.SingleFieldBuilderV3<
-          data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder> registerInfoBuilder_;
+          zeus.patient.PatientOuterClass.PatientArchives, zeus.patient.PatientOuterClass.PatientArchives.Builder, zeus.patient.PatientOuterClass.PatientArchivesOrBuilder> registerInfoBuilder_;
       /**
        * <pre>
        * 挂号人
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+       * <code>.zeus.patient.PatientArchives register_info = 20;</code>
        * @return Whether the registerInfo field is set.
        */
       public boolean hasRegisterInfo() {
@@ -12996,12 +12996,12 @@ public final class AppointmentCheckInOuterClass {
        * 挂号人
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+       * <code>.zeus.patient.PatientArchives register_info = 20;</code>
        * @return The registerInfo.
        */
-      public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo getRegisterInfo() {
+      public zeus.patient.PatientOuterClass.PatientArchives getRegisterInfo() {
         if (registerInfoBuilder_ == null) {
-          return registerInfo_ == null ? data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance() : registerInfo_;
+          return registerInfo_ == null ? zeus.patient.PatientOuterClass.PatientArchives.getDefaultInstance() : registerInfo_;
         } else {
           return registerInfoBuilder_.getMessage();
         }
@@ -13011,9 +13011,9 @@ public final class AppointmentCheckInOuterClass {
        * 挂号人
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+       * <code>.zeus.patient.PatientArchives register_info = 20;</code>
        */
-      public Builder setRegisterInfo(data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo value) {
+      public Builder setRegisterInfo(zeus.patient.PatientOuterClass.PatientArchives value) {
         if (registerInfoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -13031,10 +13031,10 @@ public final class AppointmentCheckInOuterClass {
        * 挂号人
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+       * <code>.zeus.patient.PatientArchives register_info = 20;</code>
        */
       public Builder setRegisterInfo(
-          data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder builderForValue) {
+          zeus.patient.PatientOuterClass.PatientArchives.Builder builderForValue) {
         if (registerInfoBuilder_ == null) {
           registerInfo_ = builderForValue.build();
         } else {
@@ -13049,13 +13049,13 @@ public final class AppointmentCheckInOuterClass {
        * 挂号人
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+       * <code>.zeus.patient.PatientArchives register_info = 20;</code>
        */
-      public Builder mergeRegisterInfo(data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo value) {
+      public Builder mergeRegisterInfo(zeus.patient.PatientOuterClass.PatientArchives value) {
         if (registerInfoBuilder_ == null) {
           if (((bitField0_ & 0x00000002) != 0) &&
             registerInfo_ != null &&
-            registerInfo_ != data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance()) {
+            registerInfo_ != zeus.patient.PatientOuterClass.PatientArchives.getDefaultInstance()) {
             getRegisterInfoBuilder().mergeFrom(value);
           } else {
             registerInfo_ = value;
@@ -13072,7 +13072,7 @@ public final class AppointmentCheckInOuterClass {
        * 挂号人
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+       * <code>.zeus.patient.PatientArchives register_info = 20;</code>
        */
       public Builder clearRegisterInfo() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -13089,9 +13089,9 @@ public final class AppointmentCheckInOuterClass {
        * 挂号人
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+       * <code>.zeus.patient.PatientArchives register_info = 20;</code>
        */
-      public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder getRegisterInfoBuilder() {
+      public zeus.patient.PatientOuterClass.PatientArchives.Builder getRegisterInfoBuilder() {
         bitField0_ |= 0x00000002;
         onChanged();
         return getRegisterInfoFieldBuilder().getBuilder();
@@ -13101,14 +13101,14 @@ public final class AppointmentCheckInOuterClass {
        * 挂号人
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+       * <code>.zeus.patient.PatientArchives register_info = 20;</code>
        */
-      public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder getRegisterInfoOrBuilder() {
+      public zeus.patient.PatientOuterClass.PatientArchivesOrBuilder getRegisterInfoOrBuilder() {
         if (registerInfoBuilder_ != null) {
           return registerInfoBuilder_.getMessageOrBuilder();
         } else {
           return registerInfo_ == null ?
-              data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance() : registerInfo_;
+              zeus.patient.PatientOuterClass.PatientArchives.getDefaultInstance() : registerInfo_;
         }
       }
       /**
@@ -13116,14 +13116,14 @@ public final class AppointmentCheckInOuterClass {
        * 挂号人
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordUserInfo register_info = 20;</code>
+       * <code>.zeus.patient.PatientArchives register_info = 20;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
-          data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder> 
+          zeus.patient.PatientOuterClass.PatientArchives, zeus.patient.PatientOuterClass.PatientArchives.Builder, zeus.patient.PatientOuterClass.PatientArchivesOrBuilder> 
           getRegisterInfoFieldBuilder() {
         if (registerInfoBuilder_ == null) {
           registerInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder>(
+              zeus.patient.PatientOuterClass.PatientArchives, zeus.patient.PatientOuterClass.PatientArchives.Builder, zeus.patient.PatientOuterClass.PatientArchivesOrBuilder>(
                   getRegisterInfo(),
                   getParentForChildren(),
                   isClean());
@@ -13132,15 +13132,15 @@ public final class AppointmentCheckInOuterClass {
         return registerInfoBuilder_;
       }
 
-      private data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo patientInfo_;
+      private zeus.patient.PatientOuterClass.PatientArchives patientInfo_;
       private com.google.protobuf.SingleFieldBuilderV3<
-          data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder> patientInfoBuilder_;
+          zeus.patient.PatientOuterClass.PatientArchives, zeus.patient.PatientOuterClass.PatientArchives.Builder, zeus.patient.PatientOuterClass.PatientArchivesOrBuilder> patientInfoBuilder_;
       /**
        * <pre>
        * 患者信息
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
+       * <code>.zeus.patient.PatientArchives patient_info = 2;</code>
        * @return Whether the patientInfo field is set.
        */
       public boolean hasPatientInfo() {
@@ -13151,12 +13151,12 @@ public final class AppointmentCheckInOuterClass {
        * 患者信息
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
+       * <code>.zeus.patient.PatientArchives patient_info = 2;</code>
        * @return The patientInfo.
        */
-      public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo getPatientInfo() {
+      public zeus.patient.PatientOuterClass.PatientArchives getPatientInfo() {
         if (patientInfoBuilder_ == null) {
-          return patientInfo_ == null ? data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance() : patientInfo_;
+          return patientInfo_ == null ? zeus.patient.PatientOuterClass.PatientArchives.getDefaultInstance() : patientInfo_;
         } else {
           return patientInfoBuilder_.getMessage();
         }
@@ -13166,9 +13166,9 @@ public final class AppointmentCheckInOuterClass {
        * 患者信息
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
+       * <code>.zeus.patient.PatientArchives patient_info = 2;</code>
        */
-      public Builder setPatientInfo(data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo value) {
+      public Builder setPatientInfo(zeus.patient.PatientOuterClass.PatientArchives value) {
         if (patientInfoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -13186,10 +13186,10 @@ public final class AppointmentCheckInOuterClass {
        * 患者信息
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
+       * <code>.zeus.patient.PatientArchives patient_info = 2;</code>
        */
       public Builder setPatientInfo(
-          data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder builderForValue) {
+          zeus.patient.PatientOuterClass.PatientArchives.Builder builderForValue) {
         if (patientInfoBuilder_ == null) {
           patientInfo_ = builderForValue.build();
         } else {
@@ -13204,13 +13204,13 @@ public final class AppointmentCheckInOuterClass {
        * 患者信息
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
+       * <code>.zeus.patient.PatientArchives patient_info = 2;</code>
        */
-      public Builder mergePatientInfo(data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo value) {
+      public Builder mergePatientInfo(zeus.patient.PatientOuterClass.PatientArchives value) {
         if (patientInfoBuilder_ == null) {
           if (((bitField0_ & 0x00000004) != 0) &&
             patientInfo_ != null &&
-            patientInfo_ != data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance()) {
+            patientInfo_ != zeus.patient.PatientOuterClass.PatientArchives.getDefaultInstance()) {
             getPatientInfoBuilder().mergeFrom(value);
           } else {
             patientInfo_ = value;
@@ -13227,7 +13227,7 @@ public final class AppointmentCheckInOuterClass {
        * 患者信息
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
+       * <code>.zeus.patient.PatientArchives patient_info = 2;</code>
        */
       public Builder clearPatientInfo() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -13244,9 +13244,9 @@ public final class AppointmentCheckInOuterClass {
        * 患者信息
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
+       * <code>.zeus.patient.PatientArchives patient_info = 2;</code>
        */
-      public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder getPatientInfoBuilder() {
+      public zeus.patient.PatientOuterClass.PatientArchives.Builder getPatientInfoBuilder() {
         bitField0_ |= 0x00000004;
         onChanged();
         return getPatientInfoFieldBuilder().getBuilder();
@@ -13256,14 +13256,14 @@ public final class AppointmentCheckInOuterClass {
        * 患者信息
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
+       * <code>.zeus.patient.PatientArchives patient_info = 2;</code>
        */
-      public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder getPatientInfoOrBuilder() {
+      public zeus.patient.PatientOuterClass.PatientArchivesOrBuilder getPatientInfoOrBuilder() {
         if (patientInfoBuilder_ != null) {
           return patientInfoBuilder_.getMessageOrBuilder();
         } else {
           return patientInfo_ == null ?
-              data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance() : patientInfo_;
+              zeus.patient.PatientOuterClass.PatientArchives.getDefaultInstance() : patientInfo_;
         }
       }
       /**
@@ -13271,14 +13271,14 @@ public final class AppointmentCheckInOuterClass {
        * 患者信息
        * </pre>
        *
-       * <code>.data.medical.TMedicalRecordUserInfo patient_info = 2;</code>
+       * <code>.zeus.patient.PatientArchives patient_info = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
-          data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder> 
+          zeus.patient.PatientOuterClass.PatientArchives, zeus.patient.PatientOuterClass.PatientArchives.Builder, zeus.patient.PatientOuterClass.PatientArchivesOrBuilder> 
           getPatientInfoFieldBuilder() {
         if (patientInfoBuilder_ == null) {
           patientInfoBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.Builder, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfoOrBuilder>(
+              zeus.patient.PatientOuterClass.PatientArchives, zeus.patient.PatientOuterClass.PatientArchives.Builder, zeus.patient.PatientOuterClass.PatientArchivesOrBuilder>(
                   getPatientInfo(),
                   getParentForChildren(),
                   isClean());
@@ -30058,135 +30058,136 @@ public final class AppointmentCheckInOuterClass {
       "ck_in\032\033google/protobuf/empty.proto\032\034goog" +
       "le/api/annotations.proto\032*apollo/medical" +
       "_record/medical_record.proto\032,apollo/doc" +
-      "tor_schedule/doctor_schedule.proto\032!data" +
-      "/TMedicalRecordUserInfo.proto\"\322\001\n\013ListRe" +
-      "quest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\024" +
-      "\n\014patient_name\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\017\n\007d" +
-      "ept_id\030\005 \001(\t\022\022\n\nstart_time\030\006 \001(\t\022\020\n\010end_" +
-      "time\030\007 \001(\t\022\032\n\022appointment_status\030\010 \001(\003\022\026" +
-      "\n\016mechanism_code\030\t \001(\t\022\022\n\npatient_id\030\n \001" +
-      "(\t\"@\n\016ListOwnRequest\022\032\n\022appointment_stat" +
-      "us\030\001 \001(\003\022\022\n\npatient_id\030\002 \001(\t\"e\n\014ListResp" +
-      "onse\022\r\n\005total\030\001 \001(\003\022F\n\020appointment_info\030" +
-      "\002 \003(\0132,.apollo.appointment_check_in.Appo" +
-      "intmentInfo\"\177\n\017AppointmentInfo\022M\n\024appoin" +
-      "tment_check_in\030\001 \001(\0132/.apollo.appointmen" +
-      "t_check_in.AppointmentCheckIn\022\035\n\025expecte" +
-      "d_arrival_time\030\002 \001(\t\"\346\005\n\022AppointmentChec" +
-      "kIn\022\n\n\002id\030\001 \001(\003\022\026\n\016appointment_id\030\002 \001(\t\022" +
-      "\022\n\npatient_id\030\023 \001(\t\022\024\n\014patient_name\030\003 \001(" +
-      "\t\022\016\n\006gender\030\004 \001(\003\022\013\n\003age\030\005 \001(\003\022\r\n\005phone\030" +
-      "\006 \001(\t\022\017\n\007dept_id\030\033 \001(\t\022\021\n\tdept_name\030\007 \001(" +
-      "\t\022\023\n\013doctor_code\030\034 \001(\t\022\023\n\013doctor_name\030\010 " +
-      "\001(\t\022\031\n\021service_item_code\030\t \001(\t\022\031\n\021servic" +
-      "e_item_name\030\036 \001(\t\022\r\n\005price\030\n \001(\002\022\032\n\022appo" +
-      "intment_status\030\014 \001(\003\022\025\n\rcheck_in_time\030\r " +
-      "\001(\t\022\027\n\017check_in_people\030\016 \001(\t\022\017\n\007creator\030" +
-      "\017 \001(\t\022\023\n\013create_time\030\020 \001(\t\022\017\n\007updater\030\021 " +
-      "\001(\t\022\023\n\013update_time\030\022 \001(\t\022\025\n\rcost_strateg" +
-      "y\030\024 \001(\t\022\026\n\016patient_source\030\025 \001(\t\022\033\n\023expec" +
-      "ted_start_time\030\013 \001(\t\022\031\n\021expected_end_tim" +
-      "e\030\026 \001(\t\022\017\n\007weekday\030\035 \001(\t\022\016\n\006remark\030\027 \001(\t" +
-      "\022\031\n\021consultation_room\030\030 \001(\t\022\026\n\016mechanism" +
-      "_code\030\031 \001(\t\022\026\n\016mechanism_name\030\032 \001(\t\022\023\n\013r" +
-      "egister_id\030\037 \001(\t\022\025\n\rregister_name\030  \001(\t\022" +
-      "\026\n\016register_phone\030! \001(\t\022\024\n\014classes_name\030" +
-      "\" \001(\t\"\315\004\n\rCreateRequest\022\026\n\016appointment_i" +
-      "d\030\001 \001(\003\022;\n\rregister_info\030\024 \001(\0132$.data.me" +
-      "dical.TMedicalRecordUserInfo\022:\n\014patient_" +
-      "info\030\002 \001(\0132$.data.medical.TMedicalRecord" +
-      "UserInfo\022\035\n\025expected_arrival_time\030\003 \001(\t\022" +
-      "\017\n\007dept_id\030\004 \001(\t\022\021\n\tdept_name\030\021 \001(\t\022\023\n\013d" +
-      "octor_code\030\022 \001(\t\022\023\n\013doctor_name\030\005 \001(\t\022\031\n" +
-      "\021service_item_code\030\006 \001(\t\022\031\n\021service_item" +
-      "_name\030\023 \001(\t\022\r\n\005price\030\007 \001(\002\022\017\n\007creator\030\010 " +
-      "\001(\t\022\017\n\007updater\030\t \001(\t\022\025\n\rcost_strategy\030\n " +
-      "\001(\t\022\026\n\016patient_source\030\013 \001(\t\022$\n\034expected_" +
-      "arrival_time_period\030\014 \001(\t\022\016\n\006remark\030\r \001(" +
-      "\t\022\031\n\021consultation_room\030\016 \001(\t\022\026\n\016mechanis" +
-      "m_code\030\017 \001(\t\022\026\n\016mechanism_name\030\020 \001(\t\022\021\n\t" +
-      "is_fuzhen\030\025 \001(\010\022\024\n\014classes_name\030\026 \001(\t\"k\n" +
-      "\023UpdateStatusRequest\022\026\n\016appointment_id\030\001" +
-      " \003(\t\022\032\n\022appointment_status\030\002 \001(\003\022\017\n\007crea" +
-      "tor\030\003 \001(\t\022\017\n\007updater\030\004 \001(\t\"K\n\027RemainingT" +
-      "icketsRequest\022\030\n\020appointment_date\030\001 \001(\t\022" +
-      "\026\n\016mechanism_code\030\002 \001(\t\"b\n\030RemainingTick" +
-      "etsResponse\022F\n\020appointment_list\030\001 \003(\0132,." +
-      "apollo.appointment_check_in.AppointmentL" +
-      "ist\"\223\002\n\017AppointmentList\022\023\n\013doctor_code\030\001" +
-      " \001(\t\022\023\n\013doctor_name\030\002 \001(\t\022\017\n\007postion\030\003 \001" +
-      "(\t\022\021\n\troom_name\030\004 \001(\t\022\031\n\021service_item_co" +
-      "de\030\005 \001(\t\022\031\n\021service_item_name\030\006 \001(\t\0223\n\004p" +
-      "lan\030\007 \003(\0132%.apollo.appointment_check_in." +
-      "PlanList\022\017\n\007dept_id\030\010 \001(\t\022\021\n\tdept_name\030\t" +
-      " \001(\t\022\r\n\005price\030\n \001(\002\022\024\n\014classes_name\030\013 \001(" +
-      "\t\"]\n\010PlanList\022\023\n\013time_period\030\001 \001(\t\022\r\n\005to" +
-      "tal\030\002 \001(\003\022\016\n\006usable\030\003 \001(\003\022\035\n\025stop_diagno" +
-      "sis_status\030\004 \001(\010\"\224\001\n\032IsAppointmentDirect" +
-      "Request\022\026\n\016mechanism_code\030\001 \001(\t\022\017\n\007dept_" +
-      "id\030\002 \001(\t\022\023\n\013doctor_code\030\003 \001(\t\022\034\n\024effecti" +
-      "ve_start_time\030\004 \001(\t\022\032\n\022effective_end_tim" +
-      "e\030\005 \001(\t\"\225\001\n\036IsAppointmentSchedulingReque" +
-      "st\022\026\n\016mechanism_code\030\001 \001(\t\022\017\n\007dept_id\030\002 " +
-      "\001(\t\022\023\n\013doctor_code\030\003 \001(\t\022\026\n\016effective_da" +
-      "te\030\004 \001(\t\022\035\n\025effective_time_period\030\005 \003(\t\"" +
-      "`\n\022GetByDoctorRequest\022\026\n\016mechanism_code\030" +
+      "tor_schedule/doctor_schedule.proto\032\032zeus" +
+      "/patient/patient.proto\032!data/TMedicalRec" +
+      "ordUserInfo.proto\"\322\001\n\013ListRequest\022\014\n\004pag" +
+      "e\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\024\n\014patient_na" +
+      "me\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\017\n\007dept_id\030\005 \001(\t" +
+      "\022\022\n\nstart_time\030\006 \001(\t\022\020\n\010end_time\030\007 \001(\t\022\032" +
+      "\n\022appointment_status\030\010 \001(\003\022\026\n\016mechanism_" +
+      "code\030\t \001(\t\022\022\n\npatient_id\030\n \001(\t\"@\n\016ListOw" +
+      "nRequest\022\032\n\022appointment_status\030\001 \001(\003\022\022\n\n" +
+      "patient_id\030\002 \001(\t\"e\n\014ListResponse\022\r\n\005tota" +
+      "l\030\001 \001(\003\022F\n\020appointment_info\030\002 \003(\0132,.apol" +
+      "lo.appointment_check_in.AppointmentInfo\"" +
+      "\177\n\017AppointmentInfo\022M\n\024appointment_check_" +
+      "in\030\001 \001(\0132/.apollo.appointment_check_in.A" +
+      "ppointmentCheckIn\022\035\n\025expected_arrival_ti" +
+      "me\030\002 \001(\t\"\346\005\n\022AppointmentCheckIn\022\n\n\002id\030\001 " +
+      "\001(\003\022\026\n\016appointment_id\030\002 \001(\t\022\022\n\npatient_i" +
+      "d\030\023 \001(\t\022\024\n\014patient_name\030\003 \001(\t\022\016\n\006gender\030" +
+      "\004 \001(\003\022\013\n\003age\030\005 \001(\003\022\r\n\005phone\030\006 \001(\t\022\017\n\007dep" +
+      "t_id\030\033 \001(\t\022\021\n\tdept_name\030\007 \001(\t\022\023\n\013doctor_" +
+      "code\030\034 \001(\t\022\023\n\013doctor_name\030\010 \001(\t\022\031\n\021servi" +
+      "ce_item_code\030\t \001(\t\022\031\n\021service_item_name\030" +
+      "\036 \001(\t\022\r\n\005price\030\n \001(\002\022\032\n\022appointment_stat" +
+      "us\030\014 \001(\003\022\025\n\rcheck_in_time\030\r \001(\t\022\027\n\017check" +
+      "_in_people\030\016 \001(\t\022\017\n\007creator\030\017 \001(\t\022\023\n\013cre" +
+      "ate_time\030\020 \001(\t\022\017\n\007updater\030\021 \001(\t\022\023\n\013updat" +
+      "e_time\030\022 \001(\t\022\025\n\rcost_strategy\030\024 \001(\t\022\026\n\016p" +
+      "atient_source\030\025 \001(\t\022\033\n\023expected_start_ti" +
+      "me\030\013 \001(\t\022\031\n\021expected_end_time\030\026 \001(\t\022\017\n\007w" +
+      "eekday\030\035 \001(\t\022\016\n\006remark\030\027 \001(\t\022\031\n\021consulta" +
+      "tion_room\030\030 \001(\t\022\026\n\016mechanism_code\030\031 \001(\t\022" +
+      "\026\n\016mechanism_name\030\032 \001(\t\022\023\n\013register_id\030\037" +
+      " \001(\t\022\025\n\rregister_name\030  \001(\t\022\026\n\016register_" +
+      "phone\030! \001(\t\022\024\n\014classes_name\030\" \001(\t\"\277\004\n\rCr" +
+      "eateRequest\022\026\n\016appointment_id\030\001 \001(\003\0224\n\rr" +
+      "egister_info\030\024 \001(\0132\035.zeus.patient.Patien" +
+      "tArchives\0223\n\014patient_info\030\002 \001(\0132\035.zeus.p" +
+      "atient.PatientArchives\022\035\n\025expected_arriv" +
+      "al_time\030\003 \001(\t\022\017\n\007dept_id\030\004 \001(\t\022\021\n\tdept_n" +
+      "ame\030\021 \001(\t\022\023\n\013doctor_code\030\022 \001(\t\022\023\n\013doctor" +
+      "_name\030\005 \001(\t\022\031\n\021service_item_code\030\006 \001(\t\022\031" +
+      "\n\021service_item_name\030\023 \001(\t\022\r\n\005price\030\007 \001(\002" +
+      "\022\017\n\007creator\030\010 \001(\t\022\017\n\007updater\030\t \001(\t\022\025\n\rco" +
+      "st_strategy\030\n \001(\t\022\026\n\016patient_source\030\013 \001(" +
+      "\t\022$\n\034expected_arrival_time_period\030\014 \001(\t\022" +
+      "\016\n\006remark\030\r \001(\t\022\031\n\021consultation_room\030\016 \001" +
+      "(\t\022\026\n\016mechanism_code\030\017 \001(\t\022\026\n\016mechanism_" +
+      "name\030\020 \001(\t\022\021\n\tis_fuzhen\030\025 \001(\010\022\024\n\014classes" +
+      "_name\030\026 \001(\t\"k\n\023UpdateStatusRequest\022\026\n\016ap" +
+      "pointment_id\030\001 \003(\t\022\032\n\022appointment_status" +
+      "\030\002 \001(\003\022\017\n\007creator\030\003 \001(\t\022\017\n\007updater\030\004 \001(\t" +
+      "\"K\n\027RemainingTicketsRequest\022\030\n\020appointme" +
+      "nt_date\030\001 \001(\t\022\026\n\016mechanism_code\030\002 \001(\t\"b\n" +
+      "\030RemainingTicketsResponse\022F\n\020appointment" +
+      "_list\030\001 \003(\0132,.apollo.appointment_check_i" +
+      "n.AppointmentList\"\223\002\n\017AppointmentList\022\023\n" +
+      "\013doctor_code\030\001 \001(\t\022\023\n\013doctor_name\030\002 \001(\t\022" +
+      "\017\n\007postion\030\003 \001(\t\022\021\n\troom_name\030\004 \001(\t\022\031\n\021s" +
+      "ervice_item_code\030\005 \001(\t\022\031\n\021service_item_n" +
+      "ame\030\006 \001(\t\0223\n\004plan\030\007 \003(\0132%.apollo.appoint" +
+      "ment_check_in.PlanList\022\017\n\007dept_id\030\010 \001(\t\022" +
+      "\021\n\tdept_name\030\t \001(\t\022\r\n\005price\030\n \001(\002\022\024\n\014cla" +
+      "sses_name\030\013 \001(\t\"]\n\010PlanList\022\023\n\013time_peri" +
+      "od\030\001 \001(\t\022\r\n\005total\030\002 \001(\003\022\016\n\006usable\030\003 \001(\003\022" +
+      "\035\n\025stop_diagnosis_status\030\004 \001(\010\"\224\001\n\032IsApp" +
+      "ointmentDirectRequest\022\026\n\016mechanism_code\030" +
       "\001 \001(\t\022\017\n\007dept_id\030\002 \001(\t\022\023\n\013doctor_code\030\003 " +
-      "\003(\t\022\014\n\004date\030\004 \001(\t\"g\n\026GetPatientInfoRespo" +
-      "nse\022\r\n\005total\030\001 \001(\003\022>\n\014patient_list\030\002 \003(\013" +
-      "2(.apollo.appointment_check_in.PatientLi" +
-      "st\"e\n\013PatientList\0223\n\005items\030\001 \001(\0132$.data." +
-      "medical.TMedicalRecordUserInfo\022\024\n\014visit_" +
-      "record\030\002 \001(\t\022\013\n\003age\030\003 \001(\003\"l\n\033GetTicketBy" +
-      "RangeDateRequest\022\022\n\nstart_date\030\001 \001(\t\022\020\n\010" +
-      "end_date\030\002 \001(\t\022\026\n\016mechanism_code\030\003 \001(\t\022\017" +
-      "\n\007dept_id\030\004 \001(\t\"l\n\034GetTicketByRangeDateR" +
-      "esponse\022L\n\023appointment_tickets\030\001 \003(\0132/.a" +
-      "pollo.appointment_check_in.AppointmentTi" +
-      "ckets\"=\n\022AppointmentTickets\022\014\n\004date\030\001 \001(" +
-      "\t\022\031\n\021appointment_count\030\002 \001(\0032\214\014\n\031Appoint" +
-      "mentCheckInService\022\202\001\n\004List\022(.apollo.app" +
-      "ointment_check_in.ListRequest\032).apollo.a" +
-      "ppointment_check_in.ListResponse\"%\202\323\344\223\002\037" +
-      "\022\035/v1/appointment_check_in/list\022\214\001\n\007List" +
-      "Own\022+.apollo.appointment_check_in.ListOw" +
-      "nRequest\032).apollo.appointment_check_in.L" +
-      "istResponse\")\202\323\344\223\002#\022!/v1/appointment_che" +
-      "ck_in/list_own\022\261\001\n\023IsAppointmentDirect\0227" +
-      ".apollo.appointment_check_in.IsAppointme" +
-      "ntDirectRequest\032).apollo.appointment_che" +
-      "ck_in.ListResponse\"6\202\323\344\223\0020\022./v1/appointm" +
-      "ent_check_in/is_appointment_direct\022\275\001\n\027I" +
-      "sAppointmentScheduling\022;.apollo.appointm" +
-      "ent_check_in.IsAppointmentSchedulingRequ" +
+      "\001(\t\022\034\n\024effective_start_time\030\004 \001(\t\022\032\n\022eff" +
+      "ective_end_time\030\005 \001(\t\"\225\001\n\036IsAppointmentS" +
+      "chedulingRequest\022\026\n\016mechanism_code\030\001 \001(\t" +
+      "\022\017\n\007dept_id\030\002 \001(\t\022\023\n\013doctor_code\030\003 \001(\t\022\026" +
+      "\n\016effective_date\030\004 \001(\t\022\035\n\025effective_time" +
+      "_period\030\005 \003(\t\"`\n\022GetByDoctorRequest\022\026\n\016m" +
+      "echanism_code\030\001 \001(\t\022\017\n\007dept_id\030\002 \001(\t\022\023\n\013" +
+      "doctor_code\030\003 \003(\t\022\014\n\004date\030\004 \001(\t\"g\n\026GetPa" +
+      "tientInfoResponse\022\r\n\005total\030\001 \001(\003\022>\n\014pati" +
+      "ent_list\030\002 \003(\0132(.apollo.appointment_chec" +
+      "k_in.PatientList\"e\n\013PatientList\0223\n\005items" +
+      "\030\001 \001(\0132$.data.medical.TMedicalRecordUser" +
+      "Info\022\024\n\014visit_record\030\002 \001(\t\022\013\n\003age\030\003 \001(\003\"" +
+      "l\n\033GetTicketByRangeDateRequest\022\022\n\nstart_" +
+      "date\030\001 \001(\t\022\020\n\010end_date\030\002 \001(\t\022\026\n\016mechanis" +
+      "m_code\030\003 \001(\t\022\017\n\007dept_id\030\004 \001(\t\"l\n\034GetTick" +
+      "etByRangeDateResponse\022L\n\023appointment_tic" +
+      "kets\030\001 \003(\0132/.apollo.appointment_check_in" +
+      ".AppointmentTickets\"=\n\022AppointmentTicket" +
+      "s\022\014\n\004date\030\001 \001(\t\022\031\n\021appointment_count\030\002 \001" +
+      "(\0032\214\014\n\031AppointmentCheckInService\022\202\001\n\004Lis" +
+      "t\022(.apollo.appointment_check_in.ListRequ" +
       "est\032).apollo.appointment_check_in.ListRe" +
-      "sponse\":\202\323\344\223\0024\0222/v1/appointment_check_in" +
-      "/is_appointment_scheduling\022\263\001\n\020Remaining" +
-      "Tickets\0224.apollo.appointment_check_in.Re" +
-      "mainingTicketsRequest\0325.apollo.appointme" +
-      "nt_check_in.RemainingTicketsResponse\"2\202\323" +
-      "\344\223\002,\022*/v1/appointment_check_in/remaining" +
-      "_tickets\022k\n\013GetByDoctor\022/.apollo.appoint" +
-      "ment_check_in.GetByDoctorRequest\032).apoll" +
-      "o.appointment_check_in.ListResponse\"\000\022\215\001" +
-      "\n\024GetTicketByRangeDate\0228.apollo.appointm" +
-      "ent_check_in.GetTicketByRangeDateRequest" +
-      "\0329.apollo.appointment_check_in.GetTicket" +
-      "ByRangeDateResponse\"\000\022\255\001\n\016GetPatientInfo" +
-      "\0220.data.medical.QueryTMedicalRecordUserI" +
-      "nfoRequest\0323.apollo.appointment_check_in" +
-      ".GetPatientInfoResponse\"4\202\323\344\223\002.\")/v1/app" +
-      "ointment_check_in/get_patient_info:\001*\022q\n" +
-      "\006Create\022*.apollo.appointment_check_in.Cr" +
-      "eateRequest\032\026.google.protobuf.Empty\"#\202\323\344" +
-      "\223\002\035\"\030/v1/appointment_check_in:\001*\022\220\001\n\014Upd" +
-      "ateStatus\0220.apollo.appointment_check_in." +
-      "UpdateStatusRequest\032).apollo.appointment" +
-      "_check_in.ListResponse\"#\202\323\344\223\002\035\032\030/v1/appo" +
-      "intment_check_in:\001*Bx\n\031zeus.appointment_" +
-      "check_inB\034AppointmentCheckInOuterClassZ=" +
-      "gitlab.yzygs.com/physician/idl/go/apollo" +
-      "/appointment_check_inb\006proto3"
+      "sponse\"%\202\323\344\223\002\037\022\035/v1/appointment_check_in" +
+      "/list\022\214\001\n\007ListOwn\022+.apollo.appointment_c" +
+      "heck_in.ListOwnRequest\032).apollo.appointm" +
+      "ent_check_in.ListResponse\")\202\323\344\223\002#\022!/v1/a" +
+      "ppointment_check_in/list_own\022\261\001\n\023IsAppoi" +
+      "ntmentDirect\0227.apollo.appointment_check_" +
+      "in.IsAppointmentDirectRequest\032).apollo.a" +
+      "ppointment_check_in.ListResponse\"6\202\323\344\223\0020" +
+      "\022./v1/appointment_check_in/is_appointmen" +
+      "t_direct\022\275\001\n\027IsAppointmentScheduling\022;.a" +
+      "pollo.appointment_check_in.IsAppointment" +
+      "SchedulingRequest\032).apollo.appointment_c" +
+      "heck_in.ListResponse\":\202\323\344\223\0024\0222/v1/appoin" +
+      "tment_check_in/is_appointment_scheduling" +
+      "\022\263\001\n\020RemainingTickets\0224.apollo.appointme" +
+      "nt_check_in.RemainingTicketsRequest\0325.ap" +
+      "ollo.appointment_check_in.RemainingTicke" +
+      "tsResponse\"2\202\323\344\223\002,\022*/v1/appointment_chec" +
+      "k_in/remaining_tickets\022k\n\013GetByDoctor\022/." +
+      "apollo.appointment_check_in.GetByDoctorR" +
+      "equest\032).apollo.appointment_check_in.Lis" +
+      "tResponse\"\000\022\215\001\n\024GetTicketByRangeDate\0228.a" +
+      "pollo.appointment_check_in.GetTicketByRa" +
+      "ngeDateRequest\0329.apollo.appointment_chec" +
+      "k_in.GetTicketByRangeDateResponse\"\000\022\255\001\n\016" +
+      "GetPatientInfo\0220.data.medical.QueryTMedi" +
+      "calRecordUserInfoRequest\0323.apollo.appoin" +
+      "tment_check_in.GetPatientInfoResponse\"4\202" +
+      "\323\344\223\002.\")/v1/appointment_check_in/get_pati" +
+      "ent_info:\001*\022q\n\006Create\022*.apollo.appointme" +
+      "nt_check_in.CreateRequest\032\026.google.proto" +
+      "buf.Empty\"#\202\323\344\223\002\035\"\030/v1/appointment_check" +
+      "_in:\001*\022\220\001\n\014UpdateStatus\0220.apollo.appoint" +
+      "ment_check_in.UpdateStatusRequest\032).apol" +
+      "lo.appointment_check_in.ListResponse\"#\202\323" +
+      "\344\223\002\035\032\030/v1/appointment_check_in:\001*Bx\n\031zeu" +
+      "s.appointment_check_inB\034AppointmentCheck" +
+      "InOuterClassZ=gitlab.yzygs.com/physician" +
+      "/idl/go/apollo/appointment_check_inb\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -30195,6 +30196,7 @@ public final class AppointmentCheckInOuterClass {
           com.google.api.AnnotationsProto.getDescriptor(),
           apollo.medical_record.MedicalRecordOuterClass.getDescriptor(),
           apollo.doctor_schedule.DoctorSchedulingClass.getDescriptor(),
+          zeus.patient.PatientOuterClass.getDescriptor(),
           data.medical.MedicalRecordUserInfo.getDescriptor(),
         });
     internal_static_apollo_appointment_check_in_ListRequest_descriptor =
@@ -30320,6 +30322,7 @@ public final class AppointmentCheckInOuterClass {
     com.google.api.AnnotationsProto.getDescriptor();
     apollo.medical_record.MedicalRecordOuterClass.getDescriptor();
     apollo.doctor_schedule.DoctorSchedulingClass.getDescriptor();
+    zeus.patient.PatientOuterClass.getDescriptor();
     data.medical.MedicalRecordUserInfo.getDescriptor();
   }
 

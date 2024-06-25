@@ -22046,7 +22046,7 @@
 					"type": "string"
 				},
 				"patient_info": {
-					"$ref": "#/definitions/medicalTMedicalRecordUserInfo",
+					"$ref": "#/definitions/patientPatientArchives",
 					"title": "患者信息"
 				},
 				"patient_source": {
@@ -22059,7 +22059,7 @@
 					"type": "number"
 				},
 				"register_info": {
-					"$ref": "#/definitions/medicalTMedicalRecordUserInfo",
+					"$ref": "#/definitions/patientPatientArchives",
 					"title": "挂号人"
 				},
 				"remark": {
