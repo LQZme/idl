@@ -207,7 +207,7 @@
         ]
       }
     },
-    "/v1/prescription/print/{prescription_no}": {
+    "/v1/prescription/print/{id}": {
       "get": {
         "summary": "获取处方单打印数据",
         "operationId": "PrescriptionService_GetPrintData",
@@ -227,10 +227,11 @@
         },
         "parameters": [
           {
-            "name": "prescription_no",
+            "name": "id",
             "in": "path",
             "required": true,
-            "type": "string"
+            "type": "integer",
+            "format": "int32"
           }
         ],
         "tags": [

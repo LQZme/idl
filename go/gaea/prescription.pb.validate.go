@@ -2693,7 +2693,7 @@ func (m *PrescriptionGetPrintDataRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for PrescriptionNo
+	// no validation rules for Id
 
 	if len(errors) > 0 {
 		return PrescriptionGetPrintDataRequestMultiError(errors)

@@ -17697,15 +17697,16 @@
 				]
 			}
 		},
-		"/v1/prescription/print/{prescription_no}": {
+		"/v1/prescription/print/{id}": {
 			"get": {
 				"operationId": "PrescriptionService_GetPrintData",
 				"parameters": [
 					{
+						"format": "int32",
 						"in": "path",
-						"name": "prescription_no",
+						"name": "id",
 						"required": true,
-						"type": "string"
+						"type": "integer"
 					}
 				],
 				"responses": {
