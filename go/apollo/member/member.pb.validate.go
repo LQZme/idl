@@ -1273,10 +1273,6 @@ func (m *MemberListByDepartmentRequest) validate(all bool) error {
 
 	// no validation rules for DepartmentName
 
-	// no validation rules for Page
-
-	// no validation rules for PageSize
-
 	// no validation rules for DepartmentAttributesCode
 
 	if len(errors) > 0 {
@@ -1415,8 +1411,6 @@ func (m *MemberListByDepartmentResponse) validate(all bool) error {
 		}
 
 	}
-
-	// no validation rules for Total
 
 	if len(errors) > 0 {
 		return MemberListByDepartmentResponseMultiError(errors)
