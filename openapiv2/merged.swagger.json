@@ -28609,6 +28609,24 @@
 			},
 			"type": "object"
 		},
+		"gaeaCheckStockItem": {
+			"properties": {
+				"availableQuantity": {
+					"format": "int32",
+					"title": "可用数量",
+					"type": "integer"
+				},
+				"medicamentCode": {
+					"title": "药品编码",
+					"type": "string"
+				},
+				"medicamentName": {
+					"title": "药品名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"gaeaCheckStockRequest": {
 			"properties": {
 				"departmentCode": {
@@ -28632,18 +28650,13 @@
 		},
 		"gaeaCheckStockResponse": {
 			"properties": {
-				"availableQuantity": {
-					"format": "int32",
-					"title": "可用数量",
-					"type": "integer"
-				},
-				"medicamentCode": {
-					"title": "药品编码",
-					"type": "string"
-				},
-				"medicamentName": {
-					"title": "药品名称",
-					"type": "string"
+				"items": {
+					"items": {
+						"$ref": "#/definitions/gaeaCheckStockItem",
+						"type": "object"
+					},
+					"title": "超出库存的药品信息",
+					"type": "array"
 				}
 			},
 			"type": "object"
