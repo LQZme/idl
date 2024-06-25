@@ -83,6 +83,20 @@
             "required": false,
             "type": "string",
             "format": "int64"
+          },
+          {
+            "name": "phone",
+            "description": "手机号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "relationship",
+            "description": "关系",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
