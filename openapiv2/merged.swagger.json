@@ -16020,11 +16020,15 @@
 						"type": "string"
 					},
 					{
+						"collectionFormat": "multi",
 						"description": "科室code",
 						"in": "query",
+						"items": {
+							"type": "string"
+						},
 						"name": "department_code",
 						"required": false,
-						"type": "string"
+						"type": "array"
 					},
 					{
 						"format": "int64",
