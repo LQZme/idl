@@ -48580,10 +48580,6 @@
 					"title": "执行id列表(project detail id)",
 					"type": "array"
 				},
-				"price": {
-					"title": "价格",
-					"type": "string"
-				},
 				"update_time": {
 					"title": "更新时间",
 					"type": "string"
@@ -49618,6 +49614,7 @@
 						"$ref": "#/definitions/thalloExternalTreatmentProjectDetail",
 						"type": "object"
 					},
+					"title": "组合明细",
 					"type": "array"
 				},
 				"external_treatment_medical_advice_id": {
@@ -49638,7 +49635,12 @@
 						"$ref": "#/definitions/thalloProjectMaterial",
 						"type": "object"
 					},
+					"title": "耗材",
 					"type": "array"
+				},
+				"price": {
+					"title": "价格",
+					"type": "string"
 				},
 				"project_name": {
 					"title": "项目名称",

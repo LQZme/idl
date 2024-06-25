@@ -339,10 +339,6 @@
             "format": "int32"
           },
           "title": "执行id列表(project detail id)"
-        },
-        "price": {
-          "type": "string",
-          "title": "价格"
         }
       }
     },
@@ -751,14 +747,20 @@
           "items": {
             "type": "object",
             "$ref": "#/definitions/thalloExternalTreatmentProjectDetail"
-          }
+          },
+          "title": "组合明细"
         },
         "materials": {
           "type": "array",
           "items": {
             "type": "object",
             "$ref": "#/definitions/thalloProjectMaterial"
-          }
+          },
+          "title": "耗材"
+        },
+        "price": {
+          "type": "string",
+          "title": "价格"
         }
       },
       "title": "外治项目表"
