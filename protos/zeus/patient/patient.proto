@@ -152,6 +152,9 @@ message PatientArchives {
   int64 domicile_city_id = 41;  //市(地区,州) id
   int64 domicile_county_id = 42;  //县(区) id
   string patient_id = 43; //患者id
+  //-----------------
+  string visit_record = 44; // 就诊记录
+  int64 age = 45; // 年龄
 }
 
 
