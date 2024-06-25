@@ -402,6 +402,7 @@ message PrescriptionGetPrintDataResponse {
   string audit_user = 15;
   string dispense_user = 16;
   string western_diagnosis = 17;
+  string deliver_user = 18;
 
   repeated PrescriptionPrintDrug drugs = 20;
 }
