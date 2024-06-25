@@ -29859,6 +29859,9 @@
 				},
 				"total_price": {
 					"type": "string"
+				},
+				"western_diagnosis": {
+					"type": "string"
 				}
 			},
 			"type": "object"

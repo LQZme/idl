@@ -615,6 +615,9 @@
         "dispense_user": {
           "type": "string"
         },
+        "western_diagnosis": {
+          "type": "string"
+        },
         "drugs": {
           "type": "array",
           "items": {
