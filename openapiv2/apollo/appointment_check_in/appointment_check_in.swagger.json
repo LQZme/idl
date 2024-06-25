@@ -81,6 +81,39 @@
         ]
       }
     },
+    "/v1/appointment_check_in/get_patient_info": {
+      "post": {
+        "summary": "患者档案信息",
+        "operationId": "AppointmentCheckInService_GetPatientInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/appointment_check_inGetPatientInfoResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalQueryTMedicalRecordUserInfoRequest"
+            }
+          }
+        ],
+        "tags": [
+          "AppointmentCheckInService"
+        ]
+      }
+    },
     "/v1/appointment_check_in/is_appointment_direct": {
       "get": {
         "summary": "是否被预约（直接停诊）",
@@ -314,6 +347,46 @@
         ]
       }
     },
+    "/v1/appointment_check_in/list_own": {
+      "get": {
+        "summary": "查询我的预约列表",
+        "operationId": "AppointmentCheckInService_ListOwn",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/appointment_check_inListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "appointment_status",
+            "description": "预约状态：0全部 1已预约 2已签到 -1已取消",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "patient_id",
+            "description": "患者id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "AppointmentCheckInService"
+        ]
+      }
+    },
     "/v1/appointment_check_in/remaining_tickets": {
       "get": {
         "summary": "获取余票",
@@ -451,6 +524,10 @@
         "mechanism_name": {
           "type": "string",
           "title": "机构name"
+        },
+        "is_fuzhen": {
+          "type": "boolean",
+          "title": "是否复诊"
         }
       }
     },
@@ -615,13 +692,13 @@
           "type": "string",
           "title": "诊室名称"
         },
-        "registration_type_code": {
+        "service_item_code": {
           "type": "string",
-          "title": "挂号类型编码"
+          "title": "服务项目编码"
         },
-        "registration_type_name": {
+        "service_item_name": {
           "type": "string",
-          "title": "挂号类型名称"
+          "title": "服务项目名称"
         },
         "plan": {
           "type": "array",
@@ -643,6 +720,28 @@
           "type": "number",
           "format": "float",
           "title": "价格"
+        },
+        "classes_name": {
+          "type": "string",
+          "title": "班次名称"
+        }
+      }
+    },
+    "appointment_check_inGetPatientInfoResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
+        },
+        "patient_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/appointment_check_inPatientList"
+          },
+          "title": "患者档案列表"
         }
       }
     },
@@ -661,6 +760,24 @@
             "$ref": "#/definitions/apolloappointment_check_inAppointmentInfo"
           },
           "title": "患者预约信息"
+        }
+      }
+    },
+    "appointment_check_inPatientList": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "$ref": "#/definitions/medicalTMedicalRecordUserInfo",
+          "title": "患者档案信息"
+        },
+        "visit_record": {
+          "type": "string",
+          "title": "就诊记录"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64",
+          "title": "年龄"
         }
       }
     },
@@ -722,6 +839,53 @@
         "updater": {
           "type": "string",
           "title": "更新人"
+        }
+      }
+    },
+    "medicalQueryTMedicalRecordUserInfoRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "病人id"
+        },
+        "startTime": {
+          "type": "string",
+          "title": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss"
+        },
+        "endTime": {
+          "type": "string",
+          "title": "创建日期-结束时间 yyyy-MM-dd HH:mm:ss"
+        },
+        "pageNum": {
+          "type": "integer",
+          "format": "int32",
+          "title": "页数"
+        },
+        "pageSize": {
+          "type": "integer",
+          "format": "int32",
+          "title": "条数"
+        },
+        "idCardCode": {
+          "type": "string",
+          "title": "身份证"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "searchBody": {
+          "type": "string"
         }
       }
     },

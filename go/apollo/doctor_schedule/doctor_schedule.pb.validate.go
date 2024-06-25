@@ -2569,6 +2569,8 @@ func (m *AppointmentInfo) validate(all bool) error {
 
 	// no validation rules for DepartmentCode
 
+	// no validation rules for ClassesName
+
 	for idx, item := range m.GetPlan() {
 		_, _ = idx, item
 

@@ -33,6 +33,8 @@ type MedicalRecordServiceClient interface {
 	GetByOutpatientNo(ctx context.Context, in *medical_record.GetByOutpatientNoRequest, opts ...grpc.CallOption) (*GetMedicalRecordResponse, error)
 	// 病历列表
 	GetMedicalRecordList(ctx context.Context, in *medical_record.GetMedicalRecordListRequest, opts ...grpc.CallOption) (*medical_record.GetMedicalRecordListResponse, error)
+	// 根据患者id获取详情
+	GetByPatientId(ctx context.Context, in *medical_record.GetByPatientIdRequest, opts ...grpc.CallOption) (*medical_record.MedicalRecord, error)
 }
 
 type medicalRecordServiceClient struct {
@@ -88,6 +90,15 @@ func (c *medicalRecordServiceClient) GetMedicalRecordList(ctx context.Context, i
 	return out, nil
 }
 
+func (c *medicalRecordServiceClient) GetByPatientId(ctx context.Context, in *medical_record.GetByPatientIdRequest, opts ...grpc.CallOption) (*medical_record.MedicalRecord, error) {
+	out := new(medical_record.MedicalRecord)
+	err := c.cc.Invoke(ctx, "/zeus.medical_record.MedicalRecordService/GetByPatientId", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // MedicalRecordServiceServer is the server API for MedicalRecordService service.
 // All implementations must embed UnimplementedMedicalRecordServiceServer
 // for forward compatibility
@@ -102,6 +113,8 @@ type MedicalRecordServiceServer interface {
 	GetByOutpatientNo(context.Context, *medical_record.GetByOutpatientNoRequest) (*GetMedicalRecordResponse, error)
 	// 病历列表
 	GetMedicalRecordList(context.Context, *medical_record.GetMedicalRecordListRequest) (*medical_record.GetMedicalRecordListResponse, error)
+	// 根据患者id获取详情
+	GetByPatientId(context.Context, *medical_record.GetByPatientIdRequest) (*medical_record.MedicalRecord, error)
 	mustEmbedUnimplementedMedicalRecordServiceServer()
 }
 
@@ -123,6 +136,9 @@ func (UnimplementedMedicalRecordServiceServer) GetByOutpatientNo(context.Context
 }
 func (UnimplementedMedicalRecordServiceServer) GetMedicalRecordList(context.Context, *medical_record.GetMedicalRecordListRequest) (*medical_record.GetMedicalRecordListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetMedicalRecordList not implemented")
+}
+func (UnimplementedMedicalRecordServiceServer) GetByPatientId(context.Context, *medical_record.GetByPatientIdRequest) (*medical_record.MedicalRecord, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetByPatientId not implemented")
 }
 func (UnimplementedMedicalRecordServiceServer) mustEmbedUnimplementedMedicalRecordServiceServer() {}
 
@@ -227,6 +243,24 @@ func _MedicalRecordService_GetMedicalRecordList_Handler(srv interface{}, ctx con
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MedicalRecordService_GetByPatientId_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(medical_record.GetByPatientIdRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MedicalRecordServiceServer).GetByPatientId(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/zeus.medical_record.MedicalRecordService/GetByPatientId",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MedicalRecordServiceServer).GetByPatientId(ctx, req.(*medical_record.GetByPatientIdRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // MedicalRecordService_ServiceDesc is the grpc.ServiceDesc for MedicalRecordService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -253,6 +287,10 @@ var MedicalRecordService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetMedicalRecordList",
 			Handler:    _MedicalRecordService_GetMedicalRecordList_Handler,
+		},
+		{
+			MethodName: "GetByPatientId",
+			Handler:    _MedicalRecordService_GetByPatientId_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

@@ -9,6 +9,8 @@ import "data/TInfraredMedicalReport.proto";
 import "device/check.proto";
 import "google/api/annotations.proto";
 import "google/protobuf/empty.proto";
+import "validate/validate.proto";
+
 
 service MiniProgramService {
 
@@ -77,11 +79,11 @@ message LoginResponse {
 }
 
 message UserInfoParams {
-  string raw_data = 1;
-  string signature = 2;
-  string encrypted_data = 3;
-  string iv = 4;
-  string phone = 5;
+  string raw_data = 1  [(validate.rules).string = {min_len: 1}];;
+  string signature = 2  [(validate.rules).string = {min_len: 1}];;
+  string encrypted_data = 3  [(validate.rules).string = {min_len: 1}];;
+  string iv = 4  [(validate.rules).string = {min_len: 1}];;
+  string phone = 5  [(validate.rules).string = {min_len: 1}];;
 }
 
 message GetTicketParams {

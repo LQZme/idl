@@ -124,6 +124,10 @@
                 "address": {
                   "type": "string",
                   "title": "地址"
+                },
+                "clinic": {
+                  "$ref": "#/definitions/system_rbacUpdateUserRequestClinic",
+                  "title": "科室"
                 }
               }
             }
@@ -877,19 +881,6 @@
     }
   },
   "definitions": {
-    "UserClinic": {
-      "type": "object",
-      "properties": {
-        "code": {
-          "type": "string",
-          "title": "科室code"
-        },
-        "name": {
-          "type": "string",
-          "title": "科室名称"
-        }
-      }
-    },
     "apollosystem_rbacAction": {
       "type": "object",
       "properties": {
@@ -898,6 +889,10 @@
         },
         "name": {
           "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
         }
       }
     },
@@ -1059,7 +1054,7 @@
           "title": "地址"
         },
         "clinic": {
-          "$ref": "#/definitions/UserClinic"
+          "$ref": "#/definitions/system_rbacUserClinic"
         }
       }
     },
@@ -1367,6 +1362,10 @@
         "checked": {
           "type": "boolean",
           "title": "是否选择"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
         }
       }
     },
@@ -1439,6 +1438,10 @@
         "checked": {
           "type": "boolean",
           "title": "是否选择"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
         }
       }
     },
@@ -1474,6 +1477,19 @@
         }
       }
     },
+    "system_rbacUpdateUserRequestClinic": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "科室code"
+        },
+        "name": {
+          "type": "string",
+          "title": "科室名称"
+        }
+      }
+    },
     "system_rbacUpdateUserRequestPosition": {
       "type": "object",
       "properties": {
@@ -1499,6 +1515,19 @@
         "name": {
           "type": "string",
           "title": "用户类型名称"
+        }
+      }
+    },
+    "system_rbacUserClinic": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "科室code"
+        },
+        "name": {
+          "type": "string",
+          "title": "科室名称"
         }
       }
     },
