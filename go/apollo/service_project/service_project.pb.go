@@ -182,14 +182,14 @@ type ServiceProjectListRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Page          int64  `protobuf:"varint,1,opt,name=page,proto3" json:"page,omitempty"`                                       // 页码
-	PageSize      int64  `protobuf:"varint,2,opt,name=page_size,json=pageSize,proto3" json:"page_size,omitempty"`               // 每页数量
-	MechanismCode string `protobuf:"bytes,3,opt,name=mechanism_code,json=mechanismCode,proto3" json:"mechanism_code,omitempty"` // 机构code
-	ServiceType   int64  `protobuf:"varint,4,opt,name=service_type,json=serviceType,proto3" json:"service_type,omitempty"`      // 服务类型 1外治2检查3问诊
-	DictCode      string `protobuf:"bytes,5,opt,name=dict_code,json=dictCode,proto3" json:"dict_code,omitempty"`                // 类型编码
-	DictName      string `protobuf:"bytes,6,opt,name=dict_name,json=dictName,proto3" json:"dict_name,omitempty"`                // 类型名称
-	ServiceName   string `protobuf:"bytes,7,opt,name=service_name,json=serviceName,proto3" json:"service_name,omitempty"`       // 服务名称
-	Status        int64  `protobuf:"varint,8,opt,name=status,proto3" json:"status,omitempty"`                                   //状态， 1启用  -1停用
+	Page          int64    `protobuf:"varint,1,opt,name=page,proto3" json:"page,omitempty"`                                       // 页码
+	PageSize      int64    `protobuf:"varint,2,opt,name=page_size,json=pageSize,proto3" json:"page_size,omitempty"`               // 每页数量
+	MechanismCode string   `protobuf:"bytes,3,opt,name=mechanism_code,json=mechanismCode,proto3" json:"mechanism_code,omitempty"` // 机构code
+	ServiceType   int64    `protobuf:"varint,4,opt,name=service_type,json=serviceType,proto3" json:"service_type,omitempty"`      // 服务类型 1外治2检查3问诊
+	DictCode      []string `protobuf:"bytes,5,rep,name=dict_code,json=dictCode,proto3" json:"dict_code,omitempty"`                // 类型编码
+	DictName      string   `protobuf:"bytes,6,opt,name=dict_name,json=dictName,proto3" json:"dict_name,omitempty"`                // 类型名称
+	ServiceName   string   `protobuf:"bytes,7,opt,name=service_name,json=serviceName,proto3" json:"service_name,omitempty"`       // 服务名称
+	Status        int64    `protobuf:"varint,8,opt,name=status,proto3" json:"status,omitempty"`                                   //状态， 1启用  -1停用
 }
 
 func (x *ServiceProjectListRequest) Reset() {
@@ -252,11 +252,11 @@ func (x *ServiceProjectListRequest) GetServiceType() int64 {
 	return 0
 }
 
-func (x *ServiceProjectListRequest) GetDictCode() string {
+func (x *ServiceProjectListRequest) GetDictCode() []string {
 	if x != nil {
 		return x.DictCode
 	}
-	return ""
+	return nil
 }
 
 func (x *ServiceProjectListRequest) GetDictName() string {
@@ -890,7 +890,7 @@ var file_apollo_service_project_service_project_proto_rawDesc = []byte{
 	0x73, 0x6d, 0x43, 0x6f, 0x64, 0x65, 0x12, 0x21, 0x0a, 0x0c, 0x73, 0x65, 0x72, 0x76, 0x69, 0x63,
 	0x65, 0x5f, 0x74, 0x79, 0x70, 0x65, 0x18, 0x04, 0x20, 0x01, 0x28, 0x03, 0x52, 0x0b, 0x73, 0x65,
 	0x72, 0x76, 0x69, 0x63, 0x65, 0x54, 0x79, 0x70, 0x65, 0x12, 0x1b, 0x0a, 0x09, 0x64, 0x69, 0x63,
-	0x74, 0x5f, 0x63, 0x6f, 0x64, 0x65, 0x18, 0x05, 0x20, 0x01, 0x28, 0x09, 0x52, 0x08, 0x64, 0x69,
+	0x74, 0x5f, 0x63, 0x6f, 0x64, 0x65, 0x18, 0x05, 0x20, 0x03, 0x28, 0x09, 0x52, 0x08, 0x64, 0x69,
 	0x63, 0x74, 0x43, 0x6f, 0x64, 0x65, 0x12, 0x1b, 0x0a, 0x09, 0x64, 0x69, 0x63, 0x74, 0x5f, 0x6e,
 	0x61, 0x6d, 0x65, 0x18, 0x06, 0x20, 0x01, 0x28, 0x09, 0x52, 0x08, 0x64, 0x69, 0x63, 0x74, 0x4e,
 	0x61, 0x6d, 0x65, 0x12, 0x21, 0x0a, 0x0c, 0x73, 0x65, 0x72, 0x76, 0x69, 0x63, 0x65, 0x5f, 0x6e,

@@ -193,8 +193,6 @@ func (m *ServiceProjectListRequest) validate(all bool) error {
 
 	// no validation rules for ServiceType
 
-	// no validation rules for DictCode
-
 	// no validation rules for DictName
 
 	// no validation rules for ServiceName
