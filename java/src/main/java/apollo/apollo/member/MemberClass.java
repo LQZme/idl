@@ -12876,18 +12876,6 @@ public final class MemberClass {
         getDepartmentNameBytes();
 
     /**
-     * <code>int64 page = 7;</code>
-     * @return The page.
-     */
-    long getPage();
-
-    /**
-     * <code>int64 page_size = 8;</code>
-     * @return The pageSize.
-     */
-    long getPageSize();
-
-    /**
      * <pre>
      * 科室属性code
      * </pre>
@@ -13205,28 +13193,6 @@ public final class MemberClass {
       }
     }
 
-    public static final int PAGE_FIELD_NUMBER = 7;
-    private long page_ = 0L;
-    /**
-     * <code>int64 page = 7;</code>
-     * @return The page.
-     */
-    @java.lang.Override
-    public long getPage() {
-      return page_;
-    }
-
-    public static final int PAGE_SIZE_FIELD_NUMBER = 8;
-    private long pageSize_ = 0L;
-    /**
-     * <code>int64 page_size = 8;</code>
-     * @return The pageSize.
-     */
-    @java.lang.Override
-    public long getPageSize() {
-      return pageSize_;
-    }
-
     public static final int DEPARTMENT_ATTRIBUTES_CODE_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private volatile java.lang.Object departmentAttributesCode_ = "";
@@ -13306,12 +13272,6 @@ public final class MemberClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(departmentName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, departmentName_);
       }
-      if (page_ != 0L) {
-        output.writeInt64(7, page_);
-      }
-      if (pageSize_ != 0L) {
-        output.writeInt64(8, pageSize_);
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(departmentAttributesCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, departmentAttributesCode_);
       }
@@ -13348,14 +13308,6 @@ public final class MemberClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(departmentName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, departmentName_);
       }
-      if (page_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(7, page_);
-      }
-      if (pageSize_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(8, pageSize_);
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(departmentAttributesCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, departmentAttributesCode_);
       }
@@ -13386,10 +13338,6 @@ public final class MemberClass {
           .equals(other.getMemberName())) return false;
       if (!getDepartmentName()
           .equals(other.getDepartmentName())) return false;
-      if (getPage()
-          != other.getPage()) return false;
-      if (getPageSize()
-          != other.getPageSize()) return false;
       if (!getDepartmentAttributesCode()
           .equals(other.getDepartmentAttributesCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -13418,12 +13366,6 @@ public final class MemberClass {
       hash = (53 * hash) + getMemberName().hashCode();
       hash = (37 * hash) + DEPARTMENT_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getDepartmentName().hashCode();
-      hash = (37 * hash) + PAGE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getPage());
-      hash = (37 * hash) + PAGE_SIZE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getPageSize());
       hash = (37 * hash) + DEPARTMENT_ATTRIBUTES_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getDepartmentAttributesCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -13564,8 +13506,6 @@ public final class MemberClass {
         memberId_ = 0L;
         memberName_ = "";
         departmentName_ = "";
-        page_ = 0L;
-        pageSize_ = 0L;
         departmentAttributesCode_ = "";
         return this;
       }
@@ -13620,12 +13560,6 @@ public final class MemberClass {
           result.departmentName_ = departmentName_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.page_ = page_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.pageSize_ = pageSize_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
           result.departmentAttributesCode_ = departmentAttributesCode_;
         }
       }
@@ -13707,15 +13641,9 @@ public final class MemberClass {
           bitField0_ |= 0x00000020;
           onChanged();
         }
-        if (other.getPage() != 0L) {
-          setPage(other.getPage());
-        }
-        if (other.getPageSize() != 0L) {
-          setPageSize(other.getPageSize());
-        }
         if (!other.getDepartmentAttributesCode().isEmpty()) {
           departmentAttributesCode_ = other.departmentAttributesCode_;
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00000040;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -13775,19 +13703,9 @@ public final class MemberClass {
                 bitField0_ |= 0x00000020;
                 break;
               } // case 50
-              case 56: {
-                page_ = input.readInt64();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 56
-              case 64: {
-                pageSize_ = input.readInt64();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 64
               case 74: {
                 departmentAttributesCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 74
               default: {
@@ -14366,70 +14284,6 @@ public final class MemberClass {
         return this;
       }
 
-      private long page_ ;
-      /**
-       * <code>int64 page = 7;</code>
-       * @return The page.
-       */
-      @java.lang.Override
-      public long getPage() {
-        return page_;
-      }
-      /**
-       * <code>int64 page = 7;</code>
-       * @param value The page to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPage(long value) {
-
-        page_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int64 page = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPage() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        page_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private long pageSize_ ;
-      /**
-       * <code>int64 page_size = 8;</code>
-       * @return The pageSize.
-       */
-      @java.lang.Override
-      public long getPageSize() {
-        return pageSize_;
-      }
-      /**
-       * <code>int64 page_size = 8;</code>
-       * @param value The pageSize to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPageSize(long value) {
-
-        pageSize_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int64 page_size = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPageSize() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        pageSize_ = 0L;
-        onChanged();
-        return this;
-      }
-
       private java.lang.Object departmentAttributesCode_ = "";
       /**
        * <pre>
@@ -14485,7 +14339,7 @@ public final class MemberClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         departmentAttributesCode_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -14499,7 +14353,7 @@ public final class MemberClass {
        */
       public Builder clearDepartmentAttributesCode() {
         departmentAttributesCode_ = getDefaultInstance().getDepartmentAttributesCode();
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
@@ -14517,7 +14371,7 @@ public final class MemberClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         departmentAttributesCode_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -14632,16 +14486,6 @@ public final class MemberClass {
      */
     apollo.member.MemberClass.MemberItemOrBuilder getMembersOrBuilder(
         int index);
-
-    /**
-     * <pre>
-     * 总数
-     * </pre>
-     *
-     * <code>int64 total = 2;</code>
-     * @return The total.
-     */
-    long getTotal();
   }
   /**
    * Protobuf type {@code apollo.member.MemberListByDepartmentResponse}
@@ -14740,21 +14584,6 @@ public final class MemberClass {
       return members_.get(index);
     }
 
-    public static final int TOTAL_FIELD_NUMBER = 2;
-    private long total_ = 0L;
-    /**
-     * <pre>
-     * 总数
-     * </pre>
-     *
-     * <code>int64 total = 2;</code>
-     * @return The total.
-     */
-    @java.lang.Override
-    public long getTotal() {
-      return total_;
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -14772,9 +14601,6 @@ public final class MemberClass {
       for (int i = 0; i < members_.size(); i++) {
         output.writeMessage(1, members_.get(i));
       }
-      if (total_ != 0L) {
-        output.writeInt64(2, total_);
-      }
       getUnknownFields().writeTo(output);
     }
 
@@ -14787,10 +14613,6 @@ public final class MemberClass {
       for (int i = 0; i < members_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, members_.get(i));
-      }
-      if (total_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(2, total_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -14809,8 +14631,6 @@ public final class MemberClass {
 
       if (!getMembersList()
           .equals(other.getMembersList())) return false;
-      if (getTotal()
-          != other.getTotal()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -14826,9 +14646,6 @@ public final class MemberClass {
         hash = (37 * hash) + MEMBERS_FIELD_NUMBER;
         hash = (53 * hash) + getMembersList().hashCode();
       }
-      hash = (37 * hash) + TOTAL_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getTotal());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -14967,7 +14784,6 @@ public final class MemberClass {
           membersBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
-        total_ = 0L;
         return this;
       }
 
@@ -15014,9 +14830,6 @@ public final class MemberClass {
 
       private void buildPartial0(apollo.member.MemberClass.MemberListByDepartmentResponse result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.total_ = total_;
-        }
       }
 
       @java.lang.Override
@@ -15089,9 +14902,6 @@ public final class MemberClass {
             }
           }
         }
-        if (other.getTotal() != 0L) {
-          setTotal(other.getTotal());
-        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -15131,11 +14941,6 @@ public final class MemberClass {
                 }
                 break;
               } // case 10
-              case 16: {
-                total_ = input.readInt64();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -15464,50 +15269,6 @@ public final class MemberClass {
         }
         return membersBuilder_;
       }
-
-      private long total_ ;
-      /**
-       * <pre>
-       * 总数
-       * </pre>
-       *
-       * <code>int64 total = 2;</code>
-       * @return The total.
-       */
-      @java.lang.Override
-      public long getTotal() {
-        return total_;
-      }
-      /**
-       * <pre>
-       * 总数
-       * </pre>
-       *
-       * <code>int64 total = 2;</code>
-       * @param value The total to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTotal(long value) {
-
-        total_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 总数
-       * </pre>
-       *
-       * <code>int64 total = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTotal() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        total_ = 0L;
-        onChanged();
-        return this;
-      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -15678,37 +15439,36 @@ public final class MemberClass {
       "/\n\014member_types\030\001 \003(\0132\031.apollo.member.Me" +
       "mberType\"I\n\026MemberPostListResponse\022/\n\014me" +
       "mber_posts\030\001 \003(\0132\031.apollo.member.MemberP" +
-      "ost\"\351\001\n\035MemberListByDepartmentRequest\022\026\n" +
+      "ost\"\310\001\n\035MemberListByDepartmentRequest\022\026\n" +
       "\016mechanism_code\030\001 \001(\t\022\021\n\tnamespace\030\002 \001(\t" +
       "\022\027\n\017department_code\030\003 \003(\t\022\021\n\tmember_id\030\004" +
       " \001(\003\022\023\n\013member_name\030\005 \001(\t\022\027\n\017department_" +
-      "name\030\006 \001(\t\022\014\n\004page\030\007 \001(\003\022\021\n\tpage_size\030\010 " +
-      "\001(\003\022\"\n\032department_attributes_code\030\t \001(\t\"" +
-      "[\n\036MemberListByDepartmentResponse\022*\n\007mem" +
-      "bers\030\001 \003(\0132\031.apollo.member.MemberItem\022\r\n" +
-      "\005total\030\002 \001(\0032\236\006\n\rMemberService\022^\n\nMember" +
-      "List\022\032.apollo.member.ListRequest\032\033.apoll" +
-      "o.member.ListResponse\"\027\202\323\344\223\002\021\022\017/v1/membe" +
-      "r/list\022\231\001\n\026MemberListByDepartment\022,.apol" +
-      "lo.member.MemberListByDepartmentRequest\032" +
-      "-.apollo.member.MemberListByDepartmentRe" +
-      "sponse\"\"\202\323\344\223\002\034\022\032/v1/member/department_li" +
-      "st\022\233\001\n MemberListByDepartmentAttributes\022" +
-      "6.apollo.member.MemberListByDepartmentAt" +
-      "tributesRequest\032\033.apollo.member.ListResp" +
-      "onse\"\"\202\323\344\223\002\034\022\032/v1/member/attributes_list" +
-      "\022\224\001\n\033MemberBindDepartmentAndType\0221.apoll" +
-      "o.member.MemberBindDepartmentAndTypeRequ" +
-      "est\032\026.google.protobuf.Empty\"*\202\323\344\223\002$\"\037/v1" +
-      "/member/bind/department/type:\001*\022m\n\016Membe" +
-      "rTypeList\022\026.google.protobuf.Empty\032%.apol" +
-      "lo.member.MemberTypeListResponse\"\034\202\323\344\223\002\026" +
-      "\022\024/v1/member/type_list\022m\n\016MemberPostList" +
-      "\022\026.google.protobuf.Empty\032%.apollo.member" +
-      ".MemberPostListResponse\"\034\202\323\344\223\002\026\022\024/v1/mem" +
-      "ber/post_listBM\n\rapollo.memberB\013MemberCl" +
-      "assZ/gitlab.yzygs.com/physician/idl/go/a" +
-      "pollo/memberb\006proto3"
+      "name\030\006 \001(\t\022\"\n\032department_attributes_code" +
+      "\030\t \001(\t\"L\n\036MemberListByDepartmentResponse" +
+      "\022*\n\007members\030\001 \003(\0132\031.apollo.member.Member" +
+      "Item2\236\006\n\rMemberService\022^\n\nMemberList\022\032.a" +
+      "pollo.member.ListRequest\032\033.apollo.member" +
+      ".ListResponse\"\027\202\323\344\223\002\021\022\017/v1/member/list\022\231" +
+      "\001\n\026MemberListByDepartment\022,.apollo.membe" +
+      "r.MemberListByDepartmentRequest\032-.apollo" +
+      ".member.MemberListByDepartmentResponse\"\"" +
+      "\202\323\344\223\002\034\022\032/v1/member/department_list\022\233\001\n M" +
+      "emberListByDepartmentAttributes\0226.apollo" +
+      ".member.MemberListByDepartmentAttributes" +
+      "Request\032\033.apollo.member.ListResponse\"\"\202\323" +
+      "\344\223\002\034\022\032/v1/member/attributes_list\022\224\001\n\033Mem" +
+      "berBindDepartmentAndType\0221.apollo.member" +
+      ".MemberBindDepartmentAndTypeRequest\032\026.go" +
+      "ogle.protobuf.Empty\"*\202\323\344\223\002$\"\037/v1/member/" +
+      "bind/department/type:\001*\022m\n\016MemberTypeLis" +
+      "t\022\026.google.protobuf.Empty\032%.apollo.membe" +
+      "r.MemberTypeListResponse\"\034\202\323\344\223\002\026\022\024/v1/me" +
+      "mber/type_list\022m\n\016MemberPostList\022\026.googl" +
+      "e.protobuf.Empty\032%.apollo.member.MemberP" +
+      "ostListResponse\"\034\202\323\344\223\002\026\022\024/v1/member/post" +
+      "_listBM\n\rapollo.memberB\013MemberClassZ/git" +
+      "lab.yzygs.com/physician/idl/go/apollo/me" +
+      "mberb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -15783,13 +15543,13 @@ public final class MemberClass {
     internal_static_apollo_member_MemberListByDepartmentRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_member_MemberListByDepartmentRequest_descriptor,
-        new java.lang.String[] { "MechanismCode", "Namespace", "DepartmentCode", "MemberId", "MemberName", "DepartmentName", "Page", "PageSize", "DepartmentAttributesCode", });
+        new java.lang.String[] { "MechanismCode", "Namespace", "DepartmentCode", "MemberId", "MemberName", "DepartmentName", "DepartmentAttributesCode", });
     internal_static_apollo_member_MemberListByDepartmentResponse_descriptor =
       getDescriptor().getMessageTypes().get(11);
     internal_static_apollo_member_MemberListByDepartmentResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_member_MemberListByDepartmentResponse_descriptor,
-        new java.lang.String[] { "Members", "Total", });
+        new java.lang.String[] { "Members", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
