@@ -48405,6 +48405,10 @@
 					"title": "执行id列表(project detail id)",
 					"type": "array"
 				},
+				"price": {
+					"title": "价格",
+					"type": "string"
+				},
 				"update_time": {
 					"title": "更新时间",
 					"type": "string"

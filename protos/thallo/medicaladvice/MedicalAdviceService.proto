@@ -102,6 +102,8 @@ message CreateUpdateResponse {
   string update_time = 3;
   // 执行id列表(project detail id)
   repeated int32 exec_ids = 4;
+  //价格
+  string price = 5;
 }
 
 message ExternalTreatmentMedicalAdviceDetail {
