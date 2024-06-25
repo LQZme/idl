@@ -330,6 +330,12 @@ message UpdateUserRequest {
   UserType user_type = 13; // 用户类型
   string id_number = 14; // 身份证号码
   string address = 15; // 地址
+
+  message Clinic {
+    string code = 1; // 科室code
+    string name = 2; // 科室名称
+  }
+  Clinic clinic = 16; // 科室
 }
 
 service SystemRBACService {
