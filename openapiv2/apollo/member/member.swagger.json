@@ -175,6 +175,13 @@
             "required": false,
             "type": "string",
             "format": "int64"
+          },
+          {
+            "name": "department_attributes_code",
+            "description": "科室属性code",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
