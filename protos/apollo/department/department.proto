@@ -64,7 +64,7 @@ service DepartmentService {
   }
 
   // 科室属性获取科室
-  rpc attributesDepartmentList(attributesDepartmentListRequest) returns(DepartmentListResponse) {
+  rpc AttributesDepartmentList(attributesDepartmentListRequest) returns(DepartmentListResponse) {
     option (google.api.http) = {
       get: "/v1/attributes_department_list"
     };
