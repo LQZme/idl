@@ -17745,8 +17745,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"properties": {},
-							"type": "object"
+							"$ref": "#/definitions/gaeaPrescriptionUpdateStateResponse"
 						}
 					},
 					"default": {
@@ -30148,6 +30147,14 @@
 				"state": {
 					"format": "int32",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaPrescriptionUpdateStateResponse": {
+			"properties": {
+				"err_msg": {
+					"type": "string"
 				}
 			},
 			"type": "object"

@@ -1848,6 +1848,8 @@ func (m *PrescriptionUpdateStateResponse) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for ErrMsg
+
 	if len(errors) > 0 {
 		return PrescriptionUpdateStateResponseMultiError(errors)
 	}

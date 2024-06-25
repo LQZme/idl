@@ -246,8 +246,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "type": "object",
-              "properties": {}
+              "$ref": "#/definitions/gaeaPrescriptionUpdateStateResponse"
             }
           },
           "default": {
@@ -909,6 +908,14 @@
           "type": "string"
         },
         "reject_reason": {
+          "type": "string"
+        }
+      }
+    },
+    "gaeaPrescriptionUpdateStateResponse": {
+      "type": "object",
+      "properties": {
+        "err_msg": {
           "type": "string"
         }
       }

@@ -11,7 +11,6 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
-	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -32,7 +31,7 @@ type PrescriptionServiceClient interface {
 	// 根据处方id获取药材列表
 	GetDrugList(ctx context.Context, in *PrescriptionDrugListRequest, opts ...grpc.CallOption) (*PrescriptionDrugListResponse, error)
 	// 更新处方状态
-	UpdateState(ctx context.Context, in *PrescriptionUpdateStateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	UpdateState(ctx context.Context, in *PrescriptionUpdateStateRequest, opts ...grpc.CallOption) (*PrescriptionUpdateStateResponse, error)
 	// 获取处方单操作记录
 	GetOperationRecord(ctx context.Context, in *PrescriptionGetOperationRecordRequest, opts ...grpc.CallOption) (*PrescriptionGetOperationRecordResponse, error)
 	// 获取处方单打印数据
@@ -85,8 +84,8 @@ func (c *prescriptionServiceClient) GetDrugList(ctx context.Context, in *Prescri
 	return out, nil
 }
 
-func (c *prescriptionServiceClient) UpdateState(ctx context.Context, in *PrescriptionUpdateStateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
+func (c *prescriptionServiceClient) UpdateState(ctx context.Context, in *PrescriptionUpdateStateRequest, opts ...grpc.CallOption) (*PrescriptionUpdateStateResponse, error) {
+	out := new(PrescriptionUpdateStateResponse)
 	err := c.cc.Invoke(ctx, "/gaea.PrescriptionService/UpdateState", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -134,7 +133,7 @@ type PrescriptionServiceServer interface {
 	// 根据处方id获取药材列表
 	GetDrugList(context.Context, *PrescriptionDrugListRequest) (*PrescriptionDrugListResponse, error)
 	// 更新处方状态
-	UpdateState(context.Context, *PrescriptionUpdateStateRequest) (*emptypb.Empty, error)
+	UpdateState(context.Context, *PrescriptionUpdateStateRequest) (*PrescriptionUpdateStateResponse, error)
 	// 获取处方单操作记录
 	GetOperationRecord(context.Context, *PrescriptionGetOperationRecordRequest) (*PrescriptionGetOperationRecordResponse, error)
 	// 获取处方单打印数据
@@ -160,7 +159,7 @@ func (UnimplementedPrescriptionServiceServer) GetPrescriptionList(context.Contex
 func (UnimplementedPrescriptionServiceServer) GetDrugList(context.Context, *PrescriptionDrugListRequest) (*PrescriptionDrugListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetDrugList not implemented")
 }
-func (UnimplementedPrescriptionServiceServer) UpdateState(context.Context, *PrescriptionUpdateStateRequest) (*emptypb.Empty, error) {
+func (UnimplementedPrescriptionServiceServer) UpdateState(context.Context, *PrescriptionUpdateStateRequest) (*PrescriptionUpdateStateResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdateState not implemented")
 }
 func (UnimplementedPrescriptionServiceServer) GetOperationRecord(context.Context, *PrescriptionGetOperationRecordRequest) (*PrescriptionGetOperationRecordResponse, error) {
