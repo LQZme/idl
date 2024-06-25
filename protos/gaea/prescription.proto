@@ -56,7 +56,7 @@ service PrescriptionService {
   // 获取处方单打印数据
   rpc GetPrintData(PrescriptionGetPrintDataRequest) returns(PrescriptionGetPrintDataResponse) {
     option (google.api.http) = {
-      get: "/v1/prescription/print/{prescription_no}"
+      get: "/v1/prescription/print/{id}"
     };
   };
 
@@ -336,7 +336,7 @@ message PrescriptionGetOperationRecordResponse {
 }
 
 message PrescriptionGetPrintDataRequest {
-  string prescription_no = 1;
+  int32 id = 1;
 }
 
 message PrescriptionPrintDrug {
