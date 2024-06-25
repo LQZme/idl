@@ -232,6 +232,40 @@
         ]
       }
     },
+    "/v1/doctor_schedule/direct_stop_diagnosis": {
+      "put": {
+        "summary": "直接停诊",
+        "operationId": "DoctorScheduleService_DirectStopDiagnosis",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/doctor_scheduleDirectStopDiagnosisRequest"
+            }
+          }
+        ],
+        "tags": [
+          "DoctorScheduleService"
+        ]
+      }
+    },
     "/v1/doctor_schedule/doctor": {
       "get": {
         "summary": "医生列表",
@@ -470,6 +504,34 @@
             "$ref": "#/definitions/doctor_schedulePlanInfo"
           },
           "title": "停诊计划列表"
+        }
+      }
+    },
+    "doctor_scheduleDirectStopDiagnosisRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "stop_diagnosis_start_time": {
+          "type": "string",
+          "title": "停诊开始时间"
+        },
+        "stop_diagnosis_end_time": {
+          "type": "string",
+          "title": "停诊结束时间"
+        },
+        "updater": {
+          "type": "string",
+          "title": "更新人"
+        },
+        "appointment_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "预约id列表"
         }
       }
     },
