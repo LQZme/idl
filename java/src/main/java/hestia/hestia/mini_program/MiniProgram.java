@@ -4638,6 +4638,16 @@ public final class MiniProgram {
      */
     com.google.protobuf.ByteString
         getRoomNameBytes();
+
+    /**
+     * <pre>
+     *价格
+     * </pre>
+     *
+     * <code>float price = 11;</code>
+     * @return The price.
+     */
+    float getPrice();
   }
   /**
    * Protobuf type {@code hestia.mini_program.TicketInfo}
@@ -5115,6 +5125,21 @@ public final class MiniProgram {
       }
     }
 
+    public static final int PRICE_FIELD_NUMBER = 11;
+    private float price_ = 0F;
+    /**
+     * <pre>
+     *价格
+     * </pre>
+     *
+     * <code>float price = 11;</code>
+     * @return The price.
+     */
+    @java.lang.Override
+    public float getPrice() {
+      return price_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -5159,6 +5184,9 @@ public final class MiniProgram {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(roomName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, roomName_);
       }
+      if (java.lang.Float.floatToRawIntBits(price_) != 0) {
+        output.writeFloat(11, price_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -5200,6 +5228,10 @@ public final class MiniProgram {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(roomName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, roomName_);
       }
+      if (java.lang.Float.floatToRawIntBits(price_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(11, price_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -5235,6 +5267,9 @@ public final class MiniProgram {
           .equals(other.getRegistrationTypeName())) return false;
       if (!getRoomName()
           .equals(other.getRoomName())) return false;
+      if (java.lang.Float.floatToIntBits(getPrice())
+          != java.lang.Float.floatToIntBits(
+              other.getPrice())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5269,6 +5304,9 @@ public final class MiniProgram {
       hash = (53 * hash) + getRegistrationTypeName().hashCode();
       hash = (37 * hash) + ROOM_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getRoomName().hashCode();
+      hash = (37 * hash) + PRICE_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getPrice());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5416,6 +5454,7 @@ public final class MiniProgram {
         totalTicket_ = 0L;
         registrationTypeName_ = "";
         roomName_ = "";
+        price_ = 0F;
         return this;
       }
 
@@ -5488,6 +5527,9 @@ public final class MiniProgram {
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
           result.roomName_ = roomName_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.price_ = price_;
         }
       }
 
@@ -5604,6 +5646,9 @@ public final class MiniProgram {
           bitField0_ |= 0x00000200;
           onChanged();
         }
+        if (other.getPrice() != 0F) {
+          setPrice(other.getPrice());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -5688,6 +5733,11 @@ public final class MiniProgram {
                 bitField0_ |= 0x00000200;
                 break;
               } // case 82
+              case 93: {
+                price_ = input.readFloat();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 93
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6721,6 +6771,50 @@ public final class MiniProgram {
         checkByteStringIsUtf8(value);
         roomName_ = value;
         bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private float price_ ;
+      /**
+       * <pre>
+       *价格
+       * </pre>
+       *
+       * <code>float price = 11;</code>
+       * @return The price.
+       */
+      @java.lang.Override
+      public float getPrice() {
+        return price_;
+      }
+      /**
+       * <pre>
+       *价格
+       * </pre>
+       *
+       * <code>float price = 11;</code>
+       * @param value The price to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPrice(float value) {
+
+        price_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *价格
+       * </pre>
+       *
+       * <code>float price = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPrice() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        price_ = 0F;
         onChanged();
         return this;
       }
@@ -10296,47 +10390,47 @@ public final class MiniProgram {
       "tParams\022\026\n\016mechanism_code\030\001 \001(\t\022\027\n\017depar" +
       "tment_code\030\002 \001(\t\022\023\n\013select_data\030\003 \001(\t\"I\n" +
       "\021GetTicketResponse\0224\n\013ticket_info\030\001 \003(\0132" +
-      "\037.hestia.mini_program.TicketInfo\"\204\002\n\nTic" +
+      "\037.hestia.mini_program.TicketInfo\"\223\002\n\nTic" +
       "ketInfo\022\023\n\013doctor_code\030\001 \001(\t\022\023\n\013doctor_n" +
       "ame\030\002 \001(\t\022\017\n\007postion\030\003 \001(\t\022\023\n\013doctor_des" +
       "c\030\004 \001(\t\022\025\n\rdoctor_avatar\030\005 \001(\t\0226\n\ttime_i" +
       "nfo\030\006 \003(\0132#.hestia.mini_program.TickerTi" +
       "meInfo\022\016\n\006period\030\007 \001(\t\022\024\n\014total_ticket\030\010" +
       " \001(\003\022\036\n\026registration_type_name\030\t \001(\t\022\021\n\t" +
-      "room_name\030\n \001(\t\"F\n\016TickerTimeInfo\022\022\n\nsta" +
-      "rt_time\030\001 \001(\t\022\020\n\010end_time\030\002 \001(\t\022\016\n\006numbe" +
-      "r\030\003 \001(\003\"q\n\030GetDateRangeTicketParams\022\026\n\016m" +
-      "echanism_code\030\001 \001(\t\022\027\n\017department_code\030\002" +
-      " \001(\t\022\022\n\nstart_time\030\003 \001(\t\022\020\n\010end_time\030\004 \001" +
-      "(\t\"V\n\032GetDateRangeTicketResponse\0228\n\013rest" +
-      "_ticket\030\001 \003(\0132#.hestia.mini_program.Date" +
-      "RestTicket\"/\n\016DateRestTicket\022\014\n\004date\030\001 \001" +
-      "(\t\022\017\n\007is_rest\030\002 \001(\0102\225\007\n\022MiniProgramServi" +
-      "ce\022c\n\005Login\022 .hestia.mini_program.LoginP" +
-      "arams\032\".hestia.mini_program.LoginRespons" +
-      "e\"\024\202\323\344\223\002\016\"\t/v1/login:\001*\022Q\n\010LoginOut\022\026.go" +
-      "ogle.protobuf.Empty\032\026.google.protobuf.Em" +
-      "pty\"\025\202\323\344\223\002\017\022\r/v1/login_out\022j\n\010UserInfo\022#" +
-      ".hestia.mini_program.UserInfoParams\032$.da" +
-      "ta.medical.TMedicalRecordUserInfo\"\023\202\323\344\223\002" +
-      "\r\"\010/v1/user:\001*\022q\n\016QueryCheckList\022\".devic" +
-      "e.ClinicCheckQueryDtoRequest\032#.device.Ch" +
-      "eckInfoListVoPageResponse\"\026\202\323\344\223\002\020\022\016/v1/c" +
-      "heck_list\022`\n\rGetReportInfo\022\034.data.medica" +
-      "l.GetListRequest\032\035.data.medical.GetListR" +
-      "esponse\"\022\202\323\344\223\002\014\022\n/v1/report\022m\n\tGetTicket" +
-      "\022$.hestia.mini_program.GetTicketParams\032&" +
-      ".hestia.mini_program.GetTicketResponse\"\022" +
-      "\202\323\344\223\002\014\022\n/v1/ticket\022\216\001\n\022GetDateRangeTicke" +
-      "t\022-.hestia.mini_program.GetDateRangeTick" +
-      "etParams\032/.hestia.mini_program.GetDateRa" +
-      "ngeTicketResponse\"\030\202\323\344\223\002\022\022\020/v1/range/tic" +
-      "ket\022\205\001\n\014GetMechanism\022-.apollo.mechanism_" +
-      "info.GetMechanismInfoParams\032/.apollo.mec" +
-      "hanism_info.GetMechanismInfoResponse\"\025\202\323" +
-      "\344\223\002\017\022\r/v1/mechanismB7Z5gitlab.yzygs.com/" +
-      "physician/idl/go/hestia/mini_programb\006pr" +
-      "oto3"
+      "room_name\030\n \001(\t\022\r\n\005price\030\013 \001(\002\"F\n\016Ticker" +
+      "TimeInfo\022\022\n\nstart_time\030\001 \001(\t\022\020\n\010end_time" +
+      "\030\002 \001(\t\022\016\n\006number\030\003 \001(\003\"q\n\030GetDateRangeTi" +
+      "cketParams\022\026\n\016mechanism_code\030\001 \001(\t\022\027\n\017de" +
+      "partment_code\030\002 \001(\t\022\022\n\nstart_time\030\003 \001(\t\022" +
+      "\020\n\010end_time\030\004 \001(\t\"V\n\032GetDateRangeTicketR" +
+      "esponse\0228\n\013rest_ticket\030\001 \003(\0132#.hestia.mi" +
+      "ni_program.DateRestTicket\"/\n\016DateRestTic" +
+      "ket\022\014\n\004date\030\001 \001(\t\022\017\n\007is_rest\030\002 \001(\0102\225\007\n\022M" +
+      "iniProgramService\022c\n\005Login\022 .hestia.mini" +
+      "_program.LoginParams\032\".hestia.mini_progr" +
+      "am.LoginResponse\"\024\202\323\344\223\002\016\"\t/v1/login:\001*\022Q" +
+      "\n\010LoginOut\022\026.google.protobuf.Empty\032\026.goo" +
+      "gle.protobuf.Empty\"\025\202\323\344\223\002\017\022\r/v1/login_ou" +
+      "t\022j\n\010UserInfo\022#.hestia.mini_program.User" +
+      "InfoParams\032$.data.medical.TMedicalRecord" +
+      "UserInfo\"\023\202\323\344\223\002\r\"\010/v1/user:\001*\022q\n\016QueryCh" +
+      "eckList\022\".device.ClinicCheckQueryDtoRequ" +
+      "est\032#.device.CheckInfoListVoPageResponse" +
+      "\"\026\202\323\344\223\002\020\022\016/v1/check_list\022`\n\rGetReportInf" +
+      "o\022\034.data.medical.GetListRequest\032\035.data.m" +
+      "edical.GetListResponse\"\022\202\323\344\223\002\014\022\n/v1/repo" +
+      "rt\022m\n\tGetTicket\022$.hestia.mini_program.Ge" +
+      "tTicketParams\032&.hestia.mini_program.GetT" +
+      "icketResponse\"\022\202\323\344\223\002\014\022\n/v1/ticket\022\216\001\n\022Ge" +
+      "tDateRangeTicket\022-.hestia.mini_program.G" +
+      "etDateRangeTicketParams\032/.hestia.mini_pr" +
+      "ogram.GetDateRangeTicketResponse\"\030\202\323\344\223\002\022" +
+      "\022\020/v1/range/ticket\022\205\001\n\014GetMechanism\022-.ap" +
+      "ollo.mechanism_info.GetMechanismInfoPara" +
+      "ms\032/.apollo.mechanism_info.GetMechanismI" +
+      "nfoResponse\"\025\202\323\344\223\002\017\022\r/v1/mechanismB7Z5gi" +
+      "tlab.yzygs.com/physician/idl/go/hestia/m" +
+      "ini_programb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10384,7 +10478,7 @@ public final class MiniProgram {
     internal_static_hestia_mini_program_TicketInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_mini_program_TicketInfo_descriptor,
-        new java.lang.String[] { "DoctorCode", "DoctorName", "Postion", "DoctorDesc", "DoctorAvatar", "TimeInfo", "Period", "TotalTicket", "RegistrationTypeName", "RoomName", });
+        new java.lang.String[] { "DoctorCode", "DoctorName", "Postion", "DoctorDesc", "DoctorAvatar", "TimeInfo", "Period", "TotalTicket", "RegistrationTypeName", "RoomName", "Price", });
     internal_static_hestia_mini_program_TickerTimeInfo_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_hestia_mini_program_TickerTimeInfo_fieldAccessorTable = new

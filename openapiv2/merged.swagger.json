@@ -23371,6 +23371,10 @@
 					"title": "签到时间",
 					"type": "string"
 				},
+				"classes_name": {
+					"title": "班次",
+					"type": "string"
+				},
 				"consultation_room": {
 					"title": "诊室",
 					"type": "string"
@@ -44363,6 +44367,11 @@
 				"postion": {
 					"title": "职务",
 					"type": "string"
+				},
+				"price": {
+					"format": "float",
+					"title": "价格",
+					"type": "number"
 				},
 				"registration_type_name": {
 					"title": "挂号类型",

@@ -673,6 +673,10 @@
         "register_phone": {
           "type": "string",
           "title": "挂号人手机号"
+        },
+        "classes_name": {
+          "type": "string",
+          "title": "班次"
         }
       },
       "title": "预约签到表"

@@ -2031,6 +2031,11 @@
         "room_name": {
           "type": "string",
           "title": "诊室"
+        },
+        "price": {
+          "type": "number",
+          "format": "float",
+          "title": "价格"
         }
       }
     },
