@@ -19197,11 +19197,15 @@
 						"type": "string"
 					},
 					{
+						"collectionFormat": "multi",
 						"description": "类型编码",
 						"in": "query",
+						"items": {
+							"type": "string"
+						},
 						"name": "dict_code",
 						"required": false,
-						"type": "string"
+						"type": "array"
 					},
 					{
 						"description": "类型名称",

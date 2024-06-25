@@ -2587,20 +2587,41 @@ public final class ServiceProjectClass {
      * 类型编码
      * </pre>
      *
-     * <code>string dict_code = 5;</code>
-     * @return The dictCode.
+     * <code>repeated string dict_code = 5;</code>
+     * @return A list containing the dictCode.
      */
-    java.lang.String getDictCode();
+    java.util.List<java.lang.String>
+        getDictCodeList();
     /**
      * <pre>
      * 类型编码
      * </pre>
      *
-     * <code>string dict_code = 5;</code>
-     * @return The bytes for dictCode.
+     * <code>repeated string dict_code = 5;</code>
+     * @return The count of dictCode.
+     */
+    int getDictCodeCount();
+    /**
+     * <pre>
+     * 类型编码
+     * </pre>
+     *
+     * <code>repeated string dict_code = 5;</code>
+     * @param index The index of the element to return.
+     * @return The dictCode at the given index.
+     */
+    java.lang.String getDictCode(int index);
+    /**
+     * <pre>
+     * 类型编码
+     * </pre>
+     *
+     * <code>repeated string dict_code = 5;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the dictCode at the given index.
      */
     com.google.protobuf.ByteString
-        getDictCodeBytes();
+        getDictCodeBytes(int index);
 
     /**
      * <pre>
@@ -2670,7 +2691,8 @@ public final class ServiceProjectClass {
     }
     private ServiceProjectListRequest() {
       mechanismCode_ = "";
-      dictCode_ = "";
+      dictCode_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
       dictName_ = "";
       serviceName_ = "";
     }
@@ -2789,49 +2811,55 @@ public final class ServiceProjectClass {
 
     public static final int DICT_CODE_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object dictCode_ = "";
+    private com.google.protobuf.LazyStringArrayList dictCode_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 类型编码
      * </pre>
      *
-     * <code>string dict_code = 5;</code>
-     * @return The dictCode.
+     * <code>repeated string dict_code = 5;</code>
+     * @return A list containing the dictCode.
      */
-    @java.lang.Override
-    public java.lang.String getDictCode() {
-      java.lang.Object ref = dictCode_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        dictCode_ = s;
-        return s;
-      }
+    public com.google.protobuf.ProtocolStringList
+        getDictCodeList() {
+      return dictCode_;
     }
     /**
      * <pre>
      * 类型编码
      * </pre>
      *
-     * <code>string dict_code = 5;</code>
-     * @return The bytes for dictCode.
+     * <code>repeated string dict_code = 5;</code>
+     * @return The count of dictCode.
      */
-    @java.lang.Override
+    public int getDictCodeCount() {
+      return dictCode_.size();
+    }
+    /**
+     * <pre>
+     * 类型编码
+     * </pre>
+     *
+     * <code>repeated string dict_code = 5;</code>
+     * @param index The index of the element to return.
+     * @return The dictCode at the given index.
+     */
+    public java.lang.String getDictCode(int index) {
+      return dictCode_.get(index);
+    }
+    /**
+     * <pre>
+     * 类型编码
+     * </pre>
+     *
+     * <code>repeated string dict_code = 5;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the dictCode at the given index.
+     */
     public com.google.protobuf.ByteString
-        getDictCodeBytes() {
-      java.lang.Object ref = dictCode_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        dictCode_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+        getDictCodeBytes(int index) {
+      return dictCode_.getByteString(index);
     }
 
     public static final int DICT_NAME_FIELD_NUMBER = 6;
@@ -2969,8 +2997,8 @@ public final class ServiceProjectClass {
       if (serviceType_ != 0L) {
         output.writeInt64(4, serviceType_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dictCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, dictCode_);
+      for (int i = 0; i < dictCode_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, dictCode_.getRaw(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dictName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, dictName_);
@@ -3005,8 +3033,13 @@ public final class ServiceProjectClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(4, serviceType_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dictCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, dictCode_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < dictCode_.size(); i++) {
+          dataSize += computeStringSizeNoTag(dictCode_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getDictCodeList().size();
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(dictName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, dictName_);
@@ -3041,8 +3074,8 @@ public final class ServiceProjectClass {
           .equals(other.getMechanismCode())) return false;
       if (getServiceType()
           != other.getServiceType()) return false;
-      if (!getDictCode()
-          .equals(other.getDictCode())) return false;
+      if (!getDictCodeList()
+          .equals(other.getDictCodeList())) return false;
       if (!getDictName()
           .equals(other.getDictName())) return false;
       if (!getServiceName()
@@ -3071,8 +3104,10 @@ public final class ServiceProjectClass {
       hash = (37 * hash) + SERVICE_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getServiceType());
-      hash = (37 * hash) + DICT_CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getDictCode().hashCode();
+      if (getDictCodeCount() > 0) {
+        hash = (37 * hash) + DICT_CODE_FIELD_NUMBER;
+        hash = (53 * hash) + getDictCodeList().hashCode();
+      }
       hash = (37 * hash) + DICT_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getDictName().hashCode();
       hash = (37 * hash) + SERVICE_NAME_FIELD_NUMBER;
@@ -3219,7 +3254,8 @@ public final class ServiceProjectClass {
         pageSize_ = 0L;
         mechanismCode_ = "";
         serviceType_ = 0L;
-        dictCode_ = "";
+        dictCode_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         dictName_ = "";
         serviceName_ = "";
         status_ = 0L;
@@ -3269,6 +3305,7 @@ public final class ServiceProjectClass {
           result.serviceType_ = serviceType_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
+          dictCode_.makeImmutable();
           result.dictCode_ = dictCode_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
@@ -3340,9 +3377,14 @@ public final class ServiceProjectClass {
         if (other.getServiceType() != 0L) {
           setServiceType(other.getServiceType());
         }
-        if (!other.getDictCode().isEmpty()) {
-          dictCode_ = other.dictCode_;
-          bitField0_ |= 0x00000010;
+        if (!other.dictCode_.isEmpty()) {
+          if (dictCode_.isEmpty()) {
+            dictCode_ = other.dictCode_;
+            bitField0_ |= 0x00000010;
+          } else {
+            ensureDictCodeIsMutable();
+            dictCode_.addAll(other.dictCode_);
+          }
           onChanged();
         }
         if (!other.getDictName().isEmpty()) {
@@ -3405,8 +3447,9 @@ public final class ServiceProjectClass {
                 break;
               } // case 32
               case 42: {
-                dictCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureDictCodeIsMutable();
+                dictCode_.add(s);
                 break;
               } // case 42
               case 50: {
@@ -3665,61 +3708,78 @@ public final class ServiceProjectClass {
         return this;
       }
 
-      private java.lang.Object dictCode_ = "";
-      /**
-       * <pre>
-       * 类型编码
-       * </pre>
-       *
-       * <code>string dict_code = 5;</code>
-       * @return The dictCode.
-       */
-      public java.lang.String getDictCode() {
-        java.lang.Object ref = dictCode_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          dictCode_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
+      private com.google.protobuf.LazyStringArrayList dictCode_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureDictCodeIsMutable() {
+        if (!dictCode_.isModifiable()) {
+          dictCode_ = new com.google.protobuf.LazyStringArrayList(dictCode_);
         }
+        bitField0_ |= 0x00000010;
       }
       /**
        * <pre>
        * 类型编码
        * </pre>
        *
-       * <code>string dict_code = 5;</code>
-       * @return The bytes for dictCode.
+       * <code>repeated string dict_code = 5;</code>
+       * @return A list containing the dictCode.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getDictCodeList() {
+        dictCode_.makeImmutable();
+        return dictCode_;
+      }
+      /**
+       * <pre>
+       * 类型编码
+       * </pre>
+       *
+       * <code>repeated string dict_code = 5;</code>
+       * @return The count of dictCode.
+       */
+      public int getDictCodeCount() {
+        return dictCode_.size();
+      }
+      /**
+       * <pre>
+       * 类型编码
+       * </pre>
+       *
+       * <code>repeated string dict_code = 5;</code>
+       * @param index The index of the element to return.
+       * @return The dictCode at the given index.
+       */
+      public java.lang.String getDictCode(int index) {
+        return dictCode_.get(index);
+      }
+      /**
+       * <pre>
+       * 类型编码
+       * </pre>
+       *
+       * <code>repeated string dict_code = 5;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the dictCode at the given index.
        */
       public com.google.protobuf.ByteString
-          getDictCodeBytes() {
-        java.lang.Object ref = dictCode_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          dictCode_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
+          getDictCodeBytes(int index) {
+        return dictCode_.getByteString(index);
       }
       /**
        * <pre>
        * 类型编码
        * </pre>
        *
-       * <code>string dict_code = 5;</code>
+       * <code>repeated string dict_code = 5;</code>
+       * @param index The index to set the value at.
        * @param value The dictCode to set.
        * @return This builder for chaining.
        */
       public Builder setDictCode(
-          java.lang.String value) {
+          int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        dictCode_ = value;
+        ensureDictCodeIsMutable();
+        dictCode_.set(index, value);
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
@@ -3729,12 +3789,16 @@ public final class ServiceProjectClass {
        * 类型编码
        * </pre>
        *
-       * <code>string dict_code = 5;</code>
+       * <code>repeated string dict_code = 5;</code>
+       * @param value The dictCode to add.
        * @return This builder for chaining.
        */
-      public Builder clearDictCode() {
-        dictCode_ = getDefaultInstance().getDictCode();
-        bitField0_ = (bitField0_ & ~0x00000010);
+      public Builder addDictCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureDictCodeIsMutable();
+        dictCode_.add(value);
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -3743,15 +3807,49 @@ public final class ServiceProjectClass {
        * 类型编码
        * </pre>
        *
-       * <code>string dict_code = 5;</code>
-       * @param value The bytes for dictCode to set.
+       * <code>repeated string dict_code = 5;</code>
+       * @param values The dictCode to add.
        * @return This builder for chaining.
        */
-      public Builder setDictCodeBytes(
+      public Builder addAllDictCode(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureDictCodeIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, dictCode_);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 类型编码
+       * </pre>
+       *
+       * <code>repeated string dict_code = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDictCode() {
+        dictCode_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000010);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 类型编码
+       * </pre>
+       *
+       * <code>repeated string dict_code = 5;</code>
+       * @param value The bytes of the dictCode to add.
+       * @return This builder for chaining.
+       */
+      public Builder addDictCodeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        dictCode_ = value;
+        ensureDictCodeIsMutable();
+        dictCode_.add(value);
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
@@ -11854,7 +11952,7 @@ public final class ServiceProjectClass {
       "\r \001(\t\022\023\n\013update_time\030\016 \001(\t\"\266\001\n\031ServicePr" +
       "ojectListRequest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_s" +
       "ize\030\002 \001(\003\022\026\n\016mechanism_code\030\003 \001(\t\022\024\n\014ser" +
-      "vice_type\030\004 \001(\003\022\021\n\tdict_code\030\005 \001(\t\022\021\n\tdi" +
+      "vice_type\030\004 \001(\003\022\021\n\tdict_code\030\005 \003(\t\022\021\n\tdi" +
       "ct_name\030\006 \001(\t\022\024\n\014service_name\030\007 \001(\t\022\016\n\006s" +
       "tatus\030\010 \001(\003\"b\n\032ServiceProjectListRespons" +
       "e\0225\n\004data\030\001 \003(\0132\'.apollo.service_project" +
