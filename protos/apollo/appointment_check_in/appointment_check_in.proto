@@ -9,6 +9,7 @@ import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "apollo/medical_record/medical_record.proto";
 import "apollo/doctor_schedule/doctor_schedule.proto";
+import "zeus/patient/patient.proto";
 import "data/TMedicalRecordUserInfo.proto";
 
 service AppointmentCheckInService {
@@ -146,8 +147,8 @@ message AppointmentCheckIn {
 
 message CreateRequest {
   int64 appointment_id = 1;
-  data.medical.TMedicalRecordUserInfo register_info = 20; // 挂号人
-  data.medical.TMedicalRecordUserInfo patient_info = 2; // 患者信息
+  zeus.patient.PatientArchives register_info = 20; // 挂号人
+  zeus.patient.PatientArchives patient_info = 2; // 患者信息
   string expected_arrival_time = 3; // 预计到诊时间
   string dept_id = 4; // 就诊科室id
   string dept_name = 17; // 就诊科室名称
