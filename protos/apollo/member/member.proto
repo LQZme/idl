@@ -142,7 +142,7 @@ message MemberPostListResponse {
 message MemberListByDepartmentRequest {
 	string mechanism_code = 1; // 机构code
 	string namespace = 2; //命名空间
-	repeated department_code = 3; // 科室code
+	repeated string department_code = 3; // 科室code
 	int64 page = 4;
 	int64 page_size = 5;
 }
