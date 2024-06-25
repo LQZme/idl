@@ -3364,6 +3364,10 @@
 									"title": "初诊标志代码 1 初诊 2 复诊",
 									"type": "integer"
 								},
+								"manualObservations": {
+									"title": "手工输入 中医\"四诊\"观察结果",
+									"type": "string"
+								},
 								"maritalEmr": {
 									"title": "婚育史",
 									"type": "string"
@@ -17549,8 +17553,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"properties": {},
-							"type": "object"
+							"$ref": "#/definitions/gaeaPrescriptionCreateUpdateResponse"
 						}
 					},
 					"default": {
@@ -17694,16 +17697,15 @@
 				]
 			}
 		},
-		"/v1/prescription/print/{id}": {
+		"/v1/prescription/print/{prescription_no}": {
 			"get": {
 				"operationId": "PrescriptionService_GetPrintData",
 				"parameters": [
 					{
-						"format": "int32",
 						"in": "path",
-						"name": "id",
+						"name": "prescription_no",
 						"required": true,
-						"type": "integer"
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -17726,35 +17728,16 @@
 				]
 			}
 		},
-		"/v1/prescription/state/{id}": {
+		"/v1/prescription/state": {
 			"put": {
 				"operationId": "PrescriptionService_UpdateState",
 				"parameters": [
-					{
-						"format": "int32",
-						"in": "path",
-						"name": "id",
-						"required": true,
-						"type": "integer"
-					},
 					{
 						"in": "body",
 						"name": "body",
 						"required": true,
 						"schema": {
-							"properties": {
-								"creator": {
-									"type": "string"
-								},
-								"reject_reason": {
-									"type": "string"
-								},
-								"state": {
-									"format": "int32",
-									"type": "integer"
-								}
-							},
-							"type": "object"
+							"$ref": "#/definitions/gaeaPrescriptionUpdateStateRequest"
 						}
 					}
 				],
@@ -29710,12 +29693,29 @@
 			},
 			"type": "object"
 		},
+		"gaeaPrescriptionCreateUpdateResponse": {
+			"properties": {
+				"create_time": {
+					"type": "string"
+				},
+				"detail": {
+					"$ref": "#/definitions/gaeaPrescriptionInfo"
+				},
+				"update_time": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"gaeaPrescriptionDrugDetail": {
 			"properties": {
 				"batch_no": {
 					"type": "string"
 				},
 				"code": {
+					"type": "string"
+				},
+				"machining_type": {
 					"type": "string"
 				},
 				"name": {
@@ -30022,6 +30022,10 @@
 					"title": "驳回人",
 					"type": "string"
 				},
+				"total_price": {
+					"title": "总价",
+					"type": "string"
+				},
 				"update_time": {
 					"title": "更新时间",
 					"type": "string"
@@ -30125,6 +30129,25 @@
 				},
 				"unit": {
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaPrescriptionUpdateStateRequest": {
+			"properties": {
+				"creator": {
+					"type": "string"
+				},
+				"id": {
+					"format": "int32",
+					"type": "integer"
+				},
+				"reject_reason": {
+					"type": "string"
+				},
+				"state": {
+					"format": "int32",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -33160,6 +33183,10 @@
 					"format": "int32",
 					"title": "初诊标志代码 1 初诊 2 复诊",
 					"type": "integer"
+				},
+				"manualObservations": {
+					"title": "手工输入 中医\"四诊\"观察结果",
+					"type": "string"
 				},
 				"maritalEmr": {
 					"title": "婚育史",
@@ -37350,6 +37377,10 @@
 					"title": "初诊标志代码 1 初诊 2 复诊",
 					"type": "integer"
 				},
+				"manualObservations": {
+					"title": "手工输入 中医\"四诊\"观察结果",
+					"type": "string"
+				},
 				"maritalEmr": {
 					"title": "婚育史",
 					"type": "string"
@@ -41205,6 +41236,10 @@
 					"format": "int32",
 					"title": "初诊标志代码 1 初诊 2 复诊",
 					"type": "integer"
+				},
+				"manualObservations": {
+					"title": "手工输入 中医\"四诊\"观察结果",
+					"type": "string"
 				},
 				"maritalEmr": {
 					"title": "婚育史",

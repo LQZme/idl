@@ -493,6 +493,10 @@
           "type": "string",
           "title": "发药时间"
         },
+        "total_price": {
+          "type": "string",
+          "title": "总价"
+        },
         "drugs": {
           "type": "array",
           "items": {

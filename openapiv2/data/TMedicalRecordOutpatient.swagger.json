@@ -434,6 +434,10 @@
         "bedRoom": {
           "type": "string",
           "title": "床号"
+        },
+        "manualObservations": {
+          "type": "string",
+          "title": "手工输入 中医\"四诊\"观察结果"
         }
       }
     },
@@ -828,6 +832,10 @@
         "bedRoom": {
           "type": "string",
           "title": "床号"
+        },
+        "manualObservations": {
+          "type": "string",
+          "title": "手工输入 中医\"四诊\"观察结果"
         }
       }
     },
@@ -1110,6 +1118,10 @@
         "bedRoom": {
           "type": "string",
           "title": "床号"
+        },
+        "manualObservations": {
+          "type": "string",
+          "title": "手工输入 中医\"四诊\"观察结果"
         }
       }
     },

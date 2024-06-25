@@ -118,8 +118,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "type": "object",
-              "properties": {}
+              "$ref": "#/definitions/gaeaPrescriptionCreateUpdateResponse"
             }
           },
           "default": {
@@ -208,7 +207,7 @@
         ]
       }
     },
-    "/v1/prescription/print/{id}": {
+    "/v1/prescription/print/{prescription_no}": {
       "get": {
         "summary": "获取处方单打印数据",
         "operationId": "PrescriptionService_GetPrintData",
@@ -228,11 +227,10 @@
         },
         "parameters": [
           {
-            "name": "id",
+            "name": "prescription_no",
             "in": "path",
             "required": true,
-            "type": "integer",
-            "format": "int32"
+            "type": "string"
           }
         ],
         "tags": [
@@ -240,7 +238,7 @@
         ]
       }
     },
-    "/v1/prescription/state/{id}": {
+    "/v1/prescription/state": {
       "put": {
         "summary": "更新处方状态",
         "operationId": "PrescriptionService_UpdateState",
@@ -261,30 +259,11 @@
         },
         "parameters": [
           {
-            "name": "id",
-            "in": "path",
-            "required": true,
-            "type": "integer",
-            "format": "int32"
-          },
-          {
             "name": "body",
             "in": "body",
             "required": true,
             "schema": {
-              "type": "object",
-              "properties": {
-                "state": {
-                  "type": "integer",
-                  "format": "int32"
-                },
-                "creator": {
-                  "type": "string"
-                },
-                "reject_reason": {
-                  "type": "string"
-                }
-              }
+              "$ref": "#/definitions/gaeaPrescriptionUpdateStateRequest"
             }
           }
         ],
@@ -475,6 +454,20 @@
         }
       }
     },
+    "gaeaPrescriptionCreateUpdateResponse": {
+      "type": "object",
+      "properties": {
+        "create_time": {
+          "type": "string"
+        },
+        "update_time": {
+          "type": "string"
+        },
+        "detail": {
+          "$ref": "#/definitions/gaeaPrescriptionInfo"
+        }
+      }
+    },
     "gaeaPrescriptionDrugDetail": {
       "type": "object",
       "properties": {
@@ -499,6 +492,9 @@
           "type": "string"
         },
         "price": {
+          "type": "string"
+        },
+        "machining_type": {
           "type": "string"
         }
       }
@@ -784,6 +780,10 @@
           "type": "string",
           "title": "发药时间"
         },
+        "total_price": {
+          "type": "string",
+          "title": "总价"
+        },
         "drugs": {
           "type": "array",
           "items": {
@@ -890,6 +890,25 @@
           "type": "string"
         },
         "price": {
+          "type": "string"
+        }
+      }
+    },
+    "gaeaPrescriptionUpdateStateRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "state": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "creator": {
+          "type": "string"
+        },
+        "reject_reason": {
           "type": "string"
         }
       }
