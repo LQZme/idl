@@ -20,7 +20,7 @@ service MedicamentStoreService {
 
 
   //药品入库接口
-  rpc Save(MedicamentStoreBatchAddRequest) returns(google.protobuf.Empty) {
+  rpc Save(MedicamentStoreBatchAddRequest) returns(SaveResponse) {
     option (google.api.http) = {
       post: "/v1/store_batch/save"
       body: "*"
@@ -38,14 +38,6 @@ service MedicamentStoreService {
   rpc GetDrugTypeList(google.protobuf.Empty) returns(DrugTypeListResponse) {
     option (google.api.http) = {
       get: "/v1/store_batch/getDrugTypeList"
-    };
-  };
-
-  //校验接口  判断入库明细中相同机构，药房，批次编号，药品code,厂家，产地的有效期是否一致 不一致返回库里的有效期
-  rpc Validate(MedicamentStoreBatchAddRequest) returns(ValidateResponse) {
-    option (google.api.http) = {
-      post: "/v1/store_batch/validate"
-      body: "*"
     };
   };
 }
@@ -200,13 +192,13 @@ message DrugTypeVOResponse{
   string name = 2;
 }
 
-message ValidateResponse{
+message SaveResponse{
   //是否校验通过标识 true 通过 false 不通过
   string success = 1;
-  repeated ValidateItem items = 2;
+  repeated SaveItem items = 2;
 }
 
-message ValidateItem{
+message SaveItem{
   //机构code
   string mechanismCode = 1;
   //药房code
