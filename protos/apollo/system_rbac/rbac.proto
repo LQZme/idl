@@ -27,6 +27,7 @@ message Role {
     string code = 1;
     string name = 2;
     bool checked = 3; // 是否选择
+    int64 id = 4;
   }
 
   message Resource {
@@ -36,6 +37,7 @@ message Role {
     repeated Action actions = 4; // action code
 
     bool checked = 5; // 是否选择
+    int64 id = 6; //
   }
 
   repeated Resource resource = 9;
@@ -144,6 +146,7 @@ message Resource {
 message Action {
   string  code = 1;
   string name = 2;
+  int64 id = 3;
 }
 
 message CreateResourceRequest {
