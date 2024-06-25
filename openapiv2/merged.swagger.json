@@ -23543,6 +23543,20 @@
 			},
 			"type": "object"
 		},
+		"appointment_check_inAppointmentTickets": {
+			"properties": {
+				"appointment_count": {
+					"format": "int64",
+					"title": "已预约的数量",
+					"type": "string"
+				},
+				"date": {
+					"title": "日期",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"appointment_check_inGetPatientInfoResponse": {
 			"properties": {
 				"patient_list": {
@@ -23557,6 +23571,19 @@
 					"format": "int64",
 					"title": "总数",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"appointment_check_inGetTicketByRangeDateResponse": {
+			"properties": {
+				"appointment_tickets": {
+					"items": {
+						"$ref": "#/definitions/appointment_check_inAppointmentTickets",
+						"type": "object"
+					},
+					"title": "已预约的数量",
+					"type": "array"
 				}
 			},
 			"type": "object"

@@ -36,6 +36,8 @@ type AppointmentCheckInServiceClient interface {
 	RemainingTickets(ctx context.Context, in *RemainingTicketsRequest, opts ...grpc.CallOption) (*RemainingTicketsResponse, error)
 	// 根据医生返回医生名下的预约信息
 	GetByDoctor(ctx context.Context, in *GetByDoctorRequest, opts ...grpc.CallOption) (*ListResponse, error)
+	// 根据范围日期返回已预约的总数
+	GetTicketByRangeDate(ctx context.Context, in *GetTicketByRangeDateRequest, opts ...grpc.CallOption) (*GetTicketByRangeDateResponse, error)
 	// 患者档案信息
 	GetPatientInfo(ctx context.Context, in *data.QueryTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*GetPatientInfoResponse, error)
 	// 预约登记
@@ -106,6 +108,15 @@ func (c *appointmentCheckInServiceClient) GetByDoctor(ctx context.Context, in *G
 	return out, nil
 }
 
+func (c *appointmentCheckInServiceClient) GetTicketByRangeDate(ctx context.Context, in *GetTicketByRangeDateRequest, opts ...grpc.CallOption) (*GetTicketByRangeDateResponse, error) {
+	out := new(GetTicketByRangeDateResponse)
+	err := c.cc.Invoke(ctx, "/apollo.appointment_check_in.AppointmentCheckInService/GetTicketByRangeDate", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *appointmentCheckInServiceClient) GetPatientInfo(ctx context.Context, in *data.QueryTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*GetPatientInfoResponse, error) {
 	out := new(GetPatientInfoResponse)
 	err := c.cc.Invoke(ctx, "/apollo.appointment_check_in.AppointmentCheckInService/GetPatientInfo", in, out, opts...)
@@ -149,6 +160,8 @@ type AppointmentCheckInServiceServer interface {
 	RemainingTickets(context.Context, *RemainingTicketsRequest) (*RemainingTicketsResponse, error)
 	// 根据医生返回医生名下的预约信息
 	GetByDoctor(context.Context, *GetByDoctorRequest) (*ListResponse, error)
+	// 根据范围日期返回已预约的总数
+	GetTicketByRangeDate(context.Context, *GetTicketByRangeDateRequest) (*GetTicketByRangeDateResponse, error)
 	// 患者档案信息
 	GetPatientInfo(context.Context, *data.QueryTMedicalRecordUserInfoRequest) (*GetPatientInfoResponse, error)
 	// 预约登记
@@ -179,6 +192,9 @@ func (UnimplementedAppointmentCheckInServiceServer) RemainingTickets(context.Con
 }
 func (UnimplementedAppointmentCheckInServiceServer) GetByDoctor(context.Context, *GetByDoctorRequest) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetByDoctor not implemented")
+}
+func (UnimplementedAppointmentCheckInServiceServer) GetTicketByRangeDate(context.Context, *GetTicketByRangeDateRequest) (*GetTicketByRangeDateResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetTicketByRangeDate not implemented")
 }
 func (UnimplementedAppointmentCheckInServiceServer) GetPatientInfo(context.Context, *data.QueryTMedicalRecordUserInfoRequest) (*GetPatientInfoResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetPatientInfo not implemented")
@@ -311,6 +327,24 @@ func _AppointmentCheckInService_GetByDoctor_Handler(srv interface{}, ctx context
 	return interceptor(ctx, in, info, handler)
 }
 
+func _AppointmentCheckInService_GetTicketByRangeDate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetTicketByRangeDateRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(AppointmentCheckInServiceServer).GetTicketByRangeDate(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.appointment_check_in.AppointmentCheckInService/GetTicketByRangeDate",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(AppointmentCheckInServiceServer).GetTicketByRangeDate(ctx, req.(*GetTicketByRangeDateRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _AppointmentCheckInService_GetPatientInfo_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(data.QueryTMedicalRecordUserInfoRequest)
 	if err := dec(in); err != nil {
@@ -395,6 +429,10 @@ var AppointmentCheckInService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetByDoctor",
 			Handler:    _AppointmentCheckInService_GetByDoctor_Handler,
+		},
+		{
+			MethodName: "GetTicketByRangeDate",
+			Handler:    _AppointmentCheckInService_GetTicketByRangeDate_Handler,
 		},
 		{
 			MethodName: "GetPatientInfo",

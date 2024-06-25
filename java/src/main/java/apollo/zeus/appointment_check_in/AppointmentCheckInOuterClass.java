@@ -27332,6 +27332,2721 @@ public final class AppointmentCheckInOuterClass {
 
   }
 
+  public interface GetTicketByRangeDateRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.appointment_check_in.GetTicketByRangeDateRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 开始日期
+     * </pre>
+     *
+     * <code>string start_date = 1;</code>
+     * @return The startDate.
+     */
+    java.lang.String getStartDate();
+    /**
+     * <pre>
+     * 开始日期
+     * </pre>
+     *
+     * <code>string start_date = 1;</code>
+     * @return The bytes for startDate.
+     */
+    com.google.protobuf.ByteString
+        getStartDateBytes();
+
+    /**
+     * <pre>
+     * 结束日期
+     * </pre>
+     *
+     * <code>string end_date = 2;</code>
+     * @return The endDate.
+     */
+    java.lang.String getEndDate();
+    /**
+     * <pre>
+     * 结束日期
+     * </pre>
+     *
+     * <code>string end_date = 2;</code>
+     * @return The bytes for endDate.
+     */
+    com.google.protobuf.ByteString
+        getEndDateBytes();
+
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 3;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 3;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+
+    /**
+     * <pre>
+     * 科室id
+     * </pre>
+     *
+     * <code>string dept_id = 4;</code>
+     * @return The deptId.
+     */
+    java.lang.String getDeptId();
+    /**
+     * <pre>
+     * 科室id
+     * </pre>
+     *
+     * <code>string dept_id = 4;</code>
+     * @return The bytes for deptId.
+     */
+    com.google.protobuf.ByteString
+        getDeptIdBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.appointment_check_in.GetTicketByRangeDateRequest}
+   */
+  public static final class GetTicketByRangeDateRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.appointment_check_in.GetTicketByRangeDateRequest)
+      GetTicketByRangeDateRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetTicketByRangeDateRequest.newBuilder() to construct.
+    private GetTicketByRangeDateRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetTicketByRangeDateRequest() {
+      startDate_ = "";
+      endDate_ = "";
+      mechanismCode_ = "";
+      deptId_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetTicketByRangeDateRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_GetTicketByRangeDateRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_GetTicketByRangeDateRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest.class, zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest.Builder.class);
+    }
+
+    public static final int START_DATE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object startDate_ = "";
+    /**
+     * <pre>
+     * 开始日期
+     * </pre>
+     *
+     * <code>string start_date = 1;</code>
+     * @return The startDate.
+     */
+    @java.lang.Override
+    public java.lang.String getStartDate() {
+      java.lang.Object ref = startDate_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        startDate_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 开始日期
+     * </pre>
+     *
+     * <code>string start_date = 1;</code>
+     * @return The bytes for startDate.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getStartDateBytes() {
+      java.lang.Object ref = startDate_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        startDate_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int END_DATE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object endDate_ = "";
+    /**
+     * <pre>
+     * 结束日期
+     * </pre>
+     *
+     * <code>string end_date = 2;</code>
+     * @return The endDate.
+     */
+    @java.lang.Override
+    public java.lang.String getEndDate() {
+      java.lang.Object ref = endDate_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        endDate_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 结束日期
+     * </pre>
+     *
+     * <code>string end_date = 2;</code>
+     * @return The bytes for endDate.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEndDateBytes() {
+      java.lang.Object ref = endDate_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        endDate_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 3;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 3;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DEPT_ID_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object deptId_ = "";
+    /**
+     * <pre>
+     * 科室id
+     * </pre>
+     *
+     * <code>string dept_id = 4;</code>
+     * @return The deptId.
+     */
+    @java.lang.Override
+    public java.lang.String getDeptId() {
+      java.lang.Object ref = deptId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        deptId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 科室id
+     * </pre>
+     *
+     * <code>string dept_id = 4;</code>
+     * @return The bytes for deptId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDeptIdBytes() {
+      java.lang.Object ref = deptId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        deptId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startDate_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, startDate_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endDate_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, endDate_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, deptId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(startDate_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, startDate_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endDate_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, endDate_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, deptId_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest)) {
+        return super.equals(obj);
+      }
+      zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest other = (zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest) obj;
+
+      if (!getStartDate()
+          .equals(other.getStartDate())) return false;
+      if (!getEndDate()
+          .equals(other.getEndDate())) return false;
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (!getDeptId()
+          .equals(other.getDeptId())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + START_DATE_FIELD_NUMBER;
+      hash = (53 * hash) + getStartDate().hashCode();
+      hash = (37 * hash) + END_DATE_FIELD_NUMBER;
+      hash = (53 * hash) + getEndDate().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (37 * hash) + DEPT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getDeptId().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.appointment_check_in.GetTicketByRangeDateRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.appointment_check_in.GetTicketByRangeDateRequest)
+        zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_GetTicketByRangeDateRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_GetTicketByRangeDateRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest.class, zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest.Builder.class);
+      }
+
+      // Construct using zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        startDate_ = "";
+        endDate_ = "";
+        mechanismCode_ = "";
+        deptId_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_GetTicketByRangeDateRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest getDefaultInstanceForType() {
+        return zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest build() {
+        zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest buildPartial() {
+        zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest result = new zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.startDate_ = startDate_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.endDate_ = endDate_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.deptId_ = deptId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest) {
+          return mergeFrom((zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest other) {
+        if (other == zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest.getDefaultInstance()) return this;
+        if (!other.getStartDate().isEmpty()) {
+          startDate_ = other.startDate_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getEndDate().isEmpty()) {
+          endDate_ = other.endDate_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getDeptId().isEmpty()) {
+          deptId_ = other.deptId_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                startDate_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                endDate_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                deptId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object startDate_ = "";
+      /**
+       * <pre>
+       * 开始日期
+       * </pre>
+       *
+       * <code>string start_date = 1;</code>
+       * @return The startDate.
+       */
+      public java.lang.String getStartDate() {
+        java.lang.Object ref = startDate_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          startDate_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 开始日期
+       * </pre>
+       *
+       * <code>string start_date = 1;</code>
+       * @return The bytes for startDate.
+       */
+      public com.google.protobuf.ByteString
+          getStartDateBytes() {
+        java.lang.Object ref = startDate_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          startDate_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 开始日期
+       * </pre>
+       *
+       * <code>string start_date = 1;</code>
+       * @param value The startDate to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartDate(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        startDate_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 开始日期
+       * </pre>
+       *
+       * <code>string start_date = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStartDate() {
+        startDate_ = getDefaultInstance().getStartDate();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 开始日期
+       * </pre>
+       *
+       * <code>string start_date = 1;</code>
+       * @param value The bytes for startDate to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartDateBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        startDate_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object endDate_ = "";
+      /**
+       * <pre>
+       * 结束日期
+       * </pre>
+       *
+       * <code>string end_date = 2;</code>
+       * @return The endDate.
+       */
+      public java.lang.String getEndDate() {
+        java.lang.Object ref = endDate_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          endDate_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 结束日期
+       * </pre>
+       *
+       * <code>string end_date = 2;</code>
+       * @return The bytes for endDate.
+       */
+      public com.google.protobuf.ByteString
+          getEndDateBytes() {
+        java.lang.Object ref = endDate_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          endDate_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 结束日期
+       * </pre>
+       *
+       * <code>string end_date = 2;</code>
+       * @param value The endDate to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndDate(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        endDate_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 结束日期
+       * </pre>
+       *
+       * <code>string end_date = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEndDate() {
+        endDate_ = getDefaultInstance().getEndDate();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 结束日期
+       * </pre>
+       *
+       * <code>string end_date = 2;</code>
+       * @param value The bytes for endDate to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndDateBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        endDate_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 3;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 3;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 3;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 3;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object deptId_ = "";
+      /**
+       * <pre>
+       * 科室id
+       * </pre>
+       *
+       * <code>string dept_id = 4;</code>
+       * @return The deptId.
+       */
+      public java.lang.String getDeptId() {
+        java.lang.Object ref = deptId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          deptId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 科室id
+       * </pre>
+       *
+       * <code>string dept_id = 4;</code>
+       * @return The bytes for deptId.
+       */
+      public com.google.protobuf.ByteString
+          getDeptIdBytes() {
+        java.lang.Object ref = deptId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          deptId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 科室id
+       * </pre>
+       *
+       * <code>string dept_id = 4;</code>
+       * @param value The deptId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDeptId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        deptId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 科室id
+       * </pre>
+       *
+       * <code>string dept_id = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDeptId() {
+        deptId_ = getDefaultInstance().getDeptId();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 科室id
+       * </pre>
+       *
+       * <code>string dept_id = 4;</code>
+       * @param value The bytes for deptId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDeptIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        deptId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.appointment_check_in.GetTicketByRangeDateRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.appointment_check_in.GetTicketByRangeDateRequest)
+    private static final zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest();
+    }
+
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetTicketByRangeDateRequest>
+        PARSER = new com.google.protobuf.AbstractParser<GetTicketByRangeDateRequest>() {
+      @java.lang.Override
+      public GetTicketByRangeDateRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetTicketByRangeDateRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetTicketByRangeDateRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetTicketByRangeDateResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.appointment_check_in.GetTicketByRangeDateResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 已预约的数量
+     * </pre>
+     *
+     * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+     */
+    java.util.List<zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets> 
+        getAppointmentTicketsList();
+    /**
+     * <pre>
+     * 已预约的数量
+     * </pre>
+     *
+     * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+     */
+    zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets getAppointmentTickets(int index);
+    /**
+     * <pre>
+     * 已预约的数量
+     * </pre>
+     *
+     * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+     */
+    int getAppointmentTicketsCount();
+    /**
+     * <pre>
+     * 已预约的数量
+     * </pre>
+     *
+     * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+     */
+    java.util.List<? extends zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTicketsOrBuilder> 
+        getAppointmentTicketsOrBuilderList();
+    /**
+     * <pre>
+     * 已预约的数量
+     * </pre>
+     *
+     * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+     */
+    zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTicketsOrBuilder getAppointmentTicketsOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code apollo.appointment_check_in.GetTicketByRangeDateResponse}
+   */
+  public static final class GetTicketByRangeDateResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.appointment_check_in.GetTicketByRangeDateResponse)
+      GetTicketByRangeDateResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetTicketByRangeDateResponse.newBuilder() to construct.
+    private GetTicketByRangeDateResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetTicketByRangeDateResponse() {
+      appointmentTickets_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetTicketByRangeDateResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_GetTicketByRangeDateResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_GetTicketByRangeDateResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse.class, zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse.Builder.class);
+    }
+
+    public static final int APPOINTMENT_TICKETS_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets> appointmentTickets_;
+    /**
+     * <pre>
+     * 已预约的数量
+     * </pre>
+     *
+     * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets> getAppointmentTicketsList() {
+      return appointmentTickets_;
+    }
+    /**
+     * <pre>
+     * 已预约的数量
+     * </pre>
+     *
+     * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTicketsOrBuilder> 
+        getAppointmentTicketsOrBuilderList() {
+      return appointmentTickets_;
+    }
+    /**
+     * <pre>
+     * 已预约的数量
+     * </pre>
+     *
+     * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+     */
+    @java.lang.Override
+    public int getAppointmentTicketsCount() {
+      return appointmentTickets_.size();
+    }
+    /**
+     * <pre>
+     * 已预约的数量
+     * </pre>
+     *
+     * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+     */
+    @java.lang.Override
+    public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets getAppointmentTickets(int index) {
+      return appointmentTickets_.get(index);
+    }
+    /**
+     * <pre>
+     * 已预约的数量
+     * </pre>
+     *
+     * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+     */
+    @java.lang.Override
+    public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTicketsOrBuilder getAppointmentTicketsOrBuilder(
+        int index) {
+      return appointmentTickets_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < appointmentTickets_.size(); i++) {
+        output.writeMessage(1, appointmentTickets_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < appointmentTickets_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, appointmentTickets_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse)) {
+        return super.equals(obj);
+      }
+      zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse other = (zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse) obj;
+
+      if (!getAppointmentTicketsList()
+          .equals(other.getAppointmentTicketsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getAppointmentTicketsCount() > 0) {
+        hash = (37 * hash) + APPOINTMENT_TICKETS_FIELD_NUMBER;
+        hash = (53 * hash) + getAppointmentTicketsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.appointment_check_in.GetTicketByRangeDateResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.appointment_check_in.GetTicketByRangeDateResponse)
+        zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_GetTicketByRangeDateResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_GetTicketByRangeDateResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse.class, zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse.Builder.class);
+      }
+
+      // Construct using zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (appointmentTicketsBuilder_ == null) {
+          appointmentTickets_ = java.util.Collections.emptyList();
+        } else {
+          appointmentTickets_ = null;
+          appointmentTicketsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_GetTicketByRangeDateResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse getDefaultInstanceForType() {
+        return zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse build() {
+        zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse buildPartial() {
+        zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse result = new zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse result) {
+        if (appointmentTicketsBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            appointmentTickets_ = java.util.Collections.unmodifiableList(appointmentTickets_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.appointmentTickets_ = appointmentTickets_;
+        } else {
+          result.appointmentTickets_ = appointmentTicketsBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse) {
+          return mergeFrom((zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse other) {
+        if (other == zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse.getDefaultInstance()) return this;
+        if (appointmentTicketsBuilder_ == null) {
+          if (!other.appointmentTickets_.isEmpty()) {
+            if (appointmentTickets_.isEmpty()) {
+              appointmentTickets_ = other.appointmentTickets_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureAppointmentTicketsIsMutable();
+              appointmentTickets_.addAll(other.appointmentTickets_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.appointmentTickets_.isEmpty()) {
+            if (appointmentTicketsBuilder_.isEmpty()) {
+              appointmentTicketsBuilder_.dispose();
+              appointmentTicketsBuilder_ = null;
+              appointmentTickets_ = other.appointmentTickets_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              appointmentTicketsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getAppointmentTicketsFieldBuilder() : null;
+            } else {
+              appointmentTicketsBuilder_.addAllMessages(other.appointmentTickets_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets m =
+                    input.readMessage(
+                        zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets.parser(),
+                        extensionRegistry);
+                if (appointmentTicketsBuilder_ == null) {
+                  ensureAppointmentTicketsIsMutable();
+                  appointmentTickets_.add(m);
+                } else {
+                  appointmentTicketsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets> appointmentTickets_ =
+        java.util.Collections.emptyList();
+      private void ensureAppointmentTicketsIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          appointmentTickets_ = new java.util.ArrayList<zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets>(appointmentTickets_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets.Builder, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTicketsOrBuilder> appointmentTicketsBuilder_;
+
+      /**
+       * <pre>
+       * 已预约的数量
+       * </pre>
+       *
+       * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+       */
+      public java.util.List<zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets> getAppointmentTicketsList() {
+        if (appointmentTicketsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(appointmentTickets_);
+        } else {
+          return appointmentTicketsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 已预约的数量
+       * </pre>
+       *
+       * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+       */
+      public int getAppointmentTicketsCount() {
+        if (appointmentTicketsBuilder_ == null) {
+          return appointmentTickets_.size();
+        } else {
+          return appointmentTicketsBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 已预约的数量
+       * </pre>
+       *
+       * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+       */
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets getAppointmentTickets(int index) {
+        if (appointmentTicketsBuilder_ == null) {
+          return appointmentTickets_.get(index);
+        } else {
+          return appointmentTicketsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 已预约的数量
+       * </pre>
+       *
+       * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+       */
+      public Builder setAppointmentTickets(
+          int index, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets value) {
+        if (appointmentTicketsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureAppointmentTicketsIsMutable();
+          appointmentTickets_.set(index, value);
+          onChanged();
+        } else {
+          appointmentTicketsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 已预约的数量
+       * </pre>
+       *
+       * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+       */
+      public Builder setAppointmentTickets(
+          int index, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets.Builder builderForValue) {
+        if (appointmentTicketsBuilder_ == null) {
+          ensureAppointmentTicketsIsMutable();
+          appointmentTickets_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          appointmentTicketsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 已预约的数量
+       * </pre>
+       *
+       * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+       */
+      public Builder addAppointmentTickets(zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets value) {
+        if (appointmentTicketsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureAppointmentTicketsIsMutable();
+          appointmentTickets_.add(value);
+          onChanged();
+        } else {
+          appointmentTicketsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 已预约的数量
+       * </pre>
+       *
+       * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+       */
+      public Builder addAppointmentTickets(
+          int index, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets value) {
+        if (appointmentTicketsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureAppointmentTicketsIsMutable();
+          appointmentTickets_.add(index, value);
+          onChanged();
+        } else {
+          appointmentTicketsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 已预约的数量
+       * </pre>
+       *
+       * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+       */
+      public Builder addAppointmentTickets(
+          zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets.Builder builderForValue) {
+        if (appointmentTicketsBuilder_ == null) {
+          ensureAppointmentTicketsIsMutable();
+          appointmentTickets_.add(builderForValue.build());
+          onChanged();
+        } else {
+          appointmentTicketsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 已预约的数量
+       * </pre>
+       *
+       * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+       */
+      public Builder addAppointmentTickets(
+          int index, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets.Builder builderForValue) {
+        if (appointmentTicketsBuilder_ == null) {
+          ensureAppointmentTicketsIsMutable();
+          appointmentTickets_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          appointmentTicketsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 已预约的数量
+       * </pre>
+       *
+       * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+       */
+      public Builder addAllAppointmentTickets(
+          java.lang.Iterable<? extends zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets> values) {
+        if (appointmentTicketsBuilder_ == null) {
+          ensureAppointmentTicketsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, appointmentTickets_);
+          onChanged();
+        } else {
+          appointmentTicketsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 已预约的数量
+       * </pre>
+       *
+       * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+       */
+      public Builder clearAppointmentTickets() {
+        if (appointmentTicketsBuilder_ == null) {
+          appointmentTickets_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          appointmentTicketsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 已预约的数量
+       * </pre>
+       *
+       * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+       */
+      public Builder removeAppointmentTickets(int index) {
+        if (appointmentTicketsBuilder_ == null) {
+          ensureAppointmentTicketsIsMutable();
+          appointmentTickets_.remove(index);
+          onChanged();
+        } else {
+          appointmentTicketsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 已预约的数量
+       * </pre>
+       *
+       * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+       */
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets.Builder getAppointmentTicketsBuilder(
+          int index) {
+        return getAppointmentTicketsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 已预约的数量
+       * </pre>
+       *
+       * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+       */
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTicketsOrBuilder getAppointmentTicketsOrBuilder(
+          int index) {
+        if (appointmentTicketsBuilder_ == null) {
+          return appointmentTickets_.get(index);  } else {
+          return appointmentTicketsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 已预约的数量
+       * </pre>
+       *
+       * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+       */
+      public java.util.List<? extends zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTicketsOrBuilder> 
+           getAppointmentTicketsOrBuilderList() {
+        if (appointmentTicketsBuilder_ != null) {
+          return appointmentTicketsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(appointmentTickets_);
+        }
+      }
+      /**
+       * <pre>
+       * 已预约的数量
+       * </pre>
+       *
+       * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+       */
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets.Builder addAppointmentTicketsBuilder() {
+        return getAppointmentTicketsFieldBuilder().addBuilder(
+            zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 已预约的数量
+       * </pre>
+       *
+       * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+       */
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets.Builder addAppointmentTicketsBuilder(
+          int index) {
+        return getAppointmentTicketsFieldBuilder().addBuilder(
+            index, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 已预约的数量
+       * </pre>
+       *
+       * <code>repeated .apollo.appointment_check_in.AppointmentTickets appointment_tickets = 1;</code>
+       */
+      public java.util.List<zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets.Builder> 
+           getAppointmentTicketsBuilderList() {
+        return getAppointmentTicketsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets.Builder, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTicketsOrBuilder> 
+          getAppointmentTicketsFieldBuilder() {
+        if (appointmentTicketsBuilder_ == null) {
+          appointmentTicketsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets.Builder, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTicketsOrBuilder>(
+                  appointmentTickets_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          appointmentTickets_ = null;
+        }
+        return appointmentTicketsBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.appointment_check_in.GetTicketByRangeDateResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.appointment_check_in.GetTicketByRangeDateResponse)
+    private static final zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse();
+    }
+
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetTicketByRangeDateResponse>
+        PARSER = new com.google.protobuf.AbstractParser<GetTicketByRangeDateResponse>() {
+      @java.lang.Override
+      public GetTicketByRangeDateResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetTicketByRangeDateResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetTicketByRangeDateResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface AppointmentTicketsOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.appointment_check_in.AppointmentTickets)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 日期
+     * </pre>
+     *
+     * <code>string date = 1;</code>
+     * @return The date.
+     */
+    java.lang.String getDate();
+    /**
+     * <pre>
+     * 日期
+     * </pre>
+     *
+     * <code>string date = 1;</code>
+     * @return The bytes for date.
+     */
+    com.google.protobuf.ByteString
+        getDateBytes();
+
+    /**
+     * <pre>
+     * 已预约的数量
+     * </pre>
+     *
+     * <code>int64 appointment_count = 2;</code>
+     * @return The appointmentCount.
+     */
+    long getAppointmentCount();
+  }
+  /**
+   * Protobuf type {@code apollo.appointment_check_in.AppointmentTickets}
+   */
+  public static final class AppointmentTickets extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.appointment_check_in.AppointmentTickets)
+      AppointmentTicketsOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use AppointmentTickets.newBuilder() to construct.
+    private AppointmentTickets(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private AppointmentTickets() {
+      date_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new AppointmentTickets();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_AppointmentTickets_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_AppointmentTickets_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets.class, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets.Builder.class);
+    }
+
+    public static final int DATE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object date_ = "";
+    /**
+     * <pre>
+     * 日期
+     * </pre>
+     *
+     * <code>string date = 1;</code>
+     * @return The date.
+     */
+    @java.lang.Override
+    public java.lang.String getDate() {
+      java.lang.Object ref = date_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        date_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 日期
+     * </pre>
+     *
+     * <code>string date = 1;</code>
+     * @return The bytes for date.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDateBytes() {
+      java.lang.Object ref = date_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        date_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int APPOINTMENT_COUNT_FIELD_NUMBER = 2;
+    private long appointmentCount_ = 0L;
+    /**
+     * <pre>
+     * 已预约的数量
+     * </pre>
+     *
+     * <code>int64 appointment_count = 2;</code>
+     * @return The appointmentCount.
+     */
+    @java.lang.Override
+    public long getAppointmentCount() {
+      return appointmentCount_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(date_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, date_);
+      }
+      if (appointmentCount_ != 0L) {
+        output.writeInt64(2, appointmentCount_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(date_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, date_);
+      }
+      if (appointmentCount_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, appointmentCount_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets)) {
+        return super.equals(obj);
+      }
+      zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets other = (zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets) obj;
+
+      if (!getDate()
+          .equals(other.getDate())) return false;
+      if (getAppointmentCount()
+          != other.getAppointmentCount()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DATE_FIELD_NUMBER;
+      hash = (53 * hash) + getDate().hashCode();
+      hash = (37 * hash) + APPOINTMENT_COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAppointmentCount());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.appointment_check_in.AppointmentTickets}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.appointment_check_in.AppointmentTickets)
+        zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTicketsOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_AppointmentTickets_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_AppointmentTickets_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets.class, zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets.Builder.class);
+      }
+
+      // Construct using zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        date_ = "";
+        appointmentCount_ = 0L;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return zeus.appointment_check_in.AppointmentCheckInOuterClass.internal_static_apollo_appointment_check_in_AppointmentTickets_descriptor;
+      }
+
+      @java.lang.Override
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets getDefaultInstanceForType() {
+        return zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets build() {
+        zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets buildPartial() {
+        zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets result = new zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.date_ = date_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.appointmentCount_ = appointmentCount_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets) {
+          return mergeFrom((zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets other) {
+        if (other == zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets.getDefaultInstance()) return this;
+        if (!other.getDate().isEmpty()) {
+          date_ = other.date_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (other.getAppointmentCount() != 0L) {
+          setAppointmentCount(other.getAppointmentCount());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                date_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 16: {
+                appointmentCount_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object date_ = "";
+      /**
+       * <pre>
+       * 日期
+       * </pre>
+       *
+       * <code>string date = 1;</code>
+       * @return The date.
+       */
+      public java.lang.String getDate() {
+        java.lang.Object ref = date_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          date_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 日期
+       * </pre>
+       *
+       * <code>string date = 1;</code>
+       * @return The bytes for date.
+       */
+      public com.google.protobuf.ByteString
+          getDateBytes() {
+        java.lang.Object ref = date_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          date_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 日期
+       * </pre>
+       *
+       * <code>string date = 1;</code>
+       * @param value The date to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDate(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        date_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 日期
+       * </pre>
+       *
+       * <code>string date = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDate() {
+        date_ = getDefaultInstance().getDate();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 日期
+       * </pre>
+       *
+       * <code>string date = 1;</code>
+       * @param value The bytes for date to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDateBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        date_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private long appointmentCount_ ;
+      /**
+       * <pre>
+       * 已预约的数量
+       * </pre>
+       *
+       * <code>int64 appointment_count = 2;</code>
+       * @return The appointmentCount.
+       */
+      @java.lang.Override
+      public long getAppointmentCount() {
+        return appointmentCount_;
+      }
+      /**
+       * <pre>
+       * 已预约的数量
+       * </pre>
+       *
+       * <code>int64 appointment_count = 2;</code>
+       * @param value The appointmentCount to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAppointmentCount(long value) {
+
+        appointmentCount_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 已预约的数量
+       * </pre>
+       *
+       * <code>int64 appointment_count = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAppointmentCount() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        appointmentCount_ = 0L;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.appointment_check_in.AppointmentTickets)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.appointment_check_in.AppointmentTickets)
+    private static final zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets();
+    }
+
+    public static zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<AppointmentTickets>
+        PARSER = new com.google.protobuf.AbstractParser<AppointmentTickets>() {
+      @java.lang.Override
+      public AppointmentTickets parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<AppointmentTickets> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<AppointmentTickets> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentTickets getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_appointment_check_in_ListRequest_descriptor;
   private static final 
@@ -27412,6 +30127,21 @@ public final class AppointmentCheckInOuterClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_appointment_check_in_PatientList_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_appointment_check_in_GetTicketByRangeDateRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_appointment_check_in_GetTicketByRangeDateRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_appointment_check_in_GetTicketByRangeDateResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_appointment_check_in_GetTicketByRangeDateResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_appointment_check_in_AppointmentTickets_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_appointment_check_in_AppointmentTickets_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -27505,45 +30235,56 @@ public final class AppointmentCheckInOuterClass {
       "ollo.appointment_check_in.PatientList\"e\n" +
       "\013PatientList\0223\n\005items\030\001 \001(\0132$.data.medic" +
       "al.TMedicalRecordUserInfo\022\024\n\014visit_recor" +
-      "d\030\002 \001(\t\022\013\n\003age\030\003 \001(\0032\374\n\n\031AppointmentChec" +
-      "kInService\022\202\001\n\004List\022(.apollo.appointment" +
-      "_check_in.ListRequest\032).apollo.appointme" +
-      "nt_check_in.ListResponse\"%\202\323\344\223\002\037\022\035/v1/ap" +
-      "pointment_check_in/list\022\214\001\n\007ListOwn\022+.ap" +
-      "ollo.appointment_check_in.ListOwnRequest" +
-      "\032).apollo.appointment_check_in.ListRespo" +
-      "nse\")\202\323\344\223\002#\022!/v1/appointment_check_in/li" +
-      "st_own\022\261\001\n\023IsAppointmentDirect\0227.apollo." +
-      "appointment_check_in.IsAppointmentDirect" +
-      "Request\032).apollo.appointment_check_in.Li" +
-      "stResponse\"6\202\323\344\223\0020\022./v1/appointment_chec" +
-      "k_in/is_appointment_direct\022\275\001\n\027IsAppoint" +
-      "mentScheduling\022;.apollo.appointment_chec" +
-      "k_in.IsAppointmentSchedulingRequest\032).ap" +
-      "ollo.appointment_check_in.ListResponse\":" +
-      "\202\323\344\223\0024\0222/v1/appointment_check_in/is_appo" +
-      "intment_scheduling\022\263\001\n\020RemainingTickets\022" +
-      "4.apollo.appointment_check_in.RemainingT" +
-      "icketsRequest\0325.apollo.appointment_check" +
-      "_in.RemainingTicketsResponse\"2\202\323\344\223\002,\022*/v" +
-      "1/appointment_check_in/remaining_tickets" +
-      "\022k\n\013GetByDoctor\022/.apollo.appointment_che" +
-      "ck_in.GetByDoctorRequest\032).apollo.appoin" +
-      "tment_check_in.ListResponse\"\000\022\255\001\n\016GetPat" +
-      "ientInfo\0220.data.medical.QueryTMedicalRec" +
-      "ordUserInfoRequest\0323.apollo.appointment_" +
-      "check_in.GetPatientInfoResponse\"4\202\323\344\223\002.\"" +
-      ")/v1/appointment_check_in/get_patient_in" +
-      "fo:\001*\022q\n\006Create\022*.apollo.appointment_che" +
-      "ck_in.CreateRequest\032\026.google.protobuf.Em" +
-      "pty\"#\202\323\344\223\002\035\"\030/v1/appointment_check_in:\001*" +
-      "\022\220\001\n\014UpdateStatus\0220.apollo.appointment_c" +
-      "heck_in.UpdateStatusRequest\032).apollo.app" +
-      "ointment_check_in.ListResponse\"#\202\323\344\223\002\035\032\030" +
-      "/v1/appointment_check_in:\001*Bx\n\031zeus.appo" +
-      "intment_check_inB\034AppointmentCheckInOute" +
-      "rClassZ=gitlab.yzygs.com/physician/idl/g" +
-      "o/apollo/appointment_check_inb\006proto3"
+      "d\030\002 \001(\t\022\013\n\003age\030\003 \001(\003\"l\n\033GetTicketByRange" +
+      "DateRequest\022\022\n\nstart_date\030\001 \001(\t\022\020\n\010end_d" +
+      "ate\030\002 \001(\t\022\026\n\016mechanism_code\030\003 \001(\t\022\017\n\007dep" +
+      "t_id\030\004 \001(\t\"l\n\034GetTicketByRangeDateRespon" +
+      "se\022L\n\023appointment_tickets\030\001 \003(\0132/.apollo" +
+      ".appointment_check_in.AppointmentTickets" +
+      "\"=\n\022AppointmentTickets\022\014\n\004date\030\001 \001(\t\022\031\n\021" +
+      "appointment_count\030\002 \001(\0032\214\014\n\031AppointmentC" +
+      "heckInService\022\202\001\n\004List\022(.apollo.appointm" +
+      "ent_check_in.ListRequest\032).apollo.appoin" +
+      "tment_check_in.ListResponse\"%\202\323\344\223\002\037\022\035/v1" +
+      "/appointment_check_in/list\022\214\001\n\007ListOwn\022+" +
+      ".apollo.appointment_check_in.ListOwnRequ" +
+      "est\032).apollo.appointment_check_in.ListRe" +
+      "sponse\")\202\323\344\223\002#\022!/v1/appointment_check_in" +
+      "/list_own\022\261\001\n\023IsAppointmentDirect\0227.apol" +
+      "lo.appointment_check_in.IsAppointmentDir" +
+      "ectRequest\032).apollo.appointment_check_in" +
+      ".ListResponse\"6\202\323\344\223\0020\022./v1/appointment_c" +
+      "heck_in/is_appointment_direct\022\275\001\n\027IsAppo" +
+      "intmentScheduling\022;.apollo.appointment_c" +
+      "heck_in.IsAppointmentSchedulingRequest\032)" +
+      ".apollo.appointment_check_in.ListRespons" +
+      "e\":\202\323\344\223\0024\0222/v1/appointment_check_in/is_a" +
+      "ppointment_scheduling\022\263\001\n\020RemainingTicke" +
+      "ts\0224.apollo.appointment_check_in.Remaini" +
+      "ngTicketsRequest\0325.apollo.appointment_ch" +
+      "eck_in.RemainingTicketsResponse\"2\202\323\344\223\002,\022" +
+      "*/v1/appointment_check_in/remaining_tick" +
+      "ets\022k\n\013GetByDoctor\022/.apollo.appointment_" +
+      "check_in.GetByDoctorRequest\032).apollo.app" +
+      "ointment_check_in.ListResponse\"\000\022\215\001\n\024Get" +
+      "TicketByRangeDate\0228.apollo.appointment_c" +
+      "heck_in.GetTicketByRangeDateRequest\0329.ap" +
+      "ollo.appointment_check_in.GetTicketByRan" +
+      "geDateResponse\"\000\022\255\001\n\016GetPatientInfo\0220.da" +
+      "ta.medical.QueryTMedicalRecordUserInfoRe" +
+      "quest\0323.apollo.appointment_check_in.GetP" +
+      "atientInfoResponse\"4\202\323\344\223\002.\")/v1/appointm" +
+      "ent_check_in/get_patient_info:\001*\022q\n\006Crea" +
+      "te\022*.apollo.appointment_check_in.CreateR" +
+      "equest\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035\"\030" +
+      "/v1/appointment_check_in:\001*\022\220\001\n\014UpdateSt" +
+      "atus\0220.apollo.appointment_check_in.Updat" +
+      "eStatusRequest\032).apollo.appointment_chec" +
+      "k_in.ListResponse\"#\202\323\344\223\002\035\032\030/v1/appointme" +
+      "nt_check_in:\001*Bx\n\031zeus.appointment_check" +
+      "_inB\034AppointmentCheckInOuterClassZ=gitla" +
+      "b.yzygs.com/physician/idl/go/apollo/appo" +
+      "intment_check_inb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -27650,6 +30391,24 @@ public final class AppointmentCheckInOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_appointment_check_in_PatientList_descriptor,
         new java.lang.String[] { "Items", "VisitRecord", "Age", });
+    internal_static_apollo_appointment_check_in_GetTicketByRangeDateRequest_descriptor =
+      getDescriptor().getMessageTypes().get(16);
+    internal_static_apollo_appointment_check_in_GetTicketByRangeDateRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_appointment_check_in_GetTicketByRangeDateRequest_descriptor,
+        new java.lang.String[] { "StartDate", "EndDate", "MechanismCode", "DeptId", });
+    internal_static_apollo_appointment_check_in_GetTicketByRangeDateResponse_descriptor =
+      getDescriptor().getMessageTypes().get(17);
+    internal_static_apollo_appointment_check_in_GetTicketByRangeDateResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_appointment_check_in_GetTicketByRangeDateResponse_descriptor,
+        new java.lang.String[] { "AppointmentTickets", });
+    internal_static_apollo_appointment_check_in_AppointmentTickets_descriptor =
+      getDescriptor().getMessageTypes().get(18);
+    internal_static_apollo_appointment_check_in_AppointmentTickets_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_appointment_check_in_AppointmentTickets_descriptor,
+        new java.lang.String[] { "Date", "AppointmentCount", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

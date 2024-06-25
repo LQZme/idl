@@ -201,6 +201,37 @@ public final class AppointmentCheckInServiceGrpc {
     return getGetByDoctorMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest,
+      zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse> getGetTicketByRangeDateMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetTicketByRangeDate",
+      requestType = zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest.class,
+      responseType = zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest,
+      zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse> getGetTicketByRangeDateMethod() {
+    io.grpc.MethodDescriptor<zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest, zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse> getGetTicketByRangeDateMethod;
+    if ((getGetTicketByRangeDateMethod = AppointmentCheckInServiceGrpc.getGetTicketByRangeDateMethod) == null) {
+      synchronized (AppointmentCheckInServiceGrpc.class) {
+        if ((getGetTicketByRangeDateMethod = AppointmentCheckInServiceGrpc.getGetTicketByRangeDateMethod) == null) {
+          AppointmentCheckInServiceGrpc.getGetTicketByRangeDateMethod = getGetTicketByRangeDateMethod =
+              io.grpc.MethodDescriptor.<zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest, zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetTicketByRangeDate"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new AppointmentCheckInServiceMethodDescriptorSupplier("GetTicketByRangeDate"))
+              .build();
+        }
+      }
+    }
+    return getGetTicketByRangeDateMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest,
       zeus.appointment_check_in.AppointmentCheckInOuterClass.GetPatientInfoResponse> getGetPatientInfoMethod;
 
@@ -404,6 +435,16 @@ public final class AppointmentCheckInServiceGrpc {
 
     /**
      * <pre>
+     * 根据范围日期返回已预约的总数
+     * </pre>
+     */
+    public void getTicketByRangeDate(zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest request,
+        io.grpc.stub.StreamObserver<zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetTicketByRangeDateMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 患者档案信息
      * </pre>
      */
@@ -476,6 +517,13 @@ public final class AppointmentCheckInServiceGrpc {
                 zeus.appointment_check_in.AppointmentCheckInOuterClass.GetByDoctorRequest,
                 zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse>(
                   this, METHODID_GET_BY_DOCTOR)))
+          .addMethod(
+            getGetTicketByRangeDateMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest,
+                zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse>(
+                  this, METHODID_GET_TICKET_BY_RANGE_DATE)))
           .addMethod(
             getGetPatientInfoMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -579,6 +627,17 @@ public final class AppointmentCheckInServiceGrpc {
         io.grpc.stub.StreamObserver<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetByDoctorMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 根据范围日期返回已预约的总数
+     * </pre>
+     */
+    public void getTicketByRangeDate(zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest request,
+        io.grpc.stub.StreamObserver<zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetTicketByRangeDateMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -687,6 +746,16 @@ public final class AppointmentCheckInServiceGrpc {
     public zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse getByDoctor(zeus.appointment_check_in.AppointmentCheckInOuterClass.GetByDoctorRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetByDoctorMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 根据范围日期返回已预约的总数
+     * </pre>
+     */
+    public zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse getTicketByRangeDate(zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetTicketByRangeDateMethod(), getCallOptions(), request);
     }
 
     /**
@@ -802,6 +871,17 @@ public final class AppointmentCheckInServiceGrpc {
 
     /**
      * <pre>
+     * 根据范围日期返回已预约的总数
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse> getTicketByRangeDate(
+        zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetTicketByRangeDateMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 患者档案信息
      * </pre>
      */
@@ -840,9 +920,10 @@ public final class AppointmentCheckInServiceGrpc {
   private static final int METHODID_IS_APPOINTMENT_SCHEDULING = 3;
   private static final int METHODID_REMAINING_TICKETS = 4;
   private static final int METHODID_GET_BY_DOCTOR = 5;
-  private static final int METHODID_GET_PATIENT_INFO = 6;
-  private static final int METHODID_CREATE = 7;
-  private static final int METHODID_UPDATE_STATUS = 8;
+  private static final int METHODID_GET_TICKET_BY_RANGE_DATE = 6;
+  private static final int METHODID_GET_PATIENT_INFO = 7;
+  private static final int METHODID_CREATE = 8;
+  private static final int METHODID_UPDATE_STATUS = 9;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -884,6 +965,10 @@ public final class AppointmentCheckInServiceGrpc {
         case METHODID_GET_BY_DOCTOR:
           serviceImpl.getByDoctor((zeus.appointment_check_in.AppointmentCheckInOuterClass.GetByDoctorRequest) request,
               (io.grpc.stub.StreamObserver<zeus.appointment_check_in.AppointmentCheckInOuterClass.ListResponse>) responseObserver);
+          break;
+        case METHODID_GET_TICKET_BY_RANGE_DATE:
+          serviceImpl.getTicketByRangeDate((zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateRequest) request,
+              (io.grpc.stub.StreamObserver<zeus.appointment_check_in.AppointmentCheckInOuterClass.GetTicketByRangeDateResponse>) responseObserver);
           break;
         case METHODID_GET_PATIENT_INFO:
           serviceImpl.getPatientInfo((data.medical.MedicalRecordUserInfo.QueryTMedicalRecordUserInfoRequest) request,
@@ -964,6 +1049,7 @@ public final class AppointmentCheckInServiceGrpc {
               .addMethod(getIsAppointmentSchedulingMethod())
               .addMethod(getRemainingTicketsMethod())
               .addMethod(getGetByDoctorMethod())
+              .addMethod(getGetTicketByRangeDateMethod())
               .addMethod(getGetPatientInfoMethod())
               .addMethod(getCreateMethod())
               .addMethod(getUpdateStatusMethod())
