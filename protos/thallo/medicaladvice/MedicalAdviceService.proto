@@ -143,6 +143,8 @@ message ExternalTreatmentMedicalAdviceDetail {
   string create_time = 28; // 创建时间
   string inpatient_id = 25; //住院ID
   string outpatient_id = 22; //门诊号
+
+  string mechanism_code = 29;
 }
 
 
