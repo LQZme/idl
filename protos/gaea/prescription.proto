@@ -142,7 +142,7 @@ message PrescriptionInfo {
   // 总价
   string total_price = 41;
   // 药材信息列表
-  repeated DrugInfo drugs = 41;
+  repeated DrugInfo drugs = 42;
 }
 
 message DrugInfo {
@@ -260,9 +260,6 @@ message PrescriptionCreateUpdateRequest {
   repeated DrugInfo drugs = 40;
 }
 
-message PrescriptionCreateUpdateResponse {
-  int64 id = 1;
-}
 
 message PrescriptionDeleteRequest {
   int32 id = 1;
@@ -286,6 +283,10 @@ message PrescriptionUpdateStateRequest {
   int32 state = 2;
   string creator = 3;
   string reject_reason = 4;
+}
+
+message PrescriptionUpdateStateResponse {
+
 }
 
 message PrescriptionDrugListRequest {
