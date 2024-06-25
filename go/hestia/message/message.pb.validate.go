@@ -405,6 +405,8 @@ func (m *SMSExtra) validate(all bool) error {
 
 	// no validation rules for TemplateCode
 
+	// no validation rules for TemplateParams
+
 	if len(errors) > 0 {
 		return SMSExtraMultiError(errors)
 	}
