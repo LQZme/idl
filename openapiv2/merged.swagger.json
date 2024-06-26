@@ -23466,8 +23466,12 @@
 					"title": "用户头像",
 					"type": "string"
 				},
-				"clinic": {
-					"$ref": "#/definitions/system_rbacUserClinic"
+				"clinics": {
+					"items": {
+						"$ref": "#/definitions/system_rbacUserClinic",
+						"type": "object"
+					},
+					"type": "array"
 				},
 				"create_time": {
 					"title": "创建时间",
