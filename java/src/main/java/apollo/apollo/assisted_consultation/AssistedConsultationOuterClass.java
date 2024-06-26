@@ -758,6 +758,115 @@ public final class AssistedConsultationOuterClass {
      */
     com.google.protobuf.ByteString
         getInquiryCodesBytes(int index);
+
+    /**
+     * <pre>
+     *头面算法证候编码集合
+     * </pre>
+     *
+     * <code>repeated string facehead_codes = 4;</code>
+     * @return A list containing the faceheadCodes.
+     */
+    java.util.List<java.lang.String>
+        getFaceheadCodesList();
+    /**
+     * <pre>
+     *头面算法证候编码集合
+     * </pre>
+     *
+     * <code>repeated string facehead_codes = 4;</code>
+     * @return The count of faceheadCodes.
+     */
+    int getFaceheadCodesCount();
+    /**
+     * <pre>
+     *头面算法证候编码集合
+     * </pre>
+     *
+     * <code>repeated string facehead_codes = 4;</code>
+     * @param index The index of the element to return.
+     * @return The faceheadCodes at the given index.
+     */
+    java.lang.String getFaceheadCodes(int index);
+    /**
+     * <pre>
+     *头面算法证候编码集合
+     * </pre>
+     *
+     * <code>repeated string facehead_codes = 4;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the faceheadCodes at the given index.
+     */
+    com.google.protobuf.ByteString
+        getFaceheadCodesBytes(int index);
+
+    /**
+     * <pre>
+     *脉诊编码集合
+     * </pre>
+     *
+     * <code>repeated string pulse_diagnosis_codes = 5;</code>
+     * @return A list containing the pulseDiagnosisCodes.
+     */
+    java.util.List<java.lang.String>
+        getPulseDiagnosisCodesList();
+    /**
+     * <pre>
+     *脉诊编码集合
+     * </pre>
+     *
+     * <code>repeated string pulse_diagnosis_codes = 5;</code>
+     * @return The count of pulseDiagnosisCodes.
+     */
+    int getPulseDiagnosisCodesCount();
+    /**
+     * <pre>
+     *脉诊编码集合
+     * </pre>
+     *
+     * <code>repeated string pulse_diagnosis_codes = 5;</code>
+     * @param index The index of the element to return.
+     * @return The pulseDiagnosisCodes at the given index.
+     */
+    java.lang.String getPulseDiagnosisCodes(int index);
+    /**
+     * <pre>
+     *脉诊编码集合
+     * </pre>
+     *
+     * <code>repeated string pulse_diagnosis_codes = 5;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the pulseDiagnosisCodes at the given index.
+     */
+    com.google.protobuf.ByteString
+        getPulseDiagnosisCodesBytes(int index);
+
+    /**
+     * <pre>
+     *血压合参
+     * </pre>
+     *
+     * <code>.apollo.assisted_consultation.BloodPressure blood_pressure = 6;</code>
+     * @return Whether the bloodPressure field is set.
+     */
+    boolean hasBloodPressure();
+    /**
+     * <pre>
+     *血压合参
+     * </pre>
+     *
+     * <code>.apollo.assisted_consultation.BloodPressure blood_pressure = 6;</code>
+     * @return The bloodPressure.
+     */
+    apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure getBloodPressure();
+    /**
+     * <pre>
+     *血压合参
+     * </pre>
+     *
+     * <code>.apollo.assisted_consultation.BloodPressure blood_pressure = 6;</code>
+     */
+    apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressureOrBuilder getBloodPressureOrBuilder();
   }
   /**
    * Protobuf type {@code apollo.assisted_consultation.MultipleDiagnosticMergingRequest}
@@ -777,6 +886,10 @@ public final class AssistedConsultationOuterClass {
       tongueDiagnosisGbCodes_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
       inquiryCodes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      faceheadCodes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      pulseDiagnosisCodes_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
     }
 
@@ -959,6 +1072,150 @@ public final class AssistedConsultationOuterClass {
       return inquiryCodes_.getByteString(index);
     }
 
+    public static final int FACEHEAD_CODES_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList faceheadCodes_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <pre>
+     *头面算法证候编码集合
+     * </pre>
+     *
+     * <code>repeated string facehead_codes = 4;</code>
+     * @return A list containing the faceheadCodes.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getFaceheadCodesList() {
+      return faceheadCodes_;
+    }
+    /**
+     * <pre>
+     *头面算法证候编码集合
+     * </pre>
+     *
+     * <code>repeated string facehead_codes = 4;</code>
+     * @return The count of faceheadCodes.
+     */
+    public int getFaceheadCodesCount() {
+      return faceheadCodes_.size();
+    }
+    /**
+     * <pre>
+     *头面算法证候编码集合
+     * </pre>
+     *
+     * <code>repeated string facehead_codes = 4;</code>
+     * @param index The index of the element to return.
+     * @return The faceheadCodes at the given index.
+     */
+    public java.lang.String getFaceheadCodes(int index) {
+      return faceheadCodes_.get(index);
+    }
+    /**
+     * <pre>
+     *头面算法证候编码集合
+     * </pre>
+     *
+     * <code>repeated string facehead_codes = 4;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the faceheadCodes at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getFaceheadCodesBytes(int index) {
+      return faceheadCodes_.getByteString(index);
+    }
+
+    public static final int PULSE_DIAGNOSIS_CODES_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList pulseDiagnosisCodes_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <pre>
+     *脉诊编码集合
+     * </pre>
+     *
+     * <code>repeated string pulse_diagnosis_codes = 5;</code>
+     * @return A list containing the pulseDiagnosisCodes.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getPulseDiagnosisCodesList() {
+      return pulseDiagnosisCodes_;
+    }
+    /**
+     * <pre>
+     *脉诊编码集合
+     * </pre>
+     *
+     * <code>repeated string pulse_diagnosis_codes = 5;</code>
+     * @return The count of pulseDiagnosisCodes.
+     */
+    public int getPulseDiagnosisCodesCount() {
+      return pulseDiagnosisCodes_.size();
+    }
+    /**
+     * <pre>
+     *脉诊编码集合
+     * </pre>
+     *
+     * <code>repeated string pulse_diagnosis_codes = 5;</code>
+     * @param index The index of the element to return.
+     * @return The pulseDiagnosisCodes at the given index.
+     */
+    public java.lang.String getPulseDiagnosisCodes(int index) {
+      return pulseDiagnosisCodes_.get(index);
+    }
+    /**
+     * <pre>
+     *脉诊编码集合
+     * </pre>
+     *
+     * <code>repeated string pulse_diagnosis_codes = 5;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the pulseDiagnosisCodes at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getPulseDiagnosisCodesBytes(int index) {
+      return pulseDiagnosisCodes_.getByteString(index);
+    }
+
+    public static final int BLOOD_PRESSURE_FIELD_NUMBER = 6;
+    private apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure bloodPressure_;
+    /**
+     * <pre>
+     *血压合参
+     * </pre>
+     *
+     * <code>.apollo.assisted_consultation.BloodPressure blood_pressure = 6;</code>
+     * @return Whether the bloodPressure field is set.
+     */
+    @java.lang.Override
+    public boolean hasBloodPressure() {
+      return bloodPressure_ != null;
+    }
+    /**
+     * <pre>
+     *血压合参
+     * </pre>
+     *
+     * <code>.apollo.assisted_consultation.BloodPressure blood_pressure = 6;</code>
+     * @return The bloodPressure.
+     */
+    @java.lang.Override
+    public apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure getBloodPressure() {
+      return bloodPressure_ == null ? apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure.getDefaultInstance() : bloodPressure_;
+    }
+    /**
+     * <pre>
+     *血压合参
+     * </pre>
+     *
+     * <code>.apollo.assisted_consultation.BloodPressure blood_pressure = 6;</code>
+     */
+    @java.lang.Override
+    public apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressureOrBuilder getBloodPressureOrBuilder() {
+      return bloodPressure_ == null ? apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure.getDefaultInstance() : bloodPressure_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -981,6 +1238,15 @@ public final class AssistedConsultationOuterClass {
       }
       for (int i = 0; i < inquiryCodes_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, inquiryCodes_.getRaw(i));
+      }
+      for (int i = 0; i < faceheadCodes_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, faceheadCodes_.getRaw(i));
+      }
+      for (int i = 0; i < pulseDiagnosisCodes_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, pulseDiagnosisCodes_.getRaw(i));
+      }
+      if (bloodPressure_ != null) {
+        output.writeMessage(6, getBloodPressure());
       }
       getUnknownFields().writeTo(output);
     }
@@ -1015,6 +1281,26 @@ public final class AssistedConsultationOuterClass {
         size += dataSize;
         size += 1 * getInquiryCodesList().size();
       }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < faceheadCodes_.size(); i++) {
+          dataSize += computeStringSizeNoTag(faceheadCodes_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getFaceheadCodesList().size();
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < pulseDiagnosisCodes_.size(); i++) {
+          dataSize += computeStringSizeNoTag(pulseDiagnosisCodes_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getPulseDiagnosisCodesList().size();
+      }
+      if (bloodPressure_ != null) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(6, getBloodPressure());
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -1036,6 +1322,15 @@ public final class AssistedConsultationOuterClass {
           .equals(other.getTongueDiagnosisGbCodesList())) return false;
       if (!getInquiryCodesList()
           .equals(other.getInquiryCodesList())) return false;
+      if (!getFaceheadCodesList()
+          .equals(other.getFaceheadCodesList())) return false;
+      if (!getPulseDiagnosisCodesList()
+          .equals(other.getPulseDiagnosisCodesList())) return false;
+      if (hasBloodPressure() != other.hasBloodPressure()) return false;
+      if (hasBloodPressure()) {
+        if (!getBloodPressure()
+            .equals(other.getBloodPressure())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1058,6 +1353,18 @@ public final class AssistedConsultationOuterClass {
       if (getInquiryCodesCount() > 0) {
         hash = (37 * hash) + INQUIRY_CODES_FIELD_NUMBER;
         hash = (53 * hash) + getInquiryCodesList().hashCode();
+      }
+      if (getFaceheadCodesCount() > 0) {
+        hash = (37 * hash) + FACEHEAD_CODES_FIELD_NUMBER;
+        hash = (53 * hash) + getFaceheadCodesList().hashCode();
+      }
+      if (getPulseDiagnosisCodesCount() > 0) {
+        hash = (37 * hash) + PULSE_DIAGNOSIS_CODES_FIELD_NUMBER;
+        hash = (53 * hash) + getPulseDiagnosisCodesList().hashCode();
+      }
+      if (hasBloodPressure()) {
+        hash = (37 * hash) + BLOOD_PRESSURE_FIELD_NUMBER;
+        hash = (53 * hash) + getBloodPressure().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -1196,6 +1503,15 @@ public final class AssistedConsultationOuterClass {
             com.google.protobuf.LazyStringArrayList.emptyList();
         inquiryCodes_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
+        faceheadCodes_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+        pulseDiagnosisCodes_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+        bloodPressure_ = null;
+        if (bloodPressureBuilder_ != null) {
+          bloodPressureBuilder_.dispose();
+          bloodPressureBuilder_ = null;
+        }
         return this;
       }
 
@@ -1240,6 +1556,19 @@ public final class AssistedConsultationOuterClass {
         if (((from_bitField0_ & 0x00000004) != 0)) {
           inquiryCodes_.makeImmutable();
           result.inquiryCodes_ = inquiryCodes_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          faceheadCodes_.makeImmutable();
+          result.faceheadCodes_ = faceheadCodes_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          pulseDiagnosisCodes_.makeImmutable();
+          result.pulseDiagnosisCodes_ = pulseDiagnosisCodes_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.bloodPressure_ = bloodPressureBuilder_ == null
+              ? bloodPressure_
+              : bloodPressureBuilder_.build();
         }
       }
 
@@ -1317,6 +1646,29 @@ public final class AssistedConsultationOuterClass {
           }
           onChanged();
         }
+        if (!other.faceheadCodes_.isEmpty()) {
+          if (faceheadCodes_.isEmpty()) {
+            faceheadCodes_ = other.faceheadCodes_;
+            bitField0_ |= 0x00000008;
+          } else {
+            ensureFaceheadCodesIsMutable();
+            faceheadCodes_.addAll(other.faceheadCodes_);
+          }
+          onChanged();
+        }
+        if (!other.pulseDiagnosisCodes_.isEmpty()) {
+          if (pulseDiagnosisCodes_.isEmpty()) {
+            pulseDiagnosisCodes_ = other.pulseDiagnosisCodes_;
+            bitField0_ |= 0x00000010;
+          } else {
+            ensurePulseDiagnosisCodesIsMutable();
+            pulseDiagnosisCodes_.addAll(other.pulseDiagnosisCodes_);
+          }
+          onChanged();
+        }
+        if (other.hasBloodPressure()) {
+          mergeBloodPressure(other.getBloodPressure());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1361,6 +1713,25 @@ public final class AssistedConsultationOuterClass {
                 inquiryCodes_.add(s);
                 break;
               } // case 26
+              case 34: {
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureFaceheadCodesIsMutable();
+                faceheadCodes_.add(s);
+                break;
+              } // case 34
+              case 42: {
+                java.lang.String s = input.readStringRequireUtf8();
+                ensurePulseDiagnosisCodesIsMutable();
+                pulseDiagnosisCodes_.add(s);
+                break;
+              } // case 42
+              case 50: {
+                input.readMessage(
+                    getBloodPressureFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1818,6 +2189,455 @@ public final class AssistedConsultationOuterClass {
         onChanged();
         return this;
       }
+
+      private com.google.protobuf.LazyStringArrayList faceheadCodes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureFaceheadCodesIsMutable() {
+        if (!faceheadCodes_.isModifiable()) {
+          faceheadCodes_ = new com.google.protobuf.LazyStringArrayList(faceheadCodes_);
+        }
+        bitField0_ |= 0x00000008;
+      }
+      /**
+       * <pre>
+       *头面算法证候编码集合
+       * </pre>
+       *
+       * <code>repeated string facehead_codes = 4;</code>
+       * @return A list containing the faceheadCodes.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getFaceheadCodesList() {
+        faceheadCodes_.makeImmutable();
+        return faceheadCodes_;
+      }
+      /**
+       * <pre>
+       *头面算法证候编码集合
+       * </pre>
+       *
+       * <code>repeated string facehead_codes = 4;</code>
+       * @return The count of faceheadCodes.
+       */
+      public int getFaceheadCodesCount() {
+        return faceheadCodes_.size();
+      }
+      /**
+       * <pre>
+       *头面算法证候编码集合
+       * </pre>
+       *
+       * <code>repeated string facehead_codes = 4;</code>
+       * @param index The index of the element to return.
+       * @return The faceheadCodes at the given index.
+       */
+      public java.lang.String getFaceheadCodes(int index) {
+        return faceheadCodes_.get(index);
+      }
+      /**
+       * <pre>
+       *头面算法证候编码集合
+       * </pre>
+       *
+       * <code>repeated string facehead_codes = 4;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the faceheadCodes at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getFaceheadCodesBytes(int index) {
+        return faceheadCodes_.getByteString(index);
+      }
+      /**
+       * <pre>
+       *头面算法证候编码集合
+       * </pre>
+       *
+       * <code>repeated string facehead_codes = 4;</code>
+       * @param index The index to set the value at.
+       * @param value The faceheadCodes to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFaceheadCodes(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureFaceheadCodesIsMutable();
+        faceheadCodes_.set(index, value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *头面算法证候编码集合
+       * </pre>
+       *
+       * <code>repeated string facehead_codes = 4;</code>
+       * @param value The faceheadCodes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addFaceheadCodes(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureFaceheadCodesIsMutable();
+        faceheadCodes_.add(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *头面算法证候编码集合
+       * </pre>
+       *
+       * <code>repeated string facehead_codes = 4;</code>
+       * @param values The faceheadCodes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllFaceheadCodes(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureFaceheadCodesIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, faceheadCodes_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *头面算法证候编码集合
+       * </pre>
+       *
+       * <code>repeated string facehead_codes = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFaceheadCodes() {
+        faceheadCodes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000008);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *头面算法证候编码集合
+       * </pre>
+       *
+       * <code>repeated string facehead_codes = 4;</code>
+       * @param value The bytes of the faceheadCodes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addFaceheadCodesBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensureFaceheadCodesIsMutable();
+        faceheadCodes_.add(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.LazyStringArrayList pulseDiagnosisCodes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensurePulseDiagnosisCodesIsMutable() {
+        if (!pulseDiagnosisCodes_.isModifiable()) {
+          pulseDiagnosisCodes_ = new com.google.protobuf.LazyStringArrayList(pulseDiagnosisCodes_);
+        }
+        bitField0_ |= 0x00000010;
+      }
+      /**
+       * <pre>
+       *脉诊编码集合
+       * </pre>
+       *
+       * <code>repeated string pulse_diagnosis_codes = 5;</code>
+       * @return A list containing the pulseDiagnosisCodes.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getPulseDiagnosisCodesList() {
+        pulseDiagnosisCodes_.makeImmutable();
+        return pulseDiagnosisCodes_;
+      }
+      /**
+       * <pre>
+       *脉诊编码集合
+       * </pre>
+       *
+       * <code>repeated string pulse_diagnosis_codes = 5;</code>
+       * @return The count of pulseDiagnosisCodes.
+       */
+      public int getPulseDiagnosisCodesCount() {
+        return pulseDiagnosisCodes_.size();
+      }
+      /**
+       * <pre>
+       *脉诊编码集合
+       * </pre>
+       *
+       * <code>repeated string pulse_diagnosis_codes = 5;</code>
+       * @param index The index of the element to return.
+       * @return The pulseDiagnosisCodes at the given index.
+       */
+      public java.lang.String getPulseDiagnosisCodes(int index) {
+        return pulseDiagnosisCodes_.get(index);
+      }
+      /**
+       * <pre>
+       *脉诊编码集合
+       * </pre>
+       *
+       * <code>repeated string pulse_diagnosis_codes = 5;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the pulseDiagnosisCodes at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getPulseDiagnosisCodesBytes(int index) {
+        return pulseDiagnosisCodes_.getByteString(index);
+      }
+      /**
+       * <pre>
+       *脉诊编码集合
+       * </pre>
+       *
+       * <code>repeated string pulse_diagnosis_codes = 5;</code>
+       * @param index The index to set the value at.
+       * @param value The pulseDiagnosisCodes to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPulseDiagnosisCodes(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensurePulseDiagnosisCodesIsMutable();
+        pulseDiagnosisCodes_.set(index, value);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *脉诊编码集合
+       * </pre>
+       *
+       * <code>repeated string pulse_diagnosis_codes = 5;</code>
+       * @param value The pulseDiagnosisCodes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addPulseDiagnosisCodes(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensurePulseDiagnosisCodesIsMutable();
+        pulseDiagnosisCodes_.add(value);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *脉诊编码集合
+       * </pre>
+       *
+       * <code>repeated string pulse_diagnosis_codes = 5;</code>
+       * @param values The pulseDiagnosisCodes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllPulseDiagnosisCodes(
+          java.lang.Iterable<java.lang.String> values) {
+        ensurePulseDiagnosisCodesIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, pulseDiagnosisCodes_);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *脉诊编码集合
+       * </pre>
+       *
+       * <code>repeated string pulse_diagnosis_codes = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPulseDiagnosisCodes() {
+        pulseDiagnosisCodes_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000010);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *脉诊编码集合
+       * </pre>
+       *
+       * <code>repeated string pulse_diagnosis_codes = 5;</code>
+       * @param value The bytes of the pulseDiagnosisCodes to add.
+       * @return This builder for chaining.
+       */
+      public Builder addPulseDiagnosisCodesBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensurePulseDiagnosisCodesIsMutable();
+        pulseDiagnosisCodes_.add(value);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure bloodPressure_;
+      private com.google.protobuf.SingleFieldBuilderV3<
+          apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure, apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure.Builder, apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressureOrBuilder> bloodPressureBuilder_;
+      /**
+       * <pre>
+       *血压合参
+       * </pre>
+       *
+       * <code>.apollo.assisted_consultation.BloodPressure blood_pressure = 6;</code>
+       * @return Whether the bloodPressure field is set.
+       */
+      public boolean hasBloodPressure() {
+        return ((bitField0_ & 0x00000020) != 0);
+      }
+      /**
+       * <pre>
+       *血压合参
+       * </pre>
+       *
+       * <code>.apollo.assisted_consultation.BloodPressure blood_pressure = 6;</code>
+       * @return The bloodPressure.
+       */
+      public apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure getBloodPressure() {
+        if (bloodPressureBuilder_ == null) {
+          return bloodPressure_ == null ? apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure.getDefaultInstance() : bloodPressure_;
+        } else {
+          return bloodPressureBuilder_.getMessage();
+        }
+      }
+      /**
+       * <pre>
+       *血压合参
+       * </pre>
+       *
+       * <code>.apollo.assisted_consultation.BloodPressure blood_pressure = 6;</code>
+       */
+      public Builder setBloodPressure(apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure value) {
+        if (bloodPressureBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          bloodPressure_ = value;
+        } else {
+          bloodPressureBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *血压合参
+       * </pre>
+       *
+       * <code>.apollo.assisted_consultation.BloodPressure blood_pressure = 6;</code>
+       */
+      public Builder setBloodPressure(
+          apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure.Builder builderForValue) {
+        if (bloodPressureBuilder_ == null) {
+          bloodPressure_ = builderForValue.build();
+        } else {
+          bloodPressureBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *血压合参
+       * </pre>
+       *
+       * <code>.apollo.assisted_consultation.BloodPressure blood_pressure = 6;</code>
+       */
+      public Builder mergeBloodPressure(apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure value) {
+        if (bloodPressureBuilder_ == null) {
+          if (((bitField0_ & 0x00000020) != 0) &&
+            bloodPressure_ != null &&
+            bloodPressure_ != apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure.getDefaultInstance()) {
+            getBloodPressureBuilder().mergeFrom(value);
+          } else {
+            bloodPressure_ = value;
+          }
+        } else {
+          bloodPressureBuilder_.mergeFrom(value);
+        }
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *血压合参
+       * </pre>
+       *
+       * <code>.apollo.assisted_consultation.BloodPressure blood_pressure = 6;</code>
+       */
+      public Builder clearBloodPressure() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        bloodPressure_ = null;
+        if (bloodPressureBuilder_ != null) {
+          bloodPressureBuilder_.dispose();
+          bloodPressureBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *血压合参
+       * </pre>
+       *
+       * <code>.apollo.assisted_consultation.BloodPressure blood_pressure = 6;</code>
+       */
+      public apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure.Builder getBloodPressureBuilder() {
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return getBloodPressureFieldBuilder().getBuilder();
+      }
+      /**
+       * <pre>
+       *血压合参
+       * </pre>
+       *
+       * <code>.apollo.assisted_consultation.BloodPressure blood_pressure = 6;</code>
+       */
+      public apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressureOrBuilder getBloodPressureOrBuilder() {
+        if (bloodPressureBuilder_ != null) {
+          return bloodPressureBuilder_.getMessageOrBuilder();
+        } else {
+          return bloodPressure_ == null ?
+              apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure.getDefaultInstance() : bloodPressure_;
+        }
+      }
+      /**
+       * <pre>
+       *血压合参
+       * </pre>
+       *
+       * <code>.apollo.assisted_consultation.BloodPressure blood_pressure = 6;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilderV3<
+          apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure, apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure.Builder, apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressureOrBuilder> 
+          getBloodPressureFieldBuilder() {
+        if (bloodPressureBuilder_ == null) {
+          bloodPressureBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+              apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure, apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure.Builder, apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressureOrBuilder>(
+                  getBloodPressure(),
+                  getParentForChildren(),
+                  isClean());
+          bloodPressure_ = null;
+        }
+        return bloodPressureBuilder_;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -1877,6 +2697,596 @@ public final class AssistedConsultationOuterClass {
 
     @java.lang.Override
     public apollo.assisted_consultation.AssistedConsultationOuterClass.MultipleDiagnosticMergingRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface BloodPressureOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.assisted_consultation.BloodPressure)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *收缩压
+     * </pre>
+     *
+     * <code>int64 systolic = 1;</code>
+     * @return The systolic.
+     */
+    long getSystolic();
+
+    /**
+     * <pre>
+     *舒张压
+     * </pre>
+     *
+     * <code>int64 diastole = 2;</code>
+     * @return The diastole.
+     */
+    long getDiastole();
+  }
+  /**
+   * Protobuf type {@code apollo.assisted_consultation.BloodPressure}
+   */
+  public static final class BloodPressure extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.assisted_consultation.BloodPressure)
+      BloodPressureOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use BloodPressure.newBuilder() to construct.
+    private BloodPressure(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private BloodPressure() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new BloodPressure();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_BloodPressure_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_BloodPressure_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure.class, apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure.Builder.class);
+    }
+
+    public static final int SYSTOLIC_FIELD_NUMBER = 1;
+    private long systolic_ = 0L;
+    /**
+     * <pre>
+     *收缩压
+     * </pre>
+     *
+     * <code>int64 systolic = 1;</code>
+     * @return The systolic.
+     */
+    @java.lang.Override
+    public long getSystolic() {
+      return systolic_;
+    }
+
+    public static final int DIASTOLE_FIELD_NUMBER = 2;
+    private long diastole_ = 0L;
+    /**
+     * <pre>
+     *舒张压
+     * </pre>
+     *
+     * <code>int64 diastole = 2;</code>
+     * @return The diastole.
+     */
+    @java.lang.Override
+    public long getDiastole() {
+      return diastole_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (systolic_ != 0L) {
+        output.writeInt64(1, systolic_);
+      }
+      if (diastole_ != 0L) {
+        output.writeInt64(2, diastole_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (systolic_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(1, systolic_);
+      }
+      if (diastole_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, diastole_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure)) {
+        return super.equals(obj);
+      }
+      apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure other = (apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure) obj;
+
+      if (getSystolic()
+          != other.getSystolic()) return false;
+      if (getDiastole()
+          != other.getDiastole()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + SYSTOLIC_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getSystolic());
+      hash = (37 * hash) + DIASTOLE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getDiastole());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.assisted_consultation.BloodPressure}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.assisted_consultation.BloodPressure)
+        apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressureOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_BloodPressure_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_BloodPressure_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure.class, apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure.Builder.class);
+      }
+
+      // Construct using apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        systolic_ = 0L;
+        diastole_ = 0L;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.assisted_consultation.AssistedConsultationOuterClass.internal_static_apollo_assisted_consultation_BloodPressure_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure getDefaultInstanceForType() {
+        return apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure build() {
+        apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure buildPartial() {
+        apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure result = new apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.systolic_ = systolic_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.diastole_ = diastole_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure) {
+          return mergeFrom((apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure other) {
+        if (other == apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure.getDefaultInstance()) return this;
+        if (other.getSystolic() != 0L) {
+          setSystolic(other.getSystolic());
+        }
+        if (other.getDiastole() != 0L) {
+          setDiastole(other.getDiastole());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                systolic_ = input.readInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 16: {
+                diastole_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private long systolic_ ;
+      /**
+       * <pre>
+       *收缩压
+       * </pre>
+       *
+       * <code>int64 systolic = 1;</code>
+       * @return The systolic.
+       */
+      @java.lang.Override
+      public long getSystolic() {
+        return systolic_;
+      }
+      /**
+       * <pre>
+       *收缩压
+       * </pre>
+       *
+       * <code>int64 systolic = 1;</code>
+       * @param value The systolic to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSystolic(long value) {
+
+        systolic_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *收缩压
+       * </pre>
+       *
+       * <code>int64 systolic = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSystolic() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        systolic_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long diastole_ ;
+      /**
+       * <pre>
+       *舒张压
+       * </pre>
+       *
+       * <code>int64 diastole = 2;</code>
+       * @return The diastole.
+       */
+      @java.lang.Override
+      public long getDiastole() {
+        return diastole_;
+      }
+      /**
+       * <pre>
+       *舒张压
+       * </pre>
+       *
+       * <code>int64 diastole = 2;</code>
+       * @param value The diastole to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiastole(long value) {
+
+        diastole_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *舒张压
+       * </pre>
+       *
+       * <code>int64 diastole = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDiastole() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        diastole_ = 0L;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.assisted_consultation.BloodPressure)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.assisted_consultation.BloodPressure)
+    private static final apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure();
+    }
+
+    public static apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<BloodPressure>
+        PARSER = new com.google.protobuf.AbstractParser<BloodPressure>() {
+      @java.lang.Override
+      public BloodPressure parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<BloodPressure> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<BloodPressure> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.assisted_consultation.AssistedConsultationOuterClass.BloodPressure getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -25481,6 +26891,11 @@ public final class AssistedConsultationOuterClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_assisted_consultation_BloodPressure_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_assisted_consultation_BloodPressure_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_assisted_consultation_DiseaseListResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -25580,109 +26995,114 @@ public final class AssistedConsultationOuterClass {
       "alidate/validate.proto\032<apollo/external_" +
       "treatment_plan/external_treatment_plan.p" +
       "roto\032\034google/api/annotations.proto\"&\n\026Si" +
-      "ngleConsultationCode\022\014\n\004code\030\001 \003(\t\"\177\n Mu" +
-      "ltipleDiagnosticMergingRequest\022!\n\031infrar" +
-      "ed_symptom_gb_codes\030\001 \003(\t\022!\n\031tongue_diag" +
-      "nosis_gb_codes\030\002 \003(\t\022\025\n\rinquiry_codes\030\003 " +
-      "\003(\t\"K\n\023DiseaseListResponse\0224\n\005items\030\001 \003(" +
-      "\0132%.apollo.assisted_consultation.Disease" +
-      "\"\203\001\n\007Disease\022\036\n\014disease_name\030\001 \001(\tB\010\372B\005r" +
-      "\003\320\001\001\022\036\n\014disease_code\030\002 \001(\tB\010\372B\005r\003\320\001\001\022\036\n\014" +
-      "disease_type\030\003 \001(\tB\010\372B\005r\003\320\001\001\022\030\n\006gender\030\004" +
-      " \001(\tB\010\372B\005r\003\320\001\001\"\252\001\n\030ConsultationListRespo" +
-      "nse\022\024\n\014disease_name\030\001 \001(\t\022\024\n\014disease_cod" +
-      "e\030\002 \001(\t\022\024\n\014disease_type\030\003 \001(\t\022L\n\023disease" +
-      "_option_info\030\004 \003(\0132/.apollo.assisted_con" +
-      "sultation.DiseaseOptionInfo\"F\n\nOptionNam" +
-      "e\022\023\n\013option_name\030\001 \001(\t\022\023\n\013option_code\030\002 " +
-      "\001(\t\022\016\n\006gender\030\003 \001(\t\"\267\001\n\021DiseaseOptionInf" +
-      "o\022\036\n\026symptom_classification\030\001 \001(\003\022\020\n\010que" +
-      "stion\030\002 \001(\t\022\025\n\rquestion_code\030\003 \001(\t\022\025\n\rqu" +
-      "estion_type\030\004 \001(\003\022B\n\020option_name_list\030\005 " +
-      "\003(\0132(.apollo.assisted_consultation.Optio" +
-      "nName\"{\n\025GetDiseaseInfoRequest\022\036\n\014diseas" +
+      "ngleConsultationCode\022\014\n\004code\030\001 \003(\t\"\373\001\n M" +
+      "ultipleDiagnosticMergingRequest\022!\n\031infra" +
+      "red_symptom_gb_codes\030\001 \003(\t\022!\n\031tongue_dia" +
+      "gnosis_gb_codes\030\002 \003(\t\022\025\n\rinquiry_codes\030\003" +
+      " \003(\t\022\026\n\016facehead_codes\030\004 \003(\t\022\035\n\025pulse_di" +
+      "agnosis_codes\030\005 \003(\t\022C\n\016blood_pressure\030\006 " +
+      "\001(\0132+.apollo.assisted_consultation.Blood" +
+      "Pressure\"3\n\rBloodPressure\022\020\n\010systolic\030\001 " +
+      "\001(\003\022\020\n\010diastole\030\002 \001(\003\"K\n\023DiseaseListResp" +
+      "onse\0224\n\005items\030\001 \003(\0132%.apollo.assisted_co" +
+      "nsultation.Disease\"\203\001\n\007Disease\022\036\n\014diseas" +
       "e_name\030\001 \001(\tB\010\372B\005r\003\320\001\001\022\036\n\014disease_code\030\002" +
-      " \001(\tB\010\372B\005r\003\320\001\001\022\"\n\020option_code_list\030\003 \003(\t" +
-      "B\010\372B\005\222\001\002(\001\"U\n\026GetDiseaseInfoResponse\022;\n\010" +
-      "diseases\030\001 \003(\0132).apollo.assisted_consult" +
-      "ation.DiseaseInfo\"\331\001\n&GetDiseaseInfoAndT" +
-      "reatmentPlanResponse\022G\n\004data\030\001 \003(\01329.apo" +
-      "llo.assisted_consultation.DiseaseInfoAnd" +
-      "TreatmentPlan\022\016\n\006single\030\002 \001(\003\022V\n\030single_" +
-      "consultation_data\030\003 \001(\01324.apollo.assiste" +
-      "d_consultation.SingleConsultationResp\"\221\002" +
-      "\n\013DiseaseInfo\022\024\n\014disease_name\030\001 \001(\t\022\020\n\010s" +
-      "yndrome\030\002 \001(\t\022\024\n\014result_score\030\003 \001(\002\022\024\n\014d" +
-      "isease_code\030\004 \001(\t\022\025\n\rsyndrome_code\030\005 \001(\t" +
-      "\022\034\n\024symptoms_explanation\030\006 \001(\t\022!\n\031etiolo" +
-      "gy_and_pathogenesis\030\007 \001(\t\022\036\n\026clinical_ma" +
-      "nifestation\030\010 \001(\t\022\035\n\025therapeutic_princip" +
-      "le\030\t \001(\t\022\027\n\017reference_files\030\n \001(\t\"\267\003\n\033Di" +
-      "seaseInfoAndTreatmentPlan\022\024\n\014disease_nam" +
-      "e\030\001 \001(\t\022\020\n\010syndrome\030\002 \001(\t\022\024\n\014result_scor" +
-      "e\030\003 \001(\002\022\024\n\014disease_code\030\004 \001(\t\022\025\n\rsyndrom" +
-      "e_code\030\005 \001(\t\022\034\n\024symptoms_explanation\030\006 \001" +
-      "(\t\022!\n\031etiology_and_pathogenesis\030\007 \001(\t\022\036\n" +
-      "\026clinical_manifestation\030\010 \001(\t\022\035\n\025therape" +
-      "utic_principle\030\t \001(\t\022\027\n\017reference_files\030" +
-      "\n \001(\t\022D\n\017treatment_plans\030\013 \003(\0132+.apollo." +
-      "assisted_consultation.TreatmentPlan\022N\n\017e" +
-      "xternal_treats\030\014 \003(\01325.apollo.external_t" +
-      "reatment_plan.ExternalTreatmentPlan\"\340\002\n\r" +
-      "TreatmentPlan\022Z\n\032granular_prescription_i" +
-      "nfo\030\001 \001(\01326.apollo.assisted_consultation" +
-      ".GranularPrescriptionInfo\022\026\n\016tea_substit" +
-      "ute\030\002 \001(\t\022\026\n\016medicated_food\030\003 \001(\t\022\020\n\010oin" +
-      "tment\030\004 \001(\t\022\032\n\022electroacupuncture\030\005 \001(\t\022" +
-      "\034\n\024cupping_and_scraping\030\006 \001(\t\022\023\n\013moxibus" +
-      "tion\030\007 \001(\t\022\031\n\021acupoint_sticking\030\010 \001(\t\022\026\n" +
-      "\016energy_chamber\030\t \001(\t\022\026\n\016manual_massage\030" +
-      "\n \001(\t\022\027\n\017reference_files\030\013 \001(\t\"S\n\004Data\022\017" +
-      "\n\007drug_id\030\001 \001(\t\022\014\n\004code\030\005 \001(\t\022\014\n\004name\030\002 " +
-      "\001(\t\022\014\n\004unit\030\003 \001(\t\022\020\n\010quantity\030\004 \001(\002\"\177\n\030G" +
-      "ranularPrescriptionInfo\022\n\n\002id\030\001 \001(\t\022\014\n\004n" +
-      "ame\030\002 \001(\t\022\027\n\017add_or_subtract\030\003 \001(\t\0220\n\004da" +
-      "ta\030\004 \003(\0132\".apollo.assisted_consultation." +
-      "Data\"}\n\036ClassicalPrescriptionRecommend\022\n" +
-      "\n\002id\030\001 \001(\003\022\017\n\007gb_code\030\002 \001(\t\022\017\n\007gb_name\030\003" +
-      " \001(\t\022\023\n\013recipe_name\030\004 \001(\t\022\030\n\020recipe_comp" +
-      "onent\030\005 \001(\t\":\n\017RecipeComponent\022\014\n\004name\030\001" +
-      " \001(\t\022\013\n\003num\030\002 \001(\002\022\014\n\004unit\030\003 \001(\t\"\276\001\n\026Sing" +
-      "leConsultationResp\022Q\n\014disease_info\030\001 \003(\013" +
-      "2;.apollo.assisted_consultation.SingleCo" +
-      "nsultationDiseaseInfo\022Q\n\022external_treatm" +
-      "ent\030\002 \003(\01325.apollo.external_treatment_pl" +
-      "an.ExternalTreatmentPlan\"\220\001\n\035SingleConsu" +
-      "ltationDiseaseInfo\022\024\n\014symptom_code\030\001 \001(\t" +
-      "\022\024\n\014symptom_name\030\002 \001(\t\022C\n\016treatment_plan" +
-      "\030\003 \003(\0132+.apollo.assisted_consultation.Tr" +
-      "eatmentPlan2\234\007\n\033AssistedConsultationServ" +
-      "ice\022\206\001\n\016GetDiseaseList\022\026.google.protobuf" +
-      ".Empty\0321.apollo.assisted_consultation.Di" +
-      "seaseListResponse\")\202\323\344\223\002#\022!/v1/assisted_" +
-      "consultation/disease\022\244\001\n\023GetConsultation" +
-      "List\022%.apollo.assisted_consultation.Dise" +
-      "ase\0326.apollo.assisted_consultation.Consu" +
-      "ltationListResponse\".\202\323\344\223\002(\022&/v1/assiste" +
-      "d_consultation/consultation\022}\n\016GetDiseas" +
-      "eInfo\0223.apollo.assisted_consultation.Get" +
-      "DiseaseInfoRequest\0324.apollo.assisted_con" +
-      "sultation.GetDiseaseInfoResponse\"\000\022\220\001\n\020G" +
-      "etTreatmentPlan\0224.apollo.assisted_consul" +
-      "tation.GetDiseaseInfoResponse\032D.apollo.a" +
-      "ssisted_consultation.GetDiseaseInfoAndTr" +
-      "eatmentPlanResponse\"\000\022\243\001\n\031MultipleDiagno" +
-      "sticMerging\022>.apollo.assisted_consultati" +
-      "on.MultipleDiagnosticMergingRequest\032D.ap" +
-      "ollo.assisted_consultation.GetDiseaseInf" +
-      "oAndTreatmentPlanResponse\"\000\022\224\001\n$GetSingl" +
-      "eConsultationTreatmentAdvice\0224.apollo.as" +
-      "sisted_consultation.SingleConsultationCo" +
-      "de\0324.apollo.assisted_consultation.Single" +
-      "ConsultationResp\"\000B~\n\034apollo.assisted_co" +
-      "nsultationB\036AssistedConsultationOuterCla" +
-      "ssZ>gitlab.yzygs.com/physician/idl/go/ap" +
-      "ollo/assisted_consultationb\006proto3"
+      " \001(\tB\010\372B\005r\003\320\001\001\022\036\n\014disease_type\030\003 \001(\tB\010\372B" +
+      "\005r\003\320\001\001\022\030\n\006gender\030\004 \001(\tB\010\372B\005r\003\320\001\001\"\252\001\n\030Con" +
+      "sultationListResponse\022\024\n\014disease_name\030\001 " +
+      "\001(\t\022\024\n\014disease_code\030\002 \001(\t\022\024\n\014disease_typ" +
+      "e\030\003 \001(\t\022L\n\023disease_option_info\030\004 \003(\0132/.a" +
+      "pollo.assisted_consultation.DiseaseOptio" +
+      "nInfo\"F\n\nOptionName\022\023\n\013option_name\030\001 \001(\t" +
+      "\022\023\n\013option_code\030\002 \001(\t\022\016\n\006gender\030\003 \001(\t\"\267\001" +
+      "\n\021DiseaseOptionInfo\022\036\n\026symptom_classific" +
+      "ation\030\001 \001(\003\022\020\n\010question\030\002 \001(\t\022\025\n\rquestio" +
+      "n_code\030\003 \001(\t\022\025\n\rquestion_type\030\004 \001(\003\022B\n\020o" +
+      "ption_name_list\030\005 \003(\0132(.apollo.assisted_" +
+      "consultation.OptionName\"{\n\025GetDiseaseInf" +
+      "oRequest\022\036\n\014disease_name\030\001 \001(\tB\010\372B\005r\003\320\001\001" +
+      "\022\036\n\014disease_code\030\002 \001(\tB\010\372B\005r\003\320\001\001\022\"\n\020opti" +
+      "on_code_list\030\003 \003(\tB\010\372B\005\222\001\002(\001\"U\n\026GetDisea" +
+      "seInfoResponse\022;\n\010diseases\030\001 \003(\0132).apoll" +
+      "o.assisted_consultation.DiseaseInfo\"\331\001\n&" +
+      "GetDiseaseInfoAndTreatmentPlanResponse\022G" +
+      "\n\004data\030\001 \003(\01329.apollo.assisted_consultat" +
+      "ion.DiseaseInfoAndTreatmentPlan\022\016\n\006singl" +
+      "e\030\002 \001(\003\022V\n\030single_consultation_data\030\003 \001(" +
+      "\01324.apollo.assisted_consultation.SingleC" +
+      "onsultationResp\"\221\002\n\013DiseaseInfo\022\024\n\014disea" +
+      "se_name\030\001 \001(\t\022\020\n\010syndrome\030\002 \001(\t\022\024\n\014resul" +
+      "t_score\030\003 \001(\002\022\024\n\014disease_code\030\004 \001(\t\022\025\n\rs" +
+      "yndrome_code\030\005 \001(\t\022\034\n\024symptoms_explanati" +
+      "on\030\006 \001(\t\022!\n\031etiology_and_pathogenesis\030\007 " +
+      "\001(\t\022\036\n\026clinical_manifestation\030\010 \001(\t\022\035\n\025t" +
+      "herapeutic_principle\030\t \001(\t\022\027\n\017reference_" +
+      "files\030\n \001(\t\"\267\003\n\033DiseaseInfoAndTreatmentP" +
+      "lan\022\024\n\014disease_name\030\001 \001(\t\022\020\n\010syndrome\030\002 " +
+      "\001(\t\022\024\n\014result_score\030\003 \001(\002\022\024\n\014disease_cod" +
+      "e\030\004 \001(\t\022\025\n\rsyndrome_code\030\005 \001(\t\022\034\n\024sympto" +
+      "ms_explanation\030\006 \001(\t\022!\n\031etiology_and_pat" +
+      "hogenesis\030\007 \001(\t\022\036\n\026clinical_manifestatio" +
+      "n\030\010 \001(\t\022\035\n\025therapeutic_principle\030\t \001(\t\022\027" +
+      "\n\017reference_files\030\n \001(\t\022D\n\017treatment_pla" +
+      "ns\030\013 \003(\0132+.apollo.assisted_consultation." +
+      "TreatmentPlan\022N\n\017external_treats\030\014 \003(\01325" +
+      ".apollo.external_treatment_plan.External" +
+      "TreatmentPlan\"\340\002\n\rTreatmentPlan\022Z\n\032granu" +
+      "lar_prescription_info\030\001 \001(\01326.apollo.ass" +
+      "isted_consultation.GranularPrescriptionI" +
+      "nfo\022\026\n\016tea_substitute\030\002 \001(\t\022\026\n\016medicated" +
+      "_food\030\003 \001(\t\022\020\n\010ointment\030\004 \001(\t\022\032\n\022electro" +
+      "acupuncture\030\005 \001(\t\022\034\n\024cupping_and_scrapin" +
+      "g\030\006 \001(\t\022\023\n\013moxibustion\030\007 \001(\t\022\031\n\021acupoint" +
+      "_sticking\030\010 \001(\t\022\026\n\016energy_chamber\030\t \001(\t\022" +
+      "\026\n\016manual_massage\030\n \001(\t\022\027\n\017reference_fil" +
+      "es\030\013 \001(\t\"S\n\004Data\022\017\n\007drug_id\030\001 \001(\t\022\014\n\004cod" +
+      "e\030\005 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t\022\020\n\010q" +
+      "uantity\030\004 \001(\002\"\177\n\030GranularPrescriptionInf" +
+      "o\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\027\n\017add_or_su" +
+      "btract\030\003 \001(\t\0220\n\004data\030\004 \003(\0132\".apollo.assi" +
+      "sted_consultation.Data\"}\n\036ClassicalPresc" +
+      "riptionRecommend\022\n\n\002id\030\001 \001(\003\022\017\n\007gb_code\030" +
+      "\002 \001(\t\022\017\n\007gb_name\030\003 \001(\t\022\023\n\013recipe_name\030\004 " +
+      "\001(\t\022\030\n\020recipe_component\030\005 \001(\t\":\n\017RecipeC" +
+      "omponent\022\014\n\004name\030\001 \001(\t\022\013\n\003num\030\002 \001(\002\022\014\n\004u" +
+      "nit\030\003 \001(\t\"\276\001\n\026SingleConsultationResp\022Q\n\014" +
+      "disease_info\030\001 \003(\0132;.apollo.assisted_con" +
+      "sultation.SingleConsultationDiseaseInfo\022" +
+      "Q\n\022external_treatment\030\002 \003(\01325.apollo.ext" +
+      "ernal_treatment_plan.ExternalTreatmentPl" +
+      "an\"\220\001\n\035SingleConsultationDiseaseInfo\022\024\n\014" +
+      "symptom_code\030\001 \001(\t\022\024\n\014symptom_name\030\002 \001(\t" +
+      "\022C\n\016treatment_plan\030\003 \003(\0132+.apollo.assist" +
+      "ed_consultation.TreatmentPlan2\234\007\n\033Assist" +
+      "edConsultationService\022\206\001\n\016GetDiseaseList" +
+      "\022\026.google.protobuf.Empty\0321.apollo.assist" +
+      "ed_consultation.DiseaseListResponse\")\202\323\344" +
+      "\223\002#\022!/v1/assisted_consultation/disease\022\244" +
+      "\001\n\023GetConsultationList\022%.apollo.assisted" +
+      "_consultation.Disease\0326.apollo.assisted_" +
+      "consultation.ConsultationListResponse\".\202" +
+      "\323\344\223\002(\022&/v1/assisted_consultation/consult" +
+      "ation\022}\n\016GetDiseaseInfo\0223.apollo.assiste" +
+      "d_consultation.GetDiseaseInfoRequest\0324.a" +
+      "pollo.assisted_consultation.GetDiseaseIn" +
+      "foResponse\"\000\022\220\001\n\020GetTreatmentPlan\0224.apol" +
+      "lo.assisted_consultation.GetDiseaseInfoR" +
+      "esponse\032D.apollo.assisted_consultation.G" +
+      "etDiseaseInfoAndTreatmentPlanResponse\"\000\022" +
+      "\243\001\n\031MultipleDiagnosticMerging\022>.apollo.a" +
+      "ssisted_consultation.MultipleDiagnosticM" +
+      "ergingRequest\032D.apollo.assisted_consulta" +
+      "tion.GetDiseaseInfoAndTreatmentPlanRespo" +
+      "nse\"\000\022\224\001\n$GetSingleConsultationTreatment" +
+      "Advice\0224.apollo.assisted_consultation.Si" +
+      "ngleConsultationCode\0324.apollo.assisted_c" +
+      "onsultation.SingleConsultationResp\"\000B~\n\034" +
+      "apollo.assisted_consultationB\036AssistedCo" +
+      "nsultationOuterClassZ>gitlab.yzygs.com/p" +
+      "hysician/idl/go/apollo/assisted_consulta" +
+      "tionb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -25703,105 +27123,111 @@ public final class AssistedConsultationOuterClass {
     internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_descriptor,
-        new java.lang.String[] { "InfraredSymptomGbCodes", "TongueDiagnosisGbCodes", "InquiryCodes", });
-    internal_static_apollo_assisted_consultation_DiseaseListResponse_descriptor =
+        new java.lang.String[] { "InfraredSymptomGbCodes", "TongueDiagnosisGbCodes", "InquiryCodes", "FaceheadCodes", "PulseDiagnosisCodes", "BloodPressure", });
+    internal_static_apollo_assisted_consultation_BloodPressure_descriptor =
       getDescriptor().getMessageTypes().get(2);
+    internal_static_apollo_assisted_consultation_BloodPressure_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_assisted_consultation_BloodPressure_descriptor,
+        new java.lang.String[] { "Systolic", "Diastole", });
+    internal_static_apollo_assisted_consultation_DiseaseListResponse_descriptor =
+      getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_assisted_consultation_DiseaseListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_DiseaseListResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_apollo_assisted_consultation_Disease_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_assisted_consultation_Disease_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_Disease_descriptor,
         new java.lang.String[] { "DiseaseName", "DiseaseCode", "DiseaseType", "Gender", });
     internal_static_apollo_assisted_consultation_ConsultationListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_assisted_consultation_ConsultationListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_ConsultationListResponse_descriptor,
         new java.lang.String[] { "DiseaseName", "DiseaseCode", "DiseaseType", "DiseaseOptionInfo", });
     internal_static_apollo_assisted_consultation_OptionName_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_apollo_assisted_consultation_OptionName_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_OptionName_descriptor,
         new java.lang.String[] { "OptionName", "OptionCode", "Gender", });
     internal_static_apollo_assisted_consultation_DiseaseOptionInfo_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_apollo_assisted_consultation_DiseaseOptionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_DiseaseOptionInfo_descriptor,
         new java.lang.String[] { "SymptomClassification", "Question", "QuestionCode", "QuestionType", "OptionNameList", });
     internal_static_apollo_assisted_consultation_GetDiseaseInfoRequest_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_apollo_assisted_consultation_GetDiseaseInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_GetDiseaseInfoRequest_descriptor,
         new java.lang.String[] { "DiseaseName", "DiseaseCode", "OptionCodeList", });
     internal_static_apollo_assisted_consultation_GetDiseaseInfoResponse_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_apollo_assisted_consultation_GetDiseaseInfoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_GetDiseaseInfoResponse_descriptor,
         new java.lang.String[] { "Diseases", });
     internal_static_apollo_assisted_consultation_GetDiseaseInfoAndTreatmentPlanResponse_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_apollo_assisted_consultation_GetDiseaseInfoAndTreatmentPlanResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_GetDiseaseInfoAndTreatmentPlanResponse_descriptor,
         new java.lang.String[] { "Data", "Single", "SingleConsultationData", });
     internal_static_apollo_assisted_consultation_DiseaseInfo_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_apollo_assisted_consultation_DiseaseInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_DiseaseInfo_descriptor,
         new java.lang.String[] { "DiseaseName", "Syndrome", "ResultScore", "DiseaseCode", "SyndromeCode", "SymptomsExplanation", "EtiologyAndPathogenesis", "ClinicalManifestation", "TherapeuticPrinciple", "ReferenceFiles", });
     internal_static_apollo_assisted_consultation_DiseaseInfoAndTreatmentPlan_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_apollo_assisted_consultation_DiseaseInfoAndTreatmentPlan_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_DiseaseInfoAndTreatmentPlan_descriptor,
         new java.lang.String[] { "DiseaseName", "Syndrome", "ResultScore", "DiseaseCode", "SyndromeCode", "SymptomsExplanation", "EtiologyAndPathogenesis", "ClinicalManifestation", "TherapeuticPrinciple", "ReferenceFiles", "TreatmentPlans", "ExternalTreats", });
     internal_static_apollo_assisted_consultation_TreatmentPlan_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_apollo_assisted_consultation_TreatmentPlan_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_TreatmentPlan_descriptor,
         new java.lang.String[] { "GranularPrescriptionInfo", "TeaSubstitute", "MedicatedFood", "Ointment", "Electroacupuncture", "CuppingAndScraping", "Moxibustion", "AcupointSticking", "EnergyChamber", "ManualMassage", "ReferenceFiles", });
     internal_static_apollo_assisted_consultation_Data_descriptor =
-      getDescriptor().getMessageTypes().get(13);
+      getDescriptor().getMessageTypes().get(14);
     internal_static_apollo_assisted_consultation_Data_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_Data_descriptor,
         new java.lang.String[] { "DrugId", "Code", "Name", "Unit", "Quantity", });
     internal_static_apollo_assisted_consultation_GranularPrescriptionInfo_descriptor =
-      getDescriptor().getMessageTypes().get(14);
+      getDescriptor().getMessageTypes().get(15);
     internal_static_apollo_assisted_consultation_GranularPrescriptionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_GranularPrescriptionInfo_descriptor,
         new java.lang.String[] { "Id", "Name", "AddOrSubtract", "Data", });
     internal_static_apollo_assisted_consultation_ClassicalPrescriptionRecommend_descriptor =
-      getDescriptor().getMessageTypes().get(15);
+      getDescriptor().getMessageTypes().get(16);
     internal_static_apollo_assisted_consultation_ClassicalPrescriptionRecommend_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_ClassicalPrescriptionRecommend_descriptor,
         new java.lang.String[] { "Id", "GbCode", "GbName", "RecipeName", "RecipeComponent", });
     internal_static_apollo_assisted_consultation_RecipeComponent_descriptor =
-      getDescriptor().getMessageTypes().get(16);
+      getDescriptor().getMessageTypes().get(17);
     internal_static_apollo_assisted_consultation_RecipeComponent_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_RecipeComponent_descriptor,
         new java.lang.String[] { "Name", "Num", "Unit", });
     internal_static_apollo_assisted_consultation_SingleConsultationResp_descriptor =
-      getDescriptor().getMessageTypes().get(17);
+      getDescriptor().getMessageTypes().get(18);
     internal_static_apollo_assisted_consultation_SingleConsultationResp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_SingleConsultationResp_descriptor,
         new java.lang.String[] { "DiseaseInfo", "ExternalTreatment", });
     internal_static_apollo_assisted_consultation_SingleConsultationDiseaseInfo_descriptor =
-      getDescriptor().getMessageTypes().get(18);
+      getDescriptor().getMessageTypes().get(19);
     internal_static_apollo_assisted_consultation_SingleConsultationDiseaseInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_SingleConsultationDiseaseInfo_descriptor,

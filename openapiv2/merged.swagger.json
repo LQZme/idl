@@ -23916,6 +23916,21 @@
 			},
 			"type": "object"
 		},
+		"assisted_consultationBloodPressure": {
+			"properties": {
+				"diastole": {
+					"format": "int64",
+					"title": "舒张压",
+					"type": "string"
+				},
+				"systolic": {
+					"format": "int64",
+					"title": "收缩压",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"assisted_consultationConsultationListResponse": {
 			"properties": {
 				"disease_code": {
