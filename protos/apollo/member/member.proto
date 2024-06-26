@@ -161,7 +161,7 @@ message MemberData {
 	string member_type_name = 7;	// 用户类型名称
 	int64 member_post_id = 8;	// 用户职务ID
 	string member_post_name = 9;	// 用户职务名称
-	repeated MemberDepartment departments = 10;	// 科室
+	repeated DepartmentData departments = 10;	// 科室
 	string member_avatar = 12;	// 用户头像
 	string remark = 13;	// 用户简介
 	int64 status = 14;	// 状态
@@ -169,7 +169,7 @@ message MemberData {
 	string address = 16;  //地址
 }
 
-message MemberDepartment {
+message DepartmentData {
 	string department_code = 10;	// 科室code
 	string department_name = 11;	// 科室名称
 }
