@@ -469,7 +469,7 @@
           "type": "string",
           "title": "单位"
         },
-        "createTime": {
+        "expirationDate": {
           "type": "string",
           "title": "失效时间"
         },

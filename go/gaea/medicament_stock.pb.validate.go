@@ -2005,7 +2005,7 @@ func (m *ExpiredItem) validate(all bool) error {
 
 	// no validation rules for Unit
 
-	// no validation rules for CreateTime
+	// no validation rules for ExpirationDate
 
 	// no validation rules for BatchNo
 

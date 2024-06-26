@@ -19158,20 +19158,20 @@ public final class MedicamentStock {
      * 失效时间
      * </pre>
      *
-     * <code>string createTime = 3;</code>
-     * @return The createTime.
+     * <code>string expirationDate = 3;</code>
+     * @return The expirationDate.
      */
-    java.lang.String getCreateTime();
+    java.lang.String getExpirationDate();
     /**
      * <pre>
      * 失效时间
      * </pre>
      *
-     * <code>string createTime = 3;</code>
-     * @return The bytes for createTime.
+     * <code>string expirationDate = 3;</code>
+     * @return The bytes for expirationDate.
      */
     com.google.protobuf.ByteString
-        getCreateTimeBytes();
+        getExpirationDateBytes();
 
     /**
      * <pre>
@@ -19338,7 +19338,7 @@ public final class MedicamentStock {
     private ExpiredItem() {
       departmentName_ = "";
       unit_ = "";
-      createTime_ = "";
+      expirationDate_ = "";
       batchNo_ = "";
       producer_ = "";
       originPlace_ = "";
@@ -19462,27 +19462,27 @@ public final class MedicamentStock {
       }
     }
 
-    public static final int CREATETIME_FIELD_NUMBER = 3;
+    public static final int EXPIRATIONDATE_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object createTime_ = "";
+    private volatile java.lang.Object expirationDate_ = "";
     /**
      * <pre>
      * 失效时间
      * </pre>
      *
-     * <code>string createTime = 3;</code>
-     * @return The createTime.
+     * <code>string expirationDate = 3;</code>
+     * @return The expirationDate.
      */
     @java.lang.Override
-    public java.lang.String getCreateTime() {
-      java.lang.Object ref = createTime_;
+    public java.lang.String getExpirationDate() {
+      java.lang.Object ref = expirationDate_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        createTime_ = s;
+        expirationDate_ = s;
         return s;
       }
     }
@@ -19491,18 +19491,18 @@ public final class MedicamentStock {
      * 失效时间
      * </pre>
      *
-     * <code>string createTime = 3;</code>
-     * @return The bytes for createTime.
+     * <code>string expirationDate = 3;</code>
+     * @return The bytes for expirationDate.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getCreateTimeBytes() {
-      java.lang.Object ref = createTime_;
+        getExpirationDateBytes() {
+      java.lang.Object ref = expirationDate_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        createTime_ = b;
+        expirationDate_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -19873,8 +19873,8 @@ public final class MedicamentStock {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, unit_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, createTime_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(expirationDate_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, expirationDate_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(batchNo_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, batchNo_);
@@ -19915,8 +19915,8 @@ public final class MedicamentStock {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, unit_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, createTime_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(expirationDate_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, expirationDate_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(batchNo_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, batchNo_);
@@ -19962,8 +19962,8 @@ public final class MedicamentStock {
           .equals(other.getDepartmentName())) return false;
       if (!getUnit()
           .equals(other.getUnit())) return false;
-      if (!getCreateTime()
-          .equals(other.getCreateTime())) return false;
+      if (!getExpirationDate()
+          .equals(other.getExpirationDate())) return false;
       if (!getBatchNo()
           .equals(other.getBatchNo())) return false;
       if (getExpireTotalQuantity()
@@ -19995,8 +19995,8 @@ public final class MedicamentStock {
       hash = (53 * hash) + getDepartmentName().hashCode();
       hash = (37 * hash) + UNIT_FIELD_NUMBER;
       hash = (53 * hash) + getUnit().hashCode();
-      hash = (37 * hash) + CREATETIME_FIELD_NUMBER;
-      hash = (53 * hash) + getCreateTime().hashCode();
+      hash = (37 * hash) + EXPIRATIONDATE_FIELD_NUMBER;
+      hash = (53 * hash) + getExpirationDate().hashCode();
       hash = (37 * hash) + BATCHNO_FIELD_NUMBER;
       hash = (53 * hash) + getBatchNo().hashCode();
       hash = (37 * hash) + EXPIRETOTALQUANTITY_FIELD_NUMBER;
@@ -20146,7 +20146,7 @@ public final class MedicamentStock {
         bitField0_ = 0;
         departmentName_ = "";
         unit_ = "";
-        createTime_ = "";
+        expirationDate_ = "";
         batchNo_ = "";
         expireTotalQuantity_ = 0;
         producer_ = "";
@@ -20195,7 +20195,7 @@ public final class MedicamentStock {
           result.unit_ = unit_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.createTime_ = createTime_;
+          result.expirationDate_ = expirationDate_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.batchNo_ = batchNo_;
@@ -20277,8 +20277,8 @@ public final class MedicamentStock {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getCreateTime().isEmpty()) {
-          createTime_ = other.createTime_;
+        if (!other.getExpirationDate().isEmpty()) {
+          expirationDate_ = other.expirationDate_;
           bitField0_ |= 0x00000004;
           onChanged();
         }
@@ -20357,7 +20357,7 @@ public final class MedicamentStock {
                 break;
               } // case 18
               case 26: {
-                createTime_ = input.readStringRequireUtf8();
+                expirationDate_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
@@ -20602,22 +20602,22 @@ public final class MedicamentStock {
         return this;
       }
 
-      private java.lang.Object createTime_ = "";
+      private java.lang.Object expirationDate_ = "";
       /**
        * <pre>
        * 失效时间
        * </pre>
        *
-       * <code>string createTime = 3;</code>
-       * @return The createTime.
+       * <code>string expirationDate = 3;</code>
+       * @return The expirationDate.
        */
-      public java.lang.String getCreateTime() {
-        java.lang.Object ref = createTime_;
+      public java.lang.String getExpirationDate() {
+        java.lang.Object ref = expirationDate_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          createTime_ = s;
+          expirationDate_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
@@ -20628,17 +20628,17 @@ public final class MedicamentStock {
        * 失效时间
        * </pre>
        *
-       * <code>string createTime = 3;</code>
-       * @return The bytes for createTime.
+       * <code>string expirationDate = 3;</code>
+       * @return The bytes for expirationDate.
        */
       public com.google.protobuf.ByteString
-          getCreateTimeBytes() {
-        java.lang.Object ref = createTime_;
+          getExpirationDateBytes() {
+        java.lang.Object ref = expirationDate_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          createTime_ = b;
+          expirationDate_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
@@ -20649,14 +20649,14 @@ public final class MedicamentStock {
        * 失效时间
        * </pre>
        *
-       * <code>string createTime = 3;</code>
-       * @param value The createTime to set.
+       * <code>string expirationDate = 3;</code>
+       * @param value The expirationDate to set.
        * @return This builder for chaining.
        */
-      public Builder setCreateTime(
+      public Builder setExpirationDate(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        createTime_ = value;
+        expirationDate_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
@@ -20666,11 +20666,11 @@ public final class MedicamentStock {
        * 失效时间
        * </pre>
        *
-       * <code>string createTime = 3;</code>
+       * <code>string expirationDate = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCreateTime() {
-        createTime_ = getDefaultInstance().getCreateTime();
+      public Builder clearExpirationDate() {
+        expirationDate_ = getDefaultInstance().getExpirationDate();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
@@ -20680,15 +20680,15 @@ public final class MedicamentStock {
        * 失效时间
        * </pre>
        *
-       * <code>string createTime = 3;</code>
-       * @param value The bytes for createTime to set.
+       * <code>string expirationDate = 3;</code>
+       * @param value The bytes for expirationDate to set.
        * @return This builder for chaining.
        */
-      public Builder setCreateTimeBytes(
+      public Builder setExpirationDateBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        createTime_ = value;
+        expirationDate_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
@@ -28875,59 +28875,59 @@ public final class MedicamentStock {
       "\t\022\031\n\021medicamentTypeStr\030\n \001(\t\022\026\n\016medicame" +
       "ntType\030\013 \001(\t\"E\n\024OutboundListResponse\022\r\n\005" +
       "total\030\001 \001(\005\022\036\n\005items\030\002 \003(\0132\017.gaea.SalesI" +
-      "tem\"\377\001\n\013ExpiredItem\022\026\n\016departmentName\030\001 " +
-      "\001(\t\022\014\n\004unit\030\002 \001(\t\022\022\n\ncreateTime\030\003 \001(\t\022\017\n" +
-      "\007batchNo\030\004 \001(\t\022\033\n\023expireTotalQuantity\030\005 " +
-      "\001(\005\022\020\n\010producer\030\006 \001(\t\022\023\n\013originPlace\030\007 \001" +
-      "(\t\022\026\n\016medicamentName\030\010 \001(\t\022\026\n\016medicament" +
-      "Code\030\t \001(\t\022\031\n\021medicamentTypeStr\030\n \001(\t\022\026\n" +
-      "\016medicamentType\030\013 \001(\t\"F\n\023InvalidListResp" +
-      "onse\022\r\n\005total\030\001 \001(\005\022 \n\005items\030\002 \003(\0132\021.gae" +
-      "a.ExpiredItem\"\243\002\n\024InventorySummaryItem\022\026" +
-      "\n\016departmentName\030\001 \001(\t\022\014\n\004unit\030\002 \001(\t\022\032\n\022" +
-      "inputTotalQuantity\030\003 \001(\005\022\033\n\023outPutTotalQ" +
-      "uantity\030\004 \001(\005\022\033\n\023expireTotalQuantity\030\005 \001" +
-      "(\005\022\024\n\014residueStock\030\006 \001(\005\022\026\n\016medicamentCo" +
-      "de\030\007 \001(\t\022\026\n\016medicamentName\030\010 \001(\t\022\031\n\021medi" +
-      "camentTypeStr\030\t \001(\t\022\026\n\016medicamentType\030\n " +
-      "\001(\t\022\026\n\016departmentCode\030\013 \001(\t\"R\n\026Statistic" +
-      "sListResponse\022\r\n\005total\030\001 \001(\005\022)\n\005items\030\002 " +
-      "\003(\0132\032.gaea.InventorySummaryItem\"`\n\016Detai" +
-      "lResponse\022\024\n\014residueStock\030\001 \001(\t\022)\n\005infos" +
-      "\030\002 \003(\0132\032.gaea.MedicamentDetailInfo\022\r\n\005to" +
-      "tal\030\003 \001(\005\"\313\001\n\024MedicamentDetailInfo\022\025\n\rfl" +
-      "owActionStr\030\001 \001(\t\022\020\n\010quantity\030\002 \001(\t\022\026\n\016d" +
-      "epartmentName\030\003 \001(\t\022\022\n\ncreateTime\030\004 \001(\t\022" +
-      "\017\n\007batchNo\030\005 \001(\t\022\022\n\nbusinessNo\030\006 \001(\t\022\022\n\n" +
-      "storePrice\030\007 \001(\t\022\021\n\tsalePrice\030\010 \001(\t\022\022\n\nf" +
-      "lowAction\030\t \001(\t2\363\007\n\026MedicamentStockServi" +
-      "ce\022l\n\016GetInboundList\022\034.gaea.MedicamentSt" +
-      "ockRequest\032\031.gaea.InboundListResponse\"!\202" +
-      "\323\344\223\002\033\"\026/medicamentStock/inPut:\001*\022o\n\017GetO" +
-      "utboundList\022\034.gaea.MedicamentStockReques" +
-      "t\032\032.gaea.OutboundListResponse\"\"\202\323\344\223\002\034\"\027/" +
-      "medicamentStock/outPut:\001*\022m\n\016GetInvalidL" +
-      "ist\022\034.gaea.MedicamentStockRequest\032\031.gaea" +
-      ".InvalidListResponse\"\"\202\323\344\223\002\034\"\027/medicamen" +
-      "tStock/expire:\001*\022w\n\021GetStatisticsList\022\034." +
-      "gaea.MedicamentStockRequest\032\034.gaea.Stati" +
-      "sticsListResponse\"&\202\323\344\223\002 \"\033/medicamentSt" +
-      "ock/statistics:\001*\022U\n\tGetDetail\022\023.gaea.De" +
-      "tailRequest\032\024.gaea.DetailResponse\"\035\202\323\344\223\002" +
-      "\027\022\025/medicamentStock/info\022b\n\nCheckStock\022\027" +
-      ".gaea.CheckStockRequest\032\030.gaea.CheckStoc" +
-      "kResponse\"!\202\323\344\223\002\033\"\026/medicamentStock/chec" +
-      "k:\001*\022f\n\013OccupyStock\022\030.gaea.OccupyStockRe" +
-      "quest\032\031.gaea.OccupyStockResponse\"\"\202\323\344\223\002\034" +
-      "\"\027/medicamentStock/occupy:\001*\022j\n\014ReleaseS" +
-      "tock\022\031.gaea.ReleaseStockRequest\032\032.gaea.R" +
-      "eleaseStockResponse\"#\202\323\344\223\002\035\"\030/medicament" +
-      "Stock/release:\001*\022\202\001\n\023CalculateTotalPrice" +
-      "\022 .gaea.CalculateTotalPriceRequest\032!.gae" +
-      "a.CalculateTotalPriceResponse\"&\202\323\344\223\002 \"\033/" +
-      "medicamentStock/totalPrice:\001*B?\n\004gaeaB\017M" +
-      "edicamentStockZ&gitlab.yzygs.com/physici" +
-      "an/idl/go/gaeab\006proto3"
+      "tem\"\203\002\n\013ExpiredItem\022\026\n\016departmentName\030\001 " +
+      "\001(\t\022\014\n\004unit\030\002 \001(\t\022\026\n\016expirationDate\030\003 \001(" +
+      "\t\022\017\n\007batchNo\030\004 \001(\t\022\033\n\023expireTotalQuantit" +
+      "y\030\005 \001(\005\022\020\n\010producer\030\006 \001(\t\022\023\n\013originPlace" +
+      "\030\007 \001(\t\022\026\n\016medicamentName\030\010 \001(\t\022\026\n\016medica" +
+      "mentCode\030\t \001(\t\022\031\n\021medicamentTypeStr\030\n \001(" +
+      "\t\022\026\n\016medicamentType\030\013 \001(\t\"F\n\023InvalidList" +
+      "Response\022\r\n\005total\030\001 \001(\005\022 \n\005items\030\002 \003(\0132\021" +
+      ".gaea.ExpiredItem\"\243\002\n\024InventorySummaryIt" +
+      "em\022\026\n\016departmentName\030\001 \001(\t\022\014\n\004unit\030\002 \001(\t" +
+      "\022\032\n\022inputTotalQuantity\030\003 \001(\005\022\033\n\023outPutTo" +
+      "talQuantity\030\004 \001(\005\022\033\n\023expireTotalQuantity" +
+      "\030\005 \001(\005\022\024\n\014residueStock\030\006 \001(\005\022\026\n\016medicame" +
+      "ntCode\030\007 \001(\t\022\026\n\016medicamentName\030\010 \001(\t\022\031\n\021" +
+      "medicamentTypeStr\030\t \001(\t\022\026\n\016medicamentTyp" +
+      "e\030\n \001(\t\022\026\n\016departmentCode\030\013 \001(\t\"R\n\026Stati" +
+      "sticsListResponse\022\r\n\005total\030\001 \001(\005\022)\n\005item" +
+      "s\030\002 \003(\0132\032.gaea.InventorySummaryItem\"`\n\016D" +
+      "etailResponse\022\024\n\014residueStock\030\001 \001(\t\022)\n\005i" +
+      "nfos\030\002 \003(\0132\032.gaea.MedicamentDetailInfo\022\r" +
+      "\n\005total\030\003 \001(\005\"\313\001\n\024MedicamentDetailInfo\022\025" +
+      "\n\rflowActionStr\030\001 \001(\t\022\020\n\010quantity\030\002 \001(\t\022" +
+      "\026\n\016departmentName\030\003 \001(\t\022\022\n\ncreateTime\030\004 " +
+      "\001(\t\022\017\n\007batchNo\030\005 \001(\t\022\022\n\nbusinessNo\030\006 \001(\t" +
+      "\022\022\n\nstorePrice\030\007 \001(\t\022\021\n\tsalePrice\030\010 \001(\t\022" +
+      "\022\n\nflowAction\030\t \001(\t2\363\007\n\026MedicamentStockS" +
+      "ervice\022l\n\016GetInboundList\022\034.gaea.Medicame" +
+      "ntStockRequest\032\031.gaea.InboundListRespons" +
+      "e\"!\202\323\344\223\002\033\"\026/medicamentStock/inPut:\001*\022o\n\017" +
+      "GetOutboundList\022\034.gaea.MedicamentStockRe" +
+      "quest\032\032.gaea.OutboundListResponse\"\"\202\323\344\223\002" +
+      "\034\"\027/medicamentStock/outPut:\001*\022m\n\016GetInva" +
+      "lidList\022\034.gaea.MedicamentStockRequest\032\031." +
+      "gaea.InvalidListResponse\"\"\202\323\344\223\002\034\"\027/medic" +
+      "amentStock/expire:\001*\022w\n\021GetStatisticsLis" +
+      "t\022\034.gaea.MedicamentStockRequest\032\034.gaea.S" +
+      "tatisticsListResponse\"&\202\323\344\223\002 \"\033/medicame" +
+      "ntStock/statistics:\001*\022U\n\tGetDetail\022\023.gae" +
+      "a.DetailRequest\032\024.gaea.DetailResponse\"\035\202" +
+      "\323\344\223\002\027\022\025/medicamentStock/info\022b\n\nCheckSto" +
+      "ck\022\027.gaea.CheckStockRequest\032\030.gaea.Check" +
+      "StockResponse\"!\202\323\344\223\002\033\"\026/medicamentStock/" +
+      "check:\001*\022f\n\013OccupyStock\022\030.gaea.OccupySto" +
+      "ckRequest\032\031.gaea.OccupyStockResponse\"\"\202\323" +
+      "\344\223\002\034\"\027/medicamentStock/occupy:\001*\022j\n\014Rele" +
+      "aseStock\022\031.gaea.ReleaseStockRequest\032\032.ga" +
+      "ea.ReleaseStockResponse\"#\202\323\344\223\002\035\"\030/medica" +
+      "mentStock/release:\001*\022\202\001\n\023CalculateTotalP" +
+      "rice\022 .gaea.CalculateTotalPriceRequest\032!" +
+      ".gaea.CalculateTotalPriceResponse\"&\202\323\344\223\002" +
+      " \"\033/medicamentStock/totalPrice:\001*B?\n\004gae" +
+      "aB\017MedicamentStockZ&gitlab.yzygs.com/phy" +
+      "sician/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -29036,7 +29036,7 @@ public final class MedicamentStock {
     internal_static_gaea_ExpiredItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ExpiredItem_descriptor,
-        new java.lang.String[] { "DepartmentName", "Unit", "CreateTime", "BatchNo", "ExpireTotalQuantity", "Producer", "OriginPlace", "MedicamentName", "MedicamentCode", "MedicamentTypeStr", "MedicamentType", });
+        new java.lang.String[] { "DepartmentName", "Unit", "ExpirationDate", "BatchNo", "ExpireTotalQuantity", "Producer", "OriginPlace", "MedicamentName", "MedicamentCode", "MedicamentTypeStr", "MedicamentType", });
     internal_static_gaea_InvalidListResponse_descriptor =
       getDescriptor().getMessageTypes().get(17);
     internal_static_gaea_InvalidListResponse_fieldAccessorTable = new

@@ -29127,12 +29127,12 @@
 					"title": "药品批次",
 					"type": "string"
 				},
-				"createTime": {
-					"title": "失效时间",
-					"type": "string"
-				},
 				"departmentName": {
 					"title": "药房名称",
+					"type": "string"
+				},
+				"expirationDate": {
+					"title": "失效时间",
 					"type": "string"
 				},
 				"expireTotalQuantity": {
