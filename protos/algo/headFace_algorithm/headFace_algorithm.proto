@@ -2,9 +2,9 @@ syntax = "proto3";
 ////西医算法结构
 package infrared_v2_algorithm;
 
-option go_package = "gitlab.yzygs.com/physician/idl/go/algo/infrared_v2_algorithm";
-option java_package = "infrared_v2_algorithm";
-option java_outer_classname = "InfraredV2AlgorithmClass";
+option go_package = "gitlab.yzygs.com/physician/idl/go/algo/headFace_algorithm";
+option java_package = "headFace_algorithm";
+option java_outer_classname = "HeadFaceAlgorithmClass";
 
 message HeadFaceAlgorithmResponse {
   int64 code = 1;
