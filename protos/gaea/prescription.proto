@@ -112,6 +112,12 @@ message PaymentOrderPrintDataResponse{
     repeated DrugInfo drugs = 9;
     // 机构code
     string mechanism_code = 12;
+    // 调配人
+    string dispense_user = 13;
+    // 审核人
+    string audit_user = 14;
+    // 发药人
+    string deliver_user = 15;
   }
 }
 

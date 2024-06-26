@@ -95,6 +95,8 @@ message ListRequest {
 message ListOwnRequest {
   int64 appointment_status = 1; // 预约状态：0全部 1已预约 2已签到 -1已取消
   string patient_id = 2; // 患者id
+  string expected_start_time = 3; // 到诊开始时间
+  string expected_end_time = 4; // 到诊结束时间
 }
 
 message ListResponse {
