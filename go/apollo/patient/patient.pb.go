@@ -864,7 +864,8 @@ type VerifyPhoneBindingRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Phone string `protobuf:"bytes,1,opt,name=phone,proto3" json:"phone,omitempty"` //手机号
+	 
+	Phone string `protobuf:"bytes,1,opt,name=phone,proto3" json:"phone,omitempty" binding:"required"` //手机号
 }
 
 func (x *VerifyPhoneBindingRequest) Reset() {

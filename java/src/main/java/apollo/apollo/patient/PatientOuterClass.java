@@ -14474,7 +14474,7 @@ public final class PatientOuterClass {
 
     /**
      * <pre>
-     *手机号
+     * &#64;gotags: binding:"required"
      * </pre>
      *
      * <code>string phone = 1;</code>
@@ -14483,7 +14483,7 @@ public final class PatientOuterClass {
     java.lang.String getPhone();
     /**
      * <pre>
-     *手机号
+     * &#64;gotags: binding:"required"
      * </pre>
      *
      * <code>string phone = 1;</code>
@@ -14533,7 +14533,7 @@ public final class PatientOuterClass {
     private volatile java.lang.Object phone_ = "";
     /**
      * <pre>
-     *手机号
+     * &#64;gotags: binding:"required"
      * </pre>
      *
      * <code>string phone = 1;</code>
@@ -14554,7 +14554,7 @@ public final class PatientOuterClass {
     }
     /**
      * <pre>
-     *手机号
+     * &#64;gotags: binding:"required"
      * </pre>
      *
      * <code>string phone = 1;</code>
@@ -14904,7 +14904,7 @@ public final class PatientOuterClass {
       private java.lang.Object phone_ = "";
       /**
        * <pre>
-       *手机号
+       * &#64;gotags: binding:"required"
        * </pre>
        *
        * <code>string phone = 1;</code>
@@ -14924,7 +14924,7 @@ public final class PatientOuterClass {
       }
       /**
        * <pre>
-       *手机号
+       * &#64;gotags: binding:"required"
        * </pre>
        *
        * <code>string phone = 1;</code>
@@ -14945,7 +14945,7 @@ public final class PatientOuterClass {
       }
       /**
        * <pre>
-       *手机号
+       * &#64;gotags: binding:"required"
        * </pre>
        *
        * <code>string phone = 1;</code>
@@ -14962,7 +14962,7 @@ public final class PatientOuterClass {
       }
       /**
        * <pre>
-       *手机号
+       * &#64;gotags: binding:"required"
        * </pre>
        *
        * <code>string phone = 1;</code>
@@ -14976,7 +14976,7 @@ public final class PatientOuterClass {
       }
       /**
        * <pre>
-       *手机号
+       * &#64;gotags: binding:"required"
        * </pre>
        *
        * <code>string phone = 1;</code>

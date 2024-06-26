@@ -196,7 +196,7 @@
         "parameters": [
           {
             "name": "phone",
-            "description": "手机号",
+            "description": "\n手机号",
             "in": "query",
             "required": false,
             "type": "string"

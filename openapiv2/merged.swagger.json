@@ -17620,7 +17620,7 @@
 				"operationId": "PatientRelationshipService_VerifyPhoneBinding",
 				"parameters": [
 					{
-						"description": "手机号",
+						"description": "\n手机号",
 						"in": "query",
 						"name": "phone",
 						"required": false,
