@@ -18,13 +18,6 @@ service MemberService {
 		};
 	};
 
-	// 获取机构下科室属性用户列表
-	rpc MemberListByDepartmentAttributes (MemberListByDepartmentAttributesRequest) returns (ListResponse) {
-		option (google.api.http) = {
-			get: "/v1/member/attributes_list"
-		};
-	};
-
 	// 用户绑定科室和类型
 	rpc MemberBindDepartmentAndType (MemberBindDepartmentAndTypeRequest) returns (google.protobuf.Empty) {
 		option (google.api.http) = {
