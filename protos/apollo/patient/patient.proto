@@ -160,6 +160,7 @@ message ListPatientRelationshipResponse{
 }
 
 message VerifyPhoneBindingRequest{
+  // @gotags: binding:"required"
   string phone = 1; //手机号
 }
 
