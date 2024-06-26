@@ -162,59 +162,92 @@ func (m *PaymentOrderPrintDataResponse) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Id
-
-	// no validation rules for MedicalRecordId
-
-	// no validation rules for PrescriptionName
-
-	// no validation rules for MachiningType
-
-	// no validation rules for DosageTotal
-
-	// no validation rules for DailyDosage
-
-	// no validation rules for DailyFrequency
-
-	// no validation rules for Desc
-
-	// no validation rules for PrescriptionNo
-
-	for idx, item := range m.GetDrugs() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, PaymentOrderPrintDataResponseValidationError{
-						field:  fmt.Sprintf("Drugs[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, PaymentOrderPrintDataResponseValidationError{
-						field:  fmt.Sprintf("Drugs[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return PaymentOrderPrintDataResponseValidationError{
-					field:  fmt.Sprintf("Drugs[%v]", idx),
+	if all {
+		switch v := interface{}(m.GetPrescription()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, PaymentOrderPrintDataResponseValidationError{
+					field:  "Prescription",
 					reason: "embedded message failed validation",
 					cause:  err,
-				}
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, PaymentOrderPrintDataResponseValidationError{
+					field:  "Prescription",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
 			}
 		}
-
+	} else if v, ok := interface{}(m.GetPrescription()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return PaymentOrderPrintDataResponseValidationError{
+				field:  "Prescription",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
 	}
 
-	// no validation rules for MechanismCode
+	if all {
+		switch v := interface{}(m.GetMedicalRecord()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, PaymentOrderPrintDataResponseValidationError{
+					field:  "MedicalRecord",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, PaymentOrderPrintDataResponseValidationError{
+					field:  "MedicalRecord",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetMedicalRecord()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return PaymentOrderPrintDataResponseValidationError{
+				field:  "MedicalRecord",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	if all {
+		switch v := interface{}(m.GetPatient()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, PaymentOrderPrintDataResponseValidationError{
+					field:  "Patient",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, PaymentOrderPrintDataResponseValidationError{
+					field:  "Patient",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetPatient()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return PaymentOrderPrintDataResponseValidationError{
+				field:  "Patient",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
 
 	if len(errors) > 0 {
 		return PaymentOrderPrintDataResponseMultiError(errors)
@@ -3322,3 +3355,171 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = PrescriptionGetPrintDataResponseValidationError{}
+
+// Validate checks the field values on
+// PaymentOrderPrintDataResponse_PrescriptionPrintData with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *PaymentOrderPrintDataResponse_PrescriptionPrintData) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on
+// PaymentOrderPrintDataResponse_PrescriptionPrintData with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in
+// PaymentOrderPrintDataResponse_PrescriptionPrintDataMultiError, or nil if
+// none found.
+func (m *PaymentOrderPrintDataResponse_PrescriptionPrintData) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PaymentOrderPrintDataResponse_PrescriptionPrintData) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for MedicalRecordId
+
+	// no validation rules for PrescriptionName
+
+	// no validation rules for MachiningType
+
+	// no validation rules for DosageTotal
+
+	// no validation rules for DailyDosage
+
+	// no validation rules for DailyFrequency
+
+	// no validation rules for Desc
+
+	// no validation rules for PrescriptionNo
+
+	for idx, item := range m.GetDrugs() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, PaymentOrderPrintDataResponse_PrescriptionPrintDataValidationError{
+						field:  fmt.Sprintf("Drugs[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, PaymentOrderPrintDataResponse_PrescriptionPrintDataValidationError{
+						field:  fmt.Sprintf("Drugs[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return PaymentOrderPrintDataResponse_PrescriptionPrintDataValidationError{
+					field:  fmt.Sprintf("Drugs[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	// no validation rules for MechanismCode
+
+	if len(errors) > 0 {
+		return PaymentOrderPrintDataResponse_PrescriptionPrintDataMultiError(errors)
+	}
+
+	return nil
+}
+
+// PaymentOrderPrintDataResponse_PrescriptionPrintDataMultiError is an error
+// wrapping multiple validation errors returned by
+// PaymentOrderPrintDataResponse_PrescriptionPrintData.ValidateAll() if the
+// designated constraints aren't met.
+type PaymentOrderPrintDataResponse_PrescriptionPrintDataMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PaymentOrderPrintDataResponse_PrescriptionPrintDataMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PaymentOrderPrintDataResponse_PrescriptionPrintDataMultiError) AllErrors() []error { return m }
+
+// PaymentOrderPrintDataResponse_PrescriptionPrintDataValidationError is the
+// validation error returned by
+// PaymentOrderPrintDataResponse_PrescriptionPrintData.Validate if the
+// designated constraints aren't met.
+type PaymentOrderPrintDataResponse_PrescriptionPrintDataValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PaymentOrderPrintDataResponse_PrescriptionPrintDataValidationError) Field() string {
+	return e.field
+}
+
+// Reason function returns reason value.
+func (e PaymentOrderPrintDataResponse_PrescriptionPrintDataValidationError) Reason() string {
+	return e.reason
+}
+
+// Cause function returns cause value.
+func (e PaymentOrderPrintDataResponse_PrescriptionPrintDataValidationError) Cause() error {
+	return e.cause
+}
+
+// Key function returns key value.
+func (e PaymentOrderPrintDataResponse_PrescriptionPrintDataValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PaymentOrderPrintDataResponse_PrescriptionPrintDataValidationError) ErrorName() string {
+	return "PaymentOrderPrintDataResponse_PrescriptionPrintDataValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e PaymentOrderPrintDataResponse_PrescriptionPrintDataValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPaymentOrderPrintDataResponse_PrescriptionPrintData.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PaymentOrderPrintDataResponse_PrescriptionPrintDataValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PaymentOrderPrintDataResponse_PrescriptionPrintDataValidationError{}
