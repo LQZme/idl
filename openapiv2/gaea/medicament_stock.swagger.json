@@ -652,6 +652,10 @@
         "medicamentType": {
           "type": "string",
           "title": "药品类型"
+        },
+        "departmentCode": {
+          "type": "string",
+          "title": "药房code"
         }
       }
     },

@@ -764,41 +764,41 @@ public final class AssistedConsultationOuterClass {
      *头面算法证候编码集合
      * </pre>
      *
-     * <code>repeated string facehead_codes = 4;</code>
-     * @return A list containing the faceheadCodes.
+     * <code>repeated string face_head_codes = 4;</code>
+     * @return A list containing the faceHeadCodes.
      */
     java.util.List<java.lang.String>
-        getFaceheadCodesList();
+        getFaceHeadCodesList();
     /**
      * <pre>
      *头面算法证候编码集合
      * </pre>
      *
-     * <code>repeated string facehead_codes = 4;</code>
-     * @return The count of faceheadCodes.
+     * <code>repeated string face_head_codes = 4;</code>
+     * @return The count of faceHeadCodes.
      */
-    int getFaceheadCodesCount();
+    int getFaceHeadCodesCount();
     /**
      * <pre>
      *头面算法证候编码集合
      * </pre>
      *
-     * <code>repeated string facehead_codes = 4;</code>
+     * <code>repeated string face_head_codes = 4;</code>
      * @param index The index of the element to return.
-     * @return The faceheadCodes at the given index.
+     * @return The faceHeadCodes at the given index.
      */
-    java.lang.String getFaceheadCodes(int index);
+    java.lang.String getFaceHeadCodes(int index);
     /**
      * <pre>
      *头面算法证候编码集合
      * </pre>
      *
-     * <code>repeated string facehead_codes = 4;</code>
+     * <code>repeated string face_head_codes = 4;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the faceheadCodes at the given index.
+     * @return The bytes of the faceHeadCodes at the given index.
      */
     com.google.protobuf.ByteString
-        getFaceheadCodesBytes(int index);
+        getFaceHeadCodesBytes(int index);
 
     /**
      * <pre>
@@ -887,7 +887,7 @@ public final class AssistedConsultationOuterClass {
           com.google.protobuf.LazyStringArrayList.emptyList();
       inquiryCodes_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      faceheadCodes_ =
+      faceHeadCodes_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
       pulseDiagnosisCodes_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
@@ -1072,57 +1072,57 @@ public final class AssistedConsultationOuterClass {
       return inquiryCodes_.getByteString(index);
     }
 
-    public static final int FACEHEAD_CODES_FIELD_NUMBER = 4;
+    public static final int FACE_HEAD_CODES_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList faceheadCodes_ =
+    private com.google.protobuf.LazyStringArrayList faceHeadCodes_ =
         com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      *头面算法证候编码集合
      * </pre>
      *
-     * <code>repeated string facehead_codes = 4;</code>
-     * @return A list containing the faceheadCodes.
+     * <code>repeated string face_head_codes = 4;</code>
+     * @return A list containing the faceHeadCodes.
      */
     public com.google.protobuf.ProtocolStringList
-        getFaceheadCodesList() {
-      return faceheadCodes_;
+        getFaceHeadCodesList() {
+      return faceHeadCodes_;
     }
     /**
      * <pre>
      *头面算法证候编码集合
      * </pre>
      *
-     * <code>repeated string facehead_codes = 4;</code>
-     * @return The count of faceheadCodes.
+     * <code>repeated string face_head_codes = 4;</code>
+     * @return The count of faceHeadCodes.
      */
-    public int getFaceheadCodesCount() {
-      return faceheadCodes_.size();
+    public int getFaceHeadCodesCount() {
+      return faceHeadCodes_.size();
     }
     /**
      * <pre>
      *头面算法证候编码集合
      * </pre>
      *
-     * <code>repeated string facehead_codes = 4;</code>
+     * <code>repeated string face_head_codes = 4;</code>
      * @param index The index of the element to return.
-     * @return The faceheadCodes at the given index.
+     * @return The faceHeadCodes at the given index.
      */
-    public java.lang.String getFaceheadCodes(int index) {
-      return faceheadCodes_.get(index);
+    public java.lang.String getFaceHeadCodes(int index) {
+      return faceHeadCodes_.get(index);
     }
     /**
      * <pre>
      *头面算法证候编码集合
      * </pre>
      *
-     * <code>repeated string facehead_codes = 4;</code>
+     * <code>repeated string face_head_codes = 4;</code>
      * @param index The index of the value to return.
-     * @return The bytes of the faceheadCodes at the given index.
+     * @return The bytes of the faceHeadCodes at the given index.
      */
     public com.google.protobuf.ByteString
-        getFaceheadCodesBytes(int index) {
-      return faceheadCodes_.getByteString(index);
+        getFaceHeadCodesBytes(int index) {
+      return faceHeadCodes_.getByteString(index);
     }
 
     public static final int PULSE_DIAGNOSIS_CODES_FIELD_NUMBER = 5;
@@ -1239,8 +1239,8 @@ public final class AssistedConsultationOuterClass {
       for (int i = 0; i < inquiryCodes_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, inquiryCodes_.getRaw(i));
       }
-      for (int i = 0; i < faceheadCodes_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, faceheadCodes_.getRaw(i));
+      for (int i = 0; i < faceHeadCodes_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, faceHeadCodes_.getRaw(i));
       }
       for (int i = 0; i < pulseDiagnosisCodes_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, pulseDiagnosisCodes_.getRaw(i));
@@ -1283,11 +1283,11 @@ public final class AssistedConsultationOuterClass {
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < faceheadCodes_.size(); i++) {
-          dataSize += computeStringSizeNoTag(faceheadCodes_.getRaw(i));
+        for (int i = 0; i < faceHeadCodes_.size(); i++) {
+          dataSize += computeStringSizeNoTag(faceHeadCodes_.getRaw(i));
         }
         size += dataSize;
-        size += 1 * getFaceheadCodesList().size();
+        size += 1 * getFaceHeadCodesList().size();
       }
       {
         int dataSize = 0;
@@ -1322,8 +1322,8 @@ public final class AssistedConsultationOuterClass {
           .equals(other.getTongueDiagnosisGbCodesList())) return false;
       if (!getInquiryCodesList()
           .equals(other.getInquiryCodesList())) return false;
-      if (!getFaceheadCodesList()
-          .equals(other.getFaceheadCodesList())) return false;
+      if (!getFaceHeadCodesList()
+          .equals(other.getFaceHeadCodesList())) return false;
       if (!getPulseDiagnosisCodesList()
           .equals(other.getPulseDiagnosisCodesList())) return false;
       if (hasBloodPressure() != other.hasBloodPressure()) return false;
@@ -1354,9 +1354,9 @@ public final class AssistedConsultationOuterClass {
         hash = (37 * hash) + INQUIRY_CODES_FIELD_NUMBER;
         hash = (53 * hash) + getInquiryCodesList().hashCode();
       }
-      if (getFaceheadCodesCount() > 0) {
-        hash = (37 * hash) + FACEHEAD_CODES_FIELD_NUMBER;
-        hash = (53 * hash) + getFaceheadCodesList().hashCode();
+      if (getFaceHeadCodesCount() > 0) {
+        hash = (37 * hash) + FACE_HEAD_CODES_FIELD_NUMBER;
+        hash = (53 * hash) + getFaceHeadCodesList().hashCode();
       }
       if (getPulseDiagnosisCodesCount() > 0) {
         hash = (37 * hash) + PULSE_DIAGNOSIS_CODES_FIELD_NUMBER;
@@ -1503,7 +1503,7 @@ public final class AssistedConsultationOuterClass {
             com.google.protobuf.LazyStringArrayList.emptyList();
         inquiryCodes_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        faceheadCodes_ =
+        faceHeadCodes_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
         pulseDiagnosisCodes_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
@@ -1558,8 +1558,8 @@ public final class AssistedConsultationOuterClass {
           result.inquiryCodes_ = inquiryCodes_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          faceheadCodes_.makeImmutable();
-          result.faceheadCodes_ = faceheadCodes_;
+          faceHeadCodes_.makeImmutable();
+          result.faceHeadCodes_ = faceHeadCodes_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           pulseDiagnosisCodes_.makeImmutable();
@@ -1646,13 +1646,13 @@ public final class AssistedConsultationOuterClass {
           }
           onChanged();
         }
-        if (!other.faceheadCodes_.isEmpty()) {
-          if (faceheadCodes_.isEmpty()) {
-            faceheadCodes_ = other.faceheadCodes_;
+        if (!other.faceHeadCodes_.isEmpty()) {
+          if (faceHeadCodes_.isEmpty()) {
+            faceHeadCodes_ = other.faceHeadCodes_;
             bitField0_ |= 0x00000008;
           } else {
-            ensureFaceheadCodesIsMutable();
-            faceheadCodes_.addAll(other.faceheadCodes_);
+            ensureFaceHeadCodesIsMutable();
+            faceHeadCodes_.addAll(other.faceHeadCodes_);
           }
           onChanged();
         }
@@ -1715,8 +1715,8 @@ public final class AssistedConsultationOuterClass {
               } // case 26
               case 34: {
                 java.lang.String s = input.readStringRequireUtf8();
-                ensureFaceheadCodesIsMutable();
-                faceheadCodes_.add(s);
+                ensureFaceHeadCodesIsMutable();
+                faceHeadCodes_.add(s);
                 break;
               } // case 34
               case 42: {
@@ -2190,11 +2190,11 @@ public final class AssistedConsultationOuterClass {
         return this;
       }
 
-      private com.google.protobuf.LazyStringArrayList faceheadCodes_ =
+      private com.google.protobuf.LazyStringArrayList faceHeadCodes_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureFaceheadCodesIsMutable() {
-        if (!faceheadCodes_.isModifiable()) {
-          faceheadCodes_ = new com.google.protobuf.LazyStringArrayList(faceheadCodes_);
+      private void ensureFaceHeadCodesIsMutable() {
+        if (!faceHeadCodes_.isModifiable()) {
+          faceHeadCodes_ = new com.google.protobuf.LazyStringArrayList(faceHeadCodes_);
         }
         bitField0_ |= 0x00000008;
       }
@@ -2203,65 +2203,65 @@ public final class AssistedConsultationOuterClass {
        *头面算法证候编码集合
        * </pre>
        *
-       * <code>repeated string facehead_codes = 4;</code>
-       * @return A list containing the faceheadCodes.
+       * <code>repeated string face_head_codes = 4;</code>
+       * @return A list containing the faceHeadCodes.
        */
       public com.google.protobuf.ProtocolStringList
-          getFaceheadCodesList() {
-        faceheadCodes_.makeImmutable();
-        return faceheadCodes_;
+          getFaceHeadCodesList() {
+        faceHeadCodes_.makeImmutable();
+        return faceHeadCodes_;
       }
       /**
        * <pre>
        *头面算法证候编码集合
        * </pre>
        *
-       * <code>repeated string facehead_codes = 4;</code>
-       * @return The count of faceheadCodes.
+       * <code>repeated string face_head_codes = 4;</code>
+       * @return The count of faceHeadCodes.
        */
-      public int getFaceheadCodesCount() {
-        return faceheadCodes_.size();
+      public int getFaceHeadCodesCount() {
+        return faceHeadCodes_.size();
       }
       /**
        * <pre>
        *头面算法证候编码集合
        * </pre>
        *
-       * <code>repeated string facehead_codes = 4;</code>
+       * <code>repeated string face_head_codes = 4;</code>
        * @param index The index of the element to return.
-       * @return The faceheadCodes at the given index.
+       * @return The faceHeadCodes at the given index.
        */
-      public java.lang.String getFaceheadCodes(int index) {
-        return faceheadCodes_.get(index);
+      public java.lang.String getFaceHeadCodes(int index) {
+        return faceHeadCodes_.get(index);
       }
       /**
        * <pre>
        *头面算法证候编码集合
        * </pre>
        *
-       * <code>repeated string facehead_codes = 4;</code>
+       * <code>repeated string face_head_codes = 4;</code>
        * @param index The index of the value to return.
-       * @return The bytes of the faceheadCodes at the given index.
+       * @return The bytes of the faceHeadCodes at the given index.
        */
       public com.google.protobuf.ByteString
-          getFaceheadCodesBytes(int index) {
-        return faceheadCodes_.getByteString(index);
+          getFaceHeadCodesBytes(int index) {
+        return faceHeadCodes_.getByteString(index);
       }
       /**
        * <pre>
        *头面算法证候编码集合
        * </pre>
        *
-       * <code>repeated string facehead_codes = 4;</code>
+       * <code>repeated string face_head_codes = 4;</code>
        * @param index The index to set the value at.
-       * @param value The faceheadCodes to set.
+       * @param value The faceHeadCodes to set.
        * @return This builder for chaining.
        */
-      public Builder setFaceheadCodes(
+      public Builder setFaceHeadCodes(
           int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureFaceheadCodesIsMutable();
-        faceheadCodes_.set(index, value);
+        ensureFaceHeadCodesIsMutable();
+        faceHeadCodes_.set(index, value);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
@@ -2271,15 +2271,15 @@ public final class AssistedConsultationOuterClass {
        *头面算法证候编码集合
        * </pre>
        *
-       * <code>repeated string facehead_codes = 4;</code>
-       * @param value The faceheadCodes to add.
+       * <code>repeated string face_head_codes = 4;</code>
+       * @param value The faceHeadCodes to add.
        * @return This builder for chaining.
        */
-      public Builder addFaceheadCodes(
+      public Builder addFaceHeadCodes(
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        ensureFaceheadCodesIsMutable();
-        faceheadCodes_.add(value);
+        ensureFaceHeadCodesIsMutable();
+        faceHeadCodes_.add(value);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
@@ -2289,15 +2289,15 @@ public final class AssistedConsultationOuterClass {
        *头面算法证候编码集合
        * </pre>
        *
-       * <code>repeated string facehead_codes = 4;</code>
-       * @param values The faceheadCodes to add.
+       * <code>repeated string face_head_codes = 4;</code>
+       * @param values The faceHeadCodes to add.
        * @return This builder for chaining.
        */
-      public Builder addAllFaceheadCodes(
+      public Builder addAllFaceHeadCodes(
           java.lang.Iterable<java.lang.String> values) {
-        ensureFaceheadCodesIsMutable();
+        ensureFaceHeadCodesIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, faceheadCodes_);
+            values, faceHeadCodes_);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
@@ -2307,11 +2307,11 @@ public final class AssistedConsultationOuterClass {
        *头面算法证候编码集合
        * </pre>
        *
-       * <code>repeated string facehead_codes = 4;</code>
+       * <code>repeated string face_head_codes = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFaceheadCodes() {
-        faceheadCodes_ =
+      public Builder clearFaceHeadCodes() {
+        faceHeadCodes_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
         bitField0_ = (bitField0_ & ~0x00000008);;
         onChanged();
@@ -2322,16 +2322,16 @@ public final class AssistedConsultationOuterClass {
        *头面算法证候编码集合
        * </pre>
        *
-       * <code>repeated string facehead_codes = 4;</code>
-       * @param value The bytes of the faceheadCodes to add.
+       * <code>repeated string face_head_codes = 4;</code>
+       * @param value The bytes of the faceHeadCodes to add.
        * @return This builder for chaining.
        */
-      public Builder addFaceheadCodesBytes(
+      public Builder addFaceHeadCodesBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        ensureFaceheadCodesIsMutable();
-        faceheadCodes_.add(value);
+        ensureFaceHeadCodesIsMutable();
+        faceHeadCodes_.add(value);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
@@ -26995,114 +26995,114 @@ public final class AssistedConsultationOuterClass {
       "alidate/validate.proto\032<apollo/external_" +
       "treatment_plan/external_treatment_plan.p" +
       "roto\032\034google/api/annotations.proto\"&\n\026Si" +
-      "ngleConsultationCode\022\014\n\004code\030\001 \003(\t\"\373\001\n M" +
+      "ngleConsultationCode\022\014\n\004code\030\001 \003(\t\"\374\001\n M" +
       "ultipleDiagnosticMergingRequest\022!\n\031infra" +
       "red_symptom_gb_codes\030\001 \003(\t\022!\n\031tongue_dia" +
       "gnosis_gb_codes\030\002 \003(\t\022\025\n\rinquiry_codes\030\003" +
-      " \003(\t\022\026\n\016facehead_codes\030\004 \003(\t\022\035\n\025pulse_di" +
-      "agnosis_codes\030\005 \003(\t\022C\n\016blood_pressure\030\006 " +
-      "\001(\0132+.apollo.assisted_consultation.Blood" +
-      "Pressure\"3\n\rBloodPressure\022\020\n\010systolic\030\001 " +
-      "\001(\003\022\020\n\010diastole\030\002 \001(\003\"K\n\023DiseaseListResp" +
-      "onse\0224\n\005items\030\001 \003(\0132%.apollo.assisted_co" +
-      "nsultation.Disease\"\203\001\n\007Disease\022\036\n\014diseas" +
-      "e_name\030\001 \001(\tB\010\372B\005r\003\320\001\001\022\036\n\014disease_code\030\002" +
-      " \001(\tB\010\372B\005r\003\320\001\001\022\036\n\014disease_type\030\003 \001(\tB\010\372B" +
-      "\005r\003\320\001\001\022\030\n\006gender\030\004 \001(\tB\010\372B\005r\003\320\001\001\"\252\001\n\030Con" +
-      "sultationListResponse\022\024\n\014disease_name\030\001 " +
-      "\001(\t\022\024\n\014disease_code\030\002 \001(\t\022\024\n\014disease_typ" +
-      "e\030\003 \001(\t\022L\n\023disease_option_info\030\004 \003(\0132/.a" +
-      "pollo.assisted_consultation.DiseaseOptio" +
-      "nInfo\"F\n\nOptionName\022\023\n\013option_name\030\001 \001(\t" +
-      "\022\023\n\013option_code\030\002 \001(\t\022\016\n\006gender\030\003 \001(\t\"\267\001" +
-      "\n\021DiseaseOptionInfo\022\036\n\026symptom_classific" +
-      "ation\030\001 \001(\003\022\020\n\010question\030\002 \001(\t\022\025\n\rquestio" +
-      "n_code\030\003 \001(\t\022\025\n\rquestion_type\030\004 \001(\003\022B\n\020o" +
-      "ption_name_list\030\005 \003(\0132(.apollo.assisted_" +
-      "consultation.OptionName\"{\n\025GetDiseaseInf" +
-      "oRequest\022\036\n\014disease_name\030\001 \001(\tB\010\372B\005r\003\320\001\001" +
-      "\022\036\n\014disease_code\030\002 \001(\tB\010\372B\005r\003\320\001\001\022\"\n\020opti" +
-      "on_code_list\030\003 \003(\tB\010\372B\005\222\001\002(\001\"U\n\026GetDisea" +
-      "seInfoResponse\022;\n\010diseases\030\001 \003(\0132).apoll" +
-      "o.assisted_consultation.DiseaseInfo\"\331\001\n&" +
-      "GetDiseaseInfoAndTreatmentPlanResponse\022G" +
-      "\n\004data\030\001 \003(\01329.apollo.assisted_consultat" +
-      "ion.DiseaseInfoAndTreatmentPlan\022\016\n\006singl" +
-      "e\030\002 \001(\003\022V\n\030single_consultation_data\030\003 \001(" +
-      "\01324.apollo.assisted_consultation.SingleC" +
-      "onsultationResp\"\221\002\n\013DiseaseInfo\022\024\n\014disea" +
-      "se_name\030\001 \001(\t\022\020\n\010syndrome\030\002 \001(\t\022\024\n\014resul" +
-      "t_score\030\003 \001(\002\022\024\n\014disease_code\030\004 \001(\t\022\025\n\rs" +
-      "yndrome_code\030\005 \001(\t\022\034\n\024symptoms_explanati" +
-      "on\030\006 \001(\t\022!\n\031etiology_and_pathogenesis\030\007 " +
-      "\001(\t\022\036\n\026clinical_manifestation\030\010 \001(\t\022\035\n\025t" +
-      "herapeutic_principle\030\t \001(\t\022\027\n\017reference_" +
-      "files\030\n \001(\t\"\267\003\n\033DiseaseInfoAndTreatmentP" +
-      "lan\022\024\n\014disease_name\030\001 \001(\t\022\020\n\010syndrome\030\002 " +
-      "\001(\t\022\024\n\014result_score\030\003 \001(\002\022\024\n\014disease_cod" +
-      "e\030\004 \001(\t\022\025\n\rsyndrome_code\030\005 \001(\t\022\034\n\024sympto" +
-      "ms_explanation\030\006 \001(\t\022!\n\031etiology_and_pat" +
-      "hogenesis\030\007 \001(\t\022\036\n\026clinical_manifestatio" +
-      "n\030\010 \001(\t\022\035\n\025therapeutic_principle\030\t \001(\t\022\027" +
-      "\n\017reference_files\030\n \001(\t\022D\n\017treatment_pla" +
-      "ns\030\013 \003(\0132+.apollo.assisted_consultation." +
-      "TreatmentPlan\022N\n\017external_treats\030\014 \003(\01325" +
-      ".apollo.external_treatment_plan.External" +
-      "TreatmentPlan\"\340\002\n\rTreatmentPlan\022Z\n\032granu" +
-      "lar_prescription_info\030\001 \001(\01326.apollo.ass" +
-      "isted_consultation.GranularPrescriptionI" +
-      "nfo\022\026\n\016tea_substitute\030\002 \001(\t\022\026\n\016medicated" +
-      "_food\030\003 \001(\t\022\020\n\010ointment\030\004 \001(\t\022\032\n\022electro" +
-      "acupuncture\030\005 \001(\t\022\034\n\024cupping_and_scrapin" +
-      "g\030\006 \001(\t\022\023\n\013moxibustion\030\007 \001(\t\022\031\n\021acupoint" +
-      "_sticking\030\010 \001(\t\022\026\n\016energy_chamber\030\t \001(\t\022" +
-      "\026\n\016manual_massage\030\n \001(\t\022\027\n\017reference_fil" +
-      "es\030\013 \001(\t\"S\n\004Data\022\017\n\007drug_id\030\001 \001(\t\022\014\n\004cod" +
-      "e\030\005 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t\022\020\n\010q" +
-      "uantity\030\004 \001(\002\"\177\n\030GranularPrescriptionInf" +
-      "o\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\027\n\017add_or_su" +
-      "btract\030\003 \001(\t\0220\n\004data\030\004 \003(\0132\".apollo.assi" +
-      "sted_consultation.Data\"}\n\036ClassicalPresc" +
-      "riptionRecommend\022\n\n\002id\030\001 \001(\003\022\017\n\007gb_code\030" +
-      "\002 \001(\t\022\017\n\007gb_name\030\003 \001(\t\022\023\n\013recipe_name\030\004 " +
-      "\001(\t\022\030\n\020recipe_component\030\005 \001(\t\":\n\017RecipeC" +
-      "omponent\022\014\n\004name\030\001 \001(\t\022\013\n\003num\030\002 \001(\002\022\014\n\004u" +
-      "nit\030\003 \001(\t\"\276\001\n\026SingleConsultationResp\022Q\n\014" +
-      "disease_info\030\001 \003(\0132;.apollo.assisted_con" +
-      "sultation.SingleConsultationDiseaseInfo\022" +
-      "Q\n\022external_treatment\030\002 \003(\01325.apollo.ext" +
-      "ernal_treatment_plan.ExternalTreatmentPl" +
-      "an\"\220\001\n\035SingleConsultationDiseaseInfo\022\024\n\014" +
-      "symptom_code\030\001 \001(\t\022\024\n\014symptom_name\030\002 \001(\t" +
-      "\022C\n\016treatment_plan\030\003 \003(\0132+.apollo.assist" +
-      "ed_consultation.TreatmentPlan2\234\007\n\033Assist" +
-      "edConsultationService\022\206\001\n\016GetDiseaseList" +
-      "\022\026.google.protobuf.Empty\0321.apollo.assist" +
-      "ed_consultation.DiseaseListResponse\")\202\323\344" +
-      "\223\002#\022!/v1/assisted_consultation/disease\022\244" +
-      "\001\n\023GetConsultationList\022%.apollo.assisted" +
-      "_consultation.Disease\0326.apollo.assisted_" +
-      "consultation.ConsultationListResponse\".\202" +
-      "\323\344\223\002(\022&/v1/assisted_consultation/consult" +
-      "ation\022}\n\016GetDiseaseInfo\0223.apollo.assiste" +
-      "d_consultation.GetDiseaseInfoRequest\0324.a" +
-      "pollo.assisted_consultation.GetDiseaseIn" +
-      "foResponse\"\000\022\220\001\n\020GetTreatmentPlan\0224.apol" +
-      "lo.assisted_consultation.GetDiseaseInfoR" +
-      "esponse\032D.apollo.assisted_consultation.G" +
-      "etDiseaseInfoAndTreatmentPlanResponse\"\000\022" +
-      "\243\001\n\031MultipleDiagnosticMerging\022>.apollo.a" +
-      "ssisted_consultation.MultipleDiagnosticM" +
-      "ergingRequest\032D.apollo.assisted_consulta" +
-      "tion.GetDiseaseInfoAndTreatmentPlanRespo" +
-      "nse\"\000\022\224\001\n$GetSingleConsultationTreatment" +
-      "Advice\0224.apollo.assisted_consultation.Si" +
-      "ngleConsultationCode\0324.apollo.assisted_c" +
-      "onsultation.SingleConsultationResp\"\000B~\n\034" +
-      "apollo.assisted_consultationB\036AssistedCo" +
-      "nsultationOuterClassZ>gitlab.yzygs.com/p" +
-      "hysician/idl/go/apollo/assisted_consulta" +
-      "tionb\006proto3"
+      " \003(\t\022\027\n\017face_head_codes\030\004 \003(\t\022\035\n\025pulse_d" +
+      "iagnosis_codes\030\005 \003(\t\022C\n\016blood_pressure\030\006" +
+      " \001(\0132+.apollo.assisted_consultation.Bloo" +
+      "dPressure\"3\n\rBloodPressure\022\020\n\010systolic\030\001" +
+      " \001(\003\022\020\n\010diastole\030\002 \001(\003\"K\n\023DiseaseListRes" +
+      "ponse\0224\n\005items\030\001 \003(\0132%.apollo.assisted_c" +
+      "onsultation.Disease\"\203\001\n\007Disease\022\036\n\014disea" +
+      "se_name\030\001 \001(\tB\010\372B\005r\003\320\001\001\022\036\n\014disease_code\030" +
+      "\002 \001(\tB\010\372B\005r\003\320\001\001\022\036\n\014disease_type\030\003 \001(\tB\010\372" +
+      "B\005r\003\320\001\001\022\030\n\006gender\030\004 \001(\tB\010\372B\005r\003\320\001\001\"\252\001\n\030Co" +
+      "nsultationListResponse\022\024\n\014disease_name\030\001" +
+      " \001(\t\022\024\n\014disease_code\030\002 \001(\t\022\024\n\014disease_ty" +
+      "pe\030\003 \001(\t\022L\n\023disease_option_info\030\004 \003(\0132/." +
+      "apollo.assisted_consultation.DiseaseOpti" +
+      "onInfo\"F\n\nOptionName\022\023\n\013option_name\030\001 \001(" +
+      "\t\022\023\n\013option_code\030\002 \001(\t\022\016\n\006gender\030\003 \001(\t\"\267" +
+      "\001\n\021DiseaseOptionInfo\022\036\n\026symptom_classifi" +
+      "cation\030\001 \001(\003\022\020\n\010question\030\002 \001(\t\022\025\n\rquesti" +
+      "on_code\030\003 \001(\t\022\025\n\rquestion_type\030\004 \001(\003\022B\n\020" +
+      "option_name_list\030\005 \003(\0132(.apollo.assisted" +
+      "_consultation.OptionName\"{\n\025GetDiseaseIn" +
+      "foRequest\022\036\n\014disease_name\030\001 \001(\tB\010\372B\005r\003\320\001" +
+      "\001\022\036\n\014disease_code\030\002 \001(\tB\010\372B\005r\003\320\001\001\022\"\n\020opt" +
+      "ion_code_list\030\003 \003(\tB\010\372B\005\222\001\002(\001\"U\n\026GetDise" +
+      "aseInfoResponse\022;\n\010diseases\030\001 \003(\0132).apol" +
+      "lo.assisted_consultation.DiseaseInfo\"\331\001\n" +
+      "&GetDiseaseInfoAndTreatmentPlanResponse\022" +
+      "G\n\004data\030\001 \003(\01329.apollo.assisted_consulta" +
+      "tion.DiseaseInfoAndTreatmentPlan\022\016\n\006sing" +
+      "le\030\002 \001(\003\022V\n\030single_consultation_data\030\003 \001" +
+      "(\01324.apollo.assisted_consultation.Single" +
+      "ConsultationResp\"\221\002\n\013DiseaseInfo\022\024\n\014dise" +
+      "ase_name\030\001 \001(\t\022\020\n\010syndrome\030\002 \001(\t\022\024\n\014resu" +
+      "lt_score\030\003 \001(\002\022\024\n\014disease_code\030\004 \001(\t\022\025\n\r" +
+      "syndrome_code\030\005 \001(\t\022\034\n\024symptoms_explanat" +
+      "ion\030\006 \001(\t\022!\n\031etiology_and_pathogenesis\030\007" +
+      " \001(\t\022\036\n\026clinical_manifestation\030\010 \001(\t\022\035\n\025" +
+      "therapeutic_principle\030\t \001(\t\022\027\n\017reference" +
+      "_files\030\n \001(\t\"\267\003\n\033DiseaseInfoAndTreatment" +
+      "Plan\022\024\n\014disease_name\030\001 \001(\t\022\020\n\010syndrome\030\002" +
+      " \001(\t\022\024\n\014result_score\030\003 \001(\002\022\024\n\014disease_co" +
+      "de\030\004 \001(\t\022\025\n\rsyndrome_code\030\005 \001(\t\022\034\n\024sympt" +
+      "oms_explanation\030\006 \001(\t\022!\n\031etiology_and_pa" +
+      "thogenesis\030\007 \001(\t\022\036\n\026clinical_manifestati" +
+      "on\030\010 \001(\t\022\035\n\025therapeutic_principle\030\t \001(\t\022" +
+      "\027\n\017reference_files\030\n \001(\t\022D\n\017treatment_pl" +
+      "ans\030\013 \003(\0132+.apollo.assisted_consultation" +
+      ".TreatmentPlan\022N\n\017external_treats\030\014 \003(\0132" +
+      "5.apollo.external_treatment_plan.Externa" +
+      "lTreatmentPlan\"\340\002\n\rTreatmentPlan\022Z\n\032gran" +
+      "ular_prescription_info\030\001 \001(\01326.apollo.as" +
+      "sisted_consultation.GranularPrescription" +
+      "Info\022\026\n\016tea_substitute\030\002 \001(\t\022\026\n\016medicate" +
+      "d_food\030\003 \001(\t\022\020\n\010ointment\030\004 \001(\t\022\032\n\022electr" +
+      "oacupuncture\030\005 \001(\t\022\034\n\024cupping_and_scrapi" +
+      "ng\030\006 \001(\t\022\023\n\013moxibustion\030\007 \001(\t\022\031\n\021acupoin" +
+      "t_sticking\030\010 \001(\t\022\026\n\016energy_chamber\030\t \001(\t" +
+      "\022\026\n\016manual_massage\030\n \001(\t\022\027\n\017reference_fi" +
+      "les\030\013 \001(\t\"S\n\004Data\022\017\n\007drug_id\030\001 \001(\t\022\014\n\004co" +
+      "de\030\005 \001(\t\022\014\n\004name\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t\022\020\n\010" +
+      "quantity\030\004 \001(\002\"\177\n\030GranularPrescriptionIn" +
+      "fo\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\027\n\017add_or_s" +
+      "ubtract\030\003 \001(\t\0220\n\004data\030\004 \003(\0132\".apollo.ass" +
+      "isted_consultation.Data\"}\n\036ClassicalPres" +
+      "criptionRecommend\022\n\n\002id\030\001 \001(\003\022\017\n\007gb_code" +
+      "\030\002 \001(\t\022\017\n\007gb_name\030\003 \001(\t\022\023\n\013recipe_name\030\004" +
+      " \001(\t\022\030\n\020recipe_component\030\005 \001(\t\":\n\017Recipe" +
+      "Component\022\014\n\004name\030\001 \001(\t\022\013\n\003num\030\002 \001(\002\022\014\n\004" +
+      "unit\030\003 \001(\t\"\276\001\n\026SingleConsultationResp\022Q\n" +
+      "\014disease_info\030\001 \003(\0132;.apollo.assisted_co" +
+      "nsultation.SingleConsultationDiseaseInfo" +
+      "\022Q\n\022external_treatment\030\002 \003(\01325.apollo.ex" +
+      "ternal_treatment_plan.ExternalTreatmentP" +
+      "lan\"\220\001\n\035SingleConsultationDiseaseInfo\022\024\n" +
+      "\014symptom_code\030\001 \001(\t\022\024\n\014symptom_name\030\002 \001(" +
+      "\t\022C\n\016treatment_plan\030\003 \003(\0132+.apollo.assis" +
+      "ted_consultation.TreatmentPlan2\234\007\n\033Assis" +
+      "tedConsultationService\022\206\001\n\016GetDiseaseLis" +
+      "t\022\026.google.protobuf.Empty\0321.apollo.assis" +
+      "ted_consultation.DiseaseListResponse\")\202\323" +
+      "\344\223\002#\022!/v1/assisted_consultation/disease\022" +
+      "\244\001\n\023GetConsultationList\022%.apollo.assiste" +
+      "d_consultation.Disease\0326.apollo.assisted" +
+      "_consultation.ConsultationListResponse\"." +
+      "\202\323\344\223\002(\022&/v1/assisted_consultation/consul" +
+      "tation\022}\n\016GetDiseaseInfo\0223.apollo.assist" +
+      "ed_consultation.GetDiseaseInfoRequest\0324." +
+      "apollo.assisted_consultation.GetDiseaseI" +
+      "nfoResponse\"\000\022\220\001\n\020GetTreatmentPlan\0224.apo" +
+      "llo.assisted_consultation.GetDiseaseInfo" +
+      "Response\032D.apollo.assisted_consultation." +
+      "GetDiseaseInfoAndTreatmentPlanResponse\"\000" +
+      "\022\243\001\n\031MultipleDiagnosticMerging\022>.apollo." +
+      "assisted_consultation.MultipleDiagnostic" +
+      "MergingRequest\032D.apollo.assisted_consult" +
+      "ation.GetDiseaseInfoAndTreatmentPlanResp" +
+      "onse\"\000\022\224\001\n$GetSingleConsultationTreatmen" +
+      "tAdvice\0224.apollo.assisted_consultation.S" +
+      "ingleConsultationCode\0324.apollo.assisted_" +
+      "consultation.SingleConsultationResp\"\000B~\n" +
+      "\034apollo.assisted_consultationB\036AssistedC" +
+      "onsultationOuterClassZ>gitlab.yzygs.com/" +
+      "physician/idl/go/apollo/assisted_consult" +
+      "ationb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -27123,7 +27123,7 @@ public final class AssistedConsultationOuterClass {
     internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_assisted_consultation_MultipleDiagnosticMergingRequest_descriptor,
-        new java.lang.String[] { "InfraredSymptomGbCodes", "TongueDiagnosisGbCodes", "InquiryCodes", "FaceheadCodes", "PulseDiagnosisCodes", "BloodPressure", });
+        new java.lang.String[] { "InfraredSymptomGbCodes", "TongueDiagnosisGbCodes", "InquiryCodes", "FaceHeadCodes", "PulseDiagnosisCodes", "BloodPressure", });
     internal_static_apollo_assisted_consultation_BloodPressure_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_apollo_assisted_consultation_BloodPressure_fieldAccessorTable = new

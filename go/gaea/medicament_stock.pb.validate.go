@@ -2280,6 +2280,8 @@ func (m *InventorySummaryItem) validate(all bool) error {
 
 	// no validation rules for MedicamentType
 
+	// no validation rules for DepartmentCode
+
 	if len(errors) > 0 {
 		return InventorySummaryItemMultiError(errors)
 	}

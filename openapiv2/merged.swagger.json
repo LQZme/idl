@@ -29294,6 +29294,10 @@
 		},
 		"gaeaInventorySummaryItem": {
 			"properties": {
+				"departmentCode": {
+					"title": "药房code",
+					"type": "string"
+				},
 				"departmentName": {
 					"title": "药房名称",
 					"type": "string"
