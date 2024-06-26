@@ -7844,20 +7844,41 @@ public final class MemberClass {
      * 科室code
      * </pre>
      *
-     * <code>string department_code = 4;</code>
-     * @return The departmentCode.
+     * <code>repeated string department_code = 4;</code>
+     * @return A list containing the departmentCode.
      */
-    java.lang.String getDepartmentCode();
+    java.util.List<java.lang.String>
+        getDepartmentCodeList();
     /**
      * <pre>
      * 科室code
      * </pre>
      *
-     * <code>string department_code = 4;</code>
-     * @return The bytes for departmentCode.
+     * <code>repeated string department_code = 4;</code>
+     * @return The count of departmentCode.
+     */
+    int getDepartmentCodeCount();
+    /**
+     * <pre>
+     * 科室code
+     * </pre>
+     *
+     * <code>repeated string department_code = 4;</code>
+     * @param index The index of the element to return.
+     * @return The departmentCode at the given index.
+     */
+    java.lang.String getDepartmentCode(int index);
+    /**
+     * <pre>
+     * 科室code
+     * </pre>
+     *
+     * <code>repeated string department_code = 4;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the departmentCode at the given index.
      */
     com.google.protobuf.ByteString
-        getDepartmentCodeBytes();
+        getDepartmentCodeBytes(int index);
 
     /**
      * <pre>
@@ -7972,7 +7993,8 @@ public final class MemberClass {
       super(builder);
     }
     private MemberBindDepartmentAndTypeRequest() {
-      departmentCode_ = "";
+      departmentCode_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
       memberAvatar_ = "";
       remark_ = "";
       mechanismCode_ = "";
@@ -8047,49 +8069,55 @@ public final class MemberClass {
 
     public static final int DEPARTMENT_CODE_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object departmentCode_ = "";
+    private com.google.protobuf.LazyStringArrayList departmentCode_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
      * <pre>
      * 科室code
      * </pre>
      *
-     * <code>string department_code = 4;</code>
-     * @return The departmentCode.
+     * <code>repeated string department_code = 4;</code>
+     * @return A list containing the departmentCode.
      */
-    @java.lang.Override
-    public java.lang.String getDepartmentCode() {
-      java.lang.Object ref = departmentCode_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        departmentCode_ = s;
-        return s;
-      }
+    public com.google.protobuf.ProtocolStringList
+        getDepartmentCodeList() {
+      return departmentCode_;
     }
     /**
      * <pre>
      * 科室code
      * </pre>
      *
-     * <code>string department_code = 4;</code>
-     * @return The bytes for departmentCode.
+     * <code>repeated string department_code = 4;</code>
+     * @return The count of departmentCode.
      */
-    @java.lang.Override
+    public int getDepartmentCodeCount() {
+      return departmentCode_.size();
+    }
+    /**
+     * <pre>
+     * 科室code
+     * </pre>
+     *
+     * <code>repeated string department_code = 4;</code>
+     * @param index The index of the element to return.
+     * @return The departmentCode at the given index.
+     */
+    public java.lang.String getDepartmentCode(int index) {
+      return departmentCode_.get(index);
+    }
+    /**
+     * <pre>
+     * 科室code
+     * </pre>
+     *
+     * <code>repeated string department_code = 4;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the departmentCode at the given index.
+     */
     public com.google.protobuf.ByteString
-        getDepartmentCodeBytes() {
-      java.lang.Object ref = departmentCode_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        departmentCode_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+        getDepartmentCodeBytes(int index) {
+      return departmentCode_.getByteString(index);
     }
 
     public static final int MEMBER_AVATAR_FIELD_NUMBER = 5;
@@ -8350,8 +8378,8 @@ public final class MemberClass {
       if (memberPostId_ != 0L) {
         output.writeInt64(3, memberPostId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(departmentCode_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, departmentCode_);
+      for (int i = 0; i < departmentCode_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, departmentCode_.getRaw(i));
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(memberAvatar_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, memberAvatar_);
@@ -8389,8 +8417,13 @@ public final class MemberClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(3, memberPostId_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(departmentCode_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, departmentCode_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < departmentCode_.size(); i++) {
+          dataSize += computeStringSizeNoTag(departmentCode_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getDepartmentCodeList().size();
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(memberAvatar_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, memberAvatar_);
@@ -8428,8 +8461,8 @@ public final class MemberClass {
           != other.getMemberTypeId()) return false;
       if (getMemberPostId()
           != other.getMemberPostId()) return false;
-      if (!getDepartmentCode()
-          .equals(other.getDepartmentCode())) return false;
+      if (!getDepartmentCodeList()
+          .equals(other.getDepartmentCodeList())) return false;
       if (!getMemberAvatar()
           .equals(other.getMemberAvatar())) return false;
       if (!getRemark()
@@ -8460,8 +8493,10 @@ public final class MemberClass {
       hash = (37 * hash) + MEMBER_POST_ID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getMemberPostId());
-      hash = (37 * hash) + DEPARTMENT_CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getDepartmentCode().hashCode();
+      if (getDepartmentCodeCount() > 0) {
+        hash = (37 * hash) + DEPARTMENT_CODE_FIELD_NUMBER;
+        hash = (53 * hash) + getDepartmentCodeList().hashCode();
+      }
       hash = (37 * hash) + MEMBER_AVATAR_FIELD_NUMBER;
       hash = (53 * hash) + getMemberAvatar().hashCode();
       hash = (37 * hash) + REMARK_FIELD_NUMBER;
@@ -8606,7 +8641,8 @@ public final class MemberClass {
         memberId_ = 0L;
         memberTypeId_ = 0L;
         memberPostId_ = 0L;
-        departmentCode_ = "";
+        departmentCode_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         memberAvatar_ = "";
         remark_ = "";
         mechanismCode_ = "";
@@ -8655,6 +8691,7 @@ public final class MemberClass {
           result.memberPostId_ = memberPostId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
+          departmentCode_.makeImmutable();
           result.departmentCode_ = departmentCode_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -8727,9 +8764,14 @@ public final class MemberClass {
         if (other.getMemberPostId() != 0L) {
           setMemberPostId(other.getMemberPostId());
         }
-        if (!other.getDepartmentCode().isEmpty()) {
-          departmentCode_ = other.departmentCode_;
-          bitField0_ |= 0x00000008;
+        if (!other.departmentCode_.isEmpty()) {
+          if (departmentCode_.isEmpty()) {
+            departmentCode_ = other.departmentCode_;
+            bitField0_ |= 0x00000008;
+          } else {
+            ensureDepartmentCodeIsMutable();
+            departmentCode_.addAll(other.departmentCode_);
+          }
           onChanged();
         }
         if (!other.getMemberAvatar().isEmpty()) {
@@ -8799,8 +8841,9 @@ public final class MemberClass {
                 break;
               } // case 24
               case 34: {
-                departmentCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureDepartmentCodeIsMutable();
+                departmentCode_.add(s);
                 break;
               } // case 34
               case 42: {
@@ -8977,61 +9020,78 @@ public final class MemberClass {
         return this;
       }
 
-      private java.lang.Object departmentCode_ = "";
-      /**
-       * <pre>
-       * 科室code
-       * </pre>
-       *
-       * <code>string department_code = 4;</code>
-       * @return The departmentCode.
-       */
-      public java.lang.String getDepartmentCode() {
-        java.lang.Object ref = departmentCode_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          departmentCode_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
+      private com.google.protobuf.LazyStringArrayList departmentCode_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureDepartmentCodeIsMutable() {
+        if (!departmentCode_.isModifiable()) {
+          departmentCode_ = new com.google.protobuf.LazyStringArrayList(departmentCode_);
         }
+        bitField0_ |= 0x00000008;
       }
       /**
        * <pre>
        * 科室code
        * </pre>
        *
-       * <code>string department_code = 4;</code>
-       * @return The bytes for departmentCode.
+       * <code>repeated string department_code = 4;</code>
+       * @return A list containing the departmentCode.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getDepartmentCodeList() {
+        departmentCode_.makeImmutable();
+        return departmentCode_;
+      }
+      /**
+       * <pre>
+       * 科室code
+       * </pre>
+       *
+       * <code>repeated string department_code = 4;</code>
+       * @return The count of departmentCode.
+       */
+      public int getDepartmentCodeCount() {
+        return departmentCode_.size();
+      }
+      /**
+       * <pre>
+       * 科室code
+       * </pre>
+       *
+       * <code>repeated string department_code = 4;</code>
+       * @param index The index of the element to return.
+       * @return The departmentCode at the given index.
+       */
+      public java.lang.String getDepartmentCode(int index) {
+        return departmentCode_.get(index);
+      }
+      /**
+       * <pre>
+       * 科室code
+       * </pre>
+       *
+       * <code>repeated string department_code = 4;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the departmentCode at the given index.
        */
       public com.google.protobuf.ByteString
-          getDepartmentCodeBytes() {
-        java.lang.Object ref = departmentCode_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          departmentCode_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
+          getDepartmentCodeBytes(int index) {
+        return departmentCode_.getByteString(index);
       }
       /**
        * <pre>
        * 科室code
        * </pre>
        *
-       * <code>string department_code = 4;</code>
+       * <code>repeated string department_code = 4;</code>
+       * @param index The index to set the value at.
        * @param value The departmentCode to set.
        * @return This builder for chaining.
        */
       public Builder setDepartmentCode(
-          java.lang.String value) {
+          int index, java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
-        departmentCode_ = value;
+        ensureDepartmentCodeIsMutable();
+        departmentCode_.set(index, value);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
@@ -9041,12 +9101,16 @@ public final class MemberClass {
        * 科室code
        * </pre>
        *
-       * <code>string department_code = 4;</code>
+       * <code>repeated string department_code = 4;</code>
+       * @param value The departmentCode to add.
        * @return This builder for chaining.
        */
-      public Builder clearDepartmentCode() {
-        departmentCode_ = getDefaultInstance().getDepartmentCode();
-        bitField0_ = (bitField0_ & ~0x00000008);
+      public Builder addDepartmentCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureDepartmentCodeIsMutable();
+        departmentCode_.add(value);
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -9055,15 +9119,49 @@ public final class MemberClass {
        * 科室code
        * </pre>
        *
-       * <code>string department_code = 4;</code>
-       * @param value The bytes for departmentCode to set.
+       * <code>repeated string department_code = 4;</code>
+       * @param values The departmentCode to add.
        * @return This builder for chaining.
        */
-      public Builder setDepartmentCodeBytes(
+      public Builder addAllDepartmentCode(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureDepartmentCodeIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, departmentCode_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 科室code
+       * </pre>
+       *
+       * <code>repeated string department_code = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDepartmentCode() {
+        departmentCode_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000008);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 科室code
+       * </pre>
+       *
+       * <code>repeated string department_code = 4;</code>
+       * @param value The bytes of the departmentCode to add.
+       * @return This builder for chaining.
+       */
+      public Builder addDepartmentCodeBytes(
           com.google.protobuf.ByteString value) {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
-        departmentCode_ = value;
+        ensureDepartmentCodeIsMutable();
+        departmentCode_.add(value);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
@@ -19409,7 +19507,7 @@ public final class MemberClass {
       "ollo.member.MemberItem\"\341\001\n\"MemberBindDep" +
       "artmentAndTypeRequest\022\021\n\tmember_id\030\001 \001(\003" +
       "\022\026\n\016member_type_id\030\002 \001(\003\022\026\n\016member_post_" +
-      "id\030\003 \001(\003\022\027\n\017department_code\030\004 \001(\t\022\025\n\rmem" +
+      "id\030\003 \001(\003\022\027\n\017department_code\030\004 \003(\t\022\025\n\rmem" +
       "ber_avatar\030\005 \001(\t\022\016\n\006remark\030\006 \001(\t\022\026\n\016mech" +
       "anism_code\030\007 \001(\t\022\017\n\007id_card\030\010 \001(\t\022\017\n\007add" +
       "ress\030\t \001(\t\"x\n\'MemberListByDepartmentAttr" +

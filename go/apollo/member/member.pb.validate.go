@@ -664,8 +664,6 @@ func (m *MemberBindDepartmentAndTypeRequest) validate(all bool) error {
 
 	// no validation rules for MemberPostId
 
-	// no validation rules for DepartmentCode
-
 	// no validation rules for MemberAvatar
 
 	// no validation rules for Remark

@@ -44150,8 +44150,11 @@
 					"type": "string"
 				},
 				"department_code": {
+					"items": {
+						"type": "string"
+					},
 					"title": "科室code",
-					"type": "string"
+					"type": "array"
 				},
 				"id_card": {
 					"title": "身份证",

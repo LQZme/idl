@@ -288,7 +288,10 @@
           "title": "用户职务ID"
         },
         "department_code": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
           "title": "科室code"
         },
         "member_avatar": {

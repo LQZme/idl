@@ -515,15 +515,15 @@ type MemberBindDepartmentAndTypeRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	MemberId       int64  `protobuf:"varint,1,opt,name=member_id,json=memberId,proto3" json:"member_id,omitempty"`                  // 用户ID
-	MemberTypeId   int64  `protobuf:"varint,2,opt,name=member_type_id,json=memberTypeId,proto3" json:"member_type_id,omitempty"`    // 用户类型ID
-	MemberPostId   int64  `protobuf:"varint,3,opt,name=member_post_id,json=memberPostId,proto3" json:"member_post_id,omitempty"`    // 用户职务ID
-	DepartmentCode string `protobuf:"bytes,4,opt,name=department_code,json=departmentCode,proto3" json:"department_code,omitempty"` // 科室code
-	MemberAvatar   string `protobuf:"bytes,5,opt,name=member_avatar,json=memberAvatar,proto3" json:"member_avatar,omitempty"`       // 用户头像
-	Remark         string `protobuf:"bytes,6,opt,name=remark,proto3" json:"remark,omitempty"`                                       // 用户简介
-	MechanismCode  string `protobuf:"bytes,7,opt,name=mechanism_code,json=mechanismCode,proto3" json:"mechanism_code,omitempty"`    // 机构code
-	IdCard         string `protobuf:"bytes,8,opt,name=id_card,json=idCard,proto3" json:"id_card,omitempty"`                         //身份证
-	Address        string `protobuf:"bytes,9,opt,name=address,proto3" json:"address,omitempty"`                                     //地址
+	MemberId       int64    `protobuf:"varint,1,opt,name=member_id,json=memberId,proto3" json:"member_id,omitempty"`                  // 用户ID
+	MemberTypeId   int64    `protobuf:"varint,2,opt,name=member_type_id,json=memberTypeId,proto3" json:"member_type_id,omitempty"`    // 用户类型ID
+	MemberPostId   int64    `protobuf:"varint,3,opt,name=member_post_id,json=memberPostId,proto3" json:"member_post_id,omitempty"`    // 用户职务ID
+	DepartmentCode []string `protobuf:"bytes,4,rep,name=department_code,json=departmentCode,proto3" json:"department_code,omitempty"` // 科室code
+	MemberAvatar   string   `protobuf:"bytes,5,opt,name=member_avatar,json=memberAvatar,proto3" json:"member_avatar,omitempty"`       // 用户头像
+	Remark         string   `protobuf:"bytes,6,opt,name=remark,proto3" json:"remark,omitempty"`                                       // 用户简介
+	MechanismCode  string   `protobuf:"bytes,7,opt,name=mechanism_code,json=mechanismCode,proto3" json:"mechanism_code,omitempty"`    // 机构code
+	IdCard         string   `protobuf:"bytes,8,opt,name=id_card,json=idCard,proto3" json:"id_card,omitempty"`                         //身份证
+	Address        string   `protobuf:"bytes,9,opt,name=address,proto3" json:"address,omitempty"`                                     //地址
 }
 
 func (x *MemberBindDepartmentAndTypeRequest) Reset() {
@@ -579,11 +579,11 @@ func (x *MemberBindDepartmentAndTypeRequest) GetMemberPostId() int64 {
 	return 0
 }
 
-func (x *MemberBindDepartmentAndTypeRequest) GetDepartmentCode() string {
+func (x *MemberBindDepartmentAndTypeRequest) GetDepartmentCode() []string {
 	if x != nil {
 		return x.DepartmentCode
 	}
-	return ""
+	return nil
 }
 
 func (x *MemberBindDepartmentAndTypeRequest) GetMemberAvatar() string {
@@ -1276,7 +1276,7 @@ var file_apollo_member_member_proto_rawDesc = []byte{
 	0x72, 0x5f, 0x70, 0x6f, 0x73, 0x74, 0x5f, 0x69, 0x64, 0x18, 0x03, 0x20, 0x01, 0x28, 0x03, 0x52,
 	0x0c, 0x6d, 0x65, 0x6d, 0x62, 0x65, 0x72, 0x50, 0x6f, 0x73, 0x74, 0x49, 0x64, 0x12, 0x27, 0x0a,
 	0x0f, 0x64, 0x65, 0x70, 0x61, 0x72, 0x74, 0x6d, 0x65, 0x6e, 0x74, 0x5f, 0x63, 0x6f, 0x64, 0x65,
-	0x18, 0x04, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0e, 0x64, 0x65, 0x70, 0x61, 0x72, 0x74, 0x6d, 0x65,
+	0x18, 0x04, 0x20, 0x03, 0x28, 0x09, 0x52, 0x0e, 0x64, 0x65, 0x70, 0x61, 0x72, 0x74, 0x6d, 0x65,
 	0x6e, 0x74, 0x43, 0x6f, 0x64, 0x65, 0x12, 0x23, 0x0a, 0x0d, 0x6d, 0x65, 0x6d, 0x62, 0x65, 0x72,
 	0x5f, 0x61, 0x76, 0x61, 0x74, 0x61, 0x72, 0x18, 0x05, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0c, 0x6d,
 	0x65, 0x6d, 0x62, 0x65, 0x72, 0x41, 0x76, 0x61, 0x74, 0x61, 0x72, 0x12, 0x16, 0x0a, 0x06, 0x72,
