@@ -16210,6 +16210,46 @@
 				]
 			}
 		},
+		"/v1/member/detail": {
+			"get": {
+				"operationId": "MemberService_MemberDetail",
+				"parameters": [
+					{
+						"description": "用户ID",
+						"format": "int64",
+						"in": "query",
+						"name": "member_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/memberMemberData"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "用户详情",
+				"tags": [
+					"MemberService"
+				]
+			}
+		},
 		"/v1/member/list": {
 			"get": {
 				"operationId": "MemberService_MemberListByDepartment",
