@@ -256,6 +256,19 @@
     }
   },
   "definitions": {
+    "memberDepartmentData": {
+      "type": "object",
+      "properties": {
+        "department_code": {
+          "type": "string",
+          "title": "科室code"
+        },
+        "department_name": {
+          "type": "string",
+          "title": "科室名称"
+        }
+      }
+    },
     "memberListResponse": {
       "type": "object",
       "properties": {
@@ -362,7 +375,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/memberMemberDepartment"
+            "$ref": "#/definitions/memberDepartmentData"
           },
           "title": "科室"
         },
@@ -386,19 +399,6 @@
         "address": {
           "type": "string",
           "title": "地址"
-        }
-      }
-    },
-    "memberMemberDepartment": {
-      "type": "object",
-      "properties": {
-        "department_code": {
-          "type": "string",
-          "title": "科室code"
-        },
-        "department_name": {
-          "type": "string",
-          "title": "科室名称"
         }
       }
     },

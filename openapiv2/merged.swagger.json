@@ -44149,6 +44149,19 @@
 			"title": "中药服法表",
 			"type": "object"
 		},
+		"memberDepartmentData": {
+			"properties": {
+				"department_code": {
+					"title": "科室code",
+					"type": "string"
+				},
+				"department_name": {
+					"title": "科室名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"memberListResponse": {
 			"properties": {
 				"members": {
@@ -44217,7 +44230,7 @@
 				},
 				"departments": {
 					"items": {
-						"$ref": "#/definitions/memberMemberDepartment",
+						"$ref": "#/definitions/memberDepartmentData",
 						"type": "object"
 					},
 					"title": "科室",
@@ -44277,19 +44290,6 @@
 				},
 				"username": {
 					"title": "用户username",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"memberMemberDepartment": {
-			"properties": {
-				"department_code": {
-					"title": "科室code",
-					"type": "string"
-				},
-				"department_name": {
-					"title": "科室名称",
 					"type": "string"
 				}
 			},

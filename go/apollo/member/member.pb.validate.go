@@ -1518,22 +1518,22 @@ var _ interface {
 	ErrorName() string
 } = MemberDataValidationError{}
 
-// Validate checks the field values on MemberDepartment with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// first error encountered is returned, or nil if there are no violations.
-func (m *MemberDepartment) Validate() error {
+// Validate checks the field values on DepartmentData with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *DepartmentData) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on MemberDepartment with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// MemberDepartmentMultiError, or nil if none found.
-func (m *MemberDepartment) ValidateAll() error {
+// ValidateAll checks the field values on DepartmentData with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in DepartmentDataMultiError,
+// or nil if none found.
+func (m *DepartmentData) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *MemberDepartment) validate(all bool) error {
+func (m *DepartmentData) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -1545,19 +1545,19 @@ func (m *MemberDepartment) validate(all bool) error {
 	// no validation rules for DepartmentName
 
 	if len(errors) > 0 {
-		return MemberDepartmentMultiError(errors)
+		return DepartmentDataMultiError(errors)
 	}
 
 	return nil
 }
 
-// MemberDepartmentMultiError is an error wrapping multiple validation errors
-// returned by MemberDepartment.ValidateAll() if the designated constraints
+// DepartmentDataMultiError is an error wrapping multiple validation errors
+// returned by DepartmentData.ValidateAll() if the designated constraints
 // aren't met.
-type MemberDepartmentMultiError []error
+type DepartmentDataMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m MemberDepartmentMultiError) Error() string {
+func (m DepartmentDataMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -1566,11 +1566,11 @@ func (m MemberDepartmentMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m MemberDepartmentMultiError) AllErrors() []error { return m }
+func (m DepartmentDataMultiError) AllErrors() []error { return m }
 
-// MemberDepartmentValidationError is the validation error returned by
-// MemberDepartment.Validate if the designated constraints aren't met.
-type MemberDepartmentValidationError struct {
+// DepartmentDataValidationError is the validation error returned by
+// DepartmentData.Validate if the designated constraints aren't met.
+type DepartmentDataValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -1578,22 +1578,22 @@ type MemberDepartmentValidationError struct {
 }
 
 // Field function returns field value.
-func (e MemberDepartmentValidationError) Field() string { return e.field }
+func (e DepartmentDataValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e MemberDepartmentValidationError) Reason() string { return e.reason }
+func (e DepartmentDataValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e MemberDepartmentValidationError) Cause() error { return e.cause }
+func (e DepartmentDataValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e MemberDepartmentValidationError) Key() bool { return e.key }
+func (e DepartmentDataValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e MemberDepartmentValidationError) ErrorName() string { return "MemberDepartmentValidationError" }
+func (e DepartmentDataValidationError) ErrorName() string { return "DepartmentDataValidationError" }
 
 // Error satisfies the builtin error interface
-func (e MemberDepartmentValidationError) Error() string {
+func (e DepartmentDataValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -1605,14 +1605,14 @@ func (e MemberDepartmentValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sMemberDepartment.%s: %s%s",
+		"invalid %sDepartmentData.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = MemberDepartmentValidationError{}
+var _ error = DepartmentDataValidationError{}
 
 var _ interface {
 	Field() string
@@ -1620,7 +1620,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = MemberDepartmentValidationError{}
+} = DepartmentDataValidationError{}
 
 // Validate checks the field values on MemberListByDepartmentResponse with the
 // rules defined in the proto definition for this message. If any rules are

@@ -3743,8 +3743,8 @@ public final class MemberClass {
 
   }
 
-  public interface memberDepartmentOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.member.memberDepartment)
+  public interface MemberDepartmentOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.member.MemberDepartment)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -3792,18 +3792,18 @@ public final class MemberClass {
    * 用户科室绑定表
    * </pre>
    *
-   * Protobuf type {@code apollo.member.memberDepartment}
+   * Protobuf type {@code apollo.member.MemberDepartment}
    */
-  public static final class memberDepartment extends
+  public static final class MemberDepartment extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.member.memberDepartment)
-      memberDepartmentOrBuilder {
+      // @@protoc_insertion_point(message_implements:apollo.member.MemberDepartment)
+      MemberDepartmentOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use memberDepartment.newBuilder() to construct.
-    private memberDepartment(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use MemberDepartment.newBuilder() to construct.
+    private MemberDepartment(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private memberDepartment() {
+    private MemberDepartment() {
       departmentCode_ = "";
     }
 
@@ -3811,20 +3811,20 @@ public final class MemberClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new memberDepartment();
+      return new MemberDepartment();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.member.MemberClass.internal_static_apollo_member_memberDepartment_descriptor;
+      return apollo.member.MemberClass.internal_static_apollo_member_MemberDepartment_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.member.MemberClass.internal_static_apollo_member_memberDepartment_fieldAccessorTable
+      return apollo.member.MemberClass.internal_static_apollo_member_MemberDepartment_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              apollo.member.MemberClass.memberDepartment.class, apollo.member.MemberClass.memberDepartment.Builder.class);
+              apollo.member.MemberClass.MemberDepartment.class, apollo.member.MemberClass.MemberDepartment.Builder.class);
     }
 
     public static final int ID_FIELD_NUMBER = 1;
@@ -3957,10 +3957,10 @@ public final class MemberClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof apollo.member.MemberClass.memberDepartment)) {
+      if (!(obj instanceof apollo.member.MemberClass.MemberDepartment)) {
         return super.equals(obj);
       }
-      apollo.member.MemberClass.memberDepartment other = (apollo.member.MemberClass.memberDepartment) obj;
+      apollo.member.MemberClass.MemberDepartment other = (apollo.member.MemberClass.MemberDepartment) obj;
 
       if (getId()
           != other.getId()) return false;
@@ -3992,44 +3992,44 @@ public final class MemberClass {
       return hash;
     }
 
-    public static apollo.member.MemberClass.memberDepartment parseFrom(
+    public static apollo.member.MemberClass.MemberDepartment parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.member.MemberClass.memberDepartment parseFrom(
+    public static apollo.member.MemberClass.MemberDepartment parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.member.MemberClass.memberDepartment parseFrom(
+    public static apollo.member.MemberClass.MemberDepartment parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.member.MemberClass.memberDepartment parseFrom(
+    public static apollo.member.MemberClass.MemberDepartment parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.member.MemberClass.memberDepartment parseFrom(byte[] data)
+    public static apollo.member.MemberClass.MemberDepartment parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.member.MemberClass.memberDepartment parseFrom(
+    public static apollo.member.MemberClass.MemberDepartment parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.member.MemberClass.memberDepartment parseFrom(java.io.InputStream input)
+    public static apollo.member.MemberClass.MemberDepartment parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.member.MemberClass.memberDepartment parseFrom(
+    public static apollo.member.MemberClass.MemberDepartment parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -4037,26 +4037,26 @@ public final class MemberClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static apollo.member.MemberClass.memberDepartment parseDelimitedFrom(java.io.InputStream input)
+    public static apollo.member.MemberClass.MemberDepartment parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static apollo.member.MemberClass.memberDepartment parseDelimitedFrom(
+    public static apollo.member.MemberClass.MemberDepartment parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static apollo.member.MemberClass.memberDepartment parseFrom(
+    public static apollo.member.MemberClass.MemberDepartment parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.member.MemberClass.memberDepartment parseFrom(
+    public static apollo.member.MemberClass.MemberDepartment parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -4069,7 +4069,7 @@ public final class MemberClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(apollo.member.MemberClass.memberDepartment prototype) {
+    public static Builder newBuilder(apollo.member.MemberClass.MemberDepartment prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -4089,26 +4089,26 @@ public final class MemberClass {
      * 用户科室绑定表
      * </pre>
      *
-     * Protobuf type {@code apollo.member.memberDepartment}
+     * Protobuf type {@code apollo.member.MemberDepartment}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.member.memberDepartment)
-        apollo.member.MemberClass.memberDepartmentOrBuilder {
+        // @@protoc_insertion_point(builder_implements:apollo.member.MemberDepartment)
+        apollo.member.MemberClass.MemberDepartmentOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.member.MemberClass.internal_static_apollo_member_memberDepartment_descriptor;
+        return apollo.member.MemberClass.internal_static_apollo_member_MemberDepartment_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.member.MemberClass.internal_static_apollo_member_memberDepartment_fieldAccessorTable
+        return apollo.member.MemberClass.internal_static_apollo_member_MemberDepartment_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                apollo.member.MemberClass.memberDepartment.class, apollo.member.MemberClass.memberDepartment.Builder.class);
+                apollo.member.MemberClass.MemberDepartment.class, apollo.member.MemberClass.MemberDepartment.Builder.class);
       }
 
-      // Construct using apollo.member.MemberClass.memberDepartment.newBuilder()
+      // Construct using apollo.member.MemberClass.MemberDepartment.newBuilder()
       private Builder() {
 
       }
@@ -4131,17 +4131,17 @@ public final class MemberClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.member.MemberClass.internal_static_apollo_member_memberDepartment_descriptor;
+        return apollo.member.MemberClass.internal_static_apollo_member_MemberDepartment_descriptor;
       }
 
       @java.lang.Override
-      public apollo.member.MemberClass.memberDepartment getDefaultInstanceForType() {
-        return apollo.member.MemberClass.memberDepartment.getDefaultInstance();
+      public apollo.member.MemberClass.MemberDepartment getDefaultInstanceForType() {
+        return apollo.member.MemberClass.MemberDepartment.getDefaultInstance();
       }
 
       @java.lang.Override
-      public apollo.member.MemberClass.memberDepartment build() {
-        apollo.member.MemberClass.memberDepartment result = buildPartial();
+      public apollo.member.MemberClass.MemberDepartment build() {
+        apollo.member.MemberClass.MemberDepartment result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -4149,14 +4149,14 @@ public final class MemberClass {
       }
 
       @java.lang.Override
-      public apollo.member.MemberClass.memberDepartment buildPartial() {
-        apollo.member.MemberClass.memberDepartment result = new apollo.member.MemberClass.memberDepartment(this);
+      public apollo.member.MemberClass.MemberDepartment buildPartial() {
+        apollo.member.MemberClass.MemberDepartment result = new apollo.member.MemberClass.MemberDepartment(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(apollo.member.MemberClass.memberDepartment result) {
+      private void buildPartial0(apollo.member.MemberClass.MemberDepartment result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.id_ = id_;
@@ -4203,16 +4203,16 @@ public final class MemberClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.member.MemberClass.memberDepartment) {
-          return mergeFrom((apollo.member.MemberClass.memberDepartment)other);
+        if (other instanceof apollo.member.MemberClass.MemberDepartment) {
+          return mergeFrom((apollo.member.MemberClass.MemberDepartment)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(apollo.member.MemberClass.memberDepartment other) {
-        if (other == apollo.member.MemberClass.memberDepartment.getDefaultInstance()) return this;
+      public Builder mergeFrom(apollo.member.MemberClass.MemberDepartment other) {
+        if (other == apollo.member.MemberClass.MemberDepartment.getDefaultInstance()) return this;
         if (other.getId() != 0L) {
           setId(other.getId());
         }
@@ -4474,23 +4474,23 @@ public final class MemberClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:apollo.member.memberDepartment)
+      // @@protoc_insertion_point(builder_scope:apollo.member.MemberDepartment)
     }
 
-    // @@protoc_insertion_point(class_scope:apollo.member.memberDepartment)
-    private static final apollo.member.MemberClass.memberDepartment DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:apollo.member.MemberDepartment)
+    private static final apollo.member.MemberClass.MemberDepartment DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new apollo.member.MemberClass.memberDepartment();
+      DEFAULT_INSTANCE = new apollo.member.MemberClass.MemberDepartment();
     }
 
-    public static apollo.member.MemberClass.memberDepartment getDefaultInstance() {
+    public static apollo.member.MemberClass.MemberDepartment getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<memberDepartment>
-        PARSER = new com.google.protobuf.AbstractParser<memberDepartment>() {
+    private static final com.google.protobuf.Parser<MemberDepartment>
+        PARSER = new com.google.protobuf.AbstractParser<MemberDepartment>() {
       @java.lang.Override
-      public memberDepartment parsePartialFrom(
+      public MemberDepartment parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -4509,17 +4509,17 @@ public final class MemberClass {
       }
     };
 
-    public static com.google.protobuf.Parser<memberDepartment> parser() {
+    public static com.google.protobuf.Parser<MemberDepartment> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<memberDepartment> getParserForType() {
+    public com.google.protobuf.Parser<MemberDepartment> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public apollo.member.MemberClass.memberDepartment getDefaultInstanceForType() {
+    public apollo.member.MemberClass.MemberDepartment getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -14706,24 +14706,24 @@ public final class MemberClass {
      * 科室
      * </pre>
      *
-     * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+     * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
      */
-    java.util.List<apollo.member.MemberClass.MemberDepartment> 
+    java.util.List<apollo.member.MemberClass.DepartmentData> 
         getDepartmentsList();
     /**
      * <pre>
      * 科室
      * </pre>
      *
-     * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+     * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
      */
-    apollo.member.MemberClass.MemberDepartment getDepartments(int index);
+    apollo.member.MemberClass.DepartmentData getDepartments(int index);
     /**
      * <pre>
      * 科室
      * </pre>
      *
-     * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+     * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
      */
     int getDepartmentsCount();
     /**
@@ -14731,18 +14731,18 @@ public final class MemberClass {
      * 科室
      * </pre>
      *
-     * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+     * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
      */
-    java.util.List<? extends apollo.member.MemberClass.MemberDepartmentOrBuilder> 
+    java.util.List<? extends apollo.member.MemberClass.DepartmentDataOrBuilder> 
         getDepartmentsOrBuilderList();
     /**
      * <pre>
      * 科室
      * </pre>
      *
-     * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+     * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
      */
-    apollo.member.MemberClass.MemberDepartmentOrBuilder getDepartmentsOrBuilder(
+    apollo.member.MemberClass.DepartmentDataOrBuilder getDepartmentsOrBuilder(
         int index);
 
     /**
@@ -15210,16 +15210,16 @@ public final class MemberClass {
 
     public static final int DEPARTMENTS_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.member.MemberClass.MemberDepartment> departments_;
+    private java.util.List<apollo.member.MemberClass.DepartmentData> departments_;
     /**
      * <pre>
      * 科室
      * </pre>
      *
-     * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+     * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.member.MemberClass.MemberDepartment> getDepartmentsList() {
+    public java.util.List<apollo.member.MemberClass.DepartmentData> getDepartmentsList() {
       return departments_;
     }
     /**
@@ -15227,10 +15227,10 @@ public final class MemberClass {
      * 科室
      * </pre>
      *
-     * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+     * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends apollo.member.MemberClass.MemberDepartmentOrBuilder> 
+    public java.util.List<? extends apollo.member.MemberClass.DepartmentDataOrBuilder> 
         getDepartmentsOrBuilderList() {
       return departments_;
     }
@@ -15239,7 +15239,7 @@ public final class MemberClass {
      * 科室
      * </pre>
      *
-     * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+     * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
      */
     @java.lang.Override
     public int getDepartmentsCount() {
@@ -15250,10 +15250,10 @@ public final class MemberClass {
      * 科室
      * </pre>
      *
-     * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+     * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
      */
     @java.lang.Override
-    public apollo.member.MemberClass.MemberDepartment getDepartments(int index) {
+    public apollo.member.MemberClass.DepartmentData getDepartments(int index) {
       return departments_.get(index);
     }
     /**
@@ -15261,10 +15261,10 @@ public final class MemberClass {
      * 科室
      * </pre>
      *
-     * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+     * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
      */
     @java.lang.Override
-    public apollo.member.MemberClass.MemberDepartmentOrBuilder getDepartmentsOrBuilder(
+    public apollo.member.MemberClass.DepartmentDataOrBuilder getDepartmentsOrBuilder(
         int index) {
       return departments_.get(index);
     }
@@ -16128,9 +16128,9 @@ public final class MemberClass {
                 break;
               } // case 74
               case 82: {
-                apollo.member.MemberClass.MemberDepartment m =
+                apollo.member.MemberClass.DepartmentData m =
                     input.readMessage(
-                        apollo.member.MemberClass.MemberDepartment.parser(),
+                        apollo.member.MemberClass.DepartmentData.parser(),
                         extensionRegistry);
                 if (departmentsBuilder_ == null) {
                   ensureDepartmentsIsMutable();
@@ -16866,26 +16866,26 @@ public final class MemberClass {
         return this;
       }
 
-      private java.util.List<apollo.member.MemberClass.MemberDepartment> departments_ =
+      private java.util.List<apollo.member.MemberClass.DepartmentData> departments_ =
         java.util.Collections.emptyList();
       private void ensureDepartmentsIsMutable() {
         if (!((bitField0_ & 0x00000200) != 0)) {
-          departments_ = new java.util.ArrayList<apollo.member.MemberClass.MemberDepartment>(departments_);
+          departments_ = new java.util.ArrayList<apollo.member.MemberClass.DepartmentData>(departments_);
           bitField0_ |= 0x00000200;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.member.MemberClass.MemberDepartment, apollo.member.MemberClass.MemberDepartment.Builder, apollo.member.MemberClass.MemberDepartmentOrBuilder> departmentsBuilder_;
+          apollo.member.MemberClass.DepartmentData, apollo.member.MemberClass.DepartmentData.Builder, apollo.member.MemberClass.DepartmentDataOrBuilder> departmentsBuilder_;
 
       /**
        * <pre>
        * 科室
        * </pre>
        *
-       * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+       * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
        */
-      public java.util.List<apollo.member.MemberClass.MemberDepartment> getDepartmentsList() {
+      public java.util.List<apollo.member.MemberClass.DepartmentData> getDepartmentsList() {
         if (departmentsBuilder_ == null) {
           return java.util.Collections.unmodifiableList(departments_);
         } else {
@@ -16897,7 +16897,7 @@ public final class MemberClass {
        * 科室
        * </pre>
        *
-       * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+       * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
        */
       public int getDepartmentsCount() {
         if (departmentsBuilder_ == null) {
@@ -16911,9 +16911,9 @@ public final class MemberClass {
        * 科室
        * </pre>
        *
-       * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+       * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
        */
-      public apollo.member.MemberClass.MemberDepartment getDepartments(int index) {
+      public apollo.member.MemberClass.DepartmentData getDepartments(int index) {
         if (departmentsBuilder_ == null) {
           return departments_.get(index);
         } else {
@@ -16925,10 +16925,10 @@ public final class MemberClass {
        * 科室
        * </pre>
        *
-       * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+       * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
        */
       public Builder setDepartments(
-          int index, apollo.member.MemberClass.MemberDepartment value) {
+          int index, apollo.member.MemberClass.DepartmentData value) {
         if (departmentsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -16946,10 +16946,10 @@ public final class MemberClass {
        * 科室
        * </pre>
        *
-       * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+       * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
        */
       public Builder setDepartments(
-          int index, apollo.member.MemberClass.MemberDepartment.Builder builderForValue) {
+          int index, apollo.member.MemberClass.DepartmentData.Builder builderForValue) {
         if (departmentsBuilder_ == null) {
           ensureDepartmentsIsMutable();
           departments_.set(index, builderForValue.build());
@@ -16964,9 +16964,9 @@ public final class MemberClass {
        * 科室
        * </pre>
        *
-       * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+       * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
        */
-      public Builder addDepartments(apollo.member.MemberClass.MemberDepartment value) {
+      public Builder addDepartments(apollo.member.MemberClass.DepartmentData value) {
         if (departmentsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -16984,10 +16984,10 @@ public final class MemberClass {
        * 科室
        * </pre>
        *
-       * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+       * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
        */
       public Builder addDepartments(
-          int index, apollo.member.MemberClass.MemberDepartment value) {
+          int index, apollo.member.MemberClass.DepartmentData value) {
         if (departmentsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -17005,10 +17005,10 @@ public final class MemberClass {
        * 科室
        * </pre>
        *
-       * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+       * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
        */
       public Builder addDepartments(
-          apollo.member.MemberClass.MemberDepartment.Builder builderForValue) {
+          apollo.member.MemberClass.DepartmentData.Builder builderForValue) {
         if (departmentsBuilder_ == null) {
           ensureDepartmentsIsMutable();
           departments_.add(builderForValue.build());
@@ -17023,10 +17023,10 @@ public final class MemberClass {
        * 科室
        * </pre>
        *
-       * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+       * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
        */
       public Builder addDepartments(
-          int index, apollo.member.MemberClass.MemberDepartment.Builder builderForValue) {
+          int index, apollo.member.MemberClass.DepartmentData.Builder builderForValue) {
         if (departmentsBuilder_ == null) {
           ensureDepartmentsIsMutable();
           departments_.add(index, builderForValue.build());
@@ -17041,10 +17041,10 @@ public final class MemberClass {
        * 科室
        * </pre>
        *
-       * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+       * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
        */
       public Builder addAllDepartments(
-          java.lang.Iterable<? extends apollo.member.MemberClass.MemberDepartment> values) {
+          java.lang.Iterable<? extends apollo.member.MemberClass.DepartmentData> values) {
         if (departmentsBuilder_ == null) {
           ensureDepartmentsIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -17060,7 +17060,7 @@ public final class MemberClass {
        * 科室
        * </pre>
        *
-       * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+       * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
        */
       public Builder clearDepartments() {
         if (departmentsBuilder_ == null) {
@@ -17077,7 +17077,7 @@ public final class MemberClass {
        * 科室
        * </pre>
        *
-       * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+       * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
        */
       public Builder removeDepartments(int index) {
         if (departmentsBuilder_ == null) {
@@ -17094,9 +17094,9 @@ public final class MemberClass {
        * 科室
        * </pre>
        *
-       * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+       * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
        */
-      public apollo.member.MemberClass.MemberDepartment.Builder getDepartmentsBuilder(
+      public apollo.member.MemberClass.DepartmentData.Builder getDepartmentsBuilder(
           int index) {
         return getDepartmentsFieldBuilder().getBuilder(index);
       }
@@ -17105,9 +17105,9 @@ public final class MemberClass {
        * 科室
        * </pre>
        *
-       * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+       * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
        */
-      public apollo.member.MemberClass.MemberDepartmentOrBuilder getDepartmentsOrBuilder(
+      public apollo.member.MemberClass.DepartmentDataOrBuilder getDepartmentsOrBuilder(
           int index) {
         if (departmentsBuilder_ == null) {
           return departments_.get(index);  } else {
@@ -17119,9 +17119,9 @@ public final class MemberClass {
        * 科室
        * </pre>
        *
-       * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+       * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
        */
-      public java.util.List<? extends apollo.member.MemberClass.MemberDepartmentOrBuilder> 
+      public java.util.List<? extends apollo.member.MemberClass.DepartmentDataOrBuilder> 
            getDepartmentsOrBuilderList() {
         if (departmentsBuilder_ != null) {
           return departmentsBuilder_.getMessageOrBuilderList();
@@ -17134,41 +17134,41 @@ public final class MemberClass {
        * 科室
        * </pre>
        *
-       * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+       * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
        */
-      public apollo.member.MemberClass.MemberDepartment.Builder addDepartmentsBuilder() {
+      public apollo.member.MemberClass.DepartmentData.Builder addDepartmentsBuilder() {
         return getDepartmentsFieldBuilder().addBuilder(
-            apollo.member.MemberClass.MemberDepartment.getDefaultInstance());
+            apollo.member.MemberClass.DepartmentData.getDefaultInstance());
       }
       /**
        * <pre>
        * 科室
        * </pre>
        *
-       * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+       * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
        */
-      public apollo.member.MemberClass.MemberDepartment.Builder addDepartmentsBuilder(
+      public apollo.member.MemberClass.DepartmentData.Builder addDepartmentsBuilder(
           int index) {
         return getDepartmentsFieldBuilder().addBuilder(
-            index, apollo.member.MemberClass.MemberDepartment.getDefaultInstance());
+            index, apollo.member.MemberClass.DepartmentData.getDefaultInstance());
       }
       /**
        * <pre>
        * 科室
        * </pre>
        *
-       * <code>repeated .apollo.member.MemberDepartment departments = 10;</code>
+       * <code>repeated .apollo.member.DepartmentData departments = 10;</code>
        */
-      public java.util.List<apollo.member.MemberClass.MemberDepartment.Builder> 
+      public java.util.List<apollo.member.MemberClass.DepartmentData.Builder> 
            getDepartmentsBuilderList() {
         return getDepartmentsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.member.MemberClass.MemberDepartment, apollo.member.MemberClass.MemberDepartment.Builder, apollo.member.MemberClass.MemberDepartmentOrBuilder> 
+          apollo.member.MemberClass.DepartmentData, apollo.member.MemberClass.DepartmentData.Builder, apollo.member.MemberClass.DepartmentDataOrBuilder> 
           getDepartmentsFieldBuilder() {
         if (departmentsBuilder_ == null) {
           departmentsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.member.MemberClass.MemberDepartment, apollo.member.MemberClass.MemberDepartment.Builder, apollo.member.MemberClass.MemberDepartmentOrBuilder>(
+              apollo.member.MemberClass.DepartmentData, apollo.member.MemberClass.DepartmentData.Builder, apollo.member.MemberClass.DepartmentDataOrBuilder>(
                   departments_,
                   ((bitField0_ & 0x00000200) != 0),
                   getParentForChildren(),
@@ -17653,8 +17653,8 @@ public final class MemberClass {
 
   }
 
-  public interface MemberDepartmentOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:apollo.member.MemberDepartment)
+  public interface DepartmentDataOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.member.DepartmentData)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -17698,18 +17698,18 @@ public final class MemberClass {
         getDepartmentNameBytes();
   }
   /**
-   * Protobuf type {@code apollo.member.MemberDepartment}
+   * Protobuf type {@code apollo.member.DepartmentData}
    */
-  public static final class MemberDepartment extends
+  public static final class DepartmentData extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:apollo.member.MemberDepartment)
-      MemberDepartmentOrBuilder {
+      // @@protoc_insertion_point(message_implements:apollo.member.DepartmentData)
+      DepartmentDataOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use MemberDepartment.newBuilder() to construct.
-    private MemberDepartment(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use DepartmentData.newBuilder() to construct.
+    private DepartmentData(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private MemberDepartment() {
+    private DepartmentData() {
       departmentCode_ = "";
       departmentName_ = "";
     }
@@ -17718,20 +17718,20 @@ public final class MemberClass {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new MemberDepartment();
+      return new DepartmentData();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return apollo.member.MemberClass.internal_static_apollo_member_MemberDepartment_descriptor;
+      return apollo.member.MemberClass.internal_static_apollo_member_DepartmentData_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return apollo.member.MemberClass.internal_static_apollo_member_MemberDepartment_fieldAccessorTable
+      return apollo.member.MemberClass.internal_static_apollo_member_DepartmentData_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              apollo.member.MemberClass.MemberDepartment.class, apollo.member.MemberClass.MemberDepartment.Builder.class);
+              apollo.member.MemberClass.DepartmentData.class, apollo.member.MemberClass.DepartmentData.Builder.class);
     }
 
     public static final int DEPARTMENT_CODE_FIELD_NUMBER = 10;
@@ -17873,10 +17873,10 @@ public final class MemberClass {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof apollo.member.MemberClass.MemberDepartment)) {
+      if (!(obj instanceof apollo.member.MemberClass.DepartmentData)) {
         return super.equals(obj);
       }
-      apollo.member.MemberClass.MemberDepartment other = (apollo.member.MemberClass.MemberDepartment) obj;
+      apollo.member.MemberClass.DepartmentData other = (apollo.member.MemberClass.DepartmentData) obj;
 
       if (!getDepartmentCode()
           .equals(other.getDepartmentCode())) return false;
@@ -17902,44 +17902,44 @@ public final class MemberClass {
       return hash;
     }
 
-    public static apollo.member.MemberClass.MemberDepartment parseFrom(
+    public static apollo.member.MemberClass.DepartmentData parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.member.MemberClass.MemberDepartment parseFrom(
+    public static apollo.member.MemberClass.DepartmentData parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.member.MemberClass.MemberDepartment parseFrom(
+    public static apollo.member.MemberClass.DepartmentData parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.member.MemberClass.MemberDepartment parseFrom(
+    public static apollo.member.MemberClass.DepartmentData parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.member.MemberClass.MemberDepartment parseFrom(byte[] data)
+    public static apollo.member.MemberClass.DepartmentData parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static apollo.member.MemberClass.MemberDepartment parseFrom(
+    public static apollo.member.MemberClass.DepartmentData parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static apollo.member.MemberClass.MemberDepartment parseFrom(java.io.InputStream input)
+    public static apollo.member.MemberClass.DepartmentData parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.member.MemberClass.MemberDepartment parseFrom(
+    public static apollo.member.MemberClass.DepartmentData parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -17947,26 +17947,26 @@ public final class MemberClass {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static apollo.member.MemberClass.MemberDepartment parseDelimitedFrom(java.io.InputStream input)
+    public static apollo.member.MemberClass.DepartmentData parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static apollo.member.MemberClass.MemberDepartment parseDelimitedFrom(
+    public static apollo.member.MemberClass.DepartmentData parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static apollo.member.MemberClass.MemberDepartment parseFrom(
+    public static apollo.member.MemberClass.DepartmentData parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static apollo.member.MemberClass.MemberDepartment parseFrom(
+    public static apollo.member.MemberClass.DepartmentData parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -17979,7 +17979,7 @@ public final class MemberClass {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(apollo.member.MemberClass.MemberDepartment prototype) {
+    public static Builder newBuilder(apollo.member.MemberClass.DepartmentData prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -17995,26 +17995,26 @@ public final class MemberClass {
       return builder;
     }
     /**
-     * Protobuf type {@code apollo.member.MemberDepartment}
+     * Protobuf type {@code apollo.member.DepartmentData}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:apollo.member.MemberDepartment)
-        apollo.member.MemberClass.MemberDepartmentOrBuilder {
+        // @@protoc_insertion_point(builder_implements:apollo.member.DepartmentData)
+        apollo.member.MemberClass.DepartmentDataOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return apollo.member.MemberClass.internal_static_apollo_member_MemberDepartment_descriptor;
+        return apollo.member.MemberClass.internal_static_apollo_member_DepartmentData_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return apollo.member.MemberClass.internal_static_apollo_member_MemberDepartment_fieldAccessorTable
+        return apollo.member.MemberClass.internal_static_apollo_member_DepartmentData_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                apollo.member.MemberClass.MemberDepartment.class, apollo.member.MemberClass.MemberDepartment.Builder.class);
+                apollo.member.MemberClass.DepartmentData.class, apollo.member.MemberClass.DepartmentData.Builder.class);
       }
 
-      // Construct using apollo.member.MemberClass.MemberDepartment.newBuilder()
+      // Construct using apollo.member.MemberClass.DepartmentData.newBuilder()
       private Builder() {
 
       }
@@ -18036,17 +18036,17 @@ public final class MemberClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return apollo.member.MemberClass.internal_static_apollo_member_MemberDepartment_descriptor;
+        return apollo.member.MemberClass.internal_static_apollo_member_DepartmentData_descriptor;
       }
 
       @java.lang.Override
-      public apollo.member.MemberClass.MemberDepartment getDefaultInstanceForType() {
-        return apollo.member.MemberClass.MemberDepartment.getDefaultInstance();
+      public apollo.member.MemberClass.DepartmentData getDefaultInstanceForType() {
+        return apollo.member.MemberClass.DepartmentData.getDefaultInstance();
       }
 
       @java.lang.Override
-      public apollo.member.MemberClass.MemberDepartment build() {
-        apollo.member.MemberClass.MemberDepartment result = buildPartial();
+      public apollo.member.MemberClass.DepartmentData build() {
+        apollo.member.MemberClass.DepartmentData result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -18054,14 +18054,14 @@ public final class MemberClass {
       }
 
       @java.lang.Override
-      public apollo.member.MemberClass.MemberDepartment buildPartial() {
-        apollo.member.MemberClass.MemberDepartment result = new apollo.member.MemberClass.MemberDepartment(this);
+      public apollo.member.MemberClass.DepartmentData buildPartial() {
+        apollo.member.MemberClass.DepartmentData result = new apollo.member.MemberClass.DepartmentData(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(apollo.member.MemberClass.MemberDepartment result) {
+      private void buildPartial0(apollo.member.MemberClass.DepartmentData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.departmentCode_ = departmentCode_;
@@ -18105,16 +18105,16 @@ public final class MemberClass {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof apollo.member.MemberClass.MemberDepartment) {
-          return mergeFrom((apollo.member.MemberClass.MemberDepartment)other);
+        if (other instanceof apollo.member.MemberClass.DepartmentData) {
+          return mergeFrom((apollo.member.MemberClass.DepartmentData)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(apollo.member.MemberClass.MemberDepartment other) {
-        if (other == apollo.member.MemberClass.MemberDepartment.getDefaultInstance()) return this;
+      public Builder mergeFrom(apollo.member.MemberClass.DepartmentData other) {
+        if (other == apollo.member.MemberClass.DepartmentData.getDefaultInstance()) return this;
         if (!other.getDepartmentCode().isEmpty()) {
           departmentCode_ = other.departmentCode_;
           bitField0_ |= 0x00000001;
@@ -18374,23 +18374,23 @@ public final class MemberClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:apollo.member.MemberDepartment)
+      // @@protoc_insertion_point(builder_scope:apollo.member.DepartmentData)
     }
 
-    // @@protoc_insertion_point(class_scope:apollo.member.MemberDepartment)
-    private static final apollo.member.MemberClass.MemberDepartment DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:apollo.member.DepartmentData)
+    private static final apollo.member.MemberClass.DepartmentData DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new apollo.member.MemberClass.MemberDepartment();
+      DEFAULT_INSTANCE = new apollo.member.MemberClass.DepartmentData();
     }
 
-    public static apollo.member.MemberClass.MemberDepartment getDefaultInstance() {
+    public static apollo.member.MemberClass.DepartmentData getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<MemberDepartment>
-        PARSER = new com.google.protobuf.AbstractParser<MemberDepartment>() {
+    private static final com.google.protobuf.Parser<DepartmentData>
+        PARSER = new com.google.protobuf.AbstractParser<DepartmentData>() {
       @java.lang.Override
-      public MemberDepartment parsePartialFrom(
+      public DepartmentData parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -18409,17 +18409,17 @@ public final class MemberClass {
       }
     };
 
-    public static com.google.protobuf.Parser<MemberDepartment> parser() {
+    public static com.google.protobuf.Parser<DepartmentData> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<MemberDepartment> getParserForType() {
+    public com.google.protobuf.Parser<DepartmentData> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public apollo.member.MemberClass.MemberDepartment getDefaultInstanceForType() {
+    public apollo.member.MemberClass.DepartmentData getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -20016,10 +20016,10 @@ public final class MemberClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_member_MemberRelation_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_member_memberDepartment_descriptor;
+    internal_static_apollo_member_MemberDepartment_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_member_memberDepartment_fieldAccessorTable;
+      internal_static_apollo_member_MemberDepartment_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_member_MemberItem_descriptor;
   private static final 
@@ -20061,10 +20061,10 @@ public final class MemberClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_member_MemberData_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_apollo_member_MemberDepartment_descriptor;
+    internal_static_apollo_member_DepartmentData_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_apollo_member_MemberDepartment_fieldAccessorTable;
+      internal_static_apollo_member_DepartmentData_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_member_MemberListByDepartmentResponse_descriptor;
   private static final 
@@ -20097,7 +20097,7 @@ public final class MemberClass {
       "r_type_id\030\004 \001(\003\022\026\n\016member_post_id\030\005 \001(\003\022" +
       "\025\n\rmember_avatar\030\007 \001(\t\022\016\n\006remark\030\010 \001(\t\022\016" +
       "\n\006status\030\t \001(\003\022\017\n\007id_card\030\n \001(\t\022\017\n\007addre" +
-      "ss\030\013 \001(\t\"S\n\020memberDepartment\022\n\n\002id\030\001 \001(\003" +
+      "ss\030\013 \001(\t\"S\n\020MemberDepartment\022\n\n\002id\030\001 \001(\003" +
       "\022\032\n\022member_relation_id\030\002 \001(\003\022\027\n\017departme" +
       "nt_code\030\003 \001(\t\"\306\002\n\nMemberItem\022\013\n\003uid\030\001 \001(" +
       "\003\022\020\n\010username\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\r\n\005ema" +
@@ -20126,42 +20126,42 @@ public final class MemberClass {
       "\022\027\n\017department_code\030\003 \003(\t\022\021\n\tmember_id\030\004" +
       " \001(\003\022\023\n\013member_name\030\005 \001(\t\022\027\n\017department_" +
       "name\030\006 \001(\t\022\"\n\032department_attributes_code" +
-      "\030\t \001(\t\"\312\002\n\nMemberData\022\013\n\003uid\030\001 \001(\003\022\020\n\010us" +
+      "\030\t \001(\t\"\310\002\n\nMemberData\022\013\n\003uid\030\001 \001(\003\022\020\n\010us" +
       "ername\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\r\n\005email\030\004 \001(" +
       "\t\022\r\n\005phone\030\005 \001(\t\022\026\n\016member_type_id\030\006 \001(\003" +
       "\022\030\n\020member_type_name\030\007 \001(\t\022\026\n\016member_pos" +
-      "t_id\030\010 \001(\003\022\030\n\020member_post_name\030\t \001(\t\0224\n\013" +
-      "departments\030\n \003(\0132\037.apollo.member.Member" +
-      "Department\022\025\n\rmember_avatar\030\014 \001(\t\022\016\n\006rem" +
-      "ark\030\r \001(\t\022\016\n\006status\030\016 \001(\003\022\017\n\007id_card\030\017 \001" +
-      "(\t\022\017\n\007address\030\020 \001(\t\"D\n\020MemberDepartment\022" +
-      "\027\n\017department_code\030\n \001(\t\022\027\n\017department_n" +
-      "ame\030\013 \001(\t\"L\n\036MemberListByDepartmentRespo" +
-      "nse\022*\n\007members\030\001 \003(\0132\031.apollo.member.Mem" +
-      "berData\"@\n\023MemberDetailRequest\022\021\n\tmember" +
-      "_id\030\001 \001(\003\022\026\n\016mechanism_code\030\002 \001(\t2\235\006\n\rMe" +
-      "mberService\022\216\001\n\026MemberListByDepartment\022," +
-      ".apollo.member.MemberListByDepartmentReq" +
-      "uest\032-.apollo.member.MemberListByDepartm" +
-      "entResponse\"\027\202\323\344\223\002\021\022\017/v1/member/list\022\233\001\n" +
-      " MemberListByDepartmentAttributes\0226.apol" +
-      "lo.member.MemberListByDepartmentAttribut" +
-      "esRequest\032\033.apollo.member.ListResponse\"\"" +
-      "\202\323\344\223\002\034\022\032/v1/member/attributes_list\022\224\001\n\033M" +
-      "emberBindDepartmentAndType\0221.apollo.memb" +
-      "er.MemberBindDepartmentAndTypeRequest\032\026." +
-      "google.protobuf.Empty\"*\202\323\344\223\002$\"\037/v1/membe" +
-      "r/bind/department/type:\001*\022m\n\016MemberTypeL" +
-      "ist\022\026.google.protobuf.Empty\032%.apollo.mem" +
-      "ber.MemberTypeListResponse\"\034\202\323\344\223\002\026\022\024/v1/" +
-      "member/type_list\022m\n\016MemberPostList\022\026.goo" +
-      "gle.protobuf.Empty\032%.apollo.member.Membe" +
-      "rPostListResponse\"\034\202\323\344\223\002\026\022\024/v1/member/po" +
-      "st_list\022h\n\014MemberDetail\022\".apollo.member." +
-      "MemberDetailRequest\032\031.apollo.member.Memb" +
-      "erData\"\031\202\323\344\223\002\023\022\021/v1/member/detailBM\n\rapo" +
-      "llo.memberB\013MemberClassZ/gitlab.yzygs.co" +
-      "m/physician/idl/go/apollo/memberb\006proto3"
+      "t_id\030\010 \001(\003\022\030\n\020member_post_name\030\t \001(\t\0222\n\013" +
+      "departments\030\n \003(\0132\035.apollo.member.Depart" +
+      "mentData\022\025\n\rmember_avatar\030\014 \001(\t\022\016\n\006remar" +
+      "k\030\r \001(\t\022\016\n\006status\030\016 \001(\003\022\017\n\007id_card\030\017 \001(\t" +
+      "\022\017\n\007address\030\020 \001(\t\"B\n\016DepartmentData\022\027\n\017d" +
+      "epartment_code\030\n \001(\t\022\027\n\017department_name\030" +
+      "\013 \001(\t\"L\n\036MemberListByDepartmentResponse\022" +
+      "*\n\007members\030\001 \003(\0132\031.apollo.member.MemberD" +
+      "ata\"@\n\023MemberDetailRequest\022\021\n\tmember_id\030" +
+      "\001 \001(\003\022\026\n\016mechanism_code\030\002 \001(\t2\235\006\n\rMember" +
+      "Service\022\216\001\n\026MemberListByDepartment\022,.apo" +
+      "llo.member.MemberListByDepartmentRequest" +
+      "\032-.apollo.member.MemberListByDepartmentR" +
+      "esponse\"\027\202\323\344\223\002\021\022\017/v1/member/list\022\233\001\n Mem" +
+      "berListByDepartmentAttributes\0226.apollo.m" +
+      "ember.MemberListByDepartmentAttributesRe" +
+      "quest\032\033.apollo.member.ListResponse\"\"\202\323\344\223" +
+      "\002\034\022\032/v1/member/attributes_list\022\224\001\n\033Membe" +
+      "rBindDepartmentAndType\0221.apollo.member.M" +
+      "emberBindDepartmentAndTypeRequest\032\026.goog" +
+      "le.protobuf.Empty\"*\202\323\344\223\002$\"\037/v1/member/bi" +
+      "nd/department/type:\001*\022m\n\016MemberTypeList\022" +
+      "\026.google.protobuf.Empty\032%.apollo.member." +
+      "MemberTypeListResponse\"\034\202\323\344\223\002\026\022\024/v1/memb" +
+      "er/type_list\022m\n\016MemberPostList\022\026.google." +
+      "protobuf.Empty\032%.apollo.member.MemberPos" +
+      "tListResponse\"\034\202\323\344\223\002\026\022\024/v1/member/post_l" +
+      "ist\022h\n\014MemberDetail\022\".apollo.member.Memb" +
+      "erDetailRequest\032\031.apollo.member.MemberDa" +
+      "ta\"\031\202\323\344\223\002\023\022\021/v1/member/detailBM\n\rapollo." +
+      "memberB\013MemberClassZ/gitlab.yzygs.com/ph" +
+      "ysician/idl/go/apollo/memberb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -20189,11 +20189,11 @@ public final class MemberClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_member_MemberRelation_descriptor,
         new java.lang.String[] { "Id", "MechanismCode", "MemberId", "MemberTypeId", "MemberPostId", "MemberAvatar", "Remark", "Status", "IdCard", "Address", });
-    internal_static_apollo_member_memberDepartment_descriptor =
+    internal_static_apollo_member_MemberDepartment_descriptor =
       getDescriptor().getMessageTypes().get(3);
-    internal_static_apollo_member_memberDepartment_fieldAccessorTable = new
+    internal_static_apollo_member_MemberDepartment_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_member_memberDepartment_descriptor,
+        internal_static_apollo_member_MemberDepartment_descriptor,
         new java.lang.String[] { "Id", "MemberRelationId", "DepartmentCode", });
     internal_static_apollo_member_MemberItem_descriptor =
       getDescriptor().getMessageTypes().get(4);
@@ -20243,11 +20243,11 @@ public final class MemberClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_member_MemberData_descriptor,
         new java.lang.String[] { "Uid", "Username", "Name", "Email", "Phone", "MemberTypeId", "MemberTypeName", "MemberPostId", "MemberPostName", "Departments", "MemberAvatar", "Remark", "Status", "IdCard", "Address", });
-    internal_static_apollo_member_MemberDepartment_descriptor =
+    internal_static_apollo_member_DepartmentData_descriptor =
       getDescriptor().getMessageTypes().get(12);
-    internal_static_apollo_member_MemberDepartment_fieldAccessorTable = new
+    internal_static_apollo_member_DepartmentData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_apollo_member_MemberDepartment_descriptor,
+        internal_static_apollo_member_DepartmentData_descriptor,
         new java.lang.String[] { "DepartmentCode", "DepartmentName", });
     internal_static_apollo_member_MemberListByDepartmentResponse_descriptor =
       getDescriptor().getMessageTypes().get(13);
