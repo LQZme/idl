@@ -4601,7 +4601,7 @@ public final class MiniProgram {
 
     /**
      * <pre>
-     *挂号类型
+     *挂号类型名称
      * </pre>
      *
      * <code>string registration_type_name = 9;</code>
@@ -4610,7 +4610,7 @@ public final class MiniProgram {
     java.lang.String getRegistrationTypeName();
     /**
      * <pre>
-     *挂号类型
+     *挂号类型名称
      * </pre>
      *
      * <code>string registration_type_name = 9;</code>
@@ -4618,6 +4618,26 @@ public final class MiniProgram {
      */
     com.google.protobuf.ByteString
         getRegistrationTypeNameBytes();
+
+    /**
+     * <pre>
+     *挂号类型code
+     * </pre>
+     *
+     * <code>string registration_type_code = 12;</code>
+     * @return The registrationTypeCode.
+     */
+    java.lang.String getRegistrationTypeCode();
+    /**
+     * <pre>
+     *挂号类型code
+     * </pre>
+     *
+     * <code>string registration_type_code = 12;</code>
+     * @return The bytes for registrationTypeCode.
+     */
+    com.google.protobuf.ByteString
+        getRegistrationTypeCodeBytes();
 
     /**
      * <pre>
@@ -4670,6 +4690,7 @@ public final class MiniProgram {
       timeInfo_ = java.util.Collections.emptyList();
       period_ = "";
       registrationTypeName_ = "";
+      registrationTypeCode_ = "";
       roomName_ = "";
     }
 
@@ -5036,7 +5057,7 @@ public final class MiniProgram {
     private volatile java.lang.Object registrationTypeName_ = "";
     /**
      * <pre>
-     *挂号类型
+     *挂号类型名称
      * </pre>
      *
      * <code>string registration_type_name = 9;</code>
@@ -5057,7 +5078,7 @@ public final class MiniProgram {
     }
     /**
      * <pre>
-     *挂号类型
+     *挂号类型名称
      * </pre>
      *
      * <code>string registration_type_name = 9;</code>
@@ -5072,6 +5093,53 @@ public final class MiniProgram {
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         registrationTypeName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int REGISTRATION_TYPE_CODE_FIELD_NUMBER = 12;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object registrationTypeCode_ = "";
+    /**
+     * <pre>
+     *挂号类型code
+     * </pre>
+     *
+     * <code>string registration_type_code = 12;</code>
+     * @return The registrationTypeCode.
+     */
+    @java.lang.Override
+    public java.lang.String getRegistrationTypeCode() {
+      java.lang.Object ref = registrationTypeCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        registrationTypeCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *挂号类型code
+     * </pre>
+     *
+     * <code>string registration_type_code = 12;</code>
+     * @return The bytes for registrationTypeCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRegistrationTypeCodeBytes() {
+      java.lang.Object ref = registrationTypeCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        registrationTypeCode_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -5187,6 +5255,9 @@ public final class MiniProgram {
       if (java.lang.Float.floatToRawIntBits(price_) != 0) {
         output.writeFloat(11, price_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(registrationTypeCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, registrationTypeCode_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -5232,6 +5303,9 @@ public final class MiniProgram {
         size += com.google.protobuf.CodedOutputStream
           .computeFloatSize(11, price_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(registrationTypeCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, registrationTypeCode_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -5265,6 +5339,8 @@ public final class MiniProgram {
           != other.getTotalTicket()) return false;
       if (!getRegistrationTypeName()
           .equals(other.getRegistrationTypeName())) return false;
+      if (!getRegistrationTypeCode()
+          .equals(other.getRegistrationTypeCode())) return false;
       if (!getRoomName()
           .equals(other.getRoomName())) return false;
       if (java.lang.Float.floatToIntBits(getPrice())
@@ -5302,6 +5378,8 @@ public final class MiniProgram {
           getTotalTicket());
       hash = (37 * hash) + REGISTRATION_TYPE_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getRegistrationTypeName().hashCode();
+      hash = (37 * hash) + REGISTRATION_TYPE_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRegistrationTypeCode().hashCode();
       hash = (37 * hash) + ROOM_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getRoomName().hashCode();
       hash = (37 * hash) + PRICE_FIELD_NUMBER;
@@ -5453,6 +5531,7 @@ public final class MiniProgram {
         period_ = "";
         totalTicket_ = 0L;
         registrationTypeName_ = "";
+        registrationTypeCode_ = "";
         roomName_ = "";
         price_ = 0F;
         return this;
@@ -5526,9 +5605,12 @@ public final class MiniProgram {
           result.registrationTypeName_ = registrationTypeName_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.roomName_ = roomName_;
+          result.registrationTypeCode_ = registrationTypeCode_;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.roomName_ = roomName_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
           result.price_ = price_;
         }
       }
@@ -5641,9 +5723,14 @@ public final class MiniProgram {
           bitField0_ |= 0x00000100;
           onChanged();
         }
+        if (!other.getRegistrationTypeCode().isEmpty()) {
+          registrationTypeCode_ = other.registrationTypeCode_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
         if (!other.getRoomName().isEmpty()) {
           roomName_ = other.roomName_;
-          bitField0_ |= 0x00000200;
+          bitField0_ |= 0x00000400;
           onChanged();
         }
         if (other.getPrice() != 0F) {
@@ -5730,14 +5817,19 @@ public final class MiniProgram {
               } // case 74
               case 82: {
                 roomName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 82
               case 93: {
                 price_ = input.readFloat();
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00000800;
                 break;
               } // case 93
+              case 98: {
+                registrationTypeCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6594,7 +6686,7 @@ public final class MiniProgram {
       private java.lang.Object registrationTypeName_ = "";
       /**
        * <pre>
-       *挂号类型
+       *挂号类型名称
        * </pre>
        *
        * <code>string registration_type_name = 9;</code>
@@ -6614,7 +6706,7 @@ public final class MiniProgram {
       }
       /**
        * <pre>
-       *挂号类型
+       *挂号类型名称
        * </pre>
        *
        * <code>string registration_type_name = 9;</code>
@@ -6635,7 +6727,7 @@ public final class MiniProgram {
       }
       /**
        * <pre>
-       *挂号类型
+       *挂号类型名称
        * </pre>
        *
        * <code>string registration_type_name = 9;</code>
@@ -6652,7 +6744,7 @@ public final class MiniProgram {
       }
       /**
        * <pre>
-       *挂号类型
+       *挂号类型名称
        * </pre>
        *
        * <code>string registration_type_name = 9;</code>
@@ -6666,7 +6758,7 @@ public final class MiniProgram {
       }
       /**
        * <pre>
-       *挂号类型
+       *挂号类型名称
        * </pre>
        *
        * <code>string registration_type_name = 9;</code>
@@ -6679,6 +6771,98 @@ public final class MiniProgram {
         checkByteStringIsUtf8(value);
         registrationTypeName_ = value;
         bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object registrationTypeCode_ = "";
+      /**
+       * <pre>
+       *挂号类型code
+       * </pre>
+       *
+       * <code>string registration_type_code = 12;</code>
+       * @return The registrationTypeCode.
+       */
+      public java.lang.String getRegistrationTypeCode() {
+        java.lang.Object ref = registrationTypeCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          registrationTypeCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *挂号类型code
+       * </pre>
+       *
+       * <code>string registration_type_code = 12;</code>
+       * @return The bytes for registrationTypeCode.
+       */
+      public com.google.protobuf.ByteString
+          getRegistrationTypeCodeBytes() {
+        java.lang.Object ref = registrationTypeCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          registrationTypeCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *挂号类型code
+       * </pre>
+       *
+       * <code>string registration_type_code = 12;</code>
+       * @param value The registrationTypeCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRegistrationTypeCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        registrationTypeCode_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *挂号类型code
+       * </pre>
+       *
+       * <code>string registration_type_code = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRegistrationTypeCode() {
+        registrationTypeCode_ = getDefaultInstance().getRegistrationTypeCode();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *挂号类型code
+       * </pre>
+       *
+       * <code>string registration_type_code = 12;</code>
+       * @param value The bytes for registrationTypeCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRegistrationTypeCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        registrationTypeCode_ = value;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -6738,7 +6922,7 @@ public final class MiniProgram {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         roomName_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -6752,7 +6936,7 @@ public final class MiniProgram {
        */
       public Builder clearRoomName() {
         roomName_ = getDefaultInstance().getRoomName();
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;
       }
@@ -6770,7 +6954,7 @@ public final class MiniProgram {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         roomName_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -6800,7 +6984,7 @@ public final class MiniProgram {
       public Builder setPrice(float value) {
 
         price_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -6813,7 +6997,7 @@ public final class MiniProgram {
        * @return This builder for chaining.
        */
       public Builder clearPrice() {
-        bitField0_ = (bitField0_ & ~0x00000400);
+        bitField0_ = (bitField0_ & ~0x00000800);
         price_ = 0F;
         onChanged();
         return this;
@@ -10390,47 +10574,48 @@ public final class MiniProgram {
       "tParams\022\026\n\016mechanism_code\030\001 \001(\t\022\027\n\017depar" +
       "tment_code\030\002 \001(\t\022\023\n\013select_data\030\003 \001(\t\"I\n" +
       "\021GetTicketResponse\0224\n\013ticket_info\030\001 \003(\0132" +
-      "\037.hestia.mini_program.TicketInfo\"\223\002\n\nTic" +
+      "\037.hestia.mini_program.TicketInfo\"\263\002\n\nTic" +
       "ketInfo\022\023\n\013doctor_code\030\001 \001(\t\022\023\n\013doctor_n" +
       "ame\030\002 \001(\t\022\017\n\007postion\030\003 \001(\t\022\023\n\013doctor_des" +
       "c\030\004 \001(\t\022\025\n\rdoctor_avatar\030\005 \001(\t\0226\n\ttime_i" +
       "nfo\030\006 \003(\0132#.hestia.mini_program.TickerTi" +
       "meInfo\022\016\n\006period\030\007 \001(\t\022\024\n\014total_ticket\030\010" +
-      " \001(\003\022\036\n\026registration_type_name\030\t \001(\t\022\021\n\t" +
-      "room_name\030\n \001(\t\022\r\n\005price\030\013 \001(\002\"F\n\016Ticker" +
-      "TimeInfo\022\022\n\nstart_time\030\001 \001(\t\022\020\n\010end_time" +
-      "\030\002 \001(\t\022\016\n\006number\030\003 \001(\003\"q\n\030GetDateRangeTi" +
-      "cketParams\022\026\n\016mechanism_code\030\001 \001(\t\022\027\n\017de" +
-      "partment_code\030\002 \001(\t\022\022\n\nstart_time\030\003 \001(\t\022" +
-      "\020\n\010end_time\030\004 \001(\t\"V\n\032GetDateRangeTicketR" +
-      "esponse\0228\n\013rest_ticket\030\001 \003(\0132#.hestia.mi" +
-      "ni_program.DateRestTicket\"/\n\016DateRestTic" +
-      "ket\022\014\n\004date\030\001 \001(\t\022\017\n\007is_rest\030\002 \001(\0102\225\007\n\022M" +
-      "iniProgramService\022c\n\005Login\022 .hestia.mini" +
-      "_program.LoginParams\032\".hestia.mini_progr" +
-      "am.LoginResponse\"\024\202\323\344\223\002\016\"\t/v1/login:\001*\022Q" +
-      "\n\010LoginOut\022\026.google.protobuf.Empty\032\026.goo" +
-      "gle.protobuf.Empty\"\025\202\323\344\223\002\017\022\r/v1/login_ou" +
-      "t\022j\n\010UserInfo\022#.hestia.mini_program.User" +
-      "InfoParams\032$.data.medical.TMedicalRecord" +
-      "UserInfo\"\023\202\323\344\223\002\r\"\010/v1/user:\001*\022q\n\016QueryCh" +
-      "eckList\022\".device.ClinicCheckQueryDtoRequ" +
-      "est\032#.device.CheckInfoListVoPageResponse" +
-      "\"\026\202\323\344\223\002\020\022\016/v1/check_list\022`\n\rGetReportInf" +
-      "o\022\034.data.medical.GetListRequest\032\035.data.m" +
-      "edical.GetListResponse\"\022\202\323\344\223\002\014\022\n/v1/repo" +
-      "rt\022m\n\tGetTicket\022$.hestia.mini_program.Ge" +
-      "tTicketParams\032&.hestia.mini_program.GetT" +
-      "icketResponse\"\022\202\323\344\223\002\014\022\n/v1/ticket\022\216\001\n\022Ge" +
-      "tDateRangeTicket\022-.hestia.mini_program.G" +
-      "etDateRangeTicketParams\032/.hestia.mini_pr" +
-      "ogram.GetDateRangeTicketResponse\"\030\202\323\344\223\002\022" +
-      "\022\020/v1/range/ticket\022\205\001\n\014GetMechanism\022-.ap" +
-      "ollo.mechanism_info.GetMechanismInfoPara" +
-      "ms\032/.apollo.mechanism_info.GetMechanismI" +
-      "nfoResponse\"\025\202\323\344\223\002\017\022\r/v1/mechanismB7Z5gi" +
-      "tlab.yzygs.com/physician/idl/go/hestia/m" +
-      "ini_programb\006proto3"
+      " \001(\003\022\036\n\026registration_type_name\030\t \001(\t\022\036\n\026" +
+      "registration_type_code\030\014 \001(\t\022\021\n\troom_nam" +
+      "e\030\n \001(\t\022\r\n\005price\030\013 \001(\002\"F\n\016TickerTimeInfo" +
+      "\022\022\n\nstart_time\030\001 \001(\t\022\020\n\010end_time\030\002 \001(\t\022\016" +
+      "\n\006number\030\003 \001(\003\"q\n\030GetDateRangeTicketPara" +
+      "ms\022\026\n\016mechanism_code\030\001 \001(\t\022\027\n\017department" +
+      "_code\030\002 \001(\t\022\022\n\nstart_time\030\003 \001(\t\022\020\n\010end_t" +
+      "ime\030\004 \001(\t\"V\n\032GetDateRangeTicketResponse\022" +
+      "8\n\013rest_ticket\030\001 \003(\0132#.hestia.mini_progr" +
+      "am.DateRestTicket\"/\n\016DateRestTicket\022\014\n\004d" +
+      "ate\030\001 \001(\t\022\017\n\007is_rest\030\002 \001(\0102\225\007\n\022MiniProgr" +
+      "amService\022c\n\005Login\022 .hestia.mini_program" +
+      ".LoginParams\032\".hestia.mini_program.Login" +
+      "Response\"\024\202\323\344\223\002\016\"\t/v1/login:\001*\022Q\n\010LoginO" +
+      "ut\022\026.google.protobuf.Empty\032\026.google.prot" +
+      "obuf.Empty\"\025\202\323\344\223\002\017\022\r/v1/login_out\022j\n\010Use" +
+      "rInfo\022#.hestia.mini_program.UserInfoPara" +
+      "ms\032$.data.medical.TMedicalRecordUserInfo" +
+      "\"\023\202\323\344\223\002\r\"\010/v1/user:\001*\022q\n\016QueryCheckList\022" +
+      "\".device.ClinicCheckQueryDtoRequest\032#.de" +
+      "vice.CheckInfoListVoPageResponse\"\026\202\323\344\223\002\020" +
+      "\022\016/v1/check_list\022`\n\rGetReportInfo\022\034.data" +
+      ".medical.GetListRequest\032\035.data.medical.G" +
+      "etListResponse\"\022\202\323\344\223\002\014\022\n/v1/report\022m\n\tGe" +
+      "tTicket\022$.hestia.mini_program.GetTicketP" +
+      "arams\032&.hestia.mini_program.GetTicketRes" +
+      "ponse\"\022\202\323\344\223\002\014\022\n/v1/ticket\022\216\001\n\022GetDateRan" +
+      "geTicket\022-.hestia.mini_program.GetDateRa" +
+      "ngeTicketParams\032/.hestia.mini_program.Ge" +
+      "tDateRangeTicketResponse\"\030\202\323\344\223\002\022\022\020/v1/ra" +
+      "nge/ticket\022\205\001\n\014GetMechanism\022-.apollo.mec" +
+      "hanism_info.GetMechanismInfoParams\032/.apo" +
+      "llo.mechanism_info.GetMechanismInfoRespo" +
+      "nse\"\025\202\323\344\223\002\017\022\r/v1/mechanismB7Z5gitlab.yzy" +
+      "gs.com/physician/idl/go/hestia/mini_prog" +
+      "ramb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10478,7 +10663,7 @@ public final class MiniProgram {
     internal_static_hestia_mini_program_TicketInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_mini_program_TicketInfo_descriptor,
-        new java.lang.String[] { "DoctorCode", "DoctorName", "Postion", "DoctorDesc", "DoctorAvatar", "TimeInfo", "Period", "TotalTicket", "RegistrationTypeName", "RoomName", "Price", });
+        new java.lang.String[] { "DoctorCode", "DoctorName", "Postion", "DoctorDesc", "DoctorAvatar", "TimeInfo", "Period", "TotalTicket", "RegistrationTypeName", "RegistrationTypeCode", "RoomName", "Price", });
     internal_static_hestia_mini_program_TickerTimeInfo_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_hestia_mini_program_TickerTimeInfo_fieldAccessorTable = new

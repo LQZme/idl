@@ -2033,7 +2033,11 @@
         },
         "registration_type_name": {
           "type": "string",
-          "title": "挂号类型"
+          "title": "挂号类型名称"
+        },
+        "registration_type_code": {
+          "type": "string",
+          "title": "挂号类型code"
         },
         "room_name": {
           "type": "string",

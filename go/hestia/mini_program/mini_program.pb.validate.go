@@ -713,6 +713,8 @@ func (m *TicketInfo) validate(all bool) error {
 
 	// no validation rules for RegistrationTypeName
 
+	// no validation rules for RegistrationTypeCode
+
 	// no validation rules for RoomName
 
 	// no validation rules for Price

@@ -44625,8 +44625,12 @@
 					"title": "价格",
 					"type": "number"
 				},
+				"registration_type_code": {
+					"title": "挂号类型code",
+					"type": "string"
+				},
 				"registration_type_name": {
-					"title": "挂号类型",
+					"title": "挂号类型名称",
 					"type": "string"
 				},
 				"room_name": {
