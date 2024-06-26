@@ -390,9 +390,9 @@ message OrderPageResponse {
     // 手机号
     string desensitizationPhone = 12;
     // 付款状态
-    int32 payment_status = 13;
+    int32 pay_status = 13;
     // 付款状态描述
-    string paymentStatusShow = 14;
+    string payStatusShow = 14;
   }
 }
 
