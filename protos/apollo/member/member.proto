@@ -46,6 +46,12 @@ service MemberService {
 		};
 	};
 
+	//用户详情
+	rpc MemberDetail (MemberDetailRequest) returns (MemberData) {
+		option (google.api.http) = {
+			get: "/v1/member/detail"
+		};
+	};
 }
 
 // 用户类别表
@@ -163,4 +169,9 @@ message MemberDepartment {
 
 message MemberListByDepartmentResponse {
 	repeated MemberData members  = 1;	// 用户关系列表
+}
+
+message MemberDetailRequest {
+	int64 member_id = 1;	// 用户ID
+	string mechanism_code = 2; // 机构code
 }
