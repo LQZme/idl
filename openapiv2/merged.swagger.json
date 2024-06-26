@@ -44112,6 +44112,92 @@
 			},
 			"type": "object"
 		},
+		"memberMemberData": {
+			"properties": {
+				"address": {
+					"title": "地址",
+					"type": "string"
+				},
+				"departments": {
+					"items": {
+						"$ref": "#/definitions/memberMemberDepartment",
+						"type": "object"
+					},
+					"title": "科室",
+					"type": "array"
+				},
+				"email": {
+					"title": "用户邮箱",
+					"type": "string"
+				},
+				"id_card": {
+					"title": "身份证",
+					"type": "string"
+				},
+				"member_avatar": {
+					"title": "用户头像",
+					"type": "string"
+				},
+				"member_post_id": {
+					"format": "int64",
+					"title": "用户职务ID",
+					"type": "string"
+				},
+				"member_post_name": {
+					"title": "用户职务名称",
+					"type": "string"
+				},
+				"member_type_id": {
+					"format": "int64",
+					"title": "用户类型ID",
+					"type": "string"
+				},
+				"member_type_name": {
+					"title": "用户类型名称",
+					"type": "string"
+				},
+				"name": {
+					"title": "用户昵称",
+					"type": "string"
+				},
+				"phone": {
+					"title": "用户手机号",
+					"type": "string"
+				},
+				"remark": {
+					"title": "用户简介",
+					"type": "string"
+				},
+				"status": {
+					"format": "int64",
+					"title": "状态",
+					"type": "string"
+				},
+				"uid": {
+					"format": "int64",
+					"title": "用户ID",
+					"type": "string"
+				},
+				"username": {
+					"title": "用户username",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"memberMemberDepartment": {
+			"properties": {
+				"department_code": {
+					"title": "科室code",
+					"type": "string"
+				},
+				"department_name": {
+					"title": "科室名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"memberMemberItem": {
 			"properties": {
 				"address": {
@@ -44189,7 +44275,7 @@
 			"properties": {
 				"members": {
 					"items": {
-						"$ref": "#/definitions/memberMemberItem",
+						"$ref": "#/definitions/memberMemberData",
 						"type": "object"
 					},
 					"title": "用户关系列表",

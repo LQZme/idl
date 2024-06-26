@@ -273,6 +273,92 @@
         }
       }
     },
+    "memberMemberData": {
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "format": "int64",
+          "title": "用户ID"
+        },
+        "username": {
+          "type": "string",
+          "title": "用户username"
+        },
+        "name": {
+          "type": "string",
+          "title": "用户昵称"
+        },
+        "email": {
+          "type": "string",
+          "title": "用户邮箱"
+        },
+        "phone": {
+          "type": "string",
+          "title": "用户手机号"
+        },
+        "member_type_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "用户类型ID"
+        },
+        "member_type_name": {
+          "type": "string",
+          "title": "用户类型名称"
+        },
+        "member_post_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "用户职务ID"
+        },
+        "member_post_name": {
+          "type": "string",
+          "title": "用户职务名称"
+        },
+        "departments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/memberMemberDepartment"
+          },
+          "title": "科室"
+        },
+        "member_avatar": {
+          "type": "string",
+          "title": "用户头像"
+        },
+        "remark": {
+          "type": "string",
+          "title": "用户简介"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态"
+        },
+        "id_card": {
+          "type": "string",
+          "title": "身份证"
+        },
+        "address": {
+          "type": "string",
+          "title": "地址"
+        }
+      }
+    },
+    "memberMemberDepartment": {
+      "type": "object",
+      "properties": {
+        "department_code": {
+          "type": "string",
+          "title": "科室code"
+        },
+        "department_name": {
+          "type": "string",
+          "title": "科室名称"
+        }
+      }
+    },
     "memberMemberItem": {
       "type": "object",
       "properties": {
@@ -353,7 +439,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/memberMemberItem"
+            "$ref": "#/definitions/memberMemberData"
           },
           "title": "用户关系列表"
         }
