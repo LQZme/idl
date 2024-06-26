@@ -1,6 +1,6 @@
 syntax = "proto3";
 ////西医算法结构
-package infrared_v2_algorithm;
+package headFace_algorithm;
 
 option go_package = "gitlab.yzygs.com/physician/idl/go/algo/headFace_algorithm";
 option java_package = "headFace_algorithm";
