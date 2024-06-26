@@ -21951,6 +21951,10 @@
 		},
 		"PaymentOrderPrintDataResponsePrescriptionPrintData": {
 			"properties": {
+				"audit_user": {
+					"title": "审核人",
+					"type": "string"
+				},
 				"daily_dosage": {
 					"format": "int64",
 					"title": "每日剂数",
@@ -21961,8 +21965,16 @@
 					"title": "分几次服用",
 					"type": "string"
 				},
+				"deliver_user": {
+					"title": "发药人",
+					"type": "string"
+				},
 				"desc": {
 					"title": "处方说明",
+					"type": "string"
+				},
+				"dispense_user": {
+					"title": "调配人",
 					"type": "string"
 				},
 				"dosage_total": {

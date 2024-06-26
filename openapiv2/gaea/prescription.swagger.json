@@ -392,6 +392,18 @@
         "mechanism_code": {
           "type": "string",
           "title": "机构code"
+        },
+        "dispense_user": {
+          "type": "string",
+          "title": "调配人"
+        },
+        "audit_user": {
+          "type": "string",
+          "title": "审核人"
+        },
+        "deliver_user": {
+          "type": "string",
+          "title": "发药人"
         }
       }
     },
