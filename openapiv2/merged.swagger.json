@@ -17615,6 +17615,38 @@
 				]
 			}
 		},
+		"/v1/patient/relationship/verify": {
+			"get": {
+				"operationId": "PatientRelationshipService_VerifyPhoneBinding",
+				"parameters": [
+					{
+						"description": "手机号",
+						"in": "query",
+						"name": "phone",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/patientVerifyPhoneBindingResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "校验患者手机号绑定",
+				"tags": [
+					"PatientRelationshipService"
+				]
+			}
+		},
 		"/v1/payment/prescription/print/{prescription_no}": {
 			"get": {
 				"operationId": "PrescriptionService_GetPaymentOrderPrintData",
@@ -45817,6 +45849,15 @@
 				"updater": {
 					"title": "更新人",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"patientVerifyPhoneBindingResponse": {
+			"properties": {
+				"verify_status": {
+					"title": "验证状态",
+					"type": "boolean"
 				}
 			},
 			"type": "object"

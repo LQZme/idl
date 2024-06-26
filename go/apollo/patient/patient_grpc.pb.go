@@ -232,6 +232,8 @@ type PatientRelationshipServiceClient interface {
 	UpdatePatientRelationship(ctx context.Context, in *UpdateRelationshipRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取患者关系列表
 	ListPatientRelationship(ctx context.Context, in *ListPatientRelationshipRequest, opts ...grpc.CallOption) (*ListPatientRelationshipResponse, error)
+	// 校验患者手机号绑定
+	VerifyPhoneBinding(ctx context.Context, in *VerifyPhoneBindingRequest, opts ...grpc.CallOption) (*VerifyPhoneBindingResponse, error)
 }
 
 type patientRelationshipServiceClient struct {
@@ -278,6 +280,15 @@ func (c *patientRelationshipServiceClient) ListPatientRelationship(ctx context.C
 	return out, nil
 }
 
+func (c *patientRelationshipServiceClient) VerifyPhoneBinding(ctx context.Context, in *VerifyPhoneBindingRequest, opts ...grpc.CallOption) (*VerifyPhoneBindingResponse, error) {
+	out := new(VerifyPhoneBindingResponse)
+	err := c.cc.Invoke(ctx, "/apollo.patient.PatientRelationshipService/VerifyPhoneBinding", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // PatientRelationshipServiceServer is the server API for PatientRelationshipService service.
 // All implementations must embed UnimplementedPatientRelationshipServiceServer
 // for forward compatibility
@@ -289,6 +300,8 @@ type PatientRelationshipServiceServer interface {
 	UpdatePatientRelationship(context.Context, *UpdateRelationshipRequest) (*emptypb.Empty, error)
 	// 获取患者关系列表
 	ListPatientRelationship(context.Context, *ListPatientRelationshipRequest) (*ListPatientRelationshipResponse, error)
+	// 校验患者手机号绑定
+	VerifyPhoneBinding(context.Context, *VerifyPhoneBindingRequest) (*VerifyPhoneBindingResponse, error)
 	mustEmbedUnimplementedPatientRelationshipServiceServer()
 }
 
@@ -307,6 +320,9 @@ func (UnimplementedPatientRelationshipServiceServer) UpdatePatientRelationship(c
 }
 func (UnimplementedPatientRelationshipServiceServer) ListPatientRelationship(context.Context, *ListPatientRelationshipRequest) (*ListPatientRelationshipResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ListPatientRelationship not implemented")
+}
+func (UnimplementedPatientRelationshipServiceServer) VerifyPhoneBinding(context.Context, *VerifyPhoneBindingRequest) (*VerifyPhoneBindingResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method VerifyPhoneBinding not implemented")
 }
 func (UnimplementedPatientRelationshipServiceServer) mustEmbedUnimplementedPatientRelationshipServiceServer() {
 }
@@ -394,6 +410,24 @@ func _PatientRelationshipService_ListPatientRelationship_Handler(srv interface{}
 	return interceptor(ctx, in, info, handler)
 }
 
+func _PatientRelationshipService_VerifyPhoneBinding_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(VerifyPhoneBindingRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PatientRelationshipServiceServer).VerifyPhoneBinding(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.patient.PatientRelationshipService/VerifyPhoneBinding",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PatientRelationshipServiceServer).VerifyPhoneBinding(ctx, req.(*VerifyPhoneBindingRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // PatientRelationshipService_ServiceDesc is the grpc.ServiceDesc for PatientRelationshipService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -416,6 +450,10 @@ var PatientRelationshipService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "ListPatientRelationship",
 			Handler:    _PatientRelationshipService_ListPatientRelationship_Handler,
+		},
+		{
+			MethodName: "VerifyPhoneBinding",
+			Handler:    _PatientRelationshipService_VerifyPhoneBinding_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

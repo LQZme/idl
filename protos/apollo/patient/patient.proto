@@ -53,6 +53,13 @@ service PatientRelationshipService {
     };
   };
 
+  // 校验患者手机号绑定
+  rpc VerifyPhoneBinding(VerifyPhoneBindingRequest) returns(VerifyPhoneBindingResponse) {
+    option (google.api.http) = {
+      get: "/v1/patient/relationship/verify"
+    };
+  };
+
 }
 
 
@@ -150,6 +157,14 @@ message ListPatientRelationshipRequest{
 message ListPatientRelationshipResponse{
   int64 total = 1;
   repeated PatientRelationshipInfo items = 2; //患者关系列表
+}
+
+message VerifyPhoneBindingRequest{
+  string phone = 1; //手机号
+}
+
+message VerifyPhoneBindingResponse{
+  bool verify_status = 1; //验证状态
 }
 
 message ListRequest {
