@@ -28999,22 +28999,6 @@
 					"title": "药品-药房详细信息 list",
 					"type": "array"
 				},
-				"medicamentCode": {
-					"title": "药品编码",
-					"type": "string"
-				},
-				"medicamentName": {
-					"title": "药品名称",
-					"type": "string"
-				},
-				"medicamentType": {
-					"title": "药品类型",
-					"type": "string"
-				},
-				"medicamentTypeStr": {
-					"title": "药品类型-中文名称",
-					"type": "string"
-				},
 				"residueStock": {
 					"title": "剩余库存",
 					"type": "string"
@@ -29023,10 +29007,6 @@
 					"format": "int32",
 					"title": "总条数",
 					"type": "integer"
-				},
-				"unit": {
-					"title": "单位",
-					"type": "string"
 				}
 			},
 			"type": "object"
@@ -29312,6 +29292,10 @@
 					"title": "批次号",
 					"type": "string"
 				},
+				"businessNo": {
+					"title": "单号",
+					"type": "string"
+				},
 				"createTime": {
 					"title": "时间",
 					"type": "string"
@@ -29320,24 +29304,24 @@
 					"title": "药房",
 					"type": "string"
 				},
-				"num": {
-					"title": "数量",
-					"type": "string"
-				},
-				"oddNumbers": {
-					"title": "单号",
-					"type": "string"
-				},
-				"typeStr": {
+				"flowAction": {
 					"title": "类型",
 					"type": "string"
 				},
-				"unitBuyingPrice": {
-					"title": "采购金额",
+				"flowActionStr": {
+					"title": "类型中文名称",
 					"type": "string"
 				},
-				"unitSalePrice": {
+				"quantity": {
+					"title": "数量",
+					"type": "string"
+				},
+				"salePrice": {
 					"title": "零售金额",
+					"type": "string"
+				},
+				"storePrice": {
+					"title": "采购金额",
 					"type": "string"
 				}
 			},
