@@ -537,6 +537,9 @@
         "content": {
           "type": "string",
           "title": "content 脑卒中/乳腺初始化结构数据"
+        },
+        "score": {
+          "type": "string"
         }
       },
       "title": "检查记录信息"
@@ -774,6 +777,10 @@
         "content": {
           "type": "string",
           "title": "content 脑卒中/乳腺初始化结构数据"
+        },
+        "score": {
+          "type": "string",
+          "title": "检查得分"
         }
       },
       "title": "检查记录信息"

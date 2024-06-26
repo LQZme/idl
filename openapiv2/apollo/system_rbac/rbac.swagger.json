@@ -1053,8 +1053,12 @@
           "type": "string",
           "title": "地址"
         },
-        "clinic": {
-          "$ref": "#/definitions/system_rbacUserClinic"
+        "clinics": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/system_rbacUserClinic"
+          }
         }
       }
     },

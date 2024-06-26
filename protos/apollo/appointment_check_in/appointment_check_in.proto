@@ -9,6 +9,7 @@ import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "apollo/medical_record/medical_record.proto";
 import "apollo/doctor_schedule/doctor_schedule.proto";
+import "zeus/patient/patient.proto";
 import "data/TMedicalRecordUserInfo.proto";
 
 service AppointmentCheckInService {
@@ -94,6 +95,8 @@ message ListRequest {
 message ListOwnRequest {
   int64 appointment_status = 1; // 预约状态：0全部 1已预约 2已签到 -1已取消
   string patient_id = 2; // 患者id
+  string expected_start_time = 3; // 到诊开始时间
+  string expected_end_time = 4; // 到诊结束时间
 }
 
 message ListResponse {
@@ -146,8 +149,8 @@ message AppointmentCheckIn {
 
 message CreateRequest {
   int64 appointment_id = 1;
-  data.medical.TMedicalRecordUserInfo register_info = 20; // 挂号人
-  data.medical.TMedicalRecordUserInfo patient_info = 2; // 患者信息
+  zeus.patient.PatientArchives register_info = 20; // 挂号人
+  zeus.patient.PatientArchives patient_info = 2; // 患者信息
   string expected_arrival_time = 3; // 预计到诊时间
   string dept_id = 4; // 就诊科室id
   string dept_name = 17; // 就诊科室名称
@@ -220,7 +223,6 @@ message IsAppointmentSchedulingRequest {
   string doctor_code = 3; // 医生id
   string effective_date = 4; // 生效日期
   repeated string effective_time_period = 5; // 生效时间段
-  repeated string weekday = 6; // 周几
 }
 
 message GetByDoctorRequest {

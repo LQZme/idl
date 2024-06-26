@@ -1,0 +1,35 @@
+syntax = "proto3";
+
+package thallo;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/thallo/disease";
+option java_package = "thallo";
+option java_outer_classname = "ThalloDisease";
+
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service DiseaseDictService{
+
+  //国标疾病列表
+  rpc DiseaseDictList(DiseaseDictListRequest) returns(DiseaseDictListResponse) {
+    option (google.api.http) = {
+      get: "/v1/disease/dict/list"
+    };
+  };
+}
+
+message DiseaseDictListRequest{
+  string keyWord = 1;
+}
+
+message DiseaseDictListResponse{
+
+  repeated DiseaseList list = 1;
+
+  message DiseaseList{
+    string name = 1;
+    string code = 2;
+  }
+}
+

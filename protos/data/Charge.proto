@@ -52,9 +52,9 @@ service ChargeService {
    }
 
   //打印凭条
-  rpc PrintingTCharge(PrintingTChargeRequest) returns (PrintingResponse){
+  rpc outputTCharge(OutputTChargeRequest) returns (OutputResponse){
     option (google.api.http) = {
-      get: "/v1/charge/printing"
+      get: "/v1/charge/outputContent"
     };
   }
 }
@@ -72,7 +72,7 @@ message GetTChargeRequest{
   string orderId = 1;
 }
 
-message PrintingTChargeRequest{
+message OutputTChargeRequest{
   string paymentId = 1;
 }
 
@@ -86,7 +86,7 @@ message ChargeResponse{
   string orderId=3;
 }
 
-message PrintingResponse{
+message OutputResponse{
   //缴费单列表
   repeated TCharge charge = 1;
   //姓名

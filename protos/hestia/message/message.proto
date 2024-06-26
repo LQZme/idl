@@ -86,10 +86,11 @@ message MessageSms {
   string content = 3; // 内容
   string notice_time = 4; // 通知时间
   string send_time = 5; // 发送时间
-  string template_code = 6; // 扩展信息
-  string business_uuid = 7; // 业务方id
-  string create_time = 8;
-  string update_time = 9;
+  string template_code = 6; // 短信code
+  string template_params = 7; // 短信参数
+  string business_uuid = 8; // 业务方id
+  string create_time = 9;
+  string update_time = 10;
 }
 
 message MessageMQ {
@@ -104,6 +105,7 @@ message MessageMQ {
 
 message SMSExtra {
   string template_code = 1; // 短信模板编码
+  string template_params = 2; // 模板变量
 }
 
 message GetMessageRequest {

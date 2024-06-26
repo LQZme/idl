@@ -376,77 +376,9 @@
           "type": "string",
           "title": "身份证号"
         },
-        "card_type": {
-          "type": "string",
-          "title": "证件类型"
-        },
-        "nation": {
-          "type": "string",
-          "title": "民族"
-        },
-        "marry_status": {
-          "type": "string",
-          "title": "婚姻状况"
-        },
-        "contact": {
-          "type": "string",
-          "title": "联系人"
-        },
-        "relationship": {
-          "type": "string",
-          "title": "关系"
-        },
-        "contact_phone": {
-          "type": "string",
-          "title": "联系人电话"
-        },
-        "education": {
-          "type": "string",
-          "title": "文化程度"
-        },
         "occupation": {
           "type": "string",
           "title": "职业"
-        },
-        "work_unit": {
-          "type": "string",
-          "title": "工作单位"
-        },
-        "birth_place": {
-          "type": "string",
-          "title": "出生地"
-        },
-        "hometown": {
-          "type": "string",
-          "title": "籍贯"
-        },
-        "current_address": {
-          "type": "string",
-          "title": "现地址"
-        },
-        "current_address_add": {
-          "type": "string",
-          "title": "现地址(补充)"
-        },
-        "hometown_address": {
-          "type": "string",
-          "title": "户籍地址"
-        },
-        "hometown_address_add": {
-          "type": "string",
-          "title": "户籍地址（补充）"
-        },
-        "address_type": {
-          "type": "string",
-          "title": "常住类型"
-        },
-        "nationality": {
-          "type": "string",
-          "title": "国籍"
-        },
-        "email": {
-          "type": "string",
-          "title": "邮箱"
         },
         "province": {
           "type": "string",

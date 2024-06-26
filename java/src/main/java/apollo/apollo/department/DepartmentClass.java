@@ -223,46 +223,6 @@ public final class DepartmentClass {
      */
     com.google.protobuf.ByteString
         getUpdateTimeBytes();
-
-    /**
-     * <pre>
-     *身份证
-     * </pre>
-     *
-     * <code>string id_card = 13;</code>
-     * @return The idCard.
-     */
-    java.lang.String getIdCard();
-    /**
-     * <pre>
-     *身份证
-     * </pre>
-     *
-     * <code>string id_card = 13;</code>
-     * @return The bytes for idCard.
-     */
-    com.google.protobuf.ByteString
-        getIdCardBytes();
-
-    /**
-     * <pre>
-     *地址
-     * </pre>
-     *
-     * <code>string address = 14;</code>
-     * @return The address.
-     */
-    java.lang.String getAddress();
-    /**
-     * <pre>
-     *地址
-     * </pre>
-     *
-     * <code>string address = 14;</code>
-     * @return The bytes for address.
-     */
-    com.google.protobuf.ByteString
-        getAddressBytes();
   }
   /**
    * <pre>
@@ -290,8 +250,6 @@ public final class DepartmentClass {
       createTime_ = "";
       updater_ = "";
       updateTime_ = "";
-      idCard_ = "";
-      address_ = "";
     }
 
     @java.lang.Override
@@ -778,100 +736,6 @@ public final class DepartmentClass {
       }
     }
 
-    public static final int ID_CARD_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object idCard_ = "";
-    /**
-     * <pre>
-     *身份证
-     * </pre>
-     *
-     * <code>string id_card = 13;</code>
-     * @return The idCard.
-     */
-    @java.lang.Override
-    public java.lang.String getIdCard() {
-      java.lang.Object ref = idCard_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        idCard_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *身份证
-     * </pre>
-     *
-     * <code>string id_card = 13;</code>
-     * @return The bytes for idCard.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getIdCardBytes() {
-      java.lang.Object ref = idCard_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        idCard_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int ADDRESS_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object address_ = "";
-    /**
-     * <pre>
-     *地址
-     * </pre>
-     *
-     * <code>string address = 14;</code>
-     * @return The address.
-     */
-    @java.lang.Override
-    public java.lang.String getAddress() {
-      java.lang.Object ref = address_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        address_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *地址
-     * </pre>
-     *
-     * <code>string address = 14;</code>
-     * @return The bytes for address.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getAddressBytes() {
-      java.lang.Object ref = address_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        address_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -922,12 +786,6 @@ public final class DepartmentClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 12, updateTime_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCard_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, idCard_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(address_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, address_);
-      }
       getUnknownFields().writeTo(output);
     }
 
@@ -976,12 +834,6 @@ public final class DepartmentClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, updateTime_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCard_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, idCard_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(address_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, address_);
-      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -1021,10 +873,6 @@ public final class DepartmentClass {
           .equals(other.getUpdater())) return false;
       if (!getUpdateTime()
           .equals(other.getUpdateTime())) return false;
-      if (!getIdCard()
-          .equals(other.getIdCard())) return false;
-      if (!getAddress()
-          .equals(other.getAddress())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1063,10 +911,6 @@ public final class DepartmentClass {
       hash = (53 * hash) + getUpdater().hashCode();
       hash = (37 * hash) + UPDATE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getUpdateTime().hashCode();
-      hash = (37 * hash) + ID_CARD_FIELD_NUMBER;
-      hash = (53 * hash) + getIdCard().hashCode();
-      hash = (37 * hash) + ADDRESS_FIELD_NUMBER;
-      hash = (53 * hash) + getAddress().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1214,8 +1058,6 @@ public final class DepartmentClass {
         createTime_ = "";
         updater_ = "";
         updateTime_ = "";
-        idCard_ = "";
-        address_ = "";
         return this;
       }
 
@@ -1284,12 +1126,6 @@ public final class DepartmentClass {
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
           result.updateTime_ = updateTime_;
-        }
-        if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.idCard_ = idCard_;
-        }
-        if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.address_ = address_;
         }
       }
 
@@ -1391,16 +1227,6 @@ public final class DepartmentClass {
           bitField0_ |= 0x00000800;
           onChanged();
         }
-        if (!other.getIdCard().isEmpty()) {
-          idCard_ = other.idCard_;
-          bitField0_ |= 0x00001000;
-          onChanged();
-        }
-        if (!other.getAddress().isEmpty()) {
-          address_ = other.address_;
-          bitField0_ |= 0x00002000;
-          onChanged();
-        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1487,16 +1313,6 @@ public final class DepartmentClass {
                 bitField0_ |= 0x00000800;
                 break;
               } // case 98
-              case 106: {
-                idCard_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00001000;
-                break;
-              } // case 106
-              case 114: {
-                address_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00002000;
-                break;
-              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2458,190 +2274,6 @@ public final class DepartmentClass {
         checkByteStringIsUtf8(value);
         updateTime_ = value;
         bitField0_ |= 0x00000800;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object idCard_ = "";
-      /**
-       * <pre>
-       *身份证
-       * </pre>
-       *
-       * <code>string id_card = 13;</code>
-       * @return The idCard.
-       */
-      public java.lang.String getIdCard() {
-        java.lang.Object ref = idCard_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          idCard_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       *身份证
-       * </pre>
-       *
-       * <code>string id_card = 13;</code>
-       * @return The bytes for idCard.
-       */
-      public com.google.protobuf.ByteString
-          getIdCardBytes() {
-        java.lang.Object ref = idCard_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          idCard_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *身份证
-       * </pre>
-       *
-       * <code>string id_card = 13;</code>
-       * @param value The idCard to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIdCard(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        idCard_ = value;
-        bitField0_ |= 0x00001000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *身份证
-       * </pre>
-       *
-       * <code>string id_card = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIdCard() {
-        idCard_ = getDefaultInstance().getIdCard();
-        bitField0_ = (bitField0_ & ~0x00001000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *身份证
-       * </pre>
-       *
-       * <code>string id_card = 13;</code>
-       * @param value The bytes for idCard to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIdCardBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        idCard_ = value;
-        bitField0_ |= 0x00001000;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object address_ = "";
-      /**
-       * <pre>
-       *地址
-       * </pre>
-       *
-       * <code>string address = 14;</code>
-       * @return The address.
-       */
-      public java.lang.String getAddress() {
-        java.lang.Object ref = address_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          address_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       *地址
-       * </pre>
-       *
-       * <code>string address = 14;</code>
-       * @return The bytes for address.
-       */
-      public com.google.protobuf.ByteString
-          getAddressBytes() {
-        java.lang.Object ref = address_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          address_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *地址
-       * </pre>
-       *
-       * <code>string address = 14;</code>
-       * @param value The address to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAddress(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        address_ = value;
-        bitField0_ |= 0x00002000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *地址
-       * </pre>
-       *
-       * <code>string address = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAddress() {
-        address_ = getDefaultInstance().getAddress();
-        bitField0_ = (bitField0_ & ~0x00002000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *地址
-       * </pre>
-       *
-       * <code>string address = 14;</code>
-       * @param value The bytes for address to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAddressBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        address_ = value;
-        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -11388,46 +11020,6 @@ public final class DepartmentClass {
      */
     com.google.protobuf.ByteString
         getAttributesCodeBytes(int index);
-
-    /**
-     * <pre>
-     *身份证
-     * </pre>
-     *
-     * <code>string id_card = 9;</code>
-     * @return The idCard.
-     */
-    java.lang.String getIdCard();
-    /**
-     * <pre>
-     *身份证
-     * </pre>
-     *
-     * <code>string id_card = 9;</code>
-     * @return The bytes for idCard.
-     */
-    com.google.protobuf.ByteString
-        getIdCardBytes();
-
-    /**
-     * <pre>
-     *地址
-     * </pre>
-     *
-     * <code>string address = 10;</code>
-     * @return The address.
-     */
-    java.lang.String getAddress();
-    /**
-     * <pre>
-     *地址
-     * </pre>
-     *
-     * <code>string address = 10;</code>
-     * @return The bytes for address.
-     */
-    com.google.protobuf.ByteString
-        getAddressBytes();
   }
   /**
    * <pre>
@@ -11454,8 +11046,6 @@ public final class DepartmentClass {
       remark_ = "";
       attributesCode_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-      idCard_ = "";
-      address_ = "";
     }
 
     @java.lang.Override
@@ -11828,100 +11418,6 @@ public final class DepartmentClass {
       return attributesCode_.getByteString(index);
     }
 
-    public static final int ID_CARD_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object idCard_ = "";
-    /**
-     * <pre>
-     *身份证
-     * </pre>
-     *
-     * <code>string id_card = 9;</code>
-     * @return The idCard.
-     */
-    @java.lang.Override
-    public java.lang.String getIdCard() {
-      java.lang.Object ref = idCard_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        idCard_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *身份证
-     * </pre>
-     *
-     * <code>string id_card = 9;</code>
-     * @return The bytes for idCard.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getIdCardBytes() {
-      java.lang.Object ref = idCard_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        idCard_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int ADDRESS_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object address_ = "";
-    /**
-     * <pre>
-     *地址
-     * </pre>
-     *
-     * <code>string address = 10;</code>
-     * @return The address.
-     */
-    @java.lang.Override
-    public java.lang.String getAddress() {
-      java.lang.Object ref = address_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        address_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *地址
-     * </pre>
-     *
-     * <code>string address = 10;</code>
-     * @return The bytes for address.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getAddressBytes() {
-      java.lang.Object ref = address_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        address_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -11959,12 +11455,6 @@ public final class DepartmentClass {
       }
       for (int i = 0; i < attributesCode_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, attributesCode_.getRaw(i));
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCard_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, idCard_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(address_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, address_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -12005,12 +11495,6 @@ public final class DepartmentClass {
         size += dataSize;
         size += 1 * getAttributesCodeList().size();
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCard_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, idCard_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(address_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, address_);
-      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -12042,10 +11526,6 @@ public final class DepartmentClass {
           .equals(other.getRemark())) return false;
       if (!getAttributesCodeList()
           .equals(other.getAttributesCodeList())) return false;
-      if (!getIdCard()
-          .equals(other.getIdCard())) return false;
-      if (!getAddress()
-          .equals(other.getAddress())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -12076,10 +11556,6 @@ public final class DepartmentClass {
         hash = (37 * hash) + ATTRIBUTES_CODE_FIELD_NUMBER;
         hash = (53 * hash) + getAttributesCodeList().hashCode();
       }
-      hash = (37 * hash) + ID_CARD_FIELD_NUMBER;
-      hash = (53 * hash) + getIdCard().hashCode();
-      hash = (37 * hash) + ADDRESS_FIELD_NUMBER;
-      hash = (53 * hash) + getAddress().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -12224,8 +11700,6 @@ public final class DepartmentClass {
         remark_ = "";
         attributesCode_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        idCard_ = "";
-        address_ = "";
         return this;
       }
 
@@ -12283,12 +11757,6 @@ public final class DepartmentClass {
         if (((from_bitField0_ & 0x00000080) != 0)) {
           attributesCode_.makeImmutable();
           result.attributesCode_ = attributesCode_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.idCard_ = idCard_;
-        }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.address_ = address_;
         }
       }
 
@@ -12379,16 +11847,6 @@ public final class DepartmentClass {
           }
           onChanged();
         }
-        if (!other.getIdCard().isEmpty()) {
-          idCard_ = other.idCard_;
-          bitField0_ |= 0x00000100;
-          onChanged();
-        }
-        if (!other.getAddress().isEmpty()) {
-          address_ = other.address_;
-          bitField0_ |= 0x00000200;
-          onChanged();
-        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -12456,16 +11914,6 @@ public final class DepartmentClass {
                 attributesCode_.add(s);
                 break;
               } // case 66
-              case 74: {
-                idCard_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 74
-              case 82: {
-                address_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -13225,190 +12673,6 @@ public final class DepartmentClass {
         onChanged();
         return this;
       }
-
-      private java.lang.Object idCard_ = "";
-      /**
-       * <pre>
-       *身份证
-       * </pre>
-       *
-       * <code>string id_card = 9;</code>
-       * @return The idCard.
-       */
-      public java.lang.String getIdCard() {
-        java.lang.Object ref = idCard_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          idCard_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       *身份证
-       * </pre>
-       *
-       * <code>string id_card = 9;</code>
-       * @return The bytes for idCard.
-       */
-      public com.google.protobuf.ByteString
-          getIdCardBytes() {
-        java.lang.Object ref = idCard_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          idCard_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *身份证
-       * </pre>
-       *
-       * <code>string id_card = 9;</code>
-       * @param value The idCard to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIdCard(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        idCard_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *身份证
-       * </pre>
-       *
-       * <code>string id_card = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIdCard() {
-        idCard_ = getDefaultInstance().getIdCard();
-        bitField0_ = (bitField0_ & ~0x00000100);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *身份证
-       * </pre>
-       *
-       * <code>string id_card = 9;</code>
-       * @param value The bytes for idCard to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIdCardBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        idCard_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object address_ = "";
-      /**
-       * <pre>
-       *地址
-       * </pre>
-       *
-       * <code>string address = 10;</code>
-       * @return The address.
-       */
-      public java.lang.String getAddress() {
-        java.lang.Object ref = address_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          address_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       *地址
-       * </pre>
-       *
-       * <code>string address = 10;</code>
-       * @return The bytes for address.
-       */
-      public com.google.protobuf.ByteString
-          getAddressBytes() {
-        java.lang.Object ref = address_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          address_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *地址
-       * </pre>
-       *
-       * <code>string address = 10;</code>
-       * @param value The address to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAddress(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        address_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *地址
-       * </pre>
-       *
-       * <code>string address = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAddress() {
-        address_ = getDefaultInstance().getAddress();
-        bitField0_ = (bitField0_ & ~0x00000200);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *地址
-       * </pre>
-       *
-       * <code>string address = 10;</code>
-       * @param value The bytes for address to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAddressBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        address_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -13633,46 +12897,6 @@ public final class DepartmentClass {
      */
     com.google.protobuf.ByteString
         getUpdaterBytes();
-
-    /**
-     * <pre>
-     *身份证
-     * </pre>
-     *
-     * <code>string id_card = 10;</code>
-     * @return The idCard.
-     */
-    java.lang.String getIdCard();
-    /**
-     * <pre>
-     *身份证
-     * </pre>
-     *
-     * <code>string id_card = 10;</code>
-     * @return The bytes for idCard.
-     */
-    com.google.protobuf.ByteString
-        getIdCardBytes();
-
-    /**
-     * <pre>
-     *地址
-     * </pre>
-     *
-     * <code>string address = 11;</code>
-     * @return The address.
-     */
-    java.lang.String getAddress();
-    /**
-     * <pre>
-     *地址
-     * </pre>
-     *
-     * <code>string address = 11;</code>
-     * @return The bytes for address.
-     */
-    com.google.protobuf.ByteString
-        getAddressBytes();
   }
   /**
    * <pre>
@@ -13698,8 +12922,6 @@ public final class DepartmentClass {
       attributesCode_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
       updater_ = "";
-      idCard_ = "";
-      address_ = "";
     }
 
     @java.lang.Override
@@ -14036,100 +13258,6 @@ public final class DepartmentClass {
       }
     }
 
-    public static final int ID_CARD_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object idCard_ = "";
-    /**
-     * <pre>
-     *身份证
-     * </pre>
-     *
-     * <code>string id_card = 10;</code>
-     * @return The idCard.
-     */
-    @java.lang.Override
-    public java.lang.String getIdCard() {
-      java.lang.Object ref = idCard_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        idCard_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *身份证
-     * </pre>
-     *
-     * <code>string id_card = 10;</code>
-     * @return The bytes for idCard.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getIdCardBytes() {
-      java.lang.Object ref = idCard_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        idCard_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int ADDRESS_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object address_ = "";
-    /**
-     * <pre>
-     *地址
-     * </pre>
-     *
-     * <code>string address = 11;</code>
-     * @return The address.
-     */
-    @java.lang.Override
-    public java.lang.String getAddress() {
-      java.lang.Object ref = address_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        address_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *地址
-     * </pre>
-     *
-     * <code>string address = 11;</code>
-     * @return The bytes for address.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getAddressBytes() {
-      java.lang.Object ref = address_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        address_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -14167,12 +13295,6 @@ public final class DepartmentClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, updater_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCard_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, idCard_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(address_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, address_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -14214,12 +13336,6 @@ public final class DepartmentClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, updater_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCard_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, idCard_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(address_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, address_);
-      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -14251,10 +13367,6 @@ public final class DepartmentClass {
           .equals(other.getAttributesCodeList())) return false;
       if (!getUpdater()
           .equals(other.getUpdater())) return false;
-      if (!getIdCard()
-          .equals(other.getIdCard())) return false;
-      if (!getAddress()
-          .equals(other.getAddress())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -14286,10 +13398,6 @@ public final class DepartmentClass {
       }
       hash = (37 * hash) + UPDATER_FIELD_NUMBER;
       hash = (53 * hash) + getUpdater().hashCode();
-      hash = (37 * hash) + ID_CARD_FIELD_NUMBER;
-      hash = (53 * hash) + getIdCard().hashCode();
-      hash = (37 * hash) + ADDRESS_FIELD_NUMBER;
-      hash = (53 * hash) + getAddress().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -14434,8 +13542,6 @@ public final class DepartmentClass {
         attributesCode_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
         updater_ = "";
-        idCard_ = "";
-        address_ = "";
         return this;
       }
 
@@ -14493,12 +13599,6 @@ public final class DepartmentClass {
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.updater_ = updater_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.idCard_ = idCard_;
-        }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.address_ = address_;
         }
       }
 
@@ -14587,16 +13687,6 @@ public final class DepartmentClass {
           bitField0_ |= 0x00000080;
           onChanged();
         }
-        if (!other.getIdCard().isEmpty()) {
-          idCard_ = other.idCard_;
-          bitField0_ |= 0x00000100;
-          onChanged();
-        }
-        if (!other.getAddress().isEmpty()) {
-          address_ = other.address_;
-          bitField0_ |= 0x00000200;
-          onChanged();
-        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -14664,16 +13754,6 @@ public final class DepartmentClass {
                 bitField0_ |= 0x00000080;
                 break;
               } // case 74
-              case 82: {
-                idCard_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 82
-              case 90: {
-                address_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -15370,190 +14450,6 @@ public final class DepartmentClass {
         checkByteStringIsUtf8(value);
         updater_ = value;
         bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object idCard_ = "";
-      /**
-       * <pre>
-       *身份证
-       * </pre>
-       *
-       * <code>string id_card = 10;</code>
-       * @return The idCard.
-       */
-      public java.lang.String getIdCard() {
-        java.lang.Object ref = idCard_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          idCard_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       *身份证
-       * </pre>
-       *
-       * <code>string id_card = 10;</code>
-       * @return The bytes for idCard.
-       */
-      public com.google.protobuf.ByteString
-          getIdCardBytes() {
-        java.lang.Object ref = idCard_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          idCard_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *身份证
-       * </pre>
-       *
-       * <code>string id_card = 10;</code>
-       * @param value The idCard to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIdCard(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        idCard_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *身份证
-       * </pre>
-       *
-       * <code>string id_card = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIdCard() {
-        idCard_ = getDefaultInstance().getIdCard();
-        bitField0_ = (bitField0_ & ~0x00000100);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *身份证
-       * </pre>
-       *
-       * <code>string id_card = 10;</code>
-       * @param value The bytes for idCard to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIdCardBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        idCard_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object address_ = "";
-      /**
-       * <pre>
-       *地址
-       * </pre>
-       *
-       * <code>string address = 11;</code>
-       * @return The address.
-       */
-      public java.lang.String getAddress() {
-        java.lang.Object ref = address_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          address_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       *地址
-       * </pre>
-       *
-       * <code>string address = 11;</code>
-       * @return The bytes for address.
-       */
-      public com.google.protobuf.ByteString
-          getAddressBytes() {
-        java.lang.Object ref = address_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          address_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *地址
-       * </pre>
-       *
-       * <code>string address = 11;</code>
-       * @param value The address to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAddress(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        address_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *地址
-       * </pre>
-       *
-       * <code>string address = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAddress() {
-        address_ = getDefaultInstance().getAddress();
-        bitField0_ = (bitField0_ & ~0x00000200);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *地址
-       * </pre>
-       *
-       * <code>string address = 11;</code>
-       * @param value The bytes for address to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAddressBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        address_ = value;
-        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -18393,78 +17289,75 @@ public final class DepartmentClass {
       "ollo.department\032\033google/protobuf/empty.p" +
       "roto\032\034google/protobuf/struct.proto\032\034goog" +
       "le/api/annotations.proto\032\027validate/valid" +
-      "ate.proto\"\213\002\n\nDepartment\022\n\n\002id\030\001 \001(\003\022\026\n\016" +
+      "ate.proto\"\351\001\n\nDepartment\022\n\n\002id\030\001 \001(\003\022\026\n\016" +
       "mechanism_code\030\002 \001(\t\022\027\n\017department_code\030" +
       "\003 \001(\t\022\027\n\017department_name\030\004 \001(\t\022\013\n\003img\030\005 " +
       "\001(\t\022\014\n\004sort\030\006 \001(\003\022\016\n\006status\030\007 \001(\003\022\016\n\006rem" +
       "ark\030\010 \001(\t\022\017\n\007creator\030\t \001(\t\022\023\n\013create_tim" +
       "e\030\n \001(\t\022\017\n\007updater\030\013 \001(\t\022\023\n\013update_time\030" +
-      "\014 \001(\t\022\017\n\007id_card\030\r \001(\t\022\017\n\007address\030\016 \001(\t\"" +
-      "\240\001\n\024DepartmentAttributes\022\n\n\002id\030\001 \001(\003\022\027\n\017" +
-      "attributes_code\030\003 \001(\t\022\027\n\017attributes_name" +
-      "\030\004 \001(\t\022\017\n\007creator\030\005 \001(\t\022\023\n\013create_time\030\006" +
-      " \001(\t\022\017\n\007updater\030\007 \001(\t\022\023\n\013update_time\030\010 \001" +
-      "(\t\"s\n\033DepartmentBindingAttributes\022\n\n\002id\030" +
-      "\001 \001(\003\022\026\n\016mechanism_code\030\003 \001(\t\022\027\n\017departm" +
-      "ent_code\030\004 \001(\t\022\027\n\017attributes_code\030\005 \001(\t\"" +
-      "\253\001\n\025DepartmentListRequest\022\026\n\016mechanism_c" +
-      "ode\030\001 \001(\t\022\027\n\017department_code\030\002 \001(\t\022\027\n\017de" +
-      "partment_name\030\003 \001(\t\022\016\n\006status\030\005 \001(\003\022\014\n\004p" +
-      "age\030\006 \001(\003\022\021\n\tpage_size\030\007 \001(\003\022\027\n\017attribut" +
-      "es_code\030\010 \001(\t\"+\n\rAttributeData\022\014\n\004code\030\001" +
-      " \001(\t\022\014\n\004name\030\002 \001(\t\"\243\002\n\016DepartmentItem\022\n\n" +
-      "\002id\030\001 \001(\003\022\026\n\016mechanism_code\030\002 \001(\t\022\027\n\017dep" +
-      "artment_code\030\003 \001(\t\022\027\n\017department_name\030\004 " +
-      "\001(\t\022\013\n\003img\030\005 \001(\t\022\014\n\004sort\030\006 \001(\003\022\016\n\006status" +
-      "\030\007 \001(\003\022\016\n\006remark\030\010 \001(\t\022\017\n\007creator\030\t \001(\t\022" +
-      "\023\n\013create_time\030\n \001(\t\022\017\n\007updater\030\013 \001(\t\022\023\n" +
-      "\013update_time\030\014 \001(\t\0224\n\nattributes\030\r \003(\0132 " +
-      ".apollo.department.AttributeData\"^\n\026Depa" +
-      "rtmentListResponse\0225\n\ndepartment\030\001 \003(\0132!" +
-      ".apollo.department.DepartmentItem\022\r\n\005tot" +
-      "al\030\002 \001(\003\"\327\001\n\024DepartmentAddRequest\022\026\n\016mec" +
-      "hanism_code\030\001 \001(\t\022\027\n\017department_code\030\002 \001" +
-      "(\t\022\027\n\017department_name\030\003 \001(\t\022\013\n\003img\030\004 \001(\t" +
-      "\022\017\n\007creator\030\005 \001(\t\022\014\n\004sort\030\006 \001(\003\022\016\n\006remar" +
-      "k\030\007 \001(\t\022\027\n\017attributes_code\030\010 \003(\t\022\017\n\007id_c" +
-      "ard\030\t \001(\t\022\017\n\007address\030\n \001(\t\"\316\001\n\027Departmen" +
-      "tUpdateRequest\022\n\n\002id\030\001 \001(\003\022\027\n\017department" +
-      "_code\030\002 \001(\t\022\027\n\017department_name\030\003 \001(\t\022\013\n\003" +
-      "img\030\004 \001(\t\022\014\n\004sort\030\006 \001(\003\022\016\n\006remark\030\007 \001(\t\022" +
-      "\027\n\017attributes_code\030\010 \003(\t\022\017\n\007updater\030\t \001(" +
-      "\t\022\017\n\007id_card\030\n \001(\t\022\017\n\007address\030\013 \001(\t\"%\n\027D" +
-      "epartmentDeleteRequest\022\n\n\002id\030\001 \001(\003\"j\n De" +
-      "partmentAttributesListResponse\022F\n\025depart" +
-      "ment_attributes\030\001 \003(\0132\'.apollo.departmen" +
-      "t.DepartmentAttributes\"%\n\027DepartmentDeta" +
-      "ilRequest\022\n\n\002id\030\001 \001(\003\"F\n\027DepartmentStatu" +
-      "sRequest\022\n\n\002id\030\001 \001(\003\022\016\n\006status\030\002 \001(\003\022\017\n\007" +
-      "updater\030\003 \001(\t2\366\006\n\021DepartmentService\022}\n\016D" +
-      "epartmentList\022(.apollo.department.Depart" +
-      "mentListRequest\032).apollo.department.Depa" +
-      "rtmentListResponse\"\026\202\323\344\223\002\020\022\016/v1/departme" +
-      "nt\022k\n\rDepartmentAdd\022\'.apollo.department." +
-      "DepartmentAddRequest\032\026.google.protobuf.E" +
-      "mpty\"\031\202\323\344\223\002\023\"\016/v1/department:\001*\022q\n\020Depar" +
-      "tmentUpdate\022*.apollo.department.Departme" +
-      "ntUpdateRequest\032\026.google.protobuf.Empty\"" +
-      "\031\202\323\344\223\002\023\032\016/v1/department:\001*\022n\n\020Department" +
-      "Delete\022*.apollo.department.DepartmentDel" +
-      "eteRequest\032\026.google.protobuf.Empty\"\026\202\323\344\223" +
-      "\002\020*\016/v1/department\022\205\001\n\020DepartmentDetail\022" +
-      "*.apollo.department.DepartmentDetailRequ" +
-      "est\032!.apollo.department.DepartmentItem\"\"" +
-      "\202\323\344\223\002\034\022\032/v1/department/detail/{id}\022}\n\020De" +
-      "partmentStatus\022*.apollo.department.Depar" +
-      "tmentStatusRequest\032\026.google.protobuf.Emp" +
-      "ty\"%\202\323\344\223\002\037\032\032/v1/department_change/{id}:\001" +
-      "*\022\212\001\n\030DepartmentAttributesList\022\026.google." +
-      "protobuf.Empty\0323.apollo.department.Depar" +
-      "tmentAttributesListResponse\"!\202\323\344\223\002\033\022\031/v1" +
-      "/department_attributesBY\n\021apollo.departm" +
-      "entB\017DepartmentClassZ3gitlab.yzygs.com/p" +
-      "hysician/idl/go/apollo/departmentb\006proto" +
-      "3"
+      "\014 \001(\t\"\240\001\n\024DepartmentAttributes\022\n\n\002id\030\001 \001" +
+      "(\003\022\027\n\017attributes_code\030\003 \001(\t\022\027\n\017attribute" +
+      "s_name\030\004 \001(\t\022\017\n\007creator\030\005 \001(\t\022\023\n\013create_" +
+      "time\030\006 \001(\t\022\017\n\007updater\030\007 \001(\t\022\023\n\013update_ti" +
+      "me\030\010 \001(\t\"s\n\033DepartmentBindingAttributes\022" +
+      "\n\n\002id\030\001 \001(\003\022\026\n\016mechanism_code\030\003 \001(\t\022\027\n\017d" +
+      "epartment_code\030\004 \001(\t\022\027\n\017attributes_code\030" +
+      "\005 \001(\t\"\253\001\n\025DepartmentListRequest\022\026\n\016mecha" +
+      "nism_code\030\001 \001(\t\022\027\n\017department_code\030\002 \001(\t" +
+      "\022\027\n\017department_name\030\003 \001(\t\022\016\n\006status\030\005 \001(" +
+      "\003\022\014\n\004page\030\006 \001(\003\022\021\n\tpage_size\030\007 \001(\003\022\027\n\017at" +
+      "tributes_code\030\010 \001(\t\"+\n\rAttributeData\022\014\n\004" +
+      "code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\"\243\002\n\016DepartmentI" +
+      "tem\022\n\n\002id\030\001 \001(\003\022\026\n\016mechanism_code\030\002 \001(\t\022" +
+      "\027\n\017department_code\030\003 \001(\t\022\027\n\017department_n" +
+      "ame\030\004 \001(\t\022\013\n\003img\030\005 \001(\t\022\014\n\004sort\030\006 \001(\003\022\016\n\006" +
+      "status\030\007 \001(\003\022\016\n\006remark\030\010 \001(\t\022\017\n\007creator\030" +
+      "\t \001(\t\022\023\n\013create_time\030\n \001(\t\022\017\n\007updater\030\013 " +
+      "\001(\t\022\023\n\013update_time\030\014 \001(\t\0224\n\nattributes\030\r" +
+      " \003(\0132 .apollo.department.AttributeData\"^" +
+      "\n\026DepartmentListResponse\0225\n\ndepartment\030\001" +
+      " \003(\0132!.apollo.department.DepartmentItem\022" +
+      "\r\n\005total\030\002 \001(\003\"\265\001\n\024DepartmentAddRequest\022" +
+      "\026\n\016mechanism_code\030\001 \001(\t\022\027\n\017department_co" +
+      "de\030\002 \001(\t\022\027\n\017department_name\030\003 \001(\t\022\013\n\003img" +
+      "\030\004 \001(\t\022\017\n\007creator\030\005 \001(\t\022\014\n\004sort\030\006 \001(\003\022\016\n" +
+      "\006remark\030\007 \001(\t\022\027\n\017attributes_code\030\010 \003(\t\"\254" +
+      "\001\n\027DepartmentUpdateRequest\022\n\n\002id\030\001 \001(\003\022\027" +
+      "\n\017department_code\030\002 \001(\t\022\027\n\017department_na" +
+      "me\030\003 \001(\t\022\013\n\003img\030\004 \001(\t\022\014\n\004sort\030\006 \001(\003\022\016\n\006r" +
+      "emark\030\007 \001(\t\022\027\n\017attributes_code\030\010 \003(\t\022\017\n\007" +
+      "updater\030\t \001(\t\"%\n\027DepartmentDeleteRequest" +
+      "\022\n\n\002id\030\001 \001(\003\"j\n DepartmentAttributesList" +
+      "Response\022F\n\025department_attributes\030\001 \003(\0132" +
+      "\'.apollo.department.DepartmentAttributes" +
+      "\"%\n\027DepartmentDetailRequest\022\n\n\002id\030\001 \001(\003\"" +
+      "F\n\027DepartmentStatusRequest\022\n\n\002id\030\001 \001(\003\022\016" +
+      "\n\006status\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t2\366\006\n\021Depa" +
+      "rtmentService\022}\n\016DepartmentList\022(.apollo" +
+      ".department.DepartmentListRequest\032).apol" +
+      "lo.department.DepartmentListResponse\"\026\202\323" +
+      "\344\223\002\020\022\016/v1/department\022k\n\rDepartmentAdd\022\'." +
+      "apollo.department.DepartmentAddRequest\032\026" +
+      ".google.protobuf.Empty\"\031\202\323\344\223\002\023\"\016/v1/depa" +
+      "rtment:\001*\022q\n\020DepartmentUpdate\022*.apollo.d" +
+      "epartment.DepartmentUpdateRequest\032\026.goog" +
+      "le.protobuf.Empty\"\031\202\323\344\223\002\023\032\016/v1/departmen" +
+      "t:\001*\022n\n\020DepartmentDelete\022*.apollo.depart" +
+      "ment.DepartmentDeleteRequest\032\026.google.pr" +
+      "otobuf.Empty\"\026\202\323\344\223\002\020*\016/v1/department\022\205\001\n" +
+      "\020DepartmentDetail\022*.apollo.department.De" +
+      "partmentDetailRequest\032!.apollo.departmen" +
+      "t.DepartmentItem\"\"\202\323\344\223\002\034\022\032/v1/department" +
+      "/detail/{id}\022}\n\020DepartmentStatus\022*.apoll" +
+      "o.department.DepartmentStatusRequest\032\026.g" +
+      "oogle.protobuf.Empty\"%\202\323\344\223\002\037\032\032/v1/depart" +
+      "ment_change/{id}:\001*\022\212\001\n\030DepartmentAttrib" +
+      "utesList\022\026.google.protobuf.Empty\0323.apoll" +
+      "o.department.DepartmentAttributesListRes" +
+      "ponse\"!\202\323\344\223\002\033\022\031/v1/department_attributes" +
+      "BY\n\021apollo.departmentB\017DepartmentClassZ3" +
+      "gitlab.yzygs.com/physician/idl/go/apollo" +
+      "/departmentb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -18479,7 +17372,7 @@ public final class DepartmentClass {
     internal_static_apollo_department_Department_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_department_Department_descriptor,
-        new java.lang.String[] { "Id", "MechanismCode", "DepartmentCode", "DepartmentName", "Img", "Sort", "Status", "Remark", "Creator", "CreateTime", "Updater", "UpdateTime", "IdCard", "Address", });
+        new java.lang.String[] { "Id", "MechanismCode", "DepartmentCode", "DepartmentName", "Img", "Sort", "Status", "Remark", "Creator", "CreateTime", "Updater", "UpdateTime", });
     internal_static_apollo_department_DepartmentAttributes_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_department_DepartmentAttributes_fieldAccessorTable = new
@@ -18521,13 +17414,13 @@ public final class DepartmentClass {
     internal_static_apollo_department_DepartmentAddRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_department_DepartmentAddRequest_descriptor,
-        new java.lang.String[] { "MechanismCode", "DepartmentCode", "DepartmentName", "Img", "Creator", "Sort", "Remark", "AttributesCode", "IdCard", "Address", });
+        new java.lang.String[] { "MechanismCode", "DepartmentCode", "DepartmentName", "Img", "Creator", "Sort", "Remark", "AttributesCode", });
     internal_static_apollo_department_DepartmentUpdateRequest_descriptor =
       getDescriptor().getMessageTypes().get(8);
     internal_static_apollo_department_DepartmentUpdateRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_department_DepartmentUpdateRequest_descriptor,
-        new java.lang.String[] { "Id", "DepartmentCode", "DepartmentName", "Img", "Sort", "Remark", "AttributesCode", "Updater", "IdCard", "Address", });
+        new java.lang.String[] { "Id", "DepartmentCode", "DepartmentName", "Img", "Sort", "Remark", "AttributesCode", "Updater", });
     internal_static_apollo_department_DepartmentDeleteRequest_descriptor =
       getDescriptor().getMessageTypes().get(9);
     internal_static_apollo_department_DepartmentDeleteRequest_fieldAccessorTable = new

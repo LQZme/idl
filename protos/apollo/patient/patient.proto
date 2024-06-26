@@ -53,6 +53,13 @@ service PatientRelationshipService {
     };
   };
 
+  // 校验患者手机号绑定
+  rpc VerifyPhoneBinding(VerifyPhoneBindingRequest) returns(VerifyPhoneBindingResponse) {
+    option (google.api.http) = {
+      get: "/v1/patient/relationship/verify"
+    };
+  };
+
 }
 
 
@@ -64,25 +71,7 @@ message Patient {
   string phone = 3; // 手机号
   int64 gender = 4; // 性别, 1男 2女
   string id_card = 5; // 身份证号
-  string card_type = 25; //证件类型
-  string nation = 26; //民族
-  string marry_status = 27; //婚姻状况
-  string contact = 28; //联系人
-  string relationship  = 30; //关系
-  string contact_phone = 32; //联系人电话
-  string education = 29; //文化程度
   string occupation = 6; // 职业
-  string work_unit = 34; //工作单位
-  string birth_place = 35; //出生地
-  string hometown = 36; //籍贯
-  string current_address = 37; //现地址
-  string current_address_add  = 38; //现地址(补充)
-  string hometown_address = 39; //户籍地址
-  string hometown_address_add = 40; //户籍地址（补充）
-  string address_type = 41; //常住类型
-  string nationality = 42; //国籍
-  string email = 43; //邮箱
-
   string province = 11; // 省
   string city = 12; // 市
   string county = 13; // 县
@@ -145,6 +134,7 @@ message CreateRelationshipRequest {
 }
 
 message UpdateRelationshipRequest {
+  // @gotags: binding:"required"
   int64  id =1;
   string name = 2; // 姓名
   string phone = 3; // 手机号
@@ -161,11 +151,21 @@ message ListPatientRelationshipRequest{
   int64 page_size = 2;
   string phone = 3; //手机号
   string relationship = 4; //关系
+  string sup_patient_id = 5;// 从属上级患者ID
 }
 
 message ListPatientRelationshipResponse{
   int64 total = 1;
   repeated PatientRelationshipInfo items = 2; //患者关系列表
+}
+
+message VerifyPhoneBindingRequest{
+  // @gotags: binding:"required"
+  string phone = 1; //手机号
+}
+
+message VerifyPhoneBindingResponse{
+  bool verify_status = 1; //验证状态
 }
 
 message ListRequest {

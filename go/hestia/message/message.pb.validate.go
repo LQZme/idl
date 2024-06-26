@@ -185,6 +185,8 @@ func (m *MessageSms) validate(all bool) error {
 
 	// no validation rules for TemplateCode
 
+	// no validation rules for TemplateParams
+
 	// no validation rules for BusinessUuid
 
 	// no validation rules for CreateTime
@@ -404,6 +406,8 @@ func (m *SMSExtra) validate(all bool) error {
 	var errors []error
 
 	// no validation rules for TemplateCode
+
+	// no validation rules for TemplateParams
 
 	if len(errors) > 0 {
 		return SMSExtraMultiError(errors)

@@ -216,6 +216,8 @@ message CheckRecordVo {
 
   //content 脑卒中/乳腺初始化结构数据
   optional string content = 34;
+
+  optional string score = 35;
 }
 
 message CreateTInfraredCheckResponse {

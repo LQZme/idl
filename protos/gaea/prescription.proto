@@ -6,6 +6,8 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/gaea";
 option java_package = "gaea";
 option java_outer_classname = "GaeaPrescription";
 import "google/protobuf/empty.proto";
+import "apollo/patient/patient.proto";
+import "apollo/medical_record/medical_record.proto";
 import "google/api/annotations.proto";
 
 service PrescriptionService {
@@ -81,27 +83,42 @@ message PaymentOrderPrintDataRequest{
 }
 
 message PaymentOrderPrintDataResponse{
-  int64 id = 10;
-  // 病历id
-  int64 medical_record_id = 1;
-  // 处方名称
-  string prescription_name = 2;
-  // 加工类型，中药服法id
-  string machining_type = 4;
-  // 总剂数
-  int64 dosage_total = 5;
-  // 每日剂数
-  int64 daily_dosage = 6;
-  // 分几次服用
-  int64 daily_frequency = 7;
-  // 处方说明
-  string desc = 8;
-  // 处方编号
-  string prescription_no = 11;
-  // 药材信息列表
-  repeated DrugInfo drugs = 9;
-  // 机构code
-  string mechanism_code = 12;
+
+  PrescriptionPrintData prescription = 1;
+
+  apollo.medical_record.MedicalRecord medical_record = 2;
+
+  apollo.patient.Patient patient = 3;
+
+  message PrescriptionPrintData{
+    int64 id = 10;
+    // 病历id
+    int64 medical_record_id = 1;
+    // 处方名称
+    string prescription_name = 2;
+    // 加工类型，中药服法id
+    string machining_type = 4;
+    // 总剂数
+    int64 dosage_total = 5;
+    // 每日剂数
+    int64 daily_dosage = 6;
+    // 分几次服用
+    int64 daily_frequency = 7;
+    // 处方说明
+    string desc = 8;
+    // 处方编号
+    string prescription_no = 11;
+    // 药材信息列表
+    repeated DrugInfo drugs = 9;
+    // 机构code
+    string mechanism_code = 12;
+    // 调配人
+    string dispense_user = 13;
+    // 审核人
+    string audit_user = 14;
+    // 发药人
+    string deliver_user = 15;
+  }
 }
 
 message PrescriptionNoRequest{

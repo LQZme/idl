@@ -80,8 +80,6 @@ message Department {
   string  create_time = 10; //创建时间
   string  updater = 11; //修改人
   string  update_time = 12; //修改时间
-  string id_card = 13;    //身份证
-  string address = 14;  //地址
 }
 
 // 科室属性表
@@ -152,8 +150,6 @@ message DepartmentAddRequest {
   int64  sort = 6; //排序
   string  remark = 7; //描述
   repeated string attributes_code = 8; // 属性编码
-  string id_card = 9;    //身份证
-  string address = 10;  //地址
 }
 
 // 科室修改请求
@@ -166,8 +162,6 @@ message DepartmentUpdateRequest {
   string  remark = 7; //描述
   repeated string attributes_code = 8; // 属性编码
   string updater = 9; //修改人
-  string id_card = 10;    //身份证
-  string address = 11;  //地址
 }
 
 // 科室删除请求

@@ -101,6 +101,76 @@ func local_request_MedicalRecordUserInfoService_GetTMedicalRecordUserInfo_0(ctx 
 
 }
 
+var (
+	filter_MedicalRecordUserInfoService_GetTMedicalRecordUserInfoByPatientId_0 = &utilities.DoubleArray{Encoding: map[string]int{"patientId": 0}, Base: []int{1, 2, 0, 0}, Check: []int{0, 1, 2, 2}}
+)
+
+func request_MedicalRecordUserInfoService_GetTMedicalRecordUserInfoByPatientId_0(ctx context.Context, marshaler runtime.Marshaler, client MedicalRecordUserInfoServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq GetTMedicalRecordUserInfoRequest
+	var metadata runtime.ServerMetadata
+
+	var (
+		val string
+		ok  bool
+		err error
+		_   = err
+	)
+
+	val, ok = pathParams["patientId"]
+	if !ok {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "patientId")
+	}
+
+	protoReq.PatientId, err = runtime.String(val)
+	if err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "patientId", err)
+	}
+
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_MedicalRecordUserInfoService_GetTMedicalRecordUserInfoByPatientId_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+
+	msg, err := client.GetTMedicalRecordUserInfoByPatientId(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	return msg, metadata, err
+
+}
+
+func local_request_MedicalRecordUserInfoService_GetTMedicalRecordUserInfoByPatientId_0(ctx context.Context, marshaler runtime.Marshaler, server MedicalRecordUserInfoServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq GetTMedicalRecordUserInfoRequest
+	var metadata runtime.ServerMetadata
+
+	var (
+		val string
+		ok  bool
+		err error
+		_   = err
+	)
+
+	val, ok = pathParams["patientId"]
+	if !ok {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "missing parameter %s", "patientId")
+	}
+
+	protoReq.PatientId, err = runtime.String(val)
+	if err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "type mismatch, parameter: %s, error: %v", "patientId", err)
+	}
+
+	if err := req.ParseForm(); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_MedicalRecordUserInfoService_GetTMedicalRecordUserInfoByPatientId_0); err != nil {
+		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
+	}
+
+	msg, err := server.GetTMedicalRecordUserInfoByPatientId(ctx, &protoReq)
+	return msg, metadata, err
+
+}
+
 func request_MedicalRecordUserInfoService_GetTMedicalRecordUserInfoByPid_0(ctx context.Context, marshaler runtime.Marshaler, client MedicalRecordUserInfoServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
 	var protoReq RelationshipPatientIdRequest
 	var metadata runtime.ServerMetadata
@@ -311,6 +381,31 @@ func RegisterMedicalRecordUserInfoServiceHandlerServer(ctx context.Context, mux 
 
 	})
 
+	mux.Handle("GET", pattern_MedicalRecordUserInfoService_GetTMedicalRecordUserInfoByPatientId_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+		ctx, cancel := context.WithCancel(req.Context())
+		defer cancel()
+		var stream runtime.ServerTransportStream
+		ctx = grpc.NewContextWithServerTransportStream(ctx, &stream)
+		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
+		var err error
+		var annotatedContext context.Context
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/data.medical.MedicalRecordUserInfoService/GetTMedicalRecordUserInfoByPatientId", runtime.WithHTTPPathPattern("/v1/medical/record/user/info/patientId/{patientId}"))
+		if err != nil {
+			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
+			return
+		}
+		resp, md, err := local_request_MedicalRecordUserInfoService_GetTMedicalRecordUserInfoByPatientId_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
+		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
+		if err != nil {
+			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
+			return
+		}
+
+		forward_MedicalRecordUserInfoService_GetTMedicalRecordUserInfoByPatientId_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+
+	})
+
 	mux.Handle("GET", pattern_MedicalRecordUserInfoService_GetTMedicalRecordUserInfoByPid_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
@@ -481,6 +576,28 @@ func RegisterMedicalRecordUserInfoServiceHandlerClient(ctx context.Context, mux 
 
 	})
 
+	mux.Handle("GET", pattern_MedicalRecordUserInfoService_GetTMedicalRecordUserInfoByPatientId_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+		ctx, cancel := context.WithCancel(req.Context())
+		defer cancel()
+		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
+		var err error
+		var annotatedContext context.Context
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/data.medical.MedicalRecordUserInfoService/GetTMedicalRecordUserInfoByPatientId", runtime.WithHTTPPathPattern("/v1/medical/record/user/info/patientId/{patientId}"))
+		if err != nil {
+			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
+			return
+		}
+		resp, md, err := request_MedicalRecordUserInfoService_GetTMedicalRecordUserInfoByPatientId_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
+		if err != nil {
+			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
+			return
+		}
+
+		forward_MedicalRecordUserInfoService_GetTMedicalRecordUserInfoByPatientId_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+
+	})
+
 	mux.Handle("GET", pattern_MedicalRecordUserInfoService_GetTMedicalRecordUserInfoByPid_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
@@ -597,6 +714,8 @@ func RegisterMedicalRecordUserInfoServiceHandlerClient(ctx context.Context, mux 
 var (
 	pattern_MedicalRecordUserInfoService_GetTMedicalRecordUserInfo_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 2, 4, 1, 0, 4, 1, 5, 5}, []string{"v1", "medical", "record", "user", "info", "id"}, ""))
 
+	pattern_MedicalRecordUserInfoService_GetTMedicalRecordUserInfoByPatientId_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 2, 4, 2, 5, 1, 0, 4, 1, 5, 5}, []string{"v1", "medical", "record", "user", "info", "patientId"}, ""))
+
 	pattern_MedicalRecordUserInfoService_GetTMedicalRecordUserInfoByPid_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 2, 4, 1, 0, 4, 1, 5, 5}, []string{"v1", "medical", "record", "user", "relationship", "relationshipPatientId"}, ""))
 
 	pattern_MedicalRecordUserInfoService_CreateTMedicalRecordUserInfo_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3, 2, 4}, []string{"v1", "medical", "record", "user", "info"}, ""))
@@ -610,6 +729,8 @@ var (
 
 var (
 	forward_MedicalRecordUserInfoService_GetTMedicalRecordUserInfo_0 = runtime.ForwardResponseMessage
+
+	forward_MedicalRecordUserInfoService_GetTMedicalRecordUserInfoByPatientId_0 = runtime.ForwardResponseMessage
 
 	forward_MedicalRecordUserInfoService_GetTMedicalRecordUserInfoByPid_0 = runtime.ForwardResponseMessage
 
