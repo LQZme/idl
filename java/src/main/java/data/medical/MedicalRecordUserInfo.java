@@ -38613,35 +38613,39 @@ public final class MedicalRecordUserInfo {
       "\001(\t\022\014\n\004name\030\010 \001(\t\022\r\n\005phone\030\t \001(\t\022\022\n\nsear" +
       "chBody\030\n \001(\t\"g\n!ListMedicalRecordUserInf" +
       "oResponse\0223\n\005items\030\001 \003(\0132$.data.medical." +
-      "TMedicalRecordUserInfo\022\r\n\005count\030\002 \001(\0032\351\007" +
+      "TMedicalRecordUserInfo\022\r\n\005count\030\002 \001(\0032\244\t" +
       "\n\034MedicalRecordUserInfoService\022\234\001\n\031GetTM" +
       "edicalRecordUserInfo\022..data.medical.GetT" +
       "MedicalRecordUserInfoRequest\032$.data.medi" +
       "cal.TMedicalRecordUserInfo\")\202\323\344\223\002#\022!/v1/" +
-      "medical/record/user/info/{id}\022\303\001\n\036GetTMe" +
-      "dicalRecordUserInfoByPid\022*.data.medical." +
-      "RelationshipPatientIdRequest\032/.data.medi" +
-      "cal.ListMedicalRecordUserInfoResponse\"D\202" +
-      "\323\344\223\002>\022</v1/medical/record/user/relations" +
-      "hip/{relationshipPatientId}\022\256\001\n\034CreateTM" +
-      "edicalRecordUserInfo\0221.data.medical.Crea" +
-      "teTMedicalRecordUserInfoRequest\0322.data.m" +
-      "edical.CreateTMedicalRecordUserInfoRespo" +
-      "nse\"\'\202\323\344\223\002!\"\034/v1/medical/record/user/inf" +
-      "o:\001*\022\256\001\n\034UpdateTMedicalRecordUserInfo\0221." +
-      "data.medical.UpdateTMedicalRecordUserInf" +
-      "oRequest\0322.data.medical.UpdateTMedicalRe" +
-      "cordUserInfoResponse\"\'\202\323\344\223\002!\032\034/v1/medica" +
-      "l/record/user/info:\001*\022\251\001\n\033QueryTMedicalR" +
-      "ecordUserInfo\0220.data.medical.QueryTMedic" +
-      "alRecordUserInfoRequest\032/.data.medical.L" +
-      "istMedicalRecordUserInfoResponse\"\'\202\323\344\223\002!" +
-      "\"\034/v1/medical/record/user/list:\001*\022V\n\013sub" +
-      "UserInfo\022 .data.medical.UserInfoSubReque" +
-      "st\032!.data.medical.UserInfoSubResponse\"\0000" +
-      "\001BM\n\014data.medicalB\025MedicalRecordUserInfo" +
-      "Z&gitlab.yzygs.com/physician/idl/go/data" +
-      "b\006proto3"
+      "medical/record/user/info/{id}\022\270\001\n$GetTMe" +
+      "dicalRecordUserInfoByPatientId\022..data.me" +
+      "dical.GetTMedicalRecordUserInfoRequest\032$" +
+      ".data.medical.TMedicalRecordUserInfo\":\202\323" +
+      "\344\223\0024\0222/v1/medical/record/user/info/patie" +
+      "ntId/{patientId}\022\303\001\n\036GetTMedicalRecordUs" +
+      "erInfoByPid\022*.data.medical.RelationshipP" +
+      "atientIdRequest\032/.data.medical.ListMedic" +
+      "alRecordUserInfoResponse\"D\202\323\344\223\002>\022</v1/me" +
+      "dical/record/user/relationship/{relation" +
+      "shipPatientId}\022\256\001\n\034CreateTMedicalRecordU" +
+      "serInfo\0221.data.medical.CreateTMedicalRec" +
+      "ordUserInfoRequest\0322.data.medical.Create" +
+      "TMedicalRecordUserInfoResponse\"\'\202\323\344\223\002!\"\034" +
+      "/v1/medical/record/user/info:\001*\022\256\001\n\034Upda" +
+      "teTMedicalRecordUserInfo\0221.data.medical." +
+      "UpdateTMedicalRecordUserInfoRequest\0322.da" +
+      "ta.medical.UpdateTMedicalRecordUserInfoR" +
+      "esponse\"\'\202\323\344\223\002!\032\034/v1/medical/record/user" +
+      "/info:\001*\022\251\001\n\033QueryTMedicalRecordUserInfo" +
+      "\0220.data.medical.QueryTMedicalRecordUserI" +
+      "nfoRequest\032/.data.medical.ListMedicalRec" +
+      "ordUserInfoResponse\"\'\202\323\344\223\002!\"\034/v1/medical" +
+      "/record/user/list:\001*\022V\n\013subUserInfo\022 .da" +
+      "ta.medical.UserInfoSubRequest\032!.data.med" +
+      "ical.UserInfoSubResponse\"\0000\001BM\n\014data.med" +
+      "icalB\025MedicalRecordUserInfoZ&gitlab.yzyg" +
+      "s.com/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
