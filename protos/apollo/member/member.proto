@@ -77,13 +77,20 @@ message MemberRelation {
 	int64 member_id = 3;	// 用户ID
 	int64 member_type_id = 4;	// 用户类型ID
 	int64 member_post_id = 5;	// 职务ID
-	string department_code = 6;	// 科室
 	string member_avatar = 7;	// 用户头像
 	string remark = 8;	// 用户简介
 	int64 status = 9;	// 状态
 	string id_card = 10;    //身份证
 	string address = 11;  //地址
 }
+
+// 用户科室绑定表
+message memberDepartment {
+	int64 id = 1;	//	ID
+	int64 member_relation_id = 2;	// 用户基础表id
+	string department_code = 3;	// 科室code
+}
+
 
 message MemberItem {
 	int64 uid = 1;	// 用户ID
