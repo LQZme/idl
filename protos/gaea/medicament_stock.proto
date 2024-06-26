@@ -272,7 +272,7 @@ message ExpiredItem {
   // 单位
   string unit = 2;
   // 失效时间
-  string createTime = 3;
+  string expirationDate = 3;
   // 药品批次
   string batchNo = 4;
   // 失效数量
