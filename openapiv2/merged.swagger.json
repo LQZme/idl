@@ -21924,11 +21924,11 @@
 					"title": "订单编号（his接入）",
 					"type": "string"
 				},
-				"paymentStatusShow": {
+				"payStatusShow": {
 					"title": "付款状态描述",
 					"type": "string"
 				},
-				"payment_status": {
+				"pay_status": {
 					"format": "int32",
 					"title": "付款状态",
 					"type": "integer"
