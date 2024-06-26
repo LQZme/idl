@@ -4879,6 +4879,20 @@
 						"name": "patient_id",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "到诊开始时间",
+						"in": "query",
+						"name": "expected_start_time",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "到诊结束时间",
+						"in": "query",
+						"name": "expected_end_time",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
