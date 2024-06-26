@@ -487,7 +487,8 @@
       "properties": {
         "id": {
           "type": "string",
-          "format": "int64"
+          "format": "int64",
+          "title": "@gotags: binding:\"required\""
         },
         "name": {
           "type": "string",
