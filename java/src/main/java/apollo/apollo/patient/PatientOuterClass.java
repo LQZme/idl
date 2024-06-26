@@ -14468,6 +14468,1091 @@ public final class PatientOuterClass {
 
   }
 
+  public interface VerifyPhoneBindingRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.patient.VerifyPhoneBindingRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 1;</code>
+     * @return The phone.
+     */
+    java.lang.String getPhone();
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 1;</code>
+     * @return The bytes for phone.
+     */
+    com.google.protobuf.ByteString
+        getPhoneBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.patient.VerifyPhoneBindingRequest}
+   */
+  public static final class VerifyPhoneBindingRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.patient.VerifyPhoneBindingRequest)
+      VerifyPhoneBindingRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use VerifyPhoneBindingRequest.newBuilder() to construct.
+    private VerifyPhoneBindingRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private VerifyPhoneBindingRequest() {
+      phone_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new VerifyPhoneBindingRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.patient.PatientOuterClass.internal_static_apollo_patient_VerifyPhoneBindingRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.patient.PatientOuterClass.internal_static_apollo_patient_VerifyPhoneBindingRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest.class, apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest.Builder.class);
+    }
+
+    public static final int PHONE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object phone_ = "";
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 1;</code>
+     * @return The phone.
+     */
+    @java.lang.Override
+    public java.lang.String getPhone() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phone_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *手机号
+     * </pre>
+     *
+     * <code>string phone = 1;</code>
+     * @return The bytes for phone.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhoneBytes() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phone_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, phone_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, phone_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest)) {
+        return super.equals(obj);
+      }
+      apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest other = (apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest) obj;
+
+      if (!getPhone()
+          .equals(other.getPhone())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PHONE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhone().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.patient.VerifyPhoneBindingRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.patient.VerifyPhoneBindingRequest)
+        apollo.patient.PatientOuterClass.VerifyPhoneBindingRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_VerifyPhoneBindingRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_VerifyPhoneBindingRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest.class, apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest.Builder.class);
+      }
+
+      // Construct using apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        phone_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_VerifyPhoneBindingRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest getDefaultInstanceForType() {
+        return apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest build() {
+        apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest buildPartial() {
+        apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest result = new apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.phone_ = phone_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest) {
+          return mergeFrom((apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest other) {
+        if (other == apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest.getDefaultInstance()) return this;
+        if (!other.getPhone().isEmpty()) {
+          phone_ = other.phone_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                phone_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object phone_ = "";
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 1;</code>
+       * @return The phone.
+       */
+      public java.lang.String getPhone() {
+        java.lang.Object ref = phone_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phone_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 1;</code>
+       * @return The bytes for phone.
+       */
+      public com.google.protobuf.ByteString
+          getPhoneBytes() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 1;</code>
+       * @param value The phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhone(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        phone_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhone() {
+        phone_ = getDefaultInstance().getPhone();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *手机号
+       * </pre>
+       *
+       * <code>string phone = 1;</code>
+       * @param value The bytes for phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        phone_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.patient.VerifyPhoneBindingRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.patient.VerifyPhoneBindingRequest)
+    private static final apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest();
+    }
+
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<VerifyPhoneBindingRequest>
+        PARSER = new com.google.protobuf.AbstractParser<VerifyPhoneBindingRequest>() {
+      @java.lang.Override
+      public VerifyPhoneBindingRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<VerifyPhoneBindingRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<VerifyPhoneBindingRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.patient.PatientOuterClass.VerifyPhoneBindingRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface VerifyPhoneBindingResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.patient.VerifyPhoneBindingResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *验证状态
+     * </pre>
+     *
+     * <code>bool verify_status = 1;</code>
+     * @return The verifyStatus.
+     */
+    boolean getVerifyStatus();
+  }
+  /**
+   * Protobuf type {@code apollo.patient.VerifyPhoneBindingResponse}
+   */
+  public static final class VerifyPhoneBindingResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.patient.VerifyPhoneBindingResponse)
+      VerifyPhoneBindingResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use VerifyPhoneBindingResponse.newBuilder() to construct.
+    private VerifyPhoneBindingResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private VerifyPhoneBindingResponse() {
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new VerifyPhoneBindingResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.patient.PatientOuterClass.internal_static_apollo_patient_VerifyPhoneBindingResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.patient.PatientOuterClass.internal_static_apollo_patient_VerifyPhoneBindingResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse.class, apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse.Builder.class);
+    }
+
+    public static final int VERIFY_STATUS_FIELD_NUMBER = 1;
+    private boolean verifyStatus_ = false;
+    /**
+     * <pre>
+     *验证状态
+     * </pre>
+     *
+     * <code>bool verify_status = 1;</code>
+     * @return The verifyStatus.
+     */
+    @java.lang.Override
+    public boolean getVerifyStatus() {
+      return verifyStatus_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (verifyStatus_ != false) {
+        output.writeBool(1, verifyStatus_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (verifyStatus_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(1, verifyStatus_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse)) {
+        return super.equals(obj);
+      }
+      apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse other = (apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse) obj;
+
+      if (getVerifyStatus()
+          != other.getVerifyStatus()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + VERIFY_STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getVerifyStatus());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.patient.VerifyPhoneBindingResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.patient.VerifyPhoneBindingResponse)
+        apollo.patient.PatientOuterClass.VerifyPhoneBindingResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_VerifyPhoneBindingResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_VerifyPhoneBindingResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse.class, apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse.Builder.class);
+      }
+
+      // Construct using apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        verifyStatus_ = false;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.patient.PatientOuterClass.internal_static_apollo_patient_VerifyPhoneBindingResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse getDefaultInstanceForType() {
+        return apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse build() {
+        apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse buildPartial() {
+        apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse result = new apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.verifyStatus_ = verifyStatus_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse) {
+          return mergeFrom((apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse other) {
+        if (other == apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse.getDefaultInstance()) return this;
+        if (other.getVerifyStatus() != false) {
+          setVerifyStatus(other.getVerifyStatus());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                verifyStatus_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private boolean verifyStatus_ ;
+      /**
+       * <pre>
+       *验证状态
+       * </pre>
+       *
+       * <code>bool verify_status = 1;</code>
+       * @return The verifyStatus.
+       */
+      @java.lang.Override
+      public boolean getVerifyStatus() {
+        return verifyStatus_;
+      }
+      /**
+       * <pre>
+       *验证状态
+       * </pre>
+       *
+       * <code>bool verify_status = 1;</code>
+       * @param value The verifyStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setVerifyStatus(boolean value) {
+
+        verifyStatus_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *验证状态
+       * </pre>
+       *
+       * <code>bool verify_status = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearVerifyStatus() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        verifyStatus_ = false;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.patient.VerifyPhoneBindingResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.patient.VerifyPhoneBindingResponse)
+    private static final apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse();
+    }
+
+    public static apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<VerifyPhoneBindingResponse>
+        PARSER = new com.google.protobuf.AbstractParser<VerifyPhoneBindingResponse>() {
+      @java.lang.Override
+      public VerifyPhoneBindingResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<VerifyPhoneBindingResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<VerifyPhoneBindingResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.patient.PatientOuterClass.VerifyPhoneBindingResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface ListRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:apollo.patient.ListRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -28348,6 +29433,16 @@ public final class PatientOuterClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_patient_ListPatientRelationshipResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_patient_VerifyPhoneBindingRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_patient_VerifyPhoneBindingRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_patient_VerifyPhoneBindingResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_patient_VerifyPhoneBindingResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_patient_ListRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -28426,70 +29521,76 @@ public final class PatientOuterClass {
       "\001(\t\022\026\n\016sup_patient_id\030\005 \001(\t\"h\n\037ListPatie" +
       "ntRelationshipResponse\022\r\n\005total\030\001 \001(\003\0226\n" +
       "\005items\030\002 \003(\0132\'.apollo.patient.PatientRel" +
-      "ationshipInfo\"\035\n\013ListRequest\022\016\n\006filter\030\001" +
-      " \001(\t\"A\n\014ListResponse\0221\n\010patients\030\001 \003(\0132\037" +
-      ".apollo.patient.PatientResponse\" \n\nGetRe" +
-      "quest\022\022\n\npatient_id\030\001 \001(\t\"\351\002\n\017PatientRes" +
-      "ponse\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\016\n\006ge" +
-      "nder\030\004 \001(\003\022\017\n\007id_card\030\005 \001(\t\022\022\n\noccupatio" +
-      "n\030\006 \001(\t\022\020\n\010province\030\013 \001(\t\022\014\n\004city\030\014 \001(\t\022" +
-      "\016\n\006county\030\r \001(\t\022\023\n\013province_id\030\016 \001(\003\022\017\n\007" +
-      "city_id\030\017 \001(\003\022\021\n\tcounty_id\030\020 \001(\003\022\017\n\007addr" +
-      "ess\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\022\023\n\013create_ti" +
-      "me\030\n \001(\t\022\025\n\routpatient_id\030\026 \001(\t\022\024\n\014inpat" +
-      "ient_id\030\027 \001(\t\022\022\n\npatient_id\030\030 \001(\t\022\013\n\003age" +
-      "\030\007 \001(\003\022\025\n\routpatient_no\030\031 \001(\t\"9\n#CreateU" +
-      "pdatePatientArchivesResponse\022\022\n\npatient_" +
-      "id\030\001 \001(\t\"\320\007\n\"CreateUpdatePatientArchives" +
-      "Request\022\024\n\014id_card_code\030\001 \001(\t\022\024\n\014id_card" +
-      "_type\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\020\n\010birthday\030\004 " +
-      "\001(\t\022\013\n\003sex\030\005 \001(\t\022\026\n\016marital_status\030\006 \001(\t" +
-      "\022\016\n\006nation\030\007 \001(\t\022\022\n\nemployment\030\010 \001(\t\022\024\n\014" +
-      "company_name\030\t \001(\t\022\025\n\rcompany_phone\030\n \001(" +
-      "\t\022\024\n\014address_type\030\013 \001(\t\022\020\n\010province\030\014 \001(" +
-      "\t\022\014\n\004city\030\r \001(\t\022\016\n\006county\030\016 \001(\t\022\023\n\013posta" +
-      "l_code\030\017 \001(\t\022\r\n\005phone\030\020 \001(\t\022\025\n\rcontacts_" +
-      "name\030\021 \001(\t\022\026\n\016contacts_phone\030\022 \001(\t\022\025\n\rar" +
-      "chives_date\030\023 \001(\t\022!\n\031medical_organizatio" +
-      "n_code\030\024 \001(\t\022\032\n\022archives_user_name\030\025 \001(\t" +
-      "\022\031\n\021outpatient_number\030\026 \001(\t\022\030\n\020inpatient" +
-      "_number\030\027 \001(\t\022\017\n\007address\030\030 \001(\t\022\021\n\teducat" +
-      "ion\030\031 \001(\t\022\023\n\013birth_place\030\032 \001(\t\022\020\n\010hometo" +
-      "wn\030\033 \001(\t\022\033\n\023current_address_add\030\034 \001(\t\022\030\n" +
-      "\020hometown_address\030\035 \001(\t\022\034\n\024hometown_addr" +
-      "ess_add\030\036 \001(\t\022\023\n\013nationality\030\037 \001(\t\022\r\n\005em" +
-      "ail\030  \001(\t\022\024\n\014relationship\030! \001(\t\022\031\n\021domic" +
-      "ile_province\030\" \001(\t\022\025\n\rdomicile_city\030# \001(" +
-      "\t\022\027\n\017domicile_county\030$ \001(\t\022\023\n\013province_i" +
-      "d\030% \001(\003\022\017\n\007city_id\030& \001(\003\022\021\n\tcounty_id\030\' " +
-      "\001(\003\022\034\n\024domicile_province_id\030( \001(\003\022\030\n\020dom" +
-      "icile_city_id\030) \001(\003\022\032\n\022domicile_county_i" +
-      "d\030* \001(\003\022\022\n\npatient_id\030+ \001(\t2\365\002\n\016PatientS" +
-      "ervice\022B\n\014CreateUpdate\022\027.apollo.patient." +
-      "Patient\032\027.apollo.patient.Patient\"\000\022V\n\004Li" +
-      "st\022\033.apollo.patient.ListRequest\032\034.apollo" +
-      ".patient.ListResponse\"\023\202\323\344\223\002\r\022\013/v1/patie" +
-      "nt\022<\n\003Get\022\032.apollo.patient.GetRequest\032\027." +
-      "apollo.patient.Patient\"\000\022\210\001\n\033CreateUpdat" +
-      "ePatientArchives\0222.apollo.patient.Create" +
-      "UpdatePatientArchivesRequest\0323.apollo.pa" +
-      "tient.CreateUpdatePatientArchivesRespons" +
-      "e\"\0002\220\004\n\032PatientRelationshipService\022G\n\006Cr" +
-      "eate\022#.apollo.patient.PatientRelationshi" +
-      "p\032\026.google.protobuf.Empty\"\000\022\203\001\n\031CreatePa" +
-      "tientRelationship\022).apollo.patient.Creat" +
-      "eRelationshipRequest\032\026.google.protobuf.E" +
-      "mpty\"#\202\323\344\223\002\035\"\030/v1/patient/relationship:\001" +
-      "*\022\203\001\n\031UpdatePatientRelationship\022).apollo" +
-      ".patient.UpdateRelationshipRequest\032\026.goo" +
-      "gle.protobuf.Empty\"#\202\323\344\223\002\035\032\030/v1/patient/" +
-      "relationship:\001*\022\234\001\n\027ListPatientRelations" +
-      "hip\022..apollo.patient.ListPatientRelation" +
-      "shipRequest\032/.apollo.patient.ListPatient" +
-      "RelationshipResponse\" \202\323\344\223\002\032\022\030/v1/patien" +
-      "t/relationshipBU\n\016apollo.patientB\021Patien" +
-      "tOuterClassZ0gitlab.yzygs.com/physician/" +
-      "idl/go/apollo/patientb\006proto3"
+      "ationshipInfo\"*\n\031VerifyPhoneBindingReque" +
+      "st\022\r\n\005phone\030\001 \001(\t\"3\n\032VerifyPhoneBindingR" +
+      "esponse\022\025\n\rverify_status\030\001 \001(\010\"\035\n\013ListRe" +
+      "quest\022\016\n\006filter\030\001 \001(\t\"A\n\014ListResponse\0221\n" +
+      "\010patients\030\001 \003(\0132\037.apollo.patient.Patient" +
+      "Response\" \n\nGetRequest\022\022\n\npatient_id\030\001 \001" +
+      "(\t\"\351\002\n\017PatientResponse\022\014\n\004name\030\002 \001(\t\022\r\n\005" +
+      "phone\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\017\n\007id_card\030\005" +
+      " \001(\t\022\022\n\noccupation\030\006 \001(\t\022\020\n\010province\030\013 \001" +
+      "(\t\022\014\n\004city\030\014 \001(\t\022\016\n\006county\030\r \001(\t\022\023\n\013prov" +
+      "ince_id\030\016 \001(\003\022\017\n\007city_id\030\017 \001(\003\022\021\n\tcounty" +
+      "_id\030\020 \001(\003\022\017\n\007address\030\010 \001(\t\022\020\n\010birthday\030\t" +
+      " \001(\t\022\023\n\013create_time\030\n \001(\t\022\025\n\routpatient_" +
+      "id\030\026 \001(\t\022\024\n\014inpatient_id\030\027 \001(\t\022\022\n\npatien" +
+      "t_id\030\030 \001(\t\022\013\n\003age\030\007 \001(\003\022\025\n\routpatient_no" +
+      "\030\031 \001(\t\"9\n#CreateUpdatePatientArchivesRes" +
+      "ponse\022\022\n\npatient_id\030\001 \001(\t\"\320\007\n\"CreateUpda" +
+      "tePatientArchivesRequest\022\024\n\014id_card_code" +
+      "\030\001 \001(\t\022\024\n\014id_card_type\030\002 \001(\t\022\014\n\004name\030\003 \001" +
+      "(\t\022\020\n\010birthday\030\004 \001(\t\022\013\n\003sex\030\005 \001(\t\022\026\n\016mar" +
+      "ital_status\030\006 \001(\t\022\016\n\006nation\030\007 \001(\t\022\022\n\nemp" +
+      "loyment\030\010 \001(\t\022\024\n\014company_name\030\t \001(\t\022\025\n\rc" +
+      "ompany_phone\030\n \001(\t\022\024\n\014address_type\030\013 \001(\t" +
+      "\022\020\n\010province\030\014 \001(\t\022\014\n\004city\030\r \001(\t\022\016\n\006coun" +
+      "ty\030\016 \001(\t\022\023\n\013postal_code\030\017 \001(\t\022\r\n\005phone\030\020" +
+      " \001(\t\022\025\n\rcontacts_name\030\021 \001(\t\022\026\n\016contacts_" +
+      "phone\030\022 \001(\t\022\025\n\rarchives_date\030\023 \001(\t\022!\n\031me" +
+      "dical_organization_code\030\024 \001(\t\022\032\n\022archive" +
+      "s_user_name\030\025 \001(\t\022\031\n\021outpatient_number\030\026" +
+      " \001(\t\022\030\n\020inpatient_number\030\027 \001(\t\022\017\n\007addres" +
+      "s\030\030 \001(\t\022\021\n\teducation\030\031 \001(\t\022\023\n\013birth_plac" +
+      "e\030\032 \001(\t\022\020\n\010hometown\030\033 \001(\t\022\033\n\023current_add" +
+      "ress_add\030\034 \001(\t\022\030\n\020hometown_address\030\035 \001(\t" +
+      "\022\034\n\024hometown_address_add\030\036 \001(\t\022\023\n\013nation" +
+      "ality\030\037 \001(\t\022\r\n\005email\030  \001(\t\022\024\n\014relationsh" +
+      "ip\030! \001(\t\022\031\n\021domicile_province\030\" \001(\t\022\025\n\rd" +
+      "omicile_city\030# \001(\t\022\027\n\017domicile_county\030$ " +
+      "\001(\t\022\023\n\013province_id\030% \001(\003\022\017\n\007city_id\030& \001(" +
+      "\003\022\021\n\tcounty_id\030\' \001(\003\022\034\n\024domicile_provinc" +
+      "e_id\030( \001(\003\022\030\n\020domicile_city_id\030) \001(\003\022\032\n\022" +
+      "domicile_county_id\030* \001(\003\022\022\n\npatient_id\030+" +
+      " \001(\t2\365\002\n\016PatientService\022B\n\014CreateUpdate\022" +
+      "\027.apollo.patient.Patient\032\027.apollo.patien" +
+      "t.Patient\"\000\022V\n\004List\022\033.apollo.patient.Lis" +
+      "tRequest\032\034.apollo.patient.ListResponse\"\023" +
+      "\202\323\344\223\002\r\022\013/v1/patient\022<\n\003Get\022\032.apollo.pati" +
+      "ent.GetRequest\032\027.apollo.patient.Patient\"" +
+      "\000\022\210\001\n\033CreateUpdatePatientArchives\0222.apol" +
+      "lo.patient.CreateUpdatePatientArchivesRe" +
+      "quest\0323.apollo.patient.CreateUpdatePatie" +
+      "ntArchivesResponse\"\0002\247\005\n\032PatientRelation" +
+      "shipService\022G\n\006Create\022#.apollo.patient.P" +
+      "atientRelationship\032\026.google.protobuf.Emp" +
+      "ty\"\000\022\203\001\n\031CreatePatientRelationship\022).apo" +
+      "llo.patient.CreateRelationshipRequest\032\026." +
+      "google.protobuf.Empty\"#\202\323\344\223\002\035\"\030/v1/patie" +
+      "nt/relationship:\001*\022\203\001\n\031UpdatePatientRela" +
+      "tionship\022).apollo.patient.UpdateRelation" +
+      "shipRequest\032\026.google.protobuf.Empty\"#\202\323\344" +
+      "\223\002\035\032\030/v1/patient/relationship:\001*\022\234\001\n\027Lis" +
+      "tPatientRelationship\022..apollo.patient.Li" +
+      "stPatientRelationshipRequest\032/.apollo.pa" +
+      "tient.ListPatientRelationshipResponse\" \202" +
+      "\323\344\223\002\032\022\030/v1/patient/relationship\022\224\001\n\022Veri" +
+      "fyPhoneBinding\022).apollo.patient.VerifyPh" +
+      "oneBindingRequest\032*.apollo.patient.Verif" +
+      "yPhoneBindingResponse\"\'\202\323\344\223\002!\022\037/v1/patie" +
+      "nt/relationship/verifyBU\n\016apollo.patient" +
+      "B\021PatientOuterClassZ0gitlab.yzygs.com/ph" +
+      "ysician/idl/go/apollo/patientb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -28540,38 +29641,50 @@ public final class PatientOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_patient_ListPatientRelationshipResponse_descriptor,
         new java.lang.String[] { "Total", "Items", });
-    internal_static_apollo_patient_ListRequest_descriptor =
+    internal_static_apollo_patient_VerifyPhoneBindingRequest_descriptor =
       getDescriptor().getMessageTypes().get(7);
+    internal_static_apollo_patient_VerifyPhoneBindingRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_patient_VerifyPhoneBindingRequest_descriptor,
+        new java.lang.String[] { "Phone", });
+    internal_static_apollo_patient_VerifyPhoneBindingResponse_descriptor =
+      getDescriptor().getMessageTypes().get(8);
+    internal_static_apollo_patient_VerifyPhoneBindingResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_patient_VerifyPhoneBindingResponse_descriptor,
+        new java.lang.String[] { "VerifyStatus", });
+    internal_static_apollo_patient_ListRequest_descriptor =
+      getDescriptor().getMessageTypes().get(9);
     internal_static_apollo_patient_ListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_patient_ListRequest_descriptor,
         new java.lang.String[] { "Filter", });
     internal_static_apollo_patient_ListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_apollo_patient_ListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_patient_ListResponse_descriptor,
         new java.lang.String[] { "Patients", });
     internal_static_apollo_patient_GetRequest_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_apollo_patient_GetRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_patient_GetRequest_descriptor,
         new java.lang.String[] { "PatientId", });
     internal_static_apollo_patient_PatientResponse_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_apollo_patient_PatientResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_patient_PatientResponse_descriptor,
         new java.lang.String[] { "Name", "Phone", "Gender", "IdCard", "Occupation", "Province", "City", "County", "ProvinceId", "CityId", "CountyId", "Address", "Birthday", "CreateTime", "OutpatientId", "InpatientId", "PatientId", "Age", "OutpatientNo", });
     internal_static_apollo_patient_CreateUpdatePatientArchivesResponse_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_apollo_patient_CreateUpdatePatientArchivesResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_patient_CreateUpdatePatientArchivesResponse_descriptor,
         new java.lang.String[] { "PatientId", });
     internal_static_apollo_patient_CreateUpdatePatientArchivesRequest_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(14);
     internal_static_apollo_patient_CreateUpdatePatientArchivesRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_patient_CreateUpdatePatientArchivesRequest_descriptor,

@@ -919,6 +919,214 @@ var _ interface {
 	ErrorName() string
 } = ListPatientRelationshipResponseValidationError{}
 
+// Validate checks the field values on VerifyPhoneBindingRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *VerifyPhoneBindingRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on VerifyPhoneBindingRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// VerifyPhoneBindingRequestMultiError, or nil if none found.
+func (m *VerifyPhoneBindingRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *VerifyPhoneBindingRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Phone
+
+	if len(errors) > 0 {
+		return VerifyPhoneBindingRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// VerifyPhoneBindingRequestMultiError is an error wrapping multiple validation
+// errors returned by VerifyPhoneBindingRequest.ValidateAll() if the
+// designated constraints aren't met.
+type VerifyPhoneBindingRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m VerifyPhoneBindingRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m VerifyPhoneBindingRequestMultiError) AllErrors() []error { return m }
+
+// VerifyPhoneBindingRequestValidationError is the validation error returned by
+// VerifyPhoneBindingRequest.Validate if the designated constraints aren't met.
+type VerifyPhoneBindingRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e VerifyPhoneBindingRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e VerifyPhoneBindingRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e VerifyPhoneBindingRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e VerifyPhoneBindingRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e VerifyPhoneBindingRequestValidationError) ErrorName() string {
+	return "VerifyPhoneBindingRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e VerifyPhoneBindingRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sVerifyPhoneBindingRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = VerifyPhoneBindingRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = VerifyPhoneBindingRequestValidationError{}
+
+// Validate checks the field values on VerifyPhoneBindingResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *VerifyPhoneBindingResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on VerifyPhoneBindingResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// VerifyPhoneBindingResponseMultiError, or nil if none found.
+func (m *VerifyPhoneBindingResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *VerifyPhoneBindingResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for VerifyStatus
+
+	if len(errors) > 0 {
+		return VerifyPhoneBindingResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// VerifyPhoneBindingResponseMultiError is an error wrapping multiple
+// validation errors returned by VerifyPhoneBindingResponse.ValidateAll() if
+// the designated constraints aren't met.
+type VerifyPhoneBindingResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m VerifyPhoneBindingResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m VerifyPhoneBindingResponseMultiError) AllErrors() []error { return m }
+
+// VerifyPhoneBindingResponseValidationError is the validation error returned
+// by VerifyPhoneBindingResponse.Validate if the designated constraints aren't met.
+type VerifyPhoneBindingResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e VerifyPhoneBindingResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e VerifyPhoneBindingResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e VerifyPhoneBindingResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e VerifyPhoneBindingResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e VerifyPhoneBindingResponseValidationError) ErrorName() string {
+	return "VerifyPhoneBindingResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e VerifyPhoneBindingResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sVerifyPhoneBindingResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = VerifyPhoneBindingResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = VerifyPhoneBindingResponseValidationError{}
+
 // Validate checks the field values on ListRequest with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
