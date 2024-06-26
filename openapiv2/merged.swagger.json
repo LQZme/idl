@@ -45700,6 +45700,7 @@
 				},
 				"id": {
 					"format": "int64",
+					"title": "@gotags: binding:\"required\"",
 					"type": "string"
 				},
 				"id_card": {

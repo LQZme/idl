@@ -10526,6 +10526,10 @@ public final class PatientOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <pre>
+     * &#64;gotags: binding:"required"
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
@@ -10726,6 +10730,10 @@ public final class PatientOuterClass {
     public static final int ID_FIELD_NUMBER = 1;
     private long id_ = 0L;
     /**
+     * <pre>
+     * &#64;gotags: binding:"required"
+     * </pre>
+     *
      * <code>int64 id = 1;</code>
      * @return The id.
      */
@@ -11598,6 +11606,10 @@ public final class PatientOuterClass {
 
       private long id_ ;
       /**
+       * <pre>
+       * &#64;gotags: binding:"required"
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return The id.
        */
@@ -11606,6 +11618,10 @@ public final class PatientOuterClass {
         return id_;
       }
       /**
+       * <pre>
+       * &#64;gotags: binding:"required"
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
@@ -11618,6 +11634,10 @@ public final class PatientOuterClass {
         return this;
       }
       /**
+       * <pre>
+       * &#64;gotags: binding:"required"
+       * </pre>
+       *
        * <code>int64 id = 1;</code>
        * @return This builder for chaining.
        */

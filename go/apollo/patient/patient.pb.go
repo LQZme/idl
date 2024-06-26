@@ -618,7 +618,8 @@ type UpdateRelationshipRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	Id           int64  `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
+	 
+	Id           int64  `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty" binding:"required"`
 	Name         string `protobuf:"bytes,2,opt,name=name,proto3" json:"name,omitempty"`                            // 姓名
 	Phone        string `protobuf:"bytes,3,opt,name=phone,proto3" json:"phone,omitempty"`                          // 手机号
 	Gender       int64  `protobuf:"varint,4,opt,name=gender,proto3" json:"gender,omitempty"`                       // 性别, 1男 2女
