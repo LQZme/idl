@@ -19036,7 +19036,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/service_projectServiceProjectDetailResponse"
+							"$ref": "#/definitions/service_projectServiceProject"
 						}
 					},
 					"default": {
@@ -19188,7 +19188,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/service_projectServiceProjectDetailResponse"
+							"$ref": "#/definitions/service_projectServiceProject"
 						}
 					},
 					"default": {
@@ -47782,78 +47782,7 @@
 			},
 			"type": "object"
 		},
-		"service_projectServiceProjectAddRequest": {
-			"properties": {
-				"creator": {
-					"title": "创建人",
-					"type": "string"
-				},
-				"cure_minute": {
-					"format": "int64",
-					"title": "时间",
-					"type": "string"
-				},
-				"dict_code": {
-					"title": "类型编码",
-					"type": "string"
-				},
-				"dict_name": {
-					"title": "类型名称",
-					"type": "string"
-				},
-				"mechanism_code": {
-					"title": "机构code",
-					"type": "string"
-				},
-				"price": {
-					"format": "double",
-					"title": "价格",
-					"type": "number"
-				},
-				"remark": {
-					"title": "描述",
-					"type": "string"
-				},
-				"service_name": {
-					"title": "服务名称",
-					"type": "string"
-				},
-				"service_type": {
-					"format": "int64",
-					"title": "服务类型 1外治2检查3问诊",
-					"type": "string"
-				}
-			},
-			"title": "服务项目新增请求",
-			"type": "object"
-		},
-		"service_projectServiceProjectDetailResponse": {
-			"properties": {
-				"data": {
-					"$ref": "#/definitions/service_projectservice_project"
-				}
-			},
-			"title": "服务项目详情响应",
-			"type": "object"
-		},
-		"service_projectServiceProjectListResponse": {
-			"properties": {
-				"data": {
-					"items": {
-						"$ref": "#/definitions/service_projectservice_project",
-						"type": "object"
-					},
-					"type": "array"
-				},
-				"total": {
-					"format": "int64",
-					"type": "string"
-				}
-			},
-			"title": "服务项目列表响应",
-			"type": "object"
-		},
-		"service_projectservice_project": {
+		"service_projectServiceProject": {
 			"properties": {
 				"create_time": {
 					"title": "创建时间",
@@ -47917,6 +47846,68 @@
 				}
 			},
 			"title": "服务项目表",
+			"type": "object"
+		},
+		"service_projectServiceProjectAddRequest": {
+			"properties": {
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"cure_minute": {
+					"format": "int64",
+					"title": "时间",
+					"type": "string"
+				},
+				"dict_code": {
+					"title": "类型编码",
+					"type": "string"
+				},
+				"dict_name": {
+					"title": "类型名称",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"price": {
+					"format": "double",
+					"title": "价格",
+					"type": "number"
+				},
+				"remark": {
+					"title": "描述",
+					"type": "string"
+				},
+				"service_name": {
+					"title": "服务名称",
+					"type": "string"
+				},
+				"service_type": {
+					"format": "int64",
+					"title": "服务类型 1外治2检查3问诊",
+					"type": "string"
+				}
+			},
+			"title": "服务项目新增请求",
+			"type": "object"
+		},
+		"service_projectServiceProjectListResponse": {
+			"properties": {
+				"data": {
+					"items": {
+						"$ref": "#/definitions/service_projectServiceProject",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"title": "服务项目列表响应",
 			"type": "object"
 		},
 		"surveyAnswerInfoResponse": {
