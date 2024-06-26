@@ -4,8 +4,6 @@
 // 	protoc        v4.23.4
 // source: algo/headFace_algorithm/headFace_algorithm.proto
 
-////西医算法结构
-
 package headFace_algorithm
 
 import (

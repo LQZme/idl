@@ -319,6 +319,8 @@ message InventorySummaryItem {
   string medicamentTypeStr = 9;
   // 药品类型
   string medicamentType = 10;
+  // 药房code
+  string departmentCode = 11;
 }
 
 message StatisticsListResponse {

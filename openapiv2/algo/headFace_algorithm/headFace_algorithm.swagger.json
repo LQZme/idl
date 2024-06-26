@@ -1,7 +1,7 @@
 {
   "swagger": "2.0",
   "info": {
-    "title": "//西医算法结构",
+    "title": "algo/headFace_algorithm/headFace_algorithm.proto",
     "version": "version not set"
   },
   "consumes": [
