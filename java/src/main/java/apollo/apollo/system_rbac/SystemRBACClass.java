@@ -37167,19 +37167,28 @@ public final class SystemRBACClass {
         getAddressBytes();
 
     /**
-     * <code>.apollo.system_rbac.User.Clinic clinic = 16;</code>
-     * @return Whether the clinic field is set.
+     * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
      */
-    boolean hasClinic();
+    java.util.List<apollo.system_rbac.SystemRBACClass.User.Clinic> 
+        getClinicsList();
     /**
-     * <code>.apollo.system_rbac.User.Clinic clinic = 16;</code>
-     * @return The clinic.
+     * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
      */
-    apollo.system_rbac.SystemRBACClass.User.Clinic getClinic();
+    apollo.system_rbac.SystemRBACClass.User.Clinic getClinics(int index);
     /**
-     * <code>.apollo.system_rbac.User.Clinic clinic = 16;</code>
+     * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
      */
-    apollo.system_rbac.SystemRBACClass.User.ClinicOrBuilder getClinicOrBuilder();
+    int getClinicsCount();
+    /**
+     * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
+     */
+    java.util.List<? extends apollo.system_rbac.SystemRBACClass.User.ClinicOrBuilder> 
+        getClinicsOrBuilderList();
+    /**
+     * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
+     */
+    apollo.system_rbac.SystemRBACClass.User.ClinicOrBuilder getClinicsOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code apollo.system_rbac.User}
@@ -37205,6 +37214,7 @@ public final class SystemRBACClass {
       profile_ = "";
       idNumber_ = "";
       address_ = "";
+      clinics_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -40698,30 +40708,45 @@ public final class SystemRBACClass {
       }
     }
 
-    public static final int CLINIC_FIELD_NUMBER = 16;
-    private apollo.system_rbac.SystemRBACClass.User.Clinic clinic_;
+    public static final int CLINICS_FIELD_NUMBER = 16;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.system_rbac.SystemRBACClass.User.Clinic> clinics_;
     /**
-     * <code>.apollo.system_rbac.User.Clinic clinic = 16;</code>
-     * @return Whether the clinic field is set.
+     * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
      */
     @java.lang.Override
-    public boolean hasClinic() {
-      return clinic_ != null;
+    public java.util.List<apollo.system_rbac.SystemRBACClass.User.Clinic> getClinicsList() {
+      return clinics_;
     }
     /**
-     * <code>.apollo.system_rbac.User.Clinic clinic = 16;</code>
-     * @return The clinic.
+     * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
      */
     @java.lang.Override
-    public apollo.system_rbac.SystemRBACClass.User.Clinic getClinic() {
-      return clinic_ == null ? apollo.system_rbac.SystemRBACClass.User.Clinic.getDefaultInstance() : clinic_;
+    public java.util.List<? extends apollo.system_rbac.SystemRBACClass.User.ClinicOrBuilder> 
+        getClinicsOrBuilderList() {
+      return clinics_;
     }
     /**
-     * <code>.apollo.system_rbac.User.Clinic clinic = 16;</code>
+     * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
      */
     @java.lang.Override
-    public apollo.system_rbac.SystemRBACClass.User.ClinicOrBuilder getClinicOrBuilder() {
-      return clinic_ == null ? apollo.system_rbac.SystemRBACClass.User.Clinic.getDefaultInstance() : clinic_;
+    public int getClinicsCount() {
+      return clinics_.size();
+    }
+    /**
+     * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
+     */
+    @java.lang.Override
+    public apollo.system_rbac.SystemRBACClass.User.Clinic getClinics(int index) {
+      return clinics_.get(index);
+    }
+    /**
+     * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
+     */
+    @java.lang.Override
+    public apollo.system_rbac.SystemRBACClass.User.ClinicOrBuilder getClinicsOrBuilder(
+        int index) {
+      return clinics_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -40783,8 +40808,8 @@ public final class SystemRBACClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(address_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 15, address_);
       }
-      if (clinic_ != null) {
-        output.writeMessage(16, getClinic());
+      for (int i = 0; i < clinics_.size(); i++) {
+        output.writeMessage(16, clinics_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -40845,9 +40870,9 @@ public final class SystemRBACClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(address_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, address_);
       }
-      if (clinic_ != null) {
+      for (int i = 0; i < clinics_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(16, getClinic());
+          .computeMessageSize(16, clinics_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -40900,11 +40925,8 @@ public final class SystemRBACClass {
           .equals(other.getIdNumber())) return false;
       if (!getAddress()
           .equals(other.getAddress())) return false;
-      if (hasClinic() != other.hasClinic()) return false;
-      if (hasClinic()) {
-        if (!getClinic()
-            .equals(other.getClinic())) return false;
-      }
+      if (!getClinicsList()
+          .equals(other.getClinicsList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -40954,9 +40976,9 @@ public final class SystemRBACClass {
       hash = (53 * hash) + getIdNumber().hashCode();
       hash = (37 * hash) + ADDRESS_FIELD_NUMBER;
       hash = (53 * hash) + getAddress().hashCode();
-      if (hasClinic()) {
-        hash = (37 * hash) + CLINIC_FIELD_NUMBER;
-        hash = (53 * hash) + getClinic().hashCode();
+      if (getClinicsCount() > 0) {
+        hash = (37 * hash) + CLINICS_FIELD_NUMBER;
+        hash = (53 * hash) + getClinicsList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -41118,11 +41140,13 @@ public final class SystemRBACClass {
         }
         idNumber_ = "";
         address_ = "";
-        clinic_ = null;
-        if (clinicBuilder_ != null) {
-          clinicBuilder_.dispose();
-          clinicBuilder_ = null;
+        if (clinicsBuilder_ == null) {
+          clinics_ = java.util.Collections.emptyList();
+        } else {
+          clinics_ = null;
+          clinicsBuilder_.clear();
         }
+        bitField0_ = (bitField0_ & ~0x00008000);
         return this;
       }
 
@@ -41164,6 +41188,15 @@ public final class SystemRBACClass {
           result.roles_ = roles_;
         } else {
           result.roles_ = rolesBuilder_.build();
+        }
+        if (clinicsBuilder_ == null) {
+          if (((bitField0_ & 0x00008000) != 0)) {
+            clinics_ = java.util.Collections.unmodifiableList(clinics_);
+            bitField0_ = (bitField0_ & ~0x00008000);
+          }
+          result.clinics_ = clinics_;
+        } else {
+          result.clinics_ = clinicsBuilder_.build();
         }
       }
 
@@ -41214,11 +41247,6 @@ public final class SystemRBACClass {
         }
         if (((from_bitField0_ & 0x00004000) != 0)) {
           result.address_ = address_;
-        }
-        if (((from_bitField0_ & 0x00008000) != 0)) {
-          result.clinic_ = clinicBuilder_ == null
-              ? clinic_
-              : clinicBuilder_.build();
         }
       }
 
@@ -41354,8 +41382,31 @@ public final class SystemRBACClass {
           bitField0_ |= 0x00004000;
           onChanged();
         }
-        if (other.hasClinic()) {
-          mergeClinic(other.getClinic());
+        if (clinicsBuilder_ == null) {
+          if (!other.clinics_.isEmpty()) {
+            if (clinics_.isEmpty()) {
+              clinics_ = other.clinics_;
+              bitField0_ = (bitField0_ & ~0x00008000);
+            } else {
+              ensureClinicsIsMutable();
+              clinics_.addAll(other.clinics_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.clinics_.isEmpty()) {
+            if (clinicsBuilder_.isEmpty()) {
+              clinicsBuilder_.dispose();
+              clinicsBuilder_ = null;
+              clinics_ = other.clinics_;
+              bitField0_ = (bitField0_ & ~0x00008000);
+              clinicsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getClinicsFieldBuilder() : null;
+            } else {
+              clinicsBuilder_.addAllMessages(other.clinics_);
+            }
+          }
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -41471,10 +41522,16 @@ public final class SystemRBACClass {
                 break;
               } // case 122
               case 130: {
-                input.readMessage(
-                    getClinicFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00008000;
+                apollo.system_rbac.SystemRBACClass.User.Clinic m =
+                    input.readMessage(
+                        apollo.system_rbac.SystemRBACClass.User.Clinic.parser(),
+                        extensionRegistry);
+                if (clinicsBuilder_ == null) {
+                  ensureClinicsIsMutable();
+                  clinics_.add(m);
+                } else {
+                  clinicsBuilder_.addMessage(m);
+                }
                 break;
               } // case 130
               default: {
@@ -43124,123 +43181,244 @@ public final class SystemRBACClass {
         return this;
       }
 
-      private apollo.system_rbac.SystemRBACClass.User.Clinic clinic_;
-      private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.system_rbac.SystemRBACClass.User.Clinic, apollo.system_rbac.SystemRBACClass.User.Clinic.Builder, apollo.system_rbac.SystemRBACClass.User.ClinicOrBuilder> clinicBuilder_;
-      /**
-       * <code>.apollo.system_rbac.User.Clinic clinic = 16;</code>
-       * @return Whether the clinic field is set.
-       */
-      public boolean hasClinic() {
-        return ((bitField0_ & 0x00008000) != 0);
+      private java.util.List<apollo.system_rbac.SystemRBACClass.User.Clinic> clinics_ =
+        java.util.Collections.emptyList();
+      private void ensureClinicsIsMutable() {
+        if (!((bitField0_ & 0x00008000) != 0)) {
+          clinics_ = new java.util.ArrayList<apollo.system_rbac.SystemRBACClass.User.Clinic>(clinics_);
+          bitField0_ |= 0x00008000;
+         }
       }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.system_rbac.SystemRBACClass.User.Clinic, apollo.system_rbac.SystemRBACClass.User.Clinic.Builder, apollo.system_rbac.SystemRBACClass.User.ClinicOrBuilder> clinicsBuilder_;
+
       /**
-       * <code>.apollo.system_rbac.User.Clinic clinic = 16;</code>
-       * @return The clinic.
+       * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
        */
-      public apollo.system_rbac.SystemRBACClass.User.Clinic getClinic() {
-        if (clinicBuilder_ == null) {
-          return clinic_ == null ? apollo.system_rbac.SystemRBACClass.User.Clinic.getDefaultInstance() : clinic_;
+      public java.util.List<apollo.system_rbac.SystemRBACClass.User.Clinic> getClinicsList() {
+        if (clinicsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(clinics_);
         } else {
-          return clinicBuilder_.getMessage();
+          return clinicsBuilder_.getMessageList();
         }
       }
       /**
-       * <code>.apollo.system_rbac.User.Clinic clinic = 16;</code>
+       * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
        */
-      public Builder setClinic(apollo.system_rbac.SystemRBACClass.User.Clinic value) {
-        if (clinicBuilder_ == null) {
+      public int getClinicsCount() {
+        if (clinicsBuilder_ == null) {
+          return clinics_.size();
+        } else {
+          return clinicsBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
+       */
+      public apollo.system_rbac.SystemRBACClass.User.Clinic getClinics(int index) {
+        if (clinicsBuilder_ == null) {
+          return clinics_.get(index);
+        } else {
+          return clinicsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
+       */
+      public Builder setClinics(
+          int index, apollo.system_rbac.SystemRBACClass.User.Clinic value) {
+        if (clinicsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
           }
-          clinic_ = value;
+          ensureClinicsIsMutable();
+          clinics_.set(index, value);
+          onChanged();
         } else {
-          clinicBuilder_.setMessage(value);
+          clinicsBuilder_.setMessage(index, value);
         }
-        bitField0_ |= 0x00008000;
-        onChanged();
         return this;
       }
       /**
-       * <code>.apollo.system_rbac.User.Clinic clinic = 16;</code>
+       * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
        */
-      public Builder setClinic(
-          apollo.system_rbac.SystemRBACClass.User.Clinic.Builder builderForValue) {
-        if (clinicBuilder_ == null) {
-          clinic_ = builderForValue.build();
+      public Builder setClinics(
+          int index, apollo.system_rbac.SystemRBACClass.User.Clinic.Builder builderForValue) {
+        if (clinicsBuilder_ == null) {
+          ensureClinicsIsMutable();
+          clinics_.set(index, builderForValue.build());
+          onChanged();
         } else {
-          clinicBuilder_.setMessage(builderForValue.build());
+          clinicsBuilder_.setMessage(index, builderForValue.build());
         }
-        bitField0_ |= 0x00008000;
-        onChanged();
         return this;
       }
       /**
-       * <code>.apollo.system_rbac.User.Clinic clinic = 16;</code>
+       * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
        */
-      public Builder mergeClinic(apollo.system_rbac.SystemRBACClass.User.Clinic value) {
-        if (clinicBuilder_ == null) {
-          if (((bitField0_ & 0x00008000) != 0) &&
-            clinic_ != null &&
-            clinic_ != apollo.system_rbac.SystemRBACClass.User.Clinic.getDefaultInstance()) {
-            getClinicBuilder().mergeFrom(value);
-          } else {
-            clinic_ = value;
+      public Builder addClinics(apollo.system_rbac.SystemRBACClass.User.Clinic value) {
+        if (clinicsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
           }
+          ensureClinicsIsMutable();
+          clinics_.add(value);
+          onChanged();
         } else {
-          clinicBuilder_.mergeFrom(value);
+          clinicsBuilder_.addMessage(value);
         }
-        bitField0_ |= 0x00008000;
-        onChanged();
         return this;
       }
       /**
-       * <code>.apollo.system_rbac.User.Clinic clinic = 16;</code>
+       * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
        */
-      public Builder clearClinic() {
-        bitField0_ = (bitField0_ & ~0x00008000);
-        clinic_ = null;
-        if (clinicBuilder_ != null) {
-          clinicBuilder_.dispose();
-          clinicBuilder_ = null;
+      public Builder addClinics(
+          int index, apollo.system_rbac.SystemRBACClass.User.Clinic value) {
+        if (clinicsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureClinicsIsMutable();
+          clinics_.add(index, value);
+          onChanged();
+        } else {
+          clinicsBuilder_.addMessage(index, value);
         }
-        onChanged();
         return this;
       }
       /**
-       * <code>.apollo.system_rbac.User.Clinic clinic = 16;</code>
+       * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
        */
-      public apollo.system_rbac.SystemRBACClass.User.Clinic.Builder getClinicBuilder() {
-        bitField0_ |= 0x00008000;
-        onChanged();
-        return getClinicFieldBuilder().getBuilder();
+      public Builder addClinics(
+          apollo.system_rbac.SystemRBACClass.User.Clinic.Builder builderForValue) {
+        if (clinicsBuilder_ == null) {
+          ensureClinicsIsMutable();
+          clinics_.add(builderForValue.build());
+          onChanged();
+        } else {
+          clinicsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
       }
       /**
-       * <code>.apollo.system_rbac.User.Clinic clinic = 16;</code>
+       * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
        */
-      public apollo.system_rbac.SystemRBACClass.User.ClinicOrBuilder getClinicOrBuilder() {
-        if (clinicBuilder_ != null) {
-          return clinicBuilder_.getMessageOrBuilder();
+      public Builder addClinics(
+          int index, apollo.system_rbac.SystemRBACClass.User.Clinic.Builder builderForValue) {
+        if (clinicsBuilder_ == null) {
+          ensureClinicsIsMutable();
+          clinics_.add(index, builderForValue.build());
+          onChanged();
         } else {
-          return clinic_ == null ?
-              apollo.system_rbac.SystemRBACClass.User.Clinic.getDefaultInstance() : clinic_;
+          clinicsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
+       */
+      public Builder addAllClinics(
+          java.lang.Iterable<? extends apollo.system_rbac.SystemRBACClass.User.Clinic> values) {
+        if (clinicsBuilder_ == null) {
+          ensureClinicsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, clinics_);
+          onChanged();
+        } else {
+          clinicsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
+       */
+      public Builder clearClinics() {
+        if (clinicsBuilder_ == null) {
+          clinics_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00008000);
+          onChanged();
+        } else {
+          clinicsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
+       */
+      public Builder removeClinics(int index) {
+        if (clinicsBuilder_ == null) {
+          ensureClinicsIsMutable();
+          clinics_.remove(index);
+          onChanged();
+        } else {
+          clinicsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
+       */
+      public apollo.system_rbac.SystemRBACClass.User.Clinic.Builder getClinicsBuilder(
+          int index) {
+        return getClinicsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
+       */
+      public apollo.system_rbac.SystemRBACClass.User.ClinicOrBuilder getClinicsOrBuilder(
+          int index) {
+        if (clinicsBuilder_ == null) {
+          return clinics_.get(index);  } else {
+          return clinicsBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
-       * <code>.apollo.system_rbac.User.Clinic clinic = 16;</code>
+       * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
        */
-      private com.google.protobuf.SingleFieldBuilderV3<
+      public java.util.List<? extends apollo.system_rbac.SystemRBACClass.User.ClinicOrBuilder> 
+           getClinicsOrBuilderList() {
+        if (clinicsBuilder_ != null) {
+          return clinicsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(clinics_);
+        }
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
+       */
+      public apollo.system_rbac.SystemRBACClass.User.Clinic.Builder addClinicsBuilder() {
+        return getClinicsFieldBuilder().addBuilder(
+            apollo.system_rbac.SystemRBACClass.User.Clinic.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
+       */
+      public apollo.system_rbac.SystemRBACClass.User.Clinic.Builder addClinicsBuilder(
+          int index) {
+        return getClinicsFieldBuilder().addBuilder(
+            index, apollo.system_rbac.SystemRBACClass.User.Clinic.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.system_rbac.User.Clinic clinics = 16;</code>
+       */
+      public java.util.List<apollo.system_rbac.SystemRBACClass.User.Clinic.Builder> 
+           getClinicsBuilderList() {
+        return getClinicsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
           apollo.system_rbac.SystemRBACClass.User.Clinic, apollo.system_rbac.SystemRBACClass.User.Clinic.Builder, apollo.system_rbac.SystemRBACClass.User.ClinicOrBuilder> 
-          getClinicFieldBuilder() {
-        if (clinicBuilder_ == null) {
-          clinicBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+          getClinicsFieldBuilder() {
+        if (clinicsBuilder_ == null) {
+          clinicsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               apollo.system_rbac.SystemRBACClass.User.Clinic, apollo.system_rbac.SystemRBACClass.User.Clinic.Builder, apollo.system_rbac.SystemRBACClass.User.ClinicOrBuilder>(
-                  getClinic(),
+                  clinics_,
+                  ((bitField0_ & 0x00008000) != 0),
                   getParentForChildren(),
                   isClean());
-          clinic_ = null;
+          clinics_ = null;
         }
-        return clinicBuilder_;
+        return clinicsBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -48031,7 +48209,7 @@ public final class SystemRBACClass {
       "(\t\0228\n\005roles\030\004 \003(\0132).apollo.system_rbac.L" +
       "istUserResponse.Role\022\023\n\013create_time\030\005 \001(" +
       "\t\022\023\n\013update_time\030\006 \001(\t\"5\n\020FetchUserReque" +
-      "st\022\017\n\007user_id\030\001 \001(\003\022\020\n\010org_code\030\002 \001(\t\"\264\004" +
+      "st\022\017\n\007user_id\030\001 \001(\003\022\020\n\010org_code\030\002 \001(\t\"\265\004" +
       "\n\004User\022\017\n\007user_id\030\001 \001(\003\022\020\n\010username\030\002 \001(" +
       "\t\022\014\n\004name\030\003 \001(\t\022,\n\005roles\030\004 \003(\0132\035.apollo." +
       "system_rbac.User.Role\022\023\n\013create_time\030\005 \001" +
@@ -48041,84 +48219,84 @@ public final class SystemRBACClass {
       "2!.apollo.system_rbac.User.Position\0224\n\tu" +
       "ser_type\030\r \001(\0132!.apollo.system_rbac.User" +
       ".UserType\022\021\n\tid_number\030\016 \001(\t\022\017\n\007address\030" +
-      "\017 \001(\t\022/\n\006clinic\030\020 \001(\0132\037.apollo.system_rb" +
-      "ac.User.Clinic\032\"\n\004Role\022\014\n\004code\030\001 \001(\t\022\014\n\004" +
-      "name\030\002 \001(\t\032$\n\010Position\022\n\n\002id\030\001 \001(\003\022\014\n\004na" +
-      "me\030\002 \001(\t\032$\n\010UserType\022\n\n\002id\030\001 \001(\003\022\014\n\004name" +
-      "\030\002 \001(\t\032$\n\006Clinic\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002" +
-      " \001(\t\"\300\003\n\021UpdateUserRequest\022\017\n\007user_id\030\001 " +
-      "\001(\003\022\020\n\010org_code\030\002 \001(\t\022\016\n\006avatar\030\t \001(\t\022\017\n" +
-      "\007profile\030\n \001(\t\022\016\n\006status\030\013 \001(\003\022@\n\010positi" +
-      "on\030\014 \001(\0132..apollo.system_rbac.UpdateUser" +
-      "Request.Position\022A\n\tuser_type\030\r \001(\0132..ap" +
-      "ollo.system_rbac.UpdateUserRequest.UserT" +
-      "ype\022\021\n\tid_number\030\016 \001(\t\022\017\n\007address\030\017 \001(\t\022" +
-      "<\n\006clinic\030\020 \001(\0132,.apollo.system_rbac.Upd" +
-      "ateUserRequest.Clinic\032$\n\010Position\022\n\n\002id\030" +
-      "\001 \001(\003\022\014\n\004name\030\002 \001(\t\032$\n\010UserType\022\n\n\002id\030\001 " +
-      "\001(\003\022\014\n\004name\030\002 \001(\t\032$\n\006Clinic\022\014\n\004code\030\001 \001(" +
-      "\t\022\014\n\004name\030\002 \001(\t2\252\022\n\021SystemRBACService\022m\n" +
-      "\nCreateRole\022%.apollo.system_rbac.CreateR" +
-      "oleRequest\032\026.google.protobuf.Empty\" \202\323\344\223" +
-      "\002\032\"\025/v1/system_rbac/roles:\001*\022q\n\nDeleteRo" +
-      "le\022%.apollo.system_rbac.DeleteRoleReques" +
-      "t\032\026.google.protobuf.Empty\"$\202\323\344\223\002\036*\034/v1/s" +
-      "ystem_rbac/roles/{code}\022t\n\nUpdateRole\022%." +
-      "apollo.system_rbac.CreateRoleRequest\032\026.g" +
-      "oogle.protobuf.Empty\"\'\202\323\344\223\002!\"\034/v1/system" +
-      "_rbac/roles/{code}:\001*\022\216\001\n\022UpdateRoleReso" +
-      "urce\022-.apollo.system_rbac.UpdateRoleReso" +
-      "urceRequest\032\026.google.protobuf.Empty\"1\202\323\344" +
-      "\223\002+\"&/v1/system_rbac/roles/{code}/resour" +
-      "ces:\001*\022{\n\nEnableRole\022%.apollo.system_rba" +
-      "c.EnableRoleRequest\032\026.google.protobuf.Em" +
-      "pty\".\202\323\344\223\002(\"#/v1/system_rbac/roles/{code" +
-      "}/enable:\001*\022m\n\007GetRole\022\".apollo.system_r" +
-      "bac.GetRoleRequest\032\030.apollo.system_rbac." +
-      "Role\"$\202\323\344\223\002\036\022\034/v1/system_rbac/roles/{cod" +
-      "e}\022w\n\tListRoles\022$.apollo.system_rbac.Lis" +
-      "tRolesRequest\032%.apollo.system_rbac.ListR" +
-      "olesResponse\"\035\202\323\344\223\002\027\022\025/v1/system_rbac/ro" +
-      "les\022\177\n\013AssignRoles\022&.apollo.system_rbac." +
-      "AssignRolesRequest\032\026.google.protobuf.Emp" +
-      "ty\"0\202\323\344\223\002*\"%/v1/system_rbac/users/{user_" +
-      "id}/roles:\001*\022x\n\016CreateResource\022).apollo." +
-      "system_rbac.CreateResourceRequest\032\026.goog" +
-      "le.protobuf.Empty\"#\202\323\344\223\002\035\"\030/v1/system_rb" +
-      "ac/resource:\001*\022\205\001\n\rListResources\022(.apoll" +
-      "o.system_rbac.ListResourcesRequest\032(.apo" +
-      "llo.system_rbac.ListResourceResponse\" \202\323" +
-      "\344\223\002\032\022\030/v1/system_rbac/resource\022}\n\017Delete" +
-      "Resources\022).apollo.system_rbac.DeleteRes" +
-      "ourceRequest\032\026.google.protobuf.Empty\"\'\202\323" +
-      "\344\223\002!*\037/v1/system_rbac/resource/{code}\022\177\n" +
-      "\016UpdateResource\022).apollo.system_rbac.Cre" +
-      "ateResourceRequest\032\026.google.protobuf.Emp" +
-      "ty\"*\202\323\344\223\002$\"\037/v1/system_rbac/resource/{co" +
-      "de}:\001*\022\206\001\n\016EnableResource\022).apollo.syste" +
-      "m_rbac.EnableResourceRequest\032\026.google.pr" +
-      "otobuf.Empty\"1\202\323\344\223\002+\"&/v1/system_rbac/re" +
-      "source/{code}/enable:\001*\022|\n\013GetResource\022&" +
-      ".apollo.system_rbac.GetResourceRequest\032\034" +
-      ".apollo.system_rbac.Resource\"\'\202\323\344\223\002!\022\037/v" +
-      "1/system_rbac/resource/{code}\022\265\001\n\016GetPer" +
-      "missions\022).apollo.system_rbac.GetPermiss" +
-      "ionsRequest\032*.apollo.system_rbac.GetPerm" +
-      "issionsResponse\"L\202\323\344\223\002F\022D/v1/system_rbac" +
-      "/users/{user_id}/organizations/{org_code" +
-      "}/permissions\022v\n\tListUsers\022$.apollo.syst" +
-      "em_rbac.ListUsersRequest\032$.apollo.system" +
-      "_rbac.ListUserResponse\"\035\202\323\344\223\002\027\022\025/v1/syst" +
-      "em_rbac/users\022\203\001\n\tFetchUser\022$.apollo.sys" +
-      "tem_rbac.FetchUserRequest\032\030.apollo.syste" +
-      "m_rbac.User\"6\202\323\344\223\0020\022./v1/system_rbac/org" +
-      "/{org_code}/users/{user_id}\022\206\001\n\nUpdateUs" +
-      "er\022%.apollo.system_rbac.UpdateUserReques" +
-      "t\032\026.google.protobuf.Empty\"9\202\323\344\223\0023\032./v1/s" +
-      "ystem_rbac/org/{org_code}/users/{user_id" +
-      "}:\001*B[\n\022apollo.system_rbacB\017SystemRBACCl" +
-      "assZ4gitlab.yzygs.com/physician/idl/go/a" +
-      "pollo/system_rbacb\006proto3"
+      "\017 \001(\t\0220\n\007clinics\030\020 \003(\0132\037.apollo.system_r" +
+      "bac.User.Clinic\032\"\n\004Role\022\014\n\004code\030\001 \001(\t\022\014\n" +
+      "\004name\030\002 \001(\t\032$\n\010Position\022\n\n\002id\030\001 \001(\003\022\014\n\004n" +
+      "ame\030\002 \001(\t\032$\n\010UserType\022\n\n\002id\030\001 \001(\003\022\014\n\004nam" +
+      "e\030\002 \001(\t\032$\n\006Clinic\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030" +
+      "\002 \001(\t\"\300\003\n\021UpdateUserRequest\022\017\n\007user_id\030\001" +
+      " \001(\003\022\020\n\010org_code\030\002 \001(\t\022\016\n\006avatar\030\t \001(\t\022\017" +
+      "\n\007profile\030\n \001(\t\022\016\n\006status\030\013 \001(\003\022@\n\010posit" +
+      "ion\030\014 \001(\0132..apollo.system_rbac.UpdateUse" +
+      "rRequest.Position\022A\n\tuser_type\030\r \001(\0132..a" +
+      "pollo.system_rbac.UpdateUserRequest.User" +
+      "Type\022\021\n\tid_number\030\016 \001(\t\022\017\n\007address\030\017 \001(\t" +
+      "\022<\n\006clinic\030\020 \001(\0132,.apollo.system_rbac.Up" +
+      "dateUserRequest.Clinic\032$\n\010Position\022\n\n\002id" +
+      "\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\032$\n\010UserType\022\n\n\002id\030\001" +
+      " \001(\003\022\014\n\004name\030\002 \001(\t\032$\n\006Clinic\022\014\n\004code\030\001 \001" +
+      "(\t\022\014\n\004name\030\002 \001(\t2\252\022\n\021SystemRBACService\022m" +
+      "\n\nCreateRole\022%.apollo.system_rbac.Create" +
+      "RoleRequest\032\026.google.protobuf.Empty\" \202\323\344" +
+      "\223\002\032\"\025/v1/system_rbac/roles:\001*\022q\n\nDeleteR" +
+      "ole\022%.apollo.system_rbac.DeleteRoleReque" +
+      "st\032\026.google.protobuf.Empty\"$\202\323\344\223\002\036*\034/v1/" +
+      "system_rbac/roles/{code}\022t\n\nUpdateRole\022%" +
+      ".apollo.system_rbac.CreateRoleRequest\032\026." +
+      "google.protobuf.Empty\"\'\202\323\344\223\002!\"\034/v1/syste" +
+      "m_rbac/roles/{code}:\001*\022\216\001\n\022UpdateRoleRes" +
+      "ource\022-.apollo.system_rbac.UpdateRoleRes" +
+      "ourceRequest\032\026.google.protobuf.Empty\"1\202\323" +
+      "\344\223\002+\"&/v1/system_rbac/roles/{code}/resou" +
+      "rces:\001*\022{\n\nEnableRole\022%.apollo.system_rb" +
+      "ac.EnableRoleRequest\032\026.google.protobuf.E" +
+      "mpty\".\202\323\344\223\002(\"#/v1/system_rbac/roles/{cod" +
+      "e}/enable:\001*\022m\n\007GetRole\022\".apollo.system_" +
+      "rbac.GetRoleRequest\032\030.apollo.system_rbac" +
+      ".Role\"$\202\323\344\223\002\036\022\034/v1/system_rbac/roles/{co" +
+      "de}\022w\n\tListRoles\022$.apollo.system_rbac.Li" +
+      "stRolesRequest\032%.apollo.system_rbac.List" +
+      "RolesResponse\"\035\202\323\344\223\002\027\022\025/v1/system_rbac/r" +
+      "oles\022\177\n\013AssignRoles\022&.apollo.system_rbac" +
+      ".AssignRolesRequest\032\026.google.protobuf.Em" +
+      "pty\"0\202\323\344\223\002*\"%/v1/system_rbac/users/{user" +
+      "_id}/roles:\001*\022x\n\016CreateResource\022).apollo" +
+      ".system_rbac.CreateResourceRequest\032\026.goo" +
+      "gle.protobuf.Empty\"#\202\323\344\223\002\035\"\030/v1/system_r" +
+      "bac/resource:\001*\022\205\001\n\rListResources\022(.apol" +
+      "lo.system_rbac.ListResourcesRequest\032(.ap" +
+      "ollo.system_rbac.ListResourceResponse\" \202" +
+      "\323\344\223\002\032\022\030/v1/system_rbac/resource\022}\n\017Delet" +
+      "eResources\022).apollo.system_rbac.DeleteRe" +
+      "sourceRequest\032\026.google.protobuf.Empty\"\'\202" +
+      "\323\344\223\002!*\037/v1/system_rbac/resource/{code}\022\177" +
+      "\n\016UpdateResource\022).apollo.system_rbac.Cr" +
+      "eateResourceRequest\032\026.google.protobuf.Em" +
+      "pty\"*\202\323\344\223\002$\"\037/v1/system_rbac/resource/{c" +
+      "ode}:\001*\022\206\001\n\016EnableResource\022).apollo.syst" +
+      "em_rbac.EnableResourceRequest\032\026.google.p" +
+      "rotobuf.Empty\"1\202\323\344\223\002+\"&/v1/system_rbac/r" +
+      "esource/{code}/enable:\001*\022|\n\013GetResource\022" +
+      "&.apollo.system_rbac.GetResourceRequest\032" +
+      "\034.apollo.system_rbac.Resource\"\'\202\323\344\223\002!\022\037/" +
+      "v1/system_rbac/resource/{code}\022\265\001\n\016GetPe" +
+      "rmissions\022).apollo.system_rbac.GetPermis" +
+      "sionsRequest\032*.apollo.system_rbac.GetPer" +
+      "missionsResponse\"L\202\323\344\223\002F\022D/v1/system_rba" +
+      "c/users/{user_id}/organizations/{org_cod" +
+      "e}/permissions\022v\n\tListUsers\022$.apollo.sys" +
+      "tem_rbac.ListUsersRequest\032$.apollo.syste" +
+      "m_rbac.ListUserResponse\"\035\202\323\344\223\002\027\022\025/v1/sys" +
+      "tem_rbac/users\022\203\001\n\tFetchUser\022$.apollo.sy" +
+      "stem_rbac.FetchUserRequest\032\030.apollo.syst" +
+      "em_rbac.User\"6\202\323\344\223\0020\022./v1/system_rbac/or" +
+      "g/{org_code}/users/{user_id}\022\206\001\n\nUpdateU" +
+      "ser\022%.apollo.system_rbac.UpdateUserReque" +
+      "st\032\026.google.protobuf.Empty\"9\202\323\344\223\0023\032./v1/" +
+      "system_rbac/org/{org_code}/users/{user_i" +
+      "d}:\001*B[\n\022apollo.system_rbacB\017SystemRBACC" +
+      "lassZ4gitlab.yzygs.com/physician/idl/go/" +
+      "apollo/system_rbacb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -48337,7 +48515,7 @@ public final class SystemRBACClass {
     internal_static_apollo_system_rbac_User_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_system_rbac_User_descriptor,
-        new java.lang.String[] { "UserId", "Username", "Name", "Roles", "CreateTime", "UpdateTime", "Email", "Phone", "Avatar", "Profile", "Status", "Position", "UserType", "IdNumber", "Address", "Clinic", });
+        new java.lang.String[] { "UserId", "Username", "Name", "Roles", "CreateTime", "UpdateTime", "Email", "Phone", "Avatar", "Profile", "Status", "Position", "UserType", "IdNumber", "Address", "Clinics", });
     internal_static_apollo_system_rbac_User_Role_descriptor =
       internal_static_apollo_system_rbac_User_descriptor.getNestedTypes().get(0);
     internal_static_apollo_system_rbac_User_Role_fieldAccessorTable = new
