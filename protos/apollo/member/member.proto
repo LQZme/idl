@@ -113,7 +113,7 @@ message MemberBindDepartmentAndTypeRequest {
 	int64 member_id = 1;	// 用户ID
 	int64 member_type_id = 2;	// 用户类型ID
 	int64 member_post_id = 3;	// 用户职务ID
-	string department_code = 4;	// 科室code
+	repeated string department_code = 4;	// 科室code
 	string member_avatar = 5;	// 用户头像
 	string remark = 6;	// 用户简介
 	string mechanism_code = 7; // 机构code
