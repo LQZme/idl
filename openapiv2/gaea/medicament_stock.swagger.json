@@ -439,26 +439,6 @@
     "gaeaDetailResponse": {
       "type": "object",
       "properties": {
-        "medicamentCode": {
-          "type": "string",
-          "title": "药品编码"
-        },
-        "medicamentName": {
-          "type": "string",
-          "title": "药品名称"
-        },
-        "unit": {
-          "type": "string",
-          "title": "单位"
-        },
-        "medicamentType": {
-          "type": "string",
-          "title": "药品类型"
-        },
-        "medicamentTypeStr": {
-          "type": "string",
-          "title": "药品类型-中文名称"
-        },
         "residueStock": {
           "type": "string",
           "title": "剩余库存"
@@ -678,11 +658,11 @@
     "gaeaMedicamentDetailInfo": {
       "type": "object",
       "properties": {
-        "typeStr": {
+        "flowActionStr": {
           "type": "string",
-          "title": "类型"
+          "title": "类型中文名称"
         },
-        "num": {
+        "quantity": {
           "type": "string",
           "title": "数量"
         },
@@ -698,17 +678,21 @@
           "type": "string",
           "title": "批次号"
         },
-        "oddNumbers": {
+        "businessNo": {
           "type": "string",
           "title": "单号"
         },
-        "unitBuyingPrice": {
+        "storePrice": {
           "type": "string",
           "title": "采购金额"
         },
-        "unitSalePrice": {
+        "salePrice": {
           "type": "string",
           "title": "零售金额"
+        },
+        "flowAction": {
+          "type": "string",
+          "title": "类型"
         }
       }
     },

@@ -2520,16 +2520,6 @@ func (m *DetailResponse) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for MedicamentCode
-
-	// no validation rules for MedicamentName
-
-	// no validation rules for Unit
-
-	// no validation rules for MedicamentType
-
-	// no validation rules for MedicamentTypeStr
-
 	// no validation rules for ResidueStock
 
 	for idx, item := range m.GetInfos() {
@@ -2668,9 +2658,9 @@ func (m *MedicamentDetailInfo) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for TypeStr
+	// no validation rules for FlowActionStr
 
-	// no validation rules for Num
+	// no validation rules for Quantity
 
 	// no validation rules for DepartmentName
 
@@ -2678,11 +2668,13 @@ func (m *MedicamentDetailInfo) validate(all bool) error {
 
 	// no validation rules for BatchNo
 
-	// no validation rules for OddNumbers
+	// no validation rules for BusinessNo
 
-	// no validation rules for UnitBuyingPrice
+	// no validation rules for StorePrice
 
-	// no validation rules for UnitSalePrice
+	// no validation rules for SalePrice
+
+	// no validation rules for FlowAction
 
 	if len(errors) > 0 {
 		return MedicamentDetailInfoMultiError(errors)
