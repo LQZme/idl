@@ -18,88 +18,88 @@ import (
 // Requires gRPC-Go v1.32.0 or later.
 const _ = grpc.SupportPackageIsVersion7
 
-// DiseaseServiceClient is the client API for DiseaseService service.
+// DiseaseDictServiceClient is the client API for DiseaseDictService service.
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
-type DiseaseServiceClient interface {
+type DiseaseDictServiceClient interface {
 	// 国标疾病列表
-	GetList(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
+	DiseaseDictList(ctx context.Context, in *DiseaseDictListRequest, opts ...grpc.CallOption) (*DiseaseDictListResponse, error)
 }
 
-type diseaseServiceClient struct {
+type diseaseDictServiceClient struct {
 	cc grpc.ClientConnInterface
 }
 
-func NewDiseaseServiceClient(cc grpc.ClientConnInterface) DiseaseServiceClient {
-	return &diseaseServiceClient{cc}
+func NewDiseaseDictServiceClient(cc grpc.ClientConnInterface) DiseaseDictServiceClient {
+	return &diseaseDictServiceClient{cc}
 }
 
-func (c *diseaseServiceClient) GetList(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error) {
-	out := new(ListResponse)
-	err := c.cc.Invoke(ctx, "/thallo.DiseaseService/GetList", in, out, opts...)
+func (c *diseaseDictServiceClient) DiseaseDictList(ctx context.Context, in *DiseaseDictListRequest, opts ...grpc.CallOption) (*DiseaseDictListResponse, error) {
+	out := new(DiseaseDictListResponse)
+	err := c.cc.Invoke(ctx, "/thallo.DiseaseDictService/DiseaseDictList", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-// DiseaseServiceServer is the server API for DiseaseService service.
-// All implementations must embed UnimplementedDiseaseServiceServer
+// DiseaseDictServiceServer is the server API for DiseaseDictService service.
+// All implementations must embed UnimplementedDiseaseDictServiceServer
 // for forward compatibility
-type DiseaseServiceServer interface {
+type DiseaseDictServiceServer interface {
 	// 国标疾病列表
-	GetList(context.Context, *ListRequest) (*ListResponse, error)
-	mustEmbedUnimplementedDiseaseServiceServer()
+	DiseaseDictList(context.Context, *DiseaseDictListRequest) (*DiseaseDictListResponse, error)
+	mustEmbedUnimplementedDiseaseDictServiceServer()
 }
 
-// UnimplementedDiseaseServiceServer must be embedded to have forward compatible implementations.
-type UnimplementedDiseaseServiceServer struct {
+// UnimplementedDiseaseDictServiceServer must be embedded to have forward compatible implementations.
+type UnimplementedDiseaseDictServiceServer struct {
 }
 
-func (UnimplementedDiseaseServiceServer) GetList(context.Context, *ListRequest) (*ListResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method GetList not implemented")
+func (UnimplementedDiseaseDictServiceServer) DiseaseDictList(context.Context, *DiseaseDictListRequest) (*DiseaseDictListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method DiseaseDictList not implemented")
 }
-func (UnimplementedDiseaseServiceServer) mustEmbedUnimplementedDiseaseServiceServer() {}
+func (UnimplementedDiseaseDictServiceServer) mustEmbedUnimplementedDiseaseDictServiceServer() {}
 
-// UnsafeDiseaseServiceServer may be embedded to opt out of forward compatibility for this service.
-// Use of this interface is not recommended, as added methods to DiseaseServiceServer will
+// UnsafeDiseaseDictServiceServer may be embedded to opt out of forward compatibility for this service.
+// Use of this interface is not recommended, as added methods to DiseaseDictServiceServer will
 // result in compilation errors.
-type UnsafeDiseaseServiceServer interface {
-	mustEmbedUnimplementedDiseaseServiceServer()
+type UnsafeDiseaseDictServiceServer interface {
+	mustEmbedUnimplementedDiseaseDictServiceServer()
 }
 
-func RegisterDiseaseServiceServer(s grpc.ServiceRegistrar, srv DiseaseServiceServer) {
-	s.RegisterService(&DiseaseService_ServiceDesc, srv)
+func RegisterDiseaseDictServiceServer(s grpc.ServiceRegistrar, srv DiseaseDictServiceServer) {
+	s.RegisterService(&DiseaseDictService_ServiceDesc, srv)
 }
 
-func _DiseaseService_GetList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ListRequest)
+func _DiseaseDictService_DiseaseDictList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(DiseaseDictListRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(DiseaseServiceServer).GetList(ctx, in)
+		return srv.(DiseaseDictServiceServer).DiseaseDictList(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/thallo.DiseaseService/GetList",
+		FullMethod: "/thallo.DiseaseDictService/DiseaseDictList",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(DiseaseServiceServer).GetList(ctx, req.(*ListRequest))
+		return srv.(DiseaseDictServiceServer).DiseaseDictList(ctx, req.(*DiseaseDictListRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-// DiseaseService_ServiceDesc is the grpc.ServiceDesc for DiseaseService service.
+// DiseaseDictService_ServiceDesc is the grpc.ServiceDesc for DiseaseDictService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
-var DiseaseService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "thallo.DiseaseService",
-	HandlerType: (*DiseaseServiceServer)(nil),
+var DiseaseDictService_ServiceDesc = grpc.ServiceDesc{
+	ServiceName: "thallo.DiseaseDictService",
+	HandlerType: (*DiseaseDictServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
-			MethodName: "GetList",
-			Handler:    _DiseaseService_GetList_Handler,
+			MethodName: "DiseaseDictList",
+			Handler:    _DiseaseDictService_DiseaseDictList_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

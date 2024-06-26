@@ -14,8 +14,8 @@ public final class ThalloDisease {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
-  public interface ListRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:thallo.ListRequest)
+  public interface DiseaseDictListRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:thallo.DiseaseDictListRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -31,18 +31,18 @@ public final class ThalloDisease {
         getKeyWordBytes();
   }
   /**
-   * Protobuf type {@code thallo.ListRequest}
+   * Protobuf type {@code thallo.DiseaseDictListRequest}
    */
-  public static final class ListRequest extends
+  public static final class DiseaseDictListRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:thallo.ListRequest)
-      ListRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:thallo.DiseaseDictListRequest)
+      DiseaseDictListRequestOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use ListRequest.newBuilder() to construct.
-    private ListRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use DiseaseDictListRequest.newBuilder() to construct.
+    private DiseaseDictListRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private ListRequest() {
+    private DiseaseDictListRequest() {
       keyWord_ = "";
     }
 
@@ -50,20 +50,20 @@ public final class ThalloDisease {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new ListRequest();
+      return new DiseaseDictListRequest();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return thallo.ThalloDisease.internal_static_thallo_ListRequest_descriptor;
+      return thallo.ThalloDisease.internal_static_thallo_DiseaseDictListRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return thallo.ThalloDisease.internal_static_thallo_ListRequest_fieldAccessorTable
+      return thallo.ThalloDisease.internal_static_thallo_DiseaseDictListRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              thallo.ThalloDisease.ListRequest.class, thallo.ThalloDisease.ListRequest.Builder.class);
+              thallo.ThalloDisease.DiseaseDictListRequest.class, thallo.ThalloDisease.DiseaseDictListRequest.Builder.class);
     }
 
     public static final int KEYWORD_FIELD_NUMBER = 1;
@@ -144,10 +144,10 @@ public final class ThalloDisease {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof thallo.ThalloDisease.ListRequest)) {
+      if (!(obj instanceof thallo.ThalloDisease.DiseaseDictListRequest)) {
         return super.equals(obj);
       }
-      thallo.ThalloDisease.ListRequest other = (thallo.ThalloDisease.ListRequest) obj;
+      thallo.ThalloDisease.DiseaseDictListRequest other = (thallo.ThalloDisease.DiseaseDictListRequest) obj;
 
       if (!getKeyWord()
           .equals(other.getKeyWord())) return false;
@@ -169,44 +169,44 @@ public final class ThalloDisease {
       return hash;
     }
 
-    public static thallo.ThalloDisease.ListRequest parseFrom(
+    public static thallo.ThalloDisease.DiseaseDictListRequest parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloDisease.ListRequest parseFrom(
+    public static thallo.ThalloDisease.DiseaseDictListRequest parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloDisease.ListRequest parseFrom(
+    public static thallo.ThalloDisease.DiseaseDictListRequest parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloDisease.ListRequest parseFrom(
+    public static thallo.ThalloDisease.DiseaseDictListRequest parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloDisease.ListRequest parseFrom(byte[] data)
+    public static thallo.ThalloDisease.DiseaseDictListRequest parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloDisease.ListRequest parseFrom(
+    public static thallo.ThalloDisease.DiseaseDictListRequest parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloDisease.ListRequest parseFrom(java.io.InputStream input)
+    public static thallo.ThalloDisease.DiseaseDictListRequest parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static thallo.ThalloDisease.ListRequest parseFrom(
+    public static thallo.ThalloDisease.DiseaseDictListRequest parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -214,26 +214,26 @@ public final class ThalloDisease {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static thallo.ThalloDisease.ListRequest parseDelimitedFrom(java.io.InputStream input)
+    public static thallo.ThalloDisease.DiseaseDictListRequest parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static thallo.ThalloDisease.ListRequest parseDelimitedFrom(
+    public static thallo.ThalloDisease.DiseaseDictListRequest parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static thallo.ThalloDisease.ListRequest parseFrom(
+    public static thallo.ThalloDisease.DiseaseDictListRequest parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static thallo.ThalloDisease.ListRequest parseFrom(
+    public static thallo.ThalloDisease.DiseaseDictListRequest parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -246,7 +246,7 @@ public final class ThalloDisease {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(thallo.ThalloDisease.ListRequest prototype) {
+    public static Builder newBuilder(thallo.ThalloDisease.DiseaseDictListRequest prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -262,26 +262,26 @@ public final class ThalloDisease {
       return builder;
     }
     /**
-     * Protobuf type {@code thallo.ListRequest}
+     * Protobuf type {@code thallo.DiseaseDictListRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:thallo.ListRequest)
-        thallo.ThalloDisease.ListRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:thallo.DiseaseDictListRequest)
+        thallo.ThalloDisease.DiseaseDictListRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return thallo.ThalloDisease.internal_static_thallo_ListRequest_descriptor;
+        return thallo.ThalloDisease.internal_static_thallo_DiseaseDictListRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return thallo.ThalloDisease.internal_static_thallo_ListRequest_fieldAccessorTable
+        return thallo.ThalloDisease.internal_static_thallo_DiseaseDictListRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                thallo.ThalloDisease.ListRequest.class, thallo.ThalloDisease.ListRequest.Builder.class);
+                thallo.ThalloDisease.DiseaseDictListRequest.class, thallo.ThalloDisease.DiseaseDictListRequest.Builder.class);
       }
 
-      // Construct using thallo.ThalloDisease.ListRequest.newBuilder()
+      // Construct using thallo.ThalloDisease.DiseaseDictListRequest.newBuilder()
       private Builder() {
 
       }
@@ -302,17 +302,17 @@ public final class ThalloDisease {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return thallo.ThalloDisease.internal_static_thallo_ListRequest_descriptor;
+        return thallo.ThalloDisease.internal_static_thallo_DiseaseDictListRequest_descriptor;
       }
 
       @java.lang.Override
-      public thallo.ThalloDisease.ListRequest getDefaultInstanceForType() {
-        return thallo.ThalloDisease.ListRequest.getDefaultInstance();
+      public thallo.ThalloDisease.DiseaseDictListRequest getDefaultInstanceForType() {
+        return thallo.ThalloDisease.DiseaseDictListRequest.getDefaultInstance();
       }
 
       @java.lang.Override
-      public thallo.ThalloDisease.ListRequest build() {
-        thallo.ThalloDisease.ListRequest result = buildPartial();
+      public thallo.ThalloDisease.DiseaseDictListRequest build() {
+        thallo.ThalloDisease.DiseaseDictListRequest result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -320,14 +320,14 @@ public final class ThalloDisease {
       }
 
       @java.lang.Override
-      public thallo.ThalloDisease.ListRequest buildPartial() {
-        thallo.ThalloDisease.ListRequest result = new thallo.ThalloDisease.ListRequest(this);
+      public thallo.ThalloDisease.DiseaseDictListRequest buildPartial() {
+        thallo.ThalloDisease.DiseaseDictListRequest result = new thallo.ThalloDisease.DiseaseDictListRequest(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(thallo.ThalloDisease.ListRequest result) {
+      private void buildPartial0(thallo.ThalloDisease.DiseaseDictListRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.keyWord_ = keyWord_;
@@ -368,16 +368,16 @@ public final class ThalloDisease {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof thallo.ThalloDisease.ListRequest) {
-          return mergeFrom((thallo.ThalloDisease.ListRequest)other);
+        if (other instanceof thallo.ThalloDisease.DiseaseDictListRequest) {
+          return mergeFrom((thallo.ThalloDisease.DiseaseDictListRequest)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(thallo.ThalloDisease.ListRequest other) {
-        if (other == thallo.ThalloDisease.ListRequest.getDefaultInstance()) return this;
+      public Builder mergeFrom(thallo.ThalloDisease.DiseaseDictListRequest other) {
+        if (other == thallo.ThalloDisease.DiseaseDictListRequest.getDefaultInstance()) return this;
         if (!other.getKeyWord().isEmpty()) {
           keyWord_ = other.keyWord_;
           bitField0_ |= 0x00000001;
@@ -515,23 +515,23 @@ public final class ThalloDisease {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:thallo.ListRequest)
+      // @@protoc_insertion_point(builder_scope:thallo.DiseaseDictListRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:thallo.ListRequest)
-    private static final thallo.ThalloDisease.ListRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:thallo.DiseaseDictListRequest)
+    private static final thallo.ThalloDisease.DiseaseDictListRequest DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new thallo.ThalloDisease.ListRequest();
+      DEFAULT_INSTANCE = new thallo.ThalloDisease.DiseaseDictListRequest();
     }
 
-    public static thallo.ThalloDisease.ListRequest getDefaultInstance() {
+    public static thallo.ThalloDisease.DiseaseDictListRequest getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<ListRequest>
-        PARSER = new com.google.protobuf.AbstractParser<ListRequest>() {
+    private static final com.google.protobuf.Parser<DiseaseDictListRequest>
+        PARSER = new com.google.protobuf.AbstractParser<DiseaseDictListRequest>() {
       @java.lang.Override
-      public ListRequest parsePartialFrom(
+      public DiseaseDictListRequest parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -550,63 +550,63 @@ public final class ThalloDisease {
       }
     };
 
-    public static com.google.protobuf.Parser<ListRequest> parser() {
+    public static com.google.protobuf.Parser<DiseaseDictListRequest> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<ListRequest> getParserForType() {
+    public com.google.protobuf.Parser<DiseaseDictListRequest> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public thallo.ThalloDisease.ListRequest getDefaultInstanceForType() {
+    public thallo.ThalloDisease.DiseaseDictListRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
   }
 
-  public interface ListResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:thallo.ListResponse)
+  public interface DiseaseDictListResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:thallo.DiseaseDictListResponse)
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+     * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
      */
-    java.util.List<thallo.ThalloDisease.ListResponse.DiseaseList> 
+    java.util.List<thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList> 
         getListList();
     /**
-     * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+     * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
      */
-    thallo.ThalloDisease.ListResponse.DiseaseList getList(int index);
+    thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList getList(int index);
     /**
-     * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+     * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
      */
     int getListCount();
     /**
-     * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+     * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
      */
-    java.util.List<? extends thallo.ThalloDisease.ListResponse.DiseaseListOrBuilder> 
+    java.util.List<? extends thallo.ThalloDisease.DiseaseDictListResponse.DiseaseListOrBuilder> 
         getListOrBuilderList();
     /**
-     * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+     * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
      */
-    thallo.ThalloDisease.ListResponse.DiseaseListOrBuilder getListOrBuilder(
+    thallo.ThalloDisease.DiseaseDictListResponse.DiseaseListOrBuilder getListOrBuilder(
         int index);
   }
   /**
-   * Protobuf type {@code thallo.ListResponse}
+   * Protobuf type {@code thallo.DiseaseDictListResponse}
    */
-  public static final class ListResponse extends
+  public static final class DiseaseDictListResponse extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:thallo.ListResponse)
-      ListResponseOrBuilder {
+      // @@protoc_insertion_point(message_implements:thallo.DiseaseDictListResponse)
+      DiseaseDictListResponseOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use ListResponse.newBuilder() to construct.
-    private ListResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use DiseaseDictListResponse.newBuilder() to construct.
+    private DiseaseDictListResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private ListResponse() {
+    private DiseaseDictListResponse() {
       list_ = java.util.Collections.emptyList();
     }
 
@@ -614,24 +614,24 @@ public final class ThalloDisease {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new ListResponse();
+      return new DiseaseDictListResponse();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return thallo.ThalloDisease.internal_static_thallo_ListResponse_descriptor;
+      return thallo.ThalloDisease.internal_static_thallo_DiseaseDictListResponse_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return thallo.ThalloDisease.internal_static_thallo_ListResponse_fieldAccessorTable
+      return thallo.ThalloDisease.internal_static_thallo_DiseaseDictListResponse_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              thallo.ThalloDisease.ListResponse.class, thallo.ThalloDisease.ListResponse.Builder.class);
+              thallo.ThalloDisease.DiseaseDictListResponse.class, thallo.ThalloDisease.DiseaseDictListResponse.Builder.class);
     }
 
     public interface DiseaseListOrBuilder extends
-        // @@protoc_insertion_point(interface_extends:thallo.ListResponse.DiseaseList)
+        // @@protoc_insertion_point(interface_extends:thallo.DiseaseDictListResponse.DiseaseList)
         com.google.protobuf.MessageOrBuilder {
 
       /**
@@ -659,11 +659,11 @@ public final class ThalloDisease {
           getCodeBytes();
     }
     /**
-     * Protobuf type {@code thallo.ListResponse.DiseaseList}
+     * Protobuf type {@code thallo.DiseaseDictListResponse.DiseaseList}
      */
     public static final class DiseaseList extends
         com.google.protobuf.GeneratedMessageV3 implements
-        // @@protoc_insertion_point(message_implements:thallo.ListResponse.DiseaseList)
+        // @@protoc_insertion_point(message_implements:thallo.DiseaseDictListResponse.DiseaseList)
         DiseaseListOrBuilder {
     private static final long serialVersionUID = 0L;
       // Use DiseaseList.newBuilder() to construct.
@@ -684,15 +684,15 @@ public final class ThalloDisease {
 
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return thallo.ThalloDisease.internal_static_thallo_ListResponse_DiseaseList_descriptor;
+        return thallo.ThalloDisease.internal_static_thallo_DiseaseDictListResponse_DiseaseList_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return thallo.ThalloDisease.internal_static_thallo_ListResponse_DiseaseList_fieldAccessorTable
+        return thallo.ThalloDisease.internal_static_thallo_DiseaseDictListResponse_DiseaseList_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                thallo.ThalloDisease.ListResponse.DiseaseList.class, thallo.ThalloDisease.ListResponse.DiseaseList.Builder.class);
+                thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList.class, thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList.Builder.class);
       }
 
       public static final int NAME_FIELD_NUMBER = 1;
@@ -818,10 +818,10 @@ public final class ThalloDisease {
         if (obj == this) {
          return true;
         }
-        if (!(obj instanceof thallo.ThalloDisease.ListResponse.DiseaseList)) {
+        if (!(obj instanceof thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList)) {
           return super.equals(obj);
         }
-        thallo.ThalloDisease.ListResponse.DiseaseList other = (thallo.ThalloDisease.ListResponse.DiseaseList) obj;
+        thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList other = (thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList) obj;
 
         if (!getName()
             .equals(other.getName())) return false;
@@ -847,44 +847,44 @@ public final class ThalloDisease {
         return hash;
       }
 
-      public static thallo.ThalloDisease.ListResponse.DiseaseList parseFrom(
+      public static thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList parseFrom(
           java.nio.ByteBuffer data)
           throws com.google.protobuf.InvalidProtocolBufferException {
         return PARSER.parseFrom(data);
       }
-      public static thallo.ThalloDisease.ListResponse.DiseaseList parseFrom(
+      public static thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList parseFrom(
           java.nio.ByteBuffer data,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
         return PARSER.parseFrom(data, extensionRegistry);
       }
-      public static thallo.ThalloDisease.ListResponse.DiseaseList parseFrom(
+      public static thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList parseFrom(
           com.google.protobuf.ByteString data)
           throws com.google.protobuf.InvalidProtocolBufferException {
         return PARSER.parseFrom(data);
       }
-      public static thallo.ThalloDisease.ListResponse.DiseaseList parseFrom(
+      public static thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList parseFrom(
           com.google.protobuf.ByteString data,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
         return PARSER.parseFrom(data, extensionRegistry);
       }
-      public static thallo.ThalloDisease.ListResponse.DiseaseList parseFrom(byte[] data)
+      public static thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList parseFrom(byte[] data)
           throws com.google.protobuf.InvalidProtocolBufferException {
         return PARSER.parseFrom(data);
       }
-      public static thallo.ThalloDisease.ListResponse.DiseaseList parseFrom(
+      public static thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList parseFrom(
           byte[] data,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
         return PARSER.parseFrom(data, extensionRegistry);
       }
-      public static thallo.ThalloDisease.ListResponse.DiseaseList parseFrom(java.io.InputStream input)
+      public static thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList parseFrom(java.io.InputStream input)
           throws java.io.IOException {
         return com.google.protobuf.GeneratedMessageV3
             .parseWithIOException(PARSER, input);
       }
-      public static thallo.ThalloDisease.ListResponse.DiseaseList parseFrom(
+      public static thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList parseFrom(
           java.io.InputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws java.io.IOException {
@@ -892,26 +892,26 @@ public final class ThalloDisease {
             .parseWithIOException(PARSER, input, extensionRegistry);
       }
 
-      public static thallo.ThalloDisease.ListResponse.DiseaseList parseDelimitedFrom(java.io.InputStream input)
+      public static thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList parseDelimitedFrom(java.io.InputStream input)
           throws java.io.IOException {
         return com.google.protobuf.GeneratedMessageV3
             .parseDelimitedWithIOException(PARSER, input);
       }
 
-      public static thallo.ThalloDisease.ListResponse.DiseaseList parseDelimitedFrom(
+      public static thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList parseDelimitedFrom(
           java.io.InputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws java.io.IOException {
         return com.google.protobuf.GeneratedMessageV3
             .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
       }
-      public static thallo.ThalloDisease.ListResponse.DiseaseList parseFrom(
+      public static thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList parseFrom(
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         return com.google.protobuf.GeneratedMessageV3
             .parseWithIOException(PARSER, input);
       }
-      public static thallo.ThalloDisease.ListResponse.DiseaseList parseFrom(
+      public static thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList parseFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws java.io.IOException {
@@ -924,7 +924,7 @@ public final class ThalloDisease {
       public static Builder newBuilder() {
         return DEFAULT_INSTANCE.toBuilder();
       }
-      public static Builder newBuilder(thallo.ThalloDisease.ListResponse.DiseaseList prototype) {
+      public static Builder newBuilder(thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList prototype) {
         return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
       }
       @java.lang.Override
@@ -940,26 +940,26 @@ public final class ThalloDisease {
         return builder;
       }
       /**
-       * Protobuf type {@code thallo.ListResponse.DiseaseList}
+       * Protobuf type {@code thallo.DiseaseDictListResponse.DiseaseList}
        */
       public static final class Builder extends
           com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-          // @@protoc_insertion_point(builder_implements:thallo.ListResponse.DiseaseList)
-          thallo.ThalloDisease.ListResponse.DiseaseListOrBuilder {
+          // @@protoc_insertion_point(builder_implements:thallo.DiseaseDictListResponse.DiseaseList)
+          thallo.ThalloDisease.DiseaseDictListResponse.DiseaseListOrBuilder {
         public static final com.google.protobuf.Descriptors.Descriptor
             getDescriptor() {
-          return thallo.ThalloDisease.internal_static_thallo_ListResponse_DiseaseList_descriptor;
+          return thallo.ThalloDisease.internal_static_thallo_DiseaseDictListResponse_DiseaseList_descriptor;
         }
 
         @java.lang.Override
         protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
             internalGetFieldAccessorTable() {
-          return thallo.ThalloDisease.internal_static_thallo_ListResponse_DiseaseList_fieldAccessorTable
+          return thallo.ThalloDisease.internal_static_thallo_DiseaseDictListResponse_DiseaseList_fieldAccessorTable
               .ensureFieldAccessorsInitialized(
-                  thallo.ThalloDisease.ListResponse.DiseaseList.class, thallo.ThalloDisease.ListResponse.DiseaseList.Builder.class);
+                  thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList.class, thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList.Builder.class);
         }
 
-        // Construct using thallo.ThalloDisease.ListResponse.DiseaseList.newBuilder()
+        // Construct using thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList.newBuilder()
         private Builder() {
 
         }
@@ -981,17 +981,17 @@ public final class ThalloDisease {
         @java.lang.Override
         public com.google.protobuf.Descriptors.Descriptor
             getDescriptorForType() {
-          return thallo.ThalloDisease.internal_static_thallo_ListResponse_DiseaseList_descriptor;
+          return thallo.ThalloDisease.internal_static_thallo_DiseaseDictListResponse_DiseaseList_descriptor;
         }
 
         @java.lang.Override
-        public thallo.ThalloDisease.ListResponse.DiseaseList getDefaultInstanceForType() {
-          return thallo.ThalloDisease.ListResponse.DiseaseList.getDefaultInstance();
+        public thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList getDefaultInstanceForType() {
+          return thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList.getDefaultInstance();
         }
 
         @java.lang.Override
-        public thallo.ThalloDisease.ListResponse.DiseaseList build() {
-          thallo.ThalloDisease.ListResponse.DiseaseList result = buildPartial();
+        public thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList build() {
+          thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList result = buildPartial();
           if (!result.isInitialized()) {
             throw newUninitializedMessageException(result);
           }
@@ -999,14 +999,14 @@ public final class ThalloDisease {
         }
 
         @java.lang.Override
-        public thallo.ThalloDisease.ListResponse.DiseaseList buildPartial() {
-          thallo.ThalloDisease.ListResponse.DiseaseList result = new thallo.ThalloDisease.ListResponse.DiseaseList(this);
+        public thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList buildPartial() {
+          thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList result = new thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList(this);
           if (bitField0_ != 0) { buildPartial0(result); }
           onBuilt();
           return result;
         }
 
-        private void buildPartial0(thallo.ThalloDisease.ListResponse.DiseaseList result) {
+        private void buildPartial0(thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList result) {
           int from_bitField0_ = bitField0_;
           if (((from_bitField0_ & 0x00000001) != 0)) {
             result.name_ = name_;
@@ -1050,16 +1050,16 @@ public final class ThalloDisease {
         }
         @java.lang.Override
         public Builder mergeFrom(com.google.protobuf.Message other) {
-          if (other instanceof thallo.ThalloDisease.ListResponse.DiseaseList) {
-            return mergeFrom((thallo.ThalloDisease.ListResponse.DiseaseList)other);
+          if (other instanceof thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList) {
+            return mergeFrom((thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList)other);
           } else {
             super.mergeFrom(other);
             return this;
           }
         }
 
-        public Builder mergeFrom(thallo.ThalloDisease.ListResponse.DiseaseList other) {
-          if (other == thallo.ThalloDisease.ListResponse.DiseaseList.getDefaultInstance()) return this;
+        public Builder mergeFrom(thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList other) {
+          if (other == thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList.getDefaultInstance()) return this;
           if (!other.getName().isEmpty()) {
             name_ = other.name_;
             bitField0_ |= 0x00000001;
@@ -1279,16 +1279,16 @@ public final class ThalloDisease {
         }
 
 
-        // @@protoc_insertion_point(builder_scope:thallo.ListResponse.DiseaseList)
+        // @@protoc_insertion_point(builder_scope:thallo.DiseaseDictListResponse.DiseaseList)
       }
 
-      // @@protoc_insertion_point(class_scope:thallo.ListResponse.DiseaseList)
-      private static final thallo.ThalloDisease.ListResponse.DiseaseList DEFAULT_INSTANCE;
+      // @@protoc_insertion_point(class_scope:thallo.DiseaseDictListResponse.DiseaseList)
+      private static final thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList DEFAULT_INSTANCE;
       static {
-        DEFAULT_INSTANCE = new thallo.ThalloDisease.ListResponse.DiseaseList();
+        DEFAULT_INSTANCE = new thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList();
       }
 
-      public static thallo.ThalloDisease.ListResponse.DiseaseList getDefaultInstance() {
+      public static thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList getDefaultInstance() {
         return DEFAULT_INSTANCE;
       }
 
@@ -1324,7 +1324,7 @@ public final class ThalloDisease {
       }
 
       @java.lang.Override
-      public thallo.ThalloDisease.ListResponse.DiseaseList getDefaultInstanceForType() {
+      public thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList getDefaultInstanceForType() {
         return DEFAULT_INSTANCE;
       }
 
@@ -1332,41 +1332,41 @@ public final class ThalloDisease {
 
     public static final int LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<thallo.ThalloDisease.ListResponse.DiseaseList> list_;
+    private java.util.List<thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList> list_;
     /**
-     * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+     * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<thallo.ThalloDisease.ListResponse.DiseaseList> getListList() {
+    public java.util.List<thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList> getListList() {
       return list_;
     }
     /**
-     * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+     * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends thallo.ThalloDisease.ListResponse.DiseaseListOrBuilder> 
+    public java.util.List<? extends thallo.ThalloDisease.DiseaseDictListResponse.DiseaseListOrBuilder> 
         getListOrBuilderList() {
       return list_;
     }
     /**
-     * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+     * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
      */
     @java.lang.Override
     public int getListCount() {
       return list_.size();
     }
     /**
-     * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+     * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
      */
     @java.lang.Override
-    public thallo.ThalloDisease.ListResponse.DiseaseList getList(int index) {
+    public thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList getList(int index) {
       return list_.get(index);
     }
     /**
-     * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+     * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
      */
     @java.lang.Override
-    public thallo.ThalloDisease.ListResponse.DiseaseListOrBuilder getListOrBuilder(
+    public thallo.ThalloDisease.DiseaseDictListResponse.DiseaseListOrBuilder getListOrBuilder(
         int index) {
       return list_.get(index);
     }
@@ -1411,10 +1411,10 @@ public final class ThalloDisease {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof thallo.ThalloDisease.ListResponse)) {
+      if (!(obj instanceof thallo.ThalloDisease.DiseaseDictListResponse)) {
         return super.equals(obj);
       }
-      thallo.ThalloDisease.ListResponse other = (thallo.ThalloDisease.ListResponse) obj;
+      thallo.ThalloDisease.DiseaseDictListResponse other = (thallo.ThalloDisease.DiseaseDictListResponse) obj;
 
       if (!getListList()
           .equals(other.getListList())) return false;
@@ -1438,44 +1438,44 @@ public final class ThalloDisease {
       return hash;
     }
 
-    public static thallo.ThalloDisease.ListResponse parseFrom(
+    public static thallo.ThalloDisease.DiseaseDictListResponse parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloDisease.ListResponse parseFrom(
+    public static thallo.ThalloDisease.DiseaseDictListResponse parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloDisease.ListResponse parseFrom(
+    public static thallo.ThalloDisease.DiseaseDictListResponse parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloDisease.ListResponse parseFrom(
+    public static thallo.ThalloDisease.DiseaseDictListResponse parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloDisease.ListResponse parseFrom(byte[] data)
+    public static thallo.ThalloDisease.DiseaseDictListResponse parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static thallo.ThalloDisease.ListResponse parseFrom(
+    public static thallo.ThalloDisease.DiseaseDictListResponse parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static thallo.ThalloDisease.ListResponse parseFrom(java.io.InputStream input)
+    public static thallo.ThalloDisease.DiseaseDictListResponse parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static thallo.ThalloDisease.ListResponse parseFrom(
+    public static thallo.ThalloDisease.DiseaseDictListResponse parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -1483,26 +1483,26 @@ public final class ThalloDisease {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static thallo.ThalloDisease.ListResponse parseDelimitedFrom(java.io.InputStream input)
+    public static thallo.ThalloDisease.DiseaseDictListResponse parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static thallo.ThalloDisease.ListResponse parseDelimitedFrom(
+    public static thallo.ThalloDisease.DiseaseDictListResponse parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static thallo.ThalloDisease.ListResponse parseFrom(
+    public static thallo.ThalloDisease.DiseaseDictListResponse parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static thallo.ThalloDisease.ListResponse parseFrom(
+    public static thallo.ThalloDisease.DiseaseDictListResponse parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -1515,7 +1515,7 @@ public final class ThalloDisease {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(thallo.ThalloDisease.ListResponse prototype) {
+    public static Builder newBuilder(thallo.ThalloDisease.DiseaseDictListResponse prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -1531,26 +1531,26 @@ public final class ThalloDisease {
       return builder;
     }
     /**
-     * Protobuf type {@code thallo.ListResponse}
+     * Protobuf type {@code thallo.DiseaseDictListResponse}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:thallo.ListResponse)
-        thallo.ThalloDisease.ListResponseOrBuilder {
+        // @@protoc_insertion_point(builder_implements:thallo.DiseaseDictListResponse)
+        thallo.ThalloDisease.DiseaseDictListResponseOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return thallo.ThalloDisease.internal_static_thallo_ListResponse_descriptor;
+        return thallo.ThalloDisease.internal_static_thallo_DiseaseDictListResponse_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return thallo.ThalloDisease.internal_static_thallo_ListResponse_fieldAccessorTable
+        return thallo.ThalloDisease.internal_static_thallo_DiseaseDictListResponse_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                thallo.ThalloDisease.ListResponse.class, thallo.ThalloDisease.ListResponse.Builder.class);
+                thallo.ThalloDisease.DiseaseDictListResponse.class, thallo.ThalloDisease.DiseaseDictListResponse.Builder.class);
       }
 
-      // Construct using thallo.ThalloDisease.ListResponse.newBuilder()
+      // Construct using thallo.ThalloDisease.DiseaseDictListResponse.newBuilder()
       private Builder() {
 
       }
@@ -1577,17 +1577,17 @@ public final class ThalloDisease {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return thallo.ThalloDisease.internal_static_thallo_ListResponse_descriptor;
+        return thallo.ThalloDisease.internal_static_thallo_DiseaseDictListResponse_descriptor;
       }
 
       @java.lang.Override
-      public thallo.ThalloDisease.ListResponse getDefaultInstanceForType() {
-        return thallo.ThalloDisease.ListResponse.getDefaultInstance();
+      public thallo.ThalloDisease.DiseaseDictListResponse getDefaultInstanceForType() {
+        return thallo.ThalloDisease.DiseaseDictListResponse.getDefaultInstance();
       }
 
       @java.lang.Override
-      public thallo.ThalloDisease.ListResponse build() {
-        thallo.ThalloDisease.ListResponse result = buildPartial();
+      public thallo.ThalloDisease.DiseaseDictListResponse build() {
+        thallo.ThalloDisease.DiseaseDictListResponse result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -1595,15 +1595,15 @@ public final class ThalloDisease {
       }
 
       @java.lang.Override
-      public thallo.ThalloDisease.ListResponse buildPartial() {
-        thallo.ThalloDisease.ListResponse result = new thallo.ThalloDisease.ListResponse(this);
+      public thallo.ThalloDisease.DiseaseDictListResponse buildPartial() {
+        thallo.ThalloDisease.DiseaseDictListResponse result = new thallo.ThalloDisease.DiseaseDictListResponse(this);
         buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartialRepeatedFields(thallo.ThalloDisease.ListResponse result) {
+      private void buildPartialRepeatedFields(thallo.ThalloDisease.DiseaseDictListResponse result) {
         if (listBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
             list_ = java.util.Collections.unmodifiableList(list_);
@@ -1615,7 +1615,7 @@ public final class ThalloDisease {
         }
       }
 
-      private void buildPartial0(thallo.ThalloDisease.ListResponse result) {
+      private void buildPartial0(thallo.ThalloDisease.DiseaseDictListResponse result) {
         int from_bitField0_ = bitField0_;
       }
 
@@ -1653,16 +1653,16 @@ public final class ThalloDisease {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof thallo.ThalloDisease.ListResponse) {
-          return mergeFrom((thallo.ThalloDisease.ListResponse)other);
+        if (other instanceof thallo.ThalloDisease.DiseaseDictListResponse) {
+          return mergeFrom((thallo.ThalloDisease.DiseaseDictListResponse)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(thallo.ThalloDisease.ListResponse other) {
-        if (other == thallo.ThalloDisease.ListResponse.getDefaultInstance()) return this;
+      public Builder mergeFrom(thallo.ThalloDisease.DiseaseDictListResponse other) {
+        if (other == thallo.ThalloDisease.DiseaseDictListResponse.getDefaultInstance()) return this;
         if (listBuilder_ == null) {
           if (!other.list_.isEmpty()) {
             if (list_.isEmpty()) {
@@ -1716,9 +1716,9 @@ public final class ThalloDisease {
                 done = true;
                 break;
               case 10: {
-                thallo.ThalloDisease.ListResponse.DiseaseList m =
+                thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList m =
                     input.readMessage(
-                        thallo.ThalloDisease.ListResponse.DiseaseList.parser(),
+                        thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList.parser(),
                         extensionRegistry);
                 if (listBuilder_ == null) {
                   ensureListIsMutable();
@@ -1745,22 +1745,22 @@ public final class ThalloDisease {
       }
       private int bitField0_;
 
-      private java.util.List<thallo.ThalloDisease.ListResponse.DiseaseList> list_ =
+      private java.util.List<thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList> list_ =
         java.util.Collections.emptyList();
       private void ensureListIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          list_ = new java.util.ArrayList<thallo.ThalloDisease.ListResponse.DiseaseList>(list_);
+          list_ = new java.util.ArrayList<thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList>(list_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          thallo.ThalloDisease.ListResponse.DiseaseList, thallo.ThalloDisease.ListResponse.DiseaseList.Builder, thallo.ThalloDisease.ListResponse.DiseaseListOrBuilder> listBuilder_;
+          thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList, thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList.Builder, thallo.ThalloDisease.DiseaseDictListResponse.DiseaseListOrBuilder> listBuilder_;
 
       /**
-       * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+       * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
        */
-      public java.util.List<thallo.ThalloDisease.ListResponse.DiseaseList> getListList() {
+      public java.util.List<thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList> getListList() {
         if (listBuilder_ == null) {
           return java.util.Collections.unmodifiableList(list_);
         } else {
@@ -1768,7 +1768,7 @@ public final class ThalloDisease {
         }
       }
       /**
-       * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+       * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
        */
       public int getListCount() {
         if (listBuilder_ == null) {
@@ -1778,9 +1778,9 @@ public final class ThalloDisease {
         }
       }
       /**
-       * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+       * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
        */
-      public thallo.ThalloDisease.ListResponse.DiseaseList getList(int index) {
+      public thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList getList(int index) {
         if (listBuilder_ == null) {
           return list_.get(index);
         } else {
@@ -1788,10 +1788,10 @@ public final class ThalloDisease {
         }
       }
       /**
-       * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+       * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
        */
       public Builder setList(
-          int index, thallo.ThalloDisease.ListResponse.DiseaseList value) {
+          int index, thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList value) {
         if (listBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -1805,10 +1805,10 @@ public final class ThalloDisease {
         return this;
       }
       /**
-       * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+       * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
        */
       public Builder setList(
-          int index, thallo.ThalloDisease.ListResponse.DiseaseList.Builder builderForValue) {
+          int index, thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList.Builder builderForValue) {
         if (listBuilder_ == null) {
           ensureListIsMutable();
           list_.set(index, builderForValue.build());
@@ -1819,9 +1819,9 @@ public final class ThalloDisease {
         return this;
       }
       /**
-       * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+       * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
        */
-      public Builder addList(thallo.ThalloDisease.ListResponse.DiseaseList value) {
+      public Builder addList(thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList value) {
         if (listBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -1835,10 +1835,10 @@ public final class ThalloDisease {
         return this;
       }
       /**
-       * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+       * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
        */
       public Builder addList(
-          int index, thallo.ThalloDisease.ListResponse.DiseaseList value) {
+          int index, thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList value) {
         if (listBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -1852,10 +1852,10 @@ public final class ThalloDisease {
         return this;
       }
       /**
-       * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+       * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
        */
       public Builder addList(
-          thallo.ThalloDisease.ListResponse.DiseaseList.Builder builderForValue) {
+          thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList.Builder builderForValue) {
         if (listBuilder_ == null) {
           ensureListIsMutable();
           list_.add(builderForValue.build());
@@ -1866,10 +1866,10 @@ public final class ThalloDisease {
         return this;
       }
       /**
-       * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+       * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
        */
       public Builder addList(
-          int index, thallo.ThalloDisease.ListResponse.DiseaseList.Builder builderForValue) {
+          int index, thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList.Builder builderForValue) {
         if (listBuilder_ == null) {
           ensureListIsMutable();
           list_.add(index, builderForValue.build());
@@ -1880,10 +1880,10 @@ public final class ThalloDisease {
         return this;
       }
       /**
-       * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+       * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
        */
       public Builder addAllList(
-          java.lang.Iterable<? extends thallo.ThalloDisease.ListResponse.DiseaseList> values) {
+          java.lang.Iterable<? extends thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList> values) {
         if (listBuilder_ == null) {
           ensureListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -1895,7 +1895,7 @@ public final class ThalloDisease {
         return this;
       }
       /**
-       * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+       * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
        */
       public Builder clearList() {
         if (listBuilder_ == null) {
@@ -1908,7 +1908,7 @@ public final class ThalloDisease {
         return this;
       }
       /**
-       * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+       * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
        */
       public Builder removeList(int index) {
         if (listBuilder_ == null) {
@@ -1921,16 +1921,16 @@ public final class ThalloDisease {
         return this;
       }
       /**
-       * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+       * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
        */
-      public thallo.ThalloDisease.ListResponse.DiseaseList.Builder getListBuilder(
+      public thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList.Builder getListBuilder(
           int index) {
         return getListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+       * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
        */
-      public thallo.ThalloDisease.ListResponse.DiseaseListOrBuilder getListOrBuilder(
+      public thallo.ThalloDisease.DiseaseDictListResponse.DiseaseListOrBuilder getListOrBuilder(
           int index) {
         if (listBuilder_ == null) {
           return list_.get(index);  } else {
@@ -1938,9 +1938,9 @@ public final class ThalloDisease {
         }
       }
       /**
-       * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+       * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
        */
-      public java.util.List<? extends thallo.ThalloDisease.ListResponse.DiseaseListOrBuilder> 
+      public java.util.List<? extends thallo.ThalloDisease.DiseaseDictListResponse.DiseaseListOrBuilder> 
            getListOrBuilderList() {
         if (listBuilder_ != null) {
           return listBuilder_.getMessageOrBuilderList();
@@ -1949,33 +1949,33 @@ public final class ThalloDisease {
         }
       }
       /**
-       * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+       * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
        */
-      public thallo.ThalloDisease.ListResponse.DiseaseList.Builder addListBuilder() {
+      public thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList.Builder addListBuilder() {
         return getListFieldBuilder().addBuilder(
-            thallo.ThalloDisease.ListResponse.DiseaseList.getDefaultInstance());
+            thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList.getDefaultInstance());
       }
       /**
-       * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+       * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
        */
-      public thallo.ThalloDisease.ListResponse.DiseaseList.Builder addListBuilder(
+      public thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList.Builder addListBuilder(
           int index) {
         return getListFieldBuilder().addBuilder(
-            index, thallo.ThalloDisease.ListResponse.DiseaseList.getDefaultInstance());
+            index, thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList.getDefaultInstance());
       }
       /**
-       * <code>repeated .thallo.ListResponse.DiseaseList list = 1;</code>
+       * <code>repeated .thallo.DiseaseDictListResponse.DiseaseList list = 1;</code>
        */
-      public java.util.List<thallo.ThalloDisease.ListResponse.DiseaseList.Builder> 
+      public java.util.List<thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList.Builder> 
            getListBuilderList() {
         return getListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          thallo.ThalloDisease.ListResponse.DiseaseList, thallo.ThalloDisease.ListResponse.DiseaseList.Builder, thallo.ThalloDisease.ListResponse.DiseaseListOrBuilder> 
+          thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList, thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList.Builder, thallo.ThalloDisease.DiseaseDictListResponse.DiseaseListOrBuilder> 
           getListFieldBuilder() {
         if (listBuilder_ == null) {
           listBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              thallo.ThalloDisease.ListResponse.DiseaseList, thallo.ThalloDisease.ListResponse.DiseaseList.Builder, thallo.ThalloDisease.ListResponse.DiseaseListOrBuilder>(
+              thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList, thallo.ThalloDisease.DiseaseDictListResponse.DiseaseList.Builder, thallo.ThalloDisease.DiseaseDictListResponse.DiseaseListOrBuilder>(
                   list_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -1997,23 +1997,23 @@ public final class ThalloDisease {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:thallo.ListResponse)
+      // @@protoc_insertion_point(builder_scope:thallo.DiseaseDictListResponse)
     }
 
-    // @@protoc_insertion_point(class_scope:thallo.ListResponse)
-    private static final thallo.ThalloDisease.ListResponse DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:thallo.DiseaseDictListResponse)
+    private static final thallo.ThalloDisease.DiseaseDictListResponse DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new thallo.ThalloDisease.ListResponse();
+      DEFAULT_INSTANCE = new thallo.ThalloDisease.DiseaseDictListResponse();
     }
 
-    public static thallo.ThalloDisease.ListResponse getDefaultInstance() {
+    public static thallo.ThalloDisease.DiseaseDictListResponse getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<ListResponse>
-        PARSER = new com.google.protobuf.AbstractParser<ListResponse>() {
+    private static final com.google.protobuf.Parser<DiseaseDictListResponse>
+        PARSER = new com.google.protobuf.AbstractParser<DiseaseDictListResponse>() {
       @java.lang.Override
-      public ListResponse parsePartialFrom(
+      public DiseaseDictListResponse parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -2032,37 +2032,37 @@ public final class ThalloDisease {
       }
     };
 
-    public static com.google.protobuf.Parser<ListResponse> parser() {
+    public static com.google.protobuf.Parser<DiseaseDictListResponse> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<ListResponse> getParserForType() {
+    public com.google.protobuf.Parser<DiseaseDictListResponse> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public thallo.ThalloDisease.ListResponse getDefaultInstanceForType() {
+    public thallo.ThalloDisease.DiseaseDictListResponse getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_thallo_ListRequest_descriptor;
+    internal_static_thallo_DiseaseDictListRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_thallo_ListRequest_fieldAccessorTable;
+      internal_static_thallo_DiseaseDictListRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_thallo_ListResponse_descriptor;
+    internal_static_thallo_DiseaseDictListResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_thallo_ListResponse_fieldAccessorTable;
+      internal_static_thallo_DiseaseDictListResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_thallo_ListResponse_DiseaseList_descriptor;
+    internal_static_thallo_DiseaseDictListResponse_DiseaseList_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_thallo_ListResponse_DiseaseList_fieldAccessorTable;
+      internal_static_thallo_DiseaseDictListResponse_DiseaseList_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -2074,15 +2074,17 @@ public final class ThalloDisease {
     java.lang.String[] descriptorData = {
       "\n\034thallo/disease/disease.proto\022\006thallo\032\033" +
       "google/protobuf/empty.proto\032\034google/api/" +
-      "annotations.proto\"\036\n\013ListRequest\022\017\n\007keyW" +
-      "ord\030\001 \001(\t\"i\n\014ListResponse\022.\n\004list\030\001 \003(\0132" +
-      " .thallo.ListResponse.DiseaseList\032)\n\013Dis" +
-      "easeList\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t2]\n\016" +
-      "DiseaseService\022K\n\007GetList\022\023.thallo.ListR" +
-      "equest\032\024.thallo.ListResponse\"\025\202\323\344\223\002\017\022\r/d" +
-      "isease/listBI\n\006thalloB\rThalloDiseaseZ0gi" +
-      "tlab.yzygs.com/physician/idl/go/thallo/d" +
-      "iseaseb\006proto3"
+      "annotations.proto\")\n\026DiseaseDictListRequ" +
+      "est\022\017\n\007keyWord\030\001 \001(\t\"\177\n\027DiseaseDictListR" +
+      "esponse\0229\n\004list\030\001 \003(\0132+.thallo.DiseaseDi" +
+      "ctListResponse.DiseaseList\032)\n\013DiseaseLis" +
+      "t\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t2\207\001\n\022Diseas" +
+      "eDictService\022q\n\017DiseaseDictList\022\036.thallo" +
+      ".DiseaseDictListRequest\032\037.thallo.Disease" +
+      "DictListResponse\"\035\202\323\344\223\002\027\022\025/v1/disease/di" +
+      "ct/listBI\n\006thalloB\rThalloDiseaseZ0gitlab" +
+      ".yzygs.com/physician/idl/go/thallo/disea" +
+      "seb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2090,23 +2092,23 @@ public final class ThalloDisease {
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
         });
-    internal_static_thallo_ListRequest_descriptor =
+    internal_static_thallo_DiseaseDictListRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
-    internal_static_thallo_ListRequest_fieldAccessorTable = new
+    internal_static_thallo_DiseaseDictListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_thallo_ListRequest_descriptor,
+        internal_static_thallo_DiseaseDictListRequest_descriptor,
         new java.lang.String[] { "KeyWord", });
-    internal_static_thallo_ListResponse_descriptor =
+    internal_static_thallo_DiseaseDictListResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
-    internal_static_thallo_ListResponse_fieldAccessorTable = new
+    internal_static_thallo_DiseaseDictListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_thallo_ListResponse_descriptor,
+        internal_static_thallo_DiseaseDictListResponse_descriptor,
         new java.lang.String[] { "List", });
-    internal_static_thallo_ListResponse_DiseaseList_descriptor =
-      internal_static_thallo_ListResponse_descriptor.getNestedTypes().get(0);
-    internal_static_thallo_ListResponse_DiseaseList_fieldAccessorTable = new
+    internal_static_thallo_DiseaseDictListResponse_DiseaseList_descriptor =
+      internal_static_thallo_DiseaseDictListResponse_descriptor.getNestedTypes().get(0);
+    internal_static_thallo_DiseaseDictListResponse_DiseaseList_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_thallo_ListResponse_DiseaseList_descriptor,
+        internal_static_thallo_DiseaseDictListResponse_DiseaseList_descriptor,
         new java.lang.String[] { "Name", "Code", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();

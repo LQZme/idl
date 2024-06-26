@@ -32,48 +32,48 @@ var _ = utilities.NewDoubleArray
 var _ = metadata.Join
 
 var (
-	filter_DiseaseService_GetList_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
+	filter_DiseaseDictService_DiseaseDictList_0 = &utilities.DoubleArray{Encoding: map[string]int{}, Base: []int(nil), Check: []int(nil)}
 )
 
-func request_DiseaseService_GetList_0(ctx context.Context, marshaler runtime.Marshaler, client DiseaseServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ListRequest
+func request_DiseaseDictService_DiseaseDictList_0(ctx context.Context, marshaler runtime.Marshaler, client DiseaseDictServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq DiseaseDictListRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_DiseaseService_GetList_0); err != nil {
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_DiseaseDictService_DiseaseDictList_0); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	msg, err := client.GetList(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
+	msg, err := client.DiseaseDictList(ctx, &protoReq, grpc.Header(&metadata.HeaderMD), grpc.Trailer(&metadata.TrailerMD))
 	return msg, metadata, err
 
 }
 
-func local_request_DiseaseService_GetList_0(ctx context.Context, marshaler runtime.Marshaler, server DiseaseServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq ListRequest
+func local_request_DiseaseDictService_DiseaseDictList_0(ctx context.Context, marshaler runtime.Marshaler, server DiseaseDictServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
+	var protoReq DiseaseDictListRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
-	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_DiseaseService_GetList_0); err != nil {
+	if err := runtime.PopulateQueryParameters(&protoReq, req.Form, filter_DiseaseDictService_DiseaseDictList_0); err != nil {
 		return nil, metadata, status.Errorf(codes.InvalidArgument, "%v", err)
 	}
 
-	msg, err := server.GetList(ctx, &protoReq)
+	msg, err := server.DiseaseDictList(ctx, &protoReq)
 	return msg, metadata, err
 
 }
 
-// RegisterDiseaseServiceHandlerServer registers the http handlers for service DiseaseService to "mux".
-// UnaryRPC     :call DiseaseServiceServer directly.
+// RegisterDiseaseDictServiceHandlerServer registers the http handlers for service DiseaseDictService to "mux".
+// UnaryRPC     :call DiseaseDictServiceServer directly.
 // StreamingRPC :currently unsupported pending https://github.com/grpc/grpc-go/issues/906.
-// Note that using this registration option will cause many gRPC library features to stop working. Consider using RegisterDiseaseServiceHandlerFromEndpoint instead.
-func RegisterDiseaseServiceHandlerServer(ctx context.Context, mux *runtime.ServeMux, server DiseaseServiceServer) error {
+// Note that using this registration option will cause many gRPC library features to stop working. Consider using RegisterDiseaseDictServiceHandlerFromEndpoint instead.
+func RegisterDiseaseDictServiceHandlerServer(ctx context.Context, mux *runtime.ServeMux, server DiseaseDictServiceServer) error {
 
-	mux.Handle("GET", pattern_DiseaseService_GetList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_DiseaseDictService_DiseaseDictList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		var stream runtime.ServerTransportStream
@@ -81,12 +81,12 @@ func RegisterDiseaseServiceHandlerServer(ctx context.Context, mux *runtime.Serve
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.DiseaseService/GetList", runtime.WithHTTPPathPattern("/disease/list"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/thallo.DiseaseDictService/DiseaseDictList", runtime.WithHTTPPathPattern("/v1/disease/dict/list"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := local_request_DiseaseService_GetList_0(annotatedContext, inboundMarshaler, server, req, pathParams)
+		resp, md, err := local_request_DiseaseDictService_DiseaseDictList_0(annotatedContext, inboundMarshaler, server, req, pathParams)
 		md.HeaderMD, md.TrailerMD = metadata.Join(md.HeaderMD, stream.Header()), metadata.Join(md.TrailerMD, stream.Trailer())
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
@@ -94,16 +94,16 @@ func RegisterDiseaseServiceHandlerServer(ctx context.Context, mux *runtime.Serve
 			return
 		}
 
-		forward_DiseaseService_GetList_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_DiseaseDictService_DiseaseDictList_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
 	return nil
 }
 
-// RegisterDiseaseServiceHandlerFromEndpoint is same as RegisterDiseaseServiceHandler but
+// RegisterDiseaseDictServiceHandlerFromEndpoint is same as RegisterDiseaseDictServiceHandler but
 // automatically dials to "endpoint" and closes the connection when "ctx" gets done.
-func RegisterDiseaseServiceHandlerFromEndpoint(ctx context.Context, mux *runtime.ServeMux, endpoint string, opts []grpc.DialOption) (err error) {
+func RegisterDiseaseDictServiceHandlerFromEndpoint(ctx context.Context, mux *runtime.ServeMux, endpoint string, opts []grpc.DialOption) (err error) {
 	conn, err := grpc.DialContext(ctx, endpoint, opts...)
 	if err != nil {
 		return err
@@ -123,41 +123,41 @@ func RegisterDiseaseServiceHandlerFromEndpoint(ctx context.Context, mux *runtime
 		}()
 	}()
 
-	return RegisterDiseaseServiceHandler(ctx, mux, conn)
+	return RegisterDiseaseDictServiceHandler(ctx, mux, conn)
 }
 
-// RegisterDiseaseServiceHandler registers the http handlers for service DiseaseService to "mux".
+// RegisterDiseaseDictServiceHandler registers the http handlers for service DiseaseDictService to "mux".
 // The handlers forward requests to the grpc endpoint over "conn".
-func RegisterDiseaseServiceHandler(ctx context.Context, mux *runtime.ServeMux, conn *grpc.ClientConn) error {
-	return RegisterDiseaseServiceHandlerClient(ctx, mux, NewDiseaseServiceClient(conn))
+func RegisterDiseaseDictServiceHandler(ctx context.Context, mux *runtime.ServeMux, conn *grpc.ClientConn) error {
+	return RegisterDiseaseDictServiceHandlerClient(ctx, mux, NewDiseaseDictServiceClient(conn))
 }
 
-// RegisterDiseaseServiceHandlerClient registers the http handlers for service DiseaseService
-// to "mux". The handlers forward requests to the grpc endpoint over the given implementation of "DiseaseServiceClient".
-// Note: the gRPC framework executes interceptors within the gRPC handler. If the passed in "DiseaseServiceClient"
+// RegisterDiseaseDictServiceHandlerClient registers the http handlers for service DiseaseDictService
+// to "mux". The handlers forward requests to the grpc endpoint over the given implementation of "DiseaseDictServiceClient".
+// Note: the gRPC framework executes interceptors within the gRPC handler. If the passed in "DiseaseDictServiceClient"
 // doesn't go through the normal gRPC flow (creating a gRPC client etc.) then it will be up to the passed in
-// "DiseaseServiceClient" to call the correct interceptors.
-func RegisterDiseaseServiceHandlerClient(ctx context.Context, mux *runtime.ServeMux, client DiseaseServiceClient) error {
+// "DiseaseDictServiceClient" to call the correct interceptors.
+func RegisterDiseaseDictServiceHandlerClient(ctx context.Context, mux *runtime.ServeMux, client DiseaseDictServiceClient) error {
 
-	mux.Handle("GET", pattern_DiseaseService_GetList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
+	mux.Handle("GET", pattern_DiseaseDictService_DiseaseDictList_0, func(w http.ResponseWriter, req *http.Request, pathParams map[string]string) {
 		ctx, cancel := context.WithCancel(req.Context())
 		defer cancel()
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.DiseaseService/GetList", runtime.WithHTTPPathPattern("/disease/list"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/thallo.DiseaseDictService/DiseaseDictList", runtime.WithHTTPPathPattern("/v1/disease/dict/list"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
 		}
-		resp, md, err := request_DiseaseService_GetList_0(annotatedContext, inboundMarshaler, client, req, pathParams)
+		resp, md, err := request_DiseaseDictService_DiseaseDictList_0(annotatedContext, inboundMarshaler, client, req, pathParams)
 		annotatedContext = runtime.NewServerMetadataContext(annotatedContext, md)
 		if err != nil {
 			runtime.HTTPError(annotatedContext, mux, outboundMarshaler, w, req, err)
 			return
 		}
 
-		forward_DiseaseService_GetList_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
+		forward_DiseaseDictService_DiseaseDictList_0(annotatedContext, mux, outboundMarshaler, w, req, resp, mux.GetForwardResponseOptions()...)
 
 	})
 
@@ -165,9 +165,9 @@ func RegisterDiseaseServiceHandlerClient(ctx context.Context, mux *runtime.Serve
 }
 
 var (
-	pattern_DiseaseService_GetList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1}, []string{"disease", "list"}, ""))
+	pattern_DiseaseDictService_DiseaseDictList_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"v1", "disease", "dict", "list"}, ""))
 )
 
 var (
-	forward_DiseaseService_GetList_0 = runtime.ForwardResponseMessage
+	forward_DiseaseDictService_DiseaseDictList_0 = runtime.ForwardResponseMessage
 )

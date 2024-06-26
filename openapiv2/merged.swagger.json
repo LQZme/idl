@@ -484,37 +484,6 @@
 				]
 			}
 		},
-		"/disease/list": {
-			"get": {
-				"operationId": "DiseaseService_GetList",
-				"parameters": [
-					{
-						"in": "query",
-						"name": "keyWord",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/thalloListResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "国标疾病列表",
-				"tags": [
-					"DiseaseService"
-				]
-			}
-		},
 		"/infrared-check/UpdateContentByCheckId": {
 			"post": {
 				"operationId": "CheckService_UpdateContentByCheckId",
@@ -7127,6 +7096,37 @@
 				"summary": "班次 启用、停用",
 				"tags": [
 					"DiagnosisClassesService"
+				]
+			}
+		},
+		"/v1/disease/dict/list": {
+			"get": {
+				"operationId": "DiseaseDictService_DiseaseDictList",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "keyWord",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloDiseaseDictListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "国标疾病列表",
+				"tags": [
+					"DiseaseDictService"
 				]
 			}
 		},
@@ -21580,6 +21580,17 @@
 			},
 			"type": "object"
 		},
+		"DiseaseDictListResponseDiseaseList": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"FastCreateCheckMedicalRequestItems": {
 			"properties": {
 				"department": {
@@ -21793,17 +21804,6 @@
 				},
 				"treatment_room": {
 					"title": "治疗室",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"ListResponseDiseaseList": {
-			"properties": {
-				"code": {
-					"type": "string"
-				},
-				"name": {
 					"type": "string"
 				}
 			},
@@ -49063,6 +49063,18 @@
 				}
 			},
 			"title": "自定义操作列表",
+			"type": "object"
+		},
+		"thalloDiseaseDictListResponse": {
+			"properties": {
+				"list": {
+					"items": {
+						"$ref": "#/definitions/DiseaseDictListResponseDiseaseList",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
 			"type": "object"
 		},
 		"thalloEnableBedVOResponse": {

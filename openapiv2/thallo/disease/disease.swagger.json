@@ -6,7 +6,7 @@
   },
   "tags": [
     {
-      "name": "DiseaseService"
+      "name": "DiseaseDictService"
     }
   ],
   "consumes": [
@@ -16,15 +16,15 @@
     "application/json"
   ],
   "paths": {
-    "/disease/list": {
+    "/v1/disease/dict/list": {
       "get": {
         "summary": "国标疾病列表",
-        "operationId": "DiseaseService_GetList",
+        "operationId": "DiseaseDictService_DiseaseDictList",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/thalloListResponse"
+              "$ref": "#/definitions/thalloDiseaseDictListResponse"
             }
           },
           "default": {
@@ -43,13 +43,13 @@
           }
         ],
         "tags": [
-          "DiseaseService"
+          "DiseaseDictService"
         ]
       }
     }
   },
   "definitions": {
-    "ListResponseDiseaseList": {
+    "DiseaseDictListResponseDiseaseList": {
       "type": "object",
       "properties": {
         "name": {
@@ -88,14 +88,14 @@
         }
       }
     },
-    "thalloListResponse": {
+    "thalloDiseaseDictListResponse": {
       "type": "object",
       "properties": {
         "list": {
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/ListResponseDiseaseList"
+            "$ref": "#/definitions/DiseaseDictListResponseDiseaseList"
           }
         }
       }

@@ -35,22 +35,22 @@ var (
 	_ = sort.Sort
 )
 
-// Validate checks the field values on ListRequest with the rules defined in
-// the proto definition for this message. If any rules are violated, the first
-// error encountered is returned, or nil if there are no violations.
-func (m *ListRequest) Validate() error {
+// Validate checks the field values on DiseaseDictListRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *DiseaseDictListRequest) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on ListRequest with the rules defined in
-// the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in ListRequestMultiError, or
-// nil if none found.
-func (m *ListRequest) ValidateAll() error {
+// ValidateAll checks the field values on DiseaseDictListRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// DiseaseDictListRequestMultiError, or nil if none found.
+func (m *DiseaseDictListRequest) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *ListRequest) validate(all bool) error {
+func (m *DiseaseDictListRequest) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -60,18 +60,19 @@ func (m *ListRequest) validate(all bool) error {
 	// no validation rules for KeyWord
 
 	if len(errors) > 0 {
-		return ListRequestMultiError(errors)
+		return DiseaseDictListRequestMultiError(errors)
 	}
 
 	return nil
 }
 
-// ListRequestMultiError is an error wrapping multiple validation errors
-// returned by ListRequest.ValidateAll() if the designated constraints aren't met.
-type ListRequestMultiError []error
+// DiseaseDictListRequestMultiError is an error wrapping multiple validation
+// errors returned by DiseaseDictListRequest.ValidateAll() if the designated
+// constraints aren't met.
+type DiseaseDictListRequestMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m ListRequestMultiError) Error() string {
+func (m DiseaseDictListRequestMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -80,11 +81,11 @@ func (m ListRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m ListRequestMultiError) AllErrors() []error { return m }
+func (m DiseaseDictListRequestMultiError) AllErrors() []error { return m }
 
-// ListRequestValidationError is the validation error returned by
-// ListRequest.Validate if the designated constraints aren't met.
-type ListRequestValidationError struct {
+// DiseaseDictListRequestValidationError is the validation error returned by
+// DiseaseDictListRequest.Validate if the designated constraints aren't met.
+type DiseaseDictListRequestValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -92,22 +93,24 @@ type ListRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e ListRequestValidationError) Field() string { return e.field }
+func (e DiseaseDictListRequestValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e ListRequestValidationError) Reason() string { return e.reason }
+func (e DiseaseDictListRequestValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e ListRequestValidationError) Cause() error { return e.cause }
+func (e DiseaseDictListRequestValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e ListRequestValidationError) Key() bool { return e.key }
+func (e DiseaseDictListRequestValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e ListRequestValidationError) ErrorName() string { return "ListRequestValidationError" }
+func (e DiseaseDictListRequestValidationError) ErrorName() string {
+	return "DiseaseDictListRequestValidationError"
+}
 
 // Error satisfies the builtin error interface
-func (e ListRequestValidationError) Error() string {
+func (e DiseaseDictListRequestValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -119,14 +122,14 @@ func (e ListRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sListRequest.%s: %s%s",
+		"invalid %sDiseaseDictListRequest.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = ListRequestValidationError{}
+var _ error = DiseaseDictListRequestValidationError{}
 
 var _ interface {
 	Field() string
@@ -134,24 +137,24 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = ListRequestValidationError{}
+} = DiseaseDictListRequestValidationError{}
 
-// Validate checks the field values on ListResponse with the rules defined in
-// the proto definition for this message. If any rules are violated, the first
-// error encountered is returned, or nil if there are no violations.
-func (m *ListResponse) Validate() error {
+// Validate checks the field values on DiseaseDictListResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *DiseaseDictListResponse) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on ListResponse with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in ListResponseMultiError, or
-// nil if none found.
-func (m *ListResponse) ValidateAll() error {
+// ValidateAll checks the field values on DiseaseDictListResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// DiseaseDictListResponseMultiError, or nil if none found.
+func (m *DiseaseDictListResponse) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *ListResponse) validate(all bool) error {
+func (m *DiseaseDictListResponse) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -165,7 +168,7 @@ func (m *ListResponse) validate(all bool) error {
 			switch v := interface{}(item).(type) {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, ListResponseValidationError{
+					errors = append(errors, DiseaseDictListResponseValidationError{
 						field:  fmt.Sprintf("List[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -173,7 +176,7 @@ func (m *ListResponse) validate(all bool) error {
 				}
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
-					errors = append(errors, ListResponseValidationError{
+					errors = append(errors, DiseaseDictListResponseValidationError{
 						field:  fmt.Sprintf("List[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -182,7 +185,7 @@ func (m *ListResponse) validate(all bool) error {
 			}
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				return ListResponseValidationError{
+				return DiseaseDictListResponseValidationError{
 					field:  fmt.Sprintf("List[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -193,18 +196,19 @@ func (m *ListResponse) validate(all bool) error {
 	}
 
 	if len(errors) > 0 {
-		return ListResponseMultiError(errors)
+		return DiseaseDictListResponseMultiError(errors)
 	}
 
 	return nil
 }
 
-// ListResponseMultiError is an error wrapping multiple validation errors
-// returned by ListResponse.ValidateAll() if the designated constraints aren't met.
-type ListResponseMultiError []error
+// DiseaseDictListResponseMultiError is an error wrapping multiple validation
+// errors returned by DiseaseDictListResponse.ValidateAll() if the designated
+// constraints aren't met.
+type DiseaseDictListResponseMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m ListResponseMultiError) Error() string {
+func (m DiseaseDictListResponseMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -213,11 +217,11 @@ func (m ListResponseMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m ListResponseMultiError) AllErrors() []error { return m }
+func (m DiseaseDictListResponseMultiError) AllErrors() []error { return m }
 
-// ListResponseValidationError is the validation error returned by
-// ListResponse.Validate if the designated constraints aren't met.
-type ListResponseValidationError struct {
+// DiseaseDictListResponseValidationError is the validation error returned by
+// DiseaseDictListResponse.Validate if the designated constraints aren't met.
+type DiseaseDictListResponseValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -225,22 +229,24 @@ type ListResponseValidationError struct {
 }
 
 // Field function returns field value.
-func (e ListResponseValidationError) Field() string { return e.field }
+func (e DiseaseDictListResponseValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e ListResponseValidationError) Reason() string { return e.reason }
+func (e DiseaseDictListResponseValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e ListResponseValidationError) Cause() error { return e.cause }
+func (e DiseaseDictListResponseValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e ListResponseValidationError) Key() bool { return e.key }
+func (e DiseaseDictListResponseValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e ListResponseValidationError) ErrorName() string { return "ListResponseValidationError" }
+func (e DiseaseDictListResponseValidationError) ErrorName() string {
+	return "DiseaseDictListResponseValidationError"
+}
 
 // Error satisfies the builtin error interface
-func (e ListResponseValidationError) Error() string {
+func (e DiseaseDictListResponseValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -252,14 +258,14 @@ func (e ListResponseValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sListResponse.%s: %s%s",
+		"invalid %sDiseaseDictListResponse.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = ListResponseValidationError{}
+var _ error = DiseaseDictListResponseValidationError{}
 
 var _ interface {
 	Field() string
@@ -267,24 +273,25 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = ListResponseValidationError{}
+} = DiseaseDictListResponseValidationError{}
 
-// Validate checks the field values on ListResponse_DiseaseList with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *ListResponse_DiseaseList) Validate() error {
+// Validate checks the field values on DiseaseDictListResponse_DiseaseList with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *DiseaseDictListResponse_DiseaseList) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on ListResponse_DiseaseList with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// ListResponse_DiseaseListMultiError, or nil if none found.
-func (m *ListResponse_DiseaseList) ValidateAll() error {
+// ValidateAll checks the field values on DiseaseDictListResponse_DiseaseList
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// DiseaseDictListResponse_DiseaseListMultiError, or nil if none found.
+func (m *DiseaseDictListResponse_DiseaseList) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *ListResponse_DiseaseList) validate(all bool) error {
+func (m *DiseaseDictListResponse_DiseaseList) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -296,19 +303,20 @@ func (m *ListResponse_DiseaseList) validate(all bool) error {
 	// no validation rules for Code
 
 	if len(errors) > 0 {
-		return ListResponse_DiseaseListMultiError(errors)
+		return DiseaseDictListResponse_DiseaseListMultiError(errors)
 	}
 
 	return nil
 }
 
-// ListResponse_DiseaseListMultiError is an error wrapping multiple validation
-// errors returned by ListResponse_DiseaseList.ValidateAll() if the designated
+// DiseaseDictListResponse_DiseaseListMultiError is an error wrapping multiple
+// validation errors returned by
+// DiseaseDictListResponse_DiseaseList.ValidateAll() if the designated
 // constraints aren't met.
-type ListResponse_DiseaseListMultiError []error
+type DiseaseDictListResponse_DiseaseListMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m ListResponse_DiseaseListMultiError) Error() string {
+func (m DiseaseDictListResponse_DiseaseListMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -317,11 +325,12 @@ func (m ListResponse_DiseaseListMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m ListResponse_DiseaseListMultiError) AllErrors() []error { return m }
+func (m DiseaseDictListResponse_DiseaseListMultiError) AllErrors() []error { return m }
 
-// ListResponse_DiseaseListValidationError is the validation error returned by
-// ListResponse_DiseaseList.Validate if the designated constraints aren't met.
-type ListResponse_DiseaseListValidationError struct {
+// DiseaseDictListResponse_DiseaseListValidationError is the validation error
+// returned by DiseaseDictListResponse_DiseaseList.Validate if the designated
+// constraints aren't met.
+type DiseaseDictListResponse_DiseaseListValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -329,24 +338,24 @@ type ListResponse_DiseaseListValidationError struct {
 }
 
 // Field function returns field value.
-func (e ListResponse_DiseaseListValidationError) Field() string { return e.field }
+func (e DiseaseDictListResponse_DiseaseListValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e ListResponse_DiseaseListValidationError) Reason() string { return e.reason }
+func (e DiseaseDictListResponse_DiseaseListValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e ListResponse_DiseaseListValidationError) Cause() error { return e.cause }
+func (e DiseaseDictListResponse_DiseaseListValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e ListResponse_DiseaseListValidationError) Key() bool { return e.key }
+func (e DiseaseDictListResponse_DiseaseListValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e ListResponse_DiseaseListValidationError) ErrorName() string {
-	return "ListResponse_DiseaseListValidationError"
+func (e DiseaseDictListResponse_DiseaseListValidationError) ErrorName() string {
+	return "DiseaseDictListResponse_DiseaseListValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e ListResponse_DiseaseListValidationError) Error() string {
+func (e DiseaseDictListResponse_DiseaseListValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -358,14 +367,14 @@ func (e ListResponse_DiseaseListValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sListResponse_DiseaseList.%s: %s%s",
+		"invalid %sDiseaseDictListResponse_DiseaseList.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = ListResponse_DiseaseListValidationError{}
+var _ error = DiseaseDictListResponse_DiseaseListValidationError{}
 
 var _ interface {
 	Field() string
@@ -373,4 +382,4 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = ListResponse_DiseaseListValidationError{}
+} = DiseaseDictListResponse_DiseaseListValidationError{}
