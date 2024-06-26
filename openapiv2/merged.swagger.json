@@ -5485,6 +5485,37 @@
 				]
 			}
 		},
+		"/v1/charge/outputContent": {
+			"get": {
+				"operationId": "ChargeService_outputTCharge",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "paymentId",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalOutputResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "打印凭条",
+				"tags": [
+					"ChargeService"
+				]
+			}
+		},
 		"/v1/charge/payment": {
 			"put": {
 				"operationId": "ChargeService_PaymentTCharge",
@@ -5513,37 +5544,6 @@
 					}
 				},
 				"summary": "批量缴费",
-				"tags": [
-					"ChargeService"
-				]
-			}
-		},
-		"/v1/charge/printing": {
-			"get": {
-				"operationId": "ChargeService_PrintingTCharge",
-				"parameters": [
-					{
-						"in": "query",
-						"name": "paymentId",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medicalPrintingResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "打印凭条",
 				"tags": [
 					"ChargeService"
 				]
@@ -36283,7 +36283,7 @@
 			},
 			"type": "object"
 		},
-		"medicalPrintingResponse": {
+		"medicalOutputResponse": {
 			"properties": {
 				"cashier": {
 					"title": "收银员",
