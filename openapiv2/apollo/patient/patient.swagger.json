@@ -97,6 +97,13 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "sup_patient_id",
+            "description": "从属上级患者ID",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [

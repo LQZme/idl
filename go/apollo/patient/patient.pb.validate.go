@@ -697,6 +697,8 @@ func (m *ListPatientRelationshipRequest) validate(all bool) error {
 
 	// no validation rules for Relationship
 
+	// no validation rules for SupPatientId
+
 	if len(errors) > 0 {
 		return ListPatientRelationshipRequestMultiError(errors)
 	}
