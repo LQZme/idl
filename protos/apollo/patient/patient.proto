@@ -127,6 +127,7 @@ message CreateRelationshipRequest {
 }
 
 message UpdateRelationshipRequest {
+  // @gotags: binding:"required"
   int64  id =1;
   string name = 2; // 姓名
   string phone = 3; // 手机号
