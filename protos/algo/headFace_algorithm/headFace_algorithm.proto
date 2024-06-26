@@ -1,5 +1,5 @@
 syntax = "proto3";
-////西医算法结构
+
 package headFace_algorithm;
 
 option go_package = "gitlab.yzygs.com/physician/idl/go/algo/headFace_algorithm";

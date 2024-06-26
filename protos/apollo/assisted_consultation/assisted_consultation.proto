@@ -41,6 +41,15 @@ message MultipleDiagnosticMergingRequest {
   repeated string infrared_symptom_gb_codes = 1;//红外算法证候编码集合
   repeated string tongue_diagnosis_gb_codes =2;//舌诊算法证候编码集合
   repeated string inquiry_codes = 3;//症素code
+  repeated string  facehead_codes =4;//头面算法证候编码集合
+  repeated string pulse_diagnosis_codes =5; //脉诊编码集合
+  BloodPressure blood_pressure = 6;//血压合参
+}
+
+
+message BloodPressure {
+  int64 systolic =1; //收缩压
+  int64 diastole =2; //舒张压
 }
 
 message DiseaseListResponse {
