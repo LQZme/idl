@@ -15,6 +15,12 @@ service MedicalRecordUserInfoService {
       get: "/v1/medical/record/user/info/{id}"
     };
   };
+  //通过患者id获取患者基本信息数据
+  rpc GetTMedicalRecordUserInfoByPatientId(GetTMedicalRecordUserInfoRequest) returns (TMedicalRecordUserInfo) {
+    option (google.api.http) = {
+      get: "/v1/medical/record/user/info/patientId/{patientId}"
+    };
+  };
   //通过主键id获取患者基本信息数据
   rpc GetTMedicalRecordUserInfoByPid(RelationshipPatientIdRequest) returns (ListMedicalRecordUserInfoResponse) {
     option (google.api.http) = {
