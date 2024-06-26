@@ -96,6 +96,46 @@
         ]
       }
     },
+    "/v1/member/detail": {
+      "get": {
+        "summary": "用户详情",
+        "operationId": "MemberService_MemberDetail",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/memberMemberData"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "member_id",
+            "description": "用户ID",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "MemberService"
+        ]
+      }
+    },
     "/v1/member/list": {
       "get": {
         "summary": "获取机构下所有用户列表",
@@ -248,7 +288,10 @@
           "title": "用户职务ID"
         },
         "department_code": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
           "title": "科室code"
         },
         "member_avatar": {

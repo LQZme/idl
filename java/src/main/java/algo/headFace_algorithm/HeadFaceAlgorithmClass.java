@@ -15,7 +15,7 @@ public final class HeadFaceAlgorithmClass {
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
   public interface HeadFaceAlgorithmResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.HeadFaceAlgorithmResponse)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.HeadFaceAlgorithmResponse)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -49,26 +49,26 @@ public final class HeadFaceAlgorithmClass {
         getMsgIdBytes();
 
     /**
-     * <code>.infrared_v2_algorithm.HeadFaceAlgorithmData data = 4;</code>
+     * <code>.headFace_algorithm.HeadFaceAlgorithmData data = 4;</code>
      * @return Whether the data field is set.
      */
     boolean hasData();
     /**
-     * <code>.infrared_v2_algorithm.HeadFaceAlgorithmData data = 4;</code>
+     * <code>.headFace_algorithm.HeadFaceAlgorithmData data = 4;</code>
      * @return The data.
      */
     headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmData getData();
     /**
-     * <code>.infrared_v2_algorithm.HeadFaceAlgorithmData data = 4;</code>
+     * <code>.headFace_algorithm.HeadFaceAlgorithmData data = 4;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmDataOrBuilder getDataOrBuilder();
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.HeadFaceAlgorithmResponse}
+   * Protobuf type {@code headFace_algorithm.HeadFaceAlgorithmResponse}
    */
   public static final class HeadFaceAlgorithmResponse extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.HeadFaceAlgorithmResponse)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.HeadFaceAlgorithmResponse)
       HeadFaceAlgorithmResponseOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use HeadFaceAlgorithmResponse.newBuilder() to construct.
@@ -89,13 +89,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_HeadFaceAlgorithmResponse_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_HeadFaceAlgorithmResponse_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_HeadFaceAlgorithmResponse_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_HeadFaceAlgorithmResponse_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResponse.class, headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResponse.Builder.class);
     }
@@ -192,7 +192,7 @@ public final class HeadFaceAlgorithmClass {
     public static final int DATA_FIELD_NUMBER = 4;
     private headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmData data_;
     /**
-     * <code>.infrared_v2_algorithm.HeadFaceAlgorithmData data = 4;</code>
+     * <code>.headFace_algorithm.HeadFaceAlgorithmData data = 4;</code>
      * @return Whether the data field is set.
      */
     @java.lang.Override
@@ -200,7 +200,7 @@ public final class HeadFaceAlgorithmClass {
       return data_ != null;
     }
     /**
-     * <code>.infrared_v2_algorithm.HeadFaceAlgorithmData data = 4;</code>
+     * <code>.headFace_algorithm.HeadFaceAlgorithmData data = 4;</code>
      * @return The data.
      */
     @java.lang.Override
@@ -208,7 +208,7 @@ public final class HeadFaceAlgorithmClass {
       return data_ == null ? headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmData.getDefaultInstance() : data_;
     }
     /**
-     * <code>.infrared_v2_algorithm.HeadFaceAlgorithmData data = 4;</code>
+     * <code>.headFace_algorithm.HeadFaceAlgorithmData data = 4;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmDataOrBuilder getDataOrBuilder() {
@@ -410,21 +410,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.HeadFaceAlgorithmResponse}
+     * Protobuf type {@code headFace_algorithm.HeadFaceAlgorithmResponse}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.HeadFaceAlgorithmResponse)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.HeadFaceAlgorithmResponse)
         headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResponseOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_HeadFaceAlgorithmResponse_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_HeadFaceAlgorithmResponse_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_HeadFaceAlgorithmResponse_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_HeadFaceAlgorithmResponse_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResponse.class, headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResponse.Builder.class);
       }
@@ -457,7 +457,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_HeadFaceAlgorithmResponse_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_HeadFaceAlgorithmResponse_descriptor;
       }
 
       @java.lang.Override
@@ -805,14 +805,14 @@ public final class HeadFaceAlgorithmClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmData, headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmData.Builder, headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmDataOrBuilder> dataBuilder_;
       /**
-       * <code>.infrared_v2_algorithm.HeadFaceAlgorithmData data = 4;</code>
+       * <code>.headFace_algorithm.HeadFaceAlgorithmData data = 4;</code>
        * @return Whether the data field is set.
        */
       public boolean hasData() {
         return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.infrared_v2_algorithm.HeadFaceAlgorithmData data = 4;</code>
+       * <code>.headFace_algorithm.HeadFaceAlgorithmData data = 4;</code>
        * @return The data.
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmData getData() {
@@ -823,7 +823,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>.infrared_v2_algorithm.HeadFaceAlgorithmData data = 4;</code>
+       * <code>.headFace_algorithm.HeadFaceAlgorithmData data = 4;</code>
        */
       public Builder setData(headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmData value) {
         if (dataBuilder_ == null) {
@@ -839,7 +839,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.HeadFaceAlgorithmData data = 4;</code>
+       * <code>.headFace_algorithm.HeadFaceAlgorithmData data = 4;</code>
        */
       public Builder setData(
           headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmData.Builder builderForValue) {
@@ -853,7 +853,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.HeadFaceAlgorithmData data = 4;</code>
+       * <code>.headFace_algorithm.HeadFaceAlgorithmData data = 4;</code>
        */
       public Builder mergeData(headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmData value) {
         if (dataBuilder_ == null) {
@@ -872,7 +872,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.HeadFaceAlgorithmData data = 4;</code>
+       * <code>.headFace_algorithm.HeadFaceAlgorithmData data = 4;</code>
        */
       public Builder clearData() {
         bitField0_ = (bitField0_ & ~0x00000008);
@@ -885,7 +885,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.HeadFaceAlgorithmData data = 4;</code>
+       * <code>.headFace_algorithm.HeadFaceAlgorithmData data = 4;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmData.Builder getDataBuilder() {
         bitField0_ |= 0x00000008;
@@ -893,7 +893,7 @@ public final class HeadFaceAlgorithmClass {
         return getDataFieldBuilder().getBuilder();
       }
       /**
-       * <code>.infrared_v2_algorithm.HeadFaceAlgorithmData data = 4;</code>
+       * <code>.headFace_algorithm.HeadFaceAlgorithmData data = 4;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmDataOrBuilder getDataOrBuilder() {
         if (dataBuilder_ != null) {
@@ -904,7 +904,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>.infrared_v2_algorithm.HeadFaceAlgorithmData data = 4;</code>
+       * <code>.headFace_algorithm.HeadFaceAlgorithmData data = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmData, headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmData.Builder, headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmDataOrBuilder> 
@@ -932,10 +932,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.HeadFaceAlgorithmResponse)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.HeadFaceAlgorithmResponse)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.HeadFaceAlgorithmResponse)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.HeadFaceAlgorithmResponse)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResponse DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResponse();
@@ -984,7 +984,7 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface HeadFaceAlgorithmDataOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.HeadFaceAlgorithmData)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.HeadFaceAlgorithmData)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -1030,158 +1030,158 @@ public final class HeadFaceAlgorithmClass {
     long getScore();
 
     /**
-     * <code>.infrared_v2_algorithm.HeadFaceAlgorithmResult result = 5;</code>
+     * <code>.headFace_algorithm.HeadFaceAlgorithmResult result = 5;</code>
      * @return Whether the result field is set.
      */
     boolean hasResult();
     /**
-     * <code>.infrared_v2_algorithm.HeadFaceAlgorithmResult result = 5;</code>
+     * <code>.headFace_algorithm.HeadFaceAlgorithmResult result = 5;</code>
      * @return The result.
      */
     headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResult getResult();
     /**
-     * <code>.infrared_v2_algorithm.HeadFaceAlgorithmResult result = 5;</code>
+     * <code>.headFace_algorithm.HeadFaceAlgorithmResult result = 5;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResultOrBuilder getResultOrBuilder();
 
     /**
-     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+     * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
      */
     java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.MaskArray> 
         getMaskArrayList();
     /**
-     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+     * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.MaskArray getMaskArray(int index);
     /**
-     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+     * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
      */
     int getMaskArrayCount();
     /**
-     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+     * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
      */
     java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.MaskArrayOrBuilder> 
         getMaskArrayOrBuilderList();
     /**
-     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+     * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.MaskArrayOrBuilder getMaskArrayOrBuilder(
         int index);
 
     /**
-     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+     * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
      */
     java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.PointArray> 
         getPointArrayList();
     /**
-     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+     * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.PointArray getPointArray(int index);
     /**
-     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+     * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
      */
     int getPointArrayCount();
     /**
-     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+     * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
      */
     java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.PointArrayOrBuilder> 
         getPointArrayOrBuilderList();
     /**
-     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+     * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.PointArrayOrBuilder getPointArrayOrBuilder(
         int index);
 
     /**
-     * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+     * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
      */
     java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.MentalScore> 
         getMentalScoreList();
     /**
-     * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+     * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.MentalScore getMentalScore(int index);
     /**
-     * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+     * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
      */
     int getMentalScoreCount();
     /**
-     * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+     * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
      */
     java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.MentalScoreOrBuilder> 
         getMentalScoreOrBuilderList();
     /**
-     * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+     * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.MentalScoreOrBuilder getMentalScoreOrBuilder(
         int index);
 
     /**
-     * <code>.infrared_v2_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
+     * <code>.headFace_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
      * @return Whether the eyestrainArrayNew field is set.
      */
     boolean hasEyestrainArrayNew();
     /**
-     * <code>.infrared_v2_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
+     * <code>.headFace_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
      * @return The eyestrainArrayNew.
      */
     headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayNew getEyestrainArrayNew();
     /**
-     * <code>.infrared_v2_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
+     * <code>.headFace_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayNewOrBuilder getEyestrainArrayNewOrBuilder();
 
     /**
-     * <code>.infrared_v2_algorithm.EyeStrainArray eyestrain_array = 10;</code>
+     * <code>.headFace_algorithm.EyeStrainArray eyestrain_array = 10;</code>
      * @return Whether the eyestrainArray field is set.
      */
     boolean hasEyestrainArray();
     /**
-     * <code>.infrared_v2_algorithm.EyeStrainArray eyestrain_array = 10;</code>
+     * <code>.headFace_algorithm.EyeStrainArray eyestrain_array = 10;</code>
      * @return The eyestrainArray.
      */
     headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArray getEyestrainArray();
     /**
-     * <code>.infrared_v2_algorithm.EyeStrainArray eyestrain_array = 10;</code>
+     * <code>.headFace_algorithm.EyeStrainArray eyestrain_array = 10;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayOrBuilder getEyestrainArrayOrBuilder();
 
     /**
-     * <code>.infrared_v2_algorithm.FaceFeatureArray facefeature_array = 11;</code>
+     * <code>.headFace_algorithm.FaceFeatureArray facefeature_array = 11;</code>
      * @return Whether the facefeatureArray field is set.
      */
     boolean hasFacefeatureArray();
     /**
-     * <code>.infrared_v2_algorithm.FaceFeatureArray facefeature_array = 11;</code>
+     * <code>.headFace_algorithm.FaceFeatureArray facefeature_array = 11;</code>
      * @return The facefeatureArray.
      */
     headFace_algorithm.HeadFaceAlgorithmClass.FaceFeatureArray getFacefeatureArray();
     /**
-     * <code>.infrared_v2_algorithm.FaceFeatureArray facefeature_array = 11;</code>
+     * <code>.headFace_algorithm.FaceFeatureArray facefeature_array = 11;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.FaceFeatureArrayOrBuilder getFacefeatureArrayOrBuilder();
 
     /**
-     * <code>.infrared_v2_algorithm.MentalHealth mental_health = 12;</code>
+     * <code>.headFace_algorithm.MentalHealth mental_health = 12;</code>
      * @return Whether the mentalHealth field is set.
      */
     boolean hasMentalHealth();
     /**
-     * <code>.infrared_v2_algorithm.MentalHealth mental_health = 12;</code>
+     * <code>.headFace_algorithm.MentalHealth mental_health = 12;</code>
      * @return The mentalHealth.
      */
     headFace_algorithm.HeadFaceAlgorithmClass.MentalHealth getMentalHealth();
     /**
-     * <code>.infrared_v2_algorithm.MentalHealth mental_health = 12;</code>
+     * <code>.headFace_algorithm.MentalHealth mental_health = 12;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.MentalHealthOrBuilder getMentalHealthOrBuilder();
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.HeadFaceAlgorithmData}
+   * Protobuf type {@code headFace_algorithm.HeadFaceAlgorithmData}
    */
   public static final class HeadFaceAlgorithmData extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.HeadFaceAlgorithmData)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.HeadFaceAlgorithmData)
       HeadFaceAlgorithmDataOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use HeadFaceAlgorithmData.newBuilder() to construct.
@@ -1206,13 +1206,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_HeadFaceAlgorithmData_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_HeadFaceAlgorithmData_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_HeadFaceAlgorithmData_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_HeadFaceAlgorithmData_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmData.class, headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmData.Builder.class);
     }
@@ -1348,7 +1348,7 @@ public final class HeadFaceAlgorithmClass {
     public static final int RESULT_FIELD_NUMBER = 5;
     private headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResult result_;
     /**
-     * <code>.infrared_v2_algorithm.HeadFaceAlgorithmResult result = 5;</code>
+     * <code>.headFace_algorithm.HeadFaceAlgorithmResult result = 5;</code>
      * @return Whether the result field is set.
      */
     @java.lang.Override
@@ -1356,7 +1356,7 @@ public final class HeadFaceAlgorithmClass {
       return result_ != null;
     }
     /**
-     * <code>.infrared_v2_algorithm.HeadFaceAlgorithmResult result = 5;</code>
+     * <code>.headFace_algorithm.HeadFaceAlgorithmResult result = 5;</code>
      * @return The result.
      */
     @java.lang.Override
@@ -1364,7 +1364,7 @@ public final class HeadFaceAlgorithmClass {
       return result_ == null ? headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResult.getDefaultInstance() : result_;
     }
     /**
-     * <code>.infrared_v2_algorithm.HeadFaceAlgorithmResult result = 5;</code>
+     * <code>.headFace_algorithm.HeadFaceAlgorithmResult result = 5;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResultOrBuilder getResultOrBuilder() {
@@ -1375,14 +1375,14 @@ public final class HeadFaceAlgorithmClass {
     @SuppressWarnings("serial")
     private java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.MaskArray> maskArray_;
     /**
-     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+     * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
      */
     @java.lang.Override
     public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.MaskArray> getMaskArrayList() {
       return maskArray_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+     * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
      */
     @java.lang.Override
     public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.MaskArrayOrBuilder> 
@@ -1390,21 +1390,21 @@ public final class HeadFaceAlgorithmClass {
       return maskArray_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+     * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
      */
     @java.lang.Override
     public int getMaskArrayCount() {
       return maskArray_.size();
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+     * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.MaskArray getMaskArray(int index) {
       return maskArray_.get(index);
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+     * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.MaskArrayOrBuilder getMaskArrayOrBuilder(
@@ -1416,14 +1416,14 @@ public final class HeadFaceAlgorithmClass {
     @SuppressWarnings("serial")
     private java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.PointArray> pointArray_;
     /**
-     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+     * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
      */
     @java.lang.Override
     public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.PointArray> getPointArrayList() {
       return pointArray_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+     * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
      */
     @java.lang.Override
     public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.PointArrayOrBuilder> 
@@ -1431,21 +1431,21 @@ public final class HeadFaceAlgorithmClass {
       return pointArray_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+     * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
      */
     @java.lang.Override
     public int getPointArrayCount() {
       return pointArray_.size();
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+     * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.PointArray getPointArray(int index) {
       return pointArray_.get(index);
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+     * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.PointArrayOrBuilder getPointArrayOrBuilder(
@@ -1457,14 +1457,14 @@ public final class HeadFaceAlgorithmClass {
     @SuppressWarnings("serial")
     private java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.MentalScore> mentalScore_;
     /**
-     * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+     * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
      */
     @java.lang.Override
     public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.MentalScore> getMentalScoreList() {
       return mentalScore_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+     * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
      */
     @java.lang.Override
     public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.MentalScoreOrBuilder> 
@@ -1472,21 +1472,21 @@ public final class HeadFaceAlgorithmClass {
       return mentalScore_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+     * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
      */
     @java.lang.Override
     public int getMentalScoreCount() {
       return mentalScore_.size();
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+     * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.MentalScore getMentalScore(int index) {
       return mentalScore_.get(index);
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+     * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.MentalScoreOrBuilder getMentalScoreOrBuilder(
@@ -1497,7 +1497,7 @@ public final class HeadFaceAlgorithmClass {
     public static final int EYESTRAIN_ARRAY_NEW_FIELD_NUMBER = 9;
     private headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayNew eyestrainArrayNew_;
     /**
-     * <code>.infrared_v2_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
+     * <code>.headFace_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
      * @return Whether the eyestrainArrayNew field is set.
      */
     @java.lang.Override
@@ -1505,7 +1505,7 @@ public final class HeadFaceAlgorithmClass {
       return eyestrainArrayNew_ != null;
     }
     /**
-     * <code>.infrared_v2_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
+     * <code>.headFace_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
      * @return The eyestrainArrayNew.
      */
     @java.lang.Override
@@ -1513,7 +1513,7 @@ public final class HeadFaceAlgorithmClass {
       return eyestrainArrayNew_ == null ? headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayNew.getDefaultInstance() : eyestrainArrayNew_;
     }
     /**
-     * <code>.infrared_v2_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
+     * <code>.headFace_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayNewOrBuilder getEyestrainArrayNewOrBuilder() {
@@ -1523,7 +1523,7 @@ public final class HeadFaceAlgorithmClass {
     public static final int EYESTRAIN_ARRAY_FIELD_NUMBER = 10;
     private headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArray eyestrainArray_;
     /**
-     * <code>.infrared_v2_algorithm.EyeStrainArray eyestrain_array = 10;</code>
+     * <code>.headFace_algorithm.EyeStrainArray eyestrain_array = 10;</code>
      * @return Whether the eyestrainArray field is set.
      */
     @java.lang.Override
@@ -1531,7 +1531,7 @@ public final class HeadFaceAlgorithmClass {
       return eyestrainArray_ != null;
     }
     /**
-     * <code>.infrared_v2_algorithm.EyeStrainArray eyestrain_array = 10;</code>
+     * <code>.headFace_algorithm.EyeStrainArray eyestrain_array = 10;</code>
      * @return The eyestrainArray.
      */
     @java.lang.Override
@@ -1539,7 +1539,7 @@ public final class HeadFaceAlgorithmClass {
       return eyestrainArray_ == null ? headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArray.getDefaultInstance() : eyestrainArray_;
     }
     /**
-     * <code>.infrared_v2_algorithm.EyeStrainArray eyestrain_array = 10;</code>
+     * <code>.headFace_algorithm.EyeStrainArray eyestrain_array = 10;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayOrBuilder getEyestrainArrayOrBuilder() {
@@ -1549,7 +1549,7 @@ public final class HeadFaceAlgorithmClass {
     public static final int FACEFEATURE_ARRAY_FIELD_NUMBER = 11;
     private headFace_algorithm.HeadFaceAlgorithmClass.FaceFeatureArray facefeatureArray_;
     /**
-     * <code>.infrared_v2_algorithm.FaceFeatureArray facefeature_array = 11;</code>
+     * <code>.headFace_algorithm.FaceFeatureArray facefeature_array = 11;</code>
      * @return Whether the facefeatureArray field is set.
      */
     @java.lang.Override
@@ -1557,7 +1557,7 @@ public final class HeadFaceAlgorithmClass {
       return facefeatureArray_ != null;
     }
     /**
-     * <code>.infrared_v2_algorithm.FaceFeatureArray facefeature_array = 11;</code>
+     * <code>.headFace_algorithm.FaceFeatureArray facefeature_array = 11;</code>
      * @return The facefeatureArray.
      */
     @java.lang.Override
@@ -1565,7 +1565,7 @@ public final class HeadFaceAlgorithmClass {
       return facefeatureArray_ == null ? headFace_algorithm.HeadFaceAlgorithmClass.FaceFeatureArray.getDefaultInstance() : facefeatureArray_;
     }
     /**
-     * <code>.infrared_v2_algorithm.FaceFeatureArray facefeature_array = 11;</code>
+     * <code>.headFace_algorithm.FaceFeatureArray facefeature_array = 11;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.FaceFeatureArrayOrBuilder getFacefeatureArrayOrBuilder() {
@@ -1575,7 +1575,7 @@ public final class HeadFaceAlgorithmClass {
     public static final int MENTAL_HEALTH_FIELD_NUMBER = 12;
     private headFace_algorithm.HeadFaceAlgorithmClass.MentalHealth mentalHealth_;
     /**
-     * <code>.infrared_v2_algorithm.MentalHealth mental_health = 12;</code>
+     * <code>.headFace_algorithm.MentalHealth mental_health = 12;</code>
      * @return Whether the mentalHealth field is set.
      */
     @java.lang.Override
@@ -1583,7 +1583,7 @@ public final class HeadFaceAlgorithmClass {
       return mentalHealth_ != null;
     }
     /**
-     * <code>.infrared_v2_algorithm.MentalHealth mental_health = 12;</code>
+     * <code>.headFace_algorithm.MentalHealth mental_health = 12;</code>
      * @return The mentalHealth.
      */
     @java.lang.Override
@@ -1591,7 +1591,7 @@ public final class HeadFaceAlgorithmClass {
       return mentalHealth_ == null ? headFace_algorithm.HeadFaceAlgorithmClass.MentalHealth.getDefaultInstance() : mentalHealth_;
     }
     /**
-     * <code>.infrared_v2_algorithm.MentalHealth mental_health = 12;</code>
+     * <code>.headFace_algorithm.MentalHealth mental_health = 12;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.MentalHealthOrBuilder getMentalHealthOrBuilder() {
@@ -1906,21 +1906,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.HeadFaceAlgorithmData}
+     * Protobuf type {@code headFace_algorithm.HeadFaceAlgorithmData}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.HeadFaceAlgorithmData)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.HeadFaceAlgorithmData)
         headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmDataOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_HeadFaceAlgorithmData_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_HeadFaceAlgorithmData_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_HeadFaceAlgorithmData_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_HeadFaceAlgorithmData_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmData.class, headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmData.Builder.class);
       }
@@ -1995,7 +1995,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_HeadFaceAlgorithmData_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_HeadFaceAlgorithmData_descriptor;
       }
 
       @java.lang.Override
@@ -2636,14 +2636,14 @@ public final class HeadFaceAlgorithmClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResult, headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResult.Builder, headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResultOrBuilder> resultBuilder_;
       /**
-       * <code>.infrared_v2_algorithm.HeadFaceAlgorithmResult result = 5;</code>
+       * <code>.headFace_algorithm.HeadFaceAlgorithmResult result = 5;</code>
        * @return Whether the result field is set.
        */
       public boolean hasResult() {
         return ((bitField0_ & 0x00000010) != 0);
       }
       /**
-       * <code>.infrared_v2_algorithm.HeadFaceAlgorithmResult result = 5;</code>
+       * <code>.headFace_algorithm.HeadFaceAlgorithmResult result = 5;</code>
        * @return The result.
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResult getResult() {
@@ -2654,7 +2654,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>.infrared_v2_algorithm.HeadFaceAlgorithmResult result = 5;</code>
+       * <code>.headFace_algorithm.HeadFaceAlgorithmResult result = 5;</code>
        */
       public Builder setResult(headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResult value) {
         if (resultBuilder_ == null) {
@@ -2670,7 +2670,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.HeadFaceAlgorithmResult result = 5;</code>
+       * <code>.headFace_algorithm.HeadFaceAlgorithmResult result = 5;</code>
        */
       public Builder setResult(
           headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResult.Builder builderForValue) {
@@ -2684,7 +2684,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.HeadFaceAlgorithmResult result = 5;</code>
+       * <code>.headFace_algorithm.HeadFaceAlgorithmResult result = 5;</code>
        */
       public Builder mergeResult(headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResult value) {
         if (resultBuilder_ == null) {
@@ -2703,7 +2703,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.HeadFaceAlgorithmResult result = 5;</code>
+       * <code>.headFace_algorithm.HeadFaceAlgorithmResult result = 5;</code>
        */
       public Builder clearResult() {
         bitField0_ = (bitField0_ & ~0x00000010);
@@ -2716,7 +2716,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.HeadFaceAlgorithmResult result = 5;</code>
+       * <code>.headFace_algorithm.HeadFaceAlgorithmResult result = 5;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResult.Builder getResultBuilder() {
         bitField0_ |= 0x00000010;
@@ -2724,7 +2724,7 @@ public final class HeadFaceAlgorithmClass {
         return getResultFieldBuilder().getBuilder();
       }
       /**
-       * <code>.infrared_v2_algorithm.HeadFaceAlgorithmResult result = 5;</code>
+       * <code>.headFace_algorithm.HeadFaceAlgorithmResult result = 5;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResultOrBuilder getResultOrBuilder() {
         if (resultBuilder_ != null) {
@@ -2735,7 +2735,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>.infrared_v2_algorithm.HeadFaceAlgorithmResult result = 5;</code>
+       * <code>.headFace_algorithm.HeadFaceAlgorithmResult result = 5;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResult, headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResult.Builder, headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResultOrBuilder> 
@@ -2764,7 +2764,7 @@ public final class HeadFaceAlgorithmClass {
           headFace_algorithm.HeadFaceAlgorithmClass.MaskArray, headFace_algorithm.HeadFaceAlgorithmClass.MaskArray.Builder, headFace_algorithm.HeadFaceAlgorithmClass.MaskArrayOrBuilder> maskArrayBuilder_;
 
       /**
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+       * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.MaskArray> getMaskArrayList() {
         if (maskArrayBuilder_ == null) {
@@ -2774,7 +2774,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+       * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
        */
       public int getMaskArrayCount() {
         if (maskArrayBuilder_ == null) {
@@ -2784,7 +2784,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+       * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.MaskArray getMaskArray(int index) {
         if (maskArrayBuilder_ == null) {
@@ -2794,7 +2794,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+       * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
        */
       public Builder setMaskArray(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.MaskArray value) {
@@ -2811,7 +2811,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+       * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
        */
       public Builder setMaskArray(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.MaskArray.Builder builderForValue) {
@@ -2825,7 +2825,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+       * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
        */
       public Builder addMaskArray(headFace_algorithm.HeadFaceAlgorithmClass.MaskArray value) {
         if (maskArrayBuilder_ == null) {
@@ -2841,7 +2841,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+       * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
        */
       public Builder addMaskArray(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.MaskArray value) {
@@ -2858,7 +2858,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+       * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
        */
       public Builder addMaskArray(
           headFace_algorithm.HeadFaceAlgorithmClass.MaskArray.Builder builderForValue) {
@@ -2872,7 +2872,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+       * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
        */
       public Builder addMaskArray(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.MaskArray.Builder builderForValue) {
@@ -2886,7 +2886,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+       * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
        */
       public Builder addAllMaskArray(
           java.lang.Iterable<? extends headFace_algorithm.HeadFaceAlgorithmClass.MaskArray> values) {
@@ -2901,7 +2901,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+       * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
        */
       public Builder clearMaskArray() {
         if (maskArrayBuilder_ == null) {
@@ -2914,7 +2914,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+       * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
        */
       public Builder removeMaskArray(int index) {
         if (maskArrayBuilder_ == null) {
@@ -2927,14 +2927,14 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+       * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.MaskArray.Builder getMaskArrayBuilder(
           int index) {
         return getMaskArrayFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+       * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.MaskArrayOrBuilder getMaskArrayOrBuilder(
           int index) {
@@ -2944,7 +2944,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+       * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
        */
       public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.MaskArrayOrBuilder> 
            getMaskArrayOrBuilderList() {
@@ -2955,14 +2955,14 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+       * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.MaskArray.Builder addMaskArrayBuilder() {
         return getMaskArrayFieldBuilder().addBuilder(
             headFace_algorithm.HeadFaceAlgorithmClass.MaskArray.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+       * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.MaskArray.Builder addMaskArrayBuilder(
           int index) {
@@ -2970,7 +2970,7 @@ public final class HeadFaceAlgorithmClass {
             index, headFace_algorithm.HeadFaceAlgorithmClass.MaskArray.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MaskArray mask_array = 6;</code>
+       * <code>repeated .headFace_algorithm.MaskArray mask_array = 6;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.MaskArray.Builder> 
            getMaskArrayBuilderList() {
@@ -3004,7 +3004,7 @@ public final class HeadFaceAlgorithmClass {
           headFace_algorithm.HeadFaceAlgorithmClass.PointArray, headFace_algorithm.HeadFaceAlgorithmClass.PointArray.Builder, headFace_algorithm.HeadFaceAlgorithmClass.PointArrayOrBuilder> pointArrayBuilder_;
 
       /**
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+       * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.PointArray> getPointArrayList() {
         if (pointArrayBuilder_ == null) {
@@ -3014,7 +3014,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+       * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
        */
       public int getPointArrayCount() {
         if (pointArrayBuilder_ == null) {
@@ -3024,7 +3024,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+       * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.PointArray getPointArray(int index) {
         if (pointArrayBuilder_ == null) {
@@ -3034,7 +3034,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+       * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
        */
       public Builder setPointArray(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.PointArray value) {
@@ -3051,7 +3051,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+       * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
        */
       public Builder setPointArray(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.PointArray.Builder builderForValue) {
@@ -3065,7 +3065,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+       * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
        */
       public Builder addPointArray(headFace_algorithm.HeadFaceAlgorithmClass.PointArray value) {
         if (pointArrayBuilder_ == null) {
@@ -3081,7 +3081,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+       * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
        */
       public Builder addPointArray(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.PointArray value) {
@@ -3098,7 +3098,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+       * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
        */
       public Builder addPointArray(
           headFace_algorithm.HeadFaceAlgorithmClass.PointArray.Builder builderForValue) {
@@ -3112,7 +3112,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+       * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
        */
       public Builder addPointArray(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.PointArray.Builder builderForValue) {
@@ -3126,7 +3126,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+       * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
        */
       public Builder addAllPointArray(
           java.lang.Iterable<? extends headFace_algorithm.HeadFaceAlgorithmClass.PointArray> values) {
@@ -3141,7 +3141,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+       * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
        */
       public Builder clearPointArray() {
         if (pointArrayBuilder_ == null) {
@@ -3154,7 +3154,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+       * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
        */
       public Builder removePointArray(int index) {
         if (pointArrayBuilder_ == null) {
@@ -3167,14 +3167,14 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+       * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.PointArray.Builder getPointArrayBuilder(
           int index) {
         return getPointArrayFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+       * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.PointArrayOrBuilder getPointArrayOrBuilder(
           int index) {
@@ -3184,7 +3184,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+       * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
        */
       public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.PointArrayOrBuilder> 
            getPointArrayOrBuilderList() {
@@ -3195,14 +3195,14 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+       * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.PointArray.Builder addPointArrayBuilder() {
         return getPointArrayFieldBuilder().addBuilder(
             headFace_algorithm.HeadFaceAlgorithmClass.PointArray.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+       * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.PointArray.Builder addPointArrayBuilder(
           int index) {
@@ -3210,7 +3210,7 @@ public final class HeadFaceAlgorithmClass {
             index, headFace_algorithm.HeadFaceAlgorithmClass.PointArray.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.PointArray point_array = 7;</code>
+       * <code>repeated .headFace_algorithm.PointArray point_array = 7;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.PointArray.Builder> 
            getPointArrayBuilderList() {
@@ -3244,7 +3244,7 @@ public final class HeadFaceAlgorithmClass {
           headFace_algorithm.HeadFaceAlgorithmClass.MentalScore, headFace_algorithm.HeadFaceAlgorithmClass.MentalScore.Builder, headFace_algorithm.HeadFaceAlgorithmClass.MentalScoreOrBuilder> mentalScoreBuilder_;
 
       /**
-       * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+       * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.MentalScore> getMentalScoreList() {
         if (mentalScoreBuilder_ == null) {
@@ -3254,7 +3254,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+       * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
        */
       public int getMentalScoreCount() {
         if (mentalScoreBuilder_ == null) {
@@ -3264,7 +3264,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+       * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.MentalScore getMentalScore(int index) {
         if (mentalScoreBuilder_ == null) {
@@ -3274,7 +3274,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+       * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
        */
       public Builder setMentalScore(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.MentalScore value) {
@@ -3291,7 +3291,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+       * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
        */
       public Builder setMentalScore(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.MentalScore.Builder builderForValue) {
@@ -3305,7 +3305,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+       * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
        */
       public Builder addMentalScore(headFace_algorithm.HeadFaceAlgorithmClass.MentalScore value) {
         if (mentalScoreBuilder_ == null) {
@@ -3321,7 +3321,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+       * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
        */
       public Builder addMentalScore(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.MentalScore value) {
@@ -3338,7 +3338,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+       * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
        */
       public Builder addMentalScore(
           headFace_algorithm.HeadFaceAlgorithmClass.MentalScore.Builder builderForValue) {
@@ -3352,7 +3352,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+       * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
        */
       public Builder addMentalScore(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.MentalScore.Builder builderForValue) {
@@ -3366,7 +3366,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+       * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
        */
       public Builder addAllMentalScore(
           java.lang.Iterable<? extends headFace_algorithm.HeadFaceAlgorithmClass.MentalScore> values) {
@@ -3381,7 +3381,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+       * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
        */
       public Builder clearMentalScore() {
         if (mentalScoreBuilder_ == null) {
@@ -3394,7 +3394,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+       * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
        */
       public Builder removeMentalScore(int index) {
         if (mentalScoreBuilder_ == null) {
@@ -3407,14 +3407,14 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+       * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.MentalScore.Builder getMentalScoreBuilder(
           int index) {
         return getMentalScoreFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+       * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.MentalScoreOrBuilder getMentalScoreOrBuilder(
           int index) {
@@ -3424,7 +3424,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+       * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
        */
       public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.MentalScoreOrBuilder> 
            getMentalScoreOrBuilderList() {
@@ -3435,14 +3435,14 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+       * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.MentalScore.Builder addMentalScoreBuilder() {
         return getMentalScoreFieldBuilder().addBuilder(
             headFace_algorithm.HeadFaceAlgorithmClass.MentalScore.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+       * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.MentalScore.Builder addMentalScoreBuilder(
           int index) {
@@ -3450,7 +3450,7 @@ public final class HeadFaceAlgorithmClass {
             index, headFace_algorithm.HeadFaceAlgorithmClass.MentalScore.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MentalScore mental_score = 8;</code>
+       * <code>repeated .headFace_algorithm.MentalScore mental_score = 8;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.MentalScore.Builder> 
            getMentalScoreBuilderList() {
@@ -3475,14 +3475,14 @@ public final class HeadFaceAlgorithmClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayNew, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayNew.Builder, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayNewOrBuilder> eyestrainArrayNewBuilder_;
       /**
-       * <code>.infrared_v2_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
+       * <code>.headFace_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
        * @return Whether the eyestrainArrayNew field is set.
        */
       public boolean hasEyestrainArrayNew() {
         return ((bitField0_ & 0x00000100) != 0);
       }
       /**
-       * <code>.infrared_v2_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
+       * <code>.headFace_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
        * @return The eyestrainArrayNew.
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayNew getEyestrainArrayNew() {
@@ -3493,7 +3493,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>.infrared_v2_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
+       * <code>.headFace_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
        */
       public Builder setEyestrainArrayNew(headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayNew value) {
         if (eyestrainArrayNewBuilder_ == null) {
@@ -3509,7 +3509,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
+       * <code>.headFace_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
        */
       public Builder setEyestrainArrayNew(
           headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayNew.Builder builderForValue) {
@@ -3523,7 +3523,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
+       * <code>.headFace_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
        */
       public Builder mergeEyestrainArrayNew(headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayNew value) {
         if (eyestrainArrayNewBuilder_ == null) {
@@ -3542,7 +3542,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
+       * <code>.headFace_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
        */
       public Builder clearEyestrainArrayNew() {
         bitField0_ = (bitField0_ & ~0x00000100);
@@ -3555,7 +3555,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
+       * <code>.headFace_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayNew.Builder getEyestrainArrayNewBuilder() {
         bitField0_ |= 0x00000100;
@@ -3563,7 +3563,7 @@ public final class HeadFaceAlgorithmClass {
         return getEyestrainArrayNewFieldBuilder().getBuilder();
       }
       /**
-       * <code>.infrared_v2_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
+       * <code>.headFace_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayNewOrBuilder getEyestrainArrayNewOrBuilder() {
         if (eyestrainArrayNewBuilder_ != null) {
@@ -3574,7 +3574,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>.infrared_v2_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
+       * <code>.headFace_algorithm.EyeStrainArrayNew eyestrain_array_new = 9;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayNew, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayNew.Builder, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayNewOrBuilder> 
@@ -3594,14 +3594,14 @@ public final class HeadFaceAlgorithmClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArray, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArray.Builder, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayOrBuilder> eyestrainArrayBuilder_;
       /**
-       * <code>.infrared_v2_algorithm.EyeStrainArray eyestrain_array = 10;</code>
+       * <code>.headFace_algorithm.EyeStrainArray eyestrain_array = 10;</code>
        * @return Whether the eyestrainArray field is set.
        */
       public boolean hasEyestrainArray() {
         return ((bitField0_ & 0x00000200) != 0);
       }
       /**
-       * <code>.infrared_v2_algorithm.EyeStrainArray eyestrain_array = 10;</code>
+       * <code>.headFace_algorithm.EyeStrainArray eyestrain_array = 10;</code>
        * @return The eyestrainArray.
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArray getEyestrainArray() {
@@ -3612,7 +3612,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>.infrared_v2_algorithm.EyeStrainArray eyestrain_array = 10;</code>
+       * <code>.headFace_algorithm.EyeStrainArray eyestrain_array = 10;</code>
        */
       public Builder setEyestrainArray(headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArray value) {
         if (eyestrainArrayBuilder_ == null) {
@@ -3628,7 +3628,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.EyeStrainArray eyestrain_array = 10;</code>
+       * <code>.headFace_algorithm.EyeStrainArray eyestrain_array = 10;</code>
        */
       public Builder setEyestrainArray(
           headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArray.Builder builderForValue) {
@@ -3642,7 +3642,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.EyeStrainArray eyestrain_array = 10;</code>
+       * <code>.headFace_algorithm.EyeStrainArray eyestrain_array = 10;</code>
        */
       public Builder mergeEyestrainArray(headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArray value) {
         if (eyestrainArrayBuilder_ == null) {
@@ -3661,7 +3661,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.EyeStrainArray eyestrain_array = 10;</code>
+       * <code>.headFace_algorithm.EyeStrainArray eyestrain_array = 10;</code>
        */
       public Builder clearEyestrainArray() {
         bitField0_ = (bitField0_ & ~0x00000200);
@@ -3674,7 +3674,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.EyeStrainArray eyestrain_array = 10;</code>
+       * <code>.headFace_algorithm.EyeStrainArray eyestrain_array = 10;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArray.Builder getEyestrainArrayBuilder() {
         bitField0_ |= 0x00000200;
@@ -3682,7 +3682,7 @@ public final class HeadFaceAlgorithmClass {
         return getEyestrainArrayFieldBuilder().getBuilder();
       }
       /**
-       * <code>.infrared_v2_algorithm.EyeStrainArray eyestrain_array = 10;</code>
+       * <code>.headFace_algorithm.EyeStrainArray eyestrain_array = 10;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayOrBuilder getEyestrainArrayOrBuilder() {
         if (eyestrainArrayBuilder_ != null) {
@@ -3693,7 +3693,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>.infrared_v2_algorithm.EyeStrainArray eyestrain_array = 10;</code>
+       * <code>.headFace_algorithm.EyeStrainArray eyestrain_array = 10;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArray, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArray.Builder, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayOrBuilder> 
@@ -3713,14 +3713,14 @@ public final class HeadFaceAlgorithmClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           headFace_algorithm.HeadFaceAlgorithmClass.FaceFeatureArray, headFace_algorithm.HeadFaceAlgorithmClass.FaceFeatureArray.Builder, headFace_algorithm.HeadFaceAlgorithmClass.FaceFeatureArrayOrBuilder> facefeatureArrayBuilder_;
       /**
-       * <code>.infrared_v2_algorithm.FaceFeatureArray facefeature_array = 11;</code>
+       * <code>.headFace_algorithm.FaceFeatureArray facefeature_array = 11;</code>
        * @return Whether the facefeatureArray field is set.
        */
       public boolean hasFacefeatureArray() {
         return ((bitField0_ & 0x00000400) != 0);
       }
       /**
-       * <code>.infrared_v2_algorithm.FaceFeatureArray facefeature_array = 11;</code>
+       * <code>.headFace_algorithm.FaceFeatureArray facefeature_array = 11;</code>
        * @return The facefeatureArray.
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.FaceFeatureArray getFacefeatureArray() {
@@ -3731,7 +3731,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>.infrared_v2_algorithm.FaceFeatureArray facefeature_array = 11;</code>
+       * <code>.headFace_algorithm.FaceFeatureArray facefeature_array = 11;</code>
        */
       public Builder setFacefeatureArray(headFace_algorithm.HeadFaceAlgorithmClass.FaceFeatureArray value) {
         if (facefeatureArrayBuilder_ == null) {
@@ -3747,7 +3747,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.FaceFeatureArray facefeature_array = 11;</code>
+       * <code>.headFace_algorithm.FaceFeatureArray facefeature_array = 11;</code>
        */
       public Builder setFacefeatureArray(
           headFace_algorithm.HeadFaceAlgorithmClass.FaceFeatureArray.Builder builderForValue) {
@@ -3761,7 +3761,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.FaceFeatureArray facefeature_array = 11;</code>
+       * <code>.headFace_algorithm.FaceFeatureArray facefeature_array = 11;</code>
        */
       public Builder mergeFacefeatureArray(headFace_algorithm.HeadFaceAlgorithmClass.FaceFeatureArray value) {
         if (facefeatureArrayBuilder_ == null) {
@@ -3780,7 +3780,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.FaceFeatureArray facefeature_array = 11;</code>
+       * <code>.headFace_algorithm.FaceFeatureArray facefeature_array = 11;</code>
        */
       public Builder clearFacefeatureArray() {
         bitField0_ = (bitField0_ & ~0x00000400);
@@ -3793,7 +3793,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.FaceFeatureArray facefeature_array = 11;</code>
+       * <code>.headFace_algorithm.FaceFeatureArray facefeature_array = 11;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.FaceFeatureArray.Builder getFacefeatureArrayBuilder() {
         bitField0_ |= 0x00000400;
@@ -3801,7 +3801,7 @@ public final class HeadFaceAlgorithmClass {
         return getFacefeatureArrayFieldBuilder().getBuilder();
       }
       /**
-       * <code>.infrared_v2_algorithm.FaceFeatureArray facefeature_array = 11;</code>
+       * <code>.headFace_algorithm.FaceFeatureArray facefeature_array = 11;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.FaceFeatureArrayOrBuilder getFacefeatureArrayOrBuilder() {
         if (facefeatureArrayBuilder_ != null) {
@@ -3812,7 +3812,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>.infrared_v2_algorithm.FaceFeatureArray facefeature_array = 11;</code>
+       * <code>.headFace_algorithm.FaceFeatureArray facefeature_array = 11;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           headFace_algorithm.HeadFaceAlgorithmClass.FaceFeatureArray, headFace_algorithm.HeadFaceAlgorithmClass.FaceFeatureArray.Builder, headFace_algorithm.HeadFaceAlgorithmClass.FaceFeatureArrayOrBuilder> 
@@ -3832,14 +3832,14 @@ public final class HeadFaceAlgorithmClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           headFace_algorithm.HeadFaceAlgorithmClass.MentalHealth, headFace_algorithm.HeadFaceAlgorithmClass.MentalHealth.Builder, headFace_algorithm.HeadFaceAlgorithmClass.MentalHealthOrBuilder> mentalHealthBuilder_;
       /**
-       * <code>.infrared_v2_algorithm.MentalHealth mental_health = 12;</code>
+       * <code>.headFace_algorithm.MentalHealth mental_health = 12;</code>
        * @return Whether the mentalHealth field is set.
        */
       public boolean hasMentalHealth() {
         return ((bitField0_ & 0x00000800) != 0);
       }
       /**
-       * <code>.infrared_v2_algorithm.MentalHealth mental_health = 12;</code>
+       * <code>.headFace_algorithm.MentalHealth mental_health = 12;</code>
        * @return The mentalHealth.
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.MentalHealth getMentalHealth() {
@@ -3850,7 +3850,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>.infrared_v2_algorithm.MentalHealth mental_health = 12;</code>
+       * <code>.headFace_algorithm.MentalHealth mental_health = 12;</code>
        */
       public Builder setMentalHealth(headFace_algorithm.HeadFaceAlgorithmClass.MentalHealth value) {
         if (mentalHealthBuilder_ == null) {
@@ -3866,7 +3866,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.MentalHealth mental_health = 12;</code>
+       * <code>.headFace_algorithm.MentalHealth mental_health = 12;</code>
        */
       public Builder setMentalHealth(
           headFace_algorithm.HeadFaceAlgorithmClass.MentalHealth.Builder builderForValue) {
@@ -3880,7 +3880,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.MentalHealth mental_health = 12;</code>
+       * <code>.headFace_algorithm.MentalHealth mental_health = 12;</code>
        */
       public Builder mergeMentalHealth(headFace_algorithm.HeadFaceAlgorithmClass.MentalHealth value) {
         if (mentalHealthBuilder_ == null) {
@@ -3899,7 +3899,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.MentalHealth mental_health = 12;</code>
+       * <code>.headFace_algorithm.MentalHealth mental_health = 12;</code>
        */
       public Builder clearMentalHealth() {
         bitField0_ = (bitField0_ & ~0x00000800);
@@ -3912,7 +3912,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.MentalHealth mental_health = 12;</code>
+       * <code>.headFace_algorithm.MentalHealth mental_health = 12;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.MentalHealth.Builder getMentalHealthBuilder() {
         bitField0_ |= 0x00000800;
@@ -3920,7 +3920,7 @@ public final class HeadFaceAlgorithmClass {
         return getMentalHealthFieldBuilder().getBuilder();
       }
       /**
-       * <code>.infrared_v2_algorithm.MentalHealth mental_health = 12;</code>
+       * <code>.headFace_algorithm.MentalHealth mental_health = 12;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.MentalHealthOrBuilder getMentalHealthOrBuilder() {
         if (mentalHealthBuilder_ != null) {
@@ -3931,7 +3931,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>.infrared_v2_algorithm.MentalHealth mental_health = 12;</code>
+       * <code>.headFace_algorithm.MentalHealth mental_health = 12;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           headFace_algorithm.HeadFaceAlgorithmClass.MentalHealth, headFace_algorithm.HeadFaceAlgorithmClass.MentalHealth.Builder, headFace_algorithm.HeadFaceAlgorithmClass.MentalHealthOrBuilder> 
@@ -3959,10 +3959,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.HeadFaceAlgorithmData)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.HeadFaceAlgorithmData)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.HeadFaceAlgorithmData)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.HeadFaceAlgorithmData)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmData DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmData();
@@ -4011,44 +4011,44 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface HeadFaceAlgorithmResultOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.HeadFaceAlgorithmResult)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.HeadFaceAlgorithmResult)
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.infrared_v2_algorithm.Jkjy jkjy = 1;</code>
+     * <code>.headFace_algorithm.Jkjy jkjy = 1;</code>
      * @return Whether the jkjy field is set.
      */
     boolean hasJkjy();
     /**
-     * <code>.infrared_v2_algorithm.Jkjy jkjy = 1;</code>
+     * <code>.headFace_algorithm.Jkjy jkjy = 1;</code>
      * @return The jkjy.
      */
     headFace_algorithm.HeadFaceAlgorithmClass.Jkjy getJkjy();
     /**
-     * <code>.infrared_v2_algorithm.Jkjy jkjy = 1;</code>
+     * <code>.headFace_algorithm.Jkjy jkjy = 1;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.JkjyOrBuilder getJkjyOrBuilder();
 
     /**
-     * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+     * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
      */
     java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Constitution> 
         getConstitutionList();
     /**
-     * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+     * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.Constitution getConstitution(int index);
     /**
-     * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+     * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
      */
     int getConstitutionCount();
     /**
-     * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+     * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
      */
     java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.ConstitutionOrBuilder> 
         getConstitutionOrBuilderList();
     /**
-     * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+     * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.ConstitutionOrBuilder getConstitutionOrBuilder(
         int index);
@@ -4058,7 +4058,7 @@ public final class HeadFaceAlgorithmClass {
      *结果综合征
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+     * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
      */
     java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Syndrome> 
         getSyndromeList();
@@ -4067,7 +4067,7 @@ public final class HeadFaceAlgorithmClass {
      *结果综合征
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+     * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.Syndrome getSyndrome(int index);
     /**
@@ -4075,7 +4075,7 @@ public final class HeadFaceAlgorithmClass {
      *结果综合征
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+     * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
      */
     int getSyndromeCount();
     /**
@@ -4083,7 +4083,7 @@ public final class HeadFaceAlgorithmClass {
      *结果综合征
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+     * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
      */
     java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.SyndromeOrBuilder> 
         getSyndromeOrBuilderList();
@@ -4092,41 +4092,41 @@ public final class HeadFaceAlgorithmClass {
      *结果综合征
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+     * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.SyndromeOrBuilder getSyndromeOrBuilder(
         int index);
 
     /**
-     * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+     * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
      */
     java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Disease> 
         getDiseaseList();
     /**
-     * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+     * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.Disease getDisease(int index);
     /**
-     * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+     * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
      */
     int getDiseaseCount();
     /**
-     * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+     * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
      */
     java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.DiseaseOrBuilder> 
         getDiseaseOrBuilderList();
     /**
-     * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+     * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.DiseaseOrBuilder getDiseaseOrBuilder(
         int index);
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.HeadFaceAlgorithmResult}
+   * Protobuf type {@code headFace_algorithm.HeadFaceAlgorithmResult}
    */
   public static final class HeadFaceAlgorithmResult extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.HeadFaceAlgorithmResult)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.HeadFaceAlgorithmResult)
       HeadFaceAlgorithmResultOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use HeadFaceAlgorithmResult.newBuilder() to construct.
@@ -4148,13 +4148,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_HeadFaceAlgorithmResult_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_HeadFaceAlgorithmResult_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_HeadFaceAlgorithmResult_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_HeadFaceAlgorithmResult_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResult.class, headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResult.Builder.class);
     }
@@ -4162,7 +4162,7 @@ public final class HeadFaceAlgorithmClass {
     public static final int JKJY_FIELD_NUMBER = 1;
     private headFace_algorithm.HeadFaceAlgorithmClass.Jkjy jkjy_;
     /**
-     * <code>.infrared_v2_algorithm.Jkjy jkjy = 1;</code>
+     * <code>.headFace_algorithm.Jkjy jkjy = 1;</code>
      * @return Whether the jkjy field is set.
      */
     @java.lang.Override
@@ -4170,7 +4170,7 @@ public final class HeadFaceAlgorithmClass {
       return jkjy_ != null;
     }
     /**
-     * <code>.infrared_v2_algorithm.Jkjy jkjy = 1;</code>
+     * <code>.headFace_algorithm.Jkjy jkjy = 1;</code>
      * @return The jkjy.
      */
     @java.lang.Override
@@ -4178,7 +4178,7 @@ public final class HeadFaceAlgorithmClass {
       return jkjy_ == null ? headFace_algorithm.HeadFaceAlgorithmClass.Jkjy.getDefaultInstance() : jkjy_;
     }
     /**
-     * <code>.infrared_v2_algorithm.Jkjy jkjy = 1;</code>
+     * <code>.headFace_algorithm.Jkjy jkjy = 1;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.JkjyOrBuilder getJkjyOrBuilder() {
@@ -4189,14 +4189,14 @@ public final class HeadFaceAlgorithmClass {
     @SuppressWarnings("serial")
     private java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Constitution> constitution_;
     /**
-     * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+     * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
      */
     @java.lang.Override
     public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Constitution> getConstitutionList() {
       return constitution_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+     * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
      */
     @java.lang.Override
     public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.ConstitutionOrBuilder> 
@@ -4204,21 +4204,21 @@ public final class HeadFaceAlgorithmClass {
       return constitution_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+     * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
      */
     @java.lang.Override
     public int getConstitutionCount() {
       return constitution_.size();
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+     * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.Constitution getConstitution(int index) {
       return constitution_.get(index);
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+     * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.ConstitutionOrBuilder getConstitutionOrBuilder(
@@ -4234,7 +4234,7 @@ public final class HeadFaceAlgorithmClass {
      *结果综合征
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+     * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
      */
     @java.lang.Override
     public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Syndrome> getSyndromeList() {
@@ -4245,7 +4245,7 @@ public final class HeadFaceAlgorithmClass {
      *结果综合征
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+     * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
      */
     @java.lang.Override
     public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.SyndromeOrBuilder> 
@@ -4257,7 +4257,7 @@ public final class HeadFaceAlgorithmClass {
      *结果综合征
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+     * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
      */
     @java.lang.Override
     public int getSyndromeCount() {
@@ -4268,7 +4268,7 @@ public final class HeadFaceAlgorithmClass {
      *结果综合征
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+     * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.Syndrome getSyndrome(int index) {
@@ -4279,7 +4279,7 @@ public final class HeadFaceAlgorithmClass {
      *结果综合征
      * </pre>
      *
-     * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+     * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.SyndromeOrBuilder getSyndromeOrBuilder(
@@ -4291,14 +4291,14 @@ public final class HeadFaceAlgorithmClass {
     @SuppressWarnings("serial")
     private java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Disease> disease_;
     /**
-     * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+     * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
      */
     @java.lang.Override
     public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Disease> getDiseaseList() {
       return disease_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+     * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
      */
     @java.lang.Override
     public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.DiseaseOrBuilder> 
@@ -4306,21 +4306,21 @@ public final class HeadFaceAlgorithmClass {
       return disease_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+     * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
      */
     @java.lang.Override
     public int getDiseaseCount() {
       return disease_.size();
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+     * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.Disease getDisease(int index) {
       return disease_.get(index);
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+     * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.DiseaseOrBuilder getDiseaseOrBuilder(
@@ -4530,21 +4530,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.HeadFaceAlgorithmResult}
+     * Protobuf type {@code headFace_algorithm.HeadFaceAlgorithmResult}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.HeadFaceAlgorithmResult)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.HeadFaceAlgorithmResult)
         headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResultOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_HeadFaceAlgorithmResult_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_HeadFaceAlgorithmResult_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_HeadFaceAlgorithmResult_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_HeadFaceAlgorithmResult_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResult.class, headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResult.Builder.class);
       }
@@ -4595,7 +4595,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_HeadFaceAlgorithmResult_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_HeadFaceAlgorithmResult_descriptor;
       }
 
       @java.lang.Override
@@ -4878,14 +4878,14 @@ public final class HeadFaceAlgorithmClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           headFace_algorithm.HeadFaceAlgorithmClass.Jkjy, headFace_algorithm.HeadFaceAlgorithmClass.Jkjy.Builder, headFace_algorithm.HeadFaceAlgorithmClass.JkjyOrBuilder> jkjyBuilder_;
       /**
-       * <code>.infrared_v2_algorithm.Jkjy jkjy = 1;</code>
+       * <code>.headFace_algorithm.Jkjy jkjy = 1;</code>
        * @return Whether the jkjy field is set.
        */
       public boolean hasJkjy() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.infrared_v2_algorithm.Jkjy jkjy = 1;</code>
+       * <code>.headFace_algorithm.Jkjy jkjy = 1;</code>
        * @return The jkjy.
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Jkjy getJkjy() {
@@ -4896,7 +4896,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>.infrared_v2_algorithm.Jkjy jkjy = 1;</code>
+       * <code>.headFace_algorithm.Jkjy jkjy = 1;</code>
        */
       public Builder setJkjy(headFace_algorithm.HeadFaceAlgorithmClass.Jkjy value) {
         if (jkjyBuilder_ == null) {
@@ -4912,7 +4912,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.Jkjy jkjy = 1;</code>
+       * <code>.headFace_algorithm.Jkjy jkjy = 1;</code>
        */
       public Builder setJkjy(
           headFace_algorithm.HeadFaceAlgorithmClass.Jkjy.Builder builderForValue) {
@@ -4926,7 +4926,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.Jkjy jkjy = 1;</code>
+       * <code>.headFace_algorithm.Jkjy jkjy = 1;</code>
        */
       public Builder mergeJkjy(headFace_algorithm.HeadFaceAlgorithmClass.Jkjy value) {
         if (jkjyBuilder_ == null) {
@@ -4945,7 +4945,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.Jkjy jkjy = 1;</code>
+       * <code>.headFace_algorithm.Jkjy jkjy = 1;</code>
        */
       public Builder clearJkjy() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -4958,7 +4958,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.Jkjy jkjy = 1;</code>
+       * <code>.headFace_algorithm.Jkjy jkjy = 1;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Jkjy.Builder getJkjyBuilder() {
         bitField0_ |= 0x00000001;
@@ -4966,7 +4966,7 @@ public final class HeadFaceAlgorithmClass {
         return getJkjyFieldBuilder().getBuilder();
       }
       /**
-       * <code>.infrared_v2_algorithm.Jkjy jkjy = 1;</code>
+       * <code>.headFace_algorithm.Jkjy jkjy = 1;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.JkjyOrBuilder getJkjyOrBuilder() {
         if (jkjyBuilder_ != null) {
@@ -4977,7 +4977,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>.infrared_v2_algorithm.Jkjy jkjy = 1;</code>
+       * <code>.headFace_algorithm.Jkjy jkjy = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           headFace_algorithm.HeadFaceAlgorithmClass.Jkjy, headFace_algorithm.HeadFaceAlgorithmClass.Jkjy.Builder, headFace_algorithm.HeadFaceAlgorithmClass.JkjyOrBuilder> 
@@ -5006,7 +5006,7 @@ public final class HeadFaceAlgorithmClass {
           headFace_algorithm.HeadFaceAlgorithmClass.Constitution, headFace_algorithm.HeadFaceAlgorithmClass.Constitution.Builder, headFace_algorithm.HeadFaceAlgorithmClass.ConstitutionOrBuilder> constitutionBuilder_;
 
       /**
-       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+       * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Constitution> getConstitutionList() {
         if (constitutionBuilder_ == null) {
@@ -5016,7 +5016,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+       * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
        */
       public int getConstitutionCount() {
         if (constitutionBuilder_ == null) {
@@ -5026,7 +5026,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+       * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Constitution getConstitution(int index) {
         if (constitutionBuilder_ == null) {
@@ -5036,7 +5036,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+       * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
        */
       public Builder setConstitution(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Constitution value) {
@@ -5053,7 +5053,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+       * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
        */
       public Builder setConstitution(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Constitution.Builder builderForValue) {
@@ -5067,7 +5067,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+       * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
        */
       public Builder addConstitution(headFace_algorithm.HeadFaceAlgorithmClass.Constitution value) {
         if (constitutionBuilder_ == null) {
@@ -5083,7 +5083,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+       * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
        */
       public Builder addConstitution(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Constitution value) {
@@ -5100,7 +5100,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+       * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
        */
       public Builder addConstitution(
           headFace_algorithm.HeadFaceAlgorithmClass.Constitution.Builder builderForValue) {
@@ -5114,7 +5114,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+       * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
        */
       public Builder addConstitution(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Constitution.Builder builderForValue) {
@@ -5128,7 +5128,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+       * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
        */
       public Builder addAllConstitution(
           java.lang.Iterable<? extends headFace_algorithm.HeadFaceAlgorithmClass.Constitution> values) {
@@ -5143,7 +5143,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+       * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
        */
       public Builder clearConstitution() {
         if (constitutionBuilder_ == null) {
@@ -5156,7 +5156,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+       * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
        */
       public Builder removeConstitution(int index) {
         if (constitutionBuilder_ == null) {
@@ -5169,14 +5169,14 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+       * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Constitution.Builder getConstitutionBuilder(
           int index) {
         return getConstitutionFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+       * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.ConstitutionOrBuilder getConstitutionOrBuilder(
           int index) {
@@ -5186,7 +5186,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+       * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
        */
       public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.ConstitutionOrBuilder> 
            getConstitutionOrBuilderList() {
@@ -5197,14 +5197,14 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+       * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Constitution.Builder addConstitutionBuilder() {
         return getConstitutionFieldBuilder().addBuilder(
             headFace_algorithm.HeadFaceAlgorithmClass.Constitution.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+       * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Constitution.Builder addConstitutionBuilder(
           int index) {
@@ -5212,7 +5212,7 @@ public final class HeadFaceAlgorithmClass {
             index, headFace_algorithm.HeadFaceAlgorithmClass.Constitution.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Constitution constitution = 2;</code>
+       * <code>repeated .headFace_algorithm.Constitution constitution = 2;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Constitution.Builder> 
            getConstitutionBuilderList() {
@@ -5250,7 +5250,7 @@ public final class HeadFaceAlgorithmClass {
        *结果综合征
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+       * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Syndrome> getSyndromeList() {
         if (syndromeBuilder_ == null) {
@@ -5264,7 +5264,7 @@ public final class HeadFaceAlgorithmClass {
        *结果综合征
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+       * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
        */
       public int getSyndromeCount() {
         if (syndromeBuilder_ == null) {
@@ -5278,7 +5278,7 @@ public final class HeadFaceAlgorithmClass {
        *结果综合征
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+       * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Syndrome getSyndrome(int index) {
         if (syndromeBuilder_ == null) {
@@ -5292,7 +5292,7 @@ public final class HeadFaceAlgorithmClass {
        *结果综合征
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+       * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
        */
       public Builder setSyndrome(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Syndrome value) {
@@ -5313,7 +5313,7 @@ public final class HeadFaceAlgorithmClass {
        *结果综合征
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+       * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
        */
       public Builder setSyndrome(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Syndrome.Builder builderForValue) {
@@ -5331,7 +5331,7 @@ public final class HeadFaceAlgorithmClass {
        *结果综合征
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+       * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
        */
       public Builder addSyndrome(headFace_algorithm.HeadFaceAlgorithmClass.Syndrome value) {
         if (syndromeBuilder_ == null) {
@@ -5351,7 +5351,7 @@ public final class HeadFaceAlgorithmClass {
        *结果综合征
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+       * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
        */
       public Builder addSyndrome(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Syndrome value) {
@@ -5372,7 +5372,7 @@ public final class HeadFaceAlgorithmClass {
        *结果综合征
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+       * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
        */
       public Builder addSyndrome(
           headFace_algorithm.HeadFaceAlgorithmClass.Syndrome.Builder builderForValue) {
@@ -5390,7 +5390,7 @@ public final class HeadFaceAlgorithmClass {
        *结果综合征
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+       * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
        */
       public Builder addSyndrome(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Syndrome.Builder builderForValue) {
@@ -5408,7 +5408,7 @@ public final class HeadFaceAlgorithmClass {
        *结果综合征
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+       * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
        */
       public Builder addAllSyndrome(
           java.lang.Iterable<? extends headFace_algorithm.HeadFaceAlgorithmClass.Syndrome> values) {
@@ -5427,7 +5427,7 @@ public final class HeadFaceAlgorithmClass {
        *结果综合征
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+       * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
        */
       public Builder clearSyndrome() {
         if (syndromeBuilder_ == null) {
@@ -5444,7 +5444,7 @@ public final class HeadFaceAlgorithmClass {
        *结果综合征
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+       * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
        */
       public Builder removeSyndrome(int index) {
         if (syndromeBuilder_ == null) {
@@ -5461,7 +5461,7 @@ public final class HeadFaceAlgorithmClass {
        *结果综合征
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+       * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Syndrome.Builder getSyndromeBuilder(
           int index) {
@@ -5472,7 +5472,7 @@ public final class HeadFaceAlgorithmClass {
        *结果综合征
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+       * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.SyndromeOrBuilder getSyndromeOrBuilder(
           int index) {
@@ -5486,7 +5486,7 @@ public final class HeadFaceAlgorithmClass {
        *结果综合征
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+       * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
        */
       public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.SyndromeOrBuilder> 
            getSyndromeOrBuilderList() {
@@ -5501,7 +5501,7 @@ public final class HeadFaceAlgorithmClass {
        *结果综合征
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+       * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Syndrome.Builder addSyndromeBuilder() {
         return getSyndromeFieldBuilder().addBuilder(
@@ -5512,7 +5512,7 @@ public final class HeadFaceAlgorithmClass {
        *结果综合征
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+       * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Syndrome.Builder addSyndromeBuilder(
           int index) {
@@ -5524,7 +5524,7 @@ public final class HeadFaceAlgorithmClass {
        *结果综合征
        * </pre>
        *
-       * <code>repeated .infrared_v2_algorithm.Syndrome syndrome = 3;</code>
+       * <code>repeated .headFace_algorithm.Syndrome syndrome = 3;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Syndrome.Builder> 
            getSyndromeBuilderList() {
@@ -5558,7 +5558,7 @@ public final class HeadFaceAlgorithmClass {
           headFace_algorithm.HeadFaceAlgorithmClass.Disease, headFace_algorithm.HeadFaceAlgorithmClass.Disease.Builder, headFace_algorithm.HeadFaceAlgorithmClass.DiseaseOrBuilder> diseaseBuilder_;
 
       /**
-       * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+       * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Disease> getDiseaseList() {
         if (diseaseBuilder_ == null) {
@@ -5568,7 +5568,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+       * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
        */
       public int getDiseaseCount() {
         if (diseaseBuilder_ == null) {
@@ -5578,7 +5578,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+       * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Disease getDisease(int index) {
         if (diseaseBuilder_ == null) {
@@ -5588,7 +5588,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+       * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
        */
       public Builder setDisease(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Disease value) {
@@ -5605,7 +5605,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+       * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
        */
       public Builder setDisease(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Disease.Builder builderForValue) {
@@ -5619,7 +5619,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+       * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
        */
       public Builder addDisease(headFace_algorithm.HeadFaceAlgorithmClass.Disease value) {
         if (diseaseBuilder_ == null) {
@@ -5635,7 +5635,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+       * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
        */
       public Builder addDisease(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Disease value) {
@@ -5652,7 +5652,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+       * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
        */
       public Builder addDisease(
           headFace_algorithm.HeadFaceAlgorithmClass.Disease.Builder builderForValue) {
@@ -5666,7 +5666,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+       * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
        */
       public Builder addDisease(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Disease.Builder builderForValue) {
@@ -5680,7 +5680,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+       * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
        */
       public Builder addAllDisease(
           java.lang.Iterable<? extends headFace_algorithm.HeadFaceAlgorithmClass.Disease> values) {
@@ -5695,7 +5695,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+       * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
        */
       public Builder clearDisease() {
         if (diseaseBuilder_ == null) {
@@ -5708,7 +5708,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+       * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
        */
       public Builder removeDisease(int index) {
         if (diseaseBuilder_ == null) {
@@ -5721,14 +5721,14 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+       * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Disease.Builder getDiseaseBuilder(
           int index) {
         return getDiseaseFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+       * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.DiseaseOrBuilder getDiseaseOrBuilder(
           int index) {
@@ -5738,7 +5738,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+       * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
        */
       public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.DiseaseOrBuilder> 
            getDiseaseOrBuilderList() {
@@ -5749,14 +5749,14 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+       * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Disease.Builder addDiseaseBuilder() {
         return getDiseaseFieldBuilder().addBuilder(
             headFace_algorithm.HeadFaceAlgorithmClass.Disease.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+       * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Disease.Builder addDiseaseBuilder(
           int index) {
@@ -5764,7 +5764,7 @@ public final class HeadFaceAlgorithmClass {
             index, headFace_algorithm.HeadFaceAlgorithmClass.Disease.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Disease disease = 4;</code>
+       * <code>repeated .headFace_algorithm.Disease disease = 4;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Disease.Builder> 
            getDiseaseBuilderList() {
@@ -5797,10 +5797,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.HeadFaceAlgorithmResult)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.HeadFaceAlgorithmResult)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.HeadFaceAlgorithmResult)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.HeadFaceAlgorithmResult)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResult DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.HeadFaceAlgorithmResult();
@@ -5849,108 +5849,108 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface JkjyOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.Jkjy)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.Jkjy)
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.infrared_v2_algorithm.Psychological psychological = 1;</code>
+     * <code>.headFace_algorithm.Psychological psychological = 1;</code>
      * @return Whether the psychological field is set.
      */
     boolean hasPsychological();
     /**
-     * <code>.infrared_v2_algorithm.Psychological psychological = 1;</code>
+     * <code>.headFace_algorithm.Psychological psychological = 1;</code>
      * @return The psychological.
      */
     headFace_algorithm.HeadFaceAlgorithmClass.Psychological getPsychological();
     /**
-     * <code>.infrared_v2_algorithm.Psychological psychological = 1;</code>
+     * <code>.headFace_algorithm.Psychological psychological = 1;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.PsychologicalOrBuilder getPsychologicalOrBuilder();
 
     /**
-     * <code>.infrared_v2_algorithm.Mood mood = 2;</code>
+     * <code>.headFace_algorithm.Mood mood = 2;</code>
      * @return Whether the mood field is set.
      */
     boolean hasMood();
     /**
-     * <code>.infrared_v2_algorithm.Mood mood = 2;</code>
+     * <code>.headFace_algorithm.Mood mood = 2;</code>
      * @return The mood.
      */
     headFace_algorithm.HeadFaceAlgorithmClass.Mood getMood();
     /**
-     * <code>.infrared_v2_algorithm.Mood mood = 2;</code>
+     * <code>.headFace_algorithm.Mood mood = 2;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.MoodOrBuilder getMoodOrBuilder();
 
     /**
-     * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+     * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
      */
     java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Recipe> 
         getRecipeListList();
     /**
-     * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+     * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.Recipe getRecipeList(int index);
     /**
-     * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+     * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
      */
     int getRecipeListCount();
     /**
-     * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+     * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
      */
     java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.RecipeOrBuilder> 
         getRecipeListOrBuilderList();
     /**
-     * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+     * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.RecipeOrBuilder getRecipeListOrBuilder(
         int index);
 
     /**
-     * <code>.infrared_v2_algorithm.DietRecommendation dietRecommendation = 4;</code>
+     * <code>.headFace_algorithm.DietRecommendation dietRecommendation = 4;</code>
      * @return Whether the dietRecommendation field is set.
      */
     boolean hasDietRecommendation();
     /**
-     * <code>.infrared_v2_algorithm.DietRecommendation dietRecommendation = 4;</code>
+     * <code>.headFace_algorithm.DietRecommendation dietRecommendation = 4;</code>
      * @return The dietRecommendation.
      */
     headFace_algorithm.HeadFaceAlgorithmClass.DietRecommendation getDietRecommendation();
     /**
-     * <code>.infrared_v2_algorithm.DietRecommendation dietRecommendation = 4;</code>
+     * <code>.headFace_algorithm.DietRecommendation dietRecommendation = 4;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.DietRecommendationOrBuilder getDietRecommendationOrBuilder();
 
     /**
-     * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+     * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
      */
     java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList> 
         getMovementDTOListList();
     /**
-     * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+     * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList getMovementDTOList(int index);
     /**
-     * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+     * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
      */
     int getMovementDTOListCount();
     /**
-     * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+     * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
      */
     java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOListOrBuilder> 
         getMovementDTOListOrBuilderList();
     /**
-     * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+     * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOListOrBuilder getMovementDTOListOrBuilder(
         int index);
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.Jkjy}
+   * Protobuf type {@code headFace_algorithm.Jkjy}
    */
   public static final class Jkjy extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.Jkjy)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.Jkjy)
       JkjyOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use Jkjy.newBuilder() to construct.
@@ -5971,13 +5971,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Jkjy_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Jkjy_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Jkjy_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Jkjy_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.Jkjy.class, headFace_algorithm.HeadFaceAlgorithmClass.Jkjy.Builder.class);
     }
@@ -5985,7 +5985,7 @@ public final class HeadFaceAlgorithmClass {
     public static final int PSYCHOLOGICAL_FIELD_NUMBER = 1;
     private headFace_algorithm.HeadFaceAlgorithmClass.Psychological psychological_;
     /**
-     * <code>.infrared_v2_algorithm.Psychological psychological = 1;</code>
+     * <code>.headFace_algorithm.Psychological psychological = 1;</code>
      * @return Whether the psychological field is set.
      */
     @java.lang.Override
@@ -5993,7 +5993,7 @@ public final class HeadFaceAlgorithmClass {
       return psychological_ != null;
     }
     /**
-     * <code>.infrared_v2_algorithm.Psychological psychological = 1;</code>
+     * <code>.headFace_algorithm.Psychological psychological = 1;</code>
      * @return The psychological.
      */
     @java.lang.Override
@@ -6001,7 +6001,7 @@ public final class HeadFaceAlgorithmClass {
       return psychological_ == null ? headFace_algorithm.HeadFaceAlgorithmClass.Psychological.getDefaultInstance() : psychological_;
     }
     /**
-     * <code>.infrared_v2_algorithm.Psychological psychological = 1;</code>
+     * <code>.headFace_algorithm.Psychological psychological = 1;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.PsychologicalOrBuilder getPsychologicalOrBuilder() {
@@ -6011,7 +6011,7 @@ public final class HeadFaceAlgorithmClass {
     public static final int MOOD_FIELD_NUMBER = 2;
     private headFace_algorithm.HeadFaceAlgorithmClass.Mood mood_;
     /**
-     * <code>.infrared_v2_algorithm.Mood mood = 2;</code>
+     * <code>.headFace_algorithm.Mood mood = 2;</code>
      * @return Whether the mood field is set.
      */
     @java.lang.Override
@@ -6019,7 +6019,7 @@ public final class HeadFaceAlgorithmClass {
       return mood_ != null;
     }
     /**
-     * <code>.infrared_v2_algorithm.Mood mood = 2;</code>
+     * <code>.headFace_algorithm.Mood mood = 2;</code>
      * @return The mood.
      */
     @java.lang.Override
@@ -6027,7 +6027,7 @@ public final class HeadFaceAlgorithmClass {
       return mood_ == null ? headFace_algorithm.HeadFaceAlgorithmClass.Mood.getDefaultInstance() : mood_;
     }
     /**
-     * <code>.infrared_v2_algorithm.Mood mood = 2;</code>
+     * <code>.headFace_algorithm.Mood mood = 2;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.MoodOrBuilder getMoodOrBuilder() {
@@ -6038,14 +6038,14 @@ public final class HeadFaceAlgorithmClass {
     @SuppressWarnings("serial")
     private java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Recipe> recipeList_;
     /**
-     * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+     * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
      */
     @java.lang.Override
     public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Recipe> getRecipeListList() {
       return recipeList_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+     * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
      */
     @java.lang.Override
     public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.RecipeOrBuilder> 
@@ -6053,21 +6053,21 @@ public final class HeadFaceAlgorithmClass {
       return recipeList_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+     * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
      */
     @java.lang.Override
     public int getRecipeListCount() {
       return recipeList_.size();
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+     * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.Recipe getRecipeList(int index) {
       return recipeList_.get(index);
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+     * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.RecipeOrBuilder getRecipeListOrBuilder(
@@ -6078,7 +6078,7 @@ public final class HeadFaceAlgorithmClass {
     public static final int DIETRECOMMENDATION_FIELD_NUMBER = 4;
     private headFace_algorithm.HeadFaceAlgorithmClass.DietRecommendation dietRecommendation_;
     /**
-     * <code>.infrared_v2_algorithm.DietRecommendation dietRecommendation = 4;</code>
+     * <code>.headFace_algorithm.DietRecommendation dietRecommendation = 4;</code>
      * @return Whether the dietRecommendation field is set.
      */
     @java.lang.Override
@@ -6086,7 +6086,7 @@ public final class HeadFaceAlgorithmClass {
       return dietRecommendation_ != null;
     }
     /**
-     * <code>.infrared_v2_algorithm.DietRecommendation dietRecommendation = 4;</code>
+     * <code>.headFace_algorithm.DietRecommendation dietRecommendation = 4;</code>
      * @return The dietRecommendation.
      */
     @java.lang.Override
@@ -6094,7 +6094,7 @@ public final class HeadFaceAlgorithmClass {
       return dietRecommendation_ == null ? headFace_algorithm.HeadFaceAlgorithmClass.DietRecommendation.getDefaultInstance() : dietRecommendation_;
     }
     /**
-     * <code>.infrared_v2_algorithm.DietRecommendation dietRecommendation = 4;</code>
+     * <code>.headFace_algorithm.DietRecommendation dietRecommendation = 4;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.DietRecommendationOrBuilder getDietRecommendationOrBuilder() {
@@ -6105,14 +6105,14 @@ public final class HeadFaceAlgorithmClass {
     @SuppressWarnings("serial")
     private java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList> movementDTOList_;
     /**
-     * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+     * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
      */
     @java.lang.Override
     public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList> getMovementDTOListList() {
       return movementDTOList_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+     * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
      */
     @java.lang.Override
     public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOListOrBuilder> 
@@ -6120,21 +6120,21 @@ public final class HeadFaceAlgorithmClass {
       return movementDTOList_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+     * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
      */
     @java.lang.Override
     public int getMovementDTOListCount() {
       return movementDTOList_.size();
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+     * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList getMovementDTOList(int index) {
       return movementDTOList_.get(index);
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+     * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOListOrBuilder getMovementDTOListOrBuilder(
@@ -6363,21 +6363,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.Jkjy}
+     * Protobuf type {@code headFace_algorithm.Jkjy}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.Jkjy)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.Jkjy)
         headFace_algorithm.HeadFaceAlgorithmClass.JkjyOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Jkjy_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Jkjy_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Jkjy_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Jkjy_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.Jkjy.class, headFace_algorithm.HeadFaceAlgorithmClass.Jkjy.Builder.class);
       }
@@ -6431,7 +6431,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Jkjy_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Jkjy_descriptor;
       }
 
       @java.lang.Override
@@ -6696,14 +6696,14 @@ public final class HeadFaceAlgorithmClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           headFace_algorithm.HeadFaceAlgorithmClass.Psychological, headFace_algorithm.HeadFaceAlgorithmClass.Psychological.Builder, headFace_algorithm.HeadFaceAlgorithmClass.PsychologicalOrBuilder> psychologicalBuilder_;
       /**
-       * <code>.infrared_v2_algorithm.Psychological psychological = 1;</code>
+       * <code>.headFace_algorithm.Psychological psychological = 1;</code>
        * @return Whether the psychological field is set.
        */
       public boolean hasPsychological() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.infrared_v2_algorithm.Psychological psychological = 1;</code>
+       * <code>.headFace_algorithm.Psychological psychological = 1;</code>
        * @return The psychological.
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Psychological getPsychological() {
@@ -6714,7 +6714,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>.infrared_v2_algorithm.Psychological psychological = 1;</code>
+       * <code>.headFace_algorithm.Psychological psychological = 1;</code>
        */
       public Builder setPsychological(headFace_algorithm.HeadFaceAlgorithmClass.Psychological value) {
         if (psychologicalBuilder_ == null) {
@@ -6730,7 +6730,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.Psychological psychological = 1;</code>
+       * <code>.headFace_algorithm.Psychological psychological = 1;</code>
        */
       public Builder setPsychological(
           headFace_algorithm.HeadFaceAlgorithmClass.Psychological.Builder builderForValue) {
@@ -6744,7 +6744,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.Psychological psychological = 1;</code>
+       * <code>.headFace_algorithm.Psychological psychological = 1;</code>
        */
       public Builder mergePsychological(headFace_algorithm.HeadFaceAlgorithmClass.Psychological value) {
         if (psychologicalBuilder_ == null) {
@@ -6763,7 +6763,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.Psychological psychological = 1;</code>
+       * <code>.headFace_algorithm.Psychological psychological = 1;</code>
        */
       public Builder clearPsychological() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -6776,7 +6776,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.Psychological psychological = 1;</code>
+       * <code>.headFace_algorithm.Psychological psychological = 1;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Psychological.Builder getPsychologicalBuilder() {
         bitField0_ |= 0x00000001;
@@ -6784,7 +6784,7 @@ public final class HeadFaceAlgorithmClass {
         return getPsychologicalFieldBuilder().getBuilder();
       }
       /**
-       * <code>.infrared_v2_algorithm.Psychological psychological = 1;</code>
+       * <code>.headFace_algorithm.Psychological psychological = 1;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.PsychologicalOrBuilder getPsychologicalOrBuilder() {
         if (psychologicalBuilder_ != null) {
@@ -6795,7 +6795,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>.infrared_v2_algorithm.Psychological psychological = 1;</code>
+       * <code>.headFace_algorithm.Psychological psychological = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           headFace_algorithm.HeadFaceAlgorithmClass.Psychological, headFace_algorithm.HeadFaceAlgorithmClass.Psychological.Builder, headFace_algorithm.HeadFaceAlgorithmClass.PsychologicalOrBuilder> 
@@ -6815,14 +6815,14 @@ public final class HeadFaceAlgorithmClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           headFace_algorithm.HeadFaceAlgorithmClass.Mood, headFace_algorithm.HeadFaceAlgorithmClass.Mood.Builder, headFace_algorithm.HeadFaceAlgorithmClass.MoodOrBuilder> moodBuilder_;
       /**
-       * <code>.infrared_v2_algorithm.Mood mood = 2;</code>
+       * <code>.headFace_algorithm.Mood mood = 2;</code>
        * @return Whether the mood field is set.
        */
       public boolean hasMood() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.infrared_v2_algorithm.Mood mood = 2;</code>
+       * <code>.headFace_algorithm.Mood mood = 2;</code>
        * @return The mood.
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Mood getMood() {
@@ -6833,7 +6833,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>.infrared_v2_algorithm.Mood mood = 2;</code>
+       * <code>.headFace_algorithm.Mood mood = 2;</code>
        */
       public Builder setMood(headFace_algorithm.HeadFaceAlgorithmClass.Mood value) {
         if (moodBuilder_ == null) {
@@ -6849,7 +6849,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.Mood mood = 2;</code>
+       * <code>.headFace_algorithm.Mood mood = 2;</code>
        */
       public Builder setMood(
           headFace_algorithm.HeadFaceAlgorithmClass.Mood.Builder builderForValue) {
@@ -6863,7 +6863,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.Mood mood = 2;</code>
+       * <code>.headFace_algorithm.Mood mood = 2;</code>
        */
       public Builder mergeMood(headFace_algorithm.HeadFaceAlgorithmClass.Mood value) {
         if (moodBuilder_ == null) {
@@ -6882,7 +6882,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.Mood mood = 2;</code>
+       * <code>.headFace_algorithm.Mood mood = 2;</code>
        */
       public Builder clearMood() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -6895,7 +6895,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.Mood mood = 2;</code>
+       * <code>.headFace_algorithm.Mood mood = 2;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Mood.Builder getMoodBuilder() {
         bitField0_ |= 0x00000002;
@@ -6903,7 +6903,7 @@ public final class HeadFaceAlgorithmClass {
         return getMoodFieldBuilder().getBuilder();
       }
       /**
-       * <code>.infrared_v2_algorithm.Mood mood = 2;</code>
+       * <code>.headFace_algorithm.Mood mood = 2;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.MoodOrBuilder getMoodOrBuilder() {
         if (moodBuilder_ != null) {
@@ -6914,7 +6914,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>.infrared_v2_algorithm.Mood mood = 2;</code>
+       * <code>.headFace_algorithm.Mood mood = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           headFace_algorithm.HeadFaceAlgorithmClass.Mood, headFace_algorithm.HeadFaceAlgorithmClass.Mood.Builder, headFace_algorithm.HeadFaceAlgorithmClass.MoodOrBuilder> 
@@ -6943,7 +6943,7 @@ public final class HeadFaceAlgorithmClass {
           headFace_algorithm.HeadFaceAlgorithmClass.Recipe, headFace_algorithm.HeadFaceAlgorithmClass.Recipe.Builder, headFace_algorithm.HeadFaceAlgorithmClass.RecipeOrBuilder> recipeListBuilder_;
 
       /**
-       * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+       * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Recipe> getRecipeListList() {
         if (recipeListBuilder_ == null) {
@@ -6953,7 +6953,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+       * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
        */
       public int getRecipeListCount() {
         if (recipeListBuilder_ == null) {
@@ -6963,7 +6963,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+       * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Recipe getRecipeList(int index) {
         if (recipeListBuilder_ == null) {
@@ -6973,7 +6973,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+       * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
        */
       public Builder setRecipeList(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Recipe value) {
@@ -6990,7 +6990,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+       * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
        */
       public Builder setRecipeList(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Recipe.Builder builderForValue) {
@@ -7004,7 +7004,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+       * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
        */
       public Builder addRecipeList(headFace_algorithm.HeadFaceAlgorithmClass.Recipe value) {
         if (recipeListBuilder_ == null) {
@@ -7020,7 +7020,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+       * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
        */
       public Builder addRecipeList(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Recipe value) {
@@ -7037,7 +7037,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+       * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
        */
       public Builder addRecipeList(
           headFace_algorithm.HeadFaceAlgorithmClass.Recipe.Builder builderForValue) {
@@ -7051,7 +7051,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+       * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
        */
       public Builder addRecipeList(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Recipe.Builder builderForValue) {
@@ -7065,7 +7065,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+       * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
        */
       public Builder addAllRecipeList(
           java.lang.Iterable<? extends headFace_algorithm.HeadFaceAlgorithmClass.Recipe> values) {
@@ -7080,7 +7080,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+       * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
        */
       public Builder clearRecipeList() {
         if (recipeListBuilder_ == null) {
@@ -7093,7 +7093,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+       * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
        */
       public Builder removeRecipeList(int index) {
         if (recipeListBuilder_ == null) {
@@ -7106,14 +7106,14 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+       * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Recipe.Builder getRecipeListBuilder(
           int index) {
         return getRecipeListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+       * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.RecipeOrBuilder getRecipeListOrBuilder(
           int index) {
@@ -7123,7 +7123,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+       * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
        */
       public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.RecipeOrBuilder> 
            getRecipeListOrBuilderList() {
@@ -7134,14 +7134,14 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+       * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Recipe.Builder addRecipeListBuilder() {
         return getRecipeListFieldBuilder().addBuilder(
             headFace_algorithm.HeadFaceAlgorithmClass.Recipe.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+       * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Recipe.Builder addRecipeListBuilder(
           int index) {
@@ -7149,7 +7149,7 @@ public final class HeadFaceAlgorithmClass {
             index, headFace_algorithm.HeadFaceAlgorithmClass.Recipe.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Recipe recipeList = 3;</code>
+       * <code>repeated .headFace_algorithm.Recipe recipeList = 3;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Recipe.Builder> 
            getRecipeListBuilderList() {
@@ -7174,14 +7174,14 @@ public final class HeadFaceAlgorithmClass {
       private com.google.protobuf.SingleFieldBuilderV3<
           headFace_algorithm.HeadFaceAlgorithmClass.DietRecommendation, headFace_algorithm.HeadFaceAlgorithmClass.DietRecommendation.Builder, headFace_algorithm.HeadFaceAlgorithmClass.DietRecommendationOrBuilder> dietRecommendationBuilder_;
       /**
-       * <code>.infrared_v2_algorithm.DietRecommendation dietRecommendation = 4;</code>
+       * <code>.headFace_algorithm.DietRecommendation dietRecommendation = 4;</code>
        * @return Whether the dietRecommendation field is set.
        */
       public boolean hasDietRecommendation() {
         return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.infrared_v2_algorithm.DietRecommendation dietRecommendation = 4;</code>
+       * <code>.headFace_algorithm.DietRecommendation dietRecommendation = 4;</code>
        * @return The dietRecommendation.
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.DietRecommendation getDietRecommendation() {
@@ -7192,7 +7192,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>.infrared_v2_algorithm.DietRecommendation dietRecommendation = 4;</code>
+       * <code>.headFace_algorithm.DietRecommendation dietRecommendation = 4;</code>
        */
       public Builder setDietRecommendation(headFace_algorithm.HeadFaceAlgorithmClass.DietRecommendation value) {
         if (dietRecommendationBuilder_ == null) {
@@ -7208,7 +7208,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.DietRecommendation dietRecommendation = 4;</code>
+       * <code>.headFace_algorithm.DietRecommendation dietRecommendation = 4;</code>
        */
       public Builder setDietRecommendation(
           headFace_algorithm.HeadFaceAlgorithmClass.DietRecommendation.Builder builderForValue) {
@@ -7222,7 +7222,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.DietRecommendation dietRecommendation = 4;</code>
+       * <code>.headFace_algorithm.DietRecommendation dietRecommendation = 4;</code>
        */
       public Builder mergeDietRecommendation(headFace_algorithm.HeadFaceAlgorithmClass.DietRecommendation value) {
         if (dietRecommendationBuilder_ == null) {
@@ -7241,7 +7241,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.DietRecommendation dietRecommendation = 4;</code>
+       * <code>.headFace_algorithm.DietRecommendation dietRecommendation = 4;</code>
        */
       public Builder clearDietRecommendation() {
         bitField0_ = (bitField0_ & ~0x00000008);
@@ -7254,7 +7254,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>.infrared_v2_algorithm.DietRecommendation dietRecommendation = 4;</code>
+       * <code>.headFace_algorithm.DietRecommendation dietRecommendation = 4;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.DietRecommendation.Builder getDietRecommendationBuilder() {
         bitField0_ |= 0x00000008;
@@ -7262,7 +7262,7 @@ public final class HeadFaceAlgorithmClass {
         return getDietRecommendationFieldBuilder().getBuilder();
       }
       /**
-       * <code>.infrared_v2_algorithm.DietRecommendation dietRecommendation = 4;</code>
+       * <code>.headFace_algorithm.DietRecommendation dietRecommendation = 4;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.DietRecommendationOrBuilder getDietRecommendationOrBuilder() {
         if (dietRecommendationBuilder_ != null) {
@@ -7273,7 +7273,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>.infrared_v2_algorithm.DietRecommendation dietRecommendation = 4;</code>
+       * <code>.headFace_algorithm.DietRecommendation dietRecommendation = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
           headFace_algorithm.HeadFaceAlgorithmClass.DietRecommendation, headFace_algorithm.HeadFaceAlgorithmClass.DietRecommendation.Builder, headFace_algorithm.HeadFaceAlgorithmClass.DietRecommendationOrBuilder> 
@@ -7302,7 +7302,7 @@ public final class HeadFaceAlgorithmClass {
           headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList, headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList.Builder, headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOListOrBuilder> movementDTOListBuilder_;
 
       /**
-       * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+       * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList> getMovementDTOListList() {
         if (movementDTOListBuilder_ == null) {
@@ -7312,7 +7312,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+       * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
        */
       public int getMovementDTOListCount() {
         if (movementDTOListBuilder_ == null) {
@@ -7322,7 +7322,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+       * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList getMovementDTOList(int index) {
         if (movementDTOListBuilder_ == null) {
@@ -7332,7 +7332,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+       * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
        */
       public Builder setMovementDTOList(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList value) {
@@ -7349,7 +7349,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+       * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
        */
       public Builder setMovementDTOList(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList.Builder builderForValue) {
@@ -7363,7 +7363,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+       * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
        */
       public Builder addMovementDTOList(headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList value) {
         if (movementDTOListBuilder_ == null) {
@@ -7379,7 +7379,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+       * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
        */
       public Builder addMovementDTOList(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList value) {
@@ -7396,7 +7396,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+       * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
        */
       public Builder addMovementDTOList(
           headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList.Builder builderForValue) {
@@ -7410,7 +7410,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+       * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
        */
       public Builder addMovementDTOList(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList.Builder builderForValue) {
@@ -7424,7 +7424,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+       * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
        */
       public Builder addAllMovementDTOList(
           java.lang.Iterable<? extends headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList> values) {
@@ -7439,7 +7439,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+       * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
        */
       public Builder clearMovementDTOList() {
         if (movementDTOListBuilder_ == null) {
@@ -7452,7 +7452,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+       * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
        */
       public Builder removeMovementDTOList(int index) {
         if (movementDTOListBuilder_ == null) {
@@ -7465,14 +7465,14 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+       * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList.Builder getMovementDTOListBuilder(
           int index) {
         return getMovementDTOListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+       * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOListOrBuilder getMovementDTOListOrBuilder(
           int index) {
@@ -7482,7 +7482,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+       * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
        */
       public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOListOrBuilder> 
            getMovementDTOListOrBuilderList() {
@@ -7493,14 +7493,14 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+       * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList.Builder addMovementDTOListBuilder() {
         return getMovementDTOListFieldBuilder().addBuilder(
             headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+       * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList.Builder addMovementDTOListBuilder(
           int index) {
@@ -7508,7 +7508,7 @@ public final class HeadFaceAlgorithmClass {
             index, headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.MovementDTOList movementDTOList = 5;</code>
+       * <code>repeated .headFace_algorithm.MovementDTOList movementDTOList = 5;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList.Builder> 
            getMovementDTOListBuilderList() {
@@ -7541,10 +7541,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.Jkjy)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.Jkjy)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.Jkjy)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.Jkjy)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.Jkjy DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.Jkjy();
@@ -7593,7 +7593,7 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface PsychologicalOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.Psychological)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.Psychological)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -7621,11 +7621,11 @@ public final class HeadFaceAlgorithmClass {
         getDescriptionBytes();
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.Psychological}
+   * Protobuf type {@code headFace_algorithm.Psychological}
    */
   public static final class Psychological extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.Psychological)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.Psychological)
       PsychologicalOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use Psychological.newBuilder() to construct.
@@ -7646,13 +7646,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Psychological_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Psychological_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Psychological_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Psychological_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.Psychological.class, headFace_algorithm.HeadFaceAlgorithmClass.Psychological.Builder.class);
     }
@@ -7902,21 +7902,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.Psychological}
+     * Protobuf type {@code headFace_algorithm.Psychological}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.Psychological)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.Psychological)
         headFace_algorithm.HeadFaceAlgorithmClass.PsychologicalOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Psychological_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Psychological_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Psychological_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Psychological_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.Psychological.class, headFace_algorithm.HeadFaceAlgorithmClass.Psychological.Builder.class);
       }
@@ -7943,7 +7943,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Psychological_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Psychological_descriptor;
       }
 
       @java.lang.Override
@@ -8241,10 +8241,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.Psychological)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.Psychological)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.Psychological)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.Psychological)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.Psychological DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.Psychological();
@@ -8293,7 +8293,7 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface MoodOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.Mood)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.Mood)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -8309,11 +8309,11 @@ public final class HeadFaceAlgorithmClass {
         getMoodBytes();
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.Mood}
+   * Protobuf type {@code headFace_algorithm.Mood}
    */
   public static final class Mood extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.Mood)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.Mood)
       MoodOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use Mood.newBuilder() to construct.
@@ -8333,13 +8333,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Mood_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Mood_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Mood_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Mood_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.Mood.class, headFace_algorithm.HeadFaceAlgorithmClass.Mood.Builder.class);
     }
@@ -8540,21 +8540,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.Mood}
+     * Protobuf type {@code headFace_algorithm.Mood}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.Mood)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.Mood)
         headFace_algorithm.HeadFaceAlgorithmClass.MoodOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Mood_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Mood_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Mood_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Mood_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.Mood.class, headFace_algorithm.HeadFaceAlgorithmClass.Mood.Builder.class);
       }
@@ -8580,7 +8580,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Mood_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Mood_descriptor;
       }
 
       @java.lang.Override
@@ -8793,10 +8793,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.Mood)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.Mood)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.Mood)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.Mood)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.Mood DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.Mood();
@@ -8845,7 +8845,7 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface RecipeOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.Recipe)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.Recipe)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -8897,11 +8897,11 @@ public final class HeadFaceAlgorithmClass {
         getProductionStepBytes();
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.Recipe}
+   * Protobuf type {@code headFace_algorithm.Recipe}
    */
   public static final class Recipe extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.Recipe)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.Recipe)
       RecipeOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use Recipe.newBuilder() to construct.
@@ -8924,13 +8924,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Recipe_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Recipe_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Recipe_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Recipe_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.Recipe.class, headFace_algorithm.HeadFaceAlgorithmClass.Recipe.Builder.class);
     }
@@ -9278,21 +9278,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.Recipe}
+     * Protobuf type {@code headFace_algorithm.Recipe}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.Recipe)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.Recipe)
         headFace_algorithm.HeadFaceAlgorithmClass.RecipeOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Recipe_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Recipe_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Recipe_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Recipe_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.Recipe.class, headFace_algorithm.HeadFaceAlgorithmClass.Recipe.Builder.class);
       }
@@ -9321,7 +9321,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Recipe_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Recipe_descriptor;
       }
 
       @java.lang.Override
@@ -9789,10 +9789,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.Recipe)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.Recipe)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.Recipe)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.Recipe)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.Recipe DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.Recipe();
@@ -9841,7 +9841,7 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface DietRecommendationOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.DietRecommendation)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.DietRecommendation)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -9895,11 +9895,11 @@ public final class HeadFaceAlgorithmClass {
         getMedicineAndFoodBytes(int index);
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.DietRecommendation}
+   * Protobuf type {@code headFace_algorithm.DietRecommendation}
    */
   public static final class DietRecommendation extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.DietRecommendation)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.DietRecommendation)
       DietRecommendationOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use DietRecommendation.newBuilder() to construct.
@@ -9922,13 +9922,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_DietRecommendation_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_DietRecommendation_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_DietRecommendation_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_DietRecommendation_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.DietRecommendation.class, headFace_algorithm.HeadFaceAlgorithmClass.DietRecommendation.Builder.class);
     }
@@ -10188,21 +10188,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.DietRecommendation}
+     * Protobuf type {@code headFace_algorithm.DietRecommendation}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.DietRecommendation)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.DietRecommendation)
         headFace_algorithm.HeadFaceAlgorithmClass.DietRecommendationOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_DietRecommendation_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_DietRecommendation_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_DietRecommendation_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_DietRecommendation_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.DietRecommendation.class, headFace_algorithm.HeadFaceAlgorithmClass.DietRecommendation.Builder.class);
       }
@@ -10231,7 +10231,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_DietRecommendation_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_DietRecommendation_descriptor;
       }
 
       @java.lang.Override
@@ -10621,10 +10621,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.DietRecommendation)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.DietRecommendation)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.DietRecommendation)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.DietRecommendation)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.DietRecommendation DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.DietRecommendation();
@@ -10673,7 +10673,7 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface MovementDTOListOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.MovementDTOList)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.MovementDTOList)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -10713,11 +10713,11 @@ public final class HeadFaceAlgorithmClass {
         getProhibitionBytes();
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.MovementDTOList}
+   * Protobuf type {@code headFace_algorithm.MovementDTOList}
    */
   public static final class MovementDTOList extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.MovementDTOList)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.MovementDTOList)
       MovementDTOListOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use MovementDTOList.newBuilder() to construct.
@@ -10739,13 +10739,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_MovementDTOList_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_MovementDTOList_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_MovementDTOList_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_MovementDTOList_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList.class, headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList.Builder.class);
     }
@@ -11044,21 +11044,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.MovementDTOList}
+     * Protobuf type {@code headFace_algorithm.MovementDTOList}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.MovementDTOList)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.MovementDTOList)
         headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOListOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_MovementDTOList_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_MovementDTOList_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_MovementDTOList_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_MovementDTOList_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList.class, headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList.Builder.class);
       }
@@ -11086,7 +11086,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_MovementDTOList_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_MovementDTOList_descriptor;
       }
 
       @java.lang.Override
@@ -11469,10 +11469,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.MovementDTOList)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.MovementDTOList)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.MovementDTOList)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.MovementDTOList)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.MovementDTOList();
@@ -11521,7 +11521,7 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface ConstitutionOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.Constitution)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.Constitution)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -11561,11 +11561,11 @@ public final class HeadFaceAlgorithmClass {
         getScoreBytes();
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.Constitution}
+   * Protobuf type {@code headFace_algorithm.Constitution}
    */
   public static final class Constitution extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.Constitution)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.Constitution)
       ConstitutionOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use Constitution.newBuilder() to construct.
@@ -11587,13 +11587,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Constitution_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Constitution_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Constitution_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Constitution_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.Constitution.class, headFace_algorithm.HeadFaceAlgorithmClass.Constitution.Builder.class);
     }
@@ -11892,21 +11892,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.Constitution}
+     * Protobuf type {@code headFace_algorithm.Constitution}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.Constitution)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.Constitution)
         headFace_algorithm.HeadFaceAlgorithmClass.ConstitutionOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Constitution_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Constitution_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Constitution_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Constitution_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.Constitution.class, headFace_algorithm.HeadFaceAlgorithmClass.Constitution.Builder.class);
       }
@@ -11934,7 +11934,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Constitution_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Constitution_descriptor;
       }
 
       @java.lang.Override
@@ -12317,10 +12317,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.Constitution)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.Constitution)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.Constitution)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.Constitution)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.Constitution DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.Constitution();
@@ -12369,7 +12369,7 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface SyndromeOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.Syndrome)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.Syndrome)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -12409,11 +12409,11 @@ public final class HeadFaceAlgorithmClass {
         getScoreBytes();
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.Syndrome}
+   * Protobuf type {@code headFace_algorithm.Syndrome}
    */
   public static final class Syndrome extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.Syndrome)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.Syndrome)
       SyndromeOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use Syndrome.newBuilder() to construct.
@@ -12435,13 +12435,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Syndrome_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Syndrome_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Syndrome_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Syndrome_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.Syndrome.class, headFace_algorithm.HeadFaceAlgorithmClass.Syndrome.Builder.class);
     }
@@ -12740,21 +12740,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.Syndrome}
+     * Protobuf type {@code headFace_algorithm.Syndrome}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.Syndrome)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.Syndrome)
         headFace_algorithm.HeadFaceAlgorithmClass.SyndromeOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Syndrome_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Syndrome_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Syndrome_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Syndrome_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.Syndrome.class, headFace_algorithm.HeadFaceAlgorithmClass.Syndrome.Builder.class);
       }
@@ -12782,7 +12782,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Syndrome_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Syndrome_descriptor;
       }
 
       @java.lang.Override
@@ -13165,10 +13165,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.Syndrome)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.Syndrome)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.Syndrome)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.Syndrome)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.Syndrome DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.Syndrome();
@@ -13217,7 +13217,7 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface DiseaseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.Disease)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.Disease)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -13245,11 +13245,11 @@ public final class HeadFaceAlgorithmClass {
         getGbCodeBytes();
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.Disease}
+   * Protobuf type {@code headFace_algorithm.Disease}
    */
   public static final class Disease extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.Disease)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.Disease)
       DiseaseOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use Disease.newBuilder() to construct.
@@ -13270,13 +13270,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Disease_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Disease_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Disease_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Disease_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.Disease.class, headFace_algorithm.HeadFaceAlgorithmClass.Disease.Builder.class);
     }
@@ -13526,21 +13526,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.Disease}
+     * Protobuf type {@code headFace_algorithm.Disease}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.Disease)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.Disease)
         headFace_algorithm.HeadFaceAlgorithmClass.DiseaseOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Disease_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Disease_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Disease_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Disease_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.Disease.class, headFace_algorithm.HeadFaceAlgorithmClass.Disease.Builder.class);
       }
@@ -13567,7 +13567,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Disease_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Disease_descriptor;
       }
 
       @java.lang.Override
@@ -13865,10 +13865,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.Disease)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.Disease)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.Disease)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.Disease)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.Disease DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.Disease();
@@ -13917,7 +13917,7 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface MaskArrayOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.MaskArray)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.MaskArray)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -13957,35 +13957,35 @@ public final class HeadFaceAlgorithmClass {
         getMaskImgBytes();
 
     /**
-     * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+     * <code>repeated .headFace_algorithm.Region regions = 4;</code>
      */
     java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Region> 
         getRegionsList();
     /**
-     * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+     * <code>repeated .headFace_algorithm.Region regions = 4;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.Region getRegions(int index);
     /**
-     * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+     * <code>repeated .headFace_algorithm.Region regions = 4;</code>
      */
     int getRegionsCount();
     /**
-     * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+     * <code>repeated .headFace_algorithm.Region regions = 4;</code>
      */
     java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.RegionOrBuilder> 
         getRegionsOrBuilderList();
     /**
-     * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+     * <code>repeated .headFace_algorithm.Region regions = 4;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.RegionOrBuilder getRegionsOrBuilder(
         int index);
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.MaskArray}
+   * Protobuf type {@code headFace_algorithm.MaskArray}
    */
   public static final class MaskArray extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.MaskArray)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.MaskArray)
       MaskArrayOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use MaskArray.newBuilder() to construct.
@@ -14008,13 +14008,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_MaskArray_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_MaskArray_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_MaskArray_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_MaskArray_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.MaskArray.class, headFace_algorithm.HeadFaceAlgorithmClass.MaskArray.Builder.class);
     }
@@ -14140,14 +14140,14 @@ public final class HeadFaceAlgorithmClass {
     @SuppressWarnings("serial")
     private java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Region> regions_;
     /**
-     * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+     * <code>repeated .headFace_algorithm.Region regions = 4;</code>
      */
     @java.lang.Override
     public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Region> getRegionsList() {
       return regions_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+     * <code>repeated .headFace_algorithm.Region regions = 4;</code>
      */
     @java.lang.Override
     public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.RegionOrBuilder> 
@@ -14155,21 +14155,21 @@ public final class HeadFaceAlgorithmClass {
       return regions_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+     * <code>repeated .headFace_algorithm.Region regions = 4;</code>
      */
     @java.lang.Override
     public int getRegionsCount() {
       return regions_.size();
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+     * <code>repeated .headFace_algorithm.Region regions = 4;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.Region getRegions(int index) {
       return regions_.get(index);
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+     * <code>repeated .headFace_algorithm.Region regions = 4;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.RegionOrBuilder getRegionsOrBuilder(
@@ -14367,21 +14367,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.MaskArray}
+     * Protobuf type {@code headFace_algorithm.MaskArray}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.MaskArray)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.MaskArray)
         headFace_algorithm.HeadFaceAlgorithmClass.MaskArrayOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_MaskArray_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_MaskArray_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_MaskArray_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_MaskArray_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.MaskArray.class, headFace_algorithm.HeadFaceAlgorithmClass.MaskArray.Builder.class);
       }
@@ -14416,7 +14416,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_MaskArray_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_MaskArray_descriptor;
       }
 
       @java.lang.Override
@@ -14852,7 +14852,7 @@ public final class HeadFaceAlgorithmClass {
           headFace_algorithm.HeadFaceAlgorithmClass.Region, headFace_algorithm.HeadFaceAlgorithmClass.Region.Builder, headFace_algorithm.HeadFaceAlgorithmClass.RegionOrBuilder> regionsBuilder_;
 
       /**
-       * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+       * <code>repeated .headFace_algorithm.Region regions = 4;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Region> getRegionsList() {
         if (regionsBuilder_ == null) {
@@ -14862,7 +14862,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+       * <code>repeated .headFace_algorithm.Region regions = 4;</code>
        */
       public int getRegionsCount() {
         if (regionsBuilder_ == null) {
@@ -14872,7 +14872,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+       * <code>repeated .headFace_algorithm.Region regions = 4;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Region getRegions(int index) {
         if (regionsBuilder_ == null) {
@@ -14882,7 +14882,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+       * <code>repeated .headFace_algorithm.Region regions = 4;</code>
        */
       public Builder setRegions(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Region value) {
@@ -14899,7 +14899,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+       * <code>repeated .headFace_algorithm.Region regions = 4;</code>
        */
       public Builder setRegions(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Region.Builder builderForValue) {
@@ -14913,7 +14913,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+       * <code>repeated .headFace_algorithm.Region regions = 4;</code>
        */
       public Builder addRegions(headFace_algorithm.HeadFaceAlgorithmClass.Region value) {
         if (regionsBuilder_ == null) {
@@ -14929,7 +14929,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+       * <code>repeated .headFace_algorithm.Region regions = 4;</code>
        */
       public Builder addRegions(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Region value) {
@@ -14946,7 +14946,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+       * <code>repeated .headFace_algorithm.Region regions = 4;</code>
        */
       public Builder addRegions(
           headFace_algorithm.HeadFaceAlgorithmClass.Region.Builder builderForValue) {
@@ -14960,7 +14960,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+       * <code>repeated .headFace_algorithm.Region regions = 4;</code>
        */
       public Builder addRegions(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Region.Builder builderForValue) {
@@ -14974,7 +14974,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+       * <code>repeated .headFace_algorithm.Region regions = 4;</code>
        */
       public Builder addAllRegions(
           java.lang.Iterable<? extends headFace_algorithm.HeadFaceAlgorithmClass.Region> values) {
@@ -14989,7 +14989,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+       * <code>repeated .headFace_algorithm.Region regions = 4;</code>
        */
       public Builder clearRegions() {
         if (regionsBuilder_ == null) {
@@ -15002,7 +15002,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+       * <code>repeated .headFace_algorithm.Region regions = 4;</code>
        */
       public Builder removeRegions(int index) {
         if (regionsBuilder_ == null) {
@@ -15015,14 +15015,14 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+       * <code>repeated .headFace_algorithm.Region regions = 4;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Region.Builder getRegionsBuilder(
           int index) {
         return getRegionsFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+       * <code>repeated .headFace_algorithm.Region regions = 4;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.RegionOrBuilder getRegionsOrBuilder(
           int index) {
@@ -15032,7 +15032,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+       * <code>repeated .headFace_algorithm.Region regions = 4;</code>
        */
       public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.RegionOrBuilder> 
            getRegionsOrBuilderList() {
@@ -15043,14 +15043,14 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+       * <code>repeated .headFace_algorithm.Region regions = 4;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Region.Builder addRegionsBuilder() {
         return getRegionsFieldBuilder().addBuilder(
             headFace_algorithm.HeadFaceAlgorithmClass.Region.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+       * <code>repeated .headFace_algorithm.Region regions = 4;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Region.Builder addRegionsBuilder(
           int index) {
@@ -15058,7 +15058,7 @@ public final class HeadFaceAlgorithmClass {
             index, headFace_algorithm.HeadFaceAlgorithmClass.Region.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Region regions = 4;</code>
+       * <code>repeated .headFace_algorithm.Region regions = 4;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Region.Builder> 
            getRegionsBuilderList() {
@@ -15091,10 +15091,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.MaskArray)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.MaskArray)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.MaskArray)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.MaskArray)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.MaskArray DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.MaskArray();
@@ -15143,7 +15143,7 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface RegionOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.Region)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.Region)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -15231,11 +15231,11 @@ public final class HeadFaceAlgorithmClass {
         getRatioBytes();
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.Region}
+   * Protobuf type {@code headFace_algorithm.Region}
    */
   public static final class Region extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.Region)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.Region)
       RegionOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use Region.newBuilder() to construct.
@@ -15261,13 +15261,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Region_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Region_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Region_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Region_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.Region.class, headFace_algorithm.HeadFaceAlgorithmClass.Region.Builder.class);
     }
@@ -15762,21 +15762,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.Region}
+     * Protobuf type {@code headFace_algorithm.Region}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.Region)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.Region)
         headFace_algorithm.HeadFaceAlgorithmClass.RegionOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Region_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Region_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Region_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Region_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.Region.class, headFace_algorithm.HeadFaceAlgorithmClass.Region.Builder.class);
       }
@@ -15808,7 +15808,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Region_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Region_descriptor;
       }
 
       @java.lang.Override
@@ -16531,10 +16531,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.Region)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.Region)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.Region)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.Region)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.Region DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.Region();
@@ -16583,7 +16583,7 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface PointArrayOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.PointArray)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.PointArray)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -16599,35 +16599,35 @@ public final class HeadFaceAlgorithmClass {
         getImgTypeBytes();
 
     /**
-     * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+     * <code>repeated .headFace_algorithm.Point points = 2;</code>
      */
     java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Point> 
         getPointsList();
     /**
-     * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+     * <code>repeated .headFace_algorithm.Point points = 2;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.Point getPoints(int index);
     /**
-     * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+     * <code>repeated .headFace_algorithm.Point points = 2;</code>
      */
     int getPointsCount();
     /**
-     * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+     * <code>repeated .headFace_algorithm.Point points = 2;</code>
      */
     java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.PointOrBuilder> 
         getPointsOrBuilderList();
     /**
-     * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+     * <code>repeated .headFace_algorithm.Point points = 2;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.PointOrBuilder getPointsOrBuilder(
         int index);
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.PointArray}
+   * Protobuf type {@code headFace_algorithm.PointArray}
    */
   public static final class PointArray extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.PointArray)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.PointArray)
       PointArrayOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use PointArray.newBuilder() to construct.
@@ -16648,13 +16648,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_PointArray_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_PointArray_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_PointArray_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_PointArray_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.PointArray.class, headFace_algorithm.HeadFaceAlgorithmClass.PointArray.Builder.class);
     }
@@ -16702,14 +16702,14 @@ public final class HeadFaceAlgorithmClass {
     @SuppressWarnings("serial")
     private java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Point> points_;
     /**
-     * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+     * <code>repeated .headFace_algorithm.Point points = 2;</code>
      */
     @java.lang.Override
     public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Point> getPointsList() {
       return points_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+     * <code>repeated .headFace_algorithm.Point points = 2;</code>
      */
     @java.lang.Override
     public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.PointOrBuilder> 
@@ -16717,21 +16717,21 @@ public final class HeadFaceAlgorithmClass {
       return points_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+     * <code>repeated .headFace_algorithm.Point points = 2;</code>
      */
     @java.lang.Override
     public int getPointsCount() {
       return points_.size();
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+     * <code>repeated .headFace_algorithm.Point points = 2;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.Point getPoints(int index) {
       return points_.get(index);
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+     * <code>repeated .headFace_algorithm.Point points = 2;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.PointOrBuilder getPointsOrBuilder(
@@ -16909,21 +16909,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.PointArray}
+     * Protobuf type {@code headFace_algorithm.PointArray}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.PointArray)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.PointArray)
         headFace_algorithm.HeadFaceAlgorithmClass.PointArrayOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_PointArray_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_PointArray_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_PointArray_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_PointArray_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.PointArray.class, headFace_algorithm.HeadFaceAlgorithmClass.PointArray.Builder.class);
       }
@@ -16956,7 +16956,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_PointArray_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_PointArray_descriptor;
       }
 
       @java.lang.Override
@@ -17222,7 +17222,7 @@ public final class HeadFaceAlgorithmClass {
           headFace_algorithm.HeadFaceAlgorithmClass.Point, headFace_algorithm.HeadFaceAlgorithmClass.Point.Builder, headFace_algorithm.HeadFaceAlgorithmClass.PointOrBuilder> pointsBuilder_;
 
       /**
-       * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+       * <code>repeated .headFace_algorithm.Point points = 2;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Point> getPointsList() {
         if (pointsBuilder_ == null) {
@@ -17232,7 +17232,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+       * <code>repeated .headFace_algorithm.Point points = 2;</code>
        */
       public int getPointsCount() {
         if (pointsBuilder_ == null) {
@@ -17242,7 +17242,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+       * <code>repeated .headFace_algorithm.Point points = 2;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Point getPoints(int index) {
         if (pointsBuilder_ == null) {
@@ -17252,7 +17252,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+       * <code>repeated .headFace_algorithm.Point points = 2;</code>
        */
       public Builder setPoints(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Point value) {
@@ -17269,7 +17269,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+       * <code>repeated .headFace_algorithm.Point points = 2;</code>
        */
       public Builder setPoints(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Point.Builder builderForValue) {
@@ -17283,7 +17283,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+       * <code>repeated .headFace_algorithm.Point points = 2;</code>
        */
       public Builder addPoints(headFace_algorithm.HeadFaceAlgorithmClass.Point value) {
         if (pointsBuilder_ == null) {
@@ -17299,7 +17299,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+       * <code>repeated .headFace_algorithm.Point points = 2;</code>
        */
       public Builder addPoints(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Point value) {
@@ -17316,7 +17316,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+       * <code>repeated .headFace_algorithm.Point points = 2;</code>
        */
       public Builder addPoints(
           headFace_algorithm.HeadFaceAlgorithmClass.Point.Builder builderForValue) {
@@ -17330,7 +17330,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+       * <code>repeated .headFace_algorithm.Point points = 2;</code>
        */
       public Builder addPoints(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Point.Builder builderForValue) {
@@ -17344,7 +17344,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+       * <code>repeated .headFace_algorithm.Point points = 2;</code>
        */
       public Builder addAllPoints(
           java.lang.Iterable<? extends headFace_algorithm.HeadFaceAlgorithmClass.Point> values) {
@@ -17359,7 +17359,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+       * <code>repeated .headFace_algorithm.Point points = 2;</code>
        */
       public Builder clearPoints() {
         if (pointsBuilder_ == null) {
@@ -17372,7 +17372,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+       * <code>repeated .headFace_algorithm.Point points = 2;</code>
        */
       public Builder removePoints(int index) {
         if (pointsBuilder_ == null) {
@@ -17385,14 +17385,14 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+       * <code>repeated .headFace_algorithm.Point points = 2;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Point.Builder getPointsBuilder(
           int index) {
         return getPointsFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+       * <code>repeated .headFace_algorithm.Point points = 2;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.PointOrBuilder getPointsOrBuilder(
           int index) {
@@ -17402,7 +17402,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+       * <code>repeated .headFace_algorithm.Point points = 2;</code>
        */
       public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.PointOrBuilder> 
            getPointsOrBuilderList() {
@@ -17413,14 +17413,14 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+       * <code>repeated .headFace_algorithm.Point points = 2;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Point.Builder addPointsBuilder() {
         return getPointsFieldBuilder().addBuilder(
             headFace_algorithm.HeadFaceAlgorithmClass.Point.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+       * <code>repeated .headFace_algorithm.Point points = 2;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Point.Builder addPointsBuilder(
           int index) {
@@ -17428,7 +17428,7 @@ public final class HeadFaceAlgorithmClass {
             index, headFace_algorithm.HeadFaceAlgorithmClass.Point.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Point points = 2;</code>
+       * <code>repeated .headFace_algorithm.Point points = 2;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Point.Builder> 
            getPointsBuilderList() {
@@ -17461,10 +17461,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.PointArray)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.PointArray)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.PointArray)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.PointArray)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.PointArray DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.PointArray();
@@ -17513,7 +17513,7 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface PointOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.Point)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.Point)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -17565,11 +17565,11 @@ public final class HeadFaceAlgorithmClass {
         getDeltatBytes();
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.Point}
+   * Protobuf type {@code headFace_algorithm.Point}
    */
   public static final class Point extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.Point)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.Point)
       PointOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use Point.newBuilder() to construct.
@@ -17592,13 +17592,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Point_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Point_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Point_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Point_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.Point.class, headFace_algorithm.HeadFaceAlgorithmClass.Point.Builder.class);
     }
@@ -17946,21 +17946,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.Point}
+     * Protobuf type {@code headFace_algorithm.Point}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.Point)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.Point)
         headFace_algorithm.HeadFaceAlgorithmClass.PointOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Point_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Point_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Point_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Point_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.Point.class, headFace_algorithm.HeadFaceAlgorithmClass.Point.Builder.class);
       }
@@ -17989,7 +17989,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Point_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Point_descriptor;
       }
 
       @java.lang.Override
@@ -18457,10 +18457,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.Point)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.Point)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.Point)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.Point)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.Point DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.Point();
@@ -18509,7 +18509,7 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface MentalScoreOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.MentalScore)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.MentalScore)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -18525,35 +18525,35 @@ public final class HeadFaceAlgorithmClass {
         getImgTypeBytes();
 
     /**
-     * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+     * <code>repeated .headFace_algorithm.Score scores = 2;</code>
      */
     java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Score> 
         getScoresList();
     /**
-     * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+     * <code>repeated .headFace_algorithm.Score scores = 2;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.Score getScores(int index);
     /**
-     * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+     * <code>repeated .headFace_algorithm.Score scores = 2;</code>
      */
     int getScoresCount();
     /**
-     * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+     * <code>repeated .headFace_algorithm.Score scores = 2;</code>
      */
     java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.ScoreOrBuilder> 
         getScoresOrBuilderList();
     /**
-     * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+     * <code>repeated .headFace_algorithm.Score scores = 2;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.ScoreOrBuilder getScoresOrBuilder(
         int index);
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.MentalScore}
+   * Protobuf type {@code headFace_algorithm.MentalScore}
    */
   public static final class MentalScore extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.MentalScore)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.MentalScore)
       MentalScoreOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use MentalScore.newBuilder() to construct.
@@ -18574,13 +18574,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_MentalScore_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_MentalScore_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_MentalScore_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_MentalScore_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.MentalScore.class, headFace_algorithm.HeadFaceAlgorithmClass.MentalScore.Builder.class);
     }
@@ -18628,14 +18628,14 @@ public final class HeadFaceAlgorithmClass {
     @SuppressWarnings("serial")
     private java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Score> scores_;
     /**
-     * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+     * <code>repeated .headFace_algorithm.Score scores = 2;</code>
      */
     @java.lang.Override
     public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Score> getScoresList() {
       return scores_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+     * <code>repeated .headFace_algorithm.Score scores = 2;</code>
      */
     @java.lang.Override
     public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.ScoreOrBuilder> 
@@ -18643,21 +18643,21 @@ public final class HeadFaceAlgorithmClass {
       return scores_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+     * <code>repeated .headFace_algorithm.Score scores = 2;</code>
      */
     @java.lang.Override
     public int getScoresCount() {
       return scores_.size();
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+     * <code>repeated .headFace_algorithm.Score scores = 2;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.Score getScores(int index) {
       return scores_.get(index);
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+     * <code>repeated .headFace_algorithm.Score scores = 2;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.ScoreOrBuilder getScoresOrBuilder(
@@ -18835,21 +18835,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.MentalScore}
+     * Protobuf type {@code headFace_algorithm.MentalScore}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.MentalScore)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.MentalScore)
         headFace_algorithm.HeadFaceAlgorithmClass.MentalScoreOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_MentalScore_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_MentalScore_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_MentalScore_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_MentalScore_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.MentalScore.class, headFace_algorithm.HeadFaceAlgorithmClass.MentalScore.Builder.class);
       }
@@ -18882,7 +18882,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_MentalScore_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_MentalScore_descriptor;
       }
 
       @java.lang.Override
@@ -19148,7 +19148,7 @@ public final class HeadFaceAlgorithmClass {
           headFace_algorithm.HeadFaceAlgorithmClass.Score, headFace_algorithm.HeadFaceAlgorithmClass.Score.Builder, headFace_algorithm.HeadFaceAlgorithmClass.ScoreOrBuilder> scoresBuilder_;
 
       /**
-       * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+       * <code>repeated .headFace_algorithm.Score scores = 2;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Score> getScoresList() {
         if (scoresBuilder_ == null) {
@@ -19158,7 +19158,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+       * <code>repeated .headFace_algorithm.Score scores = 2;</code>
        */
       public int getScoresCount() {
         if (scoresBuilder_ == null) {
@@ -19168,7 +19168,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+       * <code>repeated .headFace_algorithm.Score scores = 2;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Score getScores(int index) {
         if (scoresBuilder_ == null) {
@@ -19178,7 +19178,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+       * <code>repeated .headFace_algorithm.Score scores = 2;</code>
        */
       public Builder setScores(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Score value) {
@@ -19195,7 +19195,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+       * <code>repeated .headFace_algorithm.Score scores = 2;</code>
        */
       public Builder setScores(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Score.Builder builderForValue) {
@@ -19209,7 +19209,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+       * <code>repeated .headFace_algorithm.Score scores = 2;</code>
        */
       public Builder addScores(headFace_algorithm.HeadFaceAlgorithmClass.Score value) {
         if (scoresBuilder_ == null) {
@@ -19225,7 +19225,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+       * <code>repeated .headFace_algorithm.Score scores = 2;</code>
        */
       public Builder addScores(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Score value) {
@@ -19242,7 +19242,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+       * <code>repeated .headFace_algorithm.Score scores = 2;</code>
        */
       public Builder addScores(
           headFace_algorithm.HeadFaceAlgorithmClass.Score.Builder builderForValue) {
@@ -19256,7 +19256,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+       * <code>repeated .headFace_algorithm.Score scores = 2;</code>
        */
       public Builder addScores(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Score.Builder builderForValue) {
@@ -19270,7 +19270,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+       * <code>repeated .headFace_algorithm.Score scores = 2;</code>
        */
       public Builder addAllScores(
           java.lang.Iterable<? extends headFace_algorithm.HeadFaceAlgorithmClass.Score> values) {
@@ -19285,7 +19285,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+       * <code>repeated .headFace_algorithm.Score scores = 2;</code>
        */
       public Builder clearScores() {
         if (scoresBuilder_ == null) {
@@ -19298,7 +19298,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+       * <code>repeated .headFace_algorithm.Score scores = 2;</code>
        */
       public Builder removeScores(int index) {
         if (scoresBuilder_ == null) {
@@ -19311,14 +19311,14 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+       * <code>repeated .headFace_algorithm.Score scores = 2;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Score.Builder getScoresBuilder(
           int index) {
         return getScoresFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+       * <code>repeated .headFace_algorithm.Score scores = 2;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.ScoreOrBuilder getScoresOrBuilder(
           int index) {
@@ -19328,7 +19328,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+       * <code>repeated .headFace_algorithm.Score scores = 2;</code>
        */
       public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.ScoreOrBuilder> 
            getScoresOrBuilderList() {
@@ -19339,14 +19339,14 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+       * <code>repeated .headFace_algorithm.Score scores = 2;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Score.Builder addScoresBuilder() {
         return getScoresFieldBuilder().addBuilder(
             headFace_algorithm.HeadFaceAlgorithmClass.Score.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+       * <code>repeated .headFace_algorithm.Score scores = 2;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Score.Builder addScoresBuilder(
           int index) {
@@ -19354,7 +19354,7 @@ public final class HeadFaceAlgorithmClass {
             index, headFace_algorithm.HeadFaceAlgorithmClass.Score.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Score scores = 2;</code>
+       * <code>repeated .headFace_algorithm.Score scores = 2;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Score.Builder> 
            getScoresBuilderList() {
@@ -19387,10 +19387,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.MentalScore)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.MentalScore)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.MentalScore)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.MentalScore)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.MentalScore DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.MentalScore();
@@ -19439,7 +19439,7 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface ScoreOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.Score)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.Score)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -19467,11 +19467,11 @@ public final class HeadFaceAlgorithmClass {
         getScoreBytes();
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.Score}
+   * Protobuf type {@code headFace_algorithm.Score}
    */
   public static final class Score extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.Score)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.Score)
       ScoreOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use Score.newBuilder() to construct.
@@ -19492,13 +19492,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Score_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Score_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Score_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Score_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.Score.class, headFace_algorithm.HeadFaceAlgorithmClass.Score.Builder.class);
     }
@@ -19748,21 +19748,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.Score}
+     * Protobuf type {@code headFace_algorithm.Score}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.Score)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.Score)
         headFace_algorithm.HeadFaceAlgorithmClass.ScoreOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Score_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Score_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Score_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Score_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.Score.class, headFace_algorithm.HeadFaceAlgorithmClass.Score.Builder.class);
       }
@@ -19789,7 +19789,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Score_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Score_descriptor;
       }
 
       @java.lang.Override
@@ -20087,10 +20087,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.Score)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.Score)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.Score)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.Score)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.Score DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.Score();
@@ -20139,39 +20139,39 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface EyeStrainArrayNewOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.EyeStrainArrayNew)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.EyeStrainArrayNew)
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+     * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
      */
     java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue> 
         getValuesList();
     /**
-     * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+     * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue getValues(int index);
     /**
-     * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+     * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
      */
     int getValuesCount();
     /**
-     * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+     * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
      */
     java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValueOrBuilder> 
         getValuesOrBuilderList();
     /**
-     * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+     * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValueOrBuilder getValuesOrBuilder(
         int index);
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.EyeStrainArrayNew}
+   * Protobuf type {@code headFace_algorithm.EyeStrainArrayNew}
    */
   public static final class EyeStrainArrayNew extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.EyeStrainArrayNew)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.EyeStrainArrayNew)
       EyeStrainArrayNewOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use EyeStrainArrayNew.newBuilder() to construct.
@@ -20191,13 +20191,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_EyeStrainArrayNew_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_EyeStrainArrayNew_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_EyeStrainArrayNew_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_EyeStrainArrayNew_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayNew.class, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayNew.Builder.class);
     }
@@ -20206,14 +20206,14 @@ public final class HeadFaceAlgorithmClass {
     @SuppressWarnings("serial")
     private java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue> values_;
     /**
-     * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+     * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
      */
     @java.lang.Override
     public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue> getValuesList() {
       return values_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+     * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValueOrBuilder> 
@@ -20221,21 +20221,21 @@ public final class HeadFaceAlgorithmClass {
       return values_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+     * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
      */
     @java.lang.Override
     public int getValuesCount() {
       return values_.size();
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+     * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue getValues(int index) {
       return values_.get(index);
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+     * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValueOrBuilder getValuesOrBuilder(
@@ -20403,21 +20403,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.EyeStrainArrayNew}
+     * Protobuf type {@code headFace_algorithm.EyeStrainArrayNew}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.EyeStrainArrayNew)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.EyeStrainArrayNew)
         headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayNewOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_EyeStrainArrayNew_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_EyeStrainArrayNew_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_EyeStrainArrayNew_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_EyeStrainArrayNew_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayNew.class, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayNew.Builder.class);
       }
@@ -20449,7 +20449,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_EyeStrainArrayNew_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_EyeStrainArrayNew_descriptor;
       }
 
       @java.lang.Override
@@ -20630,7 +20630,7 @@ public final class HeadFaceAlgorithmClass {
           headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue.Builder, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValueOrBuilder> valuesBuilder_;
 
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue> getValuesList() {
         if (valuesBuilder_ == null) {
@@ -20640,7 +20640,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public int getValuesCount() {
         if (valuesBuilder_ == null) {
@@ -20650,7 +20650,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue getValues(int index) {
         if (valuesBuilder_ == null) {
@@ -20660,7 +20660,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public Builder setValues(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue value) {
@@ -20677,7 +20677,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public Builder setValues(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue.Builder builderForValue) {
@@ -20691,7 +20691,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public Builder addValues(headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue value) {
         if (valuesBuilder_ == null) {
@@ -20707,7 +20707,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public Builder addValues(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue value) {
@@ -20724,7 +20724,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public Builder addValues(
           headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue.Builder builderForValue) {
@@ -20738,7 +20738,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public Builder addValues(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue.Builder builderForValue) {
@@ -20752,7 +20752,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public Builder addAllValues(
           java.lang.Iterable<? extends headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue> values) {
@@ -20767,7 +20767,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public Builder clearValues() {
         if (valuesBuilder_ == null) {
@@ -20780,7 +20780,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public Builder removeValues(int index) {
         if (valuesBuilder_ == null) {
@@ -20793,14 +20793,14 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue.Builder getValuesBuilder(
           int index) {
         return getValuesFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValueOrBuilder getValuesOrBuilder(
           int index) {
@@ -20810,7 +20810,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValueOrBuilder> 
            getValuesOrBuilderList() {
@@ -20821,14 +20821,14 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue.Builder addValuesBuilder() {
         return getValuesFieldBuilder().addBuilder(
             headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue.Builder addValuesBuilder(
           int index) {
@@ -20836,7 +20836,7 @@ public final class HeadFaceAlgorithmClass {
             index, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue.Builder> 
            getValuesBuilderList() {
@@ -20869,10 +20869,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.EyeStrainArrayNew)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.EyeStrainArrayNew)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.EyeStrainArrayNew)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.EyeStrainArrayNew)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayNew DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayNew();
@@ -20921,39 +20921,39 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface EyeStrainArrayOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.EyeStrainArray)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.EyeStrainArray)
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+     * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
      */
     java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue> 
         getValuesList();
     /**
-     * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+     * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue getValues(int index);
     /**
-     * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+     * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
      */
     int getValuesCount();
     /**
-     * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+     * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
      */
     java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValueOrBuilder> 
         getValuesOrBuilderList();
     /**
-     * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+     * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValueOrBuilder getValuesOrBuilder(
         int index);
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.EyeStrainArray}
+   * Protobuf type {@code headFace_algorithm.EyeStrainArray}
    */
   public static final class EyeStrainArray extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.EyeStrainArray)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.EyeStrainArray)
       EyeStrainArrayOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use EyeStrainArray.newBuilder() to construct.
@@ -20973,13 +20973,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_EyeStrainArray_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_EyeStrainArray_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_EyeStrainArray_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_EyeStrainArray_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArray.class, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArray.Builder.class);
     }
@@ -20988,14 +20988,14 @@ public final class HeadFaceAlgorithmClass {
     @SuppressWarnings("serial")
     private java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue> values_;
     /**
-     * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+     * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
      */
     @java.lang.Override
     public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue> getValuesList() {
       return values_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+     * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValueOrBuilder> 
@@ -21003,21 +21003,21 @@ public final class HeadFaceAlgorithmClass {
       return values_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+     * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
      */
     @java.lang.Override
     public int getValuesCount() {
       return values_.size();
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+     * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue getValues(int index) {
       return values_.get(index);
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+     * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValueOrBuilder getValuesOrBuilder(
@@ -21185,21 +21185,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.EyeStrainArray}
+     * Protobuf type {@code headFace_algorithm.EyeStrainArray}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.EyeStrainArray)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.EyeStrainArray)
         headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArrayOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_EyeStrainArray_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_EyeStrainArray_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_EyeStrainArray_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_EyeStrainArray_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArray.class, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArray.Builder.class);
       }
@@ -21231,7 +21231,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_EyeStrainArray_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_EyeStrainArray_descriptor;
       }
 
       @java.lang.Override
@@ -21412,7 +21412,7 @@ public final class HeadFaceAlgorithmClass {
           headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue.Builder, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValueOrBuilder> valuesBuilder_;
 
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue> getValuesList() {
         if (valuesBuilder_ == null) {
@@ -21422,7 +21422,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public int getValuesCount() {
         if (valuesBuilder_ == null) {
@@ -21432,7 +21432,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue getValues(int index) {
         if (valuesBuilder_ == null) {
@@ -21442,7 +21442,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public Builder setValues(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue value) {
@@ -21459,7 +21459,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public Builder setValues(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue.Builder builderForValue) {
@@ -21473,7 +21473,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public Builder addValues(headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue value) {
         if (valuesBuilder_ == null) {
@@ -21489,7 +21489,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public Builder addValues(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue value) {
@@ -21506,7 +21506,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public Builder addValues(
           headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue.Builder builderForValue) {
@@ -21520,7 +21520,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public Builder addValues(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue.Builder builderForValue) {
@@ -21534,7 +21534,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public Builder addAllValues(
           java.lang.Iterable<? extends headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue> values) {
@@ -21549,7 +21549,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public Builder clearValues() {
         if (valuesBuilder_ == null) {
@@ -21562,7 +21562,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public Builder removeValues(int index) {
         if (valuesBuilder_ == null) {
@@ -21575,14 +21575,14 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue.Builder getValuesBuilder(
           int index) {
         return getValuesFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValueOrBuilder getValuesOrBuilder(
           int index) {
@@ -21592,7 +21592,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValueOrBuilder> 
            getValuesOrBuilderList() {
@@ -21603,14 +21603,14 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue.Builder addValuesBuilder() {
         return getValuesFieldBuilder().addBuilder(
             headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue.Builder addValuesBuilder(
           int index) {
@@ -21618,7 +21618,7 @@ public final class HeadFaceAlgorithmClass {
             index, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.EyeStrainValue values = 1;</code>
+       * <code>repeated .headFace_algorithm.EyeStrainValue values = 1;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue.Builder> 
            getValuesBuilderList() {
@@ -21651,10 +21651,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.EyeStrainArray)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.EyeStrainArray)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.EyeStrainArray)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.EyeStrainArray)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArray DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainArray();
@@ -21703,7 +21703,7 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface EyeStrainValueOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.EyeStrainValue)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.EyeStrainValue)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -21731,11 +21731,11 @@ public final class HeadFaceAlgorithmClass {
         getValueBytes();
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.EyeStrainValue}
+   * Protobuf type {@code headFace_algorithm.EyeStrainValue}
    */
   public static final class EyeStrainValue extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.EyeStrainValue)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.EyeStrainValue)
       EyeStrainValueOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use EyeStrainValue.newBuilder() to construct.
@@ -21756,13 +21756,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_EyeStrainValue_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_EyeStrainValue_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_EyeStrainValue_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_EyeStrainValue_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue.class, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue.Builder.class);
     }
@@ -22012,21 +22012,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.EyeStrainValue}
+     * Protobuf type {@code headFace_algorithm.EyeStrainValue}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.EyeStrainValue)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.EyeStrainValue)
         headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValueOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_EyeStrainValue_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_EyeStrainValue_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_EyeStrainValue_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_EyeStrainValue_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue.class, headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue.Builder.class);
       }
@@ -22053,7 +22053,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_EyeStrainValue_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_EyeStrainValue_descriptor;
       }
 
       @java.lang.Override
@@ -22351,10 +22351,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.EyeStrainValue)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.EyeStrainValue)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.EyeStrainValue)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.EyeStrainValue)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.EyeStrainValue();
@@ -22403,87 +22403,87 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface FaceFeatureArrayOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.FaceFeatureArray)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.FaceFeatureArray)
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+     * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
      */
     java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Pressure> 
         getPressureList();
     /**
-     * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+     * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.Pressure getPressure(int index);
     /**
-     * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+     * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
      */
     int getPressureCount();
     /**
-     * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+     * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
      */
     java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.PressureOrBuilder> 
         getPressureOrBuilderList();
     /**
-     * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+     * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.PressureOrBuilder getPressureOrBuilder(
         int index);
 
     /**
-     * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+     * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
      */
     java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Sleep> 
         getSleepList();
     /**
-     * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+     * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.Sleep getSleep(int index);
     /**
-     * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+     * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
      */
     int getSleepCount();
     /**
-     * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+     * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
      */
     java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.SleepOrBuilder> 
         getSleepOrBuilderList();
     /**
-     * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+     * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.SleepOrBuilder getSleepOrBuilder(
         int index);
 
     /**
-     * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+     * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
      */
     java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Depression> 
         getDepressionList();
     /**
-     * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+     * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.Depression getDepression(int index);
     /**
-     * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+     * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
      */
     int getDepressionCount();
     /**
-     * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+     * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
      */
     java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.DepressionOrBuilder> 
         getDepressionOrBuilderList();
     /**
-     * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+     * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.DepressionOrBuilder getDepressionOrBuilder(
         int index);
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.FaceFeatureArray}
+   * Protobuf type {@code headFace_algorithm.FaceFeatureArray}
    */
   public static final class FaceFeatureArray extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.FaceFeatureArray)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.FaceFeatureArray)
       FaceFeatureArrayOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use FaceFeatureArray.newBuilder() to construct.
@@ -22505,13 +22505,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_FaceFeatureArray_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_FaceFeatureArray_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_FaceFeatureArray_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_FaceFeatureArray_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.FaceFeatureArray.class, headFace_algorithm.HeadFaceAlgorithmClass.FaceFeatureArray.Builder.class);
     }
@@ -22520,14 +22520,14 @@ public final class HeadFaceAlgorithmClass {
     @SuppressWarnings("serial")
     private java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Pressure> pressure_;
     /**
-     * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+     * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
      */
     @java.lang.Override
     public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Pressure> getPressureList() {
       return pressure_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+     * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.PressureOrBuilder> 
@@ -22535,21 +22535,21 @@ public final class HeadFaceAlgorithmClass {
       return pressure_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+     * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
      */
     @java.lang.Override
     public int getPressureCount() {
       return pressure_.size();
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+     * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.Pressure getPressure(int index) {
       return pressure_.get(index);
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+     * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.PressureOrBuilder getPressureOrBuilder(
@@ -22561,14 +22561,14 @@ public final class HeadFaceAlgorithmClass {
     @SuppressWarnings("serial")
     private java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Sleep> sleep_;
     /**
-     * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+     * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
      */
     @java.lang.Override
     public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Sleep> getSleepList() {
       return sleep_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+     * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
      */
     @java.lang.Override
     public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.SleepOrBuilder> 
@@ -22576,21 +22576,21 @@ public final class HeadFaceAlgorithmClass {
       return sleep_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+     * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
      */
     @java.lang.Override
     public int getSleepCount() {
       return sleep_.size();
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+     * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.Sleep getSleep(int index) {
       return sleep_.get(index);
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+     * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.SleepOrBuilder getSleepOrBuilder(
@@ -22602,14 +22602,14 @@ public final class HeadFaceAlgorithmClass {
     @SuppressWarnings("serial")
     private java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Depression> depression_;
     /**
-     * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+     * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
      */
     @java.lang.Override
     public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Depression> getDepressionList() {
       return depression_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+     * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
      */
     @java.lang.Override
     public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.DepressionOrBuilder> 
@@ -22617,21 +22617,21 @@ public final class HeadFaceAlgorithmClass {
       return depression_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+     * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
      */
     @java.lang.Override
     public int getDepressionCount() {
       return depression_.size();
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+     * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.Depression getDepression(int index) {
       return depression_.get(index);
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+     * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.DepressionOrBuilder getDepressionOrBuilder(
@@ -22825,21 +22825,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.FaceFeatureArray}
+     * Protobuf type {@code headFace_algorithm.FaceFeatureArray}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.FaceFeatureArray)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.FaceFeatureArray)
         headFace_algorithm.HeadFaceAlgorithmClass.FaceFeatureArrayOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_FaceFeatureArray_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_FaceFeatureArray_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_FaceFeatureArray_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_FaceFeatureArray_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.FaceFeatureArray.class, headFace_algorithm.HeadFaceAlgorithmClass.FaceFeatureArray.Builder.class);
       }
@@ -22885,7 +22885,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_FaceFeatureArray_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_FaceFeatureArray_descriptor;
       }
 
       @java.lang.Override
@@ -23162,7 +23162,7 @@ public final class HeadFaceAlgorithmClass {
           headFace_algorithm.HeadFaceAlgorithmClass.Pressure, headFace_algorithm.HeadFaceAlgorithmClass.Pressure.Builder, headFace_algorithm.HeadFaceAlgorithmClass.PressureOrBuilder> pressureBuilder_;
 
       /**
-       * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+       * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Pressure> getPressureList() {
         if (pressureBuilder_ == null) {
@@ -23172,7 +23172,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+       * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
        */
       public int getPressureCount() {
         if (pressureBuilder_ == null) {
@@ -23182,7 +23182,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+       * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Pressure getPressure(int index) {
         if (pressureBuilder_ == null) {
@@ -23192,7 +23192,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+       * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
        */
       public Builder setPressure(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Pressure value) {
@@ -23209,7 +23209,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+       * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
        */
       public Builder setPressure(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Pressure.Builder builderForValue) {
@@ -23223,7 +23223,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+       * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
        */
       public Builder addPressure(headFace_algorithm.HeadFaceAlgorithmClass.Pressure value) {
         if (pressureBuilder_ == null) {
@@ -23239,7 +23239,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+       * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
        */
       public Builder addPressure(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Pressure value) {
@@ -23256,7 +23256,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+       * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
        */
       public Builder addPressure(
           headFace_algorithm.HeadFaceAlgorithmClass.Pressure.Builder builderForValue) {
@@ -23270,7 +23270,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+       * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
        */
       public Builder addPressure(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Pressure.Builder builderForValue) {
@@ -23284,7 +23284,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+       * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
        */
       public Builder addAllPressure(
           java.lang.Iterable<? extends headFace_algorithm.HeadFaceAlgorithmClass.Pressure> values) {
@@ -23299,7 +23299,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+       * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
        */
       public Builder clearPressure() {
         if (pressureBuilder_ == null) {
@@ -23312,7 +23312,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+       * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
        */
       public Builder removePressure(int index) {
         if (pressureBuilder_ == null) {
@@ -23325,14 +23325,14 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+       * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Pressure.Builder getPressureBuilder(
           int index) {
         return getPressureFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+       * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.PressureOrBuilder getPressureOrBuilder(
           int index) {
@@ -23342,7 +23342,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+       * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
        */
       public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.PressureOrBuilder> 
            getPressureOrBuilderList() {
@@ -23353,14 +23353,14 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+       * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Pressure.Builder addPressureBuilder() {
         return getPressureFieldBuilder().addBuilder(
             headFace_algorithm.HeadFaceAlgorithmClass.Pressure.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+       * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Pressure.Builder addPressureBuilder(
           int index) {
@@ -23368,7 +23368,7 @@ public final class HeadFaceAlgorithmClass {
             index, headFace_algorithm.HeadFaceAlgorithmClass.Pressure.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Pressure pressure = 1;</code>
+       * <code>repeated .headFace_algorithm.Pressure pressure = 1;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Pressure.Builder> 
            getPressureBuilderList() {
@@ -23402,7 +23402,7 @@ public final class HeadFaceAlgorithmClass {
           headFace_algorithm.HeadFaceAlgorithmClass.Sleep, headFace_algorithm.HeadFaceAlgorithmClass.Sleep.Builder, headFace_algorithm.HeadFaceAlgorithmClass.SleepOrBuilder> sleepBuilder_;
 
       /**
-       * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+       * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Sleep> getSleepList() {
         if (sleepBuilder_ == null) {
@@ -23412,7 +23412,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+       * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
        */
       public int getSleepCount() {
         if (sleepBuilder_ == null) {
@@ -23422,7 +23422,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+       * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Sleep getSleep(int index) {
         if (sleepBuilder_ == null) {
@@ -23432,7 +23432,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+       * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
        */
       public Builder setSleep(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Sleep value) {
@@ -23449,7 +23449,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+       * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
        */
       public Builder setSleep(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Sleep.Builder builderForValue) {
@@ -23463,7 +23463,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+       * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
        */
       public Builder addSleep(headFace_algorithm.HeadFaceAlgorithmClass.Sleep value) {
         if (sleepBuilder_ == null) {
@@ -23479,7 +23479,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+       * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
        */
       public Builder addSleep(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Sleep value) {
@@ -23496,7 +23496,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+       * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
        */
       public Builder addSleep(
           headFace_algorithm.HeadFaceAlgorithmClass.Sleep.Builder builderForValue) {
@@ -23510,7 +23510,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+       * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
        */
       public Builder addSleep(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Sleep.Builder builderForValue) {
@@ -23524,7 +23524,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+       * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
        */
       public Builder addAllSleep(
           java.lang.Iterable<? extends headFace_algorithm.HeadFaceAlgorithmClass.Sleep> values) {
@@ -23539,7 +23539,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+       * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
        */
       public Builder clearSleep() {
         if (sleepBuilder_ == null) {
@@ -23552,7 +23552,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+       * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
        */
       public Builder removeSleep(int index) {
         if (sleepBuilder_ == null) {
@@ -23565,14 +23565,14 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+       * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Sleep.Builder getSleepBuilder(
           int index) {
         return getSleepFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+       * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.SleepOrBuilder getSleepOrBuilder(
           int index) {
@@ -23582,7 +23582,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+       * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
        */
       public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.SleepOrBuilder> 
            getSleepOrBuilderList() {
@@ -23593,14 +23593,14 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+       * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Sleep.Builder addSleepBuilder() {
         return getSleepFieldBuilder().addBuilder(
             headFace_algorithm.HeadFaceAlgorithmClass.Sleep.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+       * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Sleep.Builder addSleepBuilder(
           int index) {
@@ -23608,7 +23608,7 @@ public final class HeadFaceAlgorithmClass {
             index, headFace_algorithm.HeadFaceAlgorithmClass.Sleep.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Sleep sleep = 2;</code>
+       * <code>repeated .headFace_algorithm.Sleep sleep = 2;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Sleep.Builder> 
            getSleepBuilderList() {
@@ -23642,7 +23642,7 @@ public final class HeadFaceAlgorithmClass {
           headFace_algorithm.HeadFaceAlgorithmClass.Depression, headFace_algorithm.HeadFaceAlgorithmClass.Depression.Builder, headFace_algorithm.HeadFaceAlgorithmClass.DepressionOrBuilder> depressionBuilder_;
 
       /**
-       * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+       * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Depression> getDepressionList() {
         if (depressionBuilder_ == null) {
@@ -23652,7 +23652,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+       * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
        */
       public int getDepressionCount() {
         if (depressionBuilder_ == null) {
@@ -23662,7 +23662,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+       * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Depression getDepression(int index) {
         if (depressionBuilder_ == null) {
@@ -23672,7 +23672,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+       * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
        */
       public Builder setDepression(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Depression value) {
@@ -23689,7 +23689,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+       * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
        */
       public Builder setDepression(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Depression.Builder builderForValue) {
@@ -23703,7 +23703,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+       * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
        */
       public Builder addDepression(headFace_algorithm.HeadFaceAlgorithmClass.Depression value) {
         if (depressionBuilder_ == null) {
@@ -23719,7 +23719,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+       * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
        */
       public Builder addDepression(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Depression value) {
@@ -23736,7 +23736,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+       * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
        */
       public Builder addDepression(
           headFace_algorithm.HeadFaceAlgorithmClass.Depression.Builder builderForValue) {
@@ -23750,7 +23750,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+       * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
        */
       public Builder addDepression(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Depression.Builder builderForValue) {
@@ -23764,7 +23764,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+       * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
        */
       public Builder addAllDepression(
           java.lang.Iterable<? extends headFace_algorithm.HeadFaceAlgorithmClass.Depression> values) {
@@ -23779,7 +23779,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+       * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
        */
       public Builder clearDepression() {
         if (depressionBuilder_ == null) {
@@ -23792,7 +23792,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+       * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
        */
       public Builder removeDepression(int index) {
         if (depressionBuilder_ == null) {
@@ -23805,14 +23805,14 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+       * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Depression.Builder getDepressionBuilder(
           int index) {
         return getDepressionFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+       * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.DepressionOrBuilder getDepressionOrBuilder(
           int index) {
@@ -23822,7 +23822,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+       * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
        */
       public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.DepressionOrBuilder> 
            getDepressionOrBuilderList() {
@@ -23833,14 +23833,14 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+       * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Depression.Builder addDepressionBuilder() {
         return getDepressionFieldBuilder().addBuilder(
             headFace_algorithm.HeadFaceAlgorithmClass.Depression.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+       * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Depression.Builder addDepressionBuilder(
           int index) {
@@ -23848,7 +23848,7 @@ public final class HeadFaceAlgorithmClass {
             index, headFace_algorithm.HeadFaceAlgorithmClass.Depression.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Depression depression = 3;</code>
+       * <code>repeated .headFace_algorithm.Depression depression = 3;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Depression.Builder> 
            getDepressionBuilderList() {
@@ -23881,10 +23881,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.FaceFeatureArray)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.FaceFeatureArray)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.FaceFeatureArray)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.FaceFeatureArray)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.FaceFeatureArray DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.FaceFeatureArray();
@@ -23933,7 +23933,7 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface PressureOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.Pressure)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.Pressure)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -23961,11 +23961,11 @@ public final class HeadFaceAlgorithmClass {
         getValueBytes();
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.Pressure}
+   * Protobuf type {@code headFace_algorithm.Pressure}
    */
   public static final class Pressure extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.Pressure)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.Pressure)
       PressureOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use Pressure.newBuilder() to construct.
@@ -23986,13 +23986,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Pressure_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Pressure_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Pressure_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Pressure_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.Pressure.class, headFace_algorithm.HeadFaceAlgorithmClass.Pressure.Builder.class);
     }
@@ -24242,21 +24242,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.Pressure}
+     * Protobuf type {@code headFace_algorithm.Pressure}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.Pressure)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.Pressure)
         headFace_algorithm.HeadFaceAlgorithmClass.PressureOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Pressure_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Pressure_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Pressure_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Pressure_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.Pressure.class, headFace_algorithm.HeadFaceAlgorithmClass.Pressure.Builder.class);
       }
@@ -24283,7 +24283,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Pressure_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Pressure_descriptor;
       }
 
       @java.lang.Override
@@ -24581,10 +24581,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.Pressure)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.Pressure)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.Pressure)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.Pressure)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.Pressure DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.Pressure();
@@ -24633,7 +24633,7 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface SleepOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.Sleep)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.Sleep)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -24661,11 +24661,11 @@ public final class HeadFaceAlgorithmClass {
         getValueBytes();
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.Sleep}
+   * Protobuf type {@code headFace_algorithm.Sleep}
    */
   public static final class Sleep extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.Sleep)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.Sleep)
       SleepOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use Sleep.newBuilder() to construct.
@@ -24686,13 +24686,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Sleep_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Sleep_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Sleep_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Sleep_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.Sleep.class, headFace_algorithm.HeadFaceAlgorithmClass.Sleep.Builder.class);
     }
@@ -24942,21 +24942,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.Sleep}
+     * Protobuf type {@code headFace_algorithm.Sleep}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.Sleep)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.Sleep)
         headFace_algorithm.HeadFaceAlgorithmClass.SleepOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Sleep_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Sleep_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Sleep_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Sleep_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.Sleep.class, headFace_algorithm.HeadFaceAlgorithmClass.Sleep.Builder.class);
       }
@@ -24983,7 +24983,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Sleep_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Sleep_descriptor;
       }
 
       @java.lang.Override
@@ -25281,10 +25281,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.Sleep)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.Sleep)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.Sleep)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.Sleep)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.Sleep DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.Sleep();
@@ -25333,7 +25333,7 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface DepressionOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.Depression)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.Depression)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -25361,11 +25361,11 @@ public final class HeadFaceAlgorithmClass {
         getValueBytes();
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.Depression}
+   * Protobuf type {@code headFace_algorithm.Depression}
    */
   public static final class Depression extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.Depression)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.Depression)
       DepressionOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use Depression.newBuilder() to construct.
@@ -25386,13 +25386,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Depression_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Depression_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Depression_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Depression_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.Depression.class, headFace_algorithm.HeadFaceAlgorithmClass.Depression.Builder.class);
     }
@@ -25642,21 +25642,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.Depression}
+     * Protobuf type {@code headFace_algorithm.Depression}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.Depression)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.Depression)
         headFace_algorithm.HeadFaceAlgorithmClass.DepressionOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Depression_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Depression_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Depression_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Depression_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.Depression.class, headFace_algorithm.HeadFaceAlgorithmClass.Depression.Builder.class);
       }
@@ -25683,7 +25683,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Depression_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Depression_descriptor;
       }
 
       @java.lang.Override
@@ -25981,10 +25981,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.Depression)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.Depression)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.Depression)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.Depression)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.Depression DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.Depression();
@@ -26033,39 +26033,39 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface MentalHealthOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.MentalHealth)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.MentalHealth)
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+     * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
      */
     java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Chart> 
         getChartsList();
     /**
-     * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+     * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.Chart getCharts(int index);
     /**
-     * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+     * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
      */
     int getChartsCount();
     /**
-     * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+     * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
      */
     java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.ChartOrBuilder> 
         getChartsOrBuilderList();
     /**
-     * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+     * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
      */
     headFace_algorithm.HeadFaceAlgorithmClass.ChartOrBuilder getChartsOrBuilder(
         int index);
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.MentalHealth}
+   * Protobuf type {@code headFace_algorithm.MentalHealth}
    */
   public static final class MentalHealth extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.MentalHealth)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.MentalHealth)
       MentalHealthOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use MentalHealth.newBuilder() to construct.
@@ -26085,13 +26085,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_MentalHealth_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_MentalHealth_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_MentalHealth_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_MentalHealth_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.MentalHealth.class, headFace_algorithm.HeadFaceAlgorithmClass.MentalHealth.Builder.class);
     }
@@ -26100,14 +26100,14 @@ public final class HeadFaceAlgorithmClass {
     @SuppressWarnings("serial")
     private java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Chart> charts_;
     /**
-     * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+     * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
      */
     @java.lang.Override
     public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Chart> getChartsList() {
       return charts_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+     * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.ChartOrBuilder> 
@@ -26115,21 +26115,21 @@ public final class HeadFaceAlgorithmClass {
       return charts_;
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+     * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
      */
     @java.lang.Override
     public int getChartsCount() {
       return charts_.size();
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+     * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.Chart getCharts(int index) {
       return charts_.get(index);
     }
     /**
-     * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+     * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
      */
     @java.lang.Override
     public headFace_algorithm.HeadFaceAlgorithmClass.ChartOrBuilder getChartsOrBuilder(
@@ -26297,21 +26297,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.MentalHealth}
+     * Protobuf type {@code headFace_algorithm.MentalHealth}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.MentalHealth)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.MentalHealth)
         headFace_algorithm.HeadFaceAlgorithmClass.MentalHealthOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_MentalHealth_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_MentalHealth_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_MentalHealth_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_MentalHealth_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.MentalHealth.class, headFace_algorithm.HeadFaceAlgorithmClass.MentalHealth.Builder.class);
       }
@@ -26343,7 +26343,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_MentalHealth_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_MentalHealth_descriptor;
       }
 
       @java.lang.Override
@@ -26524,7 +26524,7 @@ public final class HeadFaceAlgorithmClass {
           headFace_algorithm.HeadFaceAlgorithmClass.Chart, headFace_algorithm.HeadFaceAlgorithmClass.Chart.Builder, headFace_algorithm.HeadFaceAlgorithmClass.ChartOrBuilder> chartsBuilder_;
 
       /**
-       * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+       * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Chart> getChartsList() {
         if (chartsBuilder_ == null) {
@@ -26534,7 +26534,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+       * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
        */
       public int getChartsCount() {
         if (chartsBuilder_ == null) {
@@ -26544,7 +26544,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+       * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Chart getCharts(int index) {
         if (chartsBuilder_ == null) {
@@ -26554,7 +26554,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+       * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
        */
       public Builder setCharts(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Chart value) {
@@ -26571,7 +26571,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+       * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
        */
       public Builder setCharts(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Chart.Builder builderForValue) {
@@ -26585,7 +26585,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+       * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
        */
       public Builder addCharts(headFace_algorithm.HeadFaceAlgorithmClass.Chart value) {
         if (chartsBuilder_ == null) {
@@ -26601,7 +26601,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+       * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
        */
       public Builder addCharts(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Chart value) {
@@ -26618,7 +26618,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+       * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
        */
       public Builder addCharts(
           headFace_algorithm.HeadFaceAlgorithmClass.Chart.Builder builderForValue) {
@@ -26632,7 +26632,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+       * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
        */
       public Builder addCharts(
           int index, headFace_algorithm.HeadFaceAlgorithmClass.Chart.Builder builderForValue) {
@@ -26646,7 +26646,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+       * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
        */
       public Builder addAllCharts(
           java.lang.Iterable<? extends headFace_algorithm.HeadFaceAlgorithmClass.Chart> values) {
@@ -26661,7 +26661,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+       * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
        */
       public Builder clearCharts() {
         if (chartsBuilder_ == null) {
@@ -26674,7 +26674,7 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+       * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
        */
       public Builder removeCharts(int index) {
         if (chartsBuilder_ == null) {
@@ -26687,14 +26687,14 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+       * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Chart.Builder getChartsBuilder(
           int index) {
         return getChartsFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+       * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.ChartOrBuilder getChartsOrBuilder(
           int index) {
@@ -26704,7 +26704,7 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+       * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
        */
       public java.util.List<? extends headFace_algorithm.HeadFaceAlgorithmClass.ChartOrBuilder> 
            getChartsOrBuilderList() {
@@ -26715,14 +26715,14 @@ public final class HeadFaceAlgorithmClass {
         }
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+       * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Chart.Builder addChartsBuilder() {
         return getChartsFieldBuilder().addBuilder(
             headFace_algorithm.HeadFaceAlgorithmClass.Chart.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+       * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
        */
       public headFace_algorithm.HeadFaceAlgorithmClass.Chart.Builder addChartsBuilder(
           int index) {
@@ -26730,7 +26730,7 @@ public final class HeadFaceAlgorithmClass {
             index, headFace_algorithm.HeadFaceAlgorithmClass.Chart.getDefaultInstance());
       }
       /**
-       * <code>repeated .infrared_v2_algorithm.Chart charts = 1;</code>
+       * <code>repeated .headFace_algorithm.Chart charts = 1;</code>
        */
       public java.util.List<headFace_algorithm.HeadFaceAlgorithmClass.Chart.Builder> 
            getChartsBuilderList() {
@@ -26763,10 +26763,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.MentalHealth)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.MentalHealth)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.MentalHealth)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.MentalHealth)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.MentalHealth DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.MentalHealth();
@@ -26815,7 +26815,7 @@ public final class HeadFaceAlgorithmClass {
   }
 
   public interface ChartOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:infrared_v2_algorithm.Chart)
+      // @@protoc_insertion_point(interface_extends:headFace_algorithm.Chart)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -26843,11 +26843,11 @@ public final class HeadFaceAlgorithmClass {
         getPsychologyScoreBytes();
   }
   /**
-   * Protobuf type {@code infrared_v2_algorithm.Chart}
+   * Protobuf type {@code headFace_algorithm.Chart}
    */
   public static final class Chart extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:infrared_v2_algorithm.Chart)
+      // @@protoc_insertion_point(message_implements:headFace_algorithm.Chart)
       ChartOrBuilder {
   private static final long serialVersionUID = 0L;
     // Use Chart.newBuilder() to construct.
@@ -26868,13 +26868,13 @@ public final class HeadFaceAlgorithmClass {
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Chart_descriptor;
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Chart_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Chart_fieldAccessorTable
+      return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Chart_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               headFace_algorithm.HeadFaceAlgorithmClass.Chart.class, headFace_algorithm.HeadFaceAlgorithmClass.Chart.Builder.class);
     }
@@ -27124,21 +27124,21 @@ public final class HeadFaceAlgorithmClass {
       return builder;
     }
     /**
-     * Protobuf type {@code infrared_v2_algorithm.Chart}
+     * Protobuf type {@code headFace_algorithm.Chart}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:infrared_v2_algorithm.Chart)
+        // @@protoc_insertion_point(builder_implements:headFace_algorithm.Chart)
         headFace_algorithm.HeadFaceAlgorithmClass.ChartOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Chart_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Chart_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Chart_fieldAccessorTable
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Chart_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
                 headFace_algorithm.HeadFaceAlgorithmClass.Chart.class, headFace_algorithm.HeadFaceAlgorithmClass.Chart.Builder.class);
       }
@@ -27165,7 +27165,7 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_infrared_v2_algorithm_Chart_descriptor;
+        return headFace_algorithm.HeadFaceAlgorithmClass.internal_static_headFace_algorithm_Chart_descriptor;
       }
 
       @java.lang.Override
@@ -27463,10 +27463,10 @@ public final class HeadFaceAlgorithmClass {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:infrared_v2_algorithm.Chart)
+      // @@protoc_insertion_point(builder_scope:headFace_algorithm.Chart)
     }
 
-    // @@protoc_insertion_point(class_scope:infrared_v2_algorithm.Chart)
+    // @@protoc_insertion_point(class_scope:headFace_algorithm.Chart)
     private static final headFace_algorithm.HeadFaceAlgorithmClass.Chart DEFAULT_INSTANCE;
     static {
       DEFAULT_INSTANCE = new headFace_algorithm.HeadFaceAlgorithmClass.Chart();
@@ -27515,140 +27515,140 @@ public final class HeadFaceAlgorithmClass {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_HeadFaceAlgorithmResponse_descriptor;
+    internal_static_headFace_algorithm_HeadFaceAlgorithmResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_HeadFaceAlgorithmResponse_fieldAccessorTable;
+      internal_static_headFace_algorithm_HeadFaceAlgorithmResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_HeadFaceAlgorithmData_descriptor;
+    internal_static_headFace_algorithm_HeadFaceAlgorithmData_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_HeadFaceAlgorithmData_fieldAccessorTable;
+      internal_static_headFace_algorithm_HeadFaceAlgorithmData_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_HeadFaceAlgorithmResult_descriptor;
+    internal_static_headFace_algorithm_HeadFaceAlgorithmResult_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_HeadFaceAlgorithmResult_fieldAccessorTable;
+      internal_static_headFace_algorithm_HeadFaceAlgorithmResult_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_Jkjy_descriptor;
+    internal_static_headFace_algorithm_Jkjy_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_Jkjy_fieldAccessorTable;
+      internal_static_headFace_algorithm_Jkjy_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_Psychological_descriptor;
+    internal_static_headFace_algorithm_Psychological_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_Psychological_fieldAccessorTable;
+      internal_static_headFace_algorithm_Psychological_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_Mood_descriptor;
+    internal_static_headFace_algorithm_Mood_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_Mood_fieldAccessorTable;
+      internal_static_headFace_algorithm_Mood_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_Recipe_descriptor;
+    internal_static_headFace_algorithm_Recipe_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_Recipe_fieldAccessorTable;
+      internal_static_headFace_algorithm_Recipe_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_DietRecommendation_descriptor;
+    internal_static_headFace_algorithm_DietRecommendation_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_DietRecommendation_fieldAccessorTable;
+      internal_static_headFace_algorithm_DietRecommendation_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_MovementDTOList_descriptor;
+    internal_static_headFace_algorithm_MovementDTOList_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_MovementDTOList_fieldAccessorTable;
+      internal_static_headFace_algorithm_MovementDTOList_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_Constitution_descriptor;
+    internal_static_headFace_algorithm_Constitution_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_Constitution_fieldAccessorTable;
+      internal_static_headFace_algorithm_Constitution_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_Syndrome_descriptor;
+    internal_static_headFace_algorithm_Syndrome_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_Syndrome_fieldAccessorTable;
+      internal_static_headFace_algorithm_Syndrome_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_Disease_descriptor;
+    internal_static_headFace_algorithm_Disease_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_Disease_fieldAccessorTable;
+      internal_static_headFace_algorithm_Disease_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_MaskArray_descriptor;
+    internal_static_headFace_algorithm_MaskArray_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_MaskArray_fieldAccessorTable;
+      internal_static_headFace_algorithm_MaskArray_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_Region_descriptor;
+    internal_static_headFace_algorithm_Region_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_Region_fieldAccessorTable;
+      internal_static_headFace_algorithm_Region_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_PointArray_descriptor;
+    internal_static_headFace_algorithm_PointArray_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_PointArray_fieldAccessorTable;
+      internal_static_headFace_algorithm_PointArray_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_Point_descriptor;
+    internal_static_headFace_algorithm_Point_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_Point_fieldAccessorTable;
+      internal_static_headFace_algorithm_Point_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_MentalScore_descriptor;
+    internal_static_headFace_algorithm_MentalScore_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_MentalScore_fieldAccessorTable;
+      internal_static_headFace_algorithm_MentalScore_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_Score_descriptor;
+    internal_static_headFace_algorithm_Score_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_Score_fieldAccessorTable;
+      internal_static_headFace_algorithm_Score_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_EyeStrainArrayNew_descriptor;
+    internal_static_headFace_algorithm_EyeStrainArrayNew_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_EyeStrainArrayNew_fieldAccessorTable;
+      internal_static_headFace_algorithm_EyeStrainArrayNew_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_EyeStrainArray_descriptor;
+    internal_static_headFace_algorithm_EyeStrainArray_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_EyeStrainArray_fieldAccessorTable;
+      internal_static_headFace_algorithm_EyeStrainArray_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_EyeStrainValue_descriptor;
+    internal_static_headFace_algorithm_EyeStrainValue_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_EyeStrainValue_fieldAccessorTable;
+      internal_static_headFace_algorithm_EyeStrainValue_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_FaceFeatureArray_descriptor;
+    internal_static_headFace_algorithm_FaceFeatureArray_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_FaceFeatureArray_fieldAccessorTable;
+      internal_static_headFace_algorithm_FaceFeatureArray_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_Pressure_descriptor;
+    internal_static_headFace_algorithm_Pressure_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_Pressure_fieldAccessorTable;
+      internal_static_headFace_algorithm_Pressure_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_Sleep_descriptor;
+    internal_static_headFace_algorithm_Sleep_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_Sleep_fieldAccessorTable;
+      internal_static_headFace_algorithm_Sleep_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_Depression_descriptor;
+    internal_static_headFace_algorithm_Depression_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_Depression_fieldAccessorTable;
+      internal_static_headFace_algorithm_Depression_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_MentalHealth_descriptor;
+    internal_static_headFace_algorithm_MentalHealth_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_MentalHealth_fieldAccessorTable;
+      internal_static_headFace_algorithm_MentalHealth_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_infrared_v2_algorithm_Chart_descriptor;
+    internal_static_headFace_algorithm_Chart_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_infrared_v2_algorithm_Chart_fieldAccessorTable;
+      internal_static_headFace_algorithm_Chart_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -27659,247 +27659,245 @@ public final class HeadFaceAlgorithmClass {
   static {
     java.lang.String[] descriptorData = {
       "\n0algo/headFace_algorithm/headFace_algor" +
-      "ithm.proto\022\025infrared_v2_algorithm\"\201\001\n\031He" +
-      "adFaceAlgorithmResponse\022\014\n\004code\030\001 \001(\003\022\013\n" +
-      "\003msg\030\002 \001(\t\022\r\n\005msgId\030\003 \001(\t\022:\n\004data\030\004 \001(\0132" +
-      ",.infrared_v2_algorithm.HeadFaceAlgorith" +
-      "mData\"\321\004\n\025HeadFaceAlgorithmData\022\022\n\nreque" +
-      "st_id\030\001 \001(\t\022\020\n\010check_id\030\002 \001(\t\022\024\n\014algo_ve" +
-      "rsion\030\003 \001(\t\022\r\n\005score\030\004 \001(\003\022>\n\006result\030\005 \001" +
-      "(\0132..infrared_v2_algorithm.HeadFaceAlgor" +
-      "ithmResult\0224\n\nmask_array\030\006 \003(\0132 .infrare" +
-      "d_v2_algorithm.MaskArray\0226\n\013point_array\030" +
-      "\007 \003(\0132!.infrared_v2_algorithm.PointArray" +
-      "\0228\n\014mental_score\030\010 \003(\0132\".infrared_v2_alg" +
-      "orithm.MentalScore\022E\n\023eyestrain_array_ne" +
-      "w\030\t \001(\0132(.infrared_v2_algorithm.EyeStrai" +
-      "nArrayNew\022>\n\017eyestrain_array\030\n \001(\0132%.inf" +
-      "rared_v2_algorithm.EyeStrainArray\022B\n\021fac" +
-      "efeature_array\030\013 \001(\0132\'.infrared_v2_algor" +
-      "ithm.FaceFeatureArray\022:\n\rmental_health\030\014" +
-      " \001(\0132#.infrared_v2_algorithm.MentalHealt" +
-      "h\"\343\001\n\027HeadFaceAlgorithmResult\022)\n\004jkjy\030\001 " +
-      "\001(\0132\033.infrared_v2_algorithm.Jkjy\0229\n\014cons" +
-      "titution\030\002 \003(\0132#.infrared_v2_algorithm.C" +
-      "onstitution\0221\n\010syndrome\030\003 \003(\0132\037.infrared" +
-      "_v2_algorithm.Syndrome\022/\n\007disease\030\004 \003(\0132" +
-      "\036.infrared_v2_algorithm.Disease\"\251\002\n\004Jkjy" +
-      "\022;\n\rpsychological\030\001 \001(\0132$.infrared_v2_al" +
-      "gorithm.Psychological\022)\n\004mood\030\002 \001(\0132\033.in" +
-      "frared_v2_algorithm.Mood\0221\n\nrecipeList\030\003" +
-      " \003(\0132\035.infrared_v2_algorithm.Recipe\022E\n\022d" +
-      "ietRecommendation\030\004 \001(\0132).infrared_v2_al" +
-      "gorithm.DietRecommendation\022?\n\017movementDT" +
-      "OList\030\005 \003(\0132&.infrared_v2_algorithm.Move" +
-      "mentDTOList\"2\n\rPsychological\022\014\n\004name\030\001 \001" +
-      "(\t\022\023\n\013description\030\002 \001(\t\"\024\n\004Mood\022\014\n\004mood\030" +
-      "\001 \001(\t\"R\n\006Recipe\022\014\n\004name\030\001 \001(\t\022\017\n\007formula" +
-      "\030\002 \001(\t\022\021\n\trecommend\030\003 \001(\t\022\026\n\016productionS" +
-      "tep\030\004 \001(\t\"@\n\022DietRecommendation\022\021\n\tdaily" +
-      "Food\030\001 \003(\t\022\027\n\017medicineAndFood\030\002 \003(\t\"I\n\017M" +
-      "ovementDTOList\022\014\n\004name\030\001 \001(\t\022\023\n\013descript" +
-      "ion\030\002 \001(\t\022\023\n\013prohibition\030\003 \001(\t\"<\n\014Consti" +
-      "tution\022\014\n\004name\030\001 \001(\t\022\017\n\007GB_code\030\002 \001(\t\022\r\n" +
-      "\005score\030\003 \001(\t\"8\n\010Syndrome\022\014\n\004name\030\001 \001(\t\022\017" +
-      "\n\007gb_code\030\002 \001(\t\022\r\n\005score\030\003 \001(\t\"(\n\007Diseas" +
-      "e\022\014\n\004name\030\001 \001(\t\022\017\n\007gb_code\030\002 \001(\t\"r\n\tMask" +
-      "Array\022\020\n\010img_type\030\001 \001(\t\022\021\n\tmask_code\030\002 \001" +
-      "(\t\022\020\n\010mask_img\030\003 \001(\t\022.\n\007regions\030\004 \003(\0132\035." +
-      "infrared_v2_algorithm.Region\"x\n\006Region\022\024" +
-      "\n\014label_number\030\001 \001(\t\022\022\n\nlabel_name\030\002 \001(\t" +
-      "\022\013\n\003max\030\003 \001(\t\022\013\n\003min\030\004 \001(\t\022\013\n\003avg\030\005 \001(\t\022" +
-      "\016\n\006deltat\030\006 \001(\t\022\r\n\005ratio\030\007 \001(\t\"L\n\nPointA" +
-      "rray\022\020\n\010img_type\030\001 \001(\t\022,\n\006points\030\002 \003(\0132\034" +
-      ".infrared_v2_algorithm.Point\"E\n\005Point\022\014\n" +
-      "\004name\030\001 \001(\t\022\020\n\010location\030\002 \001(\t\022\014\n\004temp\030\003 " +
-      "\001(\t\022\016\n\006deltat\030\004 \001(\t\"M\n\013MentalScore\022\020\n\010im" +
-      "g_type\030\001 \001(\t\022,\n\006scores\030\002 \003(\0132\034.infrared_" +
-      "v2_algorithm.Score\"$\n\005Score\022\014\n\004name\030\001 \001(" +
-      "\t\022\r\n\005score\030\002 \001(\t\"J\n\021EyeStrainArrayNew\0225\n" +
-      "\006values\030\001 \003(\0132%.infrared_v2_algorithm.Ey" +
-      "eStrainValue\"G\n\016EyeStrainArray\0225\n\006values" +
-      "\030\001 \003(\0132%.infrared_v2_algorithm.EyeStrain" +
-      "Value\"-\n\016EyeStrainValue\022\014\n\004name\030\001 \001(\t\022\r\n" +
-      "\005value\030\002 \001(\t\"\251\001\n\020FaceFeatureArray\0221\n\010pre" +
-      "ssure\030\001 \003(\0132\037.infrared_v2_algorithm.Pres" +
-      "sure\022+\n\005sleep\030\002 \003(\0132\034.infrared_v2_algori" +
-      "thm.Sleep\0225\n\ndepression\030\003 \003(\0132!.infrared" +
-      "_v2_algorithm.Depression\"\'\n\010Pressure\022\014\n\004" +
-      "name\030\001 \001(\t\022\r\n\005value\030\002 \001(\t\"$\n\005Sleep\022\014\n\004na" +
-      "me\030\001 \001(\t\022\r\n\005value\030\002 \001(\t\")\n\nDepression\022\014\n" +
-      "\004name\030\001 \001(\t\022\r\n\005value\030\002 \001(\t\"<\n\014MentalHeal" +
-      "th\022,\n\006charts\030\001 \003(\0132\034.infrared_v2_algorit" +
-      "hm.Chart\":\n\005Chart\022\027\n\017psychology_name\030\001 \001" +
-      "(\t\022\030\n\020psychology_score\030\002 \001(\tBg\n\022headFace" +
-      "_algorithmB\026HeadFaceAlgorithmClassZ9gitl" +
-      "ab.yzygs.com/physician/idl/go/algo/headF" +
-      "ace_algorithmb\006proto3"
+      "ithm.proto\022\022headFace_algorithm\"~\n\031HeadFa" +
+      "ceAlgorithmResponse\022\014\n\004code\030\001 \001(\003\022\013\n\003msg" +
+      "\030\002 \001(\t\022\r\n\005msgId\030\003 \001(\t\0227\n\004data\030\004 \001(\0132).he" +
+      "adFace_algorithm.HeadFaceAlgorithmData\"\271" +
+      "\004\n\025HeadFaceAlgorithmData\022\022\n\nrequest_id\030\001" +
+      " \001(\t\022\020\n\010check_id\030\002 \001(\t\022\024\n\014algo_version\030\003" +
+      " \001(\t\022\r\n\005score\030\004 \001(\003\022;\n\006result\030\005 \001(\0132+.he" +
+      "adFace_algorithm.HeadFaceAlgorithmResult" +
+      "\0221\n\nmask_array\030\006 \003(\0132\035.headFace_algorith" +
+      "m.MaskArray\0223\n\013point_array\030\007 \003(\0132\036.headF" +
+      "ace_algorithm.PointArray\0225\n\014mental_score" +
+      "\030\010 \003(\0132\037.headFace_algorithm.MentalScore\022" +
+      "B\n\023eyestrain_array_new\030\t \001(\0132%.headFace_" +
+      "algorithm.EyeStrainArrayNew\022;\n\017eyestrain" +
+      "_array\030\n \001(\0132\".headFace_algorithm.EyeStr" +
+      "ainArray\022?\n\021facefeature_array\030\013 \001(\0132$.he" +
+      "adFace_algorithm.FaceFeatureArray\0227\n\rmen" +
+      "tal_health\030\014 \001(\0132 .headFace_algorithm.Me" +
+      "ntalHealth\"\327\001\n\027HeadFaceAlgorithmResult\022&" +
+      "\n\004jkjy\030\001 \001(\0132\030.headFace_algorithm.Jkjy\0226" +
+      "\n\014constitution\030\002 \003(\0132 .headFace_algorith" +
+      "m.Constitution\022.\n\010syndrome\030\003 \003(\0132\034.headF" +
+      "ace_algorithm.Syndrome\022,\n\007disease\030\004 \003(\0132" +
+      "\033.headFace_algorithm.Disease\"\232\002\n\004Jkjy\0228\n" +
+      "\rpsychological\030\001 \001(\0132!.headFace_algorith" +
+      "m.Psychological\022&\n\004mood\030\002 \001(\0132\030.headFace" +
+      "_algorithm.Mood\022.\n\nrecipeList\030\003 \003(\0132\032.he" +
+      "adFace_algorithm.Recipe\022B\n\022dietRecommend" +
+      "ation\030\004 \001(\0132&.headFace_algorithm.DietRec" +
+      "ommendation\022<\n\017movementDTOList\030\005 \003(\0132#.h" +
+      "eadFace_algorithm.MovementDTOList\"2\n\rPsy" +
+      "chological\022\014\n\004name\030\001 \001(\t\022\023\n\013description\030" +
+      "\002 \001(\t\"\024\n\004Mood\022\014\n\004mood\030\001 \001(\t\"R\n\006Recipe\022\014\n" +
+      "\004name\030\001 \001(\t\022\017\n\007formula\030\002 \001(\t\022\021\n\trecommen" +
+      "d\030\003 \001(\t\022\026\n\016productionStep\030\004 \001(\t\"@\n\022DietR" +
+      "ecommendation\022\021\n\tdailyFood\030\001 \003(\t\022\027\n\017medi" +
+      "cineAndFood\030\002 \003(\t\"I\n\017MovementDTOList\022\014\n\004" +
+      "name\030\001 \001(\t\022\023\n\013description\030\002 \001(\t\022\023\n\013prohi" +
+      "bition\030\003 \001(\t\"<\n\014Constitution\022\014\n\004name\030\001 \001" +
+      "(\t\022\017\n\007GB_code\030\002 \001(\t\022\r\n\005score\030\003 \001(\t\"8\n\010Sy" +
+      "ndrome\022\014\n\004name\030\001 \001(\t\022\017\n\007gb_code\030\002 \001(\t\022\r\n" +
+      "\005score\030\003 \001(\t\"(\n\007Disease\022\014\n\004name\030\001 \001(\t\022\017\n" +
+      "\007gb_code\030\002 \001(\t\"o\n\tMaskArray\022\020\n\010img_type\030" +
+      "\001 \001(\t\022\021\n\tmask_code\030\002 \001(\t\022\020\n\010mask_img\030\003 \001" +
+      "(\t\022+\n\007regions\030\004 \003(\0132\032.headFace_algorithm" +
+      ".Region\"x\n\006Region\022\024\n\014label_number\030\001 \001(\t\022" +
+      "\022\n\nlabel_name\030\002 \001(\t\022\013\n\003max\030\003 \001(\t\022\013\n\003min\030" +
+      "\004 \001(\t\022\013\n\003avg\030\005 \001(\t\022\016\n\006deltat\030\006 \001(\t\022\r\n\005ra" +
+      "tio\030\007 \001(\t\"I\n\nPointArray\022\020\n\010img_type\030\001 \001(" +
+      "\t\022)\n\006points\030\002 \003(\0132\031.headFace_algorithm.P" +
+      "oint\"E\n\005Point\022\014\n\004name\030\001 \001(\t\022\020\n\010location\030" +
+      "\002 \001(\t\022\014\n\004temp\030\003 \001(\t\022\016\n\006deltat\030\004 \001(\t\"J\n\013M" +
+      "entalScore\022\020\n\010img_type\030\001 \001(\t\022)\n\006scores\030\002" +
+      " \003(\0132\031.headFace_algorithm.Score\"$\n\005Score" +
+      "\022\014\n\004name\030\001 \001(\t\022\r\n\005score\030\002 \001(\t\"G\n\021EyeStra" +
+      "inArrayNew\0222\n\006values\030\001 \003(\0132\".headFace_al" +
+      "gorithm.EyeStrainValue\"D\n\016EyeStrainArray" +
+      "\0222\n\006values\030\001 \003(\0132\".headFace_algorithm.Ey" +
+      "eStrainValue\"-\n\016EyeStrainValue\022\014\n\004name\030\001" +
+      " \001(\t\022\r\n\005value\030\002 \001(\t\"\240\001\n\020FaceFeatureArray" +
+      "\022.\n\010pressure\030\001 \003(\0132\034.headFace_algorithm." +
+      "Pressure\022(\n\005sleep\030\002 \003(\0132\031.headFace_algor" +
+      "ithm.Sleep\0222\n\ndepression\030\003 \003(\0132\036.headFac" +
+      "e_algorithm.Depression\"\'\n\010Pressure\022\014\n\004na" +
+      "me\030\001 \001(\t\022\r\n\005value\030\002 \001(\t\"$\n\005Sleep\022\014\n\004name" +
+      "\030\001 \001(\t\022\r\n\005value\030\002 \001(\t\")\n\nDepression\022\014\n\004n" +
+      "ame\030\001 \001(\t\022\r\n\005value\030\002 \001(\t\"9\n\014MentalHealth" +
+      "\022)\n\006charts\030\001 \003(\0132\031.headFace_algorithm.Ch" +
+      "art\":\n\005Chart\022\027\n\017psychology_name\030\001 \001(\t\022\030\n" +
+      "\020psychology_score\030\002 \001(\tBg\n\022headFace_algo" +
+      "rithmB\026HeadFaceAlgorithmClassZ9gitlab.yz" +
+      "ygs.com/physician/idl/go/algo/headFace_a" +
+      "lgorithmb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
         });
-    internal_static_infrared_v2_algorithm_HeadFaceAlgorithmResponse_descriptor =
+    internal_static_headFace_algorithm_HeadFaceAlgorithmResponse_descriptor =
       getDescriptor().getMessageTypes().get(0);
-    internal_static_infrared_v2_algorithm_HeadFaceAlgorithmResponse_fieldAccessorTable = new
+    internal_static_headFace_algorithm_HeadFaceAlgorithmResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_HeadFaceAlgorithmResponse_descriptor,
+        internal_static_headFace_algorithm_HeadFaceAlgorithmResponse_descriptor,
         new java.lang.String[] { "Code", "Msg", "MsgId", "Data", });
-    internal_static_infrared_v2_algorithm_HeadFaceAlgorithmData_descriptor =
+    internal_static_headFace_algorithm_HeadFaceAlgorithmData_descriptor =
       getDescriptor().getMessageTypes().get(1);
-    internal_static_infrared_v2_algorithm_HeadFaceAlgorithmData_fieldAccessorTable = new
+    internal_static_headFace_algorithm_HeadFaceAlgorithmData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_HeadFaceAlgorithmData_descriptor,
+        internal_static_headFace_algorithm_HeadFaceAlgorithmData_descriptor,
         new java.lang.String[] { "RequestId", "CheckId", "AlgoVersion", "Score", "Result", "MaskArray", "PointArray", "MentalScore", "EyestrainArrayNew", "EyestrainArray", "FacefeatureArray", "MentalHealth", });
-    internal_static_infrared_v2_algorithm_HeadFaceAlgorithmResult_descriptor =
+    internal_static_headFace_algorithm_HeadFaceAlgorithmResult_descriptor =
       getDescriptor().getMessageTypes().get(2);
-    internal_static_infrared_v2_algorithm_HeadFaceAlgorithmResult_fieldAccessorTable = new
+    internal_static_headFace_algorithm_HeadFaceAlgorithmResult_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_HeadFaceAlgorithmResult_descriptor,
+        internal_static_headFace_algorithm_HeadFaceAlgorithmResult_descriptor,
         new java.lang.String[] { "Jkjy", "Constitution", "Syndrome", "Disease", });
-    internal_static_infrared_v2_algorithm_Jkjy_descriptor =
+    internal_static_headFace_algorithm_Jkjy_descriptor =
       getDescriptor().getMessageTypes().get(3);
-    internal_static_infrared_v2_algorithm_Jkjy_fieldAccessorTable = new
+    internal_static_headFace_algorithm_Jkjy_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_Jkjy_descriptor,
+        internal_static_headFace_algorithm_Jkjy_descriptor,
         new java.lang.String[] { "Psychological", "Mood", "RecipeList", "DietRecommendation", "MovementDTOList", });
-    internal_static_infrared_v2_algorithm_Psychological_descriptor =
+    internal_static_headFace_algorithm_Psychological_descriptor =
       getDescriptor().getMessageTypes().get(4);
-    internal_static_infrared_v2_algorithm_Psychological_fieldAccessorTable = new
+    internal_static_headFace_algorithm_Psychological_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_Psychological_descriptor,
+        internal_static_headFace_algorithm_Psychological_descriptor,
         new java.lang.String[] { "Name", "Description", });
-    internal_static_infrared_v2_algorithm_Mood_descriptor =
+    internal_static_headFace_algorithm_Mood_descriptor =
       getDescriptor().getMessageTypes().get(5);
-    internal_static_infrared_v2_algorithm_Mood_fieldAccessorTable = new
+    internal_static_headFace_algorithm_Mood_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_Mood_descriptor,
+        internal_static_headFace_algorithm_Mood_descriptor,
         new java.lang.String[] { "Mood", });
-    internal_static_infrared_v2_algorithm_Recipe_descriptor =
+    internal_static_headFace_algorithm_Recipe_descriptor =
       getDescriptor().getMessageTypes().get(6);
-    internal_static_infrared_v2_algorithm_Recipe_fieldAccessorTable = new
+    internal_static_headFace_algorithm_Recipe_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_Recipe_descriptor,
+        internal_static_headFace_algorithm_Recipe_descriptor,
         new java.lang.String[] { "Name", "Formula", "Recommend", "ProductionStep", });
-    internal_static_infrared_v2_algorithm_DietRecommendation_descriptor =
+    internal_static_headFace_algorithm_DietRecommendation_descriptor =
       getDescriptor().getMessageTypes().get(7);
-    internal_static_infrared_v2_algorithm_DietRecommendation_fieldAccessorTable = new
+    internal_static_headFace_algorithm_DietRecommendation_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_DietRecommendation_descriptor,
+        internal_static_headFace_algorithm_DietRecommendation_descriptor,
         new java.lang.String[] { "DailyFood", "MedicineAndFood", });
-    internal_static_infrared_v2_algorithm_MovementDTOList_descriptor =
+    internal_static_headFace_algorithm_MovementDTOList_descriptor =
       getDescriptor().getMessageTypes().get(8);
-    internal_static_infrared_v2_algorithm_MovementDTOList_fieldAccessorTable = new
+    internal_static_headFace_algorithm_MovementDTOList_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_MovementDTOList_descriptor,
+        internal_static_headFace_algorithm_MovementDTOList_descriptor,
         new java.lang.String[] { "Name", "Description", "Prohibition", });
-    internal_static_infrared_v2_algorithm_Constitution_descriptor =
+    internal_static_headFace_algorithm_Constitution_descriptor =
       getDescriptor().getMessageTypes().get(9);
-    internal_static_infrared_v2_algorithm_Constitution_fieldAccessorTable = new
+    internal_static_headFace_algorithm_Constitution_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_Constitution_descriptor,
+        internal_static_headFace_algorithm_Constitution_descriptor,
         new java.lang.String[] { "Name", "GBCode", "Score", });
-    internal_static_infrared_v2_algorithm_Syndrome_descriptor =
+    internal_static_headFace_algorithm_Syndrome_descriptor =
       getDescriptor().getMessageTypes().get(10);
-    internal_static_infrared_v2_algorithm_Syndrome_fieldAccessorTable = new
+    internal_static_headFace_algorithm_Syndrome_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_Syndrome_descriptor,
+        internal_static_headFace_algorithm_Syndrome_descriptor,
         new java.lang.String[] { "Name", "GbCode", "Score", });
-    internal_static_infrared_v2_algorithm_Disease_descriptor =
+    internal_static_headFace_algorithm_Disease_descriptor =
       getDescriptor().getMessageTypes().get(11);
-    internal_static_infrared_v2_algorithm_Disease_fieldAccessorTable = new
+    internal_static_headFace_algorithm_Disease_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_Disease_descriptor,
+        internal_static_headFace_algorithm_Disease_descriptor,
         new java.lang.String[] { "Name", "GbCode", });
-    internal_static_infrared_v2_algorithm_MaskArray_descriptor =
+    internal_static_headFace_algorithm_MaskArray_descriptor =
       getDescriptor().getMessageTypes().get(12);
-    internal_static_infrared_v2_algorithm_MaskArray_fieldAccessorTable = new
+    internal_static_headFace_algorithm_MaskArray_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_MaskArray_descriptor,
+        internal_static_headFace_algorithm_MaskArray_descriptor,
         new java.lang.String[] { "ImgType", "MaskCode", "MaskImg", "Regions", });
-    internal_static_infrared_v2_algorithm_Region_descriptor =
+    internal_static_headFace_algorithm_Region_descriptor =
       getDescriptor().getMessageTypes().get(13);
-    internal_static_infrared_v2_algorithm_Region_fieldAccessorTable = new
+    internal_static_headFace_algorithm_Region_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_Region_descriptor,
+        internal_static_headFace_algorithm_Region_descriptor,
         new java.lang.String[] { "LabelNumber", "LabelName", "Max", "Min", "Avg", "Deltat", "Ratio", });
-    internal_static_infrared_v2_algorithm_PointArray_descriptor =
+    internal_static_headFace_algorithm_PointArray_descriptor =
       getDescriptor().getMessageTypes().get(14);
-    internal_static_infrared_v2_algorithm_PointArray_fieldAccessorTable = new
+    internal_static_headFace_algorithm_PointArray_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_PointArray_descriptor,
+        internal_static_headFace_algorithm_PointArray_descriptor,
         new java.lang.String[] { "ImgType", "Points", });
-    internal_static_infrared_v2_algorithm_Point_descriptor =
+    internal_static_headFace_algorithm_Point_descriptor =
       getDescriptor().getMessageTypes().get(15);
-    internal_static_infrared_v2_algorithm_Point_fieldAccessorTable = new
+    internal_static_headFace_algorithm_Point_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_Point_descriptor,
+        internal_static_headFace_algorithm_Point_descriptor,
         new java.lang.String[] { "Name", "Location", "Temp", "Deltat", });
-    internal_static_infrared_v2_algorithm_MentalScore_descriptor =
+    internal_static_headFace_algorithm_MentalScore_descriptor =
       getDescriptor().getMessageTypes().get(16);
-    internal_static_infrared_v2_algorithm_MentalScore_fieldAccessorTable = new
+    internal_static_headFace_algorithm_MentalScore_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_MentalScore_descriptor,
+        internal_static_headFace_algorithm_MentalScore_descriptor,
         new java.lang.String[] { "ImgType", "Scores", });
-    internal_static_infrared_v2_algorithm_Score_descriptor =
+    internal_static_headFace_algorithm_Score_descriptor =
       getDescriptor().getMessageTypes().get(17);
-    internal_static_infrared_v2_algorithm_Score_fieldAccessorTable = new
+    internal_static_headFace_algorithm_Score_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_Score_descriptor,
+        internal_static_headFace_algorithm_Score_descriptor,
         new java.lang.String[] { "Name", "Score", });
-    internal_static_infrared_v2_algorithm_EyeStrainArrayNew_descriptor =
+    internal_static_headFace_algorithm_EyeStrainArrayNew_descriptor =
       getDescriptor().getMessageTypes().get(18);
-    internal_static_infrared_v2_algorithm_EyeStrainArrayNew_fieldAccessorTable = new
+    internal_static_headFace_algorithm_EyeStrainArrayNew_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_EyeStrainArrayNew_descriptor,
+        internal_static_headFace_algorithm_EyeStrainArrayNew_descriptor,
         new java.lang.String[] { "Values", });
-    internal_static_infrared_v2_algorithm_EyeStrainArray_descriptor =
+    internal_static_headFace_algorithm_EyeStrainArray_descriptor =
       getDescriptor().getMessageTypes().get(19);
-    internal_static_infrared_v2_algorithm_EyeStrainArray_fieldAccessorTable = new
+    internal_static_headFace_algorithm_EyeStrainArray_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_EyeStrainArray_descriptor,
+        internal_static_headFace_algorithm_EyeStrainArray_descriptor,
         new java.lang.String[] { "Values", });
-    internal_static_infrared_v2_algorithm_EyeStrainValue_descriptor =
+    internal_static_headFace_algorithm_EyeStrainValue_descriptor =
       getDescriptor().getMessageTypes().get(20);
-    internal_static_infrared_v2_algorithm_EyeStrainValue_fieldAccessorTable = new
+    internal_static_headFace_algorithm_EyeStrainValue_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_EyeStrainValue_descriptor,
+        internal_static_headFace_algorithm_EyeStrainValue_descriptor,
         new java.lang.String[] { "Name", "Value", });
-    internal_static_infrared_v2_algorithm_FaceFeatureArray_descriptor =
+    internal_static_headFace_algorithm_FaceFeatureArray_descriptor =
       getDescriptor().getMessageTypes().get(21);
-    internal_static_infrared_v2_algorithm_FaceFeatureArray_fieldAccessorTable = new
+    internal_static_headFace_algorithm_FaceFeatureArray_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_FaceFeatureArray_descriptor,
+        internal_static_headFace_algorithm_FaceFeatureArray_descriptor,
         new java.lang.String[] { "Pressure", "Sleep", "Depression", });
-    internal_static_infrared_v2_algorithm_Pressure_descriptor =
+    internal_static_headFace_algorithm_Pressure_descriptor =
       getDescriptor().getMessageTypes().get(22);
-    internal_static_infrared_v2_algorithm_Pressure_fieldAccessorTable = new
+    internal_static_headFace_algorithm_Pressure_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_Pressure_descriptor,
+        internal_static_headFace_algorithm_Pressure_descriptor,
         new java.lang.String[] { "Name", "Value", });
-    internal_static_infrared_v2_algorithm_Sleep_descriptor =
+    internal_static_headFace_algorithm_Sleep_descriptor =
       getDescriptor().getMessageTypes().get(23);
-    internal_static_infrared_v2_algorithm_Sleep_fieldAccessorTable = new
+    internal_static_headFace_algorithm_Sleep_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_Sleep_descriptor,
+        internal_static_headFace_algorithm_Sleep_descriptor,
         new java.lang.String[] { "Name", "Value", });
-    internal_static_infrared_v2_algorithm_Depression_descriptor =
+    internal_static_headFace_algorithm_Depression_descriptor =
       getDescriptor().getMessageTypes().get(24);
-    internal_static_infrared_v2_algorithm_Depression_fieldAccessorTable = new
+    internal_static_headFace_algorithm_Depression_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_Depression_descriptor,
+        internal_static_headFace_algorithm_Depression_descriptor,
         new java.lang.String[] { "Name", "Value", });
-    internal_static_infrared_v2_algorithm_MentalHealth_descriptor =
+    internal_static_headFace_algorithm_MentalHealth_descriptor =
       getDescriptor().getMessageTypes().get(25);
-    internal_static_infrared_v2_algorithm_MentalHealth_fieldAccessorTable = new
+    internal_static_headFace_algorithm_MentalHealth_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_MentalHealth_descriptor,
+        internal_static_headFace_algorithm_MentalHealth_descriptor,
         new java.lang.String[] { "Charts", });
-    internal_static_infrared_v2_algorithm_Chart_descriptor =
+    internal_static_headFace_algorithm_Chart_descriptor =
       getDescriptor().getMessageTypes().get(26);
-    internal_static_infrared_v2_algorithm_Chart_fieldAccessorTable = new
+    internal_static_headFace_algorithm_Chart_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_infrared_v2_algorithm_Chart_descriptor,
+        internal_static_headFace_algorithm_Chart_descriptor,
         new java.lang.String[] { "PsychologyName", "PsychologyScore", });
   }
 

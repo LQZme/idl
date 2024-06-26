@@ -46,6 +46,12 @@ service MemberService {
 		};
 	};
 
+	//用户详情
+	rpc MemberDetail (MemberDetailRequest) returns (MemberData) {
+		option (google.api.http) = {
+			get: "/v1/member/detail"
+		};
+	};
 }
 
 // 用户类别表
@@ -71,13 +77,20 @@ message MemberRelation {
 	int64 member_id = 3;	// 用户ID
 	int64 member_type_id = 4;	// 用户类型ID
 	int64 member_post_id = 5;	// 职务ID
-	string department_code = 6;	// 科室
 	string member_avatar = 7;	// 用户头像
 	string remark = 8;	// 用户简介
 	int64 status = 9;	// 状态
 	string id_card = 10;    //身份证
 	string address = 11;  //地址
 }
+
+// 用户科室绑定表
+message memberDepartment {
+	int64 id = 1;	//	ID
+	int64 member_relation_id = 2;	// 用户基础表id
+	string department_code = 3;	// 科室code
+}
+
 
 message MemberItem {
 	int64 uid = 1;	// 用户ID
@@ -107,7 +120,7 @@ message MemberBindDepartmentAndTypeRequest {
 	int64 member_id = 1;	// 用户ID
 	int64 member_type_id = 2;	// 用户类型ID
 	int64 member_post_id = 3;	// 用户职务ID
-	string department_code = 4;	// 科室code
+	repeated string department_code = 4;	// 科室code
 	string member_avatar = 5;	// 用户头像
 	string remark = 6;	// 用户简介
 	string mechanism_code = 7; // 机构code
@@ -163,4 +176,9 @@ message MemberDepartment {
 
 message MemberListByDepartmentResponse {
 	repeated MemberData members  = 1;	// 用户关系列表
+}
+
+message MemberDetailRequest {
+	int64 member_id = 1;	// 用户ID
+	string mechanism_code = 2; // 机构code
 }
