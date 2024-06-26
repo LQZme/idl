@@ -305,7 +305,7 @@ message User {
     string name = 2; // 科室名称
   }
 
-  Clinic clinic = 16;
+  repeated Clinic clinics = 16;
 }
 
 message UpdateUserRequest {
