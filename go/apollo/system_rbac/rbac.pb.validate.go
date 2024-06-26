@@ -59,6 +59,8 @@ func (m *PermissionAction) validate(all bool) error {
 
 	// no validation rules for Code
 
+	// no validation rules for Name
+
 	// no validation rules for Checked
 
 	if len(errors) > 0 {

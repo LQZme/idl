@@ -1321,6 +1321,9 @@
         "code": {
           "type": "string"
         },
+        "name": {
+          "type": "string"
+        },
         "checked": {
           "type": "boolean",
           "title": "是否选择"
