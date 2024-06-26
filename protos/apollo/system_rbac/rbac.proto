@@ -12,7 +12,8 @@ import "validate/validate.proto";
 
 message PermissionAction {
   string code = 1;
-  bool checked = 2; // 是否选择
+  string name = 2;
+  bool checked = 3; // 是否选择
 }
 
 message PermissionResource {
