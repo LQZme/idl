@@ -25,8 +25,6 @@ const _ = grpc.SupportPackageIsVersion7
 type MemberServiceClient interface {
 	// 获取机构下所有用户列表
 	MemberListByDepartment(ctx context.Context, in *MemberListByDepartmentRequest, opts ...grpc.CallOption) (*MemberListByDepartmentResponse, error)
-	// 获取机构下科室属性用户列表
-	MemberListByDepartmentAttributes(ctx context.Context, in *MemberListByDepartmentAttributesRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 用户绑定科室和类型
 	MemberBindDepartmentAndType(ctx context.Context, in *MemberBindDepartmentAndTypeRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 用户类别列表
@@ -48,15 +46,6 @@ func NewMemberServiceClient(cc grpc.ClientConnInterface) MemberServiceClient {
 func (c *memberServiceClient) MemberListByDepartment(ctx context.Context, in *MemberListByDepartmentRequest, opts ...grpc.CallOption) (*MemberListByDepartmentResponse, error) {
 	out := new(MemberListByDepartmentResponse)
 	err := c.cc.Invoke(ctx, "/apollo.member.MemberService/MemberListByDepartment", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *memberServiceClient) MemberListByDepartmentAttributes(ctx context.Context, in *MemberListByDepartmentAttributesRequest, opts ...grpc.CallOption) (*ListResponse, error) {
-	out := new(ListResponse)
-	err := c.cc.Invoke(ctx, "/apollo.member.MemberService/MemberListByDepartmentAttributes", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -105,8 +94,6 @@ func (c *memberServiceClient) MemberDetail(ctx context.Context, in *MemberDetail
 type MemberServiceServer interface {
 	// 获取机构下所有用户列表
 	MemberListByDepartment(context.Context, *MemberListByDepartmentRequest) (*MemberListByDepartmentResponse, error)
-	// 获取机构下科室属性用户列表
-	MemberListByDepartmentAttributes(context.Context, *MemberListByDepartmentAttributesRequest) (*ListResponse, error)
 	// 用户绑定科室和类型
 	MemberBindDepartmentAndType(context.Context, *MemberBindDepartmentAndTypeRequest) (*emptypb.Empty, error)
 	// 用户类别列表
@@ -124,9 +111,6 @@ type UnimplementedMemberServiceServer struct {
 
 func (UnimplementedMemberServiceServer) MemberListByDepartment(context.Context, *MemberListByDepartmentRequest) (*MemberListByDepartmentResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MemberListByDepartment not implemented")
-}
-func (UnimplementedMemberServiceServer) MemberListByDepartmentAttributes(context.Context, *MemberListByDepartmentAttributesRequest) (*ListResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method MemberListByDepartmentAttributes not implemented")
 }
 func (UnimplementedMemberServiceServer) MemberBindDepartmentAndType(context.Context, *MemberBindDepartmentAndTypeRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MemberBindDepartmentAndType not implemented")
@@ -167,24 +151,6 @@ func _MemberService_MemberListByDepartment_Handler(srv interface{}, ctx context.
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(MemberServiceServer).MemberListByDepartment(ctx, req.(*MemberListByDepartmentRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _MemberService_MemberListByDepartmentAttributes_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(MemberListByDepartmentAttributesRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(MemberServiceServer).MemberListByDepartmentAttributes(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/apollo.member.MemberService/MemberListByDepartmentAttributes",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MemberServiceServer).MemberListByDepartmentAttributes(ctx, req.(*MemberListByDepartmentAttributesRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -271,10 +237,6 @@ var MemberService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "MemberListByDepartment",
 			Handler:    _MemberService_MemberListByDepartment_Handler,
-		},
-		{
-			MethodName: "MemberListByDepartmentAttributes",
-			Handler:    _MemberService_MemberListByDepartmentAttributes_Handler,
 		},
 		{
 			MethodName: "MemberBindDepartmentAndType",

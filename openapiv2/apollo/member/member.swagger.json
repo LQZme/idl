@@ -16,52 +16,6 @@
     "application/json"
   ],
   "paths": {
-    "/v1/member/attributes_list": {
-      "get": {
-        "summary": "获取机构下科室属性用户列表",
-        "operationId": "MemberService_MemberListByDepartmentAttributes",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/memberListResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "mechanism_code",
-            "description": "机构code",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "namespace",
-            "description": "命名空间",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
-            "name": "department_attributes_code",
-            "description": "科室属性code",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          }
-        ],
-        "tags": [
-          "MemberService"
-        ]
-      }
-    },
     "/v1/member/bind/department/type": {
       "post": {
         "summary": "用户绑定科室和类型",
@@ -269,19 +223,6 @@
         }
       }
     },
-    "memberListResponse": {
-      "type": "object",
-      "properties": {
-        "members": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/memberMemberItem"
-          },
-          "title": "用户列表"
-        }
-      }
-    },
     "memberMemberBindDepartmentAndTypeRequest": {
       "type": "object",
       "properties": {
@@ -378,79 +319,6 @@
             "$ref": "#/definitions/memberDepartmentData"
           },
           "title": "科室"
-        },
-        "member_avatar": {
-          "type": "string",
-          "title": "用户头像"
-        },
-        "remark": {
-          "type": "string",
-          "title": "用户简介"
-        },
-        "status": {
-          "type": "string",
-          "format": "int64",
-          "title": "状态"
-        },
-        "id_card": {
-          "type": "string",
-          "title": "身份证"
-        },
-        "address": {
-          "type": "string",
-          "title": "地址"
-        }
-      }
-    },
-    "memberMemberItem": {
-      "type": "object",
-      "properties": {
-        "uid": {
-          "type": "string",
-          "format": "int64",
-          "title": "用户ID"
-        },
-        "username": {
-          "type": "string",
-          "title": "用户username"
-        },
-        "name": {
-          "type": "string",
-          "title": "用户昵称"
-        },
-        "email": {
-          "type": "string",
-          "title": "用户邮箱"
-        },
-        "phone": {
-          "type": "string",
-          "title": "用户手机号"
-        },
-        "member_type_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "用户类型ID"
-        },
-        "member_type_name": {
-          "type": "string",
-          "title": "用户类型名称"
-        },
-        "member_post_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "用户职务ID"
-        },
-        "member_post_name": {
-          "type": "string",
-          "title": "用户职务名称"
-        },
-        "department_code": {
-          "type": "string",
-          "title": "科室code"
-        },
-        "department_name": {
-          "type": "string",
-          "title": "科室名称"
         },
         "member_avatar": {
           "type": "string",
