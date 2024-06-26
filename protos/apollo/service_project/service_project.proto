@@ -45,13 +45,13 @@ service ServiceProjectService {
     };
   }
   // 服务项目详情
-  rpc ServiceProjectDetail(ServiceProjectDetailRequest) returns(ServiceProjectDetailResponse) {
+  rpc ServiceProjectDetail(ServiceProjectDetailRequest) returns(ServiceProject) {
     option (google.api.http) = {
       get: "/v1/service_project_detail/{id}"
     };
   }
   //机构code和检查code查询服务项目详情
-  rpc ServiceProjectByCode(ServiceProjectByCodeRequest) returns(ServiceProjectDetailResponse) {
+  rpc ServiceProjectByCode(ServiceProjectByCodeRequest) returns(ServiceProject) {
     option (google.api.http) = {
       get: "/v1/service_project"
     };
@@ -59,7 +59,7 @@ service ServiceProjectService {
 }
 
 // 服务项目表
-message service_project {
+message ServiceProject {
   int64 id = 1;
   string mechanism_code = 2; // 机构code
   int64 service_type = 3; // 服务类型 1外治2检查3问诊
@@ -90,7 +90,7 @@ message ServiceProjectListRequest {
 
 // 服务项目列表响应
 message ServiceProjectListResponse {
-  repeated service_project data = 1;
+  repeated ServiceProject data = 1;
   int64 total = 2;
 }
 
@@ -136,11 +136,6 @@ message ServiceProjectDeleteRequest {
 // 服务项目详情请求
 message ServiceProjectDetailRequest {
   int64 id = 1;
-}
-
-// 服务项目详情响应
-message ServiceProjectDetailResponse {
-  service_project data = 1;
 }
 
 message ServiceProjectByCodeRequest {
