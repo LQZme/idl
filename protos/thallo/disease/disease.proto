@@ -9,21 +9,21 @@ option java_outer_classname = "ThalloDisease";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 
-service DiseaseService{
+service DiseaseDictService{
 
   //国标疾病列表
-  rpc GetList(ListRequest) returns(ListResponse) {
+  rpc DiseaseDictList(DiseaseDictListRequest) returns(DiseaseDictListResponse) {
     option (google.api.http) = {
-      get: "/disease/list"
+      get: "/v1/disease/dict/list"
     };
   };
 }
 
-message ListRequest{
+message DiseaseDictListRequest{
   string keyWord = 1;
 }
 
-message ListResponse{
+message DiseaseDictListResponse{
 
   repeated DiseaseList list = 1;
 
