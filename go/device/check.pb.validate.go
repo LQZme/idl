@@ -1042,6 +1042,10 @@ func (m *CheckAssociationReport) validate(all bool) error {
 
 	// no validation rules for CheckStatus
 
+	// no validation rules for InspectProjectCode
+
+	// no validation rules for InspectProjectName
+
 	if len(errors) > 0 {
 		return CheckAssociationReportMultiError(errors)
 	}
