@@ -28,6 +28,8 @@ type ExaminationMedicalAdviceServiceClient interface {
 	Get(ctx context.Context, in *GetRequest, opts ...grpc.CallOption) (*GetResponse, error)
 	// 获取检查部位列表
 	GetSiteList(ctx context.Context, in *GetSiteListRequest, opts ...grpc.CallOption) (*GetSiteListResponse, error)
+	// 创建更新检查项目
+	CreateUpdate(ctx context.Context, in *CreateUpdateRequest, opts ...grpc.CallOption) (*CreateResponse, error)
 }
 
 type examinationMedicalAdviceServiceClient struct {
@@ -65,6 +67,15 @@ func (c *examinationMedicalAdviceServiceClient) GetSiteList(ctx context.Context,
 	return out, nil
 }
 
+func (c *examinationMedicalAdviceServiceClient) CreateUpdate(ctx context.Context, in *CreateUpdateRequest, opts ...grpc.CallOption) (*CreateResponse, error) {
+	out := new(CreateResponse)
+	err := c.cc.Invoke(ctx, "/apollo.examination_medical_advice.ExaminationMedicalAdviceService/CreateUpdate", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // ExaminationMedicalAdviceServiceServer is the server API for ExaminationMedicalAdviceService service.
 // All implementations must embed UnimplementedExaminationMedicalAdviceServiceServer
 // for forward compatibility
@@ -75,6 +86,8 @@ type ExaminationMedicalAdviceServiceServer interface {
 	Get(context.Context, *GetRequest) (*GetResponse, error)
 	// 获取检查部位列表
 	GetSiteList(context.Context, *GetSiteListRequest) (*GetSiteListResponse, error)
+	// 创建更新检查项目
+	CreateUpdate(context.Context, *CreateUpdateRequest) (*CreateResponse, error)
 	mustEmbedUnimplementedExaminationMedicalAdviceServiceServer()
 }
 
@@ -90,6 +103,9 @@ func (UnimplementedExaminationMedicalAdviceServiceServer) Get(context.Context, *
 }
 func (UnimplementedExaminationMedicalAdviceServiceServer) GetSiteList(context.Context, *GetSiteListRequest) (*GetSiteListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetSiteList not implemented")
+}
+func (UnimplementedExaminationMedicalAdviceServiceServer) CreateUpdate(context.Context, *CreateUpdateRequest) (*CreateResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdate not implemented")
 }
 func (UnimplementedExaminationMedicalAdviceServiceServer) mustEmbedUnimplementedExaminationMedicalAdviceServiceServer() {
 }
@@ -159,6 +175,24 @@ func _ExaminationMedicalAdviceService_GetSiteList_Handler(srv interface{}, ctx c
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ExaminationMedicalAdviceService_CreateUpdate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CreateUpdateRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ExaminationMedicalAdviceServiceServer).CreateUpdate(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.examination_medical_advice.ExaminationMedicalAdviceService/CreateUpdate",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ExaminationMedicalAdviceServiceServer).CreateUpdate(ctx, req.(*CreateUpdateRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // ExaminationMedicalAdviceService_ServiceDesc is the grpc.ServiceDesc for ExaminationMedicalAdviceService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -177,6 +211,10 @@ var ExaminationMedicalAdviceService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetSiteList",
 			Handler:    _ExaminationMedicalAdviceService_GetSiteList_Handler,
+		},
+		{
+			MethodName: "CreateUpdate",
+			Handler:    _ExaminationMedicalAdviceService_CreateUpdate_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

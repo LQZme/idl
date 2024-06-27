@@ -49,6 +49,39 @@
         ]
       }
     },
+    "/v1/examination_medical_advice/create_update": {
+      "post": {
+        "summary": "创建更新检查项目",
+        "operationId": "ExaminationMedicalAdviceService_CreateUpdate",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/examination_medical_adviceCreateResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/examination_medical_adviceCreateUpdateRequest"
+            }
+          }
+        ],
+        "tags": [
+          "ExaminationMedicalAdviceService"
+        ]
+      }
+    },
     "/v1/inspection_site": {
       "get": {
         "summary": "获取检查部位列表",
@@ -117,6 +150,31 @@
         "update_time": {
           "type": "string",
           "title": "更新时间"
+        }
+      }
+    },
+    "examination_medical_adviceCreateUpdateRequest": {
+      "type": "object",
+      "properties": {
+        "medical_record_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历id"
+        },
+        "phone": {
+          "type": "string",
+          "title": "病历手机号"
+        },
+        "operator": {
+          "type": "string",
+          "title": "操作人"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdvice"
+          }
         }
       }
     },
