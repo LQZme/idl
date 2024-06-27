@@ -35,6 +35,246 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on GetAcupointListRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetAcupointListRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetAcupointListRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetAcupointListRequestMultiError, or nil if none found.
+func (m *GetAcupointListRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetAcupointListRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Code
+
+	if len(errors) > 0 {
+		return GetAcupointListRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetAcupointListRequestMultiError is an error wrapping multiple validation
+// errors returned by GetAcupointListRequest.ValidateAll() if the designated
+// constraints aren't met.
+type GetAcupointListRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetAcupointListRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetAcupointListRequestMultiError) AllErrors() []error { return m }
+
+// GetAcupointListRequestValidationError is the validation error returned by
+// GetAcupointListRequest.Validate if the designated constraints aren't met.
+type GetAcupointListRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetAcupointListRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetAcupointListRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetAcupointListRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetAcupointListRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetAcupointListRequestValidationError) ErrorName() string {
+	return "GetAcupointListRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetAcupointListRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetAcupointListRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetAcupointListRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetAcupointListRequestValidationError{}
+
+// Validate checks the field values on GetAcupointListResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetAcupointListResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetAcupointListResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetAcupointListResponseMultiError, or nil if none found.
+func (m *GetAcupointListResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetAcupointListResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, GetAcupointListResponseValidationError{
+						field:  fmt.Sprintf("List[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, GetAcupointListResponseValidationError{
+						field:  fmt.Sprintf("List[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return GetAcupointListResponseValidationError{
+					field:  fmt.Sprintf("List[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return GetAcupointListResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetAcupointListResponseMultiError is an error wrapping multiple validation
+// errors returned by GetAcupointListResponse.ValidateAll() if the designated
+// constraints aren't met.
+type GetAcupointListResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetAcupointListResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetAcupointListResponseMultiError) AllErrors() []error { return m }
+
+// GetAcupointListResponseValidationError is the validation error returned by
+// GetAcupointListResponse.Validate if the designated constraints aren't met.
+type GetAcupointListResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetAcupointListResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetAcupointListResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetAcupointListResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetAcupointListResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetAcupointListResponseValidationError) ErrorName() string {
+	return "GetAcupointListResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetAcupointListResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetAcupointListResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetAcupointListResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetAcupointListResponseValidationError{}
+
 // Validate checks the field values on GetEnablePlanListRequest with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
@@ -3100,3 +3340,255 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ListPlanResponseValidationError{}
+
+// Validate checks the field values on
+// GetAcupointListResponse_GetAcupointListItem with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *GetAcupointListResponse_GetAcupointListItem) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on
+// GetAcupointListResponse_GetAcupointListItem with the rules defined in the
+// proto definition for this message. If any rules are violated, the result is
+// a list of violation errors wrapped in
+// GetAcupointListResponse_GetAcupointListItemMultiError, or nil if none found.
+func (m *GetAcupointListResponse_GetAcupointListItem) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetAcupointListResponse_GetAcupointListItem) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Code
+
+	// no validation rules for Name
+
+	if all {
+		switch v := interface{}(m.GetKnowledge()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, GetAcupointListResponse_GetAcupointListItemValidationError{
+					field:  "Knowledge",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, GetAcupointListResponse_GetAcupointListItemValidationError{
+					field:  "Knowledge",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetKnowledge()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return GetAcupointListResponse_GetAcupointListItemValidationError{
+				field:  "Knowledge",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	if len(errors) > 0 {
+		return GetAcupointListResponse_GetAcupointListItemMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetAcupointListResponse_GetAcupointListItemMultiError is an error wrapping
+// multiple validation errors returned by
+// GetAcupointListResponse_GetAcupointListItem.ValidateAll() if the designated
+// constraints aren't met.
+type GetAcupointListResponse_GetAcupointListItemMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetAcupointListResponse_GetAcupointListItemMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetAcupointListResponse_GetAcupointListItemMultiError) AllErrors() []error { return m }
+
+// GetAcupointListResponse_GetAcupointListItemValidationError is the validation
+// error returned by GetAcupointListResponse_GetAcupointListItem.Validate if
+// the designated constraints aren't met.
+type GetAcupointListResponse_GetAcupointListItemValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetAcupointListResponse_GetAcupointListItemValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetAcupointListResponse_GetAcupointListItemValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetAcupointListResponse_GetAcupointListItemValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetAcupointListResponse_GetAcupointListItemValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetAcupointListResponse_GetAcupointListItemValidationError) ErrorName() string {
+	return "GetAcupointListResponse_GetAcupointListItemValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetAcupointListResponse_GetAcupointListItemValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetAcupointListResponse_GetAcupointListItem.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetAcupointListResponse_GetAcupointListItemValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetAcupointListResponse_GetAcupointListItemValidationError{}
+
+// Validate checks the field values on GetAcupointListResponseKnowledge with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *GetAcupointListResponseKnowledge) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetAcupointListResponseKnowledge with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// GetAcupointListResponseKnowledgeMultiError, or nil if none found.
+func (m *GetAcupointListResponseKnowledge) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetAcupointListResponseKnowledge) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Position
+
+	// no validation rules for Attending
+
+	// no validation rules for Operation
+
+	// no validation rules for Taboo
+
+	if len(errors) > 0 {
+		return GetAcupointListResponseKnowledgeMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetAcupointListResponseKnowledgeMultiError is an error wrapping multiple
+// validation errors returned by
+// GetAcupointListResponseKnowledge.ValidateAll() if the designated
+// constraints aren't met.
+type GetAcupointListResponseKnowledgeMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetAcupointListResponseKnowledgeMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetAcupointListResponseKnowledgeMultiError) AllErrors() []error { return m }
+
+// GetAcupointListResponseKnowledgeValidationError is the validation error
+// returned by GetAcupointListResponseKnowledge.Validate if the designated
+// constraints aren't met.
+type GetAcupointListResponseKnowledgeValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetAcupointListResponseKnowledgeValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetAcupointListResponseKnowledgeValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetAcupointListResponseKnowledgeValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetAcupointListResponseKnowledgeValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetAcupointListResponseKnowledgeValidationError) ErrorName() string {
+	return "GetAcupointListResponseKnowledgeValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetAcupointListResponseKnowledgeValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetAcupointListResponseKnowledge.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetAcupointListResponseKnowledgeValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetAcupointListResponseKnowledgeValidationError{}

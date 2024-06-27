@@ -294,6 +294,37 @@ public final class PlanServiceGrpc {
     return getAndroidPlanListMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest,
+      thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse> getAndroidGetAcupointListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "AndroidGetAcupointList",
+      requestType = thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest.class,
+      responseType = thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest,
+      thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse> getAndroidGetAcupointListMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse> getAndroidGetAcupointListMethod;
+    if ((getAndroidGetAcupointListMethod = PlanServiceGrpc.getAndroidGetAcupointListMethod) == null) {
+      synchronized (PlanServiceGrpc.class) {
+        if ((getAndroidGetAcupointListMethod = PlanServiceGrpc.getAndroidGetAcupointListMethod) == null) {
+          PlanServiceGrpc.getAndroidGetAcupointListMethod = getAndroidGetAcupointListMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "AndroidGetAcupointList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new PlanServiceMethodDescriptorSupplier("AndroidGetAcupointList"))
+              .build();
+        }
+      }
+    }
+    return getAndroidGetAcupointListMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest,
       thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse> getGetEnablePlanListMethod;
 
@@ -465,6 +496,16 @@ public final class PlanServiceGrpc {
 
     /**
      * <pre>
+     *根据方案code获取穴位集合
+     * </pre>
+     */
+    public void androidGetAcupointList(thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getAndroidGetAcupointListMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 获取启用的方案详情
      * </pre>
      */
@@ -538,6 +579,13 @@ public final class PlanServiceGrpc {
                 thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoAndroidReq,
                 thallo.ThalloExternalTreatmentPlan.ListPlanResponse>(
                   this, METHODID_ANDROID_PLAN_LIST)))
+          .addMethod(
+            getAndroidGetAcupointListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest,
+                thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse>(
+                  this, METHODID_ANDROID_GET_ACUPOINT_LIST)))
           .addMethod(
             getGetEnablePlanListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -664,6 +712,17 @@ public final class PlanServiceGrpc {
 
     /**
      * <pre>
+     *根据方案code获取穴位集合
+     * </pre>
+     */
+    public void androidGetAcupointList(thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getAndroidGetAcupointListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      * 获取启用的方案详情
      * </pre>
      */
@@ -776,6 +835,16 @@ public final class PlanServiceGrpc {
     public thallo.ThalloExternalTreatmentPlan.ListPlanResponse androidPlanList(thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoAndroidReq request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getAndroidPlanListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *根据方案code获取穴位集合
+     * </pre>
+     */
+    public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse androidGetAcupointList(thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getAndroidGetAcupointListMethod(), getCallOptions(), request);
     }
 
     /**
@@ -904,6 +973,17 @@ public final class PlanServiceGrpc {
 
     /**
      * <pre>
+     *根据方案code获取穴位集合
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse> androidGetAcupointList(
+        thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getAndroidGetAcupointListMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 获取启用的方案详情
      * </pre>
      */
@@ -923,7 +1003,8 @@ public final class PlanServiceGrpc {
   private static final int METHODID_BATCH_CHANGE_STATUS = 6;
   private static final int METHODID_GET_AUTHORIZED_PLAN_LIST = 7;
   private static final int METHODID_ANDROID_PLAN_LIST = 8;
-  private static final int METHODID_GET_ENABLE_PLAN_LIST = 9;
+  private static final int METHODID_ANDROID_GET_ACUPOINT_LIST = 9;
+  private static final int METHODID_GET_ENABLE_PLAN_LIST = 10;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -977,6 +1058,10 @@ public final class PlanServiceGrpc {
         case METHODID_ANDROID_PLAN_LIST:
           serviceImpl.androidPlanList((thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanInfoAndroidReq) request,
               (io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.ListPlanResponse>) responseObserver);
+          break;
+        case METHODID_ANDROID_GET_ACUPOINT_LIST:
+          serviceImpl.androidGetAcupointList((thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse>) responseObserver);
           break;
         case METHODID_GET_ENABLE_PLAN_LIST:
           serviceImpl.getEnablePlanList((thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest) request,
@@ -1052,6 +1137,7 @@ public final class PlanServiceGrpc {
               .addMethod(getBatchChangeStatusMethod())
               .addMethod(getGetAuthorizedPlanListMethod())
               .addMethod(getAndroidPlanListMethod())
+              .addMethod(getAndroidGetAcupointListMethod())
               .addMethod(getGetEnablePlanListMethod())
               .build();
         }

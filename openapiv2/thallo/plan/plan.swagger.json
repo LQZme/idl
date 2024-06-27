@@ -16,6 +16,37 @@
     "application/json"
   ],
   "paths": {
+    "/v1/android/acupoint/list": {
+      "get": {
+        "summary": "根据方案code获取穴位集合",
+        "operationId": "PlanService_AndroidGetAcupointList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloGetAcupointListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "PlanService"
+        ]
+      }
+    },
     "/v1/android/plan/list": {
       "post": {
         "summary": "外治屏上启用方案查询",
@@ -543,6 +574,41 @@
     }
   },
   "definitions": {
+    "GetAcupointListResponseGetAcupointListItem": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "knowledge": {
+          "$ref": "#/definitions/GetAcupointListResponseknowledge"
+        }
+      }
+    },
+    "GetAcupointListResponseknowledge": {
+      "type": "object",
+      "properties": {
+        "position": {
+          "type": "string",
+          "title": "定位"
+        },
+        "attending": {
+          "type": "string",
+          "title": "主治"
+        },
+        "operation": {
+          "type": "string",
+          "title": "操作"
+        },
+        "taboo": {
+          "type": "string",
+          "title": "禁忌"
+        }
+      }
+    },
     "protobufAny": {
       "type": "object",
       "properties": {
@@ -964,6 +1030,18 @@
         }
       },
       "title": "生命能量5s疗法和九象5S特色调理"
+    },
+    "thalloGetAcupointListResponse": {
+      "type": "object",
+      "properties": {
+        "list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/GetAcupointListResponseGetAcupointListItem"
+          }
+        }
+      }
     },
     "thalloGetEnablePlanListResponse": {
       "type": "object",

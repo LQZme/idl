@@ -4455,6 +4455,37 @@
 				]
 			}
 		},
+		"/v1/android/acupoint/list": {
+			"get": {
+				"operationId": "PlanService_AndroidGetAcupointList",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloGetAcupointListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据方案code获取穴位集合",
+				"tags": [
+					"PlanService"
+				]
+			}
+		},
 		"/v1/android/plan/list": {
 			"post": {
 				"operationId": "PlanService_AndroidPlanList",
@@ -21803,6 +21834,41 @@
 			},
 			"type": "object"
 		},
+		"GetAcupointListResponseGetAcupointListItem": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"knowledge": {
+					"$ref": "#/definitions/GetAcupointListResponseknowledge"
+				},
+				"name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"GetAcupointListResponseknowledge": {
+			"properties": {
+				"attending": {
+					"title": "主治",
+					"type": "string"
+				},
+				"operation": {
+					"title": "操作",
+					"type": "string"
+				},
+				"position": {
+					"title": "定位",
+					"type": "string"
+				},
+				"taboo": {
+					"title": "禁忌",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"GetAuthListResponseGetAuthListItem": {
 			"properties": {
 				"code": {
@@ -21845,28 +21911,7 @@
 					"type": "string"
 				},
 				"knowledge": {
-					"$ref": "#/definitions/GetExecRecordResponseknowledge"
-				}
-			},
-			"type": "object"
-		},
-		"GetExecRecordResponseknowledge": {
-			"properties": {
-				"attending": {
-					"title": "主治",
-					"type": "string"
-				},
-				"operation": {
-					"title": "操作",
-					"type": "string"
-				},
-				"position": {
-					"title": "定位",
-					"type": "string"
-				},
-				"taboo": {
-					"title": "禁忌",
-					"type": "string"
+					"$ref": "#/definitions/thalloGetExecRecordResponseknowledge"
 				}
 			},
 			"type": "object"
@@ -50609,6 +50654,18 @@
 			},
 			"type": "object"
 		},
+		"thalloGetAcupointListResponse": {
+			"properties": {
+				"list": {
+					"items": {
+						"$ref": "#/definitions/GetAcupointListResponseGetAcupointListItem",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"thalloGetAuthListResponse": {
 			"properties": {
 				"itemList": {
@@ -50743,6 +50800,27 @@
 				},
 				"treatment_room": {
 					"title": "治疗室",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloGetExecRecordResponseknowledge": {
+			"properties": {
+				"attending": {
+					"title": "主治",
+					"type": "string"
+				},
+				"operation": {
+					"title": "操作",
+					"type": "string"
+				},
+				"position": {
+					"title": "定位",
+					"type": "string"
+				},
+				"taboo": {
+					"title": "禁忌",
 					"type": "string"
 				}
 			},
