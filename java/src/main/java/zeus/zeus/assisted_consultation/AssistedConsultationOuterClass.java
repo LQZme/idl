@@ -118,6 +118,26 @@ public final class AssistedConsultationOuterClass {
      */
     com.google.protobuf.ByteString
         getOutpatientNoBytes();
+
+    /**
+     * <pre>
+     *收缩压
+     * </pre>
+     *
+     * <code>int64 SystolicPressure = 5;</code>
+     * @return The systolicPressure.
+     */
+    long getSystolicPressure();
+
+    /**
+     * <pre>
+     *舒张压
+     * </pre>
+     *
+     * <code>int64 DiastolicPressure = 6;</code>
+     * @return The diastolicPressure.
+     */
+    long getDiastolicPressure();
   }
   /**
    * Protobuf type {@code zeus.assisted_consultation.MultipleDiagnosticMergingParam}
@@ -353,6 +373,36 @@ public final class AssistedConsultationOuterClass {
       }
     }
 
+    public static final int SYSTOLICPRESSURE_FIELD_NUMBER = 5;
+    private long systolicPressure_ = 0L;
+    /**
+     * <pre>
+     *收缩压
+     * </pre>
+     *
+     * <code>int64 SystolicPressure = 5;</code>
+     * @return The systolicPressure.
+     */
+    @java.lang.Override
+    public long getSystolicPressure() {
+      return systolicPressure_;
+    }
+
+    public static final int DIASTOLICPRESSURE_FIELD_NUMBER = 6;
+    private long diastolicPressure_ = 0L;
+    /**
+     * <pre>
+     *舒张压
+     * </pre>
+     *
+     * <code>int64 DiastolicPressure = 6;</code>
+     * @return The diastolicPressure.
+     */
+    @java.lang.Override
+    public long getDiastolicPressure() {
+      return diastolicPressure_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -378,6 +428,12 @@ public final class AssistedConsultationOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, outpatientNo_);
+      }
+      if (systolicPressure_ != 0L) {
+        output.writeInt64(5, systolicPressure_);
+      }
+      if (diastolicPressure_ != 0L) {
+        output.writeInt64(6, diastolicPressure_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -405,6 +461,14 @@ public final class AssistedConsultationOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, outpatientNo_);
       }
+      if (systolicPressure_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(5, systolicPressure_);
+      }
+      if (diastolicPressure_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(6, diastolicPressure_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -428,6 +492,10 @@ public final class AssistedConsultationOuterClass {
           .equals(other.getSymptomsElemCodeList())) return false;
       if (!getOutpatientNo()
           .equals(other.getOutpatientNo())) return false;
+      if (getSystolicPressure()
+          != other.getSystolicPressure()) return false;
+      if (getDiastolicPressure()
+          != other.getDiastolicPressure()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -449,6 +517,12 @@ public final class AssistedConsultationOuterClass {
       }
       hash = (37 * hash) + OUTPATIENT_NO_FIELD_NUMBER;
       hash = (53 * hash) + getOutpatientNo().hashCode();
+      hash = (37 * hash) + SYSTOLICPRESSURE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getSystolicPressure());
+      hash = (37 * hash) + DIASTOLICPRESSURE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getDiastolicPressure());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -585,6 +659,8 @@ public final class AssistedConsultationOuterClass {
         symptomsElemCode_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
         outpatientNo_ = "";
+        systolicPressure_ = 0L;
+        diastolicPressure_ = 0L;
         return this;
       }
 
@@ -630,6 +706,12 @@ public final class AssistedConsultationOuterClass {
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.outpatientNo_ = outpatientNo_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.systolicPressure_ = systolicPressure_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.diastolicPressure_ = diastolicPressure_;
         }
       }
 
@@ -702,6 +784,12 @@ public final class AssistedConsultationOuterClass {
           bitField0_ |= 0x00000008;
           onChanged();
         }
+        if (other.getSystolicPressure() != 0L) {
+          setSystolicPressure(other.getSystolicPressure());
+        }
+        if (other.getDiastolicPressure() != 0L) {
+          setDiastolicPressure(other.getDiastolicPressure());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -749,6 +837,16 @@ public final class AssistedConsultationOuterClass {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
+              case 40: {
+                systolicPressure_ = input.readInt64();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 48: {
+                diastolicPressure_ = input.readInt64();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1185,6 +1283,94 @@ public final class AssistedConsultationOuterClass {
         checkByteStringIsUtf8(value);
         outpatientNo_ = value;
         bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private long systolicPressure_ ;
+      /**
+       * <pre>
+       *收缩压
+       * </pre>
+       *
+       * <code>int64 SystolicPressure = 5;</code>
+       * @return The systolicPressure.
+       */
+      @java.lang.Override
+      public long getSystolicPressure() {
+        return systolicPressure_;
+      }
+      /**
+       * <pre>
+       *收缩压
+       * </pre>
+       *
+       * <code>int64 SystolicPressure = 5;</code>
+       * @param value The systolicPressure to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSystolicPressure(long value) {
+
+        systolicPressure_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *收缩压
+       * </pre>
+       *
+       * <code>int64 SystolicPressure = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSystolicPressure() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        systolicPressure_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long diastolicPressure_ ;
+      /**
+       * <pre>
+       *舒张压
+       * </pre>
+       *
+       * <code>int64 DiastolicPressure = 6;</code>
+       * @return The diastolicPressure.
+       */
+      @java.lang.Override
+      public long getDiastolicPressure() {
+        return diastolicPressure_;
+      }
+      /**
+       * <pre>
+       *舒张压
+       * </pre>
+       *
+       * <code>int64 DiastolicPressure = 6;</code>
+       * @param value The diastolicPressure to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDiastolicPressure(long value) {
+
+        diastolicPressure_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *舒张压
+       * </pre>
+       *
+       * <code>int64 DiastolicPressure = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDiastolicPressure() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        diastolicPressure_ = 0L;
         onChanged();
         return this;
       }
@@ -2882,31 +3068,33 @@ public final class AssistedConsultationOuterClass {
       "tion\032\033google/protobuf/empty.proto\032\034googl" +
       "e/api/annotations.proto\032\027validate/valida" +
       "te.proto\0328apollo/assisted_consultation/a" +
-      "ssisted_consultation.proto\"\177\n\036MultipleDi" +
-      "agnosticMergingParam\022\022\n\npatient_id\030\001 \001(\t" +
-      "\022\026\n\016mechanism_code\030\002 \001(\t\022\032\n\022symptoms_ele" +
-      "m_code\030\003 \003(\t\022\025\n\routpatient_no\030\004 \001(\t\"\316\001\n%" +
-      "GetDiseaseInfoAndTreatmentPlanRequest\022\036\n" +
-      "\014disease_name\030\001 \001(\tB\010\372B\005r\003\320\001\001\022\036\n\014disease" +
-      "_code\030\002 \001(\tB\010\372B\005r\003\320\001\001\022\"\n\020option_code_lis" +
-      "t\030\003 \003(\tB\010\372B\005\222\001\002(\001\022\025\n\routpatient_no\030\004 \001(\t" +
-      "\022\022\n\npatient_id\030\005 \001(\t\022\026\n\016mechanism_code\030\006" +
-      " \001(\t2\351\003\n\033AssistedConsultationService\022\337\001\n" +
-      "\031MultipleDiagnosticMerging\022:.zeus.assist" +
-      "ed_consultation.MultipleDiagnosticMergin" +
-      "gParam\032D.apollo.assisted_consultation.Ge" +
-      "tDiseaseInfoAndTreatmentPlanResponse\"@\202\323" +
-      "\344\223\002:\"5/v1/assisted_consultation/multiple" +
-      "_diagnostic_merging:\001*\022\347\001\n\036GetDiseaseInf" +
-      "oAndTreatmentPlan\022A.zeus.assisted_consul" +
-      "tation.GetDiseaseInfoAndTreatmentPlanReq" +
-      "uest\032D.apollo.assisted_consultation.GetD" +
-      "iseaseInfoAndTreatmentPlanResponse\"<\202\323\344\223" +
-      "\0026\0224/v1/assisted_consultation/disease_an" +
-      "d_treatment_planBz\n\032zeus.assisted_consul" +
-      "tationB\036AssistedConsultationOuterClassZ<" +
-      "gitlab.yzygs.com/physician/idl/go/zeus/a" +
-      "ssisted_consultationb\006proto3"
+      "ssisted_consultation.proto\"\264\001\n\036MultipleD" +
+      "iagnosticMergingParam\022\022\n\npatient_id\030\001 \001(" +
+      "\t\022\026\n\016mechanism_code\030\002 \001(\t\022\032\n\022symptoms_el" +
+      "em_code\030\003 \003(\t\022\025\n\routpatient_no\030\004 \001(\t\022\030\n\020" +
+      "SystolicPressure\030\005 \001(\003\022\031\n\021DiastolicPress" +
+      "ure\030\006 \001(\003\"\316\001\n%GetDiseaseInfoAndTreatment" +
+      "PlanRequest\022\036\n\014disease_name\030\001 \001(\tB\010\372B\005r\003" +
+      "\320\001\001\022\036\n\014disease_code\030\002 \001(\tB\010\372B\005r\003\320\001\001\022\"\n\020o" +
+      "ption_code_list\030\003 \003(\tB\010\372B\005\222\001\002(\001\022\025\n\routpa" +
+      "tient_no\030\004 \001(\t\022\022\n\npatient_id\030\005 \001(\t\022\026\n\016me" +
+      "chanism_code\030\006 \001(\t2\351\003\n\033AssistedConsultat" +
+      "ionService\022\337\001\n\031MultipleDiagnosticMerging" +
+      "\022:.zeus.assisted_consultation.MultipleDi" +
+      "agnosticMergingParam\032D.apollo.assisted_c" +
+      "onsultation.GetDiseaseInfoAndTreatmentPl" +
+      "anResponse\"@\202\323\344\223\002:\"5/v1/assisted_consult" +
+      "ation/multiple_diagnostic_merging:\001*\022\347\001\n" +
+      "\036GetDiseaseInfoAndTreatmentPlan\022A.zeus.a" +
+      "ssisted_consultation.GetDiseaseInfoAndTr" +
+      "eatmentPlanRequest\032D.apollo.assisted_con" +
+      "sultation.GetDiseaseInfoAndTreatmentPlan" +
+      "Response\"<\202\323\344\223\0026\0224/v1/assisted_consultat" +
+      "ion/disease_and_treatment_planBz\n\032zeus.a" +
+      "ssisted_consultationB\036AssistedConsultati" +
+      "onOuterClassZ<gitlab.yzygs.com/physician" +
+      "/idl/go/zeus/assisted_consultationb\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2921,7 +3109,7 @@ public final class AssistedConsultationOuterClass {
     internal_static_zeus_assisted_consultation_MultipleDiagnosticMergingParam_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_assisted_consultation_MultipleDiagnosticMergingParam_descriptor,
-        new java.lang.String[] { "PatientId", "MechanismCode", "SymptomsElemCode", "OutpatientNo", });
+        new java.lang.String[] { "PatientId", "MechanismCode", "SymptomsElemCode", "OutpatientNo", "SystolicPressure", "DiastolicPressure", });
     internal_static_zeus_assisted_consultation_GetDiseaseInfoAndTreatmentPlanRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_zeus_assisted_consultation_GetDiseaseInfoAndTreatmentPlanRequest_fieldAccessorTable = new

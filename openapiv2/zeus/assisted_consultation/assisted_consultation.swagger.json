@@ -276,6 +276,16 @@
         "outpatient_no": {
           "type": "string",
           "title": "门诊流水号"
+        },
+        "SystolicPressure": {
+          "type": "string",
+          "format": "int64",
+          "title": "收缩压"
+        },
+        "DiastolicPressure": {
+          "type": "string",
+          "format": "int64",
+          "title": "舒张压"
         }
       }
     },

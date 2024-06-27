@@ -24291,6 +24291,16 @@
 		},
 		"assisted_consultationMultipleDiagnosticMergingParam": {
 			"properties": {
+				"DiastolicPressure": {
+					"format": "int64",
+					"title": "舒张压",
+					"type": "string"
+				},
+				"SystolicPressure": {
+					"format": "int64",
+					"title": "收缩压",
+					"type": "string"
+				},
 				"mechanism_code": {
 					"title": "机构code",
 					"type": "string"
