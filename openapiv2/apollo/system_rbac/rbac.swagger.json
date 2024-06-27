@@ -233,7 +233,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/apollosystem_rbacResource"
+              "$ref": "#/definitions/system_rbacResource"
             }
           },
           "default": {
@@ -344,7 +344,7 @@
                   "type": "array",
                   "items": {
                     "type": "object",
-                    "$ref": "#/definitions/apollosystem_rbacAction"
+                    "$ref": "#/definitions/system_rbacAction"
                   },
                   "title": "动作"
                 },
@@ -884,71 +884,6 @@
     }
   },
   "definitions": {
-    "apollosystem_rbacAction": {
-      "type": "object",
-      "properties": {
-        "code": {
-          "type": "string"
-        },
-        "name": {
-          "type": "string"
-        },
-        "id": {
-          "type": "string",
-          "format": "int64"
-        }
-      }
-    },
-    "apollosystem_rbacResource": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "code": {
-          "type": "string"
-        },
-        "name": {
-          "type": "string"
-        },
-        "actions": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/apollosystem_rbacAction"
-          }
-        },
-        "create_time": {
-          "type": "string"
-        },
-        "creator": {
-          "type": "string"
-        },
-        "update_time": {
-          "type": "string"
-        },
-        "updater": {
-          "type": "string"
-        },
-        "org_code": {
-          "type": "string"
-        },
-        "children": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/apollosystem_rbacResource"
-          }
-        },
-        "status": {
-          "type": "boolean"
-        },
-        "parent_code": {
-          "type": "string"
-        }
-      }
-    },
     "apollosystem_rbacRole": {
       "type": "object",
       "properties": {
@@ -1096,6 +1031,21 @@
         }
       }
     },
+    "system_rbacAction": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
     "system_rbacAssignRolesRequestRole": {
       "type": "object",
       "properties": {
@@ -1127,7 +1077,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/apollosystem_rbacAction"
+            "$ref": "#/definitions/system_rbacAction"
           },
           "title": "动作"
         },
@@ -1174,50 +1124,11 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/system_rbacGetPermissionsResponseResource"
+            "$ref": "#/definitions/system_rbacPermissionResource"
           }
         }
       },
       "title": "GetPermissionsResponse 这里的资源是没有check字段的"
-    },
-    "system_rbacGetPermissionsResponseAction": {
-      "type": "object",
-      "properties": {
-        "code": {
-          "type": "string"
-        },
-        "name": {
-          "type": "string"
-        }
-      }
-    },
-    "system_rbacGetPermissionsResponseResource": {
-      "type": "object",
-      "properties": {
-        "code": {
-          "type": "string",
-          "title": "资源code"
-        },
-        "name": {
-          "type": "string"
-        },
-        "children": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/system_rbacGetPermissionsResponseResource"
-          },
-          "title": "下级资源"
-        },
-        "actions": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/system_rbacGetPermissionsResponseAction"
-          },
-          "title": "action code"
-        }
-      }
     },
     "system_rbacListResourceResponse": {
       "type": "object",
@@ -1226,7 +1137,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/apollosystem_rbacResource"
+            "$ref": "#/definitions/system_rbacResource"
           }
         },
         "total": {
@@ -1351,6 +1262,56 @@
         "checked": {
           "type": "boolean",
           "title": "是否选择"
+        }
+      }
+    },
+    "system_rbacResource": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "code": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "actions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/system_rbacAction"
+          }
+        },
+        "create_time": {
+          "type": "string"
+        },
+        "creator": {
+          "type": "string"
+        },
+        "update_time": {
+          "type": "string"
+        },
+        "updater": {
+          "type": "string"
+        },
+        "org_code": {
+          "type": "string"
+        },
+        "children": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/system_rbacResource"
+          }
+        },
+        "status": {
+          "type": "boolean"
+        },
+        "parent_code": {
+          "type": "string"
         }
       }
     },
