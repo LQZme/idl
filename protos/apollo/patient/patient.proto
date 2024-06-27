@@ -244,12 +244,12 @@ message CreateUpdatePatientArchivesRequest {
   string domicile_province = 34;  //户籍省(自治区,直辖市)
   string domicile_city = 35;  //户籍市(地区,州)
   string domicile_county = 36;  //户籍县(区)
-  int64 province_id = 37;  //省(自治区,直辖市) id
-  int64 city_id = 38;  //市(地区,州) id
-  int64 county_id = 39;  //县(区) id
-  int64 domicile_province_id = 40;  //省(自治区,直辖市) id
-  int64 domicile_city_id = 41;  //市(地区,州) id
-  int64 domicile_county_id = 42;  //县(区) id
+  string province_id = 37;  //省(自治区,直辖市) id
+  string city_id = 38;  //市(地区,州) id
+  string county_id = 39;  //县(区) id
+  string domicile_province_id = 40;  //省(自治区,直辖市) id
+  string domicile_city_id = 41;  //市(地区,州) id
+  string domicile_county_id = 42;  //县(区) id
   string patient_id = 43; //患者id
 }
 
