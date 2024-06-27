@@ -1,0 +1,142 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "zeus/check/check.proto",
+    "version": "version not set"
+  },
+  "tags": [
+    {
+      "name": "CheckService"
+    }
+  ],
+  "consumes": [
+    "application/json"
+  ],
+  "produces": [
+    "application/json"
+  ],
+  "paths": {
+    "/v1/report/report_address": {
+      "get": {
+        "summary": "批量获取检查",
+        "operationId": "CheckService_QueryBatchCheck",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/checkQueryBatchCheckResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "check_id",
+            "description": "检查id",
+            "in": "query",
+            "required": false,
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "collectionFormat": "multi"
+          },
+          {
+            "name": "mechanism_code",
+            "description": "机构code",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "CheckService"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "checkCheckItem": {
+      "type": "object",
+      "properties": {
+        "check_id": {
+          "type": "string",
+          "title": "检查id"
+        },
+        "check_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查状态"
+        },
+        "check_name": {
+          "type": "string",
+          "title": "检查名称"
+        },
+        "check_code": {
+          "type": "string",
+          "title": "检查code"
+        },
+        "check_price": {
+          "type": "number",
+          "format": "double",
+          "title": "检查价格"
+        },
+        "cure_minute": {
+          "type": "string",
+          "format": "int64",
+          "title": "治疗分钟"
+        },
+        "service_remark": {
+          "type": "string",
+          "title": "服务描述"
+        }
+      }
+    },
+    "checkQueryBatchCheckResponse": {
+      "type": "object",
+      "properties": {
+        "item": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/checkCheckItem"
+          },
+          "title": "检查"
+        }
+      }
+    },
+    "protobufAny": {
+      "type": "object",
+      "properties": {
+        "@type": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": {}
+    },
+    "rpcStatus": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "message": {
+          "type": "string"
+        },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/protobufAny"
+          }
+        }
+      }
+    }
+  }
+}

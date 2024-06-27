@@ -24634,6 +24634,55 @@
 			},
 			"type": "object"
 		},
+		"checkCheckItem": {
+			"properties": {
+				"check_code": {
+					"title": "检查code",
+					"type": "string"
+				},
+				"check_id": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"check_name": {
+					"title": "检查名称",
+					"type": "string"
+				},
+				"check_price": {
+					"format": "double",
+					"title": "检查价格",
+					"type": "number"
+				},
+				"check_status": {
+					"format": "int64",
+					"title": "检查状态",
+					"type": "string"
+				},
+				"cure_minute": {
+					"format": "int64",
+					"title": "治疗分钟",
+					"type": "string"
+				},
+				"service_remark": {
+					"title": "服务描述",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"checkQueryBatchCheckResponse": {
+			"properties": {
+				"item": {
+					"items": {
+						"$ref": "#/definitions/checkCheckItem",
+						"type": "object"
+					},
+					"title": "检查",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"check_dictCheckDict": {
 			"properties": {
 				"check_code": {
