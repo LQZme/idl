@@ -30407,6 +30407,9 @@
 				"prescription_doctor": {
 					"type": "string"
 				},
+				"prescription_state": {
+					"type": "string"
+				},
 				"price_total": {
 					"type": "string"
 				},
