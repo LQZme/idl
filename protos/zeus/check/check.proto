@@ -32,6 +32,7 @@ message CheckItem {
   double check_price = 5; //检查价格
   int64 cure_minute = 6; //治疗分钟
   string service_remark = 7; // 服务描述
+  int64 charge_status = 8; // 收费状态
 }
 
 message QueryBatchCheckResponse{
