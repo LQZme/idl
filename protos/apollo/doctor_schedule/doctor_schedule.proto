@@ -70,7 +70,6 @@ service DoctorScheduleService {
   rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       delete: "/v1/doctor_schedule"
-      body: "*"
     };
   }
 }
