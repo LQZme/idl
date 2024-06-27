@@ -1011,6 +1011,9 @@
         },
         "mechanism_code": {
           "type": "string"
+        },
+        "outPatientNo": {
+          "type": "string"
         }
       }
     },

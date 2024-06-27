@@ -49710,6 +49710,9 @@
 					"title": "姓名",
 					"type": "string"
 				},
+				"outPatientNo": {
+					"type": "string"
+				},
 				"outpatient_id": {
 					"title": "门诊号",
 					"type": "string"
