@@ -30491,7 +30491,8 @@
 					"type": "string"
 				},
 				"prescription_state": {
-					"type": "string"
+					"format": "int32",
+					"type": "integer"
 				},
 				"price_total": {
 					"type": "string"

@@ -656,7 +656,8 @@
           "type": "string"
         },
         "prescription_state": {
-          "type": "string"
+          "type": "integer",
+          "format": "int32"
         },
         "drugs": {
           "type": "array",
