@@ -222,19 +222,19 @@ message DrugInfo {
 
 message PrescriptionListRequest {
   // 处方编号
-  optional string prescription_no = 1;
+  string prescription_no = 1;
   // 患者姓名
-  optional string patient_name = 2;
+  string patient_name = 2;
   // 患者手机号
-  optional string patient_phone = 3;
+  string patient_phone = 3;
   // 处方类型
-  optional string prescription_type = 4;
+  string prescription_type = 4;
   // 机构code
-  optional string mechanism_code = 5;
+  string mechanism_code = 5;
   // 科室科室编码
-  optional string department_code = 6;
+  string department_code = 6;
   // 缴费状态
-  optional string payment_state = 7;
+  string payment_state = 7;
   // 处方状态
   int32 prescription_state = 8;
 
