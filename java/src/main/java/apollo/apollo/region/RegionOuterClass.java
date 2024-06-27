@@ -2551,32 +2551,1597 @@ public final class RegionOuterClass {
 
   }
 
+  public interface RegionItemInfoOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.region.RegionItemInfo)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string id = 1;</code>
+     * @return The id.
+     */
+    java.lang.String getId();
+    /**
+     * <code>string id = 1;</code>
+     * @return The bytes for id.
+     */
+    com.google.protobuf.ByteString
+        getIdBytes();
+
+    /**
+     * <pre>
+     * 编码
+     * </pre>
+     *
+     * <code>string code = 2;</code>
+     * @return The code.
+     */
+    java.lang.String getCode();
+    /**
+     * <pre>
+     * 编码
+     * </pre>
+     *
+     * <code>string code = 2;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
+
+    /**
+     * <pre>
+     * 名称
+     * </pre>
+     *
+     * <code>string name = 3;</code>
+     * @return The name.
+     */
+    java.lang.String getName();
+    /**
+     * <pre>
+     * 名称
+     * </pre>
+     *
+     * <code>string name = 3;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
+
+    /**
+     * <pre>
+     * 全称
+     * </pre>
+     *
+     * <code>string full_name = 4;</code>
+     * @return The fullName.
+     */
+    java.lang.String getFullName();
+    /**
+     * <pre>
+     * 全称
+     * </pre>
+     *
+     * <code>string full_name = 4;</code>
+     * @return The bytes for fullName.
+     */
+    com.google.protobuf.ByteString
+        getFullNameBytes();
+
+    /**
+     * <pre>
+     * 创建人
+     * </pre>
+     *
+     * <code>string creator = 5;</code>
+     * @return The creator.
+     */
+    java.lang.String getCreator();
+    /**
+     * <pre>
+     * 创建人
+     * </pre>
+     *
+     * <code>string creator = 5;</code>
+     * @return The bytes for creator.
+     */
+    com.google.protobuf.ByteString
+        getCreatorBytes();
+
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 6;</code>
+     * @return The createTime.
+     */
+    java.lang.String getCreateTime();
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 6;</code>
+     * @return The bytes for createTime.
+     */
+    com.google.protobuf.ByteString
+        getCreateTimeBytes();
+
+    /**
+     * <pre>
+     * 类型, 1省级、2地市级、3区县级、4乡级
+     * </pre>
+     *
+     * <code>int64 item_type = 7;</code>
+     * @return The itemType.
+     */
+    long getItemType();
+  }
+  /**
+   * Protobuf type {@code apollo.region.RegionItemInfo}
+   */
+  public static final class RegionItemInfo extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.region.RegionItemInfo)
+      RegionItemInfoOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use RegionItemInfo.newBuilder() to construct.
+    private RegionItemInfo(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private RegionItemInfo() {
+      id_ = "";
+      code_ = "";
+      name_ = "";
+      fullName_ = "";
+      creator_ = "";
+      createTime_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new RegionItemInfo();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.region.RegionOuterClass.internal_static_apollo_region_RegionItemInfo_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.region.RegionOuterClass.internal_static_apollo_region_RegionItemInfo_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.region.RegionOuterClass.RegionItemInfo.class, apollo.region.RegionOuterClass.RegionItemInfo.Builder.class);
+    }
+
+    public static final int ID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object id_ = "";
+    /**
+     * <code>string id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public java.lang.String getId() {
+      java.lang.Object ref = id_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        id_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string id = 1;</code>
+     * @return The bytes for id.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getIdBytes() {
+      java.lang.Object ref = id_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        id_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CODE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
+    /**
+     * <pre>
+     * 编码
+     * </pre>
+     *
+     * <code>string code = 2;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 编码
+     * </pre>
+     *
+     * <code>string code = 2;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int NAME_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    /**
+     * <pre>
+     * 名称
+     * </pre>
+     *
+     * <code>string name = 3;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 名称
+     * </pre>
+     *
+     * <code>string name = 3;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int FULL_NAME_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object fullName_ = "";
+    /**
+     * <pre>
+     * 全称
+     * </pre>
+     *
+     * <code>string full_name = 4;</code>
+     * @return The fullName.
+     */
+    @java.lang.Override
+    public java.lang.String getFullName() {
+      java.lang.Object ref = fullName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        fullName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 全称
+     * </pre>
+     *
+     * <code>string full_name = 4;</code>
+     * @return The bytes for fullName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getFullNameBytes() {
+      java.lang.Object ref = fullName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        fullName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CREATOR_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object creator_ = "";
+    /**
+     * <pre>
+     * 创建人
+     * </pre>
+     *
+     * <code>string creator = 5;</code>
+     * @return The creator.
+     */
+    @java.lang.Override
+    public java.lang.String getCreator() {
+      java.lang.Object ref = creator_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        creator_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 创建人
+     * </pre>
+     *
+     * <code>string creator = 5;</code>
+     * @return The bytes for creator.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCreatorBytes() {
+      java.lang.Object ref = creator_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        creator_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CREATE_TIME_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object createTime_ = "";
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 6;</code>
+     * @return The createTime.
+     */
+    @java.lang.Override
+    public java.lang.String getCreateTime() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        createTime_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 创建时间
+     * </pre>
+     *
+     * <code>string create_time = 6;</code>
+     * @return The bytes for createTime.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCreateTimeBytes() {
+      java.lang.Object ref = createTime_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        createTime_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ITEM_TYPE_FIELD_NUMBER = 7;
+    private long itemType_ = 0L;
+    /**
+     * <pre>
+     * 类型, 1省级、2地市级、3区县级、4乡级
+     * </pre>
+     *
+     * <code>int64 item_type = 7;</code>
+     * @return The itemType.
+     */
+    @java.lang.Override
+    public long getItemType() {
+      return itemType_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(id_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(fullName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, fullName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, creator_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, createTime_);
+      }
+      if (itemType_ != 0L) {
+        output.writeInt64(7, itemType_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(id_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, id_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(fullName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, fullName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, creator_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, createTime_);
+      }
+      if (itemType_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(7, itemType_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.region.RegionOuterClass.RegionItemInfo)) {
+        return super.equals(obj);
+      }
+      apollo.region.RegionOuterClass.RegionItemInfo other = (apollo.region.RegionOuterClass.RegionItemInfo) obj;
+
+      if (!getId()
+          .equals(other.getId())) return false;
+      if (!getCode()
+          .equals(other.getCode())) return false;
+      if (!getName()
+          .equals(other.getName())) return false;
+      if (!getFullName()
+          .equals(other.getFullName())) return false;
+      if (!getCreator()
+          .equals(other.getCreator())) return false;
+      if (!getCreateTime()
+          .equals(other.getCreateTime())) return false;
+      if (getItemType()
+          != other.getItemType()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + getId().hashCode();
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + FULL_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getFullName().hashCode();
+      hash = (37 * hash) + CREATOR_FIELD_NUMBER;
+      hash = (53 * hash) + getCreator().hashCode();
+      hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getCreateTime().hashCode();
+      hash = (37 * hash) + ITEM_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getItemType());
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.region.RegionOuterClass.RegionItemInfo parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.region.RegionOuterClass.RegionItemInfo parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.region.RegionOuterClass.RegionItemInfo parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.region.RegionOuterClass.RegionItemInfo parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.region.RegionOuterClass.RegionItemInfo parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.region.RegionOuterClass.RegionItemInfo parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.region.RegionOuterClass.RegionItemInfo parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.region.RegionOuterClass.RegionItemInfo parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.region.RegionOuterClass.RegionItemInfo parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.region.RegionOuterClass.RegionItemInfo parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.region.RegionOuterClass.RegionItemInfo parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.region.RegionOuterClass.RegionItemInfo parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.region.RegionOuterClass.RegionItemInfo prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.region.RegionItemInfo}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.region.RegionItemInfo)
+        apollo.region.RegionOuterClass.RegionItemInfoOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.region.RegionOuterClass.internal_static_apollo_region_RegionItemInfo_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.region.RegionOuterClass.internal_static_apollo_region_RegionItemInfo_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.region.RegionOuterClass.RegionItemInfo.class, apollo.region.RegionOuterClass.RegionItemInfo.Builder.class);
+      }
+
+      // Construct using apollo.region.RegionOuterClass.RegionItemInfo.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        id_ = "";
+        code_ = "";
+        name_ = "";
+        fullName_ = "";
+        creator_ = "";
+        createTime_ = "";
+        itemType_ = 0L;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.region.RegionOuterClass.internal_static_apollo_region_RegionItemInfo_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.region.RegionOuterClass.RegionItemInfo getDefaultInstanceForType() {
+        return apollo.region.RegionOuterClass.RegionItemInfo.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.region.RegionOuterClass.RegionItemInfo build() {
+        apollo.region.RegionOuterClass.RegionItemInfo result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.region.RegionOuterClass.RegionItemInfo buildPartial() {
+        apollo.region.RegionOuterClass.RegionItemInfo result = new apollo.region.RegionOuterClass.RegionItemInfo(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.region.RegionOuterClass.RegionItemInfo result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.code_ = code_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.name_ = name_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.fullName_ = fullName_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.creator_ = creator_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.createTime_ = createTime_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.itemType_ = itemType_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.region.RegionOuterClass.RegionItemInfo) {
+          return mergeFrom((apollo.region.RegionOuterClass.RegionItemInfo)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.region.RegionOuterClass.RegionItemInfo other) {
+        if (other == apollo.region.RegionOuterClass.RegionItemInfo.getDefaultInstance()) return this;
+        if (!other.getId().isEmpty()) {
+          id_ = other.id_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getFullName().isEmpty()) {
+          fullName_ = other.fullName_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (!other.getCreator().isEmpty()) {
+          creator_ = other.creator_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        if (!other.getCreateTime().isEmpty()) {
+          createTime_ = other.createTime_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        if (other.getItemType() != 0L) {
+          setItemType(other.getItemType());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                id_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                code_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                name_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                fullName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 42: {
+                creator_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
+              case 50: {
+                createTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
+              case 56: {
+                itemType_ = input.readInt64();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object id_ = "";
+      /**
+       * <code>string id = 1;</code>
+       * @return The id.
+       */
+      public java.lang.String getId() {
+        java.lang.Object ref = id_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          id_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string id = 1;</code>
+       * @return The bytes for id.
+       */
+      public com.google.protobuf.ByteString
+          getIdBytes() {
+        java.lang.Object ref = id_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          id_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        id_ = getDefaultInstance().getId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string id = 1;</code>
+       * @param value The bytes for id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object code_ = "";
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 2;</code>
+       * @return The code.
+       */
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 2;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 2;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 编码
+       * </pre>
+       *
+       * <code>string code = 2;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object name_ = "";
+      /**
+       * <pre>
+       * 名称
+       * </pre>
+       *
+       * <code>string name = 3;</code>
+       * @return The name.
+       */
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 名称
+       * </pre>
+       *
+       * <code>string name = 3;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 名称
+       * </pre>
+       *
+       * <code>string name = 3;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        name_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 名称
+       * </pre>
+       *
+       * <code>string name = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        name_ = getDefaultInstance().getName();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 名称
+       * </pre>
+       *
+       * <code>string name = 3;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object fullName_ = "";
+      /**
+       * <pre>
+       * 全称
+       * </pre>
+       *
+       * <code>string full_name = 4;</code>
+       * @return The fullName.
+       */
+      public java.lang.String getFullName() {
+        java.lang.Object ref = fullName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          fullName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 全称
+       * </pre>
+       *
+       * <code>string full_name = 4;</code>
+       * @return The bytes for fullName.
+       */
+      public com.google.protobuf.ByteString
+          getFullNameBytes() {
+        java.lang.Object ref = fullName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          fullName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 全称
+       * </pre>
+       *
+       * <code>string full_name = 4;</code>
+       * @param value The fullName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFullName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        fullName_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 全称
+       * </pre>
+       *
+       * <code>string full_name = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFullName() {
+        fullName_ = getDefaultInstance().getFullName();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 全称
+       * </pre>
+       *
+       * <code>string full_name = 4;</code>
+       * @param value The bytes for fullName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFullNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        fullName_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object creator_ = "";
+      /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
+       * <code>string creator = 5;</code>
+       * @return The creator.
+       */
+      public java.lang.String getCreator() {
+        java.lang.Object ref = creator_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          creator_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
+       * <code>string creator = 5;</code>
+       * @return The bytes for creator.
+       */
+      public com.google.protobuf.ByteString
+          getCreatorBytes() {
+        java.lang.Object ref = creator_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          creator_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
+       * <code>string creator = 5;</code>
+       * @param value The creator to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreator(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        creator_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
+       * <code>string creator = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreator() {
+        creator_ = getDefaultInstance().getCreator();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建人
+       * </pre>
+       *
+       * <code>string creator = 5;</code>
+       * @param value The bytes for creator to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreatorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        creator_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object createTime_ = "";
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 6;</code>
+       * @return The createTime.
+       */
+      public java.lang.String getCreateTime() {
+        java.lang.Object ref = createTime_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          createTime_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 6;</code>
+       * @return The bytes for createTime.
+       */
+      public com.google.protobuf.ByteString
+          getCreateTimeBytes() {
+        java.lang.Object ref = createTime_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          createTime_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 6;</code>
+       * @param value The createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTime(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        createTime_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreateTime() {
+        createTime_ = getDefaultInstance().getCreateTime();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建时间
+       * </pre>
+       *
+       * <code>string create_time = 6;</code>
+       * @param value The bytes for createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTimeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        createTime_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private long itemType_ ;
+      /**
+       * <pre>
+       * 类型, 1省级、2地市级、3区县级、4乡级
+       * </pre>
+       *
+       * <code>int64 item_type = 7;</code>
+       * @return The itemType.
+       */
+      @java.lang.Override
+      public long getItemType() {
+        return itemType_;
+      }
+      /**
+       * <pre>
+       * 类型, 1省级、2地市级、3区县级、4乡级
+       * </pre>
+       *
+       * <code>int64 item_type = 7;</code>
+       * @param value The itemType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setItemType(long value) {
+
+        itemType_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 类型, 1省级、2地市级、3区县级、4乡级
+       * </pre>
+       *
+       * <code>int64 item_type = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearItemType() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        itemType_ = 0L;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.region.RegionItemInfo)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.region.RegionItemInfo)
+    private static final apollo.region.RegionOuterClass.RegionItemInfo DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.region.RegionOuterClass.RegionItemInfo();
+    }
+
+    public static apollo.region.RegionOuterClass.RegionItemInfo getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<RegionItemInfo>
+        PARSER = new com.google.protobuf.AbstractParser<RegionItemInfo>() {
+      @java.lang.Override
+      public RegionItemInfo parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<RegionItemInfo> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<RegionItemInfo> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.region.RegionOuterClass.RegionItemInfo getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface ListResponseOrBuilder extends
       // @@protoc_insertion_point(interface_extends:apollo.region.ListResponse)
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .apollo.region.RegionItem items = 1;</code>
+     * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
      */
-    java.util.List<apollo.region.RegionOuterClass.RegionItem> 
+    java.util.List<apollo.region.RegionOuterClass.RegionItemInfo> 
         getItemsList();
     /**
-     * <code>repeated .apollo.region.RegionItem items = 1;</code>
+     * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
      */
-    apollo.region.RegionOuterClass.RegionItem getItems(int index);
+    apollo.region.RegionOuterClass.RegionItemInfo getItems(int index);
     /**
-     * <code>repeated .apollo.region.RegionItem items = 1;</code>
+     * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
      */
     int getItemsCount();
     /**
-     * <code>repeated .apollo.region.RegionItem items = 1;</code>
+     * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
      */
-    java.util.List<? extends apollo.region.RegionOuterClass.RegionItemOrBuilder> 
+    java.util.List<? extends apollo.region.RegionOuterClass.RegionItemInfoOrBuilder> 
         getItemsOrBuilderList();
     /**
-     * <code>repeated .apollo.region.RegionItem items = 1;</code>
+     * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
      */
-    apollo.region.RegionOuterClass.RegionItemOrBuilder getItemsOrBuilder(
+    apollo.region.RegionOuterClass.RegionItemInfoOrBuilder getItemsOrBuilder(
         int index);
   }
   /**
@@ -2617,41 +4182,41 @@ public final class RegionOuterClass {
 
     public static final int ITEMS_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.region.RegionOuterClass.RegionItem> items_;
+    private java.util.List<apollo.region.RegionOuterClass.RegionItemInfo> items_;
     /**
-     * <code>repeated .apollo.region.RegionItem items = 1;</code>
+     * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.region.RegionOuterClass.RegionItem> getItemsList() {
+    public java.util.List<apollo.region.RegionOuterClass.RegionItemInfo> getItemsList() {
       return items_;
     }
     /**
-     * <code>repeated .apollo.region.RegionItem items = 1;</code>
+     * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends apollo.region.RegionOuterClass.RegionItemOrBuilder> 
+    public java.util.List<? extends apollo.region.RegionOuterClass.RegionItemInfoOrBuilder> 
         getItemsOrBuilderList() {
       return items_;
     }
     /**
-     * <code>repeated .apollo.region.RegionItem items = 1;</code>
+     * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
      */
     @java.lang.Override
     public int getItemsCount() {
       return items_.size();
     }
     /**
-     * <code>repeated .apollo.region.RegionItem items = 1;</code>
+     * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
      */
     @java.lang.Override
-    public apollo.region.RegionOuterClass.RegionItem getItems(int index) {
+    public apollo.region.RegionOuterClass.RegionItemInfo getItems(int index) {
       return items_.get(index);
     }
     /**
-     * <code>repeated .apollo.region.RegionItem items = 1;</code>
+     * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
      */
     @java.lang.Override
-    public apollo.region.RegionOuterClass.RegionItemOrBuilder getItemsOrBuilder(
+    public apollo.region.RegionOuterClass.RegionItemInfoOrBuilder getItemsOrBuilder(
         int index) {
       return items_.get(index);
     }
@@ -3001,9 +4566,9 @@ public final class RegionOuterClass {
                 done = true;
                 break;
               case 10: {
-                apollo.region.RegionOuterClass.RegionItem m =
+                apollo.region.RegionOuterClass.RegionItemInfo m =
                     input.readMessage(
-                        apollo.region.RegionOuterClass.RegionItem.parser(),
+                        apollo.region.RegionOuterClass.RegionItemInfo.parser(),
                         extensionRegistry);
                 if (itemsBuilder_ == null) {
                   ensureItemsIsMutable();
@@ -3030,22 +4595,22 @@ public final class RegionOuterClass {
       }
       private int bitField0_;
 
-      private java.util.List<apollo.region.RegionOuterClass.RegionItem> items_ =
+      private java.util.List<apollo.region.RegionOuterClass.RegionItemInfo> items_ =
         java.util.Collections.emptyList();
       private void ensureItemsIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          items_ = new java.util.ArrayList<apollo.region.RegionOuterClass.RegionItem>(items_);
+          items_ = new java.util.ArrayList<apollo.region.RegionOuterClass.RegionItemInfo>(items_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.region.RegionOuterClass.RegionItem, apollo.region.RegionOuterClass.RegionItem.Builder, apollo.region.RegionOuterClass.RegionItemOrBuilder> itemsBuilder_;
+          apollo.region.RegionOuterClass.RegionItemInfo, apollo.region.RegionOuterClass.RegionItemInfo.Builder, apollo.region.RegionOuterClass.RegionItemInfoOrBuilder> itemsBuilder_;
 
       /**
-       * <code>repeated .apollo.region.RegionItem items = 1;</code>
+       * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
        */
-      public java.util.List<apollo.region.RegionOuterClass.RegionItem> getItemsList() {
+      public java.util.List<apollo.region.RegionOuterClass.RegionItemInfo> getItemsList() {
         if (itemsBuilder_ == null) {
           return java.util.Collections.unmodifiableList(items_);
         } else {
@@ -3053,7 +4618,7 @@ public final class RegionOuterClass {
         }
       }
       /**
-       * <code>repeated .apollo.region.RegionItem items = 1;</code>
+       * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
        */
       public int getItemsCount() {
         if (itemsBuilder_ == null) {
@@ -3063,9 +4628,9 @@ public final class RegionOuterClass {
         }
       }
       /**
-       * <code>repeated .apollo.region.RegionItem items = 1;</code>
+       * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
        */
-      public apollo.region.RegionOuterClass.RegionItem getItems(int index) {
+      public apollo.region.RegionOuterClass.RegionItemInfo getItems(int index) {
         if (itemsBuilder_ == null) {
           return items_.get(index);
         } else {
@@ -3073,10 +4638,10 @@ public final class RegionOuterClass {
         }
       }
       /**
-       * <code>repeated .apollo.region.RegionItem items = 1;</code>
+       * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
        */
       public Builder setItems(
-          int index, apollo.region.RegionOuterClass.RegionItem value) {
+          int index, apollo.region.RegionOuterClass.RegionItemInfo value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -3090,10 +4655,10 @@ public final class RegionOuterClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.region.RegionItem items = 1;</code>
+       * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
        */
       public Builder setItems(
-          int index, apollo.region.RegionOuterClass.RegionItem.Builder builderForValue) {
+          int index, apollo.region.RegionOuterClass.RegionItemInfo.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.set(index, builderForValue.build());
@@ -3104,9 +4669,9 @@ public final class RegionOuterClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.region.RegionItem items = 1;</code>
+       * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
        */
-      public Builder addItems(apollo.region.RegionOuterClass.RegionItem value) {
+      public Builder addItems(apollo.region.RegionOuterClass.RegionItemInfo value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -3120,10 +4685,10 @@ public final class RegionOuterClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.region.RegionItem items = 1;</code>
+       * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
        */
       public Builder addItems(
-          int index, apollo.region.RegionOuterClass.RegionItem value) {
+          int index, apollo.region.RegionOuterClass.RegionItemInfo value) {
         if (itemsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -3137,10 +4702,10 @@ public final class RegionOuterClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.region.RegionItem items = 1;</code>
+       * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
        */
       public Builder addItems(
-          apollo.region.RegionOuterClass.RegionItem.Builder builderForValue) {
+          apollo.region.RegionOuterClass.RegionItemInfo.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.add(builderForValue.build());
@@ -3151,10 +4716,10 @@ public final class RegionOuterClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.region.RegionItem items = 1;</code>
+       * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
        */
       public Builder addItems(
-          int index, apollo.region.RegionOuterClass.RegionItem.Builder builderForValue) {
+          int index, apollo.region.RegionOuterClass.RegionItemInfo.Builder builderForValue) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           items_.add(index, builderForValue.build());
@@ -3165,10 +4730,10 @@ public final class RegionOuterClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.region.RegionItem items = 1;</code>
+       * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
        */
       public Builder addAllItems(
-          java.lang.Iterable<? extends apollo.region.RegionOuterClass.RegionItem> values) {
+          java.lang.Iterable<? extends apollo.region.RegionOuterClass.RegionItemInfo> values) {
         if (itemsBuilder_ == null) {
           ensureItemsIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -3180,7 +4745,7 @@ public final class RegionOuterClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.region.RegionItem items = 1;</code>
+       * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
        */
       public Builder clearItems() {
         if (itemsBuilder_ == null) {
@@ -3193,7 +4758,7 @@ public final class RegionOuterClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.region.RegionItem items = 1;</code>
+       * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
        */
       public Builder removeItems(int index) {
         if (itemsBuilder_ == null) {
@@ -3206,16 +4771,16 @@ public final class RegionOuterClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.region.RegionItem items = 1;</code>
+       * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
        */
-      public apollo.region.RegionOuterClass.RegionItem.Builder getItemsBuilder(
+      public apollo.region.RegionOuterClass.RegionItemInfo.Builder getItemsBuilder(
           int index) {
         return getItemsFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .apollo.region.RegionItem items = 1;</code>
+       * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
        */
-      public apollo.region.RegionOuterClass.RegionItemOrBuilder getItemsOrBuilder(
+      public apollo.region.RegionOuterClass.RegionItemInfoOrBuilder getItemsOrBuilder(
           int index) {
         if (itemsBuilder_ == null) {
           return items_.get(index);  } else {
@@ -3223,9 +4788,9 @@ public final class RegionOuterClass {
         }
       }
       /**
-       * <code>repeated .apollo.region.RegionItem items = 1;</code>
+       * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
        */
-      public java.util.List<? extends apollo.region.RegionOuterClass.RegionItemOrBuilder> 
+      public java.util.List<? extends apollo.region.RegionOuterClass.RegionItemInfoOrBuilder> 
            getItemsOrBuilderList() {
         if (itemsBuilder_ != null) {
           return itemsBuilder_.getMessageOrBuilderList();
@@ -3234,33 +4799,33 @@ public final class RegionOuterClass {
         }
       }
       /**
-       * <code>repeated .apollo.region.RegionItem items = 1;</code>
+       * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
        */
-      public apollo.region.RegionOuterClass.RegionItem.Builder addItemsBuilder() {
+      public apollo.region.RegionOuterClass.RegionItemInfo.Builder addItemsBuilder() {
         return getItemsFieldBuilder().addBuilder(
-            apollo.region.RegionOuterClass.RegionItem.getDefaultInstance());
+            apollo.region.RegionOuterClass.RegionItemInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.region.RegionItem items = 1;</code>
+       * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
        */
-      public apollo.region.RegionOuterClass.RegionItem.Builder addItemsBuilder(
+      public apollo.region.RegionOuterClass.RegionItemInfo.Builder addItemsBuilder(
           int index) {
         return getItemsFieldBuilder().addBuilder(
-            index, apollo.region.RegionOuterClass.RegionItem.getDefaultInstance());
+            index, apollo.region.RegionOuterClass.RegionItemInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.region.RegionItem items = 1;</code>
+       * <code>repeated .apollo.region.RegionItemInfo items = 1;</code>
        */
-      public java.util.List<apollo.region.RegionOuterClass.RegionItem.Builder> 
+      public java.util.List<apollo.region.RegionOuterClass.RegionItemInfo.Builder> 
            getItemsBuilderList() {
         return getItemsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.region.RegionOuterClass.RegionItem, apollo.region.RegionOuterClass.RegionItem.Builder, apollo.region.RegionOuterClass.RegionItemOrBuilder> 
+          apollo.region.RegionOuterClass.RegionItemInfo, apollo.region.RegionOuterClass.RegionItemInfo.Builder, apollo.region.RegionOuterClass.RegionItemInfoOrBuilder> 
           getItemsFieldBuilder() {
         if (itemsBuilder_ == null) {
           itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.region.RegionOuterClass.RegionItem, apollo.region.RegionOuterClass.RegionItem.Builder, apollo.region.RegionOuterClass.RegionItemOrBuilder>(
+              apollo.region.RegionOuterClass.RegionItemInfo, apollo.region.RegionOuterClass.RegionItemInfo.Builder, apollo.region.RegionOuterClass.RegionItemInfoOrBuilder>(
                   items_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -3841,6 +5406,11 @@ public final class RegionOuterClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_region_RegionTree_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_region_RegionItemInfo_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_region_RegionItemInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_region_ListResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -3867,14 +5437,18 @@ public final class RegionOuterClass {
       "ate_time\030\006 \001(\t\022\021\n\titem_type\030\007 \001(\003\"b\n\nReg" +
       "ionTree\022\n\n\002id\030\001 \001(\003\022\017\n\007item_id\030\002 \001(\003\022\021\n\t" +
       "parent_id\030\003 \001(\003\022\017\n\007creator\030\004 \001(\t\022\023\n\013crea" +
-      "te_time\030\005 \001(\t\"8\n\014ListResponse\022(\n\005items\030\001" +
-      " \003(\0132\031.apollo.region.RegionItem\" \n\013ListR" +
-      "equest\022\021\n\tparent_id\030\001 \001(\0032p\n\rRegionServi" +
-      "ce\022_\n\004List\022\032.apollo.region.ListRequest\032\033" +
-      ".apollo.region.ListResponse\"\036\202\323\344\223\002\030\022\026/v1" +
-      "/region/{parent_id}BR\n\rapollo.regionB\020Re" +
-      "gionOuterClassZ/gitlab.yzygs.com/physici" +
-      "an/idl/go/apollo/regionb\006proto3"
+      "te_time\030\005 \001(\t\"\204\001\n\016RegionItemInfo\022\n\n\002id\030\001" +
+      " \001(\t\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\021\n\tfull" +
+      "_name\030\004 \001(\t\022\017\n\007creator\030\005 \001(\t\022\023\n\013create_t" +
+      "ime\030\006 \001(\t\022\021\n\titem_type\030\007 \001(\003\"<\n\014ListResp" +
+      "onse\022,\n\005items\030\001 \003(\0132\035.apollo.region.Regi" +
+      "onItemInfo\" \n\013ListRequest\022\021\n\tparent_id\030\001" +
+      " \001(\0032p\n\rRegionService\022_\n\004List\022\032.apollo.r" +
+      "egion.ListRequest\032\033.apollo.region.ListRe" +
+      "sponse\"\036\202\323\344\223\002\030\022\026/v1/region/{parent_id}BR" +
+      "\n\rapollo.regionB\020RegionOuterClassZ/gitla" +
+      "b.yzygs.com/physician/idl/go/apollo/regi" +
+      "onb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -3894,14 +5468,20 @@ public final class RegionOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_region_RegionTree_descriptor,
         new java.lang.String[] { "Id", "ItemId", "ParentId", "Creator", "CreateTime", });
-    internal_static_apollo_region_ListResponse_descriptor =
+    internal_static_apollo_region_RegionItemInfo_descriptor =
       getDescriptor().getMessageTypes().get(2);
+    internal_static_apollo_region_RegionItemInfo_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_region_RegionItemInfo_descriptor,
+        new java.lang.String[] { "Id", "Code", "Name", "FullName", "Creator", "CreateTime", "ItemType", });
+    internal_static_apollo_region_ListResponse_descriptor =
+      getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_region_ListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_region_ListResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_apollo_region_ListRequest_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_region_ListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_region_ListRequest_descriptor,

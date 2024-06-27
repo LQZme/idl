@@ -45269,7 +45269,6 @@
 					"type": "string"
 				},
 				"city_id": {
-					"format": "int64",
 					"title": "市(地区,州) id",
 					"type": "string"
 				},
@@ -45294,7 +45293,6 @@
 					"type": "string"
 				},
 				"county_id": {
-					"format": "int64",
 					"title": "县(区) id",
 					"type": "string"
 				},
@@ -45307,7 +45305,6 @@
 					"type": "string"
 				},
 				"domicile_city_id": {
-					"format": "int64",
 					"title": "市(地区,州) id",
 					"type": "string"
 				},
@@ -45316,7 +45313,6 @@
 					"type": "string"
 				},
 				"domicile_county_id": {
-					"format": "int64",
 					"title": "县(区) id",
 					"type": "string"
 				},
@@ -45325,7 +45321,6 @@
 					"type": "string"
 				},
 				"domicile_province_id": {
-					"format": "int64",
 					"title": "省(自治区,直辖市) id",
 					"type": "string"
 				},
@@ -45406,7 +45401,6 @@
 					"type": "string"
 				},
 				"province_id": {
-					"format": "int64",
 					"title": "省(自治区,直辖市) id",
 					"type": "string"
 				},
@@ -45749,7 +45743,6 @@
 					"type": "string"
 				},
 				"city_id": {
-					"format": "int64",
 					"title": "市(地区,州) id",
 					"type": "string"
 				},
@@ -45774,7 +45767,6 @@
 					"type": "string"
 				},
 				"county_id": {
-					"format": "int64",
 					"title": "县(区) id",
 					"type": "string"
 				},
@@ -45787,7 +45779,6 @@
 					"type": "string"
 				},
 				"domicile_city_id": {
-					"format": "int64",
 					"title": "市(地区,州) id",
 					"type": "string"
 				},
@@ -45796,7 +45787,6 @@
 					"type": "string"
 				},
 				"domicile_county_id": {
-					"format": "int64",
 					"title": "县(区) id",
 					"type": "string"
 				},
@@ -45805,7 +45795,6 @@
 					"type": "string"
 				},
 				"domicile_province_id": {
-					"format": "int64",
 					"title": "省(自治区,直辖市) id",
 					"type": "string"
 				},
@@ -45886,7 +45875,6 @@
 					"type": "string"
 				},
 				"province_id": {
-					"format": "int64",
 					"title": "省(自治区,直辖市) id",
 					"type": "string"
 				},
@@ -48043,7 +48031,7 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/regionRegionItem",
+						"$ref": "#/definitions/regionRegionItemInfo",
 						"type": "object"
 					},
 					"type": "array"
@@ -48051,7 +48039,7 @@
 			},
 			"type": "object"
 		},
-		"regionRegionItem": {
+		"regionRegionItemInfo": {
 			"properties": {
 				"code": {
 					"title": "编码",
@@ -48070,7 +48058,6 @@
 					"type": "string"
 				},
 				"id": {
-					"format": "int64",
 					"type": "string"
 				},
 				"item_type": {
@@ -48083,7 +48070,6 @@
 					"type": "string"
 				}
 			},
-			"title": "地区item表",
 			"type": "object"
 		},
 		"reportGeneBatchReleaseReportRequest": {
