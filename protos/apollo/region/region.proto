@@ -38,18 +38,8 @@ message RegionTree {
   string create_time = 5; // 创建时间
 }
 
-message RegionItemInfo {
-  string id = 1;
-  string code = 2; // 编码
-  string name = 3; // 名称
-  string full_name = 4; // 全称
-  string creator = 5; // 创建人
-  string create_time = 6; // 创建时间
-  int64 item_type = 7; // 类型, 1省级、2地市级、3区县级、4乡级
-}
-
 message ListResponse {
-  repeated RegionItemInfo items = 1;
+  repeated RegionItem items = 1;
 }
 
 message ListRequest {
