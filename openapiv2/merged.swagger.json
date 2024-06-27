@@ -7188,6 +7188,48 @@
 			}
 		},
 		"/v1/doctor_schedule": {
+			"delete": {
+				"operationId": "DoctorScheduleService_Delete",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"collectionFormat": "multi",
+						"description": "预约id列表",
+						"in": "query",
+						"items": {
+							"type": "string"
+						},
+						"name": "appointment_ids",
+						"required": false,
+						"type": "array"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除排班",
+				"tags": [
+					"DoctorScheduleService"
+				]
+			},
 			"get": {
 				"operationId": "DoctorScheduleService_ScheduleList",
 				"parameters": [
@@ -27395,6 +27437,10 @@
 					},
 					"title": "停诊计划列表",
 					"type": "array"
+				},
+				"stop_diagnosis_status": {
+					"title": "全天停诊状态  true全天停诊",
+					"type": "boolean"
 				},
 				"week": {
 					"title": "星期",
