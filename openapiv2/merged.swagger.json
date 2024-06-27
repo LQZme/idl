@@ -5569,7 +5569,7 @@
 						"type": "string"
 					},
 					{
-						"description": "1取消 2退款",
+						"description": "1 2退款",
 						"format": "int32",
 						"in": "query",
 						"name": "type",
@@ -5592,6 +5592,39 @@
 					}
 				},
 				"summary": "取消/退费",
+				"tags": [
+					"ChargeService"
+				]
+			}
+		},
+		"/v1/charge/third": {
+			"post": {
+				"operationId": "ChargeService_GetTChargeByThirdIds",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalthirdRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalListChargeRequest"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "通过三方id批量查询缴费单",
 				"tags": [
 					"ChargeService"
 				]
@@ -44060,6 +44093,23 @@
 			"properties": {
 				"data": {
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalthirdRequest": {
+			"properties": {
+				"thirdIds": {
+					"items": {
+						"type": "string"
+					},
+					"title": "三方业务id",
+					"type": "array"
+				},
+				"type": {
+					"format": "int32",
+					"title": "订单类型 1 外治 2 处方 3检查",
+					"type": "integer"
 				}
 			},
 			"type": "object"

@@ -40,7 +40,7 @@ public final class Charge {
 
     /**
      * <pre>
-     *1取消 2退款
+     *1 2退款
      * </pre>
      *
      * <code>int32 type = 2;</code>
@@ -135,7 +135,7 @@ public final class Charge {
     private int type_ = 0;
     /**
      * <pre>
-     *1取消 2退款
+     *1 2退款
      * </pre>
      *
      * <code>int32 type = 2;</code>
@@ -590,7 +590,7 @@ public final class Charge {
       private int type_ ;
       /**
        * <pre>
-       *1取消 2退款
+       *1 2退款
        * </pre>
        *
        * <code>int32 type = 2;</code>
@@ -602,7 +602,7 @@ public final class Charge {
       }
       /**
        * <pre>
-       *1取消 2退款
+       *1 2退款
        * </pre>
        *
        * <code>int32 type = 2;</code>
@@ -618,7 +618,7 @@ public final class Charge {
       }
       /**
        * <pre>
-       *1取消 2退款
+       *1 2退款
        * </pre>
        *
        * <code>int32 type = 2;</code>
@@ -689,6 +689,784 @@ public final class Charge {
 
     @java.lang.Override
     public data.medical.Charge.RefundsRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface thirdRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:data.medical.thirdRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *三方业务id
+     * </pre>
+     *
+     * <code>repeated string thirdIds = 1;</code>
+     * @return A list containing the thirdIds.
+     */
+    java.util.List<java.lang.String>
+        getThirdIdsList();
+    /**
+     * <pre>
+     *三方业务id
+     * </pre>
+     *
+     * <code>repeated string thirdIds = 1;</code>
+     * @return The count of thirdIds.
+     */
+    int getThirdIdsCount();
+    /**
+     * <pre>
+     *三方业务id
+     * </pre>
+     *
+     * <code>repeated string thirdIds = 1;</code>
+     * @param index The index of the element to return.
+     * @return The thirdIds at the given index.
+     */
+    java.lang.String getThirdIds(int index);
+    /**
+     * <pre>
+     *三方业务id
+     * </pre>
+     *
+     * <code>repeated string thirdIds = 1;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the thirdIds at the given index.
+     */
+    com.google.protobuf.ByteString
+        getThirdIdsBytes(int index);
+
+    /**
+     * <pre>
+     *订单类型 1 外治 2 处方 3检查
+     * </pre>
+     *
+     * <code>int32 type = 2;</code>
+     * @return The type.
+     */
+    int getType();
+  }
+  /**
+   * Protobuf type {@code data.medical.thirdRequest}
+   */
+  public static final class thirdRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:data.medical.thirdRequest)
+      thirdRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use thirdRequest.newBuilder() to construct.
+    private thirdRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private thirdRequest() {
+      thirdIds_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new thirdRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return data.medical.Charge.internal_static_data_medical_thirdRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return data.medical.Charge.internal_static_data_medical_thirdRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              data.medical.Charge.thirdRequest.class, data.medical.Charge.thirdRequest.Builder.class);
+    }
+
+    public static final int THIRDIDS_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList thirdIds_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <pre>
+     *三方业务id
+     * </pre>
+     *
+     * <code>repeated string thirdIds = 1;</code>
+     * @return A list containing the thirdIds.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getThirdIdsList() {
+      return thirdIds_;
+    }
+    /**
+     * <pre>
+     *三方业务id
+     * </pre>
+     *
+     * <code>repeated string thirdIds = 1;</code>
+     * @return The count of thirdIds.
+     */
+    public int getThirdIdsCount() {
+      return thirdIds_.size();
+    }
+    /**
+     * <pre>
+     *三方业务id
+     * </pre>
+     *
+     * <code>repeated string thirdIds = 1;</code>
+     * @param index The index of the element to return.
+     * @return The thirdIds at the given index.
+     */
+    public java.lang.String getThirdIds(int index) {
+      return thirdIds_.get(index);
+    }
+    /**
+     * <pre>
+     *三方业务id
+     * </pre>
+     *
+     * <code>repeated string thirdIds = 1;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the thirdIds at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getThirdIdsBytes(int index) {
+      return thirdIds_.getByteString(index);
+    }
+
+    public static final int TYPE_FIELD_NUMBER = 2;
+    private int type_ = 0;
+    /**
+     * <pre>
+     *订单类型 1 外治 2 处方 3检查
+     * </pre>
+     *
+     * <code>int32 type = 2;</code>
+     * @return The type.
+     */
+    @java.lang.Override
+    public int getType() {
+      return type_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < thirdIds_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, thirdIds_.getRaw(i));
+      }
+      if (type_ != 0) {
+        output.writeInt32(2, type_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      {
+        int dataSize = 0;
+        for (int i = 0; i < thirdIds_.size(); i++) {
+          dataSize += computeStringSizeNoTag(thirdIds_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getThirdIdsList().size();
+      }
+      if (type_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(2, type_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof data.medical.Charge.thirdRequest)) {
+        return super.equals(obj);
+      }
+      data.medical.Charge.thirdRequest other = (data.medical.Charge.thirdRequest) obj;
+
+      if (!getThirdIdsList()
+          .equals(other.getThirdIdsList())) return false;
+      if (getType()
+          != other.getType()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getThirdIdsCount() > 0) {
+        hash = (37 * hash) + THIRDIDS_FIELD_NUMBER;
+        hash = (53 * hash) + getThirdIdsList().hashCode();
+      }
+      hash = (37 * hash) + TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getType();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static data.medical.Charge.thirdRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.Charge.thirdRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.Charge.thirdRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.Charge.thirdRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.Charge.thirdRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static data.medical.Charge.thirdRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static data.medical.Charge.thirdRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.Charge.thirdRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static data.medical.Charge.thirdRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static data.medical.Charge.thirdRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static data.medical.Charge.thirdRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static data.medical.Charge.thirdRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(data.medical.Charge.thirdRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code data.medical.thirdRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:data.medical.thirdRequest)
+        data.medical.Charge.thirdRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return data.medical.Charge.internal_static_data_medical_thirdRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return data.medical.Charge.internal_static_data_medical_thirdRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                data.medical.Charge.thirdRequest.class, data.medical.Charge.thirdRequest.Builder.class);
+      }
+
+      // Construct using data.medical.Charge.thirdRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        thirdIds_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+        type_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return data.medical.Charge.internal_static_data_medical_thirdRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public data.medical.Charge.thirdRequest getDefaultInstanceForType() {
+        return data.medical.Charge.thirdRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public data.medical.Charge.thirdRequest build() {
+        data.medical.Charge.thirdRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public data.medical.Charge.thirdRequest buildPartial() {
+        data.medical.Charge.thirdRequest result = new data.medical.Charge.thirdRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(data.medical.Charge.thirdRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          thirdIds_.makeImmutable();
+          result.thirdIds_ = thirdIds_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.type_ = type_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof data.medical.Charge.thirdRequest) {
+          return mergeFrom((data.medical.Charge.thirdRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(data.medical.Charge.thirdRequest other) {
+        if (other == data.medical.Charge.thirdRequest.getDefaultInstance()) return this;
+        if (!other.thirdIds_.isEmpty()) {
+          if (thirdIds_.isEmpty()) {
+            thirdIds_ = other.thirdIds_;
+            bitField0_ |= 0x00000001;
+          } else {
+            ensureThirdIdsIsMutable();
+            thirdIds_.addAll(other.thirdIds_);
+          }
+          onChanged();
+        }
+        if (other.getType() != 0) {
+          setType(other.getType());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureThirdIdsIsMutable();
+                thirdIds_.add(s);
+                break;
+              } // case 10
+              case 16: {
+                type_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private com.google.protobuf.LazyStringArrayList thirdIds_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureThirdIdsIsMutable() {
+        if (!thirdIds_.isModifiable()) {
+          thirdIds_ = new com.google.protobuf.LazyStringArrayList(thirdIds_);
+        }
+        bitField0_ |= 0x00000001;
+      }
+      /**
+       * <pre>
+       *三方业务id
+       * </pre>
+       *
+       * <code>repeated string thirdIds = 1;</code>
+       * @return A list containing the thirdIds.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getThirdIdsList() {
+        thirdIds_.makeImmutable();
+        return thirdIds_;
+      }
+      /**
+       * <pre>
+       *三方业务id
+       * </pre>
+       *
+       * <code>repeated string thirdIds = 1;</code>
+       * @return The count of thirdIds.
+       */
+      public int getThirdIdsCount() {
+        return thirdIds_.size();
+      }
+      /**
+       * <pre>
+       *三方业务id
+       * </pre>
+       *
+       * <code>repeated string thirdIds = 1;</code>
+       * @param index The index of the element to return.
+       * @return The thirdIds at the given index.
+       */
+      public java.lang.String getThirdIds(int index) {
+        return thirdIds_.get(index);
+      }
+      /**
+       * <pre>
+       *三方业务id
+       * </pre>
+       *
+       * <code>repeated string thirdIds = 1;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the thirdIds at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getThirdIdsBytes(int index) {
+        return thirdIds_.getByteString(index);
+      }
+      /**
+       * <pre>
+       *三方业务id
+       * </pre>
+       *
+       * <code>repeated string thirdIds = 1;</code>
+       * @param index The index to set the value at.
+       * @param value The thirdIds to set.
+       * @return This builder for chaining.
+       */
+      public Builder setThirdIds(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureThirdIdsIsMutable();
+        thirdIds_.set(index, value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *三方业务id
+       * </pre>
+       *
+       * <code>repeated string thirdIds = 1;</code>
+       * @param value The thirdIds to add.
+       * @return This builder for chaining.
+       */
+      public Builder addThirdIds(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureThirdIdsIsMutable();
+        thirdIds_.add(value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *三方业务id
+       * </pre>
+       *
+       * <code>repeated string thirdIds = 1;</code>
+       * @param values The thirdIds to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllThirdIds(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureThirdIdsIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, thirdIds_);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *三方业务id
+       * </pre>
+       *
+       * <code>repeated string thirdIds = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearThirdIds() {
+        thirdIds_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000001);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *三方业务id
+       * </pre>
+       *
+       * <code>repeated string thirdIds = 1;</code>
+       * @param value The bytes of the thirdIds to add.
+       * @return This builder for chaining.
+       */
+      public Builder addThirdIdsBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensureThirdIdsIsMutable();
+        thirdIds_.add(value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private int type_ ;
+      /**
+       * <pre>
+       *订单类型 1 外治 2 处方 3检查
+       * </pre>
+       *
+       * <code>int32 type = 2;</code>
+       * @return The type.
+       */
+      @java.lang.Override
+      public int getType() {
+        return type_;
+      }
+      /**
+       * <pre>
+       *订单类型 1 外治 2 处方 3检查
+       * </pre>
+       *
+       * <code>int32 type = 2;</code>
+       * @param value The type to set.
+       * @return This builder for chaining.
+       */
+      public Builder setType(int value) {
+
+        type_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *订单类型 1 外治 2 处方 3检查
+       * </pre>
+       *
+       * <code>int32 type = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearType() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        type_ = 0;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:data.medical.thirdRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:data.medical.thirdRequest)
+    private static final data.medical.Charge.thirdRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new data.medical.Charge.thirdRequest();
+    }
+
+    public static data.medical.Charge.thirdRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<thirdRequest>
+        PARSER = new com.google.protobuf.AbstractParser<thirdRequest>() {
+      @java.lang.Override
+      public thirdRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<thirdRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<thirdRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public data.medical.Charge.thirdRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -13776,6 +14554,11 @@ public final class Charge {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_data_medical_RefundsRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_data_medical_thirdRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_data_medical_thirdRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_data_medical_GetTChargeRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -13836,60 +14619,64 @@ public final class Charge {
     java.lang.String[] descriptorData = {
       "\n\021data/Charge.proto\022\014data.medical\032\034googl" +
       "e/api/annotations.proto\"/\n\016RefundsReques" +
-      "t\022\017\n\007orderId\030\001 \001(\t\022\014\n\004type\030\002 \001(\005\"$\n\021GetT" +
-      "ChargeRequest\022\017\n\007orderId\030\001 \001(\t\")\n\024Output" +
-      "TChargeRequest\022\021\n\tpaymentId\030\001 \001(\t\"B\n\016Cha" +
-      "rgeResponse\022\016\n\006result\030\001 \001(\005\022\017\n\007message\030\002" +
-      " \001(\t\022\017\n\007orderId\030\003 \001(\t\"\310\001\n\016OutputResponse" +
-      "\022%\n\006charge\030\001 \003(\0132\025.data.medical.TCharge\022" +
-      "\014\n\004name\030\002 \001(\t\022\025\n\rdiagnosisDate\030\003 \001(\t\022\023\n\013" +
-      "totalAmount\030\004 \001(\001\022\030\n\020outpatientNumber\030\005 " +
-      "\001(\t\022\025\n\rpaymentSource\030\006 \001(\005\022\023\n\013paymentDat" +
-      "e\030\007 \001(\t\022\017\n\007cashier\030\010 \001(\t\"\360\002\n\007TCharge\022\n\n\002" +
-      "id\030\001 \001(\003\022\017\n\007orderId\030\002 \001(\t\022\021\n\torderName\030\003" +
-      " \001(\t\022\024\n\014retailAmount\030\004 \001(\001\022\030\n\020receivable" +
-      "Amount\030\005 \001(\001\022\026\n\016discountAmount\030\006 \001(\001\022\025\n\r" +
-      "paymentStatus\030\007 \001(\005\022\025\n\rpaymentSource\030\010 \001" +
-      "(\005\022\023\n\013paymentDate\030\t \001(\t\022\021\n\torderType\030\n \001" +
-      "(\005\022\030\n\020outpatientNumber\030\013 \001(\t\022\017\n\007cashier\030" +
-      "\014 \001(\t\022\016\n\006remark\030\r \001(\t\022\020\n\010discount\030\016 \001(\001\022" +
-      "\021\n\tpaymentId\030\017 \001(\t\022\022\n\ncreateTime\030\020 \001(\t\022\022" +
-      "\n\nupdateTime\030\021 \001(\t\022\017\n\007thirdId\030\022 \001(\t\"\317\001\n\023" +
-      "QueryTChargeRequest\022\030\n\020outpatientNumber\030" +
-      "\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\021\n\tst" +
-      "artTime\030\004 \001(\t\022\017\n\007endTime\030\005 \001(\t\022\017\n\007pageNu" +
-      "m\030\006 \001(\005\022\020\n\010pageSize\030\007 \001(\005\022\014\n\004code\030\010 \001(\t\022" +
-      "\025\n\rpaymentStatus\030\t \001(\005\022\025\n\rpaymentSource\030" +
-      "\n \001(\005\"9\n\021ListChargeRequest\022$\n\005items\030\001 \003(" +
-      "\0132\025.data.medical.TCharge\"M\n\022ListChargeRe" +
-      "sponse\022(\n\010pageList\030\001 \003(\0132\026.data.medical." +
-      "pageList\022\r\n\005count\030\002 \001(\003\"g\n\010pageList\0225\n\017o" +
-      "utpatientItems\030\001 \001(\0132\034.data.medical.Outp" +
-      "atientItem\022$\n\005items\030\002 \003(\0132\025.data.medical" +
-      ".TCharge\"o\n\016OutpatientItem\022\030\n\020outpatient" +
-      "Number\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(" +
-      "\t\022\026\n\016departmentName\030\004 \001(\t\022\016\n\006doctor\030\005 \001(" +
-      "\t2\371\005\n\rChargeService\022X\n\nGetTCharge\022\037.data" +
-      ".medical.GetTChargeRequest\032\025.data.medica" +
-      "l.TCharge\"\022\202\323\344\223\002\014\022\n/v1/charge\022[\n\rCreateT" +
-      "Charge\022\025.data.medical.TCharge\032\034.data.med" +
-      "ical.ChargeResponse\"\025\202\323\344\223\002\017\"\n/v1/charge:" +
-      "\001*\022m\n\021CreateTChargeList\022\037.data.medical.L" +
-      "istChargeRequest\032\034.data.medical.ChargeRe" +
-      "sponse\"\031\202\323\344\223\002\023\"\016/v1/chargeList:\001*\022n\n\016Pay" +
-      "mentTCharge\022\037.data.medical.ListChargeReq" +
-      "uest\032\034.data.medical.ChargeResponse\"\035\202\323\344\223" +
-      "\002\027\032\022/v1/charge/payment:\001*\022s\n\020QueryTCharg" +
-      "eInfo\022!.data.medical.QueryTChargeRequest" +
-      "\032 .data.medical.ListChargeResponse\"\032\202\323\344\223" +
-      "\002\024\"\017/v1/charge/list:\001*\022h\n\016RefundsTCharge" +
-      "\022\034.data.medical.RefundsRequest\032\034.data.me" +
-      "dical.ChargeResponse\"\032\202\323\344\223\002\024\022\022/v1/charge" +
-      "/refunds\022s\n\routputTCharge\022\".data.medical" +
-      ".OutputTChargeRequest\032\034.data.medical.Out" +
-      "putResponse\" \202\323\344\223\002\032\022\030/v1/charge/outputCo" +
-      "ntentB>\n\014data.medicalB\006ChargeZ&gitlab.yz" +
-      "ygs.com/physician/idl/go/datab\006proto3"
+      "t\022\017\n\007orderId\030\001 \001(\t\022\014\n\004type\030\002 \001(\005\".\n\014thir" +
+      "dRequest\022\020\n\010thirdIds\030\001 \003(\t\022\014\n\004type\030\002 \001(\005" +
+      "\"$\n\021GetTChargeRequest\022\017\n\007orderId\030\001 \001(\t\")" +
+      "\n\024OutputTChargeRequest\022\021\n\tpaymentId\030\001 \001(" +
+      "\t\"B\n\016ChargeResponse\022\016\n\006result\030\001 \001(\005\022\017\n\007m" +
+      "essage\030\002 \001(\t\022\017\n\007orderId\030\003 \001(\t\"\310\001\n\016Output" +
+      "Response\022%\n\006charge\030\001 \003(\0132\025.data.medical." +
+      "TCharge\022\014\n\004name\030\002 \001(\t\022\025\n\rdiagnosisDate\030\003" +
+      " \001(\t\022\023\n\013totalAmount\030\004 \001(\001\022\030\n\020outpatientN" +
+      "umber\030\005 \001(\t\022\025\n\rpaymentSource\030\006 \001(\005\022\023\n\013pa" +
+      "ymentDate\030\007 \001(\t\022\017\n\007cashier\030\010 \001(\t\"\360\002\n\007TCh" +
+      "arge\022\n\n\002id\030\001 \001(\003\022\017\n\007orderId\030\002 \001(\t\022\021\n\tord" +
+      "erName\030\003 \001(\t\022\024\n\014retailAmount\030\004 \001(\001\022\030\n\020re" +
+      "ceivableAmount\030\005 \001(\001\022\026\n\016discountAmount\030\006" +
+      " \001(\001\022\025\n\rpaymentStatus\030\007 \001(\005\022\025\n\rpaymentSo" +
+      "urce\030\010 \001(\005\022\023\n\013paymentDate\030\t \001(\t\022\021\n\torder" +
+      "Type\030\n \001(\005\022\030\n\020outpatientNumber\030\013 \001(\t\022\017\n\007" +
+      "cashier\030\014 \001(\t\022\016\n\006remark\030\r \001(\t\022\020\n\010discoun" +
+      "t\030\016 \001(\001\022\021\n\tpaymentId\030\017 \001(\t\022\022\n\ncreateTime" +
+      "\030\020 \001(\t\022\022\n\nupdateTime\030\021 \001(\t\022\017\n\007thirdId\030\022 " +
+      "\001(\t\"\317\001\n\023QueryTChargeRequest\022\030\n\020outpatien" +
+      "tNumber\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001" +
+      "(\t\022\021\n\tstartTime\030\004 \001(\t\022\017\n\007endTime\030\005 \001(\t\022\017" +
+      "\n\007pageNum\030\006 \001(\005\022\020\n\010pageSize\030\007 \001(\005\022\014\n\004cod" +
+      "e\030\010 \001(\t\022\025\n\rpaymentStatus\030\t \001(\005\022\025\n\rpaymen" +
+      "tSource\030\n \001(\005\"9\n\021ListChargeRequest\022$\n\005it" +
+      "ems\030\001 \003(\0132\025.data.medical.TCharge\"M\n\022List" +
+      "ChargeResponse\022(\n\010pageList\030\001 \003(\0132\026.data." +
+      "medical.pageList\022\r\n\005count\030\002 \001(\003\"g\n\010pageL" +
+      "ist\0225\n\017outpatientItems\030\001 \001(\0132\034.data.medi" +
+      "cal.OutpatientItem\022$\n\005items\030\002 \003(\0132\025.data" +
+      ".medical.TCharge\"o\n\016OutpatientItem\022\030\n\020ou" +
+      "tpatientNumber\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\r\n\005ph" +
+      "one\030\003 \001(\t\022\026\n\016departmentName\030\004 \001(\t\022\016\n\006doc" +
+      "tor\030\005 \001(\t2\353\006\n\rChargeService\022X\n\nGetTCharg" +
+      "e\022\037.data.medical.GetTChargeRequest\032\025.dat" +
+      "a.medical.TCharge\"\022\202\323\344\223\002\014\022\n/v1/charge\022[\n" +
+      "\rCreateTCharge\022\025.data.medical.TCharge\032\034." +
+      "data.medical.ChargeResponse\"\025\202\323\344\223\002\017\"\n/v1" +
+      "/charge:\001*\022m\n\021CreateTChargeList\022\037.data.m" +
+      "edical.ListChargeRequest\032\034.data.medical." +
+      "ChargeResponse\"\031\202\323\344\223\002\023\"\016/v1/chargeList:\001" +
+      "*\022n\n\016PaymentTCharge\022\037.data.medical.ListC" +
+      "hargeRequest\032\034.data.medical.ChargeRespon" +
+      "se\"\035\202\323\344\223\002\027\032\022/v1/charge/payment:\001*\022s\n\020Que" +
+      "ryTChargeInfo\022!.data.medical.QueryTCharg" +
+      "eRequest\032 .data.medical.ListChargeRespon" +
+      "se\"\032\202\323\344\223\002\024\"\017/v1/charge/list:\001*\022h\n\016Refund" +
+      "sTCharge\022\034.data.medical.RefundsRequest\032\034" +
+      ".data.medical.ChargeResponse\"\032\202\323\344\223\002\024\022\022/v" +
+      "1/charge/refunds\022s\n\routputTCharge\022\".data" +
+      ".medical.OutputTChargeRequest\032\034.data.med" +
+      "ical.OutputResponse\" \202\323\344\223\002\032\022\030/v1/charge/" +
+      "outputContent\022p\n\024GetTChargeByThirdIds\022\032." +
+      "data.medical.thirdRequest\032\037.data.medical" +
+      ".ListChargeRequest\"\033\202\323\344\223\002\025\"\020/v1/charge/t" +
+      "hird:\001*B>\n\014data.medicalB\006ChargeZ&gitlab." +
+      "yzygs.com/physician/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -13902,62 +14689,68 @@ public final class Charge {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_RefundsRequest_descriptor,
         new java.lang.String[] { "OrderId", "Type", });
-    internal_static_data_medical_GetTChargeRequest_descriptor =
+    internal_static_data_medical_thirdRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
+    internal_static_data_medical_thirdRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_data_medical_thirdRequest_descriptor,
+        new java.lang.String[] { "ThirdIds", "Type", });
+    internal_static_data_medical_GetTChargeRequest_descriptor =
+      getDescriptor().getMessageTypes().get(2);
     internal_static_data_medical_GetTChargeRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_GetTChargeRequest_descriptor,
         new java.lang.String[] { "OrderId", });
     internal_static_data_medical_OutputTChargeRequest_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_data_medical_OutputTChargeRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_OutputTChargeRequest_descriptor,
         new java.lang.String[] { "PaymentId", });
     internal_static_data_medical_ChargeResponse_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_data_medical_ChargeResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ChargeResponse_descriptor,
         new java.lang.String[] { "Result", "Message", "OrderId", });
     internal_static_data_medical_OutputResponse_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_data_medical_OutputResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_OutputResponse_descriptor,
         new java.lang.String[] { "Charge", "Name", "DiagnosisDate", "TotalAmount", "OutpatientNumber", "PaymentSource", "PaymentDate", "Cashier", });
     internal_static_data_medical_TCharge_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_data_medical_TCharge_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TCharge_descriptor,
         new java.lang.String[] { "Id", "OrderId", "OrderName", "RetailAmount", "ReceivableAmount", "DiscountAmount", "PaymentStatus", "PaymentSource", "PaymentDate", "OrderType", "OutpatientNumber", "Cashier", "Remark", "Discount", "PaymentId", "CreateTime", "UpdateTime", "ThirdId", });
     internal_static_data_medical_QueryTChargeRequest_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_data_medical_QueryTChargeRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_QueryTChargeRequest_descriptor,
         new java.lang.String[] { "OutpatientNumber", "Name", "Phone", "StartTime", "EndTime", "PageNum", "PageSize", "Code", "PaymentStatus", "PaymentSource", });
     internal_static_data_medical_ListChargeRequest_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_data_medical_ListChargeRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListChargeRequest_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_data_medical_ListChargeResponse_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_data_medical_ListChargeResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_ListChargeResponse_descriptor,
         new java.lang.String[] { "PageList", "Count", });
     internal_static_data_medical_pageList_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_data_medical_pageList_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_pageList_descriptor,
         new java.lang.String[] { "OutpatientItems", "Items", });
     internal_static_data_medical_OutpatientItem_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_data_medical_OutpatientItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_OutpatientItem_descriptor,

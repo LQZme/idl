@@ -139,6 +139,107 @@ var _ interface {
 	ErrorName() string
 } = RefundsRequestValidationError{}
 
+// Validate checks the field values on ThirdRequest with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *ThirdRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ThirdRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in ThirdRequestMultiError, or
+// nil if none found.
+func (m *ThirdRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ThirdRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Type
+
+	if len(errors) > 0 {
+		return ThirdRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// ThirdRequestMultiError is an error wrapping multiple validation errors
+// returned by ThirdRequest.ValidateAll() if the designated constraints aren't met.
+type ThirdRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ThirdRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ThirdRequestMultiError) AllErrors() []error { return m }
+
+// ThirdRequestValidationError is the validation error returned by
+// ThirdRequest.Validate if the designated constraints aren't met.
+type ThirdRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ThirdRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ThirdRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ThirdRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ThirdRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ThirdRequestValidationError) ErrorName() string { return "ThirdRequestValidationError" }
+
+// Error satisfies the builtin error interface
+func (e ThirdRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sThirdRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ThirdRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ThirdRequestValidationError{}
+
 // Validate checks the field values on GetTChargeRequest with the rules defined
 // in the proto definition for this message. If any rules are violated, the
 // first error encountered is returned, or nil if there are no violations.
