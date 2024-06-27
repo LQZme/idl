@@ -81,7 +81,7 @@ func RegisterCheckServiceHandlerServer(ctx context.Context, mux *runtime.ServeMu
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.check.CheckService/QueryBatchCheck", runtime.WithHTTPPathPattern("/v1/report/report_address"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/zeus.check.CheckService/QueryBatchCheck", runtime.WithHTTPPathPattern("/v1/check/get_batch_check"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -145,7 +145,7 @@ func RegisterCheckServiceHandlerClient(ctx context.Context, mux *runtime.ServeMu
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.check.CheckService/QueryBatchCheck", runtime.WithHTTPPathPattern("/v1/report/report_address"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/zeus.check.CheckService/QueryBatchCheck", runtime.WithHTTPPathPattern("/v1/check/get_batch_check"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -165,7 +165,7 @@ func RegisterCheckServiceHandlerClient(ctx context.Context, mux *runtime.ServeMu
 }
 
 var (
-	pattern_CheckService_QueryBatchCheck_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "report", "report_address"}, ""))
+	pattern_CheckService_QueryBatchCheck_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"v1", "check", "get_batch_check"}, ""))
 )
 
 var (

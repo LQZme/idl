@@ -3235,8 +3235,8 @@ public final class CheckOuterClass {
       "\025.zeus.check.CheckItem2\215\001\n\014CheckService\022" +
       "}\n\017QueryBatchCheck\022\".zeus.check.QueryBat" +
       "chCheckRequest\032#.zeus.check.QueryBatchCh" +
-      "eckResponse\"!\202\323\344\223\002\033\022\031/v1/report/report_a" +
-      "ddressBK\n\nzeus.checkB\017CheckOuterClassZ,g" +
+      "eckResponse\"!\202\323\344\223\002\033\022\031/v1/check/get_batch" +
+      "_checkBK\n\nzeus.checkB\017CheckOuterClassZ,g" +
       "itlab.yzygs.com/physician/idl/go/zeus/ch" +
       "eckb\006proto3"
     };

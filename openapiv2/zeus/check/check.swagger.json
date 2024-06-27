@@ -16,7 +16,7 @@
     "application/json"
   ],
   "paths": {
-    "/v1/report/report_address": {
+    "/v1/check/get_batch_check": {
       "get": {
         "summary": "批量获取检查",
         "operationId": "CheckService_QueryBatchCheck",
