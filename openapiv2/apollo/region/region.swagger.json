@@ -67,16 +67,17 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/regionRegionItemInfo"
+            "$ref": "#/definitions/regionRegionItem"
           }
         }
       }
     },
-    "regionRegionItemInfo": {
+    "regionRegionItem": {
       "type": "object",
       "properties": {
         "id": {
-          "type": "string"
+          "type": "string",
+          "format": "int64"
         },
         "code": {
           "type": "string",
@@ -103,7 +104,8 @@
           "format": "int64",
           "title": "类型, 1省级、2地市级、3区县级、4乡级"
         }
-      }
+      },
+      "title": "地区item表"
     },
     "rpcStatus": {
       "type": "object",
