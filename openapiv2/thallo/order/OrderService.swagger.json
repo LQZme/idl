@@ -951,28 +951,7 @@
           "type": "string"
         },
         "knowledge": {
-          "$ref": "#/definitions/GetExecRecordResponseknowledge"
-        }
-      }
-    },
-    "GetExecRecordResponseknowledge": {
-      "type": "object",
-      "properties": {
-        "position": {
-          "type": "string",
-          "title": "定位"
-        },
-        "attending": {
-          "type": "string",
-          "title": "主治"
-        },
-        "operation": {
-          "type": "string",
-          "title": "操作"
-        },
-        "taboo": {
-          "type": "string",
-          "title": "禁忌"
+          "$ref": "#/definitions/thalloGetExecRecordResponseknowledge"
         }
       }
     },
@@ -1842,6 +1821,27 @@
             "$ref": "#/definitions/thalloOrderExecRecordDetailResponse"
           },
           "title": "执行记录详情"
+        }
+      }
+    },
+    "thalloGetExecRecordResponseknowledge": {
+      "type": "object",
+      "properties": {
+        "position": {
+          "type": "string",
+          "title": "定位"
+        },
+        "attending": {
+          "type": "string",
+          "title": "主治"
+        },
+        "operation": {
+          "type": "string",
+          "title": "操作"
+        },
+        "taboo": {
+          "type": "string",
+          "title": "禁忌"
         }
       }
     },

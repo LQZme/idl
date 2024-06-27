@@ -97,6 +97,7 @@ message ListOwnRequest {
   string patient_id = 2; // 患者id
   string expected_start_time = 3; // 到诊开始时间
   string expected_end_time = 4; // 到诊结束时间
+  int64 is_patient = 5; // 是否只查就诊人：0否 1是
 }
 
 message ListResponse {

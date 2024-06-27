@@ -28,7 +28,7 @@ type RefundsRequest struct {
 
 	// 订单id
 	OrderId string `protobuf:"bytes,1,opt,name=orderId,proto3" json:"orderId,omitempty"`
-	// 1取消 2退款
+	// 1 2退款
 	Type int32 `protobuf:"varint,2,opt,name=type,proto3" json:"type,omitempty"`
 }
 
@@ -78,6 +78,63 @@ func (x *RefundsRequest) GetType() int32 {
 	return 0
 }
 
+type ThirdRequest struct {
+	state         protoimpl.MessageState
+	sizeCache     protoimpl.SizeCache
+	unknownFields protoimpl.UnknownFields
+
+	// 三方业务id
+	ThirdIds []string `protobuf:"bytes,1,rep,name=thirdIds,proto3" json:"thirdIds,omitempty"`
+	// 订单类型 1 外治 2 处方 3检查
+	Type int32 `protobuf:"varint,2,opt,name=type,proto3" json:"type,omitempty"`
+}
+
+func (x *ThirdRequest) Reset() {
+	*x = ThirdRequest{}
+	if protoimpl.UnsafeEnabled {
+		mi := &file_data_Charge_proto_msgTypes[1]
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		ms.StoreMessageInfo(mi)
+	}
+}
+
+func (x *ThirdRequest) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*ThirdRequest) ProtoMessage() {}
+
+func (x *ThirdRequest) ProtoReflect() protoreflect.Message {
+	mi := &file_data_Charge_proto_msgTypes[1]
+	if protoimpl.UnsafeEnabled && x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use ThirdRequest.ProtoReflect.Descriptor instead.
+func (*ThirdRequest) Descriptor() ([]byte, []int) {
+	return file_data_Charge_proto_rawDescGZIP(), []int{1}
+}
+
+func (x *ThirdRequest) GetThirdIds() []string {
+	if x != nil {
+		return x.ThirdIds
+	}
+	return nil
+}
+
+func (x *ThirdRequest) GetType() int32 {
+	if x != nil {
+		return x.Type
+	}
+	return 0
+}
+
 type GetTChargeRequest struct {
 	state         protoimpl.MessageState
 	sizeCache     protoimpl.SizeCache
@@ -89,7 +146,7 @@ type GetTChargeRequest struct {
 func (x *GetTChargeRequest) Reset() {
 	*x = GetTChargeRequest{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_data_Charge_proto_msgTypes[1]
+		mi := &file_data_Charge_proto_msgTypes[2]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -102,7 +159,7 @@ func (x *GetTChargeRequest) String() string {
 func (*GetTChargeRequest) ProtoMessage() {}
 
 func (x *GetTChargeRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_data_Charge_proto_msgTypes[1]
+	mi := &file_data_Charge_proto_msgTypes[2]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -115,7 +172,7 @@ func (x *GetTChargeRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetTChargeRequest.ProtoReflect.Descriptor instead.
 func (*GetTChargeRequest) Descriptor() ([]byte, []int) {
-	return file_data_Charge_proto_rawDescGZIP(), []int{1}
+	return file_data_Charge_proto_rawDescGZIP(), []int{2}
 }
 
 func (x *GetTChargeRequest) GetOrderId() string {
@@ -136,7 +193,7 @@ type OutputTChargeRequest struct {
 func (x *OutputTChargeRequest) Reset() {
 	*x = OutputTChargeRequest{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_data_Charge_proto_msgTypes[2]
+		mi := &file_data_Charge_proto_msgTypes[3]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -149,7 +206,7 @@ func (x *OutputTChargeRequest) String() string {
 func (*OutputTChargeRequest) ProtoMessage() {}
 
 func (x *OutputTChargeRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_data_Charge_proto_msgTypes[2]
+	mi := &file_data_Charge_proto_msgTypes[3]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -162,7 +219,7 @@ func (x *OutputTChargeRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use OutputTChargeRequest.ProtoReflect.Descriptor instead.
 func (*OutputTChargeRequest) Descriptor() ([]byte, []int) {
-	return file_data_Charge_proto_rawDescGZIP(), []int{2}
+	return file_data_Charge_proto_rawDescGZIP(), []int{3}
 }
 
 func (x *OutputTChargeRequest) GetPaymentId() string {
@@ -188,7 +245,7 @@ type ChargeResponse struct {
 func (x *ChargeResponse) Reset() {
 	*x = ChargeResponse{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_data_Charge_proto_msgTypes[3]
+		mi := &file_data_Charge_proto_msgTypes[4]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -201,7 +258,7 @@ func (x *ChargeResponse) String() string {
 func (*ChargeResponse) ProtoMessage() {}
 
 func (x *ChargeResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_data_Charge_proto_msgTypes[3]
+	mi := &file_data_Charge_proto_msgTypes[4]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -214,7 +271,7 @@ func (x *ChargeResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ChargeResponse.ProtoReflect.Descriptor instead.
 func (*ChargeResponse) Descriptor() ([]byte, []int) {
-	return file_data_Charge_proto_rawDescGZIP(), []int{3}
+	return file_data_Charge_proto_rawDescGZIP(), []int{4}
 }
 
 func (x *ChargeResponse) GetResult() int32 {
@@ -264,7 +321,7 @@ type OutputResponse struct {
 func (x *OutputResponse) Reset() {
 	*x = OutputResponse{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_data_Charge_proto_msgTypes[4]
+		mi := &file_data_Charge_proto_msgTypes[5]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -277,7 +334,7 @@ func (x *OutputResponse) String() string {
 func (*OutputResponse) ProtoMessage() {}
 
 func (x *OutputResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_data_Charge_proto_msgTypes[4]
+	mi := &file_data_Charge_proto_msgTypes[5]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -290,7 +347,7 @@ func (x *OutputResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use OutputResponse.ProtoReflect.Descriptor instead.
 func (*OutputResponse) Descriptor() ([]byte, []int) {
-	return file_data_Charge_proto_rawDescGZIP(), []int{4}
+	return file_data_Charge_proto_rawDescGZIP(), []int{5}
 }
 
 func (x *OutputResponse) GetCharge() []*TCharge {
@@ -395,7 +452,7 @@ type TCharge struct {
 func (x *TCharge) Reset() {
 	*x = TCharge{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_data_Charge_proto_msgTypes[5]
+		mi := &file_data_Charge_proto_msgTypes[6]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -408,7 +465,7 @@ func (x *TCharge) String() string {
 func (*TCharge) ProtoMessage() {}
 
 func (x *TCharge) ProtoReflect() protoreflect.Message {
-	mi := &file_data_Charge_proto_msgTypes[5]
+	mi := &file_data_Charge_proto_msgTypes[6]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -421,7 +478,7 @@ func (x *TCharge) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use TCharge.ProtoReflect.Descriptor instead.
 func (*TCharge) Descriptor() ([]byte, []int) {
-	return file_data_Charge_proto_rawDescGZIP(), []int{5}
+	return file_data_Charge_proto_rawDescGZIP(), []int{6}
 }
 
 func (x *TCharge) GetId() int64 {
@@ -580,7 +637,7 @@ type QueryTChargeRequest struct {
 func (x *QueryTChargeRequest) Reset() {
 	*x = QueryTChargeRequest{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_data_Charge_proto_msgTypes[6]
+		mi := &file_data_Charge_proto_msgTypes[7]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -593,7 +650,7 @@ func (x *QueryTChargeRequest) String() string {
 func (*QueryTChargeRequest) ProtoMessage() {}
 
 func (x *QueryTChargeRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_data_Charge_proto_msgTypes[6]
+	mi := &file_data_Charge_proto_msgTypes[7]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -606,7 +663,7 @@ func (x *QueryTChargeRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use QueryTChargeRequest.ProtoReflect.Descriptor instead.
 func (*QueryTChargeRequest) Descriptor() ([]byte, []int) {
-	return file_data_Charge_proto_rawDescGZIP(), []int{6}
+	return file_data_Charge_proto_rawDescGZIP(), []int{7}
 }
 
 func (x *QueryTChargeRequest) GetOutpatientNumber() string {
@@ -691,7 +748,7 @@ type ListChargeRequest struct {
 func (x *ListChargeRequest) Reset() {
 	*x = ListChargeRequest{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_data_Charge_proto_msgTypes[7]
+		mi := &file_data_Charge_proto_msgTypes[8]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -704,7 +761,7 @@ func (x *ListChargeRequest) String() string {
 func (*ListChargeRequest) ProtoMessage() {}
 
 func (x *ListChargeRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_data_Charge_proto_msgTypes[7]
+	mi := &file_data_Charge_proto_msgTypes[8]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -717,7 +774,7 @@ func (x *ListChargeRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListChargeRequest.ProtoReflect.Descriptor instead.
 func (*ListChargeRequest) Descriptor() ([]byte, []int) {
-	return file_data_Charge_proto_rawDescGZIP(), []int{7}
+	return file_data_Charge_proto_rawDescGZIP(), []int{8}
 }
 
 func (x *ListChargeRequest) GetItems() []*TCharge {
@@ -741,7 +798,7 @@ type ListChargeResponse struct {
 func (x *ListChargeResponse) Reset() {
 	*x = ListChargeResponse{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_data_Charge_proto_msgTypes[8]
+		mi := &file_data_Charge_proto_msgTypes[9]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -754,7 +811,7 @@ func (x *ListChargeResponse) String() string {
 func (*ListChargeResponse) ProtoMessage() {}
 
 func (x *ListChargeResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_data_Charge_proto_msgTypes[8]
+	mi := &file_data_Charge_proto_msgTypes[9]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -767,7 +824,7 @@ func (x *ListChargeResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListChargeResponse.ProtoReflect.Descriptor instead.
 func (*ListChargeResponse) Descriptor() ([]byte, []int) {
-	return file_data_Charge_proto_rawDescGZIP(), []int{8}
+	return file_data_Charge_proto_rawDescGZIP(), []int{9}
 }
 
 func (x *ListChargeResponse) GetPageList() []*PageList {
@@ -797,7 +854,7 @@ type PageList struct {
 func (x *PageList) Reset() {
 	*x = PageList{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_data_Charge_proto_msgTypes[9]
+		mi := &file_data_Charge_proto_msgTypes[10]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -810,7 +867,7 @@ func (x *PageList) String() string {
 func (*PageList) ProtoMessage() {}
 
 func (x *PageList) ProtoReflect() protoreflect.Message {
-	mi := &file_data_Charge_proto_msgTypes[9]
+	mi := &file_data_Charge_proto_msgTypes[10]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -823,7 +880,7 @@ func (x *PageList) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use PageList.ProtoReflect.Descriptor instead.
 func (*PageList) Descriptor() ([]byte, []int) {
-	return file_data_Charge_proto_rawDescGZIP(), []int{9}
+	return file_data_Charge_proto_rawDescGZIP(), []int{10}
 }
 
 func (x *PageList) GetOutpatientItems() *OutpatientItem {
@@ -860,7 +917,7 @@ type OutpatientItem struct {
 func (x *OutpatientItem) Reset() {
 	*x = OutpatientItem{}
 	if protoimpl.UnsafeEnabled {
-		mi := &file_data_Charge_proto_msgTypes[10]
+		mi := &file_data_Charge_proto_msgTypes[11]
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		ms.StoreMessageInfo(mi)
 	}
@@ -873,7 +930,7 @@ func (x *OutpatientItem) String() string {
 func (*OutpatientItem) ProtoMessage() {}
 
 func (x *OutpatientItem) ProtoReflect() protoreflect.Message {
-	mi := &file_data_Charge_proto_msgTypes[10]
+	mi := &file_data_Charge_proto_msgTypes[11]
 	if protoimpl.UnsafeEnabled && x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -886,7 +943,7 @@ func (x *OutpatientItem) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use OutpatientItem.ProtoReflect.Descriptor instead.
 func (*OutpatientItem) Descriptor() ([]byte, []int) {
-	return file_data_Charge_proto_rawDescGZIP(), []int{10}
+	return file_data_Charge_proto_rawDescGZIP(), []int{11}
 }
 
 func (x *OutpatientItem) GetOutpatientNumber() string {
@@ -934,6 +991,10 @@ var file_data_Charge_proto_rawDesc = []byte{
 	0x3e, 0x0a, 0x0e, 0x52, 0x65, 0x66, 0x75, 0x6e, 0x64, 0x73, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73,
 	0x74, 0x12, 0x18, 0x0a, 0x07, 0x6f, 0x72, 0x64, 0x65, 0x72, 0x49, 0x64, 0x18, 0x01, 0x20, 0x01,
 	0x28, 0x09, 0x52, 0x07, 0x6f, 0x72, 0x64, 0x65, 0x72, 0x49, 0x64, 0x12, 0x12, 0x0a, 0x04, 0x74,
+	0x79, 0x70, 0x65, 0x18, 0x02, 0x20, 0x01, 0x28, 0x05, 0x52, 0x04, 0x74, 0x79, 0x70, 0x65, 0x22,
+	0x3e, 0x0a, 0x0c, 0x74, 0x68, 0x69, 0x72, 0x64, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74, 0x12,
+	0x1a, 0x0a, 0x08, 0x74, 0x68, 0x69, 0x72, 0x64, 0x49, 0x64, 0x73, 0x18, 0x01, 0x20, 0x03, 0x28,
+	0x09, 0x52, 0x08, 0x74, 0x68, 0x69, 0x72, 0x64, 0x49, 0x64, 0x73, 0x12, 0x12, 0x0a, 0x04, 0x74,
 	0x79, 0x70, 0x65, 0x18, 0x02, 0x20, 0x01, 0x28, 0x05, 0x52, 0x04, 0x74, 0x79, 0x70, 0x65, 0x22,
 	0x2d, 0x0a, 0x11, 0x47, 0x65, 0x74, 0x54, 0x43, 0x68, 0x61, 0x72, 0x67, 0x65, 0x52, 0x65, 0x71,
 	0x75, 0x65, 0x73, 0x74, 0x12, 0x18, 0x0a, 0x07, 0x6f, 0x72, 0x64, 0x65, 0x72, 0x49, 0x64, 0x18,
@@ -1051,7 +1112,7 @@ var file_data_Charge_proto_rawDesc = []byte{
 	0x6d, 0x65, 0x18, 0x04, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0e, 0x64, 0x65, 0x70, 0x61, 0x72, 0x74,
 	0x6d, 0x65, 0x6e, 0x74, 0x4e, 0x61, 0x6d, 0x65, 0x12, 0x16, 0x0a, 0x06, 0x64, 0x6f, 0x63, 0x74,
 	0x6f, 0x72, 0x18, 0x05, 0x20, 0x01, 0x28, 0x09, 0x52, 0x06, 0x64, 0x6f, 0x63, 0x74, 0x6f, 0x72,
-	0x32, 0xf9, 0x05, 0x0a, 0x0d, 0x43, 0x68, 0x61, 0x72, 0x67, 0x65, 0x53, 0x65, 0x72, 0x76, 0x69,
+	0x32, 0xeb, 0x06, 0x0a, 0x0d, 0x43, 0x68, 0x61, 0x72, 0x67, 0x65, 0x53, 0x65, 0x72, 0x76, 0x69,
 	0x63, 0x65, 0x12, 0x58, 0x0a, 0x0a, 0x47, 0x65, 0x74, 0x54, 0x43, 0x68, 0x61, 0x72, 0x67, 0x65,
 	0x12, 0x1f, 0x2e, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e,
 	0x47, 0x65, 0x74, 0x54, 0x43, 0x68, 0x61, 0x72, 0x67, 0x65, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73,
@@ -1098,12 +1159,19 @@ var file_data_Charge_proto_rawDesc = []byte{
 	0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e, 0x4f, 0x75, 0x74, 0x70,
 	0x75, 0x74, 0x52, 0x65, 0x73, 0x70, 0x6f, 0x6e, 0x73, 0x65, 0x22, 0x20, 0x82, 0xd3, 0xe4, 0x93,
 	0x02, 0x1a, 0x12, 0x18, 0x2f, 0x76, 0x31, 0x2f, 0x63, 0x68, 0x61, 0x72, 0x67, 0x65, 0x2f, 0x6f,
-	0x75, 0x74, 0x70, 0x75, 0x74, 0x43, 0x6f, 0x6e, 0x74, 0x65, 0x6e, 0x74, 0x42, 0x3e, 0x0a, 0x0c,
-	0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x42, 0x06, 0x43, 0x68,
-	0x61, 0x72, 0x67, 0x65, 0x5a, 0x26, 0x67, 0x69, 0x74, 0x6c, 0x61, 0x62, 0x2e, 0x79, 0x7a, 0x79,
-	0x67, 0x73, 0x2e, 0x63, 0x6f, 0x6d, 0x2f, 0x70, 0x68, 0x79, 0x73, 0x69, 0x63, 0x69, 0x61, 0x6e,
-	0x2f, 0x69, 0x64, 0x6c, 0x2f, 0x67, 0x6f, 0x2f, 0x64, 0x61, 0x74, 0x61, 0x62, 0x06, 0x70, 0x72,
-	0x6f, 0x74, 0x6f, 0x33,
+	0x75, 0x74, 0x70, 0x75, 0x74, 0x43, 0x6f, 0x6e, 0x74, 0x65, 0x6e, 0x74, 0x12, 0x70, 0x0a, 0x14,
+	0x47, 0x65, 0x74, 0x54, 0x43, 0x68, 0x61, 0x72, 0x67, 0x65, 0x42, 0x79, 0x54, 0x68, 0x69, 0x72,
+	0x64, 0x49, 0x64, 0x73, 0x12, 0x1a, 0x2e, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69,
+	0x63, 0x61, 0x6c, 0x2e, 0x74, 0x68, 0x69, 0x72, 0x64, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73, 0x74,
+	0x1a, 0x1f, 0x2e, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x2e,
+	0x4c, 0x69, 0x73, 0x74, 0x43, 0x68, 0x61, 0x72, 0x67, 0x65, 0x52, 0x65, 0x71, 0x75, 0x65, 0x73,
+	0x74, 0x22, 0x1b, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x15, 0x22, 0x10, 0x2f, 0x76, 0x31, 0x2f, 0x63,
+	0x68, 0x61, 0x72, 0x67, 0x65, 0x2f, 0x74, 0x68, 0x69, 0x72, 0x64, 0x3a, 0x01, 0x2a, 0x42, 0x3e,
+	0x0a, 0x0c, 0x64, 0x61, 0x74, 0x61, 0x2e, 0x6d, 0x65, 0x64, 0x69, 0x63, 0x61, 0x6c, 0x42, 0x06,
+	0x43, 0x68, 0x61, 0x72, 0x67, 0x65, 0x5a, 0x26, 0x67, 0x69, 0x74, 0x6c, 0x61, 0x62, 0x2e, 0x79,
+	0x7a, 0x79, 0x67, 0x73, 0x2e, 0x63, 0x6f, 0x6d, 0x2f, 0x70, 0x68, 0x79, 0x73, 0x69, 0x63, 0x69,
+	0x61, 0x6e, 0x2f, 0x69, 0x64, 0x6c, 0x2f, 0x67, 0x6f, 0x2f, 0x64, 0x61, 0x74, 0x61, 0x62, 0x06,
+	0x70, 0x72, 0x6f, 0x74, 0x6f, 0x33,
 }
 
 var (
@@ -1118,42 +1186,45 @@ func file_data_Charge_proto_rawDescGZIP() []byte {
 	return file_data_Charge_proto_rawDescData
 }
 
-var file_data_Charge_proto_msgTypes = make([]protoimpl.MessageInfo, 11)
+var file_data_Charge_proto_msgTypes = make([]protoimpl.MessageInfo, 12)
 var file_data_Charge_proto_goTypes = []interface{}{
 	(*RefundsRequest)(nil),       // 0: data.medical.RefundsRequest
-	(*GetTChargeRequest)(nil),    // 1: data.medical.GetTChargeRequest
-	(*OutputTChargeRequest)(nil), // 2: data.medical.OutputTChargeRequest
-	(*ChargeResponse)(nil),       // 3: data.medical.ChargeResponse
-	(*OutputResponse)(nil),       // 4: data.medical.OutputResponse
-	(*TCharge)(nil),              // 5: data.medical.TCharge
-	(*QueryTChargeRequest)(nil),  // 6: data.medical.QueryTChargeRequest
-	(*ListChargeRequest)(nil),    // 7: data.medical.ListChargeRequest
-	(*ListChargeResponse)(nil),   // 8: data.medical.ListChargeResponse
-	(*PageList)(nil),             // 9: data.medical.pageList
-	(*OutpatientItem)(nil),       // 10: data.medical.OutpatientItem
+	(*ThirdRequest)(nil),         // 1: data.medical.thirdRequest
+	(*GetTChargeRequest)(nil),    // 2: data.medical.GetTChargeRequest
+	(*OutputTChargeRequest)(nil), // 3: data.medical.OutputTChargeRequest
+	(*ChargeResponse)(nil),       // 4: data.medical.ChargeResponse
+	(*OutputResponse)(nil),       // 5: data.medical.OutputResponse
+	(*TCharge)(nil),              // 6: data.medical.TCharge
+	(*QueryTChargeRequest)(nil),  // 7: data.medical.QueryTChargeRequest
+	(*ListChargeRequest)(nil),    // 8: data.medical.ListChargeRequest
+	(*ListChargeResponse)(nil),   // 9: data.medical.ListChargeResponse
+	(*PageList)(nil),             // 10: data.medical.pageList
+	(*OutpatientItem)(nil),       // 11: data.medical.OutpatientItem
 }
 var file_data_Charge_proto_depIdxs = []int32{
-	5,  // 0: data.medical.OutputResponse.charge:type_name -> data.medical.TCharge
-	5,  // 1: data.medical.ListChargeRequest.items:type_name -> data.medical.TCharge
-	9,  // 2: data.medical.ListChargeResponse.pageList:type_name -> data.medical.pageList
-	10, // 3: data.medical.pageList.outpatientItems:type_name -> data.medical.OutpatientItem
-	5,  // 4: data.medical.pageList.items:type_name -> data.medical.TCharge
-	1,  // 5: data.medical.ChargeService.GetTCharge:input_type -> data.medical.GetTChargeRequest
-	5,  // 6: data.medical.ChargeService.CreateTCharge:input_type -> data.medical.TCharge
-	7,  // 7: data.medical.ChargeService.CreateTChargeList:input_type -> data.medical.ListChargeRequest
-	7,  // 8: data.medical.ChargeService.PaymentTCharge:input_type -> data.medical.ListChargeRequest
-	6,  // 9: data.medical.ChargeService.QueryTChargeInfo:input_type -> data.medical.QueryTChargeRequest
+	6,  // 0: data.medical.OutputResponse.charge:type_name -> data.medical.TCharge
+	6,  // 1: data.medical.ListChargeRequest.items:type_name -> data.medical.TCharge
+	10, // 2: data.medical.ListChargeResponse.pageList:type_name -> data.medical.pageList
+	11, // 3: data.medical.pageList.outpatientItems:type_name -> data.medical.OutpatientItem
+	6,  // 4: data.medical.pageList.items:type_name -> data.medical.TCharge
+	2,  // 5: data.medical.ChargeService.GetTCharge:input_type -> data.medical.GetTChargeRequest
+	6,  // 6: data.medical.ChargeService.CreateTCharge:input_type -> data.medical.TCharge
+	8,  // 7: data.medical.ChargeService.CreateTChargeList:input_type -> data.medical.ListChargeRequest
+	8,  // 8: data.medical.ChargeService.PaymentTCharge:input_type -> data.medical.ListChargeRequest
+	7,  // 9: data.medical.ChargeService.QueryTChargeInfo:input_type -> data.medical.QueryTChargeRequest
 	0,  // 10: data.medical.ChargeService.RefundsTCharge:input_type -> data.medical.RefundsRequest
-	2,  // 11: data.medical.ChargeService.outputTCharge:input_type -> data.medical.OutputTChargeRequest
-	5,  // 12: data.medical.ChargeService.GetTCharge:output_type -> data.medical.TCharge
-	3,  // 13: data.medical.ChargeService.CreateTCharge:output_type -> data.medical.ChargeResponse
-	3,  // 14: data.medical.ChargeService.CreateTChargeList:output_type -> data.medical.ChargeResponse
-	3,  // 15: data.medical.ChargeService.PaymentTCharge:output_type -> data.medical.ChargeResponse
-	8,  // 16: data.medical.ChargeService.QueryTChargeInfo:output_type -> data.medical.ListChargeResponse
-	3,  // 17: data.medical.ChargeService.RefundsTCharge:output_type -> data.medical.ChargeResponse
-	4,  // 18: data.medical.ChargeService.outputTCharge:output_type -> data.medical.OutputResponse
-	12, // [12:19] is the sub-list for method output_type
-	5,  // [5:12] is the sub-list for method input_type
+	3,  // 11: data.medical.ChargeService.outputTCharge:input_type -> data.medical.OutputTChargeRequest
+	1,  // 12: data.medical.ChargeService.GetTChargeByThirdIds:input_type -> data.medical.thirdRequest
+	6,  // 13: data.medical.ChargeService.GetTCharge:output_type -> data.medical.TCharge
+	4,  // 14: data.medical.ChargeService.CreateTCharge:output_type -> data.medical.ChargeResponse
+	4,  // 15: data.medical.ChargeService.CreateTChargeList:output_type -> data.medical.ChargeResponse
+	4,  // 16: data.medical.ChargeService.PaymentTCharge:output_type -> data.medical.ChargeResponse
+	9,  // 17: data.medical.ChargeService.QueryTChargeInfo:output_type -> data.medical.ListChargeResponse
+	4,  // 18: data.medical.ChargeService.RefundsTCharge:output_type -> data.medical.ChargeResponse
+	5,  // 19: data.medical.ChargeService.outputTCharge:output_type -> data.medical.OutputResponse
+	8,  // 20: data.medical.ChargeService.GetTChargeByThirdIds:output_type -> data.medical.ListChargeRequest
+	13, // [13:21] is the sub-list for method output_type
+	5,  // [5:13] is the sub-list for method input_type
 	5,  // [5:5] is the sub-list for extension type_name
 	5,  // [5:5] is the sub-list for extension extendee
 	0,  // [0:5] is the sub-list for field type_name
@@ -1178,7 +1249,7 @@ func file_data_Charge_proto_init() {
 			}
 		}
 		file_data_Charge_proto_msgTypes[1].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*GetTChargeRequest); i {
+			switch v := v.(*ThirdRequest); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -1190,7 +1261,7 @@ func file_data_Charge_proto_init() {
 			}
 		}
 		file_data_Charge_proto_msgTypes[2].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*OutputTChargeRequest); i {
+			switch v := v.(*GetTChargeRequest); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -1202,7 +1273,7 @@ func file_data_Charge_proto_init() {
 			}
 		}
 		file_data_Charge_proto_msgTypes[3].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*ChargeResponse); i {
+			switch v := v.(*OutputTChargeRequest); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -1214,7 +1285,7 @@ func file_data_Charge_proto_init() {
 			}
 		}
 		file_data_Charge_proto_msgTypes[4].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*OutputResponse); i {
+			switch v := v.(*ChargeResponse); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -1226,7 +1297,7 @@ func file_data_Charge_proto_init() {
 			}
 		}
 		file_data_Charge_proto_msgTypes[5].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*TCharge); i {
+			switch v := v.(*OutputResponse); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -1238,7 +1309,7 @@ func file_data_Charge_proto_init() {
 			}
 		}
 		file_data_Charge_proto_msgTypes[6].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*QueryTChargeRequest); i {
+			switch v := v.(*TCharge); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -1250,7 +1321,7 @@ func file_data_Charge_proto_init() {
 			}
 		}
 		file_data_Charge_proto_msgTypes[7].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*ListChargeRequest); i {
+			switch v := v.(*QueryTChargeRequest); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -1262,7 +1333,7 @@ func file_data_Charge_proto_init() {
 			}
 		}
 		file_data_Charge_proto_msgTypes[8].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*ListChargeResponse); i {
+			switch v := v.(*ListChargeRequest); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -1274,7 +1345,7 @@ func file_data_Charge_proto_init() {
 			}
 		}
 		file_data_Charge_proto_msgTypes[9].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*PageList); i {
+			switch v := v.(*ListChargeResponse); i {
 			case 0:
 				return &v.state
 			case 1:
@@ -1286,6 +1357,18 @@ func file_data_Charge_proto_init() {
 			}
 		}
 		file_data_Charge_proto_msgTypes[10].Exporter = func(v interface{}, i int) interface{} {
+			switch v := v.(*PageList); i {
+			case 0:
+				return &v.state
+			case 1:
+				return &v.sizeCache
+			case 2:
+				return &v.unknownFields
+			default:
+				return nil
+			}
+		}
+		file_data_Charge_proto_msgTypes[11].Exporter = func(v interface{}, i int) interface{} {
 			switch v := v.(*OutpatientItem); i {
 			case 0:
 				return &v.state
@@ -1304,7 +1387,7 @@ func file_data_Charge_proto_init() {
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
 			RawDescriptor: file_data_Charge_proto_rawDesc,
 			NumEnums:      0,
-			NumMessages:   11,
+			NumMessages:   12,
 			NumExtensions: 0,
 			NumServices:   1,
 		},

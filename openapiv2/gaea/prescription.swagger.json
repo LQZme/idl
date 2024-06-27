@@ -655,6 +655,10 @@
         "price_total": {
           "type": "string"
         },
+        "prescription_state": {
+          "type": "integer",
+          "format": "int32"
+        },
         "drugs": {
           "type": "array",
           "items": {

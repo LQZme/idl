@@ -17,7 +17,7 @@
   ],
   "paths": {
     "/v1/check/get_batch_check": {
-      "get": {
+      "post": {
         "summary": "批量获取检查",
         "operationId": "CheckService_QueryBatchCheck",
         "responses": {
@@ -36,22 +36,12 @@
         },
         "parameters": [
           {
-            "name": "check_id",
-            "description": "检查id",
-            "in": "query",
-            "required": false,
-            "type": "array",
-            "items": {
-              "type": "string"
-            },
-            "collectionFormat": "multi"
-          },
-          {
-            "name": "mechanism_code",
-            "description": "机构code",
-            "in": "query",
-            "required": false,
-            "type": "string"
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/checkQueryBatchCheckRequest"
+            }
           }
         ],
         "tags": [
@@ -94,6 +84,27 @@
         "service_remark": {
           "type": "string",
           "title": "服务描述"
+        },
+        "charge_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "收费状态"
+        }
+      }
+    },
+    "checkQueryBatchCheckRequest": {
+      "type": "object",
+      "properties": {
+        "check_id": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "检查id"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
         }
       }
     },

@@ -877,39 +877,25 @@ func (m *PrescriptionListRequest) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for PrescriptionNo
+
+	// no validation rules for PatientName
+
+	// no validation rules for PatientPhone
+
+	// no validation rules for PrescriptionType
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for DepartmentCode
+
+	// no validation rules for PaymentState
+
 	// no validation rules for PrescriptionState
 
 	// no validation rules for Page
 
 	// no validation rules for PageSize
-
-	if m.PrescriptionNo != nil {
-		// no validation rules for PrescriptionNo
-	}
-
-	if m.PatientName != nil {
-		// no validation rules for PatientName
-	}
-
-	if m.PatientPhone != nil {
-		// no validation rules for PatientPhone
-	}
-
-	if m.PrescriptionType != nil {
-		// no validation rules for PrescriptionType
-	}
-
-	if m.MechanismCode != nil {
-		// no validation rules for MechanismCode
-	}
-
-	if m.DepartmentCode != nil {
-		// no validation rules for DepartmentCode
-	}
-
-	if m.PaymentState != nil {
-		// no validation rules for PaymentState
-	}
 
 	if len(errors) > 0 {
 		return PrescriptionListRequestMultiError(errors)
@@ -2492,6 +2478,8 @@ func (m *PrescriptionDrugListResponse) validate(all bool) error {
 	// no validation rules for QuantityTotal
 
 	// no validation rules for PriceTotal
+
+	// no validation rules for PrescriptionState
 
 	for idx, item := range m.GetDrugs() {
 		_, _ = idx, item

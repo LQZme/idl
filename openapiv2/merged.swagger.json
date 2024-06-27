@@ -4455,6 +4455,37 @@
 				]
 			}
 		},
+		"/v1/android/acupoint/list": {
+			"get": {
+				"operationId": "PlanService_AndroidGetAcupointList",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloGetAcupointListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据方案code获取穴位集合",
+				"tags": [
+					"PlanService"
+				]
+			}
+		},
 		"/v1/android/plan/list": {
 			"post": {
 				"operationId": "PlanService_AndroidPlanList",
@@ -4891,6 +4922,14 @@
 						"description": "到诊结束时间",
 						"in": "query",
 						"name": "expected_end_time",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "是否只查就诊人：0否 1是",
+						"format": "int64",
+						"in": "query",
+						"name": "is_patient",
 						"required": false,
 						"type": "string"
 					}
@@ -5561,7 +5600,7 @@
 						"type": "string"
 					},
 					{
-						"description": "1取消 2退款",
+						"description": "1 2退款",
 						"format": "int32",
 						"in": "query",
 						"name": "type",
@@ -5584,6 +5623,39 @@
 					}
 				},
 				"summary": "取消/退费",
+				"tags": [
+					"ChargeService"
+				]
+			}
+		},
+		"/v1/charge/third": {
+			"post": {
+				"operationId": "ChargeService_GetTChargeByThirdIds",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalthirdRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalListChargeRequest"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "通过三方id批量查询缴费单",
 				"tags": [
 					"ChargeService"
 				]
@@ -5623,26 +5695,16 @@
 			}
 		},
 		"/v1/check/get_batch_check": {
-			"get": {
+			"post": {
 				"operationId": "CheckService_QueryBatchCheck",
 				"parameters": [
 					{
-						"collectionFormat": "multi",
-						"description": "检查id",
-						"in": "query",
-						"items": {
-							"type": "string"
-						},
-						"name": "check_id",
-						"required": false,
-						"type": "array"
-					},
-					{
-						"description": "机构code",
-						"in": "query",
-						"name": "mechanism_code",
-						"required": false,
-						"type": "string"
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/checkQueryBatchCheckRequest"
+						}
 					}
 				],
 				"responses": {
@@ -21772,6 +21834,41 @@
 			},
 			"type": "object"
 		},
+		"GetAcupointListResponseGetAcupointListItem": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"knowledge": {
+					"$ref": "#/definitions/GetAcupointListResponseknowledge"
+				},
+				"name": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"GetAcupointListResponseknowledge": {
+			"properties": {
+				"attending": {
+					"title": "主治",
+					"type": "string"
+				},
+				"operation": {
+					"title": "操作",
+					"type": "string"
+				},
+				"position": {
+					"title": "定位",
+					"type": "string"
+				},
+				"taboo": {
+					"title": "禁忌",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"GetAuthListResponseGetAuthListItem": {
 			"properties": {
 				"code": {
@@ -21814,28 +21911,7 @@
 					"type": "string"
 				},
 				"knowledge": {
-					"$ref": "#/definitions/GetExecRecordResponseknowledge"
-				}
-			},
-			"type": "object"
-		},
-		"GetExecRecordResponseknowledge": {
-			"properties": {
-				"attending": {
-					"title": "主治",
-					"type": "string"
-				},
-				"operation": {
-					"title": "操作",
-					"type": "string"
-				},
-				"position": {
-					"title": "定位",
-					"type": "string"
-				},
-				"taboo": {
-					"title": "禁忌",
-					"type": "string"
+					"$ref": "#/definitions/thalloGetExecRecordResponseknowledge"
 				}
 			},
 			"type": "object"
@@ -23384,23 +23460,6 @@
 			},
 			"type": "object"
 		},
-		"apolloprescriptionCreateUpdateResponse": {
-			"properties": {
-				"create_time": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"detail": {
-					"$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
-					"title": "处方和药材信息"
-				},
-				"update_time": {
-					"title": "更新时间",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"apolloprescriptionDrugInfo": {
 			"properties": {
 				"center_drug_id": {
@@ -24734,6 +24793,11 @@
 		},
 		"checkCheckItem": {
 			"properties": {
+				"charge_status": {
+					"format": "int64",
+					"title": "收费状态",
+					"type": "string"
+				},
 				"check_code": {
 					"title": "检查code",
 					"type": "string"
@@ -24763,6 +24827,22 @@
 				},
 				"service_remark": {
 					"title": "服务描述",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"checkQueryBatchCheckRequest": {
+			"properties": {
+				"check_id": {
+					"items": {
+						"type": "string"
+					},
+					"title": "检查id",
+					"type": "array"
+				},
+				"mechanism_code": {
+					"title": "机构code",
 					"type": "string"
 				}
 			},
@@ -30409,6 +30489,10 @@
 				},
 				"prescription_doctor": {
 					"type": "string"
+				},
+				"prescription_state": {
+					"format": "int32",
+					"type": "integer"
 				},
 				"price_total": {
 					"type": "string"
@@ -43971,11 +44055,12 @@
 					"title": "患者信息"
 				},
 				"prescriptions": {
+					"description": "处理后的处方列表(展示用)",
 					"items": {
-						"$ref": "#/definitions/apolloprescriptionCreateUpdateResponse",
+						"$ref": "#/definitions/gaeaPrescriptionCreateUpdateResponse",
 						"type": "object"
 					},
-					"title": "处理后的处方列表(展示用)",
+					"title": "repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)",
 					"type": "array"
 				}
 			},
@@ -44059,6 +44144,23 @@
 			"properties": {
 				"data": {
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"medicalthirdRequest": {
+			"properties": {
+				"thirdIds": {
+					"items": {
+						"type": "string"
+					},
+					"title": "三方业务id",
+					"type": "array"
+				},
+				"type": {
+					"format": "int32",
+					"title": "订单类型 1 外治 2 处方 3检查",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -50553,6 +50655,18 @@
 			},
 			"type": "object"
 		},
+		"thalloGetAcupointListResponse": {
+			"properties": {
+				"list": {
+					"items": {
+						"$ref": "#/definitions/GetAcupointListResponseGetAcupointListItem",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"thalloGetAuthListResponse": {
 			"properties": {
 				"itemList": {
@@ -50687,6 +50801,27 @@
 				},
 				"treatment_room": {
 					"title": "治疗室",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloGetExecRecordResponseknowledge": {
+			"properties": {
+				"attending": {
+					"title": "主治",
+					"type": "string"
+				},
+				"operation": {
+					"title": "操作",
+					"type": "string"
+				},
+				"position": {
+					"title": "定位",
+					"type": "string"
+				},
+				"taboo": {
+					"title": "禁忌",
 					"type": "string"
 				}
 			},

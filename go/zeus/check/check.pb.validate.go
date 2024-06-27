@@ -175,6 +175,8 @@ func (m *CheckItem) validate(all bool) error {
 
 	// no validation rules for ServiceRemark
 
+	// no validation rules for ChargeStatus
+
 	if len(errors) > 0 {
 		return CheckItemMultiError(errors)
 	}

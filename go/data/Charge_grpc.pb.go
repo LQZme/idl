@@ -36,6 +36,8 @@ type ChargeServiceClient interface {
 	RefundsTCharge(ctx context.Context, in *RefundsRequest, opts ...grpc.CallOption) (*ChargeResponse, error)
 	// 打印凭条
 	OutputTCharge(ctx context.Context, in *OutputTChargeRequest, opts ...grpc.CallOption) (*OutputResponse, error)
+	// 通过三方id批量查询缴费单
+	GetTChargeByThirdIds(ctx context.Context, in *ThirdRequest, opts ...grpc.CallOption) (*ListChargeRequest, error)
 }
 
 type chargeServiceClient struct {
@@ -109,6 +111,15 @@ func (c *chargeServiceClient) OutputTCharge(ctx context.Context, in *OutputTChar
 	return out, nil
 }
 
+func (c *chargeServiceClient) GetTChargeByThirdIds(ctx context.Context, in *ThirdRequest, opts ...grpc.CallOption) (*ListChargeRequest, error) {
+	out := new(ListChargeRequest)
+	err := c.cc.Invoke(ctx, "/data.medical.ChargeService/GetTChargeByThirdIds", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // ChargeServiceServer is the server API for ChargeService service.
 // All implementations must embed UnimplementedChargeServiceServer
 // for forward compatibility
@@ -127,6 +138,8 @@ type ChargeServiceServer interface {
 	RefundsTCharge(context.Context, *RefundsRequest) (*ChargeResponse, error)
 	// 打印凭条
 	OutputTCharge(context.Context, *OutputTChargeRequest) (*OutputResponse, error)
+	// 通过三方id批量查询缴费单
+	GetTChargeByThirdIds(context.Context, *ThirdRequest) (*ListChargeRequest, error)
 	mustEmbedUnimplementedChargeServiceServer()
 }
 
@@ -154,6 +167,9 @@ func (UnimplementedChargeServiceServer) RefundsTCharge(context.Context, *Refunds
 }
 func (UnimplementedChargeServiceServer) OutputTCharge(context.Context, *OutputTChargeRequest) (*OutputResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method OutputTCharge not implemented")
+}
+func (UnimplementedChargeServiceServer) GetTChargeByThirdIds(context.Context, *ThirdRequest) (*ListChargeRequest, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetTChargeByThirdIds not implemented")
 }
 func (UnimplementedChargeServiceServer) mustEmbedUnimplementedChargeServiceServer() {}
 
@@ -294,6 +310,24 @@ func _ChargeService_OutputTCharge_Handler(srv interface{}, ctx context.Context, 
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ChargeService_GetTChargeByThirdIds_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ThirdRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ChargeServiceServer).GetTChargeByThirdIds(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/data.medical.ChargeService/GetTChargeByThirdIds",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ChargeServiceServer).GetTChargeByThirdIds(ctx, req.(*ThirdRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // ChargeService_ServiceDesc is the grpc.ServiceDesc for ChargeService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -328,6 +362,10 @@ var ChargeService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "outputTCharge",
 			Handler:    _ChargeService_OutputTCharge_Handler,
+		},
+		{
+			MethodName: "GetTChargeByThirdIds",
+			Handler:    _ChargeService_GetTChargeByThirdIds_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

@@ -89,7 +89,8 @@ message UpdateMedicalRecordRequest {
 
 message UpdateMedicalRecordResponse {
   apollo.medical_record.MedicalRecord medical_record = 1; // 病历基础信息
-  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
+//  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
+  repeated gaea.PrescriptionCreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
   thallo.CreateUpdateResponse external_treatment_medical_advice = 3; // 外治方案
   apollo.patient.Patient patient = 4; // 患者信息
 }
