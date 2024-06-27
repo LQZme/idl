@@ -346,77 +346,6 @@
         }
       }
     },
-    "apolloprescriptionCreateUpdateResponse": {
-      "type": "object",
-      "properties": {
-        "detail": {
-          "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
-          "title": "处方和药材信息"
-        },
-        "create_time": {
-          "type": "string",
-          "title": "创建时间"
-        },
-        "update_time": {
-          "type": "string",
-          "title": "更新时间"
-        }
-      }
-    },
-    "apolloprescriptionDrugInfo": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "prescription_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "处方id"
-        },
-        "his_drug_id": {
-          "type": "string",
-          "title": "药材id(his)"
-        },
-        "his_drug_name": {
-          "type": "string",
-          "title": "药材名称(his)"
-        },
-        "center_drug_id": {
-          "type": "string",
-          "title": "药材id(算法中台)"
-        },
-        "center_drug_name": {
-          "type": "string",
-          "title": "药材名称(算法中台)"
-        },
-        "unit": {
-          "type": "string",
-          "title": "单位"
-        },
-        "quantity": {
-          "type": "string",
-          "format": "int64",
-          "title": "数量"
-        },
-        "machining_type": {
-          "type": "string",
-          "title": "加工类型, 中药材煎法id"
-        },
-        "max_limit_quantity": {
-          "type": "string",
-          "format": "int64",
-          "title": "最高限制数量"
-        },
-        "toxicity": {
-          "type": "string",
-          "format": "int64",
-          "title": "毒性 0无 1无毒 2小毒 3大毒 4有毒"
-        }
-      },
-      "title": "处方药材信息表（关联表）"
-    },
     "examination_medical_adviceExaminationMedicalAdvice": {
       "type": "object",
       "properties": {
@@ -656,6 +585,20 @@
             "$ref": "#/definitions/gaeaDrugInfo"
           },
           "title": "药材信息列表"
+        }
+      }
+    },
+    "gaeaPrescriptionCreateUpdateResponse": {
+      "type": "object",
+      "properties": {
+        "create_time": {
+          "type": "string"
+        },
+        "update_time": {
+          "type": "string"
+        },
+        "detail": {
+          "$ref": "#/definitions/gaeaPrescriptionInfo"
         }
       }
     },
@@ -1112,9 +1055,10 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/apolloprescriptionCreateUpdateResponse"
+            "$ref": "#/definitions/gaeaPrescriptionCreateUpdateResponse"
           },
-          "title": "处理后的处方列表(展示用)"
+          "description": "处理后的处方列表(展示用)",
+          "title": "repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)"
         },
         "external_treatment_medical_advice": {
           "$ref": "#/definitions/thalloCreateUpdateResponse",
@@ -1207,63 +1151,6 @@
         }
       },
       "title": "患者表"
-    },
-    "prescriptionPrescriptionBasicAndDrugInfo": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "medical_record_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "病历id"
-        },
-        "prescription_name": {
-          "type": "string",
-          "title": "处方名称"
-        },
-        "machining_type": {
-          "type": "string",
-          "title": "加工类型，中药服法id"
-        },
-        "dosage_total": {
-          "type": "string",
-          "format": "int64",
-          "title": "总剂数"
-        },
-        "daily_dosage": {
-          "type": "string",
-          "format": "int64",
-          "title": "每日剂数"
-        },
-        "daily_frequency": {
-          "type": "string",
-          "format": "int64",
-          "title": "分几次服用"
-        },
-        "desc": {
-          "type": "string",
-          "title": "处方说明"
-        },
-        "prescription_no": {
-          "type": "string",
-          "title": "处方编号"
-        },
-        "drugs": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/apolloprescriptionDrugInfo"
-          },
-          "title": "药材信息列表"
-        },
-        "mechanism_code": {
-          "type": "string",
-          "title": "机构code"
-        }
-      }
     },
     "protobufAny": {
       "type": "object",

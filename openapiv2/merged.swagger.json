@@ -23382,23 +23382,6 @@
 			},
 			"type": "object"
 		},
-		"apolloprescriptionCreateUpdateResponse": {
-			"properties": {
-				"create_time": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"detail": {
-					"$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
-					"title": "处方和药材信息"
-				},
-				"update_time": {
-					"title": "更新时间",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"apolloprescriptionDrugInfo": {
 			"properties": {
 				"center_drug_id": {
@@ -43985,11 +43968,12 @@
 					"title": "患者信息"
 				},
 				"prescriptions": {
+					"description": "处理后的处方列表(展示用)",
 					"items": {
-						"$ref": "#/definitions/apolloprescriptionCreateUpdateResponse",
+						"$ref": "#/definitions/gaeaPrescriptionCreateUpdateResponse",
 						"type": "object"
 					},
-					"title": "处理后的处方列表(展示用)",
+					"title": "repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)",
 					"type": "array"
 				}
 			},
