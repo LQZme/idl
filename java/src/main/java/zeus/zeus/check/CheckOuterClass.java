@@ -997,6 +997,16 @@ public final class CheckOuterClass {
      */
     com.google.protobuf.ByteString
         getServiceRemarkBytes();
+
+    /**
+     * <pre>
+     * 收费状态
+     * </pre>
+     *
+     * <code>int64 charge_status = 8;</code>
+     * @return The chargeStatus.
+     */
+    long getChargeStatus();
   }
   /**
    * Protobuf type {@code zeus.check.CheckItem}
@@ -1270,6 +1280,21 @@ public final class CheckOuterClass {
       }
     }
 
+    public static final int CHARGE_STATUS_FIELD_NUMBER = 8;
+    private long chargeStatus_ = 0L;
+    /**
+     * <pre>
+     * 收费状态
+     * </pre>
+     *
+     * <code>int64 charge_status = 8;</code>
+     * @return The chargeStatus.
+     */
+    @java.lang.Override
+    public long getChargeStatus() {
+      return chargeStatus_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -1305,6 +1330,9 @@ public final class CheckOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(serviceRemark_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, serviceRemark_);
       }
+      if (chargeStatus_ != 0L) {
+        output.writeInt64(8, chargeStatus_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -1338,6 +1366,10 @@ public final class CheckOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(serviceRemark_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, serviceRemark_);
       }
+      if (chargeStatus_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(8, chargeStatus_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -1368,6 +1400,8 @@ public final class CheckOuterClass {
           != other.getCureMinute()) return false;
       if (!getServiceRemark()
           .equals(other.getServiceRemark())) return false;
+      if (getChargeStatus()
+          != other.getChargeStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1396,6 +1430,9 @@ public final class CheckOuterClass {
           getCureMinute());
       hash = (37 * hash) + SERVICE_REMARK_FIELD_NUMBER;
       hash = (53 * hash) + getServiceRemark().hashCode();
+      hash = (37 * hash) + CHARGE_STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getChargeStatus());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1534,6 +1571,7 @@ public final class CheckOuterClass {
         checkPrice_ = 0D;
         cureMinute_ = 0L;
         serviceRemark_ = "";
+        chargeStatus_ = 0L;
         return this;
       }
 
@@ -1587,6 +1625,9 @@ public final class CheckOuterClass {
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.serviceRemark_ = serviceRemark_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.chargeStatus_ = chargeStatus_;
         }
       }
 
@@ -1663,6 +1704,9 @@ public final class CheckOuterClass {
           bitField0_ |= 0x00000040;
           onChanged();
         }
+        if (other.getChargeStatus() != 0L) {
+          setChargeStatus(other.getChargeStatus());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1724,6 +1768,11 @@ public final class CheckOuterClass {
                 bitField0_ |= 0x00000040;
                 break;
               } // case 58
+              case 64: {
+                chargeStatus_ = input.readInt64();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2237,6 +2286,50 @@ public final class CheckOuterClass {
         checkByteStringIsUtf8(value);
         serviceRemark_ = value;
         bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private long chargeStatus_ ;
+      /**
+       * <pre>
+       * 收费状态
+       * </pre>
+       *
+       * <code>int64 charge_status = 8;</code>
+       * @return The chargeStatus.
+       */
+      @java.lang.Override
+      public long getChargeStatus() {
+        return chargeStatus_;
+      }
+      /**
+       * <pre>
+       * 收费状态
+       * </pre>
+       *
+       * <code>int64 charge_status = 8;</code>
+       * @param value The chargeStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setChargeStatus(long value) {
+
+        chargeStatus_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 收费状态
+       * </pre>
+       *
+       * <code>int64 charge_status = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearChargeStatus() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        chargeStatus_ = 0L;
         onChanged();
         return this;
       }
@@ -3226,19 +3319,19 @@ public final class CheckOuterClass {
       "ogle/api/annotations.proto\032\033google/proto" +
       "buf/empty.proto\032!data/TInfraredMedicalRe" +
       "port.proto\"B\n\026QueryBatchCheckRequest\022\020\n\010" +
-      "check_id\030\001 \003(\t\022\026\n\016mechanism_code\030\002 \001(\t\"\235" +
+      "check_id\030\001 \003(\t\022\026\n\016mechanism_code\030\002 \001(\t\"\264" +
       "\001\n\tCheckItem\022\020\n\010check_id\030\001 \001(\t\022\024\n\014check_" +
       "status\030\002 \001(\003\022\022\n\ncheck_name\030\003 \001(\t\022\022\n\nchec" +
       "k_code\030\004 \001(\t\022\023\n\013check_price\030\005 \001(\001\022\023\n\013cur" +
-      "e_minute\030\006 \001(\003\022\026\n\016service_remark\030\007 \001(\t\">" +
-      "\n\027QueryBatchCheckResponse\022#\n\004item\030\001 \003(\0132" +
-      "\025.zeus.check.CheckItem2\221\001\n\014CheckService\022" +
-      "\200\001\n\017QueryBatchCheck\022\".zeus.check.QueryBa" +
-      "tchCheckRequest\032#.zeus.check.QueryBatchC" +
-      "heckResponse\"$\202\323\344\223\002\036\"\031/v1/check/get_batc" +
-      "h_check:\001*BK\n\nzeus.checkB\017CheckOuterClas" +
-      "sZ,gitlab.yzygs.com/physician/idl/go/zeu" +
-      "s/checkb\006proto3"
+      "e_minute\030\006 \001(\003\022\026\n\016service_remark\030\007 \001(\t\022\025" +
+      "\n\rcharge_status\030\010 \001(\003\">\n\027QueryBatchCheck" +
+      "Response\022#\n\004item\030\001 \003(\0132\025.zeus.check.Chec" +
+      "kItem2\221\001\n\014CheckService\022\200\001\n\017QueryBatchChe" +
+      "ck\022\".zeus.check.QueryBatchCheckRequest\032#" +
+      ".zeus.check.QueryBatchCheckResponse\"$\202\323\344" +
+      "\223\002\036\"\031/v1/check/get_batch_check:\001*BK\n\nzeu" +
+      "s.checkB\017CheckOuterClassZ,gitlab.yzygs.c" +
+      "om/physician/idl/go/zeus/checkb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -3258,7 +3351,7 @@ public final class CheckOuterClass {
     internal_static_zeus_check_CheckItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_check_CheckItem_descriptor,
-        new java.lang.String[] { "CheckId", "CheckStatus", "CheckName", "CheckCode", "CheckPrice", "CureMinute", "ServiceRemark", });
+        new java.lang.String[] { "CheckId", "CheckStatus", "CheckName", "CheckCode", "CheckPrice", "CureMinute", "ServiceRemark", "ChargeStatus", });
     internal_static_zeus_check_QueryBatchCheckResponse_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_zeus_check_QueryBatchCheckResponse_fieldAccessorTable = new

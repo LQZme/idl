@@ -24748,6 +24748,11 @@
 		},
 		"checkCheckItem": {
 			"properties": {
+				"charge_status": {
+					"format": "int64",
+					"title": "收费状态",
+					"type": "string"
+				},
 				"check_code": {
 					"title": "检查code",
 					"type": "string"

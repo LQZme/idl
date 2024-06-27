@@ -84,6 +84,11 @@
         "service_remark": {
           "type": "string",
           "title": "服务描述"
+        },
+        "charge_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "收费状态"
         }
       }
     },
