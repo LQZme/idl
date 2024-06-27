@@ -5623,26 +5623,16 @@
 			}
 		},
 		"/v1/check/get_batch_check": {
-			"get": {
+			"post": {
 				"operationId": "CheckService_QueryBatchCheck",
 				"parameters": [
 					{
-						"collectionFormat": "multi",
-						"description": "检查id",
-						"in": "query",
-						"items": {
-							"type": "string"
-						},
-						"name": "check_id",
-						"required": false,
-						"type": "array"
-					},
-					{
-						"description": "机构code",
-						"in": "query",
-						"name": "mechanism_code",
-						"required": false,
-						"type": "string"
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/checkQueryBatchCheckRequest"
+						}
 					}
 				],
 				"responses": {
@@ -24763,6 +24753,22 @@
 				},
 				"service_remark": {
 					"title": "服务描述",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"checkQueryBatchCheckRequest": {
+			"properties": {
+				"check_id": {
+					"items": {
+						"type": "string"
+					},
+					"title": "检查id",
+					"type": "array"
+				},
+				"mechanism_code": {
+					"title": "机构code",
 					"type": "string"
 				}
 			},

@@ -3232,13 +3232,13 @@ public final class CheckOuterClass {
       "k_code\030\004 \001(\t\022\023\n\013check_price\030\005 \001(\001\022\023\n\013cur" +
       "e_minute\030\006 \001(\003\022\026\n\016service_remark\030\007 \001(\t\">" +
       "\n\027QueryBatchCheckResponse\022#\n\004item\030\001 \003(\0132" +
-      "\025.zeus.check.CheckItem2\215\001\n\014CheckService\022" +
-      "}\n\017QueryBatchCheck\022\".zeus.check.QueryBat" +
-      "chCheckRequest\032#.zeus.check.QueryBatchCh" +
-      "eckResponse\"!\202\323\344\223\002\033\022\031/v1/check/get_batch" +
-      "_checkBK\n\nzeus.checkB\017CheckOuterClassZ,g" +
-      "itlab.yzygs.com/physician/idl/go/zeus/ch" +
-      "eckb\006proto3"
+      "\025.zeus.check.CheckItem2\221\001\n\014CheckService\022" +
+      "\200\001\n\017QueryBatchCheck\022\".zeus.check.QueryBa" +
+      "tchCheckRequest\032#.zeus.check.QueryBatchC" +
+      "heckResponse\"$\202\323\344\223\002\036\"\031/v1/check/get_batc" +
+      "h_check:\001*BK\n\nzeus.checkB\017CheckOuterClas" +
+      "sZ,gitlab.yzygs.com/physician/idl/go/zeu" +
+      "s/checkb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
