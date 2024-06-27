@@ -45990,7 +45990,6 @@
 					"type": "string"
 				},
 				"city_id": {
-					"format": "int64",
 					"title": "市id",
 					"type": "string"
 				},
@@ -45999,7 +45998,6 @@
 					"type": "string"
 				},
 				"county_id": {
-					"format": "int64",
 					"title": "县id",
 					"type": "string"
 				},
@@ -46049,7 +46047,6 @@
 					"type": "string"
 				},
 				"province_id": {
-					"format": "int64",
 					"title": "省id",
 					"type": "string"
 				}
