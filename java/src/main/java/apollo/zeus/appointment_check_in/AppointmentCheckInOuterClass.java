@@ -2058,6 +2058,16 @@ public final class AppointmentCheckInOuterClass {
      */
     com.google.protobuf.ByteString
         getExpectedEndTimeBytes();
+
+    /**
+     * <pre>
+     * 是否只查就诊人：0否 1是
+     * </pre>
+     *
+     * <code>int64 is_patient = 5;</code>
+     * @return The isPatient.
+     */
+    long getIsPatient();
   }
   /**
    * Protobuf type {@code apollo.appointment_check_in.ListOwnRequest}
@@ -2253,6 +2263,21 @@ public final class AppointmentCheckInOuterClass {
       }
     }
 
+    public static final int IS_PATIENT_FIELD_NUMBER = 5;
+    private long isPatient_ = 0L;
+    /**
+     * <pre>
+     * 是否只查就诊人：0否 1是
+     * </pre>
+     *
+     * <code>int64 is_patient = 5;</code>
+     * @return The isPatient.
+     */
+    @java.lang.Override
+    public long getIsPatient() {
+      return isPatient_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -2279,6 +2304,9 @@ public final class AppointmentCheckInOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(expectedEndTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, expectedEndTime_);
       }
+      if (isPatient_ != 0L) {
+        output.writeInt64(5, isPatient_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -2300,6 +2328,10 @@ public final class AppointmentCheckInOuterClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(expectedEndTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, expectedEndTime_);
+      }
+      if (isPatient_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(5, isPatient_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2324,6 +2356,8 @@ public final class AppointmentCheckInOuterClass {
           .equals(other.getExpectedStartTime())) return false;
       if (!getExpectedEndTime()
           .equals(other.getExpectedEndTime())) return false;
+      if (getIsPatient()
+          != other.getIsPatient()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -2344,6 +2378,9 @@ public final class AppointmentCheckInOuterClass {
       hash = (53 * hash) + getExpectedStartTime().hashCode();
       hash = (37 * hash) + EXPECTED_END_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getExpectedEndTime().hashCode();
+      hash = (37 * hash) + IS_PATIENT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getIsPatient());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2479,6 +2516,7 @@ public final class AppointmentCheckInOuterClass {
         patientId_ = "";
         expectedStartTime_ = "";
         expectedEndTime_ = "";
+        isPatient_ = 0L;
         return this;
       }
 
@@ -2523,6 +2561,9 @@ public final class AppointmentCheckInOuterClass {
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.expectedEndTime_ = expectedEndTime_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.isPatient_ = isPatient_;
         }
       }
 
@@ -2588,6 +2629,9 @@ public final class AppointmentCheckInOuterClass {
           bitField0_ |= 0x00000008;
           onChanged();
         }
+        if (other.getIsPatient() != 0L) {
+          setIsPatient(other.getIsPatient());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -2634,6 +2678,11 @@ public final class AppointmentCheckInOuterClass {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
+              case 40: {
+                isPatient_ = input.readInt64();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2967,6 +3016,50 @@ public final class AppointmentCheckInOuterClass {
         checkByteStringIsUtf8(value);
         expectedEndTime_ = value;
         bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private long isPatient_ ;
+      /**
+       * <pre>
+       * 是否只查就诊人：0否 1是
+       * </pre>
+       *
+       * <code>int64 is_patient = 5;</code>
+       * @return The isPatient.
+       */
+      @java.lang.Override
+      public long getIsPatient() {
+        return isPatient_;
+      }
+      /**
+       * <pre>
+       * 是否只查就诊人：0否 1是
+       * </pre>
+       *
+       * <code>int64 is_patient = 5;</code>
+       * @param value The isPatient to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsPatient(long value) {
+
+        isPatient_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 是否只查就诊人：0否 1是
+       * </pre>
+       *
+       * <code>int64 is_patient = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsPatient() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        isPatient_ = 0L;
         onChanged();
         return this;
       }
@@ -30433,130 +30526,130 @@ public final class AppointmentCheckInOuterClass {
       "me\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\017\n\007dept_id\030\005 \001(\t" +
       "\022\022\n\nstart_time\030\006 \001(\t\022\020\n\010end_time\030\007 \001(\t\022\032" +
       "\n\022appointment_status\030\010 \001(\003\022\026\n\016mechanism_" +
-      "code\030\t \001(\t\022\022\n\npatient_id\030\n \001(\t\"x\n\016ListOw" +
-      "nRequest\022\032\n\022appointment_status\030\001 \001(\003\022\022\n\n" +
-      "patient_id\030\002 \001(\t\022\033\n\023expected_start_time\030" +
-      "\003 \001(\t\022\031\n\021expected_end_time\030\004 \001(\t\"e\n\014List" +
-      "Response\022\r\n\005total\030\001 \001(\003\022F\n\020appointment_i" +
-      "nfo\030\002 \003(\0132,.apollo.appointment_check_in." +
-      "AppointmentInfo\"\177\n\017AppointmentInfo\022M\n\024ap" +
-      "pointment_check_in\030\001 \001(\0132/.apollo.appoin" +
-      "tment_check_in.AppointmentCheckIn\022\035\n\025exp" +
-      "ected_arrival_time\030\002 \001(\t\"\346\005\n\022Appointment" +
-      "CheckIn\022\n\n\002id\030\001 \001(\003\022\026\n\016appointment_id\030\002 " +
-      "\001(\t\022\022\n\npatient_id\030\023 \001(\t\022\024\n\014patient_name\030" +
-      "\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\013\n\003age\030\005 \001(\003\022\r\n\005ph" +
-      "one\030\006 \001(\t\022\017\n\007dept_id\030\033 \001(\t\022\021\n\tdept_name\030" +
-      "\007 \001(\t\022\023\n\013doctor_code\030\034 \001(\t\022\023\n\013doctor_nam" +
-      "e\030\010 \001(\t\022\031\n\021service_item_code\030\t \001(\t\022\031\n\021se" +
-      "rvice_item_name\030\036 \001(\t\022\r\n\005price\030\n \001(\002\022\032\n\022" +
-      "appointment_status\030\014 \001(\003\022\025\n\rcheck_in_tim" +
-      "e\030\r \001(\t\022\027\n\017check_in_people\030\016 \001(\t\022\017\n\007crea" +
-      "tor\030\017 \001(\t\022\023\n\013create_time\030\020 \001(\t\022\017\n\007update" +
-      "r\030\021 \001(\t\022\023\n\013update_time\030\022 \001(\t\022\025\n\rcost_str" +
-      "ategy\030\024 \001(\t\022\026\n\016patient_source\030\025 \001(\t\022\033\n\023e" +
-      "xpected_start_time\030\013 \001(\t\022\031\n\021expected_end" +
-      "_time\030\026 \001(\t\022\017\n\007weekday\030\035 \001(\t\022\016\n\006remark\030\027" +
-      " \001(\t\022\031\n\021consultation_room\030\030 \001(\t\022\026\n\016mecha" +
-      "nism_code\030\031 \001(\t\022\026\n\016mechanism_name\030\032 \001(\t\022" +
-      "\023\n\013register_id\030\037 \001(\t\022\025\n\rregister_name\030  " +
-      "\001(\t\022\026\n\016register_phone\030! \001(\t\022\024\n\014classes_n" +
-      "ame\030\" \001(\t\"\277\004\n\rCreateRequest\022\026\n\016appointme" +
-      "nt_id\030\001 \001(\003\0224\n\rregister_info\030\024 \001(\0132\035.zeu" +
-      "s.patient.PatientArchives\0223\n\014patient_inf" +
-      "o\030\002 \001(\0132\035.zeus.patient.PatientArchives\022\035" +
-      "\n\025expected_arrival_time\030\003 \001(\t\022\017\n\007dept_id" +
-      "\030\004 \001(\t\022\021\n\tdept_name\030\021 \001(\t\022\023\n\013doctor_code" +
-      "\030\022 \001(\t\022\023\n\013doctor_name\030\005 \001(\t\022\031\n\021service_i" +
-      "tem_code\030\006 \001(\t\022\031\n\021service_item_name\030\023 \001(" +
-      "\t\022\r\n\005price\030\007 \001(\002\022\017\n\007creator\030\010 \001(\t\022\017\n\007upd" +
-      "ater\030\t \001(\t\022\025\n\rcost_strategy\030\n \001(\t\022\026\n\016pat" +
-      "ient_source\030\013 \001(\t\022$\n\034expected_arrival_ti" +
-      "me_period\030\014 \001(\t\022\016\n\006remark\030\r \001(\t\022\031\n\021consu" +
-      "ltation_room\030\016 \001(\t\022\026\n\016mechanism_code\030\017 \001" +
-      "(\t\022\026\n\016mechanism_name\030\020 \001(\t\022\021\n\tis_fuzhen\030" +
-      "\025 \001(\010\022\024\n\014classes_name\030\026 \001(\t\"k\n\023UpdateSta" +
-      "tusRequest\022\026\n\016appointment_id\030\001 \003(\t\022\032\n\022ap" +
-      "pointment_status\030\002 \001(\003\022\017\n\007creator\030\003 \001(\t\022" +
-      "\017\n\007updater\030\004 \001(\t\"K\n\027RemainingTicketsRequ" +
-      "est\022\030\n\020appointment_date\030\001 \001(\t\022\026\n\016mechani" +
-      "sm_code\030\002 \001(\t\"b\n\030RemainingTicketsRespons" +
-      "e\022F\n\020appointment_list\030\001 \003(\0132,.apollo.app" +
-      "ointment_check_in.AppointmentList\"\223\002\n\017Ap" +
-      "pointmentList\022\023\n\013doctor_code\030\001 \001(\t\022\023\n\013do" +
-      "ctor_name\030\002 \001(\t\022\017\n\007postion\030\003 \001(\t\022\021\n\troom" +
-      "_name\030\004 \001(\t\022\031\n\021service_item_code\030\005 \001(\t\022\031" +
-      "\n\021service_item_name\030\006 \001(\t\0223\n\004plan\030\007 \003(\0132" +
-      "%.apollo.appointment_check_in.PlanList\022\017" +
-      "\n\007dept_id\030\010 \001(\t\022\021\n\tdept_name\030\t \001(\t\022\r\n\005pr" +
-      "ice\030\n \001(\002\022\024\n\014classes_name\030\013 \001(\t\"]\n\010PlanL" +
-      "ist\022\023\n\013time_period\030\001 \001(\t\022\r\n\005total\030\002 \001(\003\022" +
-      "\016\n\006usable\030\003 \001(\003\022\035\n\025stop_diagnosis_status" +
-      "\030\004 \001(\010\"\224\001\n\032IsAppointmentDirectRequest\022\026\n" +
-      "\016mechanism_code\030\001 \001(\t\022\017\n\007dept_id\030\002 \001(\t\022\023" +
-      "\n\013doctor_code\030\003 \001(\t\022\034\n\024effective_start_t" +
-      "ime\030\004 \001(\t\022\032\n\022effective_end_time\030\005 \001(\t\"\225\001" +
-      "\n\036IsAppointmentSchedulingRequest\022\026\n\016mech" +
+      "code\030\t \001(\t\022\022\n\npatient_id\030\n \001(\t\"\214\001\n\016ListO" +
+      "wnRequest\022\032\n\022appointment_status\030\001 \001(\003\022\022\n" +
+      "\npatient_id\030\002 \001(\t\022\033\n\023expected_start_time" +
+      "\030\003 \001(\t\022\031\n\021expected_end_time\030\004 \001(\t\022\022\n\nis_" +
+      "patient\030\005 \001(\003\"e\n\014ListResponse\022\r\n\005total\030\001" +
+      " \001(\003\022F\n\020appointment_info\030\002 \003(\0132,.apollo." +
+      "appointment_check_in.AppointmentInfo\"\177\n\017" +
+      "AppointmentInfo\022M\n\024appointment_check_in\030" +
+      "\001 \001(\0132/.apollo.appointment_check_in.Appo" +
+      "intmentCheckIn\022\035\n\025expected_arrival_time\030" +
+      "\002 \001(\t\"\346\005\n\022AppointmentCheckIn\022\n\n\002id\030\001 \001(\003" +
+      "\022\026\n\016appointment_id\030\002 \001(\t\022\022\n\npatient_id\030\023" +
+      " \001(\t\022\024\n\014patient_name\030\003 \001(\t\022\016\n\006gender\030\004 \001" +
+      "(\003\022\013\n\003age\030\005 \001(\003\022\r\n\005phone\030\006 \001(\t\022\017\n\007dept_i" +
+      "d\030\033 \001(\t\022\021\n\tdept_name\030\007 \001(\t\022\023\n\013doctor_cod" +
+      "e\030\034 \001(\t\022\023\n\013doctor_name\030\010 \001(\t\022\031\n\021service_" +
+      "item_code\030\t \001(\t\022\031\n\021service_item_name\030\036 \001" +
+      "(\t\022\r\n\005price\030\n \001(\002\022\032\n\022appointment_status\030" +
+      "\014 \001(\003\022\025\n\rcheck_in_time\030\r \001(\t\022\027\n\017check_in" +
+      "_people\030\016 \001(\t\022\017\n\007creator\030\017 \001(\t\022\023\n\013create" +
+      "_time\030\020 \001(\t\022\017\n\007updater\030\021 \001(\t\022\023\n\013update_t" +
+      "ime\030\022 \001(\t\022\025\n\rcost_strategy\030\024 \001(\t\022\026\n\016pati" +
+      "ent_source\030\025 \001(\t\022\033\n\023expected_start_time\030" +
+      "\013 \001(\t\022\031\n\021expected_end_time\030\026 \001(\t\022\017\n\007week" +
+      "day\030\035 \001(\t\022\016\n\006remark\030\027 \001(\t\022\031\n\021consultatio" +
+      "n_room\030\030 \001(\t\022\026\n\016mechanism_code\030\031 \001(\t\022\026\n\016" +
+      "mechanism_name\030\032 \001(\t\022\023\n\013register_id\030\037 \001(" +
+      "\t\022\025\n\rregister_name\030  \001(\t\022\026\n\016register_pho" +
+      "ne\030! \001(\t\022\024\n\014classes_name\030\" \001(\t\"\277\004\n\rCreat" +
+      "eRequest\022\026\n\016appointment_id\030\001 \001(\003\0224\n\rregi" +
+      "ster_info\030\024 \001(\0132\035.zeus.patient.PatientAr" +
+      "chives\0223\n\014patient_info\030\002 \001(\0132\035.zeus.pati" +
+      "ent.PatientArchives\022\035\n\025expected_arrival_" +
+      "time\030\003 \001(\t\022\017\n\007dept_id\030\004 \001(\t\022\021\n\tdept_name" +
+      "\030\021 \001(\t\022\023\n\013doctor_code\030\022 \001(\t\022\023\n\013doctor_na" +
+      "me\030\005 \001(\t\022\031\n\021service_item_code\030\006 \001(\t\022\031\n\021s" +
+      "ervice_item_name\030\023 \001(\t\022\r\n\005price\030\007 \001(\002\022\017\n" +
+      "\007creator\030\010 \001(\t\022\017\n\007updater\030\t \001(\t\022\025\n\rcost_" +
+      "strategy\030\n \001(\t\022\026\n\016patient_source\030\013 \001(\t\022$" +
+      "\n\034expected_arrival_time_period\030\014 \001(\t\022\016\n\006" +
+      "remark\030\r \001(\t\022\031\n\021consultation_room\030\016 \001(\t\022" +
+      "\026\n\016mechanism_code\030\017 \001(\t\022\026\n\016mechanism_nam" +
+      "e\030\020 \001(\t\022\021\n\tis_fuzhen\030\025 \001(\010\022\024\n\014classes_na" +
+      "me\030\026 \001(\t\"k\n\023UpdateStatusRequest\022\026\n\016appoi" +
+      "ntment_id\030\001 \003(\t\022\032\n\022appointment_status\030\002 " +
+      "\001(\003\022\017\n\007creator\030\003 \001(\t\022\017\n\007updater\030\004 \001(\t\"K\n" +
+      "\027RemainingTicketsRequest\022\030\n\020appointment_" +
+      "date\030\001 \001(\t\022\026\n\016mechanism_code\030\002 \001(\t\"b\n\030Re" +
+      "mainingTicketsResponse\022F\n\020appointment_li" +
+      "st\030\001 \003(\0132,.apollo.appointment_check_in.A" +
+      "ppointmentList\"\223\002\n\017AppointmentList\022\023\n\013do" +
+      "ctor_code\030\001 \001(\t\022\023\n\013doctor_name\030\002 \001(\t\022\017\n\007" +
+      "postion\030\003 \001(\t\022\021\n\troom_name\030\004 \001(\t\022\031\n\021serv" +
+      "ice_item_code\030\005 \001(\t\022\031\n\021service_item_name" +
+      "\030\006 \001(\t\0223\n\004plan\030\007 \003(\0132%.apollo.appointmen" +
+      "t_check_in.PlanList\022\017\n\007dept_id\030\010 \001(\t\022\021\n\t" +
+      "dept_name\030\t \001(\t\022\r\n\005price\030\n \001(\002\022\024\n\014classe" +
+      "s_name\030\013 \001(\t\"]\n\010PlanList\022\023\n\013time_period\030" +
+      "\001 \001(\t\022\r\n\005total\030\002 \001(\003\022\016\n\006usable\030\003 \001(\003\022\035\n\025" +
+      "stop_diagnosis_status\030\004 \001(\010\"\224\001\n\032IsAppoin" +
+      "tmentDirectRequest\022\026\n\016mechanism_code\030\001 \001" +
+      "(\t\022\017\n\007dept_id\030\002 \001(\t\022\023\n\013doctor_code\030\003 \001(\t" +
+      "\022\034\n\024effective_start_time\030\004 \001(\t\022\032\n\022effect" +
+      "ive_end_time\030\005 \001(\t\"\225\001\n\036IsAppointmentSche" +
+      "dulingRequest\022\026\n\016mechanism_code\030\001 \001(\t\022\017\n" +
+      "\007dept_id\030\002 \001(\t\022\023\n\013doctor_code\030\003 \001(\t\022\026\n\016e" +
+      "ffective_date\030\004 \001(\t\022\035\n\025effective_time_pe" +
+      "riod\030\005 \003(\t\"`\n\022GetByDoctorRequest\022\026\n\016mech" +
       "anism_code\030\001 \001(\t\022\017\n\007dept_id\030\002 \001(\t\022\023\n\013doc" +
-      "tor_code\030\003 \001(\t\022\026\n\016effective_date\030\004 \001(\t\022\035" +
-      "\n\025effective_time_period\030\005 \003(\t\"`\n\022GetByDo" +
-      "ctorRequest\022\026\n\016mechanism_code\030\001 \001(\t\022\017\n\007d" +
-      "ept_id\030\002 \001(\t\022\023\n\013doctor_code\030\003 \003(\t\022\014\n\004dat" +
-      "e\030\004 \001(\t\"g\n\026GetPatientInfoResponse\022\r\n\005tot" +
-      "al\030\001 \001(\003\022>\n\014patient_list\030\002 \003(\0132(.apollo." +
-      "appointment_check_in.PatientList\"e\n\013Pati" +
-      "entList\0223\n\005items\030\001 \001(\0132$.data.medical.TM" +
-      "edicalRecordUserInfo\022\024\n\014visit_record\030\002 \001" +
-      "(\t\022\013\n\003age\030\003 \001(\003\"l\n\033GetTicketByRangeDateR" +
-      "equest\022\022\n\nstart_date\030\001 \001(\t\022\020\n\010end_date\030\002" +
-      " \001(\t\022\026\n\016mechanism_code\030\003 \001(\t\022\017\n\007dept_id\030" +
-      "\004 \001(\t\"l\n\034GetTicketByRangeDateResponse\022L\n" +
-      "\023appointment_tickets\030\001 \003(\0132/.apollo.appo" +
-      "intment_check_in.AppointmentTickets\"=\n\022A" +
-      "ppointmentTickets\022\014\n\004date\030\001 \001(\t\022\031\n\021appoi" +
-      "ntment_count\030\002 \001(\0032\214\014\n\031AppointmentCheckI" +
-      "nService\022\202\001\n\004List\022(.apollo.appointment_c" +
-      "heck_in.ListRequest\032).apollo.appointment" +
-      "_check_in.ListResponse\"%\202\323\344\223\002\037\022\035/v1/appo" +
-      "intment_check_in/list\022\214\001\n\007ListOwn\022+.apol" +
-      "lo.appointment_check_in.ListOwnRequest\032)" +
-      ".apollo.appointment_check_in.ListRespons" +
-      "e\")\202\323\344\223\002#\022!/v1/appointment_check_in/list" +
-      "_own\022\261\001\n\023IsAppointmentDirect\0227.apollo.ap" +
-      "pointment_check_in.IsAppointmentDirectRe" +
-      "quest\032).apollo.appointment_check_in.List" +
-      "Response\"6\202\323\344\223\0020\022./v1/appointment_check_" +
-      "in/is_appointment_direct\022\275\001\n\027IsAppointme" +
-      "ntScheduling\022;.apollo.appointment_check_" +
-      "in.IsAppointmentSchedulingRequest\032).apol" +
-      "lo.appointment_check_in.ListResponse\":\202\323" +
-      "\344\223\0024\0222/v1/appointment_check_in/is_appoin" +
-      "tment_scheduling\022\263\001\n\020RemainingTickets\0224." +
-      "apollo.appointment_check_in.RemainingTic" +
-      "ketsRequest\0325.apollo.appointment_check_i" +
-      "n.RemainingTicketsResponse\"2\202\323\344\223\002,\022*/v1/" +
-      "appointment_check_in/remaining_tickets\022k" +
-      "\n\013GetByDoctor\022/.apollo.appointment_check" +
-      "_in.GetByDoctorRequest\032).apollo.appointm" +
-      "ent_check_in.ListResponse\"\000\022\215\001\n\024GetTicke" +
-      "tByRangeDate\0228.apollo.appointment_check_" +
-      "in.GetTicketByRangeDateRequest\0329.apollo." +
-      "appointment_check_in.GetTicketByRangeDat" +
-      "eResponse\"\000\022\255\001\n\016GetPatientInfo\0220.data.me" +
-      "dical.QueryTMedicalRecordUserInfoRequest" +
-      "\0323.apollo.appointment_check_in.GetPatien" +
-      "tInfoResponse\"4\202\323\344\223\002.\")/v1/appointment_c" +
-      "heck_in/get_patient_info:\001*\022q\n\006Create\022*." +
-      "apollo.appointment_check_in.CreateReques" +
-      "t\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035\"\030/v1/a" +
-      "ppointment_check_in:\001*\022\220\001\n\014UpdateStatus\022" +
-      "0.apollo.appointment_check_in.UpdateStat" +
-      "usRequest\032).apollo.appointment_check_in." +
-      "ListResponse\"#\202\323\344\223\002\035\032\030/v1/appointment_ch" +
-      "eck_in:\001*Bx\n\031zeus.appointment_check_inB\034" +
-      "AppointmentCheckInOuterClassZ=gitlab.yzy" +
-      "gs.com/physician/idl/go/apollo/appointme" +
-      "nt_check_inb\006proto3"
+      "tor_code\030\003 \003(\t\022\014\n\004date\030\004 \001(\t\"g\n\026GetPatie" +
+      "ntInfoResponse\022\r\n\005total\030\001 \001(\003\022>\n\014patient" +
+      "_list\030\002 \003(\0132(.apollo.appointment_check_i" +
+      "n.PatientList\"e\n\013PatientList\0223\n\005items\030\001 " +
+      "\001(\0132$.data.medical.TMedicalRecordUserInf" +
+      "o\022\024\n\014visit_record\030\002 \001(\t\022\013\n\003age\030\003 \001(\003\"l\n\033" +
+      "GetTicketByRangeDateRequest\022\022\n\nstart_dat" +
+      "e\030\001 \001(\t\022\020\n\010end_date\030\002 \001(\t\022\026\n\016mechanism_c" +
+      "ode\030\003 \001(\t\022\017\n\007dept_id\030\004 \001(\t\"l\n\034GetTicketB" +
+      "yRangeDateResponse\022L\n\023appointment_ticket" +
+      "s\030\001 \003(\0132/.apollo.appointment_check_in.Ap" +
+      "pointmentTickets\"=\n\022AppointmentTickets\022\014" +
+      "\n\004date\030\001 \001(\t\022\031\n\021appointment_count\030\002 \001(\0032" +
+      "\214\014\n\031AppointmentCheckInService\022\202\001\n\004List\022(" +
+      ".apollo.appointment_check_in.ListRequest" +
+      "\032).apollo.appointment_check_in.ListRespo" +
+      "nse\"%\202\323\344\223\002\037\022\035/v1/appointment_check_in/li" +
+      "st\022\214\001\n\007ListOwn\022+.apollo.appointment_chec" +
+      "k_in.ListOwnRequest\032).apollo.appointment" +
+      "_check_in.ListResponse\")\202\323\344\223\002#\022!/v1/appo" +
+      "intment_check_in/list_own\022\261\001\n\023IsAppointm" +
+      "entDirect\0227.apollo.appointment_check_in." +
+      "IsAppointmentDirectRequest\032).apollo.appo" +
+      "intment_check_in.ListResponse\"6\202\323\344\223\0020\022./" +
+      "v1/appointment_check_in/is_appointment_d" +
+      "irect\022\275\001\n\027IsAppointmentScheduling\022;.apol" +
+      "lo.appointment_check_in.IsAppointmentSch" +
+      "edulingRequest\032).apollo.appointment_chec" +
+      "k_in.ListResponse\":\202\323\344\223\0024\0222/v1/appointme" +
+      "nt_check_in/is_appointment_scheduling\022\263\001" +
+      "\n\020RemainingTickets\0224.apollo.appointment_" +
+      "check_in.RemainingTicketsRequest\0325.apoll" +
+      "o.appointment_check_in.RemainingTicketsR" +
+      "esponse\"2\202\323\344\223\002,\022*/v1/appointment_check_i" +
+      "n/remaining_tickets\022k\n\013GetByDoctor\022/.apo" +
+      "llo.appointment_check_in.GetByDoctorRequ" +
+      "est\032).apollo.appointment_check_in.ListRe" +
+      "sponse\"\000\022\215\001\n\024GetTicketByRangeDate\0228.apol" +
+      "lo.appointment_check_in.GetTicketByRange" +
+      "DateRequest\0329.apollo.appointment_check_i" +
+      "n.GetTicketByRangeDateResponse\"\000\022\255\001\n\016Get" +
+      "PatientInfo\0220.data.medical.QueryTMedical" +
+      "RecordUserInfoRequest\0323.apollo.appointme" +
+      "nt_check_in.GetPatientInfoResponse\"4\202\323\344\223" +
+      "\002.\")/v1/appointment_check_in/get_patient" +
+      "_info:\001*\022q\n\006Create\022*.apollo.appointment_" +
+      "check_in.CreateRequest\032\026.google.protobuf" +
+      ".Empty\"#\202\323\344\223\002\035\"\030/v1/appointment_check_in" +
+      ":\001*\022\220\001\n\014UpdateStatus\0220.apollo.appointmen" +
+      "t_check_in.UpdateStatusRequest\032).apollo." +
+      "appointment_check_in.ListResponse\"#\202\323\344\223\002" +
+      "\035\032\030/v1/appointment_check_in:\001*Bx\n\031zeus.a" +
+      "ppointment_check_inB\034AppointmentCheckInO" +
+      "uterClassZ=gitlab.yzygs.com/physician/id" +
+      "l/go/apollo/appointment_check_inb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -30579,7 +30672,7 @@ public final class AppointmentCheckInOuterClass {
     internal_static_apollo_appointment_check_in_ListOwnRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_appointment_check_in_ListOwnRequest_descriptor,
-        new java.lang.String[] { "AppointmentStatus", "PatientId", "ExpectedStartTime", "ExpectedEndTime", });
+        new java.lang.String[] { "AppointmentStatus", "PatientId", "ExpectedStartTime", "ExpectedEndTime", "IsPatient", });
     internal_static_apollo_appointment_check_in_ListResponse_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_apollo_appointment_check_in_ListResponse_fieldAccessorTable = new

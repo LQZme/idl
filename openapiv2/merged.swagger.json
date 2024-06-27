@@ -4893,6 +4893,14 @@
 						"name": "expected_end_time",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "是否只查就诊人：0否 1是",
+						"format": "int64",
+						"in": "query",
+						"name": "is_patient",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {

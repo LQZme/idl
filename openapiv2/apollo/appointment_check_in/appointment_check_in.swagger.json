@@ -383,6 +383,14 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "is_patient",
+            "description": "是否只查就诊人：0否 1是",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
           }
         ],
         "tags": [
