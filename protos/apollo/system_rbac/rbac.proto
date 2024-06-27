@@ -121,6 +121,7 @@ message Resource {
   string org_code = 9;
   repeated Resource children = 10;
   bool status = 11;
+  string parent_code = 12;
 }
 
 message Action {
