@@ -371,7 +371,7 @@ message PrescriptionDrugListResponse {
   int32 drugs_total = 9;
   int32 quantity_total = 10;
   string price_total = 11;
-  string prescription_state = 12;
+  int32 prescription_state = 12;
 
   repeated PrescriptionDrugDetail drugs = 20;
 }
