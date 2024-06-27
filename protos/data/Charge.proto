@@ -57,13 +57,29 @@ service ChargeService {
       get: "/v1/charge/outputContent"
     };
   }
+
+  //通过三方id批量查询缴费单
+  rpc GetTChargeByThirdIds(thirdRequest) returns (ListChargeRequest) {
+    option (google.api.http) = {
+      post: "/v1/charge/third"
+      body: "*"
+    };
+  };
 }
 
 
 message RefundsRequest{
   //订单id
   string orderId = 1;
-  //1取消 2退款
+  //1 2退款
+  int32 type = 2;
+}
+
+
+message thirdRequest{
+  //三方业务id
+  repeated string thirdIds = 1;
+  //订单类型 1 外治 2 处方 3检查
   int32 type = 2;
 }
 
