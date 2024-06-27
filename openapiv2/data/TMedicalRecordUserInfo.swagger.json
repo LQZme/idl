@@ -80,6 +80,46 @@
         ]
       }
     },
+    "/v1/medical/record/user/info/patientId/{patientId}": {
+      "get": {
+        "summary": "通过患者id获取患者基本信息数据",
+        "operationId": "MedicalRecordUserInfoService_GetTMedicalRecordUserInfoByPatientId",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalTMedicalRecordUserInfo"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "patientId",
+            "description": "患者id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "id",
+            "description": "主键id",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "MedicalRecordUserInfoService"
+        ]
+      }
+    },
     "/v1/medical/record/user/info/{id}": {
       "get": {
         "summary": "通过主键id获取患者基本信息数据",

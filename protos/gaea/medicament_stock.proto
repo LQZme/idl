@@ -272,7 +272,7 @@ message ExpiredItem {
   // 单位
   string unit = 2;
   // 失效时间
-  string createTime = 3;
+  string expirationDate = 3;
   // 药品批次
   string batchNo = 4;
   // 失效数量
@@ -319,6 +319,8 @@ message InventorySummaryItem {
   string medicamentTypeStr = 9;
   // 药品类型
   string medicamentType = 10;
+  // 药房code
+  string departmentCode = 11;
 }
 
 message StatisticsListResponse {
@@ -329,29 +331,20 @@ message StatisticsListResponse {
 }
 
 message DetailResponse {
-  // 药品编码
-  string medicamentCode = 1;
-  // 药品名称
-  string medicamentName = 2;
-  // 单位
-  string unit = 3;
-  // 药品类型
-  string medicamentType = 4;
-  // 药品类型-中文名称
-  string medicamentTypeStr = 5;
+
   // 剩余库存
-  string residueStock = 6;
+  string residueStock = 1;
   // 药品-药房详细信息 list
-  repeated MedicamentDetailInfo infos = 7;
+  repeated MedicamentDetailInfo infos = 2;
   // 总条数
-  int32 total = 8;
+  int32 total = 3;
 }
 
 message MedicamentDetailInfo {
-  // 类型
-  string typeStr = 1;
+  // 类型中文名称
+  string flowActionStr = 1;
   // 数量
-  string num = 2;
+  string quantity = 2;
   // 药房
   string departmentName = 3;
   // 时间
@@ -359,10 +352,12 @@ message MedicamentDetailInfo {
   // 批次号
   string batchNo = 5;
   // 单号
-  string oddNumbers = 6;
+  string businessNo = 6;
   // 采购金额
-  string unitBuyingPrice = 7;
+  string storePrice = 7;
   // 零售金额
-  string unitSalePrice = 8;
+  string salePrice = 8;
+  // 类型
+  string flowAction = 9;
 }
 

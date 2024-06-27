@@ -1042,6 +1042,10 @@ func (m *CheckAssociationReport) validate(all bool) error {
 
 	// no validation rules for CheckStatus
 
+	// no validation rules for InspectProjectCode
+
+	// no validation rules for InspectProjectName
+
 	if len(errors) > 0 {
 		return CheckAssociationReportMultiError(errors)
 	}
@@ -1813,6 +1817,10 @@ func (m *CheckRecordVo) validate(all bool) error {
 
 	if m.Content != nil {
 		// no validation rules for Content
+	}
+
+	if m.Score != nil {
+		// no validation rules for Score
 	}
 
 	if len(errors) > 0 {

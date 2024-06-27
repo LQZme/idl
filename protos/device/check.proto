@@ -223,6 +223,10 @@ message CheckAssociationReport {
     repeated string reportId = 2;
     //检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布
     int64 checkStatus = 3;
+    // 检查项目编码
+    string  inspectProjectCode = 4;
+    // 检查项目名称
+    string  inspectProjectName = 5;
 }
 
 // 红外图像上传参数
@@ -412,6 +416,8 @@ message CheckRecordVo {
     optional  string projectName = 36;
     //content 脑卒中/乳腺初始化结构数据
     optional  string content = 37;
+    //检查得分
+    optional string score = 38;
 }
 // 设备检查创建实体
 message CreateCheckRecordInsertDtoRequest {

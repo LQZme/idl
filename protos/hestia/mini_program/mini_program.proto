@@ -113,7 +113,8 @@ message TicketInfo {
   repeated TickerTimeInfo time_info = 6;
   string period = 7; //时期，上午下午
   int64 total_ticket =8; //剩余总票数
-  string registration_type_name = 9; //挂号类型
+  string registration_type_name = 9; //挂号类型名称
+  string registration_type_code = 12; //挂号类型code
   string room_name = 10; //诊室
   float price = 11; //价格
 }

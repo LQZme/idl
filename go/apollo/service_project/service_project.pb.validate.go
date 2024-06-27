@@ -981,138 +981,6 @@ var _ interface {
 	ErrorName() string
 } = ServiceProjectDetailRequestValidationError{}
 
-// Validate checks the field values on ServiceProjectDetailResponse with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *ServiceProjectDetailResponse) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on ServiceProjectDetailResponse with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// ServiceProjectDetailResponseMultiError, or nil if none found.
-func (m *ServiceProjectDetailResponse) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *ServiceProjectDetailResponse) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	if all {
-		switch v := interface{}(m.GetData()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, ServiceProjectDetailResponseValidationError{
-					field:  "Data",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		case interface{ Validate() error }:
-			if err := v.Validate(); err != nil {
-				errors = append(errors, ServiceProjectDetailResponseValidationError{
-					field:  "Data",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
-			}
-		}
-	} else if v, ok := interface{}(m.GetData()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return ServiceProjectDetailResponseValidationError{
-				field:  "Data",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
-	}
-
-	if len(errors) > 0 {
-		return ServiceProjectDetailResponseMultiError(errors)
-	}
-
-	return nil
-}
-
-// ServiceProjectDetailResponseMultiError is an error wrapping multiple
-// validation errors returned by ServiceProjectDetailResponse.ValidateAll() if
-// the designated constraints aren't met.
-type ServiceProjectDetailResponseMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m ServiceProjectDetailResponseMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m ServiceProjectDetailResponseMultiError) AllErrors() []error { return m }
-
-// ServiceProjectDetailResponseValidationError is the validation error returned
-// by ServiceProjectDetailResponse.Validate if the designated constraints
-// aren't met.
-type ServiceProjectDetailResponseValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e ServiceProjectDetailResponseValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e ServiceProjectDetailResponseValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e ServiceProjectDetailResponseValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e ServiceProjectDetailResponseValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e ServiceProjectDetailResponseValidationError) ErrorName() string {
-	return "ServiceProjectDetailResponseValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e ServiceProjectDetailResponseValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sServiceProjectDetailResponse.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = ServiceProjectDetailResponseValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = ServiceProjectDetailResponseValidationError{}
-
 // Validate checks the field values on ServiceProjectByCodeRequest with the
 // rules defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
@@ -1221,3 +1089,131 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = ServiceProjectByCodeRequestValidationError{}
+
+// Validate checks the field values on ServiceProjectInquiry with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ServiceProjectInquiry) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ServiceProjectInquiry with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ServiceProjectInquiryMultiError, or nil if none found.
+func (m *ServiceProjectInquiry) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ServiceProjectInquiry) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for DictCode
+
+	// no validation rules for DictName
+
+	// no validation rules for ServiceName
+
+	// no validation rules for CureMinute
+
+	// no validation rules for Price
+
+	// no validation rules for Remark
+
+	// no validation rules for Status
+
+	// no validation rules for Creator
+
+	// no validation rules for CreateTime
+
+	// no validation rules for Updater
+
+	// no validation rules for UpdateTime
+
+	if len(errors) > 0 {
+		return ServiceProjectInquiryMultiError(errors)
+	}
+
+	return nil
+}
+
+// ServiceProjectInquiryMultiError is an error wrapping multiple validation
+// errors returned by ServiceProjectInquiry.ValidateAll() if the designated
+// constraints aren't met.
+type ServiceProjectInquiryMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ServiceProjectInquiryMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ServiceProjectInquiryMultiError) AllErrors() []error { return m }
+
+// ServiceProjectInquiryValidationError is the validation error returned by
+// ServiceProjectInquiry.Validate if the designated constraints aren't met.
+type ServiceProjectInquiryValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ServiceProjectInquiryValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ServiceProjectInquiryValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ServiceProjectInquiryValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ServiceProjectInquiryValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ServiceProjectInquiryValidationError) ErrorName() string {
+	return "ServiceProjectInquiryValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ServiceProjectInquiryValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sServiceProjectInquiry.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ServiceProjectInquiryValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ServiceProjectInquiryValidationError{}

@@ -616,7 +616,7 @@
                   "type": "array",
                   "items": {
                     "type": "object",
-                    "$ref": "#/definitions/system_rbacCreateRoleRequestResource"
+                    "$ref": "#/definitions/system_rbacPermissionResource"
                   },
                   "title": "角色关联的资源"
                 }
@@ -719,8 +719,11 @@
                 "org_code": {
                   "type": "string"
                 },
+                "action": {
+                  "$ref": "#/definitions/system_rbacUpdatePermissionAction"
+                },
                 "resource": {
-                  "$ref": "#/definitions/system_rbacUpdateRoleResourceRequestResource",
+                  "$ref": "#/definitions/system_rbacPermissionResource",
                   "title": "操作的的资源"
                 }
               }
@@ -940,6 +943,9 @@
         },
         "status": {
           "type": "boolean"
+        },
+        "parent_code": {
+          "type": "string"
         }
       }
     },
@@ -975,7 +981,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/system_rbacRoleResource"
+            "$ref": "#/definitions/system_rbacPermissionResource"
           }
         },
         "status": {
@@ -1053,8 +1059,12 @@
           "type": "string",
           "title": "地址"
         },
-        "clinic": {
-          "$ref": "#/definitions/system_rbacUserClinic"
+        "clinics": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/system_rbacUserClinic"
+          }
         }
       }
     },
@@ -1146,7 +1156,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/system_rbacCreateRoleRequestResource"
+            "$ref": "#/definitions/system_rbacPermissionResource"
           },
           "title": "角色关联的资源"
         }
@@ -1156,48 +1166,6 @@
         "code",
         "name"
       ]
-    },
-    "system_rbacCreateRoleRequestAction": {
-      "type": "object",
-      "properties": {
-        "code": {
-          "type": "string",
-          "title": "action的code"
-        },
-        "checked": {
-          "type": "boolean",
-          "title": "checked 是否选择"
-        }
-      }
-    },
-    "system_rbacCreateRoleRequestResource": {
-      "type": "object",
-      "properties": {
-        "code": {
-          "type": "string",
-          "title": "资源code"
-        },
-        "children": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/system_rbacCreateRoleRequestResource"
-          },
-          "title": "下级资源"
-        },
-        "actions": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/system_rbacCreateRoleRequestAction"
-          },
-          "title": "action code"
-        },
-        "checked": {
-          "type": "boolean",
-          "title": "是否选择"
-        }
-      }
     },
     "system_rbacGetPermissionsResponse": {
       "type": "object",
@@ -1350,7 +1318,7 @@
         }
       }
     },
-    "system_rbacRoleAction": {
+    "system_rbacPermissionAction": {
       "type": "object",
       "properties": {
         "code": {
@@ -1362,10 +1330,27 @@
         "checked": {
           "type": "boolean",
           "title": "是否选择"
-        },
-        "id": {
+        }
+      }
+    },
+    "system_rbacPermissionResource": {
+      "type": "object",
+      "properties": {
+        "code": {
           "type": "string",
-          "format": "int64"
+          "title": "资源code"
+        },
+        "actions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/system_rbacPermissionAction"
+          },
+          "title": "action code"
+        },
+        "checked": {
+          "type": "boolean",
+          "title": "是否选择"
         }
       }
     },
@@ -1409,73 +1394,14 @@
       },
       "title": "RoleItem 一般在角色列表中使用"
     },
-    "system_rbacRoleResource": {
-      "type": "object",
-      "properties": {
-        "code": {
-          "type": "string",
-          "title": "资源code"
-        },
-        "name": {
-          "type": "string"
-        },
-        "children": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/system_rbacRoleResource"
-          },
-          "title": "下级资源"
-        },
-        "actions": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/system_rbacRoleAction"
-          },
-          "title": "action code"
-        },
-        "checked": {
-          "type": "boolean",
-          "title": "是否选择"
-        },
-        "id": {
-          "type": "string",
-          "format": "int64"
-        }
-      }
-    },
-    "system_rbacUpdateRoleResourceRequestAction": {
-      "type": "object",
-      "properties": {
-        "code": {
-          "type": "string"
-        },
-        "checked": {
-          "type": "boolean",
-          "title": "是否选择"
-        }
-      }
-    },
-    "system_rbacUpdateRoleResourceRequestResource": {
-      "type": "object",
-      "properties": {
-        "code": {
-          "type": "string",
-          "title": "资源code"
-        },
-        "actions": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/system_rbacUpdateRoleResourceRequestAction"
-          },
-          "title": "action code"
-        },
-        "check": {
-          "type": "boolean"
-        }
-      }
+    "system_rbacUpdatePermissionAction": {
+      "type": "string",
+      "enum": [
+        "ADD",
+        "DELETE",
+        "UPDATE"
+      ],
+      "default": "ADD"
     },
     "system_rbacUpdateUserRequestClinic": {
       "type": "object",

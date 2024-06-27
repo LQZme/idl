@@ -111,6 +111,37 @@
         ]
       }
     },
+    "/v1/charge/outputContent": {
+      "get": {
+        "summary": "打印凭条",
+        "operationId": "ChargeService_outputTCharge",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalOutputResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "paymentId",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "ChargeService"
+        ]
+      }
+    },
     "/v1/charge/payment": {
       "put": {
         "summary": "批量缴费",
@@ -137,37 +168,6 @@
             "schema": {
               "$ref": "#/definitions/medicalListChargeRequest"
             }
-          }
-        ],
-        "tags": [
-          "ChargeService"
-        ]
-      }
-    },
-    "/v1/charge/printing": {
-      "get": {
-        "summary": "打印凭条",
-        "operationId": "ChargeService_PrintingTCharge",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/medicalPrintingResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "paymentId",
-            "in": "query",
-            "required": false,
-            "type": "string"
           }
         ],
         "tags": [
@@ -324,7 +324,7 @@
         }
       }
     },
-    "medicalPrintingResponse": {
+    "medicalOutputResponse": {
       "type": "object",
       "properties": {
         "charge": {
