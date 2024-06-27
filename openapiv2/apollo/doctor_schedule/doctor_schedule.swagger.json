@@ -61,6 +61,48 @@
           "DoctorScheduleService"
         ]
       },
+      "delete": {
+        "summary": "删除排班",
+        "operationId": "DoctorScheduleService_Delete",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "appointment_ids",
+            "description": "预约id列表",
+            "in": "query",
+            "required": false,
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "collectionFormat": "multi"
+          }
+        ],
+        "tags": [
+          "DoctorScheduleService"
+        ]
+      },
       "post": {
         "summary": "创建排班",
         "operationId": "DoctorScheduleService_Create",
@@ -557,6 +599,10 @@
             "$ref": "#/definitions/doctor_schedulePlanInfo"
           },
           "title": "停诊计划列表"
+        },
+        "stop_diagnosis_status": {
+          "type": "boolean",
+          "title": "全天停诊状态  true全天停诊"
         }
       }
     },

@@ -66,6 +66,12 @@ service DoctorScheduleService {
       get: "/v1/doctor_schedule/room_quote"
     };
   }
+  // 删除排班
+  rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/doctor_schedule"
+    };
+  }
 }
 
 
@@ -236,6 +242,7 @@ message DashboardScheduleInfo {
   string week = 2; // 星期
   repeated string classes = 3; // 班次列表
   repeated PlanInfo stop_diagnosis_infos = 4; // 停诊计划列表
+  bool stop_diagnosis_status = 5; // 全天停诊状态  true全天停诊
 }
 
 message AppointmentListRequest {
@@ -300,4 +307,9 @@ message RangeAppointmentListResponse {
 message RangeAppointmentItem {
   string date = 1; // 日期
   int64 total = 2; // 总数
+}
+
+message DeleteRequest {
+  int64 id = 1;
+  repeated string appointment_ids = 2; // 预约id列表
 }

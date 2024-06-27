@@ -1,0 +1,38 @@
+syntax = "proto3";
+
+package zeus.check;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/check";
+option java_package = "zeus.check";
+option java_outer_classname = "CheckOuterClass";
+import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
+import "data/TInfraredMedicalReport.proto";
+
+service CheckService {
+  // 批量获取检查
+  rpc QueryBatchCheck(QueryBatchCheckRequest) returns (QueryBatchCheckResponse) {
+    option (google.api.http) = {
+      get: "/v1/check/get_batch_check"
+    };
+  };
+}
+
+message QueryBatchCheckRequest{
+  repeated string check_id = 1;  //检查id
+  string mechanism_code = 2; // 机构code
+}
+
+message CheckItem {
+  string check_id = 1; //检查id
+  int64 check_status = 2; //检查状态
+  string check_name = 3; //检查名称
+  string check_code = 4; //检查code
+  double check_price = 5; //检查价格
+  int64 cure_minute = 6; //治疗分钟
+  string service_remark = 7; // 服务描述
+}
+
+message QueryBatchCheckResponse{
+  repeated CheckItem item = 1;  //检查
+}

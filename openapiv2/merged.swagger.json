@@ -5622,6 +5622,49 @@
 				]
 			}
 		},
+		"/v1/check/get_batch_check": {
+			"get": {
+				"operationId": "CheckService_QueryBatchCheck",
+				"parameters": [
+					{
+						"collectionFormat": "multi",
+						"description": "检查id",
+						"in": "query",
+						"items": {
+							"type": "string"
+						},
+						"name": "check_id",
+						"required": false,
+						"type": "array"
+					},
+					{
+						"description": "机构code",
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/checkQueryBatchCheckResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "批量获取检查",
+				"tags": [
+					"CheckService"
+				]
+			}
+		},
 		"/v1/check_dict": {
 			"get": {
 				"operationId": "CheckDictService_List",
@@ -7145,6 +7188,48 @@
 			}
 		},
 		"/v1/doctor_schedule": {
+			"delete": {
+				"operationId": "DoctorScheduleService_Delete",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"collectionFormat": "multi",
+						"description": "预约id列表",
+						"in": "query",
+						"items": {
+							"type": "string"
+						},
+						"name": "appointment_ids",
+						"required": false,
+						"type": "array"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除排班",
+				"tags": [
+					"DoctorScheduleService"
+				]
+			},
 			"get": {
 				"operationId": "DoctorScheduleService_ScheduleList",
 				"parameters": [
@@ -23432,6 +23517,9 @@
 				"org_code": {
 					"type": "string"
 				},
+				"parent_code": {
+					"type": "string"
+				},
 				"status": {
 					"type": "boolean"
 				},
@@ -24634,6 +24722,55 @@
 			},
 			"type": "object"
 		},
+		"checkCheckItem": {
+			"properties": {
+				"check_code": {
+					"title": "检查code",
+					"type": "string"
+				},
+				"check_id": {
+					"title": "检查id",
+					"type": "string"
+				},
+				"check_name": {
+					"title": "检查名称",
+					"type": "string"
+				},
+				"check_price": {
+					"format": "double",
+					"title": "检查价格",
+					"type": "number"
+				},
+				"check_status": {
+					"format": "int64",
+					"title": "检查状态",
+					"type": "string"
+				},
+				"cure_minute": {
+					"format": "int64",
+					"title": "治疗分钟",
+					"type": "string"
+				},
+				"service_remark": {
+					"title": "服务描述",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"checkQueryBatchCheckResponse": {
+			"properties": {
+				"item": {
+					"items": {
+						"$ref": "#/definitions/checkCheckItem",
+						"type": "object"
+					},
+					"title": "检查",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"check_dictCheckDict": {
 			"properties": {
 				"check_code": {
@@ -25675,6 +25812,14 @@
 				"checkStatus": {
 					"format": "int64",
 					"title": "检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布",
+					"type": "string"
+				},
+				"inspectProjectCode": {
+					"title": "检查项目编码",
+					"type": "string"
+				},
+				"inspectProjectName": {
+					"title": "检查项目名称",
 					"type": "string"
 				},
 				"reportId": {
@@ -27292,6 +27437,10 @@
 					},
 					"title": "停诊计划列表",
 					"type": "array"
+				},
+				"stop_diagnosis_status": {
+					"title": "全天停诊状态  true全天停诊",
+					"type": "boolean"
 				},
 				"week": {
 					"title": "星期",

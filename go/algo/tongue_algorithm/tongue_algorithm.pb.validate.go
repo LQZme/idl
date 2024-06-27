@@ -2568,6 +2568,8 @@ func (m *PulseFeature) validate(all bool) error {
 
 	// no validation rules for Explain
 
+	// no validation rules for Code
+
 	if len(errors) > 0 {
 		return PulseFeatureMultiError(errors)
 	}

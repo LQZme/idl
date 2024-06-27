@@ -943,6 +943,9 @@
         },
         "status": {
           "type": "boolean"
+        },
+        "parent_code": {
+          "type": "string"
         }
       }
     },

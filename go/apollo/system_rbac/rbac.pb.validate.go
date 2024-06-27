@@ -1321,6 +1321,8 @@ func (m *Resource) validate(all bool) error {
 
 	// no validation rules for Status
 
+	// no validation rules for ParentCode
+
 	if len(errors) > 0 {
 		return ResourceMultiError(errors)
 	}
