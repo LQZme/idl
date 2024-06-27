@@ -31,6 +31,8 @@ message MultipleDiagnosticMergingParam {
   string mechanism_code = 2; //机构code
   repeated string symptoms_elem_code = 3; //症素code
   string outpatient_no = 4; //门诊流水号
+  int64  SystolicPressure = 5;//收缩压
+  int64  DiastolicPressure = 6;//舒张压
 }
 
 message GetDiseaseInfoAndTreatmentPlanRequest {
