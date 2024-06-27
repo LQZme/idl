@@ -24,6 +24,20 @@ service ExaminationMedicalAdviceService {
       get: "/v1/inspection_site"
     };
   };
+  // 创建更新检查项目
+  rpc CreateUpdate(CreateUpdateRequest) returns(CreateResponse) {
+    option (google.api.http) = {
+      post: "/v1/examination_medical_advice/create_update"
+      body: "*"
+    };
+  }
+}
+
+message CreateUpdateRequest {
+  int64 medical_record_id = 1; // 病历id
+  string phone = 2; // 病历手机号
+  string operator = 3; // 操作人
+  repeated ExaminationMedicalAdvice items = 4;
 }
 
 message CreateRequest {
