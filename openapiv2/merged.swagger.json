@@ -4815,6 +4815,13 @@
 						"type": "string"
 					},
 					{
+						"description": "预约/就诊号",
+						"in": "query",
+						"name": "appointment_id",
+						"required": false,
+						"type": "string"
+					},
+					{
 						"description": "患者姓名",
 						"in": "query",
 						"name": "patient_name",

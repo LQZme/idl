@@ -274,6 +274,13 @@
             "format": "int64"
           },
           {
+            "name": "appointment_id",
+            "description": "预约/就诊号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
             "name": "patient_name",
             "description": "患者姓名",
             "in": "query",

@@ -61,6 +61,8 @@ func (m *ListRequest) validate(all bool) error {
 
 	// no validation rules for PageSize
 
+	// no validation rules for AppointmentId
+
 	// no validation rules for PatientName
 
 	// no validation rules for Phone
