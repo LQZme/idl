@@ -45269,6 +45269,7 @@
 					"type": "string"
 				},
 				"city_id": {
+					"format": "int64",
 					"title": "市(地区,州) id",
 					"type": "string"
 				},
@@ -45293,6 +45294,7 @@
 					"type": "string"
 				},
 				"county_id": {
+					"format": "int64",
 					"title": "县(区) id",
 					"type": "string"
 				},
@@ -45305,6 +45307,7 @@
 					"type": "string"
 				},
 				"domicile_city_id": {
+					"format": "int64",
 					"title": "市(地区,州) id",
 					"type": "string"
 				},
@@ -45313,6 +45316,7 @@
 					"type": "string"
 				},
 				"domicile_county_id": {
+					"format": "int64",
 					"title": "县(区) id",
 					"type": "string"
 				},
@@ -45321,6 +45325,7 @@
 					"type": "string"
 				},
 				"domicile_province_id": {
+					"format": "int64",
 					"title": "省(自治区,直辖市) id",
 					"type": "string"
 				},
@@ -45401,6 +45406,7 @@
 					"type": "string"
 				},
 				"province_id": {
+					"format": "int64",
 					"title": "省(自治区,直辖市) id",
 					"type": "string"
 				},
@@ -45640,6 +45646,7 @@
 					"type": "string"
 				},
 				"city_id": {
+					"format": "int64",
 					"title": "市id",
 					"type": "string"
 				},
@@ -45648,6 +45655,7 @@
 					"type": "string"
 				},
 				"county_id": {
+					"format": "int64",
 					"title": "县id",
 					"type": "string"
 				},
@@ -45697,6 +45705,7 @@
 					"type": "string"
 				},
 				"province_id": {
+					"format": "int64",
 					"title": "省id",
 					"type": "string"
 				}
@@ -45740,6 +45749,7 @@
 					"type": "string"
 				},
 				"city_id": {
+					"format": "int64",
 					"title": "市(地区,州) id",
 					"type": "string"
 				},
@@ -45764,6 +45774,7 @@
 					"type": "string"
 				},
 				"county_id": {
+					"format": "int64",
 					"title": "县(区) id",
 					"type": "string"
 				},
@@ -45776,6 +45787,7 @@
 					"type": "string"
 				},
 				"domicile_city_id": {
+					"format": "int64",
 					"title": "市(地区,州) id",
 					"type": "string"
 				},
@@ -45784,6 +45796,7 @@
 					"type": "string"
 				},
 				"domicile_county_id": {
+					"format": "int64",
 					"title": "县(区) id",
 					"type": "string"
 				},
@@ -45792,6 +45805,7 @@
 					"type": "string"
 				},
 				"domicile_province_id": {
+					"format": "int64",
 					"title": "省(自治区,直辖市) id",
 					"type": "string"
 				},
@@ -45872,6 +45886,7 @@
 					"type": "string"
 				},
 				"province_id": {
+					"format": "int64",
 					"title": "省(自治区,直辖市) id",
 					"type": "string"
 				},
@@ -45990,6 +46005,7 @@
 					"type": "string"
 				},
 				"city_id": {
+					"format": "int64",
 					"title": "市id",
 					"type": "string"
 				},
@@ -45998,6 +46014,7 @@
 					"type": "string"
 				},
 				"county_id": {
+					"format": "int64",
 					"title": "县id",
 					"type": "string"
 				},
@@ -46047,6 +46064,7 @@
 					"type": "string"
 				},
 				"province_id": {
+					"format": "int64",
 					"title": "省id",
 					"type": "string"
 				}

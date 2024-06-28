@@ -5239,14 +5239,17 @@
         },
         "province_id": {
           "type": "string",
+          "format": "int64",
           "title": "省id"
         },
         "city_id": {
           "type": "string",
+          "format": "int64",
           "title": "市id"
         },
         "county_id": {
           "type": "string",
+          "format": "int64",
           "title": "县id"
         },
         "address": {
