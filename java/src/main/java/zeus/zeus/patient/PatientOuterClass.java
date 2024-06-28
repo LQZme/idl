@@ -8337,6 +8337,594 @@ public final class PatientOuterClass {
 
   }
 
+  public interface CreateUpdatePatientArchivesResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:zeus.patient.CreateUpdatePatientArchivesResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>string patient_id = 1;</code>
+     * @return The patientId.
+     */
+    java.lang.String getPatientId();
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>string patient_id = 1;</code>
+     * @return The bytes for patientId.
+     */
+    com.google.protobuf.ByteString
+        getPatientIdBytes();
+  }
+  /**
+   * Protobuf type {@code zeus.patient.CreateUpdatePatientArchivesResponse}
+   */
+  public static final class CreateUpdatePatientArchivesResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:zeus.patient.CreateUpdatePatientArchivesResponse)
+      CreateUpdatePatientArchivesResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use CreateUpdatePatientArchivesResponse.newBuilder() to construct.
+    private CreateUpdatePatientArchivesResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private CreateUpdatePatientArchivesResponse() {
+      patientId_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new CreateUpdatePatientArchivesResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return zeus.patient.PatientOuterClass.internal_static_zeus_patient_CreateUpdatePatientArchivesResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return zeus.patient.PatientOuterClass.internal_static_zeus_patient_CreateUpdatePatientArchivesResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse.class, zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse.Builder.class);
+    }
+
+    public static final int PATIENT_ID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patientId_ = "";
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>string patient_id = 1;</code>
+     * @return The patientId.
+     */
+    @java.lang.Override
+    public java.lang.String getPatientId() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patientId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *患者id
+     * </pre>
+     *
+     * <code>string patient_id = 1;</code>
+     * @return The bytes for patientId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatientIdBytes() {
+      java.lang.Object ref = patientId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patientId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, patientId_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, patientId_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse)) {
+        return super.equals(obj);
+      }
+      zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse other = (zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse) obj;
+
+      if (!getPatientId()
+          .equals(other.getPatientId())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPatientId().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code zeus.patient.CreateUpdatePatientArchivesResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:zeus.patient.CreateUpdatePatientArchivesResponse)
+        zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return zeus.patient.PatientOuterClass.internal_static_zeus_patient_CreateUpdatePatientArchivesResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return zeus.patient.PatientOuterClass.internal_static_zeus_patient_CreateUpdatePatientArchivesResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse.class, zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse.Builder.class);
+      }
+
+      // Construct using zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        patientId_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return zeus.patient.PatientOuterClass.internal_static_zeus_patient_CreateUpdatePatientArchivesResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse getDefaultInstanceForType() {
+        return zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse build() {
+        zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse buildPartial() {
+        zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse result = new zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.patientId_ = patientId_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse) {
+          return mergeFrom((zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse other) {
+        if (other == zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse.getDefaultInstance()) return this;
+        if (!other.getPatientId().isEmpty()) {
+          patientId_ = other.patientId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                patientId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object patientId_ = "";
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string patient_id = 1;</code>
+       * @return The patientId.
+       */
+      public java.lang.String getPatientId() {
+        java.lang.Object ref = patientId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patientId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string patient_id = 1;</code>
+       * @return The bytes for patientId.
+       */
+      public com.google.protobuf.ByteString
+          getPatientIdBytes() {
+        java.lang.Object ref = patientId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patientId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string patient_id = 1;</code>
+       * @param value The patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        patientId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string patient_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatientId() {
+        patientId_ = getDefaultInstance().getPatientId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *患者id
+       * </pre>
+       *
+       * <code>string patient_id = 1;</code>
+       * @param value The bytes for patientId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatientIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patientId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:zeus.patient.CreateUpdatePatientArchivesResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:zeus.patient.CreateUpdatePatientArchivesResponse)
+    private static final zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse();
+    }
+
+    public static zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<CreateUpdatePatientArchivesResponse>
+        PARSER = new com.google.protobuf.AbstractParser<CreateUpdatePatientArchivesResponse>() {
+      @java.lang.Override
+      public CreateUpdatePatientArchivesResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<CreateUpdatePatientArchivesResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CreateUpdatePatientArchivesResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface PatientArchivesOrBuilder extends
       // @@protoc_insertion_point(interface_extends:zeus.patient.PatientArchives)
       com.google.protobuf.MessageOrBuilder {
@@ -38241,6 +38829,11 @@ public final class PatientOuterClass {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_zeus_patient_CreateUpdatePatientArchivesRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_zeus_patient_CreateUpdatePatientArchivesResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_zeus_patient_CreateUpdatePatientArchivesResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_zeus_patient_PatientArchives_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -38339,124 +38932,126 @@ public final class PatientOuterClass {
       "(\t\022\021\n\tcounty_id\030\' \001(\t\022\034\n\024domicile_provin" +
       "ce_id\030( \001(\t\022\030\n\020domicile_city_id\030) \001(\t\022\032\n" +
       "\022domicile_county_id\030* \001(\t\022\022\n\npatient_id\030" +
-      "+ \001(\t\"\340\007\n\017PatientArchives\022\024\n\014id_card_cod" +
-      "e\030\001 \001(\t\022\024\n\014id_card_type\030\002 \001(\t\022\014\n\004name\030\003 " +
-      "\001(\t\022\020\n\010birthday\030\004 \001(\t\022\013\n\003sex\030\005 \001(\t\022\026\n\016ma" +
-      "rital_status\030\006 \001(\t\022\016\n\006nation\030\007 \001(\t\022\022\n\nem" +
-      "ployment\030\010 \001(\t\022\024\n\014company_name\030\t \001(\t\022\025\n\r" +
-      "company_phone\030\n \001(\t\022\024\n\014address_type\030\013 \001(" +
-      "\t\022\020\n\010province\030\014 \001(\t\022\014\n\004city\030\r \001(\t\022\016\n\006cou" +
-      "nty\030\016 \001(\t\022\023\n\013postal_code\030\017 \001(\t\022\r\n\005phone\030" +
-      "\020 \001(\t\022\025\n\rcontacts_name\030\021 \001(\t\022\026\n\016contacts" +
-      "_phone\030\022 \001(\t\022\025\n\rarchives_date\030\023 \001(\t\022!\n\031m" +
-      "edical_organization_code\030\024 \001(\t\022\032\n\022archiv" +
-      "es_user_name\030\025 \001(\t\022\031\n\021outpatient_number\030" +
-      "\026 \001(\t\022\030\n\020inpatient_number\030\027 \001(\t\022\017\n\007addre" +
-      "ss\030\030 \001(\t\022\021\n\teducation\030\031 \001(\t\022\023\n\013birth_pla" +
-      "ce\030\032 \001(\t\022\020\n\010hometown\030\033 \001(\t\022\033\n\023current_ad" +
-      "dress_add\030\034 \001(\t\022\030\n\020hometown_address\030\035 \001(" +
-      "\t\022\034\n\024hometown_address_add\030\036 \001(\t\022\023\n\013natio" +
-      "nality\030\037 \001(\t\022\r\n\005email\030  \001(\t\022\024\n\014relations" +
-      "hip\030! \001(\t\022\031\n\021domicile_province\030\" \001(\t\022\025\n\r" +
-      "domicile_city\030# \001(\t\022\027\n\017domicile_county\030$" +
-      " \001(\t\022\023\n\013province_id\030% \001(\t\022\017\n\007city_id\030& \001" +
-      "(\t\022\021\n\tcounty_id\030\' \001(\t\022\034\n\024domicile_provin" +
-      "ce_id\030( \001(\t\022\030\n\020domicile_city_id\030) \001(\t\022\032\n" +
-      "\022domicile_county_id\030* \001(\t\022\022\n\npatient_id\030" +
-      "+ \001(\t\022\024\n\014visit_record\030, \001(\t\022\013\n\003age\030- \001(\003" +
-      "\"\212\001\n\032ListPatientArchivesRequest\022\021\n\tpatie" +
-      "ntId\030\002 \001(\t\022\021\n\tstartTime\030\003 \001(\t\022\017\n\007endTime" +
-      "\030\004 \001(\t\022\017\n\007pageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(" +
-      "\005\022\022\n\nsearchBody\030\n \001(\t\"Y\n\032LisPatientArchi" +
-      "vesResponse\022,\n\005items\030\001 \003(\0132\035.zeus.patien" +
-      "t.PatientArchives\022\r\n\005count\030\002 \001(\003\"h\n\022Pati" +
-      "entListRequest\022\022\n\npatient_id\030\001 \001(\t\022\017\n\007id" +
-      "_card\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004page\030\004 \001(\003\022" +
-      "\021\n\tpage_size\030\005 \001(\003\"J\n\023PatientListRespons" +
-      "e\022$\n\005items\030\001 \003(\0132\025.zeus.patient.patient\022" +
-      "\r\n\005total\030\002 \001(\003\"\275\001\n\007patient\022\022\n\npatient_id" +
-      "\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\013\n\003sex\030\003 \001(\t\022\013\n\003age" +
-      "\030\004 \001(\003\022\020\n\010birthday\030\005 \001(\t\022\023\n\013health_card\030" +
-      "\006 \001(\t\022\017\n\007id_card\030\007 \001(\t\022\r\n\005phone\030\010 \001(\t\022\022\n" +
-      "\nemployment\030\t \001(\t\022\033\n\023Permanent_residence" +
-      "\030\n \001(\t\"Y\n\"OutpatientMedicalRecordListReq" +
-      "uest\022\022\n\npatient_id\030\001 \001(\t\022\014\n\004page\030\002 \001(\003\022\021" +
-      "\n\tpage_size\030\003 \001(\003\"j\n#OutpatientMedicalRe" +
-      "cordListResponse\0224\n\005items\030\001 \003(\0132%.zeus.p" +
-      "atient.OutpatientMedicalRecord\022\r\n\005total\030" +
-      "\002 \001(\003\"S\n\"OutpatientMedicalRecordInfoRequ" +
-      "est\022\022\n\npatient_id\030\001 \001(\t\022\031\n\021medical_recor" +
-      "d_id\030\002 \001(\003\"\233\006\n\027OutpatientMedicalRecord\022\031" +
-      "\n\021medical_record_id\030\001 \001(\t\022\022\n\npatient_id\030" +
-      "\002 \001(\t\022\025\n\routpatient_id\030\003 \001(\t\022\014\n\004name\030\004 \001" +
-      "(\t\022\013\n\003age\030\005 \001(\t\022\013\n\003sex\030\006 \001(\t\022\020\n\010birthday" +
-      "\030\007 \001(\t\022!\n\031visiting_institution_name\030\010 \001(" +
-      "\t\022!\n\031visiting_institution_code\030\t \001(\t\022 \n\030" +
-      "visiting_department_name\030\n \001(\t\022 \n\030visiti" +
-      "ng_department_code\030\013 \001(\t\022\034\n\024visiting_doc" +
-      "tor_name\030\014 \001(\t\022\034\n\024visiting_doctor_code\030\r" +
-      " \001(\t\022\025\n\rvisiting_time\030\016 \001(\t\022\027\n\017chief_com" +
-      "plaint\030\017 \001(\t\022\037\n\027present_illness_history\030" +
-      "\020 \001(\t\022\024\n\014past_history\030\021 \001(\t\022\034\n\024physical_" +
-      "examination\030\022 \001(\t\022\035\n\025auxiliary_examinati" +
-      "on\030\023 \001(\t\022\026\n\016four_diagnosis\030\024 \001(\t\022\031\n\021chin" +
-      "ese_diagnosis\030\025 \001(\t\022\025\n\rsyndrome_type\030\026 \001" +
-      "(\t\022\021\n\ttreatment\030\027 \001(\t\022\031\n\021western_diagnos" +
-      "is\030\030 \001(\t\022\024\n\014outpatientNo\030\031 \001(\t\022\020\n\010is_fir" +
-      "st\030\034 \001(\t\022@\n\025chinese_prescriptions\030\032 \003(\0132" +
-      "!.zeus.patient.ChinesePrescription\0224\n\010in" +
-      "spects\030\033 \003(\0132\".zeus.patient.MedicalRecor" +
-      "dInspect\"\337\006\n\023ChinesePrescription\022\024\n\014outp" +
-      "atientNo\030\001 \001(\t\022!\n\031medical_organization_c" +
-      "ode\030\002 \001(\t\022\031\n\021outpatient_number\030\003 \001(\t\022\033\n\023" +
-      "prescription_number\030\004 \001(\t\022\031\n\021prescriptio" +
-      "n_type\030\005 \001(\t\022 \n\030prescription_create_date" +
-      "\030\006 \001(\t\022\031\n\021prescription_days\030\007 \001(\005\022$\n\034pre" +
-      "scription_department_name\030\010 \001(\t\022\"\n\032presc" +
-      "ription_department_id\030\t \001(\t\022\024\n\014patient_n" +
-      "ame\030\n \001(\t\022\022\n\npatient_id\030\013 \001(\t\022\013\n\003sex\030\014 \001" +
-      "(\t\022\020\n\010age_year\030\r \001(\t\022\027\n\017tmcDisease_code\030" +
-      "\020 \001(\t\022\030\n\020tmcSymptoms_code\030\021 \001(\t\022\033\n\023tmc_d" +
-      "ecoction_count\030\033 \001(\t\022\034\n\024tmc_decoction_me" +
-      "thod\030\034 \001(\t\022\026\n\016tmc_use_method\030\035 \001(\t\022\016\n\006me" +
-      "thod\030\036 \001(\t\022!\n\031prescription_drugs_doctor\030" +
-      "\037 \001(\t\022#\n\033prescription_examine_doctor\030  \001" +
-      "(\t\022#\n\033prescription_formula_doctor\030! \001(\t\022" +
-      "!\n\031prescription_check_doctor\030\" \001(\t\022!\n\031pr" +
-      "escription_grant_doctor\030# \001(\t\022\031\n\021prescri" +
-      "ption_note\030$ \001(\t\022H\n\005items\030% \003(\01329.data.m" +
-      "edical.TMedicalRecordOutpatientChinesePr" +
-      "escription\022!\n\031tmc_decoction_method_name\030" +
-      "& \001(\t\022\033\n\023tmc_use_method_name\030\' \001(\t\"a\n\024Me" +
-      "dicalRecordInspect\0229\n\014inspect_info\030\001 \001(\013" +
-      "2#.data.medical.TMedicalRecordInspect\022\016\n" +
-      "\006status\030\002 \001(\0032\263\007\n\016PatientService\022l\n\013Pati" +
-      "entList\022 .zeus.patient.PatientListReques" +
-      "t\032!.zeus.patient.PatientListResponse\"\030\202\323" +
-      "\344\223\002\022\022\020/v1/patient/list\022\266\001\n\033OutpatientMed" +
-      "icalRecordList\0220.zeus.patient.Outpatient" +
-      "MedicalRecordListRequest\0321.zeus.patient." +
-      "OutpatientMedicalRecordListResponse\"2\202\323\344" +
-      "\223\002,\022*/v1/outpatient/medical_record/{pati" +
-      "ent_id}\022\276\001\n\033OutpatientMedicalRecordInfo\022" +
-      "0.zeus.patient.OutpatientMedicalRecordIn" +
-      "foRequest\032%.zeus.patient.OutpatientMedic" +
-      "alRecord\"F\202\323\344\223\002@\022>/v1/outpatient/medical" +
-      "_record/{patient_id}/{medical_record_id}" +
-      "\022\225\001\n\033CreateUpdatePatientArchives\0220.zeus." +
-      "patient.CreateUpdatePatientArchivesReque" +
-      "st\032\026.google.protobuf.Empty\",\202\323\344\223\002&\"!/v1/" +
-      "patient/archives/creat_update:\001*\022\221\001\n\026Get" +
-      "PatientArchivesInfo\022..data.medical.GetTM" +
-      "edicalRecordUserInfoRequest\032\035.zeus.patie" +
-      "nt.PatientArchives\"(\202\323\344\223\002\"\022 /v1/patient/" +
-      "archives/{patientId}\022\214\001\n\023ListPatientArch" +
-      "ives\022(.zeus.patient.ListPatientArchivesR" +
-      "equest\032(.zeus.patient.LisPatientArchives" +
-      "Response\"!\202\323\344\223\002\033\022\031/v1/patient/archives/l" +
-      "istBQ\n\014zeus.patientB\021PatientOuterClassZ." +
-      "gitlab.yzygs.com/physician/idl/go/zeus/p" +
-      "atientb\006proto3"
+      "+ \001(\t\"9\n#CreateUpdatePatientArchivesResp" +
+      "onse\022\022\n\npatient_id\030\001 \001(\t\"\340\007\n\017PatientArch" +
+      "ives\022\024\n\014id_card_code\030\001 \001(\t\022\024\n\014id_card_ty" +
+      "pe\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\020\n\010birthday\030\004 \001(\t" +
+      "\022\013\n\003sex\030\005 \001(\t\022\026\n\016marital_status\030\006 \001(\t\022\016\n" +
+      "\006nation\030\007 \001(\t\022\022\n\nemployment\030\010 \001(\t\022\024\n\014com" +
+      "pany_name\030\t \001(\t\022\025\n\rcompany_phone\030\n \001(\t\022\024" +
+      "\n\014address_type\030\013 \001(\t\022\020\n\010province\030\014 \001(\t\022\014" +
+      "\n\004city\030\r \001(\t\022\016\n\006county\030\016 \001(\t\022\023\n\013postal_c" +
+      "ode\030\017 \001(\t\022\r\n\005phone\030\020 \001(\t\022\025\n\rcontacts_nam" +
+      "e\030\021 \001(\t\022\026\n\016contacts_phone\030\022 \001(\t\022\025\n\rarchi" +
+      "ves_date\030\023 \001(\t\022!\n\031medical_organization_c" +
+      "ode\030\024 \001(\t\022\032\n\022archives_user_name\030\025 \001(\t\022\031\n" +
+      "\021outpatient_number\030\026 \001(\t\022\030\n\020inpatient_nu" +
+      "mber\030\027 \001(\t\022\017\n\007address\030\030 \001(\t\022\021\n\teducation" +
+      "\030\031 \001(\t\022\023\n\013birth_place\030\032 \001(\t\022\020\n\010hometown\030" +
+      "\033 \001(\t\022\033\n\023current_address_add\030\034 \001(\t\022\030\n\020ho" +
+      "metown_address\030\035 \001(\t\022\034\n\024hometown_address" +
+      "_add\030\036 \001(\t\022\023\n\013nationality\030\037 \001(\t\022\r\n\005email" +
+      "\030  \001(\t\022\024\n\014relationship\030! \001(\t\022\031\n\021domicile" +
+      "_province\030\" \001(\t\022\025\n\rdomicile_city\030# \001(\t\022\027" +
+      "\n\017domicile_county\030$ \001(\t\022\023\n\013province_id\030%" +
+      " \001(\t\022\017\n\007city_id\030& \001(\t\022\021\n\tcounty_id\030\' \001(\t" +
+      "\022\034\n\024domicile_province_id\030( \001(\t\022\030\n\020domici" +
+      "le_city_id\030) \001(\t\022\032\n\022domicile_county_id\030*" +
+      " \001(\t\022\022\n\npatient_id\030+ \001(\t\022\024\n\014visit_record" +
+      "\030, \001(\t\022\013\n\003age\030- \001(\003\"\212\001\n\032ListPatientArchi" +
+      "vesRequest\022\021\n\tpatientId\030\002 \001(\t\022\021\n\tstartTi" +
+      "me\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum\030\005 \001" +
+      "(\005\022\020\n\010pageSize\030\006 \001(\005\022\022\n\nsearchBody\030\n \001(\t" +
+      "\"Y\n\032LisPatientArchivesResponse\022,\n\005items\030" +
+      "\001 \003(\0132\035.zeus.patient.PatientArchives\022\r\n\005" +
+      "count\030\002 \001(\003\"h\n\022PatientListRequest\022\022\n\npat" +
+      "ient_id\030\001 \001(\t\022\017\n\007id_card\030\002 \001(\t\022\014\n\004name\030\003" +
+      " \001(\t\022\014\n\004page\030\004 \001(\003\022\021\n\tpage_size\030\005 \001(\003\"J\n" +
+      "\023PatientListResponse\022$\n\005items\030\001 \003(\0132\025.ze" +
+      "us.patient.patient\022\r\n\005total\030\002 \001(\003\"\275\001\n\007pa" +
+      "tient\022\022\n\npatient_id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022" +
+      "\013\n\003sex\030\003 \001(\t\022\013\n\003age\030\004 \001(\003\022\020\n\010birthday\030\005 " +
+      "\001(\t\022\023\n\013health_card\030\006 \001(\t\022\017\n\007id_card\030\007 \001(" +
+      "\t\022\r\n\005phone\030\010 \001(\t\022\022\n\nemployment\030\t \001(\t\022\033\n\023" +
+      "Permanent_residence\030\n \001(\t\"Y\n\"OutpatientM" +
+      "edicalRecordListRequest\022\022\n\npatient_id\030\001 " +
+      "\001(\t\022\014\n\004page\030\002 \001(\003\022\021\n\tpage_size\030\003 \001(\003\"j\n#" +
+      "OutpatientMedicalRecordListResponse\0224\n\005i" +
+      "tems\030\001 \003(\0132%.zeus.patient.OutpatientMedi" +
+      "calRecord\022\r\n\005total\030\002 \001(\003\"S\n\"OutpatientMe" +
+      "dicalRecordInfoRequest\022\022\n\npatient_id\030\001 \001" +
+      "(\t\022\031\n\021medical_record_id\030\002 \001(\003\"\233\006\n\027Outpat" +
+      "ientMedicalRecord\022\031\n\021medical_record_id\030\001" +
+      " \001(\t\022\022\n\npatient_id\030\002 \001(\t\022\025\n\routpatient_i" +
+      "d\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\013\n\003age\030\005 \001(\t\022\013\n\003se" +
+      "x\030\006 \001(\t\022\020\n\010birthday\030\007 \001(\t\022!\n\031visiting_in" +
+      "stitution_name\030\010 \001(\t\022!\n\031visiting_institu" +
+      "tion_code\030\t \001(\t\022 \n\030visiting_department_n" +
+      "ame\030\n \001(\t\022 \n\030visiting_department_code\030\013 " +
+      "\001(\t\022\034\n\024visiting_doctor_name\030\014 \001(\t\022\034\n\024vis" +
+      "iting_doctor_code\030\r \001(\t\022\025\n\rvisiting_time" +
+      "\030\016 \001(\t\022\027\n\017chief_complaint\030\017 \001(\t\022\037\n\027prese" +
+      "nt_illness_history\030\020 \001(\t\022\024\n\014past_history" +
+      "\030\021 \001(\t\022\034\n\024physical_examination\030\022 \001(\t\022\035\n\025" +
+      "auxiliary_examination\030\023 \001(\t\022\026\n\016four_diag" +
+      "nosis\030\024 \001(\t\022\031\n\021chinese_diagnosis\030\025 \001(\t\022\025" +
+      "\n\rsyndrome_type\030\026 \001(\t\022\021\n\ttreatment\030\027 \001(\t" +
+      "\022\031\n\021western_diagnosis\030\030 \001(\t\022\024\n\014outpatien" +
+      "tNo\030\031 \001(\t\022\020\n\010is_first\030\034 \001(\t\022@\n\025chinese_p" +
+      "rescriptions\030\032 \003(\0132!.zeus.patient.Chines" +
+      "ePrescription\0224\n\010inspects\030\033 \003(\0132\".zeus.p" +
+      "atient.MedicalRecordInspect\"\337\006\n\023ChineseP" +
+      "rescription\022\024\n\014outpatientNo\030\001 \001(\t\022!\n\031med" +
+      "ical_organization_code\030\002 \001(\t\022\031\n\021outpatie" +
+      "nt_number\030\003 \001(\t\022\033\n\023prescription_number\030\004" +
+      " \001(\t\022\031\n\021prescription_type\030\005 \001(\t\022 \n\030presc" +
+      "ription_create_date\030\006 \001(\t\022\031\n\021prescriptio" +
+      "n_days\030\007 \001(\005\022$\n\034prescription_department_" +
+      "name\030\010 \001(\t\022\"\n\032prescription_department_id" +
+      "\030\t \001(\t\022\024\n\014patient_name\030\n \001(\t\022\022\n\npatient_" +
+      "id\030\013 \001(\t\022\013\n\003sex\030\014 \001(\t\022\020\n\010age_year\030\r \001(\t\022" +
+      "\027\n\017tmcDisease_code\030\020 \001(\t\022\030\n\020tmcSymptoms_" +
+      "code\030\021 \001(\t\022\033\n\023tmc_decoction_count\030\033 \001(\t\022" +
+      "\034\n\024tmc_decoction_method\030\034 \001(\t\022\026\n\016tmc_use" +
+      "_method\030\035 \001(\t\022\016\n\006method\030\036 \001(\t\022!\n\031prescri" +
+      "ption_drugs_doctor\030\037 \001(\t\022#\n\033prescription" +
+      "_examine_doctor\030  \001(\t\022#\n\033prescription_fo" +
+      "rmula_doctor\030! \001(\t\022!\n\031prescription_check" +
+      "_doctor\030\" \001(\t\022!\n\031prescription_grant_doct" +
+      "or\030# \001(\t\022\031\n\021prescription_note\030$ \001(\t\022H\n\005i" +
+      "tems\030% \003(\01329.data.medical.TMedicalRecord" +
+      "OutpatientChinesePrescription\022!\n\031tmc_dec" +
+      "oction_method_name\030& \001(\t\022\033\n\023tmc_use_meth" +
+      "od_name\030\' \001(\t\"a\n\024MedicalRecordInspect\0229\n" +
+      "\014inspect_info\030\001 \001(\0132#.data.medical.TMedi" +
+      "calRecordInspect\022\016\n\006status\030\002 \001(\0032\316\007\n\016Pat" +
+      "ientService\022l\n\013PatientList\022 .zeus.patien" +
+      "t.PatientListRequest\032!.zeus.patient.Pati" +
+      "entListResponse\"\030\202\323\344\223\002\022\022\020/v1/patient/lis" +
+      "t\022\266\001\n\033OutpatientMedicalRecordList\0220.zeus" +
+      ".patient.OutpatientMedicalRecordListRequ" +
+      "est\0321.zeus.patient.OutpatientMedicalReco" +
+      "rdListResponse\"2\202\323\344\223\002,\022*/v1/outpatient/m" +
+      "edical_record/{patient_id}\022\276\001\n\033Outpatien" +
+      "tMedicalRecordInfo\0220.zeus.patient.Outpat" +
+      "ientMedicalRecordInfoRequest\032%.zeus.pati" +
+      "ent.OutpatientMedicalRecord\"F\202\323\344\223\002@\022>/v1" +
+      "/outpatient/medical_record/{patient_id}/" +
+      "{medical_record_id}\022\260\001\n\033CreateUpdatePati" +
+      "entArchives\0220.zeus.patient.CreateUpdateP" +
+      "atientArchivesRequest\0321.zeus.patient.Cre" +
+      "ateUpdatePatientArchivesResponse\",\202\323\344\223\002&" +
+      "\"!/v1/patient/archives/creat_update:\001*\022\221" +
+      "\001\n\026GetPatientArchivesInfo\022..data.medical" +
+      ".GetTMedicalRecordUserInfoRequest\032\035.zeus" +
+      ".patient.PatientArchives\"(\202\323\344\223\002\"\022 /v1/pa" +
+      "tient/archives/{patientId}\022\214\001\n\023ListPatie" +
+      "ntArchives\022(.zeus.patient.ListPatientArc" +
+      "hivesRequest\032(.zeus.patient.LisPatientAr" +
+      "chivesResponse\"!\202\323\344\223\002\033\022\031/v1/patient/arch" +
+      "ives/listBQ\n\014zeus.patientB\021PatientOuterC" +
+      "lassZ.gitlab.yzygs.com/physician/idl/go/" +
+      "zeus/patientb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -38473,74 +39068,80 @@ public final class PatientOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_patient_CreateUpdatePatientArchivesRequest_descriptor,
         new java.lang.String[] { "IdCardCode", "IdCardType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", "Address", "Education", "BirthPlace", "Hometown", "CurrentAddressAdd", "HometownAddress", "HometownAddressAdd", "Nationality", "Email", "Relationship", "DomicileProvince", "DomicileCity", "DomicileCounty", "ProvinceId", "CityId", "CountyId", "DomicileProvinceId", "DomicileCityId", "DomicileCountyId", "PatientId", });
-    internal_static_zeus_patient_PatientArchives_descriptor =
+    internal_static_zeus_patient_CreateUpdatePatientArchivesResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
+    internal_static_zeus_patient_CreateUpdatePatientArchivesResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_zeus_patient_CreateUpdatePatientArchivesResponse_descriptor,
+        new java.lang.String[] { "PatientId", });
+    internal_static_zeus_patient_PatientArchives_descriptor =
+      getDescriptor().getMessageTypes().get(2);
     internal_static_zeus_patient_PatientArchives_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_patient_PatientArchives_descriptor,
         new java.lang.String[] { "IdCardCode", "IdCardType", "Name", "Birthday", "Sex", "MaritalStatus", "Nation", "Employment", "CompanyName", "CompanyPhone", "AddressType", "Province", "City", "County", "PostalCode", "Phone", "ContactsName", "ContactsPhone", "ArchivesDate", "MedicalOrganizationCode", "ArchivesUserName", "OutpatientNumber", "InpatientNumber", "Address", "Education", "BirthPlace", "Hometown", "CurrentAddressAdd", "HometownAddress", "HometownAddressAdd", "Nationality", "Email", "Relationship", "DomicileProvince", "DomicileCity", "DomicileCounty", "ProvinceId", "CityId", "CountyId", "DomicileProvinceId", "DomicileCityId", "DomicileCountyId", "PatientId", "VisitRecord", "Age", });
     internal_static_zeus_patient_ListPatientArchivesRequest_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_zeus_patient_ListPatientArchivesRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_patient_ListPatientArchivesRequest_descriptor,
         new java.lang.String[] { "PatientId", "StartTime", "EndTime", "PageNum", "PageSize", "SearchBody", });
     internal_static_zeus_patient_LisPatientArchivesResponse_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_zeus_patient_LisPatientArchivesResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_patient_LisPatientArchivesResponse_descriptor,
         new java.lang.String[] { "Items", "Count", });
     internal_static_zeus_patient_PatientListRequest_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_zeus_patient_PatientListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_patient_PatientListRequest_descriptor,
         new java.lang.String[] { "PatientId", "IdCard", "Name", "Page", "PageSize", });
     internal_static_zeus_patient_PatientListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_zeus_patient_PatientListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_patient_PatientListResponse_descriptor,
         new java.lang.String[] { "Items", "Total", });
     internal_static_zeus_patient_patient_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_zeus_patient_patient_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_patient_patient_descriptor,
         new java.lang.String[] { "PatientId", "Name", "Sex", "Age", "Birthday", "HealthCard", "IdCard", "Phone", "Employment", "PermanentResidence", });
     internal_static_zeus_patient_OutpatientMedicalRecordListRequest_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_zeus_patient_OutpatientMedicalRecordListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_patient_OutpatientMedicalRecordListRequest_descriptor,
         new java.lang.String[] { "PatientId", "Page", "PageSize", });
     internal_static_zeus_patient_OutpatientMedicalRecordListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_zeus_patient_OutpatientMedicalRecordListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_patient_OutpatientMedicalRecordListResponse_descriptor,
         new java.lang.String[] { "Items", "Total", });
     internal_static_zeus_patient_OutpatientMedicalRecordInfoRequest_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_zeus_patient_OutpatientMedicalRecordInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_patient_OutpatientMedicalRecordInfoRequest_descriptor,
         new java.lang.String[] { "PatientId", "MedicalRecordId", });
     internal_static_zeus_patient_OutpatientMedicalRecord_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_zeus_patient_OutpatientMedicalRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_patient_OutpatientMedicalRecord_descriptor,
         new java.lang.String[] { "MedicalRecordId", "PatientId", "OutpatientId", "Name", "Age", "Sex", "Birthday", "VisitingInstitutionName", "VisitingInstitutionCode", "VisitingDepartmentName", "VisitingDepartmentCode", "VisitingDoctorName", "VisitingDoctorCode", "VisitingTime", "ChiefComplaint", "PresentIllnessHistory", "PastHistory", "PhysicalExamination", "AuxiliaryExamination", "FourDiagnosis", "ChineseDiagnosis", "SyndromeType", "Treatment", "WesternDiagnosis", "OutpatientNo", "IsFirst", "ChinesePrescriptions", "Inspects", });
     internal_static_zeus_patient_ChinesePrescription_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_zeus_patient_ChinesePrescription_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_patient_ChinesePrescription_descriptor,
         new java.lang.String[] { "OutpatientNo", "MedicalOrganizationCode", "OutpatientNumber", "PrescriptionNumber", "PrescriptionType", "PrescriptionCreateDate", "PrescriptionDays", "PrescriptionDepartmentName", "PrescriptionDepartmentId", "PatientName", "PatientId", "Sex", "AgeYear", "TmcDiseaseCode", "TmcSymptomsCode", "TmcDecoctionCount", "TmcDecoctionMethod", "TmcUseMethod", "Method", "PrescriptionDrugsDoctor", "PrescriptionExamineDoctor", "PrescriptionFormulaDoctor", "PrescriptionCheckDoctor", "PrescriptionGrantDoctor", "PrescriptionNote", "Items", "TmcDecoctionMethodName", "TmcUseMethodName", });
     internal_static_zeus_patient_MedicalRecordInspect_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_zeus_patient_MedicalRecordInspect_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_zeus_patient_MedicalRecordInspect_descriptor,

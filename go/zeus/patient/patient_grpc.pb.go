@@ -12,7 +12,6 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
-	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -31,7 +30,7 @@ type PatientServiceClient interface {
 	// 获取患者门诊病历详情
 	OutpatientMedicalRecordInfo(ctx context.Context, in *OutpatientMedicalRecordInfoRequest, opts ...grpc.CallOption) (*OutpatientMedicalRecord, error)
 	// 新建患者档案
-	CreateUpdatePatientArchives(ctx context.Context, in *CreateUpdatePatientArchivesRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	CreateUpdatePatientArchives(ctx context.Context, in *CreateUpdatePatientArchivesRequest, opts ...grpc.CallOption) (*CreateUpdatePatientArchivesResponse, error)
 	// 通过患者id获取患者基本信息数据
 	GetPatientArchivesInfo(ctx context.Context, in *data.GetTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*PatientArchives, error)
 	// 获取患者档案列表
@@ -73,8 +72,8 @@ func (c *patientServiceClient) OutpatientMedicalRecordInfo(ctx context.Context, 
 	return out, nil
 }
 
-func (c *patientServiceClient) CreateUpdatePatientArchives(ctx context.Context, in *CreateUpdatePatientArchivesRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
+func (c *patientServiceClient) CreateUpdatePatientArchives(ctx context.Context, in *CreateUpdatePatientArchivesRequest, opts ...grpc.CallOption) (*CreateUpdatePatientArchivesResponse, error) {
+	out := new(CreateUpdatePatientArchivesResponse)
 	err := c.cc.Invoke(ctx, "/zeus.patient.PatientService/CreateUpdatePatientArchives", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -111,7 +110,7 @@ type PatientServiceServer interface {
 	// 获取患者门诊病历详情
 	OutpatientMedicalRecordInfo(context.Context, *OutpatientMedicalRecordInfoRequest) (*OutpatientMedicalRecord, error)
 	// 新建患者档案
-	CreateUpdatePatientArchives(context.Context, *CreateUpdatePatientArchivesRequest) (*emptypb.Empty, error)
+	CreateUpdatePatientArchives(context.Context, *CreateUpdatePatientArchivesRequest) (*CreateUpdatePatientArchivesResponse, error)
 	// 通过患者id获取患者基本信息数据
 	GetPatientArchivesInfo(context.Context, *data.GetTMedicalRecordUserInfoRequest) (*PatientArchives, error)
 	// 获取患者档案列表
@@ -132,7 +131,7 @@ func (UnimplementedPatientServiceServer) OutpatientMedicalRecordList(context.Con
 func (UnimplementedPatientServiceServer) OutpatientMedicalRecordInfo(context.Context, *OutpatientMedicalRecordInfoRequest) (*OutpatientMedicalRecord, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method OutpatientMedicalRecordInfo not implemented")
 }
-func (UnimplementedPatientServiceServer) CreateUpdatePatientArchives(context.Context, *CreateUpdatePatientArchivesRequest) (*emptypb.Empty, error) {
+func (UnimplementedPatientServiceServer) CreateUpdatePatientArchives(context.Context, *CreateUpdatePatientArchivesRequest) (*CreateUpdatePatientArchivesResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdatePatientArchives not implemented")
 }
 func (UnimplementedPatientServiceServer) GetPatientArchivesInfo(context.Context, *data.GetTMedicalRecordUserInfoRequest) (*PatientArchives, error) {
