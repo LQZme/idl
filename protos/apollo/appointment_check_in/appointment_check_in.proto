@@ -202,6 +202,8 @@ message AppointmentList {
   string dept_name = 9; // 科室名称
   float price = 10; // 价格
   string classes_name = 11; // 班次名称
+  int64 total = 12; // 总票数
+  int64 usable = 13; // 可用总票数
 }
 
 message PlanList {
