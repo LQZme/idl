@@ -72,6 +72,12 @@ service DoctorScheduleService {
       delete: "/v1/doctor_schedule"
     };
   }
+  // 获取班次使用情况(传了id则排除此排班的)
+  rpc ClassUsage(ClassUsageRequest) returns(ClassUsageResponse) {
+    option (google.api.http) = {
+      get: "/v1/doctor_schedule/class_usage"
+    };
+  }
 }
 
 
@@ -312,4 +318,12 @@ message RangeAppointmentItem {
 message DeleteRequest {
   int64 id = 1;
   repeated string appointment_ids = 2; // 预约id列表
+}
+
+message ClassUsageRequest {
+  int64 doctor_schedule_id = 1;
+}
+
+message ClassUsageResponse {
+  map<string, int64> class_usage_map = 1;
 }
