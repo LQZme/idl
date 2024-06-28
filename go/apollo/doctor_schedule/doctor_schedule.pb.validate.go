@@ -3563,3 +3563,211 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = DeleteRequestValidationError{}
+
+// Validate checks the field values on ClassUsageRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *ClassUsageRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ClassUsageRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ClassUsageRequestMultiError, or nil if none found.
+func (m *ClassUsageRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ClassUsageRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for DoctorScheduleId
+
+	if len(errors) > 0 {
+		return ClassUsageRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// ClassUsageRequestMultiError is an error wrapping multiple validation errors
+// returned by ClassUsageRequest.ValidateAll() if the designated constraints
+// aren't met.
+type ClassUsageRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ClassUsageRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ClassUsageRequestMultiError) AllErrors() []error { return m }
+
+// ClassUsageRequestValidationError is the validation error returned by
+// ClassUsageRequest.Validate if the designated constraints aren't met.
+type ClassUsageRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ClassUsageRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ClassUsageRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ClassUsageRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ClassUsageRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ClassUsageRequestValidationError) ErrorName() string {
+	return "ClassUsageRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ClassUsageRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sClassUsageRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ClassUsageRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ClassUsageRequestValidationError{}
+
+// Validate checks the field values on ClassUsageResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ClassUsageResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ClassUsageResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ClassUsageResponseMultiError, or nil if none found.
+func (m *ClassUsageResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ClassUsageResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ClassUsageMap
+
+	if len(errors) > 0 {
+		return ClassUsageResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// ClassUsageResponseMultiError is an error wrapping multiple validation errors
+// returned by ClassUsageResponse.ValidateAll() if the designated constraints
+// aren't met.
+type ClassUsageResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ClassUsageResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ClassUsageResponseMultiError) AllErrors() []error { return m }
+
+// ClassUsageResponseValidationError is the validation error returned by
+// ClassUsageResponse.Validate if the designated constraints aren't met.
+type ClassUsageResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ClassUsageResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ClassUsageResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ClassUsageResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ClassUsageResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ClassUsageResponseValidationError) ErrorName() string {
+	return "ClassUsageResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ClassUsageResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sClassUsageResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ClassUsageResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ClassUsageResponseValidationError{}

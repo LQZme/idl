@@ -43,6 +43,8 @@ type DoctorScheduleServiceClient interface {
 	RoomQuote(ctx context.Context, in *RoomQuoteRequest, opts ...grpc.CallOption) (*RoomQuoteResponse, error)
 	// 删除排班
 	Delete(ctx context.Context, in *DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 获取班次使用情况(传了id则排除此排班的)
+	ClassUsage(ctx context.Context, in *ClassUsageRequest, opts ...grpc.CallOption) (*ClassUsageResponse, error)
 }
 
 type doctorScheduleServiceClient struct {
@@ -143,6 +145,15 @@ func (c *doctorScheduleServiceClient) Delete(ctx context.Context, in *DeleteRequ
 	return out, nil
 }
 
+func (c *doctorScheduleServiceClient) ClassUsage(ctx context.Context, in *ClassUsageRequest, opts ...grpc.CallOption) (*ClassUsageResponse, error) {
+	out := new(ClassUsageResponse)
+	err := c.cc.Invoke(ctx, "/apollo.doctor_schedule.DoctorScheduleService/ClassUsage", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // DoctorScheduleServiceServer is the server API for DoctorScheduleService service.
 // All implementations must embed UnimplementedDoctorScheduleServiceServer
 // for forward compatibility
@@ -167,6 +178,8 @@ type DoctorScheduleServiceServer interface {
 	RoomQuote(context.Context, *RoomQuoteRequest) (*RoomQuoteResponse, error)
 	// 删除排班
 	Delete(context.Context, *DeleteRequest) (*emptypb.Empty, error)
+	// 获取班次使用情况(传了id则排除此排班的)
+	ClassUsage(context.Context, *ClassUsageRequest) (*ClassUsageResponse, error)
 	mustEmbedUnimplementedDoctorScheduleServiceServer()
 }
 
@@ -203,6 +216,9 @@ func (UnimplementedDoctorScheduleServiceServer) RoomQuote(context.Context, *Room
 }
 func (UnimplementedDoctorScheduleServiceServer) Delete(context.Context, *DeleteRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Delete not implemented")
+}
+func (UnimplementedDoctorScheduleServiceServer) ClassUsage(context.Context, *ClassUsageRequest) (*ClassUsageResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ClassUsage not implemented")
 }
 func (UnimplementedDoctorScheduleServiceServer) mustEmbedUnimplementedDoctorScheduleServiceServer() {}
 
@@ -397,6 +413,24 @@ func _DoctorScheduleService_Delete_Handler(srv interface{}, ctx context.Context,
 	return interceptor(ctx, in, info, handler)
 }
 
+func _DoctorScheduleService_ClassUsage_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ClassUsageRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(DoctorScheduleServiceServer).ClassUsage(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.doctor_schedule.DoctorScheduleService/ClassUsage",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(DoctorScheduleServiceServer).ClassUsage(ctx, req.(*ClassUsageRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // DoctorScheduleService_ServiceDesc is the grpc.ServiceDesc for DoctorScheduleService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -443,6 +477,10 @@ var DoctorScheduleService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Delete",
 			Handler:    _DoctorScheduleService_Delete_Handler,
+		},
+		{
+			MethodName: "ClassUsage",
+			Handler:    _DoctorScheduleService_ClassUsage_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

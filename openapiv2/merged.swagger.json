@@ -7462,6 +7462,38 @@
 				]
 			}
 		},
+		"/v1/doctor_schedule/class_usage": {
+			"get": {
+				"operationId": "DoctorScheduleService_ClassUsage",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "doctor_schedule_id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/doctor_scheduleClassUsageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取班次使用情况(传了id则排除此排班的)",
+				"tags": [
+					"DoctorScheduleService"
+				]
+			}
+		},
 		"/v1/doctor_schedule/dashboard": {
 			"get": {
 				"operationId": "DoctorScheduleService_DashboardList",
@@ -27438,6 +27470,18 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"doctor_scheduleClassUsageResponse": {
+			"properties": {
+				"class_usage_map": {
+					"additionalProperties": {
+						"format": "int64",
+						"type": "string"
+					},
+					"type": "object"
 				}
 			},
 			"type": "object"
