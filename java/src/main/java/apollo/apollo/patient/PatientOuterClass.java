@@ -3678,7 +3678,7 @@ public final class PatientOuterClass {
 
     /**
      * <pre>
-     * 关系
+     * 关系code
      * </pre>
      *
      * <code>string relationship = 9;</code>
@@ -3687,7 +3687,7 @@ public final class PatientOuterClass {
     java.lang.String getRelationship();
     /**
      * <pre>
-     * 关系
+     * 关系code
      * </pre>
      *
      * <code>string relationship = 9;</code>
@@ -3698,10 +3698,30 @@ public final class PatientOuterClass {
 
     /**
      * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship_desc = 10;</code>
+     * @return The relationshipDesc.
+     */
+    java.lang.String getRelationshipDesc();
+    /**
+     * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship_desc = 10;</code>
+     * @return The bytes for relationshipDesc.
+     */
+    com.google.protobuf.ByteString
+        getRelationshipDescBytes();
+
+    /**
+     * <pre>
      * 创建人
      * </pre>
      *
-     * <code>string creator = 10;</code>
+     * <code>string creator = 11;</code>
      * @return The creator.
      */
     java.lang.String getCreator();
@@ -3710,7 +3730,7 @@ public final class PatientOuterClass {
      * 创建人
      * </pre>
      *
-     * <code>string creator = 10;</code>
+     * <code>string creator = 11;</code>
      * @return The bytes for creator.
      */
     com.google.protobuf.ByteString
@@ -3721,7 +3741,7 @@ public final class PatientOuterClass {
      * 创建时间
      * </pre>
      *
-     * <code>string create_time = 11;</code>
+     * <code>string create_time = 12;</code>
      * @return The createTime.
      */
     java.lang.String getCreateTime();
@@ -3730,7 +3750,7 @@ public final class PatientOuterClass {
      * 创建时间
      * </pre>
      *
-     * <code>string create_time = 11;</code>
+     * <code>string create_time = 12;</code>
      * @return The bytes for createTime.
      */
     com.google.protobuf.ByteString
@@ -3741,7 +3761,7 @@ public final class PatientOuterClass {
      * 修改人
      * </pre>
      *
-     * <code>string updater = 12;</code>
+     * <code>string updater = 13;</code>
      * @return The updater.
      */
     java.lang.String getUpdater();
@@ -3750,7 +3770,7 @@ public final class PatientOuterClass {
      * 修改人
      * </pre>
      *
-     * <code>string updater = 12;</code>
+     * <code>string updater = 13;</code>
      * @return The bytes for updater.
      */
     com.google.protobuf.ByteString
@@ -3761,7 +3781,7 @@ public final class PatientOuterClass {
      * 更新时间
      * </pre>
      *
-     * <code>string update_time = 13;</code>
+     * <code>string update_time = 14;</code>
      * @return The updateTime.
      */
     java.lang.String getUpdateTime();
@@ -3770,7 +3790,7 @@ public final class PatientOuterClass {
      * 更新时间
      * </pre>
      *
-     * <code>string update_time = 13;</code>
+     * <code>string update_time = 14;</code>
      * @return The bytes for updateTime.
      */
     com.google.protobuf.ByteString
@@ -3800,6 +3820,7 @@ public final class PatientOuterClass {
       patientId_ = "";
       supPatientId_ = "";
       relationship_ = "";
+      relationshipDesc_ = "";
       creator_ = "";
       createTime_ = "";
       updater_ = "";
@@ -4139,7 +4160,7 @@ public final class PatientOuterClass {
     private volatile java.lang.Object relationship_ = "";
     /**
      * <pre>
-     * 关系
+     * 关系code
      * </pre>
      *
      * <code>string relationship = 9;</code>
@@ -4160,7 +4181,7 @@ public final class PatientOuterClass {
     }
     /**
      * <pre>
-     * 关系
+     * 关系code
      * </pre>
      *
      * <code>string relationship = 9;</code>
@@ -4181,7 +4202,54 @@ public final class PatientOuterClass {
       }
     }
 
-    public static final int CREATOR_FIELD_NUMBER = 10;
+    public static final int RELATIONSHIP_DESC_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object relationshipDesc_ = "";
+    /**
+     * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship_desc = 10;</code>
+     * @return The relationshipDesc.
+     */
+    @java.lang.Override
+    public java.lang.String getRelationshipDesc() {
+      java.lang.Object ref = relationshipDesc_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        relationshipDesc_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship_desc = 10;</code>
+     * @return The bytes for relationshipDesc.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRelationshipDescBytes() {
+      java.lang.Object ref = relationshipDesc_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        relationshipDesc_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CREATOR_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private volatile java.lang.Object creator_ = "";
     /**
@@ -4189,7 +4257,7 @@ public final class PatientOuterClass {
      * 创建人
      * </pre>
      *
-     * <code>string creator = 10;</code>
+     * <code>string creator = 11;</code>
      * @return The creator.
      */
     @java.lang.Override
@@ -4210,7 +4278,7 @@ public final class PatientOuterClass {
      * 创建人
      * </pre>
      *
-     * <code>string creator = 10;</code>
+     * <code>string creator = 11;</code>
      * @return The bytes for creator.
      */
     @java.lang.Override
@@ -4228,7 +4296,7 @@ public final class PatientOuterClass {
       }
     }
 
-    public static final int CREATE_TIME_FIELD_NUMBER = 11;
+    public static final int CREATE_TIME_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private volatile java.lang.Object createTime_ = "";
     /**
@@ -4236,7 +4304,7 @@ public final class PatientOuterClass {
      * 创建时间
      * </pre>
      *
-     * <code>string create_time = 11;</code>
+     * <code>string create_time = 12;</code>
      * @return The createTime.
      */
     @java.lang.Override
@@ -4257,7 +4325,7 @@ public final class PatientOuterClass {
      * 创建时间
      * </pre>
      *
-     * <code>string create_time = 11;</code>
+     * <code>string create_time = 12;</code>
      * @return The bytes for createTime.
      */
     @java.lang.Override
@@ -4275,7 +4343,7 @@ public final class PatientOuterClass {
       }
     }
 
-    public static final int UPDATER_FIELD_NUMBER = 12;
+    public static final int UPDATER_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private volatile java.lang.Object updater_ = "";
     /**
@@ -4283,7 +4351,7 @@ public final class PatientOuterClass {
      * 修改人
      * </pre>
      *
-     * <code>string updater = 12;</code>
+     * <code>string updater = 13;</code>
      * @return The updater.
      */
     @java.lang.Override
@@ -4304,7 +4372,7 @@ public final class PatientOuterClass {
      * 修改人
      * </pre>
      *
-     * <code>string updater = 12;</code>
+     * <code>string updater = 13;</code>
      * @return The bytes for updater.
      */
     @java.lang.Override
@@ -4322,7 +4390,7 @@ public final class PatientOuterClass {
       }
     }
 
-    public static final int UPDATE_TIME_FIELD_NUMBER = 13;
+    public static final int UPDATE_TIME_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private volatile java.lang.Object updateTime_ = "";
     /**
@@ -4330,7 +4398,7 @@ public final class PatientOuterClass {
      * 更新时间
      * </pre>
      *
-     * <code>string update_time = 13;</code>
+     * <code>string update_time = 14;</code>
      * @return The updateTime.
      */
     @java.lang.Override
@@ -4351,7 +4419,7 @@ public final class PatientOuterClass {
      * 更新时间
      * </pre>
      *
-     * <code>string update_time = 13;</code>
+     * <code>string update_time = 14;</code>
      * @return The bytes for updateTime.
      */
     @java.lang.Override
@@ -4410,17 +4478,20 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationship_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, relationship_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationshipDesc_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, relationshipDesc_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, creator_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, creator_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, createTime_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, createTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, updater_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, updater_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, updateTime_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, updateTime_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -4460,17 +4531,20 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationship_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, relationship_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationshipDesc_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, relationshipDesc_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, creator_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, creator_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, createTime_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, createTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, updater_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, updater_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, updateTime_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, updateTime_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -4505,6 +4579,8 @@ public final class PatientOuterClass {
           .equals(other.getSupPatientId())) return false;
       if (!getRelationship()
           .equals(other.getRelationship())) return false;
+      if (!getRelationshipDesc()
+          .equals(other.getRelationshipDesc())) return false;
       if (!getCreator()
           .equals(other.getCreator())) return false;
       if (!getCreateTime()
@@ -4544,6 +4620,8 @@ public final class PatientOuterClass {
       hash = (53 * hash) + getSupPatientId().hashCode();
       hash = (37 * hash) + RELATIONSHIP_FIELD_NUMBER;
       hash = (53 * hash) + getRelationship().hashCode();
+      hash = (37 * hash) + RELATIONSHIP_DESC_FIELD_NUMBER;
+      hash = (53 * hash) + getRelationshipDesc().hashCode();
       hash = (37 * hash) + CREATOR_FIELD_NUMBER;
       hash = (53 * hash) + getCreator().hashCode();
       hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
@@ -4696,6 +4774,7 @@ public final class PatientOuterClass {
         patientId_ = "";
         supPatientId_ = "";
         relationship_ = "";
+        relationshipDesc_ = "";
         creator_ = "";
         createTime_ = "";
         updater_ = "";
@@ -4761,15 +4840,18 @@ public final class PatientOuterClass {
           result.relationship_ = relationship_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.creator_ = creator_;
+          result.relationshipDesc_ = relationshipDesc_;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.createTime_ = createTime_;
+          result.creator_ = creator_;
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.updater_ = updater_;
+          result.createTime_ = createTime_;
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.updater_ = updater_;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
           result.updateTime_ = updateTime_;
         }
       }
@@ -4859,24 +4941,29 @@ public final class PatientOuterClass {
           bitField0_ |= 0x00000100;
           onChanged();
         }
+        if (!other.getRelationshipDesc().isEmpty()) {
+          relationshipDesc_ = other.relationshipDesc_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
         if (!other.getCreator().isEmpty()) {
           creator_ = other.creator_;
-          bitField0_ |= 0x00000200;
+          bitField0_ |= 0x00000400;
           onChanged();
         }
         if (!other.getCreateTime().isEmpty()) {
           createTime_ = other.createTime_;
-          bitField0_ |= 0x00000400;
+          bitField0_ |= 0x00000800;
           onChanged();
         }
         if (!other.getUpdater().isEmpty()) {
           updater_ = other.updater_;
-          bitField0_ |= 0x00000800;
+          bitField0_ |= 0x00001000;
           onChanged();
         }
         if (!other.getUpdateTime().isEmpty()) {
           updateTime_ = other.updateTime_;
-          bitField0_ |= 0x00001000;
+          bitField0_ |= 0x00002000;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -4951,25 +5038,30 @@ public final class PatientOuterClass {
                 break;
               } // case 74
               case 82: {
-                creator_ = input.readStringRequireUtf8();
+                relationshipDesc_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000200;
                 break;
               } // case 82
               case 90: {
-                createTime_ = input.readStringRequireUtf8();
+                creator_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000400;
                 break;
               } // case 90
               case 98: {
-                updater_ = input.readStringRequireUtf8();
+                createTime_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000800;
                 break;
               } // case 98
               case 106: {
-                updateTime_ = input.readStringRequireUtf8();
+                updater_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00001000;
                 break;
               } // case 106
+              case 114: {
+                updateTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5618,7 +5710,7 @@ public final class PatientOuterClass {
       private java.lang.Object relationship_ = "";
       /**
        * <pre>
-       * 关系
+       * 关系code
        * </pre>
        *
        * <code>string relationship = 9;</code>
@@ -5638,7 +5730,7 @@ public final class PatientOuterClass {
       }
       /**
        * <pre>
-       * 关系
+       * 关系code
        * </pre>
        *
        * <code>string relationship = 9;</code>
@@ -5659,7 +5751,7 @@ public final class PatientOuterClass {
       }
       /**
        * <pre>
-       * 关系
+       * 关系code
        * </pre>
        *
        * <code>string relationship = 9;</code>
@@ -5676,7 +5768,7 @@ public final class PatientOuterClass {
       }
       /**
        * <pre>
-       * 关系
+       * 关系code
        * </pre>
        *
        * <code>string relationship = 9;</code>
@@ -5690,7 +5782,7 @@ public final class PatientOuterClass {
       }
       /**
        * <pre>
-       * 关系
+       * 关系code
        * </pre>
        *
        * <code>string relationship = 9;</code>
@@ -5707,13 +5799,105 @@ public final class PatientOuterClass {
         return this;
       }
 
+      private java.lang.Object relationshipDesc_ = "";
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship_desc = 10;</code>
+       * @return The relationshipDesc.
+       */
+      public java.lang.String getRelationshipDesc() {
+        java.lang.Object ref = relationshipDesc_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          relationshipDesc_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship_desc = 10;</code>
+       * @return The bytes for relationshipDesc.
+       */
+      public com.google.protobuf.ByteString
+          getRelationshipDescBytes() {
+        java.lang.Object ref = relationshipDesc_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          relationshipDesc_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship_desc = 10;</code>
+       * @param value The relationshipDesc to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationshipDesc(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        relationshipDesc_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship_desc = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRelationshipDesc() {
+        relationshipDesc_ = getDefaultInstance().getRelationshipDesc();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship_desc = 10;</code>
+       * @param value The bytes for relationshipDesc to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationshipDescBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        relationshipDesc_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object creator_ = "";
       /**
        * <pre>
        * 创建人
        * </pre>
        *
-       * <code>string creator = 10;</code>
+       * <code>string creator = 11;</code>
        * @return The creator.
        */
       public java.lang.String getCreator() {
@@ -5733,7 +5917,7 @@ public final class PatientOuterClass {
        * 创建人
        * </pre>
        *
-       * <code>string creator = 10;</code>
+       * <code>string creator = 11;</code>
        * @return The bytes for creator.
        */
       public com.google.protobuf.ByteString
@@ -5754,7 +5938,7 @@ public final class PatientOuterClass {
        * 创建人
        * </pre>
        *
-       * <code>string creator = 10;</code>
+       * <code>string creator = 11;</code>
        * @param value The creator to set.
        * @return This builder for chaining.
        */
@@ -5762,7 +5946,7 @@ public final class PatientOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         creator_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -5771,12 +5955,12 @@ public final class PatientOuterClass {
        * 创建人
        * </pre>
        *
-       * <code>string creator = 10;</code>
+       * <code>string creator = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearCreator() {
         creator_ = getDefaultInstance().getCreator();
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;
       }
@@ -5785,7 +5969,7 @@ public final class PatientOuterClass {
        * 创建人
        * </pre>
        *
-       * <code>string creator = 10;</code>
+       * <code>string creator = 11;</code>
        * @param value The bytes for creator to set.
        * @return This builder for chaining.
        */
@@ -5794,7 +5978,7 @@ public final class PatientOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         creator_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -5805,7 +5989,7 @@ public final class PatientOuterClass {
        * 创建时间
        * </pre>
        *
-       * <code>string create_time = 11;</code>
+       * <code>string create_time = 12;</code>
        * @return The createTime.
        */
       public java.lang.String getCreateTime() {
@@ -5825,7 +6009,7 @@ public final class PatientOuterClass {
        * 创建时间
        * </pre>
        *
-       * <code>string create_time = 11;</code>
+       * <code>string create_time = 12;</code>
        * @return The bytes for createTime.
        */
       public com.google.protobuf.ByteString
@@ -5846,7 +6030,7 @@ public final class PatientOuterClass {
        * 创建时间
        * </pre>
        *
-       * <code>string create_time = 11;</code>
+       * <code>string create_time = 12;</code>
        * @param value The createTime to set.
        * @return This builder for chaining.
        */
@@ -5854,7 +6038,7 @@ public final class PatientOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         createTime_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -5863,12 +6047,12 @@ public final class PatientOuterClass {
        * 创建时间
        * </pre>
        *
-       * <code>string create_time = 11;</code>
+       * <code>string create_time = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearCreateTime() {
         createTime_ = getDefaultInstance().getCreateTime();
-        bitField0_ = (bitField0_ & ~0x00000400);
+        bitField0_ = (bitField0_ & ~0x00000800);
         onChanged();
         return this;
       }
@@ -5877,7 +6061,7 @@ public final class PatientOuterClass {
        * 创建时间
        * </pre>
        *
-       * <code>string create_time = 11;</code>
+       * <code>string create_time = 12;</code>
        * @param value The bytes for createTime to set.
        * @return This builder for chaining.
        */
@@ -5886,7 +6070,7 @@ public final class PatientOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         createTime_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -5897,7 +6081,7 @@ public final class PatientOuterClass {
        * 修改人
        * </pre>
        *
-       * <code>string updater = 12;</code>
+       * <code>string updater = 13;</code>
        * @return The updater.
        */
       public java.lang.String getUpdater() {
@@ -5917,7 +6101,7 @@ public final class PatientOuterClass {
        * 修改人
        * </pre>
        *
-       * <code>string updater = 12;</code>
+       * <code>string updater = 13;</code>
        * @return The bytes for updater.
        */
       public com.google.protobuf.ByteString
@@ -5938,7 +6122,7 @@ public final class PatientOuterClass {
        * 修改人
        * </pre>
        *
-       * <code>string updater = 12;</code>
+       * <code>string updater = 13;</code>
        * @param value The updater to set.
        * @return This builder for chaining.
        */
@@ -5946,7 +6130,7 @@ public final class PatientOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         updater_ = value;
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -5955,12 +6139,12 @@ public final class PatientOuterClass {
        * 修改人
        * </pre>
        *
-       * <code>string updater = 12;</code>
+       * <code>string updater = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearUpdater() {
         updater_ = getDefaultInstance().getUpdater();
-        bitField0_ = (bitField0_ & ~0x00000800);
+        bitField0_ = (bitField0_ & ~0x00001000);
         onChanged();
         return this;
       }
@@ -5969,7 +6153,7 @@ public final class PatientOuterClass {
        * 修改人
        * </pre>
        *
-       * <code>string updater = 12;</code>
+       * <code>string updater = 13;</code>
        * @param value The bytes for updater to set.
        * @return This builder for chaining.
        */
@@ -5978,7 +6162,7 @@ public final class PatientOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         updater_ = value;
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -5989,7 +6173,7 @@ public final class PatientOuterClass {
        * 更新时间
        * </pre>
        *
-       * <code>string update_time = 13;</code>
+       * <code>string update_time = 14;</code>
        * @return The updateTime.
        */
       public java.lang.String getUpdateTime() {
@@ -6009,7 +6193,7 @@ public final class PatientOuterClass {
        * 更新时间
        * </pre>
        *
-       * <code>string update_time = 13;</code>
+       * <code>string update_time = 14;</code>
        * @return The bytes for updateTime.
        */
       public com.google.protobuf.ByteString
@@ -6030,7 +6214,7 @@ public final class PatientOuterClass {
        * 更新时间
        * </pre>
        *
-       * <code>string update_time = 13;</code>
+       * <code>string update_time = 14;</code>
        * @param value The updateTime to set.
        * @return This builder for chaining.
        */
@@ -6038,7 +6222,7 @@ public final class PatientOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         updateTime_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -6047,12 +6231,12 @@ public final class PatientOuterClass {
        * 更新时间
        * </pre>
        *
-       * <code>string update_time = 13;</code>
+       * <code>string update_time = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearUpdateTime() {
         updateTime_ = getDefaultInstance().getUpdateTime();
-        bitField0_ = (bitField0_ & ~0x00001000);
+        bitField0_ = (bitField0_ & ~0x00002000);
         onChanged();
         return this;
       }
@@ -6061,7 +6245,7 @@ public final class PatientOuterClass {
        * 更新时间
        * </pre>
        *
-       * <code>string update_time = 13;</code>
+       * <code>string update_time = 14;</code>
        * @param value The bytes for updateTime to set.
        * @return This builder for chaining.
        */
@@ -6070,7 +6254,7 @@ public final class PatientOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         updateTime_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -6310,10 +6494,30 @@ public final class PatientOuterClass {
 
     /**
      * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship_desc = 11;</code>
+     * @return The relationshipDesc.
+     */
+    java.lang.String getRelationshipDesc();
+    /**
+     * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship_desc = 11;</code>
+     * @return The bytes for relationshipDesc.
+     */
+    com.google.protobuf.ByteString
+        getRelationshipDescBytes();
+
+    /**
+     * <pre>
      * 创建人
      * </pre>
      *
-     * <code>string creator = 11;</code>
+     * <code>string creator = 12;</code>
      * @return The creator.
      */
     java.lang.String getCreator();
@@ -6322,7 +6526,7 @@ public final class PatientOuterClass {
      * 创建人
      * </pre>
      *
-     * <code>string creator = 11;</code>
+     * <code>string creator = 12;</code>
      * @return The bytes for creator.
      */
     com.google.protobuf.ByteString
@@ -6333,7 +6537,7 @@ public final class PatientOuterClass {
      * 创建时间
      * </pre>
      *
-     * <code>string create_time = 12;</code>
+     * <code>string create_time = 13;</code>
      * @return The createTime.
      */
     java.lang.String getCreateTime();
@@ -6342,7 +6546,7 @@ public final class PatientOuterClass {
      * 创建时间
      * </pre>
      *
-     * <code>string create_time = 12;</code>
+     * <code>string create_time = 13;</code>
      * @return The bytes for createTime.
      */
     com.google.protobuf.ByteString
@@ -6353,7 +6557,7 @@ public final class PatientOuterClass {
      * 修改人
      * </pre>
      *
-     * <code>string updater = 13;</code>
+     * <code>string updater = 14;</code>
      * @return The updater.
      */
     java.lang.String getUpdater();
@@ -6362,7 +6566,7 @@ public final class PatientOuterClass {
      * 修改人
      * </pre>
      *
-     * <code>string updater = 13;</code>
+     * <code>string updater = 14;</code>
      * @return The bytes for updater.
      */
     com.google.protobuf.ByteString
@@ -6373,7 +6577,7 @@ public final class PatientOuterClass {
      * 更新时间
      * </pre>
      *
-     * <code>string update_time = 14;</code>
+     * <code>string update_time = 15;</code>
      * @return The updateTime.
      */
     java.lang.String getUpdateTime();
@@ -6382,7 +6586,7 @@ public final class PatientOuterClass {
      * 更新时间
      * </pre>
      *
-     * <code>string update_time = 14;</code>
+     * <code>string update_time = 15;</code>
      * @return The bytes for updateTime.
      */
     com.google.protobuf.ByteString
@@ -6408,6 +6612,7 @@ public final class PatientOuterClass {
       patientId_ = "";
       supPatientId_ = "";
       relationship_ = "";
+      relationshipDesc_ = "";
       creator_ = "";
       createTime_ = "";
       updater_ = "";
@@ -6804,7 +7009,54 @@ public final class PatientOuterClass {
       }
     }
 
-    public static final int CREATOR_FIELD_NUMBER = 11;
+    public static final int RELATIONSHIP_DESC_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object relationshipDesc_ = "";
+    /**
+     * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship_desc = 11;</code>
+     * @return The relationshipDesc.
+     */
+    @java.lang.Override
+    public java.lang.String getRelationshipDesc() {
+      java.lang.Object ref = relationshipDesc_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        relationshipDesc_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship_desc = 11;</code>
+     * @return The bytes for relationshipDesc.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRelationshipDescBytes() {
+      java.lang.Object ref = relationshipDesc_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        relationshipDesc_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CREATOR_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private volatile java.lang.Object creator_ = "";
     /**
@@ -6812,7 +7064,7 @@ public final class PatientOuterClass {
      * 创建人
      * </pre>
      *
-     * <code>string creator = 11;</code>
+     * <code>string creator = 12;</code>
      * @return The creator.
      */
     @java.lang.Override
@@ -6833,7 +7085,7 @@ public final class PatientOuterClass {
      * 创建人
      * </pre>
      *
-     * <code>string creator = 11;</code>
+     * <code>string creator = 12;</code>
      * @return The bytes for creator.
      */
     @java.lang.Override
@@ -6851,7 +7103,7 @@ public final class PatientOuterClass {
       }
     }
 
-    public static final int CREATE_TIME_FIELD_NUMBER = 12;
+    public static final int CREATE_TIME_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private volatile java.lang.Object createTime_ = "";
     /**
@@ -6859,7 +7111,7 @@ public final class PatientOuterClass {
      * 创建时间
      * </pre>
      *
-     * <code>string create_time = 12;</code>
+     * <code>string create_time = 13;</code>
      * @return The createTime.
      */
     @java.lang.Override
@@ -6880,7 +7132,7 @@ public final class PatientOuterClass {
      * 创建时间
      * </pre>
      *
-     * <code>string create_time = 12;</code>
+     * <code>string create_time = 13;</code>
      * @return The bytes for createTime.
      */
     @java.lang.Override
@@ -6898,7 +7150,7 @@ public final class PatientOuterClass {
       }
     }
 
-    public static final int UPDATER_FIELD_NUMBER = 13;
+    public static final int UPDATER_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private volatile java.lang.Object updater_ = "";
     /**
@@ -6906,7 +7158,7 @@ public final class PatientOuterClass {
      * 修改人
      * </pre>
      *
-     * <code>string updater = 13;</code>
+     * <code>string updater = 14;</code>
      * @return The updater.
      */
     @java.lang.Override
@@ -6927,7 +7179,7 @@ public final class PatientOuterClass {
      * 修改人
      * </pre>
      *
-     * <code>string updater = 13;</code>
+     * <code>string updater = 14;</code>
      * @return The bytes for updater.
      */
     @java.lang.Override
@@ -6945,7 +7197,7 @@ public final class PatientOuterClass {
       }
     }
 
-    public static final int UPDATE_TIME_FIELD_NUMBER = 14;
+    public static final int UPDATE_TIME_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private volatile java.lang.Object updateTime_ = "";
     /**
@@ -6953,7 +7205,7 @@ public final class PatientOuterClass {
      * 更新时间
      * </pre>
      *
-     * <code>string update_time = 14;</code>
+     * <code>string update_time = 15;</code>
      * @return The updateTime.
      */
     @java.lang.Override
@@ -6974,7 +7226,7 @@ public final class PatientOuterClass {
      * 更新时间
      * </pre>
      *
-     * <code>string update_time = 14;</code>
+     * <code>string update_time = 15;</code>
      * @return The bytes for updateTime.
      */
     @java.lang.Override
@@ -7036,17 +7288,20 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationship_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, relationship_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationshipDesc_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, relationshipDesc_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, creator_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, creator_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, createTime_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, createTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, updater_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, updater_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, updateTime_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 15, updateTime_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -7090,17 +7345,20 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationship_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, relationship_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationshipDesc_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, relationshipDesc_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, creator_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, creator_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, createTime_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, createTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, updater_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, updater_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, updateTime_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, updateTime_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -7137,6 +7395,8 @@ public final class PatientOuterClass {
           .equals(other.getSupPatientId())) return false;
       if (!getRelationship()
           .equals(other.getRelationship())) return false;
+      if (!getRelationshipDesc()
+          .equals(other.getRelationshipDesc())) return false;
       if (!getCreator()
           .equals(other.getCreator())) return false;
       if (!getCreateTime()
@@ -7179,6 +7439,8 @@ public final class PatientOuterClass {
       hash = (53 * hash) + getSupPatientId().hashCode();
       hash = (37 * hash) + RELATIONSHIP_FIELD_NUMBER;
       hash = (53 * hash) + getRelationship().hashCode();
+      hash = (37 * hash) + RELATIONSHIP_DESC_FIELD_NUMBER;
+      hash = (53 * hash) + getRelationshipDesc().hashCode();
       hash = (37 * hash) + CREATOR_FIELD_NUMBER;
       hash = (53 * hash) + getCreator().hashCode();
       hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
@@ -7328,6 +7590,7 @@ public final class PatientOuterClass {
         patientId_ = "";
         supPatientId_ = "";
         relationship_ = "";
+        relationshipDesc_ = "";
         creator_ = "";
         createTime_ = "";
         updater_ = "";
@@ -7396,15 +7659,18 @@ public final class PatientOuterClass {
           result.relationship_ = relationship_;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.creator_ = creator_;
+          result.relationshipDesc_ = relationshipDesc_;
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.createTime_ = createTime_;
+          result.creator_ = creator_;
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.updater_ = updater_;
+          result.createTime_ = createTime_;
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
+          result.updater_ = updater_;
+        }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
           result.updateTime_ = updateTime_;
         }
       }
@@ -7497,24 +7763,29 @@ public final class PatientOuterClass {
           bitField0_ |= 0x00000200;
           onChanged();
         }
+        if (!other.getRelationshipDesc().isEmpty()) {
+          relationshipDesc_ = other.relationshipDesc_;
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
         if (!other.getCreator().isEmpty()) {
           creator_ = other.creator_;
-          bitField0_ |= 0x00000400;
+          bitField0_ |= 0x00000800;
           onChanged();
         }
         if (!other.getCreateTime().isEmpty()) {
           createTime_ = other.createTime_;
-          bitField0_ |= 0x00000800;
+          bitField0_ |= 0x00001000;
           onChanged();
         }
         if (!other.getUpdater().isEmpty()) {
           updater_ = other.updater_;
-          bitField0_ |= 0x00001000;
+          bitField0_ |= 0x00002000;
           onChanged();
         }
         if (!other.getUpdateTime().isEmpty()) {
           updateTime_ = other.updateTime_;
-          bitField0_ |= 0x00002000;
+          bitField0_ |= 0x00004000;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -7594,25 +7865,30 @@ public final class PatientOuterClass {
                 break;
               } // case 82
               case 90: {
-                creator_ = input.readStringRequireUtf8();
+                relationshipDesc_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000400;
                 break;
               } // case 90
               case 98: {
-                createTime_ = input.readStringRequireUtf8();
+                creator_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000800;
                 break;
               } // case 98
               case 106: {
-                updater_ = input.readStringRequireUtf8();
+                createTime_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00001000;
                 break;
               } // case 106
               case 114: {
-                updateTime_ = input.readStringRequireUtf8();
+                updater_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00002000;
                 break;
               } // case 114
+              case 122: {
+                updateTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -8394,13 +8670,105 @@ public final class PatientOuterClass {
         return this;
       }
 
+      private java.lang.Object relationshipDesc_ = "";
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship_desc = 11;</code>
+       * @return The relationshipDesc.
+       */
+      public java.lang.String getRelationshipDesc() {
+        java.lang.Object ref = relationshipDesc_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          relationshipDesc_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship_desc = 11;</code>
+       * @return The bytes for relationshipDesc.
+       */
+      public com.google.protobuf.ByteString
+          getRelationshipDescBytes() {
+        java.lang.Object ref = relationshipDesc_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          relationshipDesc_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship_desc = 11;</code>
+       * @param value The relationshipDesc to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationshipDesc(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        relationshipDesc_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship_desc = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRelationshipDesc() {
+        relationshipDesc_ = getDefaultInstance().getRelationshipDesc();
+        bitField0_ = (bitField0_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship_desc = 11;</code>
+       * @param value The bytes for relationshipDesc to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationshipDescBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        relationshipDesc_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object creator_ = "";
       /**
        * <pre>
        * 创建人
        * </pre>
        *
-       * <code>string creator = 11;</code>
+       * <code>string creator = 12;</code>
        * @return The creator.
        */
       public java.lang.String getCreator() {
@@ -8420,7 +8788,7 @@ public final class PatientOuterClass {
        * 创建人
        * </pre>
        *
-       * <code>string creator = 11;</code>
+       * <code>string creator = 12;</code>
        * @return The bytes for creator.
        */
       public com.google.protobuf.ByteString
@@ -8441,7 +8809,7 @@ public final class PatientOuterClass {
        * 创建人
        * </pre>
        *
-       * <code>string creator = 11;</code>
+       * <code>string creator = 12;</code>
        * @param value The creator to set.
        * @return This builder for chaining.
        */
@@ -8449,7 +8817,7 @@ public final class PatientOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         creator_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -8458,12 +8826,12 @@ public final class PatientOuterClass {
        * 创建人
        * </pre>
        *
-       * <code>string creator = 11;</code>
+       * <code>string creator = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearCreator() {
         creator_ = getDefaultInstance().getCreator();
-        bitField0_ = (bitField0_ & ~0x00000400);
+        bitField0_ = (bitField0_ & ~0x00000800);
         onChanged();
         return this;
       }
@@ -8472,7 +8840,7 @@ public final class PatientOuterClass {
        * 创建人
        * </pre>
        *
-       * <code>string creator = 11;</code>
+       * <code>string creator = 12;</code>
        * @param value The bytes for creator to set.
        * @return This builder for chaining.
        */
@@ -8481,7 +8849,7 @@ public final class PatientOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         creator_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -8492,7 +8860,7 @@ public final class PatientOuterClass {
        * 创建时间
        * </pre>
        *
-       * <code>string create_time = 12;</code>
+       * <code>string create_time = 13;</code>
        * @return The createTime.
        */
       public java.lang.String getCreateTime() {
@@ -8512,7 +8880,7 @@ public final class PatientOuterClass {
        * 创建时间
        * </pre>
        *
-       * <code>string create_time = 12;</code>
+       * <code>string create_time = 13;</code>
        * @return The bytes for createTime.
        */
       public com.google.protobuf.ByteString
@@ -8533,7 +8901,7 @@ public final class PatientOuterClass {
        * 创建时间
        * </pre>
        *
-       * <code>string create_time = 12;</code>
+       * <code>string create_time = 13;</code>
        * @param value The createTime to set.
        * @return This builder for chaining.
        */
@@ -8541,7 +8909,7 @@ public final class PatientOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         createTime_ = value;
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -8550,12 +8918,12 @@ public final class PatientOuterClass {
        * 创建时间
        * </pre>
        *
-       * <code>string create_time = 12;</code>
+       * <code>string create_time = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearCreateTime() {
         createTime_ = getDefaultInstance().getCreateTime();
-        bitField0_ = (bitField0_ & ~0x00000800);
+        bitField0_ = (bitField0_ & ~0x00001000);
         onChanged();
         return this;
       }
@@ -8564,7 +8932,7 @@ public final class PatientOuterClass {
        * 创建时间
        * </pre>
        *
-       * <code>string create_time = 12;</code>
+       * <code>string create_time = 13;</code>
        * @param value The bytes for createTime to set.
        * @return This builder for chaining.
        */
@@ -8573,7 +8941,7 @@ public final class PatientOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         createTime_ = value;
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -8584,7 +8952,7 @@ public final class PatientOuterClass {
        * 修改人
        * </pre>
        *
-       * <code>string updater = 13;</code>
+       * <code>string updater = 14;</code>
        * @return The updater.
        */
       public java.lang.String getUpdater() {
@@ -8604,7 +8972,7 @@ public final class PatientOuterClass {
        * 修改人
        * </pre>
        *
-       * <code>string updater = 13;</code>
+       * <code>string updater = 14;</code>
        * @return The bytes for updater.
        */
       public com.google.protobuf.ByteString
@@ -8625,7 +8993,7 @@ public final class PatientOuterClass {
        * 修改人
        * </pre>
        *
-       * <code>string updater = 13;</code>
+       * <code>string updater = 14;</code>
        * @param value The updater to set.
        * @return This builder for chaining.
        */
@@ -8633,7 +9001,7 @@ public final class PatientOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         updater_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -8642,12 +9010,12 @@ public final class PatientOuterClass {
        * 修改人
        * </pre>
        *
-       * <code>string updater = 13;</code>
+       * <code>string updater = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearUpdater() {
         updater_ = getDefaultInstance().getUpdater();
-        bitField0_ = (bitField0_ & ~0x00001000);
+        bitField0_ = (bitField0_ & ~0x00002000);
         onChanged();
         return this;
       }
@@ -8656,7 +9024,7 @@ public final class PatientOuterClass {
        * 修改人
        * </pre>
        *
-       * <code>string updater = 13;</code>
+       * <code>string updater = 14;</code>
        * @param value The bytes for updater to set.
        * @return This builder for chaining.
        */
@@ -8665,7 +9033,7 @@ public final class PatientOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         updater_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -8676,7 +9044,7 @@ public final class PatientOuterClass {
        * 更新时间
        * </pre>
        *
-       * <code>string update_time = 14;</code>
+       * <code>string update_time = 15;</code>
        * @return The updateTime.
        */
       public java.lang.String getUpdateTime() {
@@ -8696,7 +9064,7 @@ public final class PatientOuterClass {
        * 更新时间
        * </pre>
        *
-       * <code>string update_time = 14;</code>
+       * <code>string update_time = 15;</code>
        * @return The bytes for updateTime.
        */
       public com.google.protobuf.ByteString
@@ -8717,7 +9085,7 @@ public final class PatientOuterClass {
        * 更新时间
        * </pre>
        *
-       * <code>string update_time = 14;</code>
+       * <code>string update_time = 15;</code>
        * @param value The updateTime to set.
        * @return This builder for chaining.
        */
@@ -8725,7 +9093,7 @@ public final class PatientOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         updateTime_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -8734,12 +9102,12 @@ public final class PatientOuterClass {
        * 更新时间
        * </pre>
        *
-       * <code>string update_time = 14;</code>
+       * <code>string update_time = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearUpdateTime() {
         updateTime_ = getDefaultInstance().getUpdateTime();
-        bitField0_ = (bitField0_ & ~0x00002000);
+        bitField0_ = (bitField0_ & ~0x00004000);
         onChanged();
         return this;
       }
@@ -8748,7 +9116,7 @@ public final class PatientOuterClass {
        * 更新时间
        * </pre>
        *
-       * <code>string update_time = 14;</code>
+       * <code>string update_time = 15;</code>
        * @param value The bytes for updateTime to set.
        * @return This builder for chaining.
        */
@@ -8757,7 +9125,7 @@ public final class PatientOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         updateTime_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -8961,7 +9329,7 @@ public final class PatientOuterClass {
 
     /**
      * <pre>
-     * 关系
+     * 关系code
      * </pre>
      *
      * <code>string relationship = 8;</code>
@@ -8970,7 +9338,7 @@ public final class PatientOuterClass {
     java.lang.String getRelationship();
     /**
      * <pre>
-     * 关系
+     * 关系code
      * </pre>
      *
      * <code>string relationship = 8;</code>
@@ -8981,10 +9349,30 @@ public final class PatientOuterClass {
 
     /**
      * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship_desc = 9;</code>
+     * @return The relationshipDesc.
+     */
+    java.lang.String getRelationshipDesc();
+    /**
+     * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship_desc = 9;</code>
+     * @return The bytes for relationshipDesc.
+     */
+    com.google.protobuf.ByteString
+        getRelationshipDescBytes();
+
+    /**
+     * <pre>
      * 创建人
      * </pre>
      *
-     * <code>string creator = 9;</code>
+     * <code>string creator = 10;</code>
      * @return The creator.
      */
     java.lang.String getCreator();
@@ -8993,7 +9381,7 @@ public final class PatientOuterClass {
      * 创建人
      * </pre>
      *
-     * <code>string creator = 9;</code>
+     * <code>string creator = 10;</code>
      * @return The bytes for creator.
      */
     com.google.protobuf.ByteString
@@ -9019,6 +9407,7 @@ public final class PatientOuterClass {
       patientId_ = "";
       supPatientId_ = "";
       relationship_ = "";
+      relationshipDesc_ = "";
       creator_ = "";
     }
 
@@ -9344,7 +9733,7 @@ public final class PatientOuterClass {
     private volatile java.lang.Object relationship_ = "";
     /**
      * <pre>
-     * 关系
+     * 关系code
      * </pre>
      *
      * <code>string relationship = 8;</code>
@@ -9365,7 +9754,7 @@ public final class PatientOuterClass {
     }
     /**
      * <pre>
-     * 关系
+     * 关系code
      * </pre>
      *
      * <code>string relationship = 8;</code>
@@ -9386,7 +9775,54 @@ public final class PatientOuterClass {
       }
     }
 
-    public static final int CREATOR_FIELD_NUMBER = 9;
+    public static final int RELATIONSHIP_DESC_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object relationshipDesc_ = "";
+    /**
+     * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship_desc = 9;</code>
+     * @return The relationshipDesc.
+     */
+    @java.lang.Override
+    public java.lang.String getRelationshipDesc() {
+      java.lang.Object ref = relationshipDesc_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        relationshipDesc_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship_desc = 9;</code>
+     * @return The bytes for relationshipDesc.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRelationshipDescBytes() {
+      java.lang.Object ref = relationshipDesc_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        relationshipDesc_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CREATOR_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private volatile java.lang.Object creator_ = "";
     /**
@@ -9394,7 +9830,7 @@ public final class PatientOuterClass {
      * 创建人
      * </pre>
      *
-     * <code>string creator = 9;</code>
+     * <code>string creator = 10;</code>
      * @return The creator.
      */
     @java.lang.Override
@@ -9415,7 +9851,7 @@ public final class PatientOuterClass {
      * 创建人
      * </pre>
      *
-     * <code>string creator = 9;</code>
+     * <code>string creator = 10;</code>
      * @return The bytes for creator.
      */
     @java.lang.Override
@@ -9471,8 +9907,11 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationship_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, relationship_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationshipDesc_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, relationshipDesc_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, creator_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, creator_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -9508,8 +9947,11 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationship_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, relationship_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationshipDesc_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, relationshipDesc_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, creator_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, creator_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -9542,6 +9984,8 @@ public final class PatientOuterClass {
           .equals(other.getSupPatientId())) return false;
       if (!getRelationship()
           .equals(other.getRelationship())) return false;
+      if (!getRelationshipDesc()
+          .equals(other.getRelationshipDesc())) return false;
       if (!getCreator()
           .equals(other.getCreator())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -9572,6 +10016,8 @@ public final class PatientOuterClass {
       hash = (53 * hash) + getSupPatientId().hashCode();
       hash = (37 * hash) + RELATIONSHIP_FIELD_NUMBER;
       hash = (53 * hash) + getRelationship().hashCode();
+      hash = (37 * hash) + RELATIONSHIP_DESC_FIELD_NUMBER;
+      hash = (53 * hash) + getRelationshipDesc().hashCode();
       hash = (37 * hash) + CREATOR_FIELD_NUMBER;
       hash = (53 * hash) + getCreator().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -9713,6 +10159,7 @@ public final class PatientOuterClass {
         patientId_ = "";
         supPatientId_ = "";
         relationship_ = "";
+        relationshipDesc_ = "";
         creator_ = "";
         return this;
       }
@@ -9772,6 +10219,9 @@ public final class PatientOuterClass {
           result.relationship_ = relationship_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.relationshipDesc_ = relationshipDesc_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
           result.creator_ = creator_;
         }
       }
@@ -9858,9 +10308,14 @@ public final class PatientOuterClass {
           bitField0_ |= 0x00000080;
           onChanged();
         }
+        if (!other.getRelationshipDesc().isEmpty()) {
+          relationshipDesc_ = other.relationshipDesc_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
         if (!other.getCreator().isEmpty()) {
           creator_ = other.creator_;
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00000200;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -9930,10 +10385,15 @@ public final class PatientOuterClass {
                 break;
               } // case 66
               case 74: {
-                creator_ = input.readStringRequireUtf8();
+                relationshipDesc_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000100;
                 break;
               } // case 74
+              case 82: {
+                creator_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -10550,7 +11010,7 @@ public final class PatientOuterClass {
       private java.lang.Object relationship_ = "";
       /**
        * <pre>
-       * 关系
+       * 关系code
        * </pre>
        *
        * <code>string relationship = 8;</code>
@@ -10570,7 +11030,7 @@ public final class PatientOuterClass {
       }
       /**
        * <pre>
-       * 关系
+       * 关系code
        * </pre>
        *
        * <code>string relationship = 8;</code>
@@ -10591,7 +11051,7 @@ public final class PatientOuterClass {
       }
       /**
        * <pre>
-       * 关系
+       * 关系code
        * </pre>
        *
        * <code>string relationship = 8;</code>
@@ -10608,7 +11068,7 @@ public final class PatientOuterClass {
       }
       /**
        * <pre>
-       * 关系
+       * 关系code
        * </pre>
        *
        * <code>string relationship = 8;</code>
@@ -10622,7 +11082,7 @@ public final class PatientOuterClass {
       }
       /**
        * <pre>
-       * 关系
+       * 关系code
        * </pre>
        *
        * <code>string relationship = 8;</code>
@@ -10639,13 +11099,105 @@ public final class PatientOuterClass {
         return this;
       }
 
+      private java.lang.Object relationshipDesc_ = "";
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship_desc = 9;</code>
+       * @return The relationshipDesc.
+       */
+      public java.lang.String getRelationshipDesc() {
+        java.lang.Object ref = relationshipDesc_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          relationshipDesc_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship_desc = 9;</code>
+       * @return The bytes for relationshipDesc.
+       */
+      public com.google.protobuf.ByteString
+          getRelationshipDescBytes() {
+        java.lang.Object ref = relationshipDesc_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          relationshipDesc_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship_desc = 9;</code>
+       * @param value The relationshipDesc to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationshipDesc(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        relationshipDesc_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship_desc = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRelationshipDesc() {
+        relationshipDesc_ = getDefaultInstance().getRelationshipDesc();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship_desc = 9;</code>
+       * @param value The bytes for relationshipDesc to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationshipDescBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        relationshipDesc_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object creator_ = "";
       /**
        * <pre>
        * 创建人
        * </pre>
        *
-       * <code>string creator = 9;</code>
+       * <code>string creator = 10;</code>
        * @return The creator.
        */
       public java.lang.String getCreator() {
@@ -10665,7 +11217,7 @@ public final class PatientOuterClass {
        * 创建人
        * </pre>
        *
-       * <code>string creator = 9;</code>
+       * <code>string creator = 10;</code>
        * @return The bytes for creator.
        */
       public com.google.protobuf.ByteString
@@ -10686,7 +11238,7 @@ public final class PatientOuterClass {
        * 创建人
        * </pre>
        *
-       * <code>string creator = 9;</code>
+       * <code>string creator = 10;</code>
        * @param value The creator to set.
        * @return This builder for chaining.
        */
@@ -10694,7 +11246,7 @@ public final class PatientOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         creator_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -10703,12 +11255,12 @@ public final class PatientOuterClass {
        * 创建人
        * </pre>
        *
-       * <code>string creator = 9;</code>
+       * <code>string creator = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearCreator() {
         creator_ = getDefaultInstance().getCreator();
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
@@ -10717,7 +11269,7 @@ public final class PatientOuterClass {
        * 创建人
        * </pre>
        *
-       * <code>string creator = 9;</code>
+       * <code>string creator = 10;</code>
        * @param value The bytes for creator to set.
        * @return This builder for chaining.
        */
@@ -10726,7 +11278,7 @@ public final class PatientOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         creator_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -10940,10 +11492,30 @@ public final class PatientOuterClass {
 
     /**
      * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship_desc = 9;</code>
+     * @return The relationshipDesc.
+     */
+    java.lang.String getRelationshipDesc();
+    /**
+     * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship_desc = 9;</code>
+     * @return The bytes for relationshipDesc.
+     */
+    com.google.protobuf.ByteString
+        getRelationshipDescBytes();
+
+    /**
+     * <pre>
      * 更新人
      * </pre>
      *
-     * <code>string updater = 9;</code>
+     * <code>string updater = 10;</code>
      * @return The updater.
      */
     java.lang.String getUpdater();
@@ -10952,7 +11524,7 @@ public final class PatientOuterClass {
      * 更新人
      * </pre>
      *
-     * <code>string updater = 9;</code>
+     * <code>string updater = 10;</code>
      * @return The bytes for updater.
      */
     com.google.protobuf.ByteString
@@ -10977,6 +11549,7 @@ public final class PatientOuterClass {
       birthday_ = "";
       patientId_ = "";
       relationship_ = "";
+      relationshipDesc_ = "";
       updater_ = "";
     }
 
@@ -11312,7 +11885,54 @@ public final class PatientOuterClass {
       }
     }
 
-    public static final int UPDATER_FIELD_NUMBER = 9;
+    public static final int RELATIONSHIP_DESC_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object relationshipDesc_ = "";
+    /**
+     * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship_desc = 9;</code>
+     * @return The relationshipDesc.
+     */
+    @java.lang.Override
+    public java.lang.String getRelationshipDesc() {
+      java.lang.Object ref = relationshipDesc_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        relationshipDesc_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 关系
+     * </pre>
+     *
+     * <code>string relationship_desc = 9;</code>
+     * @return The bytes for relationshipDesc.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRelationshipDescBytes() {
+      java.lang.Object ref = relationshipDesc_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        relationshipDesc_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int UPDATER_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private volatile java.lang.Object updater_ = "";
     /**
@@ -11320,7 +11940,7 @@ public final class PatientOuterClass {
      * 更新人
      * </pre>
      *
-     * <code>string updater = 9;</code>
+     * <code>string updater = 10;</code>
      * @return The updater.
      */
     @java.lang.Override
@@ -11341,7 +11961,7 @@ public final class PatientOuterClass {
      * 更新人
      * </pre>
      *
-     * <code>string updater = 9;</code>
+     * <code>string updater = 10;</code>
      * @return The bytes for updater.
      */
     @java.lang.Override
@@ -11397,8 +12017,11 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationship_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, relationship_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationshipDesc_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, relationshipDesc_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, updater_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, updater_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -11435,8 +12058,11 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationship_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, relationship_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(relationshipDesc_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, relationshipDesc_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, updater_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, updater_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -11469,6 +12095,8 @@ public final class PatientOuterClass {
           .equals(other.getPatientId())) return false;
       if (!getRelationship()
           .equals(other.getRelationship())) return false;
+      if (!getRelationshipDesc()
+          .equals(other.getRelationshipDesc())) return false;
       if (!getUpdater()
           .equals(other.getUpdater())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -11500,6 +12128,8 @@ public final class PatientOuterClass {
       hash = (53 * hash) + getPatientId().hashCode();
       hash = (37 * hash) + RELATIONSHIP_FIELD_NUMBER;
       hash = (53 * hash) + getRelationship().hashCode();
+      hash = (37 * hash) + RELATIONSHIP_DESC_FIELD_NUMBER;
+      hash = (53 * hash) + getRelationshipDesc().hashCode();
       hash = (37 * hash) + UPDATER_FIELD_NUMBER;
       hash = (53 * hash) + getUpdater().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -11641,6 +12271,7 @@ public final class PatientOuterClass {
         birthday_ = "";
         patientId_ = "";
         relationship_ = "";
+        relationshipDesc_ = "";
         updater_ = "";
         return this;
       }
@@ -11700,6 +12331,9 @@ public final class PatientOuterClass {
           result.relationship_ = relationship_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.relationshipDesc_ = relationshipDesc_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
           result.updater_ = updater_;
         }
       }
@@ -11784,9 +12418,14 @@ public final class PatientOuterClass {
           bitField0_ |= 0x00000080;
           onChanged();
         }
+        if (!other.getRelationshipDesc().isEmpty()) {
+          relationshipDesc_ = other.relationshipDesc_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
         if (!other.getUpdater().isEmpty()) {
           updater_ = other.updater_;
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00000200;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -11856,10 +12495,15 @@ public final class PatientOuterClass {
                 break;
               } // case 66
               case 74: {
-                updater_ = input.readStringRequireUtf8();
+                relationshipDesc_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000100;
                 break;
               } // case 74
+              case 82: {
+                updater_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -12517,13 +13161,105 @@ public final class PatientOuterClass {
         return this;
       }
 
+      private java.lang.Object relationshipDesc_ = "";
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship_desc = 9;</code>
+       * @return The relationshipDesc.
+       */
+      public java.lang.String getRelationshipDesc() {
+        java.lang.Object ref = relationshipDesc_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          relationshipDesc_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship_desc = 9;</code>
+       * @return The bytes for relationshipDesc.
+       */
+      public com.google.protobuf.ByteString
+          getRelationshipDescBytes() {
+        java.lang.Object ref = relationshipDesc_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          relationshipDesc_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship_desc = 9;</code>
+       * @param value The relationshipDesc to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationshipDesc(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        relationshipDesc_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship_desc = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRelationshipDesc() {
+        relationshipDesc_ = getDefaultInstance().getRelationshipDesc();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 关系
+       * </pre>
+       *
+       * <code>string relationship_desc = 9;</code>
+       * @param value The bytes for relationshipDesc to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRelationshipDescBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        relationshipDesc_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object updater_ = "";
       /**
        * <pre>
        * 更新人
        * </pre>
        *
-       * <code>string updater = 9;</code>
+       * <code>string updater = 10;</code>
        * @return The updater.
        */
       public java.lang.String getUpdater() {
@@ -12543,7 +13279,7 @@ public final class PatientOuterClass {
        * 更新人
        * </pre>
        *
-       * <code>string updater = 9;</code>
+       * <code>string updater = 10;</code>
        * @return The bytes for updater.
        */
       public com.google.protobuf.ByteString
@@ -12564,7 +13300,7 @@ public final class PatientOuterClass {
        * 更新人
        * </pre>
        *
-       * <code>string updater = 9;</code>
+       * <code>string updater = 10;</code>
        * @param value The updater to set.
        * @return This builder for chaining.
        */
@@ -12572,7 +13308,7 @@ public final class PatientOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         updater_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -12581,12 +13317,12 @@ public final class PatientOuterClass {
        * 更新人
        * </pre>
        *
-       * <code>string updater = 9;</code>
+       * <code>string updater = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearUpdater() {
         updater_ = getDefaultInstance().getUpdater();
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
@@ -12595,7 +13331,7 @@ public final class PatientOuterClass {
        * 更新人
        * </pre>
        *
-       * <code>string updater = 9;</code>
+       * <code>string updater = 10;</code>
        * @param value The bytes for updater to set.
        * @return This builder for chaining.
        */
@@ -12604,7 +13340,7 @@ public final class PatientOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         updater_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -30584,105 +31320,108 @@ public final class PatientOuterClass {
       "ity_id\030\017 \001(\t\022\021\n\tcounty_id\030\020 \001(\t\022\017\n\007addre" +
       "ss\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\022\023\n\013create_tim" +
       "e\030\n \001(\t\022\025\n\routpatient_id\030\026 \001(\t\022\024\n\014inpati" +
-      "ent_id\030\027 \001(\t\022\022\n\npatient_id\030\030 \001(\t\"\377\001\n\023Pat" +
+      "ent_id\030\027 \001(\t\022\022\n\npatient_id\030\030 \001(\t\"\232\002\n\023Pat" +
       "ientRelationship\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001" +
       "(\t\022\r\n\005phone\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\017\n\007id_" +
       "card\030\005 \001(\t\022\020\n\010birthday\030\006 \001(\t\022\022\n\npatient_" +
       "id\030\007 \001(\t\022\026\n\016sup_patient_id\030\010 \001(\t\022\024\n\014rela" +
-      "tionship\030\t \001(\t\022\017\n\007creator\030\n \001(\t\022\023\n\013creat" +
-      "e_time\030\013 \001(\t\022\017\n\007updater\030\014 \001(\t\022\023\n\013update_" +
-      "time\030\r \001(\t\"\220\002\n\027PatientRelationshipInfo\022\n" +
-      "\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022" +
-      "\016\n\006gender\030\004 \001(\003\022\017\n\007id_card\030\005 \001(\t\022\020\n\010birt" +
-      "hday\030\006 \001(\t\022\013\n\003age\030\007 \001(\003\022\022\n\npatient_id\030\010 " +
-      "\001(\t\022\026\n\016sup_patient_id\030\t \001(\t\022\024\n\014relations" +
-      "hip\030\n \001(\t\022\017\n\007creator\030\013 \001(\t\022\023\n\013create_tim" +
-      "e\030\014 \001(\t\022\017\n\007updater\030\r \001(\t\022\023\n\013update_time\030" +
-      "\016 \001(\t\"\276\001\n\031CreateRelationshipRequest\022\014\n\004n" +
-      "ame\030\001 \001(\t\022\r\n\005phone\030\002 \001(\t\022\016\n\006gender\030\003 \001(\003" +
-      "\022\017\n\007id_card\030\004 \001(\t\022\020\n\010birthday\030\005 \001(\t\022\022\n\np" +
-      "atient_id\030\006 \001(\t\022\026\n\016sup_patient_id\030\007 \001(\t\022" +
-      "\024\n\014relationship\030\010 \001(\t\022\017\n\007creator\030\t \001(\t\"\262" +
-      "\001\n\031UpdateRelationshipRequest\022\n\n\002id\030\001 \001(\003" +
-      "\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\016\n\006gender\030" +
-      "\004 \001(\003\022\017\n\007id_card\030\005 \001(\t\022\020\n\010birthday\030\006 \001(\t" +
-      "\022\022\n\npatient_id\030\007 \001(\t\022\024\n\014relationship\030\010 \001" +
-      "(\t\022\017\n\007updater\030\t \001(\t\"~\n\036ListPatientRelati" +
-      "onshipRequest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size" +
-      "\030\002 \001(\003\022\r\n\005phone\030\003 \001(\t\022\024\n\014relationship\030\004 " +
-      "\001(\t\022\026\n\016sup_patient_id\030\005 \001(\t\"h\n\037ListPatie" +
-      "ntRelationshipResponse\022\r\n\005total\030\001 \001(\003\0226\n" +
-      "\005items\030\002 \003(\0132\'.apollo.patient.PatientRel" +
-      "ationshipInfo\"*\n\031VerifyPhoneBindingReque" +
-      "st\022\r\n\005phone\030\001 \001(\t\"3\n\032VerifyPhoneBindingR" +
-      "esponse\022\025\n\rverify_status\030\001 \001(\010\"\035\n\013ListRe" +
-      "quest\022\016\n\006filter\030\001 \001(\t\"A\n\014ListResponse\0221\n" +
-      "\010patients\030\001 \003(\0132\037.apollo.patient.Patient" +
-      "Response\" \n\nGetRequest\022\022\n\npatient_id\030\001 \001" +
-      "(\t\"\351\002\n\017PatientResponse\022\014\n\004name\030\002 \001(\t\022\r\n\005" +
-      "phone\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\017\n\007id_card\030\005" +
-      " \001(\t\022\022\n\noccupation\030\006 \001(\t\022\020\n\010province\030\013 \001" +
-      "(\t\022\014\n\004city\030\014 \001(\t\022\016\n\006county\030\r \001(\t\022\023\n\013prov" +
-      "ince_id\030\016 \001(\t\022\017\n\007city_id\030\017 \001(\t\022\021\n\tcounty" +
-      "_id\030\020 \001(\t\022\017\n\007address\030\010 \001(\t\022\020\n\010birthday\030\t" +
-      " \001(\t\022\023\n\013create_time\030\n \001(\t\022\025\n\routpatient_" +
-      "id\030\026 \001(\t\022\024\n\014inpatient_id\030\027 \001(\t\022\022\n\npatien" +
-      "t_id\030\030 \001(\t\022\013\n\003age\030\007 \001(\003\022\025\n\routpatient_no" +
-      "\030\031 \001(\t\"9\n#CreateUpdatePatientArchivesRes" +
-      "ponse\022\022\n\npatient_id\030\001 \001(\t\"\320\007\n\"CreateUpda" +
-      "tePatientArchivesRequest\022\024\n\014id_card_code" +
-      "\030\001 \001(\t\022\024\n\014id_card_type\030\002 \001(\t\022\014\n\004name\030\003 \001" +
-      "(\t\022\020\n\010birthday\030\004 \001(\t\022\013\n\003sex\030\005 \001(\t\022\026\n\016mar" +
-      "ital_status\030\006 \001(\t\022\016\n\006nation\030\007 \001(\t\022\022\n\nemp" +
-      "loyment\030\010 \001(\t\022\024\n\014company_name\030\t \001(\t\022\025\n\rc" +
-      "ompany_phone\030\n \001(\t\022\024\n\014address_type\030\013 \001(\t" +
-      "\022\020\n\010province\030\014 \001(\t\022\014\n\004city\030\r \001(\t\022\016\n\006coun" +
-      "ty\030\016 \001(\t\022\023\n\013postal_code\030\017 \001(\t\022\r\n\005phone\030\020" +
-      " \001(\t\022\025\n\rcontacts_name\030\021 \001(\t\022\026\n\016contacts_" +
-      "phone\030\022 \001(\t\022\025\n\rarchives_date\030\023 \001(\t\022!\n\031me" +
-      "dical_organization_code\030\024 \001(\t\022\032\n\022archive" +
-      "s_user_name\030\025 \001(\t\022\031\n\021outpatient_number\030\026" +
-      " \001(\t\022\030\n\020inpatient_number\030\027 \001(\t\022\017\n\007addres" +
-      "s\030\030 \001(\t\022\021\n\teducation\030\031 \001(\t\022\023\n\013birth_plac" +
-      "e\030\032 \001(\t\022\020\n\010hometown\030\033 \001(\t\022\033\n\023current_add" +
-      "ress_add\030\034 \001(\t\022\030\n\020hometown_address\030\035 \001(\t" +
-      "\022\034\n\024hometown_address_add\030\036 \001(\t\022\023\n\013nation" +
-      "ality\030\037 \001(\t\022\r\n\005email\030  \001(\t\022\024\n\014relationsh" +
-      "ip\030! \001(\t\022\031\n\021domicile_province\030\" \001(\t\022\025\n\rd" +
-      "omicile_city\030# \001(\t\022\027\n\017domicile_county\030$ " +
-      "\001(\t\022\023\n\013province_id\030% \001(\t\022\017\n\007city_id\030& \001(" +
-      "\t\022\021\n\tcounty_id\030\' \001(\t\022\034\n\024domicile_provinc" +
-      "e_id\030( \001(\t\022\030\n\020domicile_city_id\030) \001(\t\022\032\n\022" +
-      "domicile_county_id\030* \001(\t\022\022\n\npatient_id\030+" +
-      " \001(\t2\365\002\n\016PatientService\022B\n\014CreateUpdate\022" +
-      "\027.apollo.patient.Patient\032\027.apollo.patien" +
-      "t.Patient\"\000\022V\n\004List\022\033.apollo.patient.Lis" +
-      "tRequest\032\034.apollo.patient.ListResponse\"\023" +
-      "\202\323\344\223\002\r\022\013/v1/patient\022<\n\003Get\022\032.apollo.pati" +
-      "ent.GetRequest\032\027.apollo.patient.Patient\"" +
-      "\000\022\210\001\n\033CreateUpdatePatientArchives\0222.apol" +
+      "tionship\030\t \001(\t\022\031\n\021relationship_desc\030\n \001(" +
+      "\t\022\017\n\007creator\030\013 \001(\t\022\023\n\013create_time\030\014 \001(\t\022" +
+      "\017\n\007updater\030\r \001(\t\022\023\n\013update_time\030\016 \001(\t\"\253\002" +
+      "\n\027PatientRelationshipInfo\022\n\n\002id\030\001 \001(\003\022\014\n" +
+      "\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\016\n\006gender\030\004 \001" +
+      "(\003\022\017\n\007id_card\030\005 \001(\t\022\020\n\010birthday\030\006 \001(\t\022\013\n" +
+      "\003age\030\007 \001(\003\022\022\n\npatient_id\030\010 \001(\t\022\026\n\016sup_pa" +
+      "tient_id\030\t \001(\t\022\024\n\014relationship\030\n \001(\t\022\031\n\021" +
+      "relationship_desc\030\013 \001(\t\022\017\n\007creator\030\014 \001(\t" +
+      "\022\023\n\013create_time\030\r \001(\t\022\017\n\007updater\030\016 \001(\t\022\023" +
+      "\n\013update_time\030\017 \001(\t\"\331\001\n\031CreateRelationsh" +
+      "ipRequest\022\014\n\004name\030\001 \001(\t\022\r\n\005phone\030\002 \001(\t\022\016" +
+      "\n\006gender\030\003 \001(\003\022\017\n\007id_card\030\004 \001(\t\022\020\n\010birth" +
+      "day\030\005 \001(\t\022\022\n\npatient_id\030\006 \001(\t\022\026\n\016sup_pat" +
+      "ient_id\030\007 \001(\t\022\024\n\014relationship\030\010 \001(\t\022\031\n\021r" +
+      "elationship_desc\030\t \001(\t\022\017\n\007creator\030\n \001(\t\"" +
+      "\315\001\n\031UpdateRelationshipRequest\022\n\n\002id\030\001 \001(" +
+      "\003\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\016\n\006gender" +
+      "\030\004 \001(\003\022\017\n\007id_card\030\005 \001(\t\022\020\n\010birthday\030\006 \001(" +
+      "\t\022\022\n\npatient_id\030\007 \001(\t\022\024\n\014relationship\030\010 " +
+      "\001(\t\022\031\n\021relationship_desc\030\t \001(\t\022\017\n\007update" +
+      "r\030\n \001(\t\"~\n\036ListPatientRelationshipReques" +
+      "t\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\r\n\005ph" +
+      "one\030\003 \001(\t\022\024\n\014relationship\030\004 \001(\t\022\026\n\016sup_p" +
+      "atient_id\030\005 \001(\t\"h\n\037ListPatientRelationsh" +
+      "ipResponse\022\r\n\005total\030\001 \001(\003\0226\n\005items\030\002 \003(\013" +
+      "2\'.apollo.patient.PatientRelationshipInf" +
+      "o\"*\n\031VerifyPhoneBindingRequest\022\r\n\005phone\030" +
+      "\001 \001(\t\"3\n\032VerifyPhoneBindingResponse\022\025\n\rv" +
+      "erify_status\030\001 \001(\010\"\035\n\013ListRequest\022\016\n\006fil" +
+      "ter\030\001 \001(\t\"A\n\014ListResponse\0221\n\010patients\030\001 " +
+      "\003(\0132\037.apollo.patient.PatientResponse\" \n\n" +
+      "GetRequest\022\022\n\npatient_id\030\001 \001(\t\"\351\002\n\017Patie" +
+      "ntResponse\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022" +
+      "\016\n\006gender\030\004 \001(\003\022\017\n\007id_card\030\005 \001(\t\022\022\n\noccu" +
+      "pation\030\006 \001(\t\022\020\n\010province\030\013 \001(\t\022\014\n\004city\030\014" +
+      " \001(\t\022\016\n\006county\030\r \001(\t\022\023\n\013province_id\030\016 \001(" +
+      "\t\022\017\n\007city_id\030\017 \001(\t\022\021\n\tcounty_id\030\020 \001(\t\022\017\n" +
+      "\007address\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\022\023\n\013crea" +
+      "te_time\030\n \001(\t\022\025\n\routpatient_id\030\026 \001(\t\022\024\n\014" +
+      "inpatient_id\030\027 \001(\t\022\022\n\npatient_id\030\030 \001(\t\022\013" +
+      "\n\003age\030\007 \001(\003\022\025\n\routpatient_no\030\031 \001(\t\"9\n#Cr" +
+      "eateUpdatePatientArchivesResponse\022\022\n\npat" +
+      "ient_id\030\001 \001(\t\"\320\007\n\"CreateUpdatePatientArc" +
+      "hivesRequest\022\024\n\014id_card_code\030\001 \001(\t\022\024\n\014id" +
+      "_card_type\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\020\n\010birthd" +
+      "ay\030\004 \001(\t\022\013\n\003sex\030\005 \001(\t\022\026\n\016marital_status\030" +
+      "\006 \001(\t\022\016\n\006nation\030\007 \001(\t\022\022\n\nemployment\030\010 \001(" +
+      "\t\022\024\n\014company_name\030\t \001(\t\022\025\n\rcompany_phone" +
+      "\030\n \001(\t\022\024\n\014address_type\030\013 \001(\t\022\020\n\010province" +
+      "\030\014 \001(\t\022\014\n\004city\030\r \001(\t\022\016\n\006county\030\016 \001(\t\022\023\n\013" +
+      "postal_code\030\017 \001(\t\022\r\n\005phone\030\020 \001(\t\022\025\n\rcont" +
+      "acts_name\030\021 \001(\t\022\026\n\016contacts_phone\030\022 \001(\t\022" +
+      "\025\n\rarchives_date\030\023 \001(\t\022!\n\031medical_organi" +
+      "zation_code\030\024 \001(\t\022\032\n\022archives_user_name\030" +
+      "\025 \001(\t\022\031\n\021outpatient_number\030\026 \001(\t\022\030\n\020inpa" +
+      "tient_number\030\027 \001(\t\022\017\n\007address\030\030 \001(\t\022\021\n\te" +
+      "ducation\030\031 \001(\t\022\023\n\013birth_place\030\032 \001(\t\022\020\n\010h" +
+      "ometown\030\033 \001(\t\022\033\n\023current_address_add\030\034 \001" +
+      "(\t\022\030\n\020hometown_address\030\035 \001(\t\022\034\n\024hometown" +
+      "_address_add\030\036 \001(\t\022\023\n\013nationality\030\037 \001(\t\022" +
+      "\r\n\005email\030  \001(\t\022\024\n\014relationship\030! \001(\t\022\031\n\021" +
+      "domicile_province\030\" \001(\t\022\025\n\rdomicile_city" +
+      "\030# \001(\t\022\027\n\017domicile_county\030$ \001(\t\022\023\n\013provi" +
+      "nce_id\030% \001(\t\022\017\n\007city_id\030& \001(\t\022\021\n\tcounty_" +
+      "id\030\' \001(\t\022\034\n\024domicile_province_id\030( \001(\t\022\030" +
+      "\n\020domicile_city_id\030) \001(\t\022\032\n\022domicile_cou" +
+      "nty_id\030* \001(\t\022\022\n\npatient_id\030+ \001(\t2\365\002\n\016Pat" +
+      "ientService\022B\n\014CreateUpdate\022\027.apollo.pat" +
+      "ient.Patient\032\027.apollo.patient.Patient\"\000\022" +
+      "V\n\004List\022\033.apollo.patient.ListRequest\032\034.a" +
+      "pollo.patient.ListResponse\"\023\202\323\344\223\002\r\022\013/v1/" +
+      "patient\022<\n\003Get\022\032.apollo.patient.GetReque" +
+      "st\032\027.apollo.patient.Patient\"\000\022\210\001\n\033Create" +
+      "UpdatePatientArchives\0222.apollo.patient.C" +
+      "reateUpdatePatientArchivesRequest\0323.apol" +
       "lo.patient.CreateUpdatePatientArchivesRe" +
-      "quest\0323.apollo.patient.CreateUpdatePatie" +
-      "ntArchivesResponse\"\0002\247\005\n\032PatientRelation" +
-      "shipService\022G\n\006Create\022#.apollo.patient.P" +
-      "atientRelationship\032\026.google.protobuf.Emp" +
-      "ty\"\000\022\203\001\n\031CreatePatientRelationship\022).apo" +
-      "llo.patient.CreateRelationshipRequest\032\026." +
-      "google.protobuf.Empty\"#\202\323\344\223\002\035\"\030/v1/patie" +
-      "nt/relationship:\001*\022\203\001\n\031UpdatePatientRela" +
-      "tionship\022).apollo.patient.UpdateRelation" +
-      "shipRequest\032\026.google.protobuf.Empty\"#\202\323\344" +
-      "\223\002\035\032\030/v1/patient/relationship:\001*\022\234\001\n\027Lis" +
-      "tPatientRelationship\022..apollo.patient.Li" +
-      "stPatientRelationshipRequest\032/.apollo.pa" +
-      "tient.ListPatientRelationshipResponse\" \202" +
-      "\323\344\223\002\032\022\030/v1/patient/relationship\022\224\001\n\022Veri" +
-      "fyPhoneBinding\022).apollo.patient.VerifyPh" +
-      "oneBindingRequest\032*.apollo.patient.Verif" +
-      "yPhoneBindingResponse\"\'\202\323\344\223\002!\022\037/v1/patie" +
-      "nt/relationship/verifyBU\n\016apollo.patient" +
-      "B\021PatientOuterClassZ0gitlab.yzygs.com/ph" +
-      "ysician/idl/go/apollo/patientb\006proto3"
+      "sponse\"\0002\247\005\n\032PatientRelationshipService\022" +
+      "G\n\006Create\022#.apollo.patient.PatientRelati" +
+      "onship\032\026.google.protobuf.Empty\"\000\022\203\001\n\031Cre" +
+      "atePatientRelationship\022).apollo.patient." +
+      "CreateRelationshipRequest\032\026.google.proto" +
+      "buf.Empty\"#\202\323\344\223\002\035\"\030/v1/patient/relations" +
+      "hip:\001*\022\203\001\n\031UpdatePatientRelationship\022).a" +
+      "pollo.patient.UpdateRelationshipRequest\032" +
+      "\026.google.protobuf.Empty\"#\202\323\344\223\002\035\032\030/v1/pat" +
+      "ient/relationship:\001*\022\234\001\n\027ListPatientRela" +
+      "tionship\022..apollo.patient.ListPatientRel" +
+      "ationshipRequest\032/.apollo.patient.ListPa" +
+      "tientRelationshipResponse\" \202\323\344\223\002\032\022\030/v1/p" +
+      "atient/relationship\022\224\001\n\022VerifyPhoneBindi" +
+      "ng\022).apollo.patient.VerifyPhoneBindingRe" +
+      "quest\032*.apollo.patient.VerifyPhoneBindin" +
+      "gResponse\"\'\202\323\344\223\002!\022\037/v1/patient/relations" +
+      "hip/verifyBU\n\016apollo.patientB\021PatientOut" +
+      "erClassZ0gitlab.yzygs.com/physician/idl/" +
+      "go/apollo/patientb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -30702,25 +31441,25 @@ public final class PatientOuterClass {
     internal_static_apollo_patient_PatientRelationship_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_patient_PatientRelationship_descriptor,
-        new java.lang.String[] { "Id", "Name", "Phone", "Gender", "IdCard", "Birthday", "PatientId", "SupPatientId", "Relationship", "Creator", "CreateTime", "Updater", "UpdateTime", });
+        new java.lang.String[] { "Id", "Name", "Phone", "Gender", "IdCard", "Birthday", "PatientId", "SupPatientId", "Relationship", "RelationshipDesc", "Creator", "CreateTime", "Updater", "UpdateTime", });
     internal_static_apollo_patient_PatientRelationshipInfo_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_apollo_patient_PatientRelationshipInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_patient_PatientRelationshipInfo_descriptor,
-        new java.lang.String[] { "Id", "Name", "Phone", "Gender", "IdCard", "Birthday", "Age", "PatientId", "SupPatientId", "Relationship", "Creator", "CreateTime", "Updater", "UpdateTime", });
+        new java.lang.String[] { "Id", "Name", "Phone", "Gender", "IdCard", "Birthday", "Age", "PatientId", "SupPatientId", "Relationship", "RelationshipDesc", "Creator", "CreateTime", "Updater", "UpdateTime", });
     internal_static_apollo_patient_CreateRelationshipRequest_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_patient_CreateRelationshipRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_patient_CreateRelationshipRequest_descriptor,
-        new java.lang.String[] { "Name", "Phone", "Gender", "IdCard", "Birthday", "PatientId", "SupPatientId", "Relationship", "Creator", });
+        new java.lang.String[] { "Name", "Phone", "Gender", "IdCard", "Birthday", "PatientId", "SupPatientId", "Relationship", "RelationshipDesc", "Creator", });
     internal_static_apollo_patient_UpdateRelationshipRequest_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_patient_UpdateRelationshipRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_patient_UpdateRelationshipRequest_descriptor,
-        new java.lang.String[] { "Id", "Name", "Phone", "Gender", "IdCard", "Birthday", "PatientId", "Relationship", "Updater", });
+        new java.lang.String[] { "Id", "Name", "Phone", "Gender", "IdCard", "Birthday", "PatientId", "Relationship", "RelationshipDesc", "Updater", });
     internal_static_apollo_patient_ListPatientRelationshipRequest_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_patient_ListPatientRelationshipRequest_fieldAccessorTable = new

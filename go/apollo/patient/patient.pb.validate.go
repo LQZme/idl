@@ -209,6 +209,8 @@ func (m *PatientRelationship) validate(all bool) error {
 
 	// no validation rules for Relationship
 
+	// no validation rules for RelationshipDesc
+
 	// no validation rules for Creator
 
 	// no validation rules for CreateTime
@@ -339,6 +341,8 @@ func (m *PatientRelationshipInfo) validate(all bool) error {
 
 	// no validation rules for Relationship
 
+	// no validation rules for RelationshipDesc
+
 	// no validation rules for Creator
 
 	// no validation rules for CreateTime
@@ -465,6 +469,8 @@ func (m *CreateRelationshipRequest) validate(all bool) error {
 
 	// no validation rules for Relationship
 
+	// no validation rules for RelationshipDesc
+
 	// no validation rules for Creator
 
 	if len(errors) > 0 {
@@ -584,6 +590,8 @@ func (m *UpdateRelationshipRequest) validate(all bool) error {
 	// no validation rules for PatientId
 
 	// no validation rules for Relationship
+
+	// no validation rules for RelationshipDesc
 
 	// no validation rules for Updater
 

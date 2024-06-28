@@ -45297,6 +45297,10 @@
 					"type": "string"
 				},
 				"relationship": {
+					"title": "关系code",
+					"type": "string"
+				},
+				"relationship_desc": {
 					"title": "关系",
 					"type": "string"
 				},
@@ -46024,6 +46028,10 @@
 					"title": "关系",
 					"type": "string"
 				},
+				"relationship_desc": {
+					"title": "关系",
+					"type": "string"
+				},
 				"sup_patient_id": {
 					"title": "从属上级患者ID",
 					"type": "string"
@@ -46155,6 +46163,10 @@
 					"type": "string"
 				},
 				"relationship": {
+					"title": "关系",
+					"type": "string"
+				},
+				"relationship_desc": {
 					"title": "关系",
 					"type": "string"
 				},
