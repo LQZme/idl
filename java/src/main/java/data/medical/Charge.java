@@ -5803,6 +5803,26 @@ public final class Charge {
      */
     com.google.protobuf.ByteString
         getDoctorBytes();
+
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>string medicalOrganizationCode = 23;</code>
+     * @return The medicalOrganizationCode.
+     */
+    java.lang.String getMedicalOrganizationCode();
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>string medicalOrganizationCode = 23;</code>
+     * @return The bytes for medicalOrganizationCode.
+     */
+    com.google.protobuf.ByteString
+        getMedicalOrganizationCodeBytes();
   }
   /**
    * Protobuf type {@code data.medical.TCharge}
@@ -5831,6 +5851,7 @@ public final class Charge {
       name_ = "";
       departmentName_ = "";
       doctor_ = "";
+      medicalOrganizationCode_ = "";
     }
 
     @java.lang.Override
@@ -6631,6 +6652,53 @@ public final class Charge {
       }
     }
 
+    public static final int MEDICALORGANIZATIONCODE_FIELD_NUMBER = 23;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object medicalOrganizationCode_ = "";
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>string medicalOrganizationCode = 23;</code>
+     * @return The medicalOrganizationCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMedicalOrganizationCode() {
+      java.lang.Object ref = medicalOrganizationCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        medicalOrganizationCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>string medicalOrganizationCode = 23;</code>
+     * @return The bytes for medicalOrganizationCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMedicalOrganizationCodeBytes() {
+      java.lang.Object ref = medicalOrganizationCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        medicalOrganizationCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -6710,6 +6778,9 @@ public final class Charge {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 22, doctor_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalOrganizationCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 23, medicalOrganizationCode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -6794,6 +6865,9 @@ public final class Charge {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctor_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(22, doctor_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalOrganizationCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(23, medicalOrganizationCode_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -6857,6 +6931,8 @@ public final class Charge {
           .equals(other.getDepartmentName())) return false;
       if (!getDoctor()
           .equals(other.getDoctor())) return false;
+      if (!getMedicalOrganizationCode()
+          .equals(other.getMedicalOrganizationCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -6917,6 +6993,8 @@ public final class Charge {
       hash = (53 * hash) + getDepartmentName().hashCode();
       hash = (37 * hash) + DOCTOR_FIELD_NUMBER;
       hash = (53 * hash) + getDoctor().hashCode();
+      hash = (37 * hash) + MEDICALORGANIZATIONCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMedicalOrganizationCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -7070,6 +7148,7 @@ public final class Charge {
         name_ = "";
         departmentName_ = "";
         doctor_ = "";
+        medicalOrganizationCode_ = "";
         return this;
       }
 
@@ -7168,6 +7247,9 @@ public final class Charge {
         }
         if (((from_bitField0_ & 0x00200000) != 0)) {
           result.doctor_ = doctor_;
+        }
+        if (((from_bitField0_ & 0x00400000) != 0)) {
+          result.medicalOrganizationCode_ = medicalOrganizationCode_;
         }
       }
 
@@ -7309,6 +7391,11 @@ public final class Charge {
           bitField0_ |= 0x00200000;
           onChanged();
         }
+        if (!other.getMedicalOrganizationCode().isEmpty()) {
+          medicalOrganizationCode_ = other.medicalOrganizationCode_;
+          bitField0_ |= 0x00400000;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -7445,6 +7532,11 @@ public final class Charge {
                 bitField0_ |= 0x00200000;
                 break;
               } // case 178
+              case 186: {
+                medicalOrganizationCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00400000;
+                break;
+              } // case 186
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -9098,6 +9190,98 @@ public final class Charge {
         checkByteStringIsUtf8(value);
         doctor_ = value;
         bitField0_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object medicalOrganizationCode_ = "";
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string medicalOrganizationCode = 23;</code>
+       * @return The medicalOrganizationCode.
+       */
+      public java.lang.String getMedicalOrganizationCode() {
+        java.lang.Object ref = medicalOrganizationCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          medicalOrganizationCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string medicalOrganizationCode = 23;</code>
+       * @return The bytes for medicalOrganizationCode.
+       */
+      public com.google.protobuf.ByteString
+          getMedicalOrganizationCodeBytes() {
+        java.lang.Object ref = medicalOrganizationCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          medicalOrganizationCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string medicalOrganizationCode = 23;</code>
+       * @param value The medicalOrganizationCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicalOrganizationCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        medicalOrganizationCode_ = value;
+        bitField0_ |= 0x00400000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string medicalOrganizationCode = 23;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMedicalOrganizationCode() {
+        medicalOrganizationCode_ = getDefaultInstance().getMedicalOrganizationCode();
+        bitField0_ = (bitField0_ & ~0x00400000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string medicalOrganizationCode = 23;</code>
+       * @param value The bytes for medicalOrganizationCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicalOrganizationCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        medicalOrganizationCode_ = value;
+        bitField0_ |= 0x00400000;
         onChanged();
         return this;
       }
@@ -15365,7 +15549,7 @@ public final class Charge {
       "TCharge\022\014\n\004name\030\002 \001(\t\022\025\n\rdiagnosisDate\030\003" +
       " \001(\t\022\023\n\013totalAmount\030\004 \001(\001\022\030\n\020outpatientN" +
       "umber\030\005 \001(\t\022\025\n\rpaymentSource\030\006 \001(\005\022\023\n\013pa" +
-      "ymentDate\030\007 \001(\t\022\017\n\007cashier\030\010 \001(\t\"\265\003\n\007TCh" +
+      "ymentDate\030\007 \001(\t\022\017\n\007cashier\030\010 \001(\t\"\326\003\n\007TCh" +
       "arge\022\n\n\002id\030\001 \001(\003\022\017\n\007orderId\030\002 \001(\t\022\021\n\tord" +
       "erName\030\003 \001(\t\022\024\n\014retailAmount\030\004 \001(\001\022\030\n\020re" +
       "ceivableAmount\030\005 \001(\001\022\026\n\016discountAmount\030\006" +
@@ -15376,45 +15560,46 @@ public final class Charge {
       "t\030\016 \001(\001\022\021\n\tpaymentId\030\017 \001(\t\022\022\n\ncreateTime" +
       "\030\020 \001(\t\022\022\n\nupdateTime\030\021 \001(\t\022\017\n\007thirdId\030\022 " +
       "\001(\t\022\r\n\005phone\030\023 \001(\t\022\014\n\004name\030\024 \001(\t\022\026\n\016depa" +
-      "rtmentName\030\025 \001(\t\022\016\n\006doctor\030\026 \001(\t\"\317\001\n\023Que" +
-      "ryTChargeRequest\022\030\n\020outpatientNumber\030\001 \001" +
-      "(\t\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\021\n\tstart" +
-      "Time\030\004 \001(\t\022\017\n\007endTime\030\005 \001(\t\022\017\n\007pageNum\030\006" +
-      " \001(\005\022\020\n\010pageSize\030\007 \001(\005\022\014\n\004code\030\010 \001(\t\022\025\n\r" +
-      "paymentStatus\030\t \001(\005\022\025\n\rpaymentSource\030\n \001" +
-      "(\005\"9\n\021ListChargeRequest\022$\n\005items\030\001 \003(\0132\025" +
-      ".data.medical.TCharge\"M\n\022ListChargeRespo" +
-      "nse\022(\n\010pageList\030\001 \003(\0132\026.data.medical.pag" +
-      "eList\022\r\n\005count\030\002 \001(\003\"g\n\010pageList\0225\n\017outp" +
-      "atientItems\030\001 \001(\0132\034.data.medical.Outpati" +
-      "entItem\022$\n\005items\030\002 \003(\0132\025.data.medical.TC" +
-      "harge\"o\n\016OutpatientItem\022\030\n\020outpatientNum" +
-      "ber\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\026" +
-      "\n\016departmentName\030\004 \001(\t\022\016\n\006doctor\030\005 \001(\t2\353" +
-      "\006\n\rChargeService\022X\n\nGetTCharge\022\037.data.me" +
-      "dical.GetTChargeRequest\032\025.data.medical.T" +
-      "Charge\"\022\202\323\344\223\002\014\022\n/v1/charge\022[\n\rCreateTCha" +
-      "rge\022\025.data.medical.TCharge\032\034.data.medica" +
-      "l.ChargeResponse\"\025\202\323\344\223\002\017\"\n/v1/charge:\001*\022" +
-      "m\n\021CreateTChargeList\022\037.data.medical.List" +
-      "ChargeRequest\032\034.data.medical.ChargeRespo" +
-      "nse\"\031\202\323\344\223\002\023\"\016/v1/chargeList:\001*\022n\n\016Paymen" +
-      "tTCharge\022\037.data.medical.ListChargeReques" +
-      "t\032\034.data.medical.ChargeResponse\"\035\202\323\344\223\002\027\032" +
-      "\022/v1/charge/payment:\001*\022s\n\020QueryTChargeIn" +
-      "fo\022!.data.medical.QueryTChargeRequest\032 ." +
-      "data.medical.ListChargeResponse\"\032\202\323\344\223\002\024\"" +
-      "\017/v1/charge/list:\001*\022h\n\016RefundsTCharge\022\034." +
-      "data.medical.RefundsRequest\032\034.data.medic" +
-      "al.ChargeResponse\"\032\202\323\344\223\002\024\022\022/v1/charge/re" +
-      "funds\022s\n\routputTCharge\022\".data.medical.Ou" +
-      "tputTChargeRequest\032\034.data.medical.Output" +
-      "Response\" \202\323\344\223\002\032\022\030/v1/charge/outputConte" +
-      "nt\022p\n\024GetTChargeByThirdIds\022\032.data.medica" +
-      "l.thirdRequest\032\037.data.medical.ListCharge" +
-      "Request\"\033\202\323\344\223\002\025\"\020/v1/charge/third:\001*B>\n\014" +
-      "data.medicalB\006ChargeZ&gitlab.yzygs.com/p" +
-      "hysician/idl/go/datab\006proto3"
+      "rtmentName\030\025 \001(\t\022\016\n\006doctor\030\026 \001(\t\022\037\n\027medi" +
+      "calOrganizationCode\030\027 \001(\t\"\317\001\n\023QueryTChar" +
+      "geRequest\022\030\n\020outpatientNumber\030\001 \001(\t\022\014\n\004n" +
+      "ame\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\021\n\tstartTime\030\004 " +
+      "\001(\t\022\017\n\007endTime\030\005 \001(\t\022\017\n\007pageNum\030\006 \001(\005\022\020\n" +
+      "\010pageSize\030\007 \001(\005\022\014\n\004code\030\010 \001(\t\022\025\n\rpayment" +
+      "Status\030\t \001(\005\022\025\n\rpaymentSource\030\n \001(\005\"9\n\021L" +
+      "istChargeRequest\022$\n\005items\030\001 \003(\0132\025.data.m" +
+      "edical.TCharge\"M\n\022ListChargeResponse\022(\n\010" +
+      "pageList\030\001 \003(\0132\026.data.medical.pageList\022\r" +
+      "\n\005count\030\002 \001(\003\"g\n\010pageList\0225\n\017outpatientI" +
+      "tems\030\001 \001(\0132\034.data.medical.OutpatientItem" +
+      "\022$\n\005items\030\002 \003(\0132\025.data.medical.TCharge\"o" +
+      "\n\016OutpatientItem\022\030\n\020outpatientNumber\030\001 \001" +
+      "(\t\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\026\n\016depar" +
+      "tmentName\030\004 \001(\t\022\016\n\006doctor\030\005 \001(\t2\353\006\n\rChar" +
+      "geService\022X\n\nGetTCharge\022\037.data.medical.G" +
+      "etTChargeRequest\032\025.data.medical.TCharge\"" +
+      "\022\202\323\344\223\002\014\022\n/v1/charge\022[\n\rCreateTCharge\022\025.d" +
+      "ata.medical.TCharge\032\034.data.medical.Charg" +
+      "eResponse\"\025\202\323\344\223\002\017\"\n/v1/charge:\001*\022m\n\021Crea" +
+      "teTChargeList\022\037.data.medical.ListChargeR" +
+      "equest\032\034.data.medical.ChargeResponse\"\031\202\323" +
+      "\344\223\002\023\"\016/v1/chargeList:\001*\022n\n\016PaymentTCharg" +
+      "e\022\037.data.medical.ListChargeRequest\032\034.dat" +
+      "a.medical.ChargeResponse\"\035\202\323\344\223\002\027\032\022/v1/ch" +
+      "arge/payment:\001*\022s\n\020QueryTChargeInfo\022!.da" +
+      "ta.medical.QueryTChargeRequest\032 .data.me" +
+      "dical.ListChargeResponse\"\032\202\323\344\223\002\024\"\017/v1/ch" +
+      "arge/list:\001*\022h\n\016RefundsTCharge\022\034.data.me" +
+      "dical.RefundsRequest\032\034.data.medical.Char" +
+      "geResponse\"\032\202\323\344\223\002\024\022\022/v1/charge/refunds\022s" +
+      "\n\routputTCharge\022\".data.medical.OutputTCh" +
+      "argeRequest\032\034.data.medical.OutputRespons" +
+      "e\" \202\323\344\223\002\032\022\030/v1/charge/outputContent\022p\n\024G" +
+      "etTChargeByThirdIds\022\032.data.medical.third" +
+      "Request\032\037.data.medical.ListChargeRequest" +
+      "\"\033\202\323\344\223\002\025\"\020/v1/charge/third:\001*B>\n\014data.me" +
+      "dicalB\006ChargeZ&gitlab.yzygs.com/physicia" +
+      "n/idl/go/datab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -15462,7 +15647,7 @@ public final class Charge {
     internal_static_data_medical_TCharge_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TCharge_descriptor,
-        new java.lang.String[] { "Id", "OrderId", "OrderName", "RetailAmount", "ReceivableAmount", "DiscountAmount", "PaymentStatus", "PaymentSource", "PaymentDate", "OrderType", "OutpatientNumber", "Cashier", "Remark", "Discount", "PaymentId", "CreateTime", "UpdateTime", "ThirdId", "Phone", "Name", "DepartmentName", "Doctor", });
+        new java.lang.String[] { "Id", "OrderId", "OrderName", "RetailAmount", "ReceivableAmount", "DiscountAmount", "PaymentStatus", "PaymentSource", "PaymentDate", "OrderType", "OutpatientNumber", "Cashier", "Remark", "Discount", "PaymentId", "CreateTime", "UpdateTime", "ThirdId", "Phone", "Name", "DepartmentName", "Doctor", "MedicalOrganizationCode", });
     internal_static_data_medical_QueryTChargeRequest_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_data_medical_QueryTChargeRequest_fieldAccessorTable = new

@@ -547,6 +547,10 @@
         "doctor": {
           "type": "string",
           "title": "就诊医生"
+        },
+        "medicalOrganizationCode": {
+          "type": "string",
+          "title": "机构code"
         }
       }
     },

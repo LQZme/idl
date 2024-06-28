@@ -767,6 +767,8 @@ func (m *TCharge) validate(all bool) error {
 
 	// no validation rules for Doctor
 
+	// no validation rules for MedicalOrganizationCode
+
 	if len(errors) > 0 {
 		return TChargeMultiError(errors)
 	}

@@ -37414,6 +37414,10 @@
 					"title": "主键id",
 					"type": "string"
 				},
+				"medicalOrganizationCode": {
+					"title": "机构code",
+					"type": "string"
+				},
 				"name": {
 					"title": "患者名称",
 					"type": "string"
