@@ -1326,6 +1326,10 @@ func (m *AppointmentList) validate(all bool) error {
 
 	// no validation rules for ClassesName
 
+	// no validation rules for Total
+
+	// no validation rules for Usable
+
 	if len(errors) > 0 {
 		return AppointmentListMultiError(errors)
 	}

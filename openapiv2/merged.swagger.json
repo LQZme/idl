@@ -23881,6 +23881,16 @@
 				"service_item_name": {
 					"title": "服务项目名称",
 					"type": "string"
+				},
+				"total": {
+					"format": "int64",
+					"title": "总票数",
+					"type": "string"
+				},
+				"usable": {
+					"format": "int64",
+					"title": "可用总票数",
+					"type": "string"
 				}
 			},
 			"type": "object"

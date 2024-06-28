@@ -750,6 +750,16 @@
         "classes_name": {
           "type": "string",
           "title": "班次名称"
+        },
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总票数"
+        },
+        "usable": {
+          "type": "string",
+          "format": "int64",
+          "title": "可用总票数"
         }
       }
     },
