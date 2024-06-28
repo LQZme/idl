@@ -179,30 +179,60 @@ public final class PatientOuterClass {
      * 省id
      * </pre>
      *
-     * <code>int64 province_id = 14;</code>
+     * <code>string province_id = 14;</code>
      * @return The provinceId.
      */
-    long getProvinceId();
+    java.lang.String getProvinceId();
+    /**
+     * <pre>
+     * 省id
+     * </pre>
+     *
+     * <code>string province_id = 14;</code>
+     * @return The bytes for provinceId.
+     */
+    com.google.protobuf.ByteString
+        getProvinceIdBytes();
 
     /**
      * <pre>
      * 市id
      * </pre>
      *
-     * <code>int64 city_id = 15;</code>
+     * <code>string city_id = 15;</code>
      * @return The cityId.
      */
-    long getCityId();
+    java.lang.String getCityId();
+    /**
+     * <pre>
+     * 市id
+     * </pre>
+     *
+     * <code>string city_id = 15;</code>
+     * @return The bytes for cityId.
+     */
+    com.google.protobuf.ByteString
+        getCityIdBytes();
 
     /**
      * <pre>
      * 县id
      * </pre>
      *
-     * <code>int64 county_id = 16;</code>
+     * <code>string county_id = 16;</code>
      * @return The countyId.
      */
-    long getCountyId();
+    java.lang.String getCountyId();
+    /**
+     * <pre>
+     * 县id
+     * </pre>
+     *
+     * <code>string county_id = 16;</code>
+     * @return The bytes for countyId.
+     */
+    com.google.protobuf.ByteString
+        getCountyIdBytes();
 
     /**
      * <pre>
@@ -348,6 +378,9 @@ public final class PatientOuterClass {
       province_ = "";
       city_ = "";
       county_ = "";
+      provinceId_ = "";
+      cityId_ = "";
+      countyId_ = "";
       address_ = "";
       birthday_ = "";
       createTime_ = "";
@@ -732,48 +765,144 @@ public final class PatientOuterClass {
     }
 
     public static final int PROVINCE_ID_FIELD_NUMBER = 14;
-    private long provinceId_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object provinceId_ = "";
     /**
      * <pre>
      * 省id
      * </pre>
      *
-     * <code>int64 province_id = 14;</code>
+     * <code>string province_id = 14;</code>
      * @return The provinceId.
      */
     @java.lang.Override
-    public long getProvinceId() {
-      return provinceId_;
+    public java.lang.String getProvinceId() {
+      java.lang.Object ref = provinceId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        provinceId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 省id
+     * </pre>
+     *
+     * <code>string province_id = 14;</code>
+     * @return The bytes for provinceId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getProvinceIdBytes() {
+      java.lang.Object ref = provinceId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        provinceId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int CITY_ID_FIELD_NUMBER = 15;
-    private long cityId_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object cityId_ = "";
     /**
      * <pre>
      * 市id
      * </pre>
      *
-     * <code>int64 city_id = 15;</code>
+     * <code>string city_id = 15;</code>
      * @return The cityId.
      */
     @java.lang.Override
-    public long getCityId() {
-      return cityId_;
+    public java.lang.String getCityId() {
+      java.lang.Object ref = cityId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        cityId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 市id
+     * </pre>
+     *
+     * <code>string city_id = 15;</code>
+     * @return The bytes for cityId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCityIdBytes() {
+      java.lang.Object ref = cityId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        cityId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int COUNTY_ID_FIELD_NUMBER = 16;
-    private long countyId_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object countyId_ = "";
     /**
      * <pre>
      * 县id
      * </pre>
      *
-     * <code>int64 county_id = 16;</code>
+     * <code>string county_id = 16;</code>
      * @return The countyId.
      */
     @java.lang.Override
-    public long getCountyId() {
-      return countyId_;
+    public java.lang.String getCountyId() {
+      java.lang.Object ref = countyId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        countyId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 县id
+     * </pre>
+     *
+     * <code>string county_id = 16;</code>
+     * @return The bytes for countyId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCountyIdBytes() {
+      java.lang.Object ref = countyId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        countyId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int ADDRESS_FIELD_NUMBER = 8;
@@ -1108,14 +1237,14 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(county_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 13, county_);
       }
-      if (provinceId_ != 0L) {
-        output.writeInt64(14, provinceId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(provinceId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, provinceId_);
       }
-      if (cityId_ != 0L) {
-        output.writeInt64(15, cityId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cityId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 15, cityId_);
       }
-      if (countyId_ != 0L) {
-        output.writeInt64(16, countyId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(countyId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 16, countyId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 22, outpatientId_);
@@ -1173,17 +1302,14 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(county_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, county_);
       }
-      if (provinceId_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(14, provinceId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(provinceId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, provinceId_);
       }
-      if (cityId_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(15, cityId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cityId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, cityId_);
       }
-      if (countyId_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(16, countyId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(countyId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(16, countyId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(22, outpatientId_);
@@ -1227,12 +1353,12 @@ public final class PatientOuterClass {
           .equals(other.getCity())) return false;
       if (!getCounty()
           .equals(other.getCounty())) return false;
-      if (getProvinceId()
-          != other.getProvinceId()) return false;
-      if (getCityId()
-          != other.getCityId()) return false;
-      if (getCountyId()
-          != other.getCountyId()) return false;
+      if (!getProvinceId()
+          .equals(other.getProvinceId())) return false;
+      if (!getCityId()
+          .equals(other.getCityId())) return false;
+      if (!getCountyId()
+          .equals(other.getCountyId())) return false;
       if (!getAddress()
           .equals(other.getAddress())) return false;
       if (!getBirthday()
@@ -1277,14 +1403,11 @@ public final class PatientOuterClass {
       hash = (37 * hash) + COUNTY_FIELD_NUMBER;
       hash = (53 * hash) + getCounty().hashCode();
       hash = (37 * hash) + PROVINCE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getProvinceId());
+      hash = (53 * hash) + getProvinceId().hashCode();
       hash = (37 * hash) + CITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getCityId());
+      hash = (53 * hash) + getCityId().hashCode();
       hash = (37 * hash) + COUNTY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getCountyId());
+      hash = (53 * hash) + getCountyId().hashCode();
       hash = (37 * hash) + ADDRESS_FIELD_NUMBER;
       hash = (53 * hash) + getAddress().hashCode();
       hash = (37 * hash) + BIRTHDAY_FIELD_NUMBER;
@@ -1441,9 +1564,9 @@ public final class PatientOuterClass {
         province_ = "";
         city_ = "";
         county_ = "";
-        provinceId_ = 0L;
-        cityId_ = 0L;
-        countyId_ = 0L;
+        provinceId_ = "";
+        cityId_ = "";
+        countyId_ = "";
         address_ = "";
         birthday_ = "";
         createTime_ = "";
@@ -1624,14 +1747,20 @@ public final class PatientOuterClass {
           bitField0_ |= 0x00000100;
           onChanged();
         }
-        if (other.getProvinceId() != 0L) {
-          setProvinceId(other.getProvinceId());
+        if (!other.getProvinceId().isEmpty()) {
+          provinceId_ = other.provinceId_;
+          bitField0_ |= 0x00000200;
+          onChanged();
         }
-        if (other.getCityId() != 0L) {
-          setCityId(other.getCityId());
+        if (!other.getCityId().isEmpty()) {
+          cityId_ = other.cityId_;
+          bitField0_ |= 0x00000400;
+          onChanged();
         }
-        if (other.getCountyId() != 0L) {
-          setCountyId(other.getCountyId());
+        if (!other.getCountyId().isEmpty()) {
+          countyId_ = other.countyId_;
+          bitField0_ |= 0x00000800;
+          onChanged();
         }
         if (!other.getAddress().isEmpty()) {
           address_ = other.address_;
@@ -1749,21 +1878,21 @@ public final class PatientOuterClass {
                 bitField0_ |= 0x00000100;
                 break;
               } // case 106
-              case 112: {
-                provinceId_ = input.readInt64();
+              case 114: {
+                provinceId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000200;
                 break;
-              } // case 112
-              case 120: {
-                cityId_ = input.readInt64();
+              } // case 114
+              case 122: {
+                cityId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000400;
                 break;
-              } // case 120
-              case 128: {
-                countyId_ = input.readInt64();
+              } // case 122
+              case 130: {
+                countyId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000800;
                 break;
-              } // case 128
+              } // case 130
               case 178: {
                 outpatientId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00008000;
@@ -2516,30 +2645,60 @@ public final class PatientOuterClass {
         return this;
       }
 
-      private long provinceId_ ;
+      private java.lang.Object provinceId_ = "";
       /**
        * <pre>
        * 省id
        * </pre>
        *
-       * <code>int64 province_id = 14;</code>
+       * <code>string province_id = 14;</code>
        * @return The provinceId.
        */
-      @java.lang.Override
-      public long getProvinceId() {
-        return provinceId_;
+      public java.lang.String getProvinceId() {
+        java.lang.Object ref = provinceId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          provinceId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        * 省id
        * </pre>
        *
-       * <code>int64 province_id = 14;</code>
+       * <code>string province_id = 14;</code>
+       * @return The bytes for provinceId.
+       */
+      public com.google.protobuf.ByteString
+          getProvinceIdBytes() {
+        java.lang.Object ref = provinceId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          provinceId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 省id
+       * </pre>
+       *
+       * <code>string province_id = 14;</code>
        * @param value The provinceId to set.
        * @return This builder for chaining.
        */
-      public Builder setProvinceId(long value) {
-
+      public Builder setProvinceId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         provinceId_ = value;
         bitField0_ |= 0x00000200;
         onChanged();
@@ -2550,40 +2709,88 @@ public final class PatientOuterClass {
        * 省id
        * </pre>
        *
-       * <code>int64 province_id = 14;</code>
+       * <code>string province_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearProvinceId() {
+        provinceId_ = getDefaultInstance().getProvinceId();
         bitField0_ = (bitField0_ & ~0x00000200);
-        provinceId_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 省id
+       * </pre>
+       *
+       * <code>string province_id = 14;</code>
+       * @param value The bytes for provinceId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProvinceIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        provinceId_ = value;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
 
-      private long cityId_ ;
+      private java.lang.Object cityId_ = "";
       /**
        * <pre>
        * 市id
        * </pre>
        *
-       * <code>int64 city_id = 15;</code>
+       * <code>string city_id = 15;</code>
        * @return The cityId.
        */
-      @java.lang.Override
-      public long getCityId() {
-        return cityId_;
+      public java.lang.String getCityId() {
+        java.lang.Object ref = cityId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          cityId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        * 市id
        * </pre>
        *
-       * <code>int64 city_id = 15;</code>
+       * <code>string city_id = 15;</code>
+       * @return The bytes for cityId.
+       */
+      public com.google.protobuf.ByteString
+          getCityIdBytes() {
+        java.lang.Object ref = cityId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          cityId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 市id
+       * </pre>
+       *
+       * <code>string city_id = 15;</code>
        * @param value The cityId to set.
        * @return This builder for chaining.
        */
-      public Builder setCityId(long value) {
-
+      public Builder setCityId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         cityId_ = value;
         bitField0_ |= 0x00000400;
         onChanged();
@@ -2594,40 +2801,88 @@ public final class PatientOuterClass {
        * 市id
        * </pre>
        *
-       * <code>int64 city_id = 15;</code>
+       * <code>string city_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearCityId() {
+        cityId_ = getDefaultInstance().getCityId();
         bitField0_ = (bitField0_ & ~0x00000400);
-        cityId_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 市id
+       * </pre>
+       *
+       * <code>string city_id = 15;</code>
+       * @param value The bytes for cityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCityIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        cityId_ = value;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
 
-      private long countyId_ ;
+      private java.lang.Object countyId_ = "";
       /**
        * <pre>
        * 县id
        * </pre>
        *
-       * <code>int64 county_id = 16;</code>
+       * <code>string county_id = 16;</code>
        * @return The countyId.
        */
-      @java.lang.Override
-      public long getCountyId() {
-        return countyId_;
+      public java.lang.String getCountyId() {
+        java.lang.Object ref = countyId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          countyId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        * 县id
        * </pre>
        *
-       * <code>int64 county_id = 16;</code>
+       * <code>string county_id = 16;</code>
+       * @return The bytes for countyId.
+       */
+      public com.google.protobuf.ByteString
+          getCountyIdBytes() {
+        java.lang.Object ref = countyId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          countyId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 县id
+       * </pre>
+       *
+       * <code>string county_id = 16;</code>
        * @param value The countyId to set.
        * @return This builder for chaining.
        */
-      public Builder setCountyId(long value) {
-
+      public Builder setCountyId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         countyId_ = value;
         bitField0_ |= 0x00000800;
         onChanged();
@@ -2638,12 +2893,30 @@ public final class PatientOuterClass {
        * 县id
        * </pre>
        *
-       * <code>int64 county_id = 16;</code>
+       * <code>string county_id = 16;</code>
        * @return This builder for chaining.
        */
       public Builder clearCountyId() {
+        countyId_ = getDefaultInstance().getCountyId();
         bitField0_ = (bitField0_ & ~0x00000800);
-        countyId_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 县id
+       * </pre>
+       *
+       * <code>string county_id = 16;</code>
+       * @param value The bytes for countyId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCountyIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        countyId_ = value;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -17746,30 +18019,60 @@ public final class PatientOuterClass {
      * 省id
      * </pre>
      *
-     * <code>int64 province_id = 14;</code>
+     * <code>string province_id = 14;</code>
      * @return The provinceId.
      */
-    long getProvinceId();
+    java.lang.String getProvinceId();
+    /**
+     * <pre>
+     * 省id
+     * </pre>
+     *
+     * <code>string province_id = 14;</code>
+     * @return The bytes for provinceId.
+     */
+    com.google.protobuf.ByteString
+        getProvinceIdBytes();
 
     /**
      * <pre>
      * 市id
      * </pre>
      *
-     * <code>int64 city_id = 15;</code>
+     * <code>string city_id = 15;</code>
      * @return The cityId.
      */
-    long getCityId();
+    java.lang.String getCityId();
+    /**
+     * <pre>
+     * 市id
+     * </pre>
+     *
+     * <code>string city_id = 15;</code>
+     * @return The bytes for cityId.
+     */
+    com.google.protobuf.ByteString
+        getCityIdBytes();
 
     /**
      * <pre>
      * 县id
      * </pre>
      *
-     * <code>int64 county_id = 16;</code>
+     * <code>string county_id = 16;</code>
      * @return The countyId.
      */
-    long getCountyId();
+    java.lang.String getCountyId();
+    /**
+     * <pre>
+     * 县id
+     * </pre>
+     *
+     * <code>string county_id = 16;</code>
+     * @return The bytes for countyId.
+     */
+    com.google.protobuf.ByteString
+        getCountyIdBytes();
 
     /**
      * <pre>
@@ -17941,6 +18244,9 @@ public final class PatientOuterClass {
       province_ = "";
       city_ = "";
       county_ = "";
+      provinceId_ = "";
+      cityId_ = "";
+      countyId_ = "";
       address_ = "";
       birthday_ = "";
       createTime_ = "";
@@ -18315,48 +18621,144 @@ public final class PatientOuterClass {
     }
 
     public static final int PROVINCE_ID_FIELD_NUMBER = 14;
-    private long provinceId_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object provinceId_ = "";
     /**
      * <pre>
      * 省id
      * </pre>
      *
-     * <code>int64 province_id = 14;</code>
+     * <code>string province_id = 14;</code>
      * @return The provinceId.
      */
     @java.lang.Override
-    public long getProvinceId() {
-      return provinceId_;
+    public java.lang.String getProvinceId() {
+      java.lang.Object ref = provinceId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        provinceId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 省id
+     * </pre>
+     *
+     * <code>string province_id = 14;</code>
+     * @return The bytes for provinceId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getProvinceIdBytes() {
+      java.lang.Object ref = provinceId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        provinceId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int CITY_ID_FIELD_NUMBER = 15;
-    private long cityId_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object cityId_ = "";
     /**
      * <pre>
      * 市id
      * </pre>
      *
-     * <code>int64 city_id = 15;</code>
+     * <code>string city_id = 15;</code>
      * @return The cityId.
      */
     @java.lang.Override
-    public long getCityId() {
-      return cityId_;
+    public java.lang.String getCityId() {
+      java.lang.Object ref = cityId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        cityId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 市id
+     * </pre>
+     *
+     * <code>string city_id = 15;</code>
+     * @return The bytes for cityId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCityIdBytes() {
+      java.lang.Object ref = cityId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        cityId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int COUNTY_ID_FIELD_NUMBER = 16;
-    private long countyId_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object countyId_ = "";
     /**
      * <pre>
      * 县id
      * </pre>
      *
-     * <code>int64 county_id = 16;</code>
+     * <code>string county_id = 16;</code>
      * @return The countyId.
      */
     @java.lang.Override
-    public long getCountyId() {
-      return countyId_;
+    public java.lang.String getCountyId() {
+      java.lang.Object ref = countyId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        countyId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 县id
+     * </pre>
+     *
+     * <code>string county_id = 16;</code>
+     * @return The bytes for countyId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCountyIdBytes() {
+      java.lang.Object ref = countyId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        countyId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int ADDRESS_FIELD_NUMBER = 8;
@@ -18753,14 +19155,14 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(county_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 13, county_);
       }
-      if (provinceId_ != 0L) {
-        output.writeInt64(14, provinceId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(provinceId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, provinceId_);
       }
-      if (cityId_ != 0L) {
-        output.writeInt64(15, cityId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cityId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 15, cityId_);
       }
-      if (countyId_ != 0L) {
-        output.writeInt64(16, countyId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(countyId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 16, countyId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 22, outpatientId_);
@@ -18821,17 +19223,14 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(county_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, county_);
       }
-      if (provinceId_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(14, provinceId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(provinceId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, provinceId_);
       }
-      if (cityId_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(15, cityId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cityId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, cityId_);
       }
-      if (countyId_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(16, countyId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(countyId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(16, countyId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(22, outpatientId_);
@@ -18876,12 +19275,12 @@ public final class PatientOuterClass {
           .equals(other.getCity())) return false;
       if (!getCounty()
           .equals(other.getCounty())) return false;
-      if (getProvinceId()
-          != other.getProvinceId()) return false;
-      if (getCityId()
-          != other.getCityId()) return false;
-      if (getCountyId()
-          != other.getCountyId()) return false;
+      if (!getProvinceId()
+          .equals(other.getProvinceId())) return false;
+      if (!getCityId()
+          .equals(other.getCityId())) return false;
+      if (!getCountyId()
+          .equals(other.getCountyId())) return false;
       if (!getAddress()
           .equals(other.getAddress())) return false;
       if (!getBirthday()
@@ -18927,14 +19326,11 @@ public final class PatientOuterClass {
       hash = (37 * hash) + COUNTY_FIELD_NUMBER;
       hash = (53 * hash) + getCounty().hashCode();
       hash = (37 * hash) + PROVINCE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getProvinceId());
+      hash = (53 * hash) + getProvinceId().hashCode();
       hash = (37 * hash) + CITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getCityId());
+      hash = (53 * hash) + getCityId().hashCode();
       hash = (37 * hash) + COUNTY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getCountyId());
+      hash = (53 * hash) + getCountyId().hashCode();
       hash = (37 * hash) + ADDRESS_FIELD_NUMBER;
       hash = (53 * hash) + getAddress().hashCode();
       hash = (37 * hash) + BIRTHDAY_FIELD_NUMBER;
@@ -19091,9 +19487,9 @@ public final class PatientOuterClass {
         province_ = "";
         city_ = "";
         county_ = "";
-        provinceId_ = 0L;
-        cityId_ = 0L;
-        countyId_ = 0L;
+        provinceId_ = "";
+        cityId_ = "";
+        countyId_ = "";
         address_ = "";
         birthday_ = "";
         createTime_ = "";
@@ -19276,14 +19672,20 @@ public final class PatientOuterClass {
           bitField0_ |= 0x00000080;
           onChanged();
         }
-        if (other.getProvinceId() != 0L) {
-          setProvinceId(other.getProvinceId());
+        if (!other.getProvinceId().isEmpty()) {
+          provinceId_ = other.provinceId_;
+          bitField0_ |= 0x00000100;
+          onChanged();
         }
-        if (other.getCityId() != 0L) {
-          setCityId(other.getCityId());
+        if (!other.getCityId().isEmpty()) {
+          cityId_ = other.cityId_;
+          bitField0_ |= 0x00000200;
+          onChanged();
         }
-        if (other.getCountyId() != 0L) {
-          setCountyId(other.getCountyId());
+        if (!other.getCountyId().isEmpty()) {
+          countyId_ = other.countyId_;
+          bitField0_ |= 0x00000400;
+          onChanged();
         }
         if (!other.getAddress().isEmpty()) {
           address_ = other.address_;
@@ -19409,21 +19811,21 @@ public final class PatientOuterClass {
                 bitField0_ |= 0x00000080;
                 break;
               } // case 106
-              case 112: {
-                provinceId_ = input.readInt64();
+              case 114: {
+                provinceId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 112
-              case 120: {
-                cityId_ = input.readInt64();
+              } // case 114
+              case 122: {
+                cityId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000200;
                 break;
-              } // case 120
-              case 128: {
-                countyId_ = input.readInt64();
+              } // case 122
+              case 130: {
+                countyId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000400;
                 break;
-              } // case 128
+              } // case 130
               case 178: {
                 outpatientId_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00004000;
@@ -20149,30 +20551,60 @@ public final class PatientOuterClass {
         return this;
       }
 
-      private long provinceId_ ;
+      private java.lang.Object provinceId_ = "";
       /**
        * <pre>
        * 省id
        * </pre>
        *
-       * <code>int64 province_id = 14;</code>
+       * <code>string province_id = 14;</code>
        * @return The provinceId.
        */
-      @java.lang.Override
-      public long getProvinceId() {
-        return provinceId_;
+      public java.lang.String getProvinceId() {
+        java.lang.Object ref = provinceId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          provinceId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        * 省id
        * </pre>
        *
-       * <code>int64 province_id = 14;</code>
+       * <code>string province_id = 14;</code>
+       * @return The bytes for provinceId.
+       */
+      public com.google.protobuf.ByteString
+          getProvinceIdBytes() {
+        java.lang.Object ref = provinceId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          provinceId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 省id
+       * </pre>
+       *
+       * <code>string province_id = 14;</code>
        * @param value The provinceId to set.
        * @return This builder for chaining.
        */
-      public Builder setProvinceId(long value) {
-
+      public Builder setProvinceId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         provinceId_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
@@ -20183,40 +20615,88 @@ public final class PatientOuterClass {
        * 省id
        * </pre>
        *
-       * <code>int64 province_id = 14;</code>
+       * <code>string province_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearProvinceId() {
+        provinceId_ = getDefaultInstance().getProvinceId();
         bitField0_ = (bitField0_ & ~0x00000100);
-        provinceId_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 省id
+       * </pre>
+       *
+       * <code>string province_id = 14;</code>
+       * @param value The bytes for provinceId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProvinceIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        provinceId_ = value;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
 
-      private long cityId_ ;
+      private java.lang.Object cityId_ = "";
       /**
        * <pre>
        * 市id
        * </pre>
        *
-       * <code>int64 city_id = 15;</code>
+       * <code>string city_id = 15;</code>
        * @return The cityId.
        */
-      @java.lang.Override
-      public long getCityId() {
-        return cityId_;
+      public java.lang.String getCityId() {
+        java.lang.Object ref = cityId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          cityId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        * 市id
        * </pre>
        *
-       * <code>int64 city_id = 15;</code>
+       * <code>string city_id = 15;</code>
+       * @return The bytes for cityId.
+       */
+      public com.google.protobuf.ByteString
+          getCityIdBytes() {
+        java.lang.Object ref = cityId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          cityId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 市id
+       * </pre>
+       *
+       * <code>string city_id = 15;</code>
        * @param value The cityId to set.
        * @return This builder for chaining.
        */
-      public Builder setCityId(long value) {
-
+      public Builder setCityId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         cityId_ = value;
         bitField0_ |= 0x00000200;
         onChanged();
@@ -20227,40 +20707,88 @@ public final class PatientOuterClass {
        * 市id
        * </pre>
        *
-       * <code>int64 city_id = 15;</code>
+       * <code>string city_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearCityId() {
+        cityId_ = getDefaultInstance().getCityId();
         bitField0_ = (bitField0_ & ~0x00000200);
-        cityId_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 市id
+       * </pre>
+       *
+       * <code>string city_id = 15;</code>
+       * @param value The bytes for cityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCityIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        cityId_ = value;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
 
-      private long countyId_ ;
+      private java.lang.Object countyId_ = "";
       /**
        * <pre>
        * 县id
        * </pre>
        *
-       * <code>int64 county_id = 16;</code>
+       * <code>string county_id = 16;</code>
        * @return The countyId.
        */
-      @java.lang.Override
-      public long getCountyId() {
-        return countyId_;
+      public java.lang.String getCountyId() {
+        java.lang.Object ref = countyId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          countyId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        * 县id
        * </pre>
        *
-       * <code>int64 county_id = 16;</code>
+       * <code>string county_id = 16;</code>
+       * @return The bytes for countyId.
+       */
+      public com.google.protobuf.ByteString
+          getCountyIdBytes() {
+        java.lang.Object ref = countyId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          countyId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 县id
+       * </pre>
+       *
+       * <code>string county_id = 16;</code>
        * @param value The countyId to set.
        * @return This builder for chaining.
        */
-      public Builder setCountyId(long value) {
-
+      public Builder setCountyId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         countyId_ = value;
         bitField0_ |= 0x00000400;
         onChanged();
@@ -20271,12 +20799,30 @@ public final class PatientOuterClass {
        * 县id
        * </pre>
        *
-       * <code>int64 county_id = 16;</code>
+       * <code>string county_id = 16;</code>
        * @return This builder for chaining.
        */
       public Builder clearCountyId() {
+        countyId_ = getDefaultInstance().getCountyId();
         bitField0_ = (bitField0_ & ~0x00000400);
-        countyId_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 县id
+       * </pre>
+       *
+       * <code>string county_id = 16;</code>
+       * @param value The bytes for countyId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCountyIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        countyId_ = value;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -22349,60 +22895,120 @@ public final class PatientOuterClass {
      *省(自治区,直辖市) id
      * </pre>
      *
-     * <code>int64 province_id = 37;</code>
+     * <code>string province_id = 37;</code>
      * @return The provinceId.
      */
-    long getProvinceId();
+    java.lang.String getProvinceId();
+    /**
+     * <pre>
+     *省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string province_id = 37;</code>
+     * @return The bytes for provinceId.
+     */
+    com.google.protobuf.ByteString
+        getProvinceIdBytes();
 
     /**
      * <pre>
      *市(地区,州) id
      * </pre>
      *
-     * <code>int64 city_id = 38;</code>
+     * <code>string city_id = 38;</code>
      * @return The cityId.
      */
-    long getCityId();
+    java.lang.String getCityId();
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string city_id = 38;</code>
+     * @return The bytes for cityId.
+     */
+    com.google.protobuf.ByteString
+        getCityIdBytes();
 
     /**
      * <pre>
      *县(区) id
      * </pre>
      *
-     * <code>int64 county_id = 39;</code>
+     * <code>string county_id = 39;</code>
      * @return The countyId.
      */
-    long getCountyId();
+    java.lang.String getCountyId();
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string county_id = 39;</code>
+     * @return The bytes for countyId.
+     */
+    com.google.protobuf.ByteString
+        getCountyIdBytes();
 
     /**
      * <pre>
      *省(自治区,直辖市) id
      * </pre>
      *
-     * <code>int64 domicile_province_id = 40;</code>
+     * <code>string domicile_province_id = 40;</code>
      * @return The domicileProvinceId.
      */
-    long getDomicileProvinceId();
+    java.lang.String getDomicileProvinceId();
+    /**
+     * <pre>
+     *省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string domicile_province_id = 40;</code>
+     * @return The bytes for domicileProvinceId.
+     */
+    com.google.protobuf.ByteString
+        getDomicileProvinceIdBytes();
 
     /**
      * <pre>
      *市(地区,州) id
      * </pre>
      *
-     * <code>int64 domicile_city_id = 41;</code>
+     * <code>string domicile_city_id = 41;</code>
      * @return The domicileCityId.
      */
-    long getDomicileCityId();
+    java.lang.String getDomicileCityId();
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string domicile_city_id = 41;</code>
+     * @return The bytes for domicileCityId.
+     */
+    com.google.protobuf.ByteString
+        getDomicileCityIdBytes();
 
     /**
      * <pre>
      *县(区) id
      * </pre>
      *
-     * <code>int64 domicile_county_id = 42;</code>
+     * <code>string domicile_county_id = 42;</code>
      * @return The domicileCountyId.
      */
-    long getDomicileCountyId();
+    java.lang.String getDomicileCountyId();
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string domicile_county_id = 42;</code>
+     * @return The bytes for domicileCountyId.
+     */
+    com.google.protobuf.ByteString
+        getDomicileCountyIdBytes();
 
     /**
      * <pre>
@@ -22473,6 +23079,12 @@ public final class PatientOuterClass {
       domicileProvince_ = "";
       domicileCity_ = "";
       domicileCounty_ = "";
+      provinceId_ = "";
+      cityId_ = "";
+      countyId_ = "";
+      domicileProvinceId_ = "";
+      domicileCityId_ = "";
+      domicileCountyId_ = "";
       patientId_ = "";
     }
 
@@ -24189,93 +24801,285 @@ public final class PatientOuterClass {
     }
 
     public static final int PROVINCE_ID_FIELD_NUMBER = 37;
-    private long provinceId_ = 0L;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object provinceId_ = "";
     /**
      * <pre>
      *省(自治区,直辖市) id
      * </pre>
      *
-     * <code>int64 province_id = 37;</code>
+     * <code>string province_id = 37;</code>
      * @return The provinceId.
      */
     @java.lang.Override
-    public long getProvinceId() {
-      return provinceId_;
+    public java.lang.String getProvinceId() {
+      java.lang.Object ref = provinceId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        provinceId_ = s;
+        return s;
+      }
     }
-
-    public static final int CITY_ID_FIELD_NUMBER = 38;
-    private long cityId_ = 0L;
-    /**
-     * <pre>
-     *市(地区,州) id
-     * </pre>
-     *
-     * <code>int64 city_id = 38;</code>
-     * @return The cityId.
-     */
-    @java.lang.Override
-    public long getCityId() {
-      return cityId_;
-    }
-
-    public static final int COUNTY_ID_FIELD_NUMBER = 39;
-    private long countyId_ = 0L;
-    /**
-     * <pre>
-     *县(区) id
-     * </pre>
-     *
-     * <code>int64 county_id = 39;</code>
-     * @return The countyId.
-     */
-    @java.lang.Override
-    public long getCountyId() {
-      return countyId_;
-    }
-
-    public static final int DOMICILE_PROVINCE_ID_FIELD_NUMBER = 40;
-    private long domicileProvinceId_ = 0L;
     /**
      * <pre>
      *省(自治区,直辖市) id
      * </pre>
      *
-     * <code>int64 domicile_province_id = 40;</code>
-     * @return The domicileProvinceId.
+     * <code>string province_id = 37;</code>
+     * @return The bytes for provinceId.
      */
     @java.lang.Override
-    public long getDomicileProvinceId() {
-      return domicileProvinceId_;
+    public com.google.protobuf.ByteString
+        getProvinceIdBytes() {
+      java.lang.Object ref = provinceId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        provinceId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
-    public static final int DOMICILE_CITY_ID_FIELD_NUMBER = 41;
-    private long domicileCityId_ = 0L;
+    public static final int CITY_ID_FIELD_NUMBER = 38;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object cityId_ = "";
     /**
      * <pre>
      *市(地区,州) id
      * </pre>
      *
-     * <code>int64 domicile_city_id = 41;</code>
-     * @return The domicileCityId.
+     * <code>string city_id = 38;</code>
+     * @return The cityId.
      */
     @java.lang.Override
-    public long getDomicileCityId() {
-      return domicileCityId_;
+    public java.lang.String getCityId() {
+      java.lang.Object ref = cityId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        cityId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string city_id = 38;</code>
+     * @return The bytes for cityId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCityIdBytes() {
+      java.lang.Object ref = cityId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        cityId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
-    public static final int DOMICILE_COUNTY_ID_FIELD_NUMBER = 42;
-    private long domicileCountyId_ = 0L;
+    public static final int COUNTY_ID_FIELD_NUMBER = 39;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object countyId_ = "";
     /**
      * <pre>
      *县(区) id
      * </pre>
      *
-     * <code>int64 domicile_county_id = 42;</code>
+     * <code>string county_id = 39;</code>
+     * @return The countyId.
+     */
+    @java.lang.Override
+    public java.lang.String getCountyId() {
+      java.lang.Object ref = countyId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        countyId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string county_id = 39;</code>
+     * @return The bytes for countyId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCountyIdBytes() {
+      java.lang.Object ref = countyId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        countyId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILE_PROVINCE_ID_FIELD_NUMBER = 40;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileProvinceId_ = "";
+    /**
+     * <pre>
+     *省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string domicile_province_id = 40;</code>
+     * @return The domicileProvinceId.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileProvinceId() {
+      java.lang.Object ref = domicileProvinceId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileProvinceId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *省(自治区,直辖市) id
+     * </pre>
+     *
+     * <code>string domicile_province_id = 40;</code>
+     * @return The bytes for domicileProvinceId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileProvinceIdBytes() {
+      java.lang.Object ref = domicileProvinceId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileProvinceId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILE_CITY_ID_FIELD_NUMBER = 41;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileCityId_ = "";
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string domicile_city_id = 41;</code>
+     * @return The domicileCityId.
+     */
+    @java.lang.Override
+    public java.lang.String getDomicileCityId() {
+      java.lang.Object ref = domicileCityId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileCityId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *市(地区,州) id
+     * </pre>
+     *
+     * <code>string domicile_city_id = 41;</code>
+     * @return The bytes for domicileCityId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileCityIdBytes() {
+      java.lang.Object ref = domicileCityId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileCityId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOMICILE_COUNTY_ID_FIELD_NUMBER = 42;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object domicileCountyId_ = "";
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string domicile_county_id = 42;</code>
      * @return The domicileCountyId.
      */
     @java.lang.Override
-    public long getDomicileCountyId() {
-      return domicileCountyId_;
+    public java.lang.String getDomicileCountyId() {
+      java.lang.Object ref = domicileCountyId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        domicileCountyId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *县(区) id
+     * </pre>
+     *
+     * <code>string domicile_county_id = 42;</code>
+     * @return The bytes for domicileCountyId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDomicileCountyIdBytes() {
+      java.lang.Object ref = domicileCountyId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        domicileCountyId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int PATIENT_ID_FIELD_NUMBER = 43;
@@ -24447,23 +25251,23 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCounty_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 36, domicileCounty_);
       }
-      if (provinceId_ != 0L) {
-        output.writeInt64(37, provinceId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(provinceId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 37, provinceId_);
       }
-      if (cityId_ != 0L) {
-        output.writeInt64(38, cityId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cityId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 38, cityId_);
       }
-      if (countyId_ != 0L) {
-        output.writeInt64(39, countyId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(countyId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 39, countyId_);
       }
-      if (domicileProvinceId_ != 0L) {
-        output.writeInt64(40, domicileProvinceId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileProvinceId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 40, domicileProvinceId_);
       }
-      if (domicileCityId_ != 0L) {
-        output.writeInt64(41, domicileCityId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCityId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 41, domicileCityId_);
       }
-      if (domicileCountyId_ != 0L) {
-        output.writeInt64(42, domicileCountyId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCountyId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 42, domicileCountyId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 43, patientId_);
@@ -24585,29 +25389,23 @@ public final class PatientOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCounty_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(36, domicileCounty_);
       }
-      if (provinceId_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(37, provinceId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(provinceId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(37, provinceId_);
       }
-      if (cityId_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(38, cityId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(cityId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(38, cityId_);
       }
-      if (countyId_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(39, countyId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(countyId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(39, countyId_);
       }
-      if (domicileProvinceId_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(40, domicileProvinceId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileProvinceId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(40, domicileProvinceId_);
       }
-      if (domicileCityId_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(41, domicileCityId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCityId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(41, domicileCityId_);
       }
-      if (domicileCountyId_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(42, domicileCountyId_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(domicileCountyId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(42, domicileCountyId_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(43, patientId_);
@@ -24699,18 +25497,18 @@ public final class PatientOuterClass {
           .equals(other.getDomicileCity())) return false;
       if (!getDomicileCounty()
           .equals(other.getDomicileCounty())) return false;
-      if (getProvinceId()
-          != other.getProvinceId()) return false;
-      if (getCityId()
-          != other.getCityId()) return false;
-      if (getCountyId()
-          != other.getCountyId()) return false;
-      if (getDomicileProvinceId()
-          != other.getDomicileProvinceId()) return false;
-      if (getDomicileCityId()
-          != other.getDomicileCityId()) return false;
-      if (getDomicileCountyId()
-          != other.getDomicileCountyId()) return false;
+      if (!getProvinceId()
+          .equals(other.getProvinceId())) return false;
+      if (!getCityId()
+          .equals(other.getCityId())) return false;
+      if (!getCountyId()
+          .equals(other.getCountyId())) return false;
+      if (!getDomicileProvinceId()
+          .equals(other.getDomicileProvinceId())) return false;
+      if (!getDomicileCityId()
+          .equals(other.getDomicileCityId())) return false;
+      if (!getDomicileCountyId()
+          .equals(other.getDomicileCountyId())) return false;
       if (!getPatientId()
           .equals(other.getPatientId())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -24797,23 +25595,17 @@ public final class PatientOuterClass {
       hash = (37 * hash) + DOMICILE_COUNTY_FIELD_NUMBER;
       hash = (53 * hash) + getDomicileCounty().hashCode();
       hash = (37 * hash) + PROVINCE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getProvinceId());
+      hash = (53 * hash) + getProvinceId().hashCode();
       hash = (37 * hash) + CITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getCityId());
+      hash = (53 * hash) + getCityId().hashCode();
       hash = (37 * hash) + COUNTY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getCountyId());
+      hash = (53 * hash) + getCountyId().hashCode();
       hash = (37 * hash) + DOMICILE_PROVINCE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getDomicileProvinceId());
+      hash = (53 * hash) + getDomicileProvinceId().hashCode();
       hash = (37 * hash) + DOMICILE_CITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getDomicileCityId());
+      hash = (53 * hash) + getDomicileCityId().hashCode();
       hash = (37 * hash) + DOMICILE_COUNTY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getDomicileCountyId());
+      hash = (53 * hash) + getDomicileCountyId().hashCode();
       hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getPatientId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -24984,12 +25776,12 @@ public final class PatientOuterClass {
         domicileProvince_ = "";
         domicileCity_ = "";
         domicileCounty_ = "";
-        provinceId_ = 0L;
-        cityId_ = 0L;
-        countyId_ = 0L;
-        domicileProvinceId_ = 0L;
-        domicileCityId_ = 0L;
-        domicileCountyId_ = 0L;
+        provinceId_ = "";
+        cityId_ = "";
+        countyId_ = "";
+        domicileProvinceId_ = "";
+        domicileCityId_ = "";
+        domicileCountyId_ = "";
         patientId_ = "";
         return this;
       }
@@ -25384,23 +26176,35 @@ public final class PatientOuterClass {
           bitField1_ |= 0x00000008;
           onChanged();
         }
-        if (other.getProvinceId() != 0L) {
-          setProvinceId(other.getProvinceId());
+        if (!other.getProvinceId().isEmpty()) {
+          provinceId_ = other.provinceId_;
+          bitField1_ |= 0x00000010;
+          onChanged();
         }
-        if (other.getCityId() != 0L) {
-          setCityId(other.getCityId());
+        if (!other.getCityId().isEmpty()) {
+          cityId_ = other.cityId_;
+          bitField1_ |= 0x00000020;
+          onChanged();
         }
-        if (other.getCountyId() != 0L) {
-          setCountyId(other.getCountyId());
+        if (!other.getCountyId().isEmpty()) {
+          countyId_ = other.countyId_;
+          bitField1_ |= 0x00000040;
+          onChanged();
         }
-        if (other.getDomicileProvinceId() != 0L) {
-          setDomicileProvinceId(other.getDomicileProvinceId());
+        if (!other.getDomicileProvinceId().isEmpty()) {
+          domicileProvinceId_ = other.domicileProvinceId_;
+          bitField1_ |= 0x00000080;
+          onChanged();
         }
-        if (other.getDomicileCityId() != 0L) {
-          setDomicileCityId(other.getDomicileCityId());
+        if (!other.getDomicileCityId().isEmpty()) {
+          domicileCityId_ = other.domicileCityId_;
+          bitField1_ |= 0x00000100;
+          onChanged();
         }
-        if (other.getDomicileCountyId() != 0L) {
-          setDomicileCountyId(other.getDomicileCountyId());
+        if (!other.getDomicileCountyId().isEmpty()) {
+          domicileCountyId_ = other.domicileCountyId_;
+          bitField1_ |= 0x00000200;
+          onChanged();
         }
         if (!other.getPatientId().isEmpty()) {
           patientId_ = other.patientId_;
@@ -25613,36 +26417,36 @@ public final class PatientOuterClass {
                 bitField1_ |= 0x00000008;
                 break;
               } // case 290
-              case 296: {
-                provinceId_ = input.readInt64();
+              case 298: {
+                provinceId_ = input.readStringRequireUtf8();
                 bitField1_ |= 0x00000010;
                 break;
-              } // case 296
-              case 304: {
-                cityId_ = input.readInt64();
+              } // case 298
+              case 306: {
+                cityId_ = input.readStringRequireUtf8();
                 bitField1_ |= 0x00000020;
                 break;
-              } // case 304
-              case 312: {
-                countyId_ = input.readInt64();
+              } // case 306
+              case 314: {
+                countyId_ = input.readStringRequireUtf8();
                 bitField1_ |= 0x00000040;
                 break;
-              } // case 312
-              case 320: {
-                domicileProvinceId_ = input.readInt64();
+              } // case 314
+              case 322: {
+                domicileProvinceId_ = input.readStringRequireUtf8();
                 bitField1_ |= 0x00000080;
                 break;
-              } // case 320
-              case 328: {
-                domicileCityId_ = input.readInt64();
+              } // case 322
+              case 330: {
+                domicileCityId_ = input.readStringRequireUtf8();
                 bitField1_ |= 0x00000100;
                 break;
-              } // case 328
-              case 336: {
-                domicileCountyId_ = input.readInt64();
+              } // case 330
+              case 338: {
+                domicileCountyId_ = input.readStringRequireUtf8();
                 bitField1_ |= 0x00000200;
                 break;
-              } // case 336
+              } // case 338
               case 346: {
                 patientId_ = input.readStringRequireUtf8();
                 bitField1_ |= 0x00000400;
@@ -28978,30 +29782,60 @@ public final class PatientOuterClass {
         return this;
       }
 
-      private long provinceId_ ;
+      private java.lang.Object provinceId_ = "";
       /**
        * <pre>
        *省(自治区,直辖市) id
        * </pre>
        *
-       * <code>int64 province_id = 37;</code>
+       * <code>string province_id = 37;</code>
        * @return The provinceId.
        */
-      @java.lang.Override
-      public long getProvinceId() {
-        return provinceId_;
+      public java.lang.String getProvinceId() {
+        java.lang.Object ref = provinceId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          provinceId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        *省(自治区,直辖市) id
        * </pre>
        *
-       * <code>int64 province_id = 37;</code>
+       * <code>string province_id = 37;</code>
+       * @return The bytes for provinceId.
+       */
+      public com.google.protobuf.ByteString
+          getProvinceIdBytes() {
+        java.lang.Object ref = provinceId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          provinceId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string province_id = 37;</code>
        * @param value The provinceId to set.
        * @return This builder for chaining.
        */
-      public Builder setProvinceId(long value) {
-
+      public Builder setProvinceId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         provinceId_ = value;
         bitField1_ |= 0x00000010;
         onChanged();
@@ -29012,40 +29846,88 @@ public final class PatientOuterClass {
        *省(自治区,直辖市) id
        * </pre>
        *
-       * <code>int64 province_id = 37;</code>
+       * <code>string province_id = 37;</code>
        * @return This builder for chaining.
        */
       public Builder clearProvinceId() {
+        provinceId_ = getDefaultInstance().getProvinceId();
         bitField1_ = (bitField1_ & ~0x00000010);
-        provinceId_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string province_id = 37;</code>
+       * @param value The bytes for provinceId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProvinceIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        provinceId_ = value;
+        bitField1_ |= 0x00000010;
         onChanged();
         return this;
       }
 
-      private long cityId_ ;
+      private java.lang.Object cityId_ = "";
       /**
        * <pre>
        *市(地区,州) id
        * </pre>
        *
-       * <code>int64 city_id = 38;</code>
+       * <code>string city_id = 38;</code>
        * @return The cityId.
        */
-      @java.lang.Override
-      public long getCityId() {
-        return cityId_;
+      public java.lang.String getCityId() {
+        java.lang.Object ref = cityId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          cityId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        *市(地区,州) id
        * </pre>
        *
-       * <code>int64 city_id = 38;</code>
+       * <code>string city_id = 38;</code>
+       * @return The bytes for cityId.
+       */
+      public com.google.protobuf.ByteString
+          getCityIdBytes() {
+        java.lang.Object ref = cityId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          cityId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string city_id = 38;</code>
        * @param value The cityId to set.
        * @return This builder for chaining.
        */
-      public Builder setCityId(long value) {
-
+      public Builder setCityId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         cityId_ = value;
         bitField1_ |= 0x00000020;
         onChanged();
@@ -29056,40 +29938,88 @@ public final class PatientOuterClass {
        *市(地区,州) id
        * </pre>
        *
-       * <code>int64 city_id = 38;</code>
+       * <code>string city_id = 38;</code>
        * @return This builder for chaining.
        */
       public Builder clearCityId() {
+        cityId_ = getDefaultInstance().getCityId();
         bitField1_ = (bitField1_ & ~0x00000020);
-        cityId_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string city_id = 38;</code>
+       * @param value The bytes for cityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCityIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        cityId_ = value;
+        bitField1_ |= 0x00000020;
         onChanged();
         return this;
       }
 
-      private long countyId_ ;
+      private java.lang.Object countyId_ = "";
       /**
        * <pre>
        *县(区) id
        * </pre>
        *
-       * <code>int64 county_id = 39;</code>
+       * <code>string county_id = 39;</code>
        * @return The countyId.
        */
-      @java.lang.Override
-      public long getCountyId() {
-        return countyId_;
+      public java.lang.String getCountyId() {
+        java.lang.Object ref = countyId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          countyId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        *县(区) id
        * </pre>
        *
-       * <code>int64 county_id = 39;</code>
+       * <code>string county_id = 39;</code>
+       * @return The bytes for countyId.
+       */
+      public com.google.protobuf.ByteString
+          getCountyIdBytes() {
+        java.lang.Object ref = countyId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          countyId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string county_id = 39;</code>
        * @param value The countyId to set.
        * @return This builder for chaining.
        */
-      public Builder setCountyId(long value) {
-
+      public Builder setCountyId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         countyId_ = value;
         bitField1_ |= 0x00000040;
         onChanged();
@@ -29100,40 +30030,88 @@ public final class PatientOuterClass {
        *县(区) id
        * </pre>
        *
-       * <code>int64 county_id = 39;</code>
+       * <code>string county_id = 39;</code>
        * @return This builder for chaining.
        */
       public Builder clearCountyId() {
+        countyId_ = getDefaultInstance().getCountyId();
         bitField1_ = (bitField1_ & ~0x00000040);
-        countyId_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string county_id = 39;</code>
+       * @param value The bytes for countyId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCountyIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        countyId_ = value;
+        bitField1_ |= 0x00000040;
         onChanged();
         return this;
       }
 
-      private long domicileProvinceId_ ;
+      private java.lang.Object domicileProvinceId_ = "";
       /**
        * <pre>
        *省(自治区,直辖市) id
        * </pre>
        *
-       * <code>int64 domicile_province_id = 40;</code>
+       * <code>string domicile_province_id = 40;</code>
        * @return The domicileProvinceId.
        */
-      @java.lang.Override
-      public long getDomicileProvinceId() {
-        return domicileProvinceId_;
+      public java.lang.String getDomicileProvinceId() {
+        java.lang.Object ref = domicileProvinceId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileProvinceId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        *省(自治区,直辖市) id
        * </pre>
        *
-       * <code>int64 domicile_province_id = 40;</code>
+       * <code>string domicile_province_id = 40;</code>
+       * @return The bytes for domicileProvinceId.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileProvinceIdBytes() {
+        java.lang.Object ref = domicileProvinceId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileProvinceId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string domicile_province_id = 40;</code>
        * @param value The domicileProvinceId to set.
        * @return This builder for chaining.
        */
-      public Builder setDomicileProvinceId(long value) {
-
+      public Builder setDomicileProvinceId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         domicileProvinceId_ = value;
         bitField1_ |= 0x00000080;
         onChanged();
@@ -29144,40 +30122,88 @@ public final class PatientOuterClass {
        *省(自治区,直辖市) id
        * </pre>
        *
-       * <code>int64 domicile_province_id = 40;</code>
+       * <code>string domicile_province_id = 40;</code>
        * @return This builder for chaining.
        */
       public Builder clearDomicileProvinceId() {
+        domicileProvinceId_ = getDefaultInstance().getDomicileProvinceId();
         bitField1_ = (bitField1_ & ~0x00000080);
-        domicileProvinceId_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *省(自治区,直辖市) id
+       * </pre>
+       *
+       * <code>string domicile_province_id = 40;</code>
+       * @param value The bytes for domicileProvinceId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileProvinceIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileProvinceId_ = value;
+        bitField1_ |= 0x00000080;
         onChanged();
         return this;
       }
 
-      private long domicileCityId_ ;
+      private java.lang.Object domicileCityId_ = "";
       /**
        * <pre>
        *市(地区,州) id
        * </pre>
        *
-       * <code>int64 domicile_city_id = 41;</code>
+       * <code>string domicile_city_id = 41;</code>
        * @return The domicileCityId.
        */
-      @java.lang.Override
-      public long getDomicileCityId() {
-        return domicileCityId_;
+      public java.lang.String getDomicileCityId() {
+        java.lang.Object ref = domicileCityId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileCityId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        *市(地区,州) id
        * </pre>
        *
-       * <code>int64 domicile_city_id = 41;</code>
+       * <code>string domicile_city_id = 41;</code>
+       * @return The bytes for domicileCityId.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileCityIdBytes() {
+        java.lang.Object ref = domicileCityId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileCityId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string domicile_city_id = 41;</code>
        * @param value The domicileCityId to set.
        * @return This builder for chaining.
        */
-      public Builder setDomicileCityId(long value) {
-
+      public Builder setDomicileCityId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         domicileCityId_ = value;
         bitField1_ |= 0x00000100;
         onChanged();
@@ -29188,40 +30214,88 @@ public final class PatientOuterClass {
        *市(地区,州) id
        * </pre>
        *
-       * <code>int64 domicile_city_id = 41;</code>
+       * <code>string domicile_city_id = 41;</code>
        * @return This builder for chaining.
        */
       public Builder clearDomicileCityId() {
+        domicileCityId_ = getDefaultInstance().getDomicileCityId();
         bitField1_ = (bitField1_ & ~0x00000100);
-        domicileCityId_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *市(地区,州) id
+       * </pre>
+       *
+       * <code>string domicile_city_id = 41;</code>
+       * @param value The bytes for domicileCityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCityIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileCityId_ = value;
+        bitField1_ |= 0x00000100;
         onChanged();
         return this;
       }
 
-      private long domicileCountyId_ ;
+      private java.lang.Object domicileCountyId_ = "";
       /**
        * <pre>
        *县(区) id
        * </pre>
        *
-       * <code>int64 domicile_county_id = 42;</code>
+       * <code>string domicile_county_id = 42;</code>
        * @return The domicileCountyId.
        */
-      @java.lang.Override
-      public long getDomicileCountyId() {
-        return domicileCountyId_;
+      public java.lang.String getDomicileCountyId() {
+        java.lang.Object ref = domicileCountyId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          domicileCountyId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        *县(区) id
        * </pre>
        *
-       * <code>int64 domicile_county_id = 42;</code>
+       * <code>string domicile_county_id = 42;</code>
+       * @return The bytes for domicileCountyId.
+       */
+      public com.google.protobuf.ByteString
+          getDomicileCountyIdBytes() {
+        java.lang.Object ref = domicileCountyId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          domicileCountyId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string domicile_county_id = 42;</code>
        * @param value The domicileCountyId to set.
        * @return This builder for chaining.
        */
-      public Builder setDomicileCountyId(long value) {
-
+      public Builder setDomicileCountyId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         domicileCountyId_ = value;
         bitField1_ |= 0x00000200;
         onChanged();
@@ -29232,12 +30306,30 @@ public final class PatientOuterClass {
        *县(区) id
        * </pre>
        *
-       * <code>int64 domicile_county_id = 42;</code>
+       * <code>string domicile_county_id = 42;</code>
        * @return This builder for chaining.
        */
       public Builder clearDomicileCountyId() {
+        domicileCountyId_ = getDefaultInstance().getDomicileCountyId();
         bitField1_ = (bitField1_ & ~0x00000200);
-        domicileCountyId_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *县(区) id
+       * </pre>
+       *
+       * <code>string domicile_county_id = 42;</code>
+       * @param value The bytes for domicileCountyId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDomicileCountyIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        domicileCountyId_ = value;
+        bitField1_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -29488,8 +30580,8 @@ public final class PatientOuterClass {
       " \001(\003\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\016\n\006gen" +
       "der\030\004 \001(\003\022\017\n\007id_card\030\005 \001(\t\022\022\n\noccupation" +
       "\030\006 \001(\t\022\020\n\010province\030\013 \001(\t\022\014\n\004city\030\014 \001(\t\022\016" +
-      "\n\006county\030\r \001(\t\022\023\n\013province_id\030\016 \001(\003\022\017\n\007c" +
-      "ity_id\030\017 \001(\003\022\021\n\tcounty_id\030\020 \001(\003\022\017\n\007addre" +
+      "\n\006county\030\r \001(\t\022\023\n\013province_id\030\016 \001(\t\022\017\n\007c" +
+      "ity_id\030\017 \001(\t\022\021\n\tcounty_id\030\020 \001(\t\022\017\n\007addre" +
       "ss\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\022\023\n\013create_tim" +
       "e\030\n \001(\t\022\025\n\routpatient_id\030\026 \001(\t\022\024\n\014inpati" +
       "ent_id\030\027 \001(\t\022\022\n\npatient_id\030\030 \001(\t\"\377\001\n\023Pat" +
@@ -29531,8 +30623,8 @@ public final class PatientOuterClass {
       "phone\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\017\n\007id_card\030\005" +
       " \001(\t\022\022\n\noccupation\030\006 \001(\t\022\020\n\010province\030\013 \001" +
       "(\t\022\014\n\004city\030\014 \001(\t\022\016\n\006county\030\r \001(\t\022\023\n\013prov" +
-      "ince_id\030\016 \001(\003\022\017\n\007city_id\030\017 \001(\003\022\021\n\tcounty" +
-      "_id\030\020 \001(\003\022\017\n\007address\030\010 \001(\t\022\020\n\010birthday\030\t" +
+      "ince_id\030\016 \001(\t\022\017\n\007city_id\030\017 \001(\t\022\021\n\tcounty" +
+      "_id\030\020 \001(\t\022\017\n\007address\030\010 \001(\t\022\020\n\010birthday\030\t" +
       " \001(\t\022\023\n\013create_time\030\n \001(\t\022\025\n\routpatient_" +
       "id\030\026 \001(\t\022\024\n\014inpatient_id\030\027 \001(\t\022\022\n\npatien" +
       "t_id\030\030 \001(\t\022\013\n\003age\030\007 \001(\003\022\025\n\routpatient_no" +
@@ -29558,10 +30650,10 @@ public final class PatientOuterClass {
       "ality\030\037 \001(\t\022\r\n\005email\030  \001(\t\022\024\n\014relationsh" +
       "ip\030! \001(\t\022\031\n\021domicile_province\030\" \001(\t\022\025\n\rd" +
       "omicile_city\030# \001(\t\022\027\n\017domicile_county\030$ " +
-      "\001(\t\022\023\n\013province_id\030% \001(\003\022\017\n\007city_id\030& \001(" +
-      "\003\022\021\n\tcounty_id\030\' \001(\003\022\034\n\024domicile_provinc" +
-      "e_id\030( \001(\003\022\030\n\020domicile_city_id\030) \001(\003\022\032\n\022" +
-      "domicile_county_id\030* \001(\003\022\022\n\npatient_id\030+" +
+      "\001(\t\022\023\n\013province_id\030% \001(\t\022\017\n\007city_id\030& \001(" +
+      "\t\022\021\n\tcounty_id\030\' \001(\t\022\034\n\024domicile_provinc" +
+      "e_id\030( \001(\t\022\030\n\020domicile_city_id\030) \001(\t\022\032\n\022" +
+      "domicile_county_id\030* \001(\t\022\022\n\npatient_id\030+" +
       " \001(\t2\365\002\n\016PatientService\022B\n\014CreateUpdate\022" +
       "\027.apollo.patient.Patient\032\027.apollo.patien" +
       "t.Patient\"\000\022V\n\004List\022\033.apollo.patient.Lis" +

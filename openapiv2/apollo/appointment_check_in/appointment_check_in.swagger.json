@@ -1329,32 +1329,26 @@
         },
         "province_id": {
           "type": "string",
-          "format": "int64",
           "title": "省(自治区,直辖市) id"
         },
         "city_id": {
           "type": "string",
-          "format": "int64",
           "title": "市(地区,州) id"
         },
         "county_id": {
           "type": "string",
-          "format": "int64",
           "title": "县(区) id"
         },
         "domicile_province_id": {
           "type": "string",
-          "format": "int64",
           "title": "省(自治区,直辖市) id"
         },
         "domicile_city_id": {
           "type": "string",
-          "format": "int64",
           "title": "市(地区,州) id"
         },
         "domicile_county_id": {
           "type": "string",
-          "format": "int64",
           "title": "县(区) id"
         },
         "patient_id": {
