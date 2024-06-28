@@ -7093,6 +7093,14 @@
 						"type": "string"
 					},
 					{
+						"description": "引用状态 （1:引用；2:未引用）",
+						"format": "int64",
+						"in": "query",
+						"name": "reference_status",
+						"required": false,
+						"type": "string"
+					},
+					{
 						"format": "int64",
 						"in": "query",
 						"name": "page",
