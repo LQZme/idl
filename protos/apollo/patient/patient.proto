@@ -96,7 +96,7 @@ message PatientRelationship {
   string birthday = 6; // 生日（出生日期）
   string patient_id = 7; // 患者ID
   string sup_patient_id = 8; // 从属上级患者ID
-  string relationship = 9; // 关系code
+  string relationship = 9; // 关系code 1本人 2父亲 3母亲 4女儿 5儿子 6妻子 7其他 8姐姐 9哥哥 10弟弟 11妹妹
   string relationship_desc = 10; // 关系
   string creator = 11; // 创建人
   string create_time = 12; // 创建时间
