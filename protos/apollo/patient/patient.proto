@@ -96,11 +96,12 @@ message PatientRelationship {
   string birthday = 6; // 生日（出生日期）
   string patient_id = 7; // 患者ID
   string sup_patient_id = 8; // 从属上级患者ID
-  string relationship = 9; // 关系
-  string creator = 10; // 创建人
-  string create_time = 11; // 创建时间
-  string updater = 12; // 修改人
-  string update_time = 13; // 更新时间
+  string relationship = 9; // 关系code
+  string relationship_desc = 10; // 关系
+  string creator = 11; // 创建人
+  string create_time = 12; // 创建时间
+  string updater = 13; // 修改人
+  string update_time = 14; // 更新时间
 }
 
 
@@ -115,10 +116,11 @@ message PatientRelationshipInfo {
   string patient_id = 8; // 患者ID
   string sup_patient_id = 9; // 从属上级患者ID
   string relationship = 10; // 关系
-  string creator = 11; // 创建人
-  string create_time = 12; // 创建时间
-  string updater = 13; // 修改人
-  string update_time = 14; // 更新时间
+  string relationship_desc = 11; // 关系
+  string creator = 12; // 创建人
+  string create_time = 13; // 创建时间
+  string updater = 14; // 修改人
+  string update_time = 15; // 更新时间
 }
 
 message CreateRelationshipRequest {
@@ -129,8 +131,9 @@ message CreateRelationshipRequest {
   string birthday = 5; // 生日（出生日期）
   string patient_id = 6; // 患者ID
   string sup_patient_id = 7; // 从属上级患者ID
-  string relationship = 8; // 关系
-  string creator = 9; // 创建人
+  string relationship = 8; // 关系code
+  string relationship_desc = 9; // 关系
+  string creator = 10; // 创建人
 }
 
 message UpdateRelationshipRequest {
@@ -143,7 +146,8 @@ message UpdateRelationshipRequest {
   string birthday = 6; // 生日（出生日期）
   string patient_id = 7; // 患者ID
   string relationship = 8; // 关系
-  string updater = 9; // 更新人
+  string relationship_desc = 9; // 关系
+  string updater = 10; // 更新人
 }
 
 message ListPatientRelationshipRequest{
