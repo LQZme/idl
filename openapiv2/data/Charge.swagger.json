@@ -531,6 +531,22 @@
         "thirdId": {
           "type": "string",
           "title": "三方业务id 处方就是处方单号 外治就是外治单号 检查就是检查单号"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "name": {
+          "type": "string",
+          "title": "患者名称"
+        },
+        "departmentName": {
+          "type": "string",
+          "title": "就诊科室"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "就诊医生"
         }
       }
     },

@@ -759,6 +759,14 @@ func (m *TCharge) validate(all bool) error {
 
 	// no validation rules for ThirdId
 
+	// no validation rules for Phone
+
+	// no validation rules for Name
+
+	// no validation rules for DepartmentName
+
+	// no validation rules for Doctor
+
 	if len(errors) > 0 {
 		return TChargeMultiError(errors)
 	}

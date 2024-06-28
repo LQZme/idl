@@ -37391,6 +37391,10 @@
 					"title": "创建时间",
 					"type": "string"
 				},
+				"departmentName": {
+					"title": "就诊科室",
+					"type": "string"
+				},
 				"discount": {
 					"format": "double",
 					"title": "折扣",
@@ -37401,9 +37405,17 @@
 					"title": "折让金额",
 					"type": "number"
 				},
+				"doctor": {
+					"title": "就诊医生",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"title": "主键id",
+					"type": "string"
+				},
+				"name": {
+					"title": "患者名称",
 					"type": "string"
 				},
 				"orderId": {
@@ -37440,6 +37452,10 @@
 					"format": "int32",
 					"title": "支付状态 1 未收费、2 已收费、3 已退费、4 已取消",
 					"type": "integer"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
 				},
 				"receivableAmount": {
 					"format": "double",
