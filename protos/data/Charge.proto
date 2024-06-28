@@ -159,6 +159,14 @@ message TCharge {
   string updateTime = 17;
   //三方业务id 处方就是处方单号 外治就是外治单号 检查就是检查单号
   string thirdId = 18;
+  //手机号
+  string phone = 19;
+  //患者名称
+  string name = 20;
+  //就诊科室
+  string departmentName = 21;
+  //就诊医生
+  string doctor = 22;
 
 }
 
