@@ -82,6 +82,7 @@ message MemberDepartment {
 	int64 id = 1;	//	ID
 	int64 member_relation_id = 2;	// 用户基础表id
 	string department_code = 3;	// 科室code
+	int64 sort = 4;	// 排序
 }
 
 
