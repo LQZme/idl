@@ -82,6 +82,7 @@ service AppointmentCheckInService {
 message ListRequest {
   int64 page = 1; // 页数
   int64 page_size = 2; // 页大小
+  string appointment_id = 11; // 预约/就诊号
   string patient_name = 3; // 患者姓名
   string phone = 4; // 手机号
   string dept_id = 5; // 就诊科室id
