@@ -3786,6 +3786,16 @@ public final class MemberClass {
      */
     com.google.protobuf.ByteString
         getDepartmentCodeBytes();
+
+    /**
+     * <pre>
+     * 排序
+     * </pre>
+     *
+     * <code>int64 sort = 4;</code>
+     * @return The sort.
+     */
+    long getSort();
   }
   /**
    * <pre>
@@ -3904,6 +3914,21 @@ public final class MemberClass {
       }
     }
 
+    public static final int SORT_FIELD_NUMBER = 4;
+    private long sort_ = 0L;
+    /**
+     * <pre>
+     * 排序
+     * </pre>
+     *
+     * <code>int64 sort = 4;</code>
+     * @return The sort.
+     */
+    @java.lang.Override
+    public long getSort() {
+      return sort_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3927,6 +3952,9 @@ public final class MemberClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(departmentCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, departmentCode_);
       }
+      if (sort_ != 0L) {
+        output.writeInt64(4, sort_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3946,6 +3974,10 @@ public final class MemberClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(departmentCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, departmentCode_);
+      }
+      if (sort_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(4, sort_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3968,6 +4000,8 @@ public final class MemberClass {
           != other.getMemberRelationId()) return false;
       if (!getDepartmentCode()
           .equals(other.getDepartmentCode())) return false;
+      if (getSort()
+          != other.getSort()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3987,6 +4021,9 @@ public final class MemberClass {
           getMemberRelationId());
       hash = (37 * hash) + DEPARTMENT_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getDepartmentCode().hashCode();
+      hash = (37 * hash) + SORT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getSort());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -4125,6 +4162,7 @@ public final class MemberClass {
         id_ = 0L;
         memberRelationId_ = 0L;
         departmentCode_ = "";
+        sort_ = 0L;
         return this;
       }
 
@@ -4166,6 +4204,9 @@ public final class MemberClass {
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.departmentCode_ = departmentCode_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.sort_ = sort_;
         }
       }
 
@@ -4224,6 +4265,9 @@ public final class MemberClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
+        if (other.getSort() != 0L) {
+          setSort(other.getSort());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -4265,6 +4309,11 @@ public final class MemberClass {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 32: {
+                sort_ = input.readInt64();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4458,6 +4507,50 @@ public final class MemberClass {
         checkByteStringIsUtf8(value);
         departmentCode_ = value;
         bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private long sort_ ;
+      /**
+       * <pre>
+       * 排序
+       * </pre>
+       *
+       * <code>int64 sort = 4;</code>
+       * @return The sort.
+       */
+      @java.lang.Override
+      public long getSort() {
+        return sort_;
+      }
+      /**
+       * <pre>
+       * 排序
+       * </pre>
+       *
+       * <code>int64 sort = 4;</code>
+       * @param value The sort to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSort(long value) {
+
+        sort_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 排序
+       * </pre>
+       *
+       * <code>int64 sort = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSort() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        sort_ = 0L;
         onChanged();
         return this;
       }
@@ -20097,67 +20190,68 @@ public final class MemberClass {
       "r_type_id\030\004 \001(\003\022\026\n\016member_post_id\030\005 \001(\003\022" +
       "\025\n\rmember_avatar\030\007 \001(\t\022\016\n\006remark\030\010 \001(\t\022\016" +
       "\n\006status\030\t \001(\003\022\017\n\007id_card\030\n \001(\t\022\017\n\007addre" +
-      "ss\030\013 \001(\t\"S\n\020MemberDepartment\022\n\n\002id\030\001 \001(\003" +
+      "ss\030\013 \001(\t\"a\n\020MemberDepartment\022\n\n\002id\030\001 \001(\003" +
       "\022\032\n\022member_relation_id\030\002 \001(\003\022\027\n\017departme" +
-      "nt_code\030\003 \001(\t\"\306\002\n\nMemberItem\022\013\n\003uid\030\001 \001(" +
-      "\003\022\020\n\010username\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\r\n\005ema" +
-      "il\030\004 \001(\t\022\r\n\005phone\030\005 \001(\t\022\026\n\016member_type_i" +
-      "d\030\006 \001(\003\022\030\n\020member_type_name\030\007 \001(\t\022\026\n\016mem" +
-      "ber_post_id\030\010 \001(\003\022\030\n\020member_post_name\030\t " +
-      "\001(\t\022\027\n\017department_code\030\n \001(\t\022\027\n\017departme" +
-      "nt_name\030\013 \001(\t\022\025\n\rmember_avatar\030\014 \001(\t\022\016\n\006" +
-      "remark\030\r \001(\t\022\016\n\006status\030\016 \001(\003\022\017\n\007id_card\030" +
-      "\017 \001(\t\022\017\n\007address\030\020 \001(\t\":\n\014ListResponse\022*" +
-      "\n\007members\030\002 \003(\0132\031.apollo.member.MemberIt" +
-      "em\"\341\001\n\"MemberBindDepartmentAndTypeReques" +
-      "t\022\021\n\tmember_id\030\001 \001(\003\022\026\n\016member_type_id\030\002" +
-      " \001(\003\022\026\n\016member_post_id\030\003 \001(\003\022\027\n\017departme" +
-      "nt_code\030\004 \003(\t\022\025\n\rmember_avatar\030\005 \001(\t\022\016\n\006" +
-      "remark\030\006 \001(\t\022\026\n\016mechanism_code\030\007 \001(\t\022\017\n\007" +
-      "id_card\030\010 \001(\t\022\017\n\007address\030\t \001(\t\"x\n\'Member" +
-      "ListByDepartmentAttributesRequest\022\026\n\016mec" +
-      "hanism_code\030\001 \001(\t\022\021\n\tnamespace\030\002 \001(\t\022\"\n\032" +
-      "department_attributes_code\030\003 \001(\t\"I\n\026Memb" +
-      "erTypeListResponse\022/\n\014member_types\030\001 \003(\013" +
-      "2\031.apollo.member.MemberType\"I\n\026MemberPos" +
-      "tListResponse\022/\n\014member_posts\030\001 \003(\0132\031.ap" +
-      "ollo.member.MemberPost\"\265\001\n\035MemberListByD" +
-      "epartmentRequest\022\026\n\016mechanism_code\030\001 \001(\t" +
-      "\022\027\n\017department_code\030\003 \003(\t\022\021\n\tmember_id\030\004" +
-      " \001(\003\022\023\n\013member_name\030\005 \001(\t\022\027\n\017department_" +
-      "name\030\006 \001(\t\022\"\n\032department_attributes_code" +
-      "\030\t \001(\t\"\310\002\n\nMemberData\022\013\n\003uid\030\001 \001(\003\022\020\n\010us" +
-      "ername\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\r\n\005email\030\004 \001(" +
-      "\t\022\r\n\005phone\030\005 \001(\t\022\026\n\016member_type_id\030\006 \001(\003" +
-      "\022\030\n\020member_type_name\030\007 \001(\t\022\026\n\016member_pos" +
-      "t_id\030\010 \001(\003\022\030\n\020member_post_name\030\t \001(\t\0222\n\013" +
-      "departments\030\n \003(\0132\035.apollo.member.Depart" +
-      "mentData\022\025\n\rmember_avatar\030\014 \001(\t\022\016\n\006remar" +
-      "k\030\r \001(\t\022\016\n\006status\030\016 \001(\003\022\017\n\007id_card\030\017 \001(\t" +
-      "\022\017\n\007address\030\020 \001(\t\"B\n\016DepartmentData\022\027\n\017d" +
-      "epartment_code\030\n \001(\t\022\027\n\017department_name\030" +
-      "\013 \001(\t\"L\n\036MemberListByDepartmentResponse\022" +
-      "*\n\007members\030\001 \003(\0132\031.apollo.member.MemberD" +
-      "ata\"@\n\023MemberDetailRequest\022\021\n\tmember_id\030" +
-      "\001 \001(\003\022\026\n\016mechanism_code\030\002 \001(\t2\377\004\n\rMember" +
-      "Service\022\216\001\n\026MemberListByDepartment\022,.apo" +
-      "llo.member.MemberListByDepartmentRequest" +
-      "\032-.apollo.member.MemberListByDepartmentR" +
-      "esponse\"\027\202\323\344\223\002\021\022\017/v1/member/list\022\224\001\n\033Mem" +
-      "berBindDepartmentAndType\0221.apollo.member" +
-      ".MemberBindDepartmentAndTypeRequest\032\026.go" +
-      "ogle.protobuf.Empty\"*\202\323\344\223\002$\"\037/v1/member/" +
-      "bind/department/type:\001*\022m\n\016MemberTypeLis" +
-      "t\022\026.google.protobuf.Empty\032%.apollo.membe" +
-      "r.MemberTypeListResponse\"\034\202\323\344\223\002\026\022\024/v1/me" +
-      "mber/type_list\022m\n\016MemberPostList\022\026.googl" +
-      "e.protobuf.Empty\032%.apollo.member.MemberP" +
-      "ostListResponse\"\034\202\323\344\223\002\026\022\024/v1/member/post" +
-      "_list\022h\n\014MemberDetail\022\".apollo.member.Me" +
-      "mberDetailRequest\032\031.apollo.member.Member" +
-      "Data\"\031\202\323\344\223\002\023\022\021/v1/member/detailBM\n\rapoll" +
-      "o.memberB\013MemberClassZ/gitlab.yzygs.com/" +
-      "physician/idl/go/apollo/memberb\006proto3"
+      "nt_code\030\003 \001(\t\022\014\n\004sort\030\004 \001(\003\"\306\002\n\nMemberIt" +
+      "em\022\013\n\003uid\030\001 \001(\003\022\020\n\010username\030\002 \001(\t\022\014\n\004nam" +
+      "e\030\003 \001(\t\022\r\n\005email\030\004 \001(\t\022\r\n\005phone\030\005 \001(\t\022\026\n" +
+      "\016member_type_id\030\006 \001(\003\022\030\n\020member_type_nam" +
+      "e\030\007 \001(\t\022\026\n\016member_post_id\030\010 \001(\003\022\030\n\020membe" +
+      "r_post_name\030\t \001(\t\022\027\n\017department_code\030\n \001" +
+      "(\t\022\027\n\017department_name\030\013 \001(\t\022\025\n\rmember_av" +
+      "atar\030\014 \001(\t\022\016\n\006remark\030\r \001(\t\022\016\n\006status\030\016 \001" +
+      "(\003\022\017\n\007id_card\030\017 \001(\t\022\017\n\007address\030\020 \001(\t\":\n\014" +
+      "ListResponse\022*\n\007members\030\002 \003(\0132\031.apollo.m" +
+      "ember.MemberItem\"\341\001\n\"MemberBindDepartmen" +
+      "tAndTypeRequest\022\021\n\tmember_id\030\001 \001(\003\022\026\n\016me" +
+      "mber_type_id\030\002 \001(\003\022\026\n\016member_post_id\030\003 \001" +
+      "(\003\022\027\n\017department_code\030\004 \003(\t\022\025\n\rmember_av" +
+      "atar\030\005 \001(\t\022\016\n\006remark\030\006 \001(\t\022\026\n\016mechanism_" +
+      "code\030\007 \001(\t\022\017\n\007id_card\030\010 \001(\t\022\017\n\007address\030\t" +
+      " \001(\t\"x\n\'MemberListByDepartmentAttributes" +
+      "Request\022\026\n\016mechanism_code\030\001 \001(\t\022\021\n\tnames" +
+      "pace\030\002 \001(\t\022\"\n\032department_attributes_code" +
+      "\030\003 \001(\t\"I\n\026MemberTypeListResponse\022/\n\014memb" +
+      "er_types\030\001 \003(\0132\031.apollo.member.MemberTyp" +
+      "e\"I\n\026MemberPostListResponse\022/\n\014member_po" +
+      "sts\030\001 \003(\0132\031.apollo.member.MemberPost\"\265\001\n" +
+      "\035MemberListByDepartmentRequest\022\026\n\016mechan" +
+      "ism_code\030\001 \001(\t\022\027\n\017department_code\030\003 \003(\t\022" +
+      "\021\n\tmember_id\030\004 \001(\003\022\023\n\013member_name\030\005 \001(\t\022" +
+      "\027\n\017department_name\030\006 \001(\t\022\"\n\032department_a" +
+      "ttributes_code\030\t \001(\t\"\310\002\n\nMemberData\022\013\n\003u" +
+      "id\030\001 \001(\003\022\020\n\010username\030\002 \001(\t\022\014\n\004name\030\003 \001(\t" +
+      "\022\r\n\005email\030\004 \001(\t\022\r\n\005phone\030\005 \001(\t\022\026\n\016member" +
+      "_type_id\030\006 \001(\003\022\030\n\020member_type_name\030\007 \001(\t" +
+      "\022\026\n\016member_post_id\030\010 \001(\003\022\030\n\020member_post_" +
+      "name\030\t \001(\t\0222\n\013departments\030\n \003(\0132\035.apollo" +
+      ".member.DepartmentData\022\025\n\rmember_avatar\030" +
+      "\014 \001(\t\022\016\n\006remark\030\r \001(\t\022\016\n\006status\030\016 \001(\003\022\017\n" +
+      "\007id_card\030\017 \001(\t\022\017\n\007address\030\020 \001(\t\"B\n\016Depar" +
+      "tmentData\022\027\n\017department_code\030\n \001(\t\022\027\n\017de" +
+      "partment_name\030\013 \001(\t\"L\n\036MemberListByDepar" +
+      "tmentResponse\022*\n\007members\030\001 \003(\0132\031.apollo." +
+      "member.MemberData\"@\n\023MemberDetailRequest" +
+      "\022\021\n\tmember_id\030\001 \001(\003\022\026\n\016mechanism_code\030\002 " +
+      "\001(\t2\377\004\n\rMemberService\022\216\001\n\026MemberListByDe" +
+      "partment\022,.apollo.member.MemberListByDep" +
+      "artmentRequest\032-.apollo.member.MemberLis" +
+      "tByDepartmentResponse\"\027\202\323\344\223\002\021\022\017/v1/membe" +
+      "r/list\022\224\001\n\033MemberBindDepartmentAndType\0221" +
+      ".apollo.member.MemberBindDepartmentAndTy" +
+      "peRequest\032\026.google.protobuf.Empty\"*\202\323\344\223\002" +
+      "$\"\037/v1/member/bind/department/type:\001*\022m\n" +
+      "\016MemberTypeList\022\026.google.protobuf.Empty\032" +
+      "%.apollo.member.MemberTypeListResponse\"\034" +
+      "\202\323\344\223\002\026\022\024/v1/member/type_list\022m\n\016MemberPo" +
+      "stList\022\026.google.protobuf.Empty\032%.apollo." +
+      "member.MemberPostListResponse\"\034\202\323\344\223\002\026\022\024/" +
+      "v1/member/post_list\022h\n\014MemberDetail\022\".ap" +
+      "ollo.member.MemberDetailRequest\032\031.apollo" +
+      ".member.MemberData\"\031\202\323\344\223\002\023\022\021/v1/member/d" +
+      "etailBM\n\rapollo.memberB\013MemberClassZ/git" +
+      "lab.yzygs.com/physician/idl/go/apollo/me" +
+      "mberb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -20190,7 +20284,7 @@ public final class MemberClass {
     internal_static_apollo_member_MemberDepartment_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_member_MemberDepartment_descriptor,
-        new java.lang.String[] { "Id", "MemberRelationId", "DepartmentCode", });
+        new java.lang.String[] { "Id", "MemberRelationId", "DepartmentCode", "Sort", });
     internal_static_apollo_member_MemberItem_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_member_MemberItem_fieldAccessorTable = new

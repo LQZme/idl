@@ -397,6 +397,8 @@ func (m *MemberDepartment) validate(all bool) error {
 
 	// no validation rules for DepartmentCode
 
+	// no validation rules for Sort
+
 	if len(errors) > 0 {
 		return MemberDepartmentMultiError(errors)
 	}
