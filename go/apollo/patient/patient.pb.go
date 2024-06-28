@@ -618,6 +618,7 @@ type UpdateRelationshipRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
+	 
 	Id           int64  `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty" binding:"required"`
 	Name         string `protobuf:"bytes,2,opt,name=name,proto3" json:"name,omitempty"`                            // 姓名
 	Phone        string `protobuf:"bytes,3,opt,name=phone,proto3" json:"phone,omitempty"`                          // 手机号
@@ -863,6 +864,7 @@ type VerifyPhoneBindingRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
+	 
 	Phone string `protobuf:"bytes,1,opt,name=phone,proto3" json:"phone,omitempty" binding:"required"` //手机号
 }
 
