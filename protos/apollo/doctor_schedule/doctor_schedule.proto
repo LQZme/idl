@@ -318,7 +318,7 @@ message RangeAppointmentItem {
 message DeleteRequest {
   int64 id = 1;
   repeated string appointment_ids = 2; // 预约id列表
-  repeated DoctorScheduleClassShow schedule_classes = 3; // 排班班次列表
+  repeated string schedule_classes = 3; // 排班班次列表
 }
 
 message ClassUsageRequest {
