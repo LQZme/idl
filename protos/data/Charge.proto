@@ -167,6 +167,8 @@ message TCharge {
   string departmentName = 21;
   //就诊医生
   string doctor = 22;
+  //机构code
+  string medicalOrganizationCode = 23;
 
 }
 
