@@ -35,7 +35,7 @@ service PatientService {
   };
 
   //新建患者档案
-  rpc CreateUpdatePatientArchives(CreateUpdatePatientArchivesRequest) returns (google.protobuf.Empty) {
+  rpc CreateUpdatePatientArchives(CreateUpdatePatientArchivesRequest) returns (CreateUpdatePatientArchivesResponse) {
     option (google.api.http) = {
       post: "/v1/patient/archives/creat_update"
       body: "*"
@@ -107,6 +107,9 @@ message CreateUpdatePatientArchivesRequest {
   string patient_id = 43; //患者id
 }
 
+message CreateUpdatePatientArchivesResponse{
+  string patient_id = 1; //患者id
+}
 
 message PatientArchives {
   string id_card_code = 1;  //身份证号
