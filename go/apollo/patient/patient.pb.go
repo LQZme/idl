@@ -221,7 +221,7 @@ type PatientRelationship struct {
 	Birthday         string `protobuf:"bytes,6,opt,name=birthday,proto3" json:"birthday,omitempty"`                                          // 生日（出生日期）
 	PatientId        string `protobuf:"bytes,7,opt,name=patient_id,json=patientId,proto3" json:"patient_id,omitempty"`                       // 患者ID
 	SupPatientId     string `protobuf:"bytes,8,opt,name=sup_patient_id,json=supPatientId,proto3" json:"sup_patient_id,omitempty"`            // 从属上级患者ID
-	Relationship     string `protobuf:"bytes,9,opt,name=relationship,proto3" json:"relationship,omitempty"`                                  // 关系code
+	Relationship     string `protobuf:"bytes,9,opt,name=relationship,proto3" json:"relationship,omitempty"`                                  // 关系code 1本人 2父亲 3母亲 4女儿 5儿子 6妻子 7其他 8姐姐 9哥哥 10弟弟 11妹妹
 	RelationshipDesc string `protobuf:"bytes,10,opt,name=relationship_desc,json=relationshipDesc,proto3" json:"relationship_desc,omitempty"` // 关系
 	Creator          string `protobuf:"bytes,11,opt,name=creator,proto3" json:"creator,omitempty"`                                           // 创建人
 	CreateTime       string `protobuf:"bytes,12,opt,name=create_time,json=createTime,proto3" json:"create_time,omitempty"`                   // 创建时间

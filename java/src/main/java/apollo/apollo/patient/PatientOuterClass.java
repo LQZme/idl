@@ -3678,7 +3678,7 @@ public final class PatientOuterClass {
 
     /**
      * <pre>
-     * 关系code
+     * 关系code 1本人 2父亲 3母亲 4女儿 5儿子 6妻子 7其他 8姐姐 9哥哥 10弟弟 11妹妹
      * </pre>
      *
      * <code>string relationship = 9;</code>
@@ -3687,7 +3687,7 @@ public final class PatientOuterClass {
     java.lang.String getRelationship();
     /**
      * <pre>
-     * 关系code
+     * 关系code 1本人 2父亲 3母亲 4女儿 5儿子 6妻子 7其他 8姐姐 9哥哥 10弟弟 11妹妹
      * </pre>
      *
      * <code>string relationship = 9;</code>
@@ -4160,7 +4160,7 @@ public final class PatientOuterClass {
     private volatile java.lang.Object relationship_ = "";
     /**
      * <pre>
-     * 关系code
+     * 关系code 1本人 2父亲 3母亲 4女儿 5儿子 6妻子 7其他 8姐姐 9哥哥 10弟弟 11妹妹
      * </pre>
      *
      * <code>string relationship = 9;</code>
@@ -4181,7 +4181,7 @@ public final class PatientOuterClass {
     }
     /**
      * <pre>
-     * 关系code
+     * 关系code 1本人 2父亲 3母亲 4女儿 5儿子 6妻子 7其他 8姐姐 9哥哥 10弟弟 11妹妹
      * </pre>
      *
      * <code>string relationship = 9;</code>
@@ -5710,7 +5710,7 @@ public final class PatientOuterClass {
       private java.lang.Object relationship_ = "";
       /**
        * <pre>
-       * 关系code
+       * 关系code 1本人 2父亲 3母亲 4女儿 5儿子 6妻子 7其他 8姐姐 9哥哥 10弟弟 11妹妹
        * </pre>
        *
        * <code>string relationship = 9;</code>
@@ -5730,7 +5730,7 @@ public final class PatientOuterClass {
       }
       /**
        * <pre>
-       * 关系code
+       * 关系code 1本人 2父亲 3母亲 4女儿 5儿子 6妻子 7其他 8姐姐 9哥哥 10弟弟 11妹妹
        * </pre>
        *
        * <code>string relationship = 9;</code>
@@ -5751,7 +5751,7 @@ public final class PatientOuterClass {
       }
       /**
        * <pre>
-       * 关系code
+       * 关系code 1本人 2父亲 3母亲 4女儿 5儿子 6妻子 7其他 8姐姐 9哥哥 10弟弟 11妹妹
        * </pre>
        *
        * <code>string relationship = 9;</code>
@@ -5768,7 +5768,7 @@ public final class PatientOuterClass {
       }
       /**
        * <pre>
-       * 关系code
+       * 关系code 1本人 2父亲 3母亲 4女儿 5儿子 6妻子 7其他 8姐姐 9哥哥 10弟弟 11妹妹
        * </pre>
        *
        * <code>string relationship = 9;</code>
@@ -5782,7 +5782,7 @@ public final class PatientOuterClass {
       }
       /**
        * <pre>
-       * 关系code
+       * 关系code 1本人 2父亲 3母亲 4女儿 5儿子 6妻子 7其他 8姐姐 9哥哥 10弟弟 11妹妹
        * </pre>
        *
        * <code>string relationship = 9;</code>
