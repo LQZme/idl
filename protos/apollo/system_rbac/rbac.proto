@@ -76,6 +76,10 @@ message CreateRoleRequest {
 
   // 角色关联的资源
   repeated PermissionResource resources = 4;
+
+  string creator = 5;
+
+  string updater = 6;
 }
 
 
@@ -137,6 +141,9 @@ message CreateResourceRequest {
 
   repeated Action actions = 4; // 动作
   string root_code = 5; // 根节点code
+
+  string creator = 6;
+  string updater = 7;
 }
 
 message ListResourcesRequest {
