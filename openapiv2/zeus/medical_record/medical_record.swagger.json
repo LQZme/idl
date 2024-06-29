@@ -288,6 +288,10 @@
           "type": "string",
           "title": "身份证号"
         },
+        "id_card_type": {
+          "type": "string",
+          "title": "身份证号类型"
+        },
         "doctor_code": {
           "type": "string",
           "title": "医生code"
@@ -1286,6 +1290,10 @@
         "id_card": {
           "type": "string",
           "title": "身份证号"
+        },
+        "id_card_type": {
+          "type": "string",
+          "title": "身份证号类型"
         },
         "birthday": {
           "type": "string",

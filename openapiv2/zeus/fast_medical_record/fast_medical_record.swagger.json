@@ -290,6 +290,10 @@
           "type": "string",
           "title": "身份证号"
         },
+        "id_card_type": {
+          "type": "string",
+          "title": "身份证号类型"
+        },
         "ward": {
           "type": "string",
           "title": "病区"
@@ -1009,6 +1013,10 @@
         "id_card": {
           "type": "string",
           "title": "身份证号"
+        },
+        "id_card_type": {
+          "type": "string",
+          "title": "身份证号类型"
         },
         "birthday": {
           "type": "string",
