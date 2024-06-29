@@ -296,6 +296,8 @@ message DirectStopDiagnosisRequest {
   string stop_diagnosis_start_time = 2; // 停诊开始时间
   string stop_diagnosis_end_time = 3; // 停诊结束时间
   string updater = 4; // 更新人
+  repeated DoctorScheduleClassShow schedule_classes = 6; // 排班班次列表
+  string detail = 7; // 详情
   repeated string appointment_ids = 5; // 预约id列表
 }
 
