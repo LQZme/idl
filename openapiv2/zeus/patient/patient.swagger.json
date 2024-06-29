@@ -110,8 +110,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "type": "object",
-              "properties": {}
+              "$ref": "#/definitions/patientCreateUpdatePatientArchivesResponse"
             }
           },
           "default": {
@@ -1134,6 +1133,15 @@
           "type": "string",
           "title": "县(区) id"
         },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
+        }
+      }
+    },
+    "patientCreateUpdatePatientArchivesResponse": {
+      "type": "object",
+      "properties": {
         "patient_id": {
           "type": "string",
           "title": "患者id"

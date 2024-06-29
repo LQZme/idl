@@ -109,28 +109,28 @@ public final class PatientServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest,
-      com.google.protobuf.Empty> getCreateUpdatePatientArchivesMethod;
+      zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse> getCreateUpdatePatientArchivesMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "CreateUpdatePatientArchives",
       requestType = zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest.class,
-      responseType = com.google.protobuf.Empty.class,
+      responseType = zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest,
-      com.google.protobuf.Empty> getCreateUpdatePatientArchivesMethod() {
-    io.grpc.MethodDescriptor<zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest, com.google.protobuf.Empty> getCreateUpdatePatientArchivesMethod;
+      zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse> getCreateUpdatePatientArchivesMethod() {
+    io.grpc.MethodDescriptor<zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest, zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse> getCreateUpdatePatientArchivesMethod;
     if ((getCreateUpdatePatientArchivesMethod = PatientServiceGrpc.getCreateUpdatePatientArchivesMethod) == null) {
       synchronized (PatientServiceGrpc.class) {
         if ((getCreateUpdatePatientArchivesMethod = PatientServiceGrpc.getCreateUpdatePatientArchivesMethod) == null) {
           PatientServiceGrpc.getCreateUpdatePatientArchivesMethod = getCreateUpdatePatientArchivesMethod =
-              io.grpc.MethodDescriptor.<zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest, zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateUpdatePatientArchives"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
+                  zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse.getDefaultInstance()))
               .setSchemaDescriptor(new PatientServiceMethodDescriptorSupplier("CreateUpdatePatientArchives"))
               .build();
         }
@@ -285,7 +285,7 @@ public final class PatientServiceGrpc {
      * </pre>
      */
     public void createUpdatePatientArchives(zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+        io.grpc.stub.StreamObserver<zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateUpdatePatientArchivesMethod(), responseObserver);
     }
 
@@ -337,7 +337,7 @@ public final class PatientServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest,
-                com.google.protobuf.Empty>(
+                zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse>(
                   this, METHODID_CREATE_UPDATE_PATIENT_ARCHIVES)))
           .addMethod(
             getGetPatientArchivesInfoMethod(),
@@ -410,7 +410,7 @@ public final class PatientServiceGrpc {
      * </pre>
      */
     public void createUpdatePatientArchives(zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+        io.grpc.stub.StreamObserver<zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateUpdatePatientArchivesMethod(), getCallOptions()), request, responseObserver);
     }
@@ -487,7 +487,7 @@ public final class PatientServiceGrpc {
      *新建患者档案
      * </pre>
      */
-    public com.google.protobuf.Empty createUpdatePatientArchives(zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest request) {
+    public zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse createUpdatePatientArchives(zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateUpdatePatientArchivesMethod(), getCallOptions(), request);
     }
@@ -565,7 +565,7 @@ public final class PatientServiceGrpc {
      *新建患者档案
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> createUpdatePatientArchives(
+    public com.google.common.util.concurrent.ListenableFuture<zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse> createUpdatePatientArchives(
         zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateUpdatePatientArchivesMethod(), getCallOptions()), request);
@@ -632,7 +632,7 @@ public final class PatientServiceGrpc {
           break;
         case METHODID_CREATE_UPDATE_PATIENT_ARCHIVES:
           serviceImpl.createUpdatePatientArchives((zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesRequest) request,
-              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+              (io.grpc.stub.StreamObserver<zeus.patient.PatientOuterClass.CreateUpdatePatientArchivesResponse>) responseObserver);
           break;
         case METHODID_GET_PATIENT_ARCHIVES_INFO:
           serviceImpl.getPatientArchivesInfo((data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest) request,

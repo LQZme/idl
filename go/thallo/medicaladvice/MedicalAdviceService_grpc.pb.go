@@ -33,6 +33,7 @@ type MedicalAdviceServiceClient interface {
 	GetPlans(ctx context.Context, in *GetPlansRequest, opts ...grpc.CallOption) (*GetPlansResponse, error)
 	// 搜索外治方案
 	SearchPlan(ctx context.Context, in *SearchPlanRequest, opts ...grpc.CallOption) (*SearchPlanResponse, error)
+	// 计算价格
 	CalculatePrice(ctx context.Context, in *CalculatePriceRequest, opts ...grpc.CallOption) (*CalculatePriceResponse, error)
 }
 
@@ -112,6 +113,7 @@ type MedicalAdviceServiceServer interface {
 	GetPlans(context.Context, *GetPlansRequest) (*GetPlansResponse, error)
 	// 搜索外治方案
 	SearchPlan(context.Context, *SearchPlanRequest) (*SearchPlanResponse, error)
+	// 计算价格
 	CalculatePrice(context.Context, *CalculatePriceRequest) (*CalculatePriceResponse, error)
 	mustEmbedUnimplementedMedicalAdviceServiceServer()
 }

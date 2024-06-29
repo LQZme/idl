@@ -9570,6 +9570,7 @@
 						}
 					}
 				},
+				"summary": "计算价格",
 				"tags": [
 					"MedicalAdviceService"
 				]
@@ -17445,8 +17446,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"properties": {},
-							"type": "object"
+							"$ref": "#/definitions/patientCreateUpdatePatientArchivesResponse"
 						}
 					},
 					"default": {
@@ -21864,6 +21864,21 @@
 				"statusShow": {
 					"title": "执行状态描述",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"CalculatePriceRequestplanTypePriceItem": {
+			"properties": {
+				"num": {
+					"format": "int32",
+					"title": "数量",
+					"type": "integer"
+				},
+				"planType": {
+					"format": "int32",
+					"title": "外治项目id",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -37391,6 +37406,10 @@
 					"title": "创建时间",
 					"type": "string"
 				},
+				"departmentName": {
+					"title": "就诊科室",
+					"type": "string"
+				},
 				"discount": {
 					"format": "double",
 					"title": "折扣",
@@ -37401,9 +37420,21 @@
 					"title": "折让金额",
 					"type": "number"
 				},
+				"doctor": {
+					"title": "就诊医生",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"title": "主键id",
+					"type": "string"
+				},
+				"medicalOrganizationCode": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"name": {
+					"title": "患者名称",
 					"type": "string"
 				},
 				"orderId": {
@@ -37440,6 +37471,10 @@
 					"format": "int32",
 					"title": "支付状态 1 未收费、2 已收费、3 已退费、4 已取消",
 					"type": "integer"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
 				},
 				"receivableAmount": {
 					"format": "double",
@@ -49274,7 +49309,8 @@
 				},
 				"planTypeList": {
 					"items": {
-						"type": "string"
+						"$ref": "#/definitions/CalculatePriceRequestplanTypePriceItem",
+						"type": "object"
 					},
 					"title": "外治方案类型",
 					"type": "array"
