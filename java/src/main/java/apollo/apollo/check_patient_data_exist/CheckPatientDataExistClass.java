@@ -1377,7 +1377,7 @@ public final class CheckPatientDataExistClass {
      * 信息冲突的患者信息
      * </pre>
      *
-     * <code>.apollo.patient.Patient patient = 4;</code>
+     * <code>.zeus.patient.PatientArchives patient = 4;</code>
      * @return Whether the patient field is set.
      */
     boolean hasPatient();
@@ -1386,18 +1386,18 @@ public final class CheckPatientDataExistClass {
      * 信息冲突的患者信息
      * </pre>
      *
-     * <code>.apollo.patient.Patient patient = 4;</code>
+     * <code>.zeus.patient.PatientArchives patient = 4;</code>
      * @return The patient.
      */
-    apollo.patient.PatientOuterClass.Patient getPatient();
+    zeus.patient.PatientOuterClass.PatientArchives getPatient();
     /**
      * <pre>
      * 信息冲突的患者信息
      * </pre>
      *
-     * <code>.apollo.patient.Patient patient = 4;</code>
+     * <code>.zeus.patient.PatientArchives patient = 4;</code>
      */
-    apollo.patient.PatientOuterClass.PatientOrBuilder getPatientOrBuilder();
+    zeus.patient.PatientOuterClass.PatientArchivesOrBuilder getPatientOrBuilder();
   }
   /**
    * Protobuf type {@code apollo.check_patient_data_exist.CheckPatientDataExistResponse}
@@ -1480,13 +1480,13 @@ public final class CheckPatientDataExistClass {
     }
 
     public static final int PATIENT_FIELD_NUMBER = 4;
-    private apollo.patient.PatientOuterClass.Patient patient_;
+    private zeus.patient.PatientOuterClass.PatientArchives patient_;
     /**
      * <pre>
      * 信息冲突的患者信息
      * </pre>
      *
-     * <code>.apollo.patient.Patient patient = 4;</code>
+     * <code>.zeus.patient.PatientArchives patient = 4;</code>
      * @return Whether the patient field is set.
      */
     @java.lang.Override
@@ -1498,23 +1498,23 @@ public final class CheckPatientDataExistClass {
      * 信息冲突的患者信息
      * </pre>
      *
-     * <code>.apollo.patient.Patient patient = 4;</code>
+     * <code>.zeus.patient.PatientArchives patient = 4;</code>
      * @return The patient.
      */
     @java.lang.Override
-    public apollo.patient.PatientOuterClass.Patient getPatient() {
-      return patient_ == null ? apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patient_;
+    public zeus.patient.PatientOuterClass.PatientArchives getPatient() {
+      return patient_ == null ? zeus.patient.PatientOuterClass.PatientArchives.getDefaultInstance() : patient_;
     }
     /**
      * <pre>
      * 信息冲突的患者信息
      * </pre>
      *
-     * <code>.apollo.patient.Patient patient = 4;</code>
+     * <code>.zeus.patient.PatientArchives patient = 4;</code>
      */
     @java.lang.Override
-    public apollo.patient.PatientOuterClass.PatientOrBuilder getPatientOrBuilder() {
-      return patient_ == null ? apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patient_;
+    public zeus.patient.PatientOuterClass.PatientArchivesOrBuilder getPatientOrBuilder() {
+      return patient_ == null ? zeus.patient.PatientOuterClass.PatientArchives.getDefaultInstance() : patient_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -2059,15 +2059,15 @@ public final class CheckPatientDataExistClass {
         return this;
       }
 
-      private apollo.patient.PatientOuterClass.Patient patient_;
+      private zeus.patient.PatientOuterClass.PatientArchives patient_;
       private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder> patientBuilder_;
+          zeus.patient.PatientOuterClass.PatientArchives, zeus.patient.PatientOuterClass.PatientArchives.Builder, zeus.patient.PatientOuterClass.PatientArchivesOrBuilder> patientBuilder_;
       /**
        * <pre>
        * 信息冲突的患者信息
        * </pre>
        *
-       * <code>.apollo.patient.Patient patient = 4;</code>
+       * <code>.zeus.patient.PatientArchives patient = 4;</code>
        * @return Whether the patient field is set.
        */
       public boolean hasPatient() {
@@ -2078,12 +2078,12 @@ public final class CheckPatientDataExistClass {
        * 信息冲突的患者信息
        * </pre>
        *
-       * <code>.apollo.patient.Patient patient = 4;</code>
+       * <code>.zeus.patient.PatientArchives patient = 4;</code>
        * @return The patient.
        */
-      public apollo.patient.PatientOuterClass.Patient getPatient() {
+      public zeus.patient.PatientOuterClass.PatientArchives getPatient() {
         if (patientBuilder_ == null) {
-          return patient_ == null ? apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patient_;
+          return patient_ == null ? zeus.patient.PatientOuterClass.PatientArchives.getDefaultInstance() : patient_;
         } else {
           return patientBuilder_.getMessage();
         }
@@ -2093,9 +2093,9 @@ public final class CheckPatientDataExistClass {
        * 信息冲突的患者信息
        * </pre>
        *
-       * <code>.apollo.patient.Patient patient = 4;</code>
+       * <code>.zeus.patient.PatientArchives patient = 4;</code>
        */
-      public Builder setPatient(apollo.patient.PatientOuterClass.Patient value) {
+      public Builder setPatient(zeus.patient.PatientOuterClass.PatientArchives value) {
         if (patientBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -2113,10 +2113,10 @@ public final class CheckPatientDataExistClass {
        * 信息冲突的患者信息
        * </pre>
        *
-       * <code>.apollo.patient.Patient patient = 4;</code>
+       * <code>.zeus.patient.PatientArchives patient = 4;</code>
        */
       public Builder setPatient(
-          apollo.patient.PatientOuterClass.Patient.Builder builderForValue) {
+          zeus.patient.PatientOuterClass.PatientArchives.Builder builderForValue) {
         if (patientBuilder_ == null) {
           patient_ = builderForValue.build();
         } else {
@@ -2131,13 +2131,13 @@ public final class CheckPatientDataExistClass {
        * 信息冲突的患者信息
        * </pre>
        *
-       * <code>.apollo.patient.Patient patient = 4;</code>
+       * <code>.zeus.patient.PatientArchives patient = 4;</code>
        */
-      public Builder mergePatient(apollo.patient.PatientOuterClass.Patient value) {
+      public Builder mergePatient(zeus.patient.PatientOuterClass.PatientArchives value) {
         if (patientBuilder_ == null) {
           if (((bitField0_ & 0x00000008) != 0) &&
             patient_ != null &&
-            patient_ != apollo.patient.PatientOuterClass.Patient.getDefaultInstance()) {
+            patient_ != zeus.patient.PatientOuterClass.PatientArchives.getDefaultInstance()) {
             getPatientBuilder().mergeFrom(value);
           } else {
             patient_ = value;
@@ -2154,7 +2154,7 @@ public final class CheckPatientDataExistClass {
        * 信息冲突的患者信息
        * </pre>
        *
-       * <code>.apollo.patient.Patient patient = 4;</code>
+       * <code>.zeus.patient.PatientArchives patient = 4;</code>
        */
       public Builder clearPatient() {
         bitField0_ = (bitField0_ & ~0x00000008);
@@ -2171,9 +2171,9 @@ public final class CheckPatientDataExistClass {
        * 信息冲突的患者信息
        * </pre>
        *
-       * <code>.apollo.patient.Patient patient = 4;</code>
+       * <code>.zeus.patient.PatientArchives patient = 4;</code>
        */
-      public apollo.patient.PatientOuterClass.Patient.Builder getPatientBuilder() {
+      public zeus.patient.PatientOuterClass.PatientArchives.Builder getPatientBuilder() {
         bitField0_ |= 0x00000008;
         onChanged();
         return getPatientFieldBuilder().getBuilder();
@@ -2183,14 +2183,14 @@ public final class CheckPatientDataExistClass {
        * 信息冲突的患者信息
        * </pre>
        *
-       * <code>.apollo.patient.Patient patient = 4;</code>
+       * <code>.zeus.patient.PatientArchives patient = 4;</code>
        */
-      public apollo.patient.PatientOuterClass.PatientOrBuilder getPatientOrBuilder() {
+      public zeus.patient.PatientOuterClass.PatientArchivesOrBuilder getPatientOrBuilder() {
         if (patientBuilder_ != null) {
           return patientBuilder_.getMessageOrBuilder();
         } else {
           return patient_ == null ?
-              apollo.patient.PatientOuterClass.Patient.getDefaultInstance() : patient_;
+              zeus.patient.PatientOuterClass.PatientArchives.getDefaultInstance() : patient_;
         }
       }
       /**
@@ -2198,14 +2198,14 @@ public final class CheckPatientDataExistClass {
        * 信息冲突的患者信息
        * </pre>
        *
-       * <code>.apollo.patient.Patient patient = 4;</code>
+       * <code>.zeus.patient.PatientArchives patient = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilderV3<
-          apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder> 
+          zeus.patient.PatientOuterClass.PatientArchives, zeus.patient.PatientOuterClass.PatientArchives.Builder, zeus.patient.PatientOuterClass.PatientArchivesOrBuilder> 
           getPatientFieldBuilder() {
         if (patientBuilder_ == null) {
           patientBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
-              apollo.patient.PatientOuterClass.Patient, apollo.patient.PatientOuterClass.Patient.Builder, apollo.patient.PatientOuterClass.PatientOrBuilder>(
+              zeus.patient.PatientOuterClass.PatientArchives, zeus.patient.PatientOuterClass.PatientArchives.Builder, zeus.patient.PatientOuterClass.PatientArchivesOrBuilder>(
                   getPatient(),
                   getParentForChildren(),
                   isClean());
@@ -2299,31 +2299,31 @@ public final class CheckPatientDataExistClass {
       "\n>apollo/check_patient_data_exist/check_" +
       "patient_data_exist.proto\022\037apollo.check_p" +
       "atient_data_exist\032\033google/protobuf/empty" +
-      ".proto\032\034google/api/annotations.proto\032\034ap" +
-      "ollo/patient/patient.proto\"\206\001\n\034CheckPati" +
-      "entDataExistRequest\022\022\n\npatient_id\030\001 \001(\t\022" +
-      "\017\n\007id_card\030\002 \001(\t\022\025\n\routpatient_id\030\003 \001(\t\022" +
-      "\024\n\014inpatient_id\030\004 \001(\t\022\024\n\014id_card_type\030\005 " +
-      "\001(\t\"\207\001\n\035CheckPatientDataExistResponse\022\017\n" +
-      "\007id_card\030\001 \001(\010\022\025\n\routpatient_id\030\002 \001(\010\022\024\n" +
-      "\014inpatient_id\030\003 \001(\010\022(\n\007patient\030\004 \001(\0132\027.a" +
-      "pollo.patient.Patient2\335\001\n\034CheckPatientDa" +
-      "taExistService\022\274\001\n\025CheckPatientDataExist" +
-      "\022=.apollo.check_patient_data_exist.Check" +
-      "PatientDataExistRequest\032>.apollo.check_p" +
-      "atient_data_exist.CheckPatientDataExistR" +
-      "esponse\"$\202\323\344\223\002\036\022\034/v1/check_patient_data_" +
-      "existB\200\001\n\037apollo.check_patient_data_exis" +
-      "tB\032CheckPatientDataExistClassZAgitlab.yz" +
-      "ygs.com/physician/idl/go/apollo/check_pa" +
-      "tient_data_existb\006proto3"
+      ".proto\032\034google/api/annotations.proto\032\032ze" +
+      "us/patient/patient.proto\"\206\001\n\034CheckPatien" +
+      "tDataExistRequest\022\022\n\npatient_id\030\001 \001(\t\022\017\n" +
+      "\007id_card\030\002 \001(\t\022\025\n\routpatient_id\030\003 \001(\t\022\024\n" +
+      "\014inpatient_id\030\004 \001(\t\022\024\n\014id_card_type\030\005 \001(" +
+      "\t\"\215\001\n\035CheckPatientDataExistResponse\022\017\n\007i" +
+      "d_card\030\001 \001(\010\022\025\n\routpatient_id\030\002 \001(\010\022\024\n\014i" +
+      "npatient_id\030\003 \001(\010\022.\n\007patient\030\004 \001(\0132\035.zeu" +
+      "s.patient.PatientArchives2\335\001\n\034CheckPatie" +
+      "ntDataExistService\022\274\001\n\025CheckPatientDataE" +
+      "xist\022=.apollo.check_patient_data_exist.C" +
+      "heckPatientDataExistRequest\032>.apollo.che" +
+      "ck_patient_data_exist.CheckPatientDataEx" +
+      "istResponse\"$\202\323\344\223\002\036\022\034/v1/check_patient_d" +
+      "ata_existB\200\001\n\037apollo.check_patient_data_" +
+      "existB\032CheckPatientDataExistClassZAgitla" +
+      "b.yzygs.com/physician/idl/go/apollo/chec" +
+      "k_patient_data_existb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
-          apollo.patient.PatientOuterClass.getDescriptor(),
+          zeus.patient.PatientOuterClass.getDescriptor(),
         });
     internal_static_apollo_check_patient_data_exist_CheckPatientDataExistRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -2344,7 +2344,7 @@ public final class CheckPatientDataExistClass {
         .internalUpdateFileDescriptor(descriptor, registry);
     com.google.protobuf.EmptyProto.getDescriptor();
     com.google.api.AnnotationsProto.getDescriptor();
-    apollo.patient.PatientOuterClass.getDescriptor();
+    zeus.patient.PatientOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

@@ -25195,7 +25195,7 @@
 					"type": "boolean"
 				},
 				"patient": {
-					"$ref": "#/definitions/patientPatient",
+					"$ref": "#/definitions/patientPatientArchives",
 					"title": "信息冲突的患者信息"
 				}
 			},
