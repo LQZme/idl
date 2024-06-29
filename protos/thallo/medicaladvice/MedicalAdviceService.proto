@@ -149,6 +149,8 @@ message ExternalTreatmentMedicalAdviceDetail {
   int32  gender = 16;
   //身份证号
   string id_card = 26;
+  //身份证号类型
+  string id_card_type = 31;
   // 生日
   string birthday = 17;
   // 创建时间

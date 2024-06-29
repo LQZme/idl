@@ -54,6 +54,7 @@ message FastCreateCheckMedicalRequest {
   string outpatient_id = 8; //门诊号
   string inpatient_id = 13; //住院ID
   string id_card = 12; //身份证号
+  string id_card_type = 22; //身份证号类型
   string ward = 14; //病区
   string hospital_bed = 15; //病床号
   string apply_department = 16; //申请科室

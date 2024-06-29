@@ -48,6 +48,7 @@ message CreateMedicalRecordRequest {
   string birthday = 3; // 生日
   string phone = 4; // 手机号
   string id_card = 20; //身份证号
+  string id_card_type = 21; //身份证号类型
   string doctor_code = 19; // 医生code
   string doctor = 5; // 医生
   string patient_id = 6; // 患者id
