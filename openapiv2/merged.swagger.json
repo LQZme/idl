@@ -18476,6 +18476,13 @@
 						"name": "patient_id",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "门诊流水号",
+						"in": "query",
+						"name": "outpatient_no",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {

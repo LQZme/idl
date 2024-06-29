@@ -23210,6 +23210,26 @@ public final class QiboConsultationClass {
      */
     com.google.protobuf.ByteString
         getPatientIdBytes();
+
+    /**
+     * <pre>
+     * 门诊流水号
+     * </pre>
+     *
+     * <code>string outpatient_no = 2;</code>
+     * @return The outpatientNo.
+     */
+    java.lang.String getOutpatientNo();
+    /**
+     * <pre>
+     * 门诊流水号
+     * </pre>
+     *
+     * <code>string outpatient_no = 2;</code>
+     * @return The bytes for outpatientNo.
+     */
+    com.google.protobuf.ByteString
+        getOutpatientNoBytes();
   }
   /**
    * Protobuf type {@code apollo.qibo_consultation.GetLastChecksStatusRequest}
@@ -23225,6 +23245,7 @@ public final class QiboConsultationClass {
     }
     private GetLastChecksStatusRequest() {
       patientId_ = "";
+      outpatientNo_ = "";
     }
 
     @java.lang.Override
@@ -23294,6 +23315,53 @@ public final class QiboConsultationClass {
       }
     }
 
+    public static final int OUTPATIENT_NO_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object outpatientNo_ = "";
+    /**
+     * <pre>
+     * 门诊流水号
+     * </pre>
+     *
+     * <code>string outpatient_no = 2;</code>
+     * @return The outpatientNo.
+     */
+    @java.lang.Override
+    public java.lang.String getOutpatientNo() {
+      java.lang.Object ref = outpatientNo_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        outpatientNo_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 门诊流水号
+     * </pre>
+     *
+     * <code>string outpatient_no = 2;</code>
+     * @return The bytes for outpatientNo.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOutpatientNoBytes() {
+      java.lang.Object ref = outpatientNo_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        outpatientNo_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -23311,6 +23379,9 @@ public final class QiboConsultationClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, patientId_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, outpatientNo_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -23322,6 +23393,9 @@ public final class QiboConsultationClass {
       size = 0;
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, patientId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outpatientNo_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, outpatientNo_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -23340,6 +23414,8 @@ public final class QiboConsultationClass {
 
       if (!getPatientId()
           .equals(other.getPatientId())) return false;
+      if (!getOutpatientNo()
+          .equals(other.getOutpatientNo())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -23353,6 +23429,8 @@ public final class QiboConsultationClass {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getPatientId().hashCode();
+      hash = (37 * hash) + OUTPATIENT_NO_FIELD_NUMBER;
+      hash = (53 * hash) + getOutpatientNo().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -23485,6 +23563,7 @@ public final class QiboConsultationClass {
         super.clear();
         bitField0_ = 0;
         patientId_ = "";
+        outpatientNo_ = "";
         return this;
       }
 
@@ -23520,6 +23599,9 @@ public final class QiboConsultationClass {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.patientId_ = patientId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.outpatientNo_ = outpatientNo_;
         }
       }
 
@@ -23572,6 +23654,11 @@ public final class QiboConsultationClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
+        if (!other.getOutpatientNo().isEmpty()) {
+          outpatientNo_ = other.outpatientNo_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -23603,6 +23690,11 @@ public final class QiboConsultationClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
+              case 18: {
+                outpatientNo_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -23708,6 +23800,98 @@ public final class QiboConsultationClass {
         checkByteStringIsUtf8(value);
         patientId_ = value;
         bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object outpatientNo_ = "";
+      /**
+       * <pre>
+       * 门诊流水号
+       * </pre>
+       *
+       * <code>string outpatient_no = 2;</code>
+       * @return The outpatientNo.
+       */
+      public java.lang.String getOutpatientNo() {
+        java.lang.Object ref = outpatientNo_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          outpatientNo_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 门诊流水号
+       * </pre>
+       *
+       * <code>string outpatient_no = 2;</code>
+       * @return The bytes for outpatientNo.
+       */
+      public com.google.protobuf.ByteString
+          getOutpatientNoBytes() {
+        java.lang.Object ref = outpatientNo_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          outpatientNo_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 门诊流水号
+       * </pre>
+       *
+       * <code>string outpatient_no = 2;</code>
+       * @param value The outpatientNo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOutpatientNo(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        outpatientNo_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 门诊流水号
+       * </pre>
+       *
+       * <code>string outpatient_no = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOutpatientNo() {
+        outpatientNo_ = getDefaultInstance().getOutpatientNo();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 门诊流水号
+       * </pre>
+       *
+       * <code>string outpatient_no = 2;</code>
+       * @param value The bytes for outpatientNo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOutpatientNoBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        outpatientNo_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -30625,61 +30809,62 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       "(\t\022\026\n\016mechanism_code\030\005 \001(\t\022\026\n\016mechanism_" +
       "name\030\006 \001(\t\022\023\n\013create_time\030\007 \001(\t\022\023\n\013updat" +
       "e_time\030\t \001(\t\022\022\n\npatient_id\030\n \001(\t\022\024\n\014pati" +
-      "ent_name\030\013 \001(\t\022\023\n\013patient_age\030\014 \001(\003\"0\n\032G" +
+      "ent_name\030\013 \001(\t\022\023\n\013patient_age\030\014 \001(\003\"G\n\032G" +
       "etLastChecksStatusRequest\022\022\n\npatient_id\030" +
-      "\001 \001(\t\"Q\n\033GetLastChecksStatusResponse\0222\n\005" +
-      "items\030\001 \003(\0132#.apollo.qibo_consultation.C" +
-      "heckInfo\"f\n\tCheckInfo\022\020\n\010check_id\030\001 \001(\t\022" +
-      "\016\n\006status\030\002 \001(\003\022\031\n\021inspect_type_code\030\003 \001" +
-      "(\t\022\034\n\024inspect_project_code\030\004 \001(\t\"5\n\021Part" +
-      "icipleRequest\022\020\n\010contents\030\001 \003(\t\022\016\n\006sourc" +
-      "e\030\002 \001(\003\"\271\001\n\022ParticipleResponse\022H\n\006result" +
-      "\030\001 \003(\01328.apollo.qibo_consultation.Partic" +
-      "ipleResponse.ResultEntry\032Y\n\013ResultEntry\022" +
-      "\013\n\003key\030\001 \001(\t\0229\n\005value\030\002 \001(\0132*.apollo.qib" +
-      "o_consultation.MainSuitResponse:\0028\001\"N\n\036C" +
-      "hiefComplaintSplitWordRequest\022,\n\004word\030\001 " +
-      "\003(\0132\036.apollo.qibo_consultation.word\"V\n\037C" +
-      "hiefComplaintSplitWordResponse\0223\n\006result" +
-      "\030\001 \003(\0132#.apollo.qibo_consultation.SplitW" +
-      "ord\"U\n\tSplitWord\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002" +
-      " \001(\t\022,\n\004word\030\003 \003(\0132\036.apollo.qibo_consult" +
-      "ation.word\"\"\n\004word\022\014\n\004name\030\001 \001(\t\022\014\n\004code" +
-      "\030\002 \001(\t2\353\t\n\027QiboConsultationService\022\217\001\n\014C" +
-      "onsultation\022-.apollo.qibo_consultation.C" +
-      "onsultationRequest\032..apollo.qibo_consult" +
-      "ation.ConsultationResponse\" \202\323\344\223\002\032\"\025/v1/" +
-      "qibo/consultation:\001*\022\212\001\n\010MainSuit\022).apol" +
-      "lo.qibo_consultation.MainSuitRequest\032*.a" +
-      "pollo.qibo_consultation.MainSuitResponse" +
-      "\"\'\202\323\344\223\002!\022\037/v1/qibo/consultation/main_sui" +
-      "t\022\237\001\n\tDiagnosis\022-.apollo.qibo_consultati" +
-      "on.ConsultationRequest\032D.apollo.assisted" +
-      "_consultation.GetDiseaseInfoAndTreatment" +
-      "PlanResponse\"\035\202\323\344\223\002\027\"\022/v1/qibo/diagnosis" +
-      ":\001*\022\242\001\n\022TreatmentRecommend\022-.apollo.qibo" +
-      "_consultation.ConsultationRequest\0324.apol" +
-      "lo.qibo_consultation.TreatmentRecommendR" +
-      "esponse\"\'\202\323\344\223\002!\"\034/v1/qibo/treatment_reco" +
-      "mmend:\001*\022\204\001\n\010Feedback\022,.apollo.qibo_cons" +
-      "ultation.QiboFeedbackRecord\032,.apollo.qib" +
-      "o_consultation.QiboFeedbackRecord\"\034\202\323\344\223\002" +
-      "\026\"\021/v1/qibo/feedback:\001*\022\232\001\n\rGetLastCheck" +
-      "s\0224.apollo.qibo_consultation.GetLastChec" +
-      "ksStatusRequest\0325.apollo.qibo_consultati" +
-      "on.GetLastChecksStatusResponse\"\034\202\323\344\223\002\026\022\024" +
-      "/v1/qibo/last_checks\022\204\001\n\nParticiple\022+.ap" +
-      "ollo.qibo_consultation.ParticipleRequest" +
-      "\032,.apollo.qibo_consultation.ParticipleRe" +
-      "sponse\"\033\202\323\344\223\002\025\022\023/v1/qibo/participle\022\276\001\n\027" +
-      "ChiefComplaintSplitWord\0228.apollo.qibo_co" +
-      "nsultation.ChiefComplaintSplitWordReques" +
-      "t\0329.apollo.qibo_consultation.ChiefCompla" +
-      "intSplitWordResponse\".\202\323\344\223\002(\"#/v1/qibo/c" +
-      "hief_complaint/split_word:\001*Bm\n\030apollo.q" +
-      "ibo_consultationB\025QiboConsultationClassZ" +
-      ":gitlab.yzygs.com/physician/idl/go/apoll" +
-      "o/qibo_consultationb\006proto3"
+      "\001 \001(\t\022\025\n\routpatient_no\030\002 \001(\t\"Q\n\033GetLastC" +
+      "hecksStatusResponse\0222\n\005items\030\001 \003(\0132#.apo" +
+      "llo.qibo_consultation.CheckInfo\"f\n\tCheck" +
+      "Info\022\020\n\010check_id\030\001 \001(\t\022\016\n\006status\030\002 \001(\003\022\031" +
+      "\n\021inspect_type_code\030\003 \001(\t\022\034\n\024inspect_pro" +
+      "ject_code\030\004 \001(\t\"5\n\021ParticipleRequest\022\020\n\010" +
+      "contents\030\001 \003(\t\022\016\n\006source\030\002 \001(\003\"\271\001\n\022Parti" +
+      "cipleResponse\022H\n\006result\030\001 \003(\01328.apollo.q" +
+      "ibo_consultation.ParticipleResponse.Resu" +
+      "ltEntry\032Y\n\013ResultEntry\022\013\n\003key\030\001 \001(\t\0229\n\005v" +
+      "alue\030\002 \001(\0132*.apollo.qibo_consultation.Ma" +
+      "inSuitResponse:\0028\001\"N\n\036ChiefComplaintSpli" +
+      "tWordRequest\022,\n\004word\030\001 \003(\0132\036.apollo.qibo" +
+      "_consultation.word\"V\n\037ChiefComplaintSpli" +
+      "tWordResponse\0223\n\006result\030\001 \003(\0132#.apollo.q" +
+      "ibo_consultation.SplitWord\"U\n\tSplitWord\022" +
+      "\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022,\n\004word\030\003 \003(" +
+      "\0132\036.apollo.qibo_consultation.word\"\"\n\004wor" +
+      "d\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030\002 \001(\t2\353\t\n\027QiboCo" +
+      "nsultationService\022\217\001\n\014Consultation\022-.apo" +
+      "llo.qibo_consultation.ConsultationReques" +
+      "t\032..apollo.qibo_consultation.Consultatio" +
+      "nResponse\" \202\323\344\223\002\032\"\025/v1/qibo/consultation" +
+      ":\001*\022\212\001\n\010MainSuit\022).apollo.qibo_consultat" +
+      "ion.MainSuitRequest\032*.apollo.qibo_consul" +
+      "tation.MainSuitResponse\"\'\202\323\344\223\002!\022\037/v1/qib" +
+      "o/consultation/main_suit\022\237\001\n\tDiagnosis\022-" +
+      ".apollo.qibo_consultation.ConsultationRe" +
+      "quest\032D.apollo.assisted_consultation.Get" +
+      "DiseaseInfoAndTreatmentPlanResponse\"\035\202\323\344" +
+      "\223\002\027\"\022/v1/qibo/diagnosis:\001*\022\242\001\n\022Treatment" +
+      "Recommend\022-.apollo.qibo_consultation.Con" +
+      "sultationRequest\0324.apollo.qibo_consultat" +
+      "ion.TreatmentRecommendResponse\"\'\202\323\344\223\002!\"\034" +
+      "/v1/qibo/treatment_recommend:\001*\022\204\001\n\010Feed" +
+      "back\022,.apollo.qibo_consultation.QiboFeed" +
+      "backRecord\032,.apollo.qibo_consultation.Qi" +
+      "boFeedbackRecord\"\034\202\323\344\223\002\026\"\021/v1/qibo/feedb" +
+      "ack:\001*\022\232\001\n\rGetLastChecks\0224.apollo.qibo_c" +
+      "onsultation.GetLastChecksStatusRequest\0325" +
+      ".apollo.qibo_consultation.GetLastChecksS" +
+      "tatusResponse\"\034\202\323\344\223\002\026\022\024/v1/qibo/last_che" +
+      "cks\022\204\001\n\nParticiple\022+.apollo.qibo_consult" +
+      "ation.ParticipleRequest\032,.apollo.qibo_co" +
+      "nsultation.ParticipleResponse\"\033\202\323\344\223\002\025\022\023/" +
+      "v1/qibo/participle\022\276\001\n\027ChiefComplaintSpl" +
+      "itWord\0228.apollo.qibo_consultation.ChiefC" +
+      "omplaintSplitWordRequest\0329.apollo.qibo_c" +
+      "onsultation.ChiefComplaintSplitWordRespo" +
+      "nse\".\202\323\344\223\002(\"#/v1/qibo/chief_complaint/sp" +
+      "lit_word:\001*Bm\n\030apollo.qibo_consultationB" +
+      "\025QiboConsultationClassZ:gitlab.yzygs.com" +
+      "/physician/idl/go/apollo/qibo_consultati" +
+      "onb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -30759,7 +30944,7 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
     internal_static_apollo_qibo_consultation_GetLastChecksStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_qibo_consultation_GetLastChecksStatusRequest_descriptor,
-        new java.lang.String[] { "PatientId", });
+        new java.lang.String[] { "PatientId", "OutpatientNo", });
     internal_static_apollo_qibo_consultation_GetLastChecksStatusResponse_descriptor =
       getDescriptor().getMessageTypes().get(12);
     internal_static_apollo_qibo_consultation_GetLastChecksStatusResponse_fieldAccessorTable = new
