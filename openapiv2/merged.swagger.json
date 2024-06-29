@@ -27637,9 +27637,21 @@
 					"title": "预约id列表",
 					"type": "array"
 				},
+				"detail": {
+					"title": "详情",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"type": "string"
+				},
+				"schedule_classes": {
+					"items": {
+						"$ref": "#/definitions/doctor_scheduleDoctorScheduleClassShow",
+						"type": "object"
+					},
+					"title": "排班班次列表",
+					"type": "array"
 				},
 				"stop_diagnosis_end_time": {
 					"title": "停诊结束时间",

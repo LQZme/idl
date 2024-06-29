@@ -3028,6 +3028,42 @@ func (m *DirectStopDiagnosisRequest) validate(all bool) error {
 
 	// no validation rules for Updater
 
+	for idx, item := range m.GetScheduleClasses() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, DirectStopDiagnosisRequestValidationError{
+						field:  fmt.Sprintf("ScheduleClasses[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, DirectStopDiagnosisRequestValidationError{
+						field:  fmt.Sprintf("ScheduleClasses[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return DirectStopDiagnosisRequestValidationError{
+					field:  fmt.Sprintf("ScheduleClasses[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	// no validation rules for Detail
+
 	if len(errors) > 0 {
 		return DirectStopDiagnosisRequestMultiError(errors)
 	}

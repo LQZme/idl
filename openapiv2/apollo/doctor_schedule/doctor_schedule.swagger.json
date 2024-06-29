@@ -680,6 +680,18 @@
           "type": "string",
           "title": "更新人"
         },
+        "schedule_classes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/doctor_scheduleDoctorScheduleClassShow"
+          },
+          "title": "排班班次列表"
+        },
+        "detail": {
+          "type": "string",
+          "title": "详情"
+        },
         "appointment_ids": {
           "type": "array",
           "items": {
