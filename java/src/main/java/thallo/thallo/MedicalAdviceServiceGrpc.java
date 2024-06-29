@@ -300,6 +300,9 @@ public final class MedicalAdviceServiceGrpc {
     }
 
     /**
+     * <pre>
+     *计算价格
+     * </pre>
      */
     public void calculatePrice(thallo.ThalloMedicalAdvice.CalculatePriceRequest request,
         io.grpc.stub.StreamObserver<thallo.ThalloMedicalAdvice.CalculatePriceResponse> responseObserver) {
@@ -424,6 +427,9 @@ public final class MedicalAdviceServiceGrpc {
     }
 
     /**
+     * <pre>
+     *计算价格
+     * </pre>
      */
     public void calculatePrice(thallo.ThalloMedicalAdvice.CalculatePriceRequest request,
         io.grpc.stub.StreamObserver<thallo.ThalloMedicalAdvice.CalculatePriceResponse> responseObserver) {
@@ -497,6 +503,9 @@ public final class MedicalAdviceServiceGrpc {
     }
 
     /**
+     * <pre>
+     *计算价格
+     * </pre>
      */
     public thallo.ThalloMedicalAdvice.CalculatePriceResponse calculatePrice(thallo.ThalloMedicalAdvice.CalculatePriceRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
@@ -574,6 +583,9 @@ public final class MedicalAdviceServiceGrpc {
     }
 
     /**
+     * <pre>
+     *计算价格
+     * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloMedicalAdvice.CalculatePriceResponse> calculatePrice(
         thallo.ThalloMedicalAdvice.CalculatePriceRequest request) {

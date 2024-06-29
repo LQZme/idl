@@ -9570,6 +9570,7 @@
 						}
 					}
 				},
+				"summary": "计算价格",
 				"tags": [
 					"MedicalAdviceService"
 				]
@@ -21863,6 +21864,21 @@
 				"statusShow": {
 					"title": "执行状态描述",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"CalculatePriceRequestplanTypePriceItem": {
+			"properties": {
+				"num": {
+					"format": "int32",
+					"title": "数量",
+					"type": "integer"
+				},
+				"planType": {
+					"format": "int32",
+					"title": "外治项目id",
+					"type": "integer"
 				}
 			},
 			"type": "object"
@@ -49293,7 +49309,8 @@
 				},
 				"planTypeList": {
 					"items": {
-						"type": "string"
+						"$ref": "#/definitions/CalculatePriceRequestplanTypePriceItem",
+						"type": "object"
 					},
 					"title": "外治方案类型",
 					"type": "array"

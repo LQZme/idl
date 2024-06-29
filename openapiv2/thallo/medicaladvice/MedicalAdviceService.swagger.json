@@ -51,6 +51,7 @@
     },
     "/v1/external_treatment_medical_advice/calculate/price": {
       "post": {
+        "summary": "计算价格",
         "operationId": "MedicalAdviceService_CalculatePrice",
         "responses": {
           "200": {
@@ -232,6 +233,21 @@
     }
   },
   "definitions": {
+    "CalculatePriceRequestplanTypePriceItem": {
+      "type": "object",
+      "properties": {
+        "planType": {
+          "type": "integer",
+          "format": "int32",
+          "title": "外治项目id"
+        },
+        "num": {
+          "type": "integer",
+          "format": "int32",
+          "title": "数量"
+        }
+      }
+    },
     "protobufAny": {
       "type": "object",
       "properties": {
@@ -270,7 +286,8 @@
         "planTypeList": {
           "type": "array",
           "items": {
-            "type": "string"
+            "type": "object",
+            "$ref": "#/definitions/CalculatePriceRequestplanTypePriceItem"
           },
           "title": "外治方案类型"
         },
