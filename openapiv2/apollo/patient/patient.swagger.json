@@ -369,6 +369,10 @@
         "patient_id": {
           "type": "string",
           "title": "患者ID"
+        },
+        "id_card_type": {
+          "type": "string",
+          "title": "证件号类型"
         }
       },
       "title": "患者表"

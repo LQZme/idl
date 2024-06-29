@@ -84,6 +84,7 @@ message Patient {
   string outpatient_id  = 22; //门诊ID
   string inpatient_id = 23; //住院ID
   string patient_id = 24; //患者ID
+  string id_card_type = 25; // 证件号类型
 }
 
 //患者关系表
