@@ -6118,6 +6118,13 @@
 						"name": "inpatient_id",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "证件号类型",
+						"in": "query",
+						"name": "id_card_type",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -45804,6 +45811,10 @@
 				},
 				"id_card": {
 					"title": "身份证号",
+					"type": "string"
+				},
+				"id_card_type": {
+					"title": "证件号类型",
 					"type": "string"
 				},
 				"inpatient_id": {
