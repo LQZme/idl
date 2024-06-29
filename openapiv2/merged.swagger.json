@@ -20690,6 +20690,9 @@
 									"title": "动作",
 									"type": "array"
 								},
+								"creator": {
+									"type": "string"
+								},
 								"name": {
 									"title": "资源名称",
 									"type": "string"
@@ -20700,6 +20703,9 @@
 								},
 								"root_code": {
 									"title": "根节点code",
+									"type": "string"
+								},
+								"updater": {
 									"type": "string"
 								}
 							},
@@ -20954,6 +20960,9 @@
 						"required": true,
 						"schema": {
 							"properties": {
+								"creator": {
+									"type": "string"
+								},
 								"name": {
 									"title": "角色的name 建议使用中文来描述",
 									"type": "string"
@@ -20969,6 +20978,9 @@
 									},
 									"title": "角色关联的资源",
 									"type": "array"
+								},
+								"updater": {
+									"type": "string"
 								}
 							},
 							"required": [
@@ -48715,6 +48727,9 @@
 					"title": "资源code",
 					"type": "string"
 				},
+				"creator": {
+					"type": "string"
+				},
 				"name": {
 					"title": "资源名称",
 					"type": "string"
@@ -48726,6 +48741,9 @@
 				"root_code": {
 					"title": "根节点code",
 					"type": "string"
+				},
+				"updater": {
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -48734,6 +48752,9 @@
 			"properties": {
 				"code": {
 					"title": "角色code（或者叫做key）。使用英文字符和阿拉伯数字",
+					"type": "string"
+				},
+				"creator": {
 					"type": "string"
 				},
 				"name": {
@@ -48751,6 +48772,9 @@
 					},
 					"title": "角色关联的资源",
 					"type": "array"
+				},
+				"updater": {
+					"type": "string"
 				}
 			},
 			"required": [

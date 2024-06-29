@@ -351,6 +351,12 @@
                 "root_code": {
                   "type": "string",
                   "title": "根节点code"
+                },
+                "creator": {
+                  "type": "string"
+                },
+                "updater": {
+                  "type": "string"
                 }
               }
             }
@@ -619,6 +625,12 @@
                     "$ref": "#/definitions/system_rbacPermissionResource"
                   },
                   "title": "角色关联的资源"
+                },
+                "creator": {
+                  "type": "string"
+                },
+                "updater": {
+                  "type": "string"
                 }
               },
               "title": "CreateRoleRequest 在创建角色的时候可以选择当前角色对应的资源。当前创建角色只能是全局的",
@@ -1084,6 +1096,12 @@
         "root_code": {
           "type": "string",
           "title": "根节点code"
+        },
+        "creator": {
+          "type": "string"
+        },
+        "updater": {
+          "type": "string"
         }
       }
     },
@@ -1109,6 +1127,12 @@
             "$ref": "#/definitions/system_rbacPermissionResource"
           },
           "title": "角色关联的资源"
+        },
+        "creator": {
+          "type": "string"
+        },
+        "updater": {
+          "type": "string"
         }
       },
       "title": "CreateRoleRequest 在创建角色的时候可以选择当前角色对应的资源。当前创建角色只能是全局的",

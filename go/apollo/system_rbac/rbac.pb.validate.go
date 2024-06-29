@@ -639,6 +639,10 @@ func (m *CreateRoleRequest) validate(all bool) error {
 
 	}
 
+	// no validation rules for Creator
+
+	// no validation rules for Updater
+
 	if len(errors) > 0 {
 		return CreateRoleRequestMultiError(errors)
 	}
@@ -1567,6 +1571,10 @@ func (m *CreateResourceRequest) validate(all bool) error {
 	}
 
 	// no validation rules for RootCode
+
+	// no validation rules for Creator
+
+	// no validation rules for Updater
 
 	if len(errors) > 0 {
 		return CreateResourceRequestMultiError(errors)
