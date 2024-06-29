@@ -29049,6 +29049,22 @@
 					"title": "中医诊断",
 					"type": "string"
 				},
+				"dept_id": {
+					"title": "就诊科室id",
+					"type": "string"
+				},
+				"dept_name": {
+					"title": "就诊科室名称",
+					"type": "string"
+				},
+				"doctor_code": {
+					"title": "就诊医生code",
+					"type": "string"
+				},
+				"doctor_name": {
+					"title": "就诊医生名称",
+					"type": "string"
+				},
 				"gender": {
 					"format": "int64",
 					"title": "性别, 1男 2女",

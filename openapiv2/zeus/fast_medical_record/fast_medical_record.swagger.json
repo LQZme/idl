@@ -305,6 +305,22 @@
         "apply_doctor": {
           "type": "string",
           "title": "申请医生"
+        },
+        "dept_id": {
+          "type": "string",
+          "title": "就诊科室id"
+        },
+        "dept_name": {
+          "type": "string",
+          "title": "就诊科室名称"
+        },
+        "doctor_code": {
+          "type": "string",
+          "title": "就诊医生code"
+        },
+        "doctor_name": {
+          "type": "string",
+          "title": "就诊医生名称"
         }
       }
     },
