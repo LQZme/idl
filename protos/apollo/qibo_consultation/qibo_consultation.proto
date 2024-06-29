@@ -183,6 +183,7 @@ message QiboFeedbackRecord {
 
 message GetLastChecksStatusRequest {
   string patient_id = 1; // 患者id
+  string outpatient_no = 2; // 门诊流水号
 }
 
 message GetLastChecksStatusResponse {
