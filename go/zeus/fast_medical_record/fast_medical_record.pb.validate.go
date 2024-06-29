@@ -113,6 +113,8 @@ func (m *FastCreateCheckMedicalRequest) validate(all bool) error {
 
 	// no validation rules for IdCard
 
+	// no validation rules for IdCardType
+
 	// no validation rules for Ward
 
 	// no validation rules for HospitalBed

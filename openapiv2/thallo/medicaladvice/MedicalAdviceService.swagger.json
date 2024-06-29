@@ -457,6 +457,10 @@
           "type": "string",
           "title": "身份证号"
         },
+        "id_card_type": {
+          "type": "string",
+          "title": "身份证号类型"
+        },
         "birthday": {
           "type": "string",
           "title": "生日"
