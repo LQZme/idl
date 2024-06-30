@@ -17477,6 +17477,46 @@ public final class MedicamentStore {
      */
     com.google.protobuf.ByteString
         getExpirationDateBytes();
+
+    /**
+     * <pre>
+     *药品名称
+     * </pre>
+     *
+     * <code>string medicamentName = 8;</code>
+     * @return The medicamentName.
+     */
+    java.lang.String getMedicamentName();
+    /**
+     * <pre>
+     *药品名称
+     * </pre>
+     *
+     * <code>string medicamentName = 8;</code>
+     * @return The bytes for medicamentName.
+     */
+    com.google.protobuf.ByteString
+        getMedicamentNameBytes();
+
+    /**
+     * <pre>
+     *生产日期
+     * </pre>
+     *
+     * <code>string productionDate = 9;</code>
+     * @return The productionDate.
+     */
+    java.lang.String getProductionDate();
+    /**
+     * <pre>
+     *生产日期
+     * </pre>
+     *
+     * <code>string productionDate = 9;</code>
+     * @return The bytes for productionDate.
+     */
+    com.google.protobuf.ByteString
+        getProductionDateBytes();
   }
   /**
    * Protobuf type {@code gaea.SaveItem}
@@ -17498,6 +17538,8 @@ public final class MedicamentStore {
       producer_ = "";
       originPlace_ = "";
       expirationDate_ = "";
+      medicamentName_ = "";
+      productionDate_ = "";
     }
 
     @java.lang.Override
@@ -17849,6 +17891,100 @@ public final class MedicamentStore {
       }
     }
 
+    public static final int MEDICAMENTNAME_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object medicamentName_ = "";
+    /**
+     * <pre>
+     *药品名称
+     * </pre>
+     *
+     * <code>string medicamentName = 8;</code>
+     * @return The medicamentName.
+     */
+    @java.lang.Override
+    public java.lang.String getMedicamentName() {
+      java.lang.Object ref = medicamentName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        medicamentName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *药品名称
+     * </pre>
+     *
+     * <code>string medicamentName = 8;</code>
+     * @return The bytes for medicamentName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMedicamentNameBytes() {
+      java.lang.Object ref = medicamentName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        medicamentName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PRODUCTIONDATE_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object productionDate_ = "";
+    /**
+     * <pre>
+     *生产日期
+     * </pre>
+     *
+     * <code>string productionDate = 9;</code>
+     * @return The productionDate.
+     */
+    @java.lang.Override
+    public java.lang.String getProductionDate() {
+      java.lang.Object ref = productionDate_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        productionDate_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *生产日期
+     * </pre>
+     *
+     * <code>string productionDate = 9;</code>
+     * @return The bytes for productionDate.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getProductionDateBytes() {
+      java.lang.Object ref = productionDate_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        productionDate_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -17884,6 +18020,12 @@ public final class MedicamentStore {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(expirationDate_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, expirationDate_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicamentName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, medicamentName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(productionDate_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, productionDate_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -17914,6 +18056,12 @@ public final class MedicamentStore {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(expirationDate_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, expirationDate_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicamentName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, medicamentName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(productionDate_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, productionDate_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -17943,6 +18091,10 @@ public final class MedicamentStore {
           .equals(other.getOriginPlace())) return false;
       if (!getExpirationDate()
           .equals(other.getExpirationDate())) return false;
+      if (!getMedicamentName()
+          .equals(other.getMedicamentName())) return false;
+      if (!getProductionDate()
+          .equals(other.getProductionDate())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -17968,6 +18120,10 @@ public final class MedicamentStore {
       hash = (53 * hash) + getOriginPlace().hashCode();
       hash = (37 * hash) + EXPIRATIONDATE_FIELD_NUMBER;
       hash = (53 * hash) + getExpirationDate().hashCode();
+      hash = (37 * hash) + MEDICAMENTNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getMedicamentName().hashCode();
+      hash = (37 * hash) + PRODUCTIONDATE_FIELD_NUMBER;
+      hash = (53 * hash) + getProductionDate().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -18106,6 +18262,8 @@ public final class MedicamentStore {
         producer_ = "";
         originPlace_ = "";
         expirationDate_ = "";
+        medicamentName_ = "";
+        productionDate_ = "";
         return this;
       }
 
@@ -18159,6 +18317,12 @@ public final class MedicamentStore {
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.expirationDate_ = expirationDate_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.medicamentName_ = medicamentName_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.productionDate_ = productionDate_;
         }
       }
 
@@ -18241,6 +18405,16 @@ public final class MedicamentStore {
           bitField0_ |= 0x00000040;
           onChanged();
         }
+        if (!other.getMedicamentName().isEmpty()) {
+          medicamentName_ = other.medicamentName_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        if (!other.getProductionDate().isEmpty()) {
+          productionDate_ = other.productionDate_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -18302,6 +18476,16 @@ public final class MedicamentStore {
                 bitField0_ |= 0x00000040;
                 break;
               } // case 58
+              case 66: {
+                medicamentName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 74: {
+                productionDate_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -18962,6 +19146,190 @@ public final class MedicamentStore {
         onChanged();
         return this;
       }
+
+      private java.lang.Object medicamentName_ = "";
+      /**
+       * <pre>
+       *药品名称
+       * </pre>
+       *
+       * <code>string medicamentName = 8;</code>
+       * @return The medicamentName.
+       */
+      public java.lang.String getMedicamentName() {
+        java.lang.Object ref = medicamentName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          medicamentName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *药品名称
+       * </pre>
+       *
+       * <code>string medicamentName = 8;</code>
+       * @return The bytes for medicamentName.
+       */
+      public com.google.protobuf.ByteString
+          getMedicamentNameBytes() {
+        java.lang.Object ref = medicamentName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          medicamentName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *药品名称
+       * </pre>
+       *
+       * <code>string medicamentName = 8;</code>
+       * @param value The medicamentName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicamentName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        medicamentName_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *药品名称
+       * </pre>
+       *
+       * <code>string medicamentName = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMedicamentName() {
+        medicamentName_ = getDefaultInstance().getMedicamentName();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *药品名称
+       * </pre>
+       *
+       * <code>string medicamentName = 8;</code>
+       * @param value The bytes for medicamentName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicamentNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        medicamentName_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object productionDate_ = "";
+      /**
+       * <pre>
+       *生产日期
+       * </pre>
+       *
+       * <code>string productionDate = 9;</code>
+       * @return The productionDate.
+       */
+      public java.lang.String getProductionDate() {
+        java.lang.Object ref = productionDate_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          productionDate_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *生产日期
+       * </pre>
+       *
+       * <code>string productionDate = 9;</code>
+       * @return The bytes for productionDate.
+       */
+      public com.google.protobuf.ByteString
+          getProductionDateBytes() {
+        java.lang.Object ref = productionDate_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          productionDate_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *生产日期
+       * </pre>
+       *
+       * <code>string productionDate = 9;</code>
+       * @param value The productionDate to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProductionDate(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        productionDate_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *生产日期
+       * </pre>
+       *
+       * <code>string productionDate = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearProductionDate() {
+        productionDate_ = getDefaultInstance().getProductionDate();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *生产日期
+       * </pre>
+       *
+       * <code>string productionDate = 9;</code>
+       * @param value The bytes for productionDate to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProductionDateBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        productionDate_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -19146,24 +19514,26 @@ public final class MedicamentStore {
       "ugTypeVOResponse\"0\n\022DrugTypeVOResponse\022\014" +
       "\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\">\n\014SaveRespon" +
       "se\022\017\n\007success\030\001 \001(\t\022\035\n\005items\030\002 \003(\0132\016.gae" +
-      "a.SaveItem\"\241\001\n\010SaveItem\022\025\n\rmechanismCode" +
+      "a.SaveItem\"\321\001\n\010SaveItem\022\025\n\rmechanismCode" +
       "\030\001 \001(\t\022\026\n\016departmentCode\030\002 \001(\t\022\026\n\016medica" +
       "mentCode\030\003 \001(\t\022\017\n\007batchNo\030\004 \001(\t\022\020\n\010produ" +
       "cer\030\005 \001(\t\022\023\n\013originPlace\030\006 \001(\t\022\026\n\016expira" +
-      "tionDate\030\007 \001(\t2\323\003\n\026MedicamentStoreServic" +
-      "e\022\200\001\n\tQueryPage\022%.gaea.MedicamentStoreBa" +
-      "tchPageRequest\032&.gaea.MedicamentStoreBat" +
-      "chPageResponse\"$\202\323\344\223\002\036\"\031/v1/store_batch/" +
-      "queryPage:\001*\022a\n\004Save\022$.gaea.MedicamentSt" +
-      "oreBatchAddRequest\032\022.gaea.SaveResponse\"\037" +
-      "\202\323\344\223\002\031\"\024/v1/store_batch/save:\001*\022c\n\tGetSi" +
-      "ngle\022\017.gaea.IdRequest\032\".gaea.MedicamentS" +
-      "toreAllVOResponse\"!\202\323\344\223\002\033\022\031/v1/store_bat" +
-      "ch/getSingle\022n\n\017GetDrugTypeList\022\026.google" +
-      ".protobuf.Empty\032\032.gaea.DrugTypeListRespo" +
-      "nse\"\'\202\323\344\223\002!\022\037/v1/store_batch/getDrugType" +
-      "ListB?\n\004gaeaB\017MedicamentStoreZ&gitlab.yz" +
-      "ygs.com/physician/idl/go/gaeab\006proto3"
+      "tionDate\030\007 \001(\t\022\026\n\016medicamentName\030\010 \001(\t\022\026" +
+      "\n\016productionDate\030\t \001(\t2\323\003\n\026MedicamentSto" +
+      "reService\022\200\001\n\tQueryPage\022%.gaea.Medicamen" +
+      "tStoreBatchPageRequest\032&.gaea.Medicament" +
+      "StoreBatchPageResponse\"$\202\323\344\223\002\036\"\031/v1/stor" +
+      "e_batch/queryPage:\001*\022a\n\004Save\022$.gaea.Medi" +
+      "camentStoreBatchAddRequest\032\022.gaea.SaveRe" +
+      "sponse\"\037\202\323\344\223\002\031\"\024/v1/store_batch/save:\001*\022" +
+      "c\n\tGetSingle\022\017.gaea.IdRequest\032\".gaea.Med" +
+      "icamentStoreAllVOResponse\"!\202\323\344\223\002\033\022\031/v1/s" +
+      "tore_batch/getSingle\022n\n\017GetDrugTypeList\022" +
+      "\026.google.protobuf.Empty\032\032.gaea.DrugTypeL" +
+      "istResponse\"\'\202\323\344\223\002!\022\037/v1/store_batch/get" +
+      "DrugTypeListB?\n\004gaeaB\017MedicamentStoreZ&g" +
+      "itlab.yzygs.com/physician/idl/go/gaeab\006p" +
+      "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -19242,7 +19612,7 @@ public final class MedicamentStore {
     internal_static_gaea_SaveItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_SaveItem_descriptor,
-        new java.lang.String[] { "MechanismCode", "DepartmentCode", "MedicamentCode", "BatchNo", "Producer", "OriginPlace", "ExpirationDate", });
+        new java.lang.String[] { "MechanismCode", "DepartmentCode", "MedicamentCode", "BatchNo", "Producer", "OriginPlace", "ExpirationDate", "MedicamentName", "ProductionDate", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

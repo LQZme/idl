@@ -591,6 +591,157 @@ var _ interface {
 	ErrorName() string
 } = ExaminationMedicalAdviceValidationError{}
 
+// Validate checks the field values on ExaminationMedicalAdviceResult with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ExaminationMedicalAdviceResult) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ExaminationMedicalAdviceResult with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// ExaminationMedicalAdviceResultMultiError, or nil if none found.
+func (m *ExaminationMedicalAdviceResult) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ExaminationMedicalAdviceResult) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for MedicalRecordId
+
+	// no validation rules for ExaminationCode
+
+	// no validation rules for ExaminationName
+
+	// no validation rules for Total
+
+	// no validation rules for Unit
+
+	// no validation rules for Part
+
+	// no validation rules for DepartmentCode
+
+	// no validation rules for Department
+
+	// no validation rules for DiseaseConditionSummary
+
+	// no validation rules for Purpose
+
+	// no validation rules for CreateTime
+
+	// no validation rules for UpdateTime
+
+	// no validation rules for Creator
+
+	// no validation rules for ExaminationNo
+
+	// no validation rules for OutpatientNo
+
+	// no validation rules for ApplyDoctor
+
+	// no validation rules for ApplyDepartment
+
+	// no validation rules for InspectSource
+
+	// no validation rules for CheckPrice
+
+	// no validation rules for CureMinute
+
+	// no validation rules for ServiceRemark
+
+	// no validation rules for ChargeStatus
+
+	// no validation rules for CheckStatus
+
+	if len(errors) > 0 {
+		return ExaminationMedicalAdviceResultMultiError(errors)
+	}
+
+	return nil
+}
+
+// ExaminationMedicalAdviceResultMultiError is an error wrapping multiple
+// validation errors returned by ExaminationMedicalAdviceResult.ValidateAll()
+// if the designated constraints aren't met.
+type ExaminationMedicalAdviceResultMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ExaminationMedicalAdviceResultMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ExaminationMedicalAdviceResultMultiError) AllErrors() []error { return m }
+
+// ExaminationMedicalAdviceResultValidationError is the validation error
+// returned by ExaminationMedicalAdviceResult.Validate if the designated
+// constraints aren't met.
+type ExaminationMedicalAdviceResultValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ExaminationMedicalAdviceResultValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ExaminationMedicalAdviceResultValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ExaminationMedicalAdviceResultValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ExaminationMedicalAdviceResultValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ExaminationMedicalAdviceResultValidationError) ErrorName() string {
+	return "ExaminationMedicalAdviceResultValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ExaminationMedicalAdviceResultValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sExaminationMedicalAdviceResult.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ExaminationMedicalAdviceResultValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ExaminationMedicalAdviceResultValidationError{}
+
 // Validate checks the field values on GetResponse with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.

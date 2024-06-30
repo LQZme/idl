@@ -350,7 +350,7 @@
         }
       }
     },
-    "examination_medical_adviceExaminationMedicalAdvice": {
+    "examination_medical_adviceExaminationMedicalAdviceResult": {
       "type": "object",
       "properties": {
         "id": {
@@ -433,9 +433,33 @@
           "format": "int32",
           "description": "检查来源 1  快速问诊 2 病历开诊",
           "title": "string western_medicine_diagnosis = 23; // 西医诊断\n string chinese_medicine_diagnosis = 24; // 中医诊断"
+        },
+        "check_price": {
+          "type": "number",
+          "format": "double",
+          "title": "检查价格"
+        },
+        "cure_minute": {
+          "type": "string",
+          "format": "int64",
+          "title": "治疗分钟"
+        },
+        "service_remark": {
+          "type": "string",
+          "title": "服务描述"
+        },
+        "charge_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "收费状态"
+        },
+        "check_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查状态"
         }
       },
-      "title": "检查项目医嘱表"
+      "title": "检查项目医嘱结构"
     },
     "examination_medical_adviceGetResponse": {
       "type": "object",
@@ -444,7 +468,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdvice"
+            "$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdviceResult"
           }
         },
         "update_time": {

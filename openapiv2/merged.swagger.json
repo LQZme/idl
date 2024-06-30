@@ -28017,7 +28017,7 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdvice",
+						"$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdviceResult",
 						"type": "object"
 					},
 					"type": "array"
@@ -28141,11 +28141,122 @@
 			"title": "检查项目医嘱表",
 			"type": "object"
 		},
+		"examination_medical_adviceExaminationMedicalAdviceResult": {
+			"properties": {
+				"InspectSource": {
+					"description": "检查来源 1  快速问诊 2 病历开诊",
+					"format": "int32",
+					"title": "string western_medicine_diagnosis = 23; // 西医诊断\n string chinese_medicine_diagnosis = 24; // 中医诊断",
+					"type": "integer"
+				},
+				"apply_department": {
+					"title": "申请科室",
+					"type": "string"
+				},
+				"apply_doctor": {
+					"title": "申请医生",
+					"type": "string"
+				},
+				"charge_status": {
+					"format": "int64",
+					"title": "收费状态",
+					"type": "string"
+				},
+				"check_price": {
+					"format": "double",
+					"title": "检查价格",
+					"type": "number"
+				},
+				"check_status": {
+					"format": "int64",
+					"title": "检查状态",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"cure_minute": {
+					"format": "int64",
+					"title": "治疗分钟",
+					"type": "string"
+				},
+				"department": {
+					"title": "执行科室名称",
+					"type": "string"
+				},
+				"department_code": {
+					"title": "执行科室编码",
+					"type": "string"
+				},
+				"disease_condition_summary": {
+					"title": "病情摘要",
+					"type": "string"
+				},
+				"examination_code": {
+					"title": "检查项目编码",
+					"type": "string"
+				},
+				"examination_name": {
+					"title": "检查项目名称",
+					"type": "string"
+				},
+				"examination_no": {
+					"title": "检查单号",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"medical_record_id": {
+					"format": "int64",
+					"title": "病历id",
+					"type": "string"
+				},
+				"outpatient_no": {
+					"title": "病历流水号",
+					"type": "string"
+				},
+				"part": {
+					"description": "检查部位",
+					"title": "int64 price = 6; // 单价（分）\n int64 total_price = 7; // 总价（分）",
+					"type": "string"
+				},
+				"purpose": {
+					"title": "目的",
+					"type": "string"
+				},
+				"service_remark": {
+					"title": "服务描述",
+					"type": "string"
+				},
+				"total": {
+					"format": "int64",
+					"title": "次数",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"title": "检查项目医嘱结构",
+			"type": "object"
+		},
 		"examination_medical_adviceGetResponse": {
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdvice",
+						"$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdviceResult",
 						"type": "object"
 					},
 					"type": "array"
@@ -31153,12 +31264,20 @@
 					"title": "药品code",
 					"type": "string"
 				},
+				"medicamentName": {
+					"title": "药品名称",
+					"type": "string"
+				},
 				"originPlace": {
 					"title": "产地",
 					"type": "string"
 				},
 				"producer": {
 					"title": "生产厂家",
+					"type": "string"
+				},
+				"productionDate": {
+					"title": "生产日期",
 					"type": "string"
 				}
 			},

@@ -474,6 +474,14 @@
         "expirationDate": {
           "type": "string",
           "title": "有效期至"
+        },
+        "medicamentName": {
+          "type": "string",
+          "title": "药品名称"
+        },
+        "productionDate": {
+          "type": "string",
+          "title": "生产日期"
         }
       }
     },
