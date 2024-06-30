@@ -511,16 +511,6 @@ func (m *ExaminationMedicalAdvice) validate(all bool) error {
 
 	// no validation rules for InspectSource
 
-	// no validation rules for CheckPrice
-
-	// no validation rules for CureMinute
-
-	// no validation rules for ServiceRemark
-
-	// no validation rules for ChargeStatus
-
-	// no validation rules for CheckStatus
-
 	if len(errors) > 0 {
 		return ExaminationMedicalAdviceMultiError(errors)
 	}
