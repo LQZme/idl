@@ -213,5 +213,9 @@ message SaveItem{
   string originPlace = 6;
   //有效期至
   string expirationDate = 7;
+  //药品名称
+  string medicamentName = 8;
+  //生产日期
+  string productionDate = 9;
 }
 
