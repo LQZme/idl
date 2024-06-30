@@ -263,6 +263,68 @@ public final class MiniProgramServiceGrpc {
     return getGetMechanismMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<hestia.mini_program.MiniProgram.User,
+      com.google.protobuf.Empty> getCreateUserMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CreateUser",
+      requestType = hestia.mini_program.MiniProgram.User.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<hestia.mini_program.MiniProgram.User,
+      com.google.protobuf.Empty> getCreateUserMethod() {
+    io.grpc.MethodDescriptor<hestia.mini_program.MiniProgram.User, com.google.protobuf.Empty> getCreateUserMethod;
+    if ((getCreateUserMethod = MiniProgramServiceGrpc.getCreateUserMethod) == null) {
+      synchronized (MiniProgramServiceGrpc.class) {
+        if ((getCreateUserMethod = MiniProgramServiceGrpc.getCreateUserMethod) == null) {
+          MiniProgramServiceGrpc.getCreateUserMethod = getCreateUserMethod =
+              io.grpc.MethodDescriptor.<hestia.mini_program.MiniProgram.User, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateUser"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  hestia.mini_program.MiniProgram.User.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new MiniProgramServiceMethodDescriptorSupplier("CreateUser"))
+              .build();
+        }
+      }
+    }
+    return getCreateUserMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<hestia.mini_program.MiniProgram.GetUserParam,
+      hestia.mini_program.MiniProgram.User> getGetUserMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetUser",
+      requestType = hestia.mini_program.MiniProgram.GetUserParam.class,
+      responseType = hestia.mini_program.MiniProgram.User.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<hestia.mini_program.MiniProgram.GetUserParam,
+      hestia.mini_program.MiniProgram.User> getGetUserMethod() {
+    io.grpc.MethodDescriptor<hestia.mini_program.MiniProgram.GetUserParam, hestia.mini_program.MiniProgram.User> getGetUserMethod;
+    if ((getGetUserMethod = MiniProgramServiceGrpc.getGetUserMethod) == null) {
+      synchronized (MiniProgramServiceGrpc.class) {
+        if ((getGetUserMethod = MiniProgramServiceGrpc.getGetUserMethod) == null) {
+          MiniProgramServiceGrpc.getGetUserMethod = getGetUserMethod =
+              io.grpc.MethodDescriptor.<hestia.mini_program.MiniProgram.GetUserParam, hestia.mini_program.MiniProgram.User>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetUser"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  hestia.mini_program.MiniProgram.GetUserParam.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  hestia.mini_program.MiniProgram.User.getDefaultInstance()))
+              .setSchemaDescriptor(new MiniProgramServiceMethodDescriptorSupplier("GetUser"))
+              .build();
+        }
+      }
+    }
+    return getGetUserMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -391,6 +453,26 @@ public final class MiniProgramServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetMechanismMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     *创建用户
+     * </pre>
+     */
+    public void createUser(hestia.mini_program.MiniProgram.User request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateUserMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *获取用户
+     * </pre>
+     */
+    public void getUser(hestia.mini_program.MiniProgram.GetUserParam request,
+        io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.User> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetUserMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -449,6 +531,20 @@ public final class MiniProgramServiceGrpc {
                 apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoParams,
                 apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoResponse>(
                   this, METHODID_GET_MECHANISM)))
+          .addMethod(
+            getCreateUserMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                hestia.mini_program.MiniProgram.User,
+                com.google.protobuf.Empty>(
+                  this, METHODID_CREATE_USER)))
+          .addMethod(
+            getGetUserMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                hestia.mini_program.MiniProgram.GetUserParam,
+                hestia.mini_program.MiniProgram.User>(
+                  this, METHODID_GET_USER)))
           .build();
     }
   }
@@ -554,6 +650,28 @@ public final class MiniProgramServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetMechanismMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     *创建用户
+     * </pre>
+     */
+    public void createUser(hestia.mini_program.MiniProgram.User request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCreateUserMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *获取用户
+     * </pre>
+     */
+    public void getUser(hestia.mini_program.MiniProgram.GetUserParam request,
+        io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.User> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetUserMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -648,6 +766,26 @@ public final class MiniProgramServiceGrpc {
     public apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoResponse getMechanism(apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoParams request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetMechanismMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *创建用户
+     * </pre>
+     */
+    public com.google.protobuf.Empty createUser(hestia.mini_program.MiniProgram.User request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCreateUserMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *获取用户
+     * </pre>
+     */
+    public hestia.mini_program.MiniProgram.User getUser(hestia.mini_program.MiniProgram.GetUserParam request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetUserMethod(), getCallOptions(), request);
     }
   }
 
@@ -752,6 +890,28 @@ public final class MiniProgramServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetMechanismMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     *创建用户
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> createUser(
+        hestia.mini_program.MiniProgram.User request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCreateUserMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *获取用户
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<hestia.mini_program.MiniProgram.User> getUser(
+        hestia.mini_program.MiniProgram.GetUserParam request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetUserMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_LOGIN = 0;
@@ -762,6 +922,8 @@ public final class MiniProgramServiceGrpc {
   private static final int METHODID_GET_TICKET = 5;
   private static final int METHODID_GET_DATE_RANGE_TICKET = 6;
   private static final int METHODID_GET_MECHANISM = 7;
+  private static final int METHODID_CREATE_USER = 8;
+  private static final int METHODID_GET_USER = 9;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -811,6 +973,14 @@ public final class MiniProgramServiceGrpc {
         case METHODID_GET_MECHANISM:
           serviceImpl.getMechanism((apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoParams) request,
               (io.grpc.stub.StreamObserver<apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoResponse>) responseObserver);
+          break;
+        case METHODID_CREATE_USER:
+          serviceImpl.createUser((hestia.mini_program.MiniProgram.User) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_GET_USER:
+          serviceImpl.getUser((hestia.mini_program.MiniProgram.GetUserParam) request,
+              (io.grpc.stub.StreamObserver<hestia.mini_program.MiniProgram.User>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -881,6 +1051,8 @@ public final class MiniProgramServiceGrpc {
               .addMethod(getGetTicketMethod())
               .addMethod(getGetDateRangeTicketMethod())
               .addMethod(getGetMechanismMethod())
+              .addMethod(getCreateUserMethod())
+              .addMethod(getGetUserMethod())
               .build();
         }
       }
