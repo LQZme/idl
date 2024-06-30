@@ -130,7 +130,7 @@
         }
       }
     },
-    "examination_medical_adviceExaminationMedicalAdvice": {
+    "examination_medical_adviceExaminationMedicalAdviceResult": {
       "type": "object",
       "properties": {
         "id": {
@@ -239,7 +239,7 @@
           "title": "检查状态"
         }
       },
-      "title": "检查项目医嘱表"
+      "title": "检查项目医嘱结构"
     },
     "examination_medical_adviceGetResponse": {
       "type": "object",
@@ -248,7 +248,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdvice"
+            "$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdviceResult"
           }
         },
         "update_time": {
