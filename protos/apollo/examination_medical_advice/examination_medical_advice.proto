@@ -47,7 +47,7 @@ message CreateRequest {
 }
 
 message CreateResponse {
-  repeated ExaminationMedicalAdvice items = 1;
+  repeated ExaminationMedicalAdviceResult items = 1;
   string update_time = 2; // 更新时间
 }
 
@@ -83,8 +83,40 @@ message ExaminationMedicalAdvice {
   int64 check_status = 28; //检查状态
 }
 
+// 检查项目医嘱结构
+message ExaminationMedicalAdviceResult {
+  int64 id = 1;
+  int64 medical_record_id = 15; // 病历id
+  string examination_code = 2; // 检查项目编码
+  string examination_name = 3; // 检查项目名称
+  int64 total = 4; // 次数
+  string unit = 5; // 单位
+  //  int64 price = 6; // 单价（分）
+  //  int64 total_price = 7; // 总价（分）
+  string part = 8; // 检查部位
+  string department_code = 9; // 执行科室编码
+  string department = 10; // 执行科室名称
+  string disease_condition_summary = 11; // 病情摘要
+  string purpose = 12; // 目的
+  string create_time = 13; // 创建时间
+  string update_time = 14; // 更新时间
+  string creator = 16; // 创建人
+  string examination_no = 17; // 检查单号
+  string outpatient_no = 20; //病历流水号
+  string apply_doctor = 21; //申请医生
+  string apply_department = 22; //申请科室
+  //  string western_medicine_diagnosis = 23; // 西医诊断
+  //  string chinese_medicine_diagnosis = 24; // 中医诊断
+  int32 InspectSource = 23; //检查来源 1  快速问诊 2 病历开诊
+  double check_price = 24; //检查价格
+  int64 cure_minute = 25; //治疗分钟
+  string service_remark = 26; // 服务描述
+  int64 charge_status = 27; // 收费状态
+  int64 check_status = 28; //检查状态
+}
+
 message GetResponse {
-  repeated ExaminationMedicalAdvice items = 1;
+  repeated ExaminationMedicalAdviceResult items = 1;
   string update_time = 2; // 更新时间
 }
 
