@@ -3624,6 +3624,66 @@ public final class ExaminationMedicalAdviceOuterClass {
      * @return The inspectSource.
      */
     int getInspectSource();
+
+    /**
+     * <pre>
+     *检查价格
+     * </pre>
+     *
+     * <code>double check_price = 24;</code>
+     * @return The checkPrice.
+     */
+    double getCheckPrice();
+
+    /**
+     * <pre>
+     *治疗分钟
+     * </pre>
+     *
+     * <code>int64 cure_minute = 25;</code>
+     * @return The cureMinute.
+     */
+    long getCureMinute();
+
+    /**
+     * <pre>
+     * 服务描述
+     * </pre>
+     *
+     * <code>string service_remark = 26;</code>
+     * @return The serviceRemark.
+     */
+    java.lang.String getServiceRemark();
+    /**
+     * <pre>
+     * 服务描述
+     * </pre>
+     *
+     * <code>string service_remark = 26;</code>
+     * @return The bytes for serviceRemark.
+     */
+    com.google.protobuf.ByteString
+        getServiceRemarkBytes();
+
+    /**
+     * <pre>
+     * 收费状态
+     * </pre>
+     *
+     * <code>int64 charge_status = 27;</code>
+     * @return The chargeStatus.
+     */
+    long getChargeStatus();
+
+    /**
+     * <pre>
+     *检查状态
+     * </pre>
+     *
+     * <code>int64 check_status = 28;</code>
+     * @return The checkStatus.
+     */
+    long getCheckStatus();
   }
   /**
    * <pre>
@@ -3657,6 +3717,7 @@ public final class ExaminationMedicalAdviceOuterClass {
       outpatientNo_ = "";
       applyDoctor_ = "";
       applyDepartment_ = "";
+      serviceRemark_ = "";
     }
 
     @java.lang.Override
@@ -4443,6 +4504,113 @@ public final class ExaminationMedicalAdviceOuterClass {
       return inspectSource_;
     }
 
+    public static final int CHECK_PRICE_FIELD_NUMBER = 24;
+    private double checkPrice_ = 0D;
+    /**
+     * <pre>
+     *检查价格
+     * </pre>
+     *
+     * <code>double check_price = 24;</code>
+     * @return The checkPrice.
+     */
+    @java.lang.Override
+    public double getCheckPrice() {
+      return checkPrice_;
+    }
+
+    public static final int CURE_MINUTE_FIELD_NUMBER = 25;
+    private long cureMinute_ = 0L;
+    /**
+     * <pre>
+     *治疗分钟
+     * </pre>
+     *
+     * <code>int64 cure_minute = 25;</code>
+     * @return The cureMinute.
+     */
+    @java.lang.Override
+    public long getCureMinute() {
+      return cureMinute_;
+    }
+
+    public static final int SERVICE_REMARK_FIELD_NUMBER = 26;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object serviceRemark_ = "";
+    /**
+     * <pre>
+     * 服务描述
+     * </pre>
+     *
+     * <code>string service_remark = 26;</code>
+     * @return The serviceRemark.
+     */
+    @java.lang.Override
+    public java.lang.String getServiceRemark() {
+      java.lang.Object ref = serviceRemark_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        serviceRemark_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 服务描述
+     * </pre>
+     *
+     * <code>string service_remark = 26;</code>
+     * @return The bytes for serviceRemark.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getServiceRemarkBytes() {
+      java.lang.Object ref = serviceRemark_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        serviceRemark_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CHARGE_STATUS_FIELD_NUMBER = 27;
+    private long chargeStatus_ = 0L;
+    /**
+     * <pre>
+     * 收费状态
+     * </pre>
+     *
+     * <code>int64 charge_status = 27;</code>
+     * @return The chargeStatus.
+     */
+    @java.lang.Override
+    public long getChargeStatus() {
+      return chargeStatus_;
+    }
+
+    public static final int CHECK_STATUS_FIELD_NUMBER = 28;
+    private long checkStatus_ = 0L;
+    /**
+     * <pre>
+     *检查状态
+     * </pre>
+     *
+     * <code>int64 check_status = 28;</code>
+     * @return The checkStatus.
+     */
+    @java.lang.Override
+    public long getCheckStatus() {
+      return checkStatus_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -4514,6 +4682,21 @@ public final class ExaminationMedicalAdviceOuterClass {
       if (inspectSource_ != 0) {
         output.writeInt32(23, inspectSource_);
       }
+      if (java.lang.Double.doubleToRawLongBits(checkPrice_) != 0) {
+        output.writeDouble(24, checkPrice_);
+      }
+      if (cureMinute_ != 0L) {
+        output.writeInt64(25, cureMinute_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(serviceRemark_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 26, serviceRemark_);
+      }
+      if (chargeStatus_ != 0L) {
+        output.writeInt64(27, chargeStatus_);
+      }
+      if (checkStatus_ != 0L) {
+        output.writeInt64(28, checkStatus_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -4584,6 +4767,25 @@ public final class ExaminationMedicalAdviceOuterClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(23, inspectSource_);
       }
+      if (java.lang.Double.doubleToRawLongBits(checkPrice_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(24, checkPrice_);
+      }
+      if (cureMinute_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(25, cureMinute_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(serviceRemark_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(26, serviceRemark_);
+      }
+      if (chargeStatus_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(27, chargeStatus_);
+      }
+      if (checkStatus_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(28, checkStatus_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -4637,6 +4839,17 @@ public final class ExaminationMedicalAdviceOuterClass {
           .equals(other.getApplyDepartment())) return false;
       if (getInspectSource()
           != other.getInspectSource()) return false;
+      if (java.lang.Double.doubleToLongBits(getCheckPrice())
+          != java.lang.Double.doubleToLongBits(
+              other.getCheckPrice())) return false;
+      if (getCureMinute()
+          != other.getCureMinute()) return false;
+      if (!getServiceRemark()
+          .equals(other.getServiceRemark())) return false;
+      if (getChargeStatus()
+          != other.getChargeStatus()) return false;
+      if (getCheckStatus()
+          != other.getCheckStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -4689,6 +4902,20 @@ public final class ExaminationMedicalAdviceOuterClass {
       hash = (53 * hash) + getApplyDepartment().hashCode();
       hash = (37 * hash) + INSPECTSOURCE_FIELD_NUMBER;
       hash = (53 * hash) + getInspectSource();
+      hash = (37 * hash) + CHECK_PRICE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getCheckPrice()));
+      hash = (37 * hash) + CURE_MINUTE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getCureMinute());
+      hash = (37 * hash) + SERVICE_REMARK_FIELD_NUMBER;
+      hash = (53 * hash) + getServiceRemark().hashCode();
+      hash = (37 * hash) + CHARGE_STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getChargeStatus());
+      hash = (37 * hash) + CHECK_STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getCheckStatus());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -4843,6 +5070,11 @@ public final class ExaminationMedicalAdviceOuterClass {
         applyDoctor_ = "";
         applyDepartment_ = "";
         inspectSource_ = 0;
+        checkPrice_ = 0D;
+        cureMinute_ = 0L;
+        serviceRemark_ = "";
+        chargeStatus_ = 0L;
+        checkStatus_ = 0L;
         return this;
       }
 
@@ -4932,6 +5164,21 @@ public final class ExaminationMedicalAdviceOuterClass {
         }
         if (((from_bitField0_ & 0x00040000) != 0)) {
           result.inspectSource_ = inspectSource_;
+        }
+        if (((from_bitField0_ & 0x00080000) != 0)) {
+          result.checkPrice_ = checkPrice_;
+        }
+        if (((from_bitField0_ & 0x00100000) != 0)) {
+          result.cureMinute_ = cureMinute_;
+        }
+        if (((from_bitField0_ & 0x00200000) != 0)) {
+          result.serviceRemark_ = serviceRemark_;
+        }
+        if (((from_bitField0_ & 0x00400000) != 0)) {
+          result.chargeStatus_ = chargeStatus_;
+        }
+        if (((from_bitField0_ & 0x00800000) != 0)) {
+          result.checkStatus_ = checkStatus_;
         }
       }
 
@@ -5066,6 +5313,23 @@ public final class ExaminationMedicalAdviceOuterClass {
         if (other.getInspectSource() != 0) {
           setInspectSource(other.getInspectSource());
         }
+        if (other.getCheckPrice() != 0D) {
+          setCheckPrice(other.getCheckPrice());
+        }
+        if (other.getCureMinute() != 0L) {
+          setCureMinute(other.getCureMinute());
+        }
+        if (!other.getServiceRemark().isEmpty()) {
+          serviceRemark_ = other.serviceRemark_;
+          bitField0_ |= 0x00200000;
+          onChanged();
+        }
+        if (other.getChargeStatus() != 0L) {
+          setChargeStatus(other.getChargeStatus());
+        }
+        if (other.getCheckStatus() != 0L) {
+          setCheckStatus(other.getCheckStatus());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -5187,6 +5451,31 @@ public final class ExaminationMedicalAdviceOuterClass {
                 bitField0_ |= 0x00040000;
                 break;
               } // case 184
+              case 193: {
+                checkPrice_ = input.readDouble();
+                bitField0_ |= 0x00080000;
+                break;
+              } // case 193
+              case 200: {
+                cureMinute_ = input.readInt64();
+                bitField0_ |= 0x00100000;
+                break;
+              } // case 200
+              case 210: {
+                serviceRemark_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00200000;
+                break;
+              } // case 210
+              case 216: {
+                chargeStatus_ = input.readInt64();
+                bitField0_ |= 0x00400000;
+                break;
+              } // case 216
+              case 224: {
+                checkStatus_ = input.readInt64();
+                bitField0_ |= 0x00800000;
+                break;
+              } // case 224
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6752,6 +7041,274 @@ public final class ExaminationMedicalAdviceOuterClass {
       public Builder clearInspectSource() {
         bitField0_ = (bitField0_ & ~0x00040000);
         inspectSource_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private double checkPrice_ ;
+      /**
+       * <pre>
+       *检查价格
+       * </pre>
+       *
+       * <code>double check_price = 24;</code>
+       * @return The checkPrice.
+       */
+      @java.lang.Override
+      public double getCheckPrice() {
+        return checkPrice_;
+      }
+      /**
+       * <pre>
+       *检查价格
+       * </pre>
+       *
+       * <code>double check_price = 24;</code>
+       * @param value The checkPrice to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckPrice(double value) {
+
+        checkPrice_ = value;
+        bitField0_ |= 0x00080000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查价格
+       * </pre>
+       *
+       * <code>double check_price = 24;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckPrice() {
+        bitField0_ = (bitField0_ & ~0x00080000);
+        checkPrice_ = 0D;
+        onChanged();
+        return this;
+      }
+
+      private long cureMinute_ ;
+      /**
+       * <pre>
+       *治疗分钟
+       * </pre>
+       *
+       * <code>int64 cure_minute = 25;</code>
+       * @return The cureMinute.
+       */
+      @java.lang.Override
+      public long getCureMinute() {
+        return cureMinute_;
+      }
+      /**
+       * <pre>
+       *治疗分钟
+       * </pre>
+       *
+       * <code>int64 cure_minute = 25;</code>
+       * @param value The cureMinute to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCureMinute(long value) {
+
+        cureMinute_ = value;
+        bitField0_ |= 0x00100000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *治疗分钟
+       * </pre>
+       *
+       * <code>int64 cure_minute = 25;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCureMinute() {
+        bitField0_ = (bitField0_ & ~0x00100000);
+        cureMinute_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object serviceRemark_ = "";
+      /**
+       * <pre>
+       * 服务描述
+       * </pre>
+       *
+       * <code>string service_remark = 26;</code>
+       * @return The serviceRemark.
+       */
+      public java.lang.String getServiceRemark() {
+        java.lang.Object ref = serviceRemark_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          serviceRemark_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 服务描述
+       * </pre>
+       *
+       * <code>string service_remark = 26;</code>
+       * @return The bytes for serviceRemark.
+       */
+      public com.google.protobuf.ByteString
+          getServiceRemarkBytes() {
+        java.lang.Object ref = serviceRemark_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          serviceRemark_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 服务描述
+       * </pre>
+       *
+       * <code>string service_remark = 26;</code>
+       * @param value The serviceRemark to set.
+       * @return This builder for chaining.
+       */
+      public Builder setServiceRemark(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        serviceRemark_ = value;
+        bitField0_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 服务描述
+       * </pre>
+       *
+       * <code>string service_remark = 26;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearServiceRemark() {
+        serviceRemark_ = getDefaultInstance().getServiceRemark();
+        bitField0_ = (bitField0_ & ~0x00200000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 服务描述
+       * </pre>
+       *
+       * <code>string service_remark = 26;</code>
+       * @param value The bytes for serviceRemark to set.
+       * @return This builder for chaining.
+       */
+      public Builder setServiceRemarkBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        serviceRemark_ = value;
+        bitField0_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+
+      private long chargeStatus_ ;
+      /**
+       * <pre>
+       * 收费状态
+       * </pre>
+       *
+       * <code>int64 charge_status = 27;</code>
+       * @return The chargeStatus.
+       */
+      @java.lang.Override
+      public long getChargeStatus() {
+        return chargeStatus_;
+      }
+      /**
+       * <pre>
+       * 收费状态
+       * </pre>
+       *
+       * <code>int64 charge_status = 27;</code>
+       * @param value The chargeStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setChargeStatus(long value) {
+
+        chargeStatus_ = value;
+        bitField0_ |= 0x00400000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 收费状态
+       * </pre>
+       *
+       * <code>int64 charge_status = 27;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearChargeStatus() {
+        bitField0_ = (bitField0_ & ~0x00400000);
+        chargeStatus_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long checkStatus_ ;
+      /**
+       * <pre>
+       *检查状态
+       * </pre>
+       *
+       * <code>int64 check_status = 28;</code>
+       * @return The checkStatus.
+       */
+      @java.lang.Override
+      public long getCheckStatus() {
+        return checkStatus_;
+      }
+      /**
+       * <pre>
+       *检查状态
+       * </pre>
+       *
+       * <code>int64 check_status = 28;</code>
+       * @param value The checkStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCheckStatus(long value) {
+
+        checkStatus_ = value;
+        bitField0_ |= 0x00800000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *检查状态
+       * </pre>
+       *
+       * <code>int64 check_status = 28;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCheckStatus() {
+        bitField0_ = (bitField0_ & ~0x00800000);
+        checkStatus_ = 0L;
         onChanged();
         return this;
       }
@@ -11490,7 +12047,7 @@ public final class ExaminationMedicalAdviceOuterClass {
       "ationMedicalAdvice\"q\n\016CreateResponse\022J\n\005" +
       "items\030\001 \003(\0132;.apollo.examination_medical" +
       "_advice.ExaminationMedicalAdvice\022\023\n\013upda" +
-      "te_time\030\002 \001(\t\"\262\003\n\030ExaminationMedicalAdvi" +
+      "te_time\030\002 \001(\t\"\241\004\n\030ExaminationMedicalAdvi" +
       "ce\022\n\n\002id\030\001 \001(\003\022\031\n\021medical_record_id\030\017 \001(" +
       "\003\022\030\n\020examination_code\030\002 \001(\t\022\030\n\020examinati" +
       "on_name\030\003 \001(\t\022\r\n\005total\030\004 \001(\003\022\014\n\004unit\030\005 \001" +
@@ -11501,37 +12058,39 @@ public final class ExaminationMedicalAdviceOuterClass {
       "reator\030\020 \001(\t\022\026\n\016examination_no\030\021 \001(\t\022\025\n\r" +
       "outpatient_no\030\024 \001(\t\022\024\n\014apply_doctor\030\025 \001(" +
       "\t\022\030\n\020apply_department\030\026 \001(\t\022\025\n\rInspectSo" +
-      "urce\030\027 \001(\005\"n\n\013GetResponse\022J\n\005items\030\001 \003(\013" +
-      "2;.apollo.examination_medical_advice.Exa" +
-      "minationMedicalAdvice\022\023\n\013update_time\030\002 \001" +
-      "(\t\"\'\n\nGetRequest\022\031\n\021medical_record_id\030\001 " +
-      "\001(\003\"\033\n\007CheckID\022\020\n\010check_id\030\001 \001(\t\"e\n\016Insp" +
-      "ectionSite\022\n\n\002id\030\001 \001(\003\022\014\n\004site\030\002 \001(\t\022\017\n\007" +
-      "creator\030\003 \001(\t\022\023\n\013create_time\030\004 \001(\t\022\023\n\013up" +
-      "date_time\030\005 \001(\t\"W\n\023GetSiteListResponse\022@" +
-      "\n\005items\030\001 \003(\01321.apollo.examination_medic" +
-      "al_advice.InspectionSite\"\"\n\022GetSiteListR" +
-      "equest\022\014\n\004site\030\001 \001(\t2\365\004\n\037ExaminationMedi" +
-      "calAdviceService\022\230\001\n\006Create\0220.apollo.exa" +
-      "mination_medical_advice.CreateRequest\0321." +
-      "apollo.examination_medical_advice.Create" +
-      "Response\")\202\323\344\223\002#\"\036/v1/examination_medica" +
-      "l_advice:\001*\022f\n\003Get\022-.apollo.examination_" +
-      "medical_advice.GetRequest\032..apollo.exami" +
-      "nation_medical_advice.GetResponse\"\000\022\231\001\n\013" +
-      "GetSiteList\0225.apollo.examination_medical" +
-      "_advice.GetSiteListRequest\0326.apollo.exam" +
-      "ination_medical_advice.GetSiteListRespon" +
-      "se\"\033\202\323\344\223\002\025\022\023/v1/inspection_site\022\262\001\n\014Crea" +
-      "teUpdate\0226.apollo.examination_medical_ad" +
-      "vice.CreateUpdateRequest\0321.apollo.examin" +
-      "ation_medical_advice.CreateResponse\"7\202\323\344" +
-      "\223\0021\",/v1/examination_medical_advice/crea" +
-      "te_update:\001*B\214\001\n!apollo.examination_medi" +
-      "cal_adviceB\"ExaminationMedicalAdviceOute" +
-      "rClassZCgitlab.yzygs.com/physician/idl/g" +
-      "o/apollo/examination_medical_adviceb\006pro" +
-      "to3"
+      "urce\030\027 \001(\005\022\023\n\013check_price\030\030 \001(\001\022\023\n\013cure_" +
+      "minute\030\031 \001(\003\022\026\n\016service_remark\030\032 \001(\t\022\025\n\r" +
+      "charge_status\030\033 \001(\003\022\024\n\014check_status\030\034 \001(" +
+      "\003\"n\n\013GetResponse\022J\n\005items\030\001 \003(\0132;.apollo" +
+      ".examination_medical_advice.ExaminationM" +
+      "edicalAdvice\022\023\n\013update_time\030\002 \001(\t\"\'\n\nGet" +
+      "Request\022\031\n\021medical_record_id\030\001 \001(\003\"\033\n\007Ch" +
+      "eckID\022\020\n\010check_id\030\001 \001(\t\"e\n\016InspectionSit" +
+      "e\022\n\n\002id\030\001 \001(\003\022\014\n\004site\030\002 \001(\t\022\017\n\007creator\030\003" +
+      " \001(\t\022\023\n\013create_time\030\004 \001(\t\022\023\n\013update_time" +
+      "\030\005 \001(\t\"W\n\023GetSiteListResponse\022@\n\005items\030\001" +
+      " \003(\01321.apollo.examination_medical_advice" +
+      ".InspectionSite\"\"\n\022GetSiteListRequest\022\014\n" +
+      "\004site\030\001 \001(\t2\365\004\n\037ExaminationMedicalAdvice" +
+      "Service\022\230\001\n\006Create\0220.apollo.examination_" +
+      "medical_advice.CreateRequest\0321.apollo.ex" +
+      "amination_medical_advice.CreateResponse\"" +
+      ")\202\323\344\223\002#\"\036/v1/examination_medical_advice:" +
+      "\001*\022f\n\003Get\022-.apollo.examination_medical_a" +
+      "dvice.GetRequest\032..apollo.examination_me" +
+      "dical_advice.GetResponse\"\000\022\231\001\n\013GetSiteLi" +
+      "st\0225.apollo.examination_medical_advice.G" +
+      "etSiteListRequest\0326.apollo.examination_m" +
+      "edical_advice.GetSiteListResponse\"\033\202\323\344\223\002" +
+      "\025\022\023/v1/inspection_site\022\262\001\n\014CreateUpdate\022" +
+      "6.apollo.examination_medical_advice.Crea" +
+      "teUpdateRequest\0321.apollo.examination_med" +
+      "ical_advice.CreateResponse\"7\202\323\344\223\0021\",/v1/" +
+      "examination_medical_advice/create_update" +
+      ":\001*B\214\001\n!apollo.examination_medical_advic" +
+      "eB\"ExaminationMedicalAdviceOuterClassZCg" +
+      "itlab.yzygs.com/physician/idl/go/apollo/" +
+      "examination_medical_adviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11562,7 +12121,7 @@ public final class ExaminationMedicalAdviceOuterClass {
     internal_static_apollo_examination_medical_advice_ExaminationMedicalAdvice_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_examination_medical_advice_ExaminationMedicalAdvice_descriptor,
-        new java.lang.String[] { "Id", "MedicalRecordId", "ExaminationCode", "ExaminationName", "Total", "Unit", "Part", "DepartmentCode", "Department", "DiseaseConditionSummary", "Purpose", "CreateTime", "UpdateTime", "Creator", "ExaminationNo", "OutpatientNo", "ApplyDoctor", "ApplyDepartment", "InspectSource", });
+        new java.lang.String[] { "Id", "MedicalRecordId", "ExaminationCode", "ExaminationName", "Total", "Unit", "Part", "DepartmentCode", "Department", "DiseaseConditionSummary", "Purpose", "CreateTime", "UpdateTime", "Creator", "ExaminationNo", "OutpatientNo", "ApplyDoctor", "ApplyDepartment", "InspectSource", "CheckPrice", "CureMinute", "ServiceRemark", "ChargeStatus", "CheckStatus", });
     internal_static_apollo_examination_medical_advice_GetResponse_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_examination_medical_advice_GetResponse_fieldAccessorTable = new

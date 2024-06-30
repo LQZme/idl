@@ -261,6 +261,30 @@
           "format": "int32",
           "description": "检查来源 1  快速问诊 2 病历开诊",
           "title": "string western_medicine_diagnosis = 23; // 西医诊断\n string chinese_medicine_diagnosis = 24; // 中医诊断"
+        },
+        "check_price": {
+          "type": "number",
+          "format": "double",
+          "title": "检查价格"
+        },
+        "cure_minute": {
+          "type": "string",
+          "format": "int64",
+          "title": "治疗分钟"
+        },
+        "service_remark": {
+          "type": "string",
+          "title": "服务描述"
+        },
+        "charge_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "收费状态"
+        },
+        "check_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查状态"
         }
       },
       "title": "检查项目医嘱表"

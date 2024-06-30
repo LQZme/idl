@@ -28070,12 +28070,32 @@
 					"title": "申请医生",
 					"type": "string"
 				},
+				"charge_status": {
+					"format": "int64",
+					"title": "收费状态",
+					"type": "string"
+				},
+				"check_price": {
+					"format": "double",
+					"title": "检查价格",
+					"type": "number"
+				},
+				"check_status": {
+					"format": "int64",
+					"title": "检查状态",
+					"type": "string"
+				},
 				"create_time": {
 					"title": "创建时间",
 					"type": "string"
 				},
 				"creator": {
 					"title": "创建人",
+					"type": "string"
+				},
+				"cure_minute": {
+					"format": "int64",
+					"title": "治疗分钟",
 					"type": "string"
 				},
 				"department": {
@@ -28122,6 +28142,10 @@
 				},
 				"purpose": {
 					"title": "目的",
+					"type": "string"
+				},
+				"service_remark": {
+					"title": "服务描述",
 					"type": "string"
 				},
 				"total": {
