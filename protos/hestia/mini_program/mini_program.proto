@@ -76,7 +76,7 @@ service MiniProgramService {
     //创建用户
     rpc CreateUser(User) returns(google.protobuf.Empty) {
       option (google.api.http) = {
-        post: "/v1/user"
+        post: "/v1/wx_user"
         body: "*"
       };
     }
@@ -84,7 +84,7 @@ service MiniProgramService {
     //获取用户
     rpc GetUser(GetUserParam) returns(User) {
       option (google.api.http) = {
-        get: "/v1/user"
+        get: "/v1/wx_user"
       };
     }
 }
