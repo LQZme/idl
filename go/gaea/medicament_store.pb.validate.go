@@ -1504,6 +1504,10 @@ func (m *SaveItem) validate(all bool) error {
 
 	// no validation rules for ExpirationDate
 
+	// no validation rules for MedicamentName
+
+	// no validation rules for ProductionDate
+
 	if len(errors) > 0 {
 		return SaveItemMultiError(errors)
 	}

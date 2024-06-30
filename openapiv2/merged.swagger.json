@@ -31177,12 +31177,20 @@
 					"title": "药品code",
 					"type": "string"
 				},
+				"medicamentName": {
+					"title": "药品名称",
+					"type": "string"
+				},
 				"originPlace": {
 					"title": "产地",
 					"type": "string"
 				},
 				"producer": {
 					"title": "生产厂家",
+					"type": "string"
+				},
+				"productionDate": {
+					"title": "生产日期",
 					"type": "string"
 				}
 			},
