@@ -73,6 +73,20 @@ service MiniProgramService {
       };
     }
 
+    //创建用户
+    rpc CreateUser(User) returns(google.protobuf.Empty) {
+      option (google.api.http) = {
+        post: "/v1/user"
+        body: "*"
+      };
+    }
+
+    //获取用户
+    rpc GetUser(GetUserParam) returns(User) {
+      option (google.api.http) = {
+        get: "/v1/user"
+      };
+    }
 }
 
 message LoginParams {
@@ -139,4 +153,21 @@ message GetDateRangeTicketResponse {
 message DateRestTicket {
   string date = 1;
   bool is_rest = 2; //是否有余票
+}
+
+message User {
+  int64 id =1;
+  string name = 2;  //名称
+  int64 age = 3;  //年龄
+  int64 sex=4;  //性别 1：男; 2：女
+  string id_card = 5; //身份证号
+  string birthday = 6; //出生日期
+  string phone = 7; //手机号
+  string open_id = 8; //微信open_id
+  string create_time =10; //创建时间
+  string update_time =11; //修改时间
+}
+
+message GetUserParam {
+  string open_id =1;
 }
