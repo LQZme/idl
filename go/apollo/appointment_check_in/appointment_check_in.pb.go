@@ -39,7 +39,7 @@ type ListRequest struct {
 	DeptId            string `protobuf:"bytes,5,opt,name=dept_id,json=deptId,proto3" json:"dept_id,omitempty"`                                   // 就诊科室id
 	StartTime         string `protobuf:"bytes,6,opt,name=start_time,json=startTime,proto3" json:"start_time,omitempty"`                          // 开始时间
 	EndTime           string `protobuf:"bytes,7,opt,name=end_time,json=endTime,proto3" json:"end_time,omitempty"`                                // 结束时间
-	AppointmentStatus int64  `protobuf:"varint,8,opt,name=appointment_status,json=appointmentStatus,proto3" json:"appointment_status,omitempty"` // 预约状态：0全部 1已预约 2已签到 -1已取消
+	AppointmentStatus int64  `protobuf:"varint,8,opt,name=appointment_status,json=appointmentStatus,proto3" json:"appointment_status,omitempty"` // 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
 	MechanismCode     string `protobuf:"bytes,9,opt,name=mechanism_code,json=mechanismCode,proto3" json:"mechanism_code,omitempty"`              // 机构code
 	PatientId         string `protobuf:"bytes,10,opt,name=patient_id,json=patientId,proto3" json:"patient_id,omitempty"`                         // 患者id
 }
@@ -158,7 +158,7 @@ type ListOwnRequest struct {
 	sizeCache     protoimpl.SizeCache
 	unknownFields protoimpl.UnknownFields
 
-	AppointmentStatus int64  `protobuf:"varint,1,opt,name=appointment_status,json=appointmentStatus,proto3" json:"appointment_status,omitempty"`  // 预约状态：0全部 1已预约 2已签到 -1已取消
+	AppointmentStatus int64  `protobuf:"varint,1,opt,name=appointment_status,json=appointmentStatus,proto3" json:"appointment_status,omitempty"`  // 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
 	PatientId         string `protobuf:"bytes,2,opt,name=patient_id,json=patientId,proto3" json:"patient_id,omitempty"`                           // 患者id
 	ExpectedStartTime string `protobuf:"bytes,3,opt,name=expected_start_time,json=expectedStartTime,proto3" json:"expected_start_time,omitempty"` // 到诊开始时间
 	ExpectedEndTime   string `protobuf:"bytes,4,opt,name=expected_end_time,json=expectedEndTime,proto3" json:"expected_end_time,omitempty"`       // 到诊结束时间
@@ -362,7 +362,7 @@ type AppointmentCheckIn struct {
 	ServiceItemCode   string  `protobuf:"bytes,9,opt,name=service_item_code,json=serviceItemCode,proto3" json:"service_item_code,omitempty"`        // 服务项目编码
 	ServiceItemName   string  `protobuf:"bytes,30,opt,name=service_item_name,json=serviceItemName,proto3" json:"service_item_name,omitempty"`       // 服务项目名称
 	Price             float32 `protobuf:"fixed32,10,opt,name=price,proto3" json:"price,omitempty"`                                                  // 价格
-	AppointmentStatus int64   `protobuf:"varint,12,opt,name=appointment_status,json=appointmentStatus,proto3" json:"appointment_status,omitempty"`  // 预约状态：1已预约 2已签到 -1已取消 3已停诊
+	AppointmentStatus int64   `protobuf:"varint,12,opt,name=appointment_status,json=appointmentStatus,proto3" json:"appointment_status,omitempty"`  // 预约状态：1已预约 2已签到 -1已取消 3已停诊 4已过期
 	CheckInTime       string  `protobuf:"bytes,13,opt,name=check_in_time,json=checkInTime,proto3" json:"check_in_time,omitempty"`                   // 签到时间
 	CheckInPeople     string  `protobuf:"bytes,14,opt,name=check_in_people,json=checkInPeople,proto3" json:"check_in_people,omitempty"`             // 签到人
 	Creator           string  `protobuf:"bytes,15,opt,name=creator,proto3" json:"creator,omitempty"`                                                // 创建人
@@ -875,7 +875,7 @@ type UpdateStatusRequest struct {
 	unknownFields protoimpl.UnknownFields
 
 	AppointmentId     []string `protobuf:"bytes,1,rep,name=appointment_id,json=appointmentId,proto3" json:"appointment_id,omitempty"`              // 预约号
-	AppointmentStatus int64    `protobuf:"varint,2,opt,name=appointment_status,json=appointmentStatus,proto3" json:"appointment_status,omitempty"` // 预约状态：2签到 -1取消 3已停诊
+	AppointmentStatus int64    `protobuf:"varint,2,opt,name=appointment_status,json=appointmentStatus,proto3" json:"appointment_status,omitempty"` // 预约状态：2签到 -1取消 3停诊
 	Creator           string   `protobuf:"bytes,3,opt,name=creator,proto3" json:"creator,omitempty"`                                               // 创建人
 	Updater           string   `protobuf:"bytes,4,opt,name=updater,proto3" json:"updater,omitempty"`                                               // 更新人
 }

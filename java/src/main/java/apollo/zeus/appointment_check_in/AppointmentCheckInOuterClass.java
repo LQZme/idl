@@ -160,7 +160,7 @@ public final class AppointmentCheckInOuterClass {
 
     /**
      * <pre>
-     * 预约状态：0全部 1已预约 2已签到 -1已取消
+     * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
      * </pre>
      *
      * <code>int64 appointment_status = 8;</code>
@@ -567,7 +567,7 @@ public final class AppointmentCheckInOuterClass {
     private long appointmentStatus_ = 0L;
     /**
      * <pre>
-     * 预约状态：0全部 1已预约 2已签到 -1已取消
+     * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
      * </pre>
      *
      * <code>int64 appointment_status = 8;</code>
@@ -1881,7 +1881,7 @@ public final class AppointmentCheckInOuterClass {
       private long appointmentStatus_ ;
       /**
        * <pre>
-       * 预约状态：0全部 1已预约 2已签到 -1已取消
+       * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
        * </pre>
        *
        * <code>int64 appointment_status = 8;</code>
@@ -1893,7 +1893,7 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 预约状态：0全部 1已预约 2已签到 -1已取消
+       * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
        * </pre>
        *
        * <code>int64 appointment_status = 8;</code>
@@ -1909,7 +1909,7 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 预约状态：0全部 1已预约 2已签到 -1已取消
+       * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
        * </pre>
        *
        * <code>int64 appointment_status = 8;</code>
@@ -2175,7 +2175,7 @@ public final class AppointmentCheckInOuterClass {
 
     /**
      * <pre>
-     * 预约状态：0全部 1已预约 2已签到 -1已取消
+     * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
      * </pre>
      *
      * <code>int64 appointment_status = 1;</code>
@@ -2295,7 +2295,7 @@ public final class AppointmentCheckInOuterClass {
     private long appointmentStatus_ = 0L;
     /**
      * <pre>
-     * 预约状态：0全部 1已预约 2已签到 -1已取消
+     * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
      * </pre>
      *
      * <code>int64 appointment_status = 1;</code>
@@ -2887,7 +2887,7 @@ public final class AppointmentCheckInOuterClass {
       private long appointmentStatus_ ;
       /**
        * <pre>
-       * 预约状态：0全部 1已预约 2已签到 -1已取消
+       * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
        * </pre>
        *
        * <code>int64 appointment_status = 1;</code>
@@ -2899,7 +2899,7 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 预约状态：0全部 1已预约 2已签到 -1已取消
+       * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
        * </pre>
        *
        * <code>int64 appointment_status = 1;</code>
@@ -2915,7 +2915,7 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 预约状态：0全部 1已预约 2已签到 -1已取消
+       * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
        * </pre>
        *
        * <code>int64 appointment_status = 1;</code>
@@ -5384,7 +5384,7 @@ public final class AppointmentCheckInOuterClass {
 
     /**
      * <pre>
-     * 预约状态：1已预约 2已签到 -1已取消 3已停诊
+     * 预约状态：1已预约 2已签到 -1已取消 3已停诊 4已过期
      * </pre>
      *
      * <code>int64 appointment_status = 12;</code>
@@ -6370,7 +6370,7 @@ public final class AppointmentCheckInOuterClass {
     private long appointmentStatus_ = 0L;
     /**
      * <pre>
-     * 预约状态：1已预约 2已签到 -1已取消 3已停诊
+     * 预约状态：1已预约 2已签到 -1已取消 3已停诊 4已过期
      * </pre>
      *
      * <code>int64 appointment_status = 12;</code>
@@ -9491,7 +9491,7 @@ public final class AppointmentCheckInOuterClass {
       private long appointmentStatus_ ;
       /**
        * <pre>
-       * 预约状态：1已预约 2已签到 -1已取消 3已停诊
+       * 预约状态：1已预约 2已签到 -1已取消 3已停诊 4已过期
        * </pre>
        *
        * <code>int64 appointment_status = 12;</code>
@@ -9503,7 +9503,7 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 预约状态：1已预约 2已签到 -1已取消 3已停诊
+       * 预约状态：1已预约 2已签到 -1已取消 3已停诊 4已过期
        * </pre>
        *
        * <code>int64 appointment_status = 12;</code>
@@ -9519,7 +9519,7 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 预约状态：1已预约 2已签到 -1已取消 3已停诊
+       * 预约状态：1已预约 2已签到 -1已取消 3已停诊 4已过期
        * </pre>
        *
        * <code>int64 appointment_status = 12;</code>
@@ -15694,7 +15694,7 @@ public final class AppointmentCheckInOuterClass {
 
     /**
      * <pre>
-     * 预约状态：2签到 -1取消 3已停诊
+     * 预约状态：2签到 -1取消 3停诊
      * </pre>
      *
      * <code>int64 appointment_status = 2;</code>
@@ -15838,7 +15838,7 @@ public final class AppointmentCheckInOuterClass {
     private long appointmentStatus_ = 0L;
     /**
      * <pre>
-     * 预约状态：2签到 -1取消 3已停诊
+     * 预约状态：2签到 -1取消 3停诊
      * </pre>
      *
      * <code>int64 appointment_status = 2;</code>
@@ -16506,7 +16506,7 @@ public final class AppointmentCheckInOuterClass {
       private long appointmentStatus_ ;
       /**
        * <pre>
-       * 预约状态：2签到 -1取消 3已停诊
+       * 预约状态：2签到 -1取消 3停诊
        * </pre>
        *
        * <code>int64 appointment_status = 2;</code>
@@ -16518,7 +16518,7 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 预约状态：2签到 -1取消 3已停诊
+       * 预约状态：2签到 -1取消 3停诊
        * </pre>
        *
        * <code>int64 appointment_status = 2;</code>
@@ -16534,7 +16534,7 @@ public final class AppointmentCheckInOuterClass {
       }
       /**
        * <pre>
-       * 预约状态：2签到 -1取消 3已停诊
+       * 预约状态：2签到 -1取消 3停诊
        * </pre>
        *
        * <code>int64 appointment_status = 2;</code>

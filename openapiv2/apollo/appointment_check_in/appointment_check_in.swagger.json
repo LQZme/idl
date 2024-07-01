@@ -317,7 +317,7 @@
           },
           {
             "name": "appointment_status",
-            "description": "预约状态：0全部 1已预约 2已签到 -1已取消",
+            "description": "预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期",
             "in": "query",
             "required": false,
             "type": "string",
@@ -364,7 +364,7 @@
         "parameters": [
           {
             "name": "appointment_status",
-            "description": "预约状态：0全部 1已预约 2已签到 -1已取消",
+            "description": "预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期",
             "in": "query",
             "required": false,
             "type": "string",
@@ -618,7 +618,7 @@
         "appointment_status": {
           "type": "string",
           "format": "int64",
-          "title": "预约状态：1已预约 2已签到 -1已取消 3已停诊"
+          "title": "预约状态：1已预约 2已签到 -1已取消 3已停诊 4已过期"
         },
         "check_in_time": {
           "type": "string",
@@ -893,7 +893,7 @@
         "appointment_status": {
           "type": "string",
           "format": "int64",
-          "title": "预约状态：2签到 -1取消 3已停诊"
+          "title": "预约状态：2签到 -1取消 3停诊"
         },
         "creator": {
           "type": "string",

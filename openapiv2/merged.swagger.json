@@ -4857,7 +4857,7 @@
 						"type": "string"
 					},
 					{
-						"description": "预约状态：0全部 1已预约 2已签到 -1已取消",
+						"description": "预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期",
 						"format": "int64",
 						"in": "query",
 						"name": "appointment_status",
@@ -4904,7 +4904,7 @@
 				"operationId": "AppointmentCheckInService_ListOwn",
 				"parameters": [
 					{
-						"description": "预约状态：0全部 1已预约 2已签到 -1已取消",
+						"description": "预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期",
 						"format": "int64",
 						"in": "query",
 						"name": "appointment_status",
@@ -23857,7 +23857,7 @@
 				},
 				"appointment_status": {
 					"format": "int64",
-					"title": "预约状态：1已预约 2已签到 -1已取消 3已停诊",
+					"title": "预约状态：1已预约 2已签到 -1已取消 3已停诊 4已过期",
 					"type": "string"
 				},
 				"check_in_people": {
@@ -24182,7 +24182,7 @@
 				},
 				"appointment_status": {
 					"format": "int64",
-					"title": "预约状态：2签到 -1取消 3已停诊",
+					"title": "预约状态：2签到 -1取消 3停诊",
 					"type": "string"
 				},
 				"creator": {
