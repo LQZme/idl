@@ -30808,6 +30808,10 @@
 				"patient_phone": {
 					"type": "string"
 				},
+				"payment_state": {
+					"format": "int32",
+					"type": "integer"
+				},
 				"payment_time": {
 					"type": "string"
 				},

@@ -2481,6 +2481,8 @@ func (m *PrescriptionDrugListResponse) validate(all bool) error {
 
 	// no validation rules for PrescriptionState
 
+	// no validation rules for PaymentState
+
 	for idx, item := range m.GetDrugs() {
 		_, _ = idx, item
 
