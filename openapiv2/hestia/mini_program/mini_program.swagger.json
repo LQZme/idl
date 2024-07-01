@@ -1980,8 +1980,9 @@
           "type": "string"
         },
         "is_rest": {
-          "type": "boolean",
-          "title": "是否有余票"
+          "type": "string",
+          "format": "int64",
+          "title": "是否有余票 1;有号 2：无号 3：约满"
         }
       }
     },

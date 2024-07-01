@@ -9871,13 +9871,13 @@ public final class MiniProgram {
 
     /**
      * <pre>
-     *是否有余票
+     *是否有余票 1;有号 2：无号 3：约满
      * </pre>
      *
-     * <code>bool is_rest = 2;</code>
+     * <code>int64 is_rest = 2;</code>
      * @return The isRest.
      */
-    boolean getIsRest();
+    long getIsRest();
   }
   /**
    * Protobuf type {@code hestia.mini_program.DateRestTicket}
@@ -9955,17 +9955,17 @@ public final class MiniProgram {
     }
 
     public static final int IS_REST_FIELD_NUMBER = 2;
-    private boolean isRest_ = false;
+    private long isRest_ = 0L;
     /**
      * <pre>
-     *是否有余票
+     *是否有余票 1;有号 2：无号 3：约满
      * </pre>
      *
-     * <code>bool is_rest = 2;</code>
+     * <code>int64 is_rest = 2;</code>
      * @return The isRest.
      */
     @java.lang.Override
-    public boolean getIsRest() {
+    public long getIsRest() {
       return isRest_;
     }
 
@@ -9986,8 +9986,8 @@ public final class MiniProgram {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(date_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, date_);
       }
-      if (isRest_ != false) {
-        output.writeBool(2, isRest_);
+      if (isRest_ != 0L) {
+        output.writeInt64(2, isRest_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -10001,9 +10001,9 @@ public final class MiniProgram {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(date_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, date_);
       }
-      if (isRest_ != false) {
+      if (isRest_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, isRest_);
+          .computeInt64Size(2, isRest_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -10038,7 +10038,7 @@ public final class MiniProgram {
       hash = (37 * hash) + DATE_FIELD_NUMBER;
       hash = (53 * hash) + getDate().hashCode();
       hash = (37 * hash) + IS_REST_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getIsRest());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -10172,7 +10172,7 @@ public final class MiniProgram {
         super.clear();
         bitField0_ = 0;
         date_ = "";
-        isRest_ = false;
+        isRest_ = 0L;
         return this;
       }
 
@@ -10263,7 +10263,7 @@ public final class MiniProgram {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (other.getIsRest() != false) {
+        if (other.getIsRest() != 0L) {
           setIsRest(other.getIsRest());
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -10298,7 +10298,7 @@ public final class MiniProgram {
                 break;
               } // case 10
               case 16: {
-                isRest_ = input.readBool();
+                isRest_ = input.readInt64();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
@@ -10391,29 +10391,29 @@ public final class MiniProgram {
         return this;
       }
 
-      private boolean isRest_ ;
+      private long isRest_ ;
       /**
        * <pre>
-       *是否有余票
+       *是否有余票 1;有号 2：无号 3：约满
        * </pre>
        *
-       * <code>bool is_rest = 2;</code>
+       * <code>int64 is_rest = 2;</code>
        * @return The isRest.
        */
       @java.lang.Override
-      public boolean getIsRest() {
+      public long getIsRest() {
         return isRest_;
       }
       /**
        * <pre>
-       *是否有余票
+       *是否有余票 1;有号 2：无号 3：约满
        * </pre>
        *
-       * <code>bool is_rest = 2;</code>
+       * <code>int64 is_rest = 2;</code>
        * @param value The isRest to set.
        * @return This builder for chaining.
        */
-      public Builder setIsRest(boolean value) {
+      public Builder setIsRest(long value) {
 
         isRest_ = value;
         bitField0_ |= 0x00000002;
@@ -10422,15 +10422,15 @@ public final class MiniProgram {
       }
       /**
        * <pre>
-       *是否有余票
+       *是否有余票 1;有号 2：无号 3：约满
        * </pre>
        *
-       * <code>bool is_rest = 2;</code>
+       * <code>int64 is_rest = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsRest() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        isRest_ = false;
+        isRest_ = 0L;
         onChanged();
         return this;
       }
@@ -13103,7 +13103,7 @@ public final class MiniProgram {
       "ime\030\004 \001(\t\"V\n\032GetDateRangeTicketResponse\022" +
       "8\n\013rest_ticket\030\001 \003(\0132#.hestia.mini_progr" +
       "am.DateRestTicket\"/\n\016DateRestTicket\022\014\n\004d" +
-      "ate\030\001 \001(\t\022\017\n\007is_rest\030\002 \001(\010\"\247\001\n\004User\022\n\n\002i" +
+      "ate\030\001 \001(\t\022\017\n\007is_rest\030\002 \001(\003\"\247\001\n\004User\022\n\n\002i" +
       "d\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\022\013\n\003age\030\003 \001(\003\022\013\n\003se" +
       "x\030\004 \001(\003\022\017\n\007id_card\030\005 \001(\t\022\020\n\010birthday\030\006 \001" +
       "(\t\022\r\n\005phone\030\007 \001(\t\022\017\n\007open_id\030\010 \001(\t\022\023\n\013cr" +
