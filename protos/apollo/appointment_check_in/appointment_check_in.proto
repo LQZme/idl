@@ -88,13 +88,13 @@ message ListRequest {
   string dept_id = 5; // 就诊科室id
   string start_time = 6; // 开始时间
   string end_time = 7; // 结束时间
-  AppointmentStatus appointment_status = 8; // 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
+  int64 appointment_status = 8; // 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
   string mechanism_code = 9; // 机构code
   string patient_id = 10; // 患者id
 }
 
 message ListOwnRequest {
-  AppointmentStatus appointment_status = 1; // 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
+  int64 appointment_status = 1; // 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
   string patient_id = 2; // 患者id
   string expected_start_time = 3; // 到诊开始时间
   string expected_end_time = 4; // 到诊结束时间
@@ -109,16 +109,6 @@ message ListResponse {
 message AppointmentInfo {
   AppointmentCheckIn appointment_check_in = 1; // 患者预约详情
   string expected_arrival_time = 2; // 预计就诊时间段
-}
-
-// 预约状态枚举
-enum AppointmentStatus {
-    Status_All = 0; // 全部状态
-    Status_Reserved = 1; // 已预约状态
-    Status_CheckIn = 2; // 已签到状态
-    Status_Canceled = -1; // 已取消状态
-    Status_Closed = 3; // 已停诊状态
-    Status_Expired = 4; // 已过期状态
 }
 
 // 预约签到表
@@ -137,7 +127,7 @@ message AppointmentCheckIn {
   string service_item_code = 9; // 服务项目编码
   string service_item_name = 30; // 服务项目名称
   float price = 10; // 价格
-  AppointmentStatus appointment_status = 12; // 预约状态：1已预约 2已签到 -1已取消 3已停诊 4已过期
+  int64 appointment_status = 12; // 预约状态：1已预约 2已签到 -1已取消 3已停诊 4已过期
   string check_in_time = 13; // 签到时间
   string check_in_people = 14; // 签到人
   string creator = 15; // 创建人
@@ -186,7 +176,7 @@ message CreateRequest {
 
 message UpdateStatusRequest {
   repeated string appointment_id = 1; // 预约号
-  AppointmentStatus appointment_status = 2; // 预约状态：2签到 -1取消 3停诊
+  int64 appointment_status = 2; // 预约状态：2签到 -1取消 3停诊
   string creator = 3; // 创建人
   string updater = 4; // 更新人
 }
