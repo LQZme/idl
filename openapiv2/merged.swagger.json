@@ -4857,8 +4857,16 @@
 						"type": "string"
 					},
 					{
-						"description": "预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期",
-						"format": "int64",
+						"default": "Status_All",
+						"description": "预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期\n\n - Status_All: 全部状态\n - Status_Reserved: 已预约状态\n - Status_CheckIn: 已签到状态\n - Status_Canceled: 已取消状态\n - Status_Closed: 已停诊状态\n - Status_Expired: 已过期状态",
+						"enum": [
+							"Status_All",
+							"Status_Reserved",
+							"Status_CheckIn",
+							"Status_Canceled",
+							"Status_Closed",
+							"Status_Expired"
+						],
 						"in": "query",
 						"name": "appointment_status",
 						"required": false,
@@ -4904,8 +4912,16 @@
 				"operationId": "AppointmentCheckInService_ListOwn",
 				"parameters": [
 					{
-						"description": "预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期",
-						"format": "int64",
+						"default": "Status_All",
+						"description": "预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期\n\n - Status_All: 全部状态\n - Status_Reserved: 已预约状态\n - Status_CheckIn: 已签到状态\n - Status_Canceled: 已取消状态\n - Status_Closed: 已停诊状态\n - Status_Expired: 已过期状态",
+						"enum": [
+							"Status_All",
+							"Status_Reserved",
+							"Status_CheckIn",
+							"Status_Canceled",
+							"Status_Closed",
+							"Status_Expired"
+						],
 						"in": "query",
 						"name": "appointment_status",
 						"required": false,
@@ -23856,9 +23872,8 @@
 					"type": "string"
 				},
 				"appointment_status": {
-					"format": "int64",
-					"title": "预约状态：1已预约 2已签到 -1已取消 3已停诊 4已过期",
-					"type": "string"
+					"$ref": "#/definitions/appointment_check_inAppointmentStatus",
+					"title": "预约状态：1已预约 2已签到 -1已取消 3已停诊 4已过期"
 				},
 				"check_in_people": {
 					"title": "签到人",
@@ -24054,6 +24069,20 @@
 			},
 			"type": "object"
 		},
+		"appointment_check_inAppointmentStatus": {
+			"default": "Status_All",
+			"description": "- Status_All: 全部状态\n - Status_Reserved: 已预约状态\n - Status_CheckIn: 已签到状态\n - Status_Canceled: 已取消状态\n - Status_Closed: 已停诊状态\n - Status_Expired: 已过期状态",
+			"enum": [
+				"Status_All",
+				"Status_Reserved",
+				"Status_CheckIn",
+				"Status_Canceled",
+				"Status_Closed",
+				"Status_Expired"
+			],
+			"title": "预约状态枚举",
+			"type": "string"
+		},
 		"appointment_check_inAppointmentTickets": {
 			"properties": {
 				"appointment_count": {
@@ -24181,9 +24210,8 @@
 					"type": "array"
 				},
 				"appointment_status": {
-					"format": "int64",
-					"title": "预约状态：2签到 -1取消 3停诊",
-					"type": "string"
+					"$ref": "#/definitions/appointment_check_inAppointmentStatus",
+					"title": "预约状态：2签到 -1取消 3停诊"
 				},
 				"creator": {
 					"title": "创建人",

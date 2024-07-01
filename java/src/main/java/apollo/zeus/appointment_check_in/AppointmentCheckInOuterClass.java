@@ -14,6 +14,202 @@ public final class AppointmentCheckInOuterClass {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  /**
+   * <pre>
+   * 预约状态枚举
+   * </pre>
+   *
+   * Protobuf enum {@code apollo.appointment_check_in.AppointmentStatus}
+   */
+  public enum AppointmentStatus
+      implements com.google.protobuf.ProtocolMessageEnum {
+    /**
+     * <pre>
+     * 全部状态
+     * </pre>
+     *
+     * <code>Status_All = 0;</code>
+     */
+    Status_All(0),
+    /**
+     * <pre>
+     * 已预约状态
+     * </pre>
+     *
+     * <code>Status_Reserved = 1;</code>
+     */
+    Status_Reserved(1),
+    /**
+     * <pre>
+     * 已签到状态
+     * </pre>
+     *
+     * <code>Status_CheckIn = 2;</code>
+     */
+    Status_CheckIn(2),
+    /**
+     * <pre>
+     * 已取消状态
+     * </pre>
+     *
+     * <code>Status_Canceled = -1;</code>
+     */
+    Status_Canceled(-1),
+    /**
+     * <pre>
+     * 已停诊状态
+     * </pre>
+     *
+     * <code>Status_Closed = 3;</code>
+     */
+    Status_Closed(3),
+    /**
+     * <pre>
+     * 已过期状态
+     * </pre>
+     *
+     * <code>Status_Expired = 4;</code>
+     */
+    Status_Expired(4),
+    UNRECOGNIZED(-1),
+    ;
+
+    /**
+     * <pre>
+     * 全部状态
+     * </pre>
+     *
+     * <code>Status_All = 0;</code>
+     */
+    public static final int Status_All_VALUE = 0;
+    /**
+     * <pre>
+     * 已预约状态
+     * </pre>
+     *
+     * <code>Status_Reserved = 1;</code>
+     */
+    public static final int Status_Reserved_VALUE = 1;
+    /**
+     * <pre>
+     * 已签到状态
+     * </pre>
+     *
+     * <code>Status_CheckIn = 2;</code>
+     */
+    public static final int Status_CheckIn_VALUE = 2;
+    /**
+     * <pre>
+     * 已取消状态
+     * </pre>
+     *
+     * <code>Status_Canceled = -1;</code>
+     */
+    public static final int Status_Canceled_VALUE = -1;
+    /**
+     * <pre>
+     * 已停诊状态
+     * </pre>
+     *
+     * <code>Status_Closed = 3;</code>
+     */
+    public static final int Status_Closed_VALUE = 3;
+    /**
+     * <pre>
+     * 已过期状态
+     * </pre>
+     *
+     * <code>Status_Expired = 4;</code>
+     */
+    public static final int Status_Expired_VALUE = 4;
+
+
+    public final int getNumber() {
+      if (this == UNRECOGNIZED) {
+        throw new java.lang.IllegalArgumentException(
+            "Can't get the number of an unknown enum value.");
+      }
+      return value;
+    }
+
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     * @deprecated Use {@link #forNumber(int)} instead.
+     */
+    @java.lang.Deprecated
+    public static AppointmentStatus valueOf(int value) {
+      return forNumber(value);
+    }
+
+    /**
+     * @param value The numeric wire value of the corresponding enum entry.
+     * @return The enum associated with the given numeric wire value.
+     */
+    public static AppointmentStatus forNumber(int value) {
+      switch (value) {
+        case 0: return Status_All;
+        case 1: return Status_Reserved;
+        case 2: return Status_CheckIn;
+        case -1: return Status_Canceled;
+        case 3: return Status_Closed;
+        case 4: return Status_Expired;
+        default: return null;
+      }
+    }
+
+    public static com.google.protobuf.Internal.EnumLiteMap<AppointmentStatus>
+        internalGetValueMap() {
+      return internalValueMap;
+    }
+    private static final com.google.protobuf.Internal.EnumLiteMap<
+        AppointmentStatus> internalValueMap =
+          new com.google.protobuf.Internal.EnumLiteMap<AppointmentStatus>() {
+            public AppointmentStatus findValueByNumber(int number) {
+              return AppointmentStatus.forNumber(number);
+            }
+          };
+
+    public final com.google.protobuf.Descriptors.EnumValueDescriptor
+        getValueDescriptor() {
+      if (this == UNRECOGNIZED) {
+        throw new java.lang.IllegalStateException(
+            "Can't get the descriptor of an unrecognized enum value.");
+      }
+      return getDescriptor().getValues().get(ordinal());
+    }
+    public final com.google.protobuf.Descriptors.EnumDescriptor
+        getDescriptorForType() {
+      return getDescriptor();
+    }
+    public static final com.google.protobuf.Descriptors.EnumDescriptor
+        getDescriptor() {
+      return zeus.appointment_check_in.AppointmentCheckInOuterClass.getDescriptor().getEnumTypes().get(0);
+    }
+
+    private static final AppointmentStatus[] VALUES = values();
+
+    public static AppointmentStatus valueOf(
+        com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
+      if (desc.getType() != getDescriptor()) {
+        throw new java.lang.IllegalArgumentException(
+          "EnumValueDescriptor is not for this type.");
+      }
+      if (desc.getIndex() == -1) {
+        return UNRECOGNIZED;
+      }
+      return VALUES[desc.getIndex()];
+    }
+
+    private final int value;
+
+    private AppointmentStatus(int value) {
+      this.value = value;
+    }
+
+    // @@protoc_insertion_point(enum_scope:apollo.appointment_check_in.AppointmentStatus)
+  }
+
   public interface ListRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:apollo.appointment_check_in.ListRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -163,10 +359,19 @@ public final class AppointmentCheckInOuterClass {
      * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
      * </pre>
      *
-     * <code>int64 appointment_status = 8;</code>
+     * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 8;</code>
+     * @return The enum numeric value on the wire for appointmentStatus.
+     */
+    int getAppointmentStatusValue();
+    /**
+     * <pre>
+     * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
+     * </pre>
+     *
+     * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 8;</code>
      * @return The appointmentStatus.
      */
-    long getAppointmentStatus();
+    zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus getAppointmentStatus();
 
     /**
      * <pre>
@@ -227,6 +432,7 @@ public final class AppointmentCheckInOuterClass {
       deptId_ = "";
       startTime_ = "";
       endTime_ = "";
+      appointmentStatus_ = 0;
       mechanismCode_ = "";
       patientId_ = "";
     }
@@ -564,18 +770,29 @@ public final class AppointmentCheckInOuterClass {
     }
 
     public static final int APPOINTMENT_STATUS_FIELD_NUMBER = 8;
-    private long appointmentStatus_ = 0L;
+    private int appointmentStatus_ = 0;
     /**
      * <pre>
      * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
      * </pre>
      *
-     * <code>int64 appointment_status = 8;</code>
+     * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 8;</code>
+     * @return The enum numeric value on the wire for appointmentStatus.
+     */
+    @java.lang.Override public int getAppointmentStatusValue() {
+      return appointmentStatus_;
+    }
+    /**
+     * <pre>
+     * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
+     * </pre>
+     *
+     * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 8;</code>
      * @return The appointmentStatus.
      */
-    @java.lang.Override
-    public long getAppointmentStatus() {
-      return appointmentStatus_;
+    @java.lang.Override public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus getAppointmentStatus() {
+      zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus result = zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus.forNumber(appointmentStatus_);
+      return result == null ? zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus.UNRECOGNIZED : result;
     }
 
     public static final int MECHANISM_CODE_FIELD_NUMBER = 9;
@@ -707,8 +924,8 @@ public final class AppointmentCheckInOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, endTime_);
       }
-      if (appointmentStatus_ != 0L) {
-        output.writeInt64(8, appointmentStatus_);
+      if (appointmentStatus_ != zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus.Status_All.getNumber()) {
+        output.writeEnum(8, appointmentStatus_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 9, mechanismCode_);
@@ -751,9 +968,9 @@ public final class AppointmentCheckInOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(endTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, endTime_);
       }
-      if (appointmentStatus_ != 0L) {
+      if (appointmentStatus_ != zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus.Status_All.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(8, appointmentStatus_);
+          .computeEnumSize(8, appointmentStatus_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, mechanismCode_);
@@ -795,8 +1012,7 @@ public final class AppointmentCheckInOuterClass {
           .equals(other.getStartTime())) return false;
       if (!getEndTime()
           .equals(other.getEndTime())) return false;
-      if (getAppointmentStatus()
-          != other.getAppointmentStatus()) return false;
+      if (appointmentStatus_ != other.appointmentStatus_) return false;
       if (!getMechanismCode()
           .equals(other.getMechanismCode())) return false;
       if (!getPatientId()
@@ -831,8 +1047,7 @@ public final class AppointmentCheckInOuterClass {
       hash = (37 * hash) + END_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getEndTime().hashCode();
       hash = (37 * hash) + APPOINTMENT_STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getAppointmentStatus());
+      hash = (53 * hash) + appointmentStatus_;
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
       hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
@@ -976,7 +1191,7 @@ public final class AppointmentCheckInOuterClass {
         deptId_ = "";
         startTime_ = "";
         endTime_ = "";
-        appointmentStatus_ = 0L;
+        appointmentStatus_ = 0;
         mechanismCode_ = "";
         patientId_ = "";
         return this;
@@ -1127,8 +1342,8 @@ public final class AppointmentCheckInOuterClass {
           bitField0_ |= 0x00000080;
           onChanged();
         }
-        if (other.getAppointmentStatus() != 0L) {
-          setAppointmentStatus(other.getAppointmentStatus());
+        if (other.appointmentStatus_ != 0) {
+          setAppointmentStatusValue(other.getAppointmentStatusValue());
         }
         if (!other.getMechanismCode().isEmpty()) {
           mechanismCode_ = other.mechanismCode_;
@@ -1202,7 +1417,7 @@ public final class AppointmentCheckInOuterClass {
                 break;
               } // case 58
               case 64: {
-                appointmentStatus_ = input.readInt64();
+                appointmentStatus_ = input.readEnum();
                 bitField0_ |= 0x00000100;
                 break;
               } // case 64
@@ -1878,17 +2093,16 @@ public final class AppointmentCheckInOuterClass {
         return this;
       }
 
-      private long appointmentStatus_ ;
+      private int appointmentStatus_ = 0;
       /**
        * <pre>
        * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
        * </pre>
        *
-       * <code>int64 appointment_status = 8;</code>
-       * @return The appointmentStatus.
+       * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 8;</code>
+       * @return The enum numeric value on the wire for appointmentStatus.
        */
-      @java.lang.Override
-      public long getAppointmentStatus() {
+      @java.lang.Override public int getAppointmentStatusValue() {
         return appointmentStatus_;
       }
       /**
@@ -1896,12 +2110,11 @@ public final class AppointmentCheckInOuterClass {
        * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
        * </pre>
        *
-       * <code>int64 appointment_status = 8;</code>
-       * @param value The appointmentStatus to set.
+       * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 8;</code>
+       * @param value The enum numeric value on the wire for appointmentStatus to set.
        * @return This builder for chaining.
        */
-      public Builder setAppointmentStatus(long value) {
-
+      public Builder setAppointmentStatusValue(int value) {
         appointmentStatus_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
@@ -1912,12 +2125,43 @@ public final class AppointmentCheckInOuterClass {
        * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
        * </pre>
        *
-       * <code>int64 appointment_status = 8;</code>
+       * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 8;</code>
+       * @return The appointmentStatus.
+       */
+      @java.lang.Override
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus getAppointmentStatus() {
+        zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus result = zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus.forNumber(appointmentStatus_);
+        return result == null ? zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus.UNRECOGNIZED : result;
+      }
+      /**
+       * <pre>
+       * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
+       * </pre>
+       *
+       * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 8;</code>
+       * @param value The appointmentStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAppointmentStatus(zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus value) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        bitField0_ |= 0x00000100;
+        appointmentStatus_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
+       * </pre>
+       *
+       * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearAppointmentStatus() {
         bitField0_ = (bitField0_ & ~0x00000100);
-        appointmentStatus_ = 0L;
+        appointmentStatus_ = 0;
         onChanged();
         return this;
       }
@@ -2178,10 +2422,19 @@ public final class AppointmentCheckInOuterClass {
      * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
      * </pre>
      *
-     * <code>int64 appointment_status = 1;</code>
+     * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 1;</code>
+     * @return The enum numeric value on the wire for appointmentStatus.
+     */
+    int getAppointmentStatusValue();
+    /**
+     * <pre>
+     * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
+     * </pre>
+     *
+     * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 1;</code>
      * @return The appointmentStatus.
      */
-    long getAppointmentStatus();
+    zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus getAppointmentStatus();
 
     /**
      * <pre>
@@ -2266,6 +2519,7 @@ public final class AppointmentCheckInOuterClass {
       super(builder);
     }
     private ListOwnRequest() {
+      appointmentStatus_ = 0;
       patientId_ = "";
       expectedStartTime_ = "";
       expectedEndTime_ = "";
@@ -2292,18 +2546,29 @@ public final class AppointmentCheckInOuterClass {
     }
 
     public static final int APPOINTMENT_STATUS_FIELD_NUMBER = 1;
-    private long appointmentStatus_ = 0L;
+    private int appointmentStatus_ = 0;
     /**
      * <pre>
      * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
      * </pre>
      *
-     * <code>int64 appointment_status = 1;</code>
+     * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 1;</code>
+     * @return The enum numeric value on the wire for appointmentStatus.
+     */
+    @java.lang.Override public int getAppointmentStatusValue() {
+      return appointmentStatus_;
+    }
+    /**
+     * <pre>
+     * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
+     * </pre>
+     *
+     * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 1;</code>
      * @return The appointmentStatus.
      */
-    @java.lang.Override
-    public long getAppointmentStatus() {
-      return appointmentStatus_;
+    @java.lang.Override public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus getAppointmentStatus() {
+      zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus result = zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus.forNumber(appointmentStatus_);
+      return result == null ? zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus.UNRECOGNIZED : result;
     }
 
     public static final int PATIENT_ID_FIELD_NUMBER = 2;
@@ -2476,8 +2741,8 @@ public final class AppointmentCheckInOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (appointmentStatus_ != 0L) {
-        output.writeInt64(1, appointmentStatus_);
+      if (appointmentStatus_ != zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus.Status_All.getNumber()) {
+        output.writeEnum(1, appointmentStatus_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, patientId_);
@@ -2500,9 +2765,9 @@ public final class AppointmentCheckInOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (appointmentStatus_ != 0L) {
+      if (appointmentStatus_ != zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus.Status_All.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, appointmentStatus_);
+          .computeEnumSize(1, appointmentStatus_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patientId_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, patientId_);
@@ -2532,8 +2797,7 @@ public final class AppointmentCheckInOuterClass {
       }
       zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest other = (zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest) obj;
 
-      if (getAppointmentStatus()
-          != other.getAppointmentStatus()) return false;
+      if (appointmentStatus_ != other.appointmentStatus_) return false;
       if (!getPatientId()
           .equals(other.getPatientId())) return false;
       if (!getExpectedStartTime()
@@ -2554,8 +2818,7 @@ public final class AppointmentCheckInOuterClass {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + APPOINTMENT_STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getAppointmentStatus());
+      hash = (53 * hash) + appointmentStatus_;
       hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getPatientId().hashCode();
       hash = (37 * hash) + EXPECTED_START_TIME_FIELD_NUMBER;
@@ -2696,7 +2959,7 @@ public final class AppointmentCheckInOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        appointmentStatus_ = 0L;
+        appointmentStatus_ = 0;
         patientId_ = "";
         expectedStartTime_ = "";
         expectedEndTime_ = "";
@@ -2795,8 +3058,8 @@ public final class AppointmentCheckInOuterClass {
 
       public Builder mergeFrom(zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest other) {
         if (other == zeus.appointment_check_in.AppointmentCheckInOuterClass.ListOwnRequest.getDefaultInstance()) return this;
-        if (other.getAppointmentStatus() != 0L) {
-          setAppointmentStatus(other.getAppointmentStatus());
+        if (other.appointmentStatus_ != 0) {
+          setAppointmentStatusValue(other.getAppointmentStatusValue());
         }
         if (!other.getPatientId().isEmpty()) {
           patientId_ = other.patientId_;
@@ -2843,7 +3106,7 @@ public final class AppointmentCheckInOuterClass {
                 done = true;
                 break;
               case 8: {
-                appointmentStatus_ = input.readInt64();
+                appointmentStatus_ = input.readEnum();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
@@ -2884,17 +3147,16 @@ public final class AppointmentCheckInOuterClass {
       }
       private int bitField0_;
 
-      private long appointmentStatus_ ;
+      private int appointmentStatus_ = 0;
       /**
        * <pre>
        * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
        * </pre>
        *
-       * <code>int64 appointment_status = 1;</code>
-       * @return The appointmentStatus.
+       * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 1;</code>
+       * @return The enum numeric value on the wire for appointmentStatus.
        */
-      @java.lang.Override
-      public long getAppointmentStatus() {
+      @java.lang.Override public int getAppointmentStatusValue() {
         return appointmentStatus_;
       }
       /**
@@ -2902,12 +3164,11 @@ public final class AppointmentCheckInOuterClass {
        * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
        * </pre>
        *
-       * <code>int64 appointment_status = 1;</code>
-       * @param value The appointmentStatus to set.
+       * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 1;</code>
+       * @param value The enum numeric value on the wire for appointmentStatus to set.
        * @return This builder for chaining.
        */
-      public Builder setAppointmentStatus(long value) {
-
+      public Builder setAppointmentStatusValue(int value) {
         appointmentStatus_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
@@ -2918,12 +3179,43 @@ public final class AppointmentCheckInOuterClass {
        * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
        * </pre>
        *
-       * <code>int64 appointment_status = 1;</code>
+       * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 1;</code>
+       * @return The appointmentStatus.
+       */
+      @java.lang.Override
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus getAppointmentStatus() {
+        zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus result = zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus.forNumber(appointmentStatus_);
+        return result == null ? zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus.UNRECOGNIZED : result;
+      }
+      /**
+       * <pre>
+       * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
+       * </pre>
+       *
+       * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 1;</code>
+       * @param value The appointmentStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAppointmentStatus(zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus value) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        bitField0_ |= 0x00000001;
+        appointmentStatus_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
+       * </pre>
+       *
+       * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearAppointmentStatus() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        appointmentStatus_ = 0L;
+        appointmentStatus_ = 0;
         onChanged();
         return this;
       }
@@ -5387,10 +5679,19 @@ public final class AppointmentCheckInOuterClass {
      * 预约状态：1已预约 2已签到 -1已取消 3已停诊 4已过期
      * </pre>
      *
-     * <code>int64 appointment_status = 12;</code>
+     * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 12;</code>
+     * @return The enum numeric value on the wire for appointmentStatus.
+     */
+    int getAppointmentStatusValue();
+    /**
+     * <pre>
+     * 预约状态：1已预约 2已签到 -1已取消 3已停诊 4已过期
+     * </pre>
+     *
+     * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 12;</code>
      * @return The appointmentStatus.
      */
-    long getAppointmentStatus();
+    zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus getAppointmentStatus();
 
     /**
      * <pre>
@@ -5799,6 +6100,7 @@ public final class AppointmentCheckInOuterClass {
       doctorName_ = "";
       serviceItemCode_ = "";
       serviceItemName_ = "";
+      appointmentStatus_ = 0;
       checkInTime_ = "";
       checkInPeople_ = "";
       creator_ = "";
@@ -6367,18 +6669,29 @@ public final class AppointmentCheckInOuterClass {
     }
 
     public static final int APPOINTMENT_STATUS_FIELD_NUMBER = 12;
-    private long appointmentStatus_ = 0L;
+    private int appointmentStatus_ = 0;
     /**
      * <pre>
      * 预约状态：1已预约 2已签到 -1已取消 3已停诊 4已过期
      * </pre>
      *
-     * <code>int64 appointment_status = 12;</code>
+     * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 12;</code>
+     * @return The enum numeric value on the wire for appointmentStatus.
+     */
+    @java.lang.Override public int getAppointmentStatusValue() {
+      return appointmentStatus_;
+    }
+    /**
+     * <pre>
+     * 预约状态：1已预约 2已签到 -1已取消 3已停诊 4已过期
+     * </pre>
+     *
+     * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 12;</code>
      * @return The appointmentStatus.
      */
-    @java.lang.Override
-    public long getAppointmentStatus() {
-      return appointmentStatus_;
+    @java.lang.Override public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus getAppointmentStatus() {
+      zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus result = zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus.forNumber(appointmentStatus_);
+      return result == null ? zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus.UNRECOGNIZED : result;
     }
 
     public static final int CHECK_IN_TIME_FIELD_NUMBER = 13;
@@ -7321,8 +7634,8 @@ public final class AppointmentCheckInOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(expectedStartTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 11, expectedStartTime_);
       }
-      if (appointmentStatus_ != 0L) {
-        output.writeInt64(12, appointmentStatus_);
+      if (appointmentStatus_ != zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus.Status_All.getNumber()) {
+        output.writeEnum(12, appointmentStatus_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkInTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 13, checkInTime_);
@@ -7436,9 +7749,9 @@ public final class AppointmentCheckInOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(expectedStartTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, expectedStartTime_);
       }
-      if (appointmentStatus_ != 0L) {
+      if (appointmentStatus_ != zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus.Status_All.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(12, appointmentStatus_);
+          .computeEnumSize(12, appointmentStatus_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(checkInTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, checkInTime_);
@@ -7550,8 +7863,7 @@ public final class AppointmentCheckInOuterClass {
       if (java.lang.Float.floatToIntBits(getPrice())
           != java.lang.Float.floatToIntBits(
               other.getPrice())) return false;
-      if (getAppointmentStatus()
-          != other.getAppointmentStatus()) return false;
+      if (appointmentStatus_ != other.appointmentStatus_) return false;
       if (!getCheckInTime()
           .equals(other.getCheckInTime())) return false;
       if (!getCheckInPeople()
@@ -7634,8 +7946,7 @@ public final class AppointmentCheckInOuterClass {
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getPrice());
       hash = (37 * hash) + APPOINTMENT_STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getAppointmentStatus());
+      hash = (53 * hash) + appointmentStatus_;
       hash = (37 * hash) + CHECK_IN_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getCheckInTime().hashCode();
       hash = (37 * hash) + CHECK_IN_PEOPLE_FIELD_NUMBER;
@@ -7824,7 +8135,7 @@ public final class AppointmentCheckInOuterClass {
         serviceItemCode_ = "";
         serviceItemName_ = "";
         price_ = 0F;
-        appointmentStatus_ = 0L;
+        appointmentStatus_ = 0;
         checkInTime_ = "";
         checkInPeople_ = "";
         creator_ = "";
@@ -8092,8 +8403,8 @@ public final class AppointmentCheckInOuterClass {
         if (other.getPrice() != 0F) {
           setPrice(other.getPrice());
         }
-        if (other.getAppointmentStatus() != 0L) {
-          setAppointmentStatus(other.getAppointmentStatus());
+        if (other.appointmentStatus_ != 0) {
+          setAppointmentStatusValue(other.getAppointmentStatusValue());
         }
         if (!other.getCheckInTime().isEmpty()) {
           checkInTime_ = other.checkInTime_;
@@ -8272,7 +8583,7 @@ public final class AppointmentCheckInOuterClass {
                 break;
               } // case 90
               case 96: {
-                appointmentStatus_ = input.readInt64();
+                appointmentStatus_ = input.readEnum();
                 bitField0_ |= 0x00004000;
                 break;
               } // case 96
@@ -9488,17 +9799,16 @@ public final class AppointmentCheckInOuterClass {
         return this;
       }
 
-      private long appointmentStatus_ ;
+      private int appointmentStatus_ = 0;
       /**
        * <pre>
        * 预约状态：1已预约 2已签到 -1已取消 3已停诊 4已过期
        * </pre>
        *
-       * <code>int64 appointment_status = 12;</code>
-       * @return The appointmentStatus.
+       * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 12;</code>
+       * @return The enum numeric value on the wire for appointmentStatus.
        */
-      @java.lang.Override
-      public long getAppointmentStatus() {
+      @java.lang.Override public int getAppointmentStatusValue() {
         return appointmentStatus_;
       }
       /**
@@ -9506,12 +9816,11 @@ public final class AppointmentCheckInOuterClass {
        * 预约状态：1已预约 2已签到 -1已取消 3已停诊 4已过期
        * </pre>
        *
-       * <code>int64 appointment_status = 12;</code>
-       * @param value The appointmentStatus to set.
+       * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 12;</code>
+       * @param value The enum numeric value on the wire for appointmentStatus to set.
        * @return This builder for chaining.
        */
-      public Builder setAppointmentStatus(long value) {
-
+      public Builder setAppointmentStatusValue(int value) {
         appointmentStatus_ = value;
         bitField0_ |= 0x00004000;
         onChanged();
@@ -9522,12 +9831,43 @@ public final class AppointmentCheckInOuterClass {
        * 预约状态：1已预约 2已签到 -1已取消 3已停诊 4已过期
        * </pre>
        *
-       * <code>int64 appointment_status = 12;</code>
+       * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 12;</code>
+       * @return The appointmentStatus.
+       */
+      @java.lang.Override
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus getAppointmentStatus() {
+        zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus result = zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus.forNumber(appointmentStatus_);
+        return result == null ? zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus.UNRECOGNIZED : result;
+      }
+      /**
+       * <pre>
+       * 预约状态：1已预约 2已签到 -1已取消 3已停诊 4已过期
+       * </pre>
+       *
+       * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 12;</code>
+       * @param value The appointmentStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAppointmentStatus(zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus value) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        bitField0_ |= 0x00004000;
+        appointmentStatus_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 预约状态：1已预约 2已签到 -1已取消 3已停诊 4已过期
+       * </pre>
+       *
+       * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearAppointmentStatus() {
         bitField0_ = (bitField0_ & ~0x00004000);
-        appointmentStatus_ = 0L;
+        appointmentStatus_ = 0;
         onChanged();
         return this;
       }
@@ -15697,10 +16037,19 @@ public final class AppointmentCheckInOuterClass {
      * 预约状态：2签到 -1取消 3停诊
      * </pre>
      *
-     * <code>int64 appointment_status = 2;</code>
+     * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 2;</code>
+     * @return The enum numeric value on the wire for appointmentStatus.
+     */
+    int getAppointmentStatusValue();
+    /**
+     * <pre>
+     * 预约状态：2签到 -1取消 3停诊
+     * </pre>
+     *
+     * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 2;</code>
      * @return The appointmentStatus.
      */
-    long getAppointmentStatus();
+    zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus getAppointmentStatus();
 
     /**
      * <pre>
@@ -15757,6 +16106,7 @@ public final class AppointmentCheckInOuterClass {
     private UpdateStatusRequest() {
       appointmentId_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
+      appointmentStatus_ = 0;
       creator_ = "";
       updater_ = "";
     }
@@ -15835,18 +16185,29 @@ public final class AppointmentCheckInOuterClass {
     }
 
     public static final int APPOINTMENT_STATUS_FIELD_NUMBER = 2;
-    private long appointmentStatus_ = 0L;
+    private int appointmentStatus_ = 0;
     /**
      * <pre>
      * 预约状态：2签到 -1取消 3停诊
      * </pre>
      *
-     * <code>int64 appointment_status = 2;</code>
+     * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 2;</code>
+     * @return The enum numeric value on the wire for appointmentStatus.
+     */
+    @java.lang.Override public int getAppointmentStatusValue() {
+      return appointmentStatus_;
+    }
+    /**
+     * <pre>
+     * 预约状态：2签到 -1取消 3停诊
+     * </pre>
+     *
+     * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 2;</code>
      * @return The appointmentStatus.
      */
-    @java.lang.Override
-    public long getAppointmentStatus() {
-      return appointmentStatus_;
+    @java.lang.Override public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus getAppointmentStatus() {
+      zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus result = zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus.forNumber(appointmentStatus_);
+      return result == null ? zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus.UNRECOGNIZED : result;
     }
 
     public static final int CREATOR_FIELD_NUMBER = 3;
@@ -15960,8 +16321,8 @@ public final class AppointmentCheckInOuterClass {
       for (int i = 0; i < appointmentId_.size(); i++) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, appointmentId_.getRaw(i));
       }
-      if (appointmentStatus_ != 0L) {
-        output.writeInt64(2, appointmentStatus_);
+      if (appointmentStatus_ != zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus.Status_All.getNumber()) {
+        output.writeEnum(2, appointmentStatus_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, creator_);
@@ -15986,9 +16347,9 @@ public final class AppointmentCheckInOuterClass {
         size += dataSize;
         size += 1 * getAppointmentIdList().size();
       }
-      if (appointmentStatus_ != 0L) {
+      if (appointmentStatus_ != zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus.Status_All.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(2, appointmentStatus_);
+          .computeEnumSize(2, appointmentStatus_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, creator_);
@@ -16013,8 +16374,7 @@ public final class AppointmentCheckInOuterClass {
 
       if (!getAppointmentIdList()
           .equals(other.getAppointmentIdList())) return false;
-      if (getAppointmentStatus()
-          != other.getAppointmentStatus()) return false;
+      if (appointmentStatus_ != other.appointmentStatus_) return false;
       if (!getCreator()
           .equals(other.getCreator())) return false;
       if (!getUpdater()
@@ -16035,8 +16395,7 @@ public final class AppointmentCheckInOuterClass {
         hash = (53 * hash) + getAppointmentIdList().hashCode();
       }
       hash = (37 * hash) + APPOINTMENT_STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getAppointmentStatus());
+      hash = (53 * hash) + appointmentStatus_;
       hash = (37 * hash) + CREATOR_FIELD_NUMBER;
       hash = (53 * hash) + getCreator().hashCode();
       hash = (37 * hash) + UPDATER_FIELD_NUMBER;
@@ -16174,7 +16533,7 @@ public final class AppointmentCheckInOuterClass {
         bitField0_ = 0;
         appointmentId_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        appointmentStatus_ = 0L;
+        appointmentStatus_ = 0;
         creator_ = "";
         updater_ = "";
         return this;
@@ -16279,8 +16638,8 @@ public final class AppointmentCheckInOuterClass {
           }
           onChanged();
         }
-        if (other.getAppointmentStatus() != 0L) {
-          setAppointmentStatus(other.getAppointmentStatus());
+        if (other.appointmentStatus_ != 0) {
+          setAppointmentStatusValue(other.getAppointmentStatusValue());
         }
         if (!other.getCreator().isEmpty()) {
           creator_ = other.creator_;
@@ -16325,7 +16684,7 @@ public final class AppointmentCheckInOuterClass {
                 break;
               } // case 10
               case 16: {
-                appointmentStatus_ = input.readInt64();
+                appointmentStatus_ = input.readEnum();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
@@ -16503,17 +16862,16 @@ public final class AppointmentCheckInOuterClass {
         return this;
       }
 
-      private long appointmentStatus_ ;
+      private int appointmentStatus_ = 0;
       /**
        * <pre>
        * 预约状态：2签到 -1取消 3停诊
        * </pre>
        *
-       * <code>int64 appointment_status = 2;</code>
-       * @return The appointmentStatus.
+       * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 2;</code>
+       * @return The enum numeric value on the wire for appointmentStatus.
        */
-      @java.lang.Override
-      public long getAppointmentStatus() {
+      @java.lang.Override public int getAppointmentStatusValue() {
         return appointmentStatus_;
       }
       /**
@@ -16521,12 +16879,11 @@ public final class AppointmentCheckInOuterClass {
        * 预约状态：2签到 -1取消 3停诊
        * </pre>
        *
-       * <code>int64 appointment_status = 2;</code>
-       * @param value The appointmentStatus to set.
+       * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 2;</code>
+       * @param value The enum numeric value on the wire for appointmentStatus to set.
        * @return This builder for chaining.
        */
-      public Builder setAppointmentStatus(long value) {
-
+      public Builder setAppointmentStatusValue(int value) {
         appointmentStatus_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
@@ -16537,12 +16894,43 @@ public final class AppointmentCheckInOuterClass {
        * 预约状态：2签到 -1取消 3停诊
        * </pre>
        *
-       * <code>int64 appointment_status = 2;</code>
+       * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 2;</code>
+       * @return The appointmentStatus.
+       */
+      @java.lang.Override
+      public zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus getAppointmentStatus() {
+        zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus result = zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus.forNumber(appointmentStatus_);
+        return result == null ? zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus.UNRECOGNIZED : result;
+      }
+      /**
+       * <pre>
+       * 预约状态：2签到 -1取消 3停诊
+       * </pre>
+       *
+       * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 2;</code>
+       * @param value The appointmentStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAppointmentStatus(zeus.appointment_check_in.AppointmentCheckInOuterClass.AppointmentStatus value) {
+        if (value == null) {
+          throw new NullPointerException();
+        }
+        bitField0_ |= 0x00000002;
+        appointmentStatus_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 预约状态：2签到 -1取消 3停诊
+       * </pre>
+       *
+       * <code>.apollo.appointment_check_in.AppointmentStatus appointment_status = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearAppointmentStatus() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        appointmentStatus_ = 0L;
+        appointmentStatus_ = 0;
         onChanged();
         return this;
       }
@@ -30891,137 +31279,145 @@ public final class AppointmentCheckInOuterClass {
       "_record/medical_record.proto\032,apollo/doc" +
       "tor_schedule/doctor_schedule.proto\032\032zeus" +
       "/patient/patient.proto\032!data/TMedicalRec" +
-      "ordUserInfo.proto\"\352\001\n\013ListRequest\022\014\n\004pag" +
+      "ordUserInfo.proto\"\232\002\n\013ListRequest\022\014\n\004pag" +
       "e\030\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\026\n\016appointmen" +
       "t_id\030\013 \001(\t\022\024\n\014patient_name\030\003 \001(\t\022\r\n\005phon" +
       "e\030\004 \001(\t\022\017\n\007dept_id\030\005 \001(\t\022\022\n\nstart_time\030\006" +
-      " \001(\t\022\020\n\010end_time\030\007 \001(\t\022\032\n\022appointment_st" +
-      "atus\030\010 \001(\003\022\026\n\016mechanism_code\030\t \001(\t\022\022\n\npa" +
-      "tient_id\030\n \001(\t\"\214\001\n\016ListOwnRequest\022\032\n\022app" +
-      "ointment_status\030\001 \001(\003\022\022\n\npatient_id\030\002 \001(" +
-      "\t\022\033\n\023expected_start_time\030\003 \001(\t\022\031\n\021expect" +
-      "ed_end_time\030\004 \001(\t\022\022\n\nis_patient\030\005 \001(\003\"e\n" +
-      "\014ListResponse\022\r\n\005total\030\001 \001(\003\022F\n\020appointm" +
-      "ent_info\030\002 \003(\0132,.apollo.appointment_chec" +
-      "k_in.AppointmentInfo\"\177\n\017AppointmentInfo\022" +
-      "M\n\024appointment_check_in\030\001 \001(\0132/.apollo.a" +
-      "ppointment_check_in.AppointmentCheckIn\022\035" +
-      "\n\025expected_arrival_time\030\002 \001(\t\"\346\005\n\022Appoin" +
-      "tmentCheckIn\022\n\n\002id\030\001 \001(\003\022\026\n\016appointment_" +
-      "id\030\002 \001(\t\022\022\n\npatient_id\030\023 \001(\t\022\024\n\014patient_" +
-      "name\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\013\n\003age\030\005 \001(\003\022" +
-      "\r\n\005phone\030\006 \001(\t\022\017\n\007dept_id\030\033 \001(\t\022\021\n\tdept_" +
-      "name\030\007 \001(\t\022\023\n\013doctor_code\030\034 \001(\t\022\023\n\013docto" +
-      "r_name\030\010 \001(\t\022\031\n\021service_item_code\030\t \001(\t\022" +
-      "\031\n\021service_item_name\030\036 \001(\t\022\r\n\005price\030\n \001(" +
-      "\002\022\032\n\022appointment_status\030\014 \001(\003\022\025\n\rcheck_i" +
-      "n_time\030\r \001(\t\022\027\n\017check_in_people\030\016 \001(\t\022\017\n" +
-      "\007creator\030\017 \001(\t\022\023\n\013create_time\030\020 \001(\t\022\017\n\007u" +
-      "pdater\030\021 \001(\t\022\023\n\013update_time\030\022 \001(\t\022\025\n\rcos" +
-      "t_strategy\030\024 \001(\t\022\026\n\016patient_source\030\025 \001(\t" +
-      "\022\033\n\023expected_start_time\030\013 \001(\t\022\031\n\021expecte" +
-      "d_end_time\030\026 \001(\t\022\017\n\007weekday\030\035 \001(\t\022\016\n\006rem" +
-      "ark\030\027 \001(\t\022\031\n\021consultation_room\030\030 \001(\t\022\026\n\016" +
-      "mechanism_code\030\031 \001(\t\022\026\n\016mechanism_name\030\032" +
-      " \001(\t\022\023\n\013register_id\030\037 \001(\t\022\025\n\rregister_na" +
-      "me\030  \001(\t\022\026\n\016register_phone\030! \001(\t\022\024\n\014clas" +
-      "ses_name\030\" \001(\t\"\277\004\n\rCreateRequest\022\026\n\016appo" +
-      "intment_id\030\001 \001(\003\0224\n\rregister_info\030\024 \001(\0132" +
-      "\035.zeus.patient.PatientArchives\0223\n\014patien" +
-      "t_info\030\002 \001(\0132\035.zeus.patient.PatientArchi" +
-      "ves\022\035\n\025expected_arrival_time\030\003 \001(\t\022\017\n\007de" +
-      "pt_id\030\004 \001(\t\022\021\n\tdept_name\030\021 \001(\t\022\023\n\013doctor" +
-      "_code\030\022 \001(\t\022\023\n\013doctor_name\030\005 \001(\t\022\031\n\021serv" +
-      "ice_item_code\030\006 \001(\t\022\031\n\021service_item_name" +
-      "\030\023 \001(\t\022\r\n\005price\030\007 \001(\002\022\017\n\007creator\030\010 \001(\t\022\017" +
-      "\n\007updater\030\t \001(\t\022\025\n\rcost_strategy\030\n \001(\t\022\026" +
-      "\n\016patient_source\030\013 \001(\t\022$\n\034expected_arriv" +
-      "al_time_period\030\014 \001(\t\022\016\n\006remark\030\r \001(\t\022\031\n\021" +
-      "consultation_room\030\016 \001(\t\022\026\n\016mechanism_cod" +
-      "e\030\017 \001(\t\022\026\n\016mechanism_name\030\020 \001(\t\022\021\n\tis_fu" +
-      "zhen\030\025 \001(\010\022\024\n\014classes_name\030\026 \001(\t\"k\n\023Upda" +
-      "teStatusRequest\022\026\n\016appointment_id\030\001 \003(\t\022" +
-      "\032\n\022appointment_status\030\002 \001(\003\022\017\n\007creator\030\003" +
-      " \001(\t\022\017\n\007updater\030\004 \001(\t\"K\n\027RemainingTicket" +
-      "sRequest\022\030\n\020appointment_date\030\001 \001(\t\022\026\n\016me" +
-      "chanism_code\030\002 \001(\t\"b\n\030RemainingTicketsRe" +
-      "sponse\022F\n\020appointment_list\030\001 \003(\0132,.apoll" +
-      "o.appointment_check_in.AppointmentList\"\262" +
-      "\002\n\017AppointmentList\022\023\n\013doctor_code\030\001 \001(\t\022" +
-      "\023\n\013doctor_name\030\002 \001(\t\022\017\n\007postion\030\003 \001(\t\022\021\n" +
-      "\troom_name\030\004 \001(\t\022\031\n\021service_item_code\030\005 " +
-      "\001(\t\022\031\n\021service_item_name\030\006 \001(\t\0223\n\004plan\030\007" +
-      " \003(\0132%.apollo.appointment_check_in.PlanL" +
-      "ist\022\017\n\007dept_id\030\010 \001(\t\022\021\n\tdept_name\030\t \001(\t\022" +
-      "\r\n\005price\030\n \001(\002\022\024\n\014classes_name\030\013 \001(\t\022\r\n\005" +
-      "total\030\014 \001(\003\022\016\n\006usable\030\r \001(\003\"]\n\010PlanList\022" +
-      "\023\n\013time_period\030\001 \001(\t\022\r\n\005total\030\002 \001(\003\022\016\n\006u" +
-      "sable\030\003 \001(\003\022\035\n\025stop_diagnosis_status\030\004 \001" +
-      "(\010\"\224\001\n\032IsAppointmentDirectRequest\022\026\n\016mec" +
-      "hanism_code\030\001 \001(\t\022\017\n\007dept_id\030\002 \001(\t\022\023\n\013do" +
-      "ctor_code\030\003 \001(\t\022\034\n\024effective_start_time\030" +
-      "\004 \001(\t\022\032\n\022effective_end_time\030\005 \001(\t\"\225\001\n\036Is" +
-      "AppointmentSchedulingRequest\022\026\n\016mechanis" +
-      "m_code\030\001 \001(\t\022\017\n\007dept_id\030\002 \001(\t\022\023\n\013doctor_" +
-      "code\030\003 \001(\t\022\026\n\016effective_date\030\004 \001(\t\022\035\n\025ef" +
-      "fective_time_period\030\005 \003(\t\"`\n\022GetByDoctor" +
-      "Request\022\026\n\016mechanism_code\030\001 \001(\t\022\017\n\007dept_" +
-      "id\030\002 \001(\t\022\023\n\013doctor_code\030\003 \003(\t\022\014\n\004date\030\004 " +
-      "\001(\t\"g\n\026GetPatientInfoResponse\022\r\n\005total\030\001" +
-      " \001(\003\022>\n\014patient_list\030\002 \003(\0132(.apollo.appo" +
-      "intment_check_in.PatientList\"e\n\013PatientL" +
-      "ist\0223\n\005items\030\001 \001(\0132$.data.medical.TMedic" +
-      "alRecordUserInfo\022\024\n\014visit_record\030\002 \001(\t\022\013" +
-      "\n\003age\030\003 \001(\003\"l\n\033GetTicketByRangeDateReque" +
-      "st\022\022\n\nstart_date\030\001 \001(\t\022\020\n\010end_date\030\002 \001(\t" +
-      "\022\026\n\016mechanism_code\030\003 \001(\t\022\017\n\007dept_id\030\004 \001(" +
-      "\t\"l\n\034GetTicketByRangeDateResponse\022L\n\023app" +
-      "ointment_tickets\030\001 \003(\0132/.apollo.appointm" +
-      "ent_check_in.AppointmentTickets\"=\n\022Appoi" +
-      "ntmentTickets\022\014\n\004date\030\001 \001(\t\022\031\n\021appointme" +
-      "nt_count\030\002 \001(\0032\214\014\n\031AppointmentCheckInSer" +
-      "vice\022\202\001\n\004List\022(.apollo.appointment_check" +
-      "_in.ListRequest\032).apollo.appointment_che" +
-      "ck_in.ListResponse\"%\202\323\344\223\002\037\022\035/v1/appointm" +
-      "ent_check_in/list\022\214\001\n\007ListOwn\022+.apollo.a" +
-      "ppointment_check_in.ListOwnRequest\032).apo" +
-      "llo.appointment_check_in.ListResponse\")\202" +
-      "\323\344\223\002#\022!/v1/appointment_check_in/list_own" +
-      "\022\261\001\n\023IsAppointmentDirect\0227.apollo.appoin" +
-      "tment_check_in.IsAppointmentDirectReques" +
-      "t\032).apollo.appointment_check_in.ListResp" +
-      "onse\"6\202\323\344\223\0020\022./v1/appointment_check_in/i" +
-      "s_appointment_direct\022\275\001\n\027IsAppointmentSc" +
-      "heduling\022;.apollo.appointment_check_in.I" +
-      "sAppointmentSchedulingRequest\032).apollo.a" +
-      "ppointment_check_in.ListResponse\":\202\323\344\223\0024" +
-      "\0222/v1/appointment_check_in/is_appointmen" +
-      "t_scheduling\022\263\001\n\020RemainingTickets\0224.apol" +
-      "lo.appointment_check_in.RemainingTickets" +
-      "Request\0325.apollo.appointment_check_in.Re" +
-      "mainingTicketsResponse\"2\202\323\344\223\002,\022*/v1/appo" +
-      "intment_check_in/remaining_tickets\022k\n\013Ge" +
-      "tByDoctor\022/.apollo.appointment_check_in." +
-      "GetByDoctorRequest\032).apollo.appointment_" +
-      "check_in.ListResponse\"\000\022\215\001\n\024GetTicketByR" +
-      "angeDate\0228.apollo.appointment_check_in.G" +
-      "etTicketByRangeDateRequest\0329.apollo.appo" +
-      "intment_check_in.GetTicketByRangeDateRes" +
-      "ponse\"\000\022\255\001\n\016GetPatientInfo\0220.data.medica" +
-      "l.QueryTMedicalRecordUserInfoRequest\0323.a" +
-      "pollo.appointment_check_in.GetPatientInf" +
-      "oResponse\"4\202\323\344\223\002.\")/v1/appointment_check" +
-      "_in/get_patient_info:\001*\022q\n\006Create\022*.apol" +
-      "lo.appointment_check_in.CreateRequest\032\026." +
-      "google.protobuf.Empty\"#\202\323\344\223\002\035\"\030/v1/appoi" +
-      "ntment_check_in:\001*\022\220\001\n\014UpdateStatus\0220.ap" +
-      "ollo.appointment_check_in.UpdateStatusRe" +
-      "quest\032).apollo.appointment_check_in.List" +
-      "Response\"#\202\323\344\223\002\035\032\030/v1/appointment_check_" +
-      "in:\001*Bx\n\031zeus.appointment_check_inB\034Appo" +
-      "intmentCheckInOuterClassZ=gitlab.yzygs.c" +
-      "om/physician/idl/go/apollo/appointment_c" +
-      "heck_inb\006proto3"
+      " \001(\t\022\020\n\010end_time\030\007 \001(\t\022J\n\022appointment_st" +
+      "atus\030\010 \001(\0162..apollo.appointment_check_in" +
+      ".AppointmentStatus\022\026\n\016mechanism_code\030\t \001" +
+      "(\t\022\022\n\npatient_id\030\n \001(\t\"\274\001\n\016ListOwnReques" +
+      "t\022J\n\022appointment_status\030\001 \001(\0162..apollo.a" +
+      "ppointment_check_in.AppointmentStatus\022\022\n" +
+      "\npatient_id\030\002 \001(\t\022\033\n\023expected_start_time" +
+      "\030\003 \001(\t\022\031\n\021expected_end_time\030\004 \001(\t\022\022\n\nis_" +
+      "patient\030\005 \001(\003\"e\n\014ListResponse\022\r\n\005total\030\001" +
+      " \001(\003\022F\n\020appointment_info\030\002 \003(\0132,.apollo." +
+      "appointment_check_in.AppointmentInfo\"\177\n\017" +
+      "AppointmentInfo\022M\n\024appointment_check_in\030" +
+      "\001 \001(\0132/.apollo.appointment_check_in.Appo" +
+      "intmentCheckIn\022\035\n\025expected_arrival_time\030" +
+      "\002 \001(\t\"\226\006\n\022AppointmentCheckIn\022\n\n\002id\030\001 \001(\003" +
+      "\022\026\n\016appointment_id\030\002 \001(\t\022\022\n\npatient_id\030\023" +
+      " \001(\t\022\024\n\014patient_name\030\003 \001(\t\022\016\n\006gender\030\004 \001" +
+      "(\003\022\013\n\003age\030\005 \001(\003\022\r\n\005phone\030\006 \001(\t\022\017\n\007dept_i" +
+      "d\030\033 \001(\t\022\021\n\tdept_name\030\007 \001(\t\022\023\n\013doctor_cod" +
+      "e\030\034 \001(\t\022\023\n\013doctor_name\030\010 \001(\t\022\031\n\021service_" +
+      "item_code\030\t \001(\t\022\031\n\021service_item_name\030\036 \001" +
+      "(\t\022\r\n\005price\030\n \001(\002\022J\n\022appointment_status\030" +
+      "\014 \001(\0162..apollo.appointment_check_in.Appo" +
+      "intmentStatus\022\025\n\rcheck_in_time\030\r \001(\t\022\027\n\017" +
+      "check_in_people\030\016 \001(\t\022\017\n\007creator\030\017 \001(\t\022\023" +
+      "\n\013create_time\030\020 \001(\t\022\017\n\007updater\030\021 \001(\t\022\023\n\013" +
+      "update_time\030\022 \001(\t\022\025\n\rcost_strategy\030\024 \001(\t" +
+      "\022\026\n\016patient_source\030\025 \001(\t\022\033\n\023expected_sta" +
+      "rt_time\030\013 \001(\t\022\031\n\021expected_end_time\030\026 \001(\t" +
+      "\022\017\n\007weekday\030\035 \001(\t\022\016\n\006remark\030\027 \001(\t\022\031\n\021con" +
+      "sultation_room\030\030 \001(\t\022\026\n\016mechanism_code\030\031" +
+      " \001(\t\022\026\n\016mechanism_name\030\032 \001(\t\022\023\n\013register" +
+      "_id\030\037 \001(\t\022\025\n\rregister_name\030  \001(\t\022\026\n\016regi" +
+      "ster_phone\030! \001(\t\022\024\n\014classes_name\030\" \001(\t\"\277" +
+      "\004\n\rCreateRequest\022\026\n\016appointment_id\030\001 \001(\003" +
+      "\0224\n\rregister_info\030\024 \001(\0132\035.zeus.patient.P" +
+      "atientArchives\0223\n\014patient_info\030\002 \001(\0132\035.z" +
+      "eus.patient.PatientArchives\022\035\n\025expected_" +
+      "arrival_time\030\003 \001(\t\022\017\n\007dept_id\030\004 \001(\t\022\021\n\td" +
+      "ept_name\030\021 \001(\t\022\023\n\013doctor_code\030\022 \001(\t\022\023\n\013d" +
+      "octor_name\030\005 \001(\t\022\031\n\021service_item_code\030\006 " +
+      "\001(\t\022\031\n\021service_item_name\030\023 \001(\t\022\r\n\005price\030" +
+      "\007 \001(\002\022\017\n\007creator\030\010 \001(\t\022\017\n\007updater\030\t \001(\t\022" +
+      "\025\n\rcost_strategy\030\n \001(\t\022\026\n\016patient_source" +
+      "\030\013 \001(\t\022$\n\034expected_arrival_time_period\030\014" +
+      " \001(\t\022\016\n\006remark\030\r \001(\t\022\031\n\021consultation_roo" +
+      "m\030\016 \001(\t\022\026\n\016mechanism_code\030\017 \001(\t\022\026\n\016mecha" +
+      "nism_name\030\020 \001(\t\022\021\n\tis_fuzhen\030\025 \001(\010\022\024\n\014cl" +
+      "asses_name\030\026 \001(\t\"\233\001\n\023UpdateStatusRequest" +
+      "\022\026\n\016appointment_id\030\001 \003(\t\022J\n\022appointment_" +
+      "status\030\002 \001(\0162..apollo.appointment_check_" +
+      "in.AppointmentStatus\022\017\n\007creator\030\003 \001(\t\022\017\n" +
+      "\007updater\030\004 \001(\t\"K\n\027RemainingTicketsReques" +
+      "t\022\030\n\020appointment_date\030\001 \001(\t\022\026\n\016mechanism" +
+      "_code\030\002 \001(\t\"b\n\030RemainingTicketsResponse\022" +
+      "F\n\020appointment_list\030\001 \003(\0132,.apollo.appoi" +
+      "ntment_check_in.AppointmentList\"\262\002\n\017Appo" +
+      "intmentList\022\023\n\013doctor_code\030\001 \001(\t\022\023\n\013doct" +
+      "or_name\030\002 \001(\t\022\017\n\007postion\030\003 \001(\t\022\021\n\troom_n" +
+      "ame\030\004 \001(\t\022\031\n\021service_item_code\030\005 \001(\t\022\031\n\021" +
+      "service_item_name\030\006 \001(\t\0223\n\004plan\030\007 \003(\0132%." +
+      "apollo.appointment_check_in.PlanList\022\017\n\007" +
+      "dept_id\030\010 \001(\t\022\021\n\tdept_name\030\t \001(\t\022\r\n\005pric" +
+      "e\030\n \001(\002\022\024\n\014classes_name\030\013 \001(\t\022\r\n\005total\030\014" +
+      " \001(\003\022\016\n\006usable\030\r \001(\003\"]\n\010PlanList\022\023\n\013time" +
+      "_period\030\001 \001(\t\022\r\n\005total\030\002 \001(\003\022\016\n\006usable\030\003" +
+      " \001(\003\022\035\n\025stop_diagnosis_status\030\004 \001(\010\"\224\001\n\032" +
+      "IsAppointmentDirectRequest\022\026\n\016mechanism_" +
+      "code\030\001 \001(\t\022\017\n\007dept_id\030\002 \001(\t\022\023\n\013doctor_co" +
+      "de\030\003 \001(\t\022\034\n\024effective_start_time\030\004 \001(\t\022\032" +
+      "\n\022effective_end_time\030\005 \001(\t\"\225\001\n\036IsAppoint" +
+      "mentSchedulingRequest\022\026\n\016mechanism_code\030" +
+      "\001 \001(\t\022\017\n\007dept_id\030\002 \001(\t\022\023\n\013doctor_code\030\003 " +
+      "\001(\t\022\026\n\016effective_date\030\004 \001(\t\022\035\n\025effective" +
+      "_time_period\030\005 \003(\t\"`\n\022GetByDoctorRequest" +
+      "\022\026\n\016mechanism_code\030\001 \001(\t\022\017\n\007dept_id\030\002 \001(" +
+      "\t\022\023\n\013doctor_code\030\003 \003(\t\022\014\n\004date\030\004 \001(\t\"g\n\026" +
+      "GetPatientInfoResponse\022\r\n\005total\030\001 \001(\003\022>\n" +
+      "\014patient_list\030\002 \003(\0132(.apollo.appointment" +
+      "_check_in.PatientList\"e\n\013PatientList\0223\n\005" +
+      "items\030\001 \001(\0132$.data.medical.TMedicalRecor" +
+      "dUserInfo\022\024\n\014visit_record\030\002 \001(\t\022\013\n\003age\030\003" +
+      " \001(\003\"l\n\033GetTicketByRangeDateRequest\022\022\n\ns" +
+      "tart_date\030\001 \001(\t\022\020\n\010end_date\030\002 \001(\t\022\026\n\016mec" +
+      "hanism_code\030\003 \001(\t\022\017\n\007dept_id\030\004 \001(\t\"l\n\034Ge" +
+      "tTicketByRangeDateResponse\022L\n\023appointmen" +
+      "t_tickets\030\001 \003(\0132/.apollo.appointment_che" +
+      "ck_in.AppointmentTickets\"=\n\022AppointmentT" +
+      "ickets\022\014\n\004date\030\001 \001(\t\022\031\n\021appointment_coun" +
+      "t\030\002 \001(\003*\221\001\n\021AppointmentStatus\022\016\n\nStatus_" +
+      "All\020\000\022\023\n\017Status_Reserved\020\001\022\022\n\016Status_Che" +
+      "ckIn\020\002\022\034\n\017Status_Canceled\020\377\377\377\377\377\377\377\377\377\001\022\021\n\r" +
+      "Status_Closed\020\003\022\022\n\016Status_Expired\020\0042\214\014\n\031" +
+      "AppointmentCheckInService\022\202\001\n\004List\022(.apo" +
+      "llo.appointment_check_in.ListRequest\032).a" +
+      "pollo.appointment_check_in.ListResponse\"" +
+      "%\202\323\344\223\002\037\022\035/v1/appointment_check_in/list\022\214" +
+      "\001\n\007ListOwn\022+.apollo.appointment_check_in" +
+      ".ListOwnRequest\032).apollo.appointment_che" +
+      "ck_in.ListResponse\")\202\323\344\223\002#\022!/v1/appointm" +
+      "ent_check_in/list_own\022\261\001\n\023IsAppointmentD" +
+      "irect\0227.apollo.appointment_check_in.IsAp" +
+      "pointmentDirectRequest\032).apollo.appointm" +
+      "ent_check_in.ListResponse\"6\202\323\344\223\0020\022./v1/a" +
+      "ppointment_check_in/is_appointment_direc" +
+      "t\022\275\001\n\027IsAppointmentScheduling\022;.apollo.a" +
+      "ppointment_check_in.IsAppointmentSchedul" +
+      "ingRequest\032).apollo.appointment_check_in" +
+      ".ListResponse\":\202\323\344\223\0024\0222/v1/appointment_c" +
+      "heck_in/is_appointment_scheduling\022\263\001\n\020Re" +
+      "mainingTickets\0224.apollo.appointment_chec" +
+      "k_in.RemainingTicketsRequest\0325.apollo.ap" +
+      "pointment_check_in.RemainingTicketsRespo" +
+      "nse\"2\202\323\344\223\002,\022*/v1/appointment_check_in/re" +
+      "maining_tickets\022k\n\013GetByDoctor\022/.apollo." +
+      "appointment_check_in.GetByDoctorRequest\032" +
+      ").apollo.appointment_check_in.ListRespon" +
+      "se\"\000\022\215\001\n\024GetTicketByRangeDate\0228.apollo.a" +
+      "ppointment_check_in.GetTicketByRangeDate" +
+      "Request\0329.apollo.appointment_check_in.Ge" +
+      "tTicketByRangeDateResponse\"\000\022\255\001\n\016GetPati" +
+      "entInfo\0220.data.medical.QueryTMedicalReco" +
+      "rdUserInfoRequest\0323.apollo.appointment_c" +
+      "heck_in.GetPatientInfoResponse\"4\202\323\344\223\002.\")" +
+      "/v1/appointment_check_in/get_patient_inf" +
+      "o:\001*\022q\n\006Create\022*.apollo.appointment_chec" +
+      "k_in.CreateRequest\032\026.google.protobuf.Emp" +
+      "ty\"#\202\323\344\223\002\035\"\030/v1/appointment_check_in:\001*\022" +
+      "\220\001\n\014UpdateStatus\0220.apollo.appointment_ch" +
+      "eck_in.UpdateStatusRequest\032).apollo.appo" +
+      "intment_check_in.ListResponse\"#\202\323\344\223\002\035\032\030/" +
+      "v1/appointment_check_in:\001*Bx\n\031zeus.appoi" +
+      "ntment_check_inB\034AppointmentCheckInOuter" +
+      "ClassZ=gitlab.yzygs.com/physician/idl/go" +
+      "/apollo/appointment_check_inb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
