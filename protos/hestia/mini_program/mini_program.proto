@@ -152,7 +152,7 @@ message GetDateRangeTicketResponse {
 
 message DateRestTicket {
   string date = 1;
-  bool is_rest = 2; //是否有余票
+  int64 is_rest = 2; //是否有余票 1;有号 2：无号 3：约满
 }
 
 message User {
