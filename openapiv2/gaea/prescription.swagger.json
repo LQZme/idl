@@ -733,13 +733,19 @@
           "type": "string"
         },
         "dispense_user": {
-          "type": "string"
+          "type": "string",
+          "title": "调配人"
         },
         "western_diagnosis": {
           "type": "string"
         },
         "deliver_user": {
-          "type": "string"
+          "type": "string",
+          "title": "发药人"
+        },
+        "machining_type": {
+          "type": "string",
+          "title": "加工类型, 1无 2代煎 3打粉"
         },
         "drugs": {
           "type": "array",
@@ -989,10 +995,12 @@
       "properties": {
         "prescription_id": {
           "type": "integer",
-          "format": "int32"
+          "format": "int32",
+          "title": "处方单id"
         },
         "operation": {
-          "type": "string"
+          "type": "string",
+          "title": "操作类型 -1 驳回 10 开方 20 审核 30 调配 40 发药"
         },
         "create_time": {
           "type": "string"
@@ -1015,6 +1023,9 @@
           "type": "string"
         },
         "price": {
+          "type": "string"
+        },
+        "machining_type": {
           "type": "string"
         }
       }

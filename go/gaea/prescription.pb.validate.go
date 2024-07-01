@@ -3089,6 +3089,8 @@ func (m *PrescriptionPrintDrug) validate(all bool) error {
 
 	// no validation rules for Price
 
+	// no validation rules for MachiningType
+
 	if len(errors) > 0 {
 		return PrescriptionPrintDrugMultiError(errors)
 	}
@@ -3227,6 +3229,8 @@ func (m *PrescriptionGetPrintDataResponse) validate(all bool) error {
 	// no validation rules for WesternDiagnosis
 
 	// no validation rules for DeliverUser
+
+	// no validation rules for MachiningType
 
 	for idx, item := range m.GetDrugs() {
 		_, _ = idx, item

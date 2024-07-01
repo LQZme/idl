@@ -30853,12 +30853,14 @@
 					"type": "integer"
 				},
 				"deliver_user": {
+					"title": "发药人",
 					"type": "string"
 				},
 				"department_name": {
 					"type": "string"
 				},
 				"dispense_user": {
+					"title": "调配人",
 					"type": "string"
 				},
 				"drugs": {
@@ -30869,6 +30871,10 @@
 					"type": "array"
 				},
 				"inpatient_id": {
+					"type": "string"
+				},
+				"machining_type": {
+					"title": "加工类型, 1无 2代煎 3打粉",
 					"type": "string"
 				},
 				"outpatient_id": {
@@ -31153,10 +31159,12 @@
 					"type": "string"
 				},
 				"operation": {
+					"title": "操作类型 -1 驳回 10 开方 20 审核 30 调配 40 发药",
 					"type": "string"
 				},
 				"prescription_id": {
 					"format": "int32",
+					"title": "处方单id",
 					"type": "integer"
 				}
 			},
@@ -31165,6 +31173,9 @@
 		"gaeaPrescriptionPrintDrug": {
 			"properties": {
 				"drug_name": {
+					"type": "string"
+				},
+				"machining_type": {
 					"type": "string"
 				},
 				"price": {
