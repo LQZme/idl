@@ -744,7 +744,8 @@
           "title": "发药人"
         },
         "machining_type": {
-          "type": "string",
+          "type": "integer",
+          "format": "int32",
           "title": "加工类型, 1无 2代煎 3打粉"
         },
         "drugs": {

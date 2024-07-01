@@ -30874,8 +30874,9 @@
 					"type": "string"
 				},
 				"machining_type": {
+					"format": "int32",
 					"title": "加工类型, 1无 2代煎 3打粉",
-					"type": "string"
+					"type": "integer"
 				},
 				"outpatient_id": {
 					"type": "string"

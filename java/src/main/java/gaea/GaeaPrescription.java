@@ -33647,20 +33647,10 @@ public final class GaeaPrescription {
      * 加工类型, 1无 2代煎 3打粉 
      * </pre>
      *
-     * <code>string machining_type = 19;</code>
+     * <code>int32 machining_type = 19;</code>
      * @return The machiningType.
      */
-    java.lang.String getMachiningType();
-    /**
-     * <pre>
-     * 加工类型, 1无 2代煎 3打粉 
-     * </pre>
-     *
-     * <code>string machining_type = 19;</code>
-     * @return The bytes for machiningType.
-     */
-    com.google.protobuf.ByteString
-        getMachiningTypeBytes();
+    int getMachiningType();
 
     /**
      * <code>repeated .gaea.PrescriptionPrintDrug drugs = 20;</code>
@@ -33713,7 +33703,6 @@ public final class GaeaPrescription {
       dispenseUser_ = "";
       westernDiagnosis_ = "";
       deliverUser_ = "";
-      machiningType_ = "";
       drugs_ = java.util.Collections.emptyList();
     }
 
@@ -34344,50 +34333,18 @@ public final class GaeaPrescription {
     }
 
     public static final int MACHINING_TYPE_FIELD_NUMBER = 19;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object machiningType_ = "";
+    private int machiningType_ = 0;
     /**
      * <pre>
      * 加工类型, 1无 2代煎 3打粉 
      * </pre>
      *
-     * <code>string machining_type = 19;</code>
+     * <code>int32 machining_type = 19;</code>
      * @return The machiningType.
      */
     @java.lang.Override
-    public java.lang.String getMachiningType() {
-      java.lang.Object ref = machiningType_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        machiningType_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 加工类型, 1无 2代煎 3打粉 
-     * </pre>
-     *
-     * <code>string machining_type = 19;</code>
-     * @return The bytes for machiningType.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getMachiningTypeBytes() {
-      java.lang.Object ref = machiningType_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        machiningType_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public int getMachiningType() {
+      return machiningType_;
     }
 
     public static final int DRUGS_FIELD_NUMBER = 20;
@@ -34499,8 +34456,8 @@ public final class GaeaPrescription {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deliverUser_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 18, deliverUser_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(machiningType_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 19, machiningType_);
+      if (machiningType_ != 0) {
+        output.writeInt32(19, machiningType_);
       }
       for (int i = 0; i < drugs_.size(); i++) {
         output.writeMessage(20, drugs_.get(i));
@@ -34572,8 +34529,9 @@ public final class GaeaPrescription {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deliverUser_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(18, deliverUser_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(machiningType_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(19, machiningType_);
+      if (machiningType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(19, machiningType_);
       }
       for (int i = 0; i < drugs_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
@@ -34630,8 +34588,8 @@ public final class GaeaPrescription {
           .equals(other.getWesternDiagnosis())) return false;
       if (!getDeliverUser()
           .equals(other.getDeliverUser())) return false;
-      if (!getMachiningType()
-          .equals(other.getMachiningType())) return false;
+      if (getMachiningType()
+          != other.getMachiningType()) return false;
       if (!getDrugsList()
           .equals(other.getDrugsList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -34682,7 +34640,7 @@ public final class GaeaPrescription {
       hash = (37 * hash) + DELIVER_USER_FIELD_NUMBER;
       hash = (53 * hash) + getDeliverUser().hashCode();
       hash = (37 * hash) + MACHINING_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getMachiningType().hashCode();
+      hash = (53 * hash) + getMachiningType();
       if (getDrugsCount() > 0) {
         hash = (37 * hash) + DRUGS_FIELD_NUMBER;
         hash = (53 * hash) + getDrugsList().hashCode();
@@ -34836,7 +34794,7 @@ public final class GaeaPrescription {
         dispenseUser_ = "";
         westernDiagnosis_ = "";
         deliverUser_ = "";
-        machiningType_ = "";
+        machiningType_ = 0;
         if (drugsBuilder_ == null) {
           drugs_ = java.util.Collections.emptyList();
         } else {
@@ -35075,10 +35033,8 @@ public final class GaeaPrescription {
           bitField0_ |= 0x00020000;
           onChanged();
         }
-        if (!other.getMachiningType().isEmpty()) {
-          machiningType_ = other.machiningType_;
-          bitField0_ |= 0x00040000;
-          onChanged();
+        if (other.getMachiningType() != 0) {
+          setMachiningType(other.getMachiningType());
         }
         if (drugsBuilder_ == null) {
           if (!other.drugs_.isEmpty()) {
@@ -35222,11 +35178,11 @@ public final class GaeaPrescription {
                 bitField0_ |= 0x00020000;
                 break;
               } // case 146
-              case 154: {
-                machiningType_ = input.readStringRequireUtf8();
+              case 152: {
+                machiningType_ = input.readInt32();
                 bitField0_ |= 0x00040000;
                 break;
-              } // case 154
+              } // case 152
               case 162: {
                 gaea.GaeaPrescription.PrescriptionPrintDrug m =
                     input.readMessage(
@@ -36433,60 +36389,30 @@ public final class GaeaPrescription {
         return this;
       }
 
-      private java.lang.Object machiningType_ = "";
+      private int machiningType_ ;
       /**
        * <pre>
        * 加工类型, 1无 2代煎 3打粉 
        * </pre>
        *
-       * <code>string machining_type = 19;</code>
+       * <code>int32 machining_type = 19;</code>
        * @return The machiningType.
        */
-      public java.lang.String getMachiningType() {
-        java.lang.Object ref = machiningType_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          machiningType_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public int getMachiningType() {
+        return machiningType_;
       }
       /**
        * <pre>
        * 加工类型, 1无 2代煎 3打粉 
        * </pre>
        *
-       * <code>string machining_type = 19;</code>
-       * @return The bytes for machiningType.
-       */
-      public com.google.protobuf.ByteString
-          getMachiningTypeBytes() {
-        java.lang.Object ref = machiningType_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          machiningType_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 加工类型, 1无 2代煎 3打粉 
-       * </pre>
-       *
-       * <code>string machining_type = 19;</code>
+       * <code>int32 machining_type = 19;</code>
        * @param value The machiningType to set.
        * @return This builder for chaining.
        */
-      public Builder setMachiningType(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setMachiningType(int value) {
+
         machiningType_ = value;
         bitField0_ |= 0x00040000;
         onChanged();
@@ -36497,30 +36423,12 @@ public final class GaeaPrescription {
        * 加工类型, 1无 2代煎 3打粉 
        * </pre>
        *
-       * <code>string machining_type = 19;</code>
+       * <code>int32 machining_type = 19;</code>
        * @return This builder for chaining.
        */
       public Builder clearMachiningType() {
-        machiningType_ = getDefaultInstance().getMachiningType();
         bitField0_ = (bitField0_ & ~0x00040000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 加工类型, 1无 2代煎 3打粉 
-       * </pre>
-       *
-       * <code>string machining_type = 19;</code>
-       * @param value The bytes for machiningType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMachiningTypeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        machiningType_ = value;
-        bitField0_ |= 0x00040000;
+        machiningType_ = 0;
         onChanged();
         return this;
       }
@@ -37094,7 +37002,7 @@ public final class GaeaPrescription {
       "ce\030\016 \001(\t\022\022\n\naudit_user\030\017 \001(\t\022\025\n\rdispense" +
       "_user\030\020 \001(\t\022\031\n\021western_diagnosis\030\021 \001(\t\022\024" +
       "\n\014deliver_user\030\022 \001(\t\022\026\n\016machining_type\030\023" +
-      " \001(\t\022*\n\005drugs\030\024 \003(\0132\033.gaea.PrescriptionP" +
+      " \001(\005\022*\n\005drugs\030\024 \003(\0132\033.gaea.PrescriptionP" +
       "rintDrug2\215\t\n\023PrescriptionService\022z\n\014Crea" +
       "teUpdate\022%.gaea.PrescriptionCreateUpdate" +
       "Request\032&.gaea.PrescriptionCreateUpdateR" +
