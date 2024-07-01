@@ -116,6 +116,8 @@ message PaymentOrderPrintDataResponse{
     string audit_user = 14;
     // 发药人
     string deliver_user = 15;
+    // 费用类别
+    int32 cost_type = 16;
   }
 }
 
