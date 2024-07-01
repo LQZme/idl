@@ -3435,6 +3435,8 @@ func (m *PaymentOrderPrintDataResponse_PrescriptionPrintData) validate(all bool)
 
 	// no validation rules for DeliverUser
 
+	// no validation rules for CostType
+
 	if len(errors) > 0 {
 		return PaymentOrderPrintDataResponse_PrescriptionPrintDataMultiError(errors)
 	}

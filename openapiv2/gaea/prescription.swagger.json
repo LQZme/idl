@@ -404,6 +404,11 @@
         "deliver_user": {
           "type": "string",
           "title": "发药人"
+        },
+        "cost_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "费用类别"
         }
       }
     },

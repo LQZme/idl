@@ -22354,6 +22354,11 @@
 					"title": "审核人",
 					"type": "string"
 				},
+				"cost_type": {
+					"format": "int32",
+					"title": "费用类别",
+					"type": "integer"
+				},
 				"daily_dosage": {
 					"format": "int64",
 					"title": "每日剂数",
