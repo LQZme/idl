@@ -425,7 +425,7 @@ message PrescriptionGetPrintDataResponse {
   // 发药人
   string deliver_user = 18;
   // 加工类型, 1无 2代煎 3打粉 
-  string machining_type = 19;
+  int32 machining_type = 19;
 
   repeated PrescriptionPrintDrug drugs = 20;
 }
