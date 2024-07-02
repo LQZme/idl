@@ -392,69 +392,6 @@
           "MiniProgramService"
         ]
       }
-    },
-    "/v1/wx_user": {
-      "get": {
-        "summary": "获取用户",
-        "operationId": "MiniProgramService_GetUser",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/mini_programUser"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "open_id",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          }
-        ],
-        "tags": [
-          "MiniProgramService"
-        ]
-      },
-      "post": {
-        "summary": "创建用户",
-        "operationId": "MiniProgramService_CreateUser",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "type": "object",
-              "properties": {}
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/mini_programUser"
-            }
-          }
-        ],
-        "tags": [
-          "MiniProgramService"
-        ]
-      }
     }
   },
   "definitions": {
@@ -2111,53 +2048,6 @@
           "type": "number",
           "format": "float",
           "title": "价格"
-        }
-      }
-    },
-    "mini_programUser": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "name": {
-          "type": "string",
-          "title": "名称"
-        },
-        "age": {
-          "type": "string",
-          "format": "int64",
-          "title": "年龄"
-        },
-        "sex": {
-          "type": "string",
-          "format": "int64",
-          "title": "性别 1：男; 2：女"
-        },
-        "id_card": {
-          "type": "string",
-          "title": "身份证号"
-        },
-        "birthday": {
-          "type": "string",
-          "title": "出生日期"
-        },
-        "phone": {
-          "type": "string",
-          "title": "手机号"
-        },
-        "open_id": {
-          "type": "string",
-          "title": "微信open_id"
-        },
-        "create_time": {
-          "type": "string",
-          "title": "创建时间"
-        },
-        "update_time": {
-          "type": "string",
-          "title": "修改时间"
         }
       }
     },

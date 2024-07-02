@@ -704,172 +704,6 @@ func (x *DateRestTicket) GetIsRest() int64 {
 	return 0
 }
 
-type User struct {
-	state         protoimpl.MessageState
-	sizeCache     protoimpl.SizeCache
-	unknownFields protoimpl.UnknownFields
-
-	Id         int64  `protobuf:"varint,1,opt,name=id,proto3" json:"id,omitempty"`
-	Name       string `protobuf:"bytes,2,opt,name=name,proto3" json:"name,omitempty"`                                //名称
-	Age        int64  `protobuf:"varint,3,opt,name=age,proto3" json:"age,omitempty"`                                 //年龄
-	Sex        int64  `protobuf:"varint,4,opt,name=sex,proto3" json:"sex,omitempty"`                                 //性别 1：男; 2：女
-	IdCard     string `protobuf:"bytes,5,opt,name=id_card,json=idCard,proto3" json:"id_card,omitempty"`              //身份证号
-	Birthday   string `protobuf:"bytes,6,opt,name=birthday,proto3" json:"birthday,omitempty"`                        //出生日期
-	Phone      string `protobuf:"bytes,7,opt,name=phone,proto3" json:"phone,omitempty"`                              //手机号
-	OpenId     string `protobuf:"bytes,8,opt,name=open_id,json=openId,proto3" json:"open_id,omitempty"`              //微信open_id
-	CreateTime string `protobuf:"bytes,10,opt,name=create_time,json=createTime,proto3" json:"create_time,omitempty"` //创建时间
-	UpdateTime string `protobuf:"bytes,11,opt,name=update_time,json=updateTime,proto3" json:"update_time,omitempty"` //修改时间
-}
-
-func (x *User) Reset() {
-	*x = User{}
-	if protoimpl.UnsafeEnabled {
-		mi := &file_hestia_mini_program_mini_program_proto_msgTypes[10]
-		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
-		ms.StoreMessageInfo(mi)
-	}
-}
-
-func (x *User) String() string {
-	return protoimpl.X.MessageStringOf(x)
-}
-
-func (*User) ProtoMessage() {}
-
-func (x *User) ProtoReflect() protoreflect.Message {
-	mi := &file_hestia_mini_program_mini_program_proto_msgTypes[10]
-	if protoimpl.UnsafeEnabled && x != nil {
-		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
-		if ms.LoadMessageInfo() == nil {
-			ms.StoreMessageInfo(mi)
-		}
-		return ms
-	}
-	return mi.MessageOf(x)
-}
-
-// Deprecated: Use User.ProtoReflect.Descriptor instead.
-func (*User) Descriptor() ([]byte, []int) {
-	return file_hestia_mini_program_mini_program_proto_rawDescGZIP(), []int{10}
-}
-
-func (x *User) GetId() int64 {
-	if x != nil {
-		return x.Id
-	}
-	return 0
-}
-
-func (x *User) GetName() string {
-	if x != nil {
-		return x.Name
-	}
-	return ""
-}
-
-func (x *User) GetAge() int64 {
-	if x != nil {
-		return x.Age
-	}
-	return 0
-}
-
-func (x *User) GetSex() int64 {
-	if x != nil {
-		return x.Sex
-	}
-	return 0
-}
-
-func (x *User) GetIdCard() string {
-	if x != nil {
-		return x.IdCard
-	}
-	return ""
-}
-
-func (x *User) GetBirthday() string {
-	if x != nil {
-		return x.Birthday
-	}
-	return ""
-}
-
-func (x *User) GetPhone() string {
-	if x != nil {
-		return x.Phone
-	}
-	return ""
-}
-
-func (x *User) GetOpenId() string {
-	if x != nil {
-		return x.OpenId
-	}
-	return ""
-}
-
-func (x *User) GetCreateTime() string {
-	if x != nil {
-		return x.CreateTime
-	}
-	return ""
-}
-
-func (x *User) GetUpdateTime() string {
-	if x != nil {
-		return x.UpdateTime
-	}
-	return ""
-}
-
-type GetUserParam struct {
-	state         protoimpl.MessageState
-	sizeCache     protoimpl.SizeCache
-	unknownFields protoimpl.UnknownFields
-
-	OpenId string `protobuf:"bytes,1,opt,name=open_id,json=openId,proto3" json:"open_id,omitempty"`
-}
-
-func (x *GetUserParam) Reset() {
-	*x = GetUserParam{}
-	if protoimpl.UnsafeEnabled {
-		mi := &file_hestia_mini_program_mini_program_proto_msgTypes[11]
-		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
-		ms.StoreMessageInfo(mi)
-	}
-}
-
-func (x *GetUserParam) String() string {
-	return protoimpl.X.MessageStringOf(x)
-}
-
-func (*GetUserParam) ProtoMessage() {}
-
-func (x *GetUserParam) ProtoReflect() protoreflect.Message {
-	mi := &file_hestia_mini_program_mini_program_proto_msgTypes[11]
-	if protoimpl.UnsafeEnabled && x != nil {
-		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
-		if ms.LoadMessageInfo() == nil {
-			ms.StoreMessageInfo(mi)
-		}
-		return ms
-	}
-	return mi.MessageOf(x)
-}
-
-// Deprecated: Use GetUserParam.ProtoReflect.Descriptor instead.
-func (*GetUserParam) Descriptor() ([]byte, []int) {
-	return file_hestia_mini_program_mini_program_proto_rawDescGZIP(), []int{11}
-}
-
-func (x *GetUserParam) GetOpenId() string {
-	if x != nil {
-		return x.OpenId
-	}
-	return ""
-}
-
 var File_hestia_mini_program_mini_program_proto protoreflect.FileDescriptor
 
 var file_hestia_mini_program_mini_program_proto_rawDesc = []byte{
@@ -982,25 +816,7 @@ var file_hestia_mini_program_mini_program_proto_rawDesc = []byte{
 	0x74, 0x54, 0x69, 0x63, 0x6b, 0x65, 0x74, 0x12, 0x12, 0x0a, 0x04, 0x64, 0x61, 0x74, 0x65, 0x18,
 	0x01, 0x20, 0x01, 0x28, 0x09, 0x52, 0x04, 0x64, 0x61, 0x74, 0x65, 0x12, 0x17, 0x0a, 0x07, 0x69,
 	0x73, 0x5f, 0x72, 0x65, 0x73, 0x74, 0x18, 0x02, 0x20, 0x01, 0x28, 0x03, 0x52, 0x06, 0x69, 0x73,
-	0x52, 0x65, 0x73, 0x74, 0x22, 0xf4, 0x01, 0x0a, 0x04, 0x55, 0x73, 0x65, 0x72, 0x12, 0x0e, 0x0a,
-	0x02, 0x69, 0x64, 0x18, 0x01, 0x20, 0x01, 0x28, 0x03, 0x52, 0x02, 0x69, 0x64, 0x12, 0x12, 0x0a,
-	0x04, 0x6e, 0x61, 0x6d, 0x65, 0x18, 0x02, 0x20, 0x01, 0x28, 0x09, 0x52, 0x04, 0x6e, 0x61, 0x6d,
-	0x65, 0x12, 0x10, 0x0a, 0x03, 0x61, 0x67, 0x65, 0x18, 0x03, 0x20, 0x01, 0x28, 0x03, 0x52, 0x03,
-	0x61, 0x67, 0x65, 0x12, 0x10, 0x0a, 0x03, 0x73, 0x65, 0x78, 0x18, 0x04, 0x20, 0x01, 0x28, 0x03,
-	0x52, 0x03, 0x73, 0x65, 0x78, 0x12, 0x17, 0x0a, 0x07, 0x69, 0x64, 0x5f, 0x63, 0x61, 0x72, 0x64,
-	0x18, 0x05, 0x20, 0x01, 0x28, 0x09, 0x52, 0x06, 0x69, 0x64, 0x43, 0x61, 0x72, 0x64, 0x12, 0x1a,
-	0x0a, 0x08, 0x62, 0x69, 0x72, 0x74, 0x68, 0x64, 0x61, 0x79, 0x18, 0x06, 0x20, 0x01, 0x28, 0x09,
-	0x52, 0x08, 0x62, 0x69, 0x72, 0x74, 0x68, 0x64, 0x61, 0x79, 0x12, 0x14, 0x0a, 0x05, 0x70, 0x68,
-	0x6f, 0x6e, 0x65, 0x18, 0x07, 0x20, 0x01, 0x28, 0x09, 0x52, 0x05, 0x70, 0x68, 0x6f, 0x6e, 0x65,
-	0x12, 0x17, 0x0a, 0x07, 0x6f, 0x70, 0x65, 0x6e, 0x5f, 0x69, 0x64, 0x18, 0x08, 0x20, 0x01, 0x28,
-	0x09, 0x52, 0x06, 0x6f, 0x70, 0x65, 0x6e, 0x49, 0x64, 0x12, 0x1f, 0x0a, 0x0b, 0x63, 0x72, 0x65,
-	0x61, 0x74, 0x65, 0x5f, 0x74, 0x69, 0x6d, 0x65, 0x18, 0x0a, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0a,
-	0x63, 0x72, 0x65, 0x61, 0x74, 0x65, 0x54, 0x69, 0x6d, 0x65, 0x12, 0x1f, 0x0a, 0x0b, 0x75, 0x70,
-	0x64, 0x61, 0x74, 0x65, 0x5f, 0x74, 0x69, 0x6d, 0x65, 0x18, 0x0b, 0x20, 0x01, 0x28, 0x09, 0x52,
-	0x0a, 0x75, 0x70, 0x64, 0x61, 0x74, 0x65, 0x54, 0x69, 0x6d, 0x65, 0x22, 0x27, 0x0a, 0x0c, 0x47,
-	0x65, 0x74, 0x55, 0x73, 0x65, 0x72, 0x50, 0x61, 0x72, 0x61, 0x6d, 0x12, 0x17, 0x0a, 0x07, 0x6f,
-	0x70, 0x65, 0x6e, 0x5f, 0x69, 0x64, 0x18, 0x01, 0x20, 0x01, 0x28, 0x09, 0x52, 0x06, 0x6f, 0x70,
-	0x65, 0x6e, 0x49, 0x64, 0x32, 0xcc, 0x08, 0x0a, 0x12, 0x4d, 0x69, 0x6e, 0x69, 0x50, 0x72, 0x6f,
+	0x52, 0x65, 0x73, 0x74, 0x32, 0x95, 0x07, 0x0a, 0x12, 0x4d, 0x69, 0x6e, 0x69, 0x50, 0x72, 0x6f,
 	0x67, 0x72, 0x61, 0x6d, 0x53, 0x65, 0x72, 0x76, 0x69, 0x63, 0x65, 0x12, 0x63, 0x0a, 0x05, 0x4c,
 	0x6f, 0x67, 0x69, 0x6e, 0x12, 0x20, 0x2e, 0x68, 0x65, 0x73, 0x74, 0x69, 0x61, 0x2e, 0x6d, 0x69,
 	0x6e, 0x69, 0x5f, 0x70, 0x72, 0x6f, 0x67, 0x72, 0x61, 0x6d, 0x2e, 0x4c, 0x6f, 0x67, 0x69, 0x6e,
@@ -1057,23 +873,11 @@ var file_hestia_mini_program_mini_program_proto_rawDesc = []byte{
 	0x63, 0x68, 0x61, 0x6e, 0x69, 0x73, 0x6d, 0x5f, 0x69, 0x6e, 0x66, 0x6f, 0x2e, 0x47, 0x65, 0x74,
 	0x4d, 0x65, 0x63, 0x68, 0x61, 0x6e, 0x69, 0x73, 0x6d, 0x49, 0x6e, 0x66, 0x6f, 0x52, 0x65, 0x73,
 	0x70, 0x6f, 0x6e, 0x73, 0x65, 0x22, 0x15, 0x82, 0xd3, 0xe4, 0x93, 0x02, 0x0f, 0x12, 0x0d, 0x2f,
-	0x76, 0x31, 0x2f, 0x6d, 0x65, 0x63, 0x68, 0x61, 0x6e, 0x69, 0x73, 0x6d, 0x12, 0x57, 0x0a, 0x0a,
-	0x43, 0x72, 0x65, 0x61, 0x74, 0x65, 0x55, 0x73, 0x65, 0x72, 0x12, 0x19, 0x2e, 0x68, 0x65, 0x73,
-	0x74, 0x69, 0x61, 0x2e, 0x6d, 0x69, 0x6e, 0x69, 0x5f, 0x70, 0x72, 0x6f, 0x67, 0x72, 0x61, 0x6d,
-	0x2e, 0x55, 0x73, 0x65, 0x72, 0x1a, 0x16, 0x2e, 0x67, 0x6f, 0x6f, 0x67, 0x6c, 0x65, 0x2e, 0x70,
-	0x72, 0x6f, 0x74, 0x6f, 0x62, 0x75, 0x66, 0x2e, 0x45, 0x6d, 0x70, 0x74, 0x79, 0x22, 0x16, 0x82,
-	0xd3, 0xe4, 0x93, 0x02, 0x10, 0x22, 0x0b, 0x2f, 0x76, 0x31, 0x2f, 0x77, 0x78, 0x5f, 0x75, 0x73,
-	0x65, 0x72, 0x3a, 0x01, 0x2a, 0x12, 0x5c, 0x0a, 0x07, 0x47, 0x65, 0x74, 0x55, 0x73, 0x65, 0x72,
-	0x12, 0x21, 0x2e, 0x68, 0x65, 0x73, 0x74, 0x69, 0x61, 0x2e, 0x6d, 0x69, 0x6e, 0x69, 0x5f, 0x70,
-	0x72, 0x6f, 0x67, 0x72, 0x61, 0x6d, 0x2e, 0x47, 0x65, 0x74, 0x55, 0x73, 0x65, 0x72, 0x50, 0x61,
-	0x72, 0x61, 0x6d, 0x1a, 0x19, 0x2e, 0x68, 0x65, 0x73, 0x74, 0x69, 0x61, 0x2e, 0x6d, 0x69, 0x6e,
-	0x69, 0x5f, 0x70, 0x72, 0x6f, 0x67, 0x72, 0x61, 0x6d, 0x2e, 0x55, 0x73, 0x65, 0x72, 0x22, 0x13,
-	0x82, 0xd3, 0xe4, 0x93, 0x02, 0x0d, 0x12, 0x0b, 0x2f, 0x76, 0x31, 0x2f, 0x77, 0x78, 0x5f, 0x75,
-	0x73, 0x65, 0x72, 0x42, 0x37, 0x5a, 0x35, 0x67, 0x69, 0x74, 0x6c, 0x61, 0x62, 0x2e, 0x79, 0x7a,
-	0x79, 0x67, 0x73, 0x2e, 0x63, 0x6f, 0x6d, 0x2f, 0x70, 0x68, 0x79, 0x73, 0x69, 0x63, 0x69, 0x61,
-	0x6e, 0x2f, 0x69, 0x64, 0x6c, 0x2f, 0x67, 0x6f, 0x2f, 0x68, 0x65, 0x73, 0x74, 0x69, 0x61, 0x2f,
-	0x6d, 0x69, 0x6e, 0x69, 0x5f, 0x70, 0x72, 0x6f, 0x67, 0x72, 0x61, 0x6d, 0x62, 0x06, 0x70, 0x72,
-	0x6f, 0x74, 0x6f, 0x33,
+	0x76, 0x31, 0x2f, 0x6d, 0x65, 0x63, 0x68, 0x61, 0x6e, 0x69, 0x73, 0x6d, 0x42, 0x37, 0x5a, 0x35,
+	0x67, 0x69, 0x74, 0x6c, 0x61, 0x62, 0x2e, 0x79, 0x7a, 0x79, 0x67, 0x73, 0x2e, 0x63, 0x6f, 0x6d,
+	0x2f, 0x70, 0x68, 0x79, 0x73, 0x69, 0x63, 0x69, 0x61, 0x6e, 0x2f, 0x69, 0x64, 0x6c, 0x2f, 0x67,
+	0x6f, 0x2f, 0x68, 0x65, 0x73, 0x74, 0x69, 0x61, 0x2f, 0x6d, 0x69, 0x6e, 0x69, 0x5f, 0x70, 0x72,
+	0x6f, 0x67, 0x72, 0x61, 0x6d, 0x62, 0x06, 0x70, 0x72, 0x6f, 0x74, 0x6f, 0x33,
 }
 
 var (
@@ -1088,7 +892,7 @@ func file_hestia_mini_program_mini_program_proto_rawDescGZIP() []byte {
 	return file_hestia_mini_program_mini_program_proto_rawDescData
 }
 
-var file_hestia_mini_program_mini_program_proto_msgTypes = make([]protoimpl.MessageInfo, 12)
+var file_hestia_mini_program_mini_program_proto_msgTypes = make([]protoimpl.MessageInfo, 10)
 var file_hestia_mini_program_mini_program_proto_goTypes = []interface{}{
 	(*LoginParams)(nil),                             // 0: hestia.mini_program.LoginParams
 	(*LoginResponse)(nil),                           // 1: hestia.mini_program.LoginResponse
@@ -1100,43 +904,37 @@ var file_hestia_mini_program_mini_program_proto_goTypes = []interface{}{
 	(*GetDateRangeTicketParams)(nil),                // 7: hestia.mini_program.GetDateRangeTicketParams
 	(*GetDateRangeTicketResponse)(nil),              // 8: hestia.mini_program.GetDateRangeTicketResponse
 	(*DateRestTicket)(nil),                          // 9: hestia.mini_program.DateRestTicket
-	(*User)(nil),                                    // 10: hestia.mini_program.User
-	(*GetUserParam)(nil),                            // 11: hestia.mini_program.GetUserParam
-	(*emptypb.Empty)(nil),                           // 12: google.protobuf.Empty
-	(*device.ClinicCheckQueryDtoRequest)(nil),       // 13: device.ClinicCheckQueryDtoRequest
-	(*data.GetListRequest)(nil),                     // 14: data.medical.GetListRequest
-	(*mechanism_info.GetMechanismInfoParams)(nil),   // 15: apollo.mechanism_info.GetMechanismInfoParams
-	(*data.TMedicalRecordUserInfo)(nil),             // 16: data.medical.TMedicalRecordUserInfo
-	(*device.CheckInfoListVoPageResponse)(nil),      // 17: device.CheckInfoListVoPageResponse
-	(*data.GetListResponse)(nil),                    // 18: data.medical.GetListResponse
-	(*mechanism_info.GetMechanismInfoResponse)(nil), // 19: apollo.mechanism_info.GetMechanismInfoResponse
+	(*emptypb.Empty)(nil),                           // 10: google.protobuf.Empty
+	(*device.ClinicCheckQueryDtoRequest)(nil),       // 11: device.ClinicCheckQueryDtoRequest
+	(*data.GetListRequest)(nil),                     // 12: data.medical.GetListRequest
+	(*mechanism_info.GetMechanismInfoParams)(nil),   // 13: apollo.mechanism_info.GetMechanismInfoParams
+	(*data.TMedicalRecordUserInfo)(nil),             // 14: data.medical.TMedicalRecordUserInfo
+	(*device.CheckInfoListVoPageResponse)(nil),      // 15: device.CheckInfoListVoPageResponse
+	(*data.GetListResponse)(nil),                    // 16: data.medical.GetListResponse
+	(*mechanism_info.GetMechanismInfoResponse)(nil), // 17: apollo.mechanism_info.GetMechanismInfoResponse
 }
 var file_hestia_mini_program_mini_program_proto_depIdxs = []int32{
 	5,  // 0: hestia.mini_program.GetTicketResponse.ticket_info:type_name -> hestia.mini_program.TicketInfo
 	6,  // 1: hestia.mini_program.TicketInfo.time_info:type_name -> hestia.mini_program.TickerTimeInfo
 	9,  // 2: hestia.mini_program.GetDateRangeTicketResponse.rest_ticket:type_name -> hestia.mini_program.DateRestTicket
 	0,  // 3: hestia.mini_program.MiniProgramService.Login:input_type -> hestia.mini_program.LoginParams
-	12, // 4: hestia.mini_program.MiniProgramService.LoginOut:input_type -> google.protobuf.Empty
+	10, // 4: hestia.mini_program.MiniProgramService.LoginOut:input_type -> google.protobuf.Empty
 	2,  // 5: hestia.mini_program.MiniProgramService.UserInfo:input_type -> hestia.mini_program.UserInfoParams
-	13, // 6: hestia.mini_program.MiniProgramService.QueryCheckList:input_type -> device.ClinicCheckQueryDtoRequest
-	14, // 7: hestia.mini_program.MiniProgramService.GetReportInfo:input_type -> data.medical.GetListRequest
+	11, // 6: hestia.mini_program.MiniProgramService.QueryCheckList:input_type -> device.ClinicCheckQueryDtoRequest
+	12, // 7: hestia.mini_program.MiniProgramService.GetReportInfo:input_type -> data.medical.GetListRequest
 	3,  // 8: hestia.mini_program.MiniProgramService.GetTicket:input_type -> hestia.mini_program.GetTicketParams
 	7,  // 9: hestia.mini_program.MiniProgramService.GetDateRangeTicket:input_type -> hestia.mini_program.GetDateRangeTicketParams
-	15, // 10: hestia.mini_program.MiniProgramService.GetMechanism:input_type -> apollo.mechanism_info.GetMechanismInfoParams
-	10, // 11: hestia.mini_program.MiniProgramService.CreateUser:input_type -> hestia.mini_program.User
-	11, // 12: hestia.mini_program.MiniProgramService.GetUser:input_type -> hestia.mini_program.GetUserParam
-	1,  // 13: hestia.mini_program.MiniProgramService.Login:output_type -> hestia.mini_program.LoginResponse
-	12, // 14: hestia.mini_program.MiniProgramService.LoginOut:output_type -> google.protobuf.Empty
-	16, // 15: hestia.mini_program.MiniProgramService.UserInfo:output_type -> data.medical.TMedicalRecordUserInfo
-	17, // 16: hestia.mini_program.MiniProgramService.QueryCheckList:output_type -> device.CheckInfoListVoPageResponse
-	18, // 17: hestia.mini_program.MiniProgramService.GetReportInfo:output_type -> data.medical.GetListResponse
-	4,  // 18: hestia.mini_program.MiniProgramService.GetTicket:output_type -> hestia.mini_program.GetTicketResponse
-	8,  // 19: hestia.mini_program.MiniProgramService.GetDateRangeTicket:output_type -> hestia.mini_program.GetDateRangeTicketResponse
-	19, // 20: hestia.mini_program.MiniProgramService.GetMechanism:output_type -> apollo.mechanism_info.GetMechanismInfoResponse
-	12, // 21: hestia.mini_program.MiniProgramService.CreateUser:output_type -> google.protobuf.Empty
-	10, // 22: hestia.mini_program.MiniProgramService.GetUser:output_type -> hestia.mini_program.User
-	13, // [13:23] is the sub-list for method output_type
-	3,  // [3:13] is the sub-list for method input_type
+	13, // 10: hestia.mini_program.MiniProgramService.GetMechanism:input_type -> apollo.mechanism_info.GetMechanismInfoParams
+	1,  // 11: hestia.mini_program.MiniProgramService.Login:output_type -> hestia.mini_program.LoginResponse
+	10, // 12: hestia.mini_program.MiniProgramService.LoginOut:output_type -> google.protobuf.Empty
+	14, // 13: hestia.mini_program.MiniProgramService.UserInfo:output_type -> data.medical.TMedicalRecordUserInfo
+	15, // 14: hestia.mini_program.MiniProgramService.QueryCheckList:output_type -> device.CheckInfoListVoPageResponse
+	16, // 15: hestia.mini_program.MiniProgramService.GetReportInfo:output_type -> data.medical.GetListResponse
+	4,  // 16: hestia.mini_program.MiniProgramService.GetTicket:output_type -> hestia.mini_program.GetTicketResponse
+	8,  // 17: hestia.mini_program.MiniProgramService.GetDateRangeTicket:output_type -> hestia.mini_program.GetDateRangeTicketResponse
+	17, // 18: hestia.mini_program.MiniProgramService.GetMechanism:output_type -> apollo.mechanism_info.GetMechanismInfoResponse
+	11, // [11:19] is the sub-list for method output_type
+	3,  // [3:11] is the sub-list for method input_type
 	3,  // [3:3] is the sub-list for extension type_name
 	3,  // [3:3] is the sub-list for extension extendee
 	0,  // [0:3] is the sub-list for field type_name
@@ -1268,30 +1066,6 @@ func file_hestia_mini_program_mini_program_proto_init() {
 				return nil
 			}
 		}
-		file_hestia_mini_program_mini_program_proto_msgTypes[10].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*User); i {
-			case 0:
-				return &v.state
-			case 1:
-				return &v.sizeCache
-			case 2:
-				return &v.unknownFields
-			default:
-				return nil
-			}
-		}
-		file_hestia_mini_program_mini_program_proto_msgTypes[11].Exporter = func(v interface{}, i int) interface{} {
-			switch v := v.(*GetUserParam); i {
-			case 0:
-				return &v.state
-			case 1:
-				return &v.sizeCache
-			case 2:
-				return &v.unknownFields
-			default:
-				return nil
-			}
-		}
 	}
 	type x struct{}
 	out := protoimpl.TypeBuilder{
@@ -1299,7 +1073,7 @@ func file_hestia_mini_program_mini_program_proto_init() {
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
 			RawDescriptor: file_hestia_mini_program_mini_program_proto_rawDesc,
 			NumEnums:      0,
-			NumMessages:   12,
+			NumMessages:   10,
 			NumExtensions: 0,
 			NumServices:   1,
 		},

@@ -42,10 +42,6 @@ type MiniProgramServiceClient interface {
 	GetDateRangeTicket(ctx context.Context, in *GetDateRangeTicketParams, opts ...grpc.CallOption) (*GetDateRangeTicketResponse, error)
 	// 获取可预约的机构
 	GetMechanism(ctx context.Context, in *mechanism_info.GetMechanismInfoParams, opts ...grpc.CallOption) (*mechanism_info.GetMechanismInfoResponse, error)
-	// 创建用户
-	CreateUser(ctx context.Context, in *User, opts ...grpc.CallOption) (*emptypb.Empty, error)
-	// 获取用户
-	GetUser(ctx context.Context, in *GetUserParam, opts ...grpc.CallOption) (*User, error)
 }
 
 type miniProgramServiceClient struct {
@@ -128,24 +124,6 @@ func (c *miniProgramServiceClient) GetMechanism(ctx context.Context, in *mechani
 	return out, nil
 }
 
-func (c *miniProgramServiceClient) CreateUser(ctx context.Context, in *User, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/hestia.mini_program.MiniProgramService/CreateUser", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *miniProgramServiceClient) GetUser(ctx context.Context, in *GetUserParam, opts ...grpc.CallOption) (*User, error) {
-	out := new(User)
-	err := c.cc.Invoke(ctx, "/hestia.mini_program.MiniProgramService/GetUser", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
 // MiniProgramServiceServer is the server API for MiniProgramService service.
 // All implementations must embed UnimplementedMiniProgramServiceServer
 // for forward compatibility
@@ -166,10 +144,6 @@ type MiniProgramServiceServer interface {
 	GetDateRangeTicket(context.Context, *GetDateRangeTicketParams) (*GetDateRangeTicketResponse, error)
 	// 获取可预约的机构
 	GetMechanism(context.Context, *mechanism_info.GetMechanismInfoParams) (*mechanism_info.GetMechanismInfoResponse, error)
-	// 创建用户
-	CreateUser(context.Context, *User) (*emptypb.Empty, error)
-	// 获取用户
-	GetUser(context.Context, *GetUserParam) (*User, error)
 	mustEmbedUnimplementedMiniProgramServiceServer()
 }
 
@@ -200,12 +174,6 @@ func (UnimplementedMiniProgramServiceServer) GetDateRangeTicket(context.Context,
 }
 func (UnimplementedMiniProgramServiceServer) GetMechanism(context.Context, *mechanism_info.GetMechanismInfoParams) (*mechanism_info.GetMechanismInfoResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetMechanism not implemented")
-}
-func (UnimplementedMiniProgramServiceServer) CreateUser(context.Context, *User) (*emptypb.Empty, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method CreateUser not implemented")
-}
-func (UnimplementedMiniProgramServiceServer) GetUser(context.Context, *GetUserParam) (*User, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method GetUser not implemented")
 }
 func (UnimplementedMiniProgramServiceServer) mustEmbedUnimplementedMiniProgramServiceServer() {}
 
@@ -364,42 +332,6 @@ func _MiniProgramService_GetMechanism_Handler(srv interface{}, ctx context.Conte
 	return interceptor(ctx, in, info, handler)
 }
 
-func _MiniProgramService_CreateUser_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(User)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(MiniProgramServiceServer).CreateUser(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/hestia.mini_program.MiniProgramService/CreateUser",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MiniProgramServiceServer).CreateUser(ctx, req.(*User))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _MiniProgramService_GetUser_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(GetUserParam)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(MiniProgramServiceServer).GetUser(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/hestia.mini_program.MiniProgramService/GetUser",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MiniProgramServiceServer).GetUser(ctx, req.(*GetUserParam))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
 // MiniProgramService_ServiceDesc is the grpc.ServiceDesc for MiniProgramService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -438,14 +370,6 @@ var MiniProgramService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetMechanism",
 			Handler:    _MiniProgramService_GetMechanism_Handler,
-		},
-		{
-			MethodName: "CreateUser",
-			Handler:    _MiniProgramService_CreateUser_Handler,
-		},
-		{
-			MethodName: "GetUser",
-			Handler:    _MiniProgramService_GetUser_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

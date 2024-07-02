@@ -21799,69 +21799,6 @@
 					"UserService"
 				]
 			}
-		},
-		"/v1/wx_user": {
-			"get": {
-				"operationId": "MiniProgramService_GetUser",
-				"parameters": [
-					{
-						"in": "query",
-						"name": "open_id",
-						"required": false,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/mini_programUser"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "获取用户",
-				"tags": [
-					"MiniProgramService"
-				]
-			},
-			"post": {
-				"operationId": "MiniProgramService_CreateUser",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/mini_programUser"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "创建用户",
-				"tags": [
-					"MiniProgramService"
-				]
-			}
 		}
 	},
 	"definitions": {
@@ -45190,53 +45127,6 @@
 			},
 			"type": "object"
 		},
-		"mini_programUser": {
-			"properties": {
-				"age": {
-					"format": "int64",
-					"title": "年龄",
-					"type": "string"
-				},
-				"birthday": {
-					"title": "出生日期",
-					"type": "string"
-				},
-				"create_time": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"id_card": {
-					"title": "身份证号",
-					"type": "string"
-				},
-				"name": {
-					"title": "名称",
-					"type": "string"
-				},
-				"open_id": {
-					"title": "微信open_id",
-					"type": "string"
-				},
-				"phone": {
-					"title": "手机号",
-					"type": "string"
-				},
-				"sex": {
-					"format": "int64",
-					"title": "性别 1：男; 2：女",
-					"type": "string"
-				},
-				"update_time": {
-					"title": "修改时间",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"mini_programUserInfoParams": {
 			"properties": {
 				"encrypted_data": {
@@ -52469,6 +52359,53 @@
 				}
 			},
 			"title": "舌象脉象字典表",
+			"type": "object"
+		},
+		"userUser": {
+			"properties": {
+				"age": {
+					"format": "int64",
+					"title": "年龄",
+					"type": "string"
+				},
+				"birthday": {
+					"title": "出生日期",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"id_card": {
+					"title": "身份证号",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"open_id": {
+					"title": "微信open_id",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"sex": {
+					"format": "int64",
+					"title": "性别 1：男; 2：女",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "修改时间",
+					"type": "string"
+				}
+			},
 			"type": "object"
 		},
 		"v1AuthRequest": {
