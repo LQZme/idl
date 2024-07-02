@@ -21668,7 +21668,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/medicalTMedicalRecordUserInfo"
+							"$ref": "#/definitions/userUser"
 						}
 					},
 					"default": {
@@ -45133,9 +45133,6 @@
 					"type": "string"
 				},
 				"iv": {
-					"type": "string"
-				},
-				"phone": {
 					"type": "string"
 				},
 				"raw_data": {

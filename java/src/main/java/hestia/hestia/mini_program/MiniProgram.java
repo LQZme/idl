@@ -1610,18 +1610,6 @@ public final class MiniProgram {
      */
     com.google.protobuf.ByteString
         getIvBytes();
-
-    /**
-     * <code>string phone = 5 [(.validate.rules) = { ... }</code>
-     * @return The phone.
-     */
-    java.lang.String getPhone();
-    /**
-     * <code>string phone = 5 [(.validate.rules) = { ... }</code>
-     * @return The bytes for phone.
-     */
-    com.google.protobuf.ByteString
-        getPhoneBytes();
   }
   /**
    * Protobuf type {@code hestia.mini_program.UserInfoParams}
@@ -1640,7 +1628,6 @@ public final class MiniProgram {
       signature_ = "";
       encryptedData_ = "";
       iv_ = "";
-      phone_ = "";
     }
 
     @java.lang.Override
@@ -1819,45 +1806,6 @@ public final class MiniProgram {
       }
     }
 
-    public static final int PHONE_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object phone_ = "";
-    /**
-     * <code>string phone = 5 [(.validate.rules) = { ... }</code>
-     * @return The phone.
-     */
-    @java.lang.Override
-    public java.lang.String getPhone() {
-      java.lang.Object ref = phone_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        phone_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string phone = 5 [(.validate.rules) = { ... }</code>
-     * @return The bytes for phone.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getPhoneBytes() {
-      java.lang.Object ref = phone_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        phone_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -1884,9 +1832,6 @@ public final class MiniProgram {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(iv_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 4, iv_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, phone_);
-      }
       getUnknownFields().writeTo(output);
     }
 
@@ -1907,9 +1852,6 @@ public final class MiniProgram {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(iv_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, iv_);
-      }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, phone_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1934,8 +1876,6 @@ public final class MiniProgram {
           .equals(other.getEncryptedData())) return false;
       if (!getIv()
           .equals(other.getIv())) return false;
-      if (!getPhone()
-          .equals(other.getPhone())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1955,8 +1895,6 @@ public final class MiniProgram {
       hash = (53 * hash) + getEncryptedData().hashCode();
       hash = (37 * hash) + IV_FIELD_NUMBER;
       hash = (53 * hash) + getIv().hashCode();
-      hash = (37 * hash) + PHONE_FIELD_NUMBER;
-      hash = (53 * hash) + getPhone().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -2092,7 +2030,6 @@ public final class MiniProgram {
         signature_ = "";
         encryptedData_ = "";
         iv_ = "";
-        phone_ = "";
         return this;
       }
 
@@ -2137,9 +2074,6 @@ public final class MiniProgram {
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.iv_ = iv_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.phone_ = phone_;
         }
       }
 
@@ -2207,11 +2141,6 @@ public final class MiniProgram {
           bitField0_ |= 0x00000008;
           onChanged();
         }
-        if (!other.getPhone().isEmpty()) {
-          phone_ = other.phone_;
-          bitField0_ |= 0x00000010;
-          onChanged();
-        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -2258,11 +2187,6 @@ public final class MiniProgram {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
-              case 42: {
-                phone_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2564,78 +2488,6 @@ public final class MiniProgram {
         checkByteStringIsUtf8(value);
         iv_ = value;
         bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object phone_ = "";
-      /**
-       * <code>string phone = 5 [(.validate.rules) = { ... }</code>
-       * @return The phone.
-       */
-      public java.lang.String getPhone() {
-        java.lang.Object ref = phone_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          phone_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string phone = 5 [(.validate.rules) = { ... }</code>
-       * @return The bytes for phone.
-       */
-      public com.google.protobuf.ByteString
-          getPhoneBytes() {
-        java.lang.Object ref = phone_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          phone_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string phone = 5 [(.validate.rules) = { ... }</code>
-       * @param value The phone to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPhone(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        phone_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string phone = 5 [(.validate.rules) = { ... }</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPhone() {
-        phone_ = getDefaultInstance().getPhone();
-        bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string phone = 5 [(.validate.rules) = { ... }</code>
-       * @param value The bytes for phone to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPhoneBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        phone_ = value;
-        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -10561,61 +10413,60 @@ public final class MiniProgram {
       "\022\023hestia.mini_program\032!data/TMedicalReco" +
       "rdUserInfo.proto\032!data/TInfraredMedicalR" +
       "eport.proto\032\022device/check.proto\032*apollo/" +
-      "mechanism_info/mechanism_info.proto\032\034goo" +
-      "gle/api/annotations.proto\032\033google/protob" +
-      "uf/empty.proto\032\027validate/validate.proto\"" +
-      "4\n\013LoginParams\022\021\n\tauth_code\030\001 \001(\t\022\022\n\npho" +
-      "ne_code\030\002 \001(\t\"=\n\rLoginResponse\022\r\n\005token\030" +
-      "\001 \001(\t\022\016\n\006expire\030\002 \001(\003\022\r\n\005phone\030\003 \001(\t\"\225\001\n" +
-      "\016UserInfoParams\022\031\n\010raw_data\030\001 \001(\tB\007\372B\004r\002" +
-      "\020\001\022\032\n\tsignature\030\002 \001(\tB\007\372B\004r\002\020\001\022\037\n\016encryp" +
-      "ted_data\030\003 \001(\tB\007\372B\004r\002\020\001\022\023\n\002iv\030\004 \001(\tB\007\372B\004" +
-      "r\002\020\001\022\026\n\005phone\030\005 \001(\tB\007\372B\004r\002\020\001\"W\n\017GetTicke" +
-      "tParams\022\026\n\016mechanism_code\030\001 \001(\t\022\027\n\017depar" +
-      "tment_code\030\002 \001(\t\022\023\n\013select_data\030\003 \001(\t\"I\n" +
-      "\021GetTicketResponse\0224\n\013ticket_info\030\001 \003(\0132" +
-      "\037.hestia.mini_program.TicketInfo\"\263\002\n\nTic" +
-      "ketInfo\022\023\n\013doctor_code\030\001 \001(\t\022\023\n\013doctor_n" +
-      "ame\030\002 \001(\t\022\017\n\007postion\030\003 \001(\t\022\023\n\013doctor_des" +
-      "c\030\004 \001(\t\022\025\n\rdoctor_avatar\030\005 \001(\t\0226\n\ttime_i" +
-      "nfo\030\006 \003(\0132#.hestia.mini_program.TickerTi" +
-      "meInfo\022\016\n\006period\030\007 \001(\t\022\024\n\014total_ticket\030\010" +
-      " \001(\003\022\036\n\026registration_type_name\030\t \001(\t\022\036\n\026" +
-      "registration_type_code\030\014 \001(\t\022\021\n\troom_nam" +
-      "e\030\n \001(\t\022\r\n\005price\030\013 \001(\002\"F\n\016TickerTimeInfo" +
-      "\022\022\n\nstart_time\030\001 \001(\t\022\020\n\010end_time\030\002 \001(\t\022\016" +
-      "\n\006number\030\003 \001(\003\"q\n\030GetDateRangeTicketPara" +
-      "ms\022\026\n\016mechanism_code\030\001 \001(\t\022\027\n\017department" +
-      "_code\030\002 \001(\t\022\022\n\nstart_time\030\003 \001(\t\022\020\n\010end_t" +
-      "ime\030\004 \001(\t\"V\n\032GetDateRangeTicketResponse\022" +
-      "8\n\013rest_ticket\030\001 \003(\0132#.hestia.mini_progr" +
-      "am.DateRestTicket\"/\n\016DateRestTicket\022\014\n\004d" +
-      "ate\030\001 \001(\t\022\017\n\007is_rest\030\002 \001(\0032\225\007\n\022MiniProgr" +
-      "amService\022c\n\005Login\022 .hestia.mini_program" +
-      ".LoginParams\032\".hestia.mini_program.Login" +
-      "Response\"\024\202\323\344\223\002\016\"\t/v1/login:\001*\022Q\n\010LoginO" +
-      "ut\022\026.google.protobuf.Empty\032\026.google.prot" +
-      "obuf.Empty\"\025\202\323\344\223\002\017\022\r/v1/login_out\022j\n\010Use" +
-      "rInfo\022#.hestia.mini_program.UserInfoPara" +
-      "ms\032$.data.medical.TMedicalRecordUserInfo" +
-      "\"\023\202\323\344\223\002\r\"\010/v1/user:\001*\022q\n\016QueryCheckList\022" +
-      "\".device.ClinicCheckQueryDtoRequest\032#.de" +
-      "vice.CheckInfoListVoPageResponse\"\026\202\323\344\223\002\020" +
-      "\022\016/v1/check_list\022`\n\rGetReportInfo\022\034.data" +
-      ".medical.GetListRequest\032\035.data.medical.G" +
-      "etListResponse\"\022\202\323\344\223\002\014\022\n/v1/report\022m\n\tGe" +
-      "tTicket\022$.hestia.mini_program.GetTicketP" +
-      "arams\032&.hestia.mini_program.GetTicketRes" +
-      "ponse\"\022\202\323\344\223\002\014\022\n/v1/ticket\022\216\001\n\022GetDateRan" +
-      "geTicket\022-.hestia.mini_program.GetDateRa" +
-      "ngeTicketParams\032/.hestia.mini_program.Ge" +
-      "tDateRangeTicketResponse\"\030\202\323\344\223\002\022\022\020/v1/ra" +
-      "nge/ticket\022\205\001\n\014GetMechanism\022-.apollo.mec" +
-      "hanism_info.GetMechanismInfoParams\032/.apo" +
-      "llo.mechanism_info.GetMechanismInfoRespo" +
-      "nse\"\025\202\323\344\223\002\017\022\r/v1/mechanismB7Z5gitlab.yzy" +
-      "gs.com/physician/idl/go/hestia/mini_prog" +
-      "ramb\006proto3"
+      "mechanism_info/mechanism_info.proto\032\026apo" +
+      "llo/user/user.proto\032\034google/api/annotati" +
+      "ons.proto\032\033google/protobuf/empty.proto\032\027" +
+      "validate/validate.proto\"4\n\013LoginParams\022\021" +
+      "\n\tauth_code\030\001 \001(\t\022\022\n\nphone_code\030\002 \001(\t\"=\n" +
+      "\rLoginResponse\022\r\n\005token\030\001 \001(\t\022\016\n\006expire\030" +
+      "\002 \001(\003\022\r\n\005phone\030\003 \001(\t\"}\n\016UserInfoParams\022\031" +
+      "\n\010raw_data\030\001 \001(\tB\007\372B\004r\002\020\001\022\032\n\tsignature\030\002" +
+      " \001(\tB\007\372B\004r\002\020\001\022\037\n\016encrypted_data\030\003 \001(\tB\007\372" +
+      "B\004r\002\020\001\022\023\n\002iv\030\004 \001(\tB\007\372B\004r\002\020\001\"W\n\017GetTicket" +
+      "Params\022\026\n\016mechanism_code\030\001 \001(\t\022\027\n\017depart" +
+      "ment_code\030\002 \001(\t\022\023\n\013select_data\030\003 \001(\t\"I\n\021" +
+      "GetTicketResponse\0224\n\013ticket_info\030\001 \003(\0132\037" +
+      ".hestia.mini_program.TicketInfo\"\263\002\n\nTick" +
+      "etInfo\022\023\n\013doctor_code\030\001 \001(\t\022\023\n\013doctor_na" +
+      "me\030\002 \001(\t\022\017\n\007postion\030\003 \001(\t\022\023\n\013doctor_desc" +
+      "\030\004 \001(\t\022\025\n\rdoctor_avatar\030\005 \001(\t\0226\n\ttime_in" +
+      "fo\030\006 \003(\0132#.hestia.mini_program.TickerTim" +
+      "eInfo\022\016\n\006period\030\007 \001(\t\022\024\n\014total_ticket\030\010 " +
+      "\001(\003\022\036\n\026registration_type_name\030\t \001(\t\022\036\n\026r" +
+      "egistration_type_code\030\014 \001(\t\022\021\n\troom_name" +
+      "\030\n \001(\t\022\r\n\005price\030\013 \001(\002\"F\n\016TickerTimeInfo\022" +
+      "\022\n\nstart_time\030\001 \001(\t\022\020\n\010end_time\030\002 \001(\t\022\016\n" +
+      "\006number\030\003 \001(\003\"q\n\030GetDateRangeTicketParam" +
+      "s\022\026\n\016mechanism_code\030\001 \001(\t\022\027\n\017department_" +
+      "code\030\002 \001(\t\022\022\n\nstart_time\030\003 \001(\t\022\020\n\010end_ti" +
+      "me\030\004 \001(\t\"V\n\032GetDateRangeTicketResponse\0228" +
+      "\n\013rest_ticket\030\001 \003(\0132#.hestia.mini_progra" +
+      "m.DateRestTicket\"/\n\016DateRestTicket\022\014\n\004da" +
+      "te\030\001 \001(\t\022\017\n\007is_rest\030\002 \001(\0032\202\007\n\022MiniProgra" +
+      "mService\022c\n\005Login\022 .hestia.mini_program." +
+      "LoginParams\032\".hestia.mini_program.LoginR" +
+      "esponse\"\024\202\323\344\223\002\016\"\t/v1/login:\001*\022Q\n\010LoginOu" +
+      "t\022\026.google.protobuf.Empty\032\026.google.proto" +
+      "buf.Empty\"\025\202\323\344\223\002\017\022\r/v1/login_out\022W\n\010User" +
+      "Info\022#.hestia.mini_program.UserInfoParam" +
+      "s\032\021.apollo.user.User\"\023\202\323\344\223\002\r\"\010/v1/user:\001" +
+      "*\022q\n\016QueryCheckList\022\".device.ClinicCheck" +
+      "QueryDtoRequest\032#.device.CheckInfoListVo" +
+      "PageResponse\"\026\202\323\344\223\002\020\022\016/v1/check_list\022`\n\r" +
+      "GetReportInfo\022\034.data.medical.GetListRequ" +
+      "est\032\035.data.medical.GetListResponse\"\022\202\323\344\223" +
+      "\002\014\022\n/v1/report\022m\n\tGetTicket\022$.hestia.min" +
+      "i_program.GetTicketParams\032&.hestia.mini_" +
+      "program.GetTicketResponse\"\022\202\323\344\223\002\014\022\n/v1/t" +
+      "icket\022\216\001\n\022GetDateRangeTicket\022-.hestia.mi" +
+      "ni_program.GetDateRangeTicketParams\032/.he" +
+      "stia.mini_program.GetDateRangeTicketResp" +
+      "onse\"\030\202\323\344\223\002\022\022\020/v1/range/ticket\022\205\001\n\014GetMe" +
+      "chanism\022-.apollo.mechanism_info.GetMecha" +
+      "nismInfoParams\032/.apollo.mechanism_info.G" +
+      "etMechanismInfoResponse\"\025\202\323\344\223\002\017\022\r/v1/mec" +
+      "hanismB7Z5gitlab.yzygs.com/physician/idl" +
+      "/go/hestia/mini_programb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10624,6 +10475,7 @@ public final class MiniProgram {
           data.medical.InfraredMedicalReportClass.getDescriptor(),
           device.Check.getDescriptor(),
           apollo.mechanism_info.MechanismInfoClass.getDescriptor(),
+          apollo.user.UserOuterClass.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
           com.google.protobuf.EmptyProto.getDescriptor(),
           io.envoyproxy.pgv.validate.Validate.getDescriptor(),
@@ -10645,7 +10497,7 @@ public final class MiniProgram {
     internal_static_hestia_mini_program_UserInfoParams_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_mini_program_UserInfoParams_descriptor,
-        new java.lang.String[] { "RawData", "Signature", "EncryptedData", "Iv", "Phone", });
+        new java.lang.String[] { "RawData", "Signature", "EncryptedData", "Iv", });
     internal_static_hestia_mini_program_GetTicketParams_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_hestia_mini_program_GetTicketParams_fieldAccessorTable = new
@@ -10698,6 +10550,7 @@ public final class MiniProgram {
     data.medical.InfraredMedicalReportClass.getDescriptor();
     device.Check.getDescriptor();
     apollo.mechanism_info.MechanismInfoClass.getDescriptor();
+    apollo.user.UserOuterClass.getDescriptor();
     com.google.api.AnnotationsProto.getDescriptor();
     com.google.protobuf.EmptyProto.getDescriptor();
     io.envoyproxy.pgv.validate.Validate.getDescriptor();
