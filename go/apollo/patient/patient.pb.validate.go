@@ -467,8 +467,6 @@ func (m *CreateRelationshipRequest) validate(all bool) error {
 
 	// no validation rules for PatientId
 
-	// no validation rules for SupPatientId
-
 	// no validation rules for Relationship
 
 	// no validation rules for RelationshipDesc

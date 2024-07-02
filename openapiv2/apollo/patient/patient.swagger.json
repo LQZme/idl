@@ -237,10 +237,6 @@
           "type": "string",
           "title": "患者ID"
         },
-        "sup_patient_id": {
-          "type": "string",
-          "title": "从属上级患者ID"
-        },
         "relationship": {
           "type": "string",
           "title": "关系code"
