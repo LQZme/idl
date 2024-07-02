@@ -30592,6 +30592,10 @@
 					"title": "是否代煎",
 					"type": "integer"
 				},
+				"is_end_consult": {
+					"title": "是否结束问诊",
+					"type": "boolean"
+				},
 				"machining_type": {
 					"format": "int32",
 					"title": "加工类型，中药服法id",
@@ -30780,9 +30784,8 @@
 					"type": "string"
 				},
 				"machining_type": {
-					"format": "int32",
-					"title": "加工类型, 1无 2代煎 3打粉",
-					"type": "integer"
+					"title": "加工类型",
+					"type": "string"
 				},
 				"outpatient_id": {
 					"type": "string"

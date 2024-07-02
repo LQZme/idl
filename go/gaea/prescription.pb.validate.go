@@ -1465,6 +1465,8 @@ func (m *PrescriptionCreateUpdateRequest) validate(all bool) error {
 
 	}
 
+	// no validation rules for IsEndConsult
+
 	if len(errors) > 0 {
 		return PrescriptionCreateUpdateRequestMultiError(errors)
 	}
