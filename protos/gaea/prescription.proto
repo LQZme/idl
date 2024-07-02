@@ -26,8 +26,6 @@ service PrescriptionService {
     };
   };
 
-
-
   // 获取处方列表
   rpc GetPrescriptionList(PrescriptionListRequest) returns(PrescriptionListResponse) {
     option (google.api.http) = {
@@ -118,6 +116,8 @@ message PaymentOrderPrintDataResponse{
     string audit_user = 14;
     // 发药人
     string deliver_user = 15;
+    // 费用类别
+    int32 cost_type = 16;
   }
 }
 
@@ -313,6 +313,8 @@ message PrescriptionCreateUpdateRequest {
   int32 cost_type = 34;
   // 药材信息列表
   repeated DrugInfo drugs = 40;
+  // 是否结束问诊
+  bool is_end_consult = 41;
 }
 
 
@@ -372,6 +374,7 @@ message PrescriptionDrugListResponse {
   int32 quantity_total = 10;
   string price_total = 11;
   int32 prescription_state = 12;
+  int32 payment_state = 13;
 
   repeated PrescriptionDrugDetail drugs = 20;
 }
@@ -381,7 +384,9 @@ message PrescriptionGetOperationRecordRequest {
 }
 
 message PrescriptionOperationRecord {
+  // 处方单id
   int32 prescription_id = 1;
+  // 操作类型 -1 驳回 10 开方 20 审核 30 调配 40 发药
   string operation = 2;
   string create_time = 3;
   string creator = 4;
@@ -400,6 +405,7 @@ message PrescriptionPrintDrug {
   string quantity = 2;
   string unit = 3;
   string price = 4;
+  string machining_type = 5;
 }
 
 message PrescriptionGetPrintDataResponse {
@@ -418,9 +424,13 @@ message PrescriptionGetPrintDataResponse {
   int32 total_dosage = 13;
   string total_price = 14;
   string audit_user = 15;
+  // 调配人
   string dispense_user = 16;
   string western_diagnosis = 17;
+  // 发药人
   string deliver_user = 18;
+  // 加工类型
+  string machining_type = 19;
 
   repeated PrescriptionPrintDrug drugs = 20;
 }

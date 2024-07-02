@@ -4857,7 +4857,7 @@
 						"type": "string"
 					},
 					{
-						"description": "预约状态：0全部 1已预约 2已签到 -1已取消",
+						"description": "预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期",
 						"format": "int64",
 						"in": "query",
 						"name": "appointment_status",
@@ -4904,7 +4904,7 @@
 				"operationId": "AppointmentCheckInService_ListOwn",
 				"parameters": [
 					{
-						"description": "预约状态：0全部 1已预约 2已签到 -1已取消",
+						"description": "预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期",
 						"format": "int64",
 						"in": "query",
 						"name": "appointment_status",
@@ -5698,39 +5698,6 @@
 				"summary": "批量创建收费单",
 				"tags": [
 					"ChargeService"
-				]
-			}
-		},
-		"/v1/check/get_batch_check": {
-			"post": {
-				"operationId": "CheckService_QueryBatchCheck",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/checkQueryBatchCheckRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/checkQueryBatchCheckResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "批量获取检查",
-				"tags": [
-					"CheckService"
 				]
 			}
 		},
@@ -21832,6 +21799,69 @@
 					"UserService"
 				]
 			}
+		},
+		"/v1/wx_user": {
+			"get": {
+				"operationId": "MiniProgramService_GetUser",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "open_id",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mini_programUser"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取用户",
+				"tags": [
+					"MiniProgramService"
+				]
+			},
+			"post": {
+				"operationId": "MiniProgramService_CreateUser",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/mini_programUser"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建用户",
+				"tags": [
+					"MiniProgramService"
+				]
+			}
 		}
 	},
 	"definitions": {
@@ -22290,6 +22320,11 @@
 				"audit_user": {
 					"title": "审核人",
 					"type": "string"
+				},
+				"cost_type": {
+					"format": "int32",
+					"title": "费用类别",
+					"type": "integer"
 				},
 				"daily_dosage": {
 					"format": "int64",
@@ -23794,7 +23829,7 @@
 				},
 				"appointment_status": {
 					"format": "int64",
-					"title": "预约状态：1已预约 2已签到 -1已取消 3已停诊",
+					"title": "预约状态：1已预约 2已签到 -1已取消 3已停诊 4已过期",
 					"type": "string"
 				},
 				"check_in_people": {
@@ -24119,7 +24154,7 @@
 				},
 				"appointment_status": {
 					"format": "int64",
-					"title": "预约状态：2签到 -1取消 3已停诊",
+					"title": "预约状态：2签到 -1取消 3停诊",
 					"type": "string"
 				},
 				"creator": {
@@ -24867,76 +24902,6 @@
 						"$ref": "#/definitions/body_position_checkBodyPositionCheck",
 						"type": "object"
 					},
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"checkCheckItem": {
-			"properties": {
-				"charge_status": {
-					"format": "int64",
-					"title": "收费状态",
-					"type": "string"
-				},
-				"check_code": {
-					"title": "检查code",
-					"type": "string"
-				},
-				"check_id": {
-					"title": "检查id",
-					"type": "string"
-				},
-				"check_name": {
-					"title": "检查名称",
-					"type": "string"
-				},
-				"check_price": {
-					"format": "double",
-					"title": "检查价格",
-					"type": "number"
-				},
-				"check_status": {
-					"format": "int64",
-					"title": "检查状态",
-					"type": "string"
-				},
-				"cure_minute": {
-					"format": "int64",
-					"title": "治疗分钟",
-					"type": "string"
-				},
-				"service_remark": {
-					"title": "服务描述",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"checkQueryBatchCheckRequest": {
-			"properties": {
-				"check_id": {
-					"items": {
-						"type": "string"
-					},
-					"title": "检查id",
-					"type": "array"
-				},
-				"mechanism_code": {
-					"title": "机构code",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"checkQueryBatchCheckResponse": {
-			"properties": {
-				"item": {
-					"items": {
-						"$ref": "#/definitions/checkCheckItem",
-						"type": "object"
-					},
-					"title": "检查",
 					"type": "array"
 				}
 			},
@@ -30627,6 +30592,10 @@
 					"title": "是否代煎",
 					"type": "integer"
 				},
+				"is_end_consult": {
+					"title": "是否结束问诊",
+					"type": "boolean"
+				},
 				"machining_type": {
 					"format": "int32",
 					"title": "加工类型，中药服法id",
@@ -30745,6 +30714,10 @@
 				"patient_phone": {
 					"type": "string"
 				},
+				"payment_state": {
+					"format": "int32",
+					"type": "integer"
+				},
 				"payment_time": {
 					"type": "string"
 				},
@@ -30790,12 +30763,14 @@
 					"type": "integer"
 				},
 				"deliver_user": {
+					"title": "发药人",
 					"type": "string"
 				},
 				"department_name": {
 					"type": "string"
 				},
 				"dispense_user": {
+					"title": "调配人",
 					"type": "string"
 				},
 				"drugs": {
@@ -30806,6 +30781,10 @@
 					"type": "array"
 				},
 				"inpatient_id": {
+					"type": "string"
+				},
+				"machining_type": {
+					"title": "加工类型",
 					"type": "string"
 				},
 				"outpatient_id": {
@@ -31090,10 +31069,12 @@
 					"type": "string"
 				},
 				"operation": {
+					"title": "操作类型 -1 驳回 10 开方 20 审核 30 调配 40 发药",
 					"type": "string"
 				},
 				"prescription_id": {
 					"format": "int32",
+					"title": "处方单id",
 					"type": "integer"
 				}
 			},
@@ -31102,6 +31083,9 @@
 		"gaeaPrescriptionPrintDrug": {
 			"properties": {
 				"drug_name": {
+					"type": "string"
+				},
+				"machining_type": {
 					"type": "string"
 				},
 				"price": {
@@ -45071,8 +45055,9 @@
 					"type": "string"
 				},
 				"is_rest": {
-					"title": "是否有余票",
-					"type": "boolean"
+					"format": "int64",
+					"title": "是否有余票 1;有号 2：无号 3：约满",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -45200,6 +45185,53 @@
 				"total_ticket": {
 					"format": "int64",
 					"title": "剩余总票数",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mini_programUser": {
+			"properties": {
+				"age": {
+					"format": "int64",
+					"title": "年龄",
+					"type": "string"
+				},
+				"birthday": {
+					"title": "出生日期",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"id_card": {
+					"title": "身份证号",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"open_id": {
+					"title": "微信open_id",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"sex": {
+					"format": "int64",
+					"title": "性别 1：男; 2：女",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "修改时间",
 					"type": "string"
 				}
 			},

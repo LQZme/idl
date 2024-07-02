@@ -1465,6 +1465,8 @@ func (m *PrescriptionCreateUpdateRequest) validate(all bool) error {
 
 	}
 
+	// no validation rules for IsEndConsult
+
 	if len(errors) > 0 {
 		return PrescriptionCreateUpdateRequestMultiError(errors)
 	}
@@ -2481,6 +2483,8 @@ func (m *PrescriptionDrugListResponse) validate(all bool) error {
 
 	// no validation rules for PrescriptionState
 
+	// no validation rules for PaymentState
+
 	for idx, item := range m.GetDrugs() {
 		_, _ = idx, item
 
@@ -3089,6 +3093,8 @@ func (m *PrescriptionPrintDrug) validate(all bool) error {
 
 	// no validation rules for Price
 
+	// no validation rules for MachiningType
+
 	if len(errors) > 0 {
 		return PrescriptionPrintDrugMultiError(errors)
 	}
@@ -3227,6 +3233,8 @@ func (m *PrescriptionGetPrintDataResponse) validate(all bool) error {
 	// no validation rules for WesternDiagnosis
 
 	// no validation rules for DeliverUser
+
+	// no validation rules for MachiningType
 
 	for idx, item := range m.GetDrugs() {
 		_, _ = idx, item
@@ -3428,6 +3436,8 @@ func (m *PaymentOrderPrintDataResponse_PrescriptionPrintData) validate(all bool)
 	// no validation rules for AuditUser
 
 	// no validation rules for DeliverUser
+
+	// no validation rules for CostType
 
 	if len(errors) > 0 {
 		return PaymentOrderPrintDataResponse_PrescriptionPrintDataMultiError(errors)

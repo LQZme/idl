@@ -404,6 +404,11 @@
         "deliver_user": {
           "type": "string",
           "title": "发药人"
+        },
+        "cost_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "费用类别"
         }
       }
     },
@@ -566,6 +571,10 @@
             "$ref": "#/definitions/gaeaDrugInfo"
           },
           "title": "药材信息列表"
+        },
+        "is_end_consult": {
+          "type": "boolean",
+          "title": "是否结束问诊"
         }
       }
     },
@@ -659,6 +668,10 @@
           "type": "integer",
           "format": "int32"
         },
+        "payment_state": {
+          "type": "integer",
+          "format": "int32"
+        },
         "drugs": {
           "type": "array",
           "items": {
@@ -733,13 +746,19 @@
           "type": "string"
         },
         "dispense_user": {
-          "type": "string"
+          "type": "string",
+          "title": "调配人"
         },
         "western_diagnosis": {
           "type": "string"
         },
         "deliver_user": {
-          "type": "string"
+          "type": "string",
+          "title": "发药人"
+        },
+        "machining_type": {
+          "type": "string",
+          "title": "加工类型"
         },
         "drugs": {
           "type": "array",
@@ -989,10 +1008,12 @@
       "properties": {
         "prescription_id": {
           "type": "integer",
-          "format": "int32"
+          "format": "int32",
+          "title": "处方单id"
         },
         "operation": {
-          "type": "string"
+          "type": "string",
+          "title": "操作类型 -1 驳回 10 开方 20 审核 30 调配 40 发药"
         },
         "create_time": {
           "type": "string"
@@ -1015,6 +1036,9 @@
           "type": "string"
         },
         "price": {
+          "type": "string"
+        },
+        "machining_type": {
           "type": "string"
         }
       }
