@@ -8,6 +8,7 @@ import "data/TMedicalRecordUserInfo.proto";
 import "data/TInfraredMedicalReport.proto";
 import "device/check.proto";
 import "apollo/mechanism_info/mechanism_info.proto";
+import "apollo/user/user.proto";
 import "google/api/annotations.proto";
 import "google/protobuf/empty.proto";
 import "validate/validate.proto";
@@ -31,7 +32,7 @@ service MiniProgramService {
     }
 
     //获取用户信息
-    rpc UserInfo(UserInfoParams) returns (data.medical.TMedicalRecordUserInfo) {
+    rpc UserInfo(UserInfoParams) returns (apollo.user.User) {
       option (google.api.http) = {
         post: "/v1/user"
         body: "*"
@@ -92,7 +93,6 @@ message UserInfoParams {
   string signature = 2  [(validate.rules).string = {min_len: 1}];;
   string encrypted_data = 3  [(validate.rules).string = {min_len: 1}];;
   string iv = 4  [(validate.rules).string = {min_len: 1}];;
-  string phone = 5  [(validate.rules).string = {min_len: 1}];;
 }
 
 message GetTicketParams {
