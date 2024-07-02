@@ -313,6 +313,8 @@ message PrescriptionCreateUpdateRequest {
   int32 cost_type = 34;
   // 药材信息列表
   repeated DrugInfo drugs = 40;
+  // 是否结束问诊
+  bool is_end_consult = 41;
 }
 
 
@@ -427,8 +429,8 @@ message PrescriptionGetPrintDataResponse {
   string western_diagnosis = 17;
   // 发药人
   string deliver_user = 18;
-  // 加工类型, 1无 2代煎 3打粉 
-  int32 machining_type = 19;
+  // 加工类型
+  string machining_type = 19;
 
   repeated PrescriptionPrintDrug drugs = 20;
 }
