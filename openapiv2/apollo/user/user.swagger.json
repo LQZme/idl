@@ -177,6 +177,9 @@
           "type": "string",
           "title": "微信open_id"
         },
+        "patien_id": {
+          "type": "string"
+        },
         "create_time": {
           "type": "string",
           "title": "创建时间"
