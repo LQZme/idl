@@ -72,6 +72,8 @@ func (m *User) validate(all bool) error {
 
 	// no validation rules for OpenId
 
+	// no validation rules for PatienId
+
 	// no validation rules for CreateTime
 
 	// no validation rules for UpdateTime

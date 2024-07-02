@@ -52389,6 +52389,9 @@
 					"title": "微信open_id",
 					"type": "string"
 				},
+				"patien_id": {
+					"type": "string"
+				},
 				"phone": {
 					"title": "手机号",
 					"type": "string"

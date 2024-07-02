@@ -145,6 +145,18 @@ public final class UserOuterClass {
         getOpenIdBytes();
 
     /**
+     * <code>string patien_id = 12;</code>
+     * @return The patienId.
+     */
+    java.lang.String getPatienId();
+    /**
+     * <code>string patien_id = 12;</code>
+     * @return The bytes for patienId.
+     */
+    com.google.protobuf.ByteString
+        getPatienIdBytes();
+
+    /**
      * <pre>
      *创建时间
      * </pre>
@@ -202,6 +214,7 @@ public final class UserOuterClass {
       birthday_ = "";
       phone_ = "";
       openId_ = "";
+      patienId_ = "";
       createTime_ = "";
       updateTime_ = "";
     }
@@ -502,6 +515,45 @@ public final class UserOuterClass {
       }
     }
 
+    public static final int PATIEN_ID_FIELD_NUMBER = 12;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object patienId_ = "";
+    /**
+     * <code>string patien_id = 12;</code>
+     * @return The patienId.
+     */
+    @java.lang.Override
+    public java.lang.String getPatienId() {
+      java.lang.Object ref = patienId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        patienId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string patien_id = 12;</code>
+     * @return The bytes for patienId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPatienIdBytes() {
+      java.lang.Object ref = patienId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        patienId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     public static final int CREATE_TIME_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private volatile java.lang.Object createTime_ = "";
@@ -640,6 +692,9 @@ public final class UserOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 11, updateTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patienId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, patienId_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -682,6 +737,9 @@ public final class UserOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, updateTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(patienId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, patienId_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -713,6 +771,8 @@ public final class UserOuterClass {
           .equals(other.getPhone())) return false;
       if (!getOpenId()
           .equals(other.getOpenId())) return false;
+      if (!getPatienId()
+          .equals(other.getPatienId())) return false;
       if (!getCreateTime()
           .equals(other.getCreateTime())) return false;
       if (!getUpdateTime()
@@ -747,6 +807,8 @@ public final class UserOuterClass {
       hash = (53 * hash) + getPhone().hashCode();
       hash = (37 * hash) + OPEN_ID_FIELD_NUMBER;
       hash = (53 * hash) + getOpenId().hashCode();
+      hash = (37 * hash) + PATIEN_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPatienId().hashCode();
       hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getCreateTime().hashCode();
       hash = (37 * hash) + UPDATE_TIME_FIELD_NUMBER;
@@ -890,6 +952,7 @@ public final class UserOuterClass {
         birthday_ = "";
         phone_ = "";
         openId_ = "";
+        patienId_ = "";
         createTime_ = "";
         updateTime_ = "";
         return this;
@@ -950,9 +1013,12 @@ public final class UserOuterClass {
           result.openId_ = openId_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.createTime_ = createTime_;
+          result.patienId_ = patienId_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.createTime_ = createTime_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
           result.updateTime_ = updateTime_;
         }
       }
@@ -1035,14 +1101,19 @@ public final class UserOuterClass {
           bitField0_ |= 0x00000080;
           onChanged();
         }
+        if (!other.getPatienId().isEmpty()) {
+          patienId_ = other.patienId_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
         if (!other.getCreateTime().isEmpty()) {
           createTime_ = other.createTime_;
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00000200;
           onChanged();
         }
         if (!other.getUpdateTime().isEmpty()) {
           updateTime_ = other.updateTime_;
-          bitField0_ |= 0x00000200;
+          bitField0_ |= 0x00000400;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -1113,14 +1184,19 @@ public final class UserOuterClass {
               } // case 66
               case 82: {
                 createTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 82
               case 90: {
                 updateTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 90
+              case 98: {
+                patienId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1718,6 +1794,78 @@ public final class UserOuterClass {
         return this;
       }
 
+      private java.lang.Object patienId_ = "";
+      /**
+       * <code>string patien_id = 12;</code>
+       * @return The patienId.
+       */
+      public java.lang.String getPatienId() {
+        java.lang.Object ref = patienId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          patienId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string patien_id = 12;</code>
+       * @return The bytes for patienId.
+       */
+      public com.google.protobuf.ByteString
+          getPatienIdBytes() {
+        java.lang.Object ref = patienId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          patienId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string patien_id = 12;</code>
+       * @param value The patienId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatienId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        patienId_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string patien_id = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPatienId() {
+        patienId_ = getDefaultInstance().getPatienId();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string patien_id = 12;</code>
+       * @param value The bytes for patienId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPatienIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        patienId_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object createTime_ = "";
       /**
        * <pre>
@@ -1773,7 +1921,7 @@ public final class UserOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         createTime_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -1787,7 +1935,7 @@ public final class UserOuterClass {
        */
       public Builder clearCreateTime() {
         createTime_ = getDefaultInstance().getCreateTime();
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
@@ -1805,7 +1953,7 @@ public final class UserOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         createTime_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -1865,7 +2013,7 @@ public final class UserOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         updateTime_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -1879,7 +2027,7 @@ public final class UserOuterClass {
        */
       public Builder clearUpdateTime() {
         updateTime_ = getDefaultInstance().getUpdateTime();
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;
       }
@@ -1897,7 +2045,7 @@ public final class UserOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         updateTime_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -2539,19 +2687,20 @@ public final class UserOuterClass {
       "\n\026apollo/user/user.proto\022\013apollo.user\032\034g" +
       "oogle/api/annotations.proto\032\033google/prot" +
       "obuf/empty.proto\032\027validate/validate.prot" +
-      "o\"\247\001\n\004User\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\022\013\n\003" +
+      "o\"\272\001\n\004User\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\022\013\n\003" +
       "age\030\003 \001(\003\022\013\n\003sex\030\004 \001(\003\022\017\n\007id_card\030\005 \001(\t\022" +
       "\020\n\010birthday\030\006 \001(\t\022\r\n\005phone\030\007 \001(\t\022\017\n\007open" +
-      "_id\030\010 \001(\t\022\023\n\013create_time\030\n \001(\t\022\023\n\013update" +
-      "_time\030\013 \001(\t\"\037\n\014GetUserParam\022\017\n\007open_id\030\001" +
-      " \001(\t2\364\001\n\013UserService\022L\n\nCreateUser\022\021.apo" +
-      "llo.user.User\032\026.google.protobuf.Empty\"\023\202" +
-      "\323\344\223\002\r\"\010/v1/user:\001*\022I\n\007GetUser\022\031.apollo.u" +
-      "ser.GetUserParam\032\021.apollo.user.User\"\020\202\323\344" +
-      "\223\002\n\022\010/v1/user\022L\n\nUpdateUser\022\021.apollo.use" +
-      "r.User\032\026.google.protobuf.Empty\"\023\202\323\344\223\002\r\032\010" +
-      "/v1/user:\001*B/Z-gitlab.yzygs.com/physicia" +
-      "n/idl/go/apollo/userb\006proto3"
+      "_id\030\010 \001(\t\022\021\n\tpatien_id\030\014 \001(\t\022\023\n\013create_t" +
+      "ime\030\n \001(\t\022\023\n\013update_time\030\013 \001(\t\"\037\n\014GetUse" +
+      "rParam\022\017\n\007open_id\030\001 \001(\t2\364\001\n\013UserService\022" +
+      "L\n\nCreateUser\022\021.apollo.user.User\032\026.googl" +
+      "e.protobuf.Empty\"\023\202\323\344\223\002\r\"\010/v1/user:\001*\022I\n" +
+      "\007GetUser\022\031.apollo.user.GetUserParam\032\021.ap" +
+      "ollo.user.User\"\020\202\323\344\223\002\n\022\010/v1/user\022L\n\nUpda" +
+      "teUser\022\021.apollo.user.User\032\026.google.proto" +
+      "buf.Empty\"\023\202\323\344\223\002\r\032\010/v1/user:\001*B/Z-gitlab" +
+      ".yzygs.com/physician/idl/go/apollo/userb" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2565,7 +2714,7 @@ public final class UserOuterClass {
     internal_static_apollo_user_User_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_user_User_descriptor,
-        new java.lang.String[] { "Id", "Name", "Age", "Sex", "IdCard", "Birthday", "Phone", "OpenId", "CreateTime", "UpdateTime", });
+        new java.lang.String[] { "Id", "Name", "Age", "Sex", "IdCard", "Birthday", "Phone", "OpenId", "PatienId", "CreateTime", "UpdateTime", });
     internal_static_apollo_user_GetUserParam_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_user_GetUserParam_fieldAccessorTable = new
