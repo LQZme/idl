@@ -131,7 +131,6 @@ message CreateRelationshipRequest {
   string id_card = 4; // 身份证号
   string birthday = 5; // 生日（出生日期）
   string patient_id = 6; // 患者ID
-  string sup_patient_id = 7; // 从属上级患者ID
   string relationship = 8; // 关系code
   string relationship_desc = 9; // 关系
   string creator = 10; // 创建人
