@@ -5701,39 +5701,6 @@
 				]
 			}
 		},
-		"/v1/check/get_batch_check": {
-			"post": {
-				"operationId": "CheckService_QueryBatchCheck",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/checkQueryBatchCheckRequest"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/checkQueryBatchCheckResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "批量获取检查",
-				"tags": [
-					"CheckService"
-				]
-			}
-		},
 		"/v1/check_dict": {
 			"get": {
 				"operationId": "CheckDictService_List",
@@ -24935,76 +24902,6 @@
 						"$ref": "#/definitions/body_position_checkBodyPositionCheck",
 						"type": "object"
 					},
-					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"checkCheckItem": {
-			"properties": {
-				"charge_status": {
-					"format": "int64",
-					"title": "收费状态",
-					"type": "string"
-				},
-				"check_code": {
-					"title": "检查code",
-					"type": "string"
-				},
-				"check_id": {
-					"title": "检查id",
-					"type": "string"
-				},
-				"check_name": {
-					"title": "检查名称",
-					"type": "string"
-				},
-				"check_price": {
-					"format": "double",
-					"title": "检查价格",
-					"type": "number"
-				},
-				"check_status": {
-					"format": "int64",
-					"title": "检查状态",
-					"type": "string"
-				},
-				"cure_minute": {
-					"format": "int64",
-					"title": "治疗分钟",
-					"type": "string"
-				},
-				"service_remark": {
-					"title": "服务描述",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"checkQueryBatchCheckRequest": {
-			"properties": {
-				"check_id": {
-					"items": {
-						"type": "string"
-					},
-					"title": "检查id",
-					"type": "array"
-				},
-				"mechanism_code": {
-					"title": "机构code",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"checkQueryBatchCheckResponse": {
-			"properties": {
-				"item": {
-					"items": {
-						"$ref": "#/definitions/checkCheckItem",
-						"type": "object"
-					},
-					"title": "检查",
 					"type": "array"
 				}
 			},
