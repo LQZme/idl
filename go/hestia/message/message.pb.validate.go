@@ -1194,6 +1194,8 @@ func (m *CancelMessage) validate(all bool) error {
 
 	// no validation rules for UpdateTime
 
+	// no validation rules for BusinessAction
+
 	if len(errors) > 0 {
 		return CancelMessageMultiError(errors)
 	}
@@ -1297,6 +1299,8 @@ func (m *IsCancelRequest) validate(all bool) error {
 	// no validation rules for UserId
 
 	// no validation rules for BusinessUuid
+
+	// no validation rules for BusinessAction
 
 	if len(errors) > 0 {
 		return IsCancelRequestMultiError(errors)
