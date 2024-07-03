@@ -377,6 +377,10 @@
         "is_end_consult": {
           "type": "boolean",
           "title": "是否结束问诊"
+        },
+        "prescription_no": {
+          "type": "string",
+          "title": "处方单号"
         }
       }
     },

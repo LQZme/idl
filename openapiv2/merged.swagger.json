@@ -30555,6 +30555,10 @@
 					"title": "处方医生",
 					"type": "string"
 				},
+				"prescription_no": {
+					"title": "处方单号",
+					"type": "string"
+				},
 				"prescription_state": {
 					"format": "int32",
 					"title": "处方状态",
