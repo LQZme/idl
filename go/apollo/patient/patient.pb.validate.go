@@ -951,6 +951,8 @@ func (m *VerifyPhoneBindingRequest) validate(all bool) error {
 
 	// no validation rules for Phone
 
+	// no validation rules for Id
+
 	if len(errors) > 0 {
 		return VerifyPhoneBindingRequestMultiError(errors)
 	}

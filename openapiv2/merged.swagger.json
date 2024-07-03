@@ -17837,6 +17837,14 @@
 						"name": "phone",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "主键id",
+						"format": "int64",
+						"in": "query",
+						"name": "id",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
