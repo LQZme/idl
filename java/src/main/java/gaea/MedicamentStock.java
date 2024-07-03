@@ -4937,6 +4937,26 @@ public final class MedicamentStock {
      * @return The availableQuantity.
      */
     int getAvailableQuantity();
+
+    /**
+     * <pre>
+     * 错误提示语
+     * </pre>
+     *
+     * <code>string errorMessage = 4;</code>
+     * @return The errorMessage.
+     */
+    java.lang.String getErrorMessage();
+    /**
+     * <pre>
+     * 错误提示语
+     * </pre>
+     *
+     * <code>string errorMessage = 4;</code>
+     * @return The bytes for errorMessage.
+     */
+    com.google.protobuf.ByteString
+        getErrorMessageBytes();
   }
   /**
    * Protobuf type {@code gaea.CheckStockItem}
@@ -4953,6 +4973,7 @@ public final class MedicamentStock {
     private CheckStockItem() {
       medicamentName_ = "";
       medicamentCode_ = "";
+      errorMessage_ = "";
     }
 
     @java.lang.Override
@@ -5084,6 +5105,53 @@ public final class MedicamentStock {
       return availableQuantity_;
     }
 
+    public static final int ERRORMESSAGE_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object errorMessage_ = "";
+    /**
+     * <pre>
+     * 错误提示语
+     * </pre>
+     *
+     * <code>string errorMessage = 4;</code>
+     * @return The errorMessage.
+     */
+    @java.lang.Override
+    public java.lang.String getErrorMessage() {
+      java.lang.Object ref = errorMessage_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        errorMessage_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 错误提示语
+     * </pre>
+     *
+     * <code>string errorMessage = 4;</code>
+     * @return The bytes for errorMessage.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getErrorMessageBytes() {
+      java.lang.Object ref = errorMessage_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        errorMessage_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -5107,6 +5175,9 @@ public final class MedicamentStock {
       if (availableQuantity_ != 0) {
         output.writeInt32(3, availableQuantity_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(errorMessage_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, errorMessage_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -5125,6 +5196,9 @@ public final class MedicamentStock {
       if (availableQuantity_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(3, availableQuantity_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(errorMessage_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, errorMessage_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -5147,6 +5221,8 @@ public final class MedicamentStock {
           .equals(other.getMedicamentCode())) return false;
       if (getAvailableQuantity()
           != other.getAvailableQuantity()) return false;
+      if (!getErrorMessage()
+          .equals(other.getErrorMessage())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -5164,6 +5240,8 @@ public final class MedicamentStock {
       hash = (53 * hash) + getMedicamentCode().hashCode();
       hash = (37 * hash) + AVAILABLEQUANTITY_FIELD_NUMBER;
       hash = (53 * hash) + getAvailableQuantity();
+      hash = (37 * hash) + ERRORMESSAGE_FIELD_NUMBER;
+      hash = (53 * hash) + getErrorMessage().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5298,6 +5376,7 @@ public final class MedicamentStock {
         medicamentName_ = "";
         medicamentCode_ = "";
         availableQuantity_ = 0;
+        errorMessage_ = "";
         return this;
       }
 
@@ -5339,6 +5418,9 @@ public final class MedicamentStock {
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.availableQuantity_ = availableQuantity_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.errorMessage_ = errorMessage_;
         }
       }
 
@@ -5399,6 +5481,11 @@ public final class MedicamentStock {
         if (other.getAvailableQuantity() != 0) {
           setAvailableQuantity(other.getAvailableQuantity());
         }
+        if (!other.getErrorMessage().isEmpty()) {
+          errorMessage_ = other.errorMessage_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -5440,6 +5527,11 @@ public final class MedicamentStock {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 24
+              case 34: {
+                errorMessage_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5681,6 +5773,98 @@ public final class MedicamentStock {
       public Builder clearAvailableQuantity() {
         bitField0_ = (bitField0_ & ~0x00000004);
         availableQuantity_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object errorMessage_ = "";
+      /**
+       * <pre>
+       * 错误提示语
+       * </pre>
+       *
+       * <code>string errorMessage = 4;</code>
+       * @return The errorMessage.
+       */
+      public java.lang.String getErrorMessage() {
+        java.lang.Object ref = errorMessage_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          errorMessage_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 错误提示语
+       * </pre>
+       *
+       * <code>string errorMessage = 4;</code>
+       * @return The bytes for errorMessage.
+       */
+      public com.google.protobuf.ByteString
+          getErrorMessageBytes() {
+        java.lang.Object ref = errorMessage_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          errorMessage_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 错误提示语
+       * </pre>
+       *
+       * <code>string errorMessage = 4;</code>
+       * @param value The errorMessage to set.
+       * @return This builder for chaining.
+       */
+      public Builder setErrorMessage(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        errorMessage_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 错误提示语
+       * </pre>
+       *
+       * <code>string errorMessage = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearErrorMessage() {
+        errorMessage_ = getDefaultInstance().getErrorMessage();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 错误提示语
+       * </pre>
+       *
+       * <code>string errorMessage = 4;</code>
+       * @param value The bytes for errorMessage to set.
+       * @return This builder for chaining.
+       */
+      public Builder setErrorMessageBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        errorMessage_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -28839,95 +29023,96 @@ public final class MedicamentStock {
       "\0132\024.gaea.MedicamentInfo\"@\n\016MedicamentInf" +
       "o\022\026\n\016medicamentCode\030\001 \001(\t\022\026\n\016occupyQuant" +
       "ity\030\002 \001(\005\"9\n\022CheckStockResponse\022#\n\005items" +
-      "\030\001 \003(\0132\024.gaea.CheckStockItem\"[\n\016CheckSto" +
+      "\030\001 \003(\0132\024.gaea.CheckStockItem\"q\n\016CheckSto" +
       "ckItem\022\026\n\016medicamentName\030\001 \001(\t\022\026\n\016medica" +
       "mentCode\030\002 \001(\t\022\031\n\021availableQuantity\030\003 \001(" +
-      "\005\"\212\001\n\022OccupyStockRequest\022\026\n\016departmentCo" +
+      "\005\022\024\n\014errorMessage\030\004 \001(\t\"\212\001\n\022OccupyStockR" +
+      "equest\022\026\n\016departmentCode\030\001 \001(\t\022\025\n\rmechan" +
+      "ismCode\030\002 \001(\t\022\026\n\016prescriptionNo\030\003 \001(\t\022-\n" +
+      "\017medicamentInfos\030\004 \003(\0132\024.gaea.Medicament" +
+      "Info\"#\n\023OccupyStockResponse\022\014\n\004flag\030\001 \001(" +
+      "\010\"\\\n\023ReleaseStockRequest\022\026\n\016departmentCo" +
       "de\030\001 \001(\t\022\025\n\rmechanismCode\030\002 \001(\t\022\026\n\016presc" +
-      "riptionNo\030\003 \001(\t\022-\n\017medicamentInfos\030\004 \003(\013" +
-      "2\024.gaea.MedicamentInfo\"#\n\023OccupyStockRes" +
-      "ponse\022\014\n\004flag\030\001 \001(\010\"\\\n\023ReleaseStockReque" +
-      "st\022\026\n\016departmentCode\030\001 \001(\t\022\025\n\rmechanismC" +
-      "ode\030\002 \001(\t\022\026\n\016prescriptionNo\030\003 \001(\t\"$\n\024Rel" +
-      "easeStockResponse\022\014\n\004flag\030\001 \001(\010\"v\n\rDetai" +
-      "lRequest\022\026\n\016medicamentCode\030\001 \001(\t\022\025\n\rmech" +
-      "anismCode\030\002 \001(\t\022\026\n\016departmentCode\030\003 \001(\t\022" +
-      "\014\n\004page\030\004 \001(\005\022\020\n\010pageSize\030\005 \001(\005\"\253\001\n\026Medi" +
-      "camentStockRequest\022\014\n\004page\030\001 \001(\005\022\020\n\010page" +
-      "Size\030\002 \001(\005\022\026\n\016departmentCode\030\003 \001(\t\022\022\n\ncu" +
-      "tOffDate\030\004 \001(\t\022\026\n\016medicamentName\030\005 \001(\t\022\026" +
-      "\n\016medicamentType\030\006 \001(\t\022\025\n\rmechanismCode\030" +
-      "\007 \001(\t\"\302\002\n\rInventoryItem\022\024\n\014storeBatchNo\030" +
-      "\001 \001(\t\022\017\n\007batchNo\030\002 \001(\t\022\020\n\010producer\030\003 \001(\t" +
-      "\022\023\n\013originPlace\030\004 \001(\t\022\025\n\rtotalQuantity\030\005" +
-      " \001(\005\022\026\n\016departmentName\030\006 \001(\t\022\027\n\017unitBuyi" +
-      "ngPrice\030\007 \001(\t\022\014\n\004unit\030\010 \001(\t\022\026\n\016expiratio" +
-      "nDate\030\t \001(\t\022\022\n\ncreateTime\030\n \001(\t\022\026\n\016medic" +
-      "amentName\030\013 \001(\t\022\026\n\016medicamentCode\030\014 \001(\t\022" +
-      "\031\n\021medicamentTypeStr\030\r \001(\t\022\026\n\016medicament" +
-      "Type\030\016 \001(\t\"H\n\023InboundListResponse\022\r\n\005tot" +
-      "al\030\001 \001(\005\022\"\n\005items\030\002 \003(\0132\023.gaea.Inventory" +
-      "Item\"\365\001\n\tSalesItem\022\025\n\rtotalQuantity\030\001 \001(" +
-      "\t\022\026\n\016departmentName\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t\022" +
-      "\022\n\ncreateTime\030\004 \001(\t\022\014\n\004type\030\005 \001(\t\022\017\n\007typ" +
-      "eStr\030\006 \001(\t\022\025\n\runitSalePrice\030\007 \001(\t\022\026\n\016med" +
-      "icamentCode\030\010 \001(\t\022\026\n\016medicamentName\030\t \001(" +
-      "\t\022\031\n\021medicamentTypeStr\030\n \001(\t\022\026\n\016medicame" +
-      "ntType\030\013 \001(\t\"E\n\024OutboundListResponse\022\r\n\005" +
-      "total\030\001 \001(\005\022\036\n\005items\030\002 \003(\0132\017.gaea.SalesI" +
-      "tem\"\203\002\n\013ExpiredItem\022\026\n\016departmentName\030\001 " +
-      "\001(\t\022\014\n\004unit\030\002 \001(\t\022\026\n\016expirationDate\030\003 \001(" +
-      "\t\022\017\n\007batchNo\030\004 \001(\t\022\033\n\023expireTotalQuantit" +
-      "y\030\005 \001(\005\022\020\n\010producer\030\006 \001(\t\022\023\n\013originPlace" +
-      "\030\007 \001(\t\022\026\n\016medicamentName\030\010 \001(\t\022\026\n\016medica" +
-      "mentCode\030\t \001(\t\022\031\n\021medicamentTypeStr\030\n \001(" +
-      "\t\022\026\n\016medicamentType\030\013 \001(\t\"F\n\023InvalidList" +
-      "Response\022\r\n\005total\030\001 \001(\005\022 \n\005items\030\002 \003(\0132\021" +
-      ".gaea.ExpiredItem\"\243\002\n\024InventorySummaryIt" +
-      "em\022\026\n\016departmentName\030\001 \001(\t\022\014\n\004unit\030\002 \001(\t" +
-      "\022\032\n\022inputTotalQuantity\030\003 \001(\005\022\033\n\023outPutTo" +
-      "talQuantity\030\004 \001(\005\022\033\n\023expireTotalQuantity" +
-      "\030\005 \001(\005\022\024\n\014residueStock\030\006 \001(\005\022\026\n\016medicame" +
-      "ntCode\030\007 \001(\t\022\026\n\016medicamentName\030\010 \001(\t\022\031\n\021" +
-      "medicamentTypeStr\030\t \001(\t\022\026\n\016medicamentTyp" +
-      "e\030\n \001(\t\022\026\n\016departmentCode\030\013 \001(\t\"R\n\026Stati" +
-      "sticsListResponse\022\r\n\005total\030\001 \001(\005\022)\n\005item" +
-      "s\030\002 \003(\0132\032.gaea.InventorySummaryItem\"`\n\016D" +
-      "etailResponse\022\024\n\014residueStock\030\001 \001(\t\022)\n\005i" +
-      "nfos\030\002 \003(\0132\032.gaea.MedicamentDetailInfo\022\r" +
-      "\n\005total\030\003 \001(\005\"\313\001\n\024MedicamentDetailInfo\022\025" +
-      "\n\rflowActionStr\030\001 \001(\t\022\020\n\010quantity\030\002 \001(\t\022" +
-      "\026\n\016departmentName\030\003 \001(\t\022\022\n\ncreateTime\030\004 " +
-      "\001(\t\022\017\n\007batchNo\030\005 \001(\t\022\022\n\nbusinessNo\030\006 \001(\t" +
-      "\022\022\n\nstorePrice\030\007 \001(\t\022\021\n\tsalePrice\030\010 \001(\t\022" +
-      "\022\n\nflowAction\030\t \001(\t2\363\007\n\026MedicamentStockS" +
-      "ervice\022l\n\016GetInboundList\022\034.gaea.Medicame" +
-      "ntStockRequest\032\031.gaea.InboundListRespons" +
-      "e\"!\202\323\344\223\002\033\"\026/medicamentStock/inPut:\001*\022o\n\017" +
-      "GetOutboundList\022\034.gaea.MedicamentStockRe" +
-      "quest\032\032.gaea.OutboundListResponse\"\"\202\323\344\223\002" +
-      "\034\"\027/medicamentStock/outPut:\001*\022m\n\016GetInva" +
-      "lidList\022\034.gaea.MedicamentStockRequest\032\031." +
-      "gaea.InvalidListResponse\"\"\202\323\344\223\002\034\"\027/medic" +
-      "amentStock/expire:\001*\022w\n\021GetStatisticsLis" +
-      "t\022\034.gaea.MedicamentStockRequest\032\034.gaea.S" +
-      "tatisticsListResponse\"&\202\323\344\223\002 \"\033/medicame" +
-      "ntStock/statistics:\001*\022U\n\tGetDetail\022\023.gae" +
-      "a.DetailRequest\032\024.gaea.DetailResponse\"\035\202" +
-      "\323\344\223\002\027\022\025/medicamentStock/info\022b\n\nCheckSto" +
-      "ck\022\027.gaea.CheckStockRequest\032\030.gaea.Check" +
-      "StockResponse\"!\202\323\344\223\002\033\"\026/medicamentStock/" +
-      "check:\001*\022f\n\013OccupyStock\022\030.gaea.OccupySto" +
-      "ckRequest\032\031.gaea.OccupyStockResponse\"\"\202\323" +
-      "\344\223\002\034\"\027/medicamentStock/occupy:\001*\022j\n\014Rele" +
-      "aseStock\022\031.gaea.ReleaseStockRequest\032\032.ga" +
-      "ea.ReleaseStockResponse\"#\202\323\344\223\002\035\"\030/medica" +
-      "mentStock/release:\001*\022\202\001\n\023CalculateTotalP" +
-      "rice\022 .gaea.CalculateTotalPriceRequest\032!" +
-      ".gaea.CalculateTotalPriceResponse\"&\202\323\344\223\002" +
-      " \"\033/medicamentStock/totalPrice:\001*B?\n\004gae" +
-      "aB\017MedicamentStockZ&gitlab.yzygs.com/phy" +
-      "sician/idl/go/gaeab\006proto3"
+      "riptionNo\030\003 \001(\t\"$\n\024ReleaseStockResponse\022" +
+      "\014\n\004flag\030\001 \001(\010\"v\n\rDetailRequest\022\026\n\016medica" +
+      "mentCode\030\001 \001(\t\022\025\n\rmechanismCode\030\002 \001(\t\022\026\n" +
+      "\016departmentCode\030\003 \001(\t\022\014\n\004page\030\004 \001(\005\022\020\n\010p" +
+      "ageSize\030\005 \001(\005\"\253\001\n\026MedicamentStockRequest" +
+      "\022\014\n\004page\030\001 \001(\005\022\020\n\010pageSize\030\002 \001(\005\022\026\n\016depa" +
+      "rtmentCode\030\003 \001(\t\022\022\n\ncutOffDate\030\004 \001(\t\022\026\n\016" +
+      "medicamentName\030\005 \001(\t\022\026\n\016medicamentType\030\006" +
+      " \001(\t\022\025\n\rmechanismCode\030\007 \001(\t\"\302\002\n\rInventor" +
+      "yItem\022\024\n\014storeBatchNo\030\001 \001(\t\022\017\n\007batchNo\030\002" +
+      " \001(\t\022\020\n\010producer\030\003 \001(\t\022\023\n\013originPlace\030\004 " +
+      "\001(\t\022\025\n\rtotalQuantity\030\005 \001(\005\022\026\n\016department" +
+      "Name\030\006 \001(\t\022\027\n\017unitBuyingPrice\030\007 \001(\t\022\014\n\004u" +
+      "nit\030\010 \001(\t\022\026\n\016expirationDate\030\t \001(\t\022\022\n\ncre" +
+      "ateTime\030\n \001(\t\022\026\n\016medicamentName\030\013 \001(\t\022\026\n" +
+      "\016medicamentCode\030\014 \001(\t\022\031\n\021medicamentTypeS" +
+      "tr\030\r \001(\t\022\026\n\016medicamentType\030\016 \001(\t\"H\n\023Inbo" +
+      "undListResponse\022\r\n\005total\030\001 \001(\005\022\"\n\005items\030" +
+      "\002 \003(\0132\023.gaea.InventoryItem\"\365\001\n\tSalesItem" +
+      "\022\025\n\rtotalQuantity\030\001 \001(\t\022\026\n\016departmentNam" +
+      "e\030\002 \001(\t\022\014\n\004unit\030\003 \001(\t\022\022\n\ncreateTime\030\004 \001(" +
+      "\t\022\014\n\004type\030\005 \001(\t\022\017\n\007typeStr\030\006 \001(\t\022\025\n\runit" +
+      "SalePrice\030\007 \001(\t\022\026\n\016medicamentCode\030\010 \001(\t\022" +
+      "\026\n\016medicamentName\030\t \001(\t\022\031\n\021medicamentTyp" +
+      "eStr\030\n \001(\t\022\026\n\016medicamentType\030\013 \001(\t\"E\n\024Ou" +
+      "tboundListResponse\022\r\n\005total\030\001 \001(\005\022\036\n\005ite" +
+      "ms\030\002 \003(\0132\017.gaea.SalesItem\"\203\002\n\013ExpiredIte" +
+      "m\022\026\n\016departmentName\030\001 \001(\t\022\014\n\004unit\030\002 \001(\t\022" +
+      "\026\n\016expirationDate\030\003 \001(\t\022\017\n\007batchNo\030\004 \001(\t" +
+      "\022\033\n\023expireTotalQuantity\030\005 \001(\005\022\020\n\010produce" +
+      "r\030\006 \001(\t\022\023\n\013originPlace\030\007 \001(\t\022\026\n\016medicame" +
+      "ntName\030\010 \001(\t\022\026\n\016medicamentCode\030\t \001(\t\022\031\n\021" +
+      "medicamentTypeStr\030\n \001(\t\022\026\n\016medicamentTyp" +
+      "e\030\013 \001(\t\"F\n\023InvalidListResponse\022\r\n\005total\030" +
+      "\001 \001(\005\022 \n\005items\030\002 \003(\0132\021.gaea.ExpiredItem\"" +
+      "\243\002\n\024InventorySummaryItem\022\026\n\016departmentNa" +
+      "me\030\001 \001(\t\022\014\n\004unit\030\002 \001(\t\022\032\n\022inputTotalQuan" +
+      "tity\030\003 \001(\005\022\033\n\023outPutTotalQuantity\030\004 \001(\005\022" +
+      "\033\n\023expireTotalQuantity\030\005 \001(\005\022\024\n\014residueS" +
+      "tock\030\006 \001(\005\022\026\n\016medicamentCode\030\007 \001(\t\022\026\n\016me" +
+      "dicamentName\030\010 \001(\t\022\031\n\021medicamentTypeStr\030" +
+      "\t \001(\t\022\026\n\016medicamentType\030\n \001(\t\022\026\n\016departm" +
+      "entCode\030\013 \001(\t\"R\n\026StatisticsListResponse\022" +
+      "\r\n\005total\030\001 \001(\005\022)\n\005items\030\002 \003(\0132\032.gaea.Inv" +
+      "entorySummaryItem\"`\n\016DetailResponse\022\024\n\014r" +
+      "esidueStock\030\001 \001(\t\022)\n\005infos\030\002 \003(\0132\032.gaea." +
+      "MedicamentDetailInfo\022\r\n\005total\030\003 \001(\005\"\313\001\n\024" +
+      "MedicamentDetailInfo\022\025\n\rflowActionStr\030\001 " +
+      "\001(\t\022\020\n\010quantity\030\002 \001(\t\022\026\n\016departmentName\030" +
+      "\003 \001(\t\022\022\n\ncreateTime\030\004 \001(\t\022\017\n\007batchNo\030\005 \001" +
+      "(\t\022\022\n\nbusinessNo\030\006 \001(\t\022\022\n\nstorePrice\030\007 \001" +
+      "(\t\022\021\n\tsalePrice\030\010 \001(\t\022\022\n\nflowAction\030\t \001(" +
+      "\t2\363\007\n\026MedicamentStockService\022l\n\016GetInbou" +
+      "ndList\022\034.gaea.MedicamentStockRequest\032\031.g" +
+      "aea.InboundListResponse\"!\202\323\344\223\002\033\"\026/medica" +
+      "mentStock/inPut:\001*\022o\n\017GetOutboundList\022\034." +
+      "gaea.MedicamentStockRequest\032\032.gaea.Outbo" +
+      "undListResponse\"\"\202\323\344\223\002\034\"\027/medicamentStoc" +
+      "k/outPut:\001*\022m\n\016GetInvalidList\022\034.gaea.Med" +
+      "icamentStockRequest\032\031.gaea.InvalidListRe" +
+      "sponse\"\"\202\323\344\223\002\034\"\027/medicamentStock/expire:" +
+      "\001*\022w\n\021GetStatisticsList\022\034.gaea.Medicamen" +
+      "tStockRequest\032\034.gaea.StatisticsListRespo" +
+      "nse\"&\202\323\344\223\002 \"\033/medicamentStock/statistics" +
+      ":\001*\022U\n\tGetDetail\022\023.gaea.DetailRequest\032\024." +
+      "gaea.DetailResponse\"\035\202\323\344\223\002\027\022\025/medicament" +
+      "Stock/info\022b\n\nCheckStock\022\027.gaea.CheckSto" +
+      "ckRequest\032\030.gaea.CheckStockResponse\"!\202\323\344" +
+      "\223\002\033\"\026/medicamentStock/check:\001*\022f\n\013Occupy" +
+      "Stock\022\030.gaea.OccupyStockRequest\032\031.gaea.O" +
+      "ccupyStockResponse\"\"\202\323\344\223\002\034\"\027/medicamentS" +
+      "tock/occupy:\001*\022j\n\014ReleaseStock\022\031.gaea.Re" +
+      "leaseStockRequest\032\032.gaea.ReleaseStockRes" +
+      "ponse\"#\202\323\344\223\002\035\"\030/medicamentStock/release:" +
+      "\001*\022\202\001\n\023CalculateTotalPrice\022 .gaea.Calcul" +
+      "ateTotalPriceRequest\032!.gaea.CalculateTot" +
+      "alPriceResponse\"&\202\323\344\223\002 \"\033/medicamentStoc" +
+      "k/totalPrice:\001*B?\n\004gaeaB\017MedicamentStock" +
+      "Z&gitlab.yzygs.com/physician/idl/go/gaea" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -28970,7 +29155,7 @@ public final class MedicamentStock {
     internal_static_gaea_CheckStockItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_CheckStockItem_descriptor,
-        new java.lang.String[] { "MedicamentName", "MedicamentCode", "AvailableQuantity", });
+        new java.lang.String[] { "MedicamentName", "MedicamentCode", "AvailableQuantity", "ErrorMessage", });
     internal_static_gaea_OccupyStockRequest_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_gaea_OccupyStockRequest_fieldAccessorTable = new

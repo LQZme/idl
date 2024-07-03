@@ -692,6 +692,8 @@ func (m *CheckStockItem) validate(all bool) error {
 
 	// no validation rules for AvailableQuantity
 
+	// no validation rules for ErrorMessage
+
 	if len(errors) > 0 {
 		return CheckStockItemMultiError(errors)
 	}

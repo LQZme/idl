@@ -29360,6 +29360,10 @@
 					"title": "可用数量",
 					"type": "integer"
 				},
+				"errorMessage": {
+					"title": "错误提示语",
+					"type": "string"
+				},
 				"medicamentCode": {
 					"title": "药品编码",
 					"type": "string"
