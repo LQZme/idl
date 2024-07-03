@@ -166,6 +166,7 @@ message ListPatientRelationshipResponse{
 message VerifyPhoneBindingRequest{
   // @gotags: binding:"required"
   string phone = 1; //手机号
+  int64 id = 2; //主键id
 }
 
 message VerifyPhoneBindingResponse{
