@@ -207,6 +207,38 @@
         ]
       }
     },
+    "/v1/prescription/info/{medical_record_id}": {
+      "get": {
+        "summary": "根据医嘱id获取处方详情",
+        "operationId": "PrescriptionService_GetPrescription",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaPrescriptionGetResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "medical_record_id",
+            "in": "path",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "PrescriptionService"
+        ]
+      }
+    },
     "/v1/prescription/operation/{id}": {
       "get": {
         "summary": "获取处方单操作记录",
@@ -297,38 +329,6 @@
             "schema": {
               "$ref": "#/definitions/gaeaPrescriptionUpdateStateRequest"
             }
-          }
-        ],
-        "tags": [
-          "PrescriptionService"
-        ]
-      }
-    },
-    "/v1/prescription/{medical_record_id}": {
-      "get": {
-        "summary": "根据医嘱id获取处方详情",
-        "operationId": "PrescriptionService_GetPrescription",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/gaeaPrescriptionGetResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "medical_record_id",
-            "in": "path",
-            "required": true,
-            "type": "integer",
-            "format": "int32"
           }
         ],
         "tags": [

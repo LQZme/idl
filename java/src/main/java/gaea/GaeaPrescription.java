@@ -37538,38 +37538,38 @@ public final class GaeaPrescription {
       "\025\n\rdispense_user\030\020 \001(\t\022\031\n\021western_diagno" +
       "sis\030\021 \001(\t\022\024\n\014deliver_user\030\022 \001(\t\022\026\n\016machi" +
       "ning_type\030\023 \001(\t\022*\n\005drugs\030\024 \003(\0132\033.gaea.Pr" +
-      "escriptionPrintDrug2\215\t\n\023PrescriptionServ" +
+      "escriptionPrintDrug2\223\t\n\023PrescriptionServ" +
       "ice\022z\n\014CreateUpdate\022%.gaea.PrescriptionC" +
       "reateUpdateRequest\032&.gaea.PrescriptionCr" +
       "eateUpdateResponse\"\033\202\323\344\223\002\025\"\020/v1/prescrip" +
-      "tion:\001*\022|\n\017GetPrescription\022\034.gaea.Prescr" +
-      "iptionGetRequest\032\035.gaea.PrescriptionGetR" +
-      "esponse\",\202\323\344\223\002&\022$/v1/prescription/{medic" +
-      "al_record_id}\022n\n\023GetPrescriptionList\022\035.g" +
-      "aea.PrescriptionListRequest\032\036.gaea.Presc" +
-      "riptionListResponse\"\030\202\323\344\223\002\022\022\020/v1/prescri" +
-      "ption\022x\n\013GetDrugList\022!.gaea.Prescription" +
-      "DrugListRequest\032\".gaea.PrescriptionDrugL" +
-      "istResponse\"\"\202\323\344\223\002\034\022\032/v1/prescription/dr" +
-      "ug/{id}\022}\n\013UpdateState\022$.gaea.Prescripti" +
-      "onUpdateStateRequest\032%.gaea.Prescription" +
-      "UpdateStateResponse\"!\202\323\344\223\002\033\032\026/v1/prescri" +
-      "ption/state:\001*\022\230\001\n\022GetOperationRecord\022+." +
-      "gaea.PrescriptionGetOperationRecordReque" +
-      "st\032,.gaea.PrescriptionGetOperationRecord" +
-      "Response\"\'\202\323\344\223\002!\022\037/v1/prescription/opera" +
-      "tion/{id}\022\202\001\n\014GetPrintData\022%.gaea.Prescr" +
-      "iptionGetPrintDataRequest\032&.gaea.Prescri" +
-      "ptionGetPrintDataResponse\"#\202\323\344\223\002\035\022\033/v1/p" +
-      "rescription/print/{id}\022\235\001\n\030GetPaymentOrd" +
-      "erPrintData\022\".gaea.PaymentOrderPrintData" +
-      "Request\032#.gaea.PaymentOrderPrintDataResp" +
-      "onse\"8\202\323\344\223\0022\0220/v1/payment/prescription/p" +
-      "rint/{prescription_no}\022S\n\021PrescriptionCh" +
-      "eck\022\033.gaea.PrescriptionNoRequest\032\037.gaea." +
-      "PrescriptionCheckResponse\"\000B@\n\004gaeaB\020Gae" +
-      "aPrescriptionZ&gitlab.yzygs.com/physicia" +
-      "n/idl/go/gaeab\006proto3"
+      "tion:\001*\022\201\001\n\017GetPrescription\022\034.gaea.Presc" +
+      "riptionGetRequest\032\035.gaea.PrescriptionGet" +
+      "Response\"1\202\323\344\223\002+\022)/v1/prescription/info/" +
+      "{medical_record_id}\022n\n\023GetPrescriptionLi" +
+      "st\022\035.gaea.PrescriptionListRequest\032\036.gaea" +
+      ".PrescriptionListResponse\"\030\202\323\344\223\002\022\022\020/v1/p" +
+      "rescription\022x\n\013GetDrugList\022!.gaea.Prescr" +
+      "iptionDrugListRequest\032\".gaea.Prescriptio" +
+      "nDrugListResponse\"\"\202\323\344\223\002\034\022\032/v1/prescript" +
+      "ion/drug/{id}\022}\n\013UpdateState\022$.gaea.Pres" +
+      "criptionUpdateStateRequest\032%.gaea.Prescr" +
+      "iptionUpdateStateResponse\"!\202\323\344\223\002\033\032\026/v1/p" +
+      "rescription/state:\001*\022\230\001\n\022GetOperationRec" +
+      "ord\022+.gaea.PrescriptionGetOperationRecor" +
+      "dRequest\032,.gaea.PrescriptionGetOperation" +
+      "RecordResponse\"\'\202\323\344\223\002!\022\037/v1/prescription" +
+      "/operation/{id}\022\202\001\n\014GetPrintData\022%.gaea." +
+      "PrescriptionGetPrintDataRequest\032&.gaea.P" +
+      "rescriptionGetPrintDataResponse\"#\202\323\344\223\002\035\022" +
+      "\033/v1/prescription/print/{id}\022\235\001\n\030GetPaym" +
+      "entOrderPrintData\022\".gaea.PaymentOrderPri" +
+      "ntDataRequest\032#.gaea.PaymentOrderPrintDa" +
+      "taResponse\"8\202\323\344\223\0022\0220/v1/payment/prescrip" +
+      "tion/print/{prescription_no}\022S\n\021Prescrip" +
+      "tionCheck\022\033.gaea.PrescriptionNoRequest\032\037" +
+      ".gaea.PrescriptionCheckResponse\"\000B@\n\004gae" +
+      "aB\020GaeaPrescriptionZ&gitlab.yzygs.com/ph" +
+      "ysician/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

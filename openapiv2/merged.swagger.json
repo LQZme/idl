@@ -18114,6 +18114,38 @@
 				]
 			}
 		},
+		"/v1/prescription/info/{medical_record_id}": {
+			"get": {
+				"operationId": "PrescriptionService_GetPrescription",
+				"parameters": [
+					{
+						"format": "int32",
+						"in": "path",
+						"name": "medical_record_id",
+						"required": true,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaPrescriptionGetResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据医嘱id获取处方详情",
+				"tags": [
+					"PrescriptionService"
+				]
+			}
+		},
 		"/v1/prescription/operation/{id}": {
 			"get": {
 				"operationId": "PrescriptionService_GetOperationRecord",
@@ -18240,38 +18272,6 @@
 					}
 				},
 				"summary": "删除处方",
-				"tags": [
-					"PrescriptionService"
-				]
-			}
-		},
-		"/v1/prescription/{medical_record_id}": {
-			"get": {
-				"operationId": "PrescriptionService_GetPrescription",
-				"parameters": [
-					{
-						"format": "int32",
-						"in": "path",
-						"name": "medical_record_id",
-						"required": true,
-						"type": "integer"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/gaeaPrescriptionGetResponse"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "根据医嘱id获取处方详情",
 				"tags": [
 					"PrescriptionService"
 				]
