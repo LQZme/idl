@@ -156,11 +156,13 @@ message CancelMessage {
   string business_uuid = 3;
   string create_time = 4;
   string update_time = 5;
+  string business_action = 6;
 }
 
 message IsCancelRequest {
   string user_id = 1;
   string business_uuid = 2;
+  string business_action = 3;
 }
 
 message IsCancelResponse {
