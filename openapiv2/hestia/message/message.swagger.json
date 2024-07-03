@@ -292,6 +292,10 @@
                   "type": "string",
                   "title": "业务方id"
                 },
+                "business_action": {
+                  "type": "string",
+                  "title": "业务方action"
+                },
                 "create_time": {
                   "type": "string"
                 },
@@ -383,6 +387,10 @@
         "business_uuid": {
           "type": "string",
           "title": "业务方id"
+        },
+        "business_action": {
+          "type": "string",
+          "title": "业务方action"
         },
         "create_time": {
           "type": "string"

@@ -427,24 +427,44 @@ public final class MessageOuterClass {
         getBusinessUuidBytes();
 
     /**
-     * <code>string create_time = 8;</code>
+     * <pre>
+     * 业务方action
+     * </pre>
+     *
+     * <code>string business_action = 8;</code>
+     * @return The businessAction.
+     */
+    java.lang.String getBusinessAction();
+    /**
+     * <pre>
+     * 业务方action
+     * </pre>
+     *
+     * <code>string business_action = 8;</code>
+     * @return The bytes for businessAction.
+     */
+    com.google.protobuf.ByteString
+        getBusinessActionBytes();
+
+    /**
+     * <code>string create_time = 9;</code>
      * @return The createTime.
      */
     java.lang.String getCreateTime();
     /**
-     * <code>string create_time = 8;</code>
+     * <code>string create_time = 9;</code>
      * @return The bytes for createTime.
      */
     com.google.protobuf.ByteString
         getCreateTimeBytes();
 
     /**
-     * <code>string update_time = 9;</code>
+     * <code>string update_time = 10;</code>
      * @return The updateTime.
      */
     java.lang.String getUpdateTime();
     /**
-     * <code>string update_time = 9;</code>
+     * <code>string update_time = 10;</code>
      * @return The bytes for updateTime.
      */
     com.google.protobuf.ByteString
@@ -469,6 +489,7 @@ public final class MessageOuterClass {
       noticeTime_ = "";
       viewedTime_ = "";
       businessUuid_ = "";
+      businessAction_ = "";
       createTime_ = "";
       updateTime_ = "";
     }
@@ -786,11 +807,58 @@ public final class MessageOuterClass {
       }
     }
 
-    public static final int CREATE_TIME_FIELD_NUMBER = 8;
+    public static final int BUSINESS_ACTION_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object businessAction_ = "";
+    /**
+     * <pre>
+     * 业务方action
+     * </pre>
+     *
+     * <code>string business_action = 8;</code>
+     * @return The businessAction.
+     */
+    @java.lang.Override
+    public java.lang.String getBusinessAction() {
+      java.lang.Object ref = businessAction_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        businessAction_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 业务方action
+     * </pre>
+     *
+     * <code>string business_action = 8;</code>
+     * @return The bytes for businessAction.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBusinessActionBytes() {
+      java.lang.Object ref = businessAction_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        businessAction_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CREATE_TIME_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private volatile java.lang.Object createTime_ = "";
     /**
-     * <code>string create_time = 8;</code>
+     * <code>string create_time = 9;</code>
      * @return The createTime.
      */
     @java.lang.Override
@@ -807,7 +875,7 @@ public final class MessageOuterClass {
       }
     }
     /**
-     * <code>string create_time = 8;</code>
+     * <code>string create_time = 9;</code>
      * @return The bytes for createTime.
      */
     @java.lang.Override
@@ -825,11 +893,11 @@ public final class MessageOuterClass {
       }
     }
 
-    public static final int UPDATE_TIME_FIELD_NUMBER = 9;
+    public static final int UPDATE_TIME_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private volatile java.lang.Object updateTime_ = "";
     /**
-     * <code>string update_time = 9;</code>
+     * <code>string update_time = 10;</code>
      * @return The updateTime.
      */
     @java.lang.Override
@@ -846,7 +914,7 @@ public final class MessageOuterClass {
       }
     }
     /**
-     * <code>string update_time = 9;</code>
+     * <code>string update_time = 10;</code>
      * @return The bytes for updateTime.
      */
     @java.lang.Override
@@ -899,11 +967,14 @@ public final class MessageOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(businessUuid_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, businessUuid_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(businessAction_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, businessAction_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, createTime_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, createTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, updateTime_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, updateTime_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -936,11 +1007,14 @@ public final class MessageOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(businessUuid_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, businessUuid_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(businessAction_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, businessAction_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, createTime_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, createTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, updateTime_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, updateTime_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -971,6 +1045,8 @@ public final class MessageOuterClass {
           .equals(other.getViewedTime())) return false;
       if (!getBusinessUuid()
           .equals(other.getBusinessUuid())) return false;
+      if (!getBusinessAction()
+          .equals(other.getBusinessAction())) return false;
       if (!getCreateTime()
           .equals(other.getCreateTime())) return false;
       if (!getUpdateTime()
@@ -1001,6 +1077,8 @@ public final class MessageOuterClass {
       hash = (53 * hash) + getViewedTime().hashCode();
       hash = (37 * hash) + BUSINESS_UUID_FIELD_NUMBER;
       hash = (53 * hash) + getBusinessUuid().hashCode();
+      hash = (37 * hash) + BUSINESS_ACTION_FIELD_NUMBER;
+      hash = (53 * hash) + getBusinessAction().hashCode();
       hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getCreateTime().hashCode();
       hash = (37 * hash) + UPDATE_TIME_FIELD_NUMBER;
@@ -1143,6 +1221,7 @@ public final class MessageOuterClass {
         noticeTime_ = "";
         viewedTime_ = "";
         businessUuid_ = "";
+        businessAction_ = "";
         createTime_ = "";
         updateTime_ = "";
         return this;
@@ -1200,9 +1279,12 @@ public final class MessageOuterClass {
           result.businessUuid_ = businessUuid_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.createTime_ = createTime_;
+          result.businessAction_ = businessAction_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.createTime_ = createTime_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
           result.updateTime_ = updateTime_;
         }
       }
@@ -1284,14 +1366,19 @@ public final class MessageOuterClass {
           bitField0_ |= 0x00000040;
           onChanged();
         }
+        if (!other.getBusinessAction().isEmpty()) {
+          businessAction_ = other.businessAction_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
         if (!other.getCreateTime().isEmpty()) {
           createTime_ = other.createTime_;
-          bitField0_ |= 0x00000080;
+          bitField0_ |= 0x00000100;
           onChanged();
         }
         if (!other.getUpdateTime().isEmpty()) {
           updateTime_ = other.updateTime_;
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00000200;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -1356,15 +1443,20 @@ public final class MessageOuterClass {
                 break;
               } // case 58
               case 66: {
-                createTime_ = input.readStringRequireUtf8();
+                businessAction_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000080;
                 break;
               } // case 66
               case 74: {
-                updateTime_ = input.readStringRequireUtf8();
+                createTime_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000100;
                 break;
               } // case 74
+              case 82: {
+                updateTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1966,9 +2058,101 @@ public final class MessageOuterClass {
         return this;
       }
 
+      private java.lang.Object businessAction_ = "";
+      /**
+       * <pre>
+       * 业务方action
+       * </pre>
+       *
+       * <code>string business_action = 8;</code>
+       * @return The businessAction.
+       */
+      public java.lang.String getBusinessAction() {
+        java.lang.Object ref = businessAction_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          businessAction_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 业务方action
+       * </pre>
+       *
+       * <code>string business_action = 8;</code>
+       * @return The bytes for businessAction.
+       */
+      public com.google.protobuf.ByteString
+          getBusinessActionBytes() {
+        java.lang.Object ref = businessAction_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          businessAction_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 业务方action
+       * </pre>
+       *
+       * <code>string business_action = 8;</code>
+       * @param value The businessAction to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBusinessAction(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        businessAction_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 业务方action
+       * </pre>
+       *
+       * <code>string business_action = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBusinessAction() {
+        businessAction_ = getDefaultInstance().getBusinessAction();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 业务方action
+       * </pre>
+       *
+       * <code>string business_action = 8;</code>
+       * @param value The bytes for businessAction to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBusinessActionBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        businessAction_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object createTime_ = "";
       /**
-       * <code>string create_time = 8;</code>
+       * <code>string create_time = 9;</code>
        * @return The createTime.
        */
       public java.lang.String getCreateTime() {
@@ -1984,7 +2168,7 @@ public final class MessageOuterClass {
         }
       }
       /**
-       * <code>string create_time = 8;</code>
+       * <code>string create_time = 9;</code>
        * @return The bytes for createTime.
        */
       public com.google.protobuf.ByteString
@@ -2001,7 +2185,7 @@ public final class MessageOuterClass {
         }
       }
       /**
-       * <code>string create_time = 8;</code>
+       * <code>string create_time = 9;</code>
        * @param value The createTime to set.
        * @return This builder for chaining.
        */
@@ -2009,22 +2193,22 @@ public final class MessageOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         createTime_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>string create_time = 8;</code>
+       * <code>string create_time = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearCreateTime() {
         createTime_ = getDefaultInstance().getCreateTime();
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
       /**
-       * <code>string create_time = 8;</code>
+       * <code>string create_time = 9;</code>
        * @param value The bytes for createTime to set.
        * @return This builder for chaining.
        */
@@ -2033,14 +2217,14 @@ public final class MessageOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         createTime_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
 
       private java.lang.Object updateTime_ = "";
       /**
-       * <code>string update_time = 9;</code>
+       * <code>string update_time = 10;</code>
        * @return The updateTime.
        */
       public java.lang.String getUpdateTime() {
@@ -2056,7 +2240,7 @@ public final class MessageOuterClass {
         }
       }
       /**
-       * <code>string update_time = 9;</code>
+       * <code>string update_time = 10;</code>
        * @return The bytes for updateTime.
        */
       public com.google.protobuf.ByteString
@@ -2073,7 +2257,7 @@ public final class MessageOuterClass {
         }
       }
       /**
-       * <code>string update_time = 9;</code>
+       * <code>string update_time = 10;</code>
        * @param value The updateTime to set.
        * @return This builder for chaining.
        */
@@ -2081,22 +2265,22 @@ public final class MessageOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         updateTime_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
       /**
-       * <code>string update_time = 9;</code>
+       * <code>string update_time = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearUpdateTime() {
         updateTime_ = getDefaultInstance().getUpdateTime();
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
       /**
-       * <code>string update_time = 9;</code>
+       * <code>string update_time = 10;</code>
        * @param value The bytes for updateTime to set.
        * @return This builder for chaining.
        */
@@ -2105,7 +2289,7 @@ public final class MessageOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         updateTime_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -2324,24 +2508,44 @@ public final class MessageOuterClass {
         getBusinessUuidBytes();
 
     /**
-     * <code>string create_time = 9;</code>
+     * <pre>
+     * 业务方action
+     * </pre>
+     *
+     * <code>string business_action = 9;</code>
+     * @return The businessAction.
+     */
+    java.lang.String getBusinessAction();
+    /**
+     * <pre>
+     * 业务方action
+     * </pre>
+     *
+     * <code>string business_action = 9;</code>
+     * @return The bytes for businessAction.
+     */
+    com.google.protobuf.ByteString
+        getBusinessActionBytes();
+
+    /**
+     * <code>string create_time = 10;</code>
      * @return The createTime.
      */
     java.lang.String getCreateTime();
     /**
-     * <code>string create_time = 9;</code>
+     * <code>string create_time = 10;</code>
      * @return The bytes for createTime.
      */
     com.google.protobuf.ByteString
         getCreateTimeBytes();
 
     /**
-     * <code>string update_time = 10;</code>
+     * <code>string update_time = 11;</code>
      * @return The updateTime.
      */
     java.lang.String getUpdateTime();
     /**
-     * <code>string update_time = 10;</code>
+     * <code>string update_time = 11;</code>
      * @return The bytes for updateTime.
      */
     com.google.protobuf.ByteString
@@ -2367,6 +2571,7 @@ public final class MessageOuterClass {
       templateCode_ = "";
       templateParams_ = "";
       businessUuid_ = "";
+      businessAction_ = "";
       createTime_ = "";
       updateTime_ = "";
     }
@@ -2731,11 +2936,58 @@ public final class MessageOuterClass {
       }
     }
 
-    public static final int CREATE_TIME_FIELD_NUMBER = 9;
+    public static final int BUSINESS_ACTION_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object businessAction_ = "";
+    /**
+     * <pre>
+     * 业务方action
+     * </pre>
+     *
+     * <code>string business_action = 9;</code>
+     * @return The businessAction.
+     */
+    @java.lang.Override
+    public java.lang.String getBusinessAction() {
+      java.lang.Object ref = businessAction_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        businessAction_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 业务方action
+     * </pre>
+     *
+     * <code>string business_action = 9;</code>
+     * @return The bytes for businessAction.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBusinessActionBytes() {
+      java.lang.Object ref = businessAction_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        businessAction_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CREATE_TIME_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private volatile java.lang.Object createTime_ = "";
     /**
-     * <code>string create_time = 9;</code>
+     * <code>string create_time = 10;</code>
      * @return The createTime.
      */
     @java.lang.Override
@@ -2752,7 +3004,7 @@ public final class MessageOuterClass {
       }
     }
     /**
-     * <code>string create_time = 9;</code>
+     * <code>string create_time = 10;</code>
      * @return The bytes for createTime.
      */
     @java.lang.Override
@@ -2770,11 +3022,11 @@ public final class MessageOuterClass {
       }
     }
 
-    public static final int UPDATE_TIME_FIELD_NUMBER = 10;
+    public static final int UPDATE_TIME_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private volatile java.lang.Object updateTime_ = "";
     /**
-     * <code>string update_time = 10;</code>
+     * <code>string update_time = 11;</code>
      * @return The updateTime.
      */
     @java.lang.Override
@@ -2791,7 +3043,7 @@ public final class MessageOuterClass {
       }
     }
     /**
-     * <code>string update_time = 10;</code>
+     * <code>string update_time = 11;</code>
      * @return The bytes for updateTime.
      */
     @java.lang.Override
@@ -2847,11 +3099,14 @@ public final class MessageOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(businessUuid_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, businessUuid_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(businessAction_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, businessAction_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, createTime_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, createTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, updateTime_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, updateTime_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -2887,11 +3142,14 @@ public final class MessageOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(businessUuid_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, businessUuid_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(businessAction_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, businessAction_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, createTime_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, createTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, updateTime_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, updateTime_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -2924,6 +3182,8 @@ public final class MessageOuterClass {
           .equals(other.getTemplateParams())) return false;
       if (!getBusinessUuid()
           .equals(other.getBusinessUuid())) return false;
+      if (!getBusinessAction()
+          .equals(other.getBusinessAction())) return false;
       if (!getCreateTime()
           .equals(other.getCreateTime())) return false;
       if (!getUpdateTime()
@@ -2956,6 +3216,8 @@ public final class MessageOuterClass {
       hash = (53 * hash) + getTemplateParams().hashCode();
       hash = (37 * hash) + BUSINESS_UUID_FIELD_NUMBER;
       hash = (53 * hash) + getBusinessUuid().hashCode();
+      hash = (37 * hash) + BUSINESS_ACTION_FIELD_NUMBER;
+      hash = (53 * hash) + getBusinessAction().hashCode();
       hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getCreateTime().hashCode();
       hash = (37 * hash) + UPDATE_TIME_FIELD_NUMBER;
@@ -3099,6 +3361,7 @@ public final class MessageOuterClass {
         templateCode_ = "";
         templateParams_ = "";
         businessUuid_ = "";
+        businessAction_ = "";
         createTime_ = "";
         updateTime_ = "";
         return this;
@@ -3159,9 +3422,12 @@ public final class MessageOuterClass {
           result.businessUuid_ = businessUuid_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.createTime_ = createTime_;
+          result.businessAction_ = businessAction_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.createTime_ = createTime_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
           result.updateTime_ = updateTime_;
         }
       }
@@ -3248,14 +3514,19 @@ public final class MessageOuterClass {
           bitField0_ |= 0x00000080;
           onChanged();
         }
+        if (!other.getBusinessAction().isEmpty()) {
+          businessAction_ = other.businessAction_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
         if (!other.getCreateTime().isEmpty()) {
           createTime_ = other.createTime_;
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00000200;
           onChanged();
         }
         if (!other.getUpdateTime().isEmpty()) {
           updateTime_ = other.updateTime_;
-          bitField0_ |= 0x00000200;
+          bitField0_ |= 0x00000400;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -3325,15 +3596,20 @@ public final class MessageOuterClass {
                 break;
               } // case 66
               case 74: {
-                createTime_ = input.readStringRequireUtf8();
+                businessAction_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000100;
                 break;
               } // case 74
               case 82: {
-                updateTime_ = input.readStringRequireUtf8();
+                createTime_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000200;
                 break;
               } // case 82
+              case 90: {
+                updateTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4027,9 +4303,101 @@ public final class MessageOuterClass {
         return this;
       }
 
+      private java.lang.Object businessAction_ = "";
+      /**
+       * <pre>
+       * 业务方action
+       * </pre>
+       *
+       * <code>string business_action = 9;</code>
+       * @return The businessAction.
+       */
+      public java.lang.String getBusinessAction() {
+        java.lang.Object ref = businessAction_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          businessAction_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 业务方action
+       * </pre>
+       *
+       * <code>string business_action = 9;</code>
+       * @return The bytes for businessAction.
+       */
+      public com.google.protobuf.ByteString
+          getBusinessActionBytes() {
+        java.lang.Object ref = businessAction_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          businessAction_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 业务方action
+       * </pre>
+       *
+       * <code>string business_action = 9;</code>
+       * @param value The businessAction to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBusinessAction(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        businessAction_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 业务方action
+       * </pre>
+       *
+       * <code>string business_action = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBusinessAction() {
+        businessAction_ = getDefaultInstance().getBusinessAction();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 业务方action
+       * </pre>
+       *
+       * <code>string business_action = 9;</code>
+       * @param value The bytes for businessAction to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBusinessActionBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        businessAction_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object createTime_ = "";
       /**
-       * <code>string create_time = 9;</code>
+       * <code>string create_time = 10;</code>
        * @return The createTime.
        */
       public java.lang.String getCreateTime() {
@@ -4045,7 +4413,7 @@ public final class MessageOuterClass {
         }
       }
       /**
-       * <code>string create_time = 9;</code>
+       * <code>string create_time = 10;</code>
        * @return The bytes for createTime.
        */
       public com.google.protobuf.ByteString
@@ -4062,7 +4430,7 @@ public final class MessageOuterClass {
         }
       }
       /**
-       * <code>string create_time = 9;</code>
+       * <code>string create_time = 10;</code>
        * @param value The createTime to set.
        * @return This builder for chaining.
        */
@@ -4070,22 +4438,22 @@ public final class MessageOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         createTime_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
       /**
-       * <code>string create_time = 9;</code>
+       * <code>string create_time = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearCreateTime() {
         createTime_ = getDefaultInstance().getCreateTime();
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
       /**
-       * <code>string create_time = 9;</code>
+       * <code>string create_time = 10;</code>
        * @param value The bytes for createTime to set.
        * @return This builder for chaining.
        */
@@ -4094,14 +4462,14 @@ public final class MessageOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         createTime_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
 
       private java.lang.Object updateTime_ = "";
       /**
-       * <code>string update_time = 10;</code>
+       * <code>string update_time = 11;</code>
        * @return The updateTime.
        */
       public java.lang.String getUpdateTime() {
@@ -4117,7 +4485,7 @@ public final class MessageOuterClass {
         }
       }
       /**
-       * <code>string update_time = 10;</code>
+       * <code>string update_time = 11;</code>
        * @return The bytes for updateTime.
        */
       public com.google.protobuf.ByteString
@@ -4134,7 +4502,7 @@ public final class MessageOuterClass {
         }
       }
       /**
-       * <code>string update_time = 10;</code>
+       * <code>string update_time = 11;</code>
        * @param value The updateTime to set.
        * @return This builder for chaining.
        */
@@ -4142,22 +4510,22 @@ public final class MessageOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         updateTime_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
       /**
-       * <code>string update_time = 10;</code>
+       * <code>string update_time = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearUpdateTime() {
         updateTime_ = getDefaultInstance().getUpdateTime();
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;
       }
       /**
-       * <code>string update_time = 10;</code>
+       * <code>string update_time = 11;</code>
        * @param value The bytes for updateTime to set.
        * @return This builder for chaining.
        */
@@ -4166,7 +4534,7 @@ public final class MessageOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         updateTime_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -4359,7 +4727,7 @@ public final class MessageOuterClass {
 
     /**
      * <pre>
-     * 消息对应的业务费uuid，取消消息发送时要用到
+     * 消息对应的业务方uuid，取消消息发送时要用到
      * </pre>
      *
      * <code>string business_uuid = 7;</code>
@@ -4368,7 +4736,7 @@ public final class MessageOuterClass {
     java.lang.String getBusinessUuid();
     /**
      * <pre>
-     * 消息对应的业务费uuid，取消消息发送时要用到
+     * 消息对应的业务方uuid，取消消息发送时要用到
      * </pre>
      *
      * <code>string business_uuid = 7;</code>
@@ -4376,6 +4744,26 @@ public final class MessageOuterClass {
      */
     com.google.protobuf.ByteString
         getBusinessUuidBytes();
+
+    /**
+     * <pre>
+     * 消息对应的业务方action，取消消息发送时要用到
+     * </pre>
+     *
+     * <code>string business_action = 8;</code>
+     * @return The businessAction.
+     */
+    java.lang.String getBusinessAction();
+    /**
+     * <pre>
+     * 消息对应的业务方action，取消消息发送时要用到
+     * </pre>
+     *
+     * <code>string business_action = 8;</code>
+     * @return The bytes for businessAction.
+     */
+    com.google.protobuf.ByteString
+        getBusinessActionBytes();
   }
   /**
    * Protobuf type {@code hestia.message.MessageMQ}
@@ -4397,6 +4785,7 @@ public final class MessageOuterClass {
       noticeTime_ = "";
       extra_ = "";
       businessUuid_ = "";
+      businessAction_ = "";
     }
 
     @java.lang.Override
@@ -4685,7 +5074,7 @@ public final class MessageOuterClass {
     private volatile java.lang.Object businessUuid_ = "";
     /**
      * <pre>
-     * 消息对应的业务费uuid，取消消息发送时要用到
+     * 消息对应的业务方uuid，取消消息发送时要用到
      * </pre>
      *
      * <code>string business_uuid = 7;</code>
@@ -4706,7 +5095,7 @@ public final class MessageOuterClass {
     }
     /**
      * <pre>
-     * 消息对应的业务费uuid，取消消息发送时要用到
+     * 消息对应的业务方uuid，取消消息发送时要用到
      * </pre>
      *
      * <code>string business_uuid = 7;</code>
@@ -4721,6 +5110,53 @@ public final class MessageOuterClass {
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         businessUuid_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int BUSINESS_ACTION_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object businessAction_ = "";
+    /**
+     * <pre>
+     * 消息对应的业务方action，取消消息发送时要用到
+     * </pre>
+     *
+     * <code>string business_action = 8;</code>
+     * @return The businessAction.
+     */
+    @java.lang.Override
+    public java.lang.String getBusinessAction() {
+      java.lang.Object ref = businessAction_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        businessAction_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 消息对应的业务方action，取消消息发送时要用到
+     * </pre>
+     *
+     * <code>string business_action = 8;</code>
+     * @return The bytes for businessAction.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBusinessActionBytes() {
+      java.lang.Object ref = businessAction_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        businessAction_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -4762,6 +5198,9 @@ public final class MessageOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(businessUuid_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, businessUuid_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(businessAction_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, businessAction_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -4793,6 +5232,9 @@ public final class MessageOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(businessUuid_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, businessUuid_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(businessAction_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, businessAction_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -4821,6 +5263,8 @@ public final class MessageOuterClass {
           .equals(other.getExtra())) return false;
       if (!getBusinessUuid()
           .equals(other.getBusinessUuid())) return false;
+      if (!getBusinessAction()
+          .equals(other.getBusinessAction())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -4846,6 +5290,8 @@ public final class MessageOuterClass {
       hash = (53 * hash) + getExtra().hashCode();
       hash = (37 * hash) + BUSINESS_UUID_FIELD_NUMBER;
       hash = (53 * hash) + getBusinessUuid().hashCode();
+      hash = (37 * hash) + BUSINESS_ACTION_FIELD_NUMBER;
+      hash = (53 * hash) + getBusinessAction().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -4984,6 +5430,7 @@ public final class MessageOuterClass {
         noticeTime_ = "";
         extra_ = "";
         businessUuid_ = "";
+        businessAction_ = "";
         return this;
       }
 
@@ -5037,6 +5484,9 @@ public final class MessageOuterClass {
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.businessUuid_ = businessUuid_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.businessAction_ = businessAction_;
         }
       }
 
@@ -5117,6 +5567,11 @@ public final class MessageOuterClass {
           bitField0_ |= 0x00000040;
           onChanged();
         }
+        if (!other.getBusinessAction().isEmpty()) {
+          businessAction_ = other.businessAction_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -5178,6 +5633,11 @@ public final class MessageOuterClass {
                 bitField0_ |= 0x00000040;
                 break;
               } // case 58
+              case 66: {
+                businessAction_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5731,7 +6191,7 @@ public final class MessageOuterClass {
       private java.lang.Object businessUuid_ = "";
       /**
        * <pre>
-       * 消息对应的业务费uuid，取消消息发送时要用到
+       * 消息对应的业务方uuid，取消消息发送时要用到
        * </pre>
        *
        * <code>string business_uuid = 7;</code>
@@ -5751,7 +6211,7 @@ public final class MessageOuterClass {
       }
       /**
        * <pre>
-       * 消息对应的业务费uuid，取消消息发送时要用到
+       * 消息对应的业务方uuid，取消消息发送时要用到
        * </pre>
        *
        * <code>string business_uuid = 7;</code>
@@ -5772,7 +6232,7 @@ public final class MessageOuterClass {
       }
       /**
        * <pre>
-       * 消息对应的业务费uuid，取消消息发送时要用到
+       * 消息对应的业务方uuid，取消消息发送时要用到
        * </pre>
        *
        * <code>string business_uuid = 7;</code>
@@ -5789,7 +6249,7 @@ public final class MessageOuterClass {
       }
       /**
        * <pre>
-       * 消息对应的业务费uuid，取消消息发送时要用到
+       * 消息对应的业务方uuid，取消消息发送时要用到
        * </pre>
        *
        * <code>string business_uuid = 7;</code>
@@ -5803,7 +6263,7 @@ public final class MessageOuterClass {
       }
       /**
        * <pre>
-       * 消息对应的业务费uuid，取消消息发送时要用到
+       * 消息对应的业务方uuid，取消消息发送时要用到
        * </pre>
        *
        * <code>string business_uuid = 7;</code>
@@ -5816,6 +6276,98 @@ public final class MessageOuterClass {
         checkByteStringIsUtf8(value);
         businessUuid_ = value;
         bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object businessAction_ = "";
+      /**
+       * <pre>
+       * 消息对应的业务方action，取消消息发送时要用到
+       * </pre>
+       *
+       * <code>string business_action = 8;</code>
+       * @return The businessAction.
+       */
+      public java.lang.String getBusinessAction() {
+        java.lang.Object ref = businessAction_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          businessAction_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 消息对应的业务方action，取消消息发送时要用到
+       * </pre>
+       *
+       * <code>string business_action = 8;</code>
+       * @return The bytes for businessAction.
+       */
+      public com.google.protobuf.ByteString
+          getBusinessActionBytes() {
+        java.lang.Object ref = businessAction_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          businessAction_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 消息对应的业务方action，取消消息发送时要用到
+       * </pre>
+       *
+       * <code>string business_action = 8;</code>
+       * @param value The businessAction to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBusinessAction(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        businessAction_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 消息对应的业务方action，取消消息发送时要用到
+       * </pre>
+       *
+       * <code>string business_action = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBusinessAction() {
+        businessAction_ = getDefaultInstance().getBusinessAction();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 消息对应的业务方action，取消消息发送时要用到
+       * </pre>
+       *
+       * <code>string business_action = 8;</code>
+       * @param value The bytes for businessAction to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBusinessActionBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        businessAction_ = value;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -13367,64 +13919,66 @@ public final class MessageOuterClass {
     java.lang.String[] descriptorData = {
       "\n\034hestia/message/message.proto\022\016hestia.m" +
       "essage\032\033google/protobuf/empty.proto\032\034goo" +
-      "gle/api/annotations.proto\"\261\001\n\007Message\022\n\n" +
+      "gle/api/annotations.proto\"\312\001\n\007Message\022\n\n" +
       "\002id\030\001 \001(\003\022\017\n\007user_id\030\002 \001(\t\022\r\n\005title\030\003 \001(" +
       "\t\022\017\n\007content\030\004 \001(\t\022\023\n\013notice_time\030\005 \001(\t\022" +
       "\023\n\013viewed_time\030\006 \001(\t\022\025\n\rbusiness_uuid\030\007 " +
-      "\001(\t\022\023\n\013create_time\030\010 \001(\t\022\023\n\013update_time\030" +
-      "\t \001(\t\"\323\001\n\nMessageSms\022\n\n\002id\030\001 \001(\003\022\017\n\007user" +
-      "_id\030\002 \001(\t\022\017\n\007content\030\003 \001(\t\022\023\n\013notice_tim" +
-      "e\030\004 \001(\t\022\021\n\tsend_time\030\005 \001(\t\022\025\n\rtemplate_c" +
-      "ode\030\006 \001(\t\022\027\n\017template_params\030\007 \001(\t\022\025\n\rbu" +
-      "siness_uuid\030\010 \001(\t\022\023\n\013create_time\030\t \001(\t\022\023" +
-      "\n\013update_time\030\n \001(\t\"\233\001\n\tMessageMQ\022\"\n\004typ" +
-      "e\030\001 \001(\0162\024.hestia.message.Type\022\017\n\007user_id" +
-      "\030\002 \001(\t\022\r\n\005title\030\003 \001(\t\022\017\n\007content\030\004 \001(\t\022\023" +
-      "\n\013notice_time\030\005 \001(\t\022\r\n\005extra\030\006 \001(\t\022\025\n\rbu" +
-      "siness_uuid\030\007 \001(\t\":\n\010SMSExtra\022\025\n\rtemplat" +
-      "e_code\030\001 \001(\t\022\027\n\017template_params\030\002 \001(\t\"\037\n" +
-      "\021GetMessageRequest\022\n\n\002id\030\001 \001(\003\"\"\n\024Delete" +
-      "MessageRequest\022\n\n\002id\030\001 \001(\003\"\344\001\n\022ListMessa" +
-      "geRequest\022\"\n\004type\030\001 \001(\0162\024.hestia.message" +
-      ".Type\022\014\n\004page\030\002 \001(\r\022\020\n\010pageSize\030\003 \001(\r\022\017\n" +
-      "\007user_id\030\004 \001(\t\022\031\n\021notice_start_time\030\005 \001(" +
-      "\t\022\027\n\017notice_end_time\030\006 \001(\t\022+\n\tis_viewed\030" +
-      "\007 \001(\0162\030.hestia.message.IsViewed\022\030\n\020is_up" +
-      "date_viewed\030\010 \001(\010\"L\n\023ListMessageResponse" +
-      "\022\r\n\005total\030\001 \001(\003\022&\n\005items\030\002 \003(\0132\027.hestia." +
-      "message.Message\"\"\n\017MiniHomeRequest\022\017\n\007us" +
-      "er_id\030\001 \001(\t\":\n\020MiniHomeResponse\022\023\n\013total" +
-      "_count\030\001 \001(\003\022\021\n\tnew_count\030\002 \001(\003\"m\n\rCance" +
-      "lMessage\022\n\n\002id\030\001 \001(\003\022\017\n\007user_id\030\002 \001(\t\022\025\n" +
-      "\rbusiness_uuid\030\003 \001(\t\022\023\n\013create_time\030\004 \001(" +
-      "\t\022\023\n\013update_time\030\005 \001(\t\"9\n\017IsCancelReques" +
-      "t\022\017\n\007user_id\030\001 \001(\t\022\025\n\rbusiness_uuid\030\002 \001(" +
-      "\t\"\'\n\020IsCancelResponse\022\023\n\013is_canceled\030\001 \001" +
-      "(\010*\'\n\004Type\022\010\n\004NONE\020\000\022\014\n\010INTERNAL\020\001\022\007\n\003SM" +
-      "S\020\002*/\n\010IsViewed\022\n\n\006I_NONE\020\000\022\n\n\006I_TRUE\020\001\022" +
-      "\013\n\007I_FALSE\020\0022\247\006\n\016MessageService\022R\n\006Creat" +
-      "e\022\027.hestia.message.Message\032\027.hestia.mess" +
-      "age.Message\"\026\202\323\344\223\002\020\"\013/v1/message:\001*\022V\n\006U" +
-      "pdate\022\027.hestia.message.Message\032\026.google." +
-      "protobuf.Empty\"\033\202\323\344\223\002\025\032\020/v1/message/{id}" +
-      ":\001*\022`\n\006Delete\022$.hestia.message.DeleteMes" +
-      "sageRequest\032\026.google.protobuf.Empty\"\030\202\323\344" +
-      "\223\002\022*\020/v1/message/{id}\022d\n\004List\022\".hestia.m" +
-      "essage.ListMessageRequest\032#.hestia.messa" +
-      "ge.ListMessageResponse\"\023\202\323\344\223\002\r\022\013/v1/mess" +
-      "age\022l\n\010MiniHome\022\037.hestia.message.MiniHom" +
-      "eRequest\032 .hestia.message.MiniHomeRespon" +
-      "se\"\035\202\323\344\223\002\027\022\025/v1/message-mini-home\022[\n\003Get" +
-      "\022!.hestia.message.GetMessageRequest\032\027.he" +
-      "stia.message.Message\"\030\202\323\344\223\002\022\022\020/v1/messag" +
-      "e/{id}\022?\n\006Cancel\022\035.hestia.message.Cancel" +
-      "Message\032\026.google.protobuf.Empty\022M\n\010IsCan" +
-      "cel\022\037.hestia.message.IsCancelRequest\032 .h" +
-      "estia.message.IsCancelResponse\022F\n\020Create" +
-      "MessageSms\022\032.hestia.message.MessageSms\032\026" +
-      ".google.protobuf.EmptyBU\n\016hestia.message" +
-      "B\021MessageOuterClassZ0gitlab.yzygs.com/ph" +
-      "ysician/idl/go/hestia/messageb\006proto3"
+      "\001(\t\022\027\n\017business_action\030\010 \001(\t\022\023\n\013create_t" +
+      "ime\030\t \001(\t\022\023\n\013update_time\030\n \001(\t\"\354\001\n\nMessa" +
+      "geSms\022\n\n\002id\030\001 \001(\003\022\017\n\007user_id\030\002 \001(\t\022\017\n\007co" +
+      "ntent\030\003 \001(\t\022\023\n\013notice_time\030\004 \001(\t\022\021\n\tsend" +
+      "_time\030\005 \001(\t\022\025\n\rtemplate_code\030\006 \001(\t\022\027\n\017te" +
+      "mplate_params\030\007 \001(\t\022\025\n\rbusiness_uuid\030\010 \001" +
+      "(\t\022\027\n\017business_action\030\t \001(\t\022\023\n\013create_ti" +
+      "me\030\n \001(\t\022\023\n\013update_time\030\013 \001(\t\"\264\001\n\tMessag" +
+      "eMQ\022\"\n\004type\030\001 \001(\0162\024.hestia.message.Type\022" +
+      "\017\n\007user_id\030\002 \001(\t\022\r\n\005title\030\003 \001(\t\022\017\n\007conte" +
+      "nt\030\004 \001(\t\022\023\n\013notice_time\030\005 \001(\t\022\r\n\005extra\030\006" +
+      " \001(\t\022\025\n\rbusiness_uuid\030\007 \001(\t\022\027\n\017business_" +
+      "action\030\010 \001(\t\":\n\010SMSExtra\022\025\n\rtemplate_cod" +
+      "e\030\001 \001(\t\022\027\n\017template_params\030\002 \001(\t\"\037\n\021GetM" +
+      "essageRequest\022\n\n\002id\030\001 \001(\003\"\"\n\024DeleteMessa" +
+      "geRequest\022\n\n\002id\030\001 \001(\003\"\344\001\n\022ListMessageReq" +
+      "uest\022\"\n\004type\030\001 \001(\0162\024.hestia.message.Type" +
+      "\022\014\n\004page\030\002 \001(\r\022\020\n\010pageSize\030\003 \001(\r\022\017\n\007user" +
+      "_id\030\004 \001(\t\022\031\n\021notice_start_time\030\005 \001(\t\022\027\n\017" +
+      "notice_end_time\030\006 \001(\t\022+\n\tis_viewed\030\007 \001(\016" +
+      "2\030.hestia.message.IsViewed\022\030\n\020is_update_" +
+      "viewed\030\010 \001(\010\"L\n\023ListMessageResponse\022\r\n\005t" +
+      "otal\030\001 \001(\003\022&\n\005items\030\002 \003(\0132\027.hestia.messa" +
+      "ge.Message\"\"\n\017MiniHomeRequest\022\017\n\007user_id" +
+      "\030\001 \001(\t\":\n\020MiniHomeResponse\022\023\n\013total_coun" +
+      "t\030\001 \001(\003\022\021\n\tnew_count\030\002 \001(\003\"m\n\rCancelMess" +
+      "age\022\n\n\002id\030\001 \001(\003\022\017\n\007user_id\030\002 \001(\t\022\025\n\rbusi" +
+      "ness_uuid\030\003 \001(\t\022\023\n\013create_time\030\004 \001(\t\022\023\n\013" +
+      "update_time\030\005 \001(\t\"9\n\017IsCancelRequest\022\017\n\007" +
+      "user_id\030\001 \001(\t\022\025\n\rbusiness_uuid\030\002 \001(\t\"\'\n\020" +
+      "IsCancelResponse\022\023\n\013is_canceled\030\001 \001(\010*\'\n" +
+      "\004Type\022\010\n\004NONE\020\000\022\014\n\010INTERNAL\020\001\022\007\n\003SMS\020\002*/" +
+      "\n\010IsViewed\022\n\n\006I_NONE\020\000\022\n\n\006I_TRUE\020\001\022\013\n\007I_" +
+      "FALSE\020\0022\247\006\n\016MessageService\022R\n\006Create\022\027.h" +
+      "estia.message.Message\032\027.hestia.message.M" +
+      "essage\"\026\202\323\344\223\002\020\"\013/v1/message:\001*\022V\n\006Update" +
+      "\022\027.hestia.message.Message\032\026.google.proto" +
+      "buf.Empty\"\033\202\323\344\223\002\025\032\020/v1/message/{id}:\001*\022`" +
+      "\n\006Delete\022$.hestia.message.DeleteMessageR" +
+      "equest\032\026.google.protobuf.Empty\"\030\202\323\344\223\002\022*\020" +
+      "/v1/message/{id}\022d\n\004List\022\".hestia.messag" +
+      "e.ListMessageRequest\032#.hestia.message.Li" +
+      "stMessageResponse\"\023\202\323\344\223\002\r\022\013/v1/message\022l" +
+      "\n\010MiniHome\022\037.hestia.message.MiniHomeRequ" +
+      "est\032 .hestia.message.MiniHomeResponse\"\035\202" +
+      "\323\344\223\002\027\022\025/v1/message-mini-home\022[\n\003Get\022!.he" +
+      "stia.message.GetMessageRequest\032\027.hestia." +
+      "message.Message\"\030\202\323\344\223\002\022\022\020/v1/message/{id" +
+      "}\022?\n\006Cancel\022\035.hestia.message.CancelMessa" +
+      "ge\032\026.google.protobuf.Empty\022M\n\010IsCancel\022\037" +
+      ".hestia.message.IsCancelRequest\032 .hestia" +
+      ".message.IsCancelResponse\022F\n\020CreateMessa" +
+      "geSms\022\032.hestia.message.MessageSms\032\026.goog" +
+      "le.protobuf.EmptyBU\n\016hestia.messageB\021Mes" +
+      "sageOuterClassZ0gitlab.yzygs.com/physici" +
+      "an/idl/go/hestia/messageb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -13437,19 +13991,19 @@ public final class MessageOuterClass {
     internal_static_hestia_message_Message_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_message_Message_descriptor,
-        new java.lang.String[] { "Id", "UserId", "Title", "Content", "NoticeTime", "ViewedTime", "BusinessUuid", "CreateTime", "UpdateTime", });
+        new java.lang.String[] { "Id", "UserId", "Title", "Content", "NoticeTime", "ViewedTime", "BusinessUuid", "BusinessAction", "CreateTime", "UpdateTime", });
     internal_static_hestia_message_MessageSms_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_hestia_message_MessageSms_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_message_MessageSms_descriptor,
-        new java.lang.String[] { "Id", "UserId", "Content", "NoticeTime", "SendTime", "TemplateCode", "TemplateParams", "BusinessUuid", "CreateTime", "UpdateTime", });
+        new java.lang.String[] { "Id", "UserId", "Content", "NoticeTime", "SendTime", "TemplateCode", "TemplateParams", "BusinessUuid", "BusinessAction", "CreateTime", "UpdateTime", });
     internal_static_hestia_message_MessageMQ_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_hestia_message_MessageMQ_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_message_MessageMQ_descriptor,
-        new java.lang.String[] { "Type", "UserId", "Title", "Content", "NoticeTime", "Extra", "BusinessUuid", });
+        new java.lang.String[] { "Type", "UserId", "Title", "Content", "NoticeTime", "Extra", "BusinessUuid", "BusinessAction", });
     internal_static_hestia_message_SMSExtra_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_hestia_message_SMSExtra_fieldAccessorTable = new

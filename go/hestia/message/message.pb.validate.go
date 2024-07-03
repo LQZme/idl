@@ -70,6 +70,8 @@ func (m *Message) validate(all bool) error {
 
 	// no validation rules for BusinessUuid
 
+	// no validation rules for BusinessAction
+
 	// no validation rules for CreateTime
 
 	// no validation rules for UpdateTime
@@ -189,6 +191,8 @@ func (m *MessageSms) validate(all bool) error {
 
 	// no validation rules for BusinessUuid
 
+	// no validation rules for BusinessAction
+
 	// no validation rules for CreateTime
 
 	// no validation rules for UpdateTime
@@ -305,6 +309,8 @@ func (m *MessageMQ) validate(all bool) error {
 	// no validation rules for Extra
 
 	// no validation rules for BusinessUuid
+
+	// no validation rules for BusinessAction
 
 	if len(errors) > 0 {
 		return MessageMQMultiError(errors)

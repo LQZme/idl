@@ -16809,6 +16809,10 @@
 						"required": true,
 						"schema": {
 							"properties": {
+								"business_action": {
+									"title": "业务方action",
+									"type": "string"
+								},
 								"business_uuid": {
 									"title": "业务方id",
 									"type": "string"
@@ -44881,6 +44885,10 @@
 		},
 		"messageMessage": {
 			"properties": {
+				"business_action": {
+					"title": "业务方action",
+					"type": "string"
+				},
 				"business_uuid": {
 					"title": "业务方id",
 					"type": "string"
