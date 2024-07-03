@@ -76,8 +76,9 @@ message Message {
   string notice_time = 5; // 通知时间
   string viewed_time = 6; // 查看时间
   string business_uuid = 7; // 业务方id
-  string create_time = 8;
-  string update_time = 9;
+  string business_action = 8; // 业务方action
+  string create_time = 9;
+  string update_time = 10;
 }
 
 message MessageSms {
@@ -89,8 +90,9 @@ message MessageSms {
   string template_code = 6; // 短信code
   string template_params = 7; // 短信参数
   string business_uuid = 8; // 业务方id
-  string create_time = 9;
-  string update_time = 10;
+  string business_action = 9; // 业务方action
+  string create_time = 10;
+  string update_time = 11;
 }
 
 message MessageMQ {
@@ -100,7 +102,8 @@ message MessageMQ {
   string content = 4; // 消息内容
   string notice_time = 5; // 通知时间
   string extra = 6; // 扩展信息
-  string business_uuid = 7; // 消息对应的业务费uuid，取消消息发送时要用到
+  string business_uuid = 7; // 消息对应的业务方uuid，取消消息发送时要用到
+  string business_action = 8; // 消息对应的业务方action，取消消息发送时要用到
 }
 
 message SMSExtra {
