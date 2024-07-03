@@ -130,6 +130,8 @@ message CheckStockItem {
   string medicamentCode = 2;
   // 可用数量
   int32 availableQuantity = 3;
+  // 错误提示语
+  string errorMessage = 4;
 }
 
 message OccupyStockRequest {
