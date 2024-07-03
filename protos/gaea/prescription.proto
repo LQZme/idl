@@ -315,6 +315,8 @@ message PrescriptionCreateUpdateRequest {
   repeated DrugInfo drugs = 40;
   // 是否结束问诊
   bool is_end_consult = 41;
+  // 处方单号
+  string prescription_no = 42;
 }
 
 
