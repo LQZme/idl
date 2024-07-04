@@ -218,6 +218,10 @@ message DrugInfo {
   int64 max_limit_quantity = 10;
   // 毒性 0无 1无毒 2小毒 3大毒 4有毒
   int64 toxicity = 11;
+  // 药材id(his)
+  string his_drug_id = 12;
+  // 药材名称(his)
+  string his_drug_name = 13;
 }
 
 message PrescriptionListRequest {
