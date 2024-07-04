@@ -93,6 +93,7 @@ message MessageSms {
   string business_action = 9; // 业务方action
   string create_time = 10;
   string update_time = 11;
+  string error_msg = 12;
 }
 
 message MessageMQ {
