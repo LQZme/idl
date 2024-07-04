@@ -29521,6 +29521,14 @@
 					"title": "药材名称(算法中台)",
 					"type": "string"
 				},
+				"his_drug_id": {
+					"title": "药材id(his)",
+					"type": "string"
+				},
+				"his_drug_name": {
+					"title": "药材名称(his)",
+					"type": "string"
+				},
 				"id": {
 					"format": "int64",
 					"type": "string"

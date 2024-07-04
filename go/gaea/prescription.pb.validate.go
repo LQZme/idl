@@ -778,6 +778,10 @@ func (m *DrugInfo) validate(all bool) error {
 
 	// no validation rules for Toxicity
 
+	// no validation rules for HisDrugId
+
+	// no validation rules for HisDrugName
+
 	if len(errors) > 0 {
 		return DrugInfoMultiError(errors)
 	}

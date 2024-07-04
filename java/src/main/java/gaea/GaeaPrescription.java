@@ -11728,6 +11728,46 @@ public final class GaeaPrescription {
      * @return The toxicity.
      */
     long getToxicity();
+
+    /**
+     * <pre>
+     * 药材id(his)
+     * </pre>
+     *
+     * <code>string his_drug_id = 12;</code>
+     * @return The hisDrugId.
+     */
+    java.lang.String getHisDrugId();
+    /**
+     * <pre>
+     * 药材id(his)
+     * </pre>
+     *
+     * <code>string his_drug_id = 12;</code>
+     * @return The bytes for hisDrugId.
+     */
+    com.google.protobuf.ByteString
+        getHisDrugIdBytes();
+
+    /**
+     * <pre>
+     * 药材名称(his)
+     * </pre>
+     *
+     * <code>string his_drug_name = 13;</code>
+     * @return The hisDrugName.
+     */
+    java.lang.String getHisDrugName();
+    /**
+     * <pre>
+     * 药材名称(his)
+     * </pre>
+     *
+     * <code>string his_drug_name = 13;</code>
+     * @return The bytes for hisDrugName.
+     */
+    com.google.protobuf.ByteString
+        getHisDrugNameBytes();
   }
   /**
    * Protobuf type {@code gaea.DrugInfo}
@@ -11746,6 +11786,8 @@ public final class GaeaPrescription {
       centerDrugName_ = "";
       unit_ = "";
       machiningType_ = "";
+      hisDrugId_ = "";
+      hisDrugName_ = "";
     }
 
     @java.lang.Override
@@ -12027,6 +12069,100 @@ public final class GaeaPrescription {
       return toxicity_;
     }
 
+    public static final int HIS_DRUG_ID_FIELD_NUMBER = 12;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object hisDrugId_ = "";
+    /**
+     * <pre>
+     * 药材id(his)
+     * </pre>
+     *
+     * <code>string his_drug_id = 12;</code>
+     * @return The hisDrugId.
+     */
+    @java.lang.Override
+    public java.lang.String getHisDrugId() {
+      java.lang.Object ref = hisDrugId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        hisDrugId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 药材id(his)
+     * </pre>
+     *
+     * <code>string his_drug_id = 12;</code>
+     * @return The bytes for hisDrugId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getHisDrugIdBytes() {
+      java.lang.Object ref = hisDrugId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        hisDrugId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int HIS_DRUG_NAME_FIELD_NUMBER = 13;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object hisDrugName_ = "";
+    /**
+     * <pre>
+     * 药材名称(his)
+     * </pre>
+     *
+     * <code>string his_drug_name = 13;</code>
+     * @return The hisDrugName.
+     */
+    @java.lang.Override
+    public java.lang.String getHisDrugName() {
+      java.lang.Object ref = hisDrugName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        hisDrugName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 药材名称(his)
+     * </pre>
+     *
+     * <code>string his_drug_name = 13;</code>
+     * @return The bytes for hisDrugName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getHisDrugNameBytes() {
+      java.lang.Object ref = hisDrugName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        hisDrugName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -12067,6 +12203,12 @@ public final class GaeaPrescription {
       }
       if (toxicity_ != 0L) {
         output.writeInt64(11, toxicity_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hisDrugId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, hisDrugId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hisDrugName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, hisDrugName_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -12109,6 +12251,12 @@ public final class GaeaPrescription {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(11, toxicity_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hisDrugId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, hisDrugId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hisDrugName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, hisDrugName_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -12142,6 +12290,10 @@ public final class GaeaPrescription {
           != other.getMaxLimitQuantity()) return false;
       if (getToxicity()
           != other.getToxicity()) return false;
+      if (!getHisDrugId()
+          .equals(other.getHisDrugId())) return false;
+      if (!getHisDrugName()
+          .equals(other.getHisDrugName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -12176,6 +12328,10 @@ public final class GaeaPrescription {
       hash = (37 * hash) + TOXICITY_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getToxicity());
+      hash = (37 * hash) + HIS_DRUG_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getHisDrugId().hashCode();
+      hash = (37 * hash) + HIS_DRUG_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getHisDrugName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -12316,6 +12472,8 @@ public final class GaeaPrescription {
         machiningType_ = "";
         maxLimitQuantity_ = 0L;
         toxicity_ = 0L;
+        hisDrugId_ = "";
+        hisDrugName_ = "";
         return this;
       }
 
@@ -12375,6 +12533,12 @@ public final class GaeaPrescription {
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.toxicity_ = toxicity_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.hisDrugId_ = hisDrugId_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.hisDrugName_ = hisDrugName_;
         }
       }
 
@@ -12457,6 +12621,16 @@ public final class GaeaPrescription {
         if (other.getToxicity() != 0L) {
           setToxicity(other.getToxicity());
         }
+        if (!other.getHisDrugId().isEmpty()) {
+          hisDrugId_ = other.hisDrugId_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        if (!other.getHisDrugName().isEmpty()) {
+          hisDrugName_ = other.hisDrugName_;
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -12528,6 +12702,16 @@ public final class GaeaPrescription {
                 bitField0_ |= 0x00000100;
                 break;
               } // case 88
+              case 98: {
+                hisDrugId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 98
+              case 106: {
+                hisDrugName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -13117,6 +13301,190 @@ public final class GaeaPrescription {
       public Builder clearToxicity() {
         bitField0_ = (bitField0_ & ~0x00000100);
         toxicity_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object hisDrugId_ = "";
+      /**
+       * <pre>
+       * 药材id(his)
+       * </pre>
+       *
+       * <code>string his_drug_id = 12;</code>
+       * @return The hisDrugId.
+       */
+      public java.lang.String getHisDrugId() {
+        java.lang.Object ref = hisDrugId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          hisDrugId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 药材id(his)
+       * </pre>
+       *
+       * <code>string his_drug_id = 12;</code>
+       * @return The bytes for hisDrugId.
+       */
+      public com.google.protobuf.ByteString
+          getHisDrugIdBytes() {
+        java.lang.Object ref = hisDrugId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          hisDrugId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 药材id(his)
+       * </pre>
+       *
+       * <code>string his_drug_id = 12;</code>
+       * @param value The hisDrugId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHisDrugId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        hisDrugId_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 药材id(his)
+       * </pre>
+       *
+       * <code>string his_drug_id = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHisDrugId() {
+        hisDrugId_ = getDefaultInstance().getHisDrugId();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 药材id(his)
+       * </pre>
+       *
+       * <code>string his_drug_id = 12;</code>
+       * @param value The bytes for hisDrugId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHisDrugIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        hisDrugId_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object hisDrugName_ = "";
+      /**
+       * <pre>
+       * 药材名称(his)
+       * </pre>
+       *
+       * <code>string his_drug_name = 13;</code>
+       * @return The hisDrugName.
+       */
+      public java.lang.String getHisDrugName() {
+        java.lang.Object ref = hisDrugName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          hisDrugName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 药材名称(his)
+       * </pre>
+       *
+       * <code>string his_drug_name = 13;</code>
+       * @return The bytes for hisDrugName.
+       */
+      public com.google.protobuf.ByteString
+          getHisDrugNameBytes() {
+        java.lang.Object ref = hisDrugName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          hisDrugName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 药材名称(his)
+       * </pre>
+       *
+       * <code>string his_drug_name = 13;</code>
+       * @param value The hisDrugName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHisDrugName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        hisDrugName_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 药材名称(his)
+       * </pre>
+       *
+       * <code>string his_drug_name = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHisDrugName() {
+        hisDrugName_ = getDefaultInstance().getHisDrugName();
+        bitField0_ = (bitField0_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 药材名称(his)
+       * </pre>
+       *
+       * <code>string his_drug_name = 13;</code>
+       * @param value The bytes for hisDrugName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHisDrugNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        hisDrugName_ = value;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -37454,122 +37822,123 @@ public final class GaeaPrescription {
       "time\030$ \001(\t\022\025\n\rdispense_user\030% \001(\t\022\025\n\rdis" +
       "pense_time\030& \001(\t\022\024\n\014deliver_user\030\' \001(\t\022\024" +
       "\n\014deliver_time\030( \001(\t\022\023\n\013total_price\030) \001(" +
-      "\t\022\035\n\005drugs\030< \003(\0132\016.gaea.DrugInfo\"\307\001\n\010Dru" +
+      "\t\022\035\n\005drugs\030< \003(\0132\016.gaea.DrugInfo\"\363\001\n\010Dru" +
       "gInfo\022\n\n\002id\030\001 \001(\003\022\027\n\017prescription_id\030\002 \001" +
       "(\003\022\026\n\016center_drug_id\030\005 \001(\t\022\030\n\020center_dru" +
       "g_name\030\006 \001(\t\022\014\n\004unit\030\007 \001(\t\022\020\n\010quantity\030\010" +
       " \001(\003\022\026\n\016machining_type\030\t \001(\t\022\032\n\022max_limi" +
-      "t_quantity\030\n \001(\003\022\020\n\010toxicity\030\013 \001(\003\"\377\001\n\027P" +
-      "rescriptionListRequest\022\027\n\017prescription_n" +
-      "o\030\001 \001(\t\022\024\n\014patient_name\030\002 \001(\t\022\025\n\rpatient" +
-      "_phone\030\003 \001(\t\022\031\n\021prescription_type\030\004 \001(\t\022" +
-      "\026\n\016mechanism_code\030\005 \001(\t\022\027\n\017department_co" +
-      "de\030\006 \001(\t\022\025\n\rpayment_state\030\007 \001(\t\022\032\n\022presc" +
-      "ription_state\030\010 \001(\005\022\014\n\004page\030\t \001(\005\022\021\n\tpag" +
-      "e_size\030\n \001(\005\"\200\002\n\020PrescriptionList\022\n\n\002id\030" +
-      "\001 \001(\003\022\031\n\021medical_record_id\030\002 \001(\003\022\027\n\017pres" +
-      "cription_no\030\003 \001(\t\022\024\n\014patient_name\030\004 \001(\t\022" +
-      "\025\n\rpatient_phone\030\005 \001(\t\022\031\n\021prescription_t" +
-      "ype\030\006 \001(\005\022\033\n\023prescription_doctor\030\007 \001(\t\022\032" +
-      "\n\022prescription_state\030\010 \001(\005\022\024\n\014payment_ti" +
-      "me\030\t \001(\t\022\025\n\rpayment_state\030\n \001(\005\"P\n\030Presc" +
-      "riptionListResponse\022\r\n\005total\030\001 \001(\005\022%\n\005it" +
-      "ems\030\002 \003(\0132\026.gaea.PrescriptionList\"t\n Pre" +
-      "scriptionCreateUpdateResponse\022\023\n\013create_" +
-      "time\030\001 \001(\t\022\023\n\013update_time\030\002 \001(\t\022&\n\006detai" +
-      "l\030\003 \001(\0132\026.gaea.PrescriptionInfo\"\366\003\n\037Pres" +
-      "criptionCreateUpdateRequest\022\n\n\002id\030\001 \001(\003\022" +
-      "\031\n\021medical_record_id\030\002 \001(\003\022\014\n\004name\030\003 \001(\t" +
-      "\022\026\n\016machining_type\030\004 \001(\005\022\024\n\014dosage_total" +
-      "\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017daily_fr" +
-      "equency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\027\n\017departmen" +
-      "t_code\030\016 \001(\t\022\027\n\017department_name\030\017 \001(\t\022\031\n" +
-      "\021prescription_type\030\020 \001(\005\022\033\n\023prescription" +
-      "_doctor\030\021 \001(\t\022\032\n\022prescription_state\030\027 \001(" +
-      "\005\022\020\n\010is_agent\030\030 \001(\005\022\026\n\016mechanism_code\030\031 " +
-      "\001(\t\022\017\n\007creator\030\032 \001(\t\022\017\n\007updater\030\033 \001(\t\022\021\n" +
-      "\tcost_type\030\" \001(\005\022\035\n\005drugs\030( \003(\0132\016.gaea.D" +
-      "rugInfo\022\026\n\016is_end_consult\030) \001(\010\022\027\n\017presc" +
-      "ription_no\030* \001(\t\"\'\n\031PrescriptionDeleteRe" +
-      "quest\022\n\n\002id\030\001 \001(\005\"(\n\032PrescriptionDeleteR" +
-      "esponse\022\n\n\002id\030\001 \001(\003\"3\n\026PrescriptionGetRe" +
-      "quest\022\031\n\021medical_record_id\030\001 \001(\005\"[\n\027Pres" +
-      "criptionGetResponse\022\031\n\021medical_record_id" +
-      "\030\001 \001(\t\022%\n\005items\030\002 \003(\0132\026.gaea.Prescriptio" +
-      "nInfo\"c\n\036PrescriptionUpdateStateRequest\022" +
-      "\n\n\002id\030\001 \001(\005\022\r\n\005state\030\002 \001(\005\022\017\n\007creator\030\003 " +
-      "\001(\t\022\025\n\rreject_reason\030\004 \001(\t\"2\n\037Prescripti" +
-      "onUpdateStateResponse\022\017\n\007err_msg\030\001 \001(\t\")" +
-      "\n\033PrescriptionDrugListRequest\022\n\n\002id\030\001 \001(" +
-      "\005\"\246\001\n\026PrescriptionDrugDetail\022\027\n\017prescrip" +
-      "tion_id\030\001 \001(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(" +
-      "\t\022\020\n\010batch_no\030\004 \001(\t\022\020\n\010quantity\030\005 \001(\005\022\014\n" +
-      "\004unit\030\006 \001(\t\022\r\n\005price\030\007 \001(\t\022\026\n\016machining_" +
-      "type\030\010 \001(\t\"\373\002\n\034PrescriptionDrugListRespo" +
-      "nse\022\024\n\014patient_name\030\001 \001(\t\022\026\n\016patient_gen" +
-      "der\030\002 \001(\005\022\023\n\013patient_age\030\003 \001(\005\022\025\n\rpatien" +
-      "t_phone\030\004 \001(\t\022\033\n\023prescription_doctor\030\005 \001" +
-      "(\t\022\024\n\014payment_time\030\006 \001(\t\022\026\n\016machining_ty" +
-      "pe\030\007 \001(\t\022\024\n\014dosage_total\030\010 \001(\005\022\023\n\013drugs_" +
-      "total\030\t \001(\005\022\026\n\016quantity_total\030\n \001(\005\022\023\n\013p" +
-      "rice_total\030\013 \001(\t\022\032\n\022prescription_state\030\014" +
-      " \001(\005\022\025\n\rpayment_state\030\r \001(\005\022+\n\005drugs\030\024 \003" +
-      "(\0132\034.gaea.PrescriptionDrugDetail\"3\n%Pres" +
-      "criptionGetOperationRecordRequest\022\n\n\002id\030" +
-      "\001 \001(\005\"o\n\033PrescriptionOperationRecord\022\027\n\017" +
-      "prescription_id\030\001 \001(\005\022\021\n\toperation\030\002 \001(\t" +
-      "\022\023\n\013create_time\030\003 \001(\t\022\017\n\007creator\030\004 \001(\t\"Z" +
-      "\n&PrescriptionGetOperationRecordResponse" +
-      "\0220\n\005items\030\001 \003(\0132!.gaea.PrescriptionOpera" +
-      "tionRecord\"-\n\037PrescriptionGetPrintDataRe" +
-      "quest\022\n\n\002id\030\001 \001(\005\"q\n\025PrescriptionPrintDr" +
-      "ug\022\021\n\tdrug_name\030\001 \001(\t\022\020\n\010quantity\030\002 \001(\t\022" +
-      "\014\n\004unit\030\003 \001(\t\022\r\n\005price\030\004 \001(\t\022\026\n\016machinin" +
-      "g_type\030\005 \001(\t\"\214\004\n PrescriptionGetPrintDat" +
-      "aResponse\022\027\n\017prescription_no\030\001 \001(\t\022\031\n\021pr" +
-      "escription_time\030\002 \001(\t\022\025\n\routpatient_id\030\003" +
-      " \001(\t\022\024\n\014inpatient_id\030\004 \001(\t\022\021\n\tcost_type\030" +
-      "\005 \001(\005\022\027\n\017department_name\030\006 \001(\t\022\024\n\014patien" +
-      "t_name\030\007 \001(\t\022\026\n\016patient_gender\030\010 \001(\005\022\023\n\013" +
-      "patient_age\030\t \001(\005\022\027\n\017patient_address\030\n \001" +
-      "(\t\022\031\n\021chinese_diagnosis\030\013 \001(\t\022\031\n\021prescri" +
-      "ption_desc\030\014 \001(\t\022\024\n\014total_dosage\030\r \001(\005\022\023" +
-      "\n\013total_price\030\016 \001(\t\022\022\n\naudit_user\030\017 \001(\t\022" +
-      "\025\n\rdispense_user\030\020 \001(\t\022\031\n\021western_diagno" +
-      "sis\030\021 \001(\t\022\024\n\014deliver_user\030\022 \001(\t\022\026\n\016machi" +
-      "ning_type\030\023 \001(\t\022*\n\005drugs\030\024 \003(\0132\033.gaea.Pr" +
-      "escriptionPrintDrug2\223\t\n\023PrescriptionServ" +
-      "ice\022z\n\014CreateUpdate\022%.gaea.PrescriptionC" +
-      "reateUpdateRequest\032&.gaea.PrescriptionCr" +
-      "eateUpdateResponse\"\033\202\323\344\223\002\025\"\020/v1/prescrip" +
-      "tion:\001*\022\201\001\n\017GetPrescription\022\034.gaea.Presc" +
-      "riptionGetRequest\032\035.gaea.PrescriptionGet" +
-      "Response\"1\202\323\344\223\002+\022)/v1/prescription/info/" +
-      "{medical_record_id}\022n\n\023GetPrescriptionLi" +
-      "st\022\035.gaea.PrescriptionListRequest\032\036.gaea" +
-      ".PrescriptionListResponse\"\030\202\323\344\223\002\022\022\020/v1/p" +
-      "rescription\022x\n\013GetDrugList\022!.gaea.Prescr" +
-      "iptionDrugListRequest\032\".gaea.Prescriptio" +
-      "nDrugListResponse\"\"\202\323\344\223\002\034\022\032/v1/prescript" +
-      "ion/drug/{id}\022}\n\013UpdateState\022$.gaea.Pres" +
-      "criptionUpdateStateRequest\032%.gaea.Prescr" +
-      "iptionUpdateStateResponse\"!\202\323\344\223\002\033\032\026/v1/p" +
-      "rescription/state:\001*\022\230\001\n\022GetOperationRec" +
-      "ord\022+.gaea.PrescriptionGetOperationRecor" +
-      "dRequest\032,.gaea.PrescriptionGetOperation" +
-      "RecordResponse\"\'\202\323\344\223\002!\022\037/v1/prescription" +
-      "/operation/{id}\022\202\001\n\014GetPrintData\022%.gaea." +
-      "PrescriptionGetPrintDataRequest\032&.gaea.P" +
-      "rescriptionGetPrintDataResponse\"#\202\323\344\223\002\035\022" +
-      "\033/v1/prescription/print/{id}\022\235\001\n\030GetPaym" +
-      "entOrderPrintData\022\".gaea.PaymentOrderPri" +
-      "ntDataRequest\032#.gaea.PaymentOrderPrintDa" +
-      "taResponse\"8\202\323\344\223\0022\0220/v1/payment/prescrip" +
-      "tion/print/{prescription_no}\022S\n\021Prescrip" +
-      "tionCheck\022\033.gaea.PrescriptionNoRequest\032\037" +
-      ".gaea.PrescriptionCheckResponse\"\000B@\n\004gae" +
-      "aB\020GaeaPrescriptionZ&gitlab.yzygs.com/ph" +
-      "ysician/idl/go/gaeab\006proto3"
+      "t_quantity\030\n \001(\003\022\020\n\010toxicity\030\013 \001(\003\022\023\n\013hi" +
+      "s_drug_id\030\014 \001(\t\022\025\n\rhis_drug_name\030\r \001(\t\"\377" +
+      "\001\n\027PrescriptionListRequest\022\027\n\017prescripti" +
+      "on_no\030\001 \001(\t\022\024\n\014patient_name\030\002 \001(\t\022\025\n\rpat" +
+      "ient_phone\030\003 \001(\t\022\031\n\021prescription_type\030\004 " +
+      "\001(\t\022\026\n\016mechanism_code\030\005 \001(\t\022\027\n\017departmen" +
+      "t_code\030\006 \001(\t\022\025\n\rpayment_state\030\007 \001(\t\022\032\n\022p" +
+      "rescription_state\030\010 \001(\005\022\014\n\004page\030\t \001(\005\022\021\n" +
+      "\tpage_size\030\n \001(\005\"\200\002\n\020PrescriptionList\022\n\n" +
+      "\002id\030\001 \001(\003\022\031\n\021medical_record_id\030\002 \001(\003\022\027\n\017" +
+      "prescription_no\030\003 \001(\t\022\024\n\014patient_name\030\004 " +
+      "\001(\t\022\025\n\rpatient_phone\030\005 \001(\t\022\031\n\021prescripti" +
+      "on_type\030\006 \001(\005\022\033\n\023prescription_doctor\030\007 \001" +
+      "(\t\022\032\n\022prescription_state\030\010 \001(\005\022\024\n\014paymen" +
+      "t_time\030\t \001(\t\022\025\n\rpayment_state\030\n \001(\005\"P\n\030P" +
+      "rescriptionListResponse\022\r\n\005total\030\001 \001(\005\022%" +
+      "\n\005items\030\002 \003(\0132\026.gaea.PrescriptionList\"t\n" +
+      " PrescriptionCreateUpdateResponse\022\023\n\013cre" +
+      "ate_time\030\001 \001(\t\022\023\n\013update_time\030\002 \001(\t\022&\n\006d" +
+      "etail\030\003 \001(\0132\026.gaea.PrescriptionInfo\"\366\003\n\037" +
+      "PrescriptionCreateUpdateRequest\022\n\n\002id\030\001 " +
+      "\001(\003\022\031\n\021medical_record_id\030\002 \001(\003\022\014\n\004name\030\003" +
+      " \001(\t\022\026\n\016machining_type\030\004 \001(\005\022\024\n\014dosage_t" +
+      "otal\030\005 \001(\003\022\024\n\014daily_dosage\030\006 \001(\003\022\027\n\017dail" +
+      "y_frequency\030\007 \001(\003\022\014\n\004desc\030\010 \001(\t\022\027\n\017depar" +
+      "tment_code\030\016 \001(\t\022\027\n\017department_name\030\017 \001(" +
+      "\t\022\031\n\021prescription_type\030\020 \001(\005\022\033\n\023prescrip" +
+      "tion_doctor\030\021 \001(\t\022\032\n\022prescription_state\030" +
+      "\027 \001(\005\022\020\n\010is_agent\030\030 \001(\005\022\026\n\016mechanism_cod" +
+      "e\030\031 \001(\t\022\017\n\007creator\030\032 \001(\t\022\017\n\007updater\030\033 \001(" +
+      "\t\022\021\n\tcost_type\030\" \001(\005\022\035\n\005drugs\030( \003(\0132\016.ga" +
+      "ea.DrugInfo\022\026\n\016is_end_consult\030) \001(\010\022\027\n\017p" +
+      "rescription_no\030* \001(\t\"\'\n\031PrescriptionDele" +
+      "teRequest\022\n\n\002id\030\001 \001(\005\"(\n\032PrescriptionDel" +
+      "eteResponse\022\n\n\002id\030\001 \001(\003\"3\n\026PrescriptionG" +
+      "etRequest\022\031\n\021medical_record_id\030\001 \001(\005\"[\n\027" +
+      "PrescriptionGetResponse\022\031\n\021medical_recor" +
+      "d_id\030\001 \001(\t\022%\n\005items\030\002 \003(\0132\026.gaea.Prescri" +
+      "ptionInfo\"c\n\036PrescriptionUpdateStateRequ" +
+      "est\022\n\n\002id\030\001 \001(\005\022\r\n\005state\030\002 \001(\005\022\017\n\007creato" +
+      "r\030\003 \001(\t\022\025\n\rreject_reason\030\004 \001(\t\"2\n\037Prescr" +
+      "iptionUpdateStateResponse\022\017\n\007err_msg\030\001 \001" +
+      "(\t\")\n\033PrescriptionDrugListRequest\022\n\n\002id\030" +
+      "\001 \001(\005\"\246\001\n\026PrescriptionDrugDetail\022\027\n\017pres" +
+      "cription_id\030\001 \001(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030" +
+      "\003 \001(\t\022\020\n\010batch_no\030\004 \001(\t\022\020\n\010quantity\030\005 \001(" +
+      "\005\022\014\n\004unit\030\006 \001(\t\022\r\n\005price\030\007 \001(\t\022\026\n\016machin" +
+      "ing_type\030\010 \001(\t\"\373\002\n\034PrescriptionDrugListR" +
+      "esponse\022\024\n\014patient_name\030\001 \001(\t\022\026\n\016patient" +
+      "_gender\030\002 \001(\005\022\023\n\013patient_age\030\003 \001(\005\022\025\n\rpa" +
+      "tient_phone\030\004 \001(\t\022\033\n\023prescription_doctor" +
+      "\030\005 \001(\t\022\024\n\014payment_time\030\006 \001(\t\022\026\n\016machinin" +
+      "g_type\030\007 \001(\t\022\024\n\014dosage_total\030\010 \001(\005\022\023\n\013dr" +
+      "ugs_total\030\t \001(\005\022\026\n\016quantity_total\030\n \001(\005\022" +
+      "\023\n\013price_total\030\013 \001(\t\022\032\n\022prescription_sta" +
+      "te\030\014 \001(\005\022\025\n\rpayment_state\030\r \001(\005\022+\n\005drugs" +
+      "\030\024 \003(\0132\034.gaea.PrescriptionDrugDetail\"3\n%" +
+      "PrescriptionGetOperationRecordRequest\022\n\n" +
+      "\002id\030\001 \001(\005\"o\n\033PrescriptionOperationRecord" +
+      "\022\027\n\017prescription_id\030\001 \001(\005\022\021\n\toperation\030\002" +
+      " \001(\t\022\023\n\013create_time\030\003 \001(\t\022\017\n\007creator\030\004 \001" +
+      "(\t\"Z\n&PrescriptionGetOperationRecordResp" +
+      "onse\0220\n\005items\030\001 \003(\0132!.gaea.PrescriptionO" +
+      "perationRecord\"-\n\037PrescriptionGetPrintDa" +
+      "taRequest\022\n\n\002id\030\001 \001(\005\"q\n\025PrescriptionPri" +
+      "ntDrug\022\021\n\tdrug_name\030\001 \001(\t\022\020\n\010quantity\030\002 " +
+      "\001(\t\022\014\n\004unit\030\003 \001(\t\022\r\n\005price\030\004 \001(\t\022\026\n\016mach" +
+      "ining_type\030\005 \001(\t\"\214\004\n PrescriptionGetPrin" +
+      "tDataResponse\022\027\n\017prescription_no\030\001 \001(\t\022\031" +
+      "\n\021prescription_time\030\002 \001(\t\022\025\n\routpatient_" +
+      "id\030\003 \001(\t\022\024\n\014inpatient_id\030\004 \001(\t\022\021\n\tcost_t" +
+      "ype\030\005 \001(\005\022\027\n\017department_name\030\006 \001(\t\022\024\n\014pa" +
+      "tient_name\030\007 \001(\t\022\026\n\016patient_gender\030\010 \001(\005" +
+      "\022\023\n\013patient_age\030\t \001(\005\022\027\n\017patient_address" +
+      "\030\n \001(\t\022\031\n\021chinese_diagnosis\030\013 \001(\t\022\031\n\021pre" +
+      "scription_desc\030\014 \001(\t\022\024\n\014total_dosage\030\r \001" +
+      "(\005\022\023\n\013total_price\030\016 \001(\t\022\022\n\naudit_user\030\017 " +
+      "\001(\t\022\025\n\rdispense_user\030\020 \001(\t\022\031\n\021western_di" +
+      "agnosis\030\021 \001(\t\022\024\n\014deliver_user\030\022 \001(\t\022\026\n\016m" +
+      "achining_type\030\023 \001(\t\022*\n\005drugs\030\024 \003(\0132\033.gae" +
+      "a.PrescriptionPrintDrug2\223\t\n\023Prescription" +
+      "Service\022z\n\014CreateUpdate\022%.gaea.Prescript" +
+      "ionCreateUpdateRequest\032&.gaea.Prescripti" +
+      "onCreateUpdateResponse\"\033\202\323\344\223\002\025\"\020/v1/pres" +
+      "cription:\001*\022\201\001\n\017GetPrescription\022\034.gaea.P" +
+      "rescriptionGetRequest\032\035.gaea.Prescriptio" +
+      "nGetResponse\"1\202\323\344\223\002+\022)/v1/prescription/i" +
+      "nfo/{medical_record_id}\022n\n\023GetPrescripti" +
+      "onList\022\035.gaea.PrescriptionListRequest\032\036." +
+      "gaea.PrescriptionListResponse\"\030\202\323\344\223\002\022\022\020/" +
+      "v1/prescription\022x\n\013GetDrugList\022!.gaea.Pr" +
+      "escriptionDrugListRequest\032\".gaea.Prescri" +
+      "ptionDrugListResponse\"\"\202\323\344\223\002\034\022\032/v1/presc" +
+      "ription/drug/{id}\022}\n\013UpdateState\022$.gaea." +
+      "PrescriptionUpdateStateRequest\032%.gaea.Pr" +
+      "escriptionUpdateStateResponse\"!\202\323\344\223\002\033\032\026/" +
+      "v1/prescription/state:\001*\022\230\001\n\022GetOperatio" +
+      "nRecord\022+.gaea.PrescriptionGetOperationR" +
+      "ecordRequest\032,.gaea.PrescriptionGetOpera" +
+      "tionRecordResponse\"\'\202\323\344\223\002!\022\037/v1/prescrip" +
+      "tion/operation/{id}\022\202\001\n\014GetPrintData\022%.g" +
+      "aea.PrescriptionGetPrintDataRequest\032&.ga" +
+      "ea.PrescriptionGetPrintDataResponse\"#\202\323\344" +
+      "\223\002\035\022\033/v1/prescription/print/{id}\022\235\001\n\030Get" +
+      "PaymentOrderPrintData\022\".gaea.PaymentOrde" +
+      "rPrintDataRequest\032#.gaea.PaymentOrderPri" +
+      "ntDataResponse\"8\202\323\344\223\0022\0220/v1/payment/pres" +
+      "cription/print/{prescription_no}\022S\n\021Pres" +
+      "criptionCheck\022\033.gaea.PrescriptionNoReque" +
+      "st\032\037.gaea.PrescriptionCheckResponse\"\000B@\n" +
+      "\004gaeaB\020GaeaPrescriptionZ&gitlab.yzygs.co" +
+      "m/physician/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -37620,7 +37989,7 @@ public final class GaeaPrescription {
     internal_static_gaea_DrugInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_DrugInfo_descriptor,
-        new java.lang.String[] { "Id", "PrescriptionId", "CenterDrugId", "CenterDrugName", "Unit", "Quantity", "MachiningType", "MaxLimitQuantity", "Toxicity", });
+        new java.lang.String[] { "Id", "PrescriptionId", "CenterDrugId", "CenterDrugName", "Unit", "Quantity", "MachiningType", "MaxLimitQuantity", "Toxicity", "HisDrugId", "HisDrugName", });
     internal_static_gaea_PrescriptionListRequest_descriptor =
       getDescriptor().getMessageTypes().get(6);
     internal_static_gaea_PrescriptionListRequest_fieldAccessorTable = new
