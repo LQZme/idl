@@ -672,6 +672,11 @@
           "type": "string",
           "title": "诊室"
         },
+        "room_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "诊室状态"
+        },
         "mechanism_code": {
           "type": "string",
           "title": "机构code"

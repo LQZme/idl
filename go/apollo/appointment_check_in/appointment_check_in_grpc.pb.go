@@ -44,6 +44,8 @@ type AppointmentCheckInServiceClient interface {
 	Create(ctx context.Context, in *CreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 修改预约的状态
 	UpdateStatus(ctx context.Context, in *UpdateStatusRequest, opts ...grpc.CallOption) (*ListResponse, error)
+	// 修改诊室或诊室的状态
+	UpdateRoomOrStatus(ctx context.Context, in *UpdateRoomOrStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type appointmentCheckInServiceClient struct {
@@ -144,6 +146,15 @@ func (c *appointmentCheckInServiceClient) UpdateStatus(ctx context.Context, in *
 	return out, nil
 }
 
+func (c *appointmentCheckInServiceClient) UpdateRoomOrStatus(ctx context.Context, in *UpdateRoomOrStatusRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/apollo.appointment_check_in.AppointmentCheckInService/UpdateRoomOrStatus", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // AppointmentCheckInServiceServer is the server API for AppointmentCheckInService service.
 // All implementations must embed UnimplementedAppointmentCheckInServiceServer
 // for forward compatibility
@@ -168,6 +179,8 @@ type AppointmentCheckInServiceServer interface {
 	Create(context.Context, *CreateRequest) (*emptypb.Empty, error)
 	// 修改预约的状态
 	UpdateStatus(context.Context, *UpdateStatusRequest) (*ListResponse, error)
+	// 修改诊室或诊室的状态
+	UpdateRoomOrStatus(context.Context, *UpdateRoomOrStatusRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedAppointmentCheckInServiceServer()
 }
 
@@ -204,6 +217,9 @@ func (UnimplementedAppointmentCheckInServiceServer) Create(context.Context, *Cre
 }
 func (UnimplementedAppointmentCheckInServiceServer) UpdateStatus(context.Context, *UpdateStatusRequest) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdateStatus not implemented")
+}
+func (UnimplementedAppointmentCheckInServiceServer) UpdateRoomOrStatus(context.Context, *UpdateRoomOrStatusRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UpdateRoomOrStatus not implemented")
 }
 func (UnimplementedAppointmentCheckInServiceServer) mustEmbedUnimplementedAppointmentCheckInServiceServer() {
 }
@@ -399,6 +415,24 @@ func _AppointmentCheckInService_UpdateStatus_Handler(srv interface{}, ctx contex
 	return interceptor(ctx, in, info, handler)
 }
 
+func _AppointmentCheckInService_UpdateRoomOrStatus_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(UpdateRoomOrStatusRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(AppointmentCheckInServiceServer).UpdateRoomOrStatus(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.appointment_check_in.AppointmentCheckInService/UpdateRoomOrStatus",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(AppointmentCheckInServiceServer).UpdateRoomOrStatus(ctx, req.(*UpdateRoomOrStatusRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // AppointmentCheckInService_ServiceDesc is the grpc.ServiceDesc for AppointmentCheckInService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -445,6 +479,10 @@ var AppointmentCheckInService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "UpdateStatus",
 			Handler:    _AppointmentCheckInService_UpdateStatus_Handler,
+		},
+		{
+			MethodName: "UpdateRoomOrStatus",
+			Handler:    _AppointmentCheckInService_UpdateRoomOrStatus_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

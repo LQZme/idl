@@ -23920,6 +23920,11 @@
 					"title": "说明",
 					"type": "string"
 				},
+				"room_status": {
+					"format": "int64",
+					"title": "诊室状态",
+					"type": "string"
+				},
 				"service_item_code": {
 					"title": "服务项目编码",
 					"type": "string"

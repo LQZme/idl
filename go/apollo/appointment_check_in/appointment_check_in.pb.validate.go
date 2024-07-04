@@ -610,6 +610,8 @@ func (m *AppointmentCheckIn) validate(all bool) error {
 
 	// no validation rules for ConsultationRoom
 
+	// no validation rules for RoomStatus
+
 	// no validation rules for MechanismCode
 
 	// no validation rules for MechanismName
@@ -2469,3 +2471,115 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = AppointmentTicketsValidationError{}
+
+// Validate checks the field values on UpdateRoomOrStatusRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *UpdateRoomOrStatusRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on UpdateRoomOrStatusRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// UpdateRoomOrStatusRequestMultiError, or nil if none found.
+func (m *UpdateRoomOrStatusRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *UpdateRoomOrStatusRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for DeptId
+
+	// no validation rules for DoctorCode
+
+	// no validation rules for ConsultationRoom
+
+	// no validation rules for RoomStatus
+
+	if len(errors) > 0 {
+		return UpdateRoomOrStatusRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// UpdateRoomOrStatusRequestMultiError is an error wrapping multiple validation
+// errors returned by UpdateRoomOrStatusRequest.ValidateAll() if the
+// designated constraints aren't met.
+type UpdateRoomOrStatusRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m UpdateRoomOrStatusRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m UpdateRoomOrStatusRequestMultiError) AllErrors() []error { return m }
+
+// UpdateRoomOrStatusRequestValidationError is the validation error returned by
+// UpdateRoomOrStatusRequest.Validate if the designated constraints aren't met.
+type UpdateRoomOrStatusRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e UpdateRoomOrStatusRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e UpdateRoomOrStatusRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e UpdateRoomOrStatusRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e UpdateRoomOrStatusRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e UpdateRoomOrStatusRequestValidationError) ErrorName() string {
+	return "UpdateRoomOrStatusRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e UpdateRoomOrStatusRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sUpdateRoomOrStatusRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = UpdateRoomOrStatusRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = UpdateRoomOrStatusRequestValidationError{}
