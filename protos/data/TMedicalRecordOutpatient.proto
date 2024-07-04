@@ -22,6 +22,14 @@ service MedicalRecordOutpatientService {
       body: "*"
     };
   };
+
+  //添加病历数据
+  rpc CreateHisTMedicalRecordOutpatient(CreateTMedicalRecordOutpatientRequest) returns (CreateTMedicalRecordOutpatientResponse) {
+    option (google.api.http) = {
+      post: "/v1/medical/record/his_out_patient/info"
+      body: "*"
+    };
+  };
   //更新病历数据
   rpc UpdateTMedicalRecordOutpatient(UpdateTMedicalRecordOutpatientRequest) returns (UpdateTMedicalRecordOutpatientResponse) {
     option (google.api.http) = {
