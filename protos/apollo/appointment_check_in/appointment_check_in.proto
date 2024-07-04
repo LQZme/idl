@@ -77,6 +77,9 @@ service AppointmentCheckInService {
       body: "*"
     };
   };
+
+  // 修改诊室或诊室的状态
+  rpc UpdateRoomOrStatus(UpdateRoomOrStatusRequest) returns(google.protobuf.Empty) {};
 }
 
 message ListRequest {
@@ -141,6 +144,7 @@ message AppointmentCheckIn {
   string weekday = 29; // 周几
   string remark = 23; // 说明
   string consultation_room = 24; // 诊室
+  int64 room_status = 35; // 诊室状态
   string mechanism_code = 25; // 机构code
   string mechanism_name = 26; // 机构name
   string register_id = 31; // 挂号人id
@@ -261,4 +265,12 @@ message GetTicketByRangeDateResponse {
 message AppointmentTickets {
   string date = 1; // 日期
   int64 appointment_count = 2; // 已预约的数量
+}
+
+message UpdateRoomOrStatusRequest {
+  string mechanism_code = 1; // 机构code
+  string dept_id = 2; // 科室id
+  string doctor_code = 3; // 医生code
+  string consultation_room = 4; // 诊室
+  int64 room_status = 5; // 诊室状态
 }
