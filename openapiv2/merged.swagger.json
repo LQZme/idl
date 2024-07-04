@@ -14110,6 +14110,39 @@
 				]
 			}
 		},
+		"/v1/medical/record/his_out_patient/info": {
+			"post": {
+				"operationId": "MedicalRecordOutpatientService_CreateHisTMedicalRecordOutpatient",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/medicalCreateTMedicalRecordOutpatientRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalCreateTMedicalRecordOutpatientResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "添加病历数据",
+				"tags": [
+					"MedicalRecordOutpatientService"
+				]
+			}
+		},
 		"/v1/medical/record/inspect/check/{checkId}": {
 			"get": {
 				"operationId": "MedicalRecordInspectService_GetInspectByCheck",

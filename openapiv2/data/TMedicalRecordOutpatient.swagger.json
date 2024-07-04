@@ -16,6 +16,39 @@
     "application/json"
   ],
   "paths": {
+    "/v1/medical/record/his_out_patient/info": {
+      "post": {
+        "summary": "添加病历数据",
+        "operationId": "MedicalRecordOutpatientService_CreateHisTMedicalRecordOutpatient",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalCreateTMedicalRecordOutpatientResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalCreateTMedicalRecordOutpatientRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicalRecordOutpatientService"
+        ]
+      }
+    },
     "/v1/medical/record/out_patient/info": {
       "post": {
         "summary": "添加病历数据",
