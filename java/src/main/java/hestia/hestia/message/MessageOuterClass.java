@@ -14495,7 +14495,7 @@ public final class MessageOuterClass {
       "\030\003 \001(\t\"\'\n\020IsCancelResponse\022\023\n\013is_cancele" +
       "d\030\001 \001(\010*\'\n\004Type\022\010\n\004NONE\020\000\022\014\n\010INTERNAL\020\001\022" +
       "\007\n\003SMS\020\002*/\n\010IsViewed\022\n\n\006I_NONE\020\000\022\n\n\006I_TR" +
-      "UE\020\001\022\013\n\007I_FALSE\020\0022\247\006\n\016MessageService\022R\n\006" +
+      "UE\020\001\022\013\n\007I_FALSE\020\0022\357\006\n\016MessageService\022R\n\006" +
       "Create\022\027.hestia.message.Message\032\027.hestia" +
       ".message.Message\"\026\202\323\344\223\002\020\"\013/v1/message:\001*" +
       "\022V\n\006Update\022\027.hestia.message.Message\032\026.go" +
@@ -14515,10 +14515,11 @@ public final class MessageOuterClass {
       "IsCancel\022\037.hestia.message.IsCancelReques" +
       "t\032 .hestia.message.IsCancelResponse\022F\n\020C" +
       "reateMessageSms\022\032.hestia.message.Message" +
-      "Sms\032\026.google.protobuf.EmptyBU\n\016hestia.me" +
-      "ssageB\021MessageOuterClassZ0gitlab.yzygs.c" +
-      "om/physician/idl/go/hestia/messageb\006prot" +
-      "o3"
+      "Sms\032\026.google.protobuf.Empty\022F\n\020CancelMes" +
+      "sageSms\022\032.hestia.message.MessageSms\032\026.go" +
+      "ogle.protobuf.EmptyBU\n\016hestia.messageB\021M" +
+      "essageOuterClassZ0gitlab.yzygs.com/physi" +
+      "cian/idl/go/hestia/messageb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
