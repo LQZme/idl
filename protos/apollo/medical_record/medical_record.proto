@@ -63,6 +63,7 @@ message CreateMedicalRecordRequest {
   string department = 16; //科室
   string dept_id = 17; // 科室id
   string dept_name = 18; // 科室名称
+  int64 diagnosis_treatment_sign = 22; // 诊疗标识 1初诊 2复诊
 }
 
 message GetMedicalRecordListRequest {

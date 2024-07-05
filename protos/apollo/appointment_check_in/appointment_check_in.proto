@@ -151,6 +151,7 @@ message AppointmentCheckIn {
   string register_name = 32; // 挂号人名称
   string register_phone = 33; // 挂号人手机号
   string classes_name = 34; // 班次
+  int64 diagnosis_treatment_sign = 36; // 诊疗标识 1初诊 2复诊
 }
 
 message CreateRequest {
