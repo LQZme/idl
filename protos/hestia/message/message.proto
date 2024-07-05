@@ -60,6 +60,8 @@ service MessageService {
 
   // 创建短信消息发送记录
   rpc CreateMessageSms(MessageSms) returns(google.protobuf.Empty);
+  // 取消延迟短信的发送
+  rpc CancelMessageSms(MessageSms) returns(google.protobuf.Empty);
 }
 
 enum Type {
