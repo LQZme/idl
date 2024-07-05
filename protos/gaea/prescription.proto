@@ -118,6 +118,8 @@ message PaymentOrderPrintDataResponse{
     string deliver_user = 15;
     // 费用类别
     int32 cost_type = 16;
+    // 是否代煎
+    int32 is_agent = 17;
   }
 }
 
