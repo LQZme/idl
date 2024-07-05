@@ -94,6 +94,7 @@ message MessageSms {
   string create_time = 10;
   string update_time = 11;
   string error_msg = 12;
+  int64 sms_status = 13; // 短信状态：1待发送 2取消发送
 }
 
 message MessageMQ {
