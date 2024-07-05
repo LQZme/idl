@@ -22347,6 +22347,11 @@
 					"format": "int64",
 					"type": "string"
 				},
+				"is_agent": {
+					"format": "int32",
+					"title": "是否代煎",
+					"type": "integer"
+				},
 				"machining_type": {
 					"title": "加工类型，中药服法id",
 					"type": "string"
