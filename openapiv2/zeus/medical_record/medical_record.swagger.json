@@ -347,6 +347,11 @@
         "dept_name": {
           "type": "string",
           "title": "科室名称"
+        },
+        "diagnosis_treatment_sign": {
+          "type": "string",
+          "format": "int64",
+          "title": "诊疗标识 1初诊 2复诊"
         }
       }
     },

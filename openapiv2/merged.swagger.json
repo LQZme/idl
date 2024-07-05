@@ -23549,6 +23549,11 @@
 					"title": "科室名称",
 					"type": "string"
 				},
+				"diagnosis_treatment_sign": {
+					"format": "int64",
+					"title": "诊疗标识 1初诊 2复诊",
+					"type": "string"
+				},
 				"doctor": {
 					"title": "医生",
 					"type": "string"
@@ -23848,6 +23853,11 @@
 				},
 				"dept_name": {
 					"title": "就诊科室名称",
+					"type": "string"
+				},
+				"diagnosis_treatment_sign": {
+					"format": "int64",
+					"title": "诊疗标识 1初诊 2复诊",
 					"type": "string"
 				},
 				"doctor_code": {

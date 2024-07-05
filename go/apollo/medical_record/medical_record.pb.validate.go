@@ -411,6 +411,8 @@ func (m *CreateMedicalRecordRequest) validate(all bool) error {
 
 	// no validation rules for DeptName
 
+	// no validation rules for DiagnosisTreatmentSign
+
 	if len(errors) > 0 {
 		return CreateMedicalRecordRequestMultiError(errors)
 	}

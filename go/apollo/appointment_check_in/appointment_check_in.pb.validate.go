@@ -624,6 +624,8 @@ func (m *AppointmentCheckIn) validate(all bool) error {
 
 	// no validation rules for ClassesName
 
+	// no validation rules for DiagnosisTreatmentSign
+
 	if len(errors) > 0 {
 		return AppointmentCheckInMultiError(errors)
 	}

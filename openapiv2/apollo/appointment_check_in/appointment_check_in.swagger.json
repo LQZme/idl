@@ -700,6 +700,11 @@
         "classes_name": {
           "type": "string",
           "title": "班次"
+        },
+        "diagnosis_treatment_sign": {
+          "type": "string",
+          "format": "int64",
+          "title": "诊疗标识 1初诊 2复诊"
         }
       },
       "title": "预约签到表"
