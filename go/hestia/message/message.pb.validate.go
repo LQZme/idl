@@ -199,6 +199,8 @@ func (m *MessageSms) validate(all bool) error {
 
 	// no validation rules for ErrorMsg
 
+	// no validation rules for SmsStatus
+
 	if len(errors) > 0 {
 		return MessageSmsMultiError(errors)
 	}

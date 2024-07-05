@@ -2562,6 +2562,16 @@ public final class MessageOuterClass {
      */
     com.google.protobuf.ByteString
         getErrorMsgBytes();
+
+    /**
+     * <pre>
+     * 短信状态：1待发送 2取消发送
+     * </pre>
+     *
+     * <code>int64 sms_status = 13;</code>
+     * @return The smsStatus.
+     */
+    long getSmsStatus();
   }
   /**
    * Protobuf type {@code hestia.message.MessageSms}
@@ -3113,6 +3123,21 @@ public final class MessageOuterClass {
       }
     }
 
+    public static final int SMS_STATUS_FIELD_NUMBER = 13;
+    private long smsStatus_ = 0L;
+    /**
+     * <pre>
+     * 短信状态：1待发送 2取消发送
+     * </pre>
+     *
+     * <code>int64 sms_status = 13;</code>
+     * @return The smsStatus.
+     */
+    @java.lang.Override
+    public long getSmsStatus() {
+      return smsStatus_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3163,6 +3188,9 @@ public final class MessageOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(errorMsg_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 12, errorMsg_);
       }
+      if (smsStatus_ != 0L) {
+        output.writeInt64(13, smsStatus_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3209,6 +3237,10 @@ public final class MessageOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(errorMsg_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, errorMsg_);
       }
+      if (smsStatus_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(13, smsStatus_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -3248,6 +3280,8 @@ public final class MessageOuterClass {
           .equals(other.getUpdateTime())) return false;
       if (!getErrorMsg()
           .equals(other.getErrorMsg())) return false;
+      if (getSmsStatus()
+          != other.getSmsStatus()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3284,6 +3318,9 @@ public final class MessageOuterClass {
       hash = (53 * hash) + getUpdateTime().hashCode();
       hash = (37 * hash) + ERROR_MSG_FIELD_NUMBER;
       hash = (53 * hash) + getErrorMsg().hashCode();
+      hash = (37 * hash) + SMS_STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getSmsStatus());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3427,6 +3464,7 @@ public final class MessageOuterClass {
         createTime_ = "";
         updateTime_ = "";
         errorMsg_ = "";
+        smsStatus_ = 0L;
         return this;
       }
 
@@ -3495,6 +3533,9 @@ public final class MessageOuterClass {
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
           result.errorMsg_ = errorMsg_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.smsStatus_ = smsStatus_;
         }
       }
 
@@ -3600,6 +3641,9 @@ public final class MessageOuterClass {
           bitField0_ |= 0x00000800;
           onChanged();
         }
+        if (other.getSmsStatus() != 0L) {
+          setSmsStatus(other.getSmsStatus());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3686,6 +3730,11 @@ public final class MessageOuterClass {
                 bitField0_ |= 0x00000800;
                 break;
               } // case 98
+              case 104: {
+                smsStatus_ = input.readInt64();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4683,6 +4732,50 @@ public final class MessageOuterClass {
         checkByteStringIsUtf8(value);
         errorMsg_ = value;
         bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+
+      private long smsStatus_ ;
+      /**
+       * <pre>
+       * 短信状态：1待发送 2取消发送
+       * </pre>
+       *
+       * <code>int64 sms_status = 13;</code>
+       * @return The smsStatus.
+       */
+      @java.lang.Override
+      public long getSmsStatus() {
+        return smsStatus_;
+      }
+      /**
+       * <pre>
+       * 短信状态：1待发送 2取消发送
+       * </pre>
+       *
+       * <code>int64 sms_status = 13;</code>
+       * @param value The smsStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSmsStatus(long value) {
+
+        smsStatus_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 短信状态：1待发送 2取消发送
+       * </pre>
+       *
+       * <code>int64 sms_status = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSmsStatus() {
+        bitField0_ = (bitField0_ & ~0x00001000);
+        smsStatus_ = 0L;
         onChanged();
         return this;
       }
@@ -14368,63 +14461,64 @@ public final class MessageOuterClass {
       "\t\022\017\n\007content\030\004 \001(\t\022\023\n\013notice_time\030\005 \001(\t\022" +
       "\023\n\013viewed_time\030\006 \001(\t\022\025\n\rbusiness_uuid\030\007 " +
       "\001(\t\022\027\n\017business_action\030\010 \001(\t\022\023\n\013create_t" +
-      "ime\030\t \001(\t\022\023\n\013update_time\030\n \001(\t\"\377\001\n\nMessa" +
+      "ime\030\t \001(\t\022\023\n\013update_time\030\n \001(\t\"\223\002\n\nMessa" +
       "geSms\022\n\n\002id\030\001 \001(\003\022\017\n\007user_id\030\002 \001(\t\022\017\n\007co" +
       "ntent\030\003 \001(\t\022\023\n\013notice_time\030\004 \001(\t\022\021\n\tsend" +
       "_time\030\005 \001(\t\022\025\n\rtemplate_code\030\006 \001(\t\022\027\n\017te" +
       "mplate_params\030\007 \001(\t\022\025\n\rbusiness_uuid\030\010 \001" +
       "(\t\022\027\n\017business_action\030\t \001(\t\022\023\n\013create_ti" +
       "me\030\n \001(\t\022\023\n\013update_time\030\013 \001(\t\022\021\n\terror_m" +
-      "sg\030\014 \001(\t\"\264\001\n\tMessageMQ\022\"\n\004type\030\001 \001(\0162\024.h" +
-      "estia.message.Type\022\017\n\007user_id\030\002 \001(\t\022\r\n\005t" +
-      "itle\030\003 \001(\t\022\017\n\007content\030\004 \001(\t\022\023\n\013notice_ti" +
-      "me\030\005 \001(\t\022\r\n\005extra\030\006 \001(\t\022\025\n\rbusiness_uuid" +
-      "\030\007 \001(\t\022\027\n\017business_action\030\010 \001(\t\":\n\010SMSEx" +
-      "tra\022\025\n\rtemplate_code\030\001 \001(\t\022\027\n\017template_p" +
-      "arams\030\002 \001(\t\"\037\n\021GetMessageRequest\022\n\n\002id\030\001" +
-      " \001(\003\"\"\n\024DeleteMessageRequest\022\n\n\002id\030\001 \001(\003" +
-      "\"\344\001\n\022ListMessageRequest\022\"\n\004type\030\001 \001(\0162\024." +
-      "hestia.message.Type\022\014\n\004page\030\002 \001(\r\022\020\n\010pag" +
-      "eSize\030\003 \001(\r\022\017\n\007user_id\030\004 \001(\t\022\031\n\021notice_s" +
-      "tart_time\030\005 \001(\t\022\027\n\017notice_end_time\030\006 \001(\t" +
-      "\022+\n\tis_viewed\030\007 \001(\0162\030.hestia.message.IsV" +
-      "iewed\022\030\n\020is_update_viewed\030\010 \001(\010\"L\n\023ListM" +
-      "essageResponse\022\r\n\005total\030\001 \001(\003\022&\n\005items\030\002" +
-      " \003(\0132\027.hestia.message.Message\"\"\n\017MiniHom" +
-      "eRequest\022\017\n\007user_id\030\001 \001(\t\":\n\020MiniHomeRes" +
-      "ponse\022\023\n\013total_count\030\001 \001(\003\022\021\n\tnew_count\030" +
-      "\002 \001(\003\"\206\001\n\rCancelMessage\022\n\n\002id\030\001 \001(\003\022\017\n\007u" +
-      "ser_id\030\002 \001(\t\022\025\n\rbusiness_uuid\030\003 \001(\t\022\023\n\013c" +
-      "reate_time\030\004 \001(\t\022\023\n\013update_time\030\005 \001(\t\022\027\n" +
-      "\017business_action\030\006 \001(\t\"R\n\017IsCancelReques" +
-      "t\022\017\n\007user_id\030\001 \001(\t\022\025\n\rbusiness_uuid\030\002 \001(" +
-      "\t\022\027\n\017business_action\030\003 \001(\t\"\'\n\020IsCancelRe" +
-      "sponse\022\023\n\013is_canceled\030\001 \001(\010*\'\n\004Type\022\010\n\004N" +
-      "ONE\020\000\022\014\n\010INTERNAL\020\001\022\007\n\003SMS\020\002*/\n\010IsViewed" +
-      "\022\n\n\006I_NONE\020\000\022\n\n\006I_TRUE\020\001\022\013\n\007I_FALSE\020\0022\247\006" +
-      "\n\016MessageService\022R\n\006Create\022\027.hestia.mess" +
-      "age.Message\032\027.hestia.message.Message\"\026\202\323" +
-      "\344\223\002\020\"\013/v1/message:\001*\022V\n\006Update\022\027.hestia." +
-      "message.Message\032\026.google.protobuf.Empty\"" +
-      "\033\202\323\344\223\002\025\032\020/v1/message/{id}:\001*\022`\n\006Delete\022$" +
-      ".hestia.message.DeleteMessageRequest\032\026.g" +
-      "oogle.protobuf.Empty\"\030\202\323\344\223\002\022*\020/v1/messag" +
-      "e/{id}\022d\n\004List\022\".hestia.message.ListMess" +
-      "ageRequest\032#.hestia.message.ListMessageR" +
-      "esponse\"\023\202\323\344\223\002\r\022\013/v1/message\022l\n\010MiniHome" +
-      "\022\037.hestia.message.MiniHomeRequest\032 .hest" +
-      "ia.message.MiniHomeResponse\"\035\202\323\344\223\002\027\022\025/v1" +
-      "/message-mini-home\022[\n\003Get\022!.hestia.messa" +
-      "ge.GetMessageRequest\032\027.hestia.message.Me" +
-      "ssage\"\030\202\323\344\223\002\022\022\020/v1/message/{id}\022?\n\006Cance" +
-      "l\022\035.hestia.message.CancelMessage\032\026.googl" +
-      "e.protobuf.Empty\022M\n\010IsCancel\022\037.hestia.me" +
-      "ssage.IsCancelRequest\032 .hestia.message.I" +
-      "sCancelResponse\022F\n\020CreateMessageSms\022\032.he" +
-      "stia.message.MessageSms\032\026.google.protobu" +
-      "f.EmptyBU\n\016hestia.messageB\021MessageOuterC" +
-      "lassZ0gitlab.yzygs.com/physician/idl/go/" +
-      "hestia/messageb\006proto3"
+      "sg\030\014 \001(\t\022\022\n\nsms_status\030\r \001(\003\"\264\001\n\tMessage" +
+      "MQ\022\"\n\004type\030\001 \001(\0162\024.hestia.message.Type\022\017" +
+      "\n\007user_id\030\002 \001(\t\022\r\n\005title\030\003 \001(\t\022\017\n\007conten" +
+      "t\030\004 \001(\t\022\023\n\013notice_time\030\005 \001(\t\022\r\n\005extra\030\006 " +
+      "\001(\t\022\025\n\rbusiness_uuid\030\007 \001(\t\022\027\n\017business_a" +
+      "ction\030\010 \001(\t\":\n\010SMSExtra\022\025\n\rtemplate_code" +
+      "\030\001 \001(\t\022\027\n\017template_params\030\002 \001(\t\"\037\n\021GetMe" +
+      "ssageRequest\022\n\n\002id\030\001 \001(\003\"\"\n\024DeleteMessag" +
+      "eRequest\022\n\n\002id\030\001 \001(\003\"\344\001\n\022ListMessageRequ" +
+      "est\022\"\n\004type\030\001 \001(\0162\024.hestia.message.Type\022" +
+      "\014\n\004page\030\002 \001(\r\022\020\n\010pageSize\030\003 \001(\r\022\017\n\007user_" +
+      "id\030\004 \001(\t\022\031\n\021notice_start_time\030\005 \001(\t\022\027\n\017n" +
+      "otice_end_time\030\006 \001(\t\022+\n\tis_viewed\030\007 \001(\0162" +
+      "\030.hestia.message.IsViewed\022\030\n\020is_update_v" +
+      "iewed\030\010 \001(\010\"L\n\023ListMessageResponse\022\r\n\005to" +
+      "tal\030\001 \001(\003\022&\n\005items\030\002 \003(\0132\027.hestia.messag" +
+      "e.Message\"\"\n\017MiniHomeRequest\022\017\n\007user_id\030" +
+      "\001 \001(\t\":\n\020MiniHomeResponse\022\023\n\013total_count" +
+      "\030\001 \001(\003\022\021\n\tnew_count\030\002 \001(\003\"\206\001\n\rCancelMess" +
+      "age\022\n\n\002id\030\001 \001(\003\022\017\n\007user_id\030\002 \001(\t\022\025\n\rbusi" +
+      "ness_uuid\030\003 \001(\t\022\023\n\013create_time\030\004 \001(\t\022\023\n\013" +
+      "update_time\030\005 \001(\t\022\027\n\017business_action\030\006 \001" +
+      "(\t\"R\n\017IsCancelRequest\022\017\n\007user_id\030\001 \001(\t\022\025" +
+      "\n\rbusiness_uuid\030\002 \001(\t\022\027\n\017business_action" +
+      "\030\003 \001(\t\"\'\n\020IsCancelResponse\022\023\n\013is_cancele" +
+      "d\030\001 \001(\010*\'\n\004Type\022\010\n\004NONE\020\000\022\014\n\010INTERNAL\020\001\022" +
+      "\007\n\003SMS\020\002*/\n\010IsViewed\022\n\n\006I_NONE\020\000\022\n\n\006I_TR" +
+      "UE\020\001\022\013\n\007I_FALSE\020\0022\247\006\n\016MessageService\022R\n\006" +
+      "Create\022\027.hestia.message.Message\032\027.hestia" +
+      ".message.Message\"\026\202\323\344\223\002\020\"\013/v1/message:\001*" +
+      "\022V\n\006Update\022\027.hestia.message.Message\032\026.go" +
+      "ogle.protobuf.Empty\"\033\202\323\344\223\002\025\032\020/v1/message" +
+      "/{id}:\001*\022`\n\006Delete\022$.hestia.message.Dele" +
+      "teMessageRequest\032\026.google.protobuf.Empty" +
+      "\"\030\202\323\344\223\002\022*\020/v1/message/{id}\022d\n\004List\022\".hes" +
+      "tia.message.ListMessageRequest\032#.hestia." +
+      "message.ListMessageResponse\"\023\202\323\344\223\002\r\022\013/v1" +
+      "/message\022l\n\010MiniHome\022\037.hestia.message.Mi" +
+      "niHomeRequest\032 .hestia.message.MiniHomeR" +
+      "esponse\"\035\202\323\344\223\002\027\022\025/v1/message-mini-home\022[" +
+      "\n\003Get\022!.hestia.message.GetMessageRequest" +
+      "\032\027.hestia.message.Message\"\030\202\323\344\223\002\022\022\020/v1/m" +
+      "essage/{id}\022?\n\006Cancel\022\035.hestia.message.C" +
+      "ancelMessage\032\026.google.protobuf.Empty\022M\n\010" +
+      "IsCancel\022\037.hestia.message.IsCancelReques" +
+      "t\032 .hestia.message.IsCancelResponse\022F\n\020C" +
+      "reateMessageSms\022\032.hestia.message.Message" +
+      "Sms\032\026.google.protobuf.EmptyBU\n\016hestia.me" +
+      "ssageB\021MessageOuterClassZ0gitlab.yzygs.c" +
+      "om/physician/idl/go/hestia/messageb\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -14443,7 +14537,7 @@ public final class MessageOuterClass {
     internal_static_hestia_message_MessageSms_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_message_MessageSms_descriptor,
-        new java.lang.String[] { "Id", "UserId", "Content", "NoticeTime", "SendTime", "TemplateCode", "TemplateParams", "BusinessUuid", "BusinessAction", "CreateTime", "UpdateTime", "ErrorMsg", });
+        new java.lang.String[] { "Id", "UserId", "Content", "NoticeTime", "SendTime", "TemplateCode", "TemplateParams", "BusinessUuid", "BusinessAction", "CreateTime", "UpdateTime", "ErrorMsg", "SmsStatus", });
     internal_static_hestia_message_MessageMQ_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_hestia_message_MessageMQ_fieldAccessorTable = new
