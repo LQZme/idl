@@ -383,7 +383,8 @@ message PrescriptionDrugListResponse {
   string price_total = 11;
   int32 prescription_state = 12;
   int32 payment_state = 13;
-
+  string single_dosage_quantity = 14;
+  
   repeated PrescriptionDrugDetail drugs = 20;
 }
 
