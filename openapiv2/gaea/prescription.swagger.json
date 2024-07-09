@@ -689,6 +689,9 @@
           "type": "integer",
           "format": "int32"
         },
+        "single_dosage_quantity": {
+          "type": "string"
+        },
         "drugs": {
           "type": "array",
           "items": {

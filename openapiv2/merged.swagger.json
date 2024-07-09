@@ -30752,6 +30752,9 @@
 				"quantity_total": {
 					"format": "int32",
 					"type": "integer"
+				},
+				"single_dosage_quantity": {
+					"type": "string"
 				}
 			},
 			"type": "object"
