@@ -142,7 +142,8 @@ message MemberListByDepartmentRequest {
 	int64 member_id = 4;	// 用户ID
 	string member_name = 5;	// 用户名称模糊搜索
 	string department_name = 6;	// 科室名称
-	string department_attributes_code = 9; // 科室属性code
+	string department_attributes_code = 7; // 科室属性code
+	string member_type_code = 8;	// 用户名称模糊搜索
 }
 
 message MemberData {
