@@ -13262,7 +13262,7 @@ public final class MemberClass {
 
     /**
      * <pre>
-     * 用户名称模糊搜索
+     * 用户类别code
      * </pre>
      *
      * <code>string member_type_code = 8;</code>
@@ -13271,7 +13271,7 @@ public final class MemberClass {
     java.lang.String getMemberTypeCode();
     /**
      * <pre>
-     * 用户名称模糊搜索
+     * 用户类别code
      * </pre>
      *
      * <code>string member_type_code = 8;</code>
@@ -13583,7 +13583,7 @@ public final class MemberClass {
     private volatile java.lang.Object memberTypeCode_ = "";
     /**
      * <pre>
-     * 用户名称模糊搜索
+     * 用户类别code
      * </pre>
      *
      * <code>string member_type_code = 8;</code>
@@ -13604,7 +13604,7 @@ public final class MemberClass {
     }
     /**
      * <pre>
-     * 用户名称模糊搜索
+     * 用户类别code
      * </pre>
      *
      * <code>string member_type_code = 8;</code>
@@ -14672,7 +14672,7 @@ public final class MemberClass {
       private java.lang.Object memberTypeCode_ = "";
       /**
        * <pre>
-       * 用户名称模糊搜索
+       * 用户类别code
        * </pre>
        *
        * <code>string member_type_code = 8;</code>
@@ -14692,7 +14692,7 @@ public final class MemberClass {
       }
       /**
        * <pre>
-       * 用户名称模糊搜索
+       * 用户类别code
        * </pre>
        *
        * <code>string member_type_code = 8;</code>
@@ -14713,7 +14713,7 @@ public final class MemberClass {
       }
       /**
        * <pre>
-       * 用户名称模糊搜索
+       * 用户类别code
        * </pre>
        *
        * <code>string member_type_code = 8;</code>
@@ -14730,7 +14730,7 @@ public final class MemberClass {
       }
       /**
        * <pre>
-       * 用户名称模糊搜索
+       * 用户类别code
        * </pre>
        *
        * <code>string member_type_code = 8;</code>
@@ -14744,7 +14744,7 @@ public final class MemberClass {
       }
       /**
        * <pre>
-       * 用户名称模糊搜索
+       * 用户类别code
        * </pre>
        *
        * <code>string member_type_code = 8;</code>

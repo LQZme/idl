@@ -16502,7 +16502,7 @@
 						"type": "string"
 					},
 					{
-						"description": "用户名称模糊搜索",
+						"description": "用户类别code",
 						"in": "query",
 						"name": "member_type_code",
 						"required": false,

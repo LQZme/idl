@@ -853,7 +853,7 @@ type MemberListByDepartmentRequest struct {
 	MemberName               string   `protobuf:"bytes,5,opt,name=member_name,json=memberName,proto3" json:"member_name,omitempty"`                                             // 用户名称模糊搜索
 	DepartmentName           string   `protobuf:"bytes,6,opt,name=department_name,json=departmentName,proto3" json:"department_name,omitempty"`                                 // 科室名称
 	DepartmentAttributesCode string   `protobuf:"bytes,7,opt,name=department_attributes_code,json=departmentAttributesCode,proto3" json:"department_attributes_code,omitempty"` // 科室属性code
-	MemberTypeCode           string   `protobuf:"bytes,8,opt,name=member_type_code,json=memberTypeCode,proto3" json:"member_type_code,omitempty"`                               // 用户名称模糊搜索
+	MemberTypeCode           string   `protobuf:"bytes,8,opt,name=member_type_code,json=memberTypeCode,proto3" json:"member_type_code,omitempty"`                               // 用户类别code
 }
 
 func (x *MemberListByDepartmentRequest) Reset() {
