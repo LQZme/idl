@@ -444,6 +444,7 @@ message PrescriptionGetPrintDataResponse {
   string deliver_user = 18;
   // 加工类型
   string machining_type = 19;
-
   repeated PrescriptionPrintDrug drugs = 20;
+  // 代煎费
+  string agent_price = 21;
 }
