@@ -1278,6 +1278,8 @@ func (m *MemberListByDepartmentRequest) validate(all bool) error {
 
 	// no validation rules for DepartmentAttributesCode
 
+	// no validation rules for MemberTypeCode
+
 	if len(errors) > 0 {
 		return MemberListByDepartmentRequestMultiError(errors)
 	}

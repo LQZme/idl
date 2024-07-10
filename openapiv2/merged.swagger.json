@@ -16500,6 +16500,13 @@
 						"name": "department_attributes_code",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "用户名称模糊搜索",
+						"in": "query",
+						"name": "member_type_code",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {

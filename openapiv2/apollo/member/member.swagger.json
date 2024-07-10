@@ -155,6 +155,13 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "member_type_code",
+            "description": "用户名称模糊搜索",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
