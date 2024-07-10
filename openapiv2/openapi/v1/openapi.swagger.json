@@ -2495,10 +2495,6 @@
         "prescription_no": {
           "type": "string",
           "title": "处方单号"
-        },
-        "payment_order_no": {
-          "type": "string",
-          "title": "缴费单号"
         }
       }
     },
