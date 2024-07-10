@@ -418,6 +418,10 @@
         "agent_price": {
           "type": "string",
           "title": "代煎费"
+        },
+        "total_price": {
+          "type": "string",
+          "title": "药品价格"
         }
       }
     },

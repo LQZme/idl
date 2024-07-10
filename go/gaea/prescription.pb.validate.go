@@ -3451,6 +3451,8 @@ func (m *PaymentOrderPrintDataResponse_PrescriptionPrintData) validate(all bool)
 
 	// no validation rules for AgentPrice
 
+	// no validation rules for TotalPrice
+
 	if len(errors) > 0 {
 		return PaymentOrderPrintDataResponse_PrescriptionPrintDataMultiError(errors)
 	}
