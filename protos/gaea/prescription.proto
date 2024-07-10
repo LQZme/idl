@@ -323,8 +323,6 @@ message PrescriptionCreateUpdateRequest {
   bool is_end_consult = 41;
   // 处方单号
   string prescription_no = 42;
-  // 缴费单号
-  string payment_order_no = 43;
 }
 
 
