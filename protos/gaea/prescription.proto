@@ -122,6 +122,8 @@ message PaymentOrderPrintDataResponse{
     int32 is_agent = 17;
     // 代煎费
     string agent_price = 18;
+    // 药品价格
+    string total_price = 19;
   }
 }
 
