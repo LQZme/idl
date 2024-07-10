@@ -30788,6 +30788,10 @@
 		},
 		"gaeaPrescriptionGetPrintDataResponse": {
 			"properties": {
+				"agent_price": {
+					"title": "代煎费",
+					"type": "string"
+				},
 				"audit_user": {
 					"type": "string"
 				},

@@ -3278,6 +3278,8 @@ func (m *PrescriptionGetPrintDataResponse) validate(all bool) error {
 
 	}
 
+	// no validation rules for AgentPrice
+
 	if len(errors) > 0 {
 		return PrescriptionGetPrintDataResponseMultiError(errors)
 	}

@@ -794,6 +794,10 @@
             "type": "object",
             "$ref": "#/definitions/gaeaPrescriptionPrintDrug"
           }
+        },
+        "agent_price": {
+          "type": "string",
+          "title": "代煎费"
         }
       }
     },
