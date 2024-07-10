@@ -74,13 +74,13 @@ message MovementDTOList {
 message Constitution {
   string name = 1;
   string GB_code = 2;
-  string score = 3;
+  float score = 3;
 }
 
 message Syndrome {
   string name = 1;
   string gb_code = 2;
-  string score = 3;
+  float score = 3;
 }
 
 message Disease {
@@ -98,11 +98,11 @@ message MaskArray {
 message Region {
   string label_number = 1;
   string label_name = 2;
-  string max = 3;
-  string min = 4;
-  string avg = 5;
-  string deltat = 6;
-  string ratio = 7;
+  float max = 3;
+  float min = 4;
+  float avg = 5;
+  float deltat = 6;
+  float ratio = 7;
 }
 
 message PointArray {
@@ -112,9 +112,9 @@ message PointArray {
 
 message Point {
   string name = 1;
-  string location = 2;
-  string temp = 3;
-  string deltat = 4;
+  repeated int64 location = 2;
+  float temp = 3;
+  float deltat = 4;
 }
 
 message MentalScore {
@@ -124,7 +124,7 @@ message MentalScore {
 
 message Score {
   string name = 1;
-  string score = 2;
+  float score = 2;
 }
 
 message EyeStrainArrayNew {
@@ -137,7 +137,7 @@ message EyeStrainArray {
 
 message EyeStrainValue {
   string name = 1;
-  string value = 2;
+  float value = 2;
 }
 
 message FaceFeatureArray {
@@ -167,6 +167,6 @@ message MentalHealth {
 
 message Chart {
   string psychology_name = 1;
-  string psychology_score = 2;
+  float psychology_score = 2;
 }
 
