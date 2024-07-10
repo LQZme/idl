@@ -323,6 +323,8 @@ message PrescriptionCreateUpdateRequest {
   bool is_end_consult = 41;
   // 处方单号
   string prescription_no = 42;
+  // 缴费单号
+  string payment_order_no = 43;
 }
 
 
@@ -384,7 +386,7 @@ message PrescriptionDrugListResponse {
   int32 prescription_state = 12;
   int32 payment_state = 13;
   string single_dosage_quantity = 14;
-  
+
   repeated PrescriptionDrugDetail drugs = 20;
 }
 
@@ -440,6 +442,8 @@ message PrescriptionGetPrintDataResponse {
   string deliver_user = 18;
   // 加工类型
   string machining_type = 19;
+  // 代煎费
+  string agent_price = 21;
 
   repeated PrescriptionPrintDrug drugs = 20;
 }
