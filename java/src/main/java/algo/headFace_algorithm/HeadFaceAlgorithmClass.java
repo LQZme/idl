@@ -23949,10 +23949,10 @@ public final class HeadFaceAlgorithmClass {
         getNameBytes();
 
     /**
-     * <code>int64 value = 2;</code>
+     * <code>float value = 2;</code>
      * @return The value.
      */
-    long getValue();
+    float getValue();
   }
   /**
    * Protobuf type {@code headFace_algorithm.Pressure}
@@ -24030,13 +24030,13 @@ public final class HeadFaceAlgorithmClass {
     }
 
     public static final int VALUE_FIELD_NUMBER = 2;
-    private long value_ = 0L;
+    private float value_ = 0F;
     /**
-     * <code>int64 value = 2;</code>
+     * <code>float value = 2;</code>
      * @return The value.
      */
     @java.lang.Override
-    public long getValue() {
+    public float getValue() {
       return value_;
     }
 
@@ -24057,8 +24057,8 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, name_);
       }
-      if (value_ != 0L) {
-        output.writeInt64(2, value_);
+      if (java.lang.Float.floatToRawIntBits(value_) != 0) {
+        output.writeFloat(2, value_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -24072,9 +24072,9 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, name_);
       }
-      if (value_ != 0L) {
+      if (java.lang.Float.floatToRawIntBits(value_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(2, value_);
+          .computeFloatSize(2, value_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -24093,8 +24093,9 @@ public final class HeadFaceAlgorithmClass {
 
       if (!getName()
           .equals(other.getName())) return false;
-      if (getValue()
-          != other.getValue()) return false;
+      if (java.lang.Float.floatToIntBits(getValue())
+          != java.lang.Float.floatToIntBits(
+              other.getValue())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -24109,7 +24110,7 @@ public final class HeadFaceAlgorithmClass {
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + VALUE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getValue());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -24243,7 +24244,7 @@ public final class HeadFaceAlgorithmClass {
         super.clear();
         bitField0_ = 0;
         name_ = "";
-        value_ = 0L;
+        value_ = 0F;
         return this;
       }
 
@@ -24334,7 +24335,7 @@ public final class HeadFaceAlgorithmClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (other.getValue() != 0L) {
+        if (other.getValue() != 0F) {
           setValue(other.getValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -24368,11 +24369,11 @@ public final class HeadFaceAlgorithmClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 16: {
-                value_ = input.readInt64();
+              case 21: {
+                value_ = input.readFloat();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 16
+              } // case 21
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -24462,21 +24463,21 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
 
-      private long value_ ;
+      private float value_ ;
       /**
-       * <code>int64 value = 2;</code>
+       * <code>float value = 2;</code>
        * @return The value.
        */
       @java.lang.Override
-      public long getValue() {
+      public float getValue() {
         return value_;
       }
       /**
-       * <code>int64 value = 2;</code>
+       * <code>float value = 2;</code>
        * @param value The value to set.
        * @return This builder for chaining.
        */
-      public Builder setValue(long value) {
+      public Builder setValue(float value) {
 
         value_ = value;
         bitField0_ |= 0x00000002;
@@ -24484,12 +24485,12 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>int64 value = 2;</code>
+       * <code>float value = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearValue() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        value_ = 0L;
+        value_ = 0F;
         onChanged();
         return this;
       }
@@ -24574,10 +24575,10 @@ public final class HeadFaceAlgorithmClass {
         getNameBytes();
 
     /**
-     * <code>int64 value = 2;</code>
+     * <code>float value = 2;</code>
      * @return The value.
      */
-    long getValue();
+    float getValue();
   }
   /**
    * Protobuf type {@code headFace_algorithm.Sleep}
@@ -24655,13 +24656,13 @@ public final class HeadFaceAlgorithmClass {
     }
 
     public static final int VALUE_FIELD_NUMBER = 2;
-    private long value_ = 0L;
+    private float value_ = 0F;
     /**
-     * <code>int64 value = 2;</code>
+     * <code>float value = 2;</code>
      * @return The value.
      */
     @java.lang.Override
-    public long getValue() {
+    public float getValue() {
       return value_;
     }
 
@@ -24682,8 +24683,8 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, name_);
       }
-      if (value_ != 0L) {
-        output.writeInt64(2, value_);
+      if (java.lang.Float.floatToRawIntBits(value_) != 0) {
+        output.writeFloat(2, value_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -24697,9 +24698,9 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, name_);
       }
-      if (value_ != 0L) {
+      if (java.lang.Float.floatToRawIntBits(value_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(2, value_);
+          .computeFloatSize(2, value_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -24718,8 +24719,9 @@ public final class HeadFaceAlgorithmClass {
 
       if (!getName()
           .equals(other.getName())) return false;
-      if (getValue()
-          != other.getValue()) return false;
+      if (java.lang.Float.floatToIntBits(getValue())
+          != java.lang.Float.floatToIntBits(
+              other.getValue())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -24734,7 +24736,7 @@ public final class HeadFaceAlgorithmClass {
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + VALUE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getValue());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -24868,7 +24870,7 @@ public final class HeadFaceAlgorithmClass {
         super.clear();
         bitField0_ = 0;
         name_ = "";
-        value_ = 0L;
+        value_ = 0F;
         return this;
       }
 
@@ -24959,7 +24961,7 @@ public final class HeadFaceAlgorithmClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (other.getValue() != 0L) {
+        if (other.getValue() != 0F) {
           setValue(other.getValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -24993,11 +24995,11 @@ public final class HeadFaceAlgorithmClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 16: {
-                value_ = input.readInt64();
+              case 21: {
+                value_ = input.readFloat();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 16
+              } // case 21
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -25087,21 +25089,21 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
 
-      private long value_ ;
+      private float value_ ;
       /**
-       * <code>int64 value = 2;</code>
+       * <code>float value = 2;</code>
        * @return The value.
        */
       @java.lang.Override
-      public long getValue() {
+      public float getValue() {
         return value_;
       }
       /**
-       * <code>int64 value = 2;</code>
+       * <code>float value = 2;</code>
        * @param value The value to set.
        * @return This builder for chaining.
        */
-      public Builder setValue(long value) {
+      public Builder setValue(float value) {
 
         value_ = value;
         bitField0_ |= 0x00000002;
@@ -25109,12 +25111,12 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>int64 value = 2;</code>
+       * <code>float value = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearValue() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        value_ = 0L;
+        value_ = 0F;
         onChanged();
         return this;
       }
@@ -25199,10 +25201,10 @@ public final class HeadFaceAlgorithmClass {
         getNameBytes();
 
     /**
-     * <code>int64 value = 2;</code>
+     * <code>float value = 2;</code>
      * @return The value.
      */
-    long getValue();
+    float getValue();
   }
   /**
    * Protobuf type {@code headFace_algorithm.Depression}
@@ -25280,13 +25282,13 @@ public final class HeadFaceAlgorithmClass {
     }
 
     public static final int VALUE_FIELD_NUMBER = 2;
-    private long value_ = 0L;
+    private float value_ = 0F;
     /**
-     * <code>int64 value = 2;</code>
+     * <code>float value = 2;</code>
      * @return The value.
      */
     @java.lang.Override
-    public long getValue() {
+    public float getValue() {
       return value_;
     }
 
@@ -25307,8 +25309,8 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, name_);
       }
-      if (value_ != 0L) {
-        output.writeInt64(2, value_);
+      if (java.lang.Float.floatToRawIntBits(value_) != 0) {
+        output.writeFloat(2, value_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -25322,9 +25324,9 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, name_);
       }
-      if (value_ != 0L) {
+      if (java.lang.Float.floatToRawIntBits(value_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(2, value_);
+          .computeFloatSize(2, value_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -25343,8 +25345,9 @@ public final class HeadFaceAlgorithmClass {
 
       if (!getName()
           .equals(other.getName())) return false;
-      if (getValue()
-          != other.getValue()) return false;
+      if (java.lang.Float.floatToIntBits(getValue())
+          != java.lang.Float.floatToIntBits(
+              other.getValue())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -25359,7 +25362,7 @@ public final class HeadFaceAlgorithmClass {
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + VALUE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getValue());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -25493,7 +25496,7 @@ public final class HeadFaceAlgorithmClass {
         super.clear();
         bitField0_ = 0;
         name_ = "";
-        value_ = 0L;
+        value_ = 0F;
         return this;
       }
 
@@ -25584,7 +25587,7 @@ public final class HeadFaceAlgorithmClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (other.getValue() != 0L) {
+        if (other.getValue() != 0F) {
           setValue(other.getValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -25618,11 +25621,11 @@ public final class HeadFaceAlgorithmClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 16: {
-                value_ = input.readInt64();
+              case 21: {
+                value_ = input.readFloat();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 16
+              } // case 21
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -25712,21 +25715,21 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
 
-      private long value_ ;
+      private float value_ ;
       /**
-       * <code>int64 value = 2;</code>
+       * <code>float value = 2;</code>
        * @return The value.
        */
       @java.lang.Override
-      public long getValue() {
+      public float getValue() {
         return value_;
       }
       /**
-       * <code>int64 value = 2;</code>
+       * <code>float value = 2;</code>
        * @param value The value to set.
        * @return This builder for chaining.
        */
-      public Builder setValue(long value) {
+      public Builder setValue(float value) {
 
         value_ = value;
         bitField0_ |= 0x00000002;
@@ -25734,12 +25737,12 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
       /**
-       * <code>int64 value = 2;</code>
+       * <code>float value = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearValue() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        value_ = 0L;
+        value_ = 0F;
         onChanged();
         return this;
       }
@@ -27498,9 +27501,9 @@ public final class HeadFaceAlgorithmClass {
       "Pressure\022(\n\005sleep\030\002 \003(\0132\031.headFace_algor" +
       "ithm.Sleep\0222\n\ndepression\030\003 \003(\0132\036.headFac" +
       "e_algorithm.Depression\"\'\n\010Pressure\022\014\n\004na" +
-      "me\030\001 \001(\t\022\r\n\005value\030\002 \001(\003\"$\n\005Sleep\022\014\n\004name" +
-      "\030\001 \001(\t\022\r\n\005value\030\002 \001(\003\")\n\nDepression\022\014\n\004n" +
-      "ame\030\001 \001(\t\022\r\n\005value\030\002 \001(\003\"9\n\014MentalHealth" +
+      "me\030\001 \001(\t\022\r\n\005value\030\002 \001(\002\"$\n\005Sleep\022\014\n\004name" +
+      "\030\001 \001(\t\022\r\n\005value\030\002 \001(\002\")\n\nDepression\022\014\n\004n" +
+      "ame\030\001 \001(\t\022\r\n\005value\030\002 \001(\002\"9\n\014MentalHealth" +
       "\022)\n\006charts\030\001 \003(\0132\031.headFace_algorithm.Ch" +
       "art\":\n\005Chart\022\027\n\017psychology_name\030\001 \001(\t\022\030\n" +
       "\020psychology_score\030\002 \001(\tBg\n\022headFace_algo" +
