@@ -2254,8 +2254,6 @@ func (m *Point) validate(all bool) error {
 
 	// no validation rules for Name
 
-	// no validation rules for Location
-
 	// no validation rules for Temp
 
 	// no validation rules for Deltat
