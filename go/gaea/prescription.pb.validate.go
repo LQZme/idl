@@ -3244,8 +3244,6 @@ func (m *PrescriptionGetPrintDataResponse) validate(all bool) error {
 
 	// no validation rules for MachiningType
 
-	// no validation rules for AgentPrice
-
 	for idx, item := range m.GetDrugs() {
 		_, _ = idx, item
 
@@ -3450,6 +3448,8 @@ func (m *PaymentOrderPrintDataResponse_PrescriptionPrintData) validate(all bool)
 	// no validation rules for CostType
 
 	// no validation rules for IsAgent
+
+	// no validation rules for AgentPrice
 
 	if len(errors) > 0 {
 		return PaymentOrderPrintDataResponse_PrescriptionPrintDataMultiError(errors)

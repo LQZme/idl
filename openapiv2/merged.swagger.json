@@ -22299,6 +22299,10 @@
 		},
 		"PaymentOrderPrintDataResponsePrescriptionPrintData": {
 			"properties": {
+				"agent_price": {
+					"title": "代煎费",
+					"type": "string"
+				},
 				"audit_user": {
 					"title": "审核人",
 					"type": "string"
@@ -30773,10 +30777,6 @@
 		},
 		"gaeaPrescriptionGetPrintDataResponse": {
 			"properties": {
-				"agent_price": {
-					"title": "代煎费",
-					"type": "string"
-				},
 				"audit_user": {
 					"type": "string"
 				},

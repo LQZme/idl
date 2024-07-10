@@ -414,6 +414,10 @@
           "type": "integer",
           "format": "int32",
           "title": "是否代煎"
+        },
+        "agent_price": {
+          "type": "string",
+          "title": "代煎费"
         }
       }
     },
@@ -779,10 +783,6 @@
         "machining_type": {
           "type": "string",
           "title": "加工类型"
-        },
-        "agent_price": {
-          "type": "string",
-          "title": "代煎费"
         },
         "drugs": {
           "type": "array",
