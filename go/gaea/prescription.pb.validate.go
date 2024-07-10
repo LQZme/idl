@@ -1473,6 +1473,8 @@ func (m *PrescriptionCreateUpdateRequest) validate(all bool) error {
 
 	// no validation rules for PrescriptionNo
 
+	// no validation rules for PaymentOrderNo
+
 	if len(errors) > 0 {
 		return PrescriptionCreateUpdateRequestMultiError(errors)
 	}
@@ -3243,6 +3245,8 @@ func (m *PrescriptionGetPrintDataResponse) validate(all bool) error {
 	// no validation rules for DeliverUser
 
 	// no validation rules for MachiningType
+
+	// no validation rules for AgentPrice
 
 	for idx, item := range m.GetDrugs() {
 		_, _ = idx, item

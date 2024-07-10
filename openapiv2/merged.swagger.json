@@ -30628,6 +30628,10 @@
 					"title": "处方名称",
 					"type": "string"
 				},
+				"payment_order_no": {
+					"title": "缴费单号",
+					"type": "string"
+				},
 				"prescription_doctor": {
 					"title": "处方医生",
 					"type": "string"
@@ -30773,6 +30777,10 @@
 		},
 		"gaeaPrescriptionGetPrintDataResponse": {
 			"properties": {
+				"agent_price": {
+					"title": "代煎费",
+					"type": "string"
+				},
 				"audit_user": {
 					"type": "string"
 				},
