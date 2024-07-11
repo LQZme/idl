@@ -63,6 +63,10 @@ func (m *MultipleDiagnosticMergingParam) validate(all bool) error {
 
 	// no validation rules for OutpatientNo
 
+	// no validation rules for SystolicPressure
+
+	// no validation rules for DiastolicPressure
+
 	if len(errors) > 0 {
 		return MultipleDiagnosticMergingParamMultiError(errors)
 	}

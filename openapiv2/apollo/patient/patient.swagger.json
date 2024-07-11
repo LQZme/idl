@@ -83,6 +83,27 @@
             "required": false,
             "type": "string",
             "format": "int64"
+          },
+          {
+            "name": "phone",
+            "description": "手机号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "relationship",
+            "description": "关系",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "sup_patient_id",
+            "description": "从属上级患者ID",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -153,6 +174,46 @@
           "PatientRelationshipService"
         ]
       }
+    },
+    "/v1/patient/relationship/verify": {
+      "get": {
+        "summary": "校验患者手机号绑定",
+        "operationId": "PatientRelationshipService_VerifyPhoneBinding",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/patientVerifyPhoneBindingResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "phone",
+            "description": "\n手机号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "id",
+            "description": "主键id",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "PatientRelationshipService"
+        ]
+      }
     }
   },
   "definitions": {
@@ -184,11 +245,11 @@
           "type": "string",
           "title": "患者ID"
         },
-        "sup_patient_id": {
-          "type": "string",
-          "title": "从属上级患者ID"
-        },
         "relationship": {
+          "type": "string",
+          "title": "关系code"
+        },
+        "relationship_desc": {
           "type": "string",
           "title": "关系"
         },
@@ -261,77 +322,9 @@
           "type": "string",
           "title": "身份证号"
         },
-        "card_type": {
-          "type": "string",
-          "title": "证件类型"
-        },
-        "nation": {
-          "type": "string",
-          "title": "民族"
-        },
-        "marry_status": {
-          "type": "string",
-          "title": "婚姻状况"
-        },
-        "contact": {
-          "type": "string",
-          "title": "联系人"
-        },
-        "relationship": {
-          "type": "string",
-          "title": "关系"
-        },
-        "contact_phone": {
-          "type": "string",
-          "title": "联系人电话"
-        },
-        "education": {
-          "type": "string",
-          "title": "文化程度"
-        },
         "occupation": {
           "type": "string",
           "title": "职业"
-        },
-        "work_unit": {
-          "type": "string",
-          "title": "工作单位"
-        },
-        "birth_place": {
-          "type": "string",
-          "title": "出生地"
-        },
-        "hometown": {
-          "type": "string",
-          "title": "籍贯"
-        },
-        "current_address": {
-          "type": "string",
-          "title": "现地址"
-        },
-        "current_address_add": {
-          "type": "string",
-          "title": "现地址(补充)"
-        },
-        "hometown_address": {
-          "type": "string",
-          "title": "户籍地址"
-        },
-        "hometown_address_add": {
-          "type": "string",
-          "title": "户籍地址（补充）"
-        },
-        "address_type": {
-          "type": "string",
-          "title": "常住类型"
-        },
-        "nationality": {
-          "type": "string",
-          "title": "国籍"
-        },
-        "email": {
-          "type": "string",
-          "title": "邮箱"
         },
         "province": {
           "type": "string",
@@ -347,17 +340,14 @@
         },
         "province_id": {
           "type": "string",
-          "format": "int64",
           "title": "省id"
         },
         "city_id": {
           "type": "string",
-          "format": "int64",
           "title": "市id"
         },
         "county_id": {
           "type": "string",
-          "format": "int64",
           "title": "县id"
         },
         "address": {
@@ -383,6 +373,10 @@
         "patient_id": {
           "type": "string",
           "title": "患者ID"
+        },
+        "id_card_type": {
+          "type": "string",
+          "title": "证件号类型"
         }
       },
       "title": "患者表"
@@ -429,6 +423,10 @@
           "title": "从属上级患者ID"
         },
         "relationship": {
+          "type": "string",
+          "title": "关系"
+        },
+        "relationship_desc": {
           "type": "string",
           "title": "关系"
         },
@@ -488,17 +486,14 @@
         },
         "province_id": {
           "type": "string",
-          "format": "int64",
           "title": "省id"
         },
         "city_id": {
           "type": "string",
-          "format": "int64",
           "title": "市id"
         },
         "county_id": {
           "type": "string",
-          "format": "int64",
           "title": "县id"
         },
         "address": {
@@ -541,7 +536,8 @@
       "properties": {
         "id": {
           "type": "string",
-          "format": "int64"
+          "format": "int64",
+          "title": "@gotags: binding:\"required\""
         },
         "name": {
           "type": "string",
@@ -572,9 +568,22 @@
           "type": "string",
           "title": "关系"
         },
+        "relationship_desc": {
+          "type": "string",
+          "title": "关系"
+        },
         "updater": {
           "type": "string",
           "title": "更新人"
+        }
+      }
+    },
+    "patientVerifyPhoneBindingResponse": {
+      "type": "object",
+      "properties": {
+        "verify_status": {
+          "type": "boolean",
+          "title": "验证状态"
         }
       }
     },

@@ -171,34 +171,65 @@ public final class ServiceProjectServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<apollo.service_project.ServiceProjectClass.ServiceProjectDetailRequest,
-      apollo.service_project.ServiceProjectClass.ServiceProjectDetailResponse> getServiceProjectDetailMethod;
+      apollo.service_project.ServiceProjectClass.ServiceProject> getServiceProjectDetailMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "ServiceProjectDetail",
       requestType = apollo.service_project.ServiceProjectClass.ServiceProjectDetailRequest.class,
-      responseType = apollo.service_project.ServiceProjectClass.ServiceProjectDetailResponse.class,
+      responseType = apollo.service_project.ServiceProjectClass.ServiceProject.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<apollo.service_project.ServiceProjectClass.ServiceProjectDetailRequest,
-      apollo.service_project.ServiceProjectClass.ServiceProjectDetailResponse> getServiceProjectDetailMethod() {
-    io.grpc.MethodDescriptor<apollo.service_project.ServiceProjectClass.ServiceProjectDetailRequest, apollo.service_project.ServiceProjectClass.ServiceProjectDetailResponse> getServiceProjectDetailMethod;
+      apollo.service_project.ServiceProjectClass.ServiceProject> getServiceProjectDetailMethod() {
+    io.grpc.MethodDescriptor<apollo.service_project.ServiceProjectClass.ServiceProjectDetailRequest, apollo.service_project.ServiceProjectClass.ServiceProject> getServiceProjectDetailMethod;
     if ((getServiceProjectDetailMethod = ServiceProjectServiceGrpc.getServiceProjectDetailMethod) == null) {
       synchronized (ServiceProjectServiceGrpc.class) {
         if ((getServiceProjectDetailMethod = ServiceProjectServiceGrpc.getServiceProjectDetailMethod) == null) {
           ServiceProjectServiceGrpc.getServiceProjectDetailMethod = getServiceProjectDetailMethod =
-              io.grpc.MethodDescriptor.<apollo.service_project.ServiceProjectClass.ServiceProjectDetailRequest, apollo.service_project.ServiceProjectClass.ServiceProjectDetailResponse>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.service_project.ServiceProjectClass.ServiceProjectDetailRequest, apollo.service_project.ServiceProjectClass.ServiceProject>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ServiceProjectDetail"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.service_project.ServiceProjectClass.ServiceProjectDetailRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.service_project.ServiceProjectClass.ServiceProjectDetailResponse.getDefaultInstance()))
+                  apollo.service_project.ServiceProjectClass.ServiceProject.getDefaultInstance()))
               .setSchemaDescriptor(new ServiceProjectServiceMethodDescriptorSupplier("ServiceProjectDetail"))
               .build();
         }
       }
     }
     return getServiceProjectDetailMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest,
+      apollo.service_project.ServiceProjectClass.ServiceProject> getServiceProjectByCodeMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ServiceProjectByCode",
+      requestType = apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest.class,
+      responseType = apollo.service_project.ServiceProjectClass.ServiceProject.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest,
+      apollo.service_project.ServiceProjectClass.ServiceProject> getServiceProjectByCodeMethod() {
+    io.grpc.MethodDescriptor<apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest, apollo.service_project.ServiceProjectClass.ServiceProject> getServiceProjectByCodeMethod;
+    if ((getServiceProjectByCodeMethod = ServiceProjectServiceGrpc.getServiceProjectByCodeMethod) == null) {
+      synchronized (ServiceProjectServiceGrpc.class) {
+        if ((getServiceProjectByCodeMethod = ServiceProjectServiceGrpc.getServiceProjectByCodeMethod) == null) {
+          ServiceProjectServiceGrpc.getServiceProjectByCodeMethod = getServiceProjectByCodeMethod =
+              io.grpc.MethodDescriptor.<apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest, apollo.service_project.ServiceProjectClass.ServiceProject>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ServiceProjectByCode"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.service_project.ServiceProjectClass.ServiceProject.getDefaultInstance()))
+              .setSchemaDescriptor(new ServiceProjectServiceMethodDescriptorSupplier("ServiceProjectByCode"))
+              .build();
+        }
+      }
+    }
+    return getServiceProjectByCodeMethod;
   }
 
   /**
@@ -305,8 +336,18 @@ public final class ServiceProjectServiceGrpc {
      * </pre>
      */
     public void serviceProjectDetail(apollo.service_project.ServiceProjectClass.ServiceProjectDetailRequest request,
-        io.grpc.stub.StreamObserver<apollo.service_project.ServiceProjectClass.ServiceProjectDetailResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.service_project.ServiceProjectClass.ServiceProject> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getServiceProjectDetailMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *机构code和检查code查询服务项目详情
+     * </pre>
+     */
+    public void serviceProjectByCode(apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest request,
+        io.grpc.stub.StreamObserver<apollo.service_project.ServiceProjectClass.ServiceProject> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getServiceProjectByCodeMethod(), responseObserver);
     }
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
@@ -351,8 +392,15 @@ public final class ServiceProjectServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 apollo.service_project.ServiceProjectClass.ServiceProjectDetailRequest,
-                apollo.service_project.ServiceProjectClass.ServiceProjectDetailResponse>(
+                apollo.service_project.ServiceProjectClass.ServiceProject>(
                   this, METHODID_SERVICE_PROJECT_DETAIL)))
+          .addMethod(
+            getServiceProjectByCodeMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest,
+                apollo.service_project.ServiceProjectClass.ServiceProject>(
+                  this, METHODID_SERVICE_PROJECT_BY_CODE)))
           .build();
     }
   }
@@ -432,9 +480,20 @@ public final class ServiceProjectServiceGrpc {
      * </pre>
      */
     public void serviceProjectDetail(apollo.service_project.ServiceProjectClass.ServiceProjectDetailRequest request,
-        io.grpc.stub.StreamObserver<apollo.service_project.ServiceProjectClass.ServiceProjectDetailResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.service_project.ServiceProjectClass.ServiceProject> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getServiceProjectDetailMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *机构code和检查code查询服务项目详情
+     * </pre>
+     */
+    public void serviceProjectByCode(apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest request,
+        io.grpc.stub.StreamObserver<apollo.service_project.ServiceProjectClass.ServiceProject> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getServiceProjectByCodeMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -507,9 +566,19 @@ public final class ServiceProjectServiceGrpc {
      * 服务项目详情
      * </pre>
      */
-    public apollo.service_project.ServiceProjectClass.ServiceProjectDetailResponse serviceProjectDetail(apollo.service_project.ServiceProjectClass.ServiceProjectDetailRequest request) {
+    public apollo.service_project.ServiceProjectClass.ServiceProject serviceProjectDetail(apollo.service_project.ServiceProjectClass.ServiceProjectDetailRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getServiceProjectDetailMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *机构code和检查code查询服务项目详情
+     * </pre>
+     */
+    public apollo.service_project.ServiceProjectClass.ServiceProject serviceProjectByCode(apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getServiceProjectByCodeMethod(), getCallOptions(), request);
     }
   }
 
@@ -587,10 +656,21 @@ public final class ServiceProjectServiceGrpc {
      * 服务项目详情
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.service_project.ServiceProjectClass.ServiceProjectDetailResponse> serviceProjectDetail(
+    public com.google.common.util.concurrent.ListenableFuture<apollo.service_project.ServiceProjectClass.ServiceProject> serviceProjectDetail(
         apollo.service_project.ServiceProjectClass.ServiceProjectDetailRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getServiceProjectDetailMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *机构code和检查code查询服务项目详情
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.service_project.ServiceProjectClass.ServiceProject> serviceProjectByCode(
+        apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getServiceProjectByCodeMethod(), getCallOptions()), request);
     }
   }
 
@@ -600,6 +680,7 @@ public final class ServiceProjectServiceGrpc {
   private static final int METHODID_SERVICE_PROJECT_UPDATE = 3;
   private static final int METHODID_SERVICE_PROJECT_DELETE = 4;
   private static final int METHODID_SERVICE_PROJECT_DETAIL = 5;
+  private static final int METHODID_SERVICE_PROJECT_BY_CODE = 6;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -640,7 +721,11 @@ public final class ServiceProjectServiceGrpc {
           break;
         case METHODID_SERVICE_PROJECT_DETAIL:
           serviceImpl.serviceProjectDetail((apollo.service_project.ServiceProjectClass.ServiceProjectDetailRequest) request,
-              (io.grpc.stub.StreamObserver<apollo.service_project.ServiceProjectClass.ServiceProjectDetailResponse>) responseObserver);
+              (io.grpc.stub.StreamObserver<apollo.service_project.ServiceProjectClass.ServiceProject>) responseObserver);
+          break;
+        case METHODID_SERVICE_PROJECT_BY_CODE:
+          serviceImpl.serviceProjectByCode((apollo.service_project.ServiceProjectClass.ServiceProjectByCodeRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.service_project.ServiceProjectClass.ServiceProject>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -709,6 +794,7 @@ public final class ServiceProjectServiceGrpc {
               .addMethod(getServiceProjectUpdateMethod())
               .addMethod(getServiceProjectDeleteMethod())
               .addMethod(getServiceProjectDetailMethod())
+              .addMethod(getServiceProjectByCodeMethod())
               .build();
         }
       }

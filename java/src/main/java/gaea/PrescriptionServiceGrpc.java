@@ -16,28 +16,28 @@ public final class PrescriptionServiceGrpc {
 
   // Static method descriptors that strictly reflect the proto.
   private static volatile io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionCreateUpdateRequest,
-      com.google.protobuf.Empty> getCreateUpdateMethod;
+      gaea.GaeaPrescription.PrescriptionCreateUpdateResponse> getCreateUpdateMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "CreateUpdate",
       requestType = gaea.GaeaPrescription.PrescriptionCreateUpdateRequest.class,
-      responseType = com.google.protobuf.Empty.class,
+      responseType = gaea.GaeaPrescription.PrescriptionCreateUpdateResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionCreateUpdateRequest,
-      com.google.protobuf.Empty> getCreateUpdateMethod() {
-    io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionCreateUpdateRequest, com.google.protobuf.Empty> getCreateUpdateMethod;
+      gaea.GaeaPrescription.PrescriptionCreateUpdateResponse> getCreateUpdateMethod() {
+    io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionCreateUpdateRequest, gaea.GaeaPrescription.PrescriptionCreateUpdateResponse> getCreateUpdateMethod;
     if ((getCreateUpdateMethod = PrescriptionServiceGrpc.getCreateUpdateMethod) == null) {
       synchronized (PrescriptionServiceGrpc.class) {
         if ((getCreateUpdateMethod = PrescriptionServiceGrpc.getCreateUpdateMethod) == null) {
           PrescriptionServiceGrpc.getCreateUpdateMethod = getCreateUpdateMethod =
-              io.grpc.MethodDescriptor.<gaea.GaeaPrescription.PrescriptionCreateUpdateRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<gaea.GaeaPrescription.PrescriptionCreateUpdateRequest, gaea.GaeaPrescription.PrescriptionCreateUpdateResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateUpdate"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   gaea.GaeaPrescription.PrescriptionCreateUpdateRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
+                  gaea.GaeaPrescription.PrescriptionCreateUpdateResponse.getDefaultInstance()))
               .setSchemaDescriptor(new PrescriptionServiceMethodDescriptorSupplier("CreateUpdate"))
               .build();
         }
@@ -140,28 +140,28 @@ public final class PrescriptionServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionUpdateStateRequest,
-      com.google.protobuf.Empty> getUpdateStateMethod;
+      gaea.GaeaPrescription.PrescriptionUpdateStateResponse> getUpdateStateMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "UpdateState",
       requestType = gaea.GaeaPrescription.PrescriptionUpdateStateRequest.class,
-      responseType = com.google.protobuf.Empty.class,
+      responseType = gaea.GaeaPrescription.PrescriptionUpdateStateResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionUpdateStateRequest,
-      com.google.protobuf.Empty> getUpdateStateMethod() {
-    io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionUpdateStateRequest, com.google.protobuf.Empty> getUpdateStateMethod;
+      gaea.GaeaPrescription.PrescriptionUpdateStateResponse> getUpdateStateMethod() {
+    io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionUpdateStateRequest, gaea.GaeaPrescription.PrescriptionUpdateStateResponse> getUpdateStateMethod;
     if ((getUpdateStateMethod = PrescriptionServiceGrpc.getUpdateStateMethod) == null) {
       synchronized (PrescriptionServiceGrpc.class) {
         if ((getUpdateStateMethod = PrescriptionServiceGrpc.getUpdateStateMethod) == null) {
           PrescriptionServiceGrpc.getUpdateStateMethod = getUpdateStateMethod =
-              io.grpc.MethodDescriptor.<gaea.GaeaPrescription.PrescriptionUpdateStateRequest, com.google.protobuf.Empty>newBuilder()
+              io.grpc.MethodDescriptor.<gaea.GaeaPrescription.PrescriptionUpdateStateRequest, gaea.GaeaPrescription.PrescriptionUpdateStateResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UpdateState"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   gaea.GaeaPrescription.PrescriptionUpdateStateRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  com.google.protobuf.Empty.getDefaultInstance()))
+                  gaea.GaeaPrescription.PrescriptionUpdateStateResponse.getDefaultInstance()))
               .setSchemaDescriptor(new PrescriptionServiceMethodDescriptorSupplier("UpdateState"))
               .build();
         }
@@ -232,6 +232,68 @@ public final class PrescriptionServiceGrpc {
     return getGetPrintDataMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<gaea.GaeaPrescription.PaymentOrderPrintDataRequest,
+      gaea.GaeaPrescription.PaymentOrderPrintDataResponse> getGetPaymentOrderPrintDataMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetPaymentOrderPrintData",
+      requestType = gaea.GaeaPrescription.PaymentOrderPrintDataRequest.class,
+      responseType = gaea.GaeaPrescription.PaymentOrderPrintDataResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<gaea.GaeaPrescription.PaymentOrderPrintDataRequest,
+      gaea.GaeaPrescription.PaymentOrderPrintDataResponse> getGetPaymentOrderPrintDataMethod() {
+    io.grpc.MethodDescriptor<gaea.GaeaPrescription.PaymentOrderPrintDataRequest, gaea.GaeaPrescription.PaymentOrderPrintDataResponse> getGetPaymentOrderPrintDataMethod;
+    if ((getGetPaymentOrderPrintDataMethod = PrescriptionServiceGrpc.getGetPaymentOrderPrintDataMethod) == null) {
+      synchronized (PrescriptionServiceGrpc.class) {
+        if ((getGetPaymentOrderPrintDataMethod = PrescriptionServiceGrpc.getGetPaymentOrderPrintDataMethod) == null) {
+          PrescriptionServiceGrpc.getGetPaymentOrderPrintDataMethod = getGetPaymentOrderPrintDataMethod =
+              io.grpc.MethodDescriptor.<gaea.GaeaPrescription.PaymentOrderPrintDataRequest, gaea.GaeaPrescription.PaymentOrderPrintDataResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetPaymentOrderPrintData"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.GaeaPrescription.PaymentOrderPrintDataRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.GaeaPrescription.PaymentOrderPrintDataResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new PrescriptionServiceMethodDescriptorSupplier("GetPaymentOrderPrintData"))
+              .build();
+        }
+      }
+    }
+    return getGetPaymentOrderPrintDataMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionNoRequest,
+      gaea.GaeaPrescription.PrescriptionCheckResponse> getPrescriptionCheckMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "PrescriptionCheck",
+      requestType = gaea.GaeaPrescription.PrescriptionNoRequest.class,
+      responseType = gaea.GaeaPrescription.PrescriptionCheckResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionNoRequest,
+      gaea.GaeaPrescription.PrescriptionCheckResponse> getPrescriptionCheckMethod() {
+    io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionNoRequest, gaea.GaeaPrescription.PrescriptionCheckResponse> getPrescriptionCheckMethod;
+    if ((getPrescriptionCheckMethod = PrescriptionServiceGrpc.getPrescriptionCheckMethod) == null) {
+      synchronized (PrescriptionServiceGrpc.class) {
+        if ((getPrescriptionCheckMethod = PrescriptionServiceGrpc.getPrescriptionCheckMethod) == null) {
+          PrescriptionServiceGrpc.getPrescriptionCheckMethod = getPrescriptionCheckMethod =
+              io.grpc.MethodDescriptor.<gaea.GaeaPrescription.PrescriptionNoRequest, gaea.GaeaPrescription.PrescriptionCheckResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "PrescriptionCheck"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.GaeaPrescription.PrescriptionNoRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.GaeaPrescription.PrescriptionCheckResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new PrescriptionServiceMethodDescriptorSupplier("PrescriptionCheck"))
+              .build();
+        }
+      }
+    }
+    return getPrescriptionCheckMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -286,7 +348,7 @@ public final class PrescriptionServiceGrpc {
      * </pre>
      */
     public void createUpdate(gaea.GaeaPrescription.PrescriptionCreateUpdateRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+        io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PrescriptionCreateUpdateResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateUpdateMethod(), responseObserver);
     }
 
@@ -326,7 +388,7 @@ public final class PrescriptionServiceGrpc {
      * </pre>
      */
     public void updateState(gaea.GaeaPrescription.PrescriptionUpdateStateRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+        io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PrescriptionUpdateStateResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateStateMethod(), responseObserver);
     }
 
@@ -350,6 +412,26 @@ public final class PrescriptionServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetPrintDataMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 缴费单使用打印
+     * </pre>
+     */
+    public void getPaymentOrderPrintData(gaea.GaeaPrescription.PaymentOrderPrintDataRequest request,
+        io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PaymentOrderPrintDataResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetPaymentOrderPrintDataMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 处方单是否进行到调配(及已发药)阶段
+     * </pre>
+     */
+    public void prescriptionCheck(gaea.GaeaPrescription.PrescriptionNoRequest request,
+        io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PrescriptionCheckResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getPrescriptionCheckMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -357,7 +439,7 @@ public final class PrescriptionServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 gaea.GaeaPrescription.PrescriptionCreateUpdateRequest,
-                com.google.protobuf.Empty>(
+                gaea.GaeaPrescription.PrescriptionCreateUpdateResponse>(
                   this, METHODID_CREATE_UPDATE)))
           .addMethod(
             getGetPrescriptionMethod(),
@@ -385,7 +467,7 @@ public final class PrescriptionServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 gaea.GaeaPrescription.PrescriptionUpdateStateRequest,
-                com.google.protobuf.Empty>(
+                gaea.GaeaPrescription.PrescriptionUpdateStateResponse>(
                   this, METHODID_UPDATE_STATE)))
           .addMethod(
             getGetOperationRecordMethod(),
@@ -401,6 +483,20 @@ public final class PrescriptionServiceGrpc {
                 gaea.GaeaPrescription.PrescriptionGetPrintDataRequest,
                 gaea.GaeaPrescription.PrescriptionGetPrintDataResponse>(
                   this, METHODID_GET_PRINT_DATA)))
+          .addMethod(
+            getGetPaymentOrderPrintDataMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                gaea.GaeaPrescription.PaymentOrderPrintDataRequest,
+                gaea.GaeaPrescription.PaymentOrderPrintDataResponse>(
+                  this, METHODID_GET_PAYMENT_ORDER_PRINT_DATA)))
+          .addMethod(
+            getPrescriptionCheckMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                gaea.GaeaPrescription.PrescriptionNoRequest,
+                gaea.GaeaPrescription.PrescriptionCheckResponse>(
+                  this, METHODID_PRESCRIPTION_CHECK)))
           .build();
     }
   }
@@ -425,7 +521,7 @@ public final class PrescriptionServiceGrpc {
      * </pre>
      */
     public void createUpdate(gaea.GaeaPrescription.PrescriptionCreateUpdateRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+        io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PrescriptionCreateUpdateResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateUpdateMethod(), getCallOptions()), request, responseObserver);
     }
@@ -469,7 +565,7 @@ public final class PrescriptionServiceGrpc {
      * </pre>
      */
     public void updateState(gaea.GaeaPrescription.PrescriptionUpdateStateRequest request,
-        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+        io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PrescriptionUpdateStateResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getUpdateStateMethod(), getCallOptions()), request, responseObserver);
     }
@@ -495,6 +591,28 @@ public final class PrescriptionServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetPrintDataMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 缴费单使用打印
+     * </pre>
+     */
+    public void getPaymentOrderPrintData(gaea.GaeaPrescription.PaymentOrderPrintDataRequest request,
+        io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PaymentOrderPrintDataResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetPaymentOrderPrintDataMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 处方单是否进行到调配(及已发药)阶段
+     * </pre>
+     */
+    public void prescriptionCheck(gaea.GaeaPrescription.PrescriptionNoRequest request,
+        io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PrescriptionCheckResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getPrescriptionCheckMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -516,7 +634,7 @@ public final class PrescriptionServiceGrpc {
      * 新建或更新处方
      * </pre>
      */
-    public com.google.protobuf.Empty createUpdate(gaea.GaeaPrescription.PrescriptionCreateUpdateRequest request) {
+    public gaea.GaeaPrescription.PrescriptionCreateUpdateResponse createUpdate(gaea.GaeaPrescription.PrescriptionCreateUpdateRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateUpdateMethod(), getCallOptions(), request);
     }
@@ -556,7 +674,7 @@ public final class PrescriptionServiceGrpc {
      * 更新处方状态
      * </pre>
      */
-    public com.google.protobuf.Empty updateState(gaea.GaeaPrescription.PrescriptionUpdateStateRequest request) {
+    public gaea.GaeaPrescription.PrescriptionUpdateStateResponse updateState(gaea.GaeaPrescription.PrescriptionUpdateStateRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getUpdateStateMethod(), getCallOptions(), request);
     }
@@ -580,6 +698,26 @@ public final class PrescriptionServiceGrpc {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetPrintDataMethod(), getCallOptions(), request);
     }
+
+    /**
+     * <pre>
+     * 缴费单使用打印
+     * </pre>
+     */
+    public gaea.GaeaPrescription.PaymentOrderPrintDataResponse getPaymentOrderPrintData(gaea.GaeaPrescription.PaymentOrderPrintDataRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetPaymentOrderPrintDataMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 处方单是否进行到调配(及已发药)阶段
+     * </pre>
+     */
+    public gaea.GaeaPrescription.PrescriptionCheckResponse prescriptionCheck(gaea.GaeaPrescription.PrescriptionNoRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getPrescriptionCheckMethod(), getCallOptions(), request);
+    }
   }
 
   /**
@@ -601,7 +739,7 @@ public final class PrescriptionServiceGrpc {
      * 新建或更新处方
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> createUpdate(
+    public com.google.common.util.concurrent.ListenableFuture<gaea.GaeaPrescription.PrescriptionCreateUpdateResponse> createUpdate(
         gaea.GaeaPrescription.PrescriptionCreateUpdateRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getCreateUpdateMethod(), getCallOptions()), request);
@@ -645,7 +783,7 @@ public final class PrescriptionServiceGrpc {
      * 更新处方状态
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> updateState(
+    public com.google.common.util.concurrent.ListenableFuture<gaea.GaeaPrescription.PrescriptionUpdateStateResponse> updateState(
         gaea.GaeaPrescription.PrescriptionUpdateStateRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getUpdateStateMethod(), getCallOptions()), request);
@@ -672,6 +810,28 @@ public final class PrescriptionServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetPrintDataMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 缴费单使用打印
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<gaea.GaeaPrescription.PaymentOrderPrintDataResponse> getPaymentOrderPrintData(
+        gaea.GaeaPrescription.PaymentOrderPrintDataRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetPaymentOrderPrintDataMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 处方单是否进行到调配(及已发药)阶段
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<gaea.GaeaPrescription.PrescriptionCheckResponse> prescriptionCheck(
+        gaea.GaeaPrescription.PrescriptionNoRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getPrescriptionCheckMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_CREATE_UPDATE = 0;
@@ -681,6 +841,8 @@ public final class PrescriptionServiceGrpc {
   private static final int METHODID_UPDATE_STATE = 4;
   private static final int METHODID_GET_OPERATION_RECORD = 5;
   private static final int METHODID_GET_PRINT_DATA = 6;
+  private static final int METHODID_GET_PAYMENT_ORDER_PRINT_DATA = 7;
+  private static final int METHODID_PRESCRIPTION_CHECK = 8;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -701,7 +863,7 @@ public final class PrescriptionServiceGrpc {
       switch (methodId) {
         case METHODID_CREATE_UPDATE:
           serviceImpl.createUpdate((gaea.GaeaPrescription.PrescriptionCreateUpdateRequest) request,
-              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+              (io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PrescriptionCreateUpdateResponse>) responseObserver);
           break;
         case METHODID_GET_PRESCRIPTION:
           serviceImpl.getPrescription((gaea.GaeaPrescription.PrescriptionGetRequest) request,
@@ -717,7 +879,7 @@ public final class PrescriptionServiceGrpc {
           break;
         case METHODID_UPDATE_STATE:
           serviceImpl.updateState((gaea.GaeaPrescription.PrescriptionUpdateStateRequest) request,
-              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+              (io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PrescriptionUpdateStateResponse>) responseObserver);
           break;
         case METHODID_GET_OPERATION_RECORD:
           serviceImpl.getOperationRecord((gaea.GaeaPrescription.PrescriptionGetOperationRecordRequest) request,
@@ -726,6 +888,14 @@ public final class PrescriptionServiceGrpc {
         case METHODID_GET_PRINT_DATA:
           serviceImpl.getPrintData((gaea.GaeaPrescription.PrescriptionGetPrintDataRequest) request,
               (io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PrescriptionGetPrintDataResponse>) responseObserver);
+          break;
+        case METHODID_GET_PAYMENT_ORDER_PRINT_DATA:
+          serviceImpl.getPaymentOrderPrintData((gaea.GaeaPrescription.PaymentOrderPrintDataRequest) request,
+              (io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PaymentOrderPrintDataResponse>) responseObserver);
+          break;
+        case METHODID_PRESCRIPTION_CHECK:
+          serviceImpl.prescriptionCheck((gaea.GaeaPrescription.PrescriptionNoRequest) request,
+              (io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PrescriptionCheckResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -795,6 +965,8 @@ public final class PrescriptionServiceGrpc {
               .addMethod(getUpdateStateMethod())
               .addMethod(getGetOperationRecordMethod())
               .addMethod(getGetPrintDataMethod())
+              .addMethod(getGetPaymentOrderPrintDataMethod())
+              .addMethod(getPrescriptionCheckMethod())
               .build();
         }
       }

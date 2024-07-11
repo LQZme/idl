@@ -111,6 +111,37 @@
         ]
       }
     },
+    "/v1/charge/outputContent": {
+      "get": {
+        "summary": "打印凭条",
+        "operationId": "ChargeService_outputTCharge",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalOutputResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "paymentId",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "ChargeService"
+        ]
+      }
+    },
     "/v1/charge/payment": {
       "put": {
         "summary": "批量缴费",
@@ -137,37 +168,6 @@
             "schema": {
               "$ref": "#/definitions/medicalListChargeRequest"
             }
-          }
-        ],
-        "tags": [
-          "ChargeService"
-        ]
-      }
-    },
-    "/v1/charge/printing": {
-      "get": {
-        "summary": "打印凭条",
-        "operationId": "ChargeService_PrintingTCharge",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/medicalPrintingResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "paymentId",
-            "in": "query",
-            "required": false,
-            "type": "string"
           }
         ],
         "tags": [
@@ -203,11 +203,77 @@
           },
           {
             "name": "type",
-            "description": "1取消 2退款",
+            "description": "1 2退款",
             "in": "query",
             "required": false,
             "type": "integer",
             "format": "int32"
+          }
+        ],
+        "tags": [
+          "ChargeService"
+        ]
+      }
+    },
+    "/v1/charge/third": {
+      "post": {
+        "summary": "通过三方id批量查询缴费单",
+        "operationId": "ChargeService_GetTChargeByThirdIds",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalListChargeRequest"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalthirdRequest"
+            }
+          }
+        ],
+        "tags": [
+          "ChargeService"
+        ]
+      }
+    },
+    "/v1/chargeList": {
+      "post": {
+        "summary": "批量创建收费单",
+        "operationId": "ChargeService_CreateTChargeList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalChargeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalListChargeRequest"
+            }
           }
         ],
         "tags": [
@@ -291,7 +357,7 @@
         }
       }
     },
-    "medicalPrintingResponse": {
+    "medicalOutputResponse": {
       "type": "object",
       "properties": {
         "charge": {
@@ -465,6 +531,26 @@
         "thirdId": {
           "type": "string",
           "title": "三方业务id 处方就是处方单号 外治就是外治单号 检查就是检查单号"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "name": {
+          "type": "string",
+          "title": "患者名称"
+        },
+        "departmentName": {
+          "type": "string",
+          "title": "就诊科室"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "就诊医生"
+        },
+        "medicalOrganizationCode": {
+          "type": "string",
+          "title": "机构code"
         }
       }
     },
@@ -481,6 +567,23 @@
             "type": "object",
             "$ref": "#/definitions/medicalTCharge"
           }
+        }
+      }
+    },
+    "medicalthirdRequest": {
+      "type": "object",
+      "properties": {
+        "thirdIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "三方业务id"
+        },
+        "type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "订单类型 1 外治 2 处方 3检查"
         }
       }
     },

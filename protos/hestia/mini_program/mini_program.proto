@@ -7,8 +7,12 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/hestia/mini_program";
 import "data/TMedicalRecordUserInfo.proto";
 import "data/TInfraredMedicalReport.proto";
 import "device/check.proto";
+import "apollo/mechanism_info/mechanism_info.proto";
+import "apollo/user/user.proto";
 import "google/api/annotations.proto";
 import "google/protobuf/empty.proto";
+import "validate/validate.proto";
+
 
 service MiniProgramService {
 
@@ -28,7 +32,7 @@ service MiniProgramService {
     }
 
     //获取用户信息
-    rpc UserInfo(UserInfoParams) returns (data.medical.TMedicalRecordUserInfo) {
+    rpc UserInfo(UserInfoParams) returns (apollo.user.User) {
       option (google.api.http) = {
         post: "/v1/user"
         body: "*"
@@ -56,12 +60,20 @@ service MiniProgramService {
       };
     }
 
+    //获取时间段的余票
+    rpc GetDateRangeTicket(GetDateRangeTicketParams) returns (GetDateRangeTicketResponse) {
+      option (google.api.http) = {
+        get: "/v1/range/ticket"
+      };
+    }
+
     //获取可预约的机构
-    rpc GetMechanism(google.protobuf.Empty) returns(MechanismResponse) {
+    rpc GetMechanism(apollo.mechanism_info.GetMechanismInfoParams) returns(apollo.mechanism_info.GetMechanismInfoResponse) {
       option (google.api.http) = {
         get: "/v1/mechanism"
       };
     }
+
 
 }
 
@@ -77,16 +89,15 @@ message LoginResponse {
 }
 
 message UserInfoParams {
-  string raw_data = 1;
-  string signature = 2;
-  string encrypted_data = 3;
-  string iv = 4;
-  string phone = 5;
+  string raw_data = 1  [(validate.rules).string = {min_len: 1}];;
+  string signature = 2  [(validate.rules).string = {min_len: 1}];;
+  string encrypted_data = 3  [(validate.rules).string = {min_len: 1}];;
+  string iv = 4  [(validate.rules).string = {min_len: 1}];;
 }
 
 message GetTicketParams {
   string mechanism_code = 1; // 机构ID
-  string dept_id = 2; //科室ID
+  string department_code = 2; //科室ID
   string select_data = 3; //选择时间
 }
 
@@ -95,16 +106,18 @@ message GetTicketResponse {
 }
 
 message TicketInfo {
-  string docker_code = 1; //医生code
-  string docker_name = 2; //医生名称
+  string doctor_code = 1; //医生code
+  string doctor_name = 2; //医生名称
   string postion = 3; //职务
-  string docker_desc =4; //医生描述
-  string docker_avatar =5; //用户头像
+  string doctor_desc =4; //医生描述
+  string doctor_avatar =5; //用户头像
   repeated TickerTimeInfo time_info = 6;
   string period = 7; //时期，上午下午
   int64 total_ticket =8; //剩余总票数
-  string registration_type_name = 9; //挂号类型
+  string registration_type_name = 9; //挂号类型名称
+  string registration_type_code = 12; //挂号类型code
   string room_name = 10; //诊室
+  float price = 11; //价格
 }
 
 message TickerTimeInfo {
@@ -113,11 +126,19 @@ message TickerTimeInfo {
   int64 number = 3; //票数
 }
 
-message MechanismResponse {
-  repeated MechanismInfo mechanism_info = 1;
+message GetDateRangeTicketParams {
+  string mechanism_code = 1; // 机构ID
+  string department_code = 2; //科室ID
+  string start_time = 3; //开始时间
+  string end_time = 4; //结束时间
 }
 
-message MechanismInfo {
-  string mechanism_name = 1;
-  string mechanism_code = 2;
+message GetDateRangeTicketResponse {
+  repeated DateRestTicket rest_ticket = 1;
 }
+
+message DateRestTicket {
+  string date = 1;
+  int64 is_rest = 2; //是否有余票 1;有号 2：无号 3：约满
+}
+

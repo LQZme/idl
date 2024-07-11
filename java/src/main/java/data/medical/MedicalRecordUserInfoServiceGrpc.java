@@ -49,6 +49,37 @@ public final class MedicalRecordUserInfoServiceGrpc {
     return getGetTMedicalRecordUserInfoMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest,
+      data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> getGetTMedicalRecordUserInfoByPatientIdMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetTMedicalRecordUserInfoByPatientId",
+      requestType = data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest.class,
+      responseType = data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest,
+      data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> getGetTMedicalRecordUserInfoByPatientIdMethod() {
+    io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> getGetTMedicalRecordUserInfoByPatientIdMethod;
+    if ((getGetTMedicalRecordUserInfoByPatientIdMethod = MedicalRecordUserInfoServiceGrpc.getGetTMedicalRecordUserInfoByPatientIdMethod) == null) {
+      synchronized (MedicalRecordUserInfoServiceGrpc.class) {
+        if ((getGetTMedicalRecordUserInfoByPatientIdMethod = MedicalRecordUserInfoServiceGrpc.getGetTMedicalRecordUserInfoByPatientIdMethod) == null) {
+          MedicalRecordUserInfoServiceGrpc.getGetTMedicalRecordUserInfoByPatientIdMethod = getGetTMedicalRecordUserInfoByPatientIdMethod =
+              io.grpc.MethodDescriptor.<data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest, data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetTMedicalRecordUserInfoByPatientId"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo.getDefaultInstance()))
+              .setSchemaDescriptor(new MedicalRecordUserInfoServiceMethodDescriptorSupplier("GetTMedicalRecordUserInfoByPatientId"))
+              .build();
+        }
+      }
+    }
+    return getGetTMedicalRecordUserInfoByPatientIdMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.RelationshipPatientIdRequest,
       data.medical.MedicalRecordUserInfo.ListMedicalRecordUserInfoResponse> getGetTMedicalRecordUserInfoByPidMethod;
 
@@ -267,6 +298,16 @@ public final class MedicalRecordUserInfoServiceGrpc {
 
     /**
      * <pre>
+     *通过患者id获取患者基本信息数据
+     * </pre>
+     */
+    public void getTMedicalRecordUserInfoByPatientId(data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetTMedicalRecordUserInfoByPatientIdMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      *通过主键id获取患者基本信息数据
      * </pre>
      */
@@ -324,6 +365,13 @@ public final class MedicalRecordUserInfoServiceGrpc {
                 data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest,
                 data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo>(
                   this, METHODID_GET_TMEDICAL_RECORD_USER_INFO)))
+          .addMethod(
+            getGetTMedicalRecordUserInfoByPatientIdMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest,
+                data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo>(
+                  this, METHODID_GET_TMEDICAL_RECORD_USER_INFO_BY_PATIENT_ID)))
           .addMethod(
             getGetTMedicalRecordUserInfoByPidMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -389,6 +437,17 @@ public final class MedicalRecordUserInfoServiceGrpc {
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetTMedicalRecordUserInfoMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *通过患者id获取患者基本信息数据
+     * </pre>
+     */
+    public void getTMedicalRecordUserInfoByPatientId(data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetTMedicalRecordUserInfoByPatientIdMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -476,6 +535,16 @@ public final class MedicalRecordUserInfoServiceGrpc {
 
     /**
      * <pre>
+     *通过患者id获取患者基本信息数据
+     * </pre>
+     */
+    public data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo getTMedicalRecordUserInfoByPatientId(data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetTMedicalRecordUserInfoByPatientIdMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      *通过主键id获取患者基本信息数据
      * </pre>
      */
@@ -556,6 +625,17 @@ public final class MedicalRecordUserInfoServiceGrpc {
 
     /**
      * <pre>
+     *通过患者id获取患者基本信息数据
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo> getTMedicalRecordUserInfoByPatientId(
+        data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetTMedicalRecordUserInfoByPatientIdMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      *通过主键id获取患者基本信息数据
      * </pre>
      */
@@ -600,11 +680,12 @@ public final class MedicalRecordUserInfoServiceGrpc {
   }
 
   private static final int METHODID_GET_TMEDICAL_RECORD_USER_INFO = 0;
-  private static final int METHODID_GET_TMEDICAL_RECORD_USER_INFO_BY_PID = 1;
-  private static final int METHODID_CREATE_TMEDICAL_RECORD_USER_INFO = 2;
-  private static final int METHODID_UPDATE_TMEDICAL_RECORD_USER_INFO = 3;
-  private static final int METHODID_QUERY_TMEDICAL_RECORD_USER_INFO = 4;
-  private static final int METHODID_SUB_USER_INFO = 5;
+  private static final int METHODID_GET_TMEDICAL_RECORD_USER_INFO_BY_PATIENT_ID = 1;
+  private static final int METHODID_GET_TMEDICAL_RECORD_USER_INFO_BY_PID = 2;
+  private static final int METHODID_CREATE_TMEDICAL_RECORD_USER_INFO = 3;
+  private static final int METHODID_UPDATE_TMEDICAL_RECORD_USER_INFO = 4;
+  private static final int METHODID_QUERY_TMEDICAL_RECORD_USER_INFO = 5;
+  private static final int METHODID_SUB_USER_INFO = 6;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -625,6 +706,10 @@ public final class MedicalRecordUserInfoServiceGrpc {
       switch (methodId) {
         case METHODID_GET_TMEDICAL_RECORD_USER_INFO:
           serviceImpl.getTMedicalRecordUserInfo((data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo>) responseObserver);
+          break;
+        case METHODID_GET_TMEDICAL_RECORD_USER_INFO_BY_PATIENT_ID:
+          serviceImpl.getTMedicalRecordUserInfoByPatientId((data.medical.MedicalRecordUserInfo.GetTMedicalRecordUserInfoRequest) request,
               (io.grpc.stub.StreamObserver<data.medical.MedicalRecordUserInfo.TMedicalRecordUserInfo>) responseObserver);
           break;
         case METHODID_GET_TMEDICAL_RECORD_USER_INFO_BY_PID:
@@ -709,6 +794,7 @@ public final class MedicalRecordUserInfoServiceGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new MedicalRecordUserInfoServiceFileDescriptorSupplier())
               .addMethod(getGetTMedicalRecordUserInfoMethod())
+              .addMethod(getGetTMedicalRecordUserInfoByPatientIdMethod())
               .addMethod(getGetTMedicalRecordUserInfoByPidMethod())
               .addMethod(getCreateTMedicalRecordUserInfoMethod())
               .addMethod(getUpdateTMedicalRecordUserInfoMethod())

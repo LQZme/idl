@@ -11,16 +11,10 @@ import "google/api/annotations.proto";
 import "validate/validate.proto";
 
 service MemberService {
-	// 获取机构下用户列表
-	rpc MemberList (ListRequest) returns (ListResponse) {
+	// 获取机构下所有用户列表
+	rpc MemberListByDepartment (MemberListByDepartmentRequest) returns (MemberListByDepartmentResponse) {
 		option (google.api.http) = {
 			get: "/v1/member/list"
-		};
-	};
-	// 获取机构下科室属性用户列表
-	rpc MemberListByDepartmentAttributes (MemberListByDepartmentAttributesRequest) returns (ListResponse) {
-		option (google.api.http) = {
-			get: "/v1/member/attributes_list"
 		};
 	};
 
@@ -32,6 +26,25 @@ service MemberService {
 		};
 	};
 
+	// 用户类别列表
+	rpc MemberTypeList (google.protobuf.Empty) returns (MemberTypeListResponse) {
+		option (google.api.http) = {
+			get: "/v1/member/type_list"
+		};
+	};
+	// 用户职位列表
+	rpc MemberPostList (google.protobuf.Empty) returns (MemberPostListResponse) {
+		option (google.api.http) = {
+			get: "/v1/member/post_list"
+		};
+	};
+
+	//用户详情
+	rpc MemberDetail (MemberDetailRequest) returns (MemberData) {
+		option (google.api.http) = {
+			get: "/v1/member/detail"
+		};
+	};
 }
 
 // 用户类别表
@@ -39,9 +52,7 @@ message MemberType {
 	int64 id = 1;	// 类别ID
 	string type_name = 2;	// 类别名称
 	string type_code = 3;	// 类别code
-	string createTime = 4;	// 创建时间
-	string updateTime = 5;	// 更新时间
-	int64 status = 6;	// 状态
+	int64 status = 4;	// 状态
 }
 
 // 用户职位表
@@ -49,9 +60,7 @@ message MemberPost {
 	int64 id = 1;	// 职位ID
 	string post_name = 2;	// 职位名称
 	string post_code = 3;	// 职位code
-	string createTime = 4;	// 创建时间
-	string updateTime = 5;	// 更新时间
-	int64 status = 6;	// 状态
+	int64 status = 4;	// 状态
 }
 
 //用户关系表
@@ -61,22 +70,21 @@ message MemberRelation {
 	int64 member_id = 3;	// 用户ID
 	int64 member_type_id = 4;	// 用户类型ID
 	int64 member_post_id = 5;	// 职务ID
-	string department_code = 6;	// 科室
 	string member_avatar = 7;	// 用户头像
 	string remark = 8;	// 用户简介
 	int64 status = 9;	// 状态
+	string id_card = 10;    //身份证
+	string address = 11;  //地址
 }
 
-message ListRequest {
-	int32 page = 1;	// 页码
-	int32 pageSize = 2; 		// 每页数量
-	string username = 3; 		// 用户名
-	string mobile = 4; 		// 手机号
-	string department_name = 5; 		// 科室名称
-	string department_code = 6; 		// 科室code
-	string mechanism_code = 7; 		// 机构code
-	string namespace = 8; //命名空间
+// 用户科室绑定表
+message MemberDepartment {
+	int64 id = 1;	//	ID
+	int64 member_relation_id = 2;	// 用户基础表id
+	string department_code = 3;	// 科室code
+	int64 sort = 4;	// 排序
 }
+
 
 message MemberItem {
 	int64 uid = 1;	// 用户ID
@@ -93,11 +101,12 @@ message MemberItem {
 	string member_avatar = 12;	// 用户头像
 	string remark = 13;	// 用户简介
 	int64 status = 14;	// 状态
+	string id_card = 15;    //身份证
+	string address = 16;  //地址
 }
 
 
 message ListResponse {
-	int32 total = 1;	// 总数
 	repeated MemberItem members = 2;	// 用户列表
 }
 
@@ -105,10 +114,12 @@ message MemberBindDepartmentAndTypeRequest {
 	int64 member_id = 1;	// 用户ID
 	int64 member_type_id = 2;	// 用户类型ID
 	int64 member_post_id = 3;	// 用户职务ID
-	string department_code = 4;	// 科室code
+	repeated string department_code = 4;	// 科室code
 	string member_avatar = 5;	// 用户头像
 	string remark = 6;	// 用户简介
 	string mechanism_code = 7; // 机构code
+	string id_card = 8;    //身份证
+	string address = 9;  //地址
 }
 
 message MemberListByDepartmentAttributesRequest {
@@ -117,4 +128,52 @@ message MemberListByDepartmentAttributesRequest {
 	string department_attributes_code = 3; // 科室属性code
 }
 
+message MemberTypeListResponse {
+	repeated MemberType member_types = 1;	// 用户类型列表
+}
 
+message MemberPostListResponse {
+	repeated MemberPost member_posts = 1;	// 用户职位列表
+}
+
+message MemberListByDepartmentRequest {
+	string mechanism_code = 1; // 机构code
+	repeated string department_code = 3; // 科室code
+	int64 member_id = 4;	// 用户ID
+	string member_name = 5;	// 用户名称模糊搜索
+	string department_name = 6;	// 科室名称
+	string department_attributes_code = 7; // 科室属性code
+	string member_type_code = 8;	// 用户类别code
+}
+
+message MemberData {
+	int64 uid = 1;	// 用户ID
+	string username = 2;	// 用户username
+	string name = 3;	// 用户昵称
+	string email = 4;	// 用户邮箱
+	string phone = 5;	// 用户手机号
+	int64 member_type_id = 6;	// 用户类型ID
+	string member_type_name = 7;	// 用户类型名称
+	int64 member_post_id = 8;	// 用户职务ID
+	string member_post_name = 9;	// 用户职务名称
+	repeated DepartmentData departments = 10;	// 科室
+	string member_avatar = 12;	// 用户头像
+	string remark = 13;	// 用户简介
+	int64 status = 14;	// 状态
+	string id_card = 15;    //身份证
+	string address = 16;  //地址
+}
+
+message DepartmentData {
+	string department_code = 10;	// 科室code
+	string department_name = 11;	// 科室名称
+}
+
+message MemberListByDepartmentResponse {
+	repeated MemberData members  = 1;	// 用户关系列表
+}
+
+message MemberDetailRequest {
+	int64 member_id = 1;	// 用户ID
+	string mechanism_code = 2; // 机构code
+}

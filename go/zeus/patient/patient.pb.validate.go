@@ -226,6 +226,555 @@ var _ interface {
 	ErrorName() string
 } = CreateUpdatePatientArchivesRequestValidationError{}
 
+// Validate checks the field values on CreateUpdatePatientArchivesResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *CreateUpdatePatientArchivesResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CreateUpdatePatientArchivesResponse
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// CreateUpdatePatientArchivesResponseMultiError, or nil if none found.
+func (m *CreateUpdatePatientArchivesResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CreateUpdatePatientArchivesResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for PatientId
+
+	if len(errors) > 0 {
+		return CreateUpdatePatientArchivesResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// CreateUpdatePatientArchivesResponseMultiError is an error wrapping multiple
+// validation errors returned by
+// CreateUpdatePatientArchivesResponse.ValidateAll() if the designated
+// constraints aren't met.
+type CreateUpdatePatientArchivesResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CreateUpdatePatientArchivesResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CreateUpdatePatientArchivesResponseMultiError) AllErrors() []error { return m }
+
+// CreateUpdatePatientArchivesResponseValidationError is the validation error
+// returned by CreateUpdatePatientArchivesResponse.Validate if the designated
+// constraints aren't met.
+type CreateUpdatePatientArchivesResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CreateUpdatePatientArchivesResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CreateUpdatePatientArchivesResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CreateUpdatePatientArchivesResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CreateUpdatePatientArchivesResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CreateUpdatePatientArchivesResponseValidationError) ErrorName() string {
+	return "CreateUpdatePatientArchivesResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CreateUpdatePatientArchivesResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCreateUpdatePatientArchivesResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CreateUpdatePatientArchivesResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CreateUpdatePatientArchivesResponseValidationError{}
+
+// Validate checks the field values on PatientArchives with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *PatientArchives) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PatientArchives with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// PatientArchivesMultiError, or nil if none found.
+func (m *PatientArchives) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PatientArchives) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for IdCardCode
+
+	// no validation rules for IdCardType
+
+	// no validation rules for Name
+
+	// no validation rules for Birthday
+
+	// no validation rules for Sex
+
+	// no validation rules for MaritalStatus
+
+	// no validation rules for Nation
+
+	// no validation rules for Employment
+
+	// no validation rules for CompanyName
+
+	// no validation rules for CompanyPhone
+
+	// no validation rules for AddressType
+
+	// no validation rules for Province
+
+	// no validation rules for City
+
+	// no validation rules for County
+
+	// no validation rules for PostalCode
+
+	// no validation rules for Phone
+
+	// no validation rules for ContactsName
+
+	// no validation rules for ContactsPhone
+
+	// no validation rules for ArchivesDate
+
+	// no validation rules for MedicalOrganizationCode
+
+	// no validation rules for ArchivesUserName
+
+	// no validation rules for OutpatientNumber
+
+	// no validation rules for InpatientNumber
+
+	// no validation rules for Address
+
+	// no validation rules for Education
+
+	// no validation rules for BirthPlace
+
+	// no validation rules for Hometown
+
+	// no validation rules for CurrentAddressAdd
+
+	// no validation rules for HometownAddress
+
+	// no validation rules for HometownAddressAdd
+
+	// no validation rules for Nationality
+
+	// no validation rules for Email
+
+	// no validation rules for Relationship
+
+	// no validation rules for DomicileProvince
+
+	// no validation rules for DomicileCity
+
+	// no validation rules for DomicileCounty
+
+	// no validation rules for ProvinceId
+
+	// no validation rules for CityId
+
+	// no validation rules for CountyId
+
+	// no validation rules for DomicileProvinceId
+
+	// no validation rules for DomicileCityId
+
+	// no validation rules for DomicileCountyId
+
+	// no validation rules for PatientId
+
+	// no validation rules for VisitRecord
+
+	// no validation rules for Age
+
+	if len(errors) > 0 {
+		return PatientArchivesMultiError(errors)
+	}
+
+	return nil
+}
+
+// PatientArchivesMultiError is an error wrapping multiple validation errors
+// returned by PatientArchives.ValidateAll() if the designated constraints
+// aren't met.
+type PatientArchivesMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PatientArchivesMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PatientArchivesMultiError) AllErrors() []error { return m }
+
+// PatientArchivesValidationError is the validation error returned by
+// PatientArchives.Validate if the designated constraints aren't met.
+type PatientArchivesValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PatientArchivesValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PatientArchivesValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PatientArchivesValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PatientArchivesValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PatientArchivesValidationError) ErrorName() string { return "PatientArchivesValidationError" }
+
+// Error satisfies the builtin error interface
+func (e PatientArchivesValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPatientArchives.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PatientArchivesValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PatientArchivesValidationError{}
+
+// Validate checks the field values on ListPatientArchivesRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ListPatientArchivesRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ListPatientArchivesRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ListPatientArchivesRequestMultiError, or nil if none found.
+func (m *ListPatientArchivesRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ListPatientArchivesRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for PatientId
+
+	// no validation rules for StartTime
+
+	// no validation rules for EndTime
+
+	// no validation rules for PageNum
+
+	// no validation rules for PageSize
+
+	// no validation rules for SearchBody
+
+	if len(errors) > 0 {
+		return ListPatientArchivesRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// ListPatientArchivesRequestMultiError is an error wrapping multiple
+// validation errors returned by ListPatientArchivesRequest.ValidateAll() if
+// the designated constraints aren't met.
+type ListPatientArchivesRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ListPatientArchivesRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ListPatientArchivesRequestMultiError) AllErrors() []error { return m }
+
+// ListPatientArchivesRequestValidationError is the validation error returned
+// by ListPatientArchivesRequest.Validate if the designated constraints aren't met.
+type ListPatientArchivesRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ListPatientArchivesRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ListPatientArchivesRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ListPatientArchivesRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ListPatientArchivesRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ListPatientArchivesRequestValidationError) ErrorName() string {
+	return "ListPatientArchivesRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ListPatientArchivesRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sListPatientArchivesRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ListPatientArchivesRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ListPatientArchivesRequestValidationError{}
+
+// Validate checks the field values on LisPatientArchivesResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *LisPatientArchivesResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on LisPatientArchivesResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// LisPatientArchivesResponseMultiError, or nil if none found.
+func (m *LisPatientArchivesResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *LisPatientArchivesResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, LisPatientArchivesResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, LisPatientArchivesResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return LisPatientArchivesResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	// no validation rules for Count
+
+	if len(errors) > 0 {
+		return LisPatientArchivesResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// LisPatientArchivesResponseMultiError is an error wrapping multiple
+// validation errors returned by LisPatientArchivesResponse.ValidateAll() if
+// the designated constraints aren't met.
+type LisPatientArchivesResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m LisPatientArchivesResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m LisPatientArchivesResponseMultiError) AllErrors() []error { return m }
+
+// LisPatientArchivesResponseValidationError is the validation error returned
+// by LisPatientArchivesResponse.Validate if the designated constraints aren't met.
+type LisPatientArchivesResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e LisPatientArchivesResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e LisPatientArchivesResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e LisPatientArchivesResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e LisPatientArchivesResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e LisPatientArchivesResponseValidationError) ErrorName() string {
+	return "LisPatientArchivesResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e LisPatientArchivesResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sLisPatientArchivesResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = LisPatientArchivesResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = LisPatientArchivesResponseValidationError{}
+
 // Validate checks the field values on PatientListRequest with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.

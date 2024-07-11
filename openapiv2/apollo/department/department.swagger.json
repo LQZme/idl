@@ -79,6 +79,13 @@
             "required": false,
             "type": "string",
             "format": "int64"
+          },
+          {
+            "name": "attributes_code",
+            "description": "属性编码 ,传属性编码科室id不生效",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -304,10 +311,6 @@
         "name": {
           "type": "string",
           "title": "属性名称"
-        },
-        "tag": {
-          "type": "boolean",
-          "title": "属性状态"
         }
       },
       "title": "属性结构"

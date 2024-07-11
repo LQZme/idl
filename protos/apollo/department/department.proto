@@ -109,13 +109,13 @@ message DepartmentListRequest {
   int64  status = 5; //状态， 1启用  -1停用
   int64  page = 6; //页码
   int64  page_size = 7; //每页数量
+  string  attributes_code = 8; // 属性编码 ,传属性编码科室id不生效
 }
 
 // 属性结构
 message AttributeData {
   string code = 1; // 属性编码
   string name = 2; // 属性名称
-  bool  tag = 3; // 属性状态
 }
 
 message DepartmentItem {
@@ -185,4 +185,3 @@ message DepartmentStatusRequest {
   int64 status = 2; //状态， 1启用  -1停用
   string updater = 3; //修改人
 }
-

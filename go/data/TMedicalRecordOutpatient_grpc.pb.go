@@ -26,6 +26,8 @@ type MedicalRecordOutpatientServiceClient interface {
 	GetTMedicalRecordOutpatient(ctx context.Context, in *GetTMedicalRecordOutpatientRequest, opts ...grpc.CallOption) (*TMedicalRecordOutpatient, error)
 	// 添加病历数据
 	CreateTMedicalRecordOutpatient(ctx context.Context, in *CreateTMedicalRecordOutpatientRequest, opts ...grpc.CallOption) (*CreateTMedicalRecordOutpatientResponse, error)
+	// 添加病历数据
+	CreateHisTMedicalRecordOutpatient(ctx context.Context, in *CreateTMedicalRecordOutpatientRequest, opts ...grpc.CallOption) (*CreateTMedicalRecordOutpatientResponse, error)
 	// 更新病历数据
 	UpdateTMedicalRecordOutpatient(ctx context.Context, in *UpdateTMedicalRecordOutpatientRequest, opts ...grpc.CallOption) (*UpdateTMedicalRecordOutpatientResponse, error)
 	// 分页时间维度查询病历数据
@@ -54,6 +56,15 @@ func (c *medicalRecordOutpatientServiceClient) GetTMedicalRecordOutpatient(ctx c
 func (c *medicalRecordOutpatientServiceClient) CreateTMedicalRecordOutpatient(ctx context.Context, in *CreateTMedicalRecordOutpatientRequest, opts ...grpc.CallOption) (*CreateTMedicalRecordOutpatientResponse, error) {
 	out := new(CreateTMedicalRecordOutpatientResponse)
 	err := c.cc.Invoke(ctx, "/data.medical.MedicalRecordOutpatientService/CreateTMedicalRecordOutpatient", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *medicalRecordOutpatientServiceClient) CreateHisTMedicalRecordOutpatient(ctx context.Context, in *CreateTMedicalRecordOutpatientRequest, opts ...grpc.CallOption) (*CreateTMedicalRecordOutpatientResponse, error) {
+	out := new(CreateTMedicalRecordOutpatientResponse)
+	err := c.cc.Invoke(ctx, "/data.medical.MedicalRecordOutpatientService/CreateHisTMedicalRecordOutpatient", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -118,6 +129,8 @@ type MedicalRecordOutpatientServiceServer interface {
 	GetTMedicalRecordOutpatient(context.Context, *GetTMedicalRecordOutpatientRequest) (*TMedicalRecordOutpatient, error)
 	// 添加病历数据
 	CreateTMedicalRecordOutpatient(context.Context, *CreateTMedicalRecordOutpatientRequest) (*CreateTMedicalRecordOutpatientResponse, error)
+	// 添加病历数据
+	CreateHisTMedicalRecordOutpatient(context.Context, *CreateTMedicalRecordOutpatientRequest) (*CreateTMedicalRecordOutpatientResponse, error)
 	// 更新病历数据
 	UpdateTMedicalRecordOutpatient(context.Context, *UpdateTMedicalRecordOutpatientRequest) (*UpdateTMedicalRecordOutpatientResponse, error)
 	// 分页时间维度查询病历数据
@@ -136,6 +149,9 @@ func (UnimplementedMedicalRecordOutpatientServiceServer) GetTMedicalRecordOutpat
 }
 func (UnimplementedMedicalRecordOutpatientServiceServer) CreateTMedicalRecordOutpatient(context.Context, *CreateTMedicalRecordOutpatientRequest) (*CreateTMedicalRecordOutpatientResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateTMedicalRecordOutpatient not implemented")
+}
+func (UnimplementedMedicalRecordOutpatientServiceServer) CreateHisTMedicalRecordOutpatient(context.Context, *CreateTMedicalRecordOutpatientRequest) (*CreateTMedicalRecordOutpatientResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateHisTMedicalRecordOutpatient not implemented")
 }
 func (UnimplementedMedicalRecordOutpatientServiceServer) UpdateTMedicalRecordOutpatient(context.Context, *UpdateTMedicalRecordOutpatientRequest) (*UpdateTMedicalRecordOutpatientResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdateTMedicalRecordOutpatient not implemented")
@@ -192,6 +208,24 @@ func _MedicalRecordOutpatientService_CreateTMedicalRecordOutpatient_Handler(srv 
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(MedicalRecordOutpatientServiceServer).CreateTMedicalRecordOutpatient(ctx, req.(*CreateTMedicalRecordOutpatientRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _MedicalRecordOutpatientService_CreateHisTMedicalRecordOutpatient_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CreateTMedicalRecordOutpatientRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MedicalRecordOutpatientServiceServer).CreateHisTMedicalRecordOutpatient(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/data.medical.MedicalRecordOutpatientService/CreateHisTMedicalRecordOutpatient",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MedicalRecordOutpatientServiceServer).CreateHisTMedicalRecordOutpatient(ctx, req.(*CreateTMedicalRecordOutpatientRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -267,6 +301,10 @@ var MedicalRecordOutpatientService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "CreateTMedicalRecordOutpatient",
 			Handler:    _MedicalRecordOutpatientService_CreateTMedicalRecordOutpatient_Handler,
+		},
+		{
+			MethodName: "CreateHisTMedicalRecordOutpatient",
+			Handler:    _MedicalRecordOutpatientService_CreateHisTMedicalRecordOutpatient_Handler,
 		},
 		{
 			MethodName: "UpdateTMedicalRecordOutpatient",

@@ -35,6 +35,252 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on PermissionAction with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *PermissionAction) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PermissionAction with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// PermissionActionMultiError, or nil if none found.
+func (m *PermissionAction) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PermissionAction) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Code
+
+	// no validation rules for Name
+
+	// no validation rules for Checked
+
+	if len(errors) > 0 {
+		return PermissionActionMultiError(errors)
+	}
+
+	return nil
+}
+
+// PermissionActionMultiError is an error wrapping multiple validation errors
+// returned by PermissionAction.ValidateAll() if the designated constraints
+// aren't met.
+type PermissionActionMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PermissionActionMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PermissionActionMultiError) AllErrors() []error { return m }
+
+// PermissionActionValidationError is the validation error returned by
+// PermissionAction.Validate if the designated constraints aren't met.
+type PermissionActionValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PermissionActionValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PermissionActionValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PermissionActionValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PermissionActionValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PermissionActionValidationError) ErrorName() string { return "PermissionActionValidationError" }
+
+// Error satisfies the builtin error interface
+func (e PermissionActionValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPermissionAction.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PermissionActionValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PermissionActionValidationError{}
+
+// Validate checks the field values on PermissionResource with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *PermissionResource) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on PermissionResource with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// PermissionResourceMultiError, or nil if none found.
+func (m *PermissionResource) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *PermissionResource) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Code
+
+	for idx, item := range m.GetActions() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, PermissionResourceValidationError{
+						field:  fmt.Sprintf("Actions[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, PermissionResourceValidationError{
+						field:  fmt.Sprintf("Actions[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return PermissionResourceValidationError{
+					field:  fmt.Sprintf("Actions[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	// no validation rules for Checked
+
+	if len(errors) > 0 {
+		return PermissionResourceMultiError(errors)
+	}
+
+	return nil
+}
+
+// PermissionResourceMultiError is an error wrapping multiple validation errors
+// returned by PermissionResource.ValidateAll() if the designated constraints
+// aren't met.
+type PermissionResourceMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m PermissionResourceMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m PermissionResourceMultiError) AllErrors() []error { return m }
+
+// PermissionResourceValidationError is the validation error returned by
+// PermissionResource.Validate if the designated constraints aren't met.
+type PermissionResourceValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e PermissionResourceValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e PermissionResourceValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e PermissionResourceValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e PermissionResourceValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e PermissionResourceValidationError) ErrorName() string {
+	return "PermissionResourceValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e PermissionResourceValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sPermissionResource.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = PermissionResourceValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = PermissionResourceValidationError{}
+
 // Validate checks the field values on Role with the rules defined in the proto
 // definition for this message. If any rules are violated, the first error
 // encountered is returned, or nil if there are no violations.
@@ -392,6 +638,10 @@ func (m *CreateRoleRequest) validate(all bool) error {
 		}
 
 	}
+
+	// no validation rules for Creator
+
+	// no validation rules for Updater
 
 	if len(errors) > 0 {
 		return CreateRoleRequestMultiError(errors)
@@ -1075,6 +1325,8 @@ func (m *Resource) validate(all bool) error {
 
 	// no validation rules for Status
 
+	// no validation rules for ParentCode
+
 	if len(errors) > 0 {
 		return ResourceMultiError(errors)
 	}
@@ -1176,6 +1428,8 @@ func (m *Action) validate(all bool) error {
 	// no validation rules for Code
 
 	// no validation rules for Name
+
+	// no validation rules for Id
 
 	if len(errors) > 0 {
 		return ActionMultiError(errors)
@@ -1317,6 +1571,10 @@ func (m *CreateResourceRequest) validate(all bool) error {
 	}
 
 	// no validation rules for RootCode
+
+	// no validation rules for Creator
+
+	// no validation rules for Updater
 
 	if len(errors) > 0 {
 		return CreateResourceRequestMultiError(errors)
@@ -2236,6 +2494,8 @@ func (m *UpdateRoleResourceRequest) validate(all bool) error {
 
 	// no validation rules for Code
 
+	// no validation rules for Action
+
 	if all {
 		switch v := interface{}(m.GetResource()).(type) {
 		case interface{ ValidateAll() error }:
@@ -3040,33 +3300,38 @@ func (m *User) validate(all bool) error {
 
 	// no validation rules for Address
 
-	if all {
-		switch v := interface{}(m.GetClinic()).(type) {
-		case interface{ ValidateAll() error }:
-			if err := v.ValidateAll(); err != nil {
-				errors = append(errors, UserValidationError{
-					field:  "Clinic",
-					reason: "embedded message failed validation",
-					cause:  err,
-				})
+	for idx, item := range m.GetClinics() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, UserValidationError{
+						field:  fmt.Sprintf("Clinics[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, UserValidationError{
+						field:  fmt.Sprintf("Clinics[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
 			}
-		case interface{ Validate() error }:
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				errors = append(errors, UserValidationError{
-					field:  "Clinic",
+				return UserValidationError{
+					field:  fmt.Sprintf("Clinics[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
-				})
+				}
 			}
 		}
-	} else if v, ok := interface{}(m.GetClinic()).(interface{ Validate() error }); ok {
-		if err := v.Validate(); err != nil {
-			return UserValidationError{
-				field:  "Clinic",
-				reason: "embedded message failed validation",
-				cause:  err,
-			}
-		}
+
 	}
 
 	if len(errors) > 0 {
@@ -3240,6 +3505,35 @@ func (m *UpdateUserRequest) validate(all bool) error {
 
 	// no validation rules for Address
 
+	if all {
+		switch v := interface{}(m.GetClinic()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, UpdateUserRequestValidationError{
+					field:  "Clinic",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, UpdateUserRequestValidationError{
+					field:  "Clinic",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetClinic()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return UpdateUserRequestValidationError{
+				field:  "Clinic",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
 	if len(errors) > 0 {
 		return UpdateUserRequestMultiError(errors)
 	}
@@ -3319,565 +3613,6 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = UpdateUserRequestValidationError{}
-
-// Validate checks the field values on Role_Action with the rules defined in
-// the proto definition for this message. If any rules are violated, the first
-// error encountered is returned, or nil if there are no violations.
-func (m *Role_Action) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on Role_Action with the rules defined in
-// the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in Role_ActionMultiError, or
-// nil if none found.
-func (m *Role_Action) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *Role_Action) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Code
-
-	// no validation rules for Name
-
-	// no validation rules for Checked
-
-	if len(errors) > 0 {
-		return Role_ActionMultiError(errors)
-	}
-
-	return nil
-}
-
-// Role_ActionMultiError is an error wrapping multiple validation errors
-// returned by Role_Action.ValidateAll() if the designated constraints aren't met.
-type Role_ActionMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m Role_ActionMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m Role_ActionMultiError) AllErrors() []error { return m }
-
-// Role_ActionValidationError is the validation error returned by
-// Role_Action.Validate if the designated constraints aren't met.
-type Role_ActionValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e Role_ActionValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e Role_ActionValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e Role_ActionValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e Role_ActionValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e Role_ActionValidationError) ErrorName() string { return "Role_ActionValidationError" }
-
-// Error satisfies the builtin error interface
-func (e Role_ActionValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sRole_Action.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = Role_ActionValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = Role_ActionValidationError{}
-
-// Validate checks the field values on Role_Resource with the rules defined in
-// the proto definition for this message. If any rules are violated, the first
-// error encountered is returned, or nil if there are no violations.
-func (m *Role_Resource) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on Role_Resource with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in Role_ResourceMultiError, or
-// nil if none found.
-func (m *Role_Resource) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *Role_Resource) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Code
-
-	// no validation rules for Name
-
-	for idx, item := range m.GetChildren() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, Role_ResourceValidationError{
-						field:  fmt.Sprintf("Children[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, Role_ResourceValidationError{
-						field:  fmt.Sprintf("Children[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return Role_ResourceValidationError{
-					field:  fmt.Sprintf("Children[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	for idx, item := range m.GetActions() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, Role_ResourceValidationError{
-						field:  fmt.Sprintf("Actions[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, Role_ResourceValidationError{
-						field:  fmt.Sprintf("Actions[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return Role_ResourceValidationError{
-					field:  fmt.Sprintf("Actions[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	// no validation rules for Checked
-
-	if len(errors) > 0 {
-		return Role_ResourceMultiError(errors)
-	}
-
-	return nil
-}
-
-// Role_ResourceMultiError is an error wrapping multiple validation errors
-// returned by Role_Resource.ValidateAll() if the designated constraints
-// aren't met.
-type Role_ResourceMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m Role_ResourceMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m Role_ResourceMultiError) AllErrors() []error { return m }
-
-// Role_ResourceValidationError is the validation error returned by
-// Role_Resource.Validate if the designated constraints aren't met.
-type Role_ResourceValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e Role_ResourceValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e Role_ResourceValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e Role_ResourceValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e Role_ResourceValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e Role_ResourceValidationError) ErrorName() string { return "Role_ResourceValidationError" }
-
-// Error satisfies the builtin error interface
-func (e Role_ResourceValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sRole_Resource.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = Role_ResourceValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = Role_ResourceValidationError{}
-
-// Validate checks the field values on CreateRoleRequest_Action with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *CreateRoleRequest_Action) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on CreateRoleRequest_Action with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// CreateRoleRequest_ActionMultiError, or nil if none found.
-func (m *CreateRoleRequest_Action) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *CreateRoleRequest_Action) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Code
-
-	// no validation rules for Checked
-
-	if len(errors) > 0 {
-		return CreateRoleRequest_ActionMultiError(errors)
-	}
-
-	return nil
-}
-
-// CreateRoleRequest_ActionMultiError is an error wrapping multiple validation
-// errors returned by CreateRoleRequest_Action.ValidateAll() if the designated
-// constraints aren't met.
-type CreateRoleRequest_ActionMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m CreateRoleRequest_ActionMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m CreateRoleRequest_ActionMultiError) AllErrors() []error { return m }
-
-// CreateRoleRequest_ActionValidationError is the validation error returned by
-// CreateRoleRequest_Action.Validate if the designated constraints aren't met.
-type CreateRoleRequest_ActionValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e CreateRoleRequest_ActionValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e CreateRoleRequest_ActionValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e CreateRoleRequest_ActionValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e CreateRoleRequest_ActionValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e CreateRoleRequest_ActionValidationError) ErrorName() string {
-	return "CreateRoleRequest_ActionValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e CreateRoleRequest_ActionValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sCreateRoleRequest_Action.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = CreateRoleRequest_ActionValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = CreateRoleRequest_ActionValidationError{}
-
-// Validate checks the field values on CreateRoleRequest_Resource with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *CreateRoleRequest_Resource) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on CreateRoleRequest_Resource with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// CreateRoleRequest_ResourceMultiError, or nil if none found.
-func (m *CreateRoleRequest_Resource) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *CreateRoleRequest_Resource) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Code
-
-	for idx, item := range m.GetChildren() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, CreateRoleRequest_ResourceValidationError{
-						field:  fmt.Sprintf("Children[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, CreateRoleRequest_ResourceValidationError{
-						field:  fmt.Sprintf("Children[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return CreateRoleRequest_ResourceValidationError{
-					field:  fmt.Sprintf("Children[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	for idx, item := range m.GetActions() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, CreateRoleRequest_ResourceValidationError{
-						field:  fmt.Sprintf("Actions[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, CreateRoleRequest_ResourceValidationError{
-						field:  fmt.Sprintf("Actions[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return CreateRoleRequest_ResourceValidationError{
-					field:  fmt.Sprintf("Actions[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	// no validation rules for Checked
-
-	if len(errors) > 0 {
-		return CreateRoleRequest_ResourceMultiError(errors)
-	}
-
-	return nil
-}
-
-// CreateRoleRequest_ResourceMultiError is an error wrapping multiple
-// validation errors returned by CreateRoleRequest_Resource.ValidateAll() if
-// the designated constraints aren't met.
-type CreateRoleRequest_ResourceMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m CreateRoleRequest_ResourceMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m CreateRoleRequest_ResourceMultiError) AllErrors() []error { return m }
-
-// CreateRoleRequest_ResourceValidationError is the validation error returned
-// by CreateRoleRequest_Resource.Validate if the designated constraints aren't met.
-type CreateRoleRequest_ResourceValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e CreateRoleRequest_ResourceValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e CreateRoleRequest_ResourceValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e CreateRoleRequest_ResourceValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e CreateRoleRequest_ResourceValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e CreateRoleRequest_ResourceValidationError) ErrorName() string {
-	return "CreateRoleRequest_ResourceValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e CreateRoleRequest_ResourceValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sCreateRoleRequest_Resource.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = CreateRoleRequest_ResourceValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = CreateRoleRequest_ResourceValidationError{}
 
 // Validate checks the field values on AssignRolesRequest_Role with the rules
 // defined in the proto definition for this message. If any rules are
@@ -3984,540 +3719,6 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = AssignRolesRequest_RoleValidationError{}
-
-// Validate checks the field values on GetPermissionsResponse_Resource with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *GetPermissionsResponse_Resource) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on GetPermissionsResponse_Resource with
-// the rules defined in the proto definition for this message. If any rules
-// are violated, the result is a list of violation errors wrapped in
-// GetPermissionsResponse_ResourceMultiError, or nil if none found.
-func (m *GetPermissionsResponse_Resource) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *GetPermissionsResponse_Resource) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Code
-
-	// no validation rules for Name
-
-	for idx, item := range m.GetChildren() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, GetPermissionsResponse_ResourceValidationError{
-						field:  fmt.Sprintf("Children[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, GetPermissionsResponse_ResourceValidationError{
-						field:  fmt.Sprintf("Children[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return GetPermissionsResponse_ResourceValidationError{
-					field:  fmt.Sprintf("Children[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	for idx, item := range m.GetActions() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, GetPermissionsResponse_ResourceValidationError{
-						field:  fmt.Sprintf("Actions[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, GetPermissionsResponse_ResourceValidationError{
-						field:  fmt.Sprintf("Actions[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return GetPermissionsResponse_ResourceValidationError{
-					field:  fmt.Sprintf("Actions[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	if len(errors) > 0 {
-		return GetPermissionsResponse_ResourceMultiError(errors)
-	}
-
-	return nil
-}
-
-// GetPermissionsResponse_ResourceMultiError is an error wrapping multiple
-// validation errors returned by GetPermissionsResponse_Resource.ValidateAll()
-// if the designated constraints aren't met.
-type GetPermissionsResponse_ResourceMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m GetPermissionsResponse_ResourceMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m GetPermissionsResponse_ResourceMultiError) AllErrors() []error { return m }
-
-// GetPermissionsResponse_ResourceValidationError is the validation error
-// returned by GetPermissionsResponse_Resource.Validate if the designated
-// constraints aren't met.
-type GetPermissionsResponse_ResourceValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e GetPermissionsResponse_ResourceValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e GetPermissionsResponse_ResourceValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e GetPermissionsResponse_ResourceValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e GetPermissionsResponse_ResourceValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e GetPermissionsResponse_ResourceValidationError) ErrorName() string {
-	return "GetPermissionsResponse_ResourceValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e GetPermissionsResponse_ResourceValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sGetPermissionsResponse_Resource.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = GetPermissionsResponse_ResourceValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = GetPermissionsResponse_ResourceValidationError{}
-
-// Validate checks the field values on GetPermissionsResponse_Action with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *GetPermissionsResponse_Action) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on GetPermissionsResponse_Action with
-// the rules defined in the proto definition for this message. If any rules
-// are violated, the result is a list of violation errors wrapped in
-// GetPermissionsResponse_ActionMultiError, or nil if none found.
-func (m *GetPermissionsResponse_Action) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *GetPermissionsResponse_Action) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Code
-
-	// no validation rules for Name
-
-	if len(errors) > 0 {
-		return GetPermissionsResponse_ActionMultiError(errors)
-	}
-
-	return nil
-}
-
-// GetPermissionsResponse_ActionMultiError is an error wrapping multiple
-// validation errors returned by GetPermissionsResponse_Action.ValidateAll()
-// if the designated constraints aren't met.
-type GetPermissionsResponse_ActionMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m GetPermissionsResponse_ActionMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m GetPermissionsResponse_ActionMultiError) AllErrors() []error { return m }
-
-// GetPermissionsResponse_ActionValidationError is the validation error
-// returned by GetPermissionsResponse_Action.Validate if the designated
-// constraints aren't met.
-type GetPermissionsResponse_ActionValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e GetPermissionsResponse_ActionValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e GetPermissionsResponse_ActionValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e GetPermissionsResponse_ActionValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e GetPermissionsResponse_ActionValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e GetPermissionsResponse_ActionValidationError) ErrorName() string {
-	return "GetPermissionsResponse_ActionValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e GetPermissionsResponse_ActionValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sGetPermissionsResponse_Action.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = GetPermissionsResponse_ActionValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = GetPermissionsResponse_ActionValidationError{}
-
-// Validate checks the field values on UpdateRoleResourceRequest_Action with
-// the rules defined in the proto definition for this message. If any rules
-// are violated, the first error encountered is returned, or nil if there are
-// no violations.
-func (m *UpdateRoleResourceRequest_Action) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on UpdateRoleResourceRequest_Action with
-// the rules defined in the proto definition for this message. If any rules
-// are violated, the result is a list of violation errors wrapped in
-// UpdateRoleResourceRequest_ActionMultiError, or nil if none found.
-func (m *UpdateRoleResourceRequest_Action) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *UpdateRoleResourceRequest_Action) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Code
-
-	// no validation rules for Checked
-
-	if len(errors) > 0 {
-		return UpdateRoleResourceRequest_ActionMultiError(errors)
-	}
-
-	return nil
-}
-
-// UpdateRoleResourceRequest_ActionMultiError is an error wrapping multiple
-// validation errors returned by
-// UpdateRoleResourceRequest_Action.ValidateAll() if the designated
-// constraints aren't met.
-type UpdateRoleResourceRequest_ActionMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m UpdateRoleResourceRequest_ActionMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m UpdateRoleResourceRequest_ActionMultiError) AllErrors() []error { return m }
-
-// UpdateRoleResourceRequest_ActionValidationError is the validation error
-// returned by UpdateRoleResourceRequest_Action.Validate if the designated
-// constraints aren't met.
-type UpdateRoleResourceRequest_ActionValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e UpdateRoleResourceRequest_ActionValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e UpdateRoleResourceRequest_ActionValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e UpdateRoleResourceRequest_ActionValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e UpdateRoleResourceRequest_ActionValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e UpdateRoleResourceRequest_ActionValidationError) ErrorName() string {
-	return "UpdateRoleResourceRequest_ActionValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e UpdateRoleResourceRequest_ActionValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sUpdateRoleResourceRequest_Action.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = UpdateRoleResourceRequest_ActionValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = UpdateRoleResourceRequest_ActionValidationError{}
-
-// Validate checks the field values on UpdateRoleResourceRequest_Resource with
-// the rules defined in the proto definition for this message. If any rules
-// are violated, the first error encountered is returned, or nil if there are
-// no violations.
-func (m *UpdateRoleResourceRequest_Resource) Validate() error {
-	return m.validate(false)
-}
-
-// ValidateAll checks the field values on UpdateRoleResourceRequest_Resource
-// with the rules defined in the proto definition for this message. If any
-// rules are violated, the result is a list of violation errors wrapped in
-// UpdateRoleResourceRequest_ResourceMultiError, or nil if none found.
-func (m *UpdateRoleResourceRequest_Resource) ValidateAll() error {
-	return m.validate(true)
-}
-
-func (m *UpdateRoleResourceRequest_Resource) validate(all bool) error {
-	if m == nil {
-		return nil
-	}
-
-	var errors []error
-
-	// no validation rules for Code
-
-	for idx, item := range m.GetActions() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, UpdateRoleResourceRequest_ResourceValidationError{
-						field:  fmt.Sprintf("Actions[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, UpdateRoleResourceRequest_ResourceValidationError{
-						field:  fmt.Sprintf("Actions[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return UpdateRoleResourceRequest_ResourceValidationError{
-					field:  fmt.Sprintf("Actions[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	// no validation rules for Check
-
-	if len(errors) > 0 {
-		return UpdateRoleResourceRequest_ResourceMultiError(errors)
-	}
-
-	return nil
-}
-
-// UpdateRoleResourceRequest_ResourceMultiError is an error wrapping multiple
-// validation errors returned by
-// UpdateRoleResourceRequest_Resource.ValidateAll() if the designated
-// constraints aren't met.
-type UpdateRoleResourceRequest_ResourceMultiError []error
-
-// Error returns a concatenation of all the error messages it wraps.
-func (m UpdateRoleResourceRequest_ResourceMultiError) Error() string {
-	var msgs []string
-	for _, err := range m {
-		msgs = append(msgs, err.Error())
-	}
-	return strings.Join(msgs, "; ")
-}
-
-// AllErrors returns a list of validation violation errors.
-func (m UpdateRoleResourceRequest_ResourceMultiError) AllErrors() []error { return m }
-
-// UpdateRoleResourceRequest_ResourceValidationError is the validation error
-// returned by UpdateRoleResourceRequest_Resource.Validate if the designated
-// constraints aren't met.
-type UpdateRoleResourceRequest_ResourceValidationError struct {
-	field  string
-	reason string
-	cause  error
-	key    bool
-}
-
-// Field function returns field value.
-func (e UpdateRoleResourceRequest_ResourceValidationError) Field() string { return e.field }
-
-// Reason function returns reason value.
-func (e UpdateRoleResourceRequest_ResourceValidationError) Reason() string { return e.reason }
-
-// Cause function returns cause value.
-func (e UpdateRoleResourceRequest_ResourceValidationError) Cause() error { return e.cause }
-
-// Key function returns key value.
-func (e UpdateRoleResourceRequest_ResourceValidationError) Key() bool { return e.key }
-
-// ErrorName returns error name.
-func (e UpdateRoleResourceRequest_ResourceValidationError) ErrorName() string {
-	return "UpdateRoleResourceRequest_ResourceValidationError"
-}
-
-// Error satisfies the builtin error interface
-func (e UpdateRoleResourceRequest_ResourceValidationError) Error() string {
-	cause := ""
-	if e.cause != nil {
-		cause = fmt.Sprintf(" | caused by: %v", e.cause)
-	}
-
-	key := ""
-	if e.key {
-		key = "key for "
-	}
-
-	return fmt.Sprintf(
-		"invalid %sUpdateRoleResourceRequest_Resource.%s: %s%s",
-		key,
-		e.field,
-		e.reason,
-		cause)
-}
-
-var _ error = UpdateRoleResourceRequest_ResourceValidationError{}
-
-var _ interface {
-	Field() string
-	Reason() string
-	Key() bool
-	Cause() error
-	ErrorName() string
-} = UpdateRoleResourceRequest_ResourceValidationError{}
 
 // Validate checks the field values on ListUserResponse_Role with the rules
 // defined in the proto definition for this message. If any rules are
@@ -5398,3 +4599,109 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = UpdateUserRequest_UserTypeValidationError{}
+
+// Validate checks the field values on UpdateUserRequest_Clinic with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *UpdateUserRequest_Clinic) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on UpdateUserRequest_Clinic with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// UpdateUserRequest_ClinicMultiError, or nil if none found.
+func (m *UpdateUserRequest_Clinic) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *UpdateUserRequest_Clinic) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Code
+
+	// no validation rules for Name
+
+	if len(errors) > 0 {
+		return UpdateUserRequest_ClinicMultiError(errors)
+	}
+
+	return nil
+}
+
+// UpdateUserRequest_ClinicMultiError is an error wrapping multiple validation
+// errors returned by UpdateUserRequest_Clinic.ValidateAll() if the designated
+// constraints aren't met.
+type UpdateUserRequest_ClinicMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m UpdateUserRequest_ClinicMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m UpdateUserRequest_ClinicMultiError) AllErrors() []error { return m }
+
+// UpdateUserRequest_ClinicValidationError is the validation error returned by
+// UpdateUserRequest_Clinic.Validate if the designated constraints aren't met.
+type UpdateUserRequest_ClinicValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e UpdateUserRequest_ClinicValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e UpdateUserRequest_ClinicValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e UpdateUserRequest_ClinicValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e UpdateUserRequest_ClinicValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e UpdateUserRequest_ClinicValidationError) ErrorName() string {
+	return "UpdateUserRequest_ClinicValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e UpdateUserRequest_ClinicValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sUpdateUserRequest_Clinic.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = UpdateUserRequest_ClinicValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = UpdateUserRequest_ClinicValidationError{}

@@ -585,7 +585,11 @@ func (m *DoctorListRequest) validate(all bool) error {
 
 	// no validation rules for DoctorName
 
+	// no validation rules for DoctorCode
+
 	// no validation rules for DepartmentName
+
+	// no validation rules for DepartmentCode
 
 	// no validation rules for MechanismCode
 
@@ -827,13 +831,19 @@ func (m *DoctorInfo) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Id
+	// no validation rules for DoctorCode
 
-	// no validation rules for Name
+	// no validation rules for DoctorName
 
 	// no validation rules for Phone
 
 	// no validation rules for Postion
+
+	// no validation rules for Photo
+
+	// no validation rules for DepartmentCode
+
+	// no validation rules for DepartmentName
 
 	// no validation rules for VisitingStatus
 
@@ -1399,40 +1409,6 @@ func (m *CreateRequest) validate(all bool) error {
 			if err := v.Validate(); err != nil {
 				return CreateRequestValidationError{
 					field:  fmt.Sprintf("ScheduleClasses[%v]", idx),
-					reason: "embedded message failed validation",
-					cause:  err,
-				}
-			}
-		}
-
-	}
-
-	for idx, item := range m.GetPlans() {
-		_, _ = idx, item
-
-		if all {
-			switch v := interface{}(item).(type) {
-			case interface{ ValidateAll() error }:
-				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, CreateRequestValidationError{
-						field:  fmt.Sprintf("Plans[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			case interface{ Validate() error }:
-				if err := v.Validate(); err != nil {
-					errors = append(errors, CreateRequestValidationError{
-						field:  fmt.Sprintf("Plans[%v]", idx),
-						reason: "embedded message failed validation",
-						cause:  err,
-					})
-				}
-			}
-		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
-			if err := v.Validate(); err != nil {
-				return CreateRequestValidationError{
-					field:  fmt.Sprintf("Plans[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -2231,6 +2207,8 @@ func (m *DashboardScheduleInfo) validate(all bool) error {
 
 	}
 
+	// no validation rules for StopDiagnosisStatus
+
 	if len(errors) > 0 {
 		return DashboardScheduleInfoMultiError(errors)
 	}
@@ -2592,6 +2570,8 @@ func (m *AppointmentInfo) validate(all bool) error {
 	// no validation rules for DepartmentName
 
 	// no validation rules for DepartmentCode
+
+	// no validation rules for ClassesName
 
 	for idx, item := range m.GetPlan() {
 		_, _ = idx, item
@@ -3017,3 +2997,813 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = RoomQuoteResponseValidationError{}
+
+// Validate checks the field values on DirectStopDiagnosisRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *DirectStopDiagnosisRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on DirectStopDiagnosisRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// DirectStopDiagnosisRequestMultiError, or nil if none found.
+func (m *DirectStopDiagnosisRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *DirectStopDiagnosisRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for StopDiagnosisStartTime
+
+	// no validation rules for StopDiagnosisEndTime
+
+	// no validation rules for Updater
+
+	for idx, item := range m.GetScheduleClasses() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, DirectStopDiagnosisRequestValidationError{
+						field:  fmt.Sprintf("ScheduleClasses[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, DirectStopDiagnosisRequestValidationError{
+						field:  fmt.Sprintf("ScheduleClasses[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return DirectStopDiagnosisRequestValidationError{
+					field:  fmt.Sprintf("ScheduleClasses[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	// no validation rules for Detail
+
+	if len(errors) > 0 {
+		return DirectStopDiagnosisRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// DirectStopDiagnosisRequestMultiError is an error wrapping multiple
+// validation errors returned by DirectStopDiagnosisRequest.ValidateAll() if
+// the designated constraints aren't met.
+type DirectStopDiagnosisRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m DirectStopDiagnosisRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m DirectStopDiagnosisRequestMultiError) AllErrors() []error { return m }
+
+// DirectStopDiagnosisRequestValidationError is the validation error returned
+// by DirectStopDiagnosisRequest.Validate if the designated constraints aren't met.
+type DirectStopDiagnosisRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e DirectStopDiagnosisRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e DirectStopDiagnosisRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e DirectStopDiagnosisRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e DirectStopDiagnosisRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e DirectStopDiagnosisRequestValidationError) ErrorName() string {
+	return "DirectStopDiagnosisRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e DirectStopDiagnosisRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sDirectStopDiagnosisRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = DirectStopDiagnosisRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = DirectStopDiagnosisRequestValidationError{}
+
+// Validate checks the field values on RangeAppointmentListRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *RangeAppointmentListRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on RangeAppointmentListRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// RangeAppointmentListRequestMultiError, or nil if none found.
+func (m *RangeAppointmentListRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *RangeAppointmentListRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for StartDate
+
+	// no validation rules for EndDate
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for DepartmentCode
+
+	if len(errors) > 0 {
+		return RangeAppointmentListRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// RangeAppointmentListRequestMultiError is an error wrapping multiple
+// validation errors returned by RangeAppointmentListRequest.ValidateAll() if
+// the designated constraints aren't met.
+type RangeAppointmentListRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m RangeAppointmentListRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m RangeAppointmentListRequestMultiError) AllErrors() []error { return m }
+
+// RangeAppointmentListRequestValidationError is the validation error returned
+// by RangeAppointmentListRequest.Validate if the designated constraints
+// aren't met.
+type RangeAppointmentListRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e RangeAppointmentListRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e RangeAppointmentListRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e RangeAppointmentListRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e RangeAppointmentListRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e RangeAppointmentListRequestValidationError) ErrorName() string {
+	return "RangeAppointmentListRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e RangeAppointmentListRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sRangeAppointmentListRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = RangeAppointmentListRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = RangeAppointmentListRequestValidationError{}
+
+// Validate checks the field values on RangeAppointmentListResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *RangeAppointmentListResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on RangeAppointmentListResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// RangeAppointmentListResponseMultiError, or nil if none found.
+func (m *RangeAppointmentListResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *RangeAppointmentListResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, RangeAppointmentListResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, RangeAppointmentListResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return RangeAppointmentListResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return RangeAppointmentListResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// RangeAppointmentListResponseMultiError is an error wrapping multiple
+// validation errors returned by RangeAppointmentListResponse.ValidateAll() if
+// the designated constraints aren't met.
+type RangeAppointmentListResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m RangeAppointmentListResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m RangeAppointmentListResponseMultiError) AllErrors() []error { return m }
+
+// RangeAppointmentListResponseValidationError is the validation error returned
+// by RangeAppointmentListResponse.Validate if the designated constraints
+// aren't met.
+type RangeAppointmentListResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e RangeAppointmentListResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e RangeAppointmentListResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e RangeAppointmentListResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e RangeAppointmentListResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e RangeAppointmentListResponseValidationError) ErrorName() string {
+	return "RangeAppointmentListResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e RangeAppointmentListResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sRangeAppointmentListResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = RangeAppointmentListResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = RangeAppointmentListResponseValidationError{}
+
+// Validate checks the field values on RangeAppointmentItem with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *RangeAppointmentItem) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on RangeAppointmentItem with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// RangeAppointmentItemMultiError, or nil if none found.
+func (m *RangeAppointmentItem) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *RangeAppointmentItem) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Date
+
+	// no validation rules for Total
+
+	if len(errors) > 0 {
+		return RangeAppointmentItemMultiError(errors)
+	}
+
+	return nil
+}
+
+// RangeAppointmentItemMultiError is an error wrapping multiple validation
+// errors returned by RangeAppointmentItem.ValidateAll() if the designated
+// constraints aren't met.
+type RangeAppointmentItemMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m RangeAppointmentItemMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m RangeAppointmentItemMultiError) AllErrors() []error { return m }
+
+// RangeAppointmentItemValidationError is the validation error returned by
+// RangeAppointmentItem.Validate if the designated constraints aren't met.
+type RangeAppointmentItemValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e RangeAppointmentItemValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e RangeAppointmentItemValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e RangeAppointmentItemValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e RangeAppointmentItemValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e RangeAppointmentItemValidationError) ErrorName() string {
+	return "RangeAppointmentItemValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e RangeAppointmentItemValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sRangeAppointmentItem.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = RangeAppointmentItemValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = RangeAppointmentItemValidationError{}
+
+// Validate checks the field values on DeleteRequest with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *DeleteRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on DeleteRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in DeleteRequestMultiError, or
+// nil if none found.
+func (m *DeleteRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *DeleteRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	if len(errors) > 0 {
+		return DeleteRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// DeleteRequestMultiError is an error wrapping multiple validation errors
+// returned by DeleteRequest.ValidateAll() if the designated constraints
+// aren't met.
+type DeleteRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m DeleteRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m DeleteRequestMultiError) AllErrors() []error { return m }
+
+// DeleteRequestValidationError is the validation error returned by
+// DeleteRequest.Validate if the designated constraints aren't met.
+type DeleteRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e DeleteRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e DeleteRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e DeleteRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e DeleteRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e DeleteRequestValidationError) ErrorName() string { return "DeleteRequestValidationError" }
+
+// Error satisfies the builtin error interface
+func (e DeleteRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sDeleteRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = DeleteRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = DeleteRequestValidationError{}
+
+// Validate checks the field values on ClassUsageRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// first error encountered is returned, or nil if there are no violations.
+func (m *ClassUsageRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ClassUsageRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ClassUsageRequestMultiError, or nil if none found.
+func (m *ClassUsageRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ClassUsageRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for DoctorScheduleId
+
+	if len(errors) > 0 {
+		return ClassUsageRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// ClassUsageRequestMultiError is an error wrapping multiple validation errors
+// returned by ClassUsageRequest.ValidateAll() if the designated constraints
+// aren't met.
+type ClassUsageRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ClassUsageRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ClassUsageRequestMultiError) AllErrors() []error { return m }
+
+// ClassUsageRequestValidationError is the validation error returned by
+// ClassUsageRequest.Validate if the designated constraints aren't met.
+type ClassUsageRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ClassUsageRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ClassUsageRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ClassUsageRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ClassUsageRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ClassUsageRequestValidationError) ErrorName() string {
+	return "ClassUsageRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ClassUsageRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sClassUsageRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ClassUsageRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ClassUsageRequestValidationError{}
+
+// Validate checks the field values on ClassUsageResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ClassUsageResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ClassUsageResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ClassUsageResponseMultiError, or nil if none found.
+func (m *ClassUsageResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ClassUsageResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ClassUsageMap
+
+	if len(errors) > 0 {
+		return ClassUsageResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// ClassUsageResponseMultiError is an error wrapping multiple validation errors
+// returned by ClassUsageResponse.ValidateAll() if the designated constraints
+// aren't met.
+type ClassUsageResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ClassUsageResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ClassUsageResponseMultiError) AllErrors() []error { return m }
+
+// ClassUsageResponseValidationError is the validation error returned by
+// ClassUsageResponse.Validate if the designated constraints aren't met.
+type ClassUsageResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ClassUsageResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ClassUsageResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ClassUsageResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ClassUsageResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ClassUsageResponseValidationError) ErrorName() string {
+	return "ClassUsageResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ClassUsageResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sClassUsageResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ClassUsageResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ClassUsageResponseValidationError{}

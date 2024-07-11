@@ -53,6 +53,13 @@ service PatientRelationshipService {
     };
   };
 
+  // 校验患者手机号绑定
+  rpc VerifyPhoneBinding(VerifyPhoneBindingRequest) returns(VerifyPhoneBindingResponse) {
+    option (google.api.http) = {
+      get: "/v1/patient/relationship/verify"
+    };
+  };
+
 }
 
 
@@ -64,37 +71,20 @@ message Patient {
   string phone = 3; // 手机号
   int64 gender = 4; // 性别, 1男 2女
   string id_card = 5; // 身份证号
-  string card_type = 25; //证件类型
-  string nation = 26; //民族
-  string marry_status = 27; //婚姻状况
-  string contact = 28; //联系人
-  string relationship  = 30; //关系
-  string contact_phone = 32; //联系人电话
-  string education = 29; //文化程度
   string occupation = 6; // 职业
-  string work_unit = 34; //工作单位
-  string birth_place = 35; //出生地
-  string hometown = 36; //籍贯
-  string current_address = 37; //现地址
-  string current_address_add  = 38; //现地址(补充)
-  string hometown_address = 39; //户籍地址
-  string hometown_address_add = 40; //户籍地址（补充）
-  string address_type = 41; //常住类型
-  string nationality = 42; //国籍
-  string email = 43; //邮箱
-
   string province = 11; // 省
   string city = 12; // 市
   string county = 13; // 县
-  int64 province_id = 14; // 省id
-  int64 city_id = 15; // 市id
-  int64 county_id = 16; // 县id
+  string province_id = 14; // 省id
+  string city_id = 15; // 市id
+  string county_id = 16; // 县id
   string address = 8; // 详细住址
   string birthday = 9; // 生日（出生日期）
   string create_time = 10; // 创建时间
   string outpatient_id  = 22; //门诊ID
   string inpatient_id = 23; //住院ID
   string patient_id = 24; //患者ID
+  string id_card_type = 25; // 证件号类型
 }
 
 //患者关系表
@@ -107,11 +97,12 @@ message PatientRelationship {
   string birthday = 6; // 生日（出生日期）
   string patient_id = 7; // 患者ID
   string sup_patient_id = 8; // 从属上级患者ID
-  string relationship = 9; // 关系
-  string creator = 10; // 创建人
-  string create_time = 11; // 创建时间
-  string updater = 12; // 修改人
-  string update_time = 13; // 更新时间
+  string relationship = 9; // 关系code 1本人 2父亲 3母亲 4女儿 5儿子 6妻子 7其他 8姐姐 9哥哥 10弟弟 11妹妹
+  string relationship_desc = 10; // 关系
+  string creator = 11; // 创建人
+  string create_time = 12; // 创建时间
+  string updater = 13; // 修改人
+  string update_time = 14; // 更新时间
 }
 
 
@@ -126,10 +117,11 @@ message PatientRelationshipInfo {
   string patient_id = 8; // 患者ID
   string sup_patient_id = 9; // 从属上级患者ID
   string relationship = 10; // 关系
-  string creator = 11; // 创建人
-  string create_time = 12; // 创建时间
-  string updater = 13; // 修改人
-  string update_time = 14; // 更新时间
+  string relationship_desc = 11; // 关系
+  string creator = 12; // 创建人
+  string create_time = 13; // 创建时间
+  string updater = 14; // 修改人
+  string update_time = 15; // 更新时间
 }
 
 message CreateRelationshipRequest {
@@ -139,12 +131,13 @@ message CreateRelationshipRequest {
   string id_card = 4; // 身份证号
   string birthday = 5; // 生日（出生日期）
   string patient_id = 6; // 患者ID
-  string sup_patient_id = 7; // 从属上级患者ID
-  string relationship = 8; // 关系
-  string creator = 9; // 创建人
+  string relationship = 8; // 关系code
+  string relationship_desc = 9; // 关系
+  string creator = 10; // 创建人
 }
 
 message UpdateRelationshipRequest {
+  // @gotags: binding:"required"
   int64  id =1;
   string name = 2; // 姓名
   string phone = 3; // 手机号
@@ -153,17 +146,31 @@ message UpdateRelationshipRequest {
   string birthday = 6; // 生日（出生日期）
   string patient_id = 7; // 患者ID
   string relationship = 8; // 关系
-  string updater = 9; // 更新人
+  string relationship_desc = 9; // 关系
+  string updater = 10; // 更新人
 }
 
 message ListPatientRelationshipRequest{
   int64 page = 1;
   int64 page_size = 2;
+  string phone = 3; //手机号
+  string relationship = 4; //关系
+  string sup_patient_id = 5;// 从属上级患者ID
 }
 
 message ListPatientRelationshipResponse{
   int64 total = 1;
   repeated PatientRelationshipInfo items = 2; //患者关系列表
+}
+
+message VerifyPhoneBindingRequest{
+  // @gotags: binding:"required"
+  string phone = 1; //手机号
+  int64 id = 2; //主键id
+}
+
+message VerifyPhoneBindingResponse{
+  bool verify_status = 1; //验证状态
 }
 
 message ListRequest {
@@ -187,9 +194,9 @@ message PatientResponse {
   string province = 11; // 省
   string city = 12; // 市
   string county = 13; // 县
-  int64 province_id = 14; // 省id
-  int64 city_id = 15; // 市id
-  int64 county_id = 16; // 县id
+  string province_id = 14; // 省id
+  string city_id = 15; // 市id
+  string county_id = 16; // 县id
   string address = 8; // 详细住址
   string birthday = 9; // 生日（出生日期）
   string create_time = 10; // 创建时间
@@ -242,12 +249,12 @@ message CreateUpdatePatientArchivesRequest {
   string domicile_province = 34;  //户籍省(自治区,直辖市)
   string domicile_city = 35;  //户籍市(地区,州)
   string domicile_county = 36;  //户籍县(区)
-  int64 province_id = 37;  //省(自治区,直辖市) id
-  int64 city_id = 38;  //市(地区,州) id
-  int64 county_id = 39;  //县(区) id
-  int64 domicile_province_id = 40;  //省(自治区,直辖市) id
-  int64 domicile_city_id = 41;  //市(地区,州) id
-  int64 domicile_county_id = 42;  //县(区) id
+  string province_id = 37;  //省(自治区,直辖市) id
+  string city_id = 38;  //市(地区,州) id
+  string county_id = 39;  //县(区) id
+  string domicile_province_id = 40;  //省(自治区,直辖市) id
+  string domicile_city_id = 41;  //市(地区,州) id
+  string domicile_county_id = 42;  //县(区) id
   string patient_id = 43; //患者id
 }
 

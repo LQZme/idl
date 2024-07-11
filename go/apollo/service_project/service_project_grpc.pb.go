@@ -34,7 +34,9 @@ type ServiceProjectServiceClient interface {
 	// 服务项目删除
 	ServiceProjectDelete(ctx context.Context, in *ServiceProjectDeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 服务项目详情
-	ServiceProjectDetail(ctx context.Context, in *ServiceProjectDetailRequest, opts ...grpc.CallOption) (*ServiceProjectDetailResponse, error)
+	ServiceProjectDetail(ctx context.Context, in *ServiceProjectDetailRequest, opts ...grpc.CallOption) (*ServiceProject, error)
+	// 机构code和检查code查询服务项目详情
+	ServiceProjectByCode(ctx context.Context, in *ServiceProjectByCodeRequest, opts ...grpc.CallOption) (*ServiceProject, error)
 }
 
 type serviceProjectServiceClient struct {
@@ -90,9 +92,18 @@ func (c *serviceProjectServiceClient) ServiceProjectDelete(ctx context.Context, 
 	return out, nil
 }
 
-func (c *serviceProjectServiceClient) ServiceProjectDetail(ctx context.Context, in *ServiceProjectDetailRequest, opts ...grpc.CallOption) (*ServiceProjectDetailResponse, error) {
-	out := new(ServiceProjectDetailResponse)
+func (c *serviceProjectServiceClient) ServiceProjectDetail(ctx context.Context, in *ServiceProjectDetailRequest, opts ...grpc.CallOption) (*ServiceProject, error) {
+	out := new(ServiceProject)
 	err := c.cc.Invoke(ctx, "/apollo.service_project.ServiceProjectService/ServiceProjectDetail", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *serviceProjectServiceClient) ServiceProjectByCode(ctx context.Context, in *ServiceProjectByCodeRequest, opts ...grpc.CallOption) (*ServiceProject, error) {
+	out := new(ServiceProject)
+	err := c.cc.Invoke(ctx, "/apollo.service_project.ServiceProjectService/ServiceProjectByCode", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -114,7 +125,9 @@ type ServiceProjectServiceServer interface {
 	// 服务项目删除
 	ServiceProjectDelete(context.Context, *ServiceProjectDeleteRequest) (*emptypb.Empty, error)
 	// 服务项目详情
-	ServiceProjectDetail(context.Context, *ServiceProjectDetailRequest) (*ServiceProjectDetailResponse, error)
+	ServiceProjectDetail(context.Context, *ServiceProjectDetailRequest) (*ServiceProject, error)
+	// 机构code和检查code查询服务项目详情
+	ServiceProjectByCode(context.Context, *ServiceProjectByCodeRequest) (*ServiceProject, error)
 	mustEmbedUnimplementedServiceProjectServiceServer()
 }
 
@@ -137,8 +150,11 @@ func (UnimplementedServiceProjectServiceServer) ServiceProjectUpdate(context.Con
 func (UnimplementedServiceProjectServiceServer) ServiceProjectDelete(context.Context, *ServiceProjectDeleteRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ServiceProjectDelete not implemented")
 }
-func (UnimplementedServiceProjectServiceServer) ServiceProjectDetail(context.Context, *ServiceProjectDetailRequest) (*ServiceProjectDetailResponse, error) {
+func (UnimplementedServiceProjectServiceServer) ServiceProjectDetail(context.Context, *ServiceProjectDetailRequest) (*ServiceProject, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ServiceProjectDetail not implemented")
+}
+func (UnimplementedServiceProjectServiceServer) ServiceProjectByCode(context.Context, *ServiceProjectByCodeRequest) (*ServiceProject, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ServiceProjectByCode not implemented")
 }
 func (UnimplementedServiceProjectServiceServer) mustEmbedUnimplementedServiceProjectServiceServer() {}
 
@@ -261,6 +277,24 @@ func _ServiceProjectService_ServiceProjectDetail_Handler(srv interface{}, ctx co
 	return interceptor(ctx, in, info, handler)
 }
 
+func _ServiceProjectService_ServiceProjectByCode_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ServiceProjectByCodeRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ServiceProjectServiceServer).ServiceProjectByCode(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.service_project.ServiceProjectService/ServiceProjectByCode",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ServiceProjectServiceServer).ServiceProjectByCode(ctx, req.(*ServiceProjectByCodeRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // ServiceProjectService_ServiceDesc is the grpc.ServiceDesc for ServiceProjectService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -291,6 +325,10 @@ var ServiceProjectService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "ServiceProjectDetail",
 			Handler:    _ServiceProjectService_ServiceProjectDetail_Handler,
+		},
+		{
+			MethodName: "ServiceProjectByCode",
+			Handler:    _ServiceProjectService_ServiceProjectByCode_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

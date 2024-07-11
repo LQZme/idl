@@ -93,6 +93,8 @@ message CalculateTotalPriceRequest {
   repeated MedicamentInfo medicamentInfos = 3;
   // 总剂次
   int32 totalDosage = 4;
+  // 是否代煎 是否代煎 -1 否 1 是
+  int32 isAgent = 5;
 }
 
 message CalculateTotalPriceResponse{
@@ -117,12 +119,19 @@ message MedicamentInfo{
 }
 
 message CheckStockResponse{
+  // 超出库存的药品信息
+ repeated CheckStockItem items = 1;
+}
+
+message CheckStockItem {
   // 药品名称
   string medicamentName = 1;
   // 药品编码
   string medicamentCode = 2;
   // 可用数量
   int32 availableQuantity = 3;
+  // 错误提示语
+  string errorMessage = 4;
 }
 
 message OccupyStockRequest {
@@ -160,6 +169,14 @@ message DetailRequest {
   string medicamentCode = 1;
   // 机构code
   string mechanismCode = 2;
+  // 药房Code
+  string departmentCode = 3;
+  // 页码
+  // @gotags: binding:"required"
+  int32 page = 4;
+  // 每页条数
+  // @gotags: binding:"required"
+  int32 pageSize = 5;
 }
 message MedicamentStockRequest {
   // 页码
@@ -257,7 +274,7 @@ message ExpiredItem {
   // 单位
   string unit = 2;
   // 失效时间
-  string createTime = 3;
+  string expirationDate = 3;
   // 药品批次
   string batchNo = 4;
   // 失效数量
@@ -304,6 +321,8 @@ message InventorySummaryItem {
   string medicamentTypeStr = 9;
   // 药品类型
   string medicamentType = 10;
+  // 药房code
+  string departmentCode = 11;
 }
 
 message StatisticsListResponse {
@@ -314,27 +333,20 @@ message StatisticsListResponse {
 }
 
 message DetailResponse {
-  // 药品编码
-  string medicamentCode = 1;
-  // 药品名称
-  string medicamentName = 2;
-  // 单位
-  string unit = 3;
-  // 药品类型
-  string medicamentType = 4;
-  // 药品类型-中文名称
-  string medicamentTypeStr = 5;
+
   // 剩余库存
-  string residueStock = 6;
+  string residueStock = 1;
   // 药品-药房详细信息 list
-  repeated MedicamentDetailInfo infos = 7;
+  repeated MedicamentDetailInfo infos = 2;
+  // 总条数
+  int32 total = 3;
 }
 
 message MedicamentDetailInfo {
-  // 类型
-  string typeStr = 1;
+  // 类型中文名称
+  string flowActionStr = 1;
   // 数量
-  string num = 2;
+  string quantity = 2;
   // 药房
   string departmentName = 3;
   // 时间
@@ -342,10 +354,12 @@ message MedicamentDetailInfo {
   // 批次号
   string batchNo = 5;
   // 单号
-  string oddNumbers = 6;
+  string businessNo = 6;
   // 采购金额
-  string unitBuyingPrice = 7;
+  string storePrice = 7;
   // 零售金额
-  string unitSalePrice = 8;
+  string salePrice = 8;
+  // 类型
+  string flowAction = 9;
 }
 

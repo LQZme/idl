@@ -26,13 +26,11 @@ type MedicamentStoreServiceClient interface {
 	// 入库列表单分页查询接口
 	QueryPage(ctx context.Context, in *MedicamentStoreBatchPageRequest, opts ...grpc.CallOption) (*MedicamentStoreBatchPageResponse, error)
 	// 药品入库接口
-	Save(ctx context.Context, in *MedicamentStoreBatchAddRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	Save(ctx context.Context, in *MedicamentStoreBatchAddRequest, opts ...grpc.CallOption) (*SaveResponse, error)
 	// 获取单个记录
 	GetSingle(ctx context.Context, in *IdRequest, opts ...grpc.CallOption) (*MedicamentStoreAllVOResponse, error)
 	// 入库 药品类型列表
 	GetDrugTypeList(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*DrugTypeListResponse, error)
-	// 校验接口  判断入库明细中相同机构，药房，批次编号，药品code,厂家，产地的有效期是否一致 不一致返回库里的有效期
-	Validate(ctx context.Context, in *MedicamentStoreBatchAddRequest, opts ...grpc.CallOption) (*ValidateResponse, error)
 }
 
 type medicamentStoreServiceClient struct {
@@ -52,8 +50,8 @@ func (c *medicamentStoreServiceClient) QueryPage(ctx context.Context, in *Medica
 	return out, nil
 }
 
-func (c *medicamentStoreServiceClient) Save(ctx context.Context, in *MedicamentStoreBatchAddRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
+func (c *medicamentStoreServiceClient) Save(ctx context.Context, in *MedicamentStoreBatchAddRequest, opts ...grpc.CallOption) (*SaveResponse, error) {
+	out := new(SaveResponse)
 	err := c.cc.Invoke(ctx, "/gaea.MedicamentStoreService/Save", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -79,15 +77,6 @@ func (c *medicamentStoreServiceClient) GetDrugTypeList(ctx context.Context, in *
 	return out, nil
 }
 
-func (c *medicamentStoreServiceClient) Validate(ctx context.Context, in *MedicamentStoreBatchAddRequest, opts ...grpc.CallOption) (*ValidateResponse, error) {
-	out := new(ValidateResponse)
-	err := c.cc.Invoke(ctx, "/gaea.MedicamentStoreService/Validate", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
 // MedicamentStoreServiceServer is the server API for MedicamentStoreService service.
 // All implementations must embed UnimplementedMedicamentStoreServiceServer
 // for forward compatibility
@@ -95,13 +84,11 @@ type MedicamentStoreServiceServer interface {
 	// 入库列表单分页查询接口
 	QueryPage(context.Context, *MedicamentStoreBatchPageRequest) (*MedicamentStoreBatchPageResponse, error)
 	// 药品入库接口
-	Save(context.Context, *MedicamentStoreBatchAddRequest) (*emptypb.Empty, error)
+	Save(context.Context, *MedicamentStoreBatchAddRequest) (*SaveResponse, error)
 	// 获取单个记录
 	GetSingle(context.Context, *IdRequest) (*MedicamentStoreAllVOResponse, error)
 	// 入库 药品类型列表
 	GetDrugTypeList(context.Context, *emptypb.Empty) (*DrugTypeListResponse, error)
-	// 校验接口  判断入库明细中相同机构，药房，批次编号，药品code,厂家，产地的有效期是否一致 不一致返回库里的有效期
-	Validate(context.Context, *MedicamentStoreBatchAddRequest) (*ValidateResponse, error)
 	mustEmbedUnimplementedMedicamentStoreServiceServer()
 }
 
@@ -112,7 +99,7 @@ type UnimplementedMedicamentStoreServiceServer struct {
 func (UnimplementedMedicamentStoreServiceServer) QueryPage(context.Context, *MedicamentStoreBatchPageRequest) (*MedicamentStoreBatchPageResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method QueryPage not implemented")
 }
-func (UnimplementedMedicamentStoreServiceServer) Save(context.Context, *MedicamentStoreBatchAddRequest) (*emptypb.Empty, error) {
+func (UnimplementedMedicamentStoreServiceServer) Save(context.Context, *MedicamentStoreBatchAddRequest) (*SaveResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Save not implemented")
 }
 func (UnimplementedMedicamentStoreServiceServer) GetSingle(context.Context, *IdRequest) (*MedicamentStoreAllVOResponse, error) {
@@ -120,9 +107,6 @@ func (UnimplementedMedicamentStoreServiceServer) GetSingle(context.Context, *IdR
 }
 func (UnimplementedMedicamentStoreServiceServer) GetDrugTypeList(context.Context, *emptypb.Empty) (*DrugTypeListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetDrugTypeList not implemented")
-}
-func (UnimplementedMedicamentStoreServiceServer) Validate(context.Context, *MedicamentStoreBatchAddRequest) (*ValidateResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method Validate not implemented")
 }
 func (UnimplementedMedicamentStoreServiceServer) mustEmbedUnimplementedMedicamentStoreServiceServer() {
 }
@@ -210,24 +194,6 @@ func _MedicamentStoreService_GetDrugTypeList_Handler(srv interface{}, ctx contex
 	return interceptor(ctx, in, info, handler)
 }
 
-func _MedicamentStoreService_Validate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(MedicamentStoreBatchAddRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(MedicamentStoreServiceServer).Validate(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/gaea.MedicamentStoreService/Validate",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MedicamentStoreServiceServer).Validate(ctx, req.(*MedicamentStoreBatchAddRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
 // MedicamentStoreService_ServiceDesc is the grpc.ServiceDesc for MedicamentStoreService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -250,10 +216,6 @@ var MedicamentStoreService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetDrugTypeList",
 			Handler:    _MedicamentStoreService_GetDrugTypeList_Handler,
-		},
-		{
-			MethodName: "Validate",
-			Handler:    _MedicamentStoreService_Validate_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

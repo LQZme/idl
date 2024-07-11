@@ -31,12 +31,20 @@ type DoctorScheduleServiceClient interface {
 	Create(ctx context.Context, in *CreateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 修改排班
 	Update(ctx context.Context, in *UpdateRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 直接停诊
+	DirectStopDiagnosis(ctx context.Context, in *DirectStopDiagnosisRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 看板列表
 	DashboardList(ctx context.Context, in *DashboardListRequest, opts ...grpc.CallOption) (*DashboardListResponse, error)
 	// 预约-排班信息
 	AppointmentList(ctx context.Context, in *AppointmentListRequest, opts ...grpc.CallOption) (*AppointmentListResponse, error)
+	// 时间段预约排班信息
+	RangeAppointmentList(ctx context.Context, in *RangeAppointmentListRequest, opts ...grpc.CallOption) (*RangeAppointmentListResponse, error)
 	// 诊室是否被引用
 	RoomQuote(ctx context.Context, in *RoomQuoteRequest, opts ...grpc.CallOption) (*RoomQuoteResponse, error)
+	// 删除排班
+	Delete(ctx context.Context, in *DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 获取班次使用情况(传了id则排除此排班的)
+	ClassUsage(ctx context.Context, in *ClassUsageRequest, opts ...grpc.CallOption) (*ClassUsageResponse, error)
 }
 
 type doctorScheduleServiceClient struct {
@@ -83,6 +91,15 @@ func (c *doctorScheduleServiceClient) Update(ctx context.Context, in *UpdateRequ
 	return out, nil
 }
 
+func (c *doctorScheduleServiceClient) DirectStopDiagnosis(ctx context.Context, in *DirectStopDiagnosisRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/apollo.doctor_schedule.DoctorScheduleService/DirectStopDiagnosis", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *doctorScheduleServiceClient) DashboardList(ctx context.Context, in *DashboardListRequest, opts ...grpc.CallOption) (*DashboardListResponse, error) {
 	out := new(DashboardListResponse)
 	err := c.cc.Invoke(ctx, "/apollo.doctor_schedule.DoctorScheduleService/DashboardList", in, out, opts...)
@@ -101,9 +118,36 @@ func (c *doctorScheduleServiceClient) AppointmentList(ctx context.Context, in *A
 	return out, nil
 }
 
+func (c *doctorScheduleServiceClient) RangeAppointmentList(ctx context.Context, in *RangeAppointmentListRequest, opts ...grpc.CallOption) (*RangeAppointmentListResponse, error) {
+	out := new(RangeAppointmentListResponse)
+	err := c.cc.Invoke(ctx, "/apollo.doctor_schedule.DoctorScheduleService/RangeAppointmentList", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *doctorScheduleServiceClient) RoomQuote(ctx context.Context, in *RoomQuoteRequest, opts ...grpc.CallOption) (*RoomQuoteResponse, error) {
 	out := new(RoomQuoteResponse)
 	err := c.cc.Invoke(ctx, "/apollo.doctor_schedule.DoctorScheduleService/RoomQuote", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *doctorScheduleServiceClient) Delete(ctx context.Context, in *DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/apollo.doctor_schedule.DoctorScheduleService/Delete", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *doctorScheduleServiceClient) ClassUsage(ctx context.Context, in *ClassUsageRequest, opts ...grpc.CallOption) (*ClassUsageResponse, error) {
+	out := new(ClassUsageResponse)
+	err := c.cc.Invoke(ctx, "/apollo.doctor_schedule.DoctorScheduleService/ClassUsage", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -122,12 +166,20 @@ type DoctorScheduleServiceServer interface {
 	Create(context.Context, *CreateRequest) (*emptypb.Empty, error)
 	// 修改排班
 	Update(context.Context, *UpdateRequest) (*emptypb.Empty, error)
+	// 直接停诊
+	DirectStopDiagnosis(context.Context, *DirectStopDiagnosisRequest) (*emptypb.Empty, error)
 	// 看板列表
 	DashboardList(context.Context, *DashboardListRequest) (*DashboardListResponse, error)
 	// 预约-排班信息
 	AppointmentList(context.Context, *AppointmentListRequest) (*AppointmentListResponse, error)
+	// 时间段预约排班信息
+	RangeAppointmentList(context.Context, *RangeAppointmentListRequest) (*RangeAppointmentListResponse, error)
 	// 诊室是否被引用
 	RoomQuote(context.Context, *RoomQuoteRequest) (*RoomQuoteResponse, error)
+	// 删除排班
+	Delete(context.Context, *DeleteRequest) (*emptypb.Empty, error)
+	// 获取班次使用情况(传了id则排除此排班的)
+	ClassUsage(context.Context, *ClassUsageRequest) (*ClassUsageResponse, error)
 	mustEmbedUnimplementedDoctorScheduleServiceServer()
 }
 
@@ -147,14 +199,26 @@ func (UnimplementedDoctorScheduleServiceServer) Create(context.Context, *CreateR
 func (UnimplementedDoctorScheduleServiceServer) Update(context.Context, *UpdateRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Update not implemented")
 }
+func (UnimplementedDoctorScheduleServiceServer) DirectStopDiagnosis(context.Context, *DirectStopDiagnosisRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method DirectStopDiagnosis not implemented")
+}
 func (UnimplementedDoctorScheduleServiceServer) DashboardList(context.Context, *DashboardListRequest) (*DashboardListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method DashboardList not implemented")
 }
 func (UnimplementedDoctorScheduleServiceServer) AppointmentList(context.Context, *AppointmentListRequest) (*AppointmentListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method AppointmentList not implemented")
 }
+func (UnimplementedDoctorScheduleServiceServer) RangeAppointmentList(context.Context, *RangeAppointmentListRequest) (*RangeAppointmentListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method RangeAppointmentList not implemented")
+}
 func (UnimplementedDoctorScheduleServiceServer) RoomQuote(context.Context, *RoomQuoteRequest) (*RoomQuoteResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method RoomQuote not implemented")
+}
+func (UnimplementedDoctorScheduleServiceServer) Delete(context.Context, *DeleteRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method Delete not implemented")
+}
+func (UnimplementedDoctorScheduleServiceServer) ClassUsage(context.Context, *ClassUsageRequest) (*ClassUsageResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ClassUsage not implemented")
 }
 func (UnimplementedDoctorScheduleServiceServer) mustEmbedUnimplementedDoctorScheduleServiceServer() {}
 
@@ -241,6 +305,24 @@ func _DoctorScheduleService_Update_Handler(srv interface{}, ctx context.Context,
 	return interceptor(ctx, in, info, handler)
 }
 
+func _DoctorScheduleService_DirectStopDiagnosis_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(DirectStopDiagnosisRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(DoctorScheduleServiceServer).DirectStopDiagnosis(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.doctor_schedule.DoctorScheduleService/DirectStopDiagnosis",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(DoctorScheduleServiceServer).DirectStopDiagnosis(ctx, req.(*DirectStopDiagnosisRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _DoctorScheduleService_DashboardList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(DashboardListRequest)
 	if err := dec(in); err != nil {
@@ -277,6 +359,24 @@ func _DoctorScheduleService_AppointmentList_Handler(srv interface{}, ctx context
 	return interceptor(ctx, in, info, handler)
 }
 
+func _DoctorScheduleService_RangeAppointmentList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(RangeAppointmentListRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(DoctorScheduleServiceServer).RangeAppointmentList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.doctor_schedule.DoctorScheduleService/RangeAppointmentList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(DoctorScheduleServiceServer).RangeAppointmentList(ctx, req.(*RangeAppointmentListRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _DoctorScheduleService_RoomQuote_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(RoomQuoteRequest)
 	if err := dec(in); err != nil {
@@ -291,6 +391,42 @@ func _DoctorScheduleService_RoomQuote_Handler(srv interface{}, ctx context.Conte
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(DoctorScheduleServiceServer).RoomQuote(ctx, req.(*RoomQuoteRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _DoctorScheduleService_Delete_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(DeleteRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(DoctorScheduleServiceServer).Delete(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.doctor_schedule.DoctorScheduleService/Delete",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(DoctorScheduleServiceServer).Delete(ctx, req.(*DeleteRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _DoctorScheduleService_ClassUsage_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ClassUsageRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(DoctorScheduleServiceServer).ClassUsage(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.doctor_schedule.DoctorScheduleService/ClassUsage",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(DoctorScheduleServiceServer).ClassUsage(ctx, req.(*ClassUsageRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -319,6 +455,10 @@ var DoctorScheduleService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _DoctorScheduleService_Update_Handler,
 		},
 		{
+			MethodName: "DirectStopDiagnosis",
+			Handler:    _DoctorScheduleService_DirectStopDiagnosis_Handler,
+		},
+		{
 			MethodName: "DashboardList",
 			Handler:    _DoctorScheduleService_DashboardList_Handler,
 		},
@@ -327,8 +467,20 @@ var DoctorScheduleService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _DoctorScheduleService_AppointmentList_Handler,
 		},
 		{
+			MethodName: "RangeAppointmentList",
+			Handler:    _DoctorScheduleService_RangeAppointmentList_Handler,
+		},
+		{
 			MethodName: "RoomQuote",
 			Handler:    _DoctorScheduleService_RoomQuote_Handler,
+		},
+		{
+			MethodName: "Delete",
+			Handler:    _DoctorScheduleService_Delete_Handler,
+		},
+		{
+			MethodName: "ClassUsage",
+			Handler:    _DoctorScheduleService_ClassUsage_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

@@ -80,8 +80,42 @@ service PlanService {
     };
   };
 
+  //根据方案code获取穴位集合
+  rpc AndroidGetAcupointList(GetAcupointListRequest) returns(GetAcupointListResponse) {
+    option (google.api.http) = {
+      get: "/v1/android/acupoint/list"
+    };
+  };
+
   // 获取启用的方案详情
   rpc GetEnablePlanList(GetEnablePlanListRequest) returns (GetEnablePlanListResponse){};
+}
+
+message GetAcupointListRequest{
+
+  string code = 1;
+}
+
+message GetAcupointListResponse{
+
+  repeated GetAcupointListItem list = 1;
+
+  message GetAcupointListItem{
+    string  code = 1;
+    string  name = 2;
+    knowledge knowledge = 3;
+  }
+
+  message knowledge{
+    //定位
+    string position = 1;
+    //主治
+    string  attending = 2 ;
+    // 操作
+    string  operation = 3 ;
+    //禁忌
+    string  taboo = 4;
+  }
 }
 
 message GetEnablePlanListRequest {
@@ -117,7 +151,7 @@ message ExternalTreatmentPlanInfoAndroidReq {
 
 message GetPlanByCodeRequest {
   // 项目编码
-   string plan_code = 1;
+  string plan_code = 1;
 }
 
 

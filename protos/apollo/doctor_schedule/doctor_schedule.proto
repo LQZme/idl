@@ -35,6 +35,13 @@ service DoctorScheduleService {
       body: "*"
     };
   }
+  // 直接停诊
+  rpc DirectStopDiagnosis(DirectStopDiagnosisRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/v1/doctor_schedule/direct_stop_diagnosis"
+      body: "*"
+    };
+  }
   // 看板列表
   rpc DashboardList(DashboardListRequest) returns(DashboardListResponse) {
     option (google.api.http) = {
@@ -47,10 +54,28 @@ service DoctorScheduleService {
       get: "/v1/doctor_schedule/appointment"
     };
   }
+  // 时间段预约排班信息
+  rpc RangeAppointmentList(RangeAppointmentListRequest) returns(RangeAppointmentListResponse) {
+    option (google.api.http) = {
+      get: "/v1/doctor_schedule/range_appointment"
+    };
+  }
   // 诊室是否被引用
   rpc RoomQuote(RoomQuoteRequest) returns(RoomQuoteResponse) {
     option (google.api.http) = {
       get: "/v1/doctor_schedule/room_quote"
+    };
+  }
+  // 删除排班
+  rpc Delete(DeleteRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/doctor_schedule"
+    };
+  }
+  // 获取班次使用情况(传了id则排除此排班的)
+  rpc ClassUsage(ClassUsageRequest) returns(ClassUsageResponse) {
+    option (google.api.http) = {
+      get: "/v1/doctor_schedule/class_usage"
     };
   }
 }
@@ -134,7 +159,9 @@ message DoctorSchedulePlanDetail {
 
 message DoctorListRequest {
   string doctor_name = 1; // 医生姓名
+  string doctor_code = 4; // 医生账号
   string department_name = 2; // 科室名称
+  string department_code = 5; // 科室编码
   string mechanism_code = 3; // 机构编码
 }
 
@@ -143,15 +170,18 @@ message DoctorListResponse {
 }
 
 message DoctorInfo {
-  int32 id = 1;	// 用户ID
-  string name = 2;	// 用户名
+  string doctor_code = 1;	// 医生账号
+  string doctor_name = 2;	// 用户名
   string phone = 3;	// 手机号
   string postion = 4; // 职务
-  int64 visiting_status = 5; // 出诊状态
+  string photo = 6; // 照片
+  string department_code = 7; // 科室编码
+  string department_name = 8; // 科室名称
+  int64 visiting_status = 5; // 出诊状态 1出诊 -1未设置 -2停诊
 }
 
 message ScheduleListRequest {
-  string doctor_code = 1; // 医生id
+  string doctor_code = 1; // 医生账号
   string department_code = 2; // 科室编码
   string mechanism_code = 3; // 机构编码
 }
@@ -169,7 +199,6 @@ message ScheduleShow {
 message CreateRequest {
   DoctorSchedule schedule_basic_info = 1; // 排班基本信息
   repeated DoctorScheduleClassShow schedule_classes = 2; // 排班班次列表
-  repeated DoctorSchedulePlan plans = 3; // 具体计划列表
 }
 
 message DoctorScheduleClassShow {
@@ -191,6 +220,7 @@ message UpdateRequest {
   string stop_diagnosis_end_time = 7; // 停诊结束时间
   repeated DoctorScheduleClassShow schedule_classes = 10; // 排班班次列表
   string updater = 12; // 更新人
+  repeated string appointment_ids = 13; // 预约id列表
 }
 
 message DashboardListRequest {
@@ -218,6 +248,7 @@ message DashboardScheduleInfo {
   string week = 2; // 星期
   repeated string classes = 3; // 班次列表
   repeated PlanInfo stop_diagnosis_infos = 4; // 停诊计划列表
+  bool stop_diagnosis_status = 5; // 全天停诊状态  true全天停诊
 }
 
 message AppointmentListRequest {
@@ -239,6 +270,7 @@ message AppointmentInfo {
   string registration_type_name = 6; // 挂号类型名称
   string department_name = 8; // 科室名称
   string department_code = 9; // 科室编码
+  string classes_name = 10; // 班次名称
   repeated PlanInfo plan = 7; // 具体计划
 }
 
@@ -257,4 +289,44 @@ message RoomQuoteRequest {
 
 message RoomQuoteResponse {
   bool status = 1;
+}
+
+message DirectStopDiagnosisRequest {
+  int64 id = 1;
+  string stop_diagnosis_start_time = 2; // 停诊开始时间
+  string stop_diagnosis_end_time = 3; // 停诊结束时间
+  string updater = 4; // 更新人
+  repeated DoctorScheduleClassShow schedule_classes = 6; // 排班班次列表
+  string detail = 7; // 详情
+  repeated string appointment_ids = 5; // 预约id列表
+}
+
+message RangeAppointmentListRequest {
+  string start_date = 1;// 开始日期
+  string end_date = 2;// 结束日期
+  string mechanism_code = 3; // 机构编码
+  string department_code = 4; // 科室编码
+}
+
+message RangeAppointmentListResponse {
+  repeated RangeAppointmentItem items = 1;
+}
+
+message RangeAppointmentItem {
+  string date = 1; // 日期
+  int64 total = 2; // 总数
+}
+
+message DeleteRequest {
+  int64 id = 1;
+  repeated string appointment_ids = 2; // 预约id列表
+  repeated string schedule_classes = 3; // 排班班次列表
+}
+
+message ClassUsageRequest {
+  int64 doctor_schedule_id = 1;
+}
+
+message ClassUsageResponse {
+  map<string, int64> class_usage_map = 1;
 }

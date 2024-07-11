@@ -883,6 +883,9 @@
         "content": {
           "type": "string",
           "title": "content 脑卒中/乳腺初始化结构数据"
+        },
+        "score": {
+          "type": "string"
         }
       },
       "title": "检查记录信息"
@@ -1741,6 +1744,11 @@
         "birthday": {
           "type": "string",
           "title": "生日"
+        },
+        "inspectSource": {
+          "type": "integer",
+          "format": "int32",
+          "title": "检查来源 1  快速问诊 2 病历开诊"
         }
       }
     },

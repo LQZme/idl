@@ -264,6 +264,26 @@ public final class FastMedicalRecordOuterClass {
 
     /**
      * <pre>
+     *身份证号类型
+     * </pre>
+     *
+     * <code>string id_card_type = 22;</code>
+     * @return The idCardType.
+     */
+    java.lang.String getIdCardType();
+    /**
+     * <pre>
+     *身份证号类型
+     * </pre>
+     *
+     * <code>string id_card_type = 22;</code>
+     * @return The bytes for idCardType.
+     */
+    com.google.protobuf.ByteString
+        getIdCardTypeBytes();
+
+    /**
+     * <pre>
      *病区
      * </pre>
      *
@@ -341,6 +361,86 @@ public final class FastMedicalRecordOuterClass {
      */
     com.google.protobuf.ByteString
         getApplyDoctorBytes();
+
+    /**
+     * <pre>
+     * 就诊科室id
+     * </pre>
+     *
+     * <code>string dept_id = 18;</code>
+     * @return The deptId.
+     */
+    java.lang.String getDeptId();
+    /**
+     * <pre>
+     * 就诊科室id
+     * </pre>
+     *
+     * <code>string dept_id = 18;</code>
+     * @return The bytes for deptId.
+     */
+    com.google.protobuf.ByteString
+        getDeptIdBytes();
+
+    /**
+     * <pre>
+     * 就诊科室名称
+     * </pre>
+     *
+     * <code>string dept_name = 19;</code>
+     * @return The deptName.
+     */
+    java.lang.String getDeptName();
+    /**
+     * <pre>
+     * 就诊科室名称
+     * </pre>
+     *
+     * <code>string dept_name = 19;</code>
+     * @return The bytes for deptName.
+     */
+    com.google.protobuf.ByteString
+        getDeptNameBytes();
+
+    /**
+     * <pre>
+     * 就诊医生code
+     * </pre>
+     *
+     * <code>string doctor_code = 20;</code>
+     * @return The doctorCode.
+     */
+    java.lang.String getDoctorCode();
+    /**
+     * <pre>
+     * 就诊医生code
+     * </pre>
+     *
+     * <code>string doctor_code = 20;</code>
+     * @return The bytes for doctorCode.
+     */
+    com.google.protobuf.ByteString
+        getDoctorCodeBytes();
+
+    /**
+     * <pre>
+     * 就诊医生名称
+     * </pre>
+     *
+     * <code>string doctor_name = 21;</code>
+     * @return The doctorName.
+     */
+    java.lang.String getDoctorName();
+    /**
+     * <pre>
+     * 就诊医生名称
+     * </pre>
+     *
+     * <code>string doctor_name = 21;</code>
+     * @return The bytes for doctorName.
+     */
+    com.google.protobuf.ByteString
+        getDoctorNameBytes();
   }
   /**
    * Protobuf type {@code apollo.fast_medical_record.FastCreateCheckMedicalRequest}
@@ -365,10 +465,15 @@ public final class FastMedicalRecordOuterClass {
       outpatientId_ = "";
       inpatientId_ = "";
       idCard_ = "";
+      idCardType_ = "";
       ward_ = "";
       hospitalBed_ = "";
       applyDepartment_ = "";
       applyDoctor_ = "";
+      deptId_ = "";
+      deptName_ = "";
+      doctorCode_ = "";
+      doctorName_ = "";
     }
 
     @java.lang.Override
@@ -3058,6 +3163,53 @@ public final class FastMedicalRecordOuterClass {
       }
     }
 
+    public static final int ID_CARD_TYPE_FIELD_NUMBER = 22;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object idCardType_ = "";
+    /**
+     * <pre>
+     *身份证号类型
+     * </pre>
+     *
+     * <code>string id_card_type = 22;</code>
+     * @return The idCardType.
+     */
+    @java.lang.Override
+    public java.lang.String getIdCardType() {
+      java.lang.Object ref = idCardType_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        idCardType_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *身份证号类型
+     * </pre>
+     *
+     * <code>string id_card_type = 22;</code>
+     * @return The bytes for idCardType.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getIdCardTypeBytes() {
+      java.lang.Object ref = idCardType_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        idCardType_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     public static final int WARD_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private volatile java.lang.Object ward_ = "";
@@ -3246,6 +3398,194 @@ public final class FastMedicalRecordOuterClass {
       }
     }
 
+    public static final int DEPT_ID_FIELD_NUMBER = 18;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object deptId_ = "";
+    /**
+     * <pre>
+     * 就诊科室id
+     * </pre>
+     *
+     * <code>string dept_id = 18;</code>
+     * @return The deptId.
+     */
+    @java.lang.Override
+    public java.lang.String getDeptId() {
+      java.lang.Object ref = deptId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        deptId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 就诊科室id
+     * </pre>
+     *
+     * <code>string dept_id = 18;</code>
+     * @return The bytes for deptId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDeptIdBytes() {
+      java.lang.Object ref = deptId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        deptId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DEPT_NAME_FIELD_NUMBER = 19;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object deptName_ = "";
+    /**
+     * <pre>
+     * 就诊科室名称
+     * </pre>
+     *
+     * <code>string dept_name = 19;</code>
+     * @return The deptName.
+     */
+    @java.lang.Override
+    public java.lang.String getDeptName() {
+      java.lang.Object ref = deptName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        deptName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 就诊科室名称
+     * </pre>
+     *
+     * <code>string dept_name = 19;</code>
+     * @return The bytes for deptName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDeptNameBytes() {
+      java.lang.Object ref = deptName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        deptName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOCTOR_CODE_FIELD_NUMBER = 20;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object doctorCode_ = "";
+    /**
+     * <pre>
+     * 就诊医生code
+     * </pre>
+     *
+     * <code>string doctor_code = 20;</code>
+     * @return The doctorCode.
+     */
+    @java.lang.Override
+    public java.lang.String getDoctorCode() {
+      java.lang.Object ref = doctorCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        doctorCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 就诊医生code
+     * </pre>
+     *
+     * <code>string doctor_code = 20;</code>
+     * @return The bytes for doctorCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDoctorCodeBytes() {
+      java.lang.Object ref = doctorCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        doctorCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DOCTOR_NAME_FIELD_NUMBER = 21;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object doctorName_ = "";
+    /**
+     * <pre>
+     * 就诊医生名称
+     * </pre>
+     *
+     * <code>string doctor_name = 21;</code>
+     * @return The doctorName.
+     */
+    @java.lang.Override
+    public java.lang.String getDoctorName() {
+      java.lang.Object ref = doctorName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        doctorName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 就诊医生名称
+     * </pre>
+     *
+     * <code>string doctor_name = 21;</code>
+     * @return The bytes for doctorName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getDoctorNameBytes() {
+      java.lang.Object ref = doctorName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        doctorName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3308,6 +3648,21 @@ public final class FastMedicalRecordOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applyDoctor_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 17, applyDoctor_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 18, deptId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 19, deptName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 20, doctorCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 21, doctorName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCardType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 22, idCardType_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3368,6 +3723,21 @@ public final class FastMedicalRecordOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(applyDoctor_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(17, applyDoctor_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(18, deptId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deptName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(19, deptName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(20, doctorCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(doctorName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(21, doctorName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCardType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(22, idCardType_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -3407,6 +3777,8 @@ public final class FastMedicalRecordOuterClass {
           .equals(other.getInpatientId())) return false;
       if (!getIdCard()
           .equals(other.getIdCard())) return false;
+      if (!getIdCardType()
+          .equals(other.getIdCardType())) return false;
       if (!getWard()
           .equals(other.getWard())) return false;
       if (!getHospitalBed()
@@ -3415,6 +3787,14 @@ public final class FastMedicalRecordOuterClass {
           .equals(other.getApplyDepartment())) return false;
       if (!getApplyDoctor()
           .equals(other.getApplyDoctor())) return false;
+      if (!getDeptId()
+          .equals(other.getDeptId())) return false;
+      if (!getDeptName()
+          .equals(other.getDeptName())) return false;
+      if (!getDoctorCode()
+          .equals(other.getDoctorCode())) return false;
+      if (!getDoctorName()
+          .equals(other.getDoctorName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3454,6 +3834,8 @@ public final class FastMedicalRecordOuterClass {
       hash = (53 * hash) + getInpatientId().hashCode();
       hash = (37 * hash) + ID_CARD_FIELD_NUMBER;
       hash = (53 * hash) + getIdCard().hashCode();
+      hash = (37 * hash) + ID_CARD_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getIdCardType().hashCode();
       hash = (37 * hash) + WARD_FIELD_NUMBER;
       hash = (53 * hash) + getWard().hashCode();
       hash = (37 * hash) + HOSPITAL_BED_FIELD_NUMBER;
@@ -3462,6 +3844,14 @@ public final class FastMedicalRecordOuterClass {
       hash = (53 * hash) + getApplyDepartment().hashCode();
       hash = (37 * hash) + APPLY_DOCTOR_FIELD_NUMBER;
       hash = (53 * hash) + getApplyDoctor().hashCode();
+      hash = (37 * hash) + DEPT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getDeptId().hashCode();
+      hash = (37 * hash) + DEPT_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getDeptName().hashCode();
+      hash = (37 * hash) + DOCTOR_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getDoctorCode().hashCode();
+      hash = (37 * hash) + DOCTOR_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getDoctorName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3611,10 +4001,15 @@ public final class FastMedicalRecordOuterClass {
         outpatientId_ = "";
         inpatientId_ = "";
         idCard_ = "";
+        idCardType_ = "";
         ward_ = "";
         hospitalBed_ = "";
         applyDepartment_ = "";
         applyDoctor_ = "";
+        deptId_ = "";
+        deptName_ = "";
+        doctorCode_ = "";
+        doctorName_ = "";
         return this;
       }
 
@@ -3695,16 +4090,31 @@ public final class FastMedicalRecordOuterClass {
           result.idCard_ = idCard_;
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.ward_ = ward_;
+          result.idCardType_ = idCardType_;
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.hospitalBed_ = hospitalBed_;
+          result.ward_ = ward_;
         }
         if (((from_bitField0_ & 0x00004000) != 0)) {
-          result.applyDepartment_ = applyDepartment_;
+          result.hospitalBed_ = hospitalBed_;
         }
         if (((from_bitField0_ & 0x00008000) != 0)) {
+          result.applyDepartment_ = applyDepartment_;
+        }
+        if (((from_bitField0_ & 0x00010000) != 0)) {
           result.applyDoctor_ = applyDoctor_;
+        }
+        if (((from_bitField0_ & 0x00020000) != 0)) {
+          result.deptId_ = deptId_;
+        }
+        if (((from_bitField0_ & 0x00040000) != 0)) {
+          result.deptName_ = deptName_;
+        }
+        if (((from_bitField0_ & 0x00080000) != 0)) {
+          result.doctorCode_ = doctorCode_;
+        }
+        if (((from_bitField0_ & 0x00100000) != 0)) {
+          result.doctorName_ = doctorName_;
         }
       }
 
@@ -3829,24 +4239,49 @@ public final class FastMedicalRecordOuterClass {
           bitField0_ |= 0x00000800;
           onChanged();
         }
+        if (!other.getIdCardType().isEmpty()) {
+          idCardType_ = other.idCardType_;
+          bitField0_ |= 0x00001000;
+          onChanged();
+        }
         if (!other.getWard().isEmpty()) {
           ward_ = other.ward_;
-          bitField0_ |= 0x00001000;
+          bitField0_ |= 0x00002000;
           onChanged();
         }
         if (!other.getHospitalBed().isEmpty()) {
           hospitalBed_ = other.hospitalBed_;
-          bitField0_ |= 0x00002000;
+          bitField0_ |= 0x00004000;
           onChanged();
         }
         if (!other.getApplyDepartment().isEmpty()) {
           applyDepartment_ = other.applyDepartment_;
-          bitField0_ |= 0x00004000;
+          bitField0_ |= 0x00008000;
           onChanged();
         }
         if (!other.getApplyDoctor().isEmpty()) {
           applyDoctor_ = other.applyDoctor_;
-          bitField0_ |= 0x00008000;
+          bitField0_ |= 0x00010000;
+          onChanged();
+        }
+        if (!other.getDeptId().isEmpty()) {
+          deptId_ = other.deptId_;
+          bitField0_ |= 0x00020000;
+          onChanged();
+        }
+        if (!other.getDeptName().isEmpty()) {
+          deptName_ = other.deptName_;
+          bitField0_ |= 0x00040000;
+          onChanged();
+        }
+        if (!other.getDoctorCode().isEmpty()) {
+          doctorCode_ = other.doctorCode_;
+          bitField0_ |= 0x00080000;
+          onChanged();
+        }
+        if (!other.getDoctorName().isEmpty()) {
+          doctorName_ = other.doctorName_;
+          bitField0_ |= 0x00100000;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -3945,24 +4380,49 @@ public final class FastMedicalRecordOuterClass {
               } // case 106
               case 114: {
                 ward_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00001000;
+                bitField0_ |= 0x00002000;
                 break;
               } // case 114
               case 122: {
                 hospitalBed_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00002000;
+                bitField0_ |= 0x00004000;
                 break;
               } // case 122
               case 130: {
                 applyDepartment_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00004000;
+                bitField0_ |= 0x00008000;
                 break;
               } // case 130
               case 138: {
                 applyDoctor_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00008000;
+                bitField0_ |= 0x00010000;
                 break;
               } // case 138
+              case 146: {
+                deptId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00020000;
+                break;
+              } // case 146
+              case 154: {
+                deptName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00040000;
+                break;
+              } // case 154
+              case 162: {
+                doctorCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00080000;
+                break;
+              } // case 162
+              case 170: {
+                doctorName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00100000;
+                break;
+              } // case 170
+              case 178: {
+                idCardType_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 178
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5208,6 +5668,98 @@ public final class FastMedicalRecordOuterClass {
         return this;
       }
 
+      private java.lang.Object idCardType_ = "";
+      /**
+       * <pre>
+       *身份证号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 22;</code>
+       * @return The idCardType.
+       */
+      public java.lang.String getIdCardType() {
+        java.lang.Object ref = idCardType_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          idCardType_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *身份证号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 22;</code>
+       * @return The bytes for idCardType.
+       */
+      public com.google.protobuf.ByteString
+          getIdCardTypeBytes() {
+        java.lang.Object ref = idCardType_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          idCardType_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *身份证号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 22;</code>
+       * @param value The idCardType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIdCardType(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        idCardType_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *身份证号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 22;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIdCardType() {
+        idCardType_ = getDefaultInstance().getIdCardType();
+        bitField0_ = (bitField0_ & ~0x00001000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *身份证号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 22;</code>
+       * @param value The bytes for idCardType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIdCardTypeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        idCardType_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object ward_ = "";
       /**
        * <pre>
@@ -5263,7 +5815,7 @@ public final class FastMedicalRecordOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         ward_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -5277,7 +5829,7 @@ public final class FastMedicalRecordOuterClass {
        */
       public Builder clearWard() {
         ward_ = getDefaultInstance().getWard();
-        bitField0_ = (bitField0_ & ~0x00001000);
+        bitField0_ = (bitField0_ & ~0x00002000);
         onChanged();
         return this;
       }
@@ -5295,7 +5847,7 @@ public final class FastMedicalRecordOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         ward_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -5355,7 +5907,7 @@ public final class FastMedicalRecordOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         hospitalBed_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -5369,7 +5921,7 @@ public final class FastMedicalRecordOuterClass {
        */
       public Builder clearHospitalBed() {
         hospitalBed_ = getDefaultInstance().getHospitalBed();
-        bitField0_ = (bitField0_ & ~0x00002000);
+        bitField0_ = (bitField0_ & ~0x00004000);
         onChanged();
         return this;
       }
@@ -5387,7 +5939,7 @@ public final class FastMedicalRecordOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         hospitalBed_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -5447,7 +5999,7 @@ public final class FastMedicalRecordOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         applyDepartment_ = value;
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -5461,7 +6013,7 @@ public final class FastMedicalRecordOuterClass {
        */
       public Builder clearApplyDepartment() {
         applyDepartment_ = getDefaultInstance().getApplyDepartment();
-        bitField0_ = (bitField0_ & ~0x00004000);
+        bitField0_ = (bitField0_ & ~0x00008000);
         onChanged();
         return this;
       }
@@ -5479,7 +6031,7 @@ public final class FastMedicalRecordOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         applyDepartment_ = value;
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -5539,7 +6091,7 @@ public final class FastMedicalRecordOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         applyDoctor_ = value;
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00010000;
         onChanged();
         return this;
       }
@@ -5553,7 +6105,7 @@ public final class FastMedicalRecordOuterClass {
        */
       public Builder clearApplyDoctor() {
         applyDoctor_ = getDefaultInstance().getApplyDoctor();
-        bitField0_ = (bitField0_ & ~0x00008000);
+        bitField0_ = (bitField0_ & ~0x00010000);
         onChanged();
         return this;
       }
@@ -5571,7 +6123,375 @@ public final class FastMedicalRecordOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         applyDoctor_ = value;
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object deptId_ = "";
+      /**
+       * <pre>
+       * 就诊科室id
+       * </pre>
+       *
+       * <code>string dept_id = 18;</code>
+       * @return The deptId.
+       */
+      public java.lang.String getDeptId() {
+        java.lang.Object ref = deptId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          deptId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 就诊科室id
+       * </pre>
+       *
+       * <code>string dept_id = 18;</code>
+       * @return The bytes for deptId.
+       */
+      public com.google.protobuf.ByteString
+          getDeptIdBytes() {
+        java.lang.Object ref = deptId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          deptId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 就诊科室id
+       * </pre>
+       *
+       * <code>string dept_id = 18;</code>
+       * @param value The deptId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDeptId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        deptId_ = value;
+        bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 就诊科室id
+       * </pre>
+       *
+       * <code>string dept_id = 18;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDeptId() {
+        deptId_ = getDefaultInstance().getDeptId();
+        bitField0_ = (bitField0_ & ~0x00020000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 就诊科室id
+       * </pre>
+       *
+       * <code>string dept_id = 18;</code>
+       * @param value The bytes for deptId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDeptIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        deptId_ = value;
+        bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object deptName_ = "";
+      /**
+       * <pre>
+       * 就诊科室名称
+       * </pre>
+       *
+       * <code>string dept_name = 19;</code>
+       * @return The deptName.
+       */
+      public java.lang.String getDeptName() {
+        java.lang.Object ref = deptName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          deptName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 就诊科室名称
+       * </pre>
+       *
+       * <code>string dept_name = 19;</code>
+       * @return The bytes for deptName.
+       */
+      public com.google.protobuf.ByteString
+          getDeptNameBytes() {
+        java.lang.Object ref = deptName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          deptName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 就诊科室名称
+       * </pre>
+       *
+       * <code>string dept_name = 19;</code>
+       * @param value The deptName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDeptName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        deptName_ = value;
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 就诊科室名称
+       * </pre>
+       *
+       * <code>string dept_name = 19;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDeptName() {
+        deptName_ = getDefaultInstance().getDeptName();
+        bitField0_ = (bitField0_ & ~0x00040000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 就诊科室名称
+       * </pre>
+       *
+       * <code>string dept_name = 19;</code>
+       * @param value The bytes for deptName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDeptNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        deptName_ = value;
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object doctorCode_ = "";
+      /**
+       * <pre>
+       * 就诊医生code
+       * </pre>
+       *
+       * <code>string doctor_code = 20;</code>
+       * @return The doctorCode.
+       */
+      public java.lang.String getDoctorCode() {
+        java.lang.Object ref = doctorCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          doctorCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 就诊医生code
+       * </pre>
+       *
+       * <code>string doctor_code = 20;</code>
+       * @return The bytes for doctorCode.
+       */
+      public com.google.protobuf.ByteString
+          getDoctorCodeBytes() {
+        java.lang.Object ref = doctorCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          doctorCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 就诊医生code
+       * </pre>
+       *
+       * <code>string doctor_code = 20;</code>
+       * @param value The doctorCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        doctorCode_ = value;
+        bitField0_ |= 0x00080000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 就诊医生code
+       * </pre>
+       *
+       * <code>string doctor_code = 20;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDoctorCode() {
+        doctorCode_ = getDefaultInstance().getDoctorCode();
+        bitField0_ = (bitField0_ & ~0x00080000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 就诊医生code
+       * </pre>
+       *
+       * <code>string doctor_code = 20;</code>
+       * @param value The bytes for doctorCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        doctorCode_ = value;
+        bitField0_ |= 0x00080000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object doctorName_ = "";
+      /**
+       * <pre>
+       * 就诊医生名称
+       * </pre>
+       *
+       * <code>string doctor_name = 21;</code>
+       * @return The doctorName.
+       */
+      public java.lang.String getDoctorName() {
+        java.lang.Object ref = doctorName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          doctorName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 就诊医生名称
+       * </pre>
+       *
+       * <code>string doctor_name = 21;</code>
+       * @return The bytes for doctorName.
+       */
+      public com.google.protobuf.ByteString
+          getDoctorNameBytes() {
+        java.lang.Object ref = doctorName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          doctorName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 就诊医生名称
+       * </pre>
+       *
+       * <code>string doctor_name = 21;</code>
+       * @param value The doctorName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        doctorName_ = value;
+        bitField0_ |= 0x00100000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 就诊医生名称
+       * </pre>
+       *
+       * <code>string doctor_name = 21;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDoctorName() {
+        doctorName_ = getDefaultInstance().getDoctorName();
+        bitField0_ = (bitField0_ & ~0x00100000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 就诊医生名称
+       * </pre>
+       *
+       * <code>string doctor_name = 21;</code>
+       * @param value The bytes for doctorName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDoctorNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        doctorName_ = value;
+        bitField0_ |= 0x00100000;
         onChanged();
         return this;
       }
@@ -14579,7 +15499,7 @@ public final class FastMedicalRecordOuterClass {
       "\032\033google/protobuf/empty.proto\032\034google/ap" +
       "i/annotations.proto\032(zeus/medical_record" +
       "/medical_record.proto\032/thallo/medicaladv" +
-      "ice/MedicalAdviceService.proto\"\232\005\n\035FastC" +
+      "ice/MedicalAdviceService.proto\"\376\005\n\035FastC" +
       "reateCheckMedicalRequest\022\014\n\004name\030\001 \001(\t\022\016" +
       "\n\006gender\030\002 \001(\003\022\020\n\010birthday\030\003 \001(\t\022\r\n\005phon" +
       "e\030\004 \001(\t\022\022\n\npatient_id\030\005 \001(\t\022\"\n\032western_m" +
@@ -14588,56 +15508,59 @@ public final class FastMedicalRecordOuterClass {
       "llo.fast_medical_record.FastCreateCheckM" +
       "edicalRequest.Items\022\031\n\021medical_record_id" +
       "\030\007 \001(\003\022\025\n\routpatient_id\030\010 \001(\t\022\024\n\014inpatie" +
-      "nt_id\030\r \001(\t\022\017\n\007id_card\030\014 \001(\t\022\014\n\004ward\030\016 \001" +
-      "(\t\022\024\n\014hospital_bed\030\017 \001(\t\022\030\n\020apply_depart" +
-      "ment\030\020 \001(\t\022\024\n\014apply_doctor\030\021 \001(\t\032\340\001\n\005Ite" +
-      "ms\022\022\n\ndepartment\030\001 \001(\t\022\027\n\017department_cod" +
-      "e\030\002 \001(\t\022!\n\031disease_condition_summary\030\003 \001" +
-      "(\t\022\030\n\020examination_code\030\004 \001(\t\022\030\n\020examinat" +
-      "ion_name\030\005 \001(\t\022\014\n\004part\030\006 \001(\t\022\017\n\007purpose\030" +
-      "\007 \001(\t\022\r\n\005total\030\010 \001(\003\022\014\n\004unit\030\t \001(\t\022\027\n\017ex" +
-      "ec_department\030\n \001(\t\"\307\004\n)FastCreateExtern" +
-      "alTreatmentMedicalRequest\022\014\n\004name\030\001 \001(\t\022" +
-      "\016\n\006gender\030\002 \001(\003\022\020\n\010birthday\030\003 \001(\t\022\r\n\005pho" +
-      "ne\030\004 \001(\t\022\022\n\npatient_id\030\005 \001(\t\022G\n\005items\030\006 " +
-      "\003(\01328.apollo.fast_medical_record.Externa" +
-      "lTreatmentPlanRequest\022\031\n\021medical_record_" +
-      "id\030\007 \001(\003\022\026\n\016medical_advice\030\014 \001(\t\022\r\n\005pric" +
-      "e\030\r \001(\003\022\n\n\002id\030\010 \001(\003\022\025\n\routpatient_id\030\t \001" +
-      "(\t\022\026\n\016mechanism_code\030\n \001(\t\022\026\n\016mechanism_" +
-      "name\030\013 \001(\t\022\"\n\032western_medicine_diagnosis" +
-      "\030\016 \001(\t\022\"\n\032chinese_medicine_diagnosis\030\017 \001" +
-      "(\t\022\024\n\014inpatient_id\030\020 \001(\t\022\017\n\007id_card\030\021 \001(" +
-      "\t\022\014\n\004ward\030\022 \001(\t\022\024\n\014hospital_bed\030\023 \001(\t\022\021\n" +
-      "\tdept_name\030\024 \001(\t\022\023\n\013doctor_name\030\025 \001(\t\022\027\n" +
-      "\017chief_complaint\030\026 \001(\t\022\025\n\rsyndrome_type\030" +
-      "\027 \001(\t\"\270\001\n\034ExternalTreatmentPlanRequest\022X" +
-      "\n\032external_treatment_project\030\001 \001(\01324.apo" +
-      "llo.fast_medical_record.ExternalTreatmen" +
-      "tProject\022>\n\tmaterials\030\002 \003(\0132+.apollo.fas" +
-      "t_medical_record.ProjectMaterial\"\340\001\n\030Ext" +
-      "ernalTreatmentProject\022,\n$external_treatm" +
-      "ent_medical_advice_id\030\002 \001(\003\022\022\n\nproject_i" +
-      "d\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\014\n\004type\030\005 \001(\t\022\021\n\tf" +
-      "requency\030\006 \001(\t\022\014\n\004days\030\007 \001(\003\022\r\n\005total\030\010 " +
-      "\001(\003\022#\n\033external_treat_exec_plan_id\030\t \001(\003" +
-      "\022\021\n\tplan_info\030\n \001(\t\"\233\001\n\017ProjectMaterial\022" +
-      "\n\n\002id\030\001 \001(\003\022%\n\035external_treatment_projec" +
-      "t_id\030\002 \001(\003\022\014\n\004code\030\010 \001(\t\022\014\n\004name\030\003 \001(\t\022\014" +
-      "\n\004type\030\004 \001(\t\022\016\n\006dosage\030\005 \001(\003\022\r\n\005total\030\006 " +
-      "\001(\003\022\014\n\004unit\030\007 \001(\t2\345\002\n\030FastMedicalRecordS" +
-      "ervice\022\245\001\n\026FastCreateCheckMedical\0229.apol" +
-      "lo.fast_medical_record.FastCreateCheckMe" +
-      "dicalRequest\032-.zeus.medical_record.GetMe" +
-      "dicalRecordResponse\"!\202\323\344\223\002\033\"\026/v1/fast_ch" +
-      "eck_medical:\001*\022\240\001\n\"FastCreateExternalTre" +
-      "atmentMedical\022,.thallo.ExternalTreatment" +
-      "MedicalAdviceDetail\032\034.thallo.CreateUpdat" +
-      "eResponse\".\202\323\344\223\002(\"#/v1/fast_external_tre" +
-      "atment_medical:\001*Bu\n\032apollo.fast_medical" +
-      "_recordB\033FastMedicalRecordOuterClassZ:gi" +
-      "tlab.yzygs.com/physician/idl/go/zeus/fas" +
-      "t_medical_recordb\006proto3"
+      "nt_id\030\r \001(\t\022\017\n\007id_card\030\014 \001(\t\022\024\n\014id_card_" +
+      "type\030\026 \001(\t\022\014\n\004ward\030\016 \001(\t\022\024\n\014hospital_bed" +
+      "\030\017 \001(\t\022\030\n\020apply_department\030\020 \001(\t\022\024\n\014appl" +
+      "y_doctor\030\021 \001(\t\022\017\n\007dept_id\030\022 \001(\t\022\021\n\tdept_" +
+      "name\030\023 \001(\t\022\023\n\013doctor_code\030\024 \001(\t\022\023\n\013docto" +
+      "r_name\030\025 \001(\t\032\340\001\n\005Items\022\022\n\ndepartment\030\001 \001" +
+      "(\t\022\027\n\017department_code\030\002 \001(\t\022!\n\031disease_c" +
+      "ondition_summary\030\003 \001(\t\022\030\n\020examination_co" +
+      "de\030\004 \001(\t\022\030\n\020examination_name\030\005 \001(\t\022\014\n\004pa" +
+      "rt\030\006 \001(\t\022\017\n\007purpose\030\007 \001(\t\022\r\n\005total\030\010 \001(\003" +
+      "\022\014\n\004unit\030\t \001(\t\022\027\n\017exec_department\030\n \001(\t\"" +
+      "\307\004\n)FastCreateExternalTreatmentMedicalRe" +
+      "quest\022\014\n\004name\030\001 \001(\t\022\016\n\006gender\030\002 \001(\003\022\020\n\010b" +
+      "irthday\030\003 \001(\t\022\r\n\005phone\030\004 \001(\t\022\022\n\npatient_" +
+      "id\030\005 \001(\t\022G\n\005items\030\006 \003(\01328.apollo.fast_me" +
+      "dical_record.ExternalTreatmentPlanReques" +
+      "t\022\031\n\021medical_record_id\030\007 \001(\003\022\026\n\016medical_" +
+      "advice\030\014 \001(\t\022\r\n\005price\030\r \001(\003\022\n\n\002id\030\010 \001(\003\022" +
+      "\025\n\routpatient_id\030\t \001(\t\022\026\n\016mechanism_code" +
+      "\030\n \001(\t\022\026\n\016mechanism_name\030\013 \001(\t\022\"\n\032wester" +
+      "n_medicine_diagnosis\030\016 \001(\t\022\"\n\032chinese_me" +
+      "dicine_diagnosis\030\017 \001(\t\022\024\n\014inpatient_id\030\020" +
+      " \001(\t\022\017\n\007id_card\030\021 \001(\t\022\014\n\004ward\030\022 \001(\t\022\024\n\014h" +
+      "ospital_bed\030\023 \001(\t\022\021\n\tdept_name\030\024 \001(\t\022\023\n\013" +
+      "doctor_name\030\025 \001(\t\022\027\n\017chief_complaint\030\026 \001" +
+      "(\t\022\025\n\rsyndrome_type\030\027 \001(\t\"\270\001\n\034ExternalTr" +
+      "eatmentPlanRequest\022X\n\032external_treatment" +
+      "_project\030\001 \001(\01324.apollo.fast_medical_rec" +
+      "ord.ExternalTreatmentProject\022>\n\tmaterial" +
+      "s\030\002 \003(\0132+.apollo.fast_medical_record.Pro" +
+      "jectMaterial\"\340\001\n\030ExternalTreatmentProjec" +
+      "t\022,\n$external_treatment_medical_advice_i" +
+      "d\030\002 \001(\003\022\022\n\nproject_id\030\003 \001(\t\022\014\n\004name\030\004 \001(" +
+      "\t\022\014\n\004type\030\005 \001(\t\022\021\n\tfrequency\030\006 \001(\t\022\014\n\004da" +
+      "ys\030\007 \001(\003\022\r\n\005total\030\010 \001(\003\022#\n\033external_trea" +
+      "t_exec_plan_id\030\t \001(\003\022\021\n\tplan_info\030\n \001(\t\"" +
+      "\233\001\n\017ProjectMaterial\022\n\n\002id\030\001 \001(\003\022%\n\035exter" +
+      "nal_treatment_project_id\030\002 \001(\003\022\014\n\004code\030\010" +
+      " \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\t\022\016\n\006dosa" +
+      "ge\030\005 \001(\003\022\r\n\005total\030\006 \001(\003\022\014\n\004unit\030\007 \001(\t2\345\002" +
+      "\n\030FastMedicalRecordService\022\245\001\n\026FastCreat" +
+      "eCheckMedical\0229.apollo.fast_medical_reco" +
+      "rd.FastCreateCheckMedicalRequest\032-.zeus." +
+      "medical_record.GetMedicalRecordResponse\"" +
+      "!\202\323\344\223\002\033\"\026/v1/fast_check_medical:\001*\022\240\001\n\"F" +
+      "astCreateExternalTreatmentMedical\022,.thal" +
+      "lo.ExternalTreatmentMedicalAdviceDetail\032" +
+      "\034.thallo.CreateUpdateResponse\".\202\323\344\223\002(\"#/" +
+      "v1/fast_external_treatment_medical:\001*Bu\n" +
+      "\032apollo.fast_medical_recordB\033FastMedical" +
+      "RecordOuterClassZ:gitlab.yzygs.com/physi" +
+      "cian/idl/go/zeus/fast_medical_recordb\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -14652,7 +15575,7 @@ public final class FastMedicalRecordOuterClass {
     internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_descriptor,
-        new java.lang.String[] { "Name", "Gender", "Birthday", "Phone", "PatientId", "WesternMedicineDiagnosis", "ChineseMedicineDiagnosis", "Items", "MedicalRecordId", "OutpatientId", "InpatientId", "IdCard", "Ward", "HospitalBed", "ApplyDepartment", "ApplyDoctor", });
+        new java.lang.String[] { "Name", "Gender", "Birthday", "Phone", "PatientId", "WesternMedicineDiagnosis", "ChineseMedicineDiagnosis", "Items", "MedicalRecordId", "OutpatientId", "InpatientId", "IdCard", "IdCardType", "Ward", "HospitalBed", "ApplyDepartment", "ApplyDoctor", "DeptId", "DeptName", "DoctorCode", "DoctorName", });
     internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_Items_descriptor =
       internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_descriptor.getNestedTypes().get(0);
     internal_static_apollo_fast_medical_record_FastCreateCheckMedicalRequest_Items_fieldAccessorTable = new

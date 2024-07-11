@@ -65,6 +65,8 @@ func (m *CheckPatientDataExistRequest) validate(all bool) error {
 
 	// no validation rules for InpatientId
 
+	// no validation rules for IdCardType
+
 	if len(errors) > 0 {
 		return CheckPatientDataExistRequestMultiError(errors)
 	}

@@ -6205,46 +6205,46 @@ public final class MedicalRecordOuterClass {
 
     /**
      * <pre>
-     * 处理后的处方列表(展示用)
+     *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+     * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
      */
-    java.util.List<apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse> 
+    java.util.List<gaea.GaeaPrescription.PrescriptionCreateUpdateResponse> 
         getPrescriptionsList();
     /**
      * <pre>
-     * 处理后的处方列表(展示用)
+     *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+     * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
      */
-    apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse getPrescriptions(int index);
+    gaea.GaeaPrescription.PrescriptionCreateUpdateResponse getPrescriptions(int index);
     /**
      * <pre>
-     * 处理后的处方列表(展示用)
+     *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+     * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
      */
     int getPrescriptionsCount();
     /**
      * <pre>
-     * 处理后的处方列表(展示用)
+     *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+     * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
      */
-    java.util.List<? extends apollo.prescription.PrescriptionOuterClass.CreateUpdateResponseOrBuilder> 
+    java.util.List<? extends gaea.GaeaPrescription.PrescriptionCreateUpdateResponseOrBuilder> 
         getPrescriptionsOrBuilderList();
     /**
      * <pre>
-     * 处理后的处方列表(展示用)
+     *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+     * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
      */
-    apollo.prescription.PrescriptionOuterClass.CreateUpdateResponseOrBuilder getPrescriptionsOrBuilder(
+    gaea.GaeaPrescription.PrescriptionCreateUpdateResponseOrBuilder getPrescriptionsOrBuilder(
         int index);
 
     /**
@@ -6377,36 +6377,36 @@ public final class MedicalRecordOuterClass {
 
     public static final int PRESCRIPTIONS_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse> prescriptions_;
+    private java.util.List<gaea.GaeaPrescription.PrescriptionCreateUpdateResponse> prescriptions_;
     /**
      * <pre>
-     * 处理后的处方列表(展示用)
+     *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+     * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse> getPrescriptionsList() {
+    public java.util.List<gaea.GaeaPrescription.PrescriptionCreateUpdateResponse> getPrescriptionsList() {
       return prescriptions_;
     }
     /**
      * <pre>
-     * 处理后的处方列表(展示用)
+     *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+     * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends apollo.prescription.PrescriptionOuterClass.CreateUpdateResponseOrBuilder> 
+    public java.util.List<? extends gaea.GaeaPrescription.PrescriptionCreateUpdateResponseOrBuilder> 
         getPrescriptionsOrBuilderList() {
       return prescriptions_;
     }
     /**
      * <pre>
-     * 处理后的处方列表(展示用)
+     *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+     * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
      */
     @java.lang.Override
     public int getPrescriptionsCount() {
@@ -6414,24 +6414,24 @@ public final class MedicalRecordOuterClass {
     }
     /**
      * <pre>
-     * 处理后的处方列表(展示用)
+     *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+     * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
      */
     @java.lang.Override
-    public apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse getPrescriptions(int index) {
+    public gaea.GaeaPrescription.PrescriptionCreateUpdateResponse getPrescriptions(int index) {
       return prescriptions_.get(index);
     }
     /**
      * <pre>
-     * 处理后的处方列表(展示用)
+     *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
      * </pre>
      *
-     * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+     * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
      */
     @java.lang.Override
-    public apollo.prescription.PrescriptionOuterClass.CreateUpdateResponseOrBuilder getPrescriptionsOrBuilder(
+    public gaea.GaeaPrescription.PrescriptionCreateUpdateResponseOrBuilder getPrescriptionsOrBuilder(
         int index) {
       return prescriptions_.get(index);
     }
@@ -6951,9 +6951,9 @@ public final class MedicalRecordOuterClass {
                 break;
               } // case 10
               case 18: {
-                apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse m =
+                gaea.GaeaPrescription.PrescriptionCreateUpdateResponse m =
                     input.readMessage(
-                        apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.parser(),
+                        gaea.GaeaPrescription.PrescriptionCreateUpdateResponse.parser(),
                         extensionRegistry);
                 if (prescriptionsBuilder_ == null) {
                   ensurePrescriptionsIsMutable();
@@ -7149,26 +7149,26 @@ public final class MedicalRecordOuterClass {
         return medicalRecordBuilder_;
       }
 
-      private java.util.List<apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse> prescriptions_ =
+      private java.util.List<gaea.GaeaPrescription.PrescriptionCreateUpdateResponse> prescriptions_ =
         java.util.Collections.emptyList();
       private void ensurePrescriptionsIsMutable() {
         if (!((bitField0_ & 0x00000002) != 0)) {
-          prescriptions_ = new java.util.ArrayList<apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse>(prescriptions_);
+          prescriptions_ = new java.util.ArrayList<gaea.GaeaPrescription.PrescriptionCreateUpdateResponse>(prescriptions_);
           bitField0_ |= 0x00000002;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.Builder, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponseOrBuilder> prescriptionsBuilder_;
+          gaea.GaeaPrescription.PrescriptionCreateUpdateResponse, gaea.GaeaPrescription.PrescriptionCreateUpdateResponse.Builder, gaea.GaeaPrescription.PrescriptionCreateUpdateResponseOrBuilder> prescriptionsBuilder_;
 
       /**
        * <pre>
-       * 处理后的处方列表(展示用)
+       *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+       * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
        */
-      public java.util.List<apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse> getPrescriptionsList() {
+      public java.util.List<gaea.GaeaPrescription.PrescriptionCreateUpdateResponse> getPrescriptionsList() {
         if (prescriptionsBuilder_ == null) {
           return java.util.Collections.unmodifiableList(prescriptions_);
         } else {
@@ -7177,10 +7177,10 @@ public final class MedicalRecordOuterClass {
       }
       /**
        * <pre>
-       * 处理后的处方列表(展示用)
+       *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+       * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
        */
       public int getPrescriptionsCount() {
         if (prescriptionsBuilder_ == null) {
@@ -7191,12 +7191,12 @@ public final class MedicalRecordOuterClass {
       }
       /**
        * <pre>
-       * 处理后的处方列表(展示用)
+       *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+       * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
        */
-      public apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse getPrescriptions(int index) {
+      public gaea.GaeaPrescription.PrescriptionCreateUpdateResponse getPrescriptions(int index) {
         if (prescriptionsBuilder_ == null) {
           return prescriptions_.get(index);
         } else {
@@ -7205,13 +7205,13 @@ public final class MedicalRecordOuterClass {
       }
       /**
        * <pre>
-       * 处理后的处方列表(展示用)
+       *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+       * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
        */
       public Builder setPrescriptions(
-          int index, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse value) {
+          int index, gaea.GaeaPrescription.PrescriptionCreateUpdateResponse value) {
         if (prescriptionsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -7226,13 +7226,13 @@ public final class MedicalRecordOuterClass {
       }
       /**
        * <pre>
-       * 处理后的处方列表(展示用)
+       *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+       * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
        */
       public Builder setPrescriptions(
-          int index, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.Builder builderForValue) {
+          int index, gaea.GaeaPrescription.PrescriptionCreateUpdateResponse.Builder builderForValue) {
         if (prescriptionsBuilder_ == null) {
           ensurePrescriptionsIsMutable();
           prescriptions_.set(index, builderForValue.build());
@@ -7244,12 +7244,12 @@ public final class MedicalRecordOuterClass {
       }
       /**
        * <pre>
-       * 处理后的处方列表(展示用)
+       *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+       * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
        */
-      public Builder addPrescriptions(apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse value) {
+      public Builder addPrescriptions(gaea.GaeaPrescription.PrescriptionCreateUpdateResponse value) {
         if (prescriptionsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -7264,13 +7264,13 @@ public final class MedicalRecordOuterClass {
       }
       /**
        * <pre>
-       * 处理后的处方列表(展示用)
+       *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+       * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
        */
       public Builder addPrescriptions(
-          int index, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse value) {
+          int index, gaea.GaeaPrescription.PrescriptionCreateUpdateResponse value) {
         if (prescriptionsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -7285,13 +7285,13 @@ public final class MedicalRecordOuterClass {
       }
       /**
        * <pre>
-       * 处理后的处方列表(展示用)
+       *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+       * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
        */
       public Builder addPrescriptions(
-          apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.Builder builderForValue) {
+          gaea.GaeaPrescription.PrescriptionCreateUpdateResponse.Builder builderForValue) {
         if (prescriptionsBuilder_ == null) {
           ensurePrescriptionsIsMutable();
           prescriptions_.add(builderForValue.build());
@@ -7303,13 +7303,13 @@ public final class MedicalRecordOuterClass {
       }
       /**
        * <pre>
-       * 处理后的处方列表(展示用)
+       *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+       * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
        */
       public Builder addPrescriptions(
-          int index, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.Builder builderForValue) {
+          int index, gaea.GaeaPrescription.PrescriptionCreateUpdateResponse.Builder builderForValue) {
         if (prescriptionsBuilder_ == null) {
           ensurePrescriptionsIsMutable();
           prescriptions_.add(index, builderForValue.build());
@@ -7321,13 +7321,13 @@ public final class MedicalRecordOuterClass {
       }
       /**
        * <pre>
-       * 处理后的处方列表(展示用)
+       *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+       * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
        */
       public Builder addAllPrescriptions(
-          java.lang.Iterable<? extends apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse> values) {
+          java.lang.Iterable<? extends gaea.GaeaPrescription.PrescriptionCreateUpdateResponse> values) {
         if (prescriptionsBuilder_ == null) {
           ensurePrescriptionsIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -7340,10 +7340,10 @@ public final class MedicalRecordOuterClass {
       }
       /**
        * <pre>
-       * 处理后的处方列表(展示用)
+       *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+       * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
        */
       public Builder clearPrescriptions() {
         if (prescriptionsBuilder_ == null) {
@@ -7357,10 +7357,10 @@ public final class MedicalRecordOuterClass {
       }
       /**
        * <pre>
-       * 处理后的处方列表(展示用)
+       *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+       * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
        */
       public Builder removePrescriptions(int index) {
         if (prescriptionsBuilder_ == null) {
@@ -7374,23 +7374,23 @@ public final class MedicalRecordOuterClass {
       }
       /**
        * <pre>
-       * 处理后的处方列表(展示用)
+       *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+       * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
        */
-      public apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.Builder getPrescriptionsBuilder(
+      public gaea.GaeaPrescription.PrescriptionCreateUpdateResponse.Builder getPrescriptionsBuilder(
           int index) {
         return getPrescriptionsFieldBuilder().getBuilder(index);
       }
       /**
        * <pre>
-       * 处理后的处方列表(展示用)
+       *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+       * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
        */
-      public apollo.prescription.PrescriptionOuterClass.CreateUpdateResponseOrBuilder getPrescriptionsOrBuilder(
+      public gaea.GaeaPrescription.PrescriptionCreateUpdateResponseOrBuilder getPrescriptionsOrBuilder(
           int index) {
         if (prescriptionsBuilder_ == null) {
           return prescriptions_.get(index);  } else {
@@ -7399,12 +7399,12 @@ public final class MedicalRecordOuterClass {
       }
       /**
        * <pre>
-       * 处理后的处方列表(展示用)
+       *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+       * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
        */
-      public java.util.List<? extends apollo.prescription.PrescriptionOuterClass.CreateUpdateResponseOrBuilder> 
+      public java.util.List<? extends gaea.GaeaPrescription.PrescriptionCreateUpdateResponseOrBuilder> 
            getPrescriptionsOrBuilderList() {
         if (prescriptionsBuilder_ != null) {
           return prescriptionsBuilder_.getMessageOrBuilderList();
@@ -7414,44 +7414,44 @@ public final class MedicalRecordOuterClass {
       }
       /**
        * <pre>
-       * 处理后的处方列表(展示用)
+       *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+       * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
        */
-      public apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.Builder addPrescriptionsBuilder() {
+      public gaea.GaeaPrescription.PrescriptionCreateUpdateResponse.Builder addPrescriptionsBuilder() {
         return getPrescriptionsFieldBuilder().addBuilder(
-            apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.getDefaultInstance());
+            gaea.GaeaPrescription.PrescriptionCreateUpdateResponse.getDefaultInstance());
       }
       /**
        * <pre>
-       * 处理后的处方列表(展示用)
+       *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+       * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
        */
-      public apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.Builder addPrescriptionsBuilder(
+      public gaea.GaeaPrescription.PrescriptionCreateUpdateResponse.Builder addPrescriptionsBuilder(
           int index) {
         return getPrescriptionsFieldBuilder().addBuilder(
-            index, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.getDefaultInstance());
+            index, gaea.GaeaPrescription.PrescriptionCreateUpdateResponse.getDefaultInstance());
       }
       /**
        * <pre>
-       * 处理后的处方列表(展示用)
+       *  repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)
        * </pre>
        *
-       * <code>repeated .apollo.prescription.CreateUpdateResponse prescriptions = 2;</code>
+       * <code>repeated .gaea.PrescriptionCreateUpdateResponse prescriptions = 2;</code>
        */
-      public java.util.List<apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.Builder> 
+      public java.util.List<gaea.GaeaPrescription.PrescriptionCreateUpdateResponse.Builder> 
            getPrescriptionsBuilderList() {
         return getPrescriptionsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.Builder, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponseOrBuilder> 
+          gaea.GaeaPrescription.PrescriptionCreateUpdateResponse, gaea.GaeaPrescription.PrescriptionCreateUpdateResponse.Builder, gaea.GaeaPrescription.PrescriptionCreateUpdateResponseOrBuilder> 
           getPrescriptionsFieldBuilder() {
         if (prescriptionsBuilder_ == null) {
           prescriptionsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponse.Builder, apollo.prescription.PrescriptionOuterClass.CreateUpdateResponseOrBuilder>(
+              gaea.GaeaPrescription.PrescriptionCreateUpdateResponse, gaea.GaeaPrescription.PrescriptionCreateUpdateResponse.Builder, gaea.GaeaPrescription.PrescriptionCreateUpdateResponseOrBuilder>(
                   prescriptions_,
                   ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
@@ -7896,37 +7896,39 @@ public final class MedicalRecordOuterClass {
       "eUpdateRequest\022W\n!external_treatment_med" +
       "ical_advice\030\004 \001(\0132,.thallo.ExternalTreat" +
       "mentMedicalAdviceDetail\022(\n\007patient\030\005 \001(\013" +
-      "2\027.apollo.patient.Patient\"\220\002\n\033UpdateMedi" +
+      "2\027.apollo.patient.Patient\"\215\002\n\033UpdateMedi" +
       "calRecordResponse\022<\n\016medical_record\030\001 \001(" +
       "\0132$.apollo.medical_record.MedicalRecord\022" +
-      "@\n\rprescriptions\030\002 \003(\0132).apollo.prescrip" +
-      "tion.CreateUpdateResponse\022G\n!external_tr" +
-      "eatment_medical_advice\030\003 \001(\0132\034.thallo.Cr" +
-      "eateUpdateResponse\022(\n\007patient\030\004 \001(\0132\027.ap" +
-      "ollo.patient.Patient2\232\006\n\024MedicalRecordSe" +
-      "rvice\022\215\001\n\023CreateMedicalRecord\0221.apollo.m" +
-      "edical_record.CreateMedicalRecordRequest" +
-      "\032$.apollo.medical_record.MedicalRecord\"\035" +
-      "\202\323\344\223\002\027\"\022/v1/medical_record:\001*\022\234\001\n\023Update" +
-      "MedicalRecord\022/.zeus.medical_record.Upda" +
-      "teMedicalRecordRequest\0320.zeus.medical_re" +
-      "cord.UpdateMedicalRecordResponse\"\"\202\323\344\223\002\034" +
-      "\032\027/v1/medical_record/{id}:\001*\022\222\001\n\020GetMedi" +
-      "calRecord\022..apollo.medical_record.GetMed" +
-      "icalRecordRequest\032-.zeus.medical_record." +
-      "GetMedicalRecordResponse\"\037\202\323\344\223\002\031\022\027/v1/me" +
-      "dical_record/{id}\022\237\001\n\021GetByOutpatientNo\022" +
-      "/.apollo.medical_record.GetByOutpatientN" +
-      "oRequest\032-.zeus.medical_record.GetMedica" +
-      "lRecordResponse\"*\202\323\344\223\002$\022\"/v1/medical_rec" +
-      "ord/{outpatient_no}\022\233\001\n\024GetMedicalRecord" +
-      "List\0222.apollo.medical_record.GetMedicalR" +
-      "ecordListRequest\0323.apollo.medical_record" +
-      ".GetMedicalRecordListResponse\"\032\202\323\344\223\002\024\022\022/" +
-      "v1/medical_recordBe\n\023zeus.medical_record" +
-      "B\027MedicalRecordOuterClassZ5gitlab.yzygs." +
-      "com/physician/idl/go/zeus/medical_record" +
-      "b\006proto3"
+      "=\n\rprescriptions\030\002 \003(\0132&.gaea.Prescripti" +
+      "onCreateUpdateResponse\022G\n!external_treat" +
+      "ment_medical_advice\030\003 \001(\0132\034.thallo.Creat" +
+      "eUpdateResponse\022(\n\007patient\030\004 \001(\0132\027.apoll" +
+      "o.patient.Patient2\202\007\n\024MedicalRecordServi" +
+      "ce\022\215\001\n\023CreateMedicalRecord\0221.apollo.medi" +
+      "cal_record.CreateMedicalRecordRequest\032$." +
+      "apollo.medical_record.MedicalRecord\"\035\202\323\344" +
+      "\223\002\027\"\022/v1/medical_record:\001*\022\234\001\n\023UpdateMed" +
+      "icalRecord\022/.zeus.medical_record.UpdateM" +
+      "edicalRecordRequest\0320.zeus.medical_recor" +
+      "d.UpdateMedicalRecordResponse\"\"\202\323\344\223\002\034\032\027/" +
+      "v1/medical_record/{id}:\001*\022\222\001\n\020GetMedical" +
+      "Record\022..apollo.medical_record.GetMedica" +
+      "lRecordRequest\032-.zeus.medical_record.Get" +
+      "MedicalRecordResponse\"\037\202\323\344\223\002\031\022\027/v1/medic" +
+      "al_record/{id}\022\237\001\n\021GetByOutpatientNo\022/.a" +
+      "pollo.medical_record.GetByOutpatientNoRe" +
+      "quest\032-.zeus.medical_record.GetMedicalRe" +
+      "cordResponse\"*\202\323\344\223\002$\022\"/v1/medical_record" +
+      "/{outpatient_no}\022\233\001\n\024GetMedicalRecordLis" +
+      "t\0222.apollo.medical_record.GetMedicalReco" +
+      "rdListRequest\0323.apollo.medical_record.Ge" +
+      "tMedicalRecordListResponse\"\032\202\323\344\223\002\024\022\022/v1/" +
+      "medical_record\022f\n\016GetByPatientId\022,.apoll" +
+      "o.medical_record.GetByPatientIdRequest\032$" +
+      ".apollo.medical_record.MedicalRecord\"\000Be" +
+      "\n\023zeus.medical_recordB\027MedicalRecordOute" +
+      "rClassZ5gitlab.yzygs.com/physician/idl/g" +
+      "o/zeus/medical_recordb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

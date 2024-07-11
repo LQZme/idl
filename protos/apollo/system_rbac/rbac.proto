@@ -10,6 +10,18 @@ import "google/protobuf/empty.proto";
 import "google/api/field_behavior.proto";
 import "validate/validate.proto";
 
+message PermissionAction {
+  string code = 1;
+  string name = 2;
+  bool checked = 3; // 是否选择
+}
+
+message PermissionResource {
+  string code = 1; // 资源code
+  repeated PermissionAction actions = 2; // action code
+  bool checked = 3; // 是否选择
+}
+
 // Role 一般在角色的详情结构体中使用
 message Role {
   int64 id = 1;
@@ -23,22 +35,7 @@ message Role {
 
   string org_code = 8;
 
-  message Action {
-    string code = 1;
-    string name = 2;
-    bool checked = 3; // 是否选择
-  }
-
-  message Resource {
-    string code = 1; // 资源code
-    string name = 2;
-    repeated Resource children = 3; // 下级资源
-    repeated Action actions = 4; // action code
-
-    bool checked = 5; // 是否选择
-  }
-
-  repeated Resource resource = 9;
+  repeated PermissionResource resource = 9;
   bool status = 10;
 }
 
@@ -77,23 +74,12 @@ message CreateRoleRequest {
     }
   ];
 
-  message Action {
-    // action的code
-    string code = 1;
-    // checked 是否选择
-    bool checked = 2;
-  }
-
-  message Resource {
-    string code = 1; // 资源code
-    repeated Resource children = 2; // 下级资源
-    repeated Action actions = 3; // action code
-
-    bool checked = 4; // 是否选择
-  }
-
   // 角色关联的资源
-  repeated Resource resources = 4;
+  repeated PermissionResource resources = 4;
+
+  string creator = 5;
+
+  string updater = 6;
 }
 
 
@@ -139,11 +125,13 @@ message Resource {
   string org_code = 9;
   repeated Resource children = 10;
   bool status = 11;
+  string parent_code = 12;
 }
 
 message Action {
   string  code = 1;
   string name = 2;
+  int64 id = 3;
 }
 
 message CreateResourceRequest {
@@ -153,6 +141,9 @@ message CreateResourceRequest {
 
   repeated Action actions = 4; // 动作
   string root_code = 5; // 根节点code
+
+  string creator = 6;
+  string updater = 7;
 }
 
 message ListResourcesRequest {
@@ -185,42 +176,28 @@ message EnableResourceRequest {
 }
 
 message GetPermissionsRequest {
-    string org_code = 1;
-    int64 user_id = 2;
+  string org_code = 1;
+  int64 user_id = 2;
 }
 
 // GetPermissionsResponse 这里的资源是没有check字段的
 message GetPermissionsResponse {
-  message Resource {
-    string code = 1; // 资源code
-    string name = 2;
-    repeated Resource children = 3; // 下级资源
-    repeated Action actions = 4; // action code
-  }
-  message Action {
-    string code = 1;
-    string name = 2;
-  }
-  repeated Resource resources = 1;
+  repeated PermissionResource resources = 1;
+}
+
+enum UpdatePermissionAction {
+  ADD = 0;
+  DELETE = 1;
+  UPDATE = 2;
 }
 
 message UpdateRoleResourceRequest {
   string org_code = 1;
   string code = 2; // role code
 
-  message Action {
-    string code = 1;
-    bool checked = 2; // 是否选择
-  }
-
-  message Resource {
-    string code = 1; // 资源code
-    repeated Action actions = 3; // action code
-    bool check = 4;
-  }
-
+  UpdatePermissionAction action = 3;
   // 操作的的资源
-  Resource resource = 3;
+  PermissionResource resource = 4;
 }
 
 
@@ -302,7 +279,7 @@ message User {
     string name = 2; // 科室名称
   }
 
-  Clinic clinic = 16;
+  repeated Clinic clinics = 16;
 }
 
 message UpdateUserRequest {
@@ -327,6 +304,12 @@ message UpdateUserRequest {
   UserType user_type = 13; // 用户类型
   string id_number = 14; // 身份证号码
   string address = 15; // 地址
+
+  message Clinic {
+    string code = 1; // 科室code
+    string name = 2; // 科室名称
+  }
+  Clinic clinic = 16; // 科室
 }
 
 service SystemRBACService {
@@ -412,7 +395,7 @@ service SystemRBACService {
   // EnableResource 启停资源
   rpc EnableResource(EnableResourceRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      post: "/v1/system_rbac/resource/enable"
+      post: "/v1/system_rbac/resource/{code}/enable"
       body: "*"
     };
   };

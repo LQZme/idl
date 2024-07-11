@@ -139,6 +139,37 @@ public final class DoctorScheduleServiceGrpc {
     return getUpdateMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest,
+      com.google.protobuf.Empty> getDirectStopDiagnosisMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "DirectStopDiagnosis",
+      requestType = apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest,
+      com.google.protobuf.Empty> getDirectStopDiagnosisMethod() {
+    io.grpc.MethodDescriptor<apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest, com.google.protobuf.Empty> getDirectStopDiagnosisMethod;
+    if ((getDirectStopDiagnosisMethod = DoctorScheduleServiceGrpc.getDirectStopDiagnosisMethod) == null) {
+      synchronized (DoctorScheduleServiceGrpc.class) {
+        if ((getDirectStopDiagnosisMethod = DoctorScheduleServiceGrpc.getDirectStopDiagnosisMethod) == null) {
+          DoctorScheduleServiceGrpc.getDirectStopDiagnosisMethod = getDirectStopDiagnosisMethod =
+              io.grpc.MethodDescriptor.<apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "DirectStopDiagnosis"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new DoctorScheduleServiceMethodDescriptorSupplier("DirectStopDiagnosis"))
+              .build();
+        }
+      }
+    }
+    return getDirectStopDiagnosisMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<apollo.doctor_schedule.DoctorSchedulingClass.DashboardListRequest,
       apollo.doctor_schedule.DoctorSchedulingClass.DashboardListResponse> getDashboardListMethod;
 
@@ -201,6 +232,37 @@ public final class DoctorScheduleServiceGrpc {
     return getAppointmentListMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.doctor_schedule.DoctorSchedulingClass.RangeAppointmentListRequest,
+      apollo.doctor_schedule.DoctorSchedulingClass.RangeAppointmentListResponse> getRangeAppointmentListMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "RangeAppointmentList",
+      requestType = apollo.doctor_schedule.DoctorSchedulingClass.RangeAppointmentListRequest.class,
+      responseType = apollo.doctor_schedule.DoctorSchedulingClass.RangeAppointmentListResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.doctor_schedule.DoctorSchedulingClass.RangeAppointmentListRequest,
+      apollo.doctor_schedule.DoctorSchedulingClass.RangeAppointmentListResponse> getRangeAppointmentListMethod() {
+    io.grpc.MethodDescriptor<apollo.doctor_schedule.DoctorSchedulingClass.RangeAppointmentListRequest, apollo.doctor_schedule.DoctorSchedulingClass.RangeAppointmentListResponse> getRangeAppointmentListMethod;
+    if ((getRangeAppointmentListMethod = DoctorScheduleServiceGrpc.getRangeAppointmentListMethod) == null) {
+      synchronized (DoctorScheduleServiceGrpc.class) {
+        if ((getRangeAppointmentListMethod = DoctorScheduleServiceGrpc.getRangeAppointmentListMethod) == null) {
+          DoctorScheduleServiceGrpc.getRangeAppointmentListMethod = getRangeAppointmentListMethod =
+              io.grpc.MethodDescriptor.<apollo.doctor_schedule.DoctorSchedulingClass.RangeAppointmentListRequest, apollo.doctor_schedule.DoctorSchedulingClass.RangeAppointmentListResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "RangeAppointmentList"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.doctor_schedule.DoctorSchedulingClass.RangeAppointmentListRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.doctor_schedule.DoctorSchedulingClass.RangeAppointmentListResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new DoctorScheduleServiceMethodDescriptorSupplier("RangeAppointmentList"))
+              .build();
+        }
+      }
+    }
+    return getRangeAppointmentListMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteRequest,
       apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteResponse> getRoomQuoteMethod;
 
@@ -230,6 +292,68 @@ public final class DoctorScheduleServiceGrpc {
       }
     }
     return getRoomQuoteMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<apollo.doctor_schedule.DoctorSchedulingClass.DeleteRequest,
+      com.google.protobuf.Empty> getDeleteMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "Delete",
+      requestType = apollo.doctor_schedule.DoctorSchedulingClass.DeleteRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.doctor_schedule.DoctorSchedulingClass.DeleteRequest,
+      com.google.protobuf.Empty> getDeleteMethod() {
+    io.grpc.MethodDescriptor<apollo.doctor_schedule.DoctorSchedulingClass.DeleteRequest, com.google.protobuf.Empty> getDeleteMethod;
+    if ((getDeleteMethod = DoctorScheduleServiceGrpc.getDeleteMethod) == null) {
+      synchronized (DoctorScheduleServiceGrpc.class) {
+        if ((getDeleteMethod = DoctorScheduleServiceGrpc.getDeleteMethod) == null) {
+          DoctorScheduleServiceGrpc.getDeleteMethod = getDeleteMethod =
+              io.grpc.MethodDescriptor.<apollo.doctor_schedule.DoctorSchedulingClass.DeleteRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Delete"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.doctor_schedule.DoctorSchedulingClass.DeleteRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new DoctorScheduleServiceMethodDescriptorSupplier("Delete"))
+              .build();
+        }
+      }
+    }
+    return getDeleteMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<apollo.doctor_schedule.DoctorSchedulingClass.ClassUsageRequest,
+      apollo.doctor_schedule.DoctorSchedulingClass.ClassUsageResponse> getClassUsageMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "ClassUsage",
+      requestType = apollo.doctor_schedule.DoctorSchedulingClass.ClassUsageRequest.class,
+      responseType = apollo.doctor_schedule.DoctorSchedulingClass.ClassUsageResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.doctor_schedule.DoctorSchedulingClass.ClassUsageRequest,
+      apollo.doctor_schedule.DoctorSchedulingClass.ClassUsageResponse> getClassUsageMethod() {
+    io.grpc.MethodDescriptor<apollo.doctor_schedule.DoctorSchedulingClass.ClassUsageRequest, apollo.doctor_schedule.DoctorSchedulingClass.ClassUsageResponse> getClassUsageMethod;
+    if ((getClassUsageMethod = DoctorScheduleServiceGrpc.getClassUsageMethod) == null) {
+      synchronized (DoctorScheduleServiceGrpc.class) {
+        if ((getClassUsageMethod = DoctorScheduleServiceGrpc.getClassUsageMethod) == null) {
+          DoctorScheduleServiceGrpc.getClassUsageMethod = getClassUsageMethod =
+              io.grpc.MethodDescriptor.<apollo.doctor_schedule.DoctorSchedulingClass.ClassUsageRequest, apollo.doctor_schedule.DoctorSchedulingClass.ClassUsageResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "ClassUsage"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.doctor_schedule.DoctorSchedulingClass.ClassUsageRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.doctor_schedule.DoctorSchedulingClass.ClassUsageResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new DoctorScheduleServiceMethodDescriptorSupplier("ClassUsage"))
+              .build();
+        }
+      }
+    }
+    return getClassUsageMethod;
   }
 
   /**
@@ -322,6 +446,16 @@ public final class DoctorScheduleServiceGrpc {
 
     /**
      * <pre>
+     * 直接停诊
+     * </pre>
+     */
+    public void directStopDiagnosis(apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDirectStopDiagnosisMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 看板列表
      * </pre>
      */
@@ -342,12 +476,42 @@ public final class DoctorScheduleServiceGrpc {
 
     /**
      * <pre>
+     * 时间段预约排班信息
+     * </pre>
+     */
+    public void rangeAppointmentList(apollo.doctor_schedule.DoctorSchedulingClass.RangeAppointmentListRequest request,
+        io.grpc.stub.StreamObserver<apollo.doctor_schedule.DoctorSchedulingClass.RangeAppointmentListResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getRangeAppointmentListMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 诊室是否被引用
      * </pre>
      */
     public void roomQuote(apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteRequest request,
         io.grpc.stub.StreamObserver<apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getRoomQuoteMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 删除排班
+     * </pre>
+     */
+    public void delete(apollo.doctor_schedule.DoctorSchedulingClass.DeleteRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDeleteMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 获取班次使用情况(传了id则排除此排班的)
+     * </pre>
+     */
+    public void classUsage(apollo.doctor_schedule.DoctorSchedulingClass.ClassUsageRequest request,
+        io.grpc.stub.StreamObserver<apollo.doctor_schedule.DoctorSchedulingClass.ClassUsageResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getClassUsageMethod(), responseObserver);
     }
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
@@ -381,6 +545,13 @@ public final class DoctorScheduleServiceGrpc {
                 com.google.protobuf.Empty>(
                   this, METHODID_UPDATE)))
           .addMethod(
+            getDirectStopDiagnosisMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_DIRECT_STOP_DIAGNOSIS)))
+          .addMethod(
             getDashboardListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
@@ -395,12 +566,33 @@ public final class DoctorScheduleServiceGrpc {
                 apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListResponse>(
                   this, METHODID_APPOINTMENT_LIST)))
           .addMethod(
+            getRangeAppointmentListMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.doctor_schedule.DoctorSchedulingClass.RangeAppointmentListRequest,
+                apollo.doctor_schedule.DoctorSchedulingClass.RangeAppointmentListResponse>(
+                  this, METHODID_RANGE_APPOINTMENT_LIST)))
+          .addMethod(
             getRoomQuoteMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteRequest,
                 apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteResponse>(
                   this, METHODID_ROOM_QUOTE)))
+          .addMethod(
+            getDeleteMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.doctor_schedule.DoctorSchedulingClass.DeleteRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_DELETE)))
+          .addMethod(
+            getClassUsageMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.doctor_schedule.DoctorSchedulingClass.ClassUsageRequest,
+                apollo.doctor_schedule.DoctorSchedulingClass.ClassUsageResponse>(
+                  this, METHODID_CLASS_USAGE)))
           .build();
     }
   }
@@ -465,6 +657,17 @@ public final class DoctorScheduleServiceGrpc {
 
     /**
      * <pre>
+     * 直接停诊
+     * </pre>
+     */
+    public void directStopDiagnosis(apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getDirectStopDiagnosisMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      * 看板列表
      * </pre>
      */
@@ -487,6 +690,17 @@ public final class DoctorScheduleServiceGrpc {
 
     /**
      * <pre>
+     * 时间段预约排班信息
+     * </pre>
+     */
+    public void rangeAppointmentList(apollo.doctor_schedule.DoctorSchedulingClass.RangeAppointmentListRequest request,
+        io.grpc.stub.StreamObserver<apollo.doctor_schedule.DoctorSchedulingClass.RangeAppointmentListResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getRangeAppointmentListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      * 诊室是否被引用
      * </pre>
      */
@@ -494,6 +708,28 @@ public final class DoctorScheduleServiceGrpc {
         io.grpc.stub.StreamObserver<apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getRoomQuoteMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 删除排班
+     * </pre>
+     */
+    public void delete(apollo.doctor_schedule.DoctorSchedulingClass.DeleteRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getDeleteMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 获取班次使用情况(传了id则排除此排班的)
+     * </pre>
+     */
+    public void classUsage(apollo.doctor_schedule.DoctorSchedulingClass.ClassUsageRequest request,
+        io.grpc.stub.StreamObserver<apollo.doctor_schedule.DoctorSchedulingClass.ClassUsageResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getClassUsageMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -553,6 +789,16 @@ public final class DoctorScheduleServiceGrpc {
 
     /**
      * <pre>
+     * 直接停诊
+     * </pre>
+     */
+    public com.google.protobuf.Empty directStopDiagnosis(apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getDirectStopDiagnosisMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      * 看板列表
      * </pre>
      */
@@ -573,12 +819,42 @@ public final class DoctorScheduleServiceGrpc {
 
     /**
      * <pre>
+     * 时间段预约排班信息
+     * </pre>
+     */
+    public apollo.doctor_schedule.DoctorSchedulingClass.RangeAppointmentListResponse rangeAppointmentList(apollo.doctor_schedule.DoctorSchedulingClass.RangeAppointmentListRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getRangeAppointmentListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      * 诊室是否被引用
      * </pre>
      */
     public apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteResponse roomQuote(apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getRoomQuoteMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 删除排班
+     * </pre>
+     */
+    public com.google.protobuf.Empty delete(apollo.doctor_schedule.DoctorSchedulingClass.DeleteRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getDeleteMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 获取班次使用情况(传了id则排除此排班的)
+     * </pre>
+     */
+    public apollo.doctor_schedule.DoctorSchedulingClass.ClassUsageResponse classUsage(apollo.doctor_schedule.DoctorSchedulingClass.ClassUsageRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getClassUsageMethod(), getCallOptions(), request);
     }
   }
 
@@ -642,6 +918,17 @@ public final class DoctorScheduleServiceGrpc {
 
     /**
      * <pre>
+     * 直接停诊
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> directStopDiagnosis(
+        apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getDirectStopDiagnosisMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 看板列表
      * </pre>
      */
@@ -664,6 +951,17 @@ public final class DoctorScheduleServiceGrpc {
 
     /**
      * <pre>
+     * 时间段预约排班信息
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.doctor_schedule.DoctorSchedulingClass.RangeAppointmentListResponse> rangeAppointmentList(
+        apollo.doctor_schedule.DoctorSchedulingClass.RangeAppointmentListRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getRangeAppointmentListMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 诊室是否被引用
      * </pre>
      */
@@ -672,15 +970,41 @@ public final class DoctorScheduleServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getRoomQuoteMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 删除排班
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> delete(
+        apollo.doctor_schedule.DoctorSchedulingClass.DeleteRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getDeleteMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 获取班次使用情况(传了id则排除此排班的)
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.doctor_schedule.DoctorSchedulingClass.ClassUsageResponse> classUsage(
+        apollo.doctor_schedule.DoctorSchedulingClass.ClassUsageRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getClassUsageMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_SCHEDULE_LIST = 0;
   private static final int METHODID_DOCTOR_LIST = 1;
   private static final int METHODID_CREATE = 2;
   private static final int METHODID_UPDATE = 3;
-  private static final int METHODID_DASHBOARD_LIST = 4;
-  private static final int METHODID_APPOINTMENT_LIST = 5;
-  private static final int METHODID_ROOM_QUOTE = 6;
+  private static final int METHODID_DIRECT_STOP_DIAGNOSIS = 4;
+  private static final int METHODID_DASHBOARD_LIST = 5;
+  private static final int METHODID_APPOINTMENT_LIST = 6;
+  private static final int METHODID_RANGE_APPOINTMENT_LIST = 7;
+  private static final int METHODID_ROOM_QUOTE = 8;
+  private static final int METHODID_DELETE = 9;
+  private static final int METHODID_CLASS_USAGE = 10;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -715,6 +1039,10 @@ public final class DoctorScheduleServiceGrpc {
           serviceImpl.update((apollo.doctor_schedule.DoctorSchedulingClass.UpdateRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
+        case METHODID_DIRECT_STOP_DIAGNOSIS:
+          serviceImpl.directStopDiagnosis((apollo.doctor_schedule.DoctorSchedulingClass.DirectStopDiagnosisRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
         case METHODID_DASHBOARD_LIST:
           serviceImpl.dashboardList((apollo.doctor_schedule.DoctorSchedulingClass.DashboardListRequest) request,
               (io.grpc.stub.StreamObserver<apollo.doctor_schedule.DoctorSchedulingClass.DashboardListResponse>) responseObserver);
@@ -723,9 +1051,21 @@ public final class DoctorScheduleServiceGrpc {
           serviceImpl.appointmentList((apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListRequest) request,
               (io.grpc.stub.StreamObserver<apollo.doctor_schedule.DoctorSchedulingClass.AppointmentListResponse>) responseObserver);
           break;
+        case METHODID_RANGE_APPOINTMENT_LIST:
+          serviceImpl.rangeAppointmentList((apollo.doctor_schedule.DoctorSchedulingClass.RangeAppointmentListRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.doctor_schedule.DoctorSchedulingClass.RangeAppointmentListResponse>) responseObserver);
+          break;
         case METHODID_ROOM_QUOTE:
           serviceImpl.roomQuote((apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteRequest) request,
               (io.grpc.stub.StreamObserver<apollo.doctor_schedule.DoctorSchedulingClass.RoomQuoteResponse>) responseObserver);
+          break;
+        case METHODID_DELETE:
+          serviceImpl.delete((apollo.doctor_schedule.DoctorSchedulingClass.DeleteRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_CLASS_USAGE:
+          serviceImpl.classUsage((apollo.doctor_schedule.DoctorSchedulingClass.ClassUsageRequest) request,
+              (io.grpc.stub.StreamObserver<apollo.doctor_schedule.DoctorSchedulingClass.ClassUsageResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -792,9 +1132,13 @@ public final class DoctorScheduleServiceGrpc {
               .addMethod(getDoctorListMethod())
               .addMethod(getCreateMethod())
               .addMethod(getUpdateMethod())
+              .addMethod(getDirectStopDiagnosisMethod())
               .addMethod(getDashboardListMethod())
               .addMethod(getAppointmentListMethod())
+              .addMethod(getRangeAppointmentListMethod())
               .addMethod(getRoomQuoteMethod())
+              .addMethod(getDeleteMethod())
+              .addMethod(getClassUsageMethod())
               .build();
         }
       }

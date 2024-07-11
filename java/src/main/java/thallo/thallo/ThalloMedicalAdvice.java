@@ -14,6 +14,2352 @@ public final class ThalloMedicalAdvice {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface CalculatePriceRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:thallo.CalculatePriceRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *机构编码
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     *机构编码
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+
+    /**
+     * <pre>
+     *外治方案类型
+     * </pre>
+     *
+     * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+     */
+    java.util.List<thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem> 
+        getPlanTypeListList();
+    /**
+     * <pre>
+     *外治方案类型
+     * </pre>
+     *
+     * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+     */
+    thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem getPlanTypeList(int index);
+    /**
+     * <pre>
+     *外治方案类型
+     * </pre>
+     *
+     * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+     */
+    int getPlanTypeListCount();
+    /**
+     * <pre>
+     *外治方案类型
+     * </pre>
+     *
+     * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+     */
+    java.util.List<? extends thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItemOrBuilder> 
+        getPlanTypeListOrBuilderList();
+    /**
+     * <pre>
+     *外治方案类型
+     * </pre>
+     *
+     * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+     */
+    thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItemOrBuilder getPlanTypeListOrBuilder(
+        int index);
+
+    /**
+     * <pre>
+     *数量
+     * </pre>
+     *
+     * <code>int32 totalNum = 3;</code>
+     * @return The totalNum.
+     */
+    int getTotalNum();
+  }
+  /**
+   * Protobuf type {@code thallo.CalculatePriceRequest}
+   */
+  public static final class CalculatePriceRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:thallo.CalculatePriceRequest)
+      CalculatePriceRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use CalculatePriceRequest.newBuilder() to construct.
+    private CalculatePriceRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private CalculatePriceRequest() {
+      mechanismCode_ = "";
+      planTypeList_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new CalculatePriceRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return thallo.ThalloMedicalAdvice.internal_static_thallo_CalculatePriceRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return thallo.ThalloMedicalAdvice.internal_static_thallo_CalculatePriceRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              thallo.ThalloMedicalAdvice.CalculatePriceRequest.class, thallo.ThalloMedicalAdvice.CalculatePriceRequest.Builder.class);
+    }
+
+    public interface planTypePriceItemOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:thallo.CalculatePriceRequest.planTypePriceItem)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <pre>
+       *外治项目id
+       * </pre>
+       *
+       * <code>int32 planType = 1;</code>
+       * @return The planType.
+       */
+      int getPlanType();
+
+      /**
+       * <pre>
+       *数量
+       * </pre>
+       *
+       * <code>int32 num = 2;</code>
+       * @return The num.
+       */
+      int getNum();
+    }
+    /**
+     * Protobuf type {@code thallo.CalculatePriceRequest.planTypePriceItem}
+     */
+    public static final class planTypePriceItem extends
+        com.google.protobuf.GeneratedMessageV3 implements
+        // @@protoc_insertion_point(message_implements:thallo.CalculatePriceRequest.planTypePriceItem)
+        planTypePriceItemOrBuilder {
+    private static final long serialVersionUID = 0L;
+      // Use planTypePriceItem.newBuilder() to construct.
+      private planTypePriceItem(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+        super(builder);
+      }
+      private planTypePriceItem() {
+      }
+
+      @java.lang.Override
+      @SuppressWarnings({"unused"})
+      protected java.lang.Object newInstance(
+          UnusedPrivateParameter unused) {
+        return new planTypePriceItem();
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return thallo.ThalloMedicalAdvice.internal_static_thallo_CalculatePriceRequest_planTypePriceItem_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return thallo.ThalloMedicalAdvice.internal_static_thallo_CalculatePriceRequest_planTypePriceItem_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem.class, thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem.Builder.class);
+      }
+
+      public static final int PLANTYPE_FIELD_NUMBER = 1;
+      private int planType_ = 0;
+      /**
+       * <pre>
+       *外治项目id
+       * </pre>
+       *
+       * <code>int32 planType = 1;</code>
+       * @return The planType.
+       */
+      @java.lang.Override
+      public int getPlanType() {
+        return planType_;
+      }
+
+      public static final int NUM_FIELD_NUMBER = 2;
+      private int num_ = 0;
+      /**
+       * <pre>
+       *数量
+       * </pre>
+       *
+       * <code>int32 num = 2;</code>
+       * @return The num.
+       */
+      @java.lang.Override
+      public int getNum() {
+        return num_;
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (planType_ != 0) {
+          output.writeInt32(1, planType_);
+        }
+        if (num_ != 0) {
+          output.writeInt32(2, num_);
+        }
+        getUnknownFields().writeTo(output);
+      }
+
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        if (planType_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeInt32Size(1, planType_);
+        }
+        if (num_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeInt32Size(2, num_);
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem)) {
+          return super.equals(obj);
+        }
+        thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem other = (thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem) obj;
+
+        if (getPlanType()
+            != other.getPlanType()) return false;
+        if (getNum()
+            != other.getNum()) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + PLANTYPE_FIELD_NUMBER;
+        hash = (53 * hash) + getPlanType();
+        hash = (37 * hash) + NUM_FIELD_NUMBER;
+        hash = (53 * hash) + getNum();
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input);
+      }
+      public static thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input);
+      }
+      public static thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code thallo.CalculatePriceRequest.planTypePriceItem}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:thallo.CalculatePriceRequest.planTypePriceItem)
+          thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItemOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return thallo.ThalloMedicalAdvice.internal_static_thallo_CalculatePriceRequest_planTypePriceItem_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return thallo.ThalloMedicalAdvice.internal_static_thallo_CalculatePriceRequest_planTypePriceItem_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem.class, thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem.Builder.class);
+        }
+
+        // Construct using thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          planType_ = 0;
+          num_ = 0;
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return thallo.ThalloMedicalAdvice.internal_static_thallo_CalculatePriceRequest_planTypePriceItem_descriptor;
+        }
+
+        @java.lang.Override
+        public thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem getDefaultInstanceForType() {
+          return thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem build() {
+          thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem buildPartial() {
+          thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem result = new thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.planType_ = planType_;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.num_ = num_;
+          }
+        }
+
+        @java.lang.Override
+        public Builder clone() {
+          return super.clone();
+        }
+        @java.lang.Override
+        public Builder setField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            java.lang.Object value) {
+          return super.setField(field, value);
+        }
+        @java.lang.Override
+        public Builder clearField(
+            com.google.protobuf.Descriptors.FieldDescriptor field) {
+          return super.clearField(field);
+        }
+        @java.lang.Override
+        public Builder clearOneof(
+            com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+          return super.clearOneof(oneof);
+        }
+        @java.lang.Override
+        public Builder setRepeatedField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            int index, java.lang.Object value) {
+          return super.setRepeatedField(field, index, value);
+        }
+        @java.lang.Override
+        public Builder addRepeatedField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            java.lang.Object value) {
+          return super.addRepeatedField(field, value);
+        }
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem) {
+            return mergeFrom((thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem other) {
+          if (other == thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem.getDefaultInstance()) return this;
+          if (other.getPlanType() != 0) {
+            setPlanType(other.getPlanType());
+          }
+          if (other.getNum() != 0) {
+            setNum(other.getNum());
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          if (extensionRegistry == null) {
+            throw new java.lang.NullPointerException();
+          }
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  planType_ = input.readInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 8
+                case 16: {
+                  num_ = input.readInt32();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 16
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private int planType_ ;
+        /**
+         * <pre>
+         *外治项目id
+         * </pre>
+         *
+         * <code>int32 planType = 1;</code>
+         * @return The planType.
+         */
+        @java.lang.Override
+        public int getPlanType() {
+          return planType_;
+        }
+        /**
+         * <pre>
+         *外治项目id
+         * </pre>
+         *
+         * <code>int32 planType = 1;</code>
+         * @param value The planType to set.
+         * @return This builder for chaining.
+         */
+        public Builder setPlanType(int value) {
+
+          planType_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *外治项目id
+         * </pre>
+         *
+         * <code>int32 planType = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearPlanType() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          planType_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private int num_ ;
+        /**
+         * <pre>
+         *数量
+         * </pre>
+         *
+         * <code>int32 num = 2;</code>
+         * @return The num.
+         */
+        @java.lang.Override
+        public int getNum() {
+          return num_;
+        }
+        /**
+         * <pre>
+         *数量
+         * </pre>
+         *
+         * <code>int32 num = 2;</code>
+         * @param value The num to set.
+         * @return This builder for chaining.
+         */
+        public Builder setNum(int value) {
+
+          num_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *数量
+         * </pre>
+         *
+         * <code>int32 num = 2;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearNum() {
+          bitField0_ = (bitField0_ & ~0x00000002);
+          num_ = 0;
+          onChanged();
+          return this;
+        }
+        @java.lang.Override
+        public final Builder setUnknownFields(
+            final com.google.protobuf.UnknownFieldSet unknownFields) {
+          return super.setUnknownFields(unknownFields);
+        }
+
+        @java.lang.Override
+        public final Builder mergeUnknownFields(
+            final com.google.protobuf.UnknownFieldSet unknownFields) {
+          return super.mergeUnknownFields(unknownFields);
+        }
+
+
+        // @@protoc_insertion_point(builder_scope:thallo.CalculatePriceRequest.planTypePriceItem)
+      }
+
+      // @@protoc_insertion_point(class_scope:thallo.CalculatePriceRequest.planTypePriceItem)
+      private static final thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem();
+      }
+
+      public static thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<planTypePriceItem>
+          PARSER = new com.google.protobuf.AbstractParser<planTypePriceItem>() {
+        @java.lang.Override
+        public planTypePriceItem parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<planTypePriceItem> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<planTypePriceItem> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     *机构编码
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *机构编码
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PLANTYPELIST_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem> planTypeList_;
+    /**
+     * <pre>
+     *外治方案类型
+     * </pre>
+     *
+     * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem> getPlanTypeListList() {
+      return planTypeList_;
+    }
+    /**
+     * <pre>
+     *外治方案类型
+     * </pre>
+     *
+     * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItemOrBuilder> 
+        getPlanTypeListOrBuilderList() {
+      return planTypeList_;
+    }
+    /**
+     * <pre>
+     *外治方案类型
+     * </pre>
+     *
+     * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+     */
+    @java.lang.Override
+    public int getPlanTypeListCount() {
+      return planTypeList_.size();
+    }
+    /**
+     * <pre>
+     *外治方案类型
+     * </pre>
+     *
+     * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+     */
+    @java.lang.Override
+    public thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem getPlanTypeList(int index) {
+      return planTypeList_.get(index);
+    }
+    /**
+     * <pre>
+     *外治方案类型
+     * </pre>
+     *
+     * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+     */
+    @java.lang.Override
+    public thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItemOrBuilder getPlanTypeListOrBuilder(
+        int index) {
+      return planTypeList_.get(index);
+    }
+
+    public static final int TOTALNUM_FIELD_NUMBER = 3;
+    private int totalNum_ = 0;
+    /**
+     * <pre>
+     *数量
+     * </pre>
+     *
+     * <code>int32 totalNum = 3;</code>
+     * @return The totalNum.
+     */
+    @java.lang.Override
+    public int getTotalNum() {
+      return totalNum_;
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, mechanismCode_);
+      }
+      for (int i = 0; i < planTypeList_.size(); i++) {
+        output.writeMessage(2, planTypeList_.get(i));
+      }
+      if (totalNum_ != 0) {
+        output.writeInt32(3, totalNum_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, mechanismCode_);
+      }
+      for (int i = 0; i < planTypeList_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(2, planTypeList_.get(i));
+      }
+      if (totalNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(3, totalNum_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof thallo.ThalloMedicalAdvice.CalculatePriceRequest)) {
+        return super.equals(obj);
+      }
+      thallo.ThalloMedicalAdvice.CalculatePriceRequest other = (thallo.ThalloMedicalAdvice.CalculatePriceRequest) obj;
+
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (!getPlanTypeListList()
+          .equals(other.getPlanTypeListList())) return false;
+      if (getTotalNum()
+          != other.getTotalNum()) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      if (getPlanTypeListCount() > 0) {
+        hash = (37 * hash) + PLANTYPELIST_FIELD_NUMBER;
+        hash = (53 * hash) + getPlanTypeListList().hashCode();
+      }
+      hash = (37 * hash) + TOTALNUM_FIELD_NUMBER;
+      hash = (53 * hash) + getTotalNum();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static thallo.ThalloMedicalAdvice.CalculatePriceRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloMedicalAdvice.CalculatePriceRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloMedicalAdvice.CalculatePriceRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloMedicalAdvice.CalculatePriceRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloMedicalAdvice.CalculatePriceRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloMedicalAdvice.CalculatePriceRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloMedicalAdvice.CalculatePriceRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloMedicalAdvice.CalculatePriceRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static thallo.ThalloMedicalAdvice.CalculatePriceRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static thallo.ThalloMedicalAdvice.CalculatePriceRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static thallo.ThalloMedicalAdvice.CalculatePriceRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloMedicalAdvice.CalculatePriceRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(thallo.ThalloMedicalAdvice.CalculatePriceRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code thallo.CalculatePriceRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:thallo.CalculatePriceRequest)
+        thallo.ThalloMedicalAdvice.CalculatePriceRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return thallo.ThalloMedicalAdvice.internal_static_thallo_CalculatePriceRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return thallo.ThalloMedicalAdvice.internal_static_thallo_CalculatePriceRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                thallo.ThalloMedicalAdvice.CalculatePriceRequest.class, thallo.ThalloMedicalAdvice.CalculatePriceRequest.Builder.class);
+      }
+
+      // Construct using thallo.ThalloMedicalAdvice.CalculatePriceRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        mechanismCode_ = "";
+        if (planTypeListBuilder_ == null) {
+          planTypeList_ = java.util.Collections.emptyList();
+        } else {
+          planTypeList_ = null;
+          planTypeListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000002);
+        totalNum_ = 0;
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return thallo.ThalloMedicalAdvice.internal_static_thallo_CalculatePriceRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloMedicalAdvice.CalculatePriceRequest getDefaultInstanceForType() {
+        return thallo.ThalloMedicalAdvice.CalculatePriceRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public thallo.ThalloMedicalAdvice.CalculatePriceRequest build() {
+        thallo.ThalloMedicalAdvice.CalculatePriceRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloMedicalAdvice.CalculatePriceRequest buildPartial() {
+        thallo.ThalloMedicalAdvice.CalculatePriceRequest result = new thallo.ThalloMedicalAdvice.CalculatePriceRequest(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(thallo.ThalloMedicalAdvice.CalculatePriceRequest result) {
+        if (planTypeListBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            planTypeList_ = java.util.Collections.unmodifiableList(planTypeList_);
+            bitField0_ = (bitField0_ & ~0x00000002);
+          }
+          result.planTypeList_ = planTypeList_;
+        } else {
+          result.planTypeList_ = planTypeListBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(thallo.ThalloMedicalAdvice.CalculatePriceRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.totalNum_ = totalNum_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof thallo.ThalloMedicalAdvice.CalculatePriceRequest) {
+          return mergeFrom((thallo.ThalloMedicalAdvice.CalculatePriceRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(thallo.ThalloMedicalAdvice.CalculatePriceRequest other) {
+        if (other == thallo.ThalloMedicalAdvice.CalculatePriceRequest.getDefaultInstance()) return this;
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (planTypeListBuilder_ == null) {
+          if (!other.planTypeList_.isEmpty()) {
+            if (planTypeList_.isEmpty()) {
+              planTypeList_ = other.planTypeList_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+            } else {
+              ensurePlanTypeListIsMutable();
+              planTypeList_.addAll(other.planTypeList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.planTypeList_.isEmpty()) {
+            if (planTypeListBuilder_.isEmpty()) {
+              planTypeListBuilder_.dispose();
+              planTypeListBuilder_ = null;
+              planTypeList_ = other.planTypeList_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              planTypeListBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getPlanTypeListFieldBuilder() : null;
+            } else {
+              planTypeListBuilder_.addAllMessages(other.planTypeList_);
+            }
+          }
+        }
+        if (other.getTotalNum() != 0) {
+          setTotalNum(other.getTotalNum());
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem m =
+                    input.readMessage(
+                        thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem.parser(),
+                        extensionRegistry);
+                if (planTypeListBuilder_ == null) {
+                  ensurePlanTypeListIsMutable();
+                  planTypeList_.add(m);
+                } else {
+                  planTypeListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 18
+              case 24: {
+                totalNum_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       *机构编码
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构编码
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构编码
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构编码
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构编码
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem> planTypeList_ =
+        java.util.Collections.emptyList();
+      private void ensurePlanTypeListIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          planTypeList_ = new java.util.ArrayList<thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem>(planTypeList_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem, thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem.Builder, thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItemOrBuilder> planTypeListBuilder_;
+
+      /**
+       * <pre>
+       *外治方案类型
+       * </pre>
+       *
+       * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+       */
+      public java.util.List<thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem> getPlanTypeListList() {
+        if (planTypeListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(planTypeList_);
+        } else {
+          return planTypeListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       *外治方案类型
+       * </pre>
+       *
+       * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+       */
+      public int getPlanTypeListCount() {
+        if (planTypeListBuilder_ == null) {
+          return planTypeList_.size();
+        } else {
+          return planTypeListBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       *外治方案类型
+       * </pre>
+       *
+       * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+       */
+      public thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem getPlanTypeList(int index) {
+        if (planTypeListBuilder_ == null) {
+          return planTypeList_.get(index);
+        } else {
+          return planTypeListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       *外治方案类型
+       * </pre>
+       *
+       * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+       */
+      public Builder setPlanTypeList(
+          int index, thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem value) {
+        if (planTypeListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePlanTypeListIsMutable();
+          planTypeList_.set(index, value);
+          onChanged();
+        } else {
+          planTypeListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *外治方案类型
+       * </pre>
+       *
+       * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+       */
+      public Builder setPlanTypeList(
+          int index, thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem.Builder builderForValue) {
+        if (planTypeListBuilder_ == null) {
+          ensurePlanTypeListIsMutable();
+          planTypeList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          planTypeListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *外治方案类型
+       * </pre>
+       *
+       * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+       */
+      public Builder addPlanTypeList(thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem value) {
+        if (planTypeListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePlanTypeListIsMutable();
+          planTypeList_.add(value);
+          onChanged();
+        } else {
+          planTypeListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *外治方案类型
+       * </pre>
+       *
+       * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+       */
+      public Builder addPlanTypeList(
+          int index, thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem value) {
+        if (planTypeListBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePlanTypeListIsMutable();
+          planTypeList_.add(index, value);
+          onChanged();
+        } else {
+          planTypeListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *外治方案类型
+       * </pre>
+       *
+       * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+       */
+      public Builder addPlanTypeList(
+          thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem.Builder builderForValue) {
+        if (planTypeListBuilder_ == null) {
+          ensurePlanTypeListIsMutable();
+          planTypeList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          planTypeListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *外治方案类型
+       * </pre>
+       *
+       * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+       */
+      public Builder addPlanTypeList(
+          int index, thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem.Builder builderForValue) {
+        if (planTypeListBuilder_ == null) {
+          ensurePlanTypeListIsMutable();
+          planTypeList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          planTypeListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *外治方案类型
+       * </pre>
+       *
+       * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+       */
+      public Builder addAllPlanTypeList(
+          java.lang.Iterable<? extends thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem> values) {
+        if (planTypeListBuilder_ == null) {
+          ensurePlanTypeListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, planTypeList_);
+          onChanged();
+        } else {
+          planTypeListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *外治方案类型
+       * </pre>
+       *
+       * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+       */
+      public Builder clearPlanTypeList() {
+        if (planTypeListBuilder_ == null) {
+          planTypeList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          planTypeListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *外治方案类型
+       * </pre>
+       *
+       * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+       */
+      public Builder removePlanTypeList(int index) {
+        if (planTypeListBuilder_ == null) {
+          ensurePlanTypeListIsMutable();
+          planTypeList_.remove(index);
+          onChanged();
+        } else {
+          planTypeListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       *外治方案类型
+       * </pre>
+       *
+       * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+       */
+      public thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem.Builder getPlanTypeListBuilder(
+          int index) {
+        return getPlanTypeListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       *外治方案类型
+       * </pre>
+       *
+       * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+       */
+      public thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItemOrBuilder getPlanTypeListOrBuilder(
+          int index) {
+        if (planTypeListBuilder_ == null) {
+          return planTypeList_.get(index);  } else {
+          return planTypeListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       *外治方案类型
+       * </pre>
+       *
+       * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+       */
+      public java.util.List<? extends thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItemOrBuilder> 
+           getPlanTypeListOrBuilderList() {
+        if (planTypeListBuilder_ != null) {
+          return planTypeListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(planTypeList_);
+        }
+      }
+      /**
+       * <pre>
+       *外治方案类型
+       * </pre>
+       *
+       * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+       */
+      public thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem.Builder addPlanTypeListBuilder() {
+        return getPlanTypeListFieldBuilder().addBuilder(
+            thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *外治方案类型
+       * </pre>
+       *
+       * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+       */
+      public thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem.Builder addPlanTypeListBuilder(
+          int index) {
+        return getPlanTypeListFieldBuilder().addBuilder(
+            index, thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       *外治方案类型
+       * </pre>
+       *
+       * <code>repeated .thallo.CalculatePriceRequest.planTypePriceItem planTypeList = 2;</code>
+       */
+      public java.util.List<thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem.Builder> 
+           getPlanTypeListBuilderList() {
+        return getPlanTypeListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem, thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem.Builder, thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItemOrBuilder> 
+          getPlanTypeListFieldBuilder() {
+        if (planTypeListBuilder_ == null) {
+          planTypeListBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem, thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItem.Builder, thallo.ThalloMedicalAdvice.CalculatePriceRequest.planTypePriceItemOrBuilder>(
+                  planTypeList_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          planTypeList_ = null;
+        }
+        return planTypeListBuilder_;
+      }
+
+      private int totalNum_ ;
+      /**
+       * <pre>
+       *数量
+       * </pre>
+       *
+       * <code>int32 totalNum = 3;</code>
+       * @return The totalNum.
+       */
+      @java.lang.Override
+      public int getTotalNum() {
+        return totalNum_;
+      }
+      /**
+       * <pre>
+       *数量
+       * </pre>
+       *
+       * <code>int32 totalNum = 3;</code>
+       * @param value The totalNum to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTotalNum(int value) {
+
+        totalNum_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *数量
+       * </pre>
+       *
+       * <code>int32 totalNum = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTotalNum() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        totalNum_ = 0;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:thallo.CalculatePriceRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:thallo.CalculatePriceRequest)
+    private static final thallo.ThalloMedicalAdvice.CalculatePriceRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new thallo.ThalloMedicalAdvice.CalculatePriceRequest();
+    }
+
+    public static thallo.ThalloMedicalAdvice.CalculatePriceRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<CalculatePriceRequest>
+        PARSER = new com.google.protobuf.AbstractParser<CalculatePriceRequest>() {
+      @java.lang.Override
+      public CalculatePriceRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<CalculatePriceRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CalculatePriceRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public thallo.ThalloMedicalAdvice.CalculatePriceRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface CalculatePriceResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:thallo.CalculatePriceResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *价格
+     * </pre>
+     *
+     * <code>string price = 1;</code>
+     * @return The price.
+     */
+    java.lang.String getPrice();
+    /**
+     * <pre>
+     *价格
+     * </pre>
+     *
+     * <code>string price = 1;</code>
+     * @return The bytes for price.
+     */
+    com.google.protobuf.ByteString
+        getPriceBytes();
+  }
+  /**
+   * Protobuf type {@code thallo.CalculatePriceResponse}
+   */
+  public static final class CalculatePriceResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:thallo.CalculatePriceResponse)
+      CalculatePriceResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use CalculatePriceResponse.newBuilder() to construct.
+    private CalculatePriceResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private CalculatePriceResponse() {
+      price_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new CalculatePriceResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return thallo.ThalloMedicalAdvice.internal_static_thallo_CalculatePriceResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return thallo.ThalloMedicalAdvice.internal_static_thallo_CalculatePriceResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              thallo.ThalloMedicalAdvice.CalculatePriceResponse.class, thallo.ThalloMedicalAdvice.CalculatePriceResponse.Builder.class);
+    }
+
+    public static final int PRICE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object price_ = "";
+    /**
+     * <pre>
+     *价格
+     * </pre>
+     *
+     * <code>string price = 1;</code>
+     * @return The price.
+     */
+    @java.lang.Override
+    public java.lang.String getPrice() {
+      java.lang.Object ref = price_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        price_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *价格
+     * </pre>
+     *
+     * <code>string price = 1;</code>
+     * @return The bytes for price.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPriceBytes() {
+      java.lang.Object ref = price_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        price_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(price_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, price_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(price_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, price_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof thallo.ThalloMedicalAdvice.CalculatePriceResponse)) {
+        return super.equals(obj);
+      }
+      thallo.ThalloMedicalAdvice.CalculatePriceResponse other = (thallo.ThalloMedicalAdvice.CalculatePriceResponse) obj;
+
+      if (!getPrice()
+          .equals(other.getPrice())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PRICE_FIELD_NUMBER;
+      hash = (53 * hash) + getPrice().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static thallo.ThalloMedicalAdvice.CalculatePriceResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloMedicalAdvice.CalculatePriceResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloMedicalAdvice.CalculatePriceResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloMedicalAdvice.CalculatePriceResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloMedicalAdvice.CalculatePriceResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloMedicalAdvice.CalculatePriceResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloMedicalAdvice.CalculatePriceResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloMedicalAdvice.CalculatePriceResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static thallo.ThalloMedicalAdvice.CalculatePriceResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static thallo.ThalloMedicalAdvice.CalculatePriceResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static thallo.ThalloMedicalAdvice.CalculatePriceResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloMedicalAdvice.CalculatePriceResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(thallo.ThalloMedicalAdvice.CalculatePriceResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code thallo.CalculatePriceResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:thallo.CalculatePriceResponse)
+        thallo.ThalloMedicalAdvice.CalculatePriceResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return thallo.ThalloMedicalAdvice.internal_static_thallo_CalculatePriceResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return thallo.ThalloMedicalAdvice.internal_static_thallo_CalculatePriceResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                thallo.ThalloMedicalAdvice.CalculatePriceResponse.class, thallo.ThalloMedicalAdvice.CalculatePriceResponse.Builder.class);
+      }
+
+      // Construct using thallo.ThalloMedicalAdvice.CalculatePriceResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        price_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return thallo.ThalloMedicalAdvice.internal_static_thallo_CalculatePriceResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloMedicalAdvice.CalculatePriceResponse getDefaultInstanceForType() {
+        return thallo.ThalloMedicalAdvice.CalculatePriceResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public thallo.ThalloMedicalAdvice.CalculatePriceResponse build() {
+        thallo.ThalloMedicalAdvice.CalculatePriceResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloMedicalAdvice.CalculatePriceResponse buildPartial() {
+        thallo.ThalloMedicalAdvice.CalculatePriceResponse result = new thallo.ThalloMedicalAdvice.CalculatePriceResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(thallo.ThalloMedicalAdvice.CalculatePriceResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.price_ = price_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof thallo.ThalloMedicalAdvice.CalculatePriceResponse) {
+          return mergeFrom((thallo.ThalloMedicalAdvice.CalculatePriceResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(thallo.ThalloMedicalAdvice.CalculatePriceResponse other) {
+        if (other == thallo.ThalloMedicalAdvice.CalculatePriceResponse.getDefaultInstance()) return this;
+        if (!other.getPrice().isEmpty()) {
+          price_ = other.price_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                price_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object price_ = "";
+      /**
+       * <pre>
+       *价格
+       * </pre>
+       *
+       * <code>string price = 1;</code>
+       * @return The price.
+       */
+      public java.lang.String getPrice() {
+        java.lang.Object ref = price_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          price_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *价格
+       * </pre>
+       *
+       * <code>string price = 1;</code>
+       * @return The bytes for price.
+       */
+      public com.google.protobuf.ByteString
+          getPriceBytes() {
+        java.lang.Object ref = price_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          price_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *价格
+       * </pre>
+       *
+       * <code>string price = 1;</code>
+       * @param value The price to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPrice(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        price_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *价格
+       * </pre>
+       *
+       * <code>string price = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPrice() {
+        price_ = getDefaultInstance().getPrice();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *价格
+       * </pre>
+       *
+       * <code>string price = 1;</code>
+       * @param value The bytes for price to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPriceBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        price_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:thallo.CalculatePriceResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:thallo.CalculatePriceResponse)
+    private static final thallo.ThalloMedicalAdvice.CalculatePriceResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new thallo.ThalloMedicalAdvice.CalculatePriceResponse();
+    }
+
+    public static thallo.ThalloMedicalAdvice.CalculatePriceResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<CalculatePriceResponse>
+        PARSER = new com.google.protobuf.AbstractParser<CalculatePriceResponse>() {
+      @java.lang.Override
+      public CalculatePriceResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<CalculatePriceResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<CalculatePriceResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public thallo.ThalloMedicalAdvice.CalculatePriceResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface SearchPlanRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:thallo.SearchPlanRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -4615,10 +6961,20 @@ public final class ThalloMedicalAdvice {
      * 总价(分)
      * </pre>
      *
-     * <code>int32 price = 14;</code>
+     * <code>string price = 14;</code>
      * @return The price.
      */
-    int getPrice();
+    java.lang.String getPrice();
+    /**
+     * <pre>
+     * 总价(分)
+     * </pre>
+     *
+     * <code>string price = 14;</code>
+     * @return The bytes for price.
+     */
+    com.google.protobuf.ByteString
+        getPriceBytes();
 
     /**
      * <pre>
@@ -4736,6 +7092,26 @@ public final class ThalloMedicalAdvice {
 
     /**
      * <pre>
+     *身份证号类型
+     * </pre>
+     *
+     * <code>string id_card_type = 31;</code>
+     * @return The idCardType.
+     */
+    java.lang.String getIdCardType();
+    /**
+     * <pre>
+     *身份证号类型
+     * </pre>
+     *
+     * <code>string id_card_type = 31;</code>
+     * @return The bytes for idCardType.
+     */
+    com.google.protobuf.ByteString
+        getIdCardTypeBytes();
+
+    /**
+     * <pre>
      * 生日
      * </pre>
      *
@@ -4813,6 +7189,30 @@ public final class ThalloMedicalAdvice {
      */
     com.google.protobuf.ByteString
         getOutpatientIdBytes();
+
+    /**
+     * <code>string mechanism_code = 29;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <code>string mechanism_code = 29;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+
+    /**
+     * <code>string outPatientNo = 30;</code>
+     * @return The outPatientNo.
+     */
+    java.lang.String getOutPatientNo();
+    /**
+     * <code>string outPatientNo = 30;</code>
+     * @return The bytes for outPatientNo.
+     */
+    com.google.protobuf.ByteString
+        getOutPatientNoBytes();
   }
   /**
    * Protobuf type {@code thallo.ExternalTreatmentMedicalAdviceDetail}
@@ -4837,14 +7237,18 @@ public final class ThalloMedicalAdvice {
       ward_ = "";
       hospitalBed_ = "";
       medicalAdvice_ = "";
+      price_ = "";
       projects_ = java.util.Collections.emptyList();
       name_ = "";
       phone_ = "";
       idCard_ = "";
+      idCardType_ = "";
       birthday_ = "";
       createTime_ = "";
       inpatientId_ = "";
       outpatientId_ = "";
+      mechanismCode_ = "";
+      outPatientNo_ = "";
     }
 
     @java.lang.Override
@@ -5364,18 +7768,50 @@ public final class ThalloMedicalAdvice {
     }
 
     public static final int PRICE_FIELD_NUMBER = 14;
-    private int price_ = 0;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object price_ = "";
     /**
      * <pre>
      * 总价(分)
      * </pre>
      *
-     * <code>int32 price = 14;</code>
+     * <code>string price = 14;</code>
      * @return The price.
      */
     @java.lang.Override
-    public int getPrice() {
-      return price_;
+    public java.lang.String getPrice() {
+      java.lang.Object ref = price_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        price_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 总价(分)
+     * </pre>
+     *
+     * <code>string price = 14;</code>
+     * @return The bytes for price.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPriceBytes() {
+      java.lang.Object ref = price_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        price_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int PROJECTS_FIELD_NUMBER = 27;
@@ -5595,6 +8031,53 @@ public final class ThalloMedicalAdvice {
       }
     }
 
+    public static final int ID_CARD_TYPE_FIELD_NUMBER = 31;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object idCardType_ = "";
+    /**
+     * <pre>
+     *身份证号类型
+     * </pre>
+     *
+     * <code>string id_card_type = 31;</code>
+     * @return The idCardType.
+     */
+    @java.lang.Override
+    public java.lang.String getIdCardType() {
+      java.lang.Object ref = idCardType_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        idCardType_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *身份证号类型
+     * </pre>
+     *
+     * <code>string id_card_type = 31;</code>
+     * @return The bytes for idCardType.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getIdCardTypeBytes() {
+      java.lang.Object ref = idCardType_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        idCardType_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     public static final int BIRTHDAY_FIELD_NUMBER = 17;
     @SuppressWarnings("serial")
     private volatile java.lang.Object birthday_ = "";
@@ -5783,6 +8266,84 @@ public final class ThalloMedicalAdvice {
       }
     }
 
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 29;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <code>string mechanism_code = 29;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string mechanism_code = 29;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int OUTPATIENTNO_FIELD_NUMBER = 30;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object outPatientNo_ = "";
+    /**
+     * <code>string outPatientNo = 30;</code>
+     * @return The outPatientNo.
+     */
+    @java.lang.Override
+    public java.lang.String getOutPatientNo() {
+      java.lang.Object ref = outPatientNo_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        outPatientNo_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string outPatientNo = 30;</code>
+     * @return The bytes for outPatientNo.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOutPatientNoBytes() {
+      java.lang.Object ref = outPatientNo_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        outPatientNo_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -5833,8 +8394,8 @@ public final class ThalloMedicalAdvice {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalAdvice_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 13, medicalAdvice_);
       }
-      if (price_ != 0) {
-        output.writeInt32(14, price_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(price_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, price_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 15, name_);
@@ -5862,6 +8423,15 @@ public final class ThalloMedicalAdvice {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 28, createTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 29, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outPatientNo_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 30, outPatientNo_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCardType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 31, idCardType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -5910,9 +8480,8 @@ public final class ThalloMedicalAdvice {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalAdvice_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, medicalAdvice_);
       }
-      if (price_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, price_);
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(price_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, price_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, name_);
@@ -5942,6 +8511,15 @@ public final class ThalloMedicalAdvice {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(28, createTime_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(29, mechanismCode_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(outPatientNo_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(30, outPatientNo_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCardType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(31, idCardType_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -5982,8 +8560,8 @@ public final class ThalloMedicalAdvice {
           .equals(other.getHospitalBed())) return false;
       if (!getMedicalAdvice()
           .equals(other.getMedicalAdvice())) return false;
-      if (getPrice()
-          != other.getPrice()) return false;
+      if (!getPrice()
+          .equals(other.getPrice())) return false;
       if (!getProjectsList()
           .equals(other.getProjectsList())) return false;
       if (!getName()
@@ -5994,6 +8572,8 @@ public final class ThalloMedicalAdvice {
           != other.getGender()) return false;
       if (!getIdCard()
           .equals(other.getIdCard())) return false;
+      if (!getIdCardType()
+          .equals(other.getIdCardType())) return false;
       if (!getBirthday()
           .equals(other.getBirthday())) return false;
       if (!getCreateTime()
@@ -6002,6 +8582,10 @@ public final class ThalloMedicalAdvice {
           .equals(other.getInpatientId())) return false;
       if (!getOutpatientId()
           .equals(other.getOutpatientId())) return false;
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (!getOutPatientNo()
+          .equals(other.getOutPatientNo())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -6038,7 +8622,7 @@ public final class ThalloMedicalAdvice {
       hash = (37 * hash) + MEDICAL_ADVICE_FIELD_NUMBER;
       hash = (53 * hash) + getMedicalAdvice().hashCode();
       hash = (37 * hash) + PRICE_FIELD_NUMBER;
-      hash = (53 * hash) + getPrice();
+      hash = (53 * hash) + getPrice().hashCode();
       if (getProjectsCount() > 0) {
         hash = (37 * hash) + PROJECTS_FIELD_NUMBER;
         hash = (53 * hash) + getProjectsList().hashCode();
@@ -6051,6 +8635,8 @@ public final class ThalloMedicalAdvice {
       hash = (53 * hash) + getGender();
       hash = (37 * hash) + ID_CARD_FIELD_NUMBER;
       hash = (53 * hash) + getIdCard().hashCode();
+      hash = (37 * hash) + ID_CARD_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getIdCardType().hashCode();
       hash = (37 * hash) + BIRTHDAY_FIELD_NUMBER;
       hash = (53 * hash) + getBirthday().hashCode();
       hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
@@ -6059,6 +8645,10 @@ public final class ThalloMedicalAdvice {
       hash = (53 * hash) + getInpatientId().hashCode();
       hash = (37 * hash) + OUTPATIENT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getOutpatientId().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (37 * hash) + OUTPATIENTNO_FIELD_NUMBER;
+      hash = (53 * hash) + getOutPatientNo().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -6202,7 +8792,7 @@ public final class ThalloMedicalAdvice {
         ward_ = "";
         hospitalBed_ = "";
         medicalAdvice_ = "";
-        price_ = 0;
+        price_ = "";
         if (projectsBuilder_ == null) {
           projects_ = java.util.Collections.emptyList();
         } else {
@@ -6214,10 +8804,13 @@ public final class ThalloMedicalAdvice {
         phone_ = "";
         gender_ = 0;
         idCard_ = "";
+        idCardType_ = "";
         birthday_ = "";
         createTime_ = "";
         inpatientId_ = "";
         outpatientId_ = "";
+        mechanismCode_ = "";
+        outPatientNo_ = "";
         return this;
       }
 
@@ -6316,16 +8909,25 @@ public final class ThalloMedicalAdvice {
           result.idCard_ = idCard_;
         }
         if (((from_bitField0_ & 0x00040000) != 0)) {
-          result.birthday_ = birthday_;
+          result.idCardType_ = idCardType_;
         }
         if (((from_bitField0_ & 0x00080000) != 0)) {
-          result.createTime_ = createTime_;
+          result.birthday_ = birthday_;
         }
         if (((from_bitField0_ & 0x00100000) != 0)) {
-          result.inpatientId_ = inpatientId_;
+          result.createTime_ = createTime_;
         }
         if (((from_bitField0_ & 0x00200000) != 0)) {
+          result.inpatientId_ = inpatientId_;
+        }
+        if (((from_bitField0_ & 0x00400000) != 0)) {
           result.outpatientId_ = outpatientId_;
+        }
+        if (((from_bitField0_ & 0x00800000) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+        if (((from_bitField0_ & 0x01000000) != 0)) {
+          result.outPatientNo_ = outPatientNo_;
         }
       }
 
@@ -6429,8 +9031,10 @@ public final class ThalloMedicalAdvice {
           bitField0_ |= 0x00000800;
           onChanged();
         }
-        if (other.getPrice() != 0) {
-          setPrice(other.getPrice());
+        if (!other.getPrice().isEmpty()) {
+          price_ = other.price_;
+          bitField0_ |= 0x00001000;
+          onChanged();
         }
         if (projectsBuilder_ == null) {
           if (!other.projects_.isEmpty()) {
@@ -6476,24 +9080,39 @@ public final class ThalloMedicalAdvice {
           bitField0_ |= 0x00020000;
           onChanged();
         }
+        if (!other.getIdCardType().isEmpty()) {
+          idCardType_ = other.idCardType_;
+          bitField0_ |= 0x00040000;
+          onChanged();
+        }
         if (!other.getBirthday().isEmpty()) {
           birthday_ = other.birthday_;
-          bitField0_ |= 0x00040000;
+          bitField0_ |= 0x00080000;
           onChanged();
         }
         if (!other.getCreateTime().isEmpty()) {
           createTime_ = other.createTime_;
-          bitField0_ |= 0x00080000;
+          bitField0_ |= 0x00100000;
           onChanged();
         }
         if (!other.getInpatientId().isEmpty()) {
           inpatientId_ = other.inpatientId_;
-          bitField0_ |= 0x00100000;
+          bitField0_ |= 0x00200000;
           onChanged();
         }
         if (!other.getOutpatientId().isEmpty()) {
           outpatientId_ = other.outpatientId_;
-          bitField0_ |= 0x00200000;
+          bitField0_ |= 0x00400000;
+          onChanged();
+        }
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00800000;
+          onChanged();
+        }
+        if (!other.getOutPatientNo().isEmpty()) {
+          outPatientNo_ = other.outPatientNo_;
+          bitField0_ |= 0x01000000;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -6582,11 +9201,11 @@ public final class ThalloMedicalAdvice {
                 bitField0_ |= 0x00000800;
                 break;
               } // case 106
-              case 112: {
-                price_ = input.readInt32();
+              case 114: {
+                price_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00001000;
                 break;
-              } // case 112
+              } // case 114
               case 122: {
                 name_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00004000;
@@ -6599,7 +9218,7 @@ public final class ThalloMedicalAdvice {
               } // case 128
               case 138: {
                 birthday_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00040000;
+                bitField0_ |= 0x00080000;
                 break;
               } // case 138
               case 146: {
@@ -6609,12 +9228,12 @@ public final class ThalloMedicalAdvice {
               } // case 146
               case 178: {
                 outpatientId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00200000;
+                bitField0_ |= 0x00400000;
                 break;
               } // case 178
               case 202: {
                 inpatientId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00100000;
+                bitField0_ |= 0x00200000;
                 break;
               } // case 202
               case 210: {
@@ -6637,9 +9256,24 @@ public final class ThalloMedicalAdvice {
               } // case 218
               case 226: {
                 createTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00080000;
+                bitField0_ |= 0x00100000;
                 break;
               } // case 226
+              case 234: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00800000;
+                break;
+              } // case 234
+              case 242: {
+                outPatientNo_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x01000000;
+                break;
+              } // case 242
+              case 250: {
+                idCardType_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00040000;
+                break;
+              } // case 250
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -7653,30 +10287,60 @@ public final class ThalloMedicalAdvice {
         return this;
       }
 
-      private int price_ ;
+      private java.lang.Object price_ = "";
       /**
        * <pre>
        * 总价(分)
        * </pre>
        *
-       * <code>int32 price = 14;</code>
+       * <code>string price = 14;</code>
        * @return The price.
        */
-      @java.lang.Override
-      public int getPrice() {
-        return price_;
+      public java.lang.String getPrice() {
+        java.lang.Object ref = price_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          price_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
        * 总价(分)
        * </pre>
        *
-       * <code>int32 price = 14;</code>
+       * <code>string price = 14;</code>
+       * @return The bytes for price.
+       */
+      public com.google.protobuf.ByteString
+          getPriceBytes() {
+        java.lang.Object ref = price_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          price_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 总价(分)
+       * </pre>
+       *
+       * <code>string price = 14;</code>
        * @param value The price to set.
        * @return This builder for chaining.
        */
-      public Builder setPrice(int value) {
-
+      public Builder setPrice(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
         price_ = value;
         bitField0_ |= 0x00001000;
         onChanged();
@@ -7687,12 +10351,30 @@ public final class ThalloMedicalAdvice {
        * 总价(分)
        * </pre>
        *
-       * <code>int32 price = 14;</code>
+       * <code>string price = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearPrice() {
+        price_ = getDefaultInstance().getPrice();
         bitField0_ = (bitField0_ & ~0x00001000);
-        price_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 总价(分)
+       * </pre>
+       *
+       * <code>string price = 14;</code>
+       * @param value The bytes for price to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPriceBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        price_ = value;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -8329,6 +11011,98 @@ public final class ThalloMedicalAdvice {
         return this;
       }
 
+      private java.lang.Object idCardType_ = "";
+      /**
+       * <pre>
+       *身份证号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 31;</code>
+       * @return The idCardType.
+       */
+      public java.lang.String getIdCardType() {
+        java.lang.Object ref = idCardType_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          idCardType_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *身份证号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 31;</code>
+       * @return The bytes for idCardType.
+       */
+      public com.google.protobuf.ByteString
+          getIdCardTypeBytes() {
+        java.lang.Object ref = idCardType_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          idCardType_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *身份证号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 31;</code>
+       * @param value The idCardType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIdCardType(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        idCardType_ = value;
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *身份证号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 31;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIdCardType() {
+        idCardType_ = getDefaultInstance().getIdCardType();
+        bitField0_ = (bitField0_ & ~0x00040000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *身份证号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 31;</code>
+       * @param value The bytes for idCardType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIdCardTypeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        idCardType_ = value;
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object birthday_ = "";
       /**
        * <pre>
@@ -8384,7 +11158,7 @@ public final class ThalloMedicalAdvice {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         birthday_ = value;
-        bitField0_ |= 0x00040000;
+        bitField0_ |= 0x00080000;
         onChanged();
         return this;
       }
@@ -8398,7 +11172,7 @@ public final class ThalloMedicalAdvice {
        */
       public Builder clearBirthday() {
         birthday_ = getDefaultInstance().getBirthday();
-        bitField0_ = (bitField0_ & ~0x00040000);
+        bitField0_ = (bitField0_ & ~0x00080000);
         onChanged();
         return this;
       }
@@ -8416,7 +11190,7 @@ public final class ThalloMedicalAdvice {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         birthday_ = value;
-        bitField0_ |= 0x00040000;
+        bitField0_ |= 0x00080000;
         onChanged();
         return this;
       }
@@ -8476,7 +11250,7 @@ public final class ThalloMedicalAdvice {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         createTime_ = value;
-        bitField0_ |= 0x00080000;
+        bitField0_ |= 0x00100000;
         onChanged();
         return this;
       }
@@ -8490,7 +11264,7 @@ public final class ThalloMedicalAdvice {
        */
       public Builder clearCreateTime() {
         createTime_ = getDefaultInstance().getCreateTime();
-        bitField0_ = (bitField0_ & ~0x00080000);
+        bitField0_ = (bitField0_ & ~0x00100000);
         onChanged();
         return this;
       }
@@ -8508,7 +11282,7 @@ public final class ThalloMedicalAdvice {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         createTime_ = value;
-        bitField0_ |= 0x00080000;
+        bitField0_ |= 0x00100000;
         onChanged();
         return this;
       }
@@ -8568,7 +11342,7 @@ public final class ThalloMedicalAdvice {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         inpatientId_ = value;
-        bitField0_ |= 0x00100000;
+        bitField0_ |= 0x00200000;
         onChanged();
         return this;
       }
@@ -8582,7 +11356,7 @@ public final class ThalloMedicalAdvice {
        */
       public Builder clearInpatientId() {
         inpatientId_ = getDefaultInstance().getInpatientId();
-        bitField0_ = (bitField0_ & ~0x00100000);
+        bitField0_ = (bitField0_ & ~0x00200000);
         onChanged();
         return this;
       }
@@ -8600,7 +11374,7 @@ public final class ThalloMedicalAdvice {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         inpatientId_ = value;
-        bitField0_ |= 0x00100000;
+        bitField0_ |= 0x00200000;
         onChanged();
         return this;
       }
@@ -8660,7 +11434,7 @@ public final class ThalloMedicalAdvice {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         outpatientId_ = value;
-        bitField0_ |= 0x00200000;
+        bitField0_ |= 0x00400000;
         onChanged();
         return this;
       }
@@ -8674,7 +11448,7 @@ public final class ThalloMedicalAdvice {
        */
       public Builder clearOutpatientId() {
         outpatientId_ = getDefaultInstance().getOutpatientId();
-        bitField0_ = (bitField0_ & ~0x00200000);
+        bitField0_ = (bitField0_ & ~0x00400000);
         onChanged();
         return this;
       }
@@ -8692,7 +11466,151 @@ public final class ThalloMedicalAdvice {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         outpatientId_ = value;
-        bitField0_ |= 0x00200000;
+        bitField0_ |= 0x00400000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <code>string mechanism_code = 29;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string mechanism_code = 29;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string mechanism_code = 29;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00800000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string mechanism_code = 29;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00800000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string mechanism_code = 29;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00800000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object outPatientNo_ = "";
+      /**
+       * <code>string outPatientNo = 30;</code>
+       * @return The outPatientNo.
+       */
+      public java.lang.String getOutPatientNo() {
+        java.lang.Object ref = outPatientNo_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          outPatientNo_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string outPatientNo = 30;</code>
+       * @return The bytes for outPatientNo.
+       */
+      public com.google.protobuf.ByteString
+          getOutPatientNoBytes() {
+        java.lang.Object ref = outPatientNo_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          outPatientNo_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string outPatientNo = 30;</code>
+       * @param value The outPatientNo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOutPatientNo(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        outPatientNo_ = value;
+        bitField0_ |= 0x01000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string outPatientNo = 30;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOutPatientNo() {
+        outPatientNo_ = getDefaultInstance().getOutPatientNo();
+        bitField0_ = (bitField0_ & ~0x01000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string outPatientNo = 30;</code>
+       * @param value The bytes for outPatientNo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOutPatientNoBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        outPatientNo_ = value;
+        bitField0_ |= 0x01000000;
         onChanged();
         return this;
       }
@@ -10061,52 +12979,112 @@ public final class ThalloMedicalAdvice {
     int getTotal();
 
     /**
+     * <pre>
+     *组合明细
+     * </pre>
+     *
      * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
      */
     java.util.List<thallo.ThalloMedicalAdvice.ExternalTreatmentProjectDetail> 
         getDetailsList();
     /**
+     * <pre>
+     *组合明细
+     * </pre>
+     *
      * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
      */
     thallo.ThalloMedicalAdvice.ExternalTreatmentProjectDetail getDetails(int index);
     /**
+     * <pre>
+     *组合明细
+     * </pre>
+     *
      * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
      */
     int getDetailsCount();
     /**
+     * <pre>
+     *组合明细
+     * </pre>
+     *
      * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
      */
     java.util.List<? extends thallo.ThalloMedicalAdvice.ExternalTreatmentProjectDetailOrBuilder> 
         getDetailsOrBuilderList();
     /**
+     * <pre>
+     *组合明细
+     * </pre>
+     *
      * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
      */
     thallo.ThalloMedicalAdvice.ExternalTreatmentProjectDetailOrBuilder getDetailsOrBuilder(
         int index);
 
     /**
+     * <pre>
+     *耗材
+     * </pre>
+     *
      * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
      */
     java.util.List<thallo.ThalloMedicalAdvice.ProjectMaterial> 
         getMaterialsList();
     /**
+     * <pre>
+     *耗材
+     * </pre>
+     *
      * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
      */
     thallo.ThalloMedicalAdvice.ProjectMaterial getMaterials(int index);
     /**
+     * <pre>
+     *耗材
+     * </pre>
+     *
      * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
      */
     int getMaterialsCount();
     /**
+     * <pre>
+     *耗材
+     * </pre>
+     *
      * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
      */
     java.util.List<? extends thallo.ThalloMedicalAdvice.ProjectMaterialOrBuilder> 
         getMaterialsOrBuilderList();
     /**
+     * <pre>
+     *耗材
+     * </pre>
+     *
      * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
      */
     thallo.ThalloMedicalAdvice.ProjectMaterialOrBuilder getMaterialsOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     *价格
+     * </pre>
+     *
+     * <code>string price = 9;</code>
+     * @return The price.
+     */
+    java.lang.String getPrice();
+    /**
+     * <pre>
+     *价格
+     * </pre>
+     *
+     * <code>string price = 9;</code>
+     * @return The bytes for price.
+     */
+    com.google.protobuf.ByteString
+        getPriceBytes();
   }
   /**
    * <pre>
@@ -10129,6 +13107,7 @@ public final class ThalloMedicalAdvice {
       frequency_ = "";
       details_ = java.util.Collections.emptyList();
       materials_ = java.util.Collections.emptyList();
+      price_ = "";
     }
 
     @java.lang.Override
@@ -10305,6 +13284,10 @@ public final class ThalloMedicalAdvice {
     @SuppressWarnings("serial")
     private java.util.List<thallo.ThalloMedicalAdvice.ExternalTreatmentProjectDetail> details_;
     /**
+     * <pre>
+     *组合明细
+     * </pre>
+     *
      * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
      */
     @java.lang.Override
@@ -10312,6 +13295,10 @@ public final class ThalloMedicalAdvice {
       return details_;
     }
     /**
+     * <pre>
+     *组合明细
+     * </pre>
+     *
      * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
      */
     @java.lang.Override
@@ -10320,6 +13307,10 @@ public final class ThalloMedicalAdvice {
       return details_;
     }
     /**
+     * <pre>
+     *组合明细
+     * </pre>
+     *
      * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
      */
     @java.lang.Override
@@ -10327,6 +13318,10 @@ public final class ThalloMedicalAdvice {
       return details_.size();
     }
     /**
+     * <pre>
+     *组合明细
+     * </pre>
+     *
      * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
      */
     @java.lang.Override
@@ -10334,6 +13329,10 @@ public final class ThalloMedicalAdvice {
       return details_.get(index);
     }
     /**
+     * <pre>
+     *组合明细
+     * </pre>
+     *
      * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
      */
     @java.lang.Override
@@ -10346,6 +13345,10 @@ public final class ThalloMedicalAdvice {
     @SuppressWarnings("serial")
     private java.util.List<thallo.ThalloMedicalAdvice.ProjectMaterial> materials_;
     /**
+     * <pre>
+     *耗材
+     * </pre>
+     *
      * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
      */
     @java.lang.Override
@@ -10353,6 +13356,10 @@ public final class ThalloMedicalAdvice {
       return materials_;
     }
     /**
+     * <pre>
+     *耗材
+     * </pre>
+     *
      * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
      */
     @java.lang.Override
@@ -10361,6 +13368,10 @@ public final class ThalloMedicalAdvice {
       return materials_;
     }
     /**
+     * <pre>
+     *耗材
+     * </pre>
+     *
      * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
      */
     @java.lang.Override
@@ -10368,6 +13379,10 @@ public final class ThalloMedicalAdvice {
       return materials_.size();
     }
     /**
+     * <pre>
+     *耗材
+     * </pre>
+     *
      * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
      */
     @java.lang.Override
@@ -10375,12 +13390,63 @@ public final class ThalloMedicalAdvice {
       return materials_.get(index);
     }
     /**
+     * <pre>
+     *耗材
+     * </pre>
+     *
      * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
      */
     @java.lang.Override
     public thallo.ThalloMedicalAdvice.ProjectMaterialOrBuilder getMaterialsOrBuilder(
         int index) {
       return materials_.get(index);
+    }
+
+    public static final int PRICE_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object price_ = "";
+    /**
+     * <pre>
+     *价格
+     * </pre>
+     *
+     * <code>string price = 9;</code>
+     * @return The price.
+     */
+    @java.lang.Override
+    public java.lang.String getPrice() {
+      java.lang.Object ref = price_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        price_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *价格
+     * </pre>
+     *
+     * <code>string price = 9;</code>
+     * @return The bytes for price.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPriceBytes() {
+      java.lang.Object ref = price_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        price_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -10421,6 +13487,9 @@ public final class ThalloMedicalAdvice {
       for (int i = 0; i < materials_.size(); i++) {
         output.writeMessage(8, materials_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(price_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, price_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -10460,6 +13529,9 @@ public final class ThalloMedicalAdvice {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(8, materials_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(price_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, price_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -10491,6 +13563,8 @@ public final class ThalloMedicalAdvice {
           .equals(other.getDetailsList())) return false;
       if (!getMaterialsList()
           .equals(other.getMaterialsList())) return false;
+      if (!getPrice()
+          .equals(other.getPrice())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -10522,6 +13596,8 @@ public final class ThalloMedicalAdvice {
         hash = (37 * hash) + MATERIALS_FIELD_NUMBER;
         hash = (53 * hash) + getMaterialsList().hashCode();
       }
+      hash = (37 * hash) + PRICE_FIELD_NUMBER;
+      hash = (53 * hash) + getPrice().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -10677,6 +13753,7 @@ public final class ThalloMedicalAdvice {
           materialsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000080);
+        price_ = "";
         return this;
       }
 
@@ -10749,6 +13826,9 @@ public final class ThalloMedicalAdvice {
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.total_ = total_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.price_ = price_;
         }
       }
 
@@ -10870,6 +13950,11 @@ public final class ThalloMedicalAdvice {
             }
           }
         }
+        if (!other.getPrice().isEmpty()) {
+          price_ = other.price_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -10952,6 +14037,11 @@ public final class ThalloMedicalAdvice {
                 }
                 break;
               } // case 66
+              case 74: {
+                price_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -11330,6 +14420,10 @@ public final class ThalloMedicalAdvice {
           thallo.ThalloMedicalAdvice.ExternalTreatmentProjectDetail, thallo.ThalloMedicalAdvice.ExternalTreatmentProjectDetail.Builder, thallo.ThalloMedicalAdvice.ExternalTreatmentProjectDetailOrBuilder> detailsBuilder_;
 
       /**
+       * <pre>
+       *组合明细
+       * </pre>
+       *
        * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
        */
       public java.util.List<thallo.ThalloMedicalAdvice.ExternalTreatmentProjectDetail> getDetailsList() {
@@ -11340,6 +14434,10 @@ public final class ThalloMedicalAdvice {
         }
       }
       /**
+       * <pre>
+       *组合明细
+       * </pre>
+       *
        * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
        */
       public int getDetailsCount() {
@@ -11350,6 +14448,10 @@ public final class ThalloMedicalAdvice {
         }
       }
       /**
+       * <pre>
+       *组合明细
+       * </pre>
+       *
        * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
        */
       public thallo.ThalloMedicalAdvice.ExternalTreatmentProjectDetail getDetails(int index) {
@@ -11360,6 +14462,10 @@ public final class ThalloMedicalAdvice {
         }
       }
       /**
+       * <pre>
+       *组合明细
+       * </pre>
+       *
        * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
        */
       public Builder setDetails(
@@ -11377,6 +14483,10 @@ public final class ThalloMedicalAdvice {
         return this;
       }
       /**
+       * <pre>
+       *组合明细
+       * </pre>
+       *
        * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
        */
       public Builder setDetails(
@@ -11391,6 +14501,10 @@ public final class ThalloMedicalAdvice {
         return this;
       }
       /**
+       * <pre>
+       *组合明细
+       * </pre>
+       *
        * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
        */
       public Builder addDetails(thallo.ThalloMedicalAdvice.ExternalTreatmentProjectDetail value) {
@@ -11407,6 +14521,10 @@ public final class ThalloMedicalAdvice {
         return this;
       }
       /**
+       * <pre>
+       *组合明细
+       * </pre>
+       *
        * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
        */
       public Builder addDetails(
@@ -11424,6 +14542,10 @@ public final class ThalloMedicalAdvice {
         return this;
       }
       /**
+       * <pre>
+       *组合明细
+       * </pre>
+       *
        * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
        */
       public Builder addDetails(
@@ -11438,6 +14560,10 @@ public final class ThalloMedicalAdvice {
         return this;
       }
       /**
+       * <pre>
+       *组合明细
+       * </pre>
+       *
        * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
        */
       public Builder addDetails(
@@ -11452,6 +14578,10 @@ public final class ThalloMedicalAdvice {
         return this;
       }
       /**
+       * <pre>
+       *组合明细
+       * </pre>
+       *
        * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
        */
       public Builder addAllDetails(
@@ -11467,6 +14597,10 @@ public final class ThalloMedicalAdvice {
         return this;
       }
       /**
+       * <pre>
+       *组合明细
+       * </pre>
+       *
        * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
        */
       public Builder clearDetails() {
@@ -11480,6 +14614,10 @@ public final class ThalloMedicalAdvice {
         return this;
       }
       /**
+       * <pre>
+       *组合明细
+       * </pre>
+       *
        * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
        */
       public Builder removeDetails(int index) {
@@ -11493,6 +14631,10 @@ public final class ThalloMedicalAdvice {
         return this;
       }
       /**
+       * <pre>
+       *组合明细
+       * </pre>
+       *
        * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
        */
       public thallo.ThalloMedicalAdvice.ExternalTreatmentProjectDetail.Builder getDetailsBuilder(
@@ -11500,6 +14642,10 @@ public final class ThalloMedicalAdvice {
         return getDetailsFieldBuilder().getBuilder(index);
       }
       /**
+       * <pre>
+       *组合明细
+       * </pre>
+       *
        * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
        */
       public thallo.ThalloMedicalAdvice.ExternalTreatmentProjectDetailOrBuilder getDetailsOrBuilder(
@@ -11510,6 +14656,10 @@ public final class ThalloMedicalAdvice {
         }
       }
       /**
+       * <pre>
+       *组合明细
+       * </pre>
+       *
        * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
        */
       public java.util.List<? extends thallo.ThalloMedicalAdvice.ExternalTreatmentProjectDetailOrBuilder> 
@@ -11521,6 +14671,10 @@ public final class ThalloMedicalAdvice {
         }
       }
       /**
+       * <pre>
+       *组合明细
+       * </pre>
+       *
        * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
        */
       public thallo.ThalloMedicalAdvice.ExternalTreatmentProjectDetail.Builder addDetailsBuilder() {
@@ -11528,6 +14682,10 @@ public final class ThalloMedicalAdvice {
             thallo.ThalloMedicalAdvice.ExternalTreatmentProjectDetail.getDefaultInstance());
       }
       /**
+       * <pre>
+       *组合明细
+       * </pre>
+       *
        * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
        */
       public thallo.ThalloMedicalAdvice.ExternalTreatmentProjectDetail.Builder addDetailsBuilder(
@@ -11536,6 +14694,10 @@ public final class ThalloMedicalAdvice {
             index, thallo.ThalloMedicalAdvice.ExternalTreatmentProjectDetail.getDefaultInstance());
       }
       /**
+       * <pre>
+       *组合明细
+       * </pre>
+       *
        * <code>repeated .thallo.ExternalTreatmentProjectDetail details = 7;</code>
        */
       public java.util.List<thallo.ThalloMedicalAdvice.ExternalTreatmentProjectDetail.Builder> 
@@ -11570,6 +14732,10 @@ public final class ThalloMedicalAdvice {
           thallo.ThalloMedicalAdvice.ProjectMaterial, thallo.ThalloMedicalAdvice.ProjectMaterial.Builder, thallo.ThalloMedicalAdvice.ProjectMaterialOrBuilder> materialsBuilder_;
 
       /**
+       * <pre>
+       *耗材
+       * </pre>
+       *
        * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
        */
       public java.util.List<thallo.ThalloMedicalAdvice.ProjectMaterial> getMaterialsList() {
@@ -11580,6 +14746,10 @@ public final class ThalloMedicalAdvice {
         }
       }
       /**
+       * <pre>
+       *耗材
+       * </pre>
+       *
        * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
        */
       public int getMaterialsCount() {
@@ -11590,6 +14760,10 @@ public final class ThalloMedicalAdvice {
         }
       }
       /**
+       * <pre>
+       *耗材
+       * </pre>
+       *
        * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
        */
       public thallo.ThalloMedicalAdvice.ProjectMaterial getMaterials(int index) {
@@ -11600,6 +14774,10 @@ public final class ThalloMedicalAdvice {
         }
       }
       /**
+       * <pre>
+       *耗材
+       * </pre>
+       *
        * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
        */
       public Builder setMaterials(
@@ -11617,6 +14795,10 @@ public final class ThalloMedicalAdvice {
         return this;
       }
       /**
+       * <pre>
+       *耗材
+       * </pre>
+       *
        * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
        */
       public Builder setMaterials(
@@ -11631,6 +14813,10 @@ public final class ThalloMedicalAdvice {
         return this;
       }
       /**
+       * <pre>
+       *耗材
+       * </pre>
+       *
        * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
        */
       public Builder addMaterials(thallo.ThalloMedicalAdvice.ProjectMaterial value) {
@@ -11647,6 +14833,10 @@ public final class ThalloMedicalAdvice {
         return this;
       }
       /**
+       * <pre>
+       *耗材
+       * </pre>
+       *
        * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
        */
       public Builder addMaterials(
@@ -11664,6 +14854,10 @@ public final class ThalloMedicalAdvice {
         return this;
       }
       /**
+       * <pre>
+       *耗材
+       * </pre>
+       *
        * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
        */
       public Builder addMaterials(
@@ -11678,6 +14872,10 @@ public final class ThalloMedicalAdvice {
         return this;
       }
       /**
+       * <pre>
+       *耗材
+       * </pre>
+       *
        * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
        */
       public Builder addMaterials(
@@ -11692,6 +14890,10 @@ public final class ThalloMedicalAdvice {
         return this;
       }
       /**
+       * <pre>
+       *耗材
+       * </pre>
+       *
        * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
        */
       public Builder addAllMaterials(
@@ -11707,6 +14909,10 @@ public final class ThalloMedicalAdvice {
         return this;
       }
       /**
+       * <pre>
+       *耗材
+       * </pre>
+       *
        * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
        */
       public Builder clearMaterials() {
@@ -11720,6 +14926,10 @@ public final class ThalloMedicalAdvice {
         return this;
       }
       /**
+       * <pre>
+       *耗材
+       * </pre>
+       *
        * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
        */
       public Builder removeMaterials(int index) {
@@ -11733,6 +14943,10 @@ public final class ThalloMedicalAdvice {
         return this;
       }
       /**
+       * <pre>
+       *耗材
+       * </pre>
+       *
        * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
        */
       public thallo.ThalloMedicalAdvice.ProjectMaterial.Builder getMaterialsBuilder(
@@ -11740,6 +14954,10 @@ public final class ThalloMedicalAdvice {
         return getMaterialsFieldBuilder().getBuilder(index);
       }
       /**
+       * <pre>
+       *耗材
+       * </pre>
+       *
        * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
        */
       public thallo.ThalloMedicalAdvice.ProjectMaterialOrBuilder getMaterialsOrBuilder(
@@ -11750,6 +14968,10 @@ public final class ThalloMedicalAdvice {
         }
       }
       /**
+       * <pre>
+       *耗材
+       * </pre>
+       *
        * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
        */
       public java.util.List<? extends thallo.ThalloMedicalAdvice.ProjectMaterialOrBuilder> 
@@ -11761,6 +14983,10 @@ public final class ThalloMedicalAdvice {
         }
       }
       /**
+       * <pre>
+       *耗材
+       * </pre>
+       *
        * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
        */
       public thallo.ThalloMedicalAdvice.ProjectMaterial.Builder addMaterialsBuilder() {
@@ -11768,6 +14994,10 @@ public final class ThalloMedicalAdvice {
             thallo.ThalloMedicalAdvice.ProjectMaterial.getDefaultInstance());
       }
       /**
+       * <pre>
+       *耗材
+       * </pre>
+       *
        * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
        */
       public thallo.ThalloMedicalAdvice.ProjectMaterial.Builder addMaterialsBuilder(
@@ -11776,6 +15006,10 @@ public final class ThalloMedicalAdvice {
             index, thallo.ThalloMedicalAdvice.ProjectMaterial.getDefaultInstance());
       }
       /**
+       * <pre>
+       *耗材
+       * </pre>
+       *
        * <code>repeated .thallo.ProjectMaterial materials = 8;</code>
        */
       public java.util.List<thallo.ThalloMedicalAdvice.ProjectMaterial.Builder> 
@@ -11795,6 +15029,98 @@ public final class ThalloMedicalAdvice {
           materials_ = null;
         }
         return materialsBuilder_;
+      }
+
+      private java.lang.Object price_ = "";
+      /**
+       * <pre>
+       *价格
+       * </pre>
+       *
+       * <code>string price = 9;</code>
+       * @return The price.
+       */
+      public java.lang.String getPrice() {
+        java.lang.Object ref = price_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          price_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *价格
+       * </pre>
+       *
+       * <code>string price = 9;</code>
+       * @return The bytes for price.
+       */
+      public com.google.protobuf.ByteString
+          getPriceBytes() {
+        java.lang.Object ref = price_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          price_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *价格
+       * </pre>
+       *
+       * <code>string price = 9;</code>
+       * @param value The price to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPrice(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        price_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *价格
+       * </pre>
+       *
+       * <code>string price = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPrice() {
+        price_ = getDefaultInstance().getPrice();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *价格
+       * </pre>
+       *
+       * <code>string price = 9;</code>
+       * @param value The bytes for price to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPriceBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        price_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -15529,6 +18855,21 @@ public final class ThalloMedicalAdvice {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_thallo_CalculatePriceRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_thallo_CalculatePriceRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_thallo_CalculatePriceRequest_planTypePriceItem_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_thallo_CalculatePriceRequest_planTypePriceItem_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_thallo_CalculatePriceResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_thallo_CalculatePriceResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_thallo_SearchPlanRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -15600,69 +18941,81 @@ public final class ThalloMedicalAdvice {
       "\n/thallo/medicaladvice/MedicalAdviceServ" +
       "ice.proto\022\006thallo\032\033google/protobuf/empty" +
       ".proto\032\034google/api/annotations.proto\032\026th" +
-      "allo/plan/plan.proto\"@\n\021SearchPlanReques" +
-      "t\022\023\n\013search_body\030\001 \001(\t\022\026\n\016mechanism_code" +
-      "\030\002 \001(\t\"B\n\022SearchPlanResponse\022,\n\005items\030\001 " +
-      "\003(\0132\035.thallo.ExternalTreatmentPlan\"J\n\017Ge" +
-      "tPlansRequest\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size" +
-      "\030\002 \001(\005\022\026\n\016mechanism_code\030\003 \001(\t\"O\n\020GetPla" +
-      "nsResponse\022\r\n\005total\030\001 \001(\005\022,\n\005items\030\002 \003(\013" +
-      "2\035.thallo.ExternalTreatmentPlan\"\220\001\n\024Crea" +
-      "teUpdateResponse\022<\n\006detail\030\001 \001(\0132,.thall" +
-      "o.ExternalTreatmentMedicalAdviceDetail\022\023" +
-      "\n\013create_time\030\002 \001(\t\022\023\n\013update_time\030\003 \001(\t" +
-      "\022\020\n\010exec_ids\030\004 \003(\005\"\222\004\n$ExternalTreatment" +
-      "MedicalAdviceDetail\022\n\n\002id\030\001 \001(\005\022\031\n\021medic" +
-      "al_record_id\030\002 \001(\005\022\022\n\npatient_id\030\003 \001(\t\022\021" +
-      "\n\tdept_name\030\004 \001(\t\022\023\n\013doctor_name\030\005 \001(\t\022\027" +
-      "\n\017chief_complaint\030\006 \001(\t\022\025\n\rsyndrome_type" +
-      "\030\007 \001(\t\022\"\n\032western_medicine_diagnosis\030\010 \001" +
-      "(\t\022\"\n\032chinese_medicine_diagnosis\030\t \001(\t\022\014" +
-      "\n\004ward\030\n \001(\t\022\024\n\014hospital_bed\030\014 \001(\t\022\026\n\016me" +
-      "dical_advice\030\r \001(\t\022\r\n\005price\030\016 \001(\005\0222\n\010pro" +
-      "jects\030\033 \003(\0132 .thallo.ExternalTreatmentPr" +
-      "oject\022\014\n\004name\030\017 \001(\t\022\r\n\005phone\030\022 \001(\t\022\016\n\006ge" +
-      "nder\030\020 \001(\005\022\017\n\007id_card\030\032 \001(\t\022\020\n\010birthday\030" +
-      "\021 \001(\t\022\023\n\013create_time\030\034 \001(\t\022\024\n\014inpatient_" +
-      "id\030\031 \001(\t\022\025\n\routpatient_id\030\026 \001(\t\"\230\001\n\036Exte" +
-      "rnalTreatmentMedicalAdvice\022\n\n\002id\030\001 \001(\005\022\031" +
-      "\n\021medical_record_id\030\002 \001(\005\022\026\n\016medical_adv" +
-      "ice\030\003 \001(\t\022\r\n\005price\030\004 \001(\005\022\023\n\013create_time\030" +
-      "\005 \001(\t\022\023\n\013update_time\030\006 \001(\t\"\377\001\n\030ExternalT" +
-      "reatmentProject\022\n\n\002id\030\001 \001(\005\022,\n$external_" +
-      "treatment_medical_advice_id\030\002 \001(\005\022\024\n\014pro" +
-      "ject_name\030\003 \001(\t\022\021\n\tfrequency\030\004 \001(\t\022\014\n\004da" +
-      "ys\030\005 \001(\005\022\r\n\005total\030\006 \001(\005\0227\n\007details\030\007 \003(\013" +
-      "2&.thallo.ExternalTreatmentProjectDetail" +
-      "\022*\n\tmaterials\030\010 \003(\0132\027.thallo.ProjectMate" +
-      "rial\"{\n\036ExternalTreatmentProjectDetail\022\n" +
-      "\n\002id\030\001 \001(\005\022\022\n\nproject_id\030\002 \001(\t\022\024\n\014projec" +
-      "t_name\030\003 \001(\t\022\020\n\010hos_code\030\006 \001(\t\022\021\n\tplan_i" +
-      "nfo\030\007 \001(\t\"\233\001\n\017ProjectMaterial\022\n\n\002id\030\001 \001(" +
-      "\005\022%\n\035external_treatment_project_id\030\002 \001(\005" +
-      "\022\014\n\004code\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\014\n\004type\030\005 \001" +
-      "(\t\022\016\n\006dosage\030\006 \001(\005\022\r\n\005total\030\007 \001(\005\022\014\n\004uni" +
-      "t\030\010 \001(\t\"\033\n\rDeleteRequest\022\n\n\002id\030\001 \001(\005\"\'\n\n" +
-      "GetRequest\022\031\n\021medical_record_id\030\001 \001(\0052\216\005" +
-      "\n\024MedicalAdviceService\022\214\001\n\014CreateUpdate\022" +
-      ",.thallo.ExternalTreatmentMedicalAdviceD" +
-      "etail\032\034.thallo.CreateUpdateResponse\"0\202\323\344" +
-      "\223\002*\"%/v1/external_treatment_medical_advi" +
-      "ce:\001*\022k\n\006Delete\022\025.thallo.DeleteRequest\032\026" +
-      ".google.protobuf.Empty\"2\202\323\344\223\002,**/v1/exte" +
-      "rnal_treatment_medical_advice/{id}\022\212\001\n\003G" +
-      "et\022\022.thallo.GetRequest\032,.thallo.External" +
-      "TreatmentMedicalAdviceDetail\"A\202\323\344\223\002;\0229/v" +
-      "1/external_treatment_medical_advice/{med" +
-      "ical_record_id}\022r\n\010GetPlans\022\027.thallo.Get" +
-      "PlansRequest\032\030.thallo.GetPlansResponse\"3" +
-      "\202\323\344\223\002-\022+/v1/external_treatment_medical_a" +
-      "dvice/plans\022y\n\nSearchPlan\022\031.thallo.Searc" +
-      "hPlanRequest\032\032.thallo.SearchPlanResponse" +
-      "\"4\202\323\344\223\002.\022,/v1/external_treatment_medical" +
-      "_advice/searchBU\n\006thalloB\023ThalloMedicalA" +
-      "dviceZ6gitlab.yzygs.com/physician/idl/go" +
-      "/thallo/medicaladviceb\006proto3"
+      "allo/plan/plan.proto\"\274\001\n\025CalculatePriceR" +
+      "equest\022\026\n\016mechanism_code\030\001 \001(\t\022E\n\014planTy" +
+      "peList\030\002 \003(\0132/.thallo.CalculatePriceRequ" +
+      "est.planTypePriceItem\022\020\n\010totalNum\030\003 \001(\005\032" +
+      "2\n\021planTypePriceItem\022\020\n\010planType\030\001 \001(\005\022\013" +
+      "\n\003num\030\002 \001(\005\"\'\n\026CalculatePriceResponse\022\r\n" +
+      "\005price\030\001 \001(\t\"@\n\021SearchPlanRequest\022\023\n\013sea" +
+      "rch_body\030\001 \001(\t\022\026\n\016mechanism_code\030\002 \001(\t\"B" +
+      "\n\022SearchPlanResponse\022,\n\005items\030\001 \003(\0132\035.th" +
+      "allo.ExternalTreatmentPlan\"J\n\017GetPlansRe" +
+      "quest\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\026" +
+      "\n\016mechanism_code\030\003 \001(\t\"O\n\020GetPlansRespon" +
+      "se\022\r\n\005total\030\001 \001(\005\022,\n\005items\030\002 \003(\0132\035.thall" +
+      "o.ExternalTreatmentPlan\"\220\001\n\024CreateUpdate" +
+      "Response\022<\n\006detail\030\001 \001(\0132,.thallo.Extern" +
+      "alTreatmentMedicalAdviceDetail\022\023\n\013create" +
+      "_time\030\002 \001(\t\022\023\n\013update_time\030\003 \001(\t\022\020\n\010exec" +
+      "_ids\030\004 \003(\005\"\326\004\n$ExternalTreatmentMedicalA" +
+      "dviceDetail\022\n\n\002id\030\001 \001(\005\022\031\n\021medical_recor" +
+      "d_id\030\002 \001(\005\022\022\n\npatient_id\030\003 \001(\t\022\021\n\tdept_n" +
+      "ame\030\004 \001(\t\022\023\n\013doctor_name\030\005 \001(\t\022\027\n\017chief_" +
+      "complaint\030\006 \001(\t\022\025\n\rsyndrome_type\030\007 \001(\t\022\"" +
+      "\n\032western_medicine_diagnosis\030\010 \001(\t\022\"\n\032ch" +
+      "inese_medicine_diagnosis\030\t \001(\t\022\014\n\004ward\030\n" +
+      " \001(\t\022\024\n\014hospital_bed\030\014 \001(\t\022\026\n\016medical_ad" +
+      "vice\030\r \001(\t\022\r\n\005price\030\016 \001(\t\0222\n\010projects\030\033 " +
+      "\003(\0132 .thallo.ExternalTreatmentProject\022\014\n" +
+      "\004name\030\017 \001(\t\022\r\n\005phone\030\022 \001(\t\022\016\n\006gender\030\020 \001" +
+      "(\005\022\017\n\007id_card\030\032 \001(\t\022\024\n\014id_card_type\030\037 \001(" +
+      "\t\022\020\n\010birthday\030\021 \001(\t\022\023\n\013create_time\030\034 \001(\t" +
+      "\022\024\n\014inpatient_id\030\031 \001(\t\022\025\n\routpatient_id\030" +
+      "\026 \001(\t\022\026\n\016mechanism_code\030\035 \001(\t\022\024\n\014outPati" +
+      "entNo\030\036 \001(\t\"\230\001\n\036ExternalTreatmentMedical" +
+      "Advice\022\n\n\002id\030\001 \001(\005\022\031\n\021medical_record_id\030" +
+      "\002 \001(\005\022\026\n\016medical_advice\030\003 \001(\t\022\r\n\005price\030\004" +
+      " \001(\005\022\023\n\013create_time\030\005 \001(\t\022\023\n\013update_time" +
+      "\030\006 \001(\t\"\216\002\n\030ExternalTreatmentProject\022\n\n\002i" +
+      "d\030\001 \001(\005\022,\n$external_treatment_medical_ad" +
+      "vice_id\030\002 \001(\005\022\024\n\014project_name\030\003 \001(\t\022\021\n\tf" +
+      "requency\030\004 \001(\t\022\014\n\004days\030\005 \001(\005\022\r\n\005total\030\006 " +
+      "\001(\005\0227\n\007details\030\007 \003(\0132&.thallo.ExternalTr" +
+      "eatmentProjectDetail\022*\n\tmaterials\030\010 \003(\0132" +
+      "\027.thallo.ProjectMaterial\022\r\n\005price\030\t \001(\t\"" +
+      "{\n\036ExternalTreatmentProjectDetail\022\n\n\002id\030" +
+      "\001 \001(\005\022\022\n\nproject_id\030\002 \001(\t\022\024\n\014project_nam" +
+      "e\030\003 \001(\t\022\020\n\010hos_code\030\006 \001(\t\022\021\n\tplan_info\030\007" +
+      " \001(\t\"\233\001\n\017ProjectMaterial\022\n\n\002id\030\001 \001(\005\022%\n\035" +
+      "external_treatment_project_id\030\002 \001(\005\022\014\n\004c" +
+      "ode\030\003 \001(\t\022\014\n\004name\030\004 \001(\t\022\014\n\004type\030\005 \001(\t\022\016\n" +
+      "\006dosage\030\006 \001(\005\022\r\n\005total\030\007 \001(\005\022\014\n\004unit\030\010 \001" +
+      "(\t\"\033\n\rDeleteRequest\022\n\n\002id\030\001 \001(\005\"\'\n\nGetRe" +
+      "quest\022\031\n\021medical_record_id\030\001 \001(\0052\242\006\n\024Med" +
+      "icalAdviceService\022\214\001\n\014CreateUpdate\022,.tha" +
+      "llo.ExternalTreatmentMedicalAdviceDetail" +
+      "\032\034.thallo.CreateUpdateResponse\"0\202\323\344\223\002*\"%" +
+      "/v1/external_treatment_medical_advice:\001*" +
+      "\022k\n\006Delete\022\025.thallo.DeleteRequest\032\026.goog" +
+      "le.protobuf.Empty\"2\202\323\344\223\002,**/v1/external_" +
+      "treatment_medical_advice/{id}\022\212\001\n\003Get\022\022." +
+      "thallo.GetRequest\032,.thallo.ExternalTreat" +
+      "mentMedicalAdviceDetail\"A\202\323\344\223\002;\0229/v1/ext" +
+      "ernal_treatment_medical_advice/{medical_" +
+      "record_id}\022r\n\010GetPlans\022\027.thallo.GetPlans" +
+      "Request\032\030.thallo.GetPlansResponse\"3\202\323\344\223\002" +
+      "-\022+/v1/external_treatment_medical_advice" +
+      "/plans\022y\n\nSearchPlan\022\031.thallo.SearchPlan" +
+      "Request\032\032.thallo.SearchPlanResponse\"4\202\323\344" +
+      "\223\002.\022,/v1/external_treatment_medical_advi" +
+      "ce/search\022\221\001\n\016CalculatePrice\022\035.thallo.Ca" +
+      "lculatePriceRequest\032\036.thallo.CalculatePr" +
+      "iceResponse\"@\202\323\344\223\002:\"5/v1/external_treatm" +
+      "ent_medical_advice/calculate/price:\001*BU\n" +
+      "\006thalloB\023ThalloMedicalAdviceZ6gitlab.yzy" +
+      "gs.com/physician/idl/go/thallo/medicalad" +
+      "viceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -15671,74 +19024,92 @@ public final class ThalloMedicalAdvice {
           com.google.api.AnnotationsProto.getDescriptor(),
           thallo.ThalloExternalTreatmentPlan.getDescriptor(),
         });
-    internal_static_thallo_SearchPlanRequest_descriptor =
+    internal_static_thallo_CalculatePriceRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
+    internal_static_thallo_CalculatePriceRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_thallo_CalculatePriceRequest_descriptor,
+        new java.lang.String[] { "MechanismCode", "PlanTypeList", "TotalNum", });
+    internal_static_thallo_CalculatePriceRequest_planTypePriceItem_descriptor =
+      internal_static_thallo_CalculatePriceRequest_descriptor.getNestedTypes().get(0);
+    internal_static_thallo_CalculatePriceRequest_planTypePriceItem_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_thallo_CalculatePriceRequest_planTypePriceItem_descriptor,
+        new java.lang.String[] { "PlanType", "Num", });
+    internal_static_thallo_CalculatePriceResponse_descriptor =
+      getDescriptor().getMessageTypes().get(1);
+    internal_static_thallo_CalculatePriceResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_thallo_CalculatePriceResponse_descriptor,
+        new java.lang.String[] { "Price", });
+    internal_static_thallo_SearchPlanRequest_descriptor =
+      getDescriptor().getMessageTypes().get(2);
     internal_static_thallo_SearchPlanRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_SearchPlanRequest_descriptor,
         new java.lang.String[] { "SearchBody", "MechanismCode", });
     internal_static_thallo_SearchPlanResponse_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_thallo_SearchPlanResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_SearchPlanResponse_descriptor,
         new java.lang.String[] { "Items", });
     internal_static_thallo_GetPlansRequest_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_thallo_GetPlansRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_GetPlansRequest_descriptor,
         new java.lang.String[] { "Page", "PageSize", "MechanismCode", });
     internal_static_thallo_GetPlansResponse_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_thallo_GetPlansResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_GetPlansResponse_descriptor,
         new java.lang.String[] { "Total", "Items", });
     internal_static_thallo_CreateUpdateResponse_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_thallo_CreateUpdateResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_CreateUpdateResponse_descriptor,
         new java.lang.String[] { "Detail", "CreateTime", "UpdateTime", "ExecIds", });
     internal_static_thallo_ExternalTreatmentMedicalAdviceDetail_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_thallo_ExternalTreatmentMedicalAdviceDetail_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ExternalTreatmentMedicalAdviceDetail_descriptor,
-        new java.lang.String[] { "Id", "MedicalRecordId", "PatientId", "DeptName", "DoctorName", "ChiefComplaint", "SyndromeType", "WesternMedicineDiagnosis", "ChineseMedicineDiagnosis", "Ward", "HospitalBed", "MedicalAdvice", "Price", "Projects", "Name", "Phone", "Gender", "IdCard", "Birthday", "CreateTime", "InpatientId", "OutpatientId", });
+        new java.lang.String[] { "Id", "MedicalRecordId", "PatientId", "DeptName", "DoctorName", "ChiefComplaint", "SyndromeType", "WesternMedicineDiagnosis", "ChineseMedicineDiagnosis", "Ward", "HospitalBed", "MedicalAdvice", "Price", "Projects", "Name", "Phone", "Gender", "IdCard", "IdCardType", "Birthday", "CreateTime", "InpatientId", "OutpatientId", "MechanismCode", "OutPatientNo", });
     internal_static_thallo_ExternalTreatmentMedicalAdvice_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_thallo_ExternalTreatmentMedicalAdvice_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ExternalTreatmentMedicalAdvice_descriptor,
         new java.lang.String[] { "Id", "MedicalRecordId", "MedicalAdvice", "Price", "CreateTime", "UpdateTime", });
     internal_static_thallo_ExternalTreatmentProject_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_thallo_ExternalTreatmentProject_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ExternalTreatmentProject_descriptor,
-        new java.lang.String[] { "Id", "ExternalTreatmentMedicalAdviceId", "ProjectName", "Frequency", "Days", "Total", "Details", "Materials", });
+        new java.lang.String[] { "Id", "ExternalTreatmentMedicalAdviceId", "ProjectName", "Frequency", "Days", "Total", "Details", "Materials", "Price", });
     internal_static_thallo_ExternalTreatmentProjectDetail_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_thallo_ExternalTreatmentProjectDetail_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ExternalTreatmentProjectDetail_descriptor,
         new java.lang.String[] { "Id", "ProjectId", "ProjectName", "HosCode", "PlanInfo", });
     internal_static_thallo_ProjectMaterial_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_thallo_ProjectMaterial_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ProjectMaterial_descriptor,
         new java.lang.String[] { "Id", "ExternalTreatmentProjectId", "Code", "Name", "Type", "Dosage", "Total", "Unit", });
     internal_static_thallo_DeleteRequest_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_thallo_DeleteRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_DeleteRequest_descriptor,
         new java.lang.String[] { "Id", });
     internal_static_thallo_GetRequest_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_thallo_GetRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_GetRequest_descriptor,

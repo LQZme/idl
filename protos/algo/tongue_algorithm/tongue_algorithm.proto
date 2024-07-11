@@ -167,6 +167,7 @@ message PulseFeature {
   string position = 1; // 部位
   string pulse_condition = 2; // 脉象
   string explain = 3; // 中医描述
+  string code = 4;// 脉象证候码
 }
 
 //舌面算法

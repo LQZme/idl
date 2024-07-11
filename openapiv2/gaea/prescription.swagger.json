@@ -16,6 +16,38 @@
     "application/json"
   ],
   "paths": {
+    "/v1/payment/prescription/print/{prescription_no}": {
+      "get": {
+        "summary": "缴费单使用打印",
+        "operationId": "PrescriptionService_GetPaymentOrderPrintData",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaPaymentOrderPrintDataResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "prescription_no",
+            "description": "缴费单编号",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "PrescriptionService"
+        ]
+      }
+    },
     "/v1/prescription": {
       "get": {
         "summary": "获取处方列表",
@@ -118,8 +150,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "type": "object",
-              "properties": {}
+              "$ref": "#/definitions/gaeaPrescriptionCreateUpdateResponse"
             }
           },
           "default": {
@@ -165,6 +196,38 @@
         "parameters": [
           {
             "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "PrescriptionService"
+        ]
+      }
+    },
+    "/v1/prescription/info/{medical_record_id}": {
+      "get": {
+        "summary": "根据医嘱id获取处方详情",
+        "operationId": "PrescriptionService_GetPrescription",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaPrescriptionGetResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "medical_record_id",
             "in": "path",
             "required": true,
             "type": "integer",
@@ -240,7 +303,7 @@
         ]
       }
     },
-    "/v1/prescription/state/{id}": {
+    "/v1/prescription/state": {
       "put": {
         "summary": "更新处方状态",
         "operationId": "PrescriptionService_UpdateState",
@@ -248,8 +311,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "type": "object",
-              "properties": {}
+              "$ref": "#/definitions/gaeaPrescriptionUpdateStateResponse"
             }
           },
           "default": {
@@ -260,64 +322,13 @@
           }
         },
         "parameters": [
-          {
-            "name": "id",
-            "in": "path",
-            "required": true,
-            "type": "integer",
-            "format": "int32"
-          },
           {
             "name": "body",
             "in": "body",
             "required": true,
             "schema": {
-              "type": "object",
-              "properties": {
-                "state": {
-                  "type": "integer",
-                  "format": "int32"
-                },
-                "creator": {
-                  "type": "string"
-                },
-                "reject_reason": {
-                  "type": "string"
-                }
-              }
+              "$ref": "#/definitions/gaeaPrescriptionUpdateStateRequest"
             }
-          }
-        ],
-        "tags": [
-          "PrescriptionService"
-        ]
-      }
-    },
-    "/v1/prescription/{medical_record_id}": {
-      "get": {
-        "summary": "根据医嘱id获取处方详情",
-        "operationId": "PrescriptionService_GetPrescription",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/gaeaPrescriptionGetResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "medical_record_id",
-            "in": "path",
-            "required": true,
-            "type": "integer",
-            "format": "int32"
           }
         ],
         "tags": [
@@ -327,6 +338,93 @@
     }
   },
   "definitions": {
+    "PaymentOrderPrintDataResponsePrescriptionPrintData": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "medical_record_id": {
+          "type": "string",
+          "format": "int64",
+          "title": "病历id"
+        },
+        "prescription_name": {
+          "type": "string",
+          "title": "处方名称"
+        },
+        "machining_type": {
+          "type": "string",
+          "title": "加工类型，中药服法id"
+        },
+        "dosage_total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总剂数"
+        },
+        "daily_dosage": {
+          "type": "string",
+          "format": "int64",
+          "title": "每日剂数"
+        },
+        "daily_frequency": {
+          "type": "string",
+          "format": "int64",
+          "title": "分几次服用"
+        },
+        "desc": {
+          "type": "string",
+          "title": "处方说明"
+        },
+        "prescription_no": {
+          "type": "string",
+          "title": "处方编号"
+        },
+        "drugs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaDrugInfo"
+          },
+          "title": "药材信息列表"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "dispense_user": {
+          "type": "string",
+          "title": "调配人"
+        },
+        "audit_user": {
+          "type": "string",
+          "title": "审核人"
+        },
+        "deliver_user": {
+          "type": "string",
+          "title": "发药人"
+        },
+        "cost_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "费用类别"
+        },
+        "is_agent": {
+          "type": "integer",
+          "format": "int32",
+          "title": "是否代煎"
+        },
+        "agent_price": {
+          "type": "string",
+          "title": "代煎费"
+        },
+        "total_price": {
+          "type": "string",
+          "title": "药品价格"
+        }
+      }
+    },
     "gaeaDrugInfo": {
       "type": "object",
       "properties": {
@@ -370,9 +468,36 @@
           "format": "int64",
           "title": "毒性 0无 1无毒 2小毒 3大毒 4有毒"
         },
-        "price": {
+        "his_drug_id": {
           "type": "string",
-          "title": "价格"
+          "title": "药材id(his)"
+        },
+        "his_drug_name": {
+          "type": "string",
+          "title": "药材名称(his)"
+        }
+      }
+    },
+    "gaeaPaymentOrderPrintDataResponse": {
+      "type": "object",
+      "properties": {
+        "prescription": {
+          "$ref": "#/definitions/PaymentOrderPrintDataResponsePrescriptionPrintData"
+        },
+        "medical_record": {
+          "$ref": "#/definitions/medical_recordMedicalRecord"
+        },
+        "patient": {
+          "$ref": "#/definitions/patientPatient"
+        }
+      }
+    },
+    "gaeaPrescriptionCheckResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32"
         }
       }
     },
@@ -467,6 +592,28 @@
             "$ref": "#/definitions/gaeaDrugInfo"
           },
           "title": "药材信息列表"
+        },
+        "is_end_consult": {
+          "type": "boolean",
+          "title": "是否结束问诊"
+        },
+        "prescription_no": {
+          "type": "string",
+          "title": "处方单号"
+        }
+      }
+    },
+    "gaeaPrescriptionCreateUpdateResponse": {
+      "type": "object",
+      "properties": {
+        "create_time": {
+          "type": "string"
+        },
+        "update_time": {
+          "type": "string"
+        },
+        "detail": {
+          "$ref": "#/definitions/gaeaPrescriptionInfo"
         }
       }
     },
@@ -494,6 +641,9 @@
           "type": "string"
         },
         "price": {
+          "type": "string"
+        },
+        "machining_type": {
           "type": "string"
         }
       }
@@ -537,6 +687,17 @@
           "format": "int32"
         },
         "price_total": {
+          "type": "string"
+        },
+        "prescription_state": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "payment_state": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "single_dosage_quantity": {
           "type": "string"
         },
         "drugs": {
@@ -606,11 +767,26 @@
           "type": "integer",
           "format": "int32"
         },
+        "total_price": {
+          "type": "string"
+        },
         "audit_user": {
           "type": "string"
         },
         "dispense_user": {
+          "type": "string",
+          "title": "调配人"
+        },
+        "western_diagnosis": {
           "type": "string"
+        },
+        "deliver_user": {
+          "type": "string",
+          "title": "发药人"
+        },
+        "machining_type": {
+          "type": "string",
+          "title": "加工类型"
         },
         "drugs": {
           "type": "array",
@@ -618,6 +794,10 @@
             "type": "object",
             "$ref": "#/definitions/gaeaPrescriptionPrintDrug"
           }
+        },
+        "agent_price": {
+          "type": "string",
+          "title": "代煎费"
         }
       }
     },
@@ -776,6 +956,10 @@
           "type": "string",
           "title": "发药时间"
         },
+        "total_price": {
+          "type": "string",
+          "title": "总价"
+        },
         "drugs": {
           "type": "array",
           "items": {
@@ -856,10 +1040,12 @@
       "properties": {
         "prescription_id": {
           "type": "integer",
-          "format": "int32"
+          "format": "int32",
+          "title": "处方单id"
         },
         "operation": {
-          "type": "string"
+          "type": "string",
+          "title": "操作类型 -1 驳回 10 开方 20 审核 30 调配 40 发药"
         },
         "create_time": {
           "type": "string"
@@ -876,13 +1062,367 @@
           "type": "string"
         },
         "quantity": {
-          "type": "integer",
-          "format": "int32"
+          "type": "string"
         },
         "unit": {
           "type": "string"
+        },
+        "price": {
+          "type": "string"
+        },
+        "machining_type": {
+          "type": "string"
         }
       }
+    },
+    "gaeaPrescriptionUpdateStateRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "state": {
+          "type": "integer",
+          "format": "int32"
+        },
+        "creator": {
+          "type": "string"
+        },
+        "reject_reason": {
+          "type": "string"
+        }
+      }
+    },
+    "gaeaPrescriptionUpdateStateResponse": {
+      "type": "object",
+      "properties": {
+        "err_msg": {
+          "type": "string"
+        }
+      }
+    },
+    "medical_recordMedicalRecord": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键"
+        },
+        "outpatient_id": {
+          "type": "string",
+          "title": "门诊ID"
+        },
+        "inpatient_id": {
+          "type": "string",
+          "title": "住院ID"
+        },
+        "outpatient_no": {
+          "type": "string",
+          "title": "门诊流水号"
+        },
+        "medical_record_id": {
+          "type": "string",
+          "title": "病历ID"
+        },
+        "dept_id": {
+          "type": "string",
+          "title": "科室id"
+        },
+        "dept_name": {
+          "type": "string",
+          "title": "科室name"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id 患者表中的patient_id字段"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别, 1男 2女"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日（出生日期）"
+        },
+        "height": {
+          "type": "number",
+          "format": "float",
+          "title": "身高(cm)"
+        },
+        "weight": {
+          "type": "number",
+          "format": "float",
+          "title": "体重(kg)"
+        },
+        "temperature": {
+          "type": "number",
+          "format": "float",
+          "title": "体温(°C)"
+        },
+        "blood_sugar": {
+          "type": "number",
+          "format": "float",
+          "title": "血糖(mmo/L)"
+        },
+        "systolic_pressure": {
+          "type": "string",
+          "format": "int64",
+          "title": "收缩压(mmHg)"
+        },
+        "diastolic_pressure": {
+          "type": "string",
+          "format": "int64",
+          "title": "舒张压(mmHg)"
+        },
+        "breath": {
+          "type": "string",
+          "format": "int64",
+          "title": "呼吸(次)"
+        },
+        "family_history": {
+          "type": "string",
+          "title": "家族史"
+        },
+        "marital_reproductive_history": {
+          "type": "string",
+          "title": "婚育史"
+        },
+        "allergy_history": {
+          "type": "string",
+          "title": "过敏史"
+        },
+        "diagnosis_treatment_sign": {
+          "type": "string",
+          "format": "int64",
+          "title": "诊疗标识 1初诊 2复诊"
+        },
+        "onset_solar_term": {
+          "type": "string",
+          "title": "发病节气"
+        },
+        "treatment_recommendations": {
+          "type": "string",
+          "title": "治疗建议"
+        },
+        "doctor": {
+          "type": "string",
+          "title": "医生"
+        },
+        "chief_complaint": {
+          "type": "string",
+          "title": "主诉"
+        },
+        "current_medical_history": {
+          "type": "string",
+          "title": "现病史"
+        },
+        "past_history": {
+          "type": "string",
+          "title": "既往史"
+        },
+        "pulse_condition": {
+          "type": "string",
+          "title": "脉象"
+        },
+        "tongue_image": {
+          "type": "string",
+          "title": "舌象"
+        },
+        "heart_rate": {
+          "type": "string",
+          "format": "int64",
+          "title": "心率(次/分)"
+        },
+        "physical_examination": {
+          "type": "string",
+          "title": "体格检查"
+        },
+        "auxiliary_examination": {
+          "type": "string",
+          "title": "辅助检查"
+        },
+        "western_medicine_diagnosis": {
+          "type": "string",
+          "title": "西医诊断"
+        },
+        "western_medicine_main_diagnosis": {
+          "type": "string",
+          "title": "西医主要诊断"
+        },
+        "chinese_medicine_diagnosis": {
+          "type": "string",
+          "title": "中医诊断"
+        },
+        "chinese_medicine_main_diagnosis": {
+          "type": "string",
+          "title": "中医主要诊断"
+        },
+        "syndrome_type": {
+          "type": "string",
+          "title": "证型"
+        },
+        "therapeutic_method": {
+          "type": "string",
+          "title": "治法"
+        },
+        "visit_time": {
+          "type": "string",
+          "title": "就诊时间"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态, 1待诊 2接诊中 3已完成"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64",
+          "title": "年龄"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "doctor_code": {
+          "type": "string",
+          "title": "接诊医生code"
+        },
+        "main_suit": {
+          "type": "string"
+        },
+        "operation_status": {
+          "type": "string"
+        },
+        "qibo_status": {
+          "type": "string"
+        },
+        "ward": {
+          "type": "string",
+          "title": "病区"
+        },
+        "hospital_bed": {
+          "type": "string",
+          "title": "病床号"
+        },
+        "department": {
+          "type": "string",
+          "title": "科室"
+        },
+        "chief_complaint_keyword": {
+          "type": "string"
+        },
+        "four_diagnosis": {
+          "type": "string",
+          "title": "中医四诊"
+        }
+      },
+      "title": "病历"
+    },
+    "patientPatient": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别, 1男 2女"
+        },
+        "id_card": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "occupation": {
+          "type": "string",
+          "title": "职业"
+        },
+        "province": {
+          "type": "string",
+          "title": "省"
+        },
+        "city": {
+          "type": "string",
+          "title": "市"
+        },
+        "county": {
+          "type": "string",
+          "title": "县"
+        },
+        "province_id": {
+          "type": "string",
+          "title": "省id"
+        },
+        "city_id": {
+          "type": "string",
+          "title": "市id"
+        },
+        "county_id": {
+          "type": "string",
+          "title": "县id"
+        },
+        "address": {
+          "type": "string",
+          "title": "详细住址"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日（出生日期）"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "outpatient_id": {
+          "type": "string",
+          "title": "门诊ID"
+        },
+        "inpatient_id": {
+          "type": "string",
+          "title": "住院ID"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者ID"
+        },
+        "id_card_type": {
+          "type": "string",
+          "title": "证件号类型"
+        }
+      },
+      "title": "患者表"
     },
     "protobufAny": {
       "type": "object",

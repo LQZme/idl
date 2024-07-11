@@ -9,6 +9,7 @@ import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "apollo/medical_record/medical_record.proto";
 import "apollo/doctor_schedule/doctor_schedule.proto";
+import "zeus/patient/patient.proto";
 import "data/TMedicalRecordUserInfo.proto";
 
 service AppointmentCheckInService {
@@ -16,6 +17,13 @@ service AppointmentCheckInService {
   rpc List(ListRequest) returns(ListResponse) {
     option (google.api.http) = {
       get: "/v1/appointment_check_in/list"
+    };
+  };
+
+  // 查询我的预约列表
+  rpc ListOwn(ListOwnRequest) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/appointment_check_in/list_own"
     };
   };
 
@@ -43,6 +51,17 @@ service AppointmentCheckInService {
   // 根据医生返回医生名下的预约信息
   rpc GetByDoctor(GetByDoctorRequest) returns(ListResponse) {};
 
+  // 根据范围日期返回已预约的总数
+  rpc GetTicketByRangeDate(GetTicketByRangeDateRequest) returns(GetTicketByRangeDateResponse) {};
+
+  // 患者档案信息
+  rpc GetPatientInfo(data.medical.QueryTMedicalRecordUserInfoRequest) returns(GetPatientInfoResponse) {
+    option (google.api.http) = {
+      post: "/v1/appointment_check_in/get_patient_info"
+      body: "*"
+    };
+  };
+
   // 预约登记
   rpc Create(CreateRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
@@ -52,25 +71,37 @@ service AppointmentCheckInService {
   };
 
   // 修改预约的状态
-  rpc UpdateStatus(UpdateStatusRequest) returns(AppointmentCheckIn) {
+  rpc UpdateStatus(UpdateStatusRequest) returns(ListResponse) {
     option (google.api.http) = {
       put: "/v1/appointment_check_in"
       body: "*"
     };
   };
+
+  // 修改诊室或诊室的状态
+  rpc UpdateRoomOrStatus(UpdateRoomOrStatusRequest) returns(google.protobuf.Empty) {};
 }
 
 message ListRequest {
   int64 page = 1; // 页数
   int64 page_size = 2; // 页大小
+  string appointment_id = 11; // 预约/就诊号
   string patient_name = 3; // 患者姓名
   string phone = 4; // 手机号
   string dept_id = 5; // 就诊科室id
   string start_time = 6; // 开始时间
   string end_time = 7; // 结束时间
-  int64 appointment_status = 8; // 预约状态：0全部 1已预约 2已签到 -1已取消
+  int64 appointment_status = 8; // 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
   string mechanism_code = 9; // 机构code
   string patient_id = 10; // 患者id
+}
+
+message ListOwnRequest {
+  int64 appointment_status = 1; // 预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期
+  string patient_id = 2; // 患者id
+  string expected_start_time = 3; // 到诊开始时间
+  string expected_end_time = 4; // 到诊结束时间
+  int64 is_patient = 5; // 是否只查就诊人：0否 1是
 }
 
 message ListResponse {
@@ -99,7 +130,7 @@ message AppointmentCheckIn {
   string service_item_code = 9; // 服务项目编码
   string service_item_name = 30; // 服务项目名称
   float price = 10; // 价格
-  int64 appointment_status = 12; // 预约状态：1已预约 2已签到 -1已取消 3已停诊
+  int64 appointment_status = 12; // 预约状态：1已预约 2已签到 -1已取消 3已停诊 4已过期
   string check_in_time = 13; // 签到时间
   string check_in_people = 14; // 签到人
   string creator = 15; // 创建人
@@ -113,13 +144,20 @@ message AppointmentCheckIn {
   string weekday = 29; // 周几
   string remark = 23; // 说明
   string consultation_room = 24; // 诊室
+  int64 room_status = 35; // 诊室状态
   string mechanism_code = 25; // 机构code
   string mechanism_name = 26; // 机构name
+  string register_id = 31; // 挂号人id
+  string register_name = 32; // 挂号人名称
+  string register_phone = 33; // 挂号人手机号
+  string classes_name = 34; // 班次
+  int64 diagnosis_treatment_sign = 36; // 诊疗标识 1初诊 2复诊
 }
 
 message CreateRequest {
   int64 appointment_id = 1;
-  data.medical.TMedicalRecordUserInfo patient_info = 2; // 患者信息
+  zeus.patient.PatientArchives register_info = 20; // 挂号人
+  zeus.patient.PatientArchives patient_info = 2; // 患者信息
   string expected_arrival_time = 3; // 预计到诊时间
   string dept_id = 4; // 就诊科室id
   string dept_name = 17; // 就诊科室名称
@@ -137,11 +175,13 @@ message CreateRequest {
   string consultation_room = 14; // 诊室
   string mechanism_code = 15; // 机构code
   string mechanism_name = 16; // 机构name
+  bool is_fuzhen = 21; // 是否复诊
+  string classes_name = 22; // 班次名称
 }
 
 message UpdateStatusRequest {
-  string appointment_id = 1; // 预约号
-  int64 appointment_status = 2; // 预约状态：2签到 -1取消 3已停诊
+  repeated string appointment_id = 1; // 预约号
+  int64 appointment_status = 2; // 预约状态：2签到 -1取消 3停诊
   string creator = 3; // 创建人
   string updater = 4; // 更新人
 }
@@ -160,11 +200,15 @@ message AppointmentList {
   string doctor_name = 2; // 医生姓名
   string postion = 3; // 职务
   string room_name = 4; // 诊室名称
-  string registration_type_code = 5; // 挂号类型编码
-  string registration_type_name = 6; // 挂号类型名称
+  string service_item_code = 5; // 服务项目编码
+  string service_item_name = 6; // 服务项目名称
   repeated PlanList plan = 7; // 具体计划
   string dept_id = 8; // 科室id
   string dept_name = 9; // 科室名称
+  float price = 10; // 价格
+  string classes_name = 11; // 班次名称
+  int64 total = 12; // 总票数
+  int64 usable = 13; // 可用总票数
 }
 
 message PlanList {
@@ -188,7 +232,6 @@ message IsAppointmentSchedulingRequest {
   string doctor_code = 3; // 医生id
   string effective_date = 4; // 生效日期
   repeated string effective_time_period = 5; // 生效时间段
-  repeated string weekday = 6; // 周几
 }
 
 message GetByDoctorRequest {
@@ -196,4 +239,39 @@ message GetByDoctorRequest {
   string dept_id = 2; // 科室id
   repeated string doctor_code = 3; // 医生id
   string date = 4; // 生效日期
+}
+
+message GetPatientInfoResponse {
+  int64 total = 1; // 总数
+  repeated PatientList patient_list = 2; // 患者档案列表
+}
+
+message PatientList {
+  data.medical.TMedicalRecordUserInfo items = 1; // 患者档案信息
+  string visit_record = 2; // 就诊记录
+  int64 age = 3; // 年龄
+}
+
+message GetTicketByRangeDateRequest {
+  string start_date = 1; // 开始日期
+  string end_date = 2; // 结束日期
+  string mechanism_code = 3; // 机构code
+  string dept_id = 4; // 科室id
+}
+
+message GetTicketByRangeDateResponse {
+  repeated AppointmentTickets appointment_tickets = 1; // 已预约的数量
+}
+
+message AppointmentTickets {
+  string date = 1; // 日期
+  int64 appointment_count = 2; // 已预约的数量
+}
+
+message UpdateRoomOrStatusRequest {
+  string mechanism_code = 1; // 机构code
+  string dept_id = 2; // 科室id
+  string doctor_code = 3; // 医生code
+  string consultation_room = 4; // 诊室
+  int64 room_status = 5; // 诊室状态
 }

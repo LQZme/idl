@@ -14,6 +14,3376 @@ public final class ThalloExternalTreatmentPlan {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
+  public interface GetAcupointListRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:thallo.GetAcupointListRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string code = 1;</code>
+     * @return The code.
+     */
+    java.lang.String getCode();
+    /**
+     * <code>string code = 1;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
+  }
+  /**
+   * Protobuf type {@code thallo.GetAcupointListRequest}
+   */
+  public static final class GetAcupointListRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:thallo.GetAcupointListRequest)
+      GetAcupointListRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetAcupointListRequest.newBuilder() to construct.
+    private GetAcupointListRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetAcupointListRequest() {
+      code_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetAcupointListRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return thallo.ThalloExternalTreatmentPlan.internal_static_thallo_GetAcupointListRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return thallo.ThalloExternalTreatmentPlan.internal_static_thallo_GetAcupointListRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest.class, thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest.Builder.class);
+    }
+
+    public static final int CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
+    /**
+     * <code>string code = 1;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string code = 1;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, code_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, code_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest)) {
+        return super.equals(obj);
+      }
+      thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest other = (thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest) obj;
+
+      if (!getCode()
+          .equals(other.getCode())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code thallo.GetAcupointListRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:thallo.GetAcupointListRequest)
+        thallo.ThalloExternalTreatmentPlan.GetAcupointListRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return thallo.ThalloExternalTreatmentPlan.internal_static_thallo_GetAcupointListRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return thallo.ThalloExternalTreatmentPlan.internal_static_thallo_GetAcupointListRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest.class, thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest.Builder.class);
+      }
+
+      // Construct using thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        code_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return thallo.ThalloExternalTreatmentPlan.internal_static_thallo_GetAcupointListRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest getDefaultInstanceForType() {
+        return thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest build() {
+        thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest buildPartial() {
+        thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest result = new thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.code_ = code_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest) {
+          return mergeFrom((thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest other) {
+        if (other == thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest.getDefaultInstance()) return this;
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                code_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object code_ = "";
+      /**
+       * <code>string code = 1;</code>
+       * @return The code.
+       */
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:thallo.GetAcupointListRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:thallo.GetAcupointListRequest)
+    private static final thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest();
+    }
+
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetAcupointListRequest>
+        PARSER = new com.google.protobuf.AbstractParser<GetAcupointListRequest>() {
+      @java.lang.Override
+      public GetAcupointListRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetAcupointListRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetAcupointListRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public thallo.ThalloExternalTreatmentPlan.GetAcupointListRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GetAcupointListResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:thallo.GetAcupointListResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+     */
+    java.util.List<thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem> 
+        getListList();
+    /**
+     * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+     */
+    thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem getList(int index);
+    /**
+     * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+     */
+    int getListCount();
+    /**
+     * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+     */
+    java.util.List<? extends thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItemOrBuilder> 
+        getListOrBuilderList();
+    /**
+     * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+     */
+    thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItemOrBuilder getListOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code thallo.GetAcupointListResponse}
+   */
+  public static final class GetAcupointListResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:thallo.GetAcupointListResponse)
+      GetAcupointListResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetAcupointListResponse.newBuilder() to construct.
+    private GetAcupointListResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetAcupointListResponse() {
+      list_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetAcupointListResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return thallo.ThalloExternalTreatmentPlan.internal_static_thallo_GetAcupointListResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return thallo.ThalloExternalTreatmentPlan.internal_static_thallo_GetAcupointListResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.class, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.Builder.class);
+    }
+
+    public interface GetAcupointListItemOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:thallo.GetAcupointListResponse.GetAcupointListItem)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>string code = 1;</code>
+       * @return The code.
+       */
+      java.lang.String getCode();
+      /**
+       * <code>string code = 1;</code>
+       * @return The bytes for code.
+       */
+      com.google.protobuf.ByteString
+          getCodeBytes();
+
+      /**
+       * <code>string name = 2;</code>
+       * @return The name.
+       */
+      java.lang.String getName();
+      /**
+       * <code>string name = 2;</code>
+       * @return The bytes for name.
+       */
+      com.google.protobuf.ByteString
+          getNameBytes();
+
+      /**
+       * <code>.thallo.GetAcupointListResponse.knowledge knowledge = 3;</code>
+       * @return Whether the knowledge field is set.
+       */
+      boolean hasKnowledge();
+      /**
+       * <code>.thallo.GetAcupointListResponse.knowledge knowledge = 3;</code>
+       * @return The knowledge.
+       */
+      thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge getKnowledge();
+      /**
+       * <code>.thallo.GetAcupointListResponse.knowledge knowledge = 3;</code>
+       */
+      thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledgeOrBuilder getKnowledgeOrBuilder();
+    }
+    /**
+     * Protobuf type {@code thallo.GetAcupointListResponse.GetAcupointListItem}
+     */
+    public static final class GetAcupointListItem extends
+        com.google.protobuf.GeneratedMessageV3 implements
+        // @@protoc_insertion_point(message_implements:thallo.GetAcupointListResponse.GetAcupointListItem)
+        GetAcupointListItemOrBuilder {
+    private static final long serialVersionUID = 0L;
+      // Use GetAcupointListItem.newBuilder() to construct.
+      private GetAcupointListItem(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+        super(builder);
+      }
+      private GetAcupointListItem() {
+        code_ = "";
+        name_ = "";
+      }
+
+      @java.lang.Override
+      @SuppressWarnings({"unused"})
+      protected java.lang.Object newInstance(
+          UnusedPrivateParameter unused) {
+        return new GetAcupointListItem();
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return thallo.ThalloExternalTreatmentPlan.internal_static_thallo_GetAcupointListResponse_GetAcupointListItem_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return thallo.ThalloExternalTreatmentPlan.internal_static_thallo_GetAcupointListResponse_GetAcupointListItem_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem.class, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem.Builder.class);
+      }
+
+      public static final int CODE_FIELD_NUMBER = 1;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object code_ = "";
+      /**
+       * <code>string code = 1;</code>
+       * @return The code.
+       */
+      @java.lang.Override
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        }
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @return The bytes for code.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      public static final int NAME_FIELD_NUMBER = 2;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object name_ = "";
+      /**
+       * <code>string name = 2;</code>
+       * @return The name.
+       */
+      @java.lang.Override
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        }
+      }
+      /**
+       * <code>string name = 2;</code>
+       * @return The bytes for name.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      public static final int KNOWLEDGE_FIELD_NUMBER = 3;
+      private thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge knowledge_;
+      /**
+       * <code>.thallo.GetAcupointListResponse.knowledge knowledge = 3;</code>
+       * @return Whether the knowledge field is set.
+       */
+      @java.lang.Override
+      public boolean hasKnowledge() {
+        return knowledge_ != null;
+      }
+      /**
+       * <code>.thallo.GetAcupointListResponse.knowledge knowledge = 3;</code>
+       * @return The knowledge.
+       */
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge getKnowledge() {
+        return knowledge_ == null ? thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge.getDefaultInstance() : knowledge_;
+      }
+      /**
+       * <code>.thallo.GetAcupointListResponse.knowledge knowledge = 3;</code>
+       */
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledgeOrBuilder getKnowledgeOrBuilder() {
+        return knowledge_ == null ? thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge.getDefaultInstance() : knowledge_;
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 1, code_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
+        }
+        if (knowledge_ != null) {
+          output.writeMessage(3, getKnowledge());
+        }
+        getUnknownFields().writeTo(output);
+      }
+
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, code_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
+        }
+        if (knowledge_ != null) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(3, getKnowledge());
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem)) {
+          return super.equals(obj);
+        }
+        thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem other = (thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem) obj;
+
+        if (!getCode()
+            .equals(other.getCode())) return false;
+        if (!getName()
+            .equals(other.getName())) return false;
+        if (hasKnowledge() != other.hasKnowledge()) return false;
+        if (hasKnowledge()) {
+          if (!getKnowledge()
+              .equals(other.getKnowledge())) return false;
+        }
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + CODE_FIELD_NUMBER;
+        hash = (53 * hash) + getCode().hashCode();
+        hash = (37 * hash) + NAME_FIELD_NUMBER;
+        hash = (53 * hash) + getName().hashCode();
+        if (hasKnowledge()) {
+          hash = (37 * hash) + KNOWLEDGE_FIELD_NUMBER;
+          hash = (53 * hash) + getKnowledge().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input);
+      }
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input);
+      }
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code thallo.GetAcupointListResponse.GetAcupointListItem}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:thallo.GetAcupointListResponse.GetAcupointListItem)
+          thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItemOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return thallo.ThalloExternalTreatmentPlan.internal_static_thallo_GetAcupointListResponse_GetAcupointListItem_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return thallo.ThalloExternalTreatmentPlan.internal_static_thallo_GetAcupointListResponse_GetAcupointListItem_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem.class, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem.Builder.class);
+        }
+
+        // Construct using thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          code_ = "";
+          name_ = "";
+          knowledge_ = null;
+          if (knowledgeBuilder_ != null) {
+            knowledgeBuilder_.dispose();
+            knowledgeBuilder_ = null;
+          }
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return thallo.ThalloExternalTreatmentPlan.internal_static_thallo_GetAcupointListResponse_GetAcupointListItem_descriptor;
+        }
+
+        @java.lang.Override
+        public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem getDefaultInstanceForType() {
+          return thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem build() {
+          thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem buildPartial() {
+          thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem result = new thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.code_ = code_;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.name_ = name_;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.knowledge_ = knowledgeBuilder_ == null
+                ? knowledge_
+                : knowledgeBuilder_.build();
+          }
+        }
+
+        @java.lang.Override
+        public Builder clone() {
+          return super.clone();
+        }
+        @java.lang.Override
+        public Builder setField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            java.lang.Object value) {
+          return super.setField(field, value);
+        }
+        @java.lang.Override
+        public Builder clearField(
+            com.google.protobuf.Descriptors.FieldDescriptor field) {
+          return super.clearField(field);
+        }
+        @java.lang.Override
+        public Builder clearOneof(
+            com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+          return super.clearOneof(oneof);
+        }
+        @java.lang.Override
+        public Builder setRepeatedField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            int index, java.lang.Object value) {
+          return super.setRepeatedField(field, index, value);
+        }
+        @java.lang.Override
+        public Builder addRepeatedField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            java.lang.Object value) {
+          return super.addRepeatedField(field, value);
+        }
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem) {
+            return mergeFrom((thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem other) {
+          if (other == thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem.getDefaultInstance()) return this;
+          if (!other.getCode().isEmpty()) {
+            code_ = other.code_;
+            bitField0_ |= 0x00000001;
+            onChanged();
+          }
+          if (!other.getName().isEmpty()) {
+            name_ = other.name_;
+            bitField0_ |= 0x00000002;
+            onChanged();
+          }
+          if (other.hasKnowledge()) {
+            mergeKnowledge(other.getKnowledge());
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          if (extensionRegistry == null) {
+            throw new java.lang.NullPointerException();
+          }
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 10: {
+                  code_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 10
+                case 18: {
+                  name_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 18
+                case 26: {
+                  input.readMessage(
+                      getKnowledgeFieldBuilder().getBuilder(),
+                      extensionRegistry);
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 26
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private java.lang.Object code_ = "";
+        /**
+         * <code>string code = 1;</code>
+         * @return The code.
+         */
+        public java.lang.String getCode() {
+          java.lang.Object ref = code_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            code_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <code>string code = 1;</code>
+         * @return The bytes for code.
+         */
+        public com.google.protobuf.ByteString
+            getCodeBytes() {
+          java.lang.Object ref = code_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            code_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <code>string code = 1;</code>
+         * @param value The code to set.
+         * @return This builder for chaining.
+         */
+        public Builder setCode(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
+          code_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>string code = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearCode() {
+          code_ = getDefaultInstance().getCode();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>string code = 1;</code>
+         * @param value The bytes for code to set.
+         * @return This builder for chaining.
+         */
+        public Builder setCodeBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          code_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+
+        private java.lang.Object name_ = "";
+        /**
+         * <code>string name = 2;</code>
+         * @return The name.
+         */
+        public java.lang.String getName() {
+          java.lang.Object ref = name_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            name_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <code>string name = 2;</code>
+         * @return The bytes for name.
+         */
+        public com.google.protobuf.ByteString
+            getNameBytes() {
+          java.lang.Object ref = name_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            name_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <code>string name = 2;</code>
+         * @param value The name to set.
+         * @return This builder for chaining.
+         */
+        public Builder setName(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
+          name_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>string name = 2;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearName() {
+          name_ = getDefaultInstance().getName();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>string name = 2;</code>
+         * @param value The bytes for name to set.
+         * @return This builder for chaining.
+         */
+        public Builder setNameBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          name_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+
+        private thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge knowledge_;
+        private com.google.protobuf.SingleFieldBuilderV3<
+            thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge.Builder, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledgeOrBuilder> knowledgeBuilder_;
+        /**
+         * <code>.thallo.GetAcupointListResponse.knowledge knowledge = 3;</code>
+         * @return Whether the knowledge field is set.
+         */
+        public boolean hasKnowledge() {
+          return ((bitField0_ & 0x00000004) != 0);
+        }
+        /**
+         * <code>.thallo.GetAcupointListResponse.knowledge knowledge = 3;</code>
+         * @return The knowledge.
+         */
+        public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge getKnowledge() {
+          if (knowledgeBuilder_ == null) {
+            return knowledge_ == null ? thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge.getDefaultInstance() : knowledge_;
+          } else {
+            return knowledgeBuilder_.getMessage();
+          }
+        }
+        /**
+         * <code>.thallo.GetAcupointListResponse.knowledge knowledge = 3;</code>
+         */
+        public Builder setKnowledge(thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge value) {
+          if (knowledgeBuilder_ == null) {
+            if (value == null) {
+              throw new NullPointerException();
+            }
+            knowledge_ = value;
+          } else {
+            knowledgeBuilder_.setMessage(value);
+          }
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>.thallo.GetAcupointListResponse.knowledge knowledge = 3;</code>
+         */
+        public Builder setKnowledge(
+            thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge.Builder builderForValue) {
+          if (knowledgeBuilder_ == null) {
+            knowledge_ = builderForValue.build();
+          } else {
+            knowledgeBuilder_.setMessage(builderForValue.build());
+          }
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>.thallo.GetAcupointListResponse.knowledge knowledge = 3;</code>
+         */
+        public Builder mergeKnowledge(thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge value) {
+          if (knowledgeBuilder_ == null) {
+            if (((bitField0_ & 0x00000004) != 0) &&
+              knowledge_ != null &&
+              knowledge_ != thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge.getDefaultInstance()) {
+              getKnowledgeBuilder().mergeFrom(value);
+            } else {
+              knowledge_ = value;
+            }
+          } else {
+            knowledgeBuilder_.mergeFrom(value);
+          }
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>.thallo.GetAcupointListResponse.knowledge knowledge = 3;</code>
+         */
+        public Builder clearKnowledge() {
+          bitField0_ = (bitField0_ & ~0x00000004);
+          knowledge_ = null;
+          if (knowledgeBuilder_ != null) {
+            knowledgeBuilder_.dispose();
+            knowledgeBuilder_ = null;
+          }
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>.thallo.GetAcupointListResponse.knowledge knowledge = 3;</code>
+         */
+        public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge.Builder getKnowledgeBuilder() {
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return getKnowledgeFieldBuilder().getBuilder();
+        }
+        /**
+         * <code>.thallo.GetAcupointListResponse.knowledge knowledge = 3;</code>
+         */
+        public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledgeOrBuilder getKnowledgeOrBuilder() {
+          if (knowledgeBuilder_ != null) {
+            return knowledgeBuilder_.getMessageOrBuilder();
+          } else {
+            return knowledge_ == null ?
+                thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge.getDefaultInstance() : knowledge_;
+          }
+        }
+        /**
+         * <code>.thallo.GetAcupointListResponse.knowledge knowledge = 3;</code>
+         */
+        private com.google.protobuf.SingleFieldBuilderV3<
+            thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge.Builder, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledgeOrBuilder> 
+            getKnowledgeFieldBuilder() {
+          if (knowledgeBuilder_ == null) {
+            knowledgeBuilder_ = new com.google.protobuf.SingleFieldBuilderV3<
+                thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge.Builder, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledgeOrBuilder>(
+                    getKnowledge(),
+                    getParentForChildren(),
+                    isClean());
+            knowledge_ = null;
+          }
+          return knowledgeBuilder_;
+        }
+        @java.lang.Override
+        public final Builder setUnknownFields(
+            final com.google.protobuf.UnknownFieldSet unknownFields) {
+          return super.setUnknownFields(unknownFields);
+        }
+
+        @java.lang.Override
+        public final Builder mergeUnknownFields(
+            final com.google.protobuf.UnknownFieldSet unknownFields) {
+          return super.mergeUnknownFields(unknownFields);
+        }
+
+
+        // @@protoc_insertion_point(builder_scope:thallo.GetAcupointListResponse.GetAcupointListItem)
+      }
+
+      // @@protoc_insertion_point(class_scope:thallo.GetAcupointListResponse.GetAcupointListItem)
+      private static final thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem();
+      }
+
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<GetAcupointListItem>
+          PARSER = new com.google.protobuf.AbstractParser<GetAcupointListItem>() {
+        @java.lang.Override
+        public GetAcupointListItem parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<GetAcupointListItem> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<GetAcupointListItem> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
+    public interface knowledgeOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:thallo.GetAcupointListResponse.knowledge)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <pre>
+       *定位
+       * </pre>
+       *
+       * <code>string position = 1;</code>
+       * @return The position.
+       */
+      java.lang.String getPosition();
+      /**
+       * <pre>
+       *定位
+       * </pre>
+       *
+       * <code>string position = 1;</code>
+       * @return The bytes for position.
+       */
+      com.google.protobuf.ByteString
+          getPositionBytes();
+
+      /**
+       * <pre>
+       *主治
+       * </pre>
+       *
+       * <code>string attending = 2;</code>
+       * @return The attending.
+       */
+      java.lang.String getAttending();
+      /**
+       * <pre>
+       *主治
+       * </pre>
+       *
+       * <code>string attending = 2;</code>
+       * @return The bytes for attending.
+       */
+      com.google.protobuf.ByteString
+          getAttendingBytes();
+
+      /**
+       * <pre>
+       * 操作
+       * </pre>
+       *
+       * <code>string operation = 3;</code>
+       * @return The operation.
+       */
+      java.lang.String getOperation();
+      /**
+       * <pre>
+       * 操作
+       * </pre>
+       *
+       * <code>string operation = 3;</code>
+       * @return The bytes for operation.
+       */
+      com.google.protobuf.ByteString
+          getOperationBytes();
+
+      /**
+       * <pre>
+       *禁忌
+       * </pre>
+       *
+       * <code>string taboo = 4;</code>
+       * @return The taboo.
+       */
+      java.lang.String getTaboo();
+      /**
+       * <pre>
+       *禁忌
+       * </pre>
+       *
+       * <code>string taboo = 4;</code>
+       * @return The bytes for taboo.
+       */
+      com.google.protobuf.ByteString
+          getTabooBytes();
+    }
+    /**
+     * Protobuf type {@code thallo.GetAcupointListResponse.knowledge}
+     */
+    public static final class knowledge extends
+        com.google.protobuf.GeneratedMessageV3 implements
+        // @@protoc_insertion_point(message_implements:thallo.GetAcupointListResponse.knowledge)
+        knowledgeOrBuilder {
+    private static final long serialVersionUID = 0L;
+      // Use knowledge.newBuilder() to construct.
+      private knowledge(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+        super(builder);
+      }
+      private knowledge() {
+        position_ = "";
+        attending_ = "";
+        operation_ = "";
+        taboo_ = "";
+      }
+
+      @java.lang.Override
+      @SuppressWarnings({"unused"})
+      protected java.lang.Object newInstance(
+          UnusedPrivateParameter unused) {
+        return new knowledge();
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return thallo.ThalloExternalTreatmentPlan.internal_static_thallo_GetAcupointListResponse_knowledge_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return thallo.ThalloExternalTreatmentPlan.internal_static_thallo_GetAcupointListResponse_knowledge_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge.class, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge.Builder.class);
+      }
+
+      public static final int POSITION_FIELD_NUMBER = 1;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object position_ = "";
+      /**
+       * <pre>
+       *定位
+       * </pre>
+       *
+       * <code>string position = 1;</code>
+       * @return The position.
+       */
+      @java.lang.Override
+      public java.lang.String getPosition() {
+        java.lang.Object ref = position_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          position_ = s;
+          return s;
+        }
+      }
+      /**
+       * <pre>
+       *定位
+       * </pre>
+       *
+       * <code>string position = 1;</code>
+       * @return The bytes for position.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getPositionBytes() {
+        java.lang.Object ref = position_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          position_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      public static final int ATTENDING_FIELD_NUMBER = 2;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object attending_ = "";
+      /**
+       * <pre>
+       *主治
+       * </pre>
+       *
+       * <code>string attending = 2;</code>
+       * @return The attending.
+       */
+      @java.lang.Override
+      public java.lang.String getAttending() {
+        java.lang.Object ref = attending_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          attending_ = s;
+          return s;
+        }
+      }
+      /**
+       * <pre>
+       *主治
+       * </pre>
+       *
+       * <code>string attending = 2;</code>
+       * @return The bytes for attending.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getAttendingBytes() {
+        java.lang.Object ref = attending_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          attending_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      public static final int OPERATION_FIELD_NUMBER = 3;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object operation_ = "";
+      /**
+       * <pre>
+       * 操作
+       * </pre>
+       *
+       * <code>string operation = 3;</code>
+       * @return The operation.
+       */
+      @java.lang.Override
+      public java.lang.String getOperation() {
+        java.lang.Object ref = operation_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          operation_ = s;
+          return s;
+        }
+      }
+      /**
+       * <pre>
+       * 操作
+       * </pre>
+       *
+       * <code>string operation = 3;</code>
+       * @return The bytes for operation.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getOperationBytes() {
+        java.lang.Object ref = operation_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          operation_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      public static final int TABOO_FIELD_NUMBER = 4;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object taboo_ = "";
+      /**
+       * <pre>
+       *禁忌
+       * </pre>
+       *
+       * <code>string taboo = 4;</code>
+       * @return The taboo.
+       */
+      @java.lang.Override
+      public java.lang.String getTaboo() {
+        java.lang.Object ref = taboo_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          taboo_ = s;
+          return s;
+        }
+      }
+      /**
+       * <pre>
+       *禁忌
+       * </pre>
+       *
+       * <code>string taboo = 4;</code>
+       * @return The bytes for taboo.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getTabooBytes() {
+        java.lang.Object ref = taboo_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          taboo_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(position_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 1, position_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(attending_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 2, attending_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operation_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 3, operation_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(taboo_)) {
+          com.google.protobuf.GeneratedMessageV3.writeString(output, 4, taboo_);
+        }
+        getUnknownFields().writeTo(output);
+      }
+
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(position_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, position_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(attending_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, attending_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(operation_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, operation_);
+        }
+        if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(taboo_)) {
+          size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, taboo_);
+        }
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge)) {
+          return super.equals(obj);
+        }
+        thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge other = (thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge) obj;
+
+        if (!getPosition()
+            .equals(other.getPosition())) return false;
+        if (!getAttending()
+            .equals(other.getAttending())) return false;
+        if (!getOperation()
+            .equals(other.getOperation())) return false;
+        if (!getTaboo()
+            .equals(other.getTaboo())) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + POSITION_FIELD_NUMBER;
+        hash = (53 * hash) + getPosition().hashCode();
+        hash = (37 * hash) + ATTENDING_FIELD_NUMBER;
+        hash = (53 * hash) + getAttending().hashCode();
+        hash = (37 * hash) + OPERATION_FIELD_NUMBER;
+        hash = (53 * hash) + getOperation().hashCode();
+        hash = (37 * hash) + TABOO_FIELD_NUMBER;
+        hash = (53 * hash) + getTaboo().hashCode();
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input);
+      }
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input);
+      }
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessageV3
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code thallo.GetAcupointListResponse.knowledge}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:thallo.GetAcupointListResponse.knowledge)
+          thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledgeOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return thallo.ThalloExternalTreatmentPlan.internal_static_thallo_GetAcupointListResponse_knowledge_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return thallo.ThalloExternalTreatmentPlan.internal_static_thallo_GetAcupointListResponse_knowledge_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge.class, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge.Builder.class);
+        }
+
+        // Construct using thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          position_ = "";
+          attending_ = "";
+          operation_ = "";
+          taboo_ = "";
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return thallo.ThalloExternalTreatmentPlan.internal_static_thallo_GetAcupointListResponse_knowledge_descriptor;
+        }
+
+        @java.lang.Override
+        public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge getDefaultInstanceForType() {
+          return thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge build() {
+          thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge buildPartial() {
+          thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge result = new thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.position_ = position_;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.attending_ = attending_;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.operation_ = operation_;
+          }
+          if (((from_bitField0_ & 0x00000008) != 0)) {
+            result.taboo_ = taboo_;
+          }
+        }
+
+        @java.lang.Override
+        public Builder clone() {
+          return super.clone();
+        }
+        @java.lang.Override
+        public Builder setField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            java.lang.Object value) {
+          return super.setField(field, value);
+        }
+        @java.lang.Override
+        public Builder clearField(
+            com.google.protobuf.Descriptors.FieldDescriptor field) {
+          return super.clearField(field);
+        }
+        @java.lang.Override
+        public Builder clearOneof(
+            com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+          return super.clearOneof(oneof);
+        }
+        @java.lang.Override
+        public Builder setRepeatedField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            int index, java.lang.Object value) {
+          return super.setRepeatedField(field, index, value);
+        }
+        @java.lang.Override
+        public Builder addRepeatedField(
+            com.google.protobuf.Descriptors.FieldDescriptor field,
+            java.lang.Object value) {
+          return super.addRepeatedField(field, value);
+        }
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge) {
+            return mergeFrom((thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge other) {
+          if (other == thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge.getDefaultInstance()) return this;
+          if (!other.getPosition().isEmpty()) {
+            position_ = other.position_;
+            bitField0_ |= 0x00000001;
+            onChanged();
+          }
+          if (!other.getAttending().isEmpty()) {
+            attending_ = other.attending_;
+            bitField0_ |= 0x00000002;
+            onChanged();
+          }
+          if (!other.getOperation().isEmpty()) {
+            operation_ = other.operation_;
+            bitField0_ |= 0x00000004;
+            onChanged();
+          }
+          if (!other.getTaboo().isEmpty()) {
+            taboo_ = other.taboo_;
+            bitField0_ |= 0x00000008;
+            onChanged();
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          if (extensionRegistry == null) {
+            throw new java.lang.NullPointerException();
+          }
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 10: {
+                  position_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 10
+                case 18: {
+                  attending_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 18
+                case 26: {
+                  operation_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 26
+                case 34: {
+                  taboo_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00000008;
+                  break;
+                } // case 34
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private java.lang.Object position_ = "";
+        /**
+         * <pre>
+         *定位
+         * </pre>
+         *
+         * <code>string position = 1;</code>
+         * @return The position.
+         */
+        public java.lang.String getPosition() {
+          java.lang.Object ref = position_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            position_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <pre>
+         *定位
+         * </pre>
+         *
+         * <code>string position = 1;</code>
+         * @return The bytes for position.
+         */
+        public com.google.protobuf.ByteString
+            getPositionBytes() {
+          java.lang.Object ref = position_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            position_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <pre>
+         *定位
+         * </pre>
+         *
+         * <code>string position = 1;</code>
+         * @param value The position to set.
+         * @return This builder for chaining.
+         */
+        public Builder setPosition(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
+          position_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *定位
+         * </pre>
+         *
+         * <code>string position = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearPosition() {
+          position_ = getDefaultInstance().getPosition();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *定位
+         * </pre>
+         *
+         * <code>string position = 1;</code>
+         * @param value The bytes for position to set.
+         * @return This builder for chaining.
+         */
+        public Builder setPositionBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          position_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+
+        private java.lang.Object attending_ = "";
+        /**
+         * <pre>
+         *主治
+         * </pre>
+         *
+         * <code>string attending = 2;</code>
+         * @return The attending.
+         */
+        public java.lang.String getAttending() {
+          java.lang.Object ref = attending_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            attending_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <pre>
+         *主治
+         * </pre>
+         *
+         * <code>string attending = 2;</code>
+         * @return The bytes for attending.
+         */
+        public com.google.protobuf.ByteString
+            getAttendingBytes() {
+          java.lang.Object ref = attending_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            attending_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <pre>
+         *主治
+         * </pre>
+         *
+         * <code>string attending = 2;</code>
+         * @param value The attending to set.
+         * @return This builder for chaining.
+         */
+        public Builder setAttending(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
+          attending_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *主治
+         * </pre>
+         *
+         * <code>string attending = 2;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearAttending() {
+          attending_ = getDefaultInstance().getAttending();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *主治
+         * </pre>
+         *
+         * <code>string attending = 2;</code>
+         * @param value The bytes for attending to set.
+         * @return This builder for chaining.
+         */
+        public Builder setAttendingBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          attending_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+
+        private java.lang.Object operation_ = "";
+        /**
+         * <pre>
+         * 操作
+         * </pre>
+         *
+         * <code>string operation = 3;</code>
+         * @return The operation.
+         */
+        public java.lang.String getOperation() {
+          java.lang.Object ref = operation_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            operation_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <pre>
+         * 操作
+         * </pre>
+         *
+         * <code>string operation = 3;</code>
+         * @return The bytes for operation.
+         */
+        public com.google.protobuf.ByteString
+            getOperationBytes() {
+          java.lang.Object ref = operation_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            operation_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <pre>
+         * 操作
+         * </pre>
+         *
+         * <code>string operation = 3;</code>
+         * @param value The operation to set.
+         * @return This builder for chaining.
+         */
+        public Builder setOperation(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
+          operation_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * 操作
+         * </pre>
+         *
+         * <code>string operation = 3;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearOperation() {
+          operation_ = getDefaultInstance().getOperation();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         * 操作
+         * </pre>
+         *
+         * <code>string operation = 3;</code>
+         * @param value The bytes for operation to set.
+         * @return This builder for chaining.
+         */
+        public Builder setOperationBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          operation_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+
+        private java.lang.Object taboo_ = "";
+        /**
+         * <pre>
+         *禁忌
+         * </pre>
+         *
+         * <code>string taboo = 4;</code>
+         * @return The taboo.
+         */
+        public java.lang.String getTaboo() {
+          java.lang.Object ref = taboo_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            taboo_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <pre>
+         *禁忌
+         * </pre>
+         *
+         * <code>string taboo = 4;</code>
+         * @return The bytes for taboo.
+         */
+        public com.google.protobuf.ByteString
+            getTabooBytes() {
+          java.lang.Object ref = taboo_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            taboo_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <pre>
+         *禁忌
+         * </pre>
+         *
+         * <code>string taboo = 4;</code>
+         * @param value The taboo to set.
+         * @return This builder for chaining.
+         */
+        public Builder setTaboo(
+            java.lang.String value) {
+          if (value == null) { throw new NullPointerException(); }
+          taboo_ = value;
+          bitField0_ |= 0x00000008;
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *禁忌
+         * </pre>
+         *
+         * <code>string taboo = 4;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearTaboo() {
+          taboo_ = getDefaultInstance().getTaboo();
+          bitField0_ = (bitField0_ & ~0x00000008);
+          onChanged();
+          return this;
+        }
+        /**
+         * <pre>
+         *禁忌
+         * </pre>
+         *
+         * <code>string taboo = 4;</code>
+         * @param value The bytes for taboo to set.
+         * @return This builder for chaining.
+         */
+        public Builder setTabooBytes(
+            com.google.protobuf.ByteString value) {
+          if (value == null) { throw new NullPointerException(); }
+          checkByteStringIsUtf8(value);
+          taboo_ = value;
+          bitField0_ |= 0x00000008;
+          onChanged();
+          return this;
+        }
+        @java.lang.Override
+        public final Builder setUnknownFields(
+            final com.google.protobuf.UnknownFieldSet unknownFields) {
+          return super.setUnknownFields(unknownFields);
+        }
+
+        @java.lang.Override
+        public final Builder mergeUnknownFields(
+            final com.google.protobuf.UnknownFieldSet unknownFields) {
+          return super.mergeUnknownFields(unknownFields);
+        }
+
+
+        // @@protoc_insertion_point(builder_scope:thallo.GetAcupointListResponse.knowledge)
+      }
+
+      // @@protoc_insertion_point(class_scope:thallo.GetAcupointListResponse.knowledge)
+      private static final thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge();
+      }
+
+      public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<knowledge>
+          PARSER = new com.google.protobuf.AbstractParser<knowledge>() {
+        @java.lang.Override
+        public knowledge parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<knowledge> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<knowledge> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.knowledge getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
+    public static final int LIST_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem> list_;
+    /**
+     * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem> getListList() {
+      return list_;
+    }
+    /**
+     * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItemOrBuilder> 
+        getListOrBuilderList() {
+      return list_;
+    }
+    /**
+     * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+     */
+    @java.lang.Override
+    public int getListCount() {
+      return list_.size();
+    }
+    /**
+     * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+     */
+    @java.lang.Override
+    public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem getList(int index) {
+      return list_.get(index);
+    }
+    /**
+     * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+     */
+    @java.lang.Override
+    public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItemOrBuilder getListOrBuilder(
+        int index) {
+      return list_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < list_.size(); i++) {
+        output.writeMessage(1, list_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < list_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, list_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse)) {
+        return super.equals(obj);
+      }
+      thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse other = (thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse) obj;
+
+      if (!getListList()
+          .equals(other.getListList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getListCount() > 0) {
+        hash = (37 * hash) + LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getListList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code thallo.GetAcupointListResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:thallo.GetAcupointListResponse)
+        thallo.ThalloExternalTreatmentPlan.GetAcupointListResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return thallo.ThalloExternalTreatmentPlan.internal_static_thallo_GetAcupointListResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return thallo.ThalloExternalTreatmentPlan.internal_static_thallo_GetAcupointListResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.class, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.Builder.class);
+      }
+
+      // Construct using thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (listBuilder_ == null) {
+          list_ = java.util.Collections.emptyList();
+        } else {
+          list_ = null;
+          listBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return thallo.ThalloExternalTreatmentPlan.internal_static_thallo_GetAcupointListResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse getDefaultInstanceForType() {
+        return thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse build() {
+        thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse buildPartial() {
+        thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse result = new thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse result) {
+        if (listBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            list_ = java.util.Collections.unmodifiableList(list_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.list_ = list_;
+        } else {
+          result.list_ = listBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse) {
+          return mergeFrom((thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse other) {
+        if (other == thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.getDefaultInstance()) return this;
+        if (listBuilder_ == null) {
+          if (!other.list_.isEmpty()) {
+            if (list_.isEmpty()) {
+              list_ = other.list_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureListIsMutable();
+              list_.addAll(other.list_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.list_.isEmpty()) {
+            if (listBuilder_.isEmpty()) {
+              listBuilder_.dispose();
+              listBuilder_ = null;
+              list_ = other.list_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              listBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getListFieldBuilder() : null;
+            } else {
+              listBuilder_.addAllMessages(other.list_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem m =
+                    input.readMessage(
+                        thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem.parser(),
+                        extensionRegistry);
+                if (listBuilder_ == null) {
+                  ensureListIsMutable();
+                  list_.add(m);
+                } else {
+                  listBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem> list_ =
+        java.util.Collections.emptyList();
+      private void ensureListIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          list_ = new java.util.ArrayList<thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem>(list_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem.Builder, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItemOrBuilder> listBuilder_;
+
+      /**
+       * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+       */
+      public java.util.List<thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem> getListList() {
+        if (listBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(list_);
+        } else {
+          return listBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+       */
+      public int getListCount() {
+        if (listBuilder_ == null) {
+          return list_.size();
+        } else {
+          return listBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+       */
+      public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem getList(int index) {
+        if (listBuilder_ == null) {
+          return list_.get(index);
+        } else {
+          return listBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+       */
+      public Builder setList(
+          int index, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem value) {
+        if (listBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureListIsMutable();
+          list_.set(index, value);
+          onChanged();
+        } else {
+          listBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+       */
+      public Builder setList(
+          int index, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem.Builder builderForValue) {
+        if (listBuilder_ == null) {
+          ensureListIsMutable();
+          list_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          listBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+       */
+      public Builder addList(thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem value) {
+        if (listBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureListIsMutable();
+          list_.add(value);
+          onChanged();
+        } else {
+          listBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+       */
+      public Builder addList(
+          int index, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem value) {
+        if (listBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureListIsMutable();
+          list_.add(index, value);
+          onChanged();
+        } else {
+          listBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+       */
+      public Builder addList(
+          thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem.Builder builderForValue) {
+        if (listBuilder_ == null) {
+          ensureListIsMutable();
+          list_.add(builderForValue.build());
+          onChanged();
+        } else {
+          listBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+       */
+      public Builder addList(
+          int index, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem.Builder builderForValue) {
+        if (listBuilder_ == null) {
+          ensureListIsMutable();
+          list_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          listBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+       */
+      public Builder addAllList(
+          java.lang.Iterable<? extends thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem> values) {
+        if (listBuilder_ == null) {
+          ensureListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, list_);
+          onChanged();
+        } else {
+          listBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+       */
+      public Builder clearList() {
+        if (listBuilder_ == null) {
+          list_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          listBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+       */
+      public Builder removeList(int index) {
+        if (listBuilder_ == null) {
+          ensureListIsMutable();
+          list_.remove(index);
+          onChanged();
+        } else {
+          listBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+       */
+      public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem.Builder getListBuilder(
+          int index) {
+        return getListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+       */
+      public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItemOrBuilder getListOrBuilder(
+          int index) {
+        if (listBuilder_ == null) {
+          return list_.get(index);  } else {
+          return listBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+       */
+      public java.util.List<? extends thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItemOrBuilder> 
+           getListOrBuilderList() {
+        if (listBuilder_ != null) {
+          return listBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(list_);
+        }
+      }
+      /**
+       * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+       */
+      public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem.Builder addListBuilder() {
+        return getListFieldBuilder().addBuilder(
+            thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+       */
+      public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem.Builder addListBuilder(
+          int index) {
+        return getListFieldBuilder().addBuilder(
+            index, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .thallo.GetAcupointListResponse.GetAcupointListItem list = 1;</code>
+       */
+      public java.util.List<thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem.Builder> 
+           getListBuilderList() {
+        return getListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem.Builder, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItemOrBuilder> 
+          getListFieldBuilder() {
+        if (listBuilder_ == null) {
+          listBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItem.Builder, thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse.GetAcupointListItemOrBuilder>(
+                  list_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          list_ = null;
+        }
+        return listBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:thallo.GetAcupointListResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:thallo.GetAcupointListResponse)
+    private static final thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse();
+    }
+
+    public static thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetAcupointListResponse>
+        PARSER = new com.google.protobuf.AbstractParser<GetAcupointListResponse>() {
+      @java.lang.Override
+      public GetAcupointListResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetAcupointListResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetAcupointListResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public thallo.ThalloExternalTreatmentPlan.GetAcupointListResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   public interface GetEnablePlanListRequestOrBuilder extends
       // @@protoc_insertion_point(interface_extends:thallo.GetEnablePlanListRequest)
       com.google.protobuf.MessageOrBuilder {
@@ -39354,6 +42724,26 @@ public final class ThalloExternalTreatmentPlan {
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_thallo_GetAcupointListRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_thallo_GetAcupointListRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_thallo_GetAcupointListResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_thallo_GetAcupointListResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_thallo_GetAcupointListResponse_GetAcupointListItem_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_thallo_GetAcupointListResponse_GetAcupointListItem_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_thallo_GetAcupointListResponse_knowledge_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_thallo_GetAcupointListResponse_knowledge_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_thallo_GetEnablePlanListRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
@@ -39479,133 +42869,145 @@ public final class ThalloExternalTreatmentPlan {
     java.lang.String[] descriptorData = {
       "\n\026thallo/plan/plan.proto\022\006thallo\032\033google" +
       "/protobuf/empty.proto\032\034google/api/annota" +
-      "tions.proto\"0\n\030GetEnablePlanListRequest\022" +
-      "\024\n\014planCodeList\030\001 \003(\t\"N\n\031GetEnablePlanLi" +
-      "stResponse\0221\n\nenableList\030\001 \003(\0132\035.thallo." +
-      "ExternalTreatmentPlan\"\214\002\n#ExternalTreatm" +
-      "entPlanInfoAndroidReq\022\014\n\004page\030\001 \001(\005\022\021\n\tp" +
-      "age_size\030\002 \001(\005\022\026\n\016mechanism_code\030\003 \001(\t\022\021" +
-      "\n\tplan_code\030\004 \001(\t\022\021\n\tplan_name\030\005 \001(\t\022\017\n\007" +
-      "disease\030\010 \001(\t\022\023\n\013diseaseCode\030\t \001(\t\022!\n\031di" +
-      "alecticalClassification\030\n \001(\t\022%\n\035dialect" +
-      "icalClassificationCode\030\013 \001(\t\022\026\n\016customTy" +
-      "peList\030\014 \003(\005\")\n\024GetPlanByCodeRequest\022\021\n\t" +
-      "plan_code\030\001 \001(\t\"\244\002\n\034ExternalTreatmentPla" +
-      "nInfoReq\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(" +
-      "\005\022\026\n\016mechanism_code\030\003 \001(\t\022\021\n\tplan_code\030\004" +
-      " \001(\t\022\021\n\tplan_name\030\005 \001(\t\022\014\n\004type\030\006 \001(\005\022\017\n" +
-      "\007creator\030\007 \001(\t\022\017\n\007disease\030\010 \001(\t\022\023\n\013disea" +
-      "seCode\030\t \001(\t\022!\n\031dialecticalClassificatio" +
-      "n\030\n \001(\t\022%\n\035dialecticalClassificationCode" +
-      "\030\013 \001(\t\022\026\n\016customTypeList\030\014 \003(\005\"7\n\027Change" +
-      "PlanStatusRequest\022\014\n\004code\030\001 \001(\t\022\016\n\006statu" +
-      "s\030\002 \001(\005\"\232\n\n\025ExternalTreatmentPlan\022\014\n\004cod" +
-      "e\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004desc\030\004 \001(\t\022\024\n\014d" +
-      "isease_code\030\027 \001(\t\022\017\n\007disease\030\r \001(\t\022\"\n\032di" +
-      "alectical_classification\030\016 \001(\t\022\'\n\037dialec" +
-      "tical_classification_code\030\030 \001(\t\022\025\n\rmain_" +
-      "acupoint\030\017 \001(\t\022\031\n\021matching_acupoint\030\020 \001(" +
-      "\t\022\020\n\010physique\030\021 \001(\t\022\020\n\010syndrome\030\022 \001(\t\022\026\n" +
-      "\016total_duration\030\006 \001(\005\022\030\n\020classic_origina" +
-      "l\030\007 \001(\t\022\014\n\004type\030\010 \001(\005\022\021\n\ttype_name\0305 \001(\t" +
-      "\022\017\n\007creator\030\t \001(\t\022\023\n\013create_time\030\n \001(\t\022\016" +
-      "\n\006status\030\013 \001(\005\022\020\n\010pictures\030\014 \001(\t\022\016\n\006vide" +
-      "os\0304 \001(\t\022\016\n\006remark\030\023 \001(\t\022\026\n\016mechanism_co" +
-      "de\030\024 \001(\t\022\021\n\tattribute\030\025 \001(\005\022\032\n\022therapeut" +
-      "ic_method\030\026 \001(\t\022\017\n\007updater\030\031 \001(\t\022\023\n\013upda" +
-      "te_time\030\032 \001(\t\022\024\n\014service_name\030# \001(\t\022\024\n\014d" +
-      "isplay_type\030( \001(\005\022\027\n\017recommend_group\030) \001" +
-      "(\t\022\030\n\020recommend_action\030* \001(\t\022\030\n\020recommen" +
-      "d_course\030+ \001(\t\022\026\n\016recommend_star\030, \001(\002\022\016" +
-      "\n\006source\030- \001(\t\022\022\n\nliterature\030. \001(\t\022\021\n\tpi" +
-      "nyin_mf\030/ \001(\t\022\016\n\006pinyin\0300 \001(\t\022\026\n\016mechani" +
-      "sm_name\030% \001(\t\022#\n\twrap_info\0302 \001(\0132\020.thall" +
-      "o.WrapInfo\022+\n\017consumable_list\0301 \003(\0132\022.th" +
-      "allo.Consumable\022%\n\010services\030  \003(\0132\023.thal" +
-      "lo.ServiceInfo\022*\n\rmassage_steps\030\033 \003(\0132\023." +
-      "thallo.MassageStep\022\"\n\tpot_steps\030\034 \003(\0132\017." +
-      "thallo.PotStep\0222\n\021moxibustion_steps\030\035 \003(" +
-      "\0132\027.thallo.MoxibustionStep\022,\n\016physical_s" +
-      "teps\030\036 \003(\0132\024.thallo.PhysicalStep\022\"\n\tpat_" +
-      "steps\030\037 \003(\0132\017.thallo.PatStep\022,\n\021life_ene" +
-      "rgy_steps\030! \003(\0132\021.thallo.FiveSStep\022)\n\016re" +
-      "gulate_steps\030\" \003(\0132\021.thallo.FiveSStep\022(\n" +
-      "\014custom_steps\030$ \003(\0132\022.thallo.CustomStep\022" +
-      "#\n\tpain_list\0303 \003(\0132\020.thallo.PainInfo\"7\n\n" +
-      "CustomStep\022\017\n\007content\030\002 \001(\t\022\030\n\020picture_o" +
-      "r_video\030\003 \003(\t\"N\n\013ServiceInfo\022\014\n\004name\030\001 \001" +
-      "(\t\022\017\n\007details\030\002 \001(\t\022\020\n\010pictures\030\003 \001(\t\022\016\n" +
-      "\006remark\030\004 \001(\t\"\255\001\n\013MassageStep\022\017\n\007content" +
-      "\030\004 \001(\t\022\024\n\014key_acupoint\030\005 \001(\t\022\020\n\010position" +
-      "\030\006 \001(\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023operation_" +
-      "direction\030\010 \001(\t\022\020\n\010duration\030\t \001(\005\022\020\n\010eff" +
-      "icacy\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"\201\001\n\007PotSte" +
-      "p\022\017\n\007content\030\004 \001(\t\022\033\n\023acupoint_extractio" +
-      "n\030\005 \001(\t\022\022\n\ntechniques\030\006 \003(\t\022\020\n\010duration\030" +
-      "\007 \001(\005\022\020\n\010efficacy\030\010 \001(\t\022\020\n\010pictures\030\t \001(" +
-      "\t\"g\n\017MoxibustionStep\022\017\n\007content\030\004 \001(\t\022\014\n" +
-      "\004part\030\005 \001(\t\022\021\n\toperation\030\006 \001(\t\022\020\n\010effica" +
-      "cy\030\007 \001(\t\022\020\n\010pictures\030\010 \001(\t\"?\n\014PhysicalSt" +
-      "ep\022\014\n\004name\030\004 \001(\t\022\017\n\007content\030\005 \001(\t\022\020\n\010pic" +
-      "tures\030\006 \001(\t\"\251\001\n\007PatStep\022\017\n\007content\030\004 \001(\t" +
-      "\022\024\n\014key_acupoint\030\005 \001(\t\022\020\n\010position\030\006 \001(\t" +
-      "\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023operation_direct" +
-      "ion\030\010 \001(\t\022\020\n\010duration\030\t \001(\005\022\020\n\010efficacy\030" +
-      "\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"\225\001\n\tFiveSStep\022\017\n" +
-      "\007content\030\004 \001(\t\022\020\n\010position\030\006 \001(\t\022\022\n\ntech" +
-      "niques\030\007 \003(\t\022\033\n\023operation_direction\030\010 \001(" +
-      "\t\022\020\n\010duration\030\t \001(\005\022\020\n\010efficacy\030\n \001(\t\022\020\n" +
-      "\010pictures\030\013 \001(\t\"P\n\nConsumable\022\n\n\002id\030\001 \001(" +
-      "\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 " +
-      "\001(\t\022\014\n\004unit\030\005 \001(\t\"\320\001\n\010WrapInfo\022\014\n\004name\030\001" +
-      " \001(\t\022\017\n\007content\030\002 \001(\t\022\022\n\ntop_energy\030\003 \001(" +
-      "\005\022\025\n\rbottom_energy\030\004 \001(\005\022\032\n\022moxibustion_" +
-      "energy\030\005 \001(\005\022\021\n\twork_time\030\006 \001(\005\022\025\n\rinfra" +
-      "red_time\030\007 \001(\005\022\026\n\016sterilize_time\030\010 \001(\005\022\016" +
-      "\n\006remark\030\t \001(\t\022\014\n\004tips\030\n \001(\t\"C\n\010PainInfo" +
-      "\022\014\n\004name\030\001 \001(\t\022)\n\010contents\030\002 \003(\0132\027.thall" +
-      "o.PainInfoContent\"4\n\017PainInfoContent\022\017\n\007" +
-      "content\030\001 \001(\t\022\020\n\010pictures\030\002 \001(\t\"&\n\030Batch" +
-      "ChangeStatusRequest\022\n\n\002id\030\001 \003(\005\",\n\034Batch" +
-      "ChangePlanStatusRequest\022\014\n\004code\030\001 \003(\t\"\227\001" +
-      "\n\017ListPlanRequest\022\014\n\004page\030\001 \001(\005\022\021\n\tpage_" +
-      "size\030\002 \001(\005\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\005\022\016" +
-      "\n\006status\030\005 \001(\005\022\017\n\007creator\030\006 \001(\t\022\026\n\016mecha" +
-      "nism_code\030\007 \001(\t\022\016\n\006source\030\010 \001(\005\"O\n\020ListP" +
-      "lanResponse\022\r\n\005total\030\001 \001(\005\022,\n\005items\030\002 \003(" +
-      "\0132\035.thallo.ExternalTreatmentPlan2\233\t\n\013Pla" +
-      "nService\022^\n\004List\022\027.thallo.ListPlanReques" +
-      "t\032\030.thallo.ListPlanResponse\"#\202\323\344\223\002\035\022\033/v1" +
-      "/external_treatment_plan\022y\n\tGetByCode\022\034." +
-      "thallo.GetPlanByCodeRequest\032\035.thallo.Ext" +
-      "ernalTreatmentPlan\"/\202\323\344\223\002)\022\'/v1/external" +
-      "_treatment_plan/{plan_code}\022g\n\006Create\022\035." +
-      "thallo.ExternalTreatmentPlan\032\026.google.pr" +
-      "otobuf.Empty\"&\202\323\344\223\002 \"\033/v1/external_treat" +
-      "ment_plan:\001*\022g\n\006Update\022\035.thallo.External" +
-      "TreatmentPlan\032\026.google.protobuf.Empty\"&\202" +
-      "\323\344\223\002 \032\033/v1/external_treatment_plan:\001*\022|\n" +
-      "\nGetDetails\022$.thallo.ExternalTreatmentPl" +
-      "anInfoReq\032\030.thallo.ListPlanResponse\".\202\323\344" +
-      "\223\002(\022&/v1/external_treatment_plan/fetch/i" +
-      "nfo\022v\n\014ChangeStatus\022\037.thallo.ChangePlanS" +
-      "tatusRequest\032\026.google.protobuf.Empty\"-\202\323" +
-      "\344\223\002\'\032\"/v1/external_treatment_plan/{code}" +
-      ":\001*\022\206\001\n\021BatchChangeStatus\022$.thallo.Batch" +
-      "ChangePlanStatusRequest\032\026.google.protobu" +
-      "f.Empty\"3\202\323\344\223\002-\032(/v1/external_treatment_" +
-      "plan/batch/update:\001*\022\207\001\n\025GetAuthorizedPl" +
-      "anList\022$.thallo.ExternalTreatmentPlanInf" +
-      "oReq\032\030.thallo.ListPlanResponse\".\202\323\344\223\002(\022&" +
-      "/v1/external_treatment_plan/authorized\022z" +
-      "\n\017AndroidPlanList\022+.thallo.ExternalTreat" +
-      "mentPlanInfoAndroidReq\032\030.thallo.ListPlan" +
-      "Response\" \202\323\344\223\002\032\"\025/v1/android/plan/list:" +
-      "\001*\022Z\n\021GetEnablePlanList\022 .thallo.GetEnab" +
-      "lePlanListRequest\032!.thallo.GetEnablePlan" +
-      "ListResponse\"\000BT\n\006thalloB\033ThalloExternal" +
-      "TreatmentPlanZ-gitlab.yzygs.com/physicia" +
-      "n/idl/go/thallo/planb\006proto3"
+      "tions.proto\"&\n\026GetAcupointListRequest\022\014\n" +
+      "\004code\030\001 \001(\t\"\241\002\n\027GetAcupointListResponse\022" +
+      "A\n\004list\030\001 \003(\01323.thallo.GetAcupointListRe" +
+      "sponse.GetAcupointListItem\032o\n\023GetAcupoin" +
+      "tListItem\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022<\n" +
+      "\tknowledge\030\003 \001(\0132).thallo.GetAcupointLis" +
+      "tResponse.knowledge\032R\n\tknowledge\022\020\n\010posi" +
+      "tion\030\001 \001(\t\022\021\n\tattending\030\002 \001(\t\022\021\n\toperati" +
+      "on\030\003 \001(\t\022\r\n\005taboo\030\004 \001(\t\"0\n\030GetEnablePlan" +
+      "ListRequest\022\024\n\014planCodeList\030\001 \003(\t\"N\n\031Get" +
+      "EnablePlanListResponse\0221\n\nenableList\030\001 \003" +
+      "(\0132\035.thallo.ExternalTreatmentPlan\"\214\002\n#Ex" +
+      "ternalTreatmentPlanInfoAndroidReq\022\014\n\004pag" +
+      "e\030\001 \001(\005\022\021\n\tpage_size\030\002 \001(\005\022\026\n\016mechanism_" +
+      "code\030\003 \001(\t\022\021\n\tplan_code\030\004 \001(\t\022\021\n\tplan_na" +
+      "me\030\005 \001(\t\022\017\n\007disease\030\010 \001(\t\022\023\n\013diseaseCode" +
+      "\030\t \001(\t\022!\n\031dialecticalClassification\030\n \001(" +
+      "\t\022%\n\035dialecticalClassificationCode\030\013 \001(\t" +
+      "\022\026\n\016customTypeList\030\014 \003(\005\")\n\024GetPlanByCod" +
+      "eRequest\022\021\n\tplan_code\030\001 \001(\t\"\244\002\n\034External" +
+      "TreatmentPlanInfoReq\022\014\n\004page\030\001 \001(\005\022\021\n\tpa" +
+      "ge_size\030\002 \001(\005\022\026\n\016mechanism_code\030\003 \001(\t\022\021\n" +
+      "\tplan_code\030\004 \001(\t\022\021\n\tplan_name\030\005 \001(\t\022\014\n\004t" +
+      "ype\030\006 \001(\005\022\017\n\007creator\030\007 \001(\t\022\017\n\007disease\030\010 " +
+      "\001(\t\022\023\n\013diseaseCode\030\t \001(\t\022!\n\031dialecticalC" +
+      "lassification\030\n \001(\t\022%\n\035dialecticalClassi" +
+      "ficationCode\030\013 \001(\t\022\026\n\016customTypeList\030\014 \003" +
+      "(\005\"7\n\027ChangePlanStatusRequest\022\014\n\004code\030\001 " +
+      "\001(\t\022\016\n\006status\030\002 \001(\005\"\232\n\n\025ExternalTreatmen" +
+      "tPlan\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004des" +
+      "c\030\004 \001(\t\022\024\n\014disease_code\030\027 \001(\t\022\017\n\007disease" +
+      "\030\r \001(\t\022\"\n\032dialectical_classification\030\016 \001" +
+      "(\t\022\'\n\037dialectical_classification_code\030\030 " +
+      "\001(\t\022\025\n\rmain_acupoint\030\017 \001(\t\022\031\n\021matching_a" +
+      "cupoint\030\020 \001(\t\022\020\n\010physique\030\021 \001(\t\022\020\n\010syndr" +
+      "ome\030\022 \001(\t\022\026\n\016total_duration\030\006 \001(\005\022\030\n\020cla" +
+      "ssic_original\030\007 \001(\t\022\014\n\004type\030\010 \001(\005\022\021\n\ttyp" +
+      "e_name\0305 \001(\t\022\017\n\007creator\030\t \001(\t\022\023\n\013create_" +
+      "time\030\n \001(\t\022\016\n\006status\030\013 \001(\005\022\020\n\010pictures\030\014" +
+      " \001(\t\022\016\n\006videos\0304 \001(\t\022\016\n\006remark\030\023 \001(\t\022\026\n\016" +
+      "mechanism_code\030\024 \001(\t\022\021\n\tattribute\030\025 \001(\005\022" +
+      "\032\n\022therapeutic_method\030\026 \001(\t\022\017\n\007updater\030\031" +
+      " \001(\t\022\023\n\013update_time\030\032 \001(\t\022\024\n\014service_nam" +
+      "e\030# \001(\t\022\024\n\014display_type\030( \001(\005\022\027\n\017recomme" +
+      "nd_group\030) \001(\t\022\030\n\020recommend_action\030* \001(\t" +
+      "\022\030\n\020recommend_course\030+ \001(\t\022\026\n\016recommend_" +
+      "star\030, \001(\002\022\016\n\006source\030- \001(\t\022\022\n\nliterature" +
+      "\030. \001(\t\022\021\n\tpinyin_mf\030/ \001(\t\022\016\n\006pinyin\0300 \001(" +
+      "\t\022\026\n\016mechanism_name\030% \001(\t\022#\n\twrap_info\0302" +
+      " \001(\0132\020.thallo.WrapInfo\022+\n\017consumable_lis" +
+      "t\0301 \003(\0132\022.thallo.Consumable\022%\n\010services\030" +
+      "  \003(\0132\023.thallo.ServiceInfo\022*\n\rmassage_st" +
+      "eps\030\033 \003(\0132\023.thallo.MassageStep\022\"\n\tpot_st" +
+      "eps\030\034 \003(\0132\017.thallo.PotStep\0222\n\021moxibustio" +
+      "n_steps\030\035 \003(\0132\027.thallo.MoxibustionStep\022," +
+      "\n\016physical_steps\030\036 \003(\0132\024.thallo.Physical" +
+      "Step\022\"\n\tpat_steps\030\037 \003(\0132\017.thallo.PatStep" +
+      "\022,\n\021life_energy_steps\030! \003(\0132\021.thallo.Fiv" +
+      "eSStep\022)\n\016regulate_steps\030\" \003(\0132\021.thallo." +
+      "FiveSStep\022(\n\014custom_steps\030$ \003(\0132\022.thallo" +
+      ".CustomStep\022#\n\tpain_list\0303 \003(\0132\020.thallo." +
+      "PainInfo\"7\n\nCustomStep\022\017\n\007content\030\002 \001(\t\022" +
+      "\030\n\020picture_or_video\030\003 \003(\t\"N\n\013ServiceInfo" +
+      "\022\014\n\004name\030\001 \001(\t\022\017\n\007details\030\002 \001(\t\022\020\n\010pictu" +
+      "res\030\003 \001(\t\022\016\n\006remark\030\004 \001(\t\"\255\001\n\013MassageSte" +
+      "p\022\017\n\007content\030\004 \001(\t\022\024\n\014key_acupoint\030\005 \001(\t" +
+      "\022\020\n\010position\030\006 \001(\t\022\022\n\ntechniques\030\007 \003(\t\022\033" +
+      "\n\023operation_direction\030\010 \001(\t\022\020\n\010duration\030" +
+      "\t \001(\005\022\020\n\010efficacy\030\n \001(\t\022\020\n\010pictures\030\013 \001(" +
+      "\t\"\201\001\n\007PotStep\022\017\n\007content\030\004 \001(\t\022\033\n\023acupoi" +
+      "nt_extraction\030\005 \001(\t\022\022\n\ntechniques\030\006 \003(\t\022" +
+      "\020\n\010duration\030\007 \001(\005\022\020\n\010efficacy\030\010 \001(\t\022\020\n\010p" +
+      "ictures\030\t \001(\t\"g\n\017MoxibustionStep\022\017\n\007cont" +
+      "ent\030\004 \001(\t\022\014\n\004part\030\005 \001(\t\022\021\n\toperation\030\006 \001" +
+      "(\t\022\020\n\010efficacy\030\007 \001(\t\022\020\n\010pictures\030\010 \001(\t\"?" +
+      "\n\014PhysicalStep\022\014\n\004name\030\004 \001(\t\022\017\n\007content\030" +
+      "\005 \001(\t\022\020\n\010pictures\030\006 \001(\t\"\251\001\n\007PatStep\022\017\n\007c" +
+      "ontent\030\004 \001(\t\022\024\n\014key_acupoint\030\005 \001(\t\022\020\n\010po" +
+      "sition\030\006 \001(\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023oper" +
+      "ation_direction\030\010 \001(\t\022\020\n\010duration\030\t \001(\005\022" +
+      "\020\n\010efficacy\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"\225\001\n\t" +
+      "FiveSStep\022\017\n\007content\030\004 \001(\t\022\020\n\010position\030\006" +
+      " \001(\t\022\022\n\ntechniques\030\007 \003(\t\022\033\n\023operation_di" +
+      "rection\030\010 \001(\t\022\020\n\010duration\030\t \001(\005\022\020\n\010effic" +
+      "acy\030\n \001(\t\022\020\n\010pictures\030\013 \001(\t\"P\n\nConsumabl" +
+      "e\022\n\n\002id\030\001 \001(\005\022\014\n\004code\030\002 \001(\t\022\014\n\004name\030\003 \001(" +
+      "\t\022\014\n\004type\030\004 \001(\t\022\014\n\004unit\030\005 \001(\t\"\320\001\n\010WrapIn" +
+      "fo\022\014\n\004name\030\001 \001(\t\022\017\n\007content\030\002 \001(\t\022\022\n\ntop" +
+      "_energy\030\003 \001(\005\022\025\n\rbottom_energy\030\004 \001(\005\022\032\n\022" +
+      "moxibustion_energy\030\005 \001(\005\022\021\n\twork_time\030\006 " +
+      "\001(\005\022\025\n\rinfrared_time\030\007 \001(\005\022\026\n\016sterilize_" +
+      "time\030\010 \001(\005\022\016\n\006remark\030\t \001(\t\022\014\n\004tips\030\n \001(\t" +
+      "\"C\n\010PainInfo\022\014\n\004name\030\001 \001(\t\022)\n\010contents\030\002" +
+      " \003(\0132\027.thallo.PainInfoContent\"4\n\017PainInf" +
+      "oContent\022\017\n\007content\030\001 \001(\t\022\020\n\010pictures\030\002 " +
+      "\001(\t\"&\n\030BatchChangeStatusRequest\022\n\n\002id\030\001 " +
+      "\003(\005\",\n\034BatchChangePlanStatusRequest\022\014\n\004c" +
+      "ode\030\001 \003(\t\"\227\001\n\017ListPlanRequest\022\014\n\004page\030\001 " +
+      "\001(\005\022\021\n\tpage_size\030\002 \001(\005\022\014\n\004name\030\003 \001(\t\022\014\n\004" +
+      "type\030\004 \001(\005\022\016\n\006status\030\005 \001(\005\022\017\n\007creator\030\006 " +
+      "\001(\t\022\026\n\016mechanism_code\030\007 \001(\t\022\016\n\006source\030\010 " +
+      "\001(\005\"O\n\020ListPlanResponse\022\r\n\005total\030\001 \001(\005\022," +
+      "\n\005items\030\002 \003(\0132\035.thallo.ExternalTreatment" +
+      "Plan2\231\n\n\013PlanService\022^\n\004List\022\027.thallo.Li" +
+      "stPlanRequest\032\030.thallo.ListPlanResponse\"" +
+      "#\202\323\344\223\002\035\022\033/v1/external_treatment_plan\022y\n\t" +
+      "GetByCode\022\034.thallo.GetPlanByCodeRequest\032" +
+      "\035.thallo.ExternalTreatmentPlan\"/\202\323\344\223\002)\022\'" +
+      "/v1/external_treatment_plan/{plan_code}\022" +
+      "g\n\006Create\022\035.thallo.ExternalTreatmentPlan" +
+      "\032\026.google.protobuf.Empty\"&\202\323\344\223\002 \"\033/v1/ex" +
+      "ternal_treatment_plan:\001*\022g\n\006Update\022\035.tha" +
+      "llo.ExternalTreatmentPlan\032\026.google.proto" +
+      "buf.Empty\"&\202\323\344\223\002 \032\033/v1/external_treatmen" +
+      "t_plan:\001*\022|\n\nGetDetails\022$.thallo.Externa" +
+      "lTreatmentPlanInfoReq\032\030.thallo.ListPlanR" +
+      "esponse\".\202\323\344\223\002(\022&/v1/external_treatment_" +
+      "plan/fetch/info\022v\n\014ChangeStatus\022\037.thallo" +
+      ".ChangePlanStatusRequest\032\026.google.protob" +
+      "uf.Empty\"-\202\323\344\223\002\'\032\"/v1/external_treatment" +
+      "_plan/{code}:\001*\022\206\001\n\021BatchChangeStatus\022$." +
+      "thallo.BatchChangePlanStatusRequest\032\026.go" +
+      "ogle.protobuf.Empty\"3\202\323\344\223\002-\032(/v1/externa" +
+      "l_treatment_plan/batch/update:\001*\022\207\001\n\025Get" +
+      "AuthorizedPlanList\022$.thallo.ExternalTrea" +
+      "tmentPlanInfoReq\032\030.thallo.ListPlanRespon" +
+      "se\".\202\323\344\223\002(\022&/v1/external_treatment_plan/" +
+      "authorized\022z\n\017AndroidPlanList\022+.thallo.E" +
+      "xternalTreatmentPlanInfoAndroidReq\032\030.tha" +
+      "llo.ListPlanResponse\" \202\323\344\223\002\032\"\025/v1/androi" +
+      "d/plan/list:\001*\022|\n\026AndroidGetAcupointList" +
+      "\022\036.thallo.GetAcupointListRequest\032\037.thall" +
+      "o.GetAcupointListResponse\"!\202\323\344\223\002\033\022\031/v1/a" +
+      "ndroid/acupoint/list\022Z\n\021GetEnablePlanLis" +
+      "t\022 .thallo.GetEnablePlanListRequest\032!.th" +
+      "allo.GetEnablePlanListResponse\"\000BT\n\006thal" +
+      "loB\033ThalloExternalTreatmentPlanZ-gitlab." +
+      "yzygs.com/physician/idl/go/thallo/planb\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -39613,140 +43015,164 @@ public final class ThalloExternalTreatmentPlan {
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
         });
-    internal_static_thallo_GetEnablePlanListRequest_descriptor =
+    internal_static_thallo_GetAcupointListRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
+    internal_static_thallo_GetAcupointListRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_thallo_GetAcupointListRequest_descriptor,
+        new java.lang.String[] { "Code", });
+    internal_static_thallo_GetAcupointListResponse_descriptor =
+      getDescriptor().getMessageTypes().get(1);
+    internal_static_thallo_GetAcupointListResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_thallo_GetAcupointListResponse_descriptor,
+        new java.lang.String[] { "List", });
+    internal_static_thallo_GetAcupointListResponse_GetAcupointListItem_descriptor =
+      internal_static_thallo_GetAcupointListResponse_descriptor.getNestedTypes().get(0);
+    internal_static_thallo_GetAcupointListResponse_GetAcupointListItem_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_thallo_GetAcupointListResponse_GetAcupointListItem_descriptor,
+        new java.lang.String[] { "Code", "Name", "Knowledge", });
+    internal_static_thallo_GetAcupointListResponse_knowledge_descriptor =
+      internal_static_thallo_GetAcupointListResponse_descriptor.getNestedTypes().get(1);
+    internal_static_thallo_GetAcupointListResponse_knowledge_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_thallo_GetAcupointListResponse_knowledge_descriptor,
+        new java.lang.String[] { "Position", "Attending", "Operation", "Taboo", });
+    internal_static_thallo_GetEnablePlanListRequest_descriptor =
+      getDescriptor().getMessageTypes().get(2);
     internal_static_thallo_GetEnablePlanListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_GetEnablePlanListRequest_descriptor,
         new java.lang.String[] { "PlanCodeList", });
     internal_static_thallo_GetEnablePlanListResponse_descriptor =
-      getDescriptor().getMessageTypes().get(1);
+      getDescriptor().getMessageTypes().get(3);
     internal_static_thallo_GetEnablePlanListResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_GetEnablePlanListResponse_descriptor,
         new java.lang.String[] { "EnableList", });
     internal_static_thallo_ExternalTreatmentPlanInfoAndroidReq_descriptor =
-      getDescriptor().getMessageTypes().get(2);
+      getDescriptor().getMessageTypes().get(4);
     internal_static_thallo_ExternalTreatmentPlanInfoAndroidReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ExternalTreatmentPlanInfoAndroidReq_descriptor,
         new java.lang.String[] { "Page", "PageSize", "MechanismCode", "PlanCode", "PlanName", "Disease", "DiseaseCode", "DialecticalClassification", "DialecticalClassificationCode", "CustomTypeList", });
     internal_static_thallo_GetPlanByCodeRequest_descriptor =
-      getDescriptor().getMessageTypes().get(3);
+      getDescriptor().getMessageTypes().get(5);
     internal_static_thallo_GetPlanByCodeRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_GetPlanByCodeRequest_descriptor,
         new java.lang.String[] { "PlanCode", });
     internal_static_thallo_ExternalTreatmentPlanInfoReq_descriptor =
-      getDescriptor().getMessageTypes().get(4);
+      getDescriptor().getMessageTypes().get(6);
     internal_static_thallo_ExternalTreatmentPlanInfoReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ExternalTreatmentPlanInfoReq_descriptor,
         new java.lang.String[] { "Page", "PageSize", "MechanismCode", "PlanCode", "PlanName", "Type", "Creator", "Disease", "DiseaseCode", "DialecticalClassification", "DialecticalClassificationCode", "CustomTypeList", });
     internal_static_thallo_ChangePlanStatusRequest_descriptor =
-      getDescriptor().getMessageTypes().get(5);
+      getDescriptor().getMessageTypes().get(7);
     internal_static_thallo_ChangePlanStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ChangePlanStatusRequest_descriptor,
         new java.lang.String[] { "Code", "Status", });
     internal_static_thallo_ExternalTreatmentPlan_descriptor =
-      getDescriptor().getMessageTypes().get(6);
+      getDescriptor().getMessageTypes().get(8);
     internal_static_thallo_ExternalTreatmentPlan_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ExternalTreatmentPlan_descriptor,
         new java.lang.String[] { "Code", "Name", "Desc", "DiseaseCode", "Disease", "DialecticalClassification", "DialecticalClassificationCode", "MainAcupoint", "MatchingAcupoint", "Physique", "Syndrome", "TotalDuration", "ClassicOriginal", "Type", "TypeName", "Creator", "CreateTime", "Status", "Pictures", "Videos", "Remark", "MechanismCode", "Attribute", "TherapeuticMethod", "Updater", "UpdateTime", "ServiceName", "DisplayType", "RecommendGroup", "RecommendAction", "RecommendCourse", "RecommendStar", "Source", "Literature", "PinyinMf", "Pinyin", "MechanismName", "WrapInfo", "ConsumableList", "Services", "MassageSteps", "PotSteps", "MoxibustionSteps", "PhysicalSteps", "PatSteps", "LifeEnergySteps", "RegulateSteps", "CustomSteps", "PainList", });
     internal_static_thallo_CustomStep_descriptor =
-      getDescriptor().getMessageTypes().get(7);
+      getDescriptor().getMessageTypes().get(9);
     internal_static_thallo_CustomStep_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_CustomStep_descriptor,
         new java.lang.String[] { "Content", "PictureOrVideo", });
     internal_static_thallo_ServiceInfo_descriptor =
-      getDescriptor().getMessageTypes().get(8);
+      getDescriptor().getMessageTypes().get(10);
     internal_static_thallo_ServiceInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ServiceInfo_descriptor,
         new java.lang.String[] { "Name", "Details", "Pictures", "Remark", });
     internal_static_thallo_MassageStep_descriptor =
-      getDescriptor().getMessageTypes().get(9);
+      getDescriptor().getMessageTypes().get(11);
     internal_static_thallo_MassageStep_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_MassageStep_descriptor,
         new java.lang.String[] { "Content", "KeyAcupoint", "Position", "Techniques", "OperationDirection", "Duration", "Efficacy", "Pictures", });
     internal_static_thallo_PotStep_descriptor =
-      getDescriptor().getMessageTypes().get(10);
+      getDescriptor().getMessageTypes().get(12);
     internal_static_thallo_PotStep_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_PotStep_descriptor,
         new java.lang.String[] { "Content", "AcupointExtraction", "Techniques", "Duration", "Efficacy", "Pictures", });
     internal_static_thallo_MoxibustionStep_descriptor =
-      getDescriptor().getMessageTypes().get(11);
+      getDescriptor().getMessageTypes().get(13);
     internal_static_thallo_MoxibustionStep_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_MoxibustionStep_descriptor,
         new java.lang.String[] { "Content", "Part", "Operation", "Efficacy", "Pictures", });
     internal_static_thallo_PhysicalStep_descriptor =
-      getDescriptor().getMessageTypes().get(12);
+      getDescriptor().getMessageTypes().get(14);
     internal_static_thallo_PhysicalStep_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_PhysicalStep_descriptor,
         new java.lang.String[] { "Name", "Content", "Pictures", });
     internal_static_thallo_PatStep_descriptor =
-      getDescriptor().getMessageTypes().get(13);
+      getDescriptor().getMessageTypes().get(15);
     internal_static_thallo_PatStep_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_PatStep_descriptor,
         new java.lang.String[] { "Content", "KeyAcupoint", "Position", "Techniques", "OperationDirection", "Duration", "Efficacy", "Pictures", });
     internal_static_thallo_FiveSStep_descriptor =
-      getDescriptor().getMessageTypes().get(14);
+      getDescriptor().getMessageTypes().get(16);
     internal_static_thallo_FiveSStep_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_FiveSStep_descriptor,
         new java.lang.String[] { "Content", "Position", "Techniques", "OperationDirection", "Duration", "Efficacy", "Pictures", });
     internal_static_thallo_Consumable_descriptor =
-      getDescriptor().getMessageTypes().get(15);
+      getDescriptor().getMessageTypes().get(17);
     internal_static_thallo_Consumable_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_Consumable_descriptor,
         new java.lang.String[] { "Id", "Code", "Name", "Type", "Unit", });
     internal_static_thallo_WrapInfo_descriptor =
-      getDescriptor().getMessageTypes().get(16);
+      getDescriptor().getMessageTypes().get(18);
     internal_static_thallo_WrapInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_WrapInfo_descriptor,
         new java.lang.String[] { "Name", "Content", "TopEnergy", "BottomEnergy", "MoxibustionEnergy", "WorkTime", "InfraredTime", "SterilizeTime", "Remark", "Tips", });
     internal_static_thallo_PainInfo_descriptor =
-      getDescriptor().getMessageTypes().get(17);
+      getDescriptor().getMessageTypes().get(19);
     internal_static_thallo_PainInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_PainInfo_descriptor,
         new java.lang.String[] { "Name", "Contents", });
     internal_static_thallo_PainInfoContent_descriptor =
-      getDescriptor().getMessageTypes().get(18);
+      getDescriptor().getMessageTypes().get(20);
     internal_static_thallo_PainInfoContent_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_PainInfoContent_descriptor,
         new java.lang.String[] { "Content", "Pictures", });
     internal_static_thallo_BatchChangeStatusRequest_descriptor =
-      getDescriptor().getMessageTypes().get(19);
+      getDescriptor().getMessageTypes().get(21);
     internal_static_thallo_BatchChangeStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_BatchChangeStatusRequest_descriptor,
         new java.lang.String[] { "Id", });
     internal_static_thallo_BatchChangePlanStatusRequest_descriptor =
-      getDescriptor().getMessageTypes().get(20);
+      getDescriptor().getMessageTypes().get(22);
     internal_static_thallo_BatchChangePlanStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_BatchChangePlanStatusRequest_descriptor,
         new java.lang.String[] { "Code", });
     internal_static_thallo_ListPlanRequest_descriptor =
-      getDescriptor().getMessageTypes().get(21);
+      getDescriptor().getMessageTypes().get(23);
     internal_static_thallo_ListPlanRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ListPlanRequest_descriptor,
         new java.lang.String[] { "Page", "PageSize", "Name", "Type", "Status", "Creator", "MechanismCode", "Source", });
     internal_static_thallo_ListPlanResponse_descriptor =
-      getDescriptor().getMessageTypes().get(22);
+      getDescriptor().getMessageTypes().get(24);
     internal_static_thallo_ListPlanResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_ListPlanResponse_descriptor,

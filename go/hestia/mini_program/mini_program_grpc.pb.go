@@ -8,6 +8,8 @@ package mini_program
 
 import (
 	context "context"
+	mechanism_info "gitlab.yzygs.com/physician/idl/go/apollo/mechanism_info"
+	user "gitlab.yzygs.com/physician/idl/go/apollo/user"
 	data "gitlab.yzygs.com/physician/idl/go/data"
 	device "gitlab.yzygs.com/physician/idl/go/device"
 	grpc "google.golang.org/grpc"
@@ -30,15 +32,17 @@ type MiniProgramServiceClient interface {
 	// 小程序登出
 	LoginOut(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取用户信息
-	UserInfo(ctx context.Context, in *UserInfoParams, opts ...grpc.CallOption) (*data.TMedicalRecordUserInfo, error)
+	UserInfo(ctx context.Context, in *UserInfoParams, opts ...grpc.CallOption) (*user.User, error)
 	// 获取检查列表
 	QueryCheckList(ctx context.Context, in *device.ClinicCheckQueryDtoRequest, opts ...grpc.CallOption) (*device.CheckInfoListVoPageResponse, error)
 	// 获取报告内容
 	GetReportInfo(ctx context.Context, in *data.GetListRequest, opts ...grpc.CallOption) (*data.GetListResponse, error)
 	// 获取票号余额
 	GetTicket(ctx context.Context, in *GetTicketParams, opts ...grpc.CallOption) (*GetTicketResponse, error)
+	// 获取时间段的余票
+	GetDateRangeTicket(ctx context.Context, in *GetDateRangeTicketParams, opts ...grpc.CallOption) (*GetDateRangeTicketResponse, error)
 	// 获取可预约的机构
-	GetMechanism(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*MechanismResponse, error)
+	GetMechanism(ctx context.Context, in *mechanism_info.GetMechanismInfoParams, opts ...grpc.CallOption) (*mechanism_info.GetMechanismInfoResponse, error)
 }
 
 type miniProgramServiceClient struct {
@@ -67,8 +71,8 @@ func (c *miniProgramServiceClient) LoginOut(ctx context.Context, in *emptypb.Emp
 	return out, nil
 }
 
-func (c *miniProgramServiceClient) UserInfo(ctx context.Context, in *UserInfoParams, opts ...grpc.CallOption) (*data.TMedicalRecordUserInfo, error) {
-	out := new(data.TMedicalRecordUserInfo)
+func (c *miniProgramServiceClient) UserInfo(ctx context.Context, in *UserInfoParams, opts ...grpc.CallOption) (*user.User, error) {
+	out := new(user.User)
 	err := c.cc.Invoke(ctx, "/hestia.mini_program.MiniProgramService/UserInfo", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -103,8 +107,17 @@ func (c *miniProgramServiceClient) GetTicket(ctx context.Context, in *GetTicketP
 	return out, nil
 }
 
-func (c *miniProgramServiceClient) GetMechanism(ctx context.Context, in *emptypb.Empty, opts ...grpc.CallOption) (*MechanismResponse, error) {
-	out := new(MechanismResponse)
+func (c *miniProgramServiceClient) GetDateRangeTicket(ctx context.Context, in *GetDateRangeTicketParams, opts ...grpc.CallOption) (*GetDateRangeTicketResponse, error) {
+	out := new(GetDateRangeTicketResponse)
+	err := c.cc.Invoke(ctx, "/hestia.mini_program.MiniProgramService/GetDateRangeTicket", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *miniProgramServiceClient) GetMechanism(ctx context.Context, in *mechanism_info.GetMechanismInfoParams, opts ...grpc.CallOption) (*mechanism_info.GetMechanismInfoResponse, error) {
+	out := new(mechanism_info.GetMechanismInfoResponse)
 	err := c.cc.Invoke(ctx, "/hestia.mini_program.MiniProgramService/GetMechanism", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -121,15 +134,17 @@ type MiniProgramServiceServer interface {
 	// 小程序登出
 	LoginOut(context.Context, *emptypb.Empty) (*emptypb.Empty, error)
 	// 获取用户信息
-	UserInfo(context.Context, *UserInfoParams) (*data.TMedicalRecordUserInfo, error)
+	UserInfo(context.Context, *UserInfoParams) (*user.User, error)
 	// 获取检查列表
 	QueryCheckList(context.Context, *device.ClinicCheckQueryDtoRequest) (*device.CheckInfoListVoPageResponse, error)
 	// 获取报告内容
 	GetReportInfo(context.Context, *data.GetListRequest) (*data.GetListResponse, error)
 	// 获取票号余额
 	GetTicket(context.Context, *GetTicketParams) (*GetTicketResponse, error)
+	// 获取时间段的余票
+	GetDateRangeTicket(context.Context, *GetDateRangeTicketParams) (*GetDateRangeTicketResponse, error)
 	// 获取可预约的机构
-	GetMechanism(context.Context, *emptypb.Empty) (*MechanismResponse, error)
+	GetMechanism(context.Context, *mechanism_info.GetMechanismInfoParams) (*mechanism_info.GetMechanismInfoResponse, error)
 	mustEmbedUnimplementedMiniProgramServiceServer()
 }
 
@@ -143,7 +158,7 @@ func (UnimplementedMiniProgramServiceServer) Login(context.Context, *LoginParams
 func (UnimplementedMiniProgramServiceServer) LoginOut(context.Context, *emptypb.Empty) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method LoginOut not implemented")
 }
-func (UnimplementedMiniProgramServiceServer) UserInfo(context.Context, *UserInfoParams) (*data.TMedicalRecordUserInfo, error) {
+func (UnimplementedMiniProgramServiceServer) UserInfo(context.Context, *UserInfoParams) (*user.User, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UserInfo not implemented")
 }
 func (UnimplementedMiniProgramServiceServer) QueryCheckList(context.Context, *device.ClinicCheckQueryDtoRequest) (*device.CheckInfoListVoPageResponse, error) {
@@ -155,7 +170,10 @@ func (UnimplementedMiniProgramServiceServer) GetReportInfo(context.Context, *dat
 func (UnimplementedMiniProgramServiceServer) GetTicket(context.Context, *GetTicketParams) (*GetTicketResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetTicket not implemented")
 }
-func (UnimplementedMiniProgramServiceServer) GetMechanism(context.Context, *emptypb.Empty) (*MechanismResponse, error) {
+func (UnimplementedMiniProgramServiceServer) GetDateRangeTicket(context.Context, *GetDateRangeTicketParams) (*GetDateRangeTicketResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetDateRangeTicket not implemented")
+}
+func (UnimplementedMiniProgramServiceServer) GetMechanism(context.Context, *mechanism_info.GetMechanismInfoParams) (*mechanism_info.GetMechanismInfoResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetMechanism not implemented")
 }
 func (UnimplementedMiniProgramServiceServer) mustEmbedUnimplementedMiniProgramServiceServer() {}
@@ -279,8 +297,26 @@ func _MiniProgramService_GetTicket_Handler(srv interface{}, ctx context.Context,
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MiniProgramService_GetDateRangeTicket_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetDateRangeTicketParams)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MiniProgramServiceServer).GetDateRangeTicket(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/hestia.mini_program.MiniProgramService/GetDateRangeTicket",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MiniProgramServiceServer).GetDateRangeTicket(ctx, req.(*GetDateRangeTicketParams))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _MiniProgramService_GetMechanism_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(emptypb.Empty)
+	in := new(mechanism_info.GetMechanismInfoParams)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -292,7 +328,7 @@ func _MiniProgramService_GetMechanism_Handler(srv interface{}, ctx context.Conte
 		FullMethod: "/hestia.mini_program.MiniProgramService/GetMechanism",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MiniProgramServiceServer).GetMechanism(ctx, req.(*emptypb.Empty))
+		return srv.(MiniProgramServiceServer).GetMechanism(ctx, req.(*mechanism_info.GetMechanismInfoParams))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -327,6 +363,10 @@ var MiniProgramService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetTicket",
 			Handler:    _MiniProgramService_GetTicket_Handler,
+		},
+		{
+			MethodName: "GetDateRangeTicket",
+			Handler:    _MiniProgramService_GetDateRangeTicket_Handler,
 		},
 		{
 			MethodName: "GetMechanism",

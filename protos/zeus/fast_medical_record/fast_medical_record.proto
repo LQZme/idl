@@ -54,10 +54,15 @@ message FastCreateCheckMedicalRequest {
   string outpatient_id = 8; //门诊号
   string inpatient_id = 13; //住院ID
   string id_card = 12; //身份证号
+  string id_card_type = 22; //身份证号类型
   string ward = 14; //病区
   string hospital_bed = 15; //病床号
   string apply_department = 16; //申请科室
   string apply_doctor = 17; //申请医生
+  string dept_id = 18; // 就诊科室id
+  string dept_name = 19; // 就诊科室名称
+  string doctor_code = 20; // 就诊医生code
+  string doctor_name = 21; // 就诊医生名称
 }
 
 message FastCreateExternalTreatmentMedicalRequest {

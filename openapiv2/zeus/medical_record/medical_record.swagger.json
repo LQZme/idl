@@ -288,6 +288,10 @@
           "type": "string",
           "title": "身份证号"
         },
+        "id_card_type": {
+          "type": "string",
+          "title": "身份证号类型"
+        },
         "doctor_code": {
           "type": "string",
           "title": "医生code"
@@ -343,81 +347,15 @@
         "dept_name": {
           "type": "string",
           "title": "科室名称"
+        },
+        "diagnosis_treatment_sign": {
+          "type": "string",
+          "format": "int64",
+          "title": "诊疗标识 1初诊 2复诊"
         }
       }
     },
-    "apolloprescriptionCreateUpdateResponse": {
-      "type": "object",
-      "properties": {
-        "detail": {
-          "$ref": "#/definitions/prescriptionPrescriptionBasicAndDrugInfo",
-          "title": "处方和药材信息"
-        },
-        "create_time": {
-          "type": "string",
-          "title": "创建时间"
-        },
-        "update_time": {
-          "type": "string",
-          "title": "更新时间"
-        }
-      }
-    },
-    "apolloprescriptionDrugInfo": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "prescription_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "处方id"
-        },
-        "his_drug_id": {
-          "type": "string",
-          "title": "药材id(his)"
-        },
-        "his_drug_name": {
-          "type": "string",
-          "title": "药材名称(his)"
-        },
-        "center_drug_id": {
-          "type": "string",
-          "title": "药材id(算法中台)"
-        },
-        "center_drug_name": {
-          "type": "string",
-          "title": "药材名称(算法中台)"
-        },
-        "unit": {
-          "type": "string",
-          "title": "单位"
-        },
-        "quantity": {
-          "type": "string",
-          "format": "int64",
-          "title": "数量"
-        },
-        "machining_type": {
-          "type": "string",
-          "title": "加工类型, 中药材煎法id"
-        },
-        "max_limit_quantity": {
-          "type": "string",
-          "format": "int64",
-          "title": "最高限制数量"
-        },
-        "toxicity": {
-          "type": "string",
-          "format": "int64",
-          "title": "毒性 0无 1无毒 2小毒 3大毒 4有毒"
-        }
-      },
-      "title": "处方药材信息表（关联表）"
-    },
-    "examination_medical_adviceExaminationMedicalAdvice": {
+    "examination_medical_adviceExaminationMedicalAdviceResult": {
       "type": "object",
       "properties": {
         "id": {
@@ -494,9 +432,39 @@
         "apply_department": {
           "type": "string",
           "title": "申请科室"
+        },
+        "InspectSource": {
+          "type": "integer",
+          "format": "int32",
+          "description": "检查来源 1  快速问诊 2 病历开诊",
+          "title": "string western_medicine_diagnosis = 23; // 西医诊断\n string chinese_medicine_diagnosis = 24; // 中医诊断"
+        },
+        "check_price": {
+          "type": "number",
+          "format": "double",
+          "title": "检查价格"
+        },
+        "cure_minute": {
+          "type": "string",
+          "format": "int64",
+          "title": "治疗分钟"
+        },
+        "service_remark": {
+          "type": "string",
+          "title": "服务描述"
+        },
+        "charge_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "收费状态"
+        },
+        "check_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "检查状态"
         }
       },
-      "title": "检查项目医嘱表"
+      "title": "检查项目医嘱结构"
     },
     "examination_medical_adviceGetResponse": {
       "type": "object",
@@ -505,7 +473,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdvice"
+            "$ref": "#/definitions/examination_medical_adviceExaminationMedicalAdviceResult"
           }
         },
         "update_time": {
@@ -557,9 +525,13 @@
           "format": "int64",
           "title": "毒性 0无 1无毒 2小毒 3大毒 4有毒"
         },
-        "price": {
+        "his_drug_id": {
           "type": "string",
-          "title": "价格"
+          "title": "药材id(his)"
+        },
+        "his_drug_name": {
+          "type": "string",
+          "title": "药材名称(his)"
         }
       }
     },
@@ -654,6 +626,28 @@
             "$ref": "#/definitions/gaeaDrugInfo"
           },
           "title": "药材信息列表"
+        },
+        "is_end_consult": {
+          "type": "boolean",
+          "title": "是否结束问诊"
+        },
+        "prescription_no": {
+          "type": "string",
+          "title": "处方单号"
+        }
+      }
+    },
+    "gaeaPrescriptionCreateUpdateResponse": {
+      "type": "object",
+      "properties": {
+        "create_time": {
+          "type": "string"
+        },
+        "update_time": {
+          "type": "string"
+        },
+        "detail": {
+          "$ref": "#/definitions/gaeaPrescriptionInfo"
         }
       }
     },
@@ -796,6 +790,10 @@
         "deliver_time": {
           "type": "string",
           "title": "发药时间"
+        },
+        "total_price": {
+          "type": "string",
+          "title": "总价"
         },
         "drugs": {
           "type": "array",
@@ -1087,6 +1085,10 @@
         },
         "chief_complaint_keyword": {
           "type": "string"
+        },
+        "four_diagnosis": {
+          "type": "string",
+          "title": "中医四诊"
         }
       },
       "title": "病历"
@@ -1102,9 +1104,10 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/apolloprescriptionCreateUpdateResponse"
+            "$ref": "#/definitions/gaeaPrescriptionCreateUpdateResponse"
           },
-          "title": "处理后的处方列表(展示用)"
+          "description": "处理后的处方列表(展示用)",
+          "title": "repeated apollo.prescription.CreateUpdateResponse prescriptions = 2; // 处理后的处方列表(展示用)"
         },
         "external_treatment_medical_advice": {
           "$ref": "#/definitions/thalloCreateUpdateResponse",
@@ -1140,77 +1143,9 @@
           "type": "string",
           "title": "身份证号"
         },
-        "card_type": {
-          "type": "string",
-          "title": "证件类型"
-        },
-        "nation": {
-          "type": "string",
-          "title": "民族"
-        },
-        "marry_status": {
-          "type": "string",
-          "title": "婚姻状况"
-        },
-        "contact": {
-          "type": "string",
-          "title": "联系人"
-        },
-        "relationship": {
-          "type": "string",
-          "title": "关系"
-        },
-        "contact_phone": {
-          "type": "string",
-          "title": "联系人电话"
-        },
-        "education": {
-          "type": "string",
-          "title": "文化程度"
-        },
         "occupation": {
           "type": "string",
           "title": "职业"
-        },
-        "work_unit": {
-          "type": "string",
-          "title": "工作单位"
-        },
-        "birth_place": {
-          "type": "string",
-          "title": "出生地"
-        },
-        "hometown": {
-          "type": "string",
-          "title": "籍贯"
-        },
-        "current_address": {
-          "type": "string",
-          "title": "现地址"
-        },
-        "current_address_add": {
-          "type": "string",
-          "title": "现地址(补充)"
-        },
-        "hometown_address": {
-          "type": "string",
-          "title": "户籍地址"
-        },
-        "hometown_address_add": {
-          "type": "string",
-          "title": "户籍地址（补充）"
-        },
-        "address_type": {
-          "type": "string",
-          "title": "常住类型"
-        },
-        "nationality": {
-          "type": "string",
-          "title": "国籍"
-        },
-        "email": {
-          "type": "string",
-          "title": "邮箱"
         },
         "province": {
           "type": "string",
@@ -1226,17 +1161,14 @@
         },
         "province_id": {
           "type": "string",
-          "format": "int64",
           "title": "省id"
         },
         "city_id": {
           "type": "string",
-          "format": "int64",
           "title": "市id"
         },
         "county_id": {
           "type": "string",
-          "format": "int64",
           "title": "县id"
         },
         "address": {
@@ -1262,66 +1194,13 @@
         "patient_id": {
           "type": "string",
           "title": "患者ID"
+        },
+        "id_card_type": {
+          "type": "string",
+          "title": "证件号类型"
         }
       },
       "title": "患者表"
-    },
-    "prescriptionPrescriptionBasicAndDrugInfo": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64"
-        },
-        "medical_record_id": {
-          "type": "string",
-          "format": "int64",
-          "title": "病历id"
-        },
-        "prescription_name": {
-          "type": "string",
-          "title": "处方名称"
-        },
-        "machining_type": {
-          "type": "string",
-          "title": "加工类型，中药服法id"
-        },
-        "dosage_total": {
-          "type": "string",
-          "format": "int64",
-          "title": "总剂数"
-        },
-        "daily_dosage": {
-          "type": "string",
-          "format": "int64",
-          "title": "每日剂数"
-        },
-        "daily_frequency": {
-          "type": "string",
-          "format": "int64",
-          "title": "分几次服用"
-        },
-        "desc": {
-          "type": "string",
-          "title": "处方说明"
-        },
-        "prescription_no": {
-          "type": "string",
-          "title": "处方编号"
-        },
-        "drugs": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/apolloprescriptionDrugInfo"
-          },
-          "title": "药材信息列表"
-        },
-        "mechanism_code": {
-          "type": "string",
-          "title": "机构code"
-        }
-      }
     },
     "protobufAny": {
       "type": "object",
@@ -1429,8 +1308,7 @@
           "title": "医嘱事项"
         },
         "price": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "总价(分)"
         },
         "projects": {
@@ -1458,6 +1336,10 @@
           "type": "string",
           "title": "身份证号"
         },
+        "id_card_type": {
+          "type": "string",
+          "title": "身份证号类型"
+        },
         "birthday": {
           "type": "string",
           "title": "生日"
@@ -1473,6 +1355,12 @@
         "outpatient_id": {
           "type": "string",
           "title": "门诊号"
+        },
+        "mechanism_code": {
+          "type": "string"
+        },
+        "outPatientNo": {
+          "type": "string"
         }
       }
     },
@@ -1511,14 +1399,20 @@
           "items": {
             "type": "object",
             "$ref": "#/definitions/thalloExternalTreatmentProjectDetail"
-          }
+          },
+          "title": "组合明细"
         },
         "materials": {
           "type": "array",
           "items": {
             "type": "object",
             "$ref": "#/definitions/thalloProjectMaterial"
-          }
+          },
+          "title": "耗材"
+        },
+        "price": {
+          "type": "string",
+          "title": "价格"
         }
       },
       "title": "外治项目表"

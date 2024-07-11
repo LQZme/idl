@@ -599,6 +599,14 @@
           "type": "string",
           "format": "int64",
           "title": "检查状态 0 待检查 10 已检查 11 待评估 20 已取消  30  报告生成中  40 报告生成失败  50  报告待编制  60 报告已发布"
+        },
+        "inspectProjectCode": {
+          "type": "string",
+          "title": "检查项目编码"
+        },
+        "inspectProjectName": {
+          "type": "string",
+          "title": "检查项目名称"
         }
       }
     },
@@ -930,6 +938,10 @@
         "content": {
           "type": "string",
           "title": "content 脑卒中/乳腺初始化结构数据"
+        },
+        "score": {
+          "type": "string",
+          "title": "检查得分"
         }
       },
       "title": "检查记录信息"

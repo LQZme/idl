@@ -204,6 +204,13 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "outpatient_no",
+            "description": "门诊流水号",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [

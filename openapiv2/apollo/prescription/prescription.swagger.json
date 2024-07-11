@@ -280,9 +280,13 @@
           "format": "int64",
           "title": "毒性 0无 1无毒 2小毒 3大毒 4有毒"
         },
-        "price": {
+        "his_drug_id": {
           "type": "string",
-          "title": "价格"
+          "title": "药材id(his)"
+        },
+        "his_drug_name": {
+          "type": "string",
+          "title": "药材名称(his)"
         }
       }
     },
@@ -377,6 +381,14 @@
             "$ref": "#/definitions/gaeaDrugInfo"
           },
           "title": "药材信息列表"
+        },
+        "is_end_consult": {
+          "type": "boolean",
+          "title": "是否结束问诊"
+        },
+        "prescription_no": {
+          "type": "string",
+          "title": "处方单号"
         }
       }
     },

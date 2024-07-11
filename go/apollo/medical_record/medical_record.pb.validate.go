@@ -243,6 +243,112 @@ var _ interface {
 	ErrorName() string
 } = GetByOutpatientNoRequestValidationError{}
 
+// Validate checks the field values on GetByPatientIdRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetByPatientIdRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetByPatientIdRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetByPatientIdRequestMultiError, or nil if none found.
+func (m *GetByPatientIdRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetByPatientIdRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for PatientId
+
+	// no validation rules for MechanismCode
+
+	if len(errors) > 0 {
+		return GetByPatientIdRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetByPatientIdRequestMultiError is an error wrapping multiple validation
+// errors returned by GetByPatientIdRequest.ValidateAll() if the designated
+// constraints aren't met.
+type GetByPatientIdRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetByPatientIdRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetByPatientIdRequestMultiError) AllErrors() []error { return m }
+
+// GetByPatientIdRequestValidationError is the validation error returned by
+// GetByPatientIdRequest.Validate if the designated constraints aren't met.
+type GetByPatientIdRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetByPatientIdRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetByPatientIdRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetByPatientIdRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetByPatientIdRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetByPatientIdRequestValidationError) ErrorName() string {
+	return "GetByPatientIdRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetByPatientIdRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetByPatientIdRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetByPatientIdRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetByPatientIdRequestValidationError{}
+
 // Validate checks the field values on CreateMedicalRecordRequest with the
 // rules defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
@@ -275,6 +381,8 @@ func (m *CreateMedicalRecordRequest) validate(all bool) error {
 
 	// no validation rules for IdCard
 
+	// no validation rules for IdCardType
+
 	// no validation rules for DoctorCode
 
 	// no validation rules for Doctor
@@ -302,6 +410,8 @@ func (m *CreateMedicalRecordRequest) validate(all bool) error {
 	// no validation rules for DeptId
 
 	// no validation rules for DeptName
+
+	// no validation rules for DiagnosisTreatmentSign
 
 	if len(errors) > 0 {
 		return CreateMedicalRecordRequestMultiError(errors)
@@ -878,6 +988,8 @@ func (m *MedicalRecord) validate(all bool) error {
 	// no validation rules for Department
 
 	// no validation rules for ChiefComplaintKeyword
+
+	// no validation rules for FourDiagnosis
 
 	if len(errors) > 0 {
 		return MedicalRecordMultiError(errors)

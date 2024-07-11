@@ -1553,6 +1553,10 @@
                 "bedRoom": {
                   "type": "string",
                   "title": "床号"
+                },
+                "manualObservations": {
+                  "type": "string",
+                  "title": "手工输入 中医\"四诊\"观察结果"
                 }
               }
             }
@@ -2082,6 +2086,9 @@
         "content": {
           "type": "string",
           "title": "content 脑卒中/乳腺初始化结构数据"
+        },
+        "score": {
+          "type": "string"
         }
       },
       "title": "检查记录信息"
@@ -2328,6 +2335,10 @@
         "content": {
           "type": "string",
           "title": "content 脑卒中/乳腺初始化结构数据"
+        },
+        "score": {
+          "type": "string",
+          "title": "检查得分"
         }
       },
       "title": "检查记录信息"
@@ -2375,9 +2386,13 @@
           "format": "int64",
           "title": "毒性 0无 1无毒 2小毒 3大毒 4有毒"
         },
-        "price": {
+        "his_drug_id": {
           "type": "string",
-          "title": "价格"
+          "title": "药材id(his)"
+        },
+        "his_drug_name": {
+          "type": "string",
+          "title": "药材名称(his)"
         }
       }
     },
@@ -2472,6 +2487,14 @@
             "$ref": "#/definitions/gaeaDrugInfo"
           },
           "title": "药材信息列表"
+        },
+        "is_end_consult": {
+          "type": "boolean",
+          "title": "是否结束问诊"
+        },
+        "prescription_no": {
+          "type": "string",
+          "title": "处方单号"
         }
       }
     },
@@ -2996,6 +3019,11 @@
         "birthday": {
           "type": "string",
           "title": "生日"
+        },
+        "inspectSource": {
+          "type": "integer",
+          "format": "int32",
+          "title": "检查来源 1  快速问诊 2 病历开诊"
         }
       }
     },
@@ -3283,6 +3311,10 @@
         "bedRoom": {
           "type": "string",
           "title": "床号"
+        },
+        "manualObservations": {
+          "type": "string",
+          "title": "手工输入 中医\"四诊\"观察结果"
         }
       }
     },
@@ -4351,6 +4383,11 @@
         "birthday": {
           "type": "string",
           "title": "生日"
+        },
+        "inspectSource": {
+          "type": "integer",
+          "format": "int32",
+          "title": "检查来源 1  快速问诊 2 病历开诊"
         }
       }
     },
@@ -4641,6 +4678,10 @@
         "bedRoom": {
           "type": "string",
           "title": "床号"
+        },
+        "manualObservations": {
+          "type": "string",
+          "title": "手工输入 中医\"四诊\"观察结果"
         }
       }
     },
@@ -5133,6 +5174,10 @@
         },
         "chief_complaint_keyword": {
           "type": "string"
+        },
+        "four_diagnosis": {
+          "type": "string",
+          "title": "中医四诊"
         }
       },
       "title": "病历"
@@ -5192,77 +5237,9 @@
           "type": "string",
           "title": "身份证号"
         },
-        "card_type": {
-          "type": "string",
-          "title": "证件类型"
-        },
-        "nation": {
-          "type": "string",
-          "title": "民族"
-        },
-        "marry_status": {
-          "type": "string",
-          "title": "婚姻状况"
-        },
-        "contact": {
-          "type": "string",
-          "title": "联系人"
-        },
-        "relationship": {
-          "type": "string",
-          "title": "关系"
-        },
-        "contact_phone": {
-          "type": "string",
-          "title": "联系人电话"
-        },
-        "education": {
-          "type": "string",
-          "title": "文化程度"
-        },
         "occupation": {
           "type": "string",
           "title": "职业"
-        },
-        "work_unit": {
-          "type": "string",
-          "title": "工作单位"
-        },
-        "birth_place": {
-          "type": "string",
-          "title": "出生地"
-        },
-        "hometown": {
-          "type": "string",
-          "title": "籍贯"
-        },
-        "current_address": {
-          "type": "string",
-          "title": "现地址"
-        },
-        "current_address_add": {
-          "type": "string",
-          "title": "现地址(补充)"
-        },
-        "hometown_address": {
-          "type": "string",
-          "title": "户籍地址"
-        },
-        "hometown_address_add": {
-          "type": "string",
-          "title": "户籍地址（补充）"
-        },
-        "address_type": {
-          "type": "string",
-          "title": "常住类型"
-        },
-        "nationality": {
-          "type": "string",
-          "title": "国籍"
-        },
-        "email": {
-          "type": "string",
-          "title": "邮箱"
         },
         "province": {
           "type": "string",
@@ -5278,17 +5255,14 @@
         },
         "province_id": {
           "type": "string",
-          "format": "int64",
           "title": "省id"
         },
         "city_id": {
           "type": "string",
-          "format": "int64",
           "title": "市id"
         },
         "county_id": {
           "type": "string",
-          "format": "int64",
           "title": "县id"
         },
         "address": {
@@ -5314,6 +5288,10 @@
         "patient_id": {
           "type": "string",
           "title": "患者ID"
+        },
+        "id_card_type": {
+          "type": "string",
+          "title": "证件号类型"
         }
       },
       "title": "患者表"
@@ -5460,8 +5438,7 @@
           "title": "医嘱事项"
         },
         "price": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
           "title": "总价(分)"
         },
         "projects": {
@@ -5489,6 +5466,10 @@
           "type": "string",
           "title": "身份证号"
         },
+        "id_card_type": {
+          "type": "string",
+          "title": "身份证号类型"
+        },
         "birthday": {
           "type": "string",
           "title": "生日"
@@ -5504,6 +5485,12 @@
         "outpatient_id": {
           "type": "string",
           "title": "门诊号"
+        },
+        "mechanism_code": {
+          "type": "string"
+        },
+        "outPatientNo": {
+          "type": "string"
         }
       }
     },
@@ -5840,14 +5827,20 @@
           "items": {
             "type": "object",
             "$ref": "#/definitions/thalloExternalTreatmentProjectDetail"
-          }
+          },
+          "title": "组合明细"
         },
         "materials": {
           "type": "array",
           "items": {
             "type": "object",
             "$ref": "#/definitions/thalloProjectMaterial"
-          }
+          },
+          "title": "耗材"
+        },
+        "price": {
+          "type": "string",
+          "title": "价格"
         }
       },
       "title": "外治项目表"

@@ -266,15 +266,49 @@ func (m *UserInfoParams) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for RawData
+	if utf8.RuneCountInString(m.GetRawData()) < 1 {
+		err := UserInfoParamsValidationError{
+			field:  "RawData",
+			reason: "value length must be at least 1 runes",
+		}
+		if !all {
+			return err
+		}
+		errors = append(errors, err)
+	}
 
-	// no validation rules for Signature
+	if utf8.RuneCountInString(m.GetSignature()) < 1 {
+		err := UserInfoParamsValidationError{
+			field:  "Signature",
+			reason: "value length must be at least 1 runes",
+		}
+		if !all {
+			return err
+		}
+		errors = append(errors, err)
+	}
 
-	// no validation rules for EncryptedData
+	if utf8.RuneCountInString(m.GetEncryptedData()) < 1 {
+		err := UserInfoParamsValidationError{
+			field:  "EncryptedData",
+			reason: "value length must be at least 1 runes",
+		}
+		if !all {
+			return err
+		}
+		errors = append(errors, err)
+	}
 
-	// no validation rules for Iv
-
-	// no validation rules for Phone
+	if utf8.RuneCountInString(m.GetIv()) < 1 {
+		err := UserInfoParamsValidationError{
+			field:  "Iv",
+			reason: "value length must be at least 1 runes",
+		}
+		if !all {
+			return err
+		}
+		errors = append(errors, err)
+	}
 
 	if len(errors) > 0 {
 		return UserInfoParamsMultiError(errors)
@@ -378,7 +412,7 @@ func (m *GetTicketParams) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
-	// no validation rules for DeptId
+	// no validation rules for DepartmentCode
 
 	// no validation rules for SelectData
 
@@ -618,15 +652,15 @@ func (m *TicketInfo) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for DockerCode
+	// no validation rules for DoctorCode
 
-	// no validation rules for DockerName
+	// no validation rules for DoctorName
 
 	// no validation rules for Postion
 
-	// no validation rules for DockerDesc
+	// no validation rules for DoctorDesc
 
-	// no validation rules for DockerAvatar
+	// no validation rules for DoctorAvatar
 
 	for idx, item := range m.GetTimeInfo() {
 		_, _ = idx, item
@@ -668,7 +702,11 @@ func (m *TicketInfo) validate(all bool) error {
 
 	// no validation rules for RegistrationTypeName
 
+	// no validation rules for RegistrationTypeCode
+
 	// no validation rules for RoomName
+
+	// no validation rules for Price
 
 	if len(errors) > 0 {
 		return TicketInfoMultiError(errors)
@@ -853,45 +891,155 @@ var _ interface {
 	ErrorName() string
 } = TickerTimeInfoValidationError{}
 
-// Validate checks the field values on MechanismResponse with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// first error encountered is returned, or nil if there are no violations.
-func (m *MechanismResponse) Validate() error {
+// Validate checks the field values on GetDateRangeTicketParams with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetDateRangeTicketParams) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on MechanismResponse with the rules
-// defined in the proto definition for this message. If any rules are
+// ValidateAll checks the field values on GetDateRangeTicketParams with the
+// rules defined in the proto definition for this message. If any rules are
 // violated, the result is a list of violation errors wrapped in
-// MechanismResponseMultiError, or nil if none found.
-func (m *MechanismResponse) ValidateAll() error {
+// GetDateRangeTicketParamsMultiError, or nil if none found.
+func (m *GetDateRangeTicketParams) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *MechanismResponse) validate(all bool) error {
+func (m *GetDateRangeTicketParams) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
 
 	var errors []error
 
-	for idx, item := range m.GetMechanismInfo() {
+	// no validation rules for MechanismCode
+
+	// no validation rules for DepartmentCode
+
+	// no validation rules for StartTime
+
+	// no validation rules for EndTime
+
+	if len(errors) > 0 {
+		return GetDateRangeTicketParamsMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetDateRangeTicketParamsMultiError is an error wrapping multiple validation
+// errors returned by GetDateRangeTicketParams.ValidateAll() if the designated
+// constraints aren't met.
+type GetDateRangeTicketParamsMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetDateRangeTicketParamsMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetDateRangeTicketParamsMultiError) AllErrors() []error { return m }
+
+// GetDateRangeTicketParamsValidationError is the validation error returned by
+// GetDateRangeTicketParams.Validate if the designated constraints aren't met.
+type GetDateRangeTicketParamsValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetDateRangeTicketParamsValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetDateRangeTicketParamsValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetDateRangeTicketParamsValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetDateRangeTicketParamsValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetDateRangeTicketParamsValidationError) ErrorName() string {
+	return "GetDateRangeTicketParamsValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetDateRangeTicketParamsValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetDateRangeTicketParams.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetDateRangeTicketParamsValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetDateRangeTicketParamsValidationError{}
+
+// Validate checks the field values on GetDateRangeTicketResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GetDateRangeTicketResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetDateRangeTicketResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GetDateRangeTicketResponseMultiError, or nil if none found.
+func (m *GetDateRangeTicketResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetDateRangeTicketResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetRestTicket() {
 		_, _ = idx, item
 
 		if all {
 			switch v := interface{}(item).(type) {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, MechanismResponseValidationError{
-						field:  fmt.Sprintf("MechanismInfo[%v]", idx),
+					errors = append(errors, GetDateRangeTicketResponseValidationError{
+						field:  fmt.Sprintf("RestTicket[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
 				}
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
-					errors = append(errors, MechanismResponseValidationError{
-						field:  fmt.Sprintf("MechanismInfo[%v]", idx),
+					errors = append(errors, GetDateRangeTicketResponseValidationError{
+						field:  fmt.Sprintf("RestTicket[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
 					})
@@ -899,8 +1047,8 @@ func (m *MechanismResponse) validate(all bool) error {
 			}
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				return MechanismResponseValidationError{
-					field:  fmt.Sprintf("MechanismInfo[%v]", idx),
+				return GetDateRangeTicketResponseValidationError{
+					field:  fmt.Sprintf("RestTicket[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
 				}
@@ -910,19 +1058,19 @@ func (m *MechanismResponse) validate(all bool) error {
 	}
 
 	if len(errors) > 0 {
-		return MechanismResponseMultiError(errors)
+		return GetDateRangeTicketResponseMultiError(errors)
 	}
 
 	return nil
 }
 
-// MechanismResponseMultiError is an error wrapping multiple validation errors
-// returned by MechanismResponse.ValidateAll() if the designated constraints
-// aren't met.
-type MechanismResponseMultiError []error
+// GetDateRangeTicketResponseMultiError is an error wrapping multiple
+// validation errors returned by GetDateRangeTicketResponse.ValidateAll() if
+// the designated constraints aren't met.
+type GetDateRangeTicketResponseMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m MechanismResponseMultiError) Error() string {
+func (m GetDateRangeTicketResponseMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -931,11 +1079,11 @@ func (m MechanismResponseMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m MechanismResponseMultiError) AllErrors() []error { return m }
+func (m GetDateRangeTicketResponseMultiError) AllErrors() []error { return m }
 
-// MechanismResponseValidationError is the validation error returned by
-// MechanismResponse.Validate if the designated constraints aren't met.
-type MechanismResponseValidationError struct {
+// GetDateRangeTicketResponseValidationError is the validation error returned
+// by GetDateRangeTicketResponse.Validate if the designated constraints aren't met.
+type GetDateRangeTicketResponseValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -943,24 +1091,24 @@ type MechanismResponseValidationError struct {
 }
 
 // Field function returns field value.
-func (e MechanismResponseValidationError) Field() string { return e.field }
+func (e GetDateRangeTicketResponseValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e MechanismResponseValidationError) Reason() string { return e.reason }
+func (e GetDateRangeTicketResponseValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e MechanismResponseValidationError) Cause() error { return e.cause }
+func (e GetDateRangeTicketResponseValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e MechanismResponseValidationError) Key() bool { return e.key }
+func (e GetDateRangeTicketResponseValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e MechanismResponseValidationError) ErrorName() string {
-	return "MechanismResponseValidationError"
+func (e GetDateRangeTicketResponseValidationError) ErrorName() string {
+	return "GetDateRangeTicketResponseValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e MechanismResponseValidationError) Error() string {
+func (e GetDateRangeTicketResponseValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -972,14 +1120,14 @@ func (e MechanismResponseValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sMechanismResponse.%s: %s%s",
+		"invalid %sGetDateRangeTicketResponse.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = MechanismResponseValidationError{}
+var _ error = GetDateRangeTicketResponseValidationError{}
 
 var _ interface {
 	Field() string
@@ -987,48 +1135,48 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = MechanismResponseValidationError{}
+} = GetDateRangeTicketResponseValidationError{}
 
-// Validate checks the field values on MechanismInfo with the rules defined in
+// Validate checks the field values on DateRestTicket with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
-func (m *MechanismInfo) Validate() error {
+func (m *DateRestTicket) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on MechanismInfo with the rules defined
+// ValidateAll checks the field values on DateRestTicket with the rules defined
 // in the proto definition for this message. If any rules are violated, the
-// result is a list of violation errors wrapped in MechanismInfoMultiError, or
-// nil if none found.
-func (m *MechanismInfo) ValidateAll() error {
+// result is a list of violation errors wrapped in DateRestTicketMultiError,
+// or nil if none found.
+func (m *DateRestTicket) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *MechanismInfo) validate(all bool) error {
+func (m *DateRestTicket) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
 
 	var errors []error
 
-	// no validation rules for MechanismName
+	// no validation rules for Date
 
-	// no validation rules for MechanismCode
+	// no validation rules for IsRest
 
 	if len(errors) > 0 {
-		return MechanismInfoMultiError(errors)
+		return DateRestTicketMultiError(errors)
 	}
 
 	return nil
 }
 
-// MechanismInfoMultiError is an error wrapping multiple validation errors
-// returned by MechanismInfo.ValidateAll() if the designated constraints
+// DateRestTicketMultiError is an error wrapping multiple validation errors
+// returned by DateRestTicket.ValidateAll() if the designated constraints
 // aren't met.
-type MechanismInfoMultiError []error
+type DateRestTicketMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m MechanismInfoMultiError) Error() string {
+func (m DateRestTicketMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -1037,11 +1185,11 @@ func (m MechanismInfoMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m MechanismInfoMultiError) AllErrors() []error { return m }
+func (m DateRestTicketMultiError) AllErrors() []error { return m }
 
-// MechanismInfoValidationError is the validation error returned by
-// MechanismInfo.Validate if the designated constraints aren't met.
-type MechanismInfoValidationError struct {
+// DateRestTicketValidationError is the validation error returned by
+// DateRestTicket.Validate if the designated constraints aren't met.
+type DateRestTicketValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -1049,22 +1197,22 @@ type MechanismInfoValidationError struct {
 }
 
 // Field function returns field value.
-func (e MechanismInfoValidationError) Field() string { return e.field }
+func (e DateRestTicketValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e MechanismInfoValidationError) Reason() string { return e.reason }
+func (e DateRestTicketValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e MechanismInfoValidationError) Cause() error { return e.cause }
+func (e DateRestTicketValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e MechanismInfoValidationError) Key() bool { return e.key }
+func (e DateRestTicketValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e MechanismInfoValidationError) ErrorName() string { return "MechanismInfoValidationError" }
+func (e DateRestTicketValidationError) ErrorName() string { return "DateRestTicketValidationError" }
 
 // Error satisfies the builtin error interface
-func (e MechanismInfoValidationError) Error() string {
+func (e DateRestTicketValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -1076,14 +1224,14 @@ func (e MechanismInfoValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sMechanismInfo.%s: %s%s",
+		"invalid %sDateRestTicket.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = MechanismInfoValidationError{}
+var _ error = DateRestTicketValidationError{}
 
 var _ interface {
 	Field() string
@@ -1091,4 +1239,4 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = MechanismInfoValidationError{}
+} = DateRestTicketValidationError{}

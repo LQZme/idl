@@ -547,6 +547,8 @@ func (m *ListClassesRequest) validate(all bool) error {
 
 	// no validation rules for MechanismCode
 
+	// no validation rules for ReferenceStatus
+
 	// no validation rules for Page
 
 	// no validation rules for PageSize

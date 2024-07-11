@@ -26,6 +26,8 @@ type ChargeServiceClient interface {
 	GetTCharge(ctx context.Context, in *GetTChargeRequest, opts ...grpc.CallOption) (*TCharge, error)
 	// 创建收费单
 	CreateTCharge(ctx context.Context, in *TCharge, opts ...grpc.CallOption) (*ChargeResponse, error)
+	// 批量创建收费单
+	CreateTChargeList(ctx context.Context, in *ListChargeRequest, opts ...grpc.CallOption) (*ChargeResponse, error)
 	// 批量缴费
 	PaymentTCharge(ctx context.Context, in *ListChargeRequest, opts ...grpc.CallOption) (*ChargeResponse, error)
 	// 分页查询缴费单
@@ -33,7 +35,9 @@ type ChargeServiceClient interface {
 	// 取消/退费
 	RefundsTCharge(ctx context.Context, in *RefundsRequest, opts ...grpc.CallOption) (*ChargeResponse, error)
 	// 打印凭条
-	PrintingTCharge(ctx context.Context, in *PrintingTChargeRequest, opts ...grpc.CallOption) (*PrintingResponse, error)
+	OutputTCharge(ctx context.Context, in *OutputTChargeRequest, opts ...grpc.CallOption) (*OutputResponse, error)
+	// 通过三方id批量查询缴费单
+	GetTChargeByThirdIds(ctx context.Context, in *ThirdRequest, opts ...grpc.CallOption) (*ListChargeRequest, error)
 }
 
 type chargeServiceClient struct {
@@ -56,6 +60,15 @@ func (c *chargeServiceClient) GetTCharge(ctx context.Context, in *GetTChargeRequ
 func (c *chargeServiceClient) CreateTCharge(ctx context.Context, in *TCharge, opts ...grpc.CallOption) (*ChargeResponse, error) {
 	out := new(ChargeResponse)
 	err := c.cc.Invoke(ctx, "/data.medical.ChargeService/CreateTCharge", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *chargeServiceClient) CreateTChargeList(ctx context.Context, in *ListChargeRequest, opts ...grpc.CallOption) (*ChargeResponse, error) {
+	out := new(ChargeResponse)
+	err := c.cc.Invoke(ctx, "/data.medical.ChargeService/CreateTChargeList", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -89,9 +102,18 @@ func (c *chargeServiceClient) RefundsTCharge(ctx context.Context, in *RefundsReq
 	return out, nil
 }
 
-func (c *chargeServiceClient) PrintingTCharge(ctx context.Context, in *PrintingTChargeRequest, opts ...grpc.CallOption) (*PrintingResponse, error) {
-	out := new(PrintingResponse)
-	err := c.cc.Invoke(ctx, "/data.medical.ChargeService/PrintingTCharge", in, out, opts...)
+func (c *chargeServiceClient) OutputTCharge(ctx context.Context, in *OutputTChargeRequest, opts ...grpc.CallOption) (*OutputResponse, error) {
+	out := new(OutputResponse)
+	err := c.cc.Invoke(ctx, "/data.medical.ChargeService/outputTCharge", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *chargeServiceClient) GetTChargeByThirdIds(ctx context.Context, in *ThirdRequest, opts ...grpc.CallOption) (*ListChargeRequest, error) {
+	out := new(ListChargeRequest)
+	err := c.cc.Invoke(ctx, "/data.medical.ChargeService/GetTChargeByThirdIds", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -106,6 +128,8 @@ type ChargeServiceServer interface {
 	GetTCharge(context.Context, *GetTChargeRequest) (*TCharge, error)
 	// 创建收费单
 	CreateTCharge(context.Context, *TCharge) (*ChargeResponse, error)
+	// 批量创建收费单
+	CreateTChargeList(context.Context, *ListChargeRequest) (*ChargeResponse, error)
 	// 批量缴费
 	PaymentTCharge(context.Context, *ListChargeRequest) (*ChargeResponse, error)
 	// 分页查询缴费单
@@ -113,7 +137,9 @@ type ChargeServiceServer interface {
 	// 取消/退费
 	RefundsTCharge(context.Context, *RefundsRequest) (*ChargeResponse, error)
 	// 打印凭条
-	PrintingTCharge(context.Context, *PrintingTChargeRequest) (*PrintingResponse, error)
+	OutputTCharge(context.Context, *OutputTChargeRequest) (*OutputResponse, error)
+	// 通过三方id批量查询缴费单
+	GetTChargeByThirdIds(context.Context, *ThirdRequest) (*ListChargeRequest, error)
 	mustEmbedUnimplementedChargeServiceServer()
 }
 
@@ -127,6 +153,9 @@ func (UnimplementedChargeServiceServer) GetTCharge(context.Context, *GetTChargeR
 func (UnimplementedChargeServiceServer) CreateTCharge(context.Context, *TCharge) (*ChargeResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateTCharge not implemented")
 }
+func (UnimplementedChargeServiceServer) CreateTChargeList(context.Context, *ListChargeRequest) (*ChargeResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateTChargeList not implemented")
+}
 func (UnimplementedChargeServiceServer) PaymentTCharge(context.Context, *ListChargeRequest) (*ChargeResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method PaymentTCharge not implemented")
 }
@@ -136,8 +165,11 @@ func (UnimplementedChargeServiceServer) QueryTChargeInfo(context.Context, *Query
 func (UnimplementedChargeServiceServer) RefundsTCharge(context.Context, *RefundsRequest) (*ChargeResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method RefundsTCharge not implemented")
 }
-func (UnimplementedChargeServiceServer) PrintingTCharge(context.Context, *PrintingTChargeRequest) (*PrintingResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method PrintingTCharge not implemented")
+func (UnimplementedChargeServiceServer) OutputTCharge(context.Context, *OutputTChargeRequest) (*OutputResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method OutputTCharge not implemented")
+}
+func (UnimplementedChargeServiceServer) GetTChargeByThirdIds(context.Context, *ThirdRequest) (*ListChargeRequest, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetTChargeByThirdIds not implemented")
 }
 func (UnimplementedChargeServiceServer) mustEmbedUnimplementedChargeServiceServer() {}
 
@@ -184,6 +216,24 @@ func _ChargeService_CreateTCharge_Handler(srv interface{}, ctx context.Context, 
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(ChargeServiceServer).CreateTCharge(ctx, req.(*TCharge))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _ChargeService_CreateTChargeList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ListChargeRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ChargeServiceServer).CreateTChargeList(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/data.medical.ChargeService/CreateTChargeList",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ChargeServiceServer).CreateTChargeList(ctx, req.(*ListChargeRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -242,20 +292,38 @@ func _ChargeService_RefundsTCharge_Handler(srv interface{}, ctx context.Context,
 	return interceptor(ctx, in, info, handler)
 }
 
-func _ChargeService_PrintingTCharge_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(PrintingTChargeRequest)
+func _ChargeService_OutputTCharge_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(OutputTChargeRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(ChargeServiceServer).PrintingTCharge(ctx, in)
+		return srv.(ChargeServiceServer).OutputTCharge(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/data.medical.ChargeService/PrintingTCharge",
+		FullMethod: "/data.medical.ChargeService/outputTCharge",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ChargeServiceServer).PrintingTCharge(ctx, req.(*PrintingTChargeRequest))
+		return srv.(ChargeServiceServer).OutputTCharge(ctx, req.(*OutputTChargeRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _ChargeService_GetTChargeByThirdIds_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ThirdRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(ChargeServiceServer).GetTChargeByThirdIds(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/data.medical.ChargeService/GetTChargeByThirdIds",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(ChargeServiceServer).GetTChargeByThirdIds(ctx, req.(*ThirdRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -276,6 +344,10 @@ var ChargeService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _ChargeService_CreateTCharge_Handler,
 		},
 		{
+			MethodName: "CreateTChargeList",
+			Handler:    _ChargeService_CreateTChargeList_Handler,
+		},
+		{
 			MethodName: "PaymentTCharge",
 			Handler:    _ChargeService_PaymentTCharge_Handler,
 		},
@@ -288,8 +360,12 @@ var ChargeService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _ChargeService_RefundsTCharge_Handler,
 		},
 		{
-			MethodName: "PrintingTCharge",
-			Handler:    _ChargeService_PrintingTCharge_Handler,
+			MethodName: "outputTCharge",
+			Handler:    _ChargeService_OutputTCharge_Handler,
+		},
+		{
+			MethodName: "GetTChargeByThirdIds",
+			Handler:    _ChargeService_GetTChargeByThirdIds_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

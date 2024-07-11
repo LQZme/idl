@@ -56,7 +56,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/appointment_check_inAppointmentCheckIn"
+              "$ref": "#/definitions/appointment_check_inListResponse"
             }
           },
           "default": {
@@ -73,6 +73,39 @@
             "required": true,
             "schema": {
               "$ref": "#/definitions/appointment_check_inUpdateStatusRequest"
+            }
+          }
+        ],
+        "tags": [
+          "AppointmentCheckInService"
+        ]
+      }
+    },
+    "/v1/appointment_check_in/get_patient_info": {
+      "post": {
+        "summary": "患者档案信息",
+        "operationId": "AppointmentCheckInService_GetPatientInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/appointment_check_inGetPatientInfoResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalQueryTMedicalRecordUserInfoRequest"
             }
           }
         ],
@@ -198,17 +231,6 @@
               "type": "string"
             },
             "collectionFormat": "multi"
-          },
-          {
-            "name": "weekday",
-            "description": "周几",
-            "in": "query",
-            "required": false,
-            "type": "array",
-            "items": {
-              "type": "string"
-            },
-            "collectionFormat": "multi"
           }
         ],
         "tags": [
@@ -252,6 +274,13 @@
             "format": "int64"
           },
           {
+            "name": "appointment_id",
+            "description": "预约/就诊号",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
             "name": "patient_name",
             "description": "患者姓名",
             "in": "query",
@@ -288,7 +317,7 @@
           },
           {
             "name": "appointment_status",
-            "description": "预约状态：0全部 1已预约 2已签到 -1已取消",
+            "description": "预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期",
             "in": "query",
             "required": false,
             "type": "string",
@@ -307,6 +336,68 @@
             "in": "query",
             "required": false,
             "type": "string"
+          }
+        ],
+        "tags": [
+          "AppointmentCheckInService"
+        ]
+      }
+    },
+    "/v1/appointment_check_in/list_own": {
+      "get": {
+        "summary": "查询我的预约列表",
+        "operationId": "AppointmentCheckInService_ListOwn",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/appointment_check_inListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "appointment_status",
+            "description": "预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "patient_id",
+            "description": "患者id",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "expected_start_time",
+            "description": "到诊开始时间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "expected_end_time",
+            "description": "到诊结束时间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "is_patient",
+            "description": "是否只查就诊人：0否 1是",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
           }
         ],
         "tags": [
@@ -375,8 +466,12 @@
           "type": "string",
           "format": "int64"
         },
+        "register_info": {
+          "$ref": "#/definitions/patientPatientArchives",
+          "title": "挂号人"
+        },
         "patient_info": {
-          "$ref": "#/definitions/medicalTMedicalRecordUserInfo",
+          "$ref": "#/definitions/patientPatientArchives",
           "title": "患者信息"
         },
         "expected_arrival_time": {
@@ -447,6 +542,14 @@
         "mechanism_name": {
           "type": "string",
           "title": "机构name"
+        },
+        "is_fuzhen": {
+          "type": "boolean",
+          "title": "是否复诊"
+        },
+        "classes_name": {
+          "type": "string",
+          "title": "班次名称"
         }
       }
     },
@@ -515,7 +618,7 @@
         "appointment_status": {
           "type": "string",
           "format": "int64",
-          "title": "预约状态：1已预约 2已签到 -1已取消 3已停诊"
+          "title": "预约状态：1已预约 2已签到 -1已取消 3已停诊 4已过期"
         },
         "check_in_time": {
           "type": "string",
@@ -569,6 +672,11 @@
           "type": "string",
           "title": "诊室"
         },
+        "room_status": {
+          "type": "string",
+          "format": "int64",
+          "title": "诊室状态"
+        },
         "mechanism_code": {
           "type": "string",
           "title": "机构code"
@@ -576,6 +684,27 @@
         "mechanism_name": {
           "type": "string",
           "title": "机构name"
+        },
+        "register_id": {
+          "type": "string",
+          "title": "挂号人id"
+        },
+        "register_name": {
+          "type": "string",
+          "title": "挂号人名称"
+        },
+        "register_phone": {
+          "type": "string",
+          "title": "挂号人手机号"
+        },
+        "classes_name": {
+          "type": "string",
+          "title": "班次"
+        },
+        "diagnosis_treatment_sign": {
+          "type": "string",
+          "format": "int64",
+          "title": "诊疗标识 1初诊 2复诊"
         }
       },
       "title": "预约签到表"
@@ -599,13 +728,13 @@
           "type": "string",
           "title": "诊室名称"
         },
-        "registration_type_code": {
+        "service_item_code": {
           "type": "string",
-          "title": "挂号类型编码"
+          "title": "服务项目编码"
         },
-        "registration_type_name": {
+        "service_item_name": {
           "type": "string",
-          "title": "挂号类型名称"
+          "title": "服务项目名称"
         },
         "plan": {
           "type": "array",
@@ -622,6 +751,70 @@
         "dept_name": {
           "type": "string",
           "title": "科室名称"
+        },
+        "price": {
+          "type": "number",
+          "format": "float",
+          "title": "价格"
+        },
+        "classes_name": {
+          "type": "string",
+          "title": "班次名称"
+        },
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总票数"
+        },
+        "usable": {
+          "type": "string",
+          "format": "int64",
+          "title": "可用总票数"
+        }
+      }
+    },
+    "appointment_check_inAppointmentTickets": {
+      "type": "object",
+      "properties": {
+        "date": {
+          "type": "string",
+          "title": "日期"
+        },
+        "appointment_count": {
+          "type": "string",
+          "format": "int64",
+          "title": "已预约的数量"
+        }
+      }
+    },
+    "appointment_check_inGetPatientInfoResponse": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
+        },
+        "patient_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/appointment_check_inPatientList"
+          },
+          "title": "患者档案列表"
+        }
+      }
+    },
+    "appointment_check_inGetTicketByRangeDateResponse": {
+      "type": "object",
+      "properties": {
+        "appointment_tickets": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/appointment_check_inAppointmentTickets"
+          },
+          "title": "已预约的数量"
         }
       }
     },
@@ -640,6 +833,24 @@
             "$ref": "#/definitions/apolloappointment_check_inAppointmentInfo"
           },
           "title": "患者预约信息"
+        }
+      }
+    },
+    "appointment_check_inPatientList": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "$ref": "#/definitions/medicalTMedicalRecordUserInfo",
+          "title": "患者档案信息"
+        },
+        "visit_record": {
+          "type": "string",
+          "title": "就诊记录"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64",
+          "title": "年龄"
         }
       }
     },
@@ -683,13 +894,16 @@
       "type": "object",
       "properties": {
         "appointment_id": {
-          "type": "string",
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
           "title": "预约号"
         },
         "appointment_status": {
           "type": "string",
           "format": "int64",
-          "title": "预约状态：2签到 -1取消 3已停诊"
+          "title": "预约状态：2签到 -1取消 3停诊"
         },
         "creator": {
           "type": "string",
@@ -698,6 +912,53 @@
         "updater": {
           "type": "string",
           "title": "更新人"
+        }
+      }
+    },
+    "medicalQueryTMedicalRecordUserInfoRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "病人id"
+        },
+        "startTime": {
+          "type": "string",
+          "title": "创建日期-开始时间 yyyy-MM-dd HH:mm:ss"
+        },
+        "endTime": {
+          "type": "string",
+          "title": "创建日期-结束时间 yyyy-MM-dd HH:mm:ss"
+        },
+        "pageNum": {
+          "type": "integer",
+          "format": "int32",
+          "title": "页数"
+        },
+        "pageSize": {
+          "type": "integer",
+          "format": "int32",
+          "title": "条数"
+        },
+        "idCardCode": {
+          "type": "string",
+          "title": "身份证"
+        },
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "searchBody": {
+          "type": "string"
         }
       }
     },
@@ -936,6 +1197,193 @@
         "domicileCountyId": {
           "type": "string",
           "title": "县(区) id"
+        }
+      }
+    },
+    "patientPatientArchives": {
+      "type": "object",
+      "properties": {
+        "id_card_code": {
+          "type": "string",
+          "title": "身份证号"
+        },
+        "id_card_type": {
+          "type": "string",
+          "title": "身份证号类型 CV02.01.101"
+        },
+        "name": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "患者出生年月日 yyyy-MM-dd"
+        },
+        "sex": {
+          "type": "string",
+          "title": "性别"
+        },
+        "marital_status": {
+          "type": "string",
+          "title": "婚姻状况 GB/T2261.2"
+        },
+        "nation": {
+          "type": "string",
+          "title": "民族GB/T3304"
+        },
+        "employment": {
+          "type": "string",
+          "title": "职业GB/T2261.4"
+        },
+        "company_name": {
+          "type": "string",
+          "title": "患者工作单位"
+        },
+        "company_phone": {
+          "type": "string",
+          "title": "患者所在公司电话"
+        },
+        "address_type": {
+          "type": "string",
+          "title": "地址类别代码CV02.01.205"
+        },
+        "province": {
+          "type": "string",
+          "title": "省(自治区,直辖市)"
+        },
+        "city": {
+          "type": "string",
+          "title": "市(地区,州)"
+        },
+        "county": {
+          "type": "string",
+          "title": "县(区)"
+        },
+        "postal_code": {
+          "type": "string",
+          "title": "邮政编码"
+        },
+        "phone": {
+          "type": "string",
+          "title": "患者手机号"
+        },
+        "contacts_name": {
+          "type": "string",
+          "title": "联系人姓名"
+        },
+        "contacts_phone": {
+          "type": "string",
+          "title": "联系人手机号"
+        },
+        "archives_date": {
+          "type": "string",
+          "title": "建档日期"
+        },
+        "medical_organization_code": {
+          "type": "string",
+          "title": "建档医疗组织机构代码 WS218-2002"
+        },
+        "archives_user_name": {
+          "type": "string",
+          "title": "建档者姓名"
+        },
+        "outpatient_number": {
+          "type": "string",
+          "title": "门诊号"
+        },
+        "inpatient_number": {
+          "type": "string",
+          "title": "住院号"
+        },
+        "address": {
+          "type": "string",
+          "title": "详细地址"
+        },
+        "education": {
+          "type": "string",
+          "title": "文化程度编码GB/T4658"
+        },
+        "birth_place": {
+          "type": "string",
+          "title": "出生地"
+        },
+        "hometown": {
+          "type": "string",
+          "title": "籍贯"
+        },
+        "current_address_add": {
+          "type": "string",
+          "title": "现地址(补充)"
+        },
+        "hometown_address": {
+          "type": "string",
+          "title": "户籍地址"
+        },
+        "hometown_address_add": {
+          "type": "string",
+          "title": "户籍地址（补充）"
+        },
+        "nationality": {
+          "type": "string",
+          "title": "国籍"
+        },
+        "email": {
+          "type": "string",
+          "title": "邮箱"
+        },
+        "relationship": {
+          "type": "string",
+          "title": "关系编码GB/T4761"
+        },
+        "domicile_province": {
+          "type": "string",
+          "title": "户籍省(自治区,直辖市)"
+        },
+        "domicile_city": {
+          "type": "string",
+          "title": "户籍市(地区,州)"
+        },
+        "domicile_county": {
+          "type": "string",
+          "title": "户籍县(区)"
+        },
+        "province_id": {
+          "type": "string",
+          "title": "省(自治区,直辖市) id"
+        },
+        "city_id": {
+          "type": "string",
+          "title": "市(地区,州) id"
+        },
+        "county_id": {
+          "type": "string",
+          "title": "县(区) id"
+        },
+        "domicile_province_id": {
+          "type": "string",
+          "title": "省(自治区,直辖市) id"
+        },
+        "domicile_city_id": {
+          "type": "string",
+          "title": "市(地区,州) id"
+        },
+        "domicile_county_id": {
+          "type": "string",
+          "title": "县(区) id"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "visit_record": {
+          "type": "string",
+          "description": "就诊记录",
+          "title": "-----------------"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64",
+          "title": "年龄"
         }
       }
     },

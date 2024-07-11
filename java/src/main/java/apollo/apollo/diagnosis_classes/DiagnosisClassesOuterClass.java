@@ -7737,13 +7737,23 @@ public final class DiagnosisClassesOuterClass {
         getMechanismCodeBytes();
 
     /**
-     * <code>int64 page = 4;</code>
+     * <pre>
+     * 引用状态 （1:引用；2:未引用）
+     * </pre>
+     *
+     * <code>int64 reference_status = 4;</code>
+     * @return The referenceStatus.
+     */
+    long getReferenceStatus();
+
+    /**
+     * <code>int64 page = 5;</code>
      * @return The page.
      */
     long getPage();
 
     /**
-     * <code>int64 page_size = 5;</code>
+     * <code>int64 page_size = 6;</code>
      * @return The pageSize.
      */
     long getPageSize();
@@ -7894,10 +7904,25 @@ public final class DiagnosisClassesOuterClass {
       }
     }
 
-    public static final int PAGE_FIELD_NUMBER = 4;
+    public static final int REFERENCE_STATUS_FIELD_NUMBER = 4;
+    private long referenceStatus_ = 0L;
+    /**
+     * <pre>
+     * 引用状态 （1:引用；2:未引用）
+     * </pre>
+     *
+     * <code>int64 reference_status = 4;</code>
+     * @return The referenceStatus.
+     */
+    @java.lang.Override
+    public long getReferenceStatus() {
+      return referenceStatus_;
+    }
+
+    public static final int PAGE_FIELD_NUMBER = 5;
     private long page_ = 0L;
     /**
-     * <code>int64 page = 4;</code>
+     * <code>int64 page = 5;</code>
      * @return The page.
      */
     @java.lang.Override
@@ -7905,10 +7930,10 @@ public final class DiagnosisClassesOuterClass {
       return page_;
     }
 
-    public static final int PAGE_SIZE_FIELD_NUMBER = 5;
+    public static final int PAGE_SIZE_FIELD_NUMBER = 6;
     private long pageSize_ = 0L;
     /**
-     * <code>int64 page_size = 5;</code>
+     * <code>int64 page_size = 6;</code>
      * @return The pageSize.
      */
     @java.lang.Override
@@ -7939,11 +7964,14 @@ public final class DiagnosisClassesOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, mechanismCode_);
       }
+      if (referenceStatus_ != 0L) {
+        output.writeInt64(4, referenceStatus_);
+      }
       if (page_ != 0L) {
-        output.writeInt64(4, page_);
+        output.writeInt64(5, page_);
       }
       if (pageSize_ != 0L) {
-        output.writeInt64(5, pageSize_);
+        output.writeInt64(6, pageSize_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -7964,13 +7992,17 @@ public final class DiagnosisClassesOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, mechanismCode_);
       }
+      if (referenceStatus_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(4, referenceStatus_);
+      }
       if (page_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(4, page_);
+          .computeInt64Size(5, page_);
       }
       if (pageSize_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(5, pageSize_);
+          .computeInt64Size(6, pageSize_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -7993,6 +8025,8 @@ public final class DiagnosisClassesOuterClass {
           != other.getClassesStatus()) return false;
       if (!getMechanismCode()
           .equals(other.getMechanismCode())) return false;
+      if (getReferenceStatus()
+          != other.getReferenceStatus()) return false;
       if (getPage()
           != other.getPage()) return false;
       if (getPageSize()
@@ -8014,6 +8048,9 @@ public final class DiagnosisClassesOuterClass {
       hash = (53 * hash) + getClassesStatus();
       hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (37 * hash) + REFERENCE_STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getReferenceStatus());
       hash = (37 * hash) + PAGE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getPage());
@@ -8154,6 +8191,7 @@ public final class DiagnosisClassesOuterClass {
         classesName_ = "";
         classesStatus_ = 0;
         mechanismCode_ = "";
+        referenceStatus_ = 0L;
         page_ = 0L;
         pageSize_ = 0L;
         return this;
@@ -8199,9 +8237,12 @@ public final class DiagnosisClassesOuterClass {
           result.mechanismCode_ = mechanismCode_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.page_ = page_;
+          result.referenceStatus_ = referenceStatus_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.page_ = page_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
           result.pageSize_ = pageSize_;
         }
       }
@@ -8263,6 +8304,9 @@ public final class DiagnosisClassesOuterClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
+        if (other.getReferenceStatus() != 0L) {
+          setReferenceStatus(other.getReferenceStatus());
+        }
         if (other.getPage() != 0L) {
           setPage(other.getPage());
         }
@@ -8311,15 +8355,20 @@ public final class DiagnosisClassesOuterClass {
                 break;
               } // case 26
               case 32: {
-                page_ = input.readInt64();
+                referenceStatus_ = input.readInt64();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
-                pageSize_ = input.readInt64();
+                page_ = input.readInt64();
                 bitField0_ |= 0x00000010;
                 break;
               } // case 40
+              case 48: {
+                pageSize_ = input.readInt64();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -8565,9 +8614,53 @@ public final class DiagnosisClassesOuterClass {
         return this;
       }
 
+      private long referenceStatus_ ;
+      /**
+       * <pre>
+       * 引用状态 （1:引用；2:未引用）
+       * </pre>
+       *
+       * <code>int64 reference_status = 4;</code>
+       * @return The referenceStatus.
+       */
+      @java.lang.Override
+      public long getReferenceStatus() {
+        return referenceStatus_;
+      }
+      /**
+       * <pre>
+       * 引用状态 （1:引用；2:未引用）
+       * </pre>
+       *
+       * <code>int64 reference_status = 4;</code>
+       * @param value The referenceStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReferenceStatus(long value) {
+
+        referenceStatus_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 引用状态 （1:引用；2:未引用）
+       * </pre>
+       *
+       * <code>int64 reference_status = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReferenceStatus() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        referenceStatus_ = 0L;
+        onChanged();
+        return this;
+      }
+
       private long page_ ;
       /**
-       * <code>int64 page = 4;</code>
+       * <code>int64 page = 5;</code>
        * @return The page.
        */
       @java.lang.Override
@@ -8575,23 +8668,23 @@ public final class DiagnosisClassesOuterClass {
         return page_;
       }
       /**
-       * <code>int64 page = 4;</code>
+       * <code>int64 page = 5;</code>
        * @param value The page to set.
        * @return This builder for chaining.
        */
       public Builder setPage(long value) {
 
         page_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>int64 page = 4;</code>
+       * <code>int64 page = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearPage() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000010);
         page_ = 0L;
         onChanged();
         return this;
@@ -8599,7 +8692,7 @@ public final class DiagnosisClassesOuterClass {
 
       private long pageSize_ ;
       /**
-       * <code>int64 page_size = 5;</code>
+       * <code>int64 page_size = 6;</code>
        * @return The pageSize.
        */
       @java.lang.Override
@@ -8607,23 +8700,23 @@ public final class DiagnosisClassesOuterClass {
         return pageSize_;
       }
       /**
-       * <code>int64 page_size = 5;</code>
+       * <code>int64 page_size = 6;</code>
        * @param value The pageSize to set.
        * @return This builder for chaining.
        */
       public Builder setPageSize(long value) {
 
         pageSize_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>int64 page_size = 5;</code>
+       * <code>int64 page_size = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearPageSize() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000020);
         pageSize_ = 0L;
         onChanged();
         return this;
@@ -11472,39 +11565,40 @@ public final class DiagnosisClassesOuterClass {
       "\t\022\026\n\016diagnosis_cost\030\007 \001(\003\022\026\n\016diagnosis_n" +
       "ums\030\010 \001(\003\022\024\n\014classes_plan\030\t \001(\t\022\017\n\007updat" +
       "er\030\n \001(\t\"\"\n\024DeleteClassesRequest\022\n\n\002id\030\001" +
-      " \001(\003\"{\n\022ListClassesRequest\022\024\n\014classes_na" +
-      "me\030\001 \001(\t\022\026\n\016classes_status\030\002 \001(\005\022\026\n\016mech" +
-      "anism_code\030\003 \001(\t\022\014\n\004page\030\004 \001(\003\022\021\n\tpage_s" +
-      "ize\030\005 \001(\003\"_\n\023ListClassesResponse\022\r\n\005tota" +
-      "l\030\001 \001(\003\0229\n\005items\030\002 \003(\0132*.apollo.diagnosi" +
-      "s_classes.DiagnosisClasses\"Q\n\032ChangeClas" +
-      "sesStatusRequest\022\n\n\002id\030\001 \001(\003\022\026\n\016classes_" +
-      "status\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t\"c\n!batchCh" +
-      "angeReferenceStatusRequest\022\023\n\013class_code" +
-      "s\030\001 \003(\t\022\030\n\020reference_status\030\002 \001(\003\022\017\n\007upd" +
-      "ater\030\003 \001(\t2\211\006\n\027DiagnosisClassesService\022\202" +
-      "\001\n\004List\022,.apollo.diagnosis_classes.ListC" +
-      "lassesRequest\032-.apollo.diagnosis_classes" +
-      ".ListClassesResponse\"\035\202\323\344\223\002\027\022\025/v1/diagno" +
-      "sis_classes\022\233\001\n\023ChangeClassesStatus\0224.ap" +
-      "ollo.diagnosis_classes.ChangeClassesStat" +
-      "usRequest\032\026.google.protobuf.Empty\"6\202\323\344\223\002" +
-      "0\032+/v1/diagnosis_classes/classes_status/" +
-      "change:\001*\022r\n\031BathChangeReferenceStatus\022;" +
-      ".apollo.diagnosis_classes.batchChangeRef" +
-      "erenceStatusRequest\032\026.google.protobuf.Em" +
-      "pty\"\000\022r\n\006Create\022..apollo.diagnosis_class" +
-      "es.CreateClassesRequest\032\026.google.protobu" +
-      "f.Empty\" \202\323\344\223\002\032\"\025/v1/diagnosis_classes:\001" +
-      "*\022r\n\006Update\022..apollo.diagnosis_classes.U" +
-      "pdateClassesRequest\032\026.google.protobuf.Em" +
-      "pty\" \202\323\344\223\002\032\032\025/v1/diagnosis_classes:\001*\022o\n" +
-      "\006Delete\022..apollo.diagnosis_classes.Delet" +
-      "eClassesRequest\032\026.google.protobuf.Empty\"" +
-      "\035\202\323\344\223\002\027*\025/v1/diagnosis_classesBr\n\030apollo" +
-      ".diagnosis_classesB\032DiagnosisClassesOute" +
-      "rClassZ:gitlab.yzygs.com/physician/idl/g" +
-      "o/apollo/diagnosis_classesb\006proto3"
+      " \001(\003\"\225\001\n\022ListClassesRequest\022\024\n\014classes_n" +
+      "ame\030\001 \001(\t\022\026\n\016classes_status\030\002 \001(\005\022\026\n\016mec" +
+      "hanism_code\030\003 \001(\t\022\030\n\020reference_status\030\004 " +
+      "\001(\003\022\014\n\004page\030\005 \001(\003\022\021\n\tpage_size\030\006 \001(\003\"_\n\023" +
+      "ListClassesResponse\022\r\n\005total\030\001 \001(\003\0229\n\005it" +
+      "ems\030\002 \003(\0132*.apollo.diagnosis_classes.Dia" +
+      "gnosisClasses\"Q\n\032ChangeClassesStatusRequ" +
+      "est\022\n\n\002id\030\001 \001(\003\022\026\n\016classes_status\030\002 \001(\003\022" +
+      "\017\n\007updater\030\003 \001(\t\"c\n!batchChangeReference" +
+      "StatusRequest\022\023\n\013class_codes\030\001 \003(\t\022\030\n\020re" +
+      "ference_status\030\002 \001(\003\022\017\n\007updater\030\003 \001(\t2\211\006" +
+      "\n\027DiagnosisClassesService\022\202\001\n\004List\022,.apo" +
+      "llo.diagnosis_classes.ListClassesRequest" +
+      "\032-.apollo.diagnosis_classes.ListClassesR" +
+      "esponse\"\035\202\323\344\223\002\027\022\025/v1/diagnosis_classes\022\233" +
+      "\001\n\023ChangeClassesStatus\0224.apollo.diagnosi" +
+      "s_classes.ChangeClassesStatusRequest\032\026.g" +
+      "oogle.protobuf.Empty\"6\202\323\344\223\0020\032+/v1/diagno" +
+      "sis_classes/classes_status/change:\001*\022r\n\031" +
+      "BathChangeReferenceStatus\022;.apollo.diagn" +
+      "osis_classes.batchChangeReferenceStatusR" +
+      "equest\032\026.google.protobuf.Empty\"\000\022r\n\006Crea" +
+      "te\022..apollo.diagnosis_classes.CreateClas" +
+      "sesRequest\032\026.google.protobuf.Empty\" \202\323\344\223" +
+      "\002\032\"\025/v1/diagnosis_classes:\001*\022r\n\006Update\022." +
+      ".apollo.diagnosis_classes.UpdateClassesR" +
+      "equest\032\026.google.protobuf.Empty\" \202\323\344\223\002\032\032\025" +
+      "/v1/diagnosis_classes:\001*\022o\n\006Delete\022..apo" +
+      "llo.diagnosis_classes.DeleteClassesReque" +
+      "st\032\026.google.protobuf.Empty\"\035\202\323\344\223\002\027*\025/v1/" +
+      "diagnosis_classesBr\n\030apollo.diagnosis_cl" +
+      "assesB\032DiagnosisClassesOuterClassZ:gitla" +
+      "b.yzygs.com/physician/idl/go/apollo/diag" +
+      "nosis_classesb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11541,7 +11635,7 @@ public final class DiagnosisClassesOuterClass {
     internal_static_apollo_diagnosis_classes_ListClassesRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_diagnosis_classes_ListClassesRequest_descriptor,
-        new java.lang.String[] { "ClassesName", "ClassesStatus", "MechanismCode", "Page", "PageSize", });
+        new java.lang.String[] { "ClassesName", "ClassesStatus", "MechanismCode", "ReferenceStatus", "Page", "PageSize", });
     internal_static_apollo_diagnosis_classes_ListClassesResponse_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_apollo_diagnosis_classes_ListClassesResponse_fieldAccessorTable = new

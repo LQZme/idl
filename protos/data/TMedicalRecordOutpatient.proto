@@ -22,6 +22,14 @@ service MedicalRecordOutpatientService {
       body: "*"
     };
   };
+
+  //添加病历数据
+  rpc CreateHisTMedicalRecordOutpatient(CreateTMedicalRecordOutpatientRequest) returns (CreateTMedicalRecordOutpatientResponse) {
+    option (google.api.http) = {
+      post: "/v1/medical/record/his_out_patient/info"
+      body: "*"
+    };
+  };
   //更新病历数据
   rpc UpdateTMedicalRecordOutpatient(UpdateTMedicalRecordOutpatientRequest) returns (UpdateTMedicalRecordOutpatientResponse) {
     option (google.api.http) = {
@@ -187,6 +195,8 @@ message TMedicalRecordOutpatient {
   string hospitalAreaName = 67;
   // 床号
   string bedRoom = 68;
+  //手工输入 中医"四诊"观察结果
+  string manualObservations = 69;
 
 }
 
@@ -328,6 +338,8 @@ message CreateTMedicalRecordOutpatientRequest {
   string hospitalAreaName = 64;
   // 床号
   string bedRoom = 65;
+  //手工输入 中医"四诊"观察结果
+  string manualObservations = 66;
 
 }
 
@@ -472,6 +484,9 @@ message UpdateTMedicalRecordOutpatientRequest {
   string hospitalAreaName = 65;
   // 床号
   string bedRoom = 66;
+
+  //手工输入 中医"四诊"观察结果
+  string manualObservations = 67;
 }
 
 message UpdateTMedicalRecordOutpatientResponse {

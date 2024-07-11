@@ -25682,6 +25682,26 @@ public final class TongueAlgorithmClass {
      */
     com.google.protobuf.ByteString
         getExplainBytes();
+
+    /**
+     * <pre>
+     * 脉象证候码
+     * </pre>
+     *
+     * <code>string code = 4;</code>
+     * @return The code.
+     */
+    java.lang.String getCode();
+    /**
+     * <pre>
+     * 脉象证候码
+     * </pre>
+     *
+     * <code>string code = 4;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
   }
   /**
    * Protobuf type {@code tongue_algorithm.PulseFeature}
@@ -25699,6 +25719,7 @@ public final class TongueAlgorithmClass {
       position_ = "";
       pulseCondition_ = "";
       explain_ = "";
+      code_ = "";
     }
 
     @java.lang.Override
@@ -25862,6 +25883,53 @@ public final class TongueAlgorithmClass {
       }
     }
 
+    public static final int CODE_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
+    /**
+     * <pre>
+     * 脉象证候码
+     * </pre>
+     *
+     * <code>string code = 4;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 脉象证候码
+     * </pre>
+     *
+     * <code>string code = 4;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -25885,6 +25953,9 @@ public final class TongueAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(explain_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 3, explain_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, code_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -25902,6 +25973,9 @@ public final class TongueAlgorithmClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(explain_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, explain_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, code_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -25924,6 +25998,8 @@ public final class TongueAlgorithmClass {
           .equals(other.getPulseCondition())) return false;
       if (!getExplain()
           .equals(other.getExplain())) return false;
+      if (!getCode()
+          .equals(other.getCode())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -25941,6 +26017,8 @@ public final class TongueAlgorithmClass {
       hash = (53 * hash) + getPulseCondition().hashCode();
       hash = (37 * hash) + EXPLAIN_FIELD_NUMBER;
       hash = (53 * hash) + getExplain().hashCode();
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -26075,6 +26153,7 @@ public final class TongueAlgorithmClass {
         position_ = "";
         pulseCondition_ = "";
         explain_ = "";
+        code_ = "";
         return this;
       }
 
@@ -26116,6 +26195,9 @@ public final class TongueAlgorithmClass {
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.explain_ = explain_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.code_ = code_;
         }
       }
 
@@ -26178,6 +26260,11 @@ public final class TongueAlgorithmClass {
           bitField0_ |= 0x00000004;
           onChanged();
         }
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -26219,6 +26306,11 @@ public final class TongueAlgorithmClass {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 26
+              case 34: {
+                code_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -26508,6 +26600,98 @@ public final class TongueAlgorithmClass {
         checkByteStringIsUtf8(value);
         explain_ = value;
         bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object code_ = "";
+      /**
+       * <pre>
+       * 脉象证候码
+       * </pre>
+       *
+       * <code>string code = 4;</code>
+       * @return The code.
+       */
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 脉象证候码
+       * </pre>
+       *
+       * <code>string code = 4;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 脉象证候码
+       * </pre>
+       *
+       * <code>string code = 4;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 脉象证候码
+       * </pre>
+       *
+       * <code>string code = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 脉象证候码
+       * </pre>
+       *
+       * <code>string code = 4;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -27628,13 +27812,14 @@ public final class TongueAlgorithmClass {
       ":\n\022left_pulse_feature\030\001 \003(\0132\036.tongue_alg" +
       "orithm.PulseFeature\022;\n\023right_pulse_featu" +
       "re\030\002 \003(\0132\036.tongue_algorithm.PulseFeature" +
-      "\"J\n\014PulseFeature\022\020\n\010position\030\001 \001(\t\022\027\n\017pu" +
-      "lse_condition\030\002 \001(\t\022\017\n\007explain\030\003 \001(\t\"Z\n\027" +
-      "TongueAlgorithmResponse\022\014\n\004code\030\001 \001(\003\022\013\n" +
-      "\003msg\030\002 \001(\t\022$\n\004data\030\003 \001(\0132\026.tongue_algori" +
-      "thm.DataBa\n\020tongue_algorithmB\024TongueAlgo" +
-      "rithmClassZ7gitlab.yzygs.com/physician/i" +
-      "dl/go/algo/tongue_algorithmb\006proto3"
+      "\"X\n\014PulseFeature\022\020\n\010position\030\001 \001(\t\022\027\n\017pu" +
+      "lse_condition\030\002 \001(\t\022\017\n\007explain\030\003 \001(\t\022\014\n\004" +
+      "code\030\004 \001(\t\"Z\n\027TongueAlgorithmResponse\022\014\n" +
+      "\004code\030\001 \001(\003\022\013\n\003msg\030\002 \001(\t\022$\n\004data\030\003 \001(\0132\026" +
+      ".tongue_algorithm.DataBa\n\020tongue_algorit" +
+      "hmB\024TongueAlgorithmClassZ7gitlab.yzygs.c" +
+      "om/physician/idl/go/algo/tongue_algorith" +
+      "mb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -27753,7 +27938,7 @@ public final class TongueAlgorithmClass {
     internal_static_tongue_algorithm_PulseFeature_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_tongue_algorithm_PulseFeature_descriptor,
-        new java.lang.String[] { "Position", "PulseCondition", "Explain", });
+        new java.lang.String[] { "Position", "PulseCondition", "Explain", "Code", });
     internal_static_tongue_algorithm_TongueAlgorithmResponse_descriptor =
       getDescriptor().getMessageTypes().get(19);
     internal_static_tongue_algorithm_TongueAlgorithmResponse_fieldAccessorTable = new

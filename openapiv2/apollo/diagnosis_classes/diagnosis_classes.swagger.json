@@ -58,6 +58,14 @@
             "type": "string"
           },
           {
+            "name": "reference_status",
+            "description": "引用状态 （1:引用；2:未引用）",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
             "name": "page",
             "in": "query",
             "required": false,

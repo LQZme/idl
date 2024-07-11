@@ -22,6 +22,13 @@ service ChargeService {
       body: "*"
     };
   };
+  //批量创建收费单
+  rpc CreateTChargeList(ListChargeRequest) returns (ChargeResponse) {
+    option (google.api.http) = {
+      post: "/v1/chargeList"
+      body: "*"
+    };
+  };
   // 批量缴费
   rpc PaymentTCharge(ListChargeRequest) returns (ChargeResponse) {
     option (google.api.http) = {
@@ -45,18 +52,34 @@ service ChargeService {
    }
 
   //打印凭条
-  rpc PrintingTCharge(PrintingTChargeRequest) returns (PrintingResponse){
+  rpc outputTCharge(OutputTChargeRequest) returns (OutputResponse){
     option (google.api.http) = {
-      get: "/v1/charge/printing"
+      get: "/v1/charge/outputContent"
     };
   }
+
+  //通过三方id批量查询缴费单
+  rpc GetTChargeByThirdIds(thirdRequest) returns (ListChargeRequest) {
+    option (google.api.http) = {
+      post: "/v1/charge/third"
+      body: "*"
+    };
+  };
 }
 
 
 message RefundsRequest{
   //订单id
   string orderId = 1;
-  //1取消 2退款
+  //1 2退款
+  int32 type = 2;
+}
+
+
+message thirdRequest{
+  //三方业务id
+  repeated string thirdIds = 1;
+  //订单类型 1 外治 2 处方 3检查
   int32 type = 2;
 }
 
@@ -65,7 +88,7 @@ message GetTChargeRequest{
   string orderId = 1;
 }
 
-message PrintingTChargeRequest{
+message OutputTChargeRequest{
   string paymentId = 1;
 }
 
@@ -79,7 +102,7 @@ message ChargeResponse{
   string orderId=3;
 }
 
-message PrintingResponse{
+message OutputResponse{
   //缴费单列表
   repeated TCharge charge = 1;
   //姓名
@@ -97,6 +120,7 @@ message PrintingResponse{
   //收银员
   string cashier = 8;
 }
+
 
 message TCharge {
   //主键id
@@ -135,6 +159,16 @@ message TCharge {
   string updateTime = 17;
   //三方业务id 处方就是处方单号 外治就是外治单号 检查就是检查单号
   string thirdId = 18;
+  //手机号
+  string phone = 19;
+  //患者名称
+  string name = 20;
+  //就诊科室
+  string departmentName = 21;
+  //就诊医生
+  string doctor = 22;
+  //机构code
+  string medicalOrganizationCode = 23;
 
 }
 

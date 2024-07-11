@@ -94,6 +94,21 @@
     }
   },
   "definitions": {
+    "assisted_consultationBloodPressure": {
+      "type": "object",
+      "properties": {
+        "systolic": {
+          "type": "string",
+          "format": "int64",
+          "title": "收缩压"
+        },
+        "diastole": {
+          "type": "string",
+          "format": "int64",
+          "title": "舒张压"
+        }
+      }
+    },
     "assisted_consultationConsultationListResponse": {
       "type": "object",
       "properties": {

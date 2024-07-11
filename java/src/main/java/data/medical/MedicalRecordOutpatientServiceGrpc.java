@@ -80,6 +80,37 @@ public final class MedicalRecordOutpatientServiceGrpc {
     return getCreateTMedicalRecordOutpatientMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest,
+      data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse> getCreateHisTMedicalRecordOutpatientMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CreateHisTMedicalRecordOutpatient",
+      requestType = data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest.class,
+      responseType = data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest,
+      data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse> getCreateHisTMedicalRecordOutpatientMethod() {
+    io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest, data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse> getCreateHisTMedicalRecordOutpatientMethod;
+    if ((getCreateHisTMedicalRecordOutpatientMethod = MedicalRecordOutpatientServiceGrpc.getCreateHisTMedicalRecordOutpatientMethod) == null) {
+      synchronized (MedicalRecordOutpatientServiceGrpc.class) {
+        if ((getCreateHisTMedicalRecordOutpatientMethod = MedicalRecordOutpatientServiceGrpc.getCreateHisTMedicalRecordOutpatientMethod) == null) {
+          MedicalRecordOutpatientServiceGrpc.getCreateHisTMedicalRecordOutpatientMethod = getCreateHisTMedicalRecordOutpatientMethod =
+              io.grpc.MethodDescriptor.<data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest, data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateHisTMedicalRecordOutpatient"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MedicalRecordOutpatientServiceMethodDescriptorSupplier("CreateHisTMedicalRecordOutpatient"))
+              .build();
+        }
+      }
+    }
+    return getCreateHisTMedicalRecordOutpatientMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientRequest,
       data.medical.MedicalRecordOutpatient.UpdateTMedicalRecordOutpatientResponse> getUpdateTMedicalRecordOutpatientMethod;
 
@@ -246,6 +277,16 @@ public final class MedicalRecordOutpatientServiceGrpc {
 
     /**
      * <pre>
+     *添加病历数据
+     * </pre>
+     */
+    public void createHisTMedicalRecordOutpatient(data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateHisTMedicalRecordOutpatientMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      *更新病历数据
      * </pre>
      */
@@ -290,6 +331,13 @@ public final class MedicalRecordOutpatientServiceGrpc {
                 data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest,
                 data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse>(
                   this, METHODID_CREATE_TMEDICAL_RECORD_OUTPATIENT)))
+          .addMethod(
+            getCreateHisTMedicalRecordOutpatientMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest,
+                data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse>(
+                  this, METHODID_CREATE_HIS_TMEDICAL_RECORD_OUTPATIENT)))
           .addMethod(
             getUpdateTMedicalRecordOutpatientMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -352,6 +400,17 @@ public final class MedicalRecordOutpatientServiceGrpc {
         io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateTMedicalRecordOutpatientMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *添加病历数据
+     * </pre>
+     */
+    public void createHisTMedicalRecordOutpatient(data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCreateHisTMedicalRecordOutpatientMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -427,6 +486,16 @@ public final class MedicalRecordOutpatientServiceGrpc {
 
     /**
      * <pre>
+     *添加病历数据
+     * </pre>
+     */
+    public data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse createHisTMedicalRecordOutpatient(data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCreateHisTMedicalRecordOutpatientMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      *更新病历数据
      * </pre>
      */
@@ -498,6 +567,17 @@ public final class MedicalRecordOutpatientServiceGrpc {
 
     /**
      * <pre>
+     *添加病历数据
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse> createHisTMedicalRecordOutpatient(
+        data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCreateHisTMedicalRecordOutpatientMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      *更新病历数据
      * </pre>
      */
@@ -521,9 +601,10 @@ public final class MedicalRecordOutpatientServiceGrpc {
 
   private static final int METHODID_GET_TMEDICAL_RECORD_OUTPATIENT = 0;
   private static final int METHODID_CREATE_TMEDICAL_RECORD_OUTPATIENT = 1;
-  private static final int METHODID_UPDATE_TMEDICAL_RECORD_OUTPATIENT = 2;
-  private static final int METHODID_QUERY_TMEDICAL_RECORD_OUTPATIENT = 3;
-  private static final int METHODID_SUB_OUTPATIENT = 4;
+  private static final int METHODID_CREATE_HIS_TMEDICAL_RECORD_OUTPATIENT = 2;
+  private static final int METHODID_UPDATE_TMEDICAL_RECORD_OUTPATIENT = 3;
+  private static final int METHODID_QUERY_TMEDICAL_RECORD_OUTPATIENT = 4;
+  private static final int METHODID_SUB_OUTPATIENT = 5;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -548,6 +629,10 @@ public final class MedicalRecordOutpatientServiceGrpc {
           break;
         case METHODID_CREATE_TMEDICAL_RECORD_OUTPATIENT:
           serviceImpl.createTMedicalRecordOutpatient((data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse>) responseObserver);
+          break;
+        case METHODID_CREATE_HIS_TMEDICAL_RECORD_OUTPATIENT:
+          serviceImpl.createHisTMedicalRecordOutpatient((data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientRequest) request,
               (io.grpc.stub.StreamObserver<data.medical.MedicalRecordOutpatient.CreateTMedicalRecordOutpatientResponse>) responseObserver);
           break;
         case METHODID_UPDATE_TMEDICAL_RECORD_OUTPATIENT:
@@ -625,6 +710,7 @@ public final class MedicalRecordOutpatientServiceGrpc {
               .setSchemaDescriptor(new MedicalRecordOutpatientServiceFileDescriptorSupplier())
               .addMethod(getGetTMedicalRecordOutpatientMethod())
               .addMethod(getCreateTMedicalRecordOutpatientMethod())
+              .addMethod(getCreateHisTMedicalRecordOutpatientMethod())
               .addMethod(getUpdateTMedicalRecordOutpatientMethod())
               .addMethod(getQueryTMedicalRecordOutpatientMethod())
               .addMethod(getSubOutpatientMethod())

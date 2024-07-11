@@ -35,6 +35,8 @@ type MedicalRecordServiceClient interface {
 	GetMedicalRecord(ctx context.Context, in *GetMedicalRecordRequest, opts ...grpc.CallOption) (*MedicalRecord, error)
 	// 根据门诊流水号获取详情
 	GetByOutpatientNo(ctx context.Context, in *GetByOutpatientNoRequest, opts ...grpc.CallOption) (*MedicalRecord, error)
+	// 根据患者id获取详情
+	GetByPatientId(ctx context.Context, in *GetByPatientIdRequest, opts ...grpc.CallOption) (*MedicalRecord, error)
 }
 
 type medicalRecordServiceClient struct {
@@ -99,6 +101,15 @@ func (c *medicalRecordServiceClient) GetByOutpatientNo(ctx context.Context, in *
 	return out, nil
 }
 
+func (c *medicalRecordServiceClient) GetByPatientId(ctx context.Context, in *GetByPatientIdRequest, opts ...grpc.CallOption) (*MedicalRecord, error) {
+	out := new(MedicalRecord)
+	err := c.cc.Invoke(ctx, "/apollo.medical_record.MedicalRecordService/GetByPatientId", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // MedicalRecordServiceServer is the server API for MedicalRecordService service.
 // All implementations must embed UnimplementedMedicalRecordServiceServer
 // for forward compatibility
@@ -115,6 +126,8 @@ type MedicalRecordServiceServer interface {
 	GetMedicalRecord(context.Context, *GetMedicalRecordRequest) (*MedicalRecord, error)
 	// 根据门诊流水号获取详情
 	GetByOutpatientNo(context.Context, *GetByOutpatientNoRequest) (*MedicalRecord, error)
+	// 根据患者id获取详情
+	GetByPatientId(context.Context, *GetByPatientIdRequest) (*MedicalRecord, error)
 	mustEmbedUnimplementedMedicalRecordServiceServer()
 }
 
@@ -139,6 +152,9 @@ func (UnimplementedMedicalRecordServiceServer) GetMedicalRecord(context.Context,
 }
 func (UnimplementedMedicalRecordServiceServer) GetByOutpatientNo(context.Context, *GetByOutpatientNoRequest) (*MedicalRecord, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetByOutpatientNo not implemented")
+}
+func (UnimplementedMedicalRecordServiceServer) GetByPatientId(context.Context, *GetByPatientIdRequest) (*MedicalRecord, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetByPatientId not implemented")
 }
 func (UnimplementedMedicalRecordServiceServer) mustEmbedUnimplementedMedicalRecordServiceServer() {}
 
@@ -261,6 +277,24 @@ func _MedicalRecordService_GetByOutpatientNo_Handler(srv interface{}, ctx contex
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MedicalRecordService_GetByPatientId_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetByPatientIdRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MedicalRecordServiceServer).GetByPatientId(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.medical_record.MedicalRecordService/GetByPatientId",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MedicalRecordServiceServer).GetByPatientId(ctx, req.(*GetByPatientIdRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // MedicalRecordService_ServiceDesc is the grpc.ServiceDesc for MedicalRecordService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -291,6 +325,10 @@ var MedicalRecordService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetByOutpatientNo",
 			Handler:    _MedicalRecordService_GetByOutpatientNo_Handler,
+		},
+		{
+			MethodName: "GetByPatientId",
+			Handler:    _MedicalRecordService_GetByPatientId_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
