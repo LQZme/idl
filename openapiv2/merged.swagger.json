@@ -22467,22 +22467,6 @@
 			},
 			"type": "object"
 		},
-<<<<<<< HEAD
-=======
-		"UserClinic": {
-			"properties": {
-				"code": {
-					"title": "科室code",
-					"type": "string"
-				},
-				"name": {
-					"title": "科室名称",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
->>>>>>> 3b699eb42dd36a0b4010d7425dcf9b73f10564bf
 		"agency_push_switchAgencyPushSwitch": {
 			"properties": {
 				"agency_code": {
