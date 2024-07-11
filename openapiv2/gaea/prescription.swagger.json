@@ -414,6 +414,14 @@
           "type": "integer",
           "format": "int32",
           "title": "是否代煎"
+        },
+        "agent_price": {
+          "type": "string",
+          "title": "代煎费"
+        },
+        "total_price": {
+          "type": "string",
+          "title": "药品价格"
         }
       }
     },
@@ -689,6 +697,9 @@
           "type": "integer",
           "format": "int32"
         },
+        "single_dosage_quantity": {
+          "type": "string"
+        },
         "drugs": {
           "type": "array",
           "items": {
@@ -783,6 +794,10 @@
             "type": "object",
             "$ref": "#/definitions/gaeaPrescriptionPrintDrug"
           }
+        },
+        "agent_price": {
+          "type": "string",
+          "title": "代煎费"
         }
       }
     },

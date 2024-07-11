@@ -2491,6 +2491,8 @@ func (m *PrescriptionDrugListResponse) validate(all bool) error {
 
 	// no validation rules for PaymentState
 
+	// no validation rules for SingleDosageQuantity
+
 	for idx, item := range m.GetDrugs() {
 		_, _ = idx, item
 
@@ -3276,6 +3278,8 @@ func (m *PrescriptionGetPrintDataResponse) validate(all bool) error {
 
 	}
 
+	// no validation rules for AgentPrice
+
 	if len(errors) > 0 {
 		return PrescriptionGetPrintDataResponseMultiError(errors)
 	}
@@ -3446,6 +3450,10 @@ func (m *PaymentOrderPrintDataResponse_PrescriptionPrintData) validate(all bool)
 	// no validation rules for CostType
 
 	// no validation rules for IsAgent
+
+	// no validation rules for AgentPrice
+
+	// no validation rules for TotalPrice
 
 	if len(errors) > 0 {
 		return PaymentOrderPrintDataResponse_PrescriptionPrintDataMultiError(errors)

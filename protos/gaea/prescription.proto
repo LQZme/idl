@@ -120,6 +120,10 @@ message PaymentOrderPrintDataResponse{
     int32 cost_type = 16;
     // 是否代煎
     int32 is_agent = 17;
+    // 代煎费
+    string agent_price = 18;
+    // 药品价格
+    string total_price = 19;
   }
 }
 
@@ -383,6 +387,7 @@ message PrescriptionDrugListResponse {
   string price_total = 11;
   int32 prescription_state = 12;
   int32 payment_state = 13;
+  string single_dosage_quantity = 14;
 
   repeated PrescriptionDrugDetail drugs = 20;
 }
@@ -439,6 +444,7 @@ message PrescriptionGetPrintDataResponse {
   string deliver_user = 18;
   // 加工类型
   string machining_type = 19;
-
   repeated PrescriptionPrintDrug drugs = 20;
+  // 代煎费
+  string agent_price = 21;
 }

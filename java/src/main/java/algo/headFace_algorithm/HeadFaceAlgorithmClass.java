@@ -11549,16 +11549,10 @@ public final class HeadFaceAlgorithmClass {
         getGBCodeBytes();
 
     /**
-     * <code>string score = 3;</code>
+     * <code>float score = 3;</code>
      * @return The score.
      */
-    java.lang.String getScore();
-    /**
-     * <code>string score = 3;</code>
-     * @return The bytes for score.
-     */
-    com.google.protobuf.ByteString
-        getScoreBytes();
+    float getScore();
   }
   /**
    * Protobuf type {@code headFace_algorithm.Constitution}
@@ -11575,7 +11569,6 @@ public final class HeadFaceAlgorithmClass {
     private Constitution() {
       name_ = "";
       gBCode_ = "";
-      score_ = "";
     }
 
     @java.lang.Override
@@ -11677,42 +11670,14 @@ public final class HeadFaceAlgorithmClass {
     }
 
     public static final int SCORE_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object score_ = "";
+    private float score_ = 0F;
     /**
-     * <code>string score = 3;</code>
+     * <code>float score = 3;</code>
      * @return The score.
      */
     @java.lang.Override
-    public java.lang.String getScore() {
-      java.lang.Object ref = score_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        score_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string score = 3;</code>
-     * @return The bytes for score.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getScoreBytes() {
-      java.lang.Object ref = score_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        score_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public float getScore() {
+      return score_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -11735,8 +11700,8 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gBCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, gBCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(score_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, score_);
+      if (java.lang.Float.floatToRawIntBits(score_) != 0) {
+        output.writeFloat(3, score_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -11753,8 +11718,9 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gBCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, gBCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(score_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, score_);
+      if (java.lang.Float.floatToRawIntBits(score_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(3, score_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -11775,8 +11741,9 @@ public final class HeadFaceAlgorithmClass {
           .equals(other.getName())) return false;
       if (!getGBCode()
           .equals(other.getGBCode())) return false;
-      if (!getScore()
-          .equals(other.getScore())) return false;
+      if (java.lang.Float.floatToIntBits(getScore())
+          != java.lang.Float.floatToIntBits(
+              other.getScore())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -11793,7 +11760,8 @@ public final class HeadFaceAlgorithmClass {
       hash = (37 * hash) + GB_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getGBCode().hashCode();
       hash = (37 * hash) + SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getScore().hashCode();
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getScore());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -11927,7 +11895,7 @@ public final class HeadFaceAlgorithmClass {
         bitField0_ = 0;
         name_ = "";
         gBCode_ = "";
-        score_ = "";
+        score_ = 0F;
         return this;
       }
 
@@ -12026,10 +11994,8 @@ public final class HeadFaceAlgorithmClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getScore().isEmpty()) {
-          score_ = other.score_;
-          bitField0_ |= 0x00000004;
-          onChanged();
+        if (other.getScore() != 0F) {
+          setScore(other.getScore());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -12067,11 +12033,11 @@ public final class HeadFaceAlgorithmClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 26: {
-                score_ = input.readStringRequireUtf8();
+              case 29: {
+                score_ = input.readFloat();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 26
+              } // case 29
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -12233,74 +12199,34 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
 
-      private java.lang.Object score_ = "";
+      private float score_ ;
       /**
-       * <code>string score = 3;</code>
+       * <code>float score = 3;</code>
        * @return The score.
        */
-      public java.lang.String getScore() {
-        java.lang.Object ref = score_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          score_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public float getScore() {
+        return score_;
       }
       /**
-       * <code>string score = 3;</code>
-       * @return The bytes for score.
-       */
-      public com.google.protobuf.ByteString
-          getScoreBytes() {
-        java.lang.Object ref = score_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          score_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string score = 3;</code>
+       * <code>float score = 3;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
-      public Builder setScore(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setScore(float value) {
+
         score_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>string score = 3;</code>
+       * <code>float score = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
-        score_ = getDefaultInstance().getScore();
         bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string score = 3;</code>
-       * @param value The bytes for score to set.
-       * @return This builder for chaining.
-       */
-      public Builder setScoreBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        score_ = value;
-        bitField0_ |= 0x00000004;
+        score_ = 0F;
         onChanged();
         return this;
       }
@@ -12397,16 +12323,10 @@ public final class HeadFaceAlgorithmClass {
         getGbCodeBytes();
 
     /**
-     * <code>string score = 3;</code>
+     * <code>float score = 3;</code>
      * @return The score.
      */
-    java.lang.String getScore();
-    /**
-     * <code>string score = 3;</code>
-     * @return The bytes for score.
-     */
-    com.google.protobuf.ByteString
-        getScoreBytes();
+    float getScore();
   }
   /**
    * Protobuf type {@code headFace_algorithm.Syndrome}
@@ -12423,7 +12343,6 @@ public final class HeadFaceAlgorithmClass {
     private Syndrome() {
       name_ = "";
       gbCode_ = "";
-      score_ = "";
     }
 
     @java.lang.Override
@@ -12525,42 +12444,14 @@ public final class HeadFaceAlgorithmClass {
     }
 
     public static final int SCORE_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object score_ = "";
+    private float score_ = 0F;
     /**
-     * <code>string score = 3;</code>
+     * <code>float score = 3;</code>
      * @return The score.
      */
     @java.lang.Override
-    public java.lang.String getScore() {
-      java.lang.Object ref = score_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        score_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string score = 3;</code>
-     * @return The bytes for score.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getScoreBytes() {
-      java.lang.Object ref = score_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        score_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public float getScore() {
+      return score_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -12583,8 +12474,8 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gbCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, gbCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(score_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, score_);
+      if (java.lang.Float.floatToRawIntBits(score_) != 0) {
+        output.writeFloat(3, score_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -12601,8 +12492,9 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gbCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, gbCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(score_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, score_);
+      if (java.lang.Float.floatToRawIntBits(score_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(3, score_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -12623,8 +12515,9 @@ public final class HeadFaceAlgorithmClass {
           .equals(other.getName())) return false;
       if (!getGbCode()
           .equals(other.getGbCode())) return false;
-      if (!getScore()
-          .equals(other.getScore())) return false;
+      if (java.lang.Float.floatToIntBits(getScore())
+          != java.lang.Float.floatToIntBits(
+              other.getScore())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -12641,7 +12534,8 @@ public final class HeadFaceAlgorithmClass {
       hash = (37 * hash) + GB_CODE_FIELD_NUMBER;
       hash = (53 * hash) + getGbCode().hashCode();
       hash = (37 * hash) + SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getScore().hashCode();
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getScore());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -12775,7 +12669,7 @@ public final class HeadFaceAlgorithmClass {
         bitField0_ = 0;
         name_ = "";
         gbCode_ = "";
-        score_ = "";
+        score_ = 0F;
         return this;
       }
 
@@ -12874,10 +12768,8 @@ public final class HeadFaceAlgorithmClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getScore().isEmpty()) {
-          score_ = other.score_;
-          bitField0_ |= 0x00000004;
-          onChanged();
+        if (other.getScore() != 0F) {
+          setScore(other.getScore());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -12915,11 +12807,11 @@ public final class HeadFaceAlgorithmClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 26: {
-                score_ = input.readStringRequireUtf8();
+              case 29: {
+                score_ = input.readFloat();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 26
+              } // case 29
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -13081,74 +12973,34 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
 
-      private java.lang.Object score_ = "";
+      private float score_ ;
       /**
-       * <code>string score = 3;</code>
+       * <code>float score = 3;</code>
        * @return The score.
        */
-      public java.lang.String getScore() {
-        java.lang.Object ref = score_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          score_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public float getScore() {
+        return score_;
       }
       /**
-       * <code>string score = 3;</code>
-       * @return The bytes for score.
-       */
-      public com.google.protobuf.ByteString
-          getScoreBytes() {
-        java.lang.Object ref = score_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          score_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string score = 3;</code>
+       * <code>float score = 3;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
-      public Builder setScore(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setScore(float value) {
+
         score_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>string score = 3;</code>
+       * <code>float score = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
-        score_ = getDefaultInstance().getScore();
         bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string score = 3;</code>
-       * @param value The bytes for score to set.
-       * @return This builder for chaining.
-       */
-      public Builder setScoreBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        score_ = value;
-        bitField0_ |= 0x00000004;
+        score_ = 0F;
         onChanged();
         return this;
       }
@@ -15171,64 +15023,34 @@ public final class HeadFaceAlgorithmClass {
         getLabelNameBytes();
 
     /**
-     * <code>string max = 3;</code>
+     * <code>float max = 3;</code>
      * @return The max.
      */
-    java.lang.String getMax();
-    /**
-     * <code>string max = 3;</code>
-     * @return The bytes for max.
-     */
-    com.google.protobuf.ByteString
-        getMaxBytes();
+    float getMax();
 
     /**
-     * <code>string min = 4;</code>
+     * <code>float min = 4;</code>
      * @return The min.
      */
-    java.lang.String getMin();
-    /**
-     * <code>string min = 4;</code>
-     * @return The bytes for min.
-     */
-    com.google.protobuf.ByteString
-        getMinBytes();
+    float getMin();
 
     /**
-     * <code>string avg = 5;</code>
+     * <code>float avg = 5;</code>
      * @return The avg.
      */
-    java.lang.String getAvg();
-    /**
-     * <code>string avg = 5;</code>
-     * @return The bytes for avg.
-     */
-    com.google.protobuf.ByteString
-        getAvgBytes();
+    float getAvg();
 
     /**
-     * <code>string deltat = 6;</code>
+     * <code>float deltat = 6;</code>
      * @return The deltat.
      */
-    java.lang.String getDeltat();
-    /**
-     * <code>string deltat = 6;</code>
-     * @return The bytes for deltat.
-     */
-    com.google.protobuf.ByteString
-        getDeltatBytes();
+    float getDeltat();
 
     /**
-     * <code>string ratio = 7;</code>
+     * <code>float ratio = 7;</code>
      * @return The ratio.
      */
-    java.lang.String getRatio();
-    /**
-     * <code>string ratio = 7;</code>
-     * @return The bytes for ratio.
-     */
-    com.google.protobuf.ByteString
-        getRatioBytes();
+    float getRatio();
   }
   /**
    * Protobuf type {@code headFace_algorithm.Region}
@@ -15245,11 +15067,6 @@ public final class HeadFaceAlgorithmClass {
     private Region() {
       labelNumber_ = "";
       labelName_ = "";
-      max_ = "";
-      min_ = "";
-      avg_ = "";
-      deltat_ = "";
-      ratio_ = "";
     }
 
     @java.lang.Override
@@ -15351,198 +15168,58 @@ public final class HeadFaceAlgorithmClass {
     }
 
     public static final int MAX_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object max_ = "";
+    private float max_ = 0F;
     /**
-     * <code>string max = 3;</code>
+     * <code>float max = 3;</code>
      * @return The max.
      */
     @java.lang.Override
-    public java.lang.String getMax() {
-      java.lang.Object ref = max_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        max_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string max = 3;</code>
-     * @return The bytes for max.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getMaxBytes() {
-      java.lang.Object ref = max_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        max_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public float getMax() {
+      return max_;
     }
 
     public static final int MIN_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object min_ = "";
+    private float min_ = 0F;
     /**
-     * <code>string min = 4;</code>
+     * <code>float min = 4;</code>
      * @return The min.
      */
     @java.lang.Override
-    public java.lang.String getMin() {
-      java.lang.Object ref = min_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        min_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string min = 4;</code>
-     * @return The bytes for min.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getMinBytes() {
-      java.lang.Object ref = min_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        min_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public float getMin() {
+      return min_;
     }
 
     public static final int AVG_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object avg_ = "";
+    private float avg_ = 0F;
     /**
-     * <code>string avg = 5;</code>
+     * <code>float avg = 5;</code>
      * @return The avg.
      */
     @java.lang.Override
-    public java.lang.String getAvg() {
-      java.lang.Object ref = avg_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        avg_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string avg = 5;</code>
-     * @return The bytes for avg.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getAvgBytes() {
-      java.lang.Object ref = avg_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        avg_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public float getAvg() {
+      return avg_;
     }
 
     public static final int DELTAT_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object deltat_ = "";
+    private float deltat_ = 0F;
     /**
-     * <code>string deltat = 6;</code>
+     * <code>float deltat = 6;</code>
      * @return The deltat.
      */
     @java.lang.Override
-    public java.lang.String getDeltat() {
-      java.lang.Object ref = deltat_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        deltat_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string deltat = 6;</code>
-     * @return The bytes for deltat.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getDeltatBytes() {
-      java.lang.Object ref = deltat_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        deltat_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public float getDeltat() {
+      return deltat_;
     }
 
     public static final int RATIO_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object ratio_ = "";
+    private float ratio_ = 0F;
     /**
-     * <code>string ratio = 7;</code>
+     * <code>float ratio = 7;</code>
      * @return The ratio.
      */
     @java.lang.Override
-    public java.lang.String getRatio() {
-      java.lang.Object ref = ratio_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        ratio_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string ratio = 7;</code>
-     * @return The bytes for ratio.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getRatioBytes() {
-      java.lang.Object ref = ratio_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        ratio_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public float getRatio() {
+      return ratio_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -15565,20 +15242,20 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(labelName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, labelName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(max_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, max_);
+      if (java.lang.Float.floatToRawIntBits(max_) != 0) {
+        output.writeFloat(3, max_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(min_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, min_);
+      if (java.lang.Float.floatToRawIntBits(min_) != 0) {
+        output.writeFloat(4, min_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(avg_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, avg_);
+      if (java.lang.Float.floatToRawIntBits(avg_) != 0) {
+        output.writeFloat(5, avg_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deltat_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, deltat_);
+      if (java.lang.Float.floatToRawIntBits(deltat_) != 0) {
+        output.writeFloat(6, deltat_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(ratio_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, ratio_);
+      if (java.lang.Float.floatToRawIntBits(ratio_) != 0) {
+        output.writeFloat(7, ratio_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -15595,20 +15272,25 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(labelName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, labelName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(max_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, max_);
+      if (java.lang.Float.floatToRawIntBits(max_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(3, max_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(min_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, min_);
+      if (java.lang.Float.floatToRawIntBits(min_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(4, min_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(avg_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, avg_);
+      if (java.lang.Float.floatToRawIntBits(avg_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(5, avg_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deltat_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, deltat_);
+      if (java.lang.Float.floatToRawIntBits(deltat_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(6, deltat_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(ratio_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, ratio_);
+      if (java.lang.Float.floatToRawIntBits(ratio_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(7, ratio_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -15629,16 +15311,21 @@ public final class HeadFaceAlgorithmClass {
           .equals(other.getLabelNumber())) return false;
       if (!getLabelName()
           .equals(other.getLabelName())) return false;
-      if (!getMax()
-          .equals(other.getMax())) return false;
-      if (!getMin()
-          .equals(other.getMin())) return false;
-      if (!getAvg()
-          .equals(other.getAvg())) return false;
-      if (!getDeltat()
-          .equals(other.getDeltat())) return false;
-      if (!getRatio()
-          .equals(other.getRatio())) return false;
+      if (java.lang.Float.floatToIntBits(getMax())
+          != java.lang.Float.floatToIntBits(
+              other.getMax())) return false;
+      if (java.lang.Float.floatToIntBits(getMin())
+          != java.lang.Float.floatToIntBits(
+              other.getMin())) return false;
+      if (java.lang.Float.floatToIntBits(getAvg())
+          != java.lang.Float.floatToIntBits(
+              other.getAvg())) return false;
+      if (java.lang.Float.floatToIntBits(getDeltat())
+          != java.lang.Float.floatToIntBits(
+              other.getDeltat())) return false;
+      if (java.lang.Float.floatToIntBits(getRatio())
+          != java.lang.Float.floatToIntBits(
+              other.getRatio())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -15655,15 +15342,20 @@ public final class HeadFaceAlgorithmClass {
       hash = (37 * hash) + LABEL_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getLabelName().hashCode();
       hash = (37 * hash) + MAX_FIELD_NUMBER;
-      hash = (53 * hash) + getMax().hashCode();
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getMax());
       hash = (37 * hash) + MIN_FIELD_NUMBER;
-      hash = (53 * hash) + getMin().hashCode();
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getMin());
       hash = (37 * hash) + AVG_FIELD_NUMBER;
-      hash = (53 * hash) + getAvg().hashCode();
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getAvg());
       hash = (37 * hash) + DELTAT_FIELD_NUMBER;
-      hash = (53 * hash) + getDeltat().hashCode();
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getDeltat());
       hash = (37 * hash) + RATIO_FIELD_NUMBER;
-      hash = (53 * hash) + getRatio().hashCode();
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getRatio());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -15797,11 +15489,11 @@ public final class HeadFaceAlgorithmClass {
         bitField0_ = 0;
         labelNumber_ = "";
         labelName_ = "";
-        max_ = "";
-        min_ = "";
-        avg_ = "";
-        deltat_ = "";
-        ratio_ = "";
+        max_ = 0F;
+        min_ = 0F;
+        avg_ = 0F;
+        deltat_ = 0F;
+        ratio_ = 0F;
         return this;
       }
 
@@ -15912,30 +15604,20 @@ public final class HeadFaceAlgorithmClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getMax().isEmpty()) {
-          max_ = other.max_;
-          bitField0_ |= 0x00000004;
-          onChanged();
+        if (other.getMax() != 0F) {
+          setMax(other.getMax());
         }
-        if (!other.getMin().isEmpty()) {
-          min_ = other.min_;
-          bitField0_ |= 0x00000008;
-          onChanged();
+        if (other.getMin() != 0F) {
+          setMin(other.getMin());
         }
-        if (!other.getAvg().isEmpty()) {
-          avg_ = other.avg_;
-          bitField0_ |= 0x00000010;
-          onChanged();
+        if (other.getAvg() != 0F) {
+          setAvg(other.getAvg());
         }
-        if (!other.getDeltat().isEmpty()) {
-          deltat_ = other.deltat_;
-          bitField0_ |= 0x00000020;
-          onChanged();
+        if (other.getDeltat() != 0F) {
+          setDeltat(other.getDeltat());
         }
-        if (!other.getRatio().isEmpty()) {
-          ratio_ = other.ratio_;
-          bitField0_ |= 0x00000040;
-          onChanged();
+        if (other.getRatio() != 0F) {
+          setRatio(other.getRatio());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -15973,31 +15655,31 @@ public final class HeadFaceAlgorithmClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 26: {
-                max_ = input.readStringRequireUtf8();
+              case 29: {
+                max_ = input.readFloat();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 26
-              case 34: {
-                min_ = input.readStringRequireUtf8();
+              } // case 29
+              case 37: {
+                min_ = input.readFloat();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 34
-              case 42: {
-                avg_ = input.readStringRequireUtf8();
+              } // case 37
+              case 45: {
+                avg_ = input.readFloat();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 42
-              case 50: {
-                deltat_ = input.readStringRequireUtf8();
+              } // case 45
+              case 53: {
+                deltat_ = input.readFloat();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 50
-              case 58: {
-                ratio_ = input.readStringRequireUtf8();
+              } // case 53
+              case 61: {
+                ratio_ = input.readFloat();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 58
+              } // case 61
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -16159,362 +15841,162 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
 
-      private java.lang.Object max_ = "";
+      private float max_ ;
       /**
-       * <code>string max = 3;</code>
+       * <code>float max = 3;</code>
        * @return The max.
        */
-      public java.lang.String getMax() {
-        java.lang.Object ref = max_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          max_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public float getMax() {
+        return max_;
       }
       /**
-       * <code>string max = 3;</code>
-       * @return The bytes for max.
-       */
-      public com.google.protobuf.ByteString
-          getMaxBytes() {
-        java.lang.Object ref = max_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          max_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string max = 3;</code>
+       * <code>float max = 3;</code>
        * @param value The max to set.
        * @return This builder for chaining.
        */
-      public Builder setMax(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setMax(float value) {
+
         max_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>string max = 3;</code>
+       * <code>float max = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearMax() {
-        max_ = getDefaultInstance().getMax();
         bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string max = 3;</code>
-       * @param value The bytes for max to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMaxBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        max_ = value;
-        bitField0_ |= 0x00000004;
+        max_ = 0F;
         onChanged();
         return this;
       }
 
-      private java.lang.Object min_ = "";
+      private float min_ ;
       /**
-       * <code>string min = 4;</code>
+       * <code>float min = 4;</code>
        * @return The min.
        */
-      public java.lang.String getMin() {
-        java.lang.Object ref = min_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          min_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public float getMin() {
+        return min_;
       }
       /**
-       * <code>string min = 4;</code>
-       * @return The bytes for min.
-       */
-      public com.google.protobuf.ByteString
-          getMinBytes() {
-        java.lang.Object ref = min_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          min_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string min = 4;</code>
+       * <code>float min = 4;</code>
        * @param value The min to set.
        * @return This builder for chaining.
        */
-      public Builder setMin(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setMin(float value) {
+
         min_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>string min = 4;</code>
+       * <code>float min = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearMin() {
-        min_ = getDefaultInstance().getMin();
         bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string min = 4;</code>
-       * @param value The bytes for min to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMinBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        min_ = value;
-        bitField0_ |= 0x00000008;
+        min_ = 0F;
         onChanged();
         return this;
       }
 
-      private java.lang.Object avg_ = "";
+      private float avg_ ;
       /**
-       * <code>string avg = 5;</code>
+       * <code>float avg = 5;</code>
        * @return The avg.
        */
-      public java.lang.String getAvg() {
-        java.lang.Object ref = avg_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          avg_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public float getAvg() {
+        return avg_;
       }
       /**
-       * <code>string avg = 5;</code>
-       * @return The bytes for avg.
-       */
-      public com.google.protobuf.ByteString
-          getAvgBytes() {
-        java.lang.Object ref = avg_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          avg_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string avg = 5;</code>
+       * <code>float avg = 5;</code>
        * @param value The avg to set.
        * @return This builder for chaining.
        */
-      public Builder setAvg(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setAvg(float value) {
+
         avg_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>string avg = 5;</code>
+       * <code>float avg = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvg() {
-        avg_ = getDefaultInstance().getAvg();
         bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string avg = 5;</code>
-       * @param value The bytes for avg to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAvgBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        avg_ = value;
-        bitField0_ |= 0x00000010;
+        avg_ = 0F;
         onChanged();
         return this;
       }
 
-      private java.lang.Object deltat_ = "";
+      private float deltat_ ;
       /**
-       * <code>string deltat = 6;</code>
+       * <code>float deltat = 6;</code>
        * @return The deltat.
        */
-      public java.lang.String getDeltat() {
-        java.lang.Object ref = deltat_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          deltat_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public float getDeltat() {
+        return deltat_;
       }
       /**
-       * <code>string deltat = 6;</code>
-       * @return The bytes for deltat.
-       */
-      public com.google.protobuf.ByteString
-          getDeltatBytes() {
-        java.lang.Object ref = deltat_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          deltat_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string deltat = 6;</code>
+       * <code>float deltat = 6;</code>
        * @param value The deltat to set.
        * @return This builder for chaining.
        */
-      public Builder setDeltat(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setDeltat(float value) {
+
         deltat_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>string deltat = 6;</code>
+       * <code>float deltat = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearDeltat() {
-        deltat_ = getDefaultInstance().getDeltat();
         bitField0_ = (bitField0_ & ~0x00000020);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string deltat = 6;</code>
-       * @param value The bytes for deltat to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDeltatBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        deltat_ = value;
-        bitField0_ |= 0x00000020;
+        deltat_ = 0F;
         onChanged();
         return this;
       }
 
-      private java.lang.Object ratio_ = "";
+      private float ratio_ ;
       /**
-       * <code>string ratio = 7;</code>
+       * <code>float ratio = 7;</code>
        * @return The ratio.
        */
-      public java.lang.String getRatio() {
-        java.lang.Object ref = ratio_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          ratio_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public float getRatio() {
+        return ratio_;
       }
       /**
-       * <code>string ratio = 7;</code>
-       * @return The bytes for ratio.
-       */
-      public com.google.protobuf.ByteString
-          getRatioBytes() {
-        java.lang.Object ref = ratio_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          ratio_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string ratio = 7;</code>
+       * <code>float ratio = 7;</code>
        * @param value The ratio to set.
        * @return This builder for chaining.
        */
-      public Builder setRatio(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setRatio(float value) {
+
         ratio_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>string ratio = 7;</code>
+       * <code>float ratio = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearRatio() {
-        ratio_ = getDefaultInstance().getRatio();
         bitField0_ = (bitField0_ & ~0x00000040);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string ratio = 7;</code>
-       * @param value The bytes for ratio to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRatioBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        ratio_ = value;
-        bitField0_ |= 0x00000040;
+        ratio_ = 0F;
         onChanged();
         return this;
       }
@@ -17529,40 +17011,33 @@ public final class HeadFaceAlgorithmClass {
         getNameBytes();
 
     /**
-     * <code>string location = 2;</code>
-     * @return The location.
+     * <code>repeated int64 location = 2;</code>
+     * @return A list containing the location.
      */
-    java.lang.String getLocation();
+    java.util.List<java.lang.Long> getLocationList();
     /**
-     * <code>string location = 2;</code>
-     * @return The bytes for location.
+     * <code>repeated int64 location = 2;</code>
+     * @return The count of location.
      */
-    com.google.protobuf.ByteString
-        getLocationBytes();
+    int getLocationCount();
+    /**
+     * <code>repeated int64 location = 2;</code>
+     * @param index The index of the element to return.
+     * @return The location at the given index.
+     */
+    long getLocation(int index);
 
     /**
-     * <code>string temp = 3;</code>
+     * <code>float temp = 3;</code>
      * @return The temp.
      */
-    java.lang.String getTemp();
-    /**
-     * <code>string temp = 3;</code>
-     * @return The bytes for temp.
-     */
-    com.google.protobuf.ByteString
-        getTempBytes();
+    float getTemp();
 
     /**
-     * <code>string deltat = 4;</code>
+     * <code>float deltat = 4;</code>
      * @return The deltat.
      */
-    java.lang.String getDeltat();
-    /**
-     * <code>string deltat = 4;</code>
-     * @return The bytes for deltat.
-     */
-    com.google.protobuf.ByteString
-        getDeltatBytes();
+    float getDeltat();
   }
   /**
    * Protobuf type {@code headFace_algorithm.Point}
@@ -17578,9 +17053,7 @@ public final class HeadFaceAlgorithmClass {
     }
     private Point() {
       name_ = "";
-      location_ = "";
-      temp_ = "";
-      deltat_ = "";
+      location_ = emptyLongList();
     }
 
     @java.lang.Override
@@ -17644,119 +17117,53 @@ public final class HeadFaceAlgorithmClass {
 
     public static final int LOCATION_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object location_ = "";
+    private com.google.protobuf.Internal.LongList location_;
     /**
-     * <code>string location = 2;</code>
-     * @return The location.
+     * <code>repeated int64 location = 2;</code>
+     * @return A list containing the location.
      */
     @java.lang.Override
-    public java.lang.String getLocation() {
-      java.lang.Object ref = location_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        location_ = s;
-        return s;
-      }
+    public java.util.List<java.lang.Long>
+        getLocationList() {
+      return location_;
     }
     /**
-     * <code>string location = 2;</code>
-     * @return The bytes for location.
+     * <code>repeated int64 location = 2;</code>
+     * @return The count of location.
      */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getLocationBytes() {
-      java.lang.Object ref = location_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        location_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public int getLocationCount() {
+      return location_.size();
     }
+    /**
+     * <code>repeated int64 location = 2;</code>
+     * @param index The index of the element to return.
+     * @return The location at the given index.
+     */
+    public long getLocation(int index) {
+      return location_.getLong(index);
+    }
+    private int locationMemoizedSerializedSize = -1;
 
     public static final int TEMP_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object temp_ = "";
+    private float temp_ = 0F;
     /**
-     * <code>string temp = 3;</code>
+     * <code>float temp = 3;</code>
      * @return The temp.
      */
     @java.lang.Override
-    public java.lang.String getTemp() {
-      java.lang.Object ref = temp_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        temp_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string temp = 3;</code>
-     * @return The bytes for temp.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getTempBytes() {
-      java.lang.Object ref = temp_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        temp_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public float getTemp() {
+      return temp_;
     }
 
     public static final int DELTAT_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object deltat_ = "";
+    private float deltat_ = 0F;
     /**
-     * <code>string deltat = 4;</code>
+     * <code>float deltat = 4;</code>
      * @return The deltat.
      */
     @java.lang.Override
-    public java.lang.String getDeltat() {
-      java.lang.Object ref = deltat_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        deltat_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string deltat = 4;</code>
-     * @return The bytes for deltat.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getDeltatBytes() {
-      java.lang.Object ref = deltat_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        deltat_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public float getDeltat() {
+      return deltat_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -17773,17 +17180,22 @@ public final class HeadFaceAlgorithmClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      getSerializedSize();
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, name_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(location_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, location_);
+      if (getLocationList().size() > 0) {
+        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(locationMemoizedSerializedSize);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(temp_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, temp_);
+      for (int i = 0; i < location_.size(); i++) {
+        output.writeInt64NoTag(location_.getLong(i));
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deltat_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, deltat_);
+      if (java.lang.Float.floatToRawIntBits(temp_) != 0) {
+        output.writeFloat(3, temp_);
+      }
+      if (java.lang.Float.floatToRawIntBits(deltat_) != 0) {
+        output.writeFloat(4, deltat_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -17797,14 +17209,27 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, name_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(location_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, location_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < location_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeInt64SizeNoTag(location_.getLong(i));
+        }
+        size += dataSize;
+        if (!getLocationList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        locationMemoizedSerializedSize = dataSize;
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(temp_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, temp_);
+      if (java.lang.Float.floatToRawIntBits(temp_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(3, temp_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(deltat_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, deltat_);
+      if (java.lang.Float.floatToRawIntBits(deltat_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(4, deltat_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -17823,12 +17248,14 @@ public final class HeadFaceAlgorithmClass {
 
       if (!getName()
           .equals(other.getName())) return false;
-      if (!getLocation()
-          .equals(other.getLocation())) return false;
-      if (!getTemp()
-          .equals(other.getTemp())) return false;
-      if (!getDeltat()
-          .equals(other.getDeltat())) return false;
+      if (!getLocationList()
+          .equals(other.getLocationList())) return false;
+      if (java.lang.Float.floatToIntBits(getTemp())
+          != java.lang.Float.floatToIntBits(
+              other.getTemp())) return false;
+      if (java.lang.Float.floatToIntBits(getDeltat())
+          != java.lang.Float.floatToIntBits(
+              other.getDeltat())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -17842,12 +17269,16 @@ public final class HeadFaceAlgorithmClass {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
-      hash = (37 * hash) + LOCATION_FIELD_NUMBER;
-      hash = (53 * hash) + getLocation().hashCode();
+      if (getLocationCount() > 0) {
+        hash = (37 * hash) + LOCATION_FIELD_NUMBER;
+        hash = (53 * hash) + getLocationList().hashCode();
+      }
       hash = (37 * hash) + TEMP_FIELD_NUMBER;
-      hash = (53 * hash) + getTemp().hashCode();
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getTemp());
       hash = (37 * hash) + DELTAT_FIELD_NUMBER;
-      hash = (53 * hash) + getDeltat().hashCode();
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getDeltat());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -17980,9 +17411,9 @@ public final class HeadFaceAlgorithmClass {
         super.clear();
         bitField0_ = 0;
         name_ = "";
-        location_ = "";
-        temp_ = "";
-        deltat_ = "";
+        location_ = emptyLongList();
+        temp_ = 0F;
+        deltat_ = 0F;
         return this;
       }
 
@@ -18009,18 +17440,24 @@ public final class HeadFaceAlgorithmClass {
       @java.lang.Override
       public headFace_algorithm.HeadFaceAlgorithmClass.Point buildPartial() {
         headFace_algorithm.HeadFaceAlgorithmClass.Point result = new headFace_algorithm.HeadFaceAlgorithmClass.Point(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
+      }
+
+      private void buildPartialRepeatedFields(headFace_algorithm.HeadFaceAlgorithmClass.Point result) {
+        if (((bitField0_ & 0x00000002) != 0)) {
+          location_.makeImmutable();
+          bitField0_ = (bitField0_ & ~0x00000002);
+        }
+        result.location_ = location_;
       }
 
       private void buildPartial0(headFace_algorithm.HeadFaceAlgorithmClass.Point result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.name_ = name_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.location_ = location_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.temp_ = temp_;
@@ -18079,20 +17516,21 @@ public final class HeadFaceAlgorithmClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getLocation().isEmpty()) {
-          location_ = other.location_;
-          bitField0_ |= 0x00000002;
+        if (!other.location_.isEmpty()) {
+          if (location_.isEmpty()) {
+            location_ = other.location_;
+            bitField0_ = (bitField0_ & ~0x00000002);
+          } else {
+            ensureLocationIsMutable();
+            location_.addAll(other.location_);
+          }
           onChanged();
         }
-        if (!other.getTemp().isEmpty()) {
-          temp_ = other.temp_;
-          bitField0_ |= 0x00000004;
-          onChanged();
+        if (other.getTemp() != 0F) {
+          setTemp(other.getTemp());
         }
-        if (!other.getDeltat().isEmpty()) {
-          deltat_ = other.deltat_;
-          bitField0_ |= 0x00000008;
-          onChanged();
+        if (other.getDeltat() != 0F) {
+          setDeltat(other.getDeltat());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -18125,21 +17563,32 @@ public final class HeadFaceAlgorithmClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
+              case 16: {
+                long v = input.readInt64();
+                ensureLocationIsMutable();
+                location_.addLong(v);
+                break;
+              } // case 16
               case 18: {
-                location_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureLocationIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  location_.addLong(input.readInt64());
+                }
+                input.popLimit(limit);
                 break;
               } // case 18
-              case 26: {
-                temp_ = input.readStringRequireUtf8();
+              case 29: {
+                temp_ = input.readFloat();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 26
-              case 34: {
-                deltat_ = input.readStringRequireUtf8();
+              } // case 29
+              case 37: {
+                deltat_ = input.readFloat();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 34
+              } // case 37
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -18229,218 +17678,147 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
 
-      private java.lang.Object location_ = "";
-      /**
-       * <code>string location = 2;</code>
-       * @return The location.
-       */
-      public java.lang.String getLocation() {
-        java.lang.Object ref = location_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          location_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
+      private com.google.protobuf.Internal.LongList location_ = emptyLongList();
+      private void ensureLocationIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          location_ = mutableCopy(location_);
+          bitField0_ |= 0x00000002;
         }
       }
       /**
-       * <code>string location = 2;</code>
-       * @return The bytes for location.
+       * <code>repeated int64 location = 2;</code>
+       * @return A list containing the location.
        */
-      public com.google.protobuf.ByteString
-          getLocationBytes() {
-        java.lang.Object ref = location_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          location_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
+      public java.util.List<java.lang.Long>
+          getLocationList() {
+        return ((bitField0_ & 0x00000002) != 0) ?
+                 java.util.Collections.unmodifiableList(location_) : location_;
       }
       /**
-       * <code>string location = 2;</code>
+       * <code>repeated int64 location = 2;</code>
+       * @return The count of location.
+       */
+      public int getLocationCount() {
+        return location_.size();
+      }
+      /**
+       * <code>repeated int64 location = 2;</code>
+       * @param index The index of the element to return.
+       * @return The location at the given index.
+       */
+      public long getLocation(int index) {
+        return location_.getLong(index);
+      }
+      /**
+       * <code>repeated int64 location = 2;</code>
+       * @param index The index to set the value at.
        * @param value The location to set.
        * @return This builder for chaining.
        */
       public Builder setLocation(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        location_ = value;
-        bitField0_ |= 0x00000002;
+          int index, long value) {
+
+        ensureLocationIsMutable();
+        location_.setLong(index, value);
         onChanged();
         return this;
       }
       /**
-       * <code>string location = 2;</code>
+       * <code>repeated int64 location = 2;</code>
+       * @param value The location to add.
+       * @return This builder for chaining.
+       */
+      public Builder addLocation(long value) {
+
+        ensureLocationIsMutable();
+        location_.addLong(value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated int64 location = 2;</code>
+       * @param values The location to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllLocation(
+          java.lang.Iterable<? extends java.lang.Long> values) {
+        ensureLocationIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, location_);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated int64 location = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearLocation() {
-        location_ = getDefaultInstance().getLocation();
+        location_ = emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
-      /**
-       * <code>string location = 2;</code>
-       * @param value The bytes for location to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLocationBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        location_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
 
-      private java.lang.Object temp_ = "";
+      private float temp_ ;
       /**
-       * <code>string temp = 3;</code>
+       * <code>float temp = 3;</code>
        * @return The temp.
        */
-      public java.lang.String getTemp() {
-        java.lang.Object ref = temp_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          temp_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public float getTemp() {
+        return temp_;
       }
       /**
-       * <code>string temp = 3;</code>
-       * @return The bytes for temp.
-       */
-      public com.google.protobuf.ByteString
-          getTempBytes() {
-        java.lang.Object ref = temp_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          temp_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string temp = 3;</code>
+       * <code>float temp = 3;</code>
        * @param value The temp to set.
        * @return This builder for chaining.
        */
-      public Builder setTemp(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setTemp(float value) {
+
         temp_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>string temp = 3;</code>
+       * <code>float temp = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearTemp() {
-        temp_ = getDefaultInstance().getTemp();
         bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string temp = 3;</code>
-       * @param value The bytes for temp to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTempBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        temp_ = value;
-        bitField0_ |= 0x00000004;
+        temp_ = 0F;
         onChanged();
         return this;
       }
 
-      private java.lang.Object deltat_ = "";
+      private float deltat_ ;
       /**
-       * <code>string deltat = 4;</code>
+       * <code>float deltat = 4;</code>
        * @return The deltat.
        */
-      public java.lang.String getDeltat() {
-        java.lang.Object ref = deltat_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          deltat_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public float getDeltat() {
+        return deltat_;
       }
       /**
-       * <code>string deltat = 4;</code>
-       * @return The bytes for deltat.
-       */
-      public com.google.protobuf.ByteString
-          getDeltatBytes() {
-        java.lang.Object ref = deltat_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          deltat_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string deltat = 4;</code>
+       * <code>float deltat = 4;</code>
        * @param value The deltat to set.
        * @return This builder for chaining.
        */
-      public Builder setDeltat(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setDeltat(float value) {
+
         deltat_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>string deltat = 4;</code>
+       * <code>float deltat = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearDeltat() {
-        deltat_ = getDefaultInstance().getDeltat();
         bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string deltat = 4;</code>
-       * @param value The bytes for deltat to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDeltatBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        deltat_ = value;
-        bitField0_ |= 0x00000008;
+        deltat_ = 0F;
         onChanged();
         return this;
       }
@@ -19455,16 +18833,10 @@ public final class HeadFaceAlgorithmClass {
         getNameBytes();
 
     /**
-     * <code>string score = 2;</code>
+     * <code>float score = 2;</code>
      * @return The score.
      */
-    java.lang.String getScore();
-    /**
-     * <code>string score = 2;</code>
-     * @return The bytes for score.
-     */
-    com.google.protobuf.ByteString
-        getScoreBytes();
+    float getScore();
   }
   /**
    * Protobuf type {@code headFace_algorithm.Score}
@@ -19480,7 +18852,6 @@ public final class HeadFaceAlgorithmClass {
     }
     private Score() {
       name_ = "";
-      score_ = "";
     }
 
     @java.lang.Override
@@ -19543,42 +18914,14 @@ public final class HeadFaceAlgorithmClass {
     }
 
     public static final int SCORE_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object score_ = "";
+    private float score_ = 0F;
     /**
-     * <code>string score = 2;</code>
+     * <code>float score = 2;</code>
      * @return The score.
      */
     @java.lang.Override
-    public java.lang.String getScore() {
-      java.lang.Object ref = score_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        score_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string score = 2;</code>
-     * @return The bytes for score.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getScoreBytes() {
-      java.lang.Object ref = score_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        score_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public float getScore() {
+      return score_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -19598,8 +18941,8 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, name_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(score_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, score_);
+      if (java.lang.Float.floatToRawIntBits(score_) != 0) {
+        output.writeFloat(2, score_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -19613,8 +18956,9 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, name_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(score_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, score_);
+      if (java.lang.Float.floatToRawIntBits(score_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(2, score_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -19633,8 +18977,9 @@ public final class HeadFaceAlgorithmClass {
 
       if (!getName()
           .equals(other.getName())) return false;
-      if (!getScore()
-          .equals(other.getScore())) return false;
+      if (java.lang.Float.floatToIntBits(getScore())
+          != java.lang.Float.floatToIntBits(
+              other.getScore())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -19649,7 +18994,8 @@ public final class HeadFaceAlgorithmClass {
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getScore().hashCode();
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getScore());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -19782,7 +19128,7 @@ public final class HeadFaceAlgorithmClass {
         super.clear();
         bitField0_ = 0;
         name_ = "";
-        score_ = "";
+        score_ = 0F;
         return this;
       }
 
@@ -19873,10 +19219,8 @@ public final class HeadFaceAlgorithmClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getScore().isEmpty()) {
-          score_ = other.score_;
-          bitField0_ |= 0x00000002;
-          onChanged();
+        if (other.getScore() != 0F) {
+          setScore(other.getScore());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -19909,11 +19253,11 @@ public final class HeadFaceAlgorithmClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 18: {
-                score_ = input.readStringRequireUtf8();
+              case 21: {
+                score_ = input.readFloat();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 18
+              } // case 21
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -20003,74 +19347,34 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
 
-      private java.lang.Object score_ = "";
+      private float score_ ;
       /**
-       * <code>string score = 2;</code>
+       * <code>float score = 2;</code>
        * @return The score.
        */
-      public java.lang.String getScore() {
-        java.lang.Object ref = score_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          score_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public float getScore() {
+        return score_;
       }
       /**
-       * <code>string score = 2;</code>
-       * @return The bytes for score.
-       */
-      public com.google.protobuf.ByteString
-          getScoreBytes() {
-        java.lang.Object ref = score_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          score_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string score = 2;</code>
+       * <code>float score = 2;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
-      public Builder setScore(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setScore(float value) {
+
         score_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>string score = 2;</code>
+       * <code>float score = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
-        score_ = getDefaultInstance().getScore();
         bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string score = 2;</code>
-       * @param value The bytes for score to set.
-       * @return This builder for chaining.
-       */
-      public Builder setScoreBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        score_ = value;
-        bitField0_ |= 0x00000002;
+        score_ = 0F;
         onChanged();
         return this;
       }
@@ -21719,16 +21023,10 @@ public final class HeadFaceAlgorithmClass {
         getNameBytes();
 
     /**
-     * <code>string value = 2;</code>
+     * <code>float value = 2;</code>
      * @return The value.
      */
-    java.lang.String getValue();
-    /**
-     * <code>string value = 2;</code>
-     * @return The bytes for value.
-     */
-    com.google.protobuf.ByteString
-        getValueBytes();
+    float getValue();
   }
   /**
    * Protobuf type {@code headFace_algorithm.EyeStrainValue}
@@ -21744,7 +21042,6 @@ public final class HeadFaceAlgorithmClass {
     }
     private EyeStrainValue() {
       name_ = "";
-      value_ = "";
     }
 
     @java.lang.Override
@@ -21807,42 +21104,14 @@ public final class HeadFaceAlgorithmClass {
     }
 
     public static final int VALUE_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object value_ = "";
+    private float value_ = 0F;
     /**
-     * <code>string value = 2;</code>
+     * <code>float value = 2;</code>
      * @return The value.
      */
     @java.lang.Override
-    public java.lang.String getValue() {
-      java.lang.Object ref = value_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        value_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string value = 2;</code>
-     * @return The bytes for value.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getValueBytes() {
-      java.lang.Object ref = value_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        value_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public float getValue() {
+      return value_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -21862,8 +21131,8 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, name_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(value_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, value_);
+      if (java.lang.Float.floatToRawIntBits(value_) != 0) {
+        output.writeFloat(2, value_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -21877,8 +21146,9 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, name_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(value_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, value_);
+      if (java.lang.Float.floatToRawIntBits(value_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(2, value_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -21897,8 +21167,9 @@ public final class HeadFaceAlgorithmClass {
 
       if (!getName()
           .equals(other.getName())) return false;
-      if (!getValue()
-          .equals(other.getValue())) return false;
+      if (java.lang.Float.floatToIntBits(getValue())
+          != java.lang.Float.floatToIntBits(
+              other.getValue())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -21913,7 +21184,8 @@ public final class HeadFaceAlgorithmClass {
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + VALUE_FIELD_NUMBER;
-      hash = (53 * hash) + getValue().hashCode();
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getValue());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -22046,7 +21318,7 @@ public final class HeadFaceAlgorithmClass {
         super.clear();
         bitField0_ = 0;
         name_ = "";
-        value_ = "";
+        value_ = 0F;
         return this;
       }
 
@@ -22137,10 +21409,8 @@ public final class HeadFaceAlgorithmClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getValue().isEmpty()) {
-          value_ = other.value_;
-          bitField0_ |= 0x00000002;
-          onChanged();
+        if (other.getValue() != 0F) {
+          setValue(other.getValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -22173,11 +21443,11 @@ public final class HeadFaceAlgorithmClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 18: {
-                value_ = input.readStringRequireUtf8();
+              case 21: {
+                value_ = input.readFloat();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 18
+              } // case 21
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -22267,74 +21537,34 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
 
-      private java.lang.Object value_ = "";
+      private float value_ ;
       /**
-       * <code>string value = 2;</code>
+       * <code>float value = 2;</code>
        * @return The value.
        */
-      public java.lang.String getValue() {
-        java.lang.Object ref = value_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          value_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public float getValue() {
+        return value_;
       }
       /**
-       * <code>string value = 2;</code>
-       * @return The bytes for value.
-       */
-      public com.google.protobuf.ByteString
-          getValueBytes() {
-        java.lang.Object ref = value_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          value_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string value = 2;</code>
+       * <code>float value = 2;</code>
        * @param value The value to set.
        * @return This builder for chaining.
        */
-      public Builder setValue(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setValue(float value) {
+
         value_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>string value = 2;</code>
+       * <code>float value = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearValue() {
-        value_ = getDefaultInstance().getValue();
         bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string value = 2;</code>
-       * @param value The bytes for value to set.
-       * @return This builder for chaining.
-       */
-      public Builder setValueBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        value_ = value;
-        bitField0_ |= 0x00000002;
+        value_ = 0F;
         onChanged();
         return this;
       }
@@ -23949,16 +23179,10 @@ public final class HeadFaceAlgorithmClass {
         getNameBytes();
 
     /**
-     * <code>string value = 2;</code>
+     * <code>float value = 2;</code>
      * @return The value.
      */
-    java.lang.String getValue();
-    /**
-     * <code>string value = 2;</code>
-     * @return The bytes for value.
-     */
-    com.google.protobuf.ByteString
-        getValueBytes();
+    float getValue();
   }
   /**
    * Protobuf type {@code headFace_algorithm.Pressure}
@@ -23974,7 +23198,6 @@ public final class HeadFaceAlgorithmClass {
     }
     private Pressure() {
       name_ = "";
-      value_ = "";
     }
 
     @java.lang.Override
@@ -24037,42 +23260,14 @@ public final class HeadFaceAlgorithmClass {
     }
 
     public static final int VALUE_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object value_ = "";
+    private float value_ = 0F;
     /**
-     * <code>string value = 2;</code>
+     * <code>float value = 2;</code>
      * @return The value.
      */
     @java.lang.Override
-    public java.lang.String getValue() {
-      java.lang.Object ref = value_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        value_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string value = 2;</code>
-     * @return The bytes for value.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getValueBytes() {
-      java.lang.Object ref = value_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        value_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public float getValue() {
+      return value_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -24092,8 +23287,8 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, name_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(value_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, value_);
+      if (java.lang.Float.floatToRawIntBits(value_) != 0) {
+        output.writeFloat(2, value_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -24107,8 +23302,9 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, name_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(value_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, value_);
+      if (java.lang.Float.floatToRawIntBits(value_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(2, value_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -24127,8 +23323,9 @@ public final class HeadFaceAlgorithmClass {
 
       if (!getName()
           .equals(other.getName())) return false;
-      if (!getValue()
-          .equals(other.getValue())) return false;
+      if (java.lang.Float.floatToIntBits(getValue())
+          != java.lang.Float.floatToIntBits(
+              other.getValue())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -24143,7 +23340,8 @@ public final class HeadFaceAlgorithmClass {
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + VALUE_FIELD_NUMBER;
-      hash = (53 * hash) + getValue().hashCode();
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getValue());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -24276,7 +23474,7 @@ public final class HeadFaceAlgorithmClass {
         super.clear();
         bitField0_ = 0;
         name_ = "";
-        value_ = "";
+        value_ = 0F;
         return this;
       }
 
@@ -24367,10 +23565,8 @@ public final class HeadFaceAlgorithmClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getValue().isEmpty()) {
-          value_ = other.value_;
-          bitField0_ |= 0x00000002;
-          onChanged();
+        if (other.getValue() != 0F) {
+          setValue(other.getValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -24403,11 +23599,11 @@ public final class HeadFaceAlgorithmClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 18: {
-                value_ = input.readStringRequireUtf8();
+              case 21: {
+                value_ = input.readFloat();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 18
+              } // case 21
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -24497,74 +23693,34 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
 
-      private java.lang.Object value_ = "";
+      private float value_ ;
       /**
-       * <code>string value = 2;</code>
+       * <code>float value = 2;</code>
        * @return The value.
        */
-      public java.lang.String getValue() {
-        java.lang.Object ref = value_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          value_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public float getValue() {
+        return value_;
       }
       /**
-       * <code>string value = 2;</code>
-       * @return The bytes for value.
-       */
-      public com.google.protobuf.ByteString
-          getValueBytes() {
-        java.lang.Object ref = value_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          value_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string value = 2;</code>
+       * <code>float value = 2;</code>
        * @param value The value to set.
        * @return This builder for chaining.
        */
-      public Builder setValue(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setValue(float value) {
+
         value_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>string value = 2;</code>
+       * <code>float value = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearValue() {
-        value_ = getDefaultInstance().getValue();
         bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string value = 2;</code>
-       * @param value The bytes for value to set.
-       * @return This builder for chaining.
-       */
-      public Builder setValueBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        value_ = value;
-        bitField0_ |= 0x00000002;
+        value_ = 0F;
         onChanged();
         return this;
       }
@@ -24649,16 +23805,10 @@ public final class HeadFaceAlgorithmClass {
         getNameBytes();
 
     /**
-     * <code>string value = 2;</code>
+     * <code>float value = 2;</code>
      * @return The value.
      */
-    java.lang.String getValue();
-    /**
-     * <code>string value = 2;</code>
-     * @return The bytes for value.
-     */
-    com.google.protobuf.ByteString
-        getValueBytes();
+    float getValue();
   }
   /**
    * Protobuf type {@code headFace_algorithm.Sleep}
@@ -24674,7 +23824,6 @@ public final class HeadFaceAlgorithmClass {
     }
     private Sleep() {
       name_ = "";
-      value_ = "";
     }
 
     @java.lang.Override
@@ -24737,42 +23886,14 @@ public final class HeadFaceAlgorithmClass {
     }
 
     public static final int VALUE_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object value_ = "";
+    private float value_ = 0F;
     /**
-     * <code>string value = 2;</code>
+     * <code>float value = 2;</code>
      * @return The value.
      */
     @java.lang.Override
-    public java.lang.String getValue() {
-      java.lang.Object ref = value_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        value_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string value = 2;</code>
-     * @return The bytes for value.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getValueBytes() {
-      java.lang.Object ref = value_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        value_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public float getValue() {
+      return value_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -24792,8 +23913,8 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, name_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(value_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, value_);
+      if (java.lang.Float.floatToRawIntBits(value_) != 0) {
+        output.writeFloat(2, value_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -24807,8 +23928,9 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, name_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(value_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, value_);
+      if (java.lang.Float.floatToRawIntBits(value_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(2, value_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -24827,8 +23949,9 @@ public final class HeadFaceAlgorithmClass {
 
       if (!getName()
           .equals(other.getName())) return false;
-      if (!getValue()
-          .equals(other.getValue())) return false;
+      if (java.lang.Float.floatToIntBits(getValue())
+          != java.lang.Float.floatToIntBits(
+              other.getValue())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -24843,7 +23966,8 @@ public final class HeadFaceAlgorithmClass {
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + VALUE_FIELD_NUMBER;
-      hash = (53 * hash) + getValue().hashCode();
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getValue());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -24976,7 +24100,7 @@ public final class HeadFaceAlgorithmClass {
         super.clear();
         bitField0_ = 0;
         name_ = "";
-        value_ = "";
+        value_ = 0F;
         return this;
       }
 
@@ -25067,10 +24191,8 @@ public final class HeadFaceAlgorithmClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getValue().isEmpty()) {
-          value_ = other.value_;
-          bitField0_ |= 0x00000002;
-          onChanged();
+        if (other.getValue() != 0F) {
+          setValue(other.getValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -25103,11 +24225,11 @@ public final class HeadFaceAlgorithmClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 18: {
-                value_ = input.readStringRequireUtf8();
+              case 21: {
+                value_ = input.readFloat();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 18
+              } // case 21
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -25197,74 +24319,34 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
 
-      private java.lang.Object value_ = "";
+      private float value_ ;
       /**
-       * <code>string value = 2;</code>
+       * <code>float value = 2;</code>
        * @return The value.
        */
-      public java.lang.String getValue() {
-        java.lang.Object ref = value_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          value_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public float getValue() {
+        return value_;
       }
       /**
-       * <code>string value = 2;</code>
-       * @return The bytes for value.
-       */
-      public com.google.protobuf.ByteString
-          getValueBytes() {
-        java.lang.Object ref = value_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          value_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string value = 2;</code>
+       * <code>float value = 2;</code>
        * @param value The value to set.
        * @return This builder for chaining.
        */
-      public Builder setValue(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setValue(float value) {
+
         value_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>string value = 2;</code>
+       * <code>float value = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearValue() {
-        value_ = getDefaultInstance().getValue();
         bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string value = 2;</code>
-       * @param value The bytes for value to set.
-       * @return This builder for chaining.
-       */
-      public Builder setValueBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        value_ = value;
-        bitField0_ |= 0x00000002;
+        value_ = 0F;
         onChanged();
         return this;
       }
@@ -25349,16 +24431,10 @@ public final class HeadFaceAlgorithmClass {
         getNameBytes();
 
     /**
-     * <code>string value = 2;</code>
+     * <code>float value = 2;</code>
      * @return The value.
      */
-    java.lang.String getValue();
-    /**
-     * <code>string value = 2;</code>
-     * @return The bytes for value.
-     */
-    com.google.protobuf.ByteString
-        getValueBytes();
+    float getValue();
   }
   /**
    * Protobuf type {@code headFace_algorithm.Depression}
@@ -25374,7 +24450,6 @@ public final class HeadFaceAlgorithmClass {
     }
     private Depression() {
       name_ = "";
-      value_ = "";
     }
 
     @java.lang.Override
@@ -25437,42 +24512,14 @@ public final class HeadFaceAlgorithmClass {
     }
 
     public static final int VALUE_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object value_ = "";
+    private float value_ = 0F;
     /**
-     * <code>string value = 2;</code>
+     * <code>float value = 2;</code>
      * @return The value.
      */
     @java.lang.Override
-    public java.lang.String getValue() {
-      java.lang.Object ref = value_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        value_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string value = 2;</code>
-     * @return The bytes for value.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getValueBytes() {
-      java.lang.Object ref = value_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        value_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public float getValue() {
+      return value_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -25492,8 +24539,8 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, name_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(value_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, value_);
+      if (java.lang.Float.floatToRawIntBits(value_) != 0) {
+        output.writeFloat(2, value_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -25507,8 +24554,9 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, name_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(value_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, value_);
+      if (java.lang.Float.floatToRawIntBits(value_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(2, value_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -25527,8 +24575,9 @@ public final class HeadFaceAlgorithmClass {
 
       if (!getName()
           .equals(other.getName())) return false;
-      if (!getValue()
-          .equals(other.getValue())) return false;
+      if (java.lang.Float.floatToIntBits(getValue())
+          != java.lang.Float.floatToIntBits(
+              other.getValue())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -25543,7 +24592,8 @@ public final class HeadFaceAlgorithmClass {
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + VALUE_FIELD_NUMBER;
-      hash = (53 * hash) + getValue().hashCode();
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getValue());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -25676,7 +24726,7 @@ public final class HeadFaceAlgorithmClass {
         super.clear();
         bitField0_ = 0;
         name_ = "";
-        value_ = "";
+        value_ = 0F;
         return this;
       }
 
@@ -25767,10 +24817,8 @@ public final class HeadFaceAlgorithmClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getValue().isEmpty()) {
-          value_ = other.value_;
-          bitField0_ |= 0x00000002;
-          onChanged();
+        if (other.getValue() != 0F) {
+          setValue(other.getValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -25803,11 +24851,11 @@ public final class HeadFaceAlgorithmClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 18: {
-                value_ = input.readStringRequireUtf8();
+              case 21: {
+                value_ = input.readFloat();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 18
+              } // case 21
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -25897,74 +24945,34 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
 
-      private java.lang.Object value_ = "";
+      private float value_ ;
       /**
-       * <code>string value = 2;</code>
+       * <code>float value = 2;</code>
        * @return The value.
        */
-      public java.lang.String getValue() {
-        java.lang.Object ref = value_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          value_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public float getValue() {
+        return value_;
       }
       /**
-       * <code>string value = 2;</code>
-       * @return The bytes for value.
-       */
-      public com.google.protobuf.ByteString
-          getValueBytes() {
-        java.lang.Object ref = value_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          value_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string value = 2;</code>
+       * <code>float value = 2;</code>
        * @param value The value to set.
        * @return This builder for chaining.
        */
-      public Builder setValue(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setValue(float value) {
+
         value_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>string value = 2;</code>
+       * <code>float value = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearValue() {
-        value_ = getDefaultInstance().getValue();
         bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string value = 2;</code>
-       * @param value The bytes for value to set.
-       * @return This builder for chaining.
-       */
-      public Builder setValueBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        value_ = value;
-        bitField0_ |= 0x00000002;
+        value_ = 0F;
         onChanged();
         return this;
       }
@@ -26831,16 +25839,10 @@ public final class HeadFaceAlgorithmClass {
         getPsychologyNameBytes();
 
     /**
-     * <code>string psychology_score = 2;</code>
+     * <code>float psychology_score = 2;</code>
      * @return The psychologyScore.
      */
-    java.lang.String getPsychologyScore();
-    /**
-     * <code>string psychology_score = 2;</code>
-     * @return The bytes for psychologyScore.
-     */
-    com.google.protobuf.ByteString
-        getPsychologyScoreBytes();
+    float getPsychologyScore();
   }
   /**
    * Protobuf type {@code headFace_algorithm.Chart}
@@ -26856,7 +25858,6 @@ public final class HeadFaceAlgorithmClass {
     }
     private Chart() {
       psychologyName_ = "";
-      psychologyScore_ = "";
     }
 
     @java.lang.Override
@@ -26919,42 +25920,14 @@ public final class HeadFaceAlgorithmClass {
     }
 
     public static final int PSYCHOLOGY_SCORE_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object psychologyScore_ = "";
+    private float psychologyScore_ = 0F;
     /**
-     * <code>string psychology_score = 2;</code>
+     * <code>float psychology_score = 2;</code>
      * @return The psychologyScore.
      */
     @java.lang.Override
-    public java.lang.String getPsychologyScore() {
-      java.lang.Object ref = psychologyScore_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        psychologyScore_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string psychology_score = 2;</code>
-     * @return The bytes for psychologyScore.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getPsychologyScoreBytes() {
-      java.lang.Object ref = psychologyScore_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        psychologyScore_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public float getPsychologyScore() {
+      return psychologyScore_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -26974,8 +25947,8 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(psychologyName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, psychologyName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(psychologyScore_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, psychologyScore_);
+      if (java.lang.Float.floatToRawIntBits(psychologyScore_) != 0) {
+        output.writeFloat(2, psychologyScore_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -26989,8 +25962,9 @@ public final class HeadFaceAlgorithmClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(psychologyName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, psychologyName_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(psychologyScore_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, psychologyScore_);
+      if (java.lang.Float.floatToRawIntBits(psychologyScore_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(2, psychologyScore_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -27009,8 +25983,9 @@ public final class HeadFaceAlgorithmClass {
 
       if (!getPsychologyName()
           .equals(other.getPsychologyName())) return false;
-      if (!getPsychologyScore()
-          .equals(other.getPsychologyScore())) return false;
+      if (java.lang.Float.floatToIntBits(getPsychologyScore())
+          != java.lang.Float.floatToIntBits(
+              other.getPsychologyScore())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -27025,7 +26000,8 @@ public final class HeadFaceAlgorithmClass {
       hash = (37 * hash) + PSYCHOLOGY_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getPsychologyName().hashCode();
       hash = (37 * hash) + PSYCHOLOGY_SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getPsychologyScore().hashCode();
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getPsychologyScore());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -27158,7 +26134,7 @@ public final class HeadFaceAlgorithmClass {
         super.clear();
         bitField0_ = 0;
         psychologyName_ = "";
-        psychologyScore_ = "";
+        psychologyScore_ = 0F;
         return this;
       }
 
@@ -27249,10 +26225,8 @@ public final class HeadFaceAlgorithmClass {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getPsychologyScore().isEmpty()) {
-          psychologyScore_ = other.psychologyScore_;
-          bitField0_ |= 0x00000002;
-          onChanged();
+        if (other.getPsychologyScore() != 0F) {
+          setPsychologyScore(other.getPsychologyScore());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -27285,11 +26259,11 @@ public final class HeadFaceAlgorithmClass {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 18: {
-                psychologyScore_ = input.readStringRequireUtf8();
+              case 21: {
+                psychologyScore_ = input.readFloat();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 18
+              } // case 21
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -27379,74 +26353,34 @@ public final class HeadFaceAlgorithmClass {
         return this;
       }
 
-      private java.lang.Object psychologyScore_ = "";
+      private float psychologyScore_ ;
       /**
-       * <code>string psychology_score = 2;</code>
+       * <code>float psychology_score = 2;</code>
        * @return The psychologyScore.
        */
-      public java.lang.String getPsychologyScore() {
-        java.lang.Object ref = psychologyScore_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          psychologyScore_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public float getPsychologyScore() {
+        return psychologyScore_;
       }
       /**
-       * <code>string psychology_score = 2;</code>
-       * @return The bytes for psychologyScore.
-       */
-      public com.google.protobuf.ByteString
-          getPsychologyScoreBytes() {
-        java.lang.Object ref = psychologyScore_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          psychologyScore_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string psychology_score = 2;</code>
+       * <code>float psychology_score = 2;</code>
        * @param value The psychologyScore to set.
        * @return This builder for chaining.
        */
-      public Builder setPsychologyScore(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setPsychologyScore(float value) {
+
         psychologyScore_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>string psychology_score = 2;</code>
+       * <code>float psychology_score = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearPsychologyScore() {
-        psychologyScore_ = getDefaultInstance().getPsychologyScore();
         bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string psychology_score = 2;</code>
-       * @param value The bytes for psychologyScore to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPsychologyScoreBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        psychologyScore_ = value;
-        bitField0_ |= 0x00000002;
+        psychologyScore_ = 0F;
         onChanged();
         return this;
       }
@@ -27698,37 +26632,37 @@ public final class HeadFaceAlgorithmClass {
       "cineAndFood\030\002 \003(\t\"I\n\017MovementDTOList\022\014\n\004" +
       "name\030\001 \001(\t\022\023\n\013description\030\002 \001(\t\022\023\n\013prohi" +
       "bition\030\003 \001(\t\"<\n\014Constitution\022\014\n\004name\030\001 \001" +
-      "(\t\022\017\n\007GB_code\030\002 \001(\t\022\r\n\005score\030\003 \001(\t\"8\n\010Sy" +
+      "(\t\022\017\n\007GB_code\030\002 \001(\t\022\r\n\005score\030\003 \001(\002\"8\n\010Sy" +
       "ndrome\022\014\n\004name\030\001 \001(\t\022\017\n\007gb_code\030\002 \001(\t\022\r\n" +
-      "\005score\030\003 \001(\t\"(\n\007Disease\022\014\n\004name\030\001 \001(\t\022\017\n" +
+      "\005score\030\003 \001(\002\"(\n\007Disease\022\014\n\004name\030\001 \001(\t\022\017\n" +
       "\007gb_code\030\002 \001(\t\"o\n\tMaskArray\022\020\n\010img_type\030" +
       "\001 \001(\t\022\021\n\tmask_code\030\002 \001(\t\022\020\n\010mask_img\030\003 \001" +
       "(\t\022+\n\007regions\030\004 \003(\0132\032.headFace_algorithm" +
       ".Region\"x\n\006Region\022\024\n\014label_number\030\001 \001(\t\022" +
-      "\022\n\nlabel_name\030\002 \001(\t\022\013\n\003max\030\003 \001(\t\022\013\n\003min\030" +
-      "\004 \001(\t\022\013\n\003avg\030\005 \001(\t\022\016\n\006deltat\030\006 \001(\t\022\r\n\005ra" +
-      "tio\030\007 \001(\t\"I\n\nPointArray\022\020\n\010img_type\030\001 \001(" +
+      "\022\n\nlabel_name\030\002 \001(\t\022\013\n\003max\030\003 \001(\002\022\013\n\003min\030" +
+      "\004 \001(\002\022\013\n\003avg\030\005 \001(\002\022\016\n\006deltat\030\006 \001(\002\022\r\n\005ra" +
+      "tio\030\007 \001(\002\"I\n\nPointArray\022\020\n\010img_type\030\001 \001(" +
       "\t\022)\n\006points\030\002 \003(\0132\031.headFace_algorithm.P" +
       "oint\"E\n\005Point\022\014\n\004name\030\001 \001(\t\022\020\n\010location\030" +
-      "\002 \001(\t\022\014\n\004temp\030\003 \001(\t\022\016\n\006deltat\030\004 \001(\t\"J\n\013M" +
+      "\002 \003(\003\022\014\n\004temp\030\003 \001(\002\022\016\n\006deltat\030\004 \001(\002\"J\n\013M" +
       "entalScore\022\020\n\010img_type\030\001 \001(\t\022)\n\006scores\030\002" +
       " \003(\0132\031.headFace_algorithm.Score\"$\n\005Score" +
-      "\022\014\n\004name\030\001 \001(\t\022\r\n\005score\030\002 \001(\t\"G\n\021EyeStra" +
+      "\022\014\n\004name\030\001 \001(\t\022\r\n\005score\030\002 \001(\002\"G\n\021EyeStra" +
       "inArrayNew\0222\n\006values\030\001 \003(\0132\".headFace_al" +
       "gorithm.EyeStrainValue\"D\n\016EyeStrainArray" +
       "\0222\n\006values\030\001 \003(\0132\".headFace_algorithm.Ey" +
       "eStrainValue\"-\n\016EyeStrainValue\022\014\n\004name\030\001" +
-      " \001(\t\022\r\n\005value\030\002 \001(\t\"\240\001\n\020FaceFeatureArray" +
+      " \001(\t\022\r\n\005value\030\002 \001(\002\"\240\001\n\020FaceFeatureArray" +
       "\022.\n\010pressure\030\001 \003(\0132\034.headFace_algorithm." +
       "Pressure\022(\n\005sleep\030\002 \003(\0132\031.headFace_algor" +
       "ithm.Sleep\0222\n\ndepression\030\003 \003(\0132\036.headFac" +
       "e_algorithm.Depression\"\'\n\010Pressure\022\014\n\004na" +
-      "me\030\001 \001(\t\022\r\n\005value\030\002 \001(\t\"$\n\005Sleep\022\014\n\004name" +
-      "\030\001 \001(\t\022\r\n\005value\030\002 \001(\t\")\n\nDepression\022\014\n\004n" +
-      "ame\030\001 \001(\t\022\r\n\005value\030\002 \001(\t\"9\n\014MentalHealth" +
+      "me\030\001 \001(\t\022\r\n\005value\030\002 \001(\002\"$\n\005Sleep\022\014\n\004name" +
+      "\030\001 \001(\t\022\r\n\005value\030\002 \001(\002\")\n\nDepression\022\014\n\004n" +
+      "ame\030\001 \001(\t\022\r\n\005value\030\002 \001(\002\"9\n\014MentalHealth" +
       "\022)\n\006charts\030\001 \003(\0132\031.headFace_algorithm.Ch" +
       "art\":\n\005Chart\022\027\n\017psychology_name\030\001 \001(\t\022\030\n" +
-      "\020psychology_score\030\002 \001(\tBg\n\022headFace_algo" +
+      "\020psychology_score\030\002 \001(\002Bg\n\022headFace_algo" +
       "rithmB\026HeadFaceAlgorithmClassZ9gitlab.yz" +
       "ygs.com/physician/idl/go/algo/headFace_a" +
       "lgorithmb\006proto3"

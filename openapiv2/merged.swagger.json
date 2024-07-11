@@ -16500,6 +16500,13 @@
 						"name": "department_attributes_code",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "用户类别code",
+						"in": "query",
+						"name": "member_type_code",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -22332,6 +22339,10 @@
 		},
 		"PaymentOrderPrintDataResponsePrescriptionPrintData": {
 			"properties": {
+				"agent_price": {
+					"title": "代煎费",
+					"type": "string"
+				},
 				"audit_user": {
 					"title": "审核人",
 					"type": "string"
@@ -22404,6 +22415,10 @@
 				},
 				"prescription_no": {
 					"title": "处方编号",
+					"type": "string"
+				},
+				"total_price": {
+					"title": "药品价格",
 					"type": "string"
 				}
 			},
@@ -30801,6 +30816,9 @@
 				"quantity_total": {
 					"format": "int32",
 					"type": "integer"
+				},
+				"single_dosage_quantity": {
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -30819,6 +30837,10 @@
 		},
 		"gaeaPrescriptionGetPrintDataResponse": {
 			"properties": {
+				"agent_price": {
+					"title": "代煎费",
+					"type": "string"
+				},
 				"audit_user": {
 					"type": "string"
 				},
