@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+package zeus.retry_check;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/zeus/retry_check";
+option java_package = "zeus.retry_check";
+option java_outer_classname = "RetryCheckOuterClass";
+import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
+
+service RetryCheckService {
+  // 检查图片重传
+  rpc RetryCheckImages(RetryRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      get: "/v1/retry_check_images/{check_id}"
+    };
+  };
+}
+
+message RetryRequest {
+  string check_id = 1; // 检查id
+}
+

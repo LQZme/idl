@@ -19172,6 +19172,39 @@
 				]
 			}
 		},
+		"/v1/retry_check_images/{check_id}": {
+			"get": {
+				"operationId": "RetryCheckService_RetryCheckImages",
+				"parameters": [
+					{
+						"description": "检查id",
+						"in": "path",
+						"name": "check_id",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "检查图片重传",
+				"tags": [
+					"RetryCheckService"
+				]
+			}
+		},
 		"/v1/risk_dict": {
 			"get": {
 				"operationId": "RiskDictService_RiskDict",
@@ -22419,6 +22452,22 @@
 			},
 			"type": "object"
 		},
+<<<<<<< HEAD
+=======
+		"UserClinic": {
+			"properties": {
+				"code": {
+					"title": "科室code",
+					"type": "string"
+				},
+				"name": {
+					"title": "科室名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+>>>>>>> 3b699eb42dd36a0b4010d7425dcf9b73f10564bf
 		"agency_push_switchAgencyPushSwitch": {
 			"properties": {
 				"agency_code": {

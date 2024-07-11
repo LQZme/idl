@@ -896,6 +896,80 @@
     }
   },
   "definitions": {
+<<<<<<< HEAD
+=======
+    "UserClinic": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "科室code"
+        },
+        "name": {
+          "type": "string",
+          "title": "科室名称"
+        }
+      }
+    },
+    "apollosystem_rbacAction": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        }
+      }
+    },
+    "apollosystem_rbacResource": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "code": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "actions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/apollosystem_rbacAction"
+          }
+        },
+        "create_time": {
+          "type": "string"
+        },
+        "creator": {
+          "type": "string"
+        },
+        "update_time": {
+          "type": "string"
+        },
+        "updater": {
+          "type": "string"
+        },
+        "org_code": {
+          "type": "string"
+        },
+        "children": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/apollosystem_rbacResource"
+          }
+        },
+        "status": {
+          "type": "boolean"
+        }
+      }
+    },
+>>>>>>> 3b699eb42dd36a0b4010d7425dcf9b73f10564bf
     "apollosystem_rbacRole": {
       "type": "object",
       "properties": {
