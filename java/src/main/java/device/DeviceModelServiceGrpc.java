@@ -1,0 +1,561 @@
+package device;
+
+import static io.grpc.MethodDescriptor.generateFullMethodName;
+
+/**
+ * <pre>
+ * 设备型号管理
+ * </pre>
+ */
+@javax.annotation.Generated(
+    value = "by gRPC proto compiler (version 1.50.1)",
+    comments = "Source: device/deviceModel.proto")
+@io.grpc.stub.annotations.GrpcGenerated
+public final class DeviceModelServiceGrpc {
+
+  private DeviceModelServiceGrpc() {}
+
+  public static final String SERVICE_NAME = "device.DeviceModelService";
+
+  // Static method descriptors that strictly reflect the proto.
+  private static volatile io.grpc.MethodDescriptor<device.DeviceModel.CreateDeviceModelRequest,
+      device.DeviceModel.CreateDeviceModelResponse> getCreateDeviceModelMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CreateDeviceModel",
+      requestType = device.DeviceModel.CreateDeviceModelRequest.class,
+      responseType = device.DeviceModel.CreateDeviceModelResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.DeviceModel.CreateDeviceModelRequest,
+      device.DeviceModel.CreateDeviceModelResponse> getCreateDeviceModelMethod() {
+    io.grpc.MethodDescriptor<device.DeviceModel.CreateDeviceModelRequest, device.DeviceModel.CreateDeviceModelResponse> getCreateDeviceModelMethod;
+    if ((getCreateDeviceModelMethod = DeviceModelServiceGrpc.getCreateDeviceModelMethod) == null) {
+      synchronized (DeviceModelServiceGrpc.class) {
+        if ((getCreateDeviceModelMethod = DeviceModelServiceGrpc.getCreateDeviceModelMethod) == null) {
+          DeviceModelServiceGrpc.getCreateDeviceModelMethod = getCreateDeviceModelMethod =
+              io.grpc.MethodDescriptor.<device.DeviceModel.CreateDeviceModelRequest, device.DeviceModel.CreateDeviceModelResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateDeviceModel"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.DeviceModel.CreateDeviceModelRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.DeviceModel.CreateDeviceModelResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new DeviceModelServiceMethodDescriptorSupplier("CreateDeviceModel"))
+              .build();
+        }
+      }
+    }
+    return getCreateDeviceModelMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.DeviceModel.UpdateDeviceModelStatusRequest,
+      device.DeviceModel.UpdateDeviceModelStatusResponse> getUpdateDeviceModelStatusMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "UpdateDeviceModelStatus",
+      requestType = device.DeviceModel.UpdateDeviceModelStatusRequest.class,
+      responseType = device.DeviceModel.UpdateDeviceModelStatusResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.DeviceModel.UpdateDeviceModelStatusRequest,
+      device.DeviceModel.UpdateDeviceModelStatusResponse> getUpdateDeviceModelStatusMethod() {
+    io.grpc.MethodDescriptor<device.DeviceModel.UpdateDeviceModelStatusRequest, device.DeviceModel.UpdateDeviceModelStatusResponse> getUpdateDeviceModelStatusMethod;
+    if ((getUpdateDeviceModelStatusMethod = DeviceModelServiceGrpc.getUpdateDeviceModelStatusMethod) == null) {
+      synchronized (DeviceModelServiceGrpc.class) {
+        if ((getUpdateDeviceModelStatusMethod = DeviceModelServiceGrpc.getUpdateDeviceModelStatusMethod) == null) {
+          DeviceModelServiceGrpc.getUpdateDeviceModelStatusMethod = getUpdateDeviceModelStatusMethod =
+              io.grpc.MethodDescriptor.<device.DeviceModel.UpdateDeviceModelStatusRequest, device.DeviceModel.UpdateDeviceModelStatusResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UpdateDeviceModelStatus"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.DeviceModel.UpdateDeviceModelStatusRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.DeviceModel.UpdateDeviceModelStatusResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new DeviceModelServiceMethodDescriptorSupplier("UpdateDeviceModelStatus"))
+              .build();
+        }
+      }
+    }
+    return getUpdateDeviceModelStatusMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.DeviceModel.QueryDeviceModelPageRequest,
+      device.DeviceModel.QueryDeviceModelPageResponse> getQueryDeviceModelPageMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "QueryDeviceModelPage",
+      requestType = device.DeviceModel.QueryDeviceModelPageRequest.class,
+      responseType = device.DeviceModel.QueryDeviceModelPageResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.DeviceModel.QueryDeviceModelPageRequest,
+      device.DeviceModel.QueryDeviceModelPageResponse> getQueryDeviceModelPageMethod() {
+    io.grpc.MethodDescriptor<device.DeviceModel.QueryDeviceModelPageRequest, device.DeviceModel.QueryDeviceModelPageResponse> getQueryDeviceModelPageMethod;
+    if ((getQueryDeviceModelPageMethod = DeviceModelServiceGrpc.getQueryDeviceModelPageMethod) == null) {
+      synchronized (DeviceModelServiceGrpc.class) {
+        if ((getQueryDeviceModelPageMethod = DeviceModelServiceGrpc.getQueryDeviceModelPageMethod) == null) {
+          DeviceModelServiceGrpc.getQueryDeviceModelPageMethod = getQueryDeviceModelPageMethod =
+              io.grpc.MethodDescriptor.<device.DeviceModel.QueryDeviceModelPageRequest, device.DeviceModel.QueryDeviceModelPageResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "QueryDeviceModelPage"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.DeviceModel.QueryDeviceModelPageRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.DeviceModel.QueryDeviceModelPageResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new DeviceModelServiceMethodDescriptorSupplier("QueryDeviceModelPage"))
+              .build();
+        }
+      }
+    }
+    return getQueryDeviceModelPageMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.DeviceModel.QueryDeviceModelByTypeRequest,
+      device.DeviceModel.QueryDeviceModelByTypeResponse> getQueryDeviceModelByTypeMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "QueryDeviceModelByType",
+      requestType = device.DeviceModel.QueryDeviceModelByTypeRequest.class,
+      responseType = device.DeviceModel.QueryDeviceModelByTypeResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.DeviceModel.QueryDeviceModelByTypeRequest,
+      device.DeviceModel.QueryDeviceModelByTypeResponse> getQueryDeviceModelByTypeMethod() {
+    io.grpc.MethodDescriptor<device.DeviceModel.QueryDeviceModelByTypeRequest, device.DeviceModel.QueryDeviceModelByTypeResponse> getQueryDeviceModelByTypeMethod;
+    if ((getQueryDeviceModelByTypeMethod = DeviceModelServiceGrpc.getQueryDeviceModelByTypeMethod) == null) {
+      synchronized (DeviceModelServiceGrpc.class) {
+        if ((getQueryDeviceModelByTypeMethod = DeviceModelServiceGrpc.getQueryDeviceModelByTypeMethod) == null) {
+          DeviceModelServiceGrpc.getQueryDeviceModelByTypeMethod = getQueryDeviceModelByTypeMethod =
+              io.grpc.MethodDescriptor.<device.DeviceModel.QueryDeviceModelByTypeRequest, device.DeviceModel.QueryDeviceModelByTypeResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "QueryDeviceModelByType"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.DeviceModel.QueryDeviceModelByTypeRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.DeviceModel.QueryDeviceModelByTypeResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new DeviceModelServiceMethodDescriptorSupplier("QueryDeviceModelByType"))
+              .build();
+        }
+      }
+    }
+    return getQueryDeviceModelByTypeMethod;
+  }
+
+  /**
+   * Creates a new async stub that supports all call types for the service
+   */
+  public static DeviceModelServiceStub newStub(io.grpc.Channel channel) {
+    io.grpc.stub.AbstractStub.StubFactory<DeviceModelServiceStub> factory =
+      new io.grpc.stub.AbstractStub.StubFactory<DeviceModelServiceStub>() {
+        @java.lang.Override
+        public DeviceModelServiceStub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+          return new DeviceModelServiceStub(channel, callOptions);
+        }
+      };
+    return DeviceModelServiceStub.newStub(factory, channel);
+  }
+
+  /**
+   * Creates a new blocking-style stub that supports unary and streaming output calls on the service
+   */
+  public static DeviceModelServiceBlockingStub newBlockingStub(
+      io.grpc.Channel channel) {
+    io.grpc.stub.AbstractStub.StubFactory<DeviceModelServiceBlockingStub> factory =
+      new io.grpc.stub.AbstractStub.StubFactory<DeviceModelServiceBlockingStub>() {
+        @java.lang.Override
+        public DeviceModelServiceBlockingStub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+          return new DeviceModelServiceBlockingStub(channel, callOptions);
+        }
+      };
+    return DeviceModelServiceBlockingStub.newStub(factory, channel);
+  }
+
+  /**
+   * Creates a new ListenableFuture-style stub that supports unary calls on the service
+   */
+  public static DeviceModelServiceFutureStub newFutureStub(
+      io.grpc.Channel channel) {
+    io.grpc.stub.AbstractStub.StubFactory<DeviceModelServiceFutureStub> factory =
+      new io.grpc.stub.AbstractStub.StubFactory<DeviceModelServiceFutureStub>() {
+        @java.lang.Override
+        public DeviceModelServiceFutureStub newStub(io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+          return new DeviceModelServiceFutureStub(channel, callOptions);
+        }
+      };
+    return DeviceModelServiceFutureStub.newStub(factory, channel);
+  }
+
+  /**
+   * <pre>
+   * 设备型号管理
+   * </pre>
+   */
+  public static abstract class DeviceModelServiceImplBase implements io.grpc.BindableService {
+
+    /**
+     * <pre>
+     * 新建设备型号
+     * </pre>
+     */
+    public void createDeviceModel(device.DeviceModel.CreateDeviceModelRequest request,
+        io.grpc.stub.StreamObserver<device.DeviceModel.CreateDeviceModelResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateDeviceModelMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 更新设备型号状态
+     * </pre>
+     */
+    public void updateDeviceModelStatus(device.DeviceModel.UpdateDeviceModelStatusRequest request,
+        io.grpc.stub.StreamObserver<device.DeviceModel.UpdateDeviceModelStatusResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateDeviceModelStatusMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 设备型号管理分页列表
+     * </pre>
+     */
+    public void queryDeviceModelPage(device.DeviceModel.QueryDeviceModelPageRequest request,
+        io.grpc.stub.StreamObserver<device.DeviceModel.QueryDeviceModelPageResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryDeviceModelPageMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 通过设备类型查询设备型号信息
+     * </pre>
+     */
+    public void queryDeviceModelByType(device.DeviceModel.QueryDeviceModelByTypeRequest request,
+        io.grpc.stub.StreamObserver<device.DeviceModel.QueryDeviceModelByTypeResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryDeviceModelByTypeMethod(), responseObserver);
+    }
+
+    @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
+      return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
+          .addMethod(
+            getCreateDeviceModelMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.DeviceModel.CreateDeviceModelRequest,
+                device.DeviceModel.CreateDeviceModelResponse>(
+                  this, METHODID_CREATE_DEVICE_MODEL)))
+          .addMethod(
+            getUpdateDeviceModelStatusMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.DeviceModel.UpdateDeviceModelStatusRequest,
+                device.DeviceModel.UpdateDeviceModelStatusResponse>(
+                  this, METHODID_UPDATE_DEVICE_MODEL_STATUS)))
+          .addMethod(
+            getQueryDeviceModelPageMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.DeviceModel.QueryDeviceModelPageRequest,
+                device.DeviceModel.QueryDeviceModelPageResponse>(
+                  this, METHODID_QUERY_DEVICE_MODEL_PAGE)))
+          .addMethod(
+            getQueryDeviceModelByTypeMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.DeviceModel.QueryDeviceModelByTypeRequest,
+                device.DeviceModel.QueryDeviceModelByTypeResponse>(
+                  this, METHODID_QUERY_DEVICE_MODEL_BY_TYPE)))
+          .build();
+    }
+  }
+
+  /**
+   * <pre>
+   * 设备型号管理
+   * </pre>
+   */
+  public static final class DeviceModelServiceStub extends io.grpc.stub.AbstractAsyncStub<DeviceModelServiceStub> {
+    private DeviceModelServiceStub(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      super(channel, callOptions);
+    }
+
+    @java.lang.Override
+    protected DeviceModelServiceStub build(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      return new DeviceModelServiceStub(channel, callOptions);
+    }
+
+    /**
+     * <pre>
+     * 新建设备型号
+     * </pre>
+     */
+    public void createDeviceModel(device.DeviceModel.CreateDeviceModelRequest request,
+        io.grpc.stub.StreamObserver<device.DeviceModel.CreateDeviceModelResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCreateDeviceModelMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 更新设备型号状态
+     * </pre>
+     */
+    public void updateDeviceModelStatus(device.DeviceModel.UpdateDeviceModelStatusRequest request,
+        io.grpc.stub.StreamObserver<device.DeviceModel.UpdateDeviceModelStatusResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getUpdateDeviceModelStatusMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 设备型号管理分页列表
+     * </pre>
+     */
+    public void queryDeviceModelPage(device.DeviceModel.QueryDeviceModelPageRequest request,
+        io.grpc.stub.StreamObserver<device.DeviceModel.QueryDeviceModelPageResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getQueryDeviceModelPageMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 通过设备类型查询设备型号信息
+     * </pre>
+     */
+    public void queryDeviceModelByType(device.DeviceModel.QueryDeviceModelByTypeRequest request,
+        io.grpc.stub.StreamObserver<device.DeviceModel.QueryDeviceModelByTypeResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getQueryDeviceModelByTypeMethod(), getCallOptions()), request, responseObserver);
+    }
+  }
+
+  /**
+   * <pre>
+   * 设备型号管理
+   * </pre>
+   */
+  public static final class DeviceModelServiceBlockingStub extends io.grpc.stub.AbstractBlockingStub<DeviceModelServiceBlockingStub> {
+    private DeviceModelServiceBlockingStub(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      super(channel, callOptions);
+    }
+
+    @java.lang.Override
+    protected DeviceModelServiceBlockingStub build(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      return new DeviceModelServiceBlockingStub(channel, callOptions);
+    }
+
+    /**
+     * <pre>
+     * 新建设备型号
+     * </pre>
+     */
+    public device.DeviceModel.CreateDeviceModelResponse createDeviceModel(device.DeviceModel.CreateDeviceModelRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCreateDeviceModelMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 更新设备型号状态
+     * </pre>
+     */
+    public device.DeviceModel.UpdateDeviceModelStatusResponse updateDeviceModelStatus(device.DeviceModel.UpdateDeviceModelStatusRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getUpdateDeviceModelStatusMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 设备型号管理分页列表
+     * </pre>
+     */
+    public device.DeviceModel.QueryDeviceModelPageResponse queryDeviceModelPage(device.DeviceModel.QueryDeviceModelPageRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getQueryDeviceModelPageMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 通过设备类型查询设备型号信息
+     * </pre>
+     */
+    public device.DeviceModel.QueryDeviceModelByTypeResponse queryDeviceModelByType(device.DeviceModel.QueryDeviceModelByTypeRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getQueryDeviceModelByTypeMethod(), getCallOptions(), request);
+    }
+  }
+
+  /**
+   * <pre>
+   * 设备型号管理
+   * </pre>
+   */
+  public static final class DeviceModelServiceFutureStub extends io.grpc.stub.AbstractFutureStub<DeviceModelServiceFutureStub> {
+    private DeviceModelServiceFutureStub(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      super(channel, callOptions);
+    }
+
+    @java.lang.Override
+    protected DeviceModelServiceFutureStub build(
+        io.grpc.Channel channel, io.grpc.CallOptions callOptions) {
+      return new DeviceModelServiceFutureStub(channel, callOptions);
+    }
+
+    /**
+     * <pre>
+     * 新建设备型号
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.DeviceModel.CreateDeviceModelResponse> createDeviceModel(
+        device.DeviceModel.CreateDeviceModelRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCreateDeviceModelMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 更新设备型号状态
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.DeviceModel.UpdateDeviceModelStatusResponse> updateDeviceModelStatus(
+        device.DeviceModel.UpdateDeviceModelStatusRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getUpdateDeviceModelStatusMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 设备型号管理分页列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.DeviceModel.QueryDeviceModelPageResponse> queryDeviceModelPage(
+        device.DeviceModel.QueryDeviceModelPageRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getQueryDeviceModelPageMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 通过设备类型查询设备型号信息
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.DeviceModel.QueryDeviceModelByTypeResponse> queryDeviceModelByType(
+        device.DeviceModel.QueryDeviceModelByTypeRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getQueryDeviceModelByTypeMethod(), getCallOptions()), request);
+    }
+  }
+
+  private static final int METHODID_CREATE_DEVICE_MODEL = 0;
+  private static final int METHODID_UPDATE_DEVICE_MODEL_STATUS = 1;
+  private static final int METHODID_QUERY_DEVICE_MODEL_PAGE = 2;
+  private static final int METHODID_QUERY_DEVICE_MODEL_BY_TYPE = 3;
+
+  private static final class MethodHandlers<Req, Resp> implements
+      io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
+      io.grpc.stub.ServerCalls.ServerStreamingMethod<Req, Resp>,
+      io.grpc.stub.ServerCalls.ClientStreamingMethod<Req, Resp>,
+      io.grpc.stub.ServerCalls.BidiStreamingMethod<Req, Resp> {
+    private final DeviceModelServiceImplBase serviceImpl;
+    private final int methodId;
+
+    MethodHandlers(DeviceModelServiceImplBase serviceImpl, int methodId) {
+      this.serviceImpl = serviceImpl;
+      this.methodId = methodId;
+    }
+
+    @java.lang.Override
+    @java.lang.SuppressWarnings("unchecked")
+    public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
+      switch (methodId) {
+        case METHODID_CREATE_DEVICE_MODEL:
+          serviceImpl.createDeviceModel((device.DeviceModel.CreateDeviceModelRequest) request,
+              (io.grpc.stub.StreamObserver<device.DeviceModel.CreateDeviceModelResponse>) responseObserver);
+          break;
+        case METHODID_UPDATE_DEVICE_MODEL_STATUS:
+          serviceImpl.updateDeviceModelStatus((device.DeviceModel.UpdateDeviceModelStatusRequest) request,
+              (io.grpc.stub.StreamObserver<device.DeviceModel.UpdateDeviceModelStatusResponse>) responseObserver);
+          break;
+        case METHODID_QUERY_DEVICE_MODEL_PAGE:
+          serviceImpl.queryDeviceModelPage((device.DeviceModel.QueryDeviceModelPageRequest) request,
+              (io.grpc.stub.StreamObserver<device.DeviceModel.QueryDeviceModelPageResponse>) responseObserver);
+          break;
+        case METHODID_QUERY_DEVICE_MODEL_BY_TYPE:
+          serviceImpl.queryDeviceModelByType((device.DeviceModel.QueryDeviceModelByTypeRequest) request,
+              (io.grpc.stub.StreamObserver<device.DeviceModel.QueryDeviceModelByTypeResponse>) responseObserver);
+          break;
+        default:
+          throw new AssertionError();
+      }
+    }
+
+    @java.lang.Override
+    @java.lang.SuppressWarnings("unchecked")
+    public io.grpc.stub.StreamObserver<Req> invoke(
+        io.grpc.stub.StreamObserver<Resp> responseObserver) {
+      switch (methodId) {
+        default:
+          throw new AssertionError();
+      }
+    }
+  }
+
+  private static abstract class DeviceModelServiceBaseDescriptorSupplier
+      implements io.grpc.protobuf.ProtoFileDescriptorSupplier, io.grpc.protobuf.ProtoServiceDescriptorSupplier {
+    DeviceModelServiceBaseDescriptorSupplier() {}
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.FileDescriptor getFileDescriptor() {
+      return device.DeviceModel.getDescriptor();
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.ServiceDescriptor getServiceDescriptor() {
+      return getFileDescriptor().findServiceByName("DeviceModelService");
+    }
+  }
+
+  private static final class DeviceModelServiceFileDescriptorSupplier
+      extends DeviceModelServiceBaseDescriptorSupplier {
+    DeviceModelServiceFileDescriptorSupplier() {}
+  }
+
+  private static final class DeviceModelServiceMethodDescriptorSupplier
+      extends DeviceModelServiceBaseDescriptorSupplier
+      implements io.grpc.protobuf.ProtoMethodDescriptorSupplier {
+    private final String methodName;
+
+    DeviceModelServiceMethodDescriptorSupplier(String methodName) {
+      this.methodName = methodName;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Descriptors.MethodDescriptor getMethodDescriptor() {
+      return getServiceDescriptor().findMethodByName(methodName);
+    }
+  }
+
+  private static volatile io.grpc.ServiceDescriptor serviceDescriptor;
+
+  public static io.grpc.ServiceDescriptor getServiceDescriptor() {
+    io.grpc.ServiceDescriptor result = serviceDescriptor;
+    if (result == null) {
+      synchronized (DeviceModelServiceGrpc.class) {
+        result = serviceDescriptor;
+        if (result == null) {
+          serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
+              .setSchemaDescriptor(new DeviceModelServiceFileDescriptorSupplier())
+              .addMethod(getCreateDeviceModelMethod())
+              .addMethod(getUpdateDeviceModelStatusMethod())
+              .addMethod(getQueryDeviceModelPageMethod())
+              .addMethod(getQueryDeviceModelByTypeMethod())
+              .build();
+        }
+      }
+    }
+    return result;
+  }
+}

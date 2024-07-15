@@ -2556,6 +2556,151 @@ public final class Device {
      */
     com.google.protobuf.ByteString
         getHardwareVersionBytes();
+
+    /**
+     * <pre>
+     * 设备型号
+     * </pre>
+     *
+     * <code>optional string modelCode = 8;</code>
+     * @return Whether the modelCode field is set.
+     */
+    boolean hasModelCode();
+    /**
+     * <pre>
+     * 设备型号
+     * </pre>
+     *
+     * <code>optional string modelCode = 8;</code>
+     * @return The modelCode.
+     */
+    java.lang.String getModelCode();
+    /**
+     * <pre>
+     * 设备型号
+     * </pre>
+     *
+     * <code>optional string modelCode = 8;</code>
+     * @return The bytes for modelCode.
+     */
+    com.google.protobuf.ByteString
+        getModelCodeBytes();
+
+    /**
+     * <pre>
+     * 检查项目编码
+     * </pre>
+     *
+     * <code>optional string inspectProjectCode = 9;</code>
+     * @return Whether the inspectProjectCode field is set.
+     */
+    boolean hasInspectProjectCode();
+    /**
+     * <pre>
+     * 检查项目编码
+     * </pre>
+     *
+     * <code>optional string inspectProjectCode = 9;</code>
+     * @return The inspectProjectCode.
+     */
+    java.lang.String getInspectProjectCode();
+    /**
+     * <pre>
+     * 检查项目编码
+     * </pre>
+     *
+     * <code>optional string inspectProjectCode = 9;</code>
+     * @return The bytes for inspectProjectCode.
+     */
+    com.google.protobuf.ByteString
+        getInspectProjectCodeBytes();
+
+    /**
+     * <pre>
+     * 检查项目名称
+     * </pre>
+     *
+     * <code>optional string inspectProjectName = 10;</code>
+     * @return Whether the inspectProjectName field is set.
+     */
+    boolean hasInspectProjectName();
+    /**
+     * <pre>
+     * 检查项目名称
+     * </pre>
+     *
+     * <code>optional string inspectProjectName = 10;</code>
+     * @return The inspectProjectName.
+     */
+    java.lang.String getInspectProjectName();
+    /**
+     * <pre>
+     * 检查项目名称
+     * </pre>
+     *
+     * <code>optional string inspectProjectName = 10;</code>
+     * @return The bytes for inspectProjectName.
+     */
+    com.google.protobuf.ByteString
+        getInspectProjectNameBytes();
+
+    /**
+     * <pre>
+     * 外治方案编码
+     * </pre>
+     *
+     * <code>optional string eternalTeatmentPlanCode = 11;</code>
+     * @return Whether the eternalTeatmentPlanCode field is set.
+     */
+    boolean hasEternalTeatmentPlanCode();
+    /**
+     * <pre>
+     * 外治方案编码
+     * </pre>
+     *
+     * <code>optional string eternalTeatmentPlanCode = 11;</code>
+     * @return The eternalTeatmentPlanCode.
+     */
+    java.lang.String getEternalTeatmentPlanCode();
+    /**
+     * <pre>
+     * 外治方案编码
+     * </pre>
+     *
+     * <code>optional string eternalTeatmentPlanCode = 11;</code>
+     * @return The bytes for eternalTeatmentPlanCode.
+     */
+    com.google.protobuf.ByteString
+        getEternalTeatmentPlanCodeBytes();
+
+    /**
+     * <pre>
+     * 外治方案名称
+     * </pre>
+     *
+     * <code>optional string eternalTeatmentPlanName = 12;</code>
+     * @return Whether the eternalTeatmentPlanName field is set.
+     */
+    boolean hasEternalTeatmentPlanName();
+    /**
+     * <pre>
+     * 外治方案名称
+     * </pre>
+     *
+     * <code>optional string eternalTeatmentPlanName = 12;</code>
+     * @return The eternalTeatmentPlanName.
+     */
+    java.lang.String getEternalTeatmentPlanName();
+    /**
+     * <pre>
+     * 外治方案名称
+     * </pre>
+     *
+     * <code>optional string eternalTeatmentPlanName = 12;</code>
+     * @return The bytes for eternalTeatmentPlanName.
+     */
+    com.google.protobuf.ByteString
+        getEternalTeatmentPlanNameBytes();
   }
   /**
    * Protobuf type {@code device.CreateDeviceRequest}
@@ -2576,6 +2721,11 @@ public final class Device {
       productionNo_ = "";
       softwareVersion_ = "";
       hardwareVersion_ = "";
+      modelCode_ = "";
+      inspectProjectCode_ = "";
+      inspectProjectName_ = "";
+      eternalTeatmentPlanCode_ = "";
+      eternalTeatmentPlanName_ = "";
     }
 
     @java.lang.Override
@@ -2956,6 +3106,301 @@ public final class Device {
       }
     }
 
+    public static final int MODELCODE_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object modelCode_ = "";
+    /**
+     * <pre>
+     * 设备型号
+     * </pre>
+     *
+     * <code>optional string modelCode = 8;</code>
+     * @return Whether the modelCode field is set.
+     */
+    @java.lang.Override
+    public boolean hasModelCode() {
+      return ((bitField0_ & 0x00000020) != 0);
+    }
+    /**
+     * <pre>
+     * 设备型号
+     * </pre>
+     *
+     * <code>optional string modelCode = 8;</code>
+     * @return The modelCode.
+     */
+    @java.lang.Override
+    public java.lang.String getModelCode() {
+      java.lang.Object ref = modelCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        modelCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 设备型号
+     * </pre>
+     *
+     * <code>optional string modelCode = 8;</code>
+     * @return The bytes for modelCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getModelCodeBytes() {
+      java.lang.Object ref = modelCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        modelCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int INSPECTPROJECTCODE_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object inspectProjectCode_ = "";
+    /**
+     * <pre>
+     * 检查项目编码
+     * </pre>
+     *
+     * <code>optional string inspectProjectCode = 9;</code>
+     * @return Whether the inspectProjectCode field is set.
+     */
+    @java.lang.Override
+    public boolean hasInspectProjectCode() {
+      return ((bitField0_ & 0x00000040) != 0);
+    }
+    /**
+     * <pre>
+     * 检查项目编码
+     * </pre>
+     *
+     * <code>optional string inspectProjectCode = 9;</code>
+     * @return The inspectProjectCode.
+     */
+    @java.lang.Override
+    public java.lang.String getInspectProjectCode() {
+      java.lang.Object ref = inspectProjectCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        inspectProjectCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 检查项目编码
+     * </pre>
+     *
+     * <code>optional string inspectProjectCode = 9;</code>
+     * @return The bytes for inspectProjectCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getInspectProjectCodeBytes() {
+      java.lang.Object ref = inspectProjectCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        inspectProjectCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int INSPECTPROJECTNAME_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object inspectProjectName_ = "";
+    /**
+     * <pre>
+     * 检查项目名称
+     * </pre>
+     *
+     * <code>optional string inspectProjectName = 10;</code>
+     * @return Whether the inspectProjectName field is set.
+     */
+    @java.lang.Override
+    public boolean hasInspectProjectName() {
+      return ((bitField0_ & 0x00000080) != 0);
+    }
+    /**
+     * <pre>
+     * 检查项目名称
+     * </pre>
+     *
+     * <code>optional string inspectProjectName = 10;</code>
+     * @return The inspectProjectName.
+     */
+    @java.lang.Override
+    public java.lang.String getInspectProjectName() {
+      java.lang.Object ref = inspectProjectName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        inspectProjectName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 检查项目名称
+     * </pre>
+     *
+     * <code>optional string inspectProjectName = 10;</code>
+     * @return The bytes for inspectProjectName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getInspectProjectNameBytes() {
+      java.lang.Object ref = inspectProjectName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        inspectProjectName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ETERNALTEATMENTPLANCODE_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object eternalTeatmentPlanCode_ = "";
+    /**
+     * <pre>
+     * 外治方案编码
+     * </pre>
+     *
+     * <code>optional string eternalTeatmentPlanCode = 11;</code>
+     * @return Whether the eternalTeatmentPlanCode field is set.
+     */
+    @java.lang.Override
+    public boolean hasEternalTeatmentPlanCode() {
+      return ((bitField0_ & 0x00000100) != 0);
+    }
+    /**
+     * <pre>
+     * 外治方案编码
+     * </pre>
+     *
+     * <code>optional string eternalTeatmentPlanCode = 11;</code>
+     * @return The eternalTeatmentPlanCode.
+     */
+    @java.lang.Override
+    public java.lang.String getEternalTeatmentPlanCode() {
+      java.lang.Object ref = eternalTeatmentPlanCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        eternalTeatmentPlanCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 外治方案编码
+     * </pre>
+     *
+     * <code>optional string eternalTeatmentPlanCode = 11;</code>
+     * @return The bytes for eternalTeatmentPlanCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEternalTeatmentPlanCodeBytes() {
+      java.lang.Object ref = eternalTeatmentPlanCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        eternalTeatmentPlanCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ETERNALTEATMENTPLANNAME_FIELD_NUMBER = 12;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object eternalTeatmentPlanName_ = "";
+    /**
+     * <pre>
+     * 外治方案名称
+     * </pre>
+     *
+     * <code>optional string eternalTeatmentPlanName = 12;</code>
+     * @return Whether the eternalTeatmentPlanName field is set.
+     */
+    @java.lang.Override
+    public boolean hasEternalTeatmentPlanName() {
+      return ((bitField0_ & 0x00000200) != 0);
+    }
+    /**
+     * <pre>
+     * 外治方案名称
+     * </pre>
+     *
+     * <code>optional string eternalTeatmentPlanName = 12;</code>
+     * @return The eternalTeatmentPlanName.
+     */
+    @java.lang.Override
+    public java.lang.String getEternalTeatmentPlanName() {
+      java.lang.Object ref = eternalTeatmentPlanName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        eternalTeatmentPlanName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 外治方案名称
+     * </pre>
+     *
+     * <code>optional string eternalTeatmentPlanName = 12;</code>
+     * @return The bytes for eternalTeatmentPlanName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getEternalTeatmentPlanNameBytes() {
+      java.lang.Object ref = eternalTeatmentPlanName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        eternalTeatmentPlanName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -2991,6 +3436,21 @@ public final class Device {
       if (((bitField0_ & 0x00000010) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 7, hardwareVersion_);
       }
+      if (((bitField0_ & 0x00000020) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, modelCode_);
+      }
+      if (((bitField0_ & 0x00000040) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, inspectProjectCode_);
+      }
+      if (((bitField0_ & 0x00000080) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, inspectProjectName_);
+      }
+      if (((bitField0_ & 0x00000100) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, eternalTeatmentPlanCode_);
+      }
+      if (((bitField0_ & 0x00000200) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, eternalTeatmentPlanName_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3021,6 +3481,21 @@ public final class Device {
       }
       if (((bitField0_ & 0x00000010) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, hardwareVersion_);
+      }
+      if (((bitField0_ & 0x00000020) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, modelCode_);
+      }
+      if (((bitField0_ & 0x00000040) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, inspectProjectCode_);
+      }
+      if (((bitField0_ & 0x00000080) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, inspectProjectName_);
+      }
+      if (((bitField0_ & 0x00000100) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, eternalTeatmentPlanCode_);
+      }
+      if (((bitField0_ & 0x00000200) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, eternalTeatmentPlanName_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3066,6 +3541,31 @@ public final class Device {
         if (!getHardwareVersion()
             .equals(other.getHardwareVersion())) return false;
       }
+      if (hasModelCode() != other.hasModelCode()) return false;
+      if (hasModelCode()) {
+        if (!getModelCode()
+            .equals(other.getModelCode())) return false;
+      }
+      if (hasInspectProjectCode() != other.hasInspectProjectCode()) return false;
+      if (hasInspectProjectCode()) {
+        if (!getInspectProjectCode()
+            .equals(other.getInspectProjectCode())) return false;
+      }
+      if (hasInspectProjectName() != other.hasInspectProjectName()) return false;
+      if (hasInspectProjectName()) {
+        if (!getInspectProjectName()
+            .equals(other.getInspectProjectName())) return false;
+      }
+      if (hasEternalTeatmentPlanCode() != other.hasEternalTeatmentPlanCode()) return false;
+      if (hasEternalTeatmentPlanCode()) {
+        if (!getEternalTeatmentPlanCode()
+            .equals(other.getEternalTeatmentPlanCode())) return false;
+      }
+      if (hasEternalTeatmentPlanName() != other.hasEternalTeatmentPlanName()) return false;
+      if (hasEternalTeatmentPlanName()) {
+        if (!getEternalTeatmentPlanName()
+            .equals(other.getEternalTeatmentPlanName())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3100,6 +3600,26 @@ public final class Device {
       if (hasHardwareVersion()) {
         hash = (37 * hash) + HARDWAREVERSION_FIELD_NUMBER;
         hash = (53 * hash) + getHardwareVersion().hashCode();
+      }
+      if (hasModelCode()) {
+        hash = (37 * hash) + MODELCODE_FIELD_NUMBER;
+        hash = (53 * hash) + getModelCode().hashCode();
+      }
+      if (hasInspectProjectCode()) {
+        hash = (37 * hash) + INSPECTPROJECTCODE_FIELD_NUMBER;
+        hash = (53 * hash) + getInspectProjectCode().hashCode();
+      }
+      if (hasInspectProjectName()) {
+        hash = (37 * hash) + INSPECTPROJECTNAME_FIELD_NUMBER;
+        hash = (53 * hash) + getInspectProjectName().hashCode();
+      }
+      if (hasEternalTeatmentPlanCode()) {
+        hash = (37 * hash) + ETERNALTEATMENTPLANCODE_FIELD_NUMBER;
+        hash = (53 * hash) + getEternalTeatmentPlanCode().hashCode();
+      }
+      if (hasEternalTeatmentPlanName()) {
+        hash = (37 * hash) + ETERNALTEATMENTPLANNAME_FIELD_NUMBER;
+        hash = (53 * hash) + getEternalTeatmentPlanName().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -3239,6 +3759,11 @@ public final class Device {
         productionNo_ = "";
         softwareVersion_ = "";
         hardwareVersion_ = "";
+        modelCode_ = "";
+        inspectProjectCode_ = "";
+        inspectProjectName_ = "";
+        eternalTeatmentPlanCode_ = "";
+        eternalTeatmentPlanName_ = "";
         return this;
       }
 
@@ -3298,6 +3823,26 @@ public final class Device {
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.hardwareVersion_ = hardwareVersion_;
           to_bitField0_ |= 0x00000010;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.modelCode_ = modelCode_;
+          to_bitField0_ |= 0x00000020;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.inspectProjectCode_ = inspectProjectCode_;
+          to_bitField0_ |= 0x00000040;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.inspectProjectName_ = inspectProjectName_;
+          to_bitField0_ |= 0x00000080;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.eternalTeatmentPlanCode_ = eternalTeatmentPlanCode_;
+          to_bitField0_ |= 0x00000100;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.eternalTeatmentPlanName_ = eternalTeatmentPlanName_;
+          to_bitField0_ |= 0x00000200;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -3379,6 +3924,31 @@ public final class Device {
           bitField0_ |= 0x00000040;
           onChanged();
         }
+        if (other.hasModelCode()) {
+          modelCode_ = other.modelCode_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        if (other.hasInspectProjectCode()) {
+          inspectProjectCode_ = other.inspectProjectCode_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
+        if (other.hasInspectProjectName()) {
+          inspectProjectName_ = other.inspectProjectName_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        if (other.hasEternalTeatmentPlanCode()) {
+          eternalTeatmentPlanCode_ = other.eternalTeatmentPlanCode_;
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
+        if (other.hasEternalTeatmentPlanName()) {
+          eternalTeatmentPlanName_ = other.eternalTeatmentPlanName_;
+          bitField0_ |= 0x00000800;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3440,6 +4010,31 @@ public final class Device {
                 bitField0_ |= 0x00000040;
                 break;
               } // case 58
+              case 66: {
+                modelCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 74: {
+                inspectProjectCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
+              case 82: {
+                inspectProjectName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
+              case 90: {
+                eternalTeatmentPlanCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 90
+              case 98: {
+                eternalTeatmentPlanName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4105,6 +4700,521 @@ public final class Device {
         checkByteStringIsUtf8(value);
         hardwareVersion_ = value;
         bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object modelCode_ = "";
+      /**
+       * <pre>
+       * 设备型号
+       * </pre>
+       *
+       * <code>optional string modelCode = 8;</code>
+       * @return Whether the modelCode field is set.
+       */
+      public boolean hasModelCode() {
+        return ((bitField0_ & 0x00000080) != 0);
+      }
+      /**
+       * <pre>
+       * 设备型号
+       * </pre>
+       *
+       * <code>optional string modelCode = 8;</code>
+       * @return The modelCode.
+       */
+      public java.lang.String getModelCode() {
+        java.lang.Object ref = modelCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          modelCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 设备型号
+       * </pre>
+       *
+       * <code>optional string modelCode = 8;</code>
+       * @return The bytes for modelCode.
+       */
+      public com.google.protobuf.ByteString
+          getModelCodeBytes() {
+        java.lang.Object ref = modelCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          modelCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 设备型号
+       * </pre>
+       *
+       * <code>optional string modelCode = 8;</code>
+       * @param value The modelCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setModelCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        modelCode_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 设备型号
+       * </pre>
+       *
+       * <code>optional string modelCode = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearModelCode() {
+        modelCode_ = getDefaultInstance().getModelCode();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 设备型号
+       * </pre>
+       *
+       * <code>optional string modelCode = 8;</code>
+       * @param value The bytes for modelCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setModelCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        modelCode_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object inspectProjectCode_ = "";
+      /**
+       * <pre>
+       * 检查项目编码
+       * </pre>
+       *
+       * <code>optional string inspectProjectCode = 9;</code>
+       * @return Whether the inspectProjectCode field is set.
+       */
+      public boolean hasInspectProjectCode() {
+        return ((bitField0_ & 0x00000100) != 0);
+      }
+      /**
+       * <pre>
+       * 检查项目编码
+       * </pre>
+       *
+       * <code>optional string inspectProjectCode = 9;</code>
+       * @return The inspectProjectCode.
+       */
+      public java.lang.String getInspectProjectCode() {
+        java.lang.Object ref = inspectProjectCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          inspectProjectCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查项目编码
+       * </pre>
+       *
+       * <code>optional string inspectProjectCode = 9;</code>
+       * @return The bytes for inspectProjectCode.
+       */
+      public com.google.protobuf.ByteString
+          getInspectProjectCodeBytes() {
+        java.lang.Object ref = inspectProjectCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          inspectProjectCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查项目编码
+       * </pre>
+       *
+       * <code>optional string inspectProjectCode = 9;</code>
+       * @param value The inspectProjectCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInspectProjectCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        inspectProjectCode_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查项目编码
+       * </pre>
+       *
+       * <code>optional string inspectProjectCode = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearInspectProjectCode() {
+        inspectProjectCode_ = getDefaultInstance().getInspectProjectCode();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查项目编码
+       * </pre>
+       *
+       * <code>optional string inspectProjectCode = 9;</code>
+       * @param value The bytes for inspectProjectCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInspectProjectCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        inspectProjectCode_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object inspectProjectName_ = "";
+      /**
+       * <pre>
+       * 检查项目名称
+       * </pre>
+       *
+       * <code>optional string inspectProjectName = 10;</code>
+       * @return Whether the inspectProjectName field is set.
+       */
+      public boolean hasInspectProjectName() {
+        return ((bitField0_ & 0x00000200) != 0);
+      }
+      /**
+       * <pre>
+       * 检查项目名称
+       * </pre>
+       *
+       * <code>optional string inspectProjectName = 10;</code>
+       * @return The inspectProjectName.
+       */
+      public java.lang.String getInspectProjectName() {
+        java.lang.Object ref = inspectProjectName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          inspectProjectName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查项目名称
+       * </pre>
+       *
+       * <code>optional string inspectProjectName = 10;</code>
+       * @return The bytes for inspectProjectName.
+       */
+      public com.google.protobuf.ByteString
+          getInspectProjectNameBytes() {
+        java.lang.Object ref = inspectProjectName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          inspectProjectName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 检查项目名称
+       * </pre>
+       *
+       * <code>optional string inspectProjectName = 10;</code>
+       * @param value The inspectProjectName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInspectProjectName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        inspectProjectName_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查项目名称
+       * </pre>
+       *
+       * <code>optional string inspectProjectName = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearInspectProjectName() {
+        inspectProjectName_ = getDefaultInstance().getInspectProjectName();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 检查项目名称
+       * </pre>
+       *
+       * <code>optional string inspectProjectName = 10;</code>
+       * @param value The bytes for inspectProjectName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInspectProjectNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        inspectProjectName_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object eternalTeatmentPlanCode_ = "";
+      /**
+       * <pre>
+       * 外治方案编码
+       * </pre>
+       *
+       * <code>optional string eternalTeatmentPlanCode = 11;</code>
+       * @return Whether the eternalTeatmentPlanCode field is set.
+       */
+      public boolean hasEternalTeatmentPlanCode() {
+        return ((bitField0_ & 0x00000400) != 0);
+      }
+      /**
+       * <pre>
+       * 外治方案编码
+       * </pre>
+       *
+       * <code>optional string eternalTeatmentPlanCode = 11;</code>
+       * @return The eternalTeatmentPlanCode.
+       */
+      public java.lang.String getEternalTeatmentPlanCode() {
+        java.lang.Object ref = eternalTeatmentPlanCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          eternalTeatmentPlanCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 外治方案编码
+       * </pre>
+       *
+       * <code>optional string eternalTeatmentPlanCode = 11;</code>
+       * @return The bytes for eternalTeatmentPlanCode.
+       */
+      public com.google.protobuf.ByteString
+          getEternalTeatmentPlanCodeBytes() {
+        java.lang.Object ref = eternalTeatmentPlanCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          eternalTeatmentPlanCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 外治方案编码
+       * </pre>
+       *
+       * <code>optional string eternalTeatmentPlanCode = 11;</code>
+       * @param value The eternalTeatmentPlanCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEternalTeatmentPlanCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        eternalTeatmentPlanCode_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 外治方案编码
+       * </pre>
+       *
+       * <code>optional string eternalTeatmentPlanCode = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEternalTeatmentPlanCode() {
+        eternalTeatmentPlanCode_ = getDefaultInstance().getEternalTeatmentPlanCode();
+        bitField0_ = (bitField0_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 外治方案编码
+       * </pre>
+       *
+       * <code>optional string eternalTeatmentPlanCode = 11;</code>
+       * @param value The bytes for eternalTeatmentPlanCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEternalTeatmentPlanCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        eternalTeatmentPlanCode_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object eternalTeatmentPlanName_ = "";
+      /**
+       * <pre>
+       * 外治方案名称
+       * </pre>
+       *
+       * <code>optional string eternalTeatmentPlanName = 12;</code>
+       * @return Whether the eternalTeatmentPlanName field is set.
+       */
+      public boolean hasEternalTeatmentPlanName() {
+        return ((bitField0_ & 0x00000800) != 0);
+      }
+      /**
+       * <pre>
+       * 外治方案名称
+       * </pre>
+       *
+       * <code>optional string eternalTeatmentPlanName = 12;</code>
+       * @return The eternalTeatmentPlanName.
+       */
+      public java.lang.String getEternalTeatmentPlanName() {
+        java.lang.Object ref = eternalTeatmentPlanName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          eternalTeatmentPlanName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 外治方案名称
+       * </pre>
+       *
+       * <code>optional string eternalTeatmentPlanName = 12;</code>
+       * @return The bytes for eternalTeatmentPlanName.
+       */
+      public com.google.protobuf.ByteString
+          getEternalTeatmentPlanNameBytes() {
+        java.lang.Object ref = eternalTeatmentPlanName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          eternalTeatmentPlanName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 外治方案名称
+       * </pre>
+       *
+       * <code>optional string eternalTeatmentPlanName = 12;</code>
+       * @param value The eternalTeatmentPlanName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEternalTeatmentPlanName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        eternalTeatmentPlanName_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 外治方案名称
+       * </pre>
+       *
+       * <code>optional string eternalTeatmentPlanName = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEternalTeatmentPlanName() {
+        eternalTeatmentPlanName_ = getDefaultInstance().getEternalTeatmentPlanName();
+        bitField0_ = (bitField0_ & ~0x00000800);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 外治方案名称
+       * </pre>
+       *
+       * <code>optional string eternalTeatmentPlanName = 12;</code>
+       * @param value The bytes for eternalTeatmentPlanName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEternalTeatmentPlanNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        eternalTeatmentPlanName_ = value;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -34000,145 +35110,152 @@ public final class Device {
       " \001(\010\"-\n\035BatchCreateDeviceFlagResponse\022\014\n" +
       "\004flag\030\001 \001(\010\"F\n\030BatchCreateDeviceRequest\022" +
       "*\n\005items\030\001 \003(\0132\033.device.CreateDeviceRequ" +
-      "est\"\377\001\n\023CreateDeviceRequest\022\n\n\002sn\030\001 \001(\t\022" +
+      "est\"\231\004\n\023CreateDeviceRequest\022\n\n\002sn\030\001 \001(\t\022" +
       "\022\n\ndeviceName\030\002 \001(\t\022\022\n\005model\030\003 \001(\tH\000\210\001\001\022" +
       "\021\n\004type\030\004 \001(\005H\001\210\001\001\022\031\n\014productionNo\030\005 \001(\t" +
       "H\002\210\001\001\022\034\n\017softwareVersion\030\006 \001(\tH\003\210\001\001\022\034\n\017h" +
-      "ardwareVersion\030\007 \001(\tH\004\210\001\001B\010\n\006_modelB\007\n\005_" +
-      "typeB\017\n\r_productionNoB\022\n\020_softwareVersio" +
-      "nB\022\n\020_hardwareVersion\"(\n\030CreateDeviceFla" +
-      "gResponse\022\014\n\004flag\030\001 \001(\010\"\033\n\rUnBindRequest" +
-      "\022\n\n\002sn\030\001 \001(\t\"\036\n\016UnBindResponse\022\014\n\004flag\030\001" +
-      " \001(\010\"\377\001\n\022DeviceInfoQueryDto\022\017\n\002sn\030\001 \001(\tH" +
-      "\000\210\001\001\022\027\n\ndeviceName\030\002 \001(\tH\001\210\001\001\022\033\n\016bindCli" +
-      "nicCode\030\003 \001(\tH\002\210\001\001\022\033\n\016activateStatus\030\004 \001" +
-      "(\005H\003\210\001\001\022\031\n\014deviceStatus\030\005 \001(\005H\004\210\001\001\022\017\n\007cu" +
-      "rrent\030\006 \001(\005\022\014\n\004size\030\007 \001(\005B\005\n\003_snB\r\n\013_dev" +
-      "iceNameB\021\n\017_bindClinicCodeB\021\n\017_activateS" +
-      "tatusB\017\n\r_deviceStatus\"}\n\034DeviceInfoList" +
-      "VoPageResponse\022\017\n\007current\030\001 \001(\003\022\014\n\004size\030" +
-      "\002 \001(\003\022\r\n\005total\030\003 \001(\003\022/\n\005items\030\004 \003(\0132 .de" +
-      "vice.DeviceInfoListVoResponse\"\246\003\n\030Device" +
-      "InfoListVoResponse\022\n\n\002sn\030\001 \001(\t\022\027\n\ndevice" +
-      "Name\030\002 \001(\tH\000\210\001\001\022\022\n\005model\030\003 \001(\tH\001\210\001\001\022\024\n\007t" +
-      "ypeStr\030\004 \001(\tH\002\210\001\001\022\027\n\nclinicName\030\005 \001(\tH\003\210" +
-      "\001\001\022\036\n\021activateStatusStr\030\006 \001(\tH\004\210\001\001\022\031\n\014ac" +
-      "tivateDate\030\007 \001(\tH\005\210\001\001\022\033\n\016lastUploadTime\030" +
-      "\010 \001(\tH\006\210\001\001\022\034\n\017deviceStatusStr\030\t \001(\tH\007\210\001\001" +
-      "\022\031\n\014deviceStatus\030\013 \001(\005H\010\210\001\001B\r\n\013_deviceNa" +
-      "meB\010\n\006_modelB\n\n\010_typeStrB\r\n\013_clinicNameB" +
-      "\024\n\022_activateStatusStrB\017\n\r_activateDateB\021" +
-      "\n\017_lastUploadTimeB\022\n\020_deviceStatusStrB\017\n" +
-      "\r_deviceStatus\"-\n\027QueryDeviceCountReques" +
-      "t\022\022\n\nclinicCode\030\001 \001(\t\"\333\001\n\025DeviceCountVoR" +
-      "esponse\022\025\n\010countNum\030\001 \001(\003H\000\210\001\001\022\026\n\tonLine" +
-      "Num\030\002 \001(\003H\001\210\001\001\022\027\n\noffLineNum\030\003 \001(\003H\002\210\001\001\022" +
-      "\025\n\010unUseNum\030\004 \001(\003H\003\210\001\001\022\032\n\runActivateNum\030" +
-      "\005 \001(\003H\004\210\001\001B\013\n\t_countNumB\014\n\n_onLineNumB\r\n" +
-      "\013_offLineNumB\013\n\t_unUseNumB\020\n\016_unActivate" +
-      "Num\"$\n\026QueryDeviceInfoRequest\022\n\n\002sn\030\001 \001(" +
-      "\t\"\323\003\n\024DeviceInfoVoResponse\022\n\n\002sn\030\001 \001(\t\022\017" +
-      "\n\007typeStr\030\002 \001(\t\022\031\n\014productionNo\030\003 \001(\tH\000\210" +
-      "\001\001\022\034\n\017softwareVersion\030\004 \001(\tH\001\210\001\001\022\034\n\017hard" +
-      "wareVersion\030\005 \001(\tH\002\210\001\001\022\027\n\nclinicName\030\006 \001" +
-      "(\tH\003\210\001\001\022\031\n\014activateDate\030\007 \001(\tH\004\210\001\001\022\025\n\010bi" +
-      "ndDate\030\010 \001(\tH\005\210\001\001\022\034\n\017deviceStatusStr\030\t \001" +
-      "(\tH\006\210\001\001\022\024\n\014deviceStatus\030\n \001(\005\022\027\n\nclinicC" +
-      "ode\030\013 \001(\tH\007\210\001\001\022\027\n\ndeviceName\030\014 \001(\tH\010\210\001\001B" +
-      "\017\n\r_productionNoB\022\n\020_softwareVersionB\022\n\020" +
-      "_hardwareVersionB\r\n\013_clinicNameB\017\n\r_acti" +
-      "vateDateB\013\n\t_bindDateB\022\n\020_deviceStatusSt" +
-      "rB\r\n\013_clinicCodeB\r\n\013_deviceName\":\n\034Query" +
-      "DeviceServiceNumRequest\022\n\n\002sn\030\001 \001(\t\022\016\n\006o" +
-      "ffset\030\002 \001(\005\"F\n\032DeviceServiceNumVoRespons" +
-      "e\022(\n\004item\030\001 \003(\0132\032.device.DeviceServiceNu" +
-      "mVo\"O\n\022DeviceServiceNumVo\022\030\n\013useNumCount" +
-      "\030\001 \001(\003H\000\210\001\001\022\017\n\007dateStr\030\002 \001(\tB\016\n\014_useNumC" +
-      "ount\"\263\001\n\030DeviceLogQueryDtoRequest\022\n\n\002sn\030" +
-      "\001 \001(\t\022\026\n\teventType\030\002 \001(\005H\000\210\001\001\022\026\n\tstartTi" +
-      "me\030\003 \001(\tH\001\210\001\001\022\024\n\007endTime\030\004 \001(\tH\002\210\001\001\022\017\n\007c" +
-      "urrent\030\005 \001(\005\022\014\n\004size\030\006 \001(\005B\014\n\n_eventType" +
-      "B\014\n\n_startTimeB\n\n\010_endTime\"\201\001\n\027DeviceLog" +
-      "VoPageResponse\022\017\n\007current\030\001 \001(\003\022\014\n\004size\030" +
-      "\002 \001(\003\022\022\n\005total\030\003 \001(\003H\000\210\001\001\022)\n\004item\030\004 \003(\0132" +
-      "\033.device.DeviceLogVoResponseB\010\n\006_total\"e" +
-      "\n\023DeviceLogVoResponse\022\024\n\014eventTypeStr\030\001 " +
-      "\001(\t\022\026\n\teventInfo\030\002 \001(\tH\000\210\001\001\022\022\n\ncreateTim" +
-      "e\030\003 \001(\tB\014\n\n_eventInfo\"9\n\027DeactivateDevic" +
-      "eRequest\022\n\n\002sn\030\001 \001(\t\022\022\n\nenableFlag\030\002 \001(\010" +
-      "\"(\n\030DeactivateDeviceResponse\022\014\n\004flag\030\001 \001" +
-      "(\010\"4\n\nClinicInfo\022\022\n\nclinicCode\030\001 \001(\t\022\022\n\n" +
-      "clinicName\030\002 \001(\t\":\n\030UnboundDeviceListReq" +
-      "uest\022\n\n\002sn\030\001 \001(\t\022\022\n\ndeviceName\030\002 \001(\t\">\n\031" +
-      "UnboundDeviceListResponse\022!\n\005items\030\001 \003(\013" +
-      "2\022.device.DeviceInfo\";\n\nDeviceInfo\022\n\n\002sn" +
-      "\030\001 \001(\t\022\022\n\ndeviceName\030\002 \001(\t\022\r\n\005model\030\003 \001(" +
-      "\t\"L\n\021BindDeviceRequest\022\022\n\nclinicCode\030\001 \001" +
-      "(\t\022\017\n\007snCodes\030\002 \003(\t\022\022\n\nclinicName\030\003 \001(\t\"" +
-      "\"\n\022BindDeviceResponse\022\014\n\004flag\030\001 \001(\010\"\221\001\n\020" +
-      "HeartbeatRequest\022\n\n\002sn\030\001 \001(\t\022\027\n\017software" +
-      "Version\030\002 \001(\t\022\034\n\017hardwareVersion\030\003 \001(\tH\000" +
-      "\210\001\001\022\027\n\nclinicCode\030\004 \001(\tH\001\210\001\001B\022\n\020_hardwar" +
-      "eVersionB\r\n\013_clinicCode\"!\n\021HeartbeatResp" +
-      "onse\022\014\n\004flag\030\001 \001(\010\"&\n\023SnCodesQueryReques" +
-      "t\022\017\n\007snCodes\030\001 \003(\t\"C\n\026DeviceInfoListResp" +
-      "onse\022)\n\005items\030\001 \003(\0132\032.device.DeviceInfoR" +
-      "esponse\"\302\003\n\022DeviceInfoResponse\022\n\n\002sn\030\001 \001" +
-      "(\t\022\034\n\017softwareVersion\030\002 \001(\tH\000\210\001\001\022\034\n\017hard" +
-      "wareVersion\030\003 \001(\tH\001\210\001\001\022\027\n\nclinicCode\030\004 \001" +
-      "(\tH\002\210\001\001\022\027\n\nclinicName\030\005 \001(\tH\003\210\001\001\022\031\n\014devi" +
-      "ceStatus\030\006 \001(\005H\004\210\001\001\022\031\n\014activateDate\030\007 \001(" +
-      "\tH\005\210\001\001\022\022\n\005model\030\010 \001(\tH\006\210\001\001\022\031\n\014production" +
-      "No\030\t \001(\tH\007\210\001\001\022\025\n\010bindDate\030\n \001(\tH\010\210\001\001\022\027\n\n" +
-      "deviceName\030\013 \001(\tH\t\210\001\001B\022\n\020_softwareVersio" +
-      "nB\022\n\020_hardwareVersionB\r\n\013_clinicCodeB\r\n\013" +
-      "_clinicNameB\017\n\r_deviceStatusB\017\n\r_activat" +
-      "eDateB\010\n\006_modelB\017\n\r_productionNoB\013\n\t_bin" +
-      "dDateB\r\n\013_deviceName2\211\r\n\rDeviceService\022s" +
-      "\n\017QueryDeviceList\022\032.device.DeviceInfoQue" +
-      "ryDto\032$.device.DeviceInfoListVoPageRespo" +
-      "nse\"\036\202\323\344\223\002\030\"\023/device-manage/list:\001*\022p\n\020Q" +
-      "ueryDeviceCount\022\037.device.QueryDeviceCoun" +
-      "tRequest\032\035.device.DeviceCountVoResponse\"" +
-      "\034\202\323\344\223\002\026\022\024/device-manage/count\022p\n\023QueryDe" +
-      "viceInfoBySn\022\036.device.QueryDeviceInfoReq" +
-      "uest\032\034.device.DeviceInfoVoResponse\"\033\202\323\344\223" +
-      "\002\025\022\023/device-manage/info\022\214\001\n\032QueryService" +
-      "NumByTimeRange\022$.device.QueryDeviceServi" +
-      "ceNumRequest\032\".device.DeviceServiceNumVo" +
-      "Response\"$\202\323\344\223\002\036\022\034/device-manage/service" +
-      "-count\022|\n\016QueryDeviceLog\022 .device.Device" +
-      "LogQueryDtoRequest\032\037.device.DeviceLogVoP" +
-      "ageResponse\"\'\202\323\344\223\002!\"\034/device-manage/usag" +
-      "e-history:\001*\022{\n\020DeactivateDevice\022\037.devic" +
-      "e.DeactivateDeviceRequest\032 .device.Deact" +
-      "ivateDeviceResponse\"$\202\323\344\223\002\036\"\031/device-man" +
-      "age/deactivate:\001*\022\205\001\n\026QueryUnboundDevice" +
-      "List\022 .device.UnboundDeviceListRequest\032!" +
-      ".device.UnboundDeviceListResponse\"&\202\323\344\223\002" +
-      " \"\033/device-manage/unbound-list:\001*\022c\n\nBin" +
-      "dDevice\022\031.device.BindDeviceRequest\032\032.dev" +
-      "ice.BindDeviceResponse\"\036\202\323\344\223\002\030\"\023/device-" +
-      "manage/bind:\001*\022e\n\tHeartbeat\022\030.device.Hea" +
-      "rtbeatRequest\032\031.device.HeartbeatResponse" +
-      "\"#\202\323\344\223\002\035\"\030/device-manage/heartbeat:\001*\022\200\001" +
-      "\n\026QueryDeviceAllInfoBySn\022\033.device.SnCode" +
-      "sQueryRequest\032\036.device.DeviceInfoListRes" +
-      "ponse\")\202\323\344\223\002#\"\036/device-manage/device-all" +
-      "-info:\001*\022Y\n\006Unbind\022\025.device.UnBindReques" +
-      "t\032\026.device.UnBindResponse\" \202\323\344\223\002\032\"\025/devi" +
-      "ce-manage/unbind:\001*\022o\n\014CreateDevice\022\033.de" +
-      "vice.CreateDeviceRequest\032 .device.Create" +
-      "DeviceFlagResponse\" \202\323\344\223\002\032\"\025/device-mana" +
-      "ge/create:\001*\022\204\001\n\021BatchCreateDevice\022 .dev" +
-      "ice.BatchCreateDeviceRequest\032%.device.Ba" +
-      "tchCreateDeviceFlagResponse\"&\202\323\344\223\002 \"\033/de" +
-      "vice-manage/batch-create:\001*\022k\n\014DeleteDev" +
-      "ice\022\033.device.DeleteDeviceRequest\032\034.devic" +
-      "e.DeleteDeviceResponse\" \202\323\344\223\002\032\"\025/device-" +
-      "manage/delete:\001*B:\n\006deviceB\006DeviceZ(gitl" +
-      "ab.yzygs.com/physician/idl/go/deviceb\006pr" +
-      "oto3"
+      "ardwareVersion\030\007 \001(\tH\004\210\001\001\022\026\n\tmodelCode\030\010" +
+      " \001(\tH\005\210\001\001\022\037\n\022inspectProjectCode\030\t \001(\tH\006\210" +
+      "\001\001\022\037\n\022inspectProjectName\030\n \001(\tH\007\210\001\001\022$\n\027e" +
+      "ternalTeatmentPlanCode\030\013 \001(\tH\010\210\001\001\022$\n\027ete" +
+      "rnalTeatmentPlanName\030\014 \001(\tH\t\210\001\001B\010\n\006_mode" +
+      "lB\007\n\005_typeB\017\n\r_productionNoB\022\n\020_software" +
+      "VersionB\022\n\020_hardwareVersionB\014\n\n_modelCod" +
+      "eB\025\n\023_inspectProjectCodeB\025\n\023_inspectProj" +
+      "ectNameB\032\n\030_eternalTeatmentPlanCodeB\032\n\030_" +
+      "eternalTeatmentPlanName\"(\n\030CreateDeviceF" +
+      "lagResponse\022\014\n\004flag\030\001 \001(\010\"\033\n\rUnBindReque" +
+      "st\022\n\n\002sn\030\001 \001(\t\"\036\n\016UnBindResponse\022\014\n\004flag" +
+      "\030\001 \001(\010\"\377\001\n\022DeviceInfoQueryDto\022\017\n\002sn\030\001 \001(" +
+      "\tH\000\210\001\001\022\027\n\ndeviceName\030\002 \001(\tH\001\210\001\001\022\033\n\016bindC" +
+      "linicCode\030\003 \001(\tH\002\210\001\001\022\033\n\016activateStatus\030\004" +
+      " \001(\005H\003\210\001\001\022\031\n\014deviceStatus\030\005 \001(\005H\004\210\001\001\022\017\n\007" +
+      "current\030\006 \001(\005\022\014\n\004size\030\007 \001(\005B\005\n\003_snB\r\n\013_d" +
+      "eviceNameB\021\n\017_bindClinicCodeB\021\n\017_activat" +
+      "eStatusB\017\n\r_deviceStatus\"}\n\034DeviceInfoLi" +
+      "stVoPageResponse\022\017\n\007current\030\001 \001(\003\022\014\n\004siz" +
+      "e\030\002 \001(\003\022\r\n\005total\030\003 \001(\003\022/\n\005items\030\004 \003(\0132 ." +
+      "device.DeviceInfoListVoResponse\"\246\003\n\030Devi" +
+      "ceInfoListVoResponse\022\n\n\002sn\030\001 \001(\t\022\027\n\ndevi" +
+      "ceName\030\002 \001(\tH\000\210\001\001\022\022\n\005model\030\003 \001(\tH\001\210\001\001\022\024\n" +
+      "\007typeStr\030\004 \001(\tH\002\210\001\001\022\027\n\nclinicName\030\005 \001(\tH" +
+      "\003\210\001\001\022\036\n\021activateStatusStr\030\006 \001(\tH\004\210\001\001\022\031\n\014" +
+      "activateDate\030\007 \001(\tH\005\210\001\001\022\033\n\016lastUploadTim" +
+      "e\030\010 \001(\tH\006\210\001\001\022\034\n\017deviceStatusStr\030\t \001(\tH\007\210" +
+      "\001\001\022\031\n\014deviceStatus\030\013 \001(\005H\010\210\001\001B\r\n\013_device" +
+      "NameB\010\n\006_modelB\n\n\010_typeStrB\r\n\013_clinicNam" +
+      "eB\024\n\022_activateStatusStrB\017\n\r_activateDate" +
+      "B\021\n\017_lastUploadTimeB\022\n\020_deviceStatusStrB" +
+      "\017\n\r_deviceStatus\"-\n\027QueryDeviceCountRequ" +
+      "est\022\022\n\nclinicCode\030\001 \001(\t\"\333\001\n\025DeviceCountV" +
+      "oResponse\022\025\n\010countNum\030\001 \001(\003H\000\210\001\001\022\026\n\tonLi" +
+      "neNum\030\002 \001(\003H\001\210\001\001\022\027\n\noffLineNum\030\003 \001(\003H\002\210\001" +
+      "\001\022\025\n\010unUseNum\030\004 \001(\003H\003\210\001\001\022\032\n\runActivateNu" +
+      "m\030\005 \001(\003H\004\210\001\001B\013\n\t_countNumB\014\n\n_onLineNumB" +
+      "\r\n\013_offLineNumB\013\n\t_unUseNumB\020\n\016_unActiva" +
+      "teNum\"$\n\026QueryDeviceInfoRequest\022\n\n\002sn\030\001 " +
+      "\001(\t\"\323\003\n\024DeviceInfoVoResponse\022\n\n\002sn\030\001 \001(\t" +
+      "\022\017\n\007typeStr\030\002 \001(\t\022\031\n\014productionNo\030\003 \001(\tH" +
+      "\000\210\001\001\022\034\n\017softwareVersion\030\004 \001(\tH\001\210\001\001\022\034\n\017ha" +
+      "rdwareVersion\030\005 \001(\tH\002\210\001\001\022\027\n\nclinicName\030\006" +
+      " \001(\tH\003\210\001\001\022\031\n\014activateDate\030\007 \001(\tH\004\210\001\001\022\025\n\010" +
+      "bindDate\030\010 \001(\tH\005\210\001\001\022\034\n\017deviceStatusStr\030\t" +
+      " \001(\tH\006\210\001\001\022\024\n\014deviceStatus\030\n \001(\005\022\027\n\nclini" +
+      "cCode\030\013 \001(\tH\007\210\001\001\022\027\n\ndeviceName\030\014 \001(\tH\010\210\001" +
+      "\001B\017\n\r_productionNoB\022\n\020_softwareVersionB\022" +
+      "\n\020_hardwareVersionB\r\n\013_clinicNameB\017\n\r_ac" +
+      "tivateDateB\013\n\t_bindDateB\022\n\020_deviceStatus" +
+      "StrB\r\n\013_clinicCodeB\r\n\013_deviceName\":\n\034Que" +
+      "ryDeviceServiceNumRequest\022\n\n\002sn\030\001 \001(\t\022\016\n" +
+      "\006offset\030\002 \001(\005\"F\n\032DeviceServiceNumVoRespo" +
+      "nse\022(\n\004item\030\001 \003(\0132\032.device.DeviceService" +
+      "NumVo\"O\n\022DeviceServiceNumVo\022\030\n\013useNumCou" +
+      "nt\030\001 \001(\003H\000\210\001\001\022\017\n\007dateStr\030\002 \001(\tB\016\n\014_useNu" +
+      "mCount\"\263\001\n\030DeviceLogQueryDtoRequest\022\n\n\002s" +
+      "n\030\001 \001(\t\022\026\n\teventType\030\002 \001(\005H\000\210\001\001\022\026\n\tstart" +
+      "Time\030\003 \001(\tH\001\210\001\001\022\024\n\007endTime\030\004 \001(\tH\002\210\001\001\022\017\n" +
+      "\007current\030\005 \001(\005\022\014\n\004size\030\006 \001(\005B\014\n\n_eventTy" +
+      "peB\014\n\n_startTimeB\n\n\010_endTime\"\201\001\n\027DeviceL" +
+      "ogVoPageResponse\022\017\n\007current\030\001 \001(\003\022\014\n\004siz" +
+      "e\030\002 \001(\003\022\022\n\005total\030\003 \001(\003H\000\210\001\001\022)\n\004item\030\004 \003(" +
+      "\0132\033.device.DeviceLogVoResponseB\010\n\006_total" +
+      "\"e\n\023DeviceLogVoResponse\022\024\n\014eventTypeStr\030" +
+      "\001 \001(\t\022\026\n\teventInfo\030\002 \001(\tH\000\210\001\001\022\022\n\ncreateT" +
+      "ime\030\003 \001(\tB\014\n\n_eventInfo\"9\n\027DeactivateDev" +
+      "iceRequest\022\n\n\002sn\030\001 \001(\t\022\022\n\nenableFlag\030\002 \001" +
+      "(\010\"(\n\030DeactivateDeviceResponse\022\014\n\004flag\030\001" +
+      " \001(\010\"4\n\nClinicInfo\022\022\n\nclinicCode\030\001 \001(\t\022\022" +
+      "\n\nclinicName\030\002 \001(\t\":\n\030UnboundDeviceListR" +
+      "equest\022\n\n\002sn\030\001 \001(\t\022\022\n\ndeviceName\030\002 \001(\t\">" +
+      "\n\031UnboundDeviceListResponse\022!\n\005items\030\001 \003" +
+      "(\0132\022.device.DeviceInfo\";\n\nDeviceInfo\022\n\n\002" +
+      "sn\030\001 \001(\t\022\022\n\ndeviceName\030\002 \001(\t\022\r\n\005model\030\003 " +
+      "\001(\t\"L\n\021BindDeviceRequest\022\022\n\nclinicCode\030\001" +
+      " \001(\t\022\017\n\007snCodes\030\002 \003(\t\022\022\n\nclinicName\030\003 \001(" +
+      "\t\"\"\n\022BindDeviceResponse\022\014\n\004flag\030\001 \001(\010\"\221\001" +
+      "\n\020HeartbeatRequest\022\n\n\002sn\030\001 \001(\t\022\027\n\017softwa" +
+      "reVersion\030\002 \001(\t\022\034\n\017hardwareVersion\030\003 \001(\t" +
+      "H\000\210\001\001\022\027\n\nclinicCode\030\004 \001(\tH\001\210\001\001B\022\n\020_hardw" +
+      "areVersionB\r\n\013_clinicCode\"!\n\021HeartbeatRe" +
+      "sponse\022\014\n\004flag\030\001 \001(\010\"&\n\023SnCodesQueryRequ" +
+      "est\022\017\n\007snCodes\030\001 \003(\t\"C\n\026DeviceInfoListRe" +
+      "sponse\022)\n\005items\030\001 \003(\0132\032.device.DeviceInf" +
+      "oResponse\"\302\003\n\022DeviceInfoResponse\022\n\n\002sn\030\001" +
+      " \001(\t\022\034\n\017softwareVersion\030\002 \001(\tH\000\210\001\001\022\034\n\017ha" +
+      "rdwareVersion\030\003 \001(\tH\001\210\001\001\022\027\n\nclinicCode\030\004" +
+      " \001(\tH\002\210\001\001\022\027\n\nclinicName\030\005 \001(\tH\003\210\001\001\022\031\n\014de" +
+      "viceStatus\030\006 \001(\005H\004\210\001\001\022\031\n\014activateDate\030\007 " +
+      "\001(\tH\005\210\001\001\022\022\n\005model\030\010 \001(\tH\006\210\001\001\022\031\n\014producti" +
+      "onNo\030\t \001(\tH\007\210\001\001\022\025\n\010bindDate\030\n \001(\tH\010\210\001\001\022\027" +
+      "\n\ndeviceName\030\013 \001(\tH\t\210\001\001B\022\n\020_softwareVers" +
+      "ionB\022\n\020_hardwareVersionB\r\n\013_clinicCodeB\r" +
+      "\n\013_clinicNameB\017\n\r_deviceStatusB\017\n\r_activ" +
+      "ateDateB\010\n\006_modelB\017\n\r_productionNoB\013\n\t_b" +
+      "indDateB\r\n\013_deviceName2\211\r\n\rDeviceService" +
+      "\022s\n\017QueryDeviceList\022\032.device.DeviceInfoQ" +
+      "ueryDto\032$.device.DeviceInfoListVoPageRes" +
+      "ponse\"\036\202\323\344\223\002\030\"\023/device-manage/list:\001*\022p\n" +
+      "\020QueryDeviceCount\022\037.device.QueryDeviceCo" +
+      "untRequest\032\035.device.DeviceCountVoRespons" +
+      "e\"\034\202\323\344\223\002\026\022\024/device-manage/count\022p\n\023Query" +
+      "DeviceInfoBySn\022\036.device.QueryDeviceInfoR" +
+      "equest\032\034.device.DeviceInfoVoResponse\"\033\202\323" +
+      "\344\223\002\025\022\023/device-manage/info\022\214\001\n\032QueryServi" +
+      "ceNumByTimeRange\022$.device.QueryDeviceSer" +
+      "viceNumRequest\032\".device.DeviceServiceNum" +
+      "VoResponse\"$\202\323\344\223\002\036\022\034/device-manage/servi" +
+      "ce-count\022|\n\016QueryDeviceLog\022 .device.Devi" +
+      "ceLogQueryDtoRequest\032\037.device.DeviceLogV" +
+      "oPageResponse\"\'\202\323\344\223\002!\"\034/device-manage/us" +
+      "age-history:\001*\022{\n\020DeactivateDevice\022\037.dev" +
+      "ice.DeactivateDeviceRequest\032 .device.Dea" +
+      "ctivateDeviceResponse\"$\202\323\344\223\002\036\"\031/device-m" +
+      "anage/deactivate:\001*\022\205\001\n\026QueryUnboundDevi" +
+      "ceList\022 .device.UnboundDeviceListRequest" +
+      "\032!.device.UnboundDeviceListResponse\"&\202\323\344" +
+      "\223\002 \"\033/device-manage/unbound-list:\001*\022c\n\nB" +
+      "indDevice\022\031.device.BindDeviceRequest\032\032.d" +
+      "evice.BindDeviceResponse\"\036\202\323\344\223\002\030\"\023/devic" +
+      "e-manage/bind:\001*\022e\n\tHeartbeat\022\030.device.H" +
+      "eartbeatRequest\032\031.device.HeartbeatRespon" +
+      "se\"#\202\323\344\223\002\035\"\030/device-manage/heartbeat:\001*\022" +
+      "\200\001\n\026QueryDeviceAllInfoBySn\022\033.device.SnCo" +
+      "desQueryRequest\032\036.device.DeviceInfoListR" +
+      "esponse\")\202\323\344\223\002#\"\036/device-manage/device-a" +
+      "ll-info:\001*\022Y\n\006Unbind\022\025.device.UnBindRequ" +
+      "est\032\026.device.UnBindResponse\" \202\323\344\223\002\032\"\025/de" +
+      "vice-manage/unbind:\001*\022o\n\014CreateDevice\022\033." +
+      "device.CreateDeviceRequest\032 .device.Crea" +
+      "teDeviceFlagResponse\" \202\323\344\223\002\032\"\025/device-ma" +
+      "nage/create:\001*\022\204\001\n\021BatchCreateDevice\022 .d" +
+      "evice.BatchCreateDeviceRequest\032%.device." +
+      "BatchCreateDeviceFlagResponse\"&\202\323\344\223\002 \"\033/" +
+      "device-manage/batch-create:\001*\022k\n\014DeleteD" +
+      "evice\022\033.device.DeleteDeviceRequest\032\034.dev" +
+      "ice.DeleteDeviceResponse\" \202\323\344\223\002\032\"\025/devic" +
+      "e-manage/delete:\001*B:\n\006deviceB\006DeviceZ(gi" +
+      "tlab.yzygs.com/physician/idl/go/deviceb\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -34175,7 +35292,7 @@ public final class Device {
     internal_static_device_CreateDeviceRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CreateDeviceRequest_descriptor,
-        new java.lang.String[] { "Sn", "DeviceName", "Model", "Type", "ProductionNo", "SoftwareVersion", "HardwareVersion", "Model", "Type", "ProductionNo", "SoftwareVersion", "HardwareVersion", });
+        new java.lang.String[] { "Sn", "DeviceName", "Model", "Type", "ProductionNo", "SoftwareVersion", "HardwareVersion", "ModelCode", "InspectProjectCode", "InspectProjectName", "EternalTeatmentPlanCode", "EternalTeatmentPlanName", "Model", "Type", "ProductionNo", "SoftwareVersion", "HardwareVersion", "ModelCode", "InspectProjectCode", "InspectProjectName", "EternalTeatmentPlanCode", "EternalTeatmentPlanName", });
     internal_static_device_CreateDeviceFlagResponse_descriptor =
       getDescriptor().getMessageTypes().get(5);
     internal_static_device_CreateDeviceFlagResponse_fieldAccessorTable = new

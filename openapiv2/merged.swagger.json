@@ -484,6 +484,138 @@
 				]
 			}
 		},
+		"/device-model/create": {
+			"post": {
+				"operationId": "DeviceModelService_CreateDeviceModel",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceCreateDeviceModelRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceCreateDeviceModelResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "新建设备型号",
+				"tags": [
+					"DeviceModelService"
+				]
+			}
+		},
+		"/device-model/page": {
+			"post": {
+				"operationId": "DeviceModelService_QueryDeviceModelPage",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceQueryDeviceModelPageRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceQueryDeviceModelPageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "设备型号管理分页列表",
+				"tags": [
+					"DeviceModelService"
+				]
+			}
+		},
+		"/device-model/query-by-type": {
+			"post": {
+				"operationId": "DeviceModelService_QueryDeviceModelByType",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceQueryDeviceModelByTypeRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceQueryDeviceModelByTypeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "通过设备类型查询设备型号信息",
+				"tags": [
+					"DeviceModelService"
+				]
+			}
+		},
+		"/device-model/update-status": {
+			"post": {
+				"operationId": "DeviceModelService_UpdateDeviceModelStatus",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceUpdateDeviceModelStatusRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceUpdateDeviceModelStatusResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新设备型号状态",
+				"tags": [
+					"DeviceModelService"
+				]
+			}
+		},
 		"/infrared-check/UpdateContentByCheckId": {
 			"post": {
 				"operationId": "CheckService_UpdateContentByCheckId",
@@ -26639,18 +26771,76 @@
 			},
 			"type": "object"
 		},
+		"deviceCreateDeviceModelRequest": {
+			"properties": {
+				"deviceName": {
+					"title": "设备名称",
+					"type": "string"
+				},
+				"model": {
+					"title": "设备型号",
+					"type": "string"
+				},
+				"relationItems": {
+					"items": {
+						"$ref": "#/definitions/deviceRelationItem",
+						"type": "object"
+					},
+					"title": "关联检查/治疗类型集合",
+					"type": "array"
+				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				},
+				"type": {
+					"format": "int32",
+					"title": "设备类型 10 - 检查 20 -医疗",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"deviceCreateDeviceModelResponse": {
+			"properties": {
+				"flag": {
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
 		"deviceCreateDeviceRequest": {
 			"properties": {
 				"deviceName": {
 					"title": "设备名称",
 					"type": "string"
 				},
+				"eternalTeatmentPlanCode": {
+					"title": "外治方案编码",
+					"type": "string"
+				},
+				"eternalTeatmentPlanName": {
+					"title": "外治方案名称",
+					"type": "string"
+				},
 				"hardwareVersion": {
 					"title": "硬件版本",
 					"type": "string"
 				},
+				"inspectProjectCode": {
+					"title": "检查项目编码",
+					"type": "string"
+				},
+				"inspectProjectName": {
+					"title": "检查项目名称",
+					"type": "string"
+				},
 				"model": {
 					"title": "型号",
+					"type": "string"
+				},
+				"modelCode": {
+					"title": "设备型号",
 					"type": "string"
 				},
 				"productionNo": {
@@ -27115,6 +27305,54 @@
 			},
 			"type": "object"
 		},
+		"deviceDeviceModelInfo": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"deviceName": {
+					"type": "string"
+				},
+				"model": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"deviceDeviceModelItem": {
+			"properties": {
+				"code": {
+					"title": "设备型号编码",
+					"type": "string"
+				},
+				"createTime": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creater": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"deviceName": {
+					"title": "设备名称",
+					"type": "string"
+				},
+				"model": {
+					"title": "设备型号",
+					"type": "string"
+				},
+				"relationTypeName": {
+					"title": "关系类型名称",
+					"type": "string"
+				},
+				"type": {
+					"format": "int32",
+					"title": "设备类型",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
 		"deviceDeviceServiceNumVo": {
 			"properties": {
 				"dateStr": {
@@ -27412,11 +27650,82 @@
 			"title": "红外图像上传返回参数",
 			"type": "object"
 		},
+		"deviceQueryDeviceModelByTypeRequest": {
+			"properties": {
+				"type": {
+					"format": "int32",
+					"title": "设备类型",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"deviceQueryDeviceModelByTypeResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/deviceDeviceModelInfo",
+						"type": "object"
+					},
+					"title": "设备型号列表",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"deviceQueryDeviceModelPageRequest": {
+			"properties": {
+				"current": {
+					"format": "int32",
+					"title": "当前页",
+					"type": "integer"
+				},
+				"deviceName": {
+					"title": "设备名称",
+					"type": "string"
+				},
+				"size": {
+					"format": "int32",
+					"title": "每页条数",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"deviceQueryDeviceModelPageResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/deviceDeviceModelItem",
+						"type": "object"
+					},
+					"title": "设备型号列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总条数",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
 		"deviceRefundCheckResponse": {
 			"properties": {
 				"result": {
 					"format": "int32",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"deviceRelationItem": {
+			"properties": {
+				"relationTypeCode": {
+					"type": "string"
+				},
+				"relationTypeName": {
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -27498,6 +27807,28 @@
 						"type": "object"
 					},
 					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"deviceUpdateDeviceModelStatusRequest": {
+			"properties": {
+				"modelCode": {
+					"title": "设备型号编码",
+					"type": "string"
+				},
+				"status": {
+					"format": "int32",
+					"title": "设备型号状态 10 - 启用 20 - 停用",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"deviceUpdateDeviceModelStatusResponse": {
+			"properties": {
+				"flag": {
+					"type": "boolean"
 				}
 			},
 			"type": "object"
