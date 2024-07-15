@@ -85,12 +85,12 @@ message QueryDeviceModelPageRequest {
 
 message QueryDeviceModelPageResponse {
     // 设备型号列表
-    repeated DeviceModel deviceModels = 1;
+    repeated DeviceModelItem items = 1;
     // 总条数
     int32 total = 2;
 }
 
-message DeviceModel {
+message DeviceModelItem {
     // 设备型号编码
     string code = 1;
     // 设备名称
