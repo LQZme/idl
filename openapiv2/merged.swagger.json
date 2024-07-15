@@ -27703,9 +27703,9 @@
 					"type": "array"
 				},
 				"total": {
-					"format": "int32",
+					"format": "int64",
 					"title": "总条数",
-					"type": "integer"
+					"type": "string"
 				}
 			},
 			"type": "object"
