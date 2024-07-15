@@ -1,0 +1,124 @@
+syntax = "proto3";
+
+package device;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/device";
+option java_package = "device";
+option java_outer_classname = "DeviceModel";
+import "google/api/annotations.proto";
+import "google/protobuf/wrappers.proto";
+
+// 设备型号管理
+service DeviceModelService {
+
+    // 新建设备型号
+    rpc CreateDeviceModel(CreateDeviceModelRequest) returns (CreateDeviceModelResponse) {
+        option (google.api.http) = {
+            post: "/device-model/create"
+            body: "*"
+        };
+    }
+    // 更新设备型号状态
+    rpc UpdateDeviceModelStatus(UpdateDeviceModelStatusRequest) returns (UpdateDeviceModelStatusResponse) {
+        option (google.api.http) = {
+            post: "/device-model/update-status"
+            body: "*"
+        };
+    }
+    // 设备型号管理分页列表
+    rpc QueryDeviceModelPage(QueryDeviceModelPageRequest) returns (QueryDeviceModelPageResponse) {
+        option (google.api.http) = {
+            post: "/device-model/page"
+            body: "*"
+        };
+    }
+    // 通过设备类型查询设备型号信息
+    rpc QueryDeviceModelByType(QueryDeviceModelByTypeRequest) returns (QueryDeviceModelByTypeResponse) {
+        option (google.api.http) = {
+            post: "/device-model/query-by-type"
+            body: "*"
+        };
+    }
+}
+
+message CreateDeviceModelRequest {
+    // 设备名称
+    string deviceName = 1;
+    // 设备类型 10 - 检查 20 -医疗
+    int32 type = 2;
+    // 设备型号
+    string model = 3;
+    // 关联检查/治疗类型集合
+    repeated RelationItem relationItems = 4;
+    // 备注
+    string remark = 5;
+}
+
+message RelationItem {
+    string relationTypeCode = 1;
+    string relationTypeName = 2;
+}
+
+message CreateDeviceModelResponse {
+    bool flag = 1;
+}
+
+message UpdateDeviceModelStatusRequest {
+    // 设备型号编码
+    string modelCode = 1;
+    // 设备型号状态 10 - 启用 20 - 停用
+    int32 status = 2;
+}
+
+message UpdateDeviceModelStatusResponse {
+    bool flag = 1;
+}
+
+message QueryDeviceModelPageRequest {
+    // 设备名称
+    string deviceName = 1;
+    // 当前页
+    int32 current = 2;
+    // 每页条数
+    int32 size = 3;
+}
+
+message QueryDeviceModelPageResponse {
+    // 设备型号列表
+    repeated DeviceModel deviceModels = 1;
+    // 总条数
+    int32 total = 2;
+}
+
+message DeviceModel {
+    // 设备型号编码
+    string code = 1;
+    // 设备名称
+    string deviceName = 2;
+    // 设备类型
+    int32 type = 3;
+    // 设备型号
+    string model = 4;
+    // 关系类型名称
+    string relationTypeName = 5;
+    // 创建人
+    string creater = 6;
+    // 创建时间
+    string createTime = 7;
+}
+
+message QueryDeviceModelByTypeRequest {
+    // 设备类型
+    int32 type = 1;
+}
+
+message QueryDeviceModelByTypeResponse {
+    // 设备型号列表
+    repeated DeviceModelInfo items = 1;
+}
+
+message DeviceModelInfo {
+    string code = 1;
+    string model = 2;
+    string deviceName = 3;
+}
