@@ -359,6 +359,99 @@ public final class CheckServiceGrpc {
     return getGetLastCheckAllStatusMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<device.Check.CheckParamsRequest,
+      device.Check.CheckListVoResponse> getGetCheckListByParamsMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetCheckListByParams",
+      requestType = device.Check.CheckParamsRequest.class,
+      responseType = device.Check.CheckListVoResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Check.CheckParamsRequest,
+      device.Check.CheckListVoResponse> getGetCheckListByParamsMethod() {
+    io.grpc.MethodDescriptor<device.Check.CheckParamsRequest, device.Check.CheckListVoResponse> getGetCheckListByParamsMethod;
+    if ((getGetCheckListByParamsMethod = CheckServiceGrpc.getGetCheckListByParamsMethod) == null) {
+      synchronized (CheckServiceGrpc.class) {
+        if ((getGetCheckListByParamsMethod = CheckServiceGrpc.getGetCheckListByParamsMethod) == null) {
+          CheckServiceGrpc.getGetCheckListByParamsMethod = getGetCheckListByParamsMethod =
+              io.grpc.MethodDescriptor.<device.Check.CheckParamsRequest, device.Check.CheckListVoResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetCheckListByParams"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CheckParamsRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CheckListVoResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new CheckServiceMethodDescriptorSupplier("GetCheckListByParams"))
+              .build();
+        }
+      }
+    }
+    return getGetCheckListByParamsMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.Check.BatchUpdateCheckInfoRequest,
+      device.Check.BatchUpdateCheckInfoResponse> getBatchUpdateCheckInfoMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "BatchUpdateCheckInfo",
+      requestType = device.Check.BatchUpdateCheckInfoRequest.class,
+      responseType = device.Check.BatchUpdateCheckInfoResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Check.BatchUpdateCheckInfoRequest,
+      device.Check.BatchUpdateCheckInfoResponse> getBatchUpdateCheckInfoMethod() {
+    io.grpc.MethodDescriptor<device.Check.BatchUpdateCheckInfoRequest, device.Check.BatchUpdateCheckInfoResponse> getBatchUpdateCheckInfoMethod;
+    if ((getBatchUpdateCheckInfoMethod = CheckServiceGrpc.getBatchUpdateCheckInfoMethod) == null) {
+      synchronized (CheckServiceGrpc.class) {
+        if ((getBatchUpdateCheckInfoMethod = CheckServiceGrpc.getBatchUpdateCheckInfoMethod) == null) {
+          CheckServiceGrpc.getBatchUpdateCheckInfoMethod = getBatchUpdateCheckInfoMethod =
+              io.grpc.MethodDescriptor.<device.Check.BatchUpdateCheckInfoRequest, device.Check.BatchUpdateCheckInfoResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "BatchUpdateCheckInfo"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.BatchUpdateCheckInfoRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.BatchUpdateCheckInfoResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new CheckServiceMethodDescriptorSupplier("BatchUpdateCheckInfo"))
+              .build();
+        }
+      }
+    }
+    return getBatchUpdateCheckInfoMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.Check.HealthCheckRequest,
+      device.Check.CheckInfoListVoPageResponse> getGetCheckListByHealthReportMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetCheckListByHealthReport",
+      requestType = device.Check.HealthCheckRequest.class,
+      responseType = device.Check.CheckInfoListVoPageResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Check.HealthCheckRequest,
+      device.Check.CheckInfoListVoPageResponse> getGetCheckListByHealthReportMethod() {
+    io.grpc.MethodDescriptor<device.Check.HealthCheckRequest, device.Check.CheckInfoListVoPageResponse> getGetCheckListByHealthReportMethod;
+    if ((getGetCheckListByHealthReportMethod = CheckServiceGrpc.getGetCheckListByHealthReportMethod) == null) {
+      synchronized (CheckServiceGrpc.class) {
+        if ((getGetCheckListByHealthReportMethod = CheckServiceGrpc.getGetCheckListByHealthReportMethod) == null) {
+          CheckServiceGrpc.getGetCheckListByHealthReportMethod = getGetCheckListByHealthReportMethod =
+              io.grpc.MethodDescriptor.<device.Check.HealthCheckRequest, device.Check.CheckInfoListVoPageResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetCheckListByHealthReport"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.HealthCheckRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.CheckInfoListVoPageResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new CheckServiceMethodDescriptorSupplier("GetCheckListByHealthReport"))
+              .build();
+        }
+      }
+    }
+    return getGetCheckListByHealthReportMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<device.Check.CheckIdContentRequest,
       device.Check.CheckIdStatusResponse> getUpdateContentByCheckIdMethod;
 
@@ -615,6 +708,36 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
+     *根据条件查询除了已取消状态的所有检查
+     * </pre>
+     */
+    public void getCheckListByParams(device.Check.CheckParamsRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckListVoResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetCheckListByParamsMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *根据检查ids批量更新检查信息某些字段接口
+     * </pre>
+     */
+    public void batchUpdateCheckInfo(device.Check.BatchUpdateCheckInfoRequest request,
+        io.grpc.stub.StreamObserver<device.Check.BatchUpdateCheckInfoResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getBatchUpdateCheckInfoMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *根据条件查询已发布体质健康报告的检查列表
+     * </pre>
+     */
+    public void getCheckListByHealthReport(device.Check.HealthCheckRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetCheckListByHealthReportMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 根据检查id修改检查内容
      * </pre>
      */
@@ -722,6 +845,27 @@ public final class CheckServiceGrpc {
                 device.Check.CheckLastRequest,
                 device.Check.CheckRecordVo>(
                   this, METHODID_GET_LAST_CHECK_ALL_STATUS)))
+          .addMethod(
+            getGetCheckListByParamsMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Check.CheckParamsRequest,
+                device.Check.CheckListVoResponse>(
+                  this, METHODID_GET_CHECK_LIST_BY_PARAMS)))
+          .addMethod(
+            getBatchUpdateCheckInfoMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Check.BatchUpdateCheckInfoRequest,
+                device.Check.BatchUpdateCheckInfoResponse>(
+                  this, METHODID_BATCH_UPDATE_CHECK_INFO)))
+          .addMethod(
+            getGetCheckListByHealthReportMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Check.HealthCheckRequest,
+                device.Check.CheckInfoListVoPageResponse>(
+                  this, METHODID_GET_CHECK_LIST_BY_HEALTH_REPORT)))
           .addMethod(
             getUpdateContentByCheckIdMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -887,6 +1031,39 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
+     *根据条件查询除了已取消状态的所有检查
+     * </pre>
+     */
+    public void getCheckListByParams(device.Check.CheckParamsRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckListVoResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetCheckListByParamsMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *根据检查ids批量更新检查信息某些字段接口
+     * </pre>
+     */
+    public void batchUpdateCheckInfo(device.Check.BatchUpdateCheckInfoRequest request,
+        io.grpc.stub.StreamObserver<device.Check.BatchUpdateCheckInfoResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getBatchUpdateCheckInfoMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *根据条件查询已发布体质健康报告的检查列表
+     * </pre>
+     */
+    public void getCheckListByHealthReport(device.Check.HealthCheckRequest request,
+        io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetCheckListByHealthReportMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      * 根据检查id修改检查内容
      * </pre>
      */
@@ -1044,6 +1221,36 @@ public final class CheckServiceGrpc {
     public device.Check.CheckRecordVo getLastCheckAllStatus(device.Check.CheckLastRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetLastCheckAllStatusMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *根据条件查询除了已取消状态的所有检查
+     * </pre>
+     */
+    public device.Check.CheckListVoResponse getCheckListByParams(device.Check.CheckParamsRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetCheckListByParamsMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *根据检查ids批量更新检查信息某些字段接口
+     * </pre>
+     */
+    public device.Check.BatchUpdateCheckInfoResponse batchUpdateCheckInfo(device.Check.BatchUpdateCheckInfoRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getBatchUpdateCheckInfoMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *根据条件查询已发布体质健康报告的检查列表
+     * </pre>
+     */
+    public device.Check.CheckInfoListVoPageResponse getCheckListByHealthReport(device.Check.HealthCheckRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetCheckListByHealthReportMethod(), getCallOptions(), request);
     }
 
     /**
@@ -1217,6 +1424,39 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
+     *根据条件查询除了已取消状态的所有检查
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Check.CheckListVoResponse> getCheckListByParams(
+        device.Check.CheckParamsRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetCheckListByParamsMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *根据检查ids批量更新检查信息某些字段接口
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Check.BatchUpdateCheckInfoResponse> batchUpdateCheckInfo(
+        device.Check.BatchUpdateCheckInfoRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getBatchUpdateCheckInfoMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *根据条件查询已发布体质健康报告的检查列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Check.CheckInfoListVoPageResponse> getCheckListByHealthReport(
+        device.Check.HealthCheckRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetCheckListByHealthReportMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 根据检查id修改检查内容
      * </pre>
      */
@@ -1260,9 +1500,12 @@ public final class CheckServiceGrpc {
   private static final int METHODID_UPDATE_STATUS_BY_CHECK_ID = 8;
   private static final int METHODID_GET_LAST_CHECK = 9;
   private static final int METHODID_GET_LAST_CHECK_ALL_STATUS = 10;
-  private static final int METHODID_UPDATE_CONTENT_BY_CHECK_ID = 11;
-  private static final int METHODID_GET_CHECK_LIST_BY_CHECK_IDS = 12;
-  private static final int METHODID_SAVE_INFRARED_TEMP = 13;
+  private static final int METHODID_GET_CHECK_LIST_BY_PARAMS = 11;
+  private static final int METHODID_BATCH_UPDATE_CHECK_INFO = 12;
+  private static final int METHODID_GET_CHECK_LIST_BY_HEALTH_REPORT = 13;
+  private static final int METHODID_UPDATE_CONTENT_BY_CHECK_ID = 14;
+  private static final int METHODID_GET_CHECK_LIST_BY_CHECK_IDS = 15;
+  private static final int METHODID_SAVE_INFRARED_TEMP = 16;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1324,6 +1567,18 @@ public final class CheckServiceGrpc {
         case METHODID_GET_LAST_CHECK_ALL_STATUS:
           serviceImpl.getLastCheckAllStatus((device.Check.CheckLastRequest) request,
               (io.grpc.stub.StreamObserver<device.Check.CheckRecordVo>) responseObserver);
+          break;
+        case METHODID_GET_CHECK_LIST_BY_PARAMS:
+          serviceImpl.getCheckListByParams((device.Check.CheckParamsRequest) request,
+              (io.grpc.stub.StreamObserver<device.Check.CheckListVoResponse>) responseObserver);
+          break;
+        case METHODID_BATCH_UPDATE_CHECK_INFO:
+          serviceImpl.batchUpdateCheckInfo((device.Check.BatchUpdateCheckInfoRequest) request,
+              (io.grpc.stub.StreamObserver<device.Check.BatchUpdateCheckInfoResponse>) responseObserver);
+          break;
+        case METHODID_GET_CHECK_LIST_BY_HEALTH_REPORT:
+          serviceImpl.getCheckListByHealthReport((device.Check.HealthCheckRequest) request,
+              (io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse>) responseObserver);
           break;
         case METHODID_UPDATE_CONTENT_BY_CHECK_ID:
           serviceImpl.updateContentByCheckId((device.Check.CheckIdContentRequest) request,
@@ -1409,6 +1664,9 @@ public final class CheckServiceGrpc {
               .addMethod(getUpdateStatusByCheckIdMethod())
               .addMethod(getGetLastCheckMethod())
               .addMethod(getGetLastCheckAllStatusMethod())
+              .addMethod(getGetCheckListByParamsMethod())
+              .addMethod(getBatchUpdateCheckInfoMethod())
+              .addMethod(getGetCheckListByHealthReportMethod())
               .addMethod(getUpdateContentByCheckIdMethod())
               .addMethod(getGetCheckListByCheckIdsMethod())
               .addMethod(getSaveInfraredTempMethod())

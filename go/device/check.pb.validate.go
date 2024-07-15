@@ -2883,6 +2883,634 @@ var _ interface {
 	ErrorName() string
 } = CheckLastRequestValidationError{}
 
+// Validate checks the field values on CheckParamsRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CheckParamsRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CheckParamsRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CheckParamsRequestMultiError, or nil if none found.
+func (m *CheckParamsRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CheckParamsRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if m.PatientId != nil {
+		// no validation rules for PatientId
+	}
+
+	if m.ClinicCode != nil {
+		// no validation rules for ClinicCode
+	}
+
+	if m.VisitNo != nil {
+		// no validation rules for VisitNo
+	}
+
+	if m.InspectTypeCode != nil {
+		// no validation rules for InspectTypeCode
+	}
+
+	if m.InspectProjectCode != nil {
+		// no validation rules for InspectProjectCode
+	}
+
+	if len(errors) > 0 {
+		return CheckParamsRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// CheckParamsRequestMultiError is an error wrapping multiple validation errors
+// returned by CheckParamsRequest.ValidateAll() if the designated constraints
+// aren't met.
+type CheckParamsRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CheckParamsRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CheckParamsRequestMultiError) AllErrors() []error { return m }
+
+// CheckParamsRequestValidationError is the validation error returned by
+// CheckParamsRequest.Validate if the designated constraints aren't met.
+type CheckParamsRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CheckParamsRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CheckParamsRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CheckParamsRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CheckParamsRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CheckParamsRequestValidationError) ErrorName() string {
+	return "CheckParamsRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CheckParamsRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCheckParamsRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CheckParamsRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CheckParamsRequestValidationError{}
+
+// Validate checks the field values on BatchUpdateCheckInfoRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *BatchUpdateCheckInfoRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on BatchUpdateCheckInfoRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// BatchUpdateCheckInfoRequestMultiError, or nil if none found.
+func (m *BatchUpdateCheckInfoRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *BatchUpdateCheckInfoRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if m.Username != nil {
+		// no validation rules for Username
+	}
+
+	if m.Phone != nil {
+		// no validation rules for Phone
+	}
+
+	if m.Gender != nil {
+		// no validation rules for Gender
+	}
+
+	if m.Age != nil {
+		// no validation rules for Age
+	}
+
+	if m.IdCard != nil {
+		// no validation rules for IdCard
+	}
+
+	if m.Birthday != nil {
+		// no validation rules for Birthday
+	}
+
+	if m.OutpatientNumber != nil {
+		// no validation rules for OutpatientNumber
+	}
+
+	if m.InpatientNumber != nil {
+		// no validation rules for InpatientNumber
+	}
+
+	if len(errors) > 0 {
+		return BatchUpdateCheckInfoRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// BatchUpdateCheckInfoRequestMultiError is an error wrapping multiple
+// validation errors returned by BatchUpdateCheckInfoRequest.ValidateAll() if
+// the designated constraints aren't met.
+type BatchUpdateCheckInfoRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m BatchUpdateCheckInfoRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m BatchUpdateCheckInfoRequestMultiError) AllErrors() []error { return m }
+
+// BatchUpdateCheckInfoRequestValidationError is the validation error returned
+// by BatchUpdateCheckInfoRequest.Validate if the designated constraints
+// aren't met.
+type BatchUpdateCheckInfoRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e BatchUpdateCheckInfoRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e BatchUpdateCheckInfoRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e BatchUpdateCheckInfoRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e BatchUpdateCheckInfoRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e BatchUpdateCheckInfoRequestValidationError) ErrorName() string {
+	return "BatchUpdateCheckInfoRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e BatchUpdateCheckInfoRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sBatchUpdateCheckInfoRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = BatchUpdateCheckInfoRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = BatchUpdateCheckInfoRequestValidationError{}
+
+// Validate checks the field values on BatchUpdateCheckInfoResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *BatchUpdateCheckInfoResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on BatchUpdateCheckInfoResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// BatchUpdateCheckInfoResponseMultiError, or nil if none found.
+func (m *BatchUpdateCheckInfoResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *BatchUpdateCheckInfoResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Flag
+
+	if len(errors) > 0 {
+		return BatchUpdateCheckInfoResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// BatchUpdateCheckInfoResponseMultiError is an error wrapping multiple
+// validation errors returned by BatchUpdateCheckInfoResponse.ValidateAll() if
+// the designated constraints aren't met.
+type BatchUpdateCheckInfoResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m BatchUpdateCheckInfoResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m BatchUpdateCheckInfoResponseMultiError) AllErrors() []error { return m }
+
+// BatchUpdateCheckInfoResponseValidationError is the validation error returned
+// by BatchUpdateCheckInfoResponse.Validate if the designated constraints
+// aren't met.
+type BatchUpdateCheckInfoResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e BatchUpdateCheckInfoResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e BatchUpdateCheckInfoResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e BatchUpdateCheckInfoResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e BatchUpdateCheckInfoResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e BatchUpdateCheckInfoResponseValidationError) ErrorName() string {
+	return "BatchUpdateCheckInfoResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e BatchUpdateCheckInfoResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sBatchUpdateCheckInfoResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = BatchUpdateCheckInfoResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = BatchUpdateCheckInfoResponseValidationError{}
+
+// Validate checks the field values on HealthCheckRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *HealthCheckRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on HealthCheckRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// HealthCheckRequestMultiError, or nil if none found.
+func (m *HealthCheckRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *HealthCheckRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Current
+
+	// no validation rules for Size
+
+	if m.Username != nil {
+		// no validation rules for Username
+	}
+
+	if m.Phone != nil {
+		// no validation rules for Phone
+	}
+
+	if m.CheckStartTime != nil {
+		// no validation rules for CheckStartTime
+	}
+
+	if m.CheckEndTime != nil {
+		// no validation rules for CheckEndTime
+	}
+
+	if m.ReportStartTime != nil {
+		// no validation rules for ReportStartTime
+	}
+
+	if m.ReportEndTime != nil {
+		// no validation rules for ReportEndTime
+	}
+
+	if len(errors) > 0 {
+		return HealthCheckRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// HealthCheckRequestMultiError is an error wrapping multiple validation errors
+// returned by HealthCheckRequest.ValidateAll() if the designated constraints
+// aren't met.
+type HealthCheckRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m HealthCheckRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m HealthCheckRequestMultiError) AllErrors() []error { return m }
+
+// HealthCheckRequestValidationError is the validation error returned by
+// HealthCheckRequest.Validate if the designated constraints aren't met.
+type HealthCheckRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e HealthCheckRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e HealthCheckRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e HealthCheckRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e HealthCheckRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e HealthCheckRequestValidationError) ErrorName() string {
+	return "HealthCheckRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e HealthCheckRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sHealthCheckRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = HealthCheckRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = HealthCheckRequestValidationError{}
+
+// Validate checks the field values on CheckListVoResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CheckListVoResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CheckListVoResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CheckListVoResponseMultiError, or nil if none found.
+func (m *CheckListVoResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CheckListVoResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, CheckListVoResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, CheckListVoResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return CheckListVoResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return CheckListVoResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// CheckListVoResponseMultiError is an error wrapping multiple validation
+// errors returned by CheckListVoResponse.ValidateAll() if the designated
+// constraints aren't met.
+type CheckListVoResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CheckListVoResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CheckListVoResponseMultiError) AllErrors() []error { return m }
+
+// CheckListVoResponseValidationError is the validation error returned by
+// CheckListVoResponse.Validate if the designated constraints aren't met.
+type CheckListVoResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CheckListVoResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CheckListVoResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CheckListVoResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CheckListVoResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CheckListVoResponseValidationError) ErrorName() string {
+	return "CheckListVoResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CheckListVoResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCheckListVoResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CheckListVoResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CheckListVoResponseValidationError{}
+
 // Validate checks the field values on CheckIdStatusResponse with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.

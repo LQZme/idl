@@ -49,6 +49,39 @@
         ]
       }
     },
+    "/infrared-check/clinicCheck/batchUpdateCheckInfo": {
+      "post": {
+        "summary": "根据检查ids批量更新检查信息某些字段接口",
+        "operationId": "CheckService_BatchUpdateCheckInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceBatchUpdateCheckInfoResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/deviceBatchUpdateCheckInfoRequest"
+            }
+          }
+        ],
+        "tags": [
+          "CheckService"
+        ]
+      }
+    },
     "/infrared-check/clinicCheck/createRecord": {
       "post": {
         "summary": "外部his,素问检查创建接口",
@@ -107,6 +140,72 @@
             "required": true,
             "schema": {
               "$ref": "#/definitions/deviceCheckIdsRequest"
+            }
+          }
+        ],
+        "tags": [
+          "CheckService"
+        ]
+      }
+    },
+    "/infrared-check/clinicCheck/getCheckListByHealthReport": {
+      "post": {
+        "summary": "根据条件查询已发布体质健康报告的检查列表",
+        "operationId": "CheckService_GetCheckListByHealthReport",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceCheckInfoListVoPageResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/deviceHealthCheckRequest"
+            }
+          }
+        ],
+        "tags": [
+          "CheckService"
+        ]
+      }
+    },
+    "/infrared-check/clinicCheck/getCheckListByParams": {
+      "post": {
+        "summary": "根据条件查询除了已取消状态的所有检查",
+        "operationId": "CheckService_GetCheckListByParams",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceCheckListVoResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/deviceCheckParamsRequest"
             }
           }
         ],
@@ -531,6 +630,61 @@
     }
   },
   "definitions": {
+    "deviceBatchUpdateCheckInfoRequest": {
+      "type": "object",
+      "properties": {
+        "username": {
+          "type": "string",
+          "title": "用户名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "电话号"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别 0.未知性别 1.男性 2.女性 9.未说明的性别"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64",
+          "title": "年龄"
+        },
+        "idCard": {
+          "type": "string",
+          "title": "证件号"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "出生日期"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "门诊号"
+        },
+        "inpatientNumber": {
+          "type": "string",
+          "title": "住院号"
+        },
+        "checkIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "检查id集合"
+        }
+      }
+    },
+    "deviceBatchUpdateCheckInfoResponse": {
+      "type": "object",
+      "properties": {
+        "flag": {
+          "type": "boolean",
+          "title": "修改成功与否"
+        }
+      }
+    },
     "deviceCheckAliasVo": {
       "type": "object",
       "properties": {
@@ -702,6 +856,45 @@
           "title": "数组"
         }
       }
+    },
+    "deviceCheckListVoResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/deviceCheckRecordVo"
+          },
+          "title": "数组"
+        }
+      }
+    },
+    "deviceCheckParamsRequest": {
+      "type": "object",
+      "properties": {
+        "patientId": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "clinicCode": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "visitNo": {
+          "type": "string",
+          "title": "就诊单号"
+        },
+        "inspectTypeCode": {
+          "type": "string",
+          "title": "检查类型名称 【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】"
+        },
+        "inspectProjectCode": {
+          "type": "string",
+          "title": "检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】"
+        }
+      },
+      "title": "请求参数"
     },
     "deviceCheckRecord": {
       "type": "object",
@@ -1106,6 +1299,45 @@
         }
       },
       "title": "环境信息"
+    },
+    "deviceHealthCheckRequest": {
+      "type": "object",
+      "properties": {
+        "username": {
+          "type": "string",
+          "title": "用户名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "电话号"
+        },
+        "checkStartTime": {
+          "type": "string",
+          "title": "检查创建开始时间  2023-09-11 00:00:00"
+        },
+        "checkEndTime": {
+          "type": "string",
+          "title": "检查创建结束时间  2023-09-11 23:59:59"
+        },
+        "reportStartTime": {
+          "type": "string",
+          "title": "体质报告筛查开始时间  2023-09-11 00:00:00"
+        },
+        "reportEndTime": {
+          "type": "string",
+          "title": "体质报告筛查结束时间  2023-09-11 23:59:59"
+        },
+        "current": {
+          "type": "integer",
+          "format": "int32",
+          "title": "当前页  必填"
+        },
+        "size": {
+          "type": "integer",
+          "format": "int32",
+          "title": "每页显示条数  必填"
+        }
+      }
     },
     "deviceInfraredDataRequest": {
       "type": "object",
