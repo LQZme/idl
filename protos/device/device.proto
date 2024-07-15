@@ -155,6 +155,17 @@ message CreateDeviceRequest{
   optional string softwareVersion = 6;
   // 硬件版本
   optional string hardwareVersion = 7;
+  // 设备型号
+  optional string modelCode = 8;
+  // 检查项目编码
+  optional string inspectProjectCode = 9;
+  // 检查项目名称
+  optional string inspectProjectName = 10;
+  // 外治方案编码
+  optional string eternalTeatmentPlanCode = 11;
+  // 外治方案名称
+  optional string eternalTeatmentPlanName = 12;
+
 }
 
 message CreateDeviceFlagResponse{
