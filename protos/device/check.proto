@@ -93,6 +93,30 @@ service CheckService {
         };
     };
 
+    //根据条件查询除了已取消状态的所有检查
+    rpc GetCheckListByParams(CheckParamsRequest) returns (CheckListVoResponse) {
+        option (google.api.http) = {
+            post: "/infrared-check/clinicCheck/getCheckListByParams"
+            body: "*"
+        };
+    }
+
+    //根据检查ids批量更新检查信息某些字段接口
+    rpc BatchUpdateCheckInfo(BatchUpdateCheckInfoRequest) returns (BatchUpdateCheckInfoResponse) {
+        option (google.api.http) = {
+            post: "/infrared-check/clinicCheck/batchUpdateCheckInfo"
+            body: "*"
+        };
+    };
+
+    //根据条件查询已发布体质健康报告的检查列表
+        rpc GetCheckListByHealthReport(HealthCheckRequest) returns (CheckInfoListVoPageResponse) {
+        option (google.api.http) = {
+            post: "/infrared-check/clinicCheck/getCheckListByHealthReport"
+            body: "*"
+        };
+    };
+
     // 根据检查id修改检查内容
     rpc UpdateContentByCheckId(CheckIdContentRequest) returns (CheckIdStatusResponse) {
         option (google.api.http) = {
@@ -522,6 +546,72 @@ message CheckLastRequest {
     optional string inspectTypeCode = 4;
     //检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
     optional string inspectProjectCode = 5;
+}
+
+// 请求参数
+message CheckParamsRequest {
+    //患者id
+    optional string patientId = 1;
+    //机构code
+    optional string clinicCode = 2;
+    //就诊单号
+    optional string visitNo = 3;
+    //检查类型名称 【红外检查 HWJC】、【舌诊检查 SZJC】、【脉诊检查 MZJC】、【经络检查 JLJC】
+    optional string inspectTypeCode = 4;
+    //检查项目编码   【红外全身检查 YYQSJC】、【 红外头面检查 YYTMJC】、【红外乳腺检查 YYRXJC 】、【红外脑卒中检查 YYNCZJC 】、【舌面检查 YYSMJC】、【脉诊检查 YYMZJC】
+    optional string inspectProjectCode = 5;
+}
+
+message BatchUpdateCheckInfoRequest{
+    //用户名
+    optional string username = 1;
+    //电话号
+    optional string phone = 2;
+    //性别 0.未知性别 1.男性 2.女性 9.未说明的性别
+    optional int64 gender = 3;
+    //年龄
+    optional int64 age = 4;
+    //证件号
+    optional string idCard = 5;
+    //出生日期
+    optional string birthday = 6;
+    //门诊号
+    optional string outpatientNumber = 7;
+    //住院号
+    optional string inpatientNumber = 8;
+    //检查id集合
+    repeated string checkIds = 9;
+}
+
+message BatchUpdateCheckInfoResponse{
+    // 修改成功与否
+    bool flag = 1;
+}
+
+message HealthCheckRequest{
+    //用户名
+    optional string username = 1;
+    //电话号
+    optional string phone = 2;
+    //检查创建开始时间  2023-09-11 00:00:00
+    optional string checkStartTime = 3;
+    //检查创建结束时间  2023-09-11 23:59:59
+    optional string checkEndTime = 4;
+    //体质报告筛查开始时间  2023-09-11 00:00:00
+    optional string reportStartTime = 5;
+    //体质报告筛查结束时间  2023-09-11 23:59:59
+    optional string reportEndTime = 6;
+    // @gotags: binding:"required"
+    // 当前页  必填
+    int32 current = 7;
+    // @gotags: binding:"required"
+    // 每页显示条数  必填
+    int32 size = 8;
+}
+
+message CheckListVoResponse {
+    // 数组
+    repeated CheckRecordVo items = 1;
 }
 
 message CheckIdStatusResponse{
