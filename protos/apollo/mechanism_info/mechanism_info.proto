@@ -8,7 +8,7 @@ option java_outer_classname = "MechanismInfoClass";
 import "google/api/annotations.proto";
 import "google/protobuf/empty.proto";
 
-service MechanismInfo {
+service MechanismInfoService {
   //获取机构信息列表
   rpc GetMechanismInfo(GetMechanismInfoParams) returns (GetMechanismInfoResponse){
     option (google.api.http) = {
@@ -23,7 +23,7 @@ service MechanismInfo {
     };
   }
   //添加编辑机构信息
-  rpc QueryMechanismInfo(QueryMechanismInfoParams) returns (MechanismInfoItem){
+  rpc QueryMechanismInfo(QueryMechanismInfoParams) returns (MechanismInfo){
     option (google.api.http) = {
       get: "/v1/mechanism_info/{mechanism_code}"
     };
@@ -41,11 +41,11 @@ message GetMechanismInfoParams {
 }
 
 message GetMechanismInfoResponse {
-  repeated MechanismInfoItem info = 1;
+  repeated MechanismInfo info = 1;
   int64 total = 2;
 }
 
-message MechanismInfoItem {
+message MechanismInfo {
   int64 id = 1;
   string mechanism_name =2; //机构名称
   string mechanism_code = 3; //机构code
