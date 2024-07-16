@@ -24668,7 +24668,7 @@
 				},
 				"external_treats": {
 					"items": {
-						"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan",
+						"$ref": "#/definitions/thalloExternalTreatmentPlan",
 						"type": "object"
 					},
 					"title": "外治方案列表",
@@ -24891,7 +24891,7 @@
 				},
 				"external_treatment": {
 					"items": {
-						"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan",
+						"$ref": "#/definitions/apolloexternal_treatment_planExternalTreatmentPlan",
 						"type": "object"
 					},
 					"title": "方案列表",
@@ -48951,7 +48951,7 @@
 				},
 				"external_treats": {
 					"items": {
-						"$ref": "#/definitions/external_treatment_planExternalTreatmentPlan",
+						"$ref": "#/definitions/apolloexternal_treatment_planExternalTreatmentPlan",
 						"type": "object"
 					},
 					"title": "外治方案列表",

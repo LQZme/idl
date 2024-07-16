@@ -297,227 +297,7 @@
     }
   },
   "definitions": {
-    "assisted_consultationData": {
-      "type": "object",
-      "properties": {
-        "drug_id": {
-          "type": "string",
-          "title": "药材id"
-        },
-        "code": {
-          "type": "string",
-          "title": "药材编码"
-        },
-        "name": {
-          "type": "string",
-          "title": "药材名称"
-        },
-        "unit": {
-          "type": "string",
-          "title": "单位"
-        },
-        "quantity": {
-          "type": "number",
-          "format": "float",
-          "title": "数量"
-        }
-      }
-    },
-    "assisted_consultationDiseaseInfoAndTreatmentPlan": {
-      "type": "object",
-      "properties": {
-        "disease_name": {
-          "type": "string",
-          "title": "病/症名称"
-        },
-        "syndrome": {
-          "type": "string",
-          "title": "证候"
-        },
-        "result_score": {
-          "type": "number",
-          "format": "float",
-          "title": "分值"
-        },
-        "disease_code": {
-          "type": "string",
-          "title": "病症编码"
-        },
-        "syndrome_code": {
-          "type": "string",
-          "title": "证候编码"
-        },
-        "symptoms_explanation": {
-          "type": "string",
-          "title": "病症解释"
-        },
-        "etiology_and_pathogenesis": {
-          "type": "string",
-          "title": "病因病机"
-        },
-        "clinical_manifestation": {
-          "type": "string",
-          "title": "临床表现"
-        },
-        "therapeutic_principle": {
-          "type": "string",
-          "title": "治则"
-        },
-        "reference_files": {
-          "type": "string",
-          "title": "参考文献"
-        },
-        "treatment_plans": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/assisted_consultationTreatmentPlan"
-          },
-          "title": "治疗方案列表"
-        },
-        "external_treats": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
-          },
-          "title": "外治方案列表"
-        }
-      }
-    },
-    "assisted_consultationGetDiseaseInfoAndTreatmentPlanResponse": {
-      "type": "object",
-      "properties": {
-        "data": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/assisted_consultationDiseaseInfoAndTreatmentPlan"
-          }
-        },
-        "single": {
-          "type": "string",
-          "format": "int64",
-          "title": "1:合参结果；2:单纯问诊结果"
-        },
-        "single_consultation_data": {
-          "$ref": "#/definitions/assisted_consultationSingleConsultationResp"
-        }
-      }
-    },
-    "assisted_consultationGranularPrescriptionInfo": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "title": "方剂id"
-        },
-        "name": {
-          "type": "string",
-          "title": "方剂名称"
-        },
-        "add_or_subtract": {
-          "type": "string",
-          "title": "随证加减"
-        },
-        "data": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/assisted_consultationData"
-          },
-          "title": "药材信息"
-        }
-      }
-    },
-    "assisted_consultationSingleConsultationDiseaseInfo": {
-      "type": "object",
-      "properties": {
-        "symptom_code": {
-          "type": "string"
-        },
-        "symptom_name": {
-          "type": "string"
-        },
-        "treatment_plan": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/assisted_consultationTreatmentPlan"
-          }
-        }
-      }
-    },
-    "assisted_consultationSingleConsultationResp": {
-      "type": "object",
-      "properties": {
-        "disease_info": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/assisted_consultationSingleConsultationDiseaseInfo"
-          }
-        },
-        "external_treatment": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
-          },
-          "title": "方案列表"
-        }
-      }
-    },
-    "assisted_consultationTreatmentPlan": {
-      "type": "object",
-      "properties": {
-        "granular_prescription_info": {
-          "$ref": "#/definitions/assisted_consultationGranularPrescriptionInfo",
-          "title": "颗粒处方信息"
-        },
-        "tea_substitute": {
-          "type": "string",
-          "title": "代茶饮"
-        },
-        "medicated_food": {
-          "type": "string",
-          "title": "药膳"
-        },
-        "ointment": {
-          "type": "string",
-          "title": "膏方"
-        },
-        "electroacupuncture": {
-          "type": "string",
-          "title": "电针"
-        },
-        "cupping_and_scraping": {
-          "type": "string",
-          "title": "拔罐刮痧"
-        },
-        "moxibustion": {
-          "type": "string",
-          "title": "灸疗"
-        },
-        "acupoint_sticking": {
-          "type": "string",
-          "title": "穴位贴"
-        },
-        "energy_chamber": {
-          "type": "string",
-          "title": "能量舱"
-        },
-        "manual_massage": {
-          "type": "string",
-          "title": "人工按摩"
-        },
-        "reference_files": {
-          "type": "string",
-          "title": "参考文献"
-        }
-      }
-    },
-    "external_treatment_planCustomStep": {
+    "apolloexternal_treatment_planCustomStep": {
       "type": "object",
       "properties": {
         "content": {
@@ -533,7 +313,7 @@
         }
       }
     },
-    "external_treatment_planExternalTreatmentPlan": {
+    "apolloexternal_treatment_planExternalTreatmentPlan": {
       "type": "object",
       "properties": {
         "code": {
@@ -644,7 +424,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_planServiceInfo"
+            "$ref": "#/definitions/apolloexternal_treatment_planServiceInfo"
           },
           "title": "服务列表"
         },
@@ -652,7 +432,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_planMassageStep"
+            "$ref": "#/definitions/apolloexternal_treatment_planMassageStep"
           },
           "title": "古法经络按摩操作列表"
         },
@@ -660,7 +440,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_planPotStep"
+            "$ref": "#/definitions/apolloexternal_treatment_planPotStep"
           },
           "title": "纳米国瓷能量罐操作列表"
         },
@@ -668,7 +448,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_planMoxibustionStep"
+            "$ref": "#/definitions/apolloexternal_treatment_planMoxibustionStep"
           },
           "title": "智能红外光灸操作列表"
         },
@@ -676,7 +456,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_planPhysicalStep"
+            "$ref": "#/definitions/apolloexternal_treatment_planPhysicalStep"
           },
           "title": "九象特色体质调理操作列表"
         },
@@ -684,7 +464,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_planPatStep"
+            "$ref": "#/definitions/apolloexternal_treatment_planPatStep"
           },
           "title": "自然拍打法操作列表"
         },
@@ -692,7 +472,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_planFiveSStep"
+            "$ref": "#/definitions/apolloexternal_treatment_planFiveSStep"
           },
           "title": "生命能量5S疗法操作列表"
         },
@@ -700,7 +480,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_planFiveSStep"
+            "$ref": "#/definitions/apolloexternal_treatment_planFiveSStep"
           },
           "title": "九象5S特色调理操作列表"
         },
@@ -708,13 +488,13 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_planCustomStep"
+            "$ref": "#/definitions/apolloexternal_treatment_planCustomStep"
           },
           "title": "自定义操作列表"
         }
       }
     },
-    "external_treatment_planFiveSStep": {
+    "apolloexternal_treatment_planFiveSStep": {
       "type": "object",
       "properties": {
         "content": {
@@ -752,7 +532,7 @@
       },
       "title": "生命能量5s疗法和九象5S特色调理"
     },
-    "external_treatment_planMassageStep": {
+    "apolloexternal_treatment_planMassageStep": {
       "type": "object",
       "properties": {
         "content": {
@@ -793,7 +573,7 @@
         }
       }
     },
-    "external_treatment_planMoxibustionStep": {
+    "apolloexternal_treatment_planMoxibustionStep": {
       "type": "object",
       "properties": {
         "content": {
@@ -819,7 +599,7 @@
       },
       "title": "智能红外光灸步骤表"
     },
-    "external_treatment_planPatStep": {
+    "apolloexternal_treatment_planPatStep": {
       "type": "object",
       "properties": {
         "content": {
@@ -860,7 +640,7 @@
         }
       }
     },
-    "external_treatment_planPhysicalStep": {
+    "apolloexternal_treatment_planPhysicalStep": {
       "type": "object",
       "properties": {
         "name": {
@@ -878,7 +658,7 @@
       },
       "title": "九象特色体质调理步骤表"
     },
-    "external_treatment_planPotStep": {
+    "apolloexternal_treatment_planPotStep": {
       "type": "object",
       "properties": {
         "content": {
@@ -911,7 +691,7 @@
         }
       }
     },
-    "external_treatment_planServiceInfo": {
+    "apolloexternal_treatment_planServiceInfo": {
       "type": "object",
       "properties": {
         "name": {
@@ -929,6 +709,226 @@
         "remark": {
           "type": "string",
           "title": "备注"
+        }
+      }
+    },
+    "assisted_consultationData": {
+      "type": "object",
+      "properties": {
+        "drug_id": {
+          "type": "string",
+          "title": "药材id"
+        },
+        "code": {
+          "type": "string",
+          "title": "药材编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "药材名称"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "quantity": {
+          "type": "number",
+          "format": "float",
+          "title": "数量"
+        }
+      }
+    },
+    "assisted_consultationDiseaseInfoAndTreatmentPlan": {
+      "type": "object",
+      "properties": {
+        "disease_name": {
+          "type": "string",
+          "title": "病/症名称"
+        },
+        "syndrome": {
+          "type": "string",
+          "title": "证候"
+        },
+        "result_score": {
+          "type": "number",
+          "format": "float",
+          "title": "分值"
+        },
+        "disease_code": {
+          "type": "string",
+          "title": "病症编码"
+        },
+        "syndrome_code": {
+          "type": "string",
+          "title": "证候编码"
+        },
+        "symptoms_explanation": {
+          "type": "string",
+          "title": "病症解释"
+        },
+        "etiology_and_pathogenesis": {
+          "type": "string",
+          "title": "病因病机"
+        },
+        "clinical_manifestation": {
+          "type": "string",
+          "title": "临床表现"
+        },
+        "therapeutic_principle": {
+          "type": "string",
+          "title": "治则"
+        },
+        "reference_files": {
+          "type": "string",
+          "title": "参考文献"
+        },
+        "treatment_plans": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/assisted_consultationTreatmentPlan"
+          },
+          "title": "治疗方案列表"
+        },
+        "external_treats": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloExternalTreatmentPlan"
+          },
+          "title": "外治方案列表"
+        }
+      }
+    },
+    "assisted_consultationGetDiseaseInfoAndTreatmentPlanResponse": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/assisted_consultationDiseaseInfoAndTreatmentPlan"
+          }
+        },
+        "single": {
+          "type": "string",
+          "format": "int64",
+          "title": "1:合参结果；2:单纯问诊结果"
+        },
+        "single_consultation_data": {
+          "$ref": "#/definitions/assisted_consultationSingleConsultationResp"
+        }
+      }
+    },
+    "assisted_consultationGranularPrescriptionInfo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "title": "方剂id"
+        },
+        "name": {
+          "type": "string",
+          "title": "方剂名称"
+        },
+        "add_or_subtract": {
+          "type": "string",
+          "title": "随证加减"
+        },
+        "data": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/assisted_consultationData"
+          },
+          "title": "药材信息"
+        }
+      }
+    },
+    "assisted_consultationSingleConsultationDiseaseInfo": {
+      "type": "object",
+      "properties": {
+        "symptom_code": {
+          "type": "string"
+        },
+        "symptom_name": {
+          "type": "string"
+        },
+        "treatment_plan": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/assisted_consultationTreatmentPlan"
+          }
+        }
+      }
+    },
+    "assisted_consultationSingleConsultationResp": {
+      "type": "object",
+      "properties": {
+        "disease_info": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/assisted_consultationSingleConsultationDiseaseInfo"
+          }
+        },
+        "external_treatment": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/apolloexternal_treatment_planExternalTreatmentPlan"
+          },
+          "title": "方案列表"
+        }
+      }
+    },
+    "assisted_consultationTreatmentPlan": {
+      "type": "object",
+      "properties": {
+        "granular_prescription_info": {
+          "$ref": "#/definitions/assisted_consultationGranularPrescriptionInfo",
+          "title": "颗粒处方信息"
+        },
+        "tea_substitute": {
+          "type": "string",
+          "title": "代茶饮"
+        },
+        "medicated_food": {
+          "type": "string",
+          "title": "药膳"
+        },
+        "ointment": {
+          "type": "string",
+          "title": "膏方"
+        },
+        "electroacupuncture": {
+          "type": "string",
+          "title": "电针"
+        },
+        "cupping_and_scraping": {
+          "type": "string",
+          "title": "拔罐刮痧"
+        },
+        "moxibustion": {
+          "type": "string",
+          "title": "灸疗"
+        },
+        "acupoint_sticking": {
+          "type": "string",
+          "title": "穴位贴"
+        },
+        "energy_chamber": {
+          "type": "string",
+          "title": "能量舱"
+        },
+        "manual_massage": {
+          "type": "string",
+          "title": "人工按摩"
+        },
+        "reference_files": {
+          "type": "string",
+          "title": "参考文献"
         }
       }
     },
@@ -1385,7 +1385,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/external_treatment_planExternalTreatmentPlan"
+            "$ref": "#/definitions/apolloexternal_treatment_planExternalTreatmentPlan"
           },
           "title": "外治方案列表"
         },
@@ -1531,6 +1531,607 @@
           }
         }
       }
+    },
+    "thalloConsumable": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "耗材id"
+        },
+        "code": {
+          "type": "string",
+          "title": "耗材编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "耗材名称"
+        },
+        "type": {
+          "type": "string",
+          "title": "耗材类型"
+        },
+        "unit": {
+          "type": "string",
+          "title": "耗材单位"
+        }
+      },
+      "title": "耗材信息"
+    },
+    "thalloCustomStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "picture_or_video": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "图片或视频"
+        }
+      },
+      "title": "自定义操作列表"
+    },
+    "thalloExternalTreatmentPlan": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "desc": {
+          "type": "string",
+          "title": "项目介绍(方法、服务介绍)"
+        },
+        "disease_code": {
+          "type": "string",
+          "title": "病症编码"
+        },
+        "disease": {
+          "type": "string",
+          "title": "病名"
+        },
+        "dialectical_classification": {
+          "type": "string",
+          "title": "辩证分型"
+        },
+        "dialectical_classification_code": {
+          "type": "string",
+          "title": "辩证分型编码"
+        },
+        "main_acupoint": {
+          "type": "string",
+          "title": "主穴"
+        },
+        "matching_acupoint": {
+          "type": "string",
+          "title": "配穴"
+        },
+        "physique": {
+          "type": "string",
+          "title": "体质"
+        },
+        "syndrome": {
+          "type": "string",
+          "title": "证候"
+        },
+        "total_duration": {
+          "type": "integer",
+          "format": "int32",
+          "title": "总时长（分钟）"
+        },
+        "classic_original": {
+          "type": "string",
+          "title": "经典原文"
+        },
+        "type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "项目类型，1古法经络按摩；2纳米国瓷能量罐疗法；3智能红外光灸疗法；4生命能量5S疗法；5九象5s特色调理；6自然拍打法；7九象特色体质调理方案；8推拿；9灸；10罐；11刮痧；12电针；13自定义, 14九象疼痛调理方案（新增）"
+        },
+        "type_name": {
+          "type": "string",
+          "title": "项目名称"
+        },
+        "creator": {
+          "type": "string",
+          "title": "创建人"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "状态， 1启用 -1停用"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        },
+        "videos": {
+          "type": "string",
+          "title": "视频"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "attribute": {
+          "type": "integer",
+          "format": "int32",
+          "title": "项目属性， 1官方 2机构自定义 3知识库"
+        },
+        "therapeutic_method": {
+          "type": "string",
+          "title": "治法"
+        },
+        "updater": {
+          "type": "string",
+          "title": "更新人"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        },
+        "service_name": {
+          "type": "string",
+          "title": "服务名称"
+        },
+        "display_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "展示方式 1 3d 2 图文"
+        },
+        "recommend_group": {
+          "type": "string",
+          "title": "推荐经络"
+        },
+        "recommend_action": {
+          "type": "string",
+          "title": "推荐操作"
+        },
+        "recommend_course": {
+          "type": "string",
+          "title": "推荐疗程"
+        },
+        "recommend_star": {
+          "type": "number",
+          "format": "float",
+          "title": "推荐星级"
+        },
+        "source": {
+          "type": "string",
+          "title": "出处"
+        },
+        "literature": {
+          "type": "string",
+          "title": "文献补充"
+        },
+        "pinyin_mf": {
+          "type": "string",
+          "title": "拼音声母"
+        },
+        "pinyin": {
+          "type": "string",
+          "title": "拼音全拼"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "wrap_info": {
+          "$ref": "#/definitions/thalloWrapInfo",
+          "title": "裹养调理"
+        },
+        "consumable_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloConsumable"
+          },
+          "title": "关联耗材"
+        },
+        "services": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloServiceInfo"
+          },
+          "title": "服务列表"
+        },
+        "massage_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloMassageStep"
+          },
+          "title": "古法经络按摩操作列表"
+        },
+        "pot_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloPotStep"
+          },
+          "title": "纳米国瓷能量罐操作列表"
+        },
+        "moxibustion_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloMoxibustionStep"
+          },
+          "title": "智能红外光灸操作列表"
+        },
+        "physical_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloPhysicalStep"
+          },
+          "title": "九象特色体质调理操作列表"
+        },
+        "pat_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloPatStep"
+          },
+          "title": "自然拍打法操作列表"
+        },
+        "life_energy_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloFiveSStep"
+          },
+          "title": "生命能量5S疗法操作列表"
+        },
+        "regulate_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloFiveSStep"
+          },
+          "title": "九象5S特色调理操作列表"
+        },
+        "custom_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloCustomStep"
+          },
+          "title": "自定义操作列表"
+        },
+        "pain_list": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloPainInfo"
+          },
+          "title": "九象疼痛调理方案（新增）"
+        }
+      }
+    },
+    "thalloFiveSStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "position": {
+          "type": "string",
+          "title": "体位"
+        },
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "手法"
+        },
+        "operation_direction": {
+          "type": "string",
+          "title": "操作方向"
+        },
+        "duration": {
+          "type": "integer",
+          "format": "int32",
+          "title": "时长（分钟）"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "生命能量5s疗法和九象5S特色调理"
+    },
+    "thalloMassageStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "key_acupoint": {
+          "type": "string",
+          "title": "重点穴位"
+        },
+        "position": {
+          "type": "string",
+          "title": "体位"
+        },
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "手法"
+        },
+        "operation_direction": {
+          "type": "string",
+          "title": "操作方向"
+        },
+        "duration": {
+          "type": "integer",
+          "format": "int32",
+          "title": "时长（分钟）"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "自定义操作列表"
+    },
+    "thalloMoxibustionStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "part": {
+          "type": "string",
+          "title": "部位"
+        },
+        "operation": {
+          "type": "string",
+          "title": "操作"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "智能红外光灸步骤表"
+    },
+    "thalloPainInfo": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "服务名称"
+        },
+        "contents": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloPainInfoContent"
+          },
+          "title": "服务内容"
+        }
+      },
+      "title": "九象疼痛调理方案（新增）"
+    },
+    "thalloPainInfoContent": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "服务内容"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "九象疼痛调理方案（新增） - 服务内容"
+    },
+    "thalloPatStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "key_acupoint": {
+          "type": "string",
+          "title": "重点穴位"
+        },
+        "position": {
+          "type": "string",
+          "title": "体位"
+        },
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "手法"
+        },
+        "operation_direction": {
+          "type": "string",
+          "title": "操作方向"
+        },
+        "duration": {
+          "type": "integer",
+          "format": "int32",
+          "title": "时长（分钟）"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "自然拍打法操作列表"
+    },
+    "thalloPhysicalStep": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "步骤名称"
+        },
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "九象特色体质调理步骤表"
+    },
+    "thalloPotStep": {
+      "type": "object",
+      "properties": {
+        "content": {
+          "type": "string",
+          "title": "步骤内容"
+        },
+        "acupoint_extraction": {
+          "type": "string",
+          "title": "取穴"
+        },
+        "techniques": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "手法"
+        },
+        "duration": {
+          "type": "integer",
+          "format": "int32",
+          "title": "时长（分钟）"
+        },
+        "efficacy": {
+          "type": "string",
+          "title": "功效"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        }
+      },
+      "title": "纳米国瓷能量罐操作列表"
+    },
+    "thalloServiceInfo": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "服务详情"
+        },
+        "details": {
+          "type": "string",
+          "title": "详情"
+        },
+        "pictures": {
+          "type": "string",
+          "title": "配图"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        }
+      },
+      "title": "古法经络按摩操作列表"
+    },
+    "thalloWrapInfo": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "服务名称"
+        },
+        "content": {
+          "type": "string",
+          "title": "服务内容"
+        },
+        "top_energy": {
+          "type": "integer",
+          "format": "int32",
+          "title": "上仓能量"
+        },
+        "bottom_energy": {
+          "type": "integer",
+          "format": "int32",
+          "title": "下仓能量"
+        },
+        "moxibustion_energy": {
+          "type": "integer",
+          "format": "int32",
+          "title": "艾灸能量"
+        },
+        "work_time": {
+          "type": "integer",
+          "format": "int32",
+          "title": "工作时间（min)"
+        },
+        "infrared_time": {
+          "type": "integer",
+          "format": "int32",
+          "title": "远红外时间（min）"
+        },
+        "sterilize_time": {
+          "type": "integer",
+          "format": "int32",
+          "title": "杀菌时间（min）"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        },
+        "tips": {
+          "type": "string",
+          "title": "注意事项"
+        }
+      },
+      "title": "裹养调理"
     }
   }
 }
