@@ -780,6 +780,275 @@ var _ interface {
 	ErrorName() string
 } = CheckInfoListVoPageResponseValidationError{}
 
+// Validate checks the field values on ConstitutionPatientListVoPageResponse
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the first error encountered is returned, or nil if
+// there are no violations.
+func (m *ConstitutionPatientListVoPageResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ConstitutionPatientListVoPageResponse
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// ConstitutionPatientListVoPageResponseMultiError, or nil if none found.
+func (m *ConstitutionPatientListVoPageResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ConstitutionPatientListVoPageResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Current
+
+	// no validation rules for Size
+
+	// no validation rules for Total
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ConstitutionPatientListVoPageResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ConstitutionPatientListVoPageResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ConstitutionPatientListVoPageResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return ConstitutionPatientListVoPageResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// ConstitutionPatientListVoPageResponseMultiError is an error wrapping
+// multiple validation errors returned by
+// ConstitutionPatientListVoPageResponse.ValidateAll() if the designated
+// constraints aren't met.
+type ConstitutionPatientListVoPageResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ConstitutionPatientListVoPageResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ConstitutionPatientListVoPageResponseMultiError) AllErrors() []error { return m }
+
+// ConstitutionPatientListVoPageResponseValidationError is the validation error
+// returned by ConstitutionPatientListVoPageResponse.Validate if the
+// designated constraints aren't met.
+type ConstitutionPatientListVoPageResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ConstitutionPatientListVoPageResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ConstitutionPatientListVoPageResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ConstitutionPatientListVoPageResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ConstitutionPatientListVoPageResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ConstitutionPatientListVoPageResponseValidationError) ErrorName() string {
+	return "ConstitutionPatientListVoPageResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ConstitutionPatientListVoPageResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sConstitutionPatientListVoPageResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ConstitutionPatientListVoPageResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ConstitutionPatientListVoPageResponseValidationError{}
+
+// Validate checks the field values on ConstitutionPatientVo with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ConstitutionPatientVo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ConstitutionPatientVo with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ConstitutionPatientVoMultiError, or nil if none found.
+func (m *ConstitutionPatientVo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ConstitutionPatientVo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for ClinicCode
+
+	// no validation rules for PatientId
+
+	// no validation rules for Username
+
+	// no validation rules for Phone
+
+	// no validation rules for Gender
+
+	// no validation rules for Age
+
+	// no validation rules for Birthday
+
+	// no validation rules for FirstTime
+
+	// no validation rules for LastTime
+
+	// no validation rules for CreateTime
+
+	if len(errors) > 0 {
+		return ConstitutionPatientVoMultiError(errors)
+	}
+
+	return nil
+}
+
+// ConstitutionPatientVoMultiError is an error wrapping multiple validation
+// errors returned by ConstitutionPatientVo.ValidateAll() if the designated
+// constraints aren't met.
+type ConstitutionPatientVoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ConstitutionPatientVoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ConstitutionPatientVoMultiError) AllErrors() []error { return m }
+
+// ConstitutionPatientVoValidationError is the validation error returned by
+// ConstitutionPatientVo.Validate if the designated constraints aren't met.
+type ConstitutionPatientVoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ConstitutionPatientVoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ConstitutionPatientVoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ConstitutionPatientVoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ConstitutionPatientVoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ConstitutionPatientVoValidationError) ErrorName() string {
+	return "ConstitutionPatientVoValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ConstitutionPatientVoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sConstitutionPatientVo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ConstitutionPatientVoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ConstitutionPatientVoValidationError{}
+
 // Validate checks the field values on CheckIdsRequest with the rules defined
 // in the proto definition for this message. If any rules are violated, the
 // first error encountered is returned, or nil if there are no violations.
@@ -3245,22 +3514,22 @@ var _ interface {
 	ErrorName() string
 } = BatchUpdateCheckInfoResponseValidationError{}
 
-// Validate checks the field values on HealthCheckRequest with the rules
-// defined in the proto definition for this message. If any rules are
+// Validate checks the field values on ConstitutionPatientRequest with the
+// rules defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
-func (m *HealthCheckRequest) Validate() error {
+func (m *ConstitutionPatientRequest) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on HealthCheckRequest with the rules
-// defined in the proto definition for this message. If any rules are
+// ValidateAll checks the field values on ConstitutionPatientRequest with the
+// rules defined in the proto definition for this message. If any rules are
 // violated, the result is a list of violation errors wrapped in
-// HealthCheckRequestMultiError, or nil if none found.
-func (m *HealthCheckRequest) ValidateAll() error {
+// ConstitutionPatientRequestMultiError, or nil if none found.
+func (m *ConstitutionPatientRequest) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *HealthCheckRequest) validate(all bool) error {
+func (m *ConstitutionPatientRequest) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -3271,6 +3540,10 @@ func (m *HealthCheckRequest) validate(all bool) error {
 
 	// no validation rules for Size
 
+	if m.ClinicCode != nil {
+		// no validation rules for ClinicCode
+	}
+
 	if m.Username != nil {
 		// no validation rules for Username
 	}
@@ -3279,36 +3552,36 @@ func (m *HealthCheckRequest) validate(all bool) error {
 		// no validation rules for Phone
 	}
 
-	if m.CheckStartTime != nil {
-		// no validation rules for CheckStartTime
+	if m.FirstStartTime != nil {
+		// no validation rules for FirstStartTime
 	}
 
-	if m.CheckEndTime != nil {
-		// no validation rules for CheckEndTime
+	if m.FirstEndTime != nil {
+		// no validation rules for FirstEndTime
 	}
 
-	if m.ReportStartTime != nil {
-		// no validation rules for ReportStartTime
+	if m.LastStartTime != nil {
+		// no validation rules for LastStartTime
 	}
 
-	if m.ReportEndTime != nil {
-		// no validation rules for ReportEndTime
+	if m.LastEndTime != nil {
+		// no validation rules for LastEndTime
 	}
 
 	if len(errors) > 0 {
-		return HealthCheckRequestMultiError(errors)
+		return ConstitutionPatientRequestMultiError(errors)
 	}
 
 	return nil
 }
 
-// HealthCheckRequestMultiError is an error wrapping multiple validation errors
-// returned by HealthCheckRequest.ValidateAll() if the designated constraints
-// aren't met.
-type HealthCheckRequestMultiError []error
+// ConstitutionPatientRequestMultiError is an error wrapping multiple
+// validation errors returned by ConstitutionPatientRequest.ValidateAll() if
+// the designated constraints aren't met.
+type ConstitutionPatientRequestMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m HealthCheckRequestMultiError) Error() string {
+func (m ConstitutionPatientRequestMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -3317,11 +3590,11 @@ func (m HealthCheckRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m HealthCheckRequestMultiError) AllErrors() []error { return m }
+func (m ConstitutionPatientRequestMultiError) AllErrors() []error { return m }
 
-// HealthCheckRequestValidationError is the validation error returned by
-// HealthCheckRequest.Validate if the designated constraints aren't met.
-type HealthCheckRequestValidationError struct {
+// ConstitutionPatientRequestValidationError is the validation error returned
+// by ConstitutionPatientRequest.Validate if the designated constraints aren't met.
+type ConstitutionPatientRequestValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -3329,24 +3602,24 @@ type HealthCheckRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e HealthCheckRequestValidationError) Field() string { return e.field }
+func (e ConstitutionPatientRequestValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e HealthCheckRequestValidationError) Reason() string { return e.reason }
+func (e ConstitutionPatientRequestValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e HealthCheckRequestValidationError) Cause() error { return e.cause }
+func (e ConstitutionPatientRequestValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e HealthCheckRequestValidationError) Key() bool { return e.key }
+func (e ConstitutionPatientRequestValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e HealthCheckRequestValidationError) ErrorName() string {
-	return "HealthCheckRequestValidationError"
+func (e ConstitutionPatientRequestValidationError) ErrorName() string {
+	return "ConstitutionPatientRequestValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e HealthCheckRequestValidationError) Error() string {
+func (e ConstitutionPatientRequestValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -3358,14 +3631,14 @@ func (e HealthCheckRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sHealthCheckRequest.%s: %s%s",
+		"invalid %sConstitutionPatientRequest.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = HealthCheckRequestValidationError{}
+var _ error = ConstitutionPatientRequestValidationError{}
 
 var _ interface {
 	Field() string
@@ -3373,7 +3646,112 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = HealthCheckRequestValidationError{}
+} = ConstitutionPatientRequestValidationError{}
+
+// Validate checks the field values on ConstitutionPatientIdRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ConstitutionPatientIdRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ConstitutionPatientIdRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ConstitutionPatientIdRequestMultiError, or nil if none found.
+func (m *ConstitutionPatientIdRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ConstitutionPatientIdRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ConstitutionPatientId
+
+	if len(errors) > 0 {
+		return ConstitutionPatientIdRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// ConstitutionPatientIdRequestMultiError is an error wrapping multiple
+// validation errors returned by ConstitutionPatientIdRequest.ValidateAll() if
+// the designated constraints aren't met.
+type ConstitutionPatientIdRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ConstitutionPatientIdRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ConstitutionPatientIdRequestMultiError) AllErrors() []error { return m }
+
+// ConstitutionPatientIdRequestValidationError is the validation error returned
+// by ConstitutionPatientIdRequest.Validate if the designated constraints
+// aren't met.
+type ConstitutionPatientIdRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ConstitutionPatientIdRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ConstitutionPatientIdRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ConstitutionPatientIdRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ConstitutionPatientIdRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ConstitutionPatientIdRequestValidationError) ErrorName() string {
+	return "ConstitutionPatientIdRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ConstitutionPatientIdRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sConstitutionPatientIdRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ConstitutionPatientIdRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ConstitutionPatientIdRequestValidationError{}
 
 // Validate checks the field values on CheckListVoResponse with the rules
 // defined in the proto definition for this message. If any rules are
@@ -3510,6 +3888,257 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = CheckListVoResponseValidationError{}
+
+// Validate checks the field values on ConstitutionCheckListVoResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ConstitutionCheckListVoResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ConstitutionCheckListVoResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// ConstitutionCheckListVoResponseMultiError, or nil if none found.
+func (m *ConstitutionCheckListVoResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ConstitutionCheckListVoResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, ConstitutionCheckListVoResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, ConstitutionCheckListVoResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return ConstitutionCheckListVoResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return ConstitutionCheckListVoResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// ConstitutionCheckListVoResponseMultiError is an error wrapping multiple
+// validation errors returned by ConstitutionCheckListVoResponse.ValidateAll()
+// if the designated constraints aren't met.
+type ConstitutionCheckListVoResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ConstitutionCheckListVoResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ConstitutionCheckListVoResponseMultiError) AllErrors() []error { return m }
+
+// ConstitutionCheckListVoResponseValidationError is the validation error
+// returned by ConstitutionCheckListVoResponse.Validate if the designated
+// constraints aren't met.
+type ConstitutionCheckListVoResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ConstitutionCheckListVoResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ConstitutionCheckListVoResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ConstitutionCheckListVoResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ConstitutionCheckListVoResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ConstitutionCheckListVoResponseValidationError) ErrorName() string {
+	return "ConstitutionCheckListVoResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ConstitutionCheckListVoResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sConstitutionCheckListVoResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ConstitutionCheckListVoResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ConstitutionCheckListVoResponseValidationError{}
+
+// Validate checks the field values on ConstitutionCheckVo with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ConstitutionCheckVo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ConstitutionCheckVo with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ConstitutionCheckVoMultiError, or nil if none found.
+func (m *ConstitutionCheckVo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ConstitutionCheckVo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Id
+
+	// no validation rules for CheckId
+
+	// no validation rules for InspectProjectName
+
+	// no validation rules for ReportName
+
+	// no validation rules for ReportUrl
+
+	// no validation rules for CheckTime
+
+	if len(errors) > 0 {
+		return ConstitutionCheckVoMultiError(errors)
+	}
+
+	return nil
+}
+
+// ConstitutionCheckVoMultiError is an error wrapping multiple validation
+// errors returned by ConstitutionCheckVo.ValidateAll() if the designated
+// constraints aren't met.
+type ConstitutionCheckVoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ConstitutionCheckVoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ConstitutionCheckVoMultiError) AllErrors() []error { return m }
+
+// ConstitutionCheckVoValidationError is the validation error returned by
+// ConstitutionCheckVo.Validate if the designated constraints aren't met.
+type ConstitutionCheckVoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ConstitutionCheckVoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ConstitutionCheckVoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ConstitutionCheckVoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ConstitutionCheckVoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ConstitutionCheckVoValidationError) ErrorName() string {
+	return "ConstitutionCheckVoValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ConstitutionCheckVoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sConstitutionCheckVo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ConstitutionCheckVoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ConstitutionCheckVoValidationError{}
 
 // Validate checks the field values on CheckIdStatusResponse with the rules
 // defined in the proto definition for this message. If any rules are

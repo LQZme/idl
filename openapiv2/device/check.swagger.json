@@ -148,39 +148,6 @@
         ]
       }
     },
-    "/infrared-check/clinicCheck/getCheckListByHealthReport": {
-      "post": {
-        "summary": "根据条件查询已发布体质健康报告的检查列表",
-        "operationId": "CheckService_GetCheckListByHealthReport",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/deviceCheckInfoListVoPageResponse"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/deviceHealthCheckRequest"
-            }
-          }
-        ],
-        "tags": [
-          "CheckService"
-        ]
-      }
-    },
     "/infrared-check/clinicCheck/getCheckListByParams": {
       "post": {
         "summary": "根据条件查询除了已取消状态的所有检查",
@@ -206,6 +173,72 @@
             "required": true,
             "schema": {
               "$ref": "#/definitions/deviceCheckParamsRequest"
+            }
+          }
+        ],
+        "tags": [
+          "CheckService"
+        ]
+      }
+    },
+    "/infrared-check/clinicCheck/getConstitutionCheckListByConstitutionPatientId": {
+      "post": {
+        "summary": "根据体质患者记录id查询相应的检查列表",
+        "operationId": "CheckService_GetConstitutionCheckListByConstitutionPatientId",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceConstitutionCheckListVoResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/deviceConstitutionPatientIdRequest"
+            }
+          }
+        ],
+        "tags": [
+          "CheckService"
+        ]
+      }
+    },
+    "/infrared-check/clinicCheck/getConstitutionPatientListByParams": {
+      "post": {
+        "summary": "根据条件查询已发布体质健康报告的患者列表",
+        "operationId": "CheckService_GetConstitutionPatientListByParams",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceConstitutionPatientListVoPageResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/deviceConstitutionPatientRequest"
             }
           }
         ],
@@ -1200,6 +1233,180 @@
       },
       "title": "素问前台红外舌面检查请求参数"
     },
+    "deviceConstitutionCheckListVoResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/deviceConstitutionCheckVo"
+          }
+        }
+      }
+    },
+    "deviceConstitutionCheckVo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "integer",
+          "format": "int32",
+          "title": "id"
+        },
+        "checkId": {
+          "type": "string",
+          "title": "检查id"
+        },
+        "inspectProjectName": {
+          "type": "string",
+          "title": "检查项目名称"
+        },
+        "reportName": {
+          "type": "string",
+          "title": "报告名称"
+        },
+        "reportUrl": {
+          "type": "string",
+          "title": "报告url"
+        },
+        "checkTime": {
+          "type": "string",
+          "title": "检查时间"
+        }
+      }
+    },
+    "deviceConstitutionPatientIdRequest": {
+      "type": "object",
+      "properties": {
+        "constitutionPatientId": {
+          "type": "integer",
+          "format": "int32"
+        }
+      }
+    },
+    "deviceConstitutionPatientListVoPageResponse": {
+      "type": "object",
+      "properties": {
+        "current": {
+          "type": "string",
+          "format": "int64",
+          "title": "当前页"
+        },
+        "size": {
+          "type": "string",
+          "format": "int64",
+          "title": "每页显示条数"
+        },
+        "total": {
+          "type": "string",
+          "format": "int64",
+          "title": "总数"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/deviceConstitutionPatientVo"
+          },
+          "title": "数组"
+        }
+      }
+    },
+    "deviceConstitutionPatientRequest": {
+      "type": "object",
+      "properties": {
+        "clinicCode": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "username": {
+          "type": "string",
+          "title": "用户名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "电话号"
+        },
+        "firstStartTime": {
+          "type": "string",
+          "title": "首次创建开始时间  2023-09-11 00:00:00"
+        },
+        "firstEndTime": {
+          "type": "string",
+          "title": "首次创建结束时间  2023-09-11 23:59:59"
+        },
+        "lastStartTime": {
+          "type": "string",
+          "title": "末次筛查开始时间  2023-09-11 00:00:00"
+        },
+        "lastEndTime": {
+          "type": "string",
+          "title": "末次报告筛查结束时间  2023-09-11 23:59:59"
+        },
+        "current": {
+          "type": "integer",
+          "format": "int32",
+          "title": "当前页  必填"
+        },
+        "size": {
+          "type": "integer",
+          "format": "int32",
+          "title": "每页显示条数  必填"
+        }
+      }
+    },
+    "deviceConstitutionPatientVo": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "id"
+        },
+        "clinicCode": {
+          "type": "string",
+          "title": "诊所code"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "username": {
+          "type": "string",
+          "title": "用户名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "电话号"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别 0.未知性别 1.男性 2.女性 9.未说明的性别"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64",
+          "title": "年龄"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日"
+        },
+        "firstTime": {
+          "type": "string",
+          "title": "首次筛查时间"
+        },
+        "lastTime": {
+          "type": "string",
+          "title": "末次筛查时间"
+        },
+        "createTime": {
+          "type": "string",
+          "title": "创建时间"
+        }
+      }
+    },
     "deviceCreateCheckRecordInsertDtoRequest": {
       "type": "object",
       "properties": {
@@ -1299,45 +1506,6 @@
         }
       },
       "title": "环境信息"
-    },
-    "deviceHealthCheckRequest": {
-      "type": "object",
-      "properties": {
-        "username": {
-          "type": "string",
-          "title": "用户名"
-        },
-        "phone": {
-          "type": "string",
-          "title": "电话号"
-        },
-        "checkStartTime": {
-          "type": "string",
-          "title": "检查创建开始时间  2023-09-11 00:00:00"
-        },
-        "checkEndTime": {
-          "type": "string",
-          "title": "检查创建结束时间  2023-09-11 23:59:59"
-        },
-        "reportStartTime": {
-          "type": "string",
-          "title": "体质报告筛查开始时间  2023-09-11 00:00:00"
-        },
-        "reportEndTime": {
-          "type": "string",
-          "title": "体质报告筛查结束时间  2023-09-11 23:59:59"
-        },
-        "current": {
-          "type": "integer",
-          "format": "int32",
-          "title": "当前页  必填"
-        },
-        "size": {
-          "type": "integer",
-          "format": "int32",
-          "title": "每页显示条数  必填"
-        }
-      }
     },
     "deviceInfraredDataRequest": {
       "type": "object",

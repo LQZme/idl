@@ -242,7 +242,9 @@ message ExternalTreatmentPlan {
   repeated FiveSStep regulate_steps = 34; // 九象5S特色调理操作列表
   repeated CustomStep custom_steps = 36; // 自定义操作列表
   repeated PainInfo pain_list = 51; // 九象疼痛调理方案（新增）
+  repeated Equipment equipment_list = 60; // 设备列表
 }
+
 
 // 自定义操作列表
 message CustomStep {
@@ -383,6 +385,14 @@ message WrapInfo {
 message PainInfo {
   string name = 1;  // 服务名称
   repeated PainInfoContent contents = 2; // 服务内容
+}
+
+// 设备信息
+message Equipment {
+  int32 type = 1; // 设备类型
+  string name = 2; // 设备名称
+  string model = 3; // 设备型号
+  string sn = 4;  // 设备序列号
 }
 
 // 九象疼痛调理方案（新增） - 服务内容
