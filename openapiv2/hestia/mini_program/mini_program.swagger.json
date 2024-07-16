@@ -947,7 +947,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/mechanism_infoMechanismInfoItem"
+            "$ref": "#/definitions/mechanism_infoMechanismInfo"
           }
         },
         "total": {
@@ -956,7 +956,7 @@
         }
       }
     },
-    "mechanism_infoMechanismInfoItem": {
+    "mechanism_infoMechanismInfo": {
       "type": "object",
       "properties": {
         "id": {

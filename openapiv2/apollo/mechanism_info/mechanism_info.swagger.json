@@ -6,7 +6,7 @@
   },
   "tags": [
     {
-      "name": "MechanismInfo"
+      "name": "MechanismInfoService"
     }
   ],
   "consumes": [
@@ -19,7 +19,7 @@
     "/v1/mechanism_info": {
       "get": {
         "summary": "获取机构信息列表",
-        "operationId": "MechanismInfo_GetMechanismInfo",
+        "operationId": "MechanismInfoService_GetMechanismInfo",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -87,12 +87,12 @@
           }
         ],
         "tags": [
-          "MechanismInfo"
+          "MechanismInfoService"
         ]
       },
       "post": {
         "summary": "添加编辑机构信息",
-        "operationId": "MechanismInfo_SaveMechanismInfo",
+        "operationId": "MechanismInfoService_SaveMechanismInfo",
         "responses": {
           "200": {
             "description": "A successful response.",
@@ -119,19 +119,19 @@
           }
         ],
         "tags": [
-          "MechanismInfo"
+          "MechanismInfoService"
         ]
       }
     },
     "/v1/mechanism_info/{mechanism_code}": {
       "get": {
         "summary": "添加编辑机构信息",
-        "operationId": "MechanismInfo_QueryMechanismInfo",
+        "operationId": "MechanismInfoService_QueryMechanismInfo",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/mechanism_infoMechanismInfoItem"
+              "$ref": "#/definitions/mechanism_infoMechanismInfo"
             }
           },
           "default": {
@@ -150,7 +150,7 @@
           }
         ],
         "tags": [
-          "MechanismInfo"
+          "MechanismInfoService"
         ]
       }
     }
@@ -163,7 +163,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/mechanism_infoMechanismInfoItem"
+            "$ref": "#/definitions/mechanism_infoMechanismInfo"
           }
         },
         "total": {
@@ -172,7 +172,7 @@
         }
       }
     },
-    "mechanism_infoMechanismInfoItem": {
+    "mechanism_infoMechanismInfo": {
       "type": "object",
       "properties": {
         "id": {

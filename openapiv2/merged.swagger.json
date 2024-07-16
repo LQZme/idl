@@ -14184,7 +14184,7 @@
 		},
 		"/v1/mechanism_info": {
 			"get": {
-				"operationId": "MechanismInfo_GetMechanismInfo",
+				"operationId": "MechanismInfoService_GetMechanismInfo",
 				"parameters": [
 					{
 						"format": "int64",
@@ -14253,11 +14253,11 @@
 				},
 				"summary": "获取机构信息列表",
 				"tags": [
-					"MechanismInfo"
+					"MechanismInfoService"
 				]
 			},
 			"post": {
-				"operationId": "MechanismInfo_SaveMechanismInfo",
+				"operationId": "MechanismInfoService_SaveMechanismInfo",
 				"parameters": [
 					{
 						"in": "body",
@@ -14285,13 +14285,13 @@
 				},
 				"summary": "添加编辑机构信息",
 				"tags": [
-					"MechanismInfo"
+					"MechanismInfoService"
 				]
 			}
 		},
 		"/v1/mechanism_info/{mechanism_code}": {
 			"get": {
-				"operationId": "MechanismInfo_QueryMechanismInfo",
+				"operationId": "MechanismInfoService_QueryMechanismInfo",
 				"parameters": [
 					{
 						"in": "path",
@@ -14304,7 +14304,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/mechanism_infoMechanismInfoItem"
+							"$ref": "#/definitions/mechanism_infoMechanismInfo"
 						}
 					},
 					"default": {
@@ -14316,7 +14316,7 @@
 				},
 				"summary": "添加编辑机构信息",
 				"tags": [
-					"MechanismInfo"
+					"MechanismInfoService"
 				]
 			}
 		},
@@ -33599,7 +33599,7 @@
 			"properties": {
 				"info": {
 					"items": {
-						"$ref": "#/definitions/mechanism_infoMechanismInfoItem",
+						"$ref": "#/definitions/mechanism_infoMechanismInfo",
 						"type": "object"
 					},
 					"type": "array"
@@ -33611,7 +33611,7 @@
 			},
 			"type": "object"
 		},
-		"mechanism_infoMechanismInfoItem": {
+		"mechanism_infoMechanismInfo": {
 			"properties": {
 				"address": {
 					"title": "机构地址",

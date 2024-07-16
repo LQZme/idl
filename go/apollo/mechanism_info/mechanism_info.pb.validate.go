@@ -289,22 +289,22 @@ var _ interface {
 	ErrorName() string
 } = GetMechanismInfoResponseValidationError{}
 
-// Validate checks the field values on MechanismInfoItem with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// first error encountered is returned, or nil if there are no violations.
-func (m *MechanismInfoItem) Validate() error {
+// Validate checks the field values on MechanismInfo with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *MechanismInfo) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on MechanismInfoItem with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// MechanismInfoItemMultiError, or nil if none found.
-func (m *MechanismInfoItem) ValidateAll() error {
+// ValidateAll checks the field values on MechanismInfo with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in MechanismInfoMultiError, or
+// nil if none found.
+func (m *MechanismInfo) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *MechanismInfoItem) validate(all bool) error {
+func (m *MechanismInfo) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -350,19 +350,19 @@ func (m *MechanismInfoItem) validate(all bool) error {
 	// no validation rules for UpdateTime
 
 	if len(errors) > 0 {
-		return MechanismInfoItemMultiError(errors)
+		return MechanismInfoMultiError(errors)
 	}
 
 	return nil
 }
 
-// MechanismInfoItemMultiError is an error wrapping multiple validation errors
-// returned by MechanismInfoItem.ValidateAll() if the designated constraints
+// MechanismInfoMultiError is an error wrapping multiple validation errors
+// returned by MechanismInfo.ValidateAll() if the designated constraints
 // aren't met.
-type MechanismInfoItemMultiError []error
+type MechanismInfoMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m MechanismInfoItemMultiError) Error() string {
+func (m MechanismInfoMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -371,11 +371,11 @@ func (m MechanismInfoItemMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m MechanismInfoItemMultiError) AllErrors() []error { return m }
+func (m MechanismInfoMultiError) AllErrors() []error { return m }
 
-// MechanismInfoItemValidationError is the validation error returned by
-// MechanismInfoItem.Validate if the designated constraints aren't met.
-type MechanismInfoItemValidationError struct {
+// MechanismInfoValidationError is the validation error returned by
+// MechanismInfo.Validate if the designated constraints aren't met.
+type MechanismInfoValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -383,24 +383,22 @@ type MechanismInfoItemValidationError struct {
 }
 
 // Field function returns field value.
-func (e MechanismInfoItemValidationError) Field() string { return e.field }
+func (e MechanismInfoValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e MechanismInfoItemValidationError) Reason() string { return e.reason }
+func (e MechanismInfoValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e MechanismInfoItemValidationError) Cause() error { return e.cause }
+func (e MechanismInfoValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e MechanismInfoItemValidationError) Key() bool { return e.key }
+func (e MechanismInfoValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e MechanismInfoItemValidationError) ErrorName() string {
-	return "MechanismInfoItemValidationError"
-}
+func (e MechanismInfoValidationError) ErrorName() string { return "MechanismInfoValidationError" }
 
 // Error satisfies the builtin error interface
-func (e MechanismInfoItemValidationError) Error() string {
+func (e MechanismInfoValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -412,14 +410,14 @@ func (e MechanismInfoItemValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sMechanismInfoItem.%s: %s%s",
+		"invalid %sMechanismInfo.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = MechanismInfoItemValidationError{}
+var _ error = MechanismInfoValidationError{}
 
 var _ interface {
 	Field() string
@@ -427,7 +425,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = MechanismInfoItemValidationError{}
+} = MechanismInfoValidationError{}
 
 // Validate checks the field values on QueryMechanismInfoParams with the rules
 // defined in the proto definition for this message. If any rules are
