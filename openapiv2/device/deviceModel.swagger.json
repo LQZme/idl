@@ -115,6 +115,39 @@
         ]
       }
     },
+    "/device-model/query_by_plan_code_list": {
+      "post": {
+        "summary": "通过外治方案code获取支持的设备信息",
+        "operationId": "DeviceModelService_QueryDeviceByPlanCodeList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceQueryDeviceByPlanCodeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/deviceQueryDeviceByPlanCodeRequest"
+            }
+          }
+        ],
+        "tags": [
+          "DeviceModelService"
+        ]
+      }
+    },
     "/device-model/update-status": {
       "post": {
         "summary": "更新设备型号状态",
@@ -188,6 +221,32 @@
         }
       }
     },
+    "deviceDeviceItemInfo": {
+      "type": "object",
+      "properties": {
+        "sn": {
+          "type": "string",
+          "title": "sn号"
+        },
+        "model": {
+          "type": "string",
+          "title": "设备型号"
+        },
+        "name": {
+          "type": "string",
+          "title": "设备名称"
+        },
+        "type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "设备类型"
+        },
+        "planType": {
+          "type": "string",
+          "title": "方案code"
+        }
+      }
+    },
     "deviceDeviceModelInfo": {
       "type": "object",
       "properties": {
@@ -233,6 +292,30 @@
         "createTime": {
           "type": "string",
           "title": "创建时间"
+        }
+      }
+    },
+    "deviceQueryDeviceByPlanCodeRequest": {
+      "type": "object",
+      "properties": {
+        "planCodeList": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "外治方案code"
+        }
+      }
+    },
+    "deviceQueryDeviceByPlanCodeResponse": {
+      "type": "object",
+      "properties": {
+        "itemList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/deviceDeviceItemInfo"
+          }
         }
       }
     },

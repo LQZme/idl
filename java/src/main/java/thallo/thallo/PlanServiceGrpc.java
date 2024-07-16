@@ -357,28 +357,28 @@ public final class PlanServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationRequest,
-      thallo.ThalloExternalTreatmentPlan.ListPlanResponse> getGetPlansToAssistedConsultationMethod;
+      thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse> getGetPlansToAssistedConsultationMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "GetPlansToAssistedConsultation",
       requestType = thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationRequest.class,
-      responseType = thallo.ThalloExternalTreatmentPlan.ListPlanResponse.class,
+      responseType = thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationRequest,
-      thallo.ThalloExternalTreatmentPlan.ListPlanResponse> getGetPlansToAssistedConsultationMethod() {
-    io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationRequest, thallo.ThalloExternalTreatmentPlan.ListPlanResponse> getGetPlansToAssistedConsultationMethod;
+      thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse> getGetPlansToAssistedConsultationMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationRequest, thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse> getGetPlansToAssistedConsultationMethod;
     if ((getGetPlansToAssistedConsultationMethod = PlanServiceGrpc.getGetPlansToAssistedConsultationMethod) == null) {
       synchronized (PlanServiceGrpc.class) {
         if ((getGetPlansToAssistedConsultationMethod = PlanServiceGrpc.getGetPlansToAssistedConsultationMethod) == null) {
           PlanServiceGrpc.getGetPlansToAssistedConsultationMethod = getGetPlansToAssistedConsultationMethod =
-              io.grpc.MethodDescriptor.<thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationRequest, thallo.ThalloExternalTreatmentPlan.ListPlanResponse>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationRequest, thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetPlansToAssistedConsultation"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  thallo.ThalloExternalTreatmentPlan.ListPlanResponse.getDefaultInstance()))
+                  thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse.getDefaultInstance()))
               .setSchemaDescriptor(new PlanServiceMethodDescriptorSupplier("GetPlansToAssistedConsultation"))
               .build();
         }
@@ -551,7 +551,7 @@ public final class PlanServiceGrpc {
      * </pre>
      */
     public void getPlansToAssistedConsultation(thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationRequest request,
-        io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.ListPlanResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetPlansToAssistedConsultationMethod(), responseObserver);
     }
 
@@ -639,7 +639,7 @@ public final class PlanServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationRequest,
-                thallo.ThalloExternalTreatmentPlan.ListPlanResponse>(
+                thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse>(
                   this, METHODID_GET_PLANS_TO_ASSISTED_CONSULTATION)))
           .build();
     }
@@ -786,7 +786,7 @@ public final class PlanServiceGrpc {
      * </pre>
      */
     public void getPlansToAssistedConsultation(thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationRequest request,
-        io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.ListPlanResponse> responseObserver) {
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetPlansToAssistedConsultationMethod(), getCallOptions()), request, responseObserver);
     }
@@ -921,7 +921,7 @@ public final class PlanServiceGrpc {
      * 根据 disease_code 和 syndrome_code 获取外治方案
      * </pre>
      */
-    public thallo.ThalloExternalTreatmentPlan.ListPlanResponse getPlansToAssistedConsultation(thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationRequest request) {
+    public thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse getPlansToAssistedConsultation(thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetPlansToAssistedConsultationMethod(), getCallOptions(), request);
     }
@@ -1067,7 +1067,7 @@ public final class PlanServiceGrpc {
      * 根据 disease_code 和 syndrome_code 获取外治方案
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloExternalTreatmentPlan.ListPlanResponse> getPlansToAssistedConsultation(
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse> getPlansToAssistedConsultation(
         thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetPlansToAssistedConsultationMethod(), getCallOptions()), request);
@@ -1150,7 +1150,7 @@ public final class PlanServiceGrpc {
           break;
         case METHODID_GET_PLANS_TO_ASSISTED_CONSULTATION:
           serviceImpl.getPlansToAssistedConsultation((thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationRequest) request,
-              (io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.ListPlanResponse>) responseObserver);
+              (io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();

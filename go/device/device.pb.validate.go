@@ -4013,3 +4013,384 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = DeviceInfoResponseValidationError{}
+
+// Validate checks the field values on SelectDeviceListRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *SelectDeviceListRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SelectDeviceListRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// SelectDeviceListRequestMultiError, or nil if none found.
+func (m *SelectDeviceListRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SelectDeviceListRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if m.ActivateStatus != nil {
+		// no validation rules for ActivateStatus
+	}
+
+	if m.DeviceStatus != nil {
+		// no validation rules for DeviceStatus
+	}
+
+	if m.BindClinicCode != nil {
+		// no validation rules for BindClinicCode
+	}
+
+	if m.Type != nil {
+		// no validation rules for Type
+	}
+
+	if m.ModelCode != nil {
+		// no validation rules for ModelCode
+	}
+
+	if m.Sn != nil {
+		// no validation rules for Sn
+	}
+
+	if len(errors) > 0 {
+		return SelectDeviceListRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// SelectDeviceListRequestMultiError is an error wrapping multiple validation
+// errors returned by SelectDeviceListRequest.ValidateAll() if the designated
+// constraints aren't met.
+type SelectDeviceListRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SelectDeviceListRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SelectDeviceListRequestMultiError) AllErrors() []error { return m }
+
+// SelectDeviceListRequestValidationError is the validation error returned by
+// SelectDeviceListRequest.Validate if the designated constraints aren't met.
+type SelectDeviceListRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SelectDeviceListRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SelectDeviceListRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SelectDeviceListRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SelectDeviceListRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SelectDeviceListRequestValidationError) ErrorName() string {
+	return "SelectDeviceListRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e SelectDeviceListRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSelectDeviceListRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SelectDeviceListRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SelectDeviceListRequestValidationError{}
+
+// Validate checks the field values on SelectDeviceListResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *SelectDeviceListResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SelectDeviceListResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// SelectDeviceListResponseMultiError, or nil if none found.
+func (m *SelectDeviceListResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SelectDeviceListResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItemList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, SelectDeviceListResponseValidationError{
+						field:  fmt.Sprintf("ItemList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, SelectDeviceListResponseValidationError{
+						field:  fmt.Sprintf("ItemList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return SelectDeviceListResponseValidationError{
+					field:  fmt.Sprintf("ItemList[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return SelectDeviceListResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// SelectDeviceListResponseMultiError is an error wrapping multiple validation
+// errors returned by SelectDeviceListResponse.ValidateAll() if the designated
+// constraints aren't met.
+type SelectDeviceListResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SelectDeviceListResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SelectDeviceListResponseMultiError) AllErrors() []error { return m }
+
+// SelectDeviceListResponseValidationError is the validation error returned by
+// SelectDeviceListResponse.Validate if the designated constraints aren't met.
+type SelectDeviceListResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SelectDeviceListResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SelectDeviceListResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SelectDeviceListResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SelectDeviceListResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SelectDeviceListResponseValidationError) ErrorName() string {
+	return "SelectDeviceListResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e SelectDeviceListResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSelectDeviceListResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SelectDeviceListResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SelectDeviceListResponseValidationError{}
+
+// Validate checks the field values on DeviceItem with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *DeviceItem) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on DeviceItem with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in DeviceItemMultiError, or
+// nil if none found.
+func (m *DeviceItem) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *DeviceItem) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for ActivateDate
+
+	// no validation rules for ActivateStatusStr
+
+	// no validation rules for ClinicName
+
+	// no validation rules for DeviceName
+
+	// no validation rules for DeviceStatus
+
+	// no validation rules for DeviceStatusStr
+
+	// no validation rules for LastUploadTime
+
+	// no validation rules for Model
+
+	// no validation rules for Sn
+
+	// no validation rules for TypeStr
+
+	if len(errors) > 0 {
+		return DeviceItemMultiError(errors)
+	}
+
+	return nil
+}
+
+// DeviceItemMultiError is an error wrapping multiple validation errors
+// returned by DeviceItem.ValidateAll() if the designated constraints aren't met.
+type DeviceItemMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m DeviceItemMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m DeviceItemMultiError) AllErrors() []error { return m }
+
+// DeviceItemValidationError is the validation error returned by
+// DeviceItem.Validate if the designated constraints aren't met.
+type DeviceItemValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e DeviceItemValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e DeviceItemValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e DeviceItemValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e DeviceItemValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e DeviceItemValidationError) ErrorName() string { return "DeviceItemValidationError" }
+
+// Error satisfies the builtin error interface
+func (e DeviceItemValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sDeviceItem.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = DeviceItemValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = DeviceItemValidationError{}

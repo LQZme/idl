@@ -46,7 +46,7 @@ type PlanServiceClient interface {
 	// 获取启用的方案详情
 	GetEnablePlanList(ctx context.Context, in *GetEnablePlanListRequest, opts ...grpc.CallOption) (*GetEnablePlanListResponse, error)
 	// 根据 disease_code 和 syndrome_code 获取外治方案
-	GetPlansToAssistedConsultation(ctx context.Context, in *GetPlansToAssistedConsultationRequest, opts ...grpc.CallOption) (*ListPlanResponse, error)
+	GetPlansToAssistedConsultation(ctx context.Context, in *GetPlansToAssistedConsultationRequest, opts ...grpc.CallOption) (*GetPlansToAssistedConsultationResponse, error)
 }
 
 type planServiceClient struct {
@@ -156,8 +156,8 @@ func (c *planServiceClient) GetEnablePlanList(ctx context.Context, in *GetEnable
 	return out, nil
 }
 
-func (c *planServiceClient) GetPlansToAssistedConsultation(ctx context.Context, in *GetPlansToAssistedConsultationRequest, opts ...grpc.CallOption) (*ListPlanResponse, error) {
-	out := new(ListPlanResponse)
+func (c *planServiceClient) GetPlansToAssistedConsultation(ctx context.Context, in *GetPlansToAssistedConsultationRequest, opts ...grpc.CallOption) (*GetPlansToAssistedConsultationResponse, error) {
+	out := new(GetPlansToAssistedConsultationResponse)
 	err := c.cc.Invoke(ctx, "/thallo.PlanService/GetPlansToAssistedConsultation", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -192,7 +192,7 @@ type PlanServiceServer interface {
 	// 获取启用的方案详情
 	GetEnablePlanList(context.Context, *GetEnablePlanListRequest) (*GetEnablePlanListResponse, error)
 	// 根据 disease_code 和 syndrome_code 获取外治方案
-	GetPlansToAssistedConsultation(context.Context, *GetPlansToAssistedConsultationRequest) (*ListPlanResponse, error)
+	GetPlansToAssistedConsultation(context.Context, *GetPlansToAssistedConsultationRequest) (*GetPlansToAssistedConsultationResponse, error)
 	mustEmbedUnimplementedPlanServiceServer()
 }
 
@@ -233,7 +233,7 @@ func (UnimplementedPlanServiceServer) AndroidGetAcupointList(context.Context, *G
 func (UnimplementedPlanServiceServer) GetEnablePlanList(context.Context, *GetEnablePlanListRequest) (*GetEnablePlanListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetEnablePlanList not implemented")
 }
-func (UnimplementedPlanServiceServer) GetPlansToAssistedConsultation(context.Context, *GetPlansToAssistedConsultationRequest) (*ListPlanResponse, error) {
+func (UnimplementedPlanServiceServer) GetPlansToAssistedConsultation(context.Context, *GetPlansToAssistedConsultationRequest) (*GetPlansToAssistedConsultationResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetPlansToAssistedConsultation not implemented")
 }
 func (UnimplementedPlanServiceServer) mustEmbedUnimplementedPlanServiceServer() {}

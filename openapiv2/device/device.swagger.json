@@ -344,6 +344,39 @@
         ]
       }
     },
+    "/device-manage/select-device-list": {
+      "post": {
+        "summary": "获取通用设备列表信息",
+        "operationId": "DeviceService_selectDeviceList",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceSelectDeviceListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/deviceSelectDeviceListRequest"
+            }
+          }
+        ],
+        "tags": [
+          "DeviceService"
+        ]
+      }
+    },
     "/device-manage/service-count": {
       "get": {
         "summary": "通过sn码与时间标识获取时间段内服务次数",
@@ -913,6 +946,52 @@
         }
       }
     },
+    "deviceDeviceItem": {
+      "type": "object",
+      "properties": {
+        "activateDate": {
+          "type": "string",
+          "title": "激活时间"
+        },
+        "activateStatusStr": {
+          "type": "string",
+          "title": "激活状态"
+        },
+        "clinicName": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "deviceName": {
+          "type": "string",
+          "title": "设备名称"
+        },
+        "deviceStatus": {
+          "type": "integer",
+          "format": "int32",
+          "title": "设备状态"
+        },
+        "deviceStatusStr": {
+          "type": "string",
+          "title": "设备状态描述"
+        },
+        "lastUploadTime": {
+          "type": "string",
+          "title": "最后上传时间"
+        },
+        "model": {
+          "type": "string",
+          "title": "设备型号名称"
+        },
+        "sn": {
+          "type": "string",
+          "title": "设备sn号"
+        },
+        "typeStr": {
+          "type": "string",
+          "title": "设备类型"
+        }
+      }
+    },
     "deviceDeviceLogQueryDtoRequest": {
       "type": "object",
       "properties": {
@@ -1043,6 +1122,50 @@
       "properties": {
         "flag": {
           "type": "boolean"
+        }
+      }
+    },
+    "deviceSelectDeviceListRequest": {
+      "type": "object",
+      "properties": {
+        "activateStatus": {
+          "type": "integer",
+          "format": "int32",
+          "title": "激活状态"
+        },
+        "deviceStatus": {
+          "type": "integer",
+          "format": "int32",
+          "title": "设备状态"
+        },
+        "bindClinicCode": {
+          "type": "string",
+          "title": "绑定的机构code"
+        },
+        "type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "设备类型"
+        },
+        "modelCode": {
+          "type": "string",
+          "title": "设备型号code"
+        },
+        "sn": {
+          "type": "string",
+          "title": "设备sn号"
+        }
+      }
+    },
+    "deviceSelectDeviceListResponse": {
+      "type": "object",
+      "properties": {
+        "itemList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/deviceDeviceItem"
+          }
         }
       }
     },
