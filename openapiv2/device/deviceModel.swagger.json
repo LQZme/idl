@@ -292,6 +292,11 @@
         "createTime": {
           "type": "string",
           "title": "创建时间"
+        },
+        "status": {
+          "type": "integer",
+          "format": "int32",
+          "title": "状态"
         }
       }
     },

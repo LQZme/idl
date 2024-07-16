@@ -27483,6 +27483,11 @@
 					"title": "关系类型名称",
 					"type": "string"
 				},
+				"status": {
+					"format": "int32",
+					"title": "状态",
+					"type": "integer"
+				},
 				"type": {
 					"format": "int32",
 					"title": "设备类型",
