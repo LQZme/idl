@@ -113,6 +113,8 @@ message DeviceModelItem {
     string creater = 6;
     // 创建时间
     string createTime = 7;
+    // 状态
+    int32 status = 8;
 }
 
 message QueryDeviceModelByTypeRequest {
