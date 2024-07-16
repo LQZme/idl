@@ -99,6 +99,8 @@ func (m *CreateDeviceModelRequest) validate(all bool) error {
 
 	// no validation rules for Remark
 
+	// no validation rules for Code
+
 	if len(errors) > 0 {
 		return CreateDeviceModelRequestMultiError(errors)
 	}

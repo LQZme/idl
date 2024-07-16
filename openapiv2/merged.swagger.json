@@ -27184,6 +27184,10 @@
 		},
 		"deviceCreateDeviceModelRequest": {
 			"properties": {
+				"code": {
+					"title": "设备型号code （传值则更新）",
+					"type": "string"
+				},
 				"deviceName": {
 					"title": "设备名称",
 					"type": "string"

@@ -210,6 +210,10 @@
         "remark": {
           "type": "string",
           "title": "备注"
+        },
+        "code": {
+          "type": "string",
+          "title": "设备型号code （传值则更新）"
         }
       }
     },
