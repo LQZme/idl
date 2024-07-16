@@ -877,7 +877,7 @@
           "type": "array",
           "items": {
             "type": "object",
-            "$ref": "#/definitions/apolloexternal_treatment_planExternalTreatmentPlan"
+            "$ref": "#/definitions/thalloExternalTreatmentPlan"
           },
           "title": "方案列表"
         }
