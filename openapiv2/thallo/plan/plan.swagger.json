@@ -693,6 +693,19 @@
       },
       "title": "自定义操作列表"
     },
+    "thalloDiseaseCodeAndSyndromeCode": {
+      "type": "object",
+      "properties": {
+        "disease_code": {
+          "type": "string",
+          "title": "疾病编码"
+        },
+        "syndrome_code": {
+          "type": "string",
+          "title": "辩证分类代码"
+        }
+      }
+    },
     "thalloExternalTreatmentPlan": {
       "type": "object",
       "properties": {

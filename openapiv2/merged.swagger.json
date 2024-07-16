@@ -50285,6 +50285,19 @@
 			"title": "自定义操作列表",
 			"type": "object"
 		},
+		"thalloDiseaseCodeAndSyndromeCode": {
+			"properties": {
+				"disease_code": {
+					"title": "疾病编码",
+					"type": "string"
+				},
+				"syndrome_code": {
+					"title": "辩证分类代码",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"thalloDiseaseDictListResponse": {
 			"properties": {
 				"list": {

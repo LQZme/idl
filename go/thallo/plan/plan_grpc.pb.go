@@ -45,6 +45,8 @@ type PlanServiceClient interface {
 	AndroidGetAcupointList(ctx context.Context, in *GetAcupointListRequest, opts ...grpc.CallOption) (*GetAcupointListResponse, error)
 	// 获取启用的方案详情
 	GetEnablePlanList(ctx context.Context, in *GetEnablePlanListRequest, opts ...grpc.CallOption) (*GetEnablePlanListResponse, error)
+	// 根据 disease_code 和 syndrome_code 获取外治方案
+	GetPlansToAssistedConsultation(ctx context.Context, in *GetPlansToAssistedConsultationRequest, opts ...grpc.CallOption) (*ListPlanResponse, error)
 }
 
 type planServiceClient struct {
@@ -154,6 +156,15 @@ func (c *planServiceClient) GetEnablePlanList(ctx context.Context, in *GetEnable
 	return out, nil
 }
 
+func (c *planServiceClient) GetPlansToAssistedConsultation(ctx context.Context, in *GetPlansToAssistedConsultationRequest, opts ...grpc.CallOption) (*ListPlanResponse, error) {
+	out := new(ListPlanResponse)
+	err := c.cc.Invoke(ctx, "/thallo.PlanService/GetPlansToAssistedConsultation", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // PlanServiceServer is the server API for PlanService service.
 // All implementations must embed UnimplementedPlanServiceServer
 // for forward compatibility
@@ -180,6 +191,8 @@ type PlanServiceServer interface {
 	AndroidGetAcupointList(context.Context, *GetAcupointListRequest) (*GetAcupointListResponse, error)
 	// 获取启用的方案详情
 	GetEnablePlanList(context.Context, *GetEnablePlanListRequest) (*GetEnablePlanListResponse, error)
+	// 根据 disease_code 和 syndrome_code 获取外治方案
+	GetPlansToAssistedConsultation(context.Context, *GetPlansToAssistedConsultationRequest) (*ListPlanResponse, error)
 	mustEmbedUnimplementedPlanServiceServer()
 }
 
@@ -219,6 +232,9 @@ func (UnimplementedPlanServiceServer) AndroidGetAcupointList(context.Context, *G
 }
 func (UnimplementedPlanServiceServer) GetEnablePlanList(context.Context, *GetEnablePlanListRequest) (*GetEnablePlanListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetEnablePlanList not implemented")
+}
+func (UnimplementedPlanServiceServer) GetPlansToAssistedConsultation(context.Context, *GetPlansToAssistedConsultationRequest) (*ListPlanResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetPlansToAssistedConsultation not implemented")
 }
 func (UnimplementedPlanServiceServer) mustEmbedUnimplementedPlanServiceServer() {}
 
@@ -431,6 +447,24 @@ func _PlanService_GetEnablePlanList_Handler(srv interface{}, ctx context.Context
 	return interceptor(ctx, in, info, handler)
 }
 
+func _PlanService_GetPlansToAssistedConsultation_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetPlansToAssistedConsultationRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PlanServiceServer).GetPlansToAssistedConsultation(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.PlanService/GetPlansToAssistedConsultation",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PlanServiceServer).GetPlansToAssistedConsultation(ctx, req.(*GetPlansToAssistedConsultationRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // PlanService_ServiceDesc is the grpc.ServiceDesc for PlanService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -481,6 +515,10 @@ var PlanService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetEnablePlanList",
 			Handler:    _PlanService_GetEnablePlanList_Handler,
+		},
+		{
+			MethodName: "GetPlansToAssistedConsultation",
+			Handler:    _PlanService_GetPlansToAssistedConsultation_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
