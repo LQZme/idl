@@ -52,7 +52,7 @@ service DeviceModelService {
 message CreateDeviceModelRequest {
     // 设备名称
     string deviceName = 1;
-    // 设备类型 10 - 检查 20 -医疗
+    // 设备类型 1 - 检查 2 -医疗
     int32 type = 2;
     // 设备型号
     string model = 3;
