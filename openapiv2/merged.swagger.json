@@ -50558,6 +50558,29 @@
 			},
 			"type": "object"
 		},
+		"thalloEquipment": {
+			"properties": {
+				"model": {
+					"title": "设备型号",
+					"type": "string"
+				},
+				"name": {
+					"title": "设备名称",
+					"type": "string"
+				},
+				"sn": {
+					"title": "设备序列号",
+					"type": "string"
+				},
+				"type": {
+					"format": "int32",
+					"title": "设备类型",
+					"type": "integer"
+				}
+			},
+			"title": "设备信息",
+			"type": "object"
+		},
 		"thalloExecRequest": {
 			"properties": {
 				"bed_code": {
@@ -51168,6 +51191,14 @@
 					"format": "int32",
 					"title": "展示方式 1 3d 2 图文",
 					"type": "integer"
+				},
+				"equipment_list": {
+					"items": {
+						"$ref": "#/definitions/thalloEquipment",
+						"type": "object"
+					},
+					"title": "设备列表",
+					"type": "array"
 				},
 				"life_energy_steps": {
 					"items": {
