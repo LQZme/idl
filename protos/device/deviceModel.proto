@@ -39,6 +39,14 @@ service DeviceModelService {
             body: "*"
         };
     }
+    // 通过外治方案code获取支持的设备信息
+    rpc QueryDeviceByPlanCodeList(QueryDeviceByPlanCodeRequest) returns (QueryDeviceByPlanCodeResponse) {
+        option (google.api.http) = {
+            post: "/device-model/query_by_plan_code_list"
+            body: "*"
+        };
+    }
+
 }
 
 message CreateDeviceModelRequest {
@@ -121,4 +129,26 @@ message DeviceModelInfo {
     string code = 1;
     string model = 2;
     string deviceName = 3;
+}
+
+message QueryDeviceByPlanCodeRequest {
+    // 外治方案code
+    repeated string planCodeList = 1;
+}
+
+message QueryDeviceByPlanCodeResponse {
+    repeated DeviceItemInfo itemList = 1;
+}
+
+message DeviceItemInfo {
+    // sn号
+    string sn = 1;
+    // 设备型号
+    string model = 2;
+    // 设备名称
+    string name = 3;
+    // 设备类型
+    int32 type = 4;
+    // 方案code
+    string planType = 5;
 }

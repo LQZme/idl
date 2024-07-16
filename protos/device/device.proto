@@ -119,6 +119,13 @@ service DeviceService {
     };
   }
 
+  // 获取通用设备列表信息
+  rpc selectDeviceList(SelectDeviceListRequest) returns (SelectDeviceListResponse){
+    option (google.api.http) = {
+      post: "/device-manage/select-device-list"
+      body: "*"
+    };
+  }
 }
 
 message DeleteDeviceRequest{
@@ -438,4 +445,55 @@ message DeviceInfoResponse{
   optional string bindDate = 10;
   // 设备名称
   optional string deviceName = 11;
+}
+
+message SelectDeviceListRequest {
+  // 激活状态
+  optional int32 activateStatus = 1;
+  // 设备状态
+  optional int32 deviceStatus = 2;
+  // 绑定的机构code
+  optional string bindClinicCode = 3;
+  // 设备类型
+  optional int32 type = 4;
+  // 设备型号code
+  optional string modelCode = 5;
+  // 设备sn号
+  optional string sn = 6;
+}
+
+message SelectDeviceListResponse {
+  repeated DeviceItem itemList = 1;
+}
+
+message DeviceItem {
+      // 激活时间
+    string activateDate = 1;
+    
+    // 激活状态
+    string activateStatusStr = 2;
+    
+    // 机构名称
+    string clinicName = 3;
+    
+    // 设备名称
+    string deviceName = 4;
+    
+    // 设备状态
+    int32 deviceStatus = 5;
+    
+    // 设备状态描述
+    string deviceStatusStr = 6;
+    
+    // 最后上传时间
+    string lastUploadTime = 7;
+    
+    // 设备型号名称
+    string model = 8;
+    
+    // 设备sn号
+    string sn = 9;
+    
+    // 设备类型
+    string typeStr = 10;
 }
