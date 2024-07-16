@@ -6,22 +6,43 @@ option go_package = "gitlab.yzygs.com/physician/idl/go/apollo/mechanism_info";
 option java_package = "apollo.mechanism_info";
 option java_outer_classname = "MechanismInfoClass";
 import "google/api/annotations.proto";
+import "google/protobuf/empty.proto";
 
 service MechanismInfo {
-    rpc GetMechanismInfo(GetMechanismInfoParams) returns (GetMechanismInfoResponse){
-      option (google.api.http) = {
-        get: "/v1/mechanism_info"
-      };
-    }
+  //获取机构信息列表
+  rpc GetMechanismInfo(GetMechanismInfoParams) returns (GetMechanismInfoResponse){
+    option (google.api.http) = {
+      get: "/v1/mechanism_info"
+    };
+  }
+  //添加编辑机构信息
+  rpc SaveMechanismInfo(SaveMechanismInfoParams) returns (google.protobuf.Empty){
+    option (google.api.http) = {
+      post: "/v1/mechanism_info"
+      body: "*"
+    };
+  }
+  //添加编辑机构信息
+  rpc QueryMechanismInfo(QueryMechanismInfoParams) returns (MechanismInfoItem){
+    option (google.api.http) = {
+      get: "/v1/mechanism_info/{mechanism_code}"
+    };
+  }
 }
 
 message GetMechanismInfoParams {
   int64 appointment = 1;
   string name = 2;
+  string tel = 3; //联系电话
+  int64 mechanism_nature = 4; //机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它
+  int64 mechanism_type = 5; //机构类型 1: 医疗
+  int64  page = 6;
+  int64  page_size = 7;
 }
 
 message GetMechanismInfoResponse {
   repeated MechanismInfoItem info = 1;
+  int64 total = 2;
 }
 
 message MechanismInfoItem {
@@ -30,8 +51,39 @@ message MechanismInfoItem {
   string mechanism_code = 3; //机构code
   int64 mechanism_type = 4; //机构类型 1: 医疗
   int64 appointment = 5; //机构类型 1: 能预约； -1 不能预约
-  string creator = 6;
-  string create_time = 7;
-  string updater = 8;
-  string update_time = 9;
+  string tel = 6; //联系电话
+  string address = 7; //机构地址
+  int64 mechanism_nature = 8; //机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它
+  string introduction = 9;   // 机构介绍
+  string img = 10; // 机构图片
+  string business_license = 11;   //营业执照
+  string medical_license = 12; //医疗许可证
+  string tax_registration_certificate = 13;   // 税务登记证
+  string fire_protection_certificate = 14;   // 消防许可证
+  string health_license = 15;   // 卫生许可证
+  string creator = 16;
+  string create_time = 17;
+  string updater = 18;
+  string update_time = 19;
+}
+
+message QueryMechanismInfoParams {
+  string mechanism_code = 1;
+}
+
+message SaveMechanismInfoParams {
+  string mechanism_name =2; //机构名称
+  string mechanism_code = 3; //机构code
+  int64 mechanism_type = 4; //机构类型 1: 医疗
+  int64 appointment = 5; //机构类型 1: 能预约； -1 不能预约
+  string tel = 6; //联系电话
+  string address = 7; //机构地址
+  int64 mechanism_nature = 8; //机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它
+  string introduction = 9;   // 机构介绍
+  string img = 10; // 机构图片
+  string business_license = 11;   //营业执照
+  string medical_license = 12; //医疗许可证
+  string tax_registration_certificate = 13;   // 税务登记证
+  string fire_protection_certificate = 14;   // 消防许可证
+  string health_license = 15;   // 卫生许可证
 }
