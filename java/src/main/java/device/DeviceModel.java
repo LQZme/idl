@@ -40,7 +40,7 @@ public final class DeviceModel {
 
     /**
      * <pre>
-     * 设备类型 10 - 检查 20 -医疗
+     * 设备类型 1 - 检查 2 -医疗
      * </pre>
      *
      * <code>int32 type = 2;</code>
@@ -222,7 +222,7 @@ public final class DeviceModel {
     private int type_ = 0;
     /**
      * <pre>
-     * 设备类型 10 - 检查 20 -医疗
+     * 设备类型 1 - 检查 2 -医疗
      * </pre>
      *
      * <code>int32 type = 2;</code>
@@ -952,7 +952,7 @@ public final class DeviceModel {
       private int type_ ;
       /**
        * <pre>
-       * 设备类型 10 - 检查 20 -医疗
+       * 设备类型 1 - 检查 2 -医疗
        * </pre>
        *
        * <code>int32 type = 2;</code>
@@ -964,7 +964,7 @@ public final class DeviceModel {
       }
       /**
        * <pre>
-       * 设备类型 10 - 检查 20 -医疗
+       * 设备类型 1 - 检查 2 -医疗
        * </pre>
        *
        * <code>int32 type = 2;</code>
@@ -980,7 +980,7 @@ public final class DeviceModel {
       }
       /**
        * <pre>
-       * 设备类型 10 - 检查 20 -医疗
+       * 设备类型 1 - 检查 2 -医疗
        * </pre>
        *
        * <code>int32 type = 2;</code>
