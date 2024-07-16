@@ -1307,3 +1307,353 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = DeviceModelInfoValidationError{}
+
+// Validate checks the field values on QueryDeviceByPlanCodeRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *QueryDeviceByPlanCodeRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on QueryDeviceByPlanCodeRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// QueryDeviceByPlanCodeRequestMultiError, or nil if none found.
+func (m *QueryDeviceByPlanCodeRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *QueryDeviceByPlanCodeRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if len(errors) > 0 {
+		return QueryDeviceByPlanCodeRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// QueryDeviceByPlanCodeRequestMultiError is an error wrapping multiple
+// validation errors returned by QueryDeviceByPlanCodeRequest.ValidateAll() if
+// the designated constraints aren't met.
+type QueryDeviceByPlanCodeRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m QueryDeviceByPlanCodeRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m QueryDeviceByPlanCodeRequestMultiError) AllErrors() []error { return m }
+
+// QueryDeviceByPlanCodeRequestValidationError is the validation error returned
+// by QueryDeviceByPlanCodeRequest.Validate if the designated constraints
+// aren't met.
+type QueryDeviceByPlanCodeRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e QueryDeviceByPlanCodeRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e QueryDeviceByPlanCodeRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e QueryDeviceByPlanCodeRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e QueryDeviceByPlanCodeRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e QueryDeviceByPlanCodeRequestValidationError) ErrorName() string {
+	return "QueryDeviceByPlanCodeRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e QueryDeviceByPlanCodeRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sQueryDeviceByPlanCodeRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = QueryDeviceByPlanCodeRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = QueryDeviceByPlanCodeRequestValidationError{}
+
+// Validate checks the field values on QueryDeviceByPlanCodeResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *QueryDeviceByPlanCodeResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on QueryDeviceByPlanCodeResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// QueryDeviceByPlanCodeResponseMultiError, or nil if none found.
+func (m *QueryDeviceByPlanCodeResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *QueryDeviceByPlanCodeResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItemList() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, QueryDeviceByPlanCodeResponseValidationError{
+						field:  fmt.Sprintf("ItemList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, QueryDeviceByPlanCodeResponseValidationError{
+						field:  fmt.Sprintf("ItemList[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return QueryDeviceByPlanCodeResponseValidationError{
+					field:  fmt.Sprintf("ItemList[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return QueryDeviceByPlanCodeResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// QueryDeviceByPlanCodeResponseMultiError is an error wrapping multiple
+// validation errors returned by QueryDeviceByPlanCodeResponse.ValidateAll()
+// if the designated constraints aren't met.
+type QueryDeviceByPlanCodeResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m QueryDeviceByPlanCodeResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m QueryDeviceByPlanCodeResponseMultiError) AllErrors() []error { return m }
+
+// QueryDeviceByPlanCodeResponseValidationError is the validation error
+// returned by QueryDeviceByPlanCodeResponse.Validate if the designated
+// constraints aren't met.
+type QueryDeviceByPlanCodeResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e QueryDeviceByPlanCodeResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e QueryDeviceByPlanCodeResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e QueryDeviceByPlanCodeResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e QueryDeviceByPlanCodeResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e QueryDeviceByPlanCodeResponseValidationError) ErrorName() string {
+	return "QueryDeviceByPlanCodeResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e QueryDeviceByPlanCodeResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sQueryDeviceByPlanCodeResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = QueryDeviceByPlanCodeResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = QueryDeviceByPlanCodeResponseValidationError{}
+
+// Validate checks the field values on DeviceItemInfo with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *DeviceItemInfo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on DeviceItemInfo with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in DeviceItemInfoMultiError,
+// or nil if none found.
+func (m *DeviceItemInfo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *DeviceItemInfo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Sn
+
+	// no validation rules for Model
+
+	// no validation rules for Name
+
+	// no validation rules for Type
+
+	// no validation rules for PlanType
+
+	if len(errors) > 0 {
+		return DeviceItemInfoMultiError(errors)
+	}
+
+	return nil
+}
+
+// DeviceItemInfoMultiError is an error wrapping multiple validation errors
+// returned by DeviceItemInfo.ValidateAll() if the designated constraints
+// aren't met.
+type DeviceItemInfoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m DeviceItemInfoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m DeviceItemInfoMultiError) AllErrors() []error { return m }
+
+// DeviceItemInfoValidationError is the validation error returned by
+// DeviceItemInfo.Validate if the designated constraints aren't met.
+type DeviceItemInfoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e DeviceItemInfoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e DeviceItemInfoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e DeviceItemInfoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e DeviceItemInfoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e DeviceItemInfoValidationError) ErrorName() string { return "DeviceItemInfoValidationError" }
+
+// Error satisfies the builtin error interface
+func (e DeviceItemInfoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sDeviceItemInfo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = DeviceItemInfoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = DeviceItemInfoValidationError{}
