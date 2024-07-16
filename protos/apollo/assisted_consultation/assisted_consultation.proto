@@ -8,6 +8,7 @@ option java_outer_classname = "AssistedConsultationOuterClass";
 import "google/protobuf/empty.proto";
 import "validate/validate.proto";
 import "apollo/external_treatment_plan/external_treatment_plan.proto";
+import "thallo/plan/plan.proto";
 import "google/api/annotations.proto";
 
 service AssistedConsultationService {
@@ -126,7 +127,7 @@ message DiseaseInfoAndTreatmentPlan {
   string therapeutic_principle = 9; // 治则
   string reference_files = 10; // 参考文献
   repeated TreatmentPlan treatment_plans = 11; // 治疗方案列表
-  repeated apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 12; // 外治方案列表
+  repeated thallo.ExternalTreatmentPlan external_treats = 12; // 外治方案列表
 }
 
 message TreatmentPlan {
