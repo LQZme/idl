@@ -60,6 +60,9 @@ message CreateDeviceModelRequest {
     repeated RelationItem relationItems = 4;
     // 备注
     string remark = 5;
+    // 设备型号code （传值则更新）
+    string code = 6;
+
 }
 
 message RelationItem {
