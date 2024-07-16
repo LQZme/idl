@@ -48,8 +48,10 @@ type CheckServiceClient interface {
 	GetCheckListByParams(ctx context.Context, in *CheckParamsRequest, opts ...grpc.CallOption) (*CheckListVoResponse, error)
 	// 根据检查ids批量更新检查信息某些字段接口
 	BatchUpdateCheckInfo(ctx context.Context, in *BatchUpdateCheckInfoRequest, opts ...grpc.CallOption) (*BatchUpdateCheckInfoResponse, error)
-	// 根据条件查询已发布体质健康报告的检查列表
-	GetCheckListByHealthReport(ctx context.Context, in *HealthCheckRequest, opts ...grpc.CallOption) (*CheckInfoListVoPageResponse, error)
+	// 根据条件查询已发布体质健康报告的患者列表
+	GetConstitutionPatientListByParams(ctx context.Context, in *ConstitutionPatientRequest, opts ...grpc.CallOption) (*ConstitutionPatientListVoPageResponse, error)
+	// 根据体质患者记录id查询相应的检查列表
+	GetConstitutionCheckListByConstitutionPatientId(ctx context.Context, in *ConstitutionPatientIdRequest, opts ...grpc.CallOption) (*ConstitutionCheckListVoResponse, error)
 	// 根据检查id修改检查内容
 	UpdateContentByCheckId(ctx context.Context, in *CheckIdContentRequest, opts ...grpc.CallOption) (*CheckIdStatusResponse, error)
 	// 根据checkIds批量获取检查列表信息
@@ -183,9 +185,18 @@ func (c *checkServiceClient) BatchUpdateCheckInfo(ctx context.Context, in *Batch
 	return out, nil
 }
 
-func (c *checkServiceClient) GetCheckListByHealthReport(ctx context.Context, in *HealthCheckRequest, opts ...grpc.CallOption) (*CheckInfoListVoPageResponse, error) {
-	out := new(CheckInfoListVoPageResponse)
-	err := c.cc.Invoke(ctx, "/device.CheckService/GetCheckListByHealthReport", in, out, opts...)
+func (c *checkServiceClient) GetConstitutionPatientListByParams(ctx context.Context, in *ConstitutionPatientRequest, opts ...grpc.CallOption) (*ConstitutionPatientListVoPageResponse, error) {
+	out := new(ConstitutionPatientListVoPageResponse)
+	err := c.cc.Invoke(ctx, "/device.CheckService/GetConstitutionPatientListByParams", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *checkServiceClient) GetConstitutionCheckListByConstitutionPatientId(ctx context.Context, in *ConstitutionPatientIdRequest, opts ...grpc.CallOption) (*ConstitutionCheckListVoResponse, error) {
+	out := new(ConstitutionCheckListVoResponse)
+	err := c.cc.Invoke(ctx, "/device.CheckService/GetConstitutionCheckListByConstitutionPatientId", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -249,8 +260,10 @@ type CheckServiceServer interface {
 	GetCheckListByParams(context.Context, *CheckParamsRequest) (*CheckListVoResponse, error)
 	// 根据检查ids批量更新检查信息某些字段接口
 	BatchUpdateCheckInfo(context.Context, *BatchUpdateCheckInfoRequest) (*BatchUpdateCheckInfoResponse, error)
-	// 根据条件查询已发布体质健康报告的检查列表
-	GetCheckListByHealthReport(context.Context, *HealthCheckRequest) (*CheckInfoListVoPageResponse, error)
+	// 根据条件查询已发布体质健康报告的患者列表
+	GetConstitutionPatientListByParams(context.Context, *ConstitutionPatientRequest) (*ConstitutionPatientListVoPageResponse, error)
+	// 根据体质患者记录id查询相应的检查列表
+	GetConstitutionCheckListByConstitutionPatientId(context.Context, *ConstitutionPatientIdRequest) (*ConstitutionCheckListVoResponse, error)
 	// 根据检查id修改检查内容
 	UpdateContentByCheckId(context.Context, *CheckIdContentRequest) (*CheckIdStatusResponse, error)
 	// 根据checkIds批量获取检查列表信息
@@ -303,8 +316,11 @@ func (UnimplementedCheckServiceServer) GetCheckListByParams(context.Context, *Ch
 func (UnimplementedCheckServiceServer) BatchUpdateCheckInfo(context.Context, *BatchUpdateCheckInfoRequest) (*BatchUpdateCheckInfoResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method BatchUpdateCheckInfo not implemented")
 }
-func (UnimplementedCheckServiceServer) GetCheckListByHealthReport(context.Context, *HealthCheckRequest) (*CheckInfoListVoPageResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method GetCheckListByHealthReport not implemented")
+func (UnimplementedCheckServiceServer) GetConstitutionPatientListByParams(context.Context, *ConstitutionPatientRequest) (*ConstitutionPatientListVoPageResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetConstitutionPatientListByParams not implemented")
+}
+func (UnimplementedCheckServiceServer) GetConstitutionCheckListByConstitutionPatientId(context.Context, *ConstitutionPatientIdRequest) (*ConstitutionCheckListVoResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetConstitutionCheckListByConstitutionPatientId not implemented")
 }
 func (UnimplementedCheckServiceServer) UpdateContentByCheckId(context.Context, *CheckIdContentRequest) (*CheckIdStatusResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdateContentByCheckId not implemented")
@@ -562,20 +578,38 @@ func _CheckService_BatchUpdateCheckInfo_Handler(srv interface{}, ctx context.Con
 	return interceptor(ctx, in, info, handler)
 }
 
-func _CheckService_GetCheckListByHealthReport_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(HealthCheckRequest)
+func _CheckService_GetConstitutionPatientListByParams_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ConstitutionPatientRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(CheckServiceServer).GetCheckListByHealthReport(ctx, in)
+		return srv.(CheckServiceServer).GetConstitutionPatientListByParams(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/device.CheckService/GetCheckListByHealthReport",
+		FullMethod: "/device.CheckService/GetConstitutionPatientListByParams",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(CheckServiceServer).GetCheckListByHealthReport(ctx, req.(*HealthCheckRequest))
+		return srv.(CheckServiceServer).GetConstitutionPatientListByParams(ctx, req.(*ConstitutionPatientRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _CheckService_GetConstitutionCheckListByConstitutionPatientId_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(ConstitutionPatientIdRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(CheckServiceServer).GetConstitutionCheckListByConstitutionPatientId(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/device.CheckService/GetConstitutionCheckListByConstitutionPatientId",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(CheckServiceServer).GetConstitutionCheckListByConstitutionPatientId(ctx, req.(*ConstitutionPatientIdRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -694,8 +728,12 @@ var CheckService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _CheckService_BatchUpdateCheckInfo_Handler,
 		},
 		{
-			MethodName: "GetCheckListByHealthReport",
-			Handler:    _CheckService_GetCheckListByHealthReport_Handler,
+			MethodName: "GetConstitutionPatientListByParams",
+			Handler:    _CheckService_GetConstitutionPatientListByParams_Handler,
+		},
+		{
+			MethodName: "GetConstitutionCheckListByConstitutionPatientId",
+			Handler:    _CheckService_GetConstitutionCheckListByConstitutionPatientId_Handler,
 		},
 		{
 			MethodName: "UpdateContentByCheckId",

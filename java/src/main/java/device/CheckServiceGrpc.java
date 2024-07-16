@@ -421,35 +421,66 @@ public final class CheckServiceGrpc {
     return getBatchUpdateCheckInfoMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<device.Check.HealthCheckRequest,
-      device.Check.CheckInfoListVoPageResponse> getGetCheckListByHealthReportMethod;
+  private static volatile io.grpc.MethodDescriptor<device.Check.ConstitutionPatientRequest,
+      device.Check.ConstitutionPatientListVoPageResponse> getGetConstitutionPatientListByParamsMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "GetCheckListByHealthReport",
-      requestType = device.Check.HealthCheckRequest.class,
-      responseType = device.Check.CheckInfoListVoPageResponse.class,
+      fullMethodName = SERVICE_NAME + '/' + "GetConstitutionPatientListByParams",
+      requestType = device.Check.ConstitutionPatientRequest.class,
+      responseType = device.Check.ConstitutionPatientListVoPageResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<device.Check.HealthCheckRequest,
-      device.Check.CheckInfoListVoPageResponse> getGetCheckListByHealthReportMethod() {
-    io.grpc.MethodDescriptor<device.Check.HealthCheckRequest, device.Check.CheckInfoListVoPageResponse> getGetCheckListByHealthReportMethod;
-    if ((getGetCheckListByHealthReportMethod = CheckServiceGrpc.getGetCheckListByHealthReportMethod) == null) {
+  public static io.grpc.MethodDescriptor<device.Check.ConstitutionPatientRequest,
+      device.Check.ConstitutionPatientListVoPageResponse> getGetConstitutionPatientListByParamsMethod() {
+    io.grpc.MethodDescriptor<device.Check.ConstitutionPatientRequest, device.Check.ConstitutionPatientListVoPageResponse> getGetConstitutionPatientListByParamsMethod;
+    if ((getGetConstitutionPatientListByParamsMethod = CheckServiceGrpc.getGetConstitutionPatientListByParamsMethod) == null) {
       synchronized (CheckServiceGrpc.class) {
-        if ((getGetCheckListByHealthReportMethod = CheckServiceGrpc.getGetCheckListByHealthReportMethod) == null) {
-          CheckServiceGrpc.getGetCheckListByHealthReportMethod = getGetCheckListByHealthReportMethod =
-              io.grpc.MethodDescriptor.<device.Check.HealthCheckRequest, device.Check.CheckInfoListVoPageResponse>newBuilder()
+        if ((getGetConstitutionPatientListByParamsMethod = CheckServiceGrpc.getGetConstitutionPatientListByParamsMethod) == null) {
+          CheckServiceGrpc.getGetConstitutionPatientListByParamsMethod = getGetConstitutionPatientListByParamsMethod =
+              io.grpc.MethodDescriptor.<device.Check.ConstitutionPatientRequest, device.Check.ConstitutionPatientListVoPageResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetCheckListByHealthReport"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetConstitutionPatientListByParams"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  device.Check.HealthCheckRequest.getDefaultInstance()))
+                  device.Check.ConstitutionPatientRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  device.Check.CheckInfoListVoPageResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new CheckServiceMethodDescriptorSupplier("GetCheckListByHealthReport"))
+                  device.Check.ConstitutionPatientListVoPageResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new CheckServiceMethodDescriptorSupplier("GetConstitutionPatientListByParams"))
               .build();
         }
       }
     }
-    return getGetCheckListByHealthReportMethod;
+    return getGetConstitutionPatientListByParamsMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.Check.ConstitutionPatientIdRequest,
+      device.Check.ConstitutionCheckListVoResponse> getGetConstitutionCheckListByConstitutionPatientIdMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetConstitutionCheckListByConstitutionPatientId",
+      requestType = device.Check.ConstitutionPatientIdRequest.class,
+      responseType = device.Check.ConstitutionCheckListVoResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Check.ConstitutionPatientIdRequest,
+      device.Check.ConstitutionCheckListVoResponse> getGetConstitutionCheckListByConstitutionPatientIdMethod() {
+    io.grpc.MethodDescriptor<device.Check.ConstitutionPatientIdRequest, device.Check.ConstitutionCheckListVoResponse> getGetConstitutionCheckListByConstitutionPatientIdMethod;
+    if ((getGetConstitutionCheckListByConstitutionPatientIdMethod = CheckServiceGrpc.getGetConstitutionCheckListByConstitutionPatientIdMethod) == null) {
+      synchronized (CheckServiceGrpc.class) {
+        if ((getGetConstitutionCheckListByConstitutionPatientIdMethod = CheckServiceGrpc.getGetConstitutionCheckListByConstitutionPatientIdMethod) == null) {
+          CheckServiceGrpc.getGetConstitutionCheckListByConstitutionPatientIdMethod = getGetConstitutionCheckListByConstitutionPatientIdMethod =
+              io.grpc.MethodDescriptor.<device.Check.ConstitutionPatientIdRequest, device.Check.ConstitutionCheckListVoResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetConstitutionCheckListByConstitutionPatientId"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.ConstitutionPatientIdRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Check.ConstitutionCheckListVoResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new CheckServiceMethodDescriptorSupplier("GetConstitutionCheckListByConstitutionPatientId"))
+              .build();
+        }
+      }
+    }
+    return getGetConstitutionCheckListByConstitutionPatientIdMethod;
   }
 
   private static volatile io.grpc.MethodDescriptor<device.Check.CheckIdContentRequest,
@@ -728,12 +759,22 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
-     *根据条件查询已发布体质健康报告的检查列表
+     *根据条件查询已发布体质健康报告的患者列表
      * </pre>
      */
-    public void getCheckListByHealthReport(device.Check.HealthCheckRequest request,
-        io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetCheckListByHealthReportMethod(), responseObserver);
+    public void getConstitutionPatientListByParams(device.Check.ConstitutionPatientRequest request,
+        io.grpc.stub.StreamObserver<device.Check.ConstitutionPatientListVoPageResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetConstitutionPatientListByParamsMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *根据体质患者记录id查询相应的检查列表
+     * </pre>
+     */
+    public void getConstitutionCheckListByConstitutionPatientId(device.Check.ConstitutionPatientIdRequest request,
+        io.grpc.stub.StreamObserver<device.Check.ConstitutionCheckListVoResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetConstitutionCheckListByConstitutionPatientIdMethod(), responseObserver);
     }
 
     /**
@@ -860,12 +901,19 @@ public final class CheckServiceGrpc {
                 device.Check.BatchUpdateCheckInfoResponse>(
                   this, METHODID_BATCH_UPDATE_CHECK_INFO)))
           .addMethod(
-            getGetCheckListByHealthReportMethod(),
+            getGetConstitutionPatientListByParamsMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                device.Check.HealthCheckRequest,
-                device.Check.CheckInfoListVoPageResponse>(
-                  this, METHODID_GET_CHECK_LIST_BY_HEALTH_REPORT)))
+                device.Check.ConstitutionPatientRequest,
+                device.Check.ConstitutionPatientListVoPageResponse>(
+                  this, METHODID_GET_CONSTITUTION_PATIENT_LIST_BY_PARAMS)))
+          .addMethod(
+            getGetConstitutionCheckListByConstitutionPatientIdMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Check.ConstitutionPatientIdRequest,
+                device.Check.ConstitutionCheckListVoResponse>(
+                  this, METHODID_GET_CONSTITUTION_CHECK_LIST_BY_CONSTITUTION_PATIENT_ID)))
           .addMethod(
             getUpdateContentByCheckIdMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -1053,13 +1101,24 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
-     *根据条件查询已发布体质健康报告的检查列表
+     *根据条件查询已发布体质健康报告的患者列表
      * </pre>
      */
-    public void getCheckListByHealthReport(device.Check.HealthCheckRequest request,
-        io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse> responseObserver) {
+    public void getConstitutionPatientListByParams(device.Check.ConstitutionPatientRequest request,
+        io.grpc.stub.StreamObserver<device.Check.ConstitutionPatientListVoPageResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getGetCheckListByHealthReportMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getGetConstitutionPatientListByParamsMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *根据体质患者记录id查询相应的检查列表
+     * </pre>
+     */
+    public void getConstitutionCheckListByConstitutionPatientId(device.Check.ConstitutionPatientIdRequest request,
+        io.grpc.stub.StreamObserver<device.Check.ConstitutionCheckListVoResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetConstitutionCheckListByConstitutionPatientIdMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -1245,12 +1304,22 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
-     *根据条件查询已发布体质健康报告的检查列表
+     *根据条件查询已发布体质健康报告的患者列表
      * </pre>
      */
-    public device.Check.CheckInfoListVoPageResponse getCheckListByHealthReport(device.Check.HealthCheckRequest request) {
+    public device.Check.ConstitutionPatientListVoPageResponse getConstitutionPatientListByParams(device.Check.ConstitutionPatientRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getGetCheckListByHealthReportMethod(), getCallOptions(), request);
+          getChannel(), getGetConstitutionPatientListByParamsMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *根据体质患者记录id查询相应的检查列表
+     * </pre>
+     */
+    public device.Check.ConstitutionCheckListVoResponse getConstitutionCheckListByConstitutionPatientId(device.Check.ConstitutionPatientIdRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetConstitutionCheckListByConstitutionPatientIdMethod(), getCallOptions(), request);
     }
 
     /**
@@ -1446,13 +1515,24 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
-     *根据条件查询已发布体质健康报告的检查列表
+     *根据条件查询已发布体质健康报告的患者列表
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<device.Check.CheckInfoListVoPageResponse> getCheckListByHealthReport(
-        device.Check.HealthCheckRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<device.Check.ConstitutionPatientListVoPageResponse> getConstitutionPatientListByParams(
+        device.Check.ConstitutionPatientRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getGetCheckListByHealthReportMethod(), getCallOptions()), request);
+          getChannel().newCall(getGetConstitutionPatientListByParamsMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *根据体质患者记录id查询相应的检查列表
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Check.ConstitutionCheckListVoResponse> getConstitutionCheckListByConstitutionPatientId(
+        device.Check.ConstitutionPatientIdRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetConstitutionCheckListByConstitutionPatientIdMethod(), getCallOptions()), request);
     }
 
     /**
@@ -1502,10 +1582,11 @@ public final class CheckServiceGrpc {
   private static final int METHODID_GET_LAST_CHECK_ALL_STATUS = 10;
   private static final int METHODID_GET_CHECK_LIST_BY_PARAMS = 11;
   private static final int METHODID_BATCH_UPDATE_CHECK_INFO = 12;
-  private static final int METHODID_GET_CHECK_LIST_BY_HEALTH_REPORT = 13;
-  private static final int METHODID_UPDATE_CONTENT_BY_CHECK_ID = 14;
-  private static final int METHODID_GET_CHECK_LIST_BY_CHECK_IDS = 15;
-  private static final int METHODID_SAVE_INFRARED_TEMP = 16;
+  private static final int METHODID_GET_CONSTITUTION_PATIENT_LIST_BY_PARAMS = 13;
+  private static final int METHODID_GET_CONSTITUTION_CHECK_LIST_BY_CONSTITUTION_PATIENT_ID = 14;
+  private static final int METHODID_UPDATE_CONTENT_BY_CHECK_ID = 15;
+  private static final int METHODID_GET_CHECK_LIST_BY_CHECK_IDS = 16;
+  private static final int METHODID_SAVE_INFRARED_TEMP = 17;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1576,9 +1657,13 @@ public final class CheckServiceGrpc {
           serviceImpl.batchUpdateCheckInfo((device.Check.BatchUpdateCheckInfoRequest) request,
               (io.grpc.stub.StreamObserver<device.Check.BatchUpdateCheckInfoResponse>) responseObserver);
           break;
-        case METHODID_GET_CHECK_LIST_BY_HEALTH_REPORT:
-          serviceImpl.getCheckListByHealthReport((device.Check.HealthCheckRequest) request,
-              (io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse>) responseObserver);
+        case METHODID_GET_CONSTITUTION_PATIENT_LIST_BY_PARAMS:
+          serviceImpl.getConstitutionPatientListByParams((device.Check.ConstitutionPatientRequest) request,
+              (io.grpc.stub.StreamObserver<device.Check.ConstitutionPatientListVoPageResponse>) responseObserver);
+          break;
+        case METHODID_GET_CONSTITUTION_CHECK_LIST_BY_CONSTITUTION_PATIENT_ID:
+          serviceImpl.getConstitutionCheckListByConstitutionPatientId((device.Check.ConstitutionPatientIdRequest) request,
+              (io.grpc.stub.StreamObserver<device.Check.ConstitutionCheckListVoResponse>) responseObserver);
           break;
         case METHODID_UPDATE_CONTENT_BY_CHECK_ID:
           serviceImpl.updateContentByCheckId((device.Check.CheckIdContentRequest) request,
@@ -1666,7 +1751,8 @@ public final class CheckServiceGrpc {
               .addMethod(getGetLastCheckAllStatusMethod())
               .addMethod(getGetCheckListByParamsMethod())
               .addMethod(getBatchUpdateCheckInfoMethod())
-              .addMethod(getGetCheckListByHealthReportMethod())
+              .addMethod(getGetConstitutionPatientListByParamsMethod())
+              .addMethod(getGetConstitutionCheckListByConstitutionPatientIdMethod())
               .addMethod(getUpdateContentByCheckIdMethod())
               .addMethod(getGetCheckListByCheckIdsMethod())
               .addMethod(getSaveInfraredTempMethod())
