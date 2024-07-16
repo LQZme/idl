@@ -29,7 +29,7 @@ type CreateDeviceModelRequest struct {
 
 	// 设备名称
 	DeviceName string `protobuf:"bytes,1,opt,name=deviceName,proto3" json:"deviceName,omitempty"`
-	// 设备类型 10 - 检查 20 -医疗
+	// 设备类型 1 - 检查 2 -医疗
 	Type int32 `protobuf:"varint,2,opt,name=type,proto3" json:"type,omitempty"`
 	// 设备型号
 	Model string `protobuf:"bytes,3,opt,name=model,proto3" json:"model,omitempty"`
