@@ -35,6 +35,58 @@ public final class MechanismInfoClass {
      */
     com.google.protobuf.ByteString
         getNameBytes();
+
+    /**
+     * <pre>
+     *联系电话
+     * </pre>
+     *
+     * <code>string tel = 3;</code>
+     * @return The tel.
+     */
+    java.lang.String getTel();
+    /**
+     * <pre>
+     *联系电话
+     * </pre>
+     *
+     * <code>string tel = 3;</code>
+     * @return The bytes for tel.
+     */
+    com.google.protobuf.ByteString
+        getTelBytes();
+
+    /**
+     * <pre>
+     *机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它
+     * </pre>
+     *
+     * <code>int64 mechanism_nature = 4;</code>
+     * @return The mechanismNature.
+     */
+    long getMechanismNature();
+
+    /**
+     * <pre>
+     *机构类型 1: 医疗
+     * </pre>
+     *
+     * <code>int64 mechanism_type = 5;</code>
+     * @return The mechanismType.
+     */
+    long getMechanismType();
+
+    /**
+     * <code>int64 page = 6;</code>
+     * @return The page.
+     */
+    long getPage();
+
+    /**
+     * <code>int64 page_size = 7;</code>
+     * @return The pageSize.
+     */
+    long getPageSize();
   }
   /**
    * Protobuf type {@code apollo.mechanism_info.GetMechanismInfoParams}
@@ -50,6 +102,7 @@ public final class MechanismInfoClass {
     }
     private GetMechanismInfoParams() {
       name_ = "";
+      tel_ = "";
     }
 
     @java.lang.Override
@@ -122,6 +175,105 @@ public final class MechanismInfoClass {
       }
     }
 
+    public static final int TEL_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object tel_ = "";
+    /**
+     * <pre>
+     *联系电话
+     * </pre>
+     *
+     * <code>string tel = 3;</code>
+     * @return The tel.
+     */
+    @java.lang.Override
+    public java.lang.String getTel() {
+      java.lang.Object ref = tel_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        tel_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *联系电话
+     * </pre>
+     *
+     * <code>string tel = 3;</code>
+     * @return The bytes for tel.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTelBytes() {
+      java.lang.Object ref = tel_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        tel_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MECHANISM_NATURE_FIELD_NUMBER = 4;
+    private long mechanismNature_ = 0L;
+    /**
+     * <pre>
+     *机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它
+     * </pre>
+     *
+     * <code>int64 mechanism_nature = 4;</code>
+     * @return The mechanismNature.
+     */
+    @java.lang.Override
+    public long getMechanismNature() {
+      return mechanismNature_;
+    }
+
+    public static final int MECHANISM_TYPE_FIELD_NUMBER = 5;
+    private long mechanismType_ = 0L;
+    /**
+     * <pre>
+     *机构类型 1: 医疗
+     * </pre>
+     *
+     * <code>int64 mechanism_type = 5;</code>
+     * @return The mechanismType.
+     */
+    @java.lang.Override
+    public long getMechanismType() {
+      return mechanismType_;
+    }
+
+    public static final int PAGE_FIELD_NUMBER = 6;
+    private long page_ = 0L;
+    /**
+     * <code>int64 page = 6;</code>
+     * @return The page.
+     */
+    @java.lang.Override
+    public long getPage() {
+      return page_;
+    }
+
+    public static final int PAGE_SIZE_FIELD_NUMBER = 7;
+    private long pageSize_ = 0L;
+    /**
+     * <code>int64 page_size = 7;</code>
+     * @return The pageSize.
+     */
+    @java.lang.Override
+    public long getPageSize() {
+      return pageSize_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -142,6 +294,21 @@ public final class MechanismInfoClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tel_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, tel_);
+      }
+      if (mechanismNature_ != 0L) {
+        output.writeInt64(4, mechanismNature_);
+      }
+      if (mechanismType_ != 0L) {
+        output.writeInt64(5, mechanismType_);
+      }
+      if (page_ != 0L) {
+        output.writeInt64(6, page_);
+      }
+      if (pageSize_ != 0L) {
+        output.writeInt64(7, pageSize_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -157,6 +324,25 @@ public final class MechanismInfoClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tel_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, tel_);
+      }
+      if (mechanismNature_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(4, mechanismNature_);
+      }
+      if (mechanismType_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(5, mechanismType_);
+      }
+      if (page_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(6, page_);
+      }
+      if (pageSize_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(7, pageSize_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -177,6 +363,16 @@ public final class MechanismInfoClass {
           != other.getAppointment()) return false;
       if (!getName()
           .equals(other.getName())) return false;
+      if (!getTel()
+          .equals(other.getTel())) return false;
+      if (getMechanismNature()
+          != other.getMechanismNature()) return false;
+      if (getMechanismType()
+          != other.getMechanismType()) return false;
+      if (getPage()
+          != other.getPage()) return false;
+      if (getPageSize()
+          != other.getPageSize()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -193,6 +389,20 @@ public final class MechanismInfoClass {
           getAppointment());
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + TEL_FIELD_NUMBER;
+      hash = (53 * hash) + getTel().hashCode();
+      hash = (37 * hash) + MECHANISM_NATURE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getMechanismNature());
+      hash = (37 * hash) + MECHANISM_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getMechanismType());
+      hash = (37 * hash) + PAGE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getPage());
+      hash = (37 * hash) + PAGE_SIZE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getPageSize());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -326,6 +536,11 @@ public final class MechanismInfoClass {
         bitField0_ = 0;
         appointment_ = 0L;
         name_ = "";
+        tel_ = "";
+        mechanismNature_ = 0L;
+        mechanismType_ = 0L;
+        page_ = 0L;
+        pageSize_ = 0L;
         return this;
       }
 
@@ -364,6 +579,21 @@ public final class MechanismInfoClass {
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.name_ = name_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.tel_ = tel_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.mechanismNature_ = mechanismNature_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.mechanismType_ = mechanismType_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.page_ = page_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.pageSize_ = pageSize_;
         }
       }
 
@@ -419,6 +649,23 @@ public final class MechanismInfoClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (!other.getTel().isEmpty()) {
+          tel_ = other.tel_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (other.getMechanismNature() != 0L) {
+          setMechanismNature(other.getMechanismNature());
+        }
+        if (other.getMechanismType() != 0L) {
+          setMechanismType(other.getMechanismType());
+        }
+        if (other.getPage() != 0L) {
+          setPage(other.getPage());
+        }
+        if (other.getPageSize() != 0L) {
+          setPageSize(other.getPageSize());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -455,6 +702,31 @@ public final class MechanismInfoClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
+              case 26: {
+                tel_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 32: {
+                mechanismNature_ = input.readInt64();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 40: {
+                mechanismType_ = input.readInt64();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 48: {
+                page_ = input.readInt64();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
+              case 56: {
+                pageSize_ = input.readInt64();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -575,6 +847,250 @@ public final class MechanismInfoClass {
         onChanged();
         return this;
       }
+
+      private java.lang.Object tel_ = "";
+      /**
+       * <pre>
+       *联系电话
+       * </pre>
+       *
+       * <code>string tel = 3;</code>
+       * @return The tel.
+       */
+      public java.lang.String getTel() {
+        java.lang.Object ref = tel_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          tel_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *联系电话
+       * </pre>
+       *
+       * <code>string tel = 3;</code>
+       * @return The bytes for tel.
+       */
+      public com.google.protobuf.ByteString
+          getTelBytes() {
+        java.lang.Object ref = tel_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          tel_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *联系电话
+       * </pre>
+       *
+       * <code>string tel = 3;</code>
+       * @param value The tel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTel(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        tel_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *联系电话
+       * </pre>
+       *
+       * <code>string tel = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTel() {
+        tel_ = getDefaultInstance().getTel();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *联系电话
+       * </pre>
+       *
+       * <code>string tel = 3;</code>
+       * @param value The bytes for tel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTelBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        tel_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private long mechanismNature_ ;
+      /**
+       * <pre>
+       *机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它
+       * </pre>
+       *
+       * <code>int64 mechanism_nature = 4;</code>
+       * @return The mechanismNature.
+       */
+      @java.lang.Override
+      public long getMechanismNature() {
+        return mechanismNature_;
+      }
+      /**
+       * <pre>
+       *机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它
+       * </pre>
+       *
+       * <code>int64 mechanism_nature = 4;</code>
+       * @param value The mechanismNature to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismNature(long value) {
+
+        mechanismNature_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它
+       * </pre>
+       *
+       * <code>int64 mechanism_nature = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismNature() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        mechanismNature_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long mechanismType_ ;
+      /**
+       * <pre>
+       *机构类型 1: 医疗
+       * </pre>
+       *
+       * <code>int64 mechanism_type = 5;</code>
+       * @return The mechanismType.
+       */
+      @java.lang.Override
+      public long getMechanismType() {
+        return mechanismType_;
+      }
+      /**
+       * <pre>
+       *机构类型 1: 医疗
+       * </pre>
+       *
+       * <code>int64 mechanism_type = 5;</code>
+       * @param value The mechanismType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismType(long value) {
+
+        mechanismType_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构类型 1: 医疗
+       * </pre>
+       *
+       * <code>int64 mechanism_type = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismType() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        mechanismType_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long page_ ;
+      /**
+       * <code>int64 page = 6;</code>
+       * @return The page.
+       */
+      @java.lang.Override
+      public long getPage() {
+        return page_;
+      }
+      /**
+       * <code>int64 page = 6;</code>
+       * @param value The page to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPage(long value) {
+
+        page_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 page = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPage() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        page_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long pageSize_ ;
+      /**
+       * <code>int64 page_size = 7;</code>
+       * @return The pageSize.
+       */
+      @java.lang.Override
+      public long getPageSize() {
+        return pageSize_;
+      }
+      /**
+       * <code>int64 page_size = 7;</code>
+       * @param value The pageSize to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPageSize(long value) {
+
+        pageSize_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 page_size = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPageSize() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        pageSize_ = 0L;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -666,6 +1182,12 @@ public final class MechanismInfoClass {
      */
     apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder getInfoOrBuilder(
         int index);
+
+    /**
+     * <code>int64 total = 2;</code>
+     * @return The total.
+     */
+    long getTotal();
   }
   /**
    * Protobuf type {@code apollo.mechanism_info.GetMechanismInfoResponse}
@@ -744,6 +1266,17 @@ public final class MechanismInfoClass {
       return info_.get(index);
     }
 
+    public static final int TOTAL_FIELD_NUMBER = 2;
+    private long total_ = 0L;
+    /**
+     * <code>int64 total = 2;</code>
+     * @return The total.
+     */
+    @java.lang.Override
+    public long getTotal() {
+      return total_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -761,6 +1294,9 @@ public final class MechanismInfoClass {
       for (int i = 0; i < info_.size(); i++) {
         output.writeMessage(1, info_.get(i));
       }
+      if (total_ != 0L) {
+        output.writeInt64(2, total_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -773,6 +1309,10 @@ public final class MechanismInfoClass {
       for (int i = 0; i < info_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, info_.get(i));
+      }
+      if (total_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(2, total_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -791,6 +1331,8 @@ public final class MechanismInfoClass {
 
       if (!getInfoList()
           .equals(other.getInfoList())) return false;
+      if (getTotal()
+          != other.getTotal()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -806,6 +1348,9 @@ public final class MechanismInfoClass {
         hash = (37 * hash) + INFO_FIELD_NUMBER;
         hash = (53 * hash) + getInfoList().hashCode();
       }
+      hash = (37 * hash) + TOTAL_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getTotal());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -944,6 +1489,7 @@ public final class MechanismInfoClass {
           infoBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
+        total_ = 0L;
         return this;
       }
 
@@ -990,6 +1536,9 @@ public final class MechanismInfoClass {
 
       private void buildPartial0(apollo.mechanism_info.MechanismInfoClass.GetMechanismInfoResponse result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.total_ = total_;
+        }
       }
 
       @java.lang.Override
@@ -1062,6 +1611,9 @@ public final class MechanismInfoClass {
             }
           }
         }
+        if (other.getTotal() != 0L) {
+          setTotal(other.getTotal());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1101,6 +1653,11 @@ public final class MechanismInfoClass {
                 }
                 break;
               } // case 10
+              case 16: {
+                total_ = input.readInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1357,6 +1914,38 @@ public final class MechanismInfoClass {
         }
         return infoBuilder_;
       }
+
+      private long total_ ;
+      /**
+       * <code>int64 total = 2;</code>
+       * @return The total.
+       */
+      @java.lang.Override
+      public long getTotal() {
+        return total_;
+      }
+      /**
+       * <code>int64 total = 2;</code>
+       * @param value The total to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTotal(long value) {
+
+        total_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 total = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTotal() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        total_ = 0L;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -1492,48 +2081,238 @@ public final class MechanismInfoClass {
     long getAppointment();
 
     /**
-     * <code>string creator = 6;</code>
+     * <pre>
+     *联系电话
+     * </pre>
+     *
+     * <code>string tel = 6;</code>
+     * @return The tel.
+     */
+    java.lang.String getTel();
+    /**
+     * <pre>
+     *联系电话
+     * </pre>
+     *
+     * <code>string tel = 6;</code>
+     * @return The bytes for tel.
+     */
+    com.google.protobuf.ByteString
+        getTelBytes();
+
+    /**
+     * <pre>
+     *机构地址
+     * </pre>
+     *
+     * <code>string address = 7;</code>
+     * @return The address.
+     */
+    java.lang.String getAddress();
+    /**
+     * <pre>
+     *机构地址
+     * </pre>
+     *
+     * <code>string address = 7;</code>
+     * @return The bytes for address.
+     */
+    com.google.protobuf.ByteString
+        getAddressBytes();
+
+    /**
+     * <pre>
+     *机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它
+     * </pre>
+     *
+     * <code>int64 mechanism_nature = 8;</code>
+     * @return The mechanismNature.
+     */
+    long getMechanismNature();
+
+    /**
+     * <pre>
+     * 机构介绍
+     * </pre>
+     *
+     * <code>string introduction = 9;</code>
+     * @return The introduction.
+     */
+    java.lang.String getIntroduction();
+    /**
+     * <pre>
+     * 机构介绍
+     * </pre>
+     *
+     * <code>string introduction = 9;</code>
+     * @return The bytes for introduction.
+     */
+    com.google.protobuf.ByteString
+        getIntroductionBytes();
+
+    /**
+     * <pre>
+     * 机构图片
+     * </pre>
+     *
+     * <code>string img = 10;</code>
+     * @return The img.
+     */
+    java.lang.String getImg();
+    /**
+     * <pre>
+     * 机构图片
+     * </pre>
+     *
+     * <code>string img = 10;</code>
+     * @return The bytes for img.
+     */
+    com.google.protobuf.ByteString
+        getImgBytes();
+
+    /**
+     * <pre>
+     *营业执照
+     * </pre>
+     *
+     * <code>string business_license = 11;</code>
+     * @return The businessLicense.
+     */
+    java.lang.String getBusinessLicense();
+    /**
+     * <pre>
+     *营业执照
+     * </pre>
+     *
+     * <code>string business_license = 11;</code>
+     * @return The bytes for businessLicense.
+     */
+    com.google.protobuf.ByteString
+        getBusinessLicenseBytes();
+
+    /**
+     * <pre>
+     *医疗许可证
+     * </pre>
+     *
+     * <code>string medical_license = 12;</code>
+     * @return The medicalLicense.
+     */
+    java.lang.String getMedicalLicense();
+    /**
+     * <pre>
+     *医疗许可证
+     * </pre>
+     *
+     * <code>string medical_license = 12;</code>
+     * @return The bytes for medicalLicense.
+     */
+    com.google.protobuf.ByteString
+        getMedicalLicenseBytes();
+
+    /**
+     * <pre>
+     * 税务登记证
+     * </pre>
+     *
+     * <code>string tax_registration_certificate = 13;</code>
+     * @return The taxRegistrationCertificate.
+     */
+    java.lang.String getTaxRegistrationCertificate();
+    /**
+     * <pre>
+     * 税务登记证
+     * </pre>
+     *
+     * <code>string tax_registration_certificate = 13;</code>
+     * @return The bytes for taxRegistrationCertificate.
+     */
+    com.google.protobuf.ByteString
+        getTaxRegistrationCertificateBytes();
+
+    /**
+     * <pre>
+     * 消防许可证
+     * </pre>
+     *
+     * <code>string fire_protection_certificate = 14;</code>
+     * @return The fireProtectionCertificate.
+     */
+    java.lang.String getFireProtectionCertificate();
+    /**
+     * <pre>
+     * 消防许可证
+     * </pre>
+     *
+     * <code>string fire_protection_certificate = 14;</code>
+     * @return The bytes for fireProtectionCertificate.
+     */
+    com.google.protobuf.ByteString
+        getFireProtectionCertificateBytes();
+
+    /**
+     * <pre>
+     * 卫生许可证
+     * </pre>
+     *
+     * <code>string health_license = 15;</code>
+     * @return The healthLicense.
+     */
+    java.lang.String getHealthLicense();
+    /**
+     * <pre>
+     * 卫生许可证
+     * </pre>
+     *
+     * <code>string health_license = 15;</code>
+     * @return The bytes for healthLicense.
+     */
+    com.google.protobuf.ByteString
+        getHealthLicenseBytes();
+
+    /**
+     * <code>string creator = 16;</code>
      * @return The creator.
      */
     java.lang.String getCreator();
     /**
-     * <code>string creator = 6;</code>
+     * <code>string creator = 16;</code>
      * @return The bytes for creator.
      */
     com.google.protobuf.ByteString
         getCreatorBytes();
 
     /**
-     * <code>string create_time = 7;</code>
+     * <code>string create_time = 17;</code>
      * @return The createTime.
      */
     java.lang.String getCreateTime();
     /**
-     * <code>string create_time = 7;</code>
+     * <code>string create_time = 17;</code>
      * @return The bytes for createTime.
      */
     com.google.protobuf.ByteString
         getCreateTimeBytes();
 
     /**
-     * <code>string updater = 8;</code>
+     * <code>string updater = 18;</code>
      * @return The updater.
      */
     java.lang.String getUpdater();
     /**
-     * <code>string updater = 8;</code>
+     * <code>string updater = 18;</code>
      * @return The bytes for updater.
      */
     com.google.protobuf.ByteString
         getUpdaterBytes();
 
     /**
-     * <code>string update_time = 9;</code>
+     * <code>string update_time = 19;</code>
      * @return The updateTime.
      */
     java.lang.String getUpdateTime();
     /**
-     * <code>string update_time = 9;</code>
+     * <code>string update_time = 19;</code>
      * @return The bytes for updateTime.
      */
     com.google.protobuf.ByteString
@@ -1554,6 +2333,15 @@ public final class MechanismInfoClass {
     private MechanismInfoItem() {
       mechanismName_ = "";
       mechanismCode_ = "";
+      tel_ = "";
+      address_ = "";
+      introduction_ = "";
+      img_ = "";
+      businessLicense_ = "";
+      medicalLicense_ = "";
+      taxRegistrationCertificate_ = "";
+      fireProtectionCertificate_ = "";
+      healthLicense_ = "";
       creator_ = "";
       createTime_ = "";
       updater_ = "";
@@ -1715,11 +2503,449 @@ public final class MechanismInfoClass {
       return appointment_;
     }
 
-    public static final int CREATOR_FIELD_NUMBER = 6;
+    public static final int TEL_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object tel_ = "";
+    /**
+     * <pre>
+     *联系电话
+     * </pre>
+     *
+     * <code>string tel = 6;</code>
+     * @return The tel.
+     */
+    @java.lang.Override
+    public java.lang.String getTel() {
+      java.lang.Object ref = tel_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        tel_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *联系电话
+     * </pre>
+     *
+     * <code>string tel = 6;</code>
+     * @return The bytes for tel.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTelBytes() {
+      java.lang.Object ref = tel_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        tel_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ADDRESS_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object address_ = "";
+    /**
+     * <pre>
+     *机构地址
+     * </pre>
+     *
+     * <code>string address = 7;</code>
+     * @return The address.
+     */
+    @java.lang.Override
+    public java.lang.String getAddress() {
+      java.lang.Object ref = address_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        address_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *机构地址
+     * </pre>
+     *
+     * <code>string address = 7;</code>
+     * @return The bytes for address.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAddressBytes() {
+      java.lang.Object ref = address_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        address_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MECHANISM_NATURE_FIELD_NUMBER = 8;
+    private long mechanismNature_ = 0L;
+    /**
+     * <pre>
+     *机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它
+     * </pre>
+     *
+     * <code>int64 mechanism_nature = 8;</code>
+     * @return The mechanismNature.
+     */
+    @java.lang.Override
+    public long getMechanismNature() {
+      return mechanismNature_;
+    }
+
+    public static final int INTRODUCTION_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object introduction_ = "";
+    /**
+     * <pre>
+     * 机构介绍
+     * </pre>
+     *
+     * <code>string introduction = 9;</code>
+     * @return The introduction.
+     */
+    @java.lang.Override
+    public java.lang.String getIntroduction() {
+      java.lang.Object ref = introduction_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        introduction_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构介绍
+     * </pre>
+     *
+     * <code>string introduction = 9;</code>
+     * @return The bytes for introduction.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getIntroductionBytes() {
+      java.lang.Object ref = introduction_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        introduction_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int IMG_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object img_ = "";
+    /**
+     * <pre>
+     * 机构图片
+     * </pre>
+     *
+     * <code>string img = 10;</code>
+     * @return The img.
+     */
+    @java.lang.Override
+    public java.lang.String getImg() {
+      java.lang.Object ref = img_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        img_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构图片
+     * </pre>
+     *
+     * <code>string img = 10;</code>
+     * @return The bytes for img.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getImgBytes() {
+      java.lang.Object ref = img_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        img_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int BUSINESS_LICENSE_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object businessLicense_ = "";
+    /**
+     * <pre>
+     *营业执照
+     * </pre>
+     *
+     * <code>string business_license = 11;</code>
+     * @return The businessLicense.
+     */
+    @java.lang.Override
+    public java.lang.String getBusinessLicense() {
+      java.lang.Object ref = businessLicense_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        businessLicense_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *营业执照
+     * </pre>
+     *
+     * <code>string business_license = 11;</code>
+     * @return The bytes for businessLicense.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBusinessLicenseBytes() {
+      java.lang.Object ref = businessLicense_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        businessLicense_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MEDICAL_LICENSE_FIELD_NUMBER = 12;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object medicalLicense_ = "";
+    /**
+     * <pre>
+     *医疗许可证
+     * </pre>
+     *
+     * <code>string medical_license = 12;</code>
+     * @return The medicalLicense.
+     */
+    @java.lang.Override
+    public java.lang.String getMedicalLicense() {
+      java.lang.Object ref = medicalLicense_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        medicalLicense_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *医疗许可证
+     * </pre>
+     *
+     * <code>string medical_license = 12;</code>
+     * @return The bytes for medicalLicense.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMedicalLicenseBytes() {
+      java.lang.Object ref = medicalLicense_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        medicalLicense_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TAX_REGISTRATION_CERTIFICATE_FIELD_NUMBER = 13;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object taxRegistrationCertificate_ = "";
+    /**
+     * <pre>
+     * 税务登记证
+     * </pre>
+     *
+     * <code>string tax_registration_certificate = 13;</code>
+     * @return The taxRegistrationCertificate.
+     */
+    @java.lang.Override
+    public java.lang.String getTaxRegistrationCertificate() {
+      java.lang.Object ref = taxRegistrationCertificate_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        taxRegistrationCertificate_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 税务登记证
+     * </pre>
+     *
+     * <code>string tax_registration_certificate = 13;</code>
+     * @return The bytes for taxRegistrationCertificate.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTaxRegistrationCertificateBytes() {
+      java.lang.Object ref = taxRegistrationCertificate_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        taxRegistrationCertificate_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int FIRE_PROTECTION_CERTIFICATE_FIELD_NUMBER = 14;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object fireProtectionCertificate_ = "";
+    /**
+     * <pre>
+     * 消防许可证
+     * </pre>
+     *
+     * <code>string fire_protection_certificate = 14;</code>
+     * @return The fireProtectionCertificate.
+     */
+    @java.lang.Override
+    public java.lang.String getFireProtectionCertificate() {
+      java.lang.Object ref = fireProtectionCertificate_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        fireProtectionCertificate_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 消防许可证
+     * </pre>
+     *
+     * <code>string fire_protection_certificate = 14;</code>
+     * @return The bytes for fireProtectionCertificate.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getFireProtectionCertificateBytes() {
+      java.lang.Object ref = fireProtectionCertificate_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        fireProtectionCertificate_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int HEALTH_LICENSE_FIELD_NUMBER = 15;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object healthLicense_ = "";
+    /**
+     * <pre>
+     * 卫生许可证
+     * </pre>
+     *
+     * <code>string health_license = 15;</code>
+     * @return The healthLicense.
+     */
+    @java.lang.Override
+    public java.lang.String getHealthLicense() {
+      java.lang.Object ref = healthLicense_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        healthLicense_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 卫生许可证
+     * </pre>
+     *
+     * <code>string health_license = 15;</code>
+     * @return The bytes for healthLicense.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getHealthLicenseBytes() {
+      java.lang.Object ref = healthLicense_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        healthLicense_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CREATOR_FIELD_NUMBER = 16;
     @SuppressWarnings("serial")
     private volatile java.lang.Object creator_ = "";
     /**
-     * <code>string creator = 6;</code>
+     * <code>string creator = 16;</code>
      * @return The creator.
      */
     @java.lang.Override
@@ -1736,7 +2962,7 @@ public final class MechanismInfoClass {
       }
     }
     /**
-     * <code>string creator = 6;</code>
+     * <code>string creator = 16;</code>
      * @return The bytes for creator.
      */
     @java.lang.Override
@@ -1754,11 +2980,11 @@ public final class MechanismInfoClass {
       }
     }
 
-    public static final int CREATE_TIME_FIELD_NUMBER = 7;
+    public static final int CREATE_TIME_FIELD_NUMBER = 17;
     @SuppressWarnings("serial")
     private volatile java.lang.Object createTime_ = "";
     /**
-     * <code>string create_time = 7;</code>
+     * <code>string create_time = 17;</code>
      * @return The createTime.
      */
     @java.lang.Override
@@ -1775,7 +3001,7 @@ public final class MechanismInfoClass {
       }
     }
     /**
-     * <code>string create_time = 7;</code>
+     * <code>string create_time = 17;</code>
      * @return The bytes for createTime.
      */
     @java.lang.Override
@@ -1793,11 +3019,11 @@ public final class MechanismInfoClass {
       }
     }
 
-    public static final int UPDATER_FIELD_NUMBER = 8;
+    public static final int UPDATER_FIELD_NUMBER = 18;
     @SuppressWarnings("serial")
     private volatile java.lang.Object updater_ = "";
     /**
-     * <code>string updater = 8;</code>
+     * <code>string updater = 18;</code>
      * @return The updater.
      */
     @java.lang.Override
@@ -1814,7 +3040,7 @@ public final class MechanismInfoClass {
       }
     }
     /**
-     * <code>string updater = 8;</code>
+     * <code>string updater = 18;</code>
      * @return The bytes for updater.
      */
     @java.lang.Override
@@ -1832,11 +3058,11 @@ public final class MechanismInfoClass {
       }
     }
 
-    public static final int UPDATE_TIME_FIELD_NUMBER = 9;
+    public static final int UPDATE_TIME_FIELD_NUMBER = 19;
     @SuppressWarnings("serial")
     private volatile java.lang.Object updateTime_ = "";
     /**
-     * <code>string update_time = 9;</code>
+     * <code>string update_time = 19;</code>
      * @return The updateTime.
      */
     @java.lang.Override
@@ -1853,7 +3079,7 @@ public final class MechanismInfoClass {
       }
     }
     /**
-     * <code>string update_time = 9;</code>
+     * <code>string update_time = 19;</code>
      * @return The bytes for updateTime.
      */
     @java.lang.Override
@@ -1900,17 +3126,47 @@ public final class MechanismInfoClass {
       if (appointment_ != 0L) {
         output.writeInt64(5, appointment_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tel_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, tel_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(address_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, address_);
+      }
+      if (mechanismNature_ != 0L) {
+        output.writeInt64(8, mechanismNature_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(introduction_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, introduction_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(img_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, img_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(businessLicense_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, businessLicense_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalLicense_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, medicalLicense_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(taxRegistrationCertificate_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, taxRegistrationCertificate_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(fireProtectionCertificate_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, fireProtectionCertificate_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(healthLicense_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 15, healthLicense_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, creator_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 16, creator_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, createTime_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 17, createTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, updater_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 18, updater_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, updateTime_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 19, updateTime_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1939,17 +3195,48 @@ public final class MechanismInfoClass {
         size += com.google.protobuf.CodedOutputStream
           .computeInt64Size(5, appointment_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tel_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, tel_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(address_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, address_);
+      }
+      if (mechanismNature_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(8, mechanismNature_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(introduction_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, introduction_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(img_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, img_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(businessLicense_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, businessLicense_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalLicense_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, medicalLicense_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(taxRegistrationCertificate_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, taxRegistrationCertificate_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(fireProtectionCertificate_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, fireProtectionCertificate_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(healthLicense_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, healthLicense_);
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, creator_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(16, creator_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(createTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, createTime_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(17, createTime_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, updater_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(18, updater_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, updateTime_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(19, updateTime_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -1976,6 +3263,26 @@ public final class MechanismInfoClass {
           != other.getMechanismType()) return false;
       if (getAppointment()
           != other.getAppointment()) return false;
+      if (!getTel()
+          .equals(other.getTel())) return false;
+      if (!getAddress()
+          .equals(other.getAddress())) return false;
+      if (getMechanismNature()
+          != other.getMechanismNature()) return false;
+      if (!getIntroduction()
+          .equals(other.getIntroduction())) return false;
+      if (!getImg()
+          .equals(other.getImg())) return false;
+      if (!getBusinessLicense()
+          .equals(other.getBusinessLicense())) return false;
+      if (!getMedicalLicense()
+          .equals(other.getMedicalLicense())) return false;
+      if (!getTaxRegistrationCertificate()
+          .equals(other.getTaxRegistrationCertificate())) return false;
+      if (!getFireProtectionCertificate()
+          .equals(other.getFireProtectionCertificate())) return false;
+      if (!getHealthLicense()
+          .equals(other.getHealthLicense())) return false;
       if (!getCreator()
           .equals(other.getCreator())) return false;
       if (!getCreateTime()
@@ -2008,6 +3315,27 @@ public final class MechanismInfoClass {
       hash = (37 * hash) + APPOINTMENT_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getAppointment());
+      hash = (37 * hash) + TEL_FIELD_NUMBER;
+      hash = (53 * hash) + getTel().hashCode();
+      hash = (37 * hash) + ADDRESS_FIELD_NUMBER;
+      hash = (53 * hash) + getAddress().hashCode();
+      hash = (37 * hash) + MECHANISM_NATURE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getMechanismNature());
+      hash = (37 * hash) + INTRODUCTION_FIELD_NUMBER;
+      hash = (53 * hash) + getIntroduction().hashCode();
+      hash = (37 * hash) + IMG_FIELD_NUMBER;
+      hash = (53 * hash) + getImg().hashCode();
+      hash = (37 * hash) + BUSINESS_LICENSE_FIELD_NUMBER;
+      hash = (53 * hash) + getBusinessLicense().hashCode();
+      hash = (37 * hash) + MEDICAL_LICENSE_FIELD_NUMBER;
+      hash = (53 * hash) + getMedicalLicense().hashCode();
+      hash = (37 * hash) + TAX_REGISTRATION_CERTIFICATE_FIELD_NUMBER;
+      hash = (53 * hash) + getTaxRegistrationCertificate().hashCode();
+      hash = (37 * hash) + FIRE_PROTECTION_CERTIFICATE_FIELD_NUMBER;
+      hash = (53 * hash) + getFireProtectionCertificate().hashCode();
+      hash = (37 * hash) + HEALTH_LICENSE_FIELD_NUMBER;
+      hash = (53 * hash) + getHealthLicense().hashCode();
       hash = (37 * hash) + CREATOR_FIELD_NUMBER;
       hash = (53 * hash) + getCreator().hashCode();
       hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
@@ -2152,6 +3480,16 @@ public final class MechanismInfoClass {
         mechanismCode_ = "";
         mechanismType_ = 0L;
         appointment_ = 0L;
+        tel_ = "";
+        address_ = "";
+        mechanismNature_ = 0L;
+        introduction_ = "";
+        img_ = "";
+        businessLicense_ = "";
+        medicalLicense_ = "";
+        taxRegistrationCertificate_ = "";
+        fireProtectionCertificate_ = "";
+        healthLicense_ = "";
         creator_ = "";
         createTime_ = "";
         updater_ = "";
@@ -2205,15 +3543,45 @@ public final class MechanismInfoClass {
           result.appointment_ = appointment_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.creator_ = creator_;
+          result.tel_ = tel_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.createTime_ = createTime_;
+          result.address_ = address_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.updater_ = updater_;
+          result.mechanismNature_ = mechanismNature_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.introduction_ = introduction_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.img_ = img_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.businessLicense_ = businessLicense_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.medicalLicense_ = medicalLicense_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.taxRegistrationCertificate_ = taxRegistrationCertificate_;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
+          result.fireProtectionCertificate_ = fireProtectionCertificate_;
+        }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          result.healthLicense_ = healthLicense_;
+        }
+        if (((from_bitField0_ & 0x00008000) != 0)) {
+          result.creator_ = creator_;
+        }
+        if (((from_bitField0_ & 0x00010000) != 0)) {
+          result.createTime_ = createTime_;
+        }
+        if (((from_bitField0_ & 0x00020000) != 0)) {
+          result.updater_ = updater_;
+        }
+        if (((from_bitField0_ & 0x00040000) != 0)) {
           result.updateTime_ = updateTime_;
         }
       }
@@ -2281,24 +3649,72 @@ public final class MechanismInfoClass {
         if (other.getAppointment() != 0L) {
           setAppointment(other.getAppointment());
         }
+        if (!other.getTel().isEmpty()) {
+          tel_ = other.tel_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        if (!other.getAddress().isEmpty()) {
+          address_ = other.address_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
+        if (other.getMechanismNature() != 0L) {
+          setMechanismNature(other.getMechanismNature());
+        }
+        if (!other.getIntroduction().isEmpty()) {
+          introduction_ = other.introduction_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
+        if (!other.getImg().isEmpty()) {
+          img_ = other.img_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        if (!other.getBusinessLicense().isEmpty()) {
+          businessLicense_ = other.businessLicense_;
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
+        if (!other.getMedicalLicense().isEmpty()) {
+          medicalLicense_ = other.medicalLicense_;
+          bitField0_ |= 0x00000800;
+          onChanged();
+        }
+        if (!other.getTaxRegistrationCertificate().isEmpty()) {
+          taxRegistrationCertificate_ = other.taxRegistrationCertificate_;
+          bitField0_ |= 0x00001000;
+          onChanged();
+        }
+        if (!other.getFireProtectionCertificate().isEmpty()) {
+          fireProtectionCertificate_ = other.fireProtectionCertificate_;
+          bitField0_ |= 0x00002000;
+          onChanged();
+        }
+        if (!other.getHealthLicense().isEmpty()) {
+          healthLicense_ = other.healthLicense_;
+          bitField0_ |= 0x00004000;
+          onChanged();
+        }
         if (!other.getCreator().isEmpty()) {
           creator_ = other.creator_;
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00008000;
           onChanged();
         }
         if (!other.getCreateTime().isEmpty()) {
           createTime_ = other.createTime_;
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00010000;
           onChanged();
         }
         if (!other.getUpdater().isEmpty()) {
           updater_ = other.updater_;
-          bitField0_ |= 0x00000080;
+          bitField0_ |= 0x00020000;
           onChanged();
         }
         if (!other.getUpdateTime().isEmpty()) {
           updateTime_ = other.updateTime_;
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00040000;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -2353,25 +3769,75 @@ public final class MechanismInfoClass {
                 break;
               } // case 40
               case 50: {
-                creator_ = input.readStringRequireUtf8();
+                tel_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000020;
                 break;
               } // case 50
               case 58: {
-                createTime_ = input.readStringRequireUtf8();
+                address_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000040;
                 break;
               } // case 58
-              case 66: {
-                updater_ = input.readStringRequireUtf8();
+              case 64: {
+                mechanismNature_ = input.readInt64();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 66
+              } // case 64
               case 74: {
-                updateTime_ = input.readStringRequireUtf8();
+                introduction_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000100;
                 break;
               } // case 74
+              case 82: {
+                img_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
+              case 90: {
+                businessLicense_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 90
+              case 98: {
+                medicalLicense_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 98
+              case 106: {
+                taxRegistrationCertificate_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 106
+              case 114: {
+                fireProtectionCertificate_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 114
+              case 122: {
+                healthLicense_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 122
+              case 130: {
+                creator_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00008000;
+                break;
+              } // case 130
+              case 138: {
+                createTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00010000;
+                break;
+              } // case 138
+              case 146: {
+                updater_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00020000;
+                break;
+              } // case 146
+              case 154: {
+                updateTime_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00040000;
+                break;
+              } // case 154
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2693,9 +4159,881 @@ public final class MechanismInfoClass {
         return this;
       }
 
+      private java.lang.Object tel_ = "";
+      /**
+       * <pre>
+       *联系电话
+       * </pre>
+       *
+       * <code>string tel = 6;</code>
+       * @return The tel.
+       */
+      public java.lang.String getTel() {
+        java.lang.Object ref = tel_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          tel_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *联系电话
+       * </pre>
+       *
+       * <code>string tel = 6;</code>
+       * @return The bytes for tel.
+       */
+      public com.google.protobuf.ByteString
+          getTelBytes() {
+        java.lang.Object ref = tel_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          tel_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *联系电话
+       * </pre>
+       *
+       * <code>string tel = 6;</code>
+       * @param value The tel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTel(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        tel_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *联系电话
+       * </pre>
+       *
+       * <code>string tel = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTel() {
+        tel_ = getDefaultInstance().getTel();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *联系电话
+       * </pre>
+       *
+       * <code>string tel = 6;</code>
+       * @param value The bytes for tel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTelBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        tel_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object address_ = "";
+      /**
+       * <pre>
+       *机构地址
+       * </pre>
+       *
+       * <code>string address = 7;</code>
+       * @return The address.
+       */
+      public java.lang.String getAddress() {
+        java.lang.Object ref = address_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          address_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构地址
+       * </pre>
+       *
+       * <code>string address = 7;</code>
+       * @return The bytes for address.
+       */
+      public com.google.protobuf.ByteString
+          getAddressBytes() {
+        java.lang.Object ref = address_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          address_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构地址
+       * </pre>
+       *
+       * <code>string address = 7;</code>
+       * @param value The address to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAddress(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        address_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构地址
+       * </pre>
+       *
+       * <code>string address = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAddress() {
+        address_ = getDefaultInstance().getAddress();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构地址
+       * </pre>
+       *
+       * <code>string address = 7;</code>
+       * @param value The bytes for address to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAddressBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        address_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private long mechanismNature_ ;
+      /**
+       * <pre>
+       *机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它
+       * </pre>
+       *
+       * <code>int64 mechanism_nature = 8;</code>
+       * @return The mechanismNature.
+       */
+      @java.lang.Override
+      public long getMechanismNature() {
+        return mechanismNature_;
+      }
+      /**
+       * <pre>
+       *机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它
+       * </pre>
+       *
+       * <code>int64 mechanism_nature = 8;</code>
+       * @param value The mechanismNature to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismNature(long value) {
+
+        mechanismNature_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它
+       * </pre>
+       *
+       * <code>int64 mechanism_nature = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismNature() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        mechanismNature_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object introduction_ = "";
+      /**
+       * <pre>
+       * 机构介绍
+       * </pre>
+       *
+       * <code>string introduction = 9;</code>
+       * @return The introduction.
+       */
+      public java.lang.String getIntroduction() {
+        java.lang.Object ref = introduction_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          introduction_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构介绍
+       * </pre>
+       *
+       * <code>string introduction = 9;</code>
+       * @return The bytes for introduction.
+       */
+      public com.google.protobuf.ByteString
+          getIntroductionBytes() {
+        java.lang.Object ref = introduction_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          introduction_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构介绍
+       * </pre>
+       *
+       * <code>string introduction = 9;</code>
+       * @param value The introduction to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIntroduction(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        introduction_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构介绍
+       * </pre>
+       *
+       * <code>string introduction = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIntroduction() {
+        introduction_ = getDefaultInstance().getIntroduction();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构介绍
+       * </pre>
+       *
+       * <code>string introduction = 9;</code>
+       * @param value The bytes for introduction to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIntroductionBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        introduction_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object img_ = "";
+      /**
+       * <pre>
+       * 机构图片
+       * </pre>
+       *
+       * <code>string img = 10;</code>
+       * @return The img.
+       */
+      public java.lang.String getImg() {
+        java.lang.Object ref = img_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          img_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构图片
+       * </pre>
+       *
+       * <code>string img = 10;</code>
+       * @return The bytes for img.
+       */
+      public com.google.protobuf.ByteString
+          getImgBytes() {
+        java.lang.Object ref = img_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          img_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构图片
+       * </pre>
+       *
+       * <code>string img = 10;</code>
+       * @param value The img to set.
+       * @return This builder for chaining.
+       */
+      public Builder setImg(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        img_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构图片
+       * </pre>
+       *
+       * <code>string img = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearImg() {
+        img_ = getDefaultInstance().getImg();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构图片
+       * </pre>
+       *
+       * <code>string img = 10;</code>
+       * @param value The bytes for img to set.
+       * @return This builder for chaining.
+       */
+      public Builder setImgBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        img_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object businessLicense_ = "";
+      /**
+       * <pre>
+       *营业执照
+       * </pre>
+       *
+       * <code>string business_license = 11;</code>
+       * @return The businessLicense.
+       */
+      public java.lang.String getBusinessLicense() {
+        java.lang.Object ref = businessLicense_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          businessLicense_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *营业执照
+       * </pre>
+       *
+       * <code>string business_license = 11;</code>
+       * @return The bytes for businessLicense.
+       */
+      public com.google.protobuf.ByteString
+          getBusinessLicenseBytes() {
+        java.lang.Object ref = businessLicense_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          businessLicense_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *营业执照
+       * </pre>
+       *
+       * <code>string business_license = 11;</code>
+       * @param value The businessLicense to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBusinessLicense(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        businessLicense_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *营业执照
+       * </pre>
+       *
+       * <code>string business_license = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBusinessLicense() {
+        businessLicense_ = getDefaultInstance().getBusinessLicense();
+        bitField0_ = (bitField0_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *营业执照
+       * </pre>
+       *
+       * <code>string business_license = 11;</code>
+       * @param value The bytes for businessLicense to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBusinessLicenseBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        businessLicense_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object medicalLicense_ = "";
+      /**
+       * <pre>
+       *医疗许可证
+       * </pre>
+       *
+       * <code>string medical_license = 12;</code>
+       * @return The medicalLicense.
+       */
+      public java.lang.String getMedicalLicense() {
+        java.lang.Object ref = medicalLicense_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          medicalLicense_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *医疗许可证
+       * </pre>
+       *
+       * <code>string medical_license = 12;</code>
+       * @return The bytes for medicalLicense.
+       */
+      public com.google.protobuf.ByteString
+          getMedicalLicenseBytes() {
+        java.lang.Object ref = medicalLicense_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          medicalLicense_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *医疗许可证
+       * </pre>
+       *
+       * <code>string medical_license = 12;</code>
+       * @param value The medicalLicense to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicalLicense(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        medicalLicense_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *医疗许可证
+       * </pre>
+       *
+       * <code>string medical_license = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMedicalLicense() {
+        medicalLicense_ = getDefaultInstance().getMedicalLicense();
+        bitField0_ = (bitField0_ & ~0x00000800);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *医疗许可证
+       * </pre>
+       *
+       * <code>string medical_license = 12;</code>
+       * @param value The bytes for medicalLicense to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicalLicenseBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        medicalLicense_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object taxRegistrationCertificate_ = "";
+      /**
+       * <pre>
+       * 税务登记证
+       * </pre>
+       *
+       * <code>string tax_registration_certificate = 13;</code>
+       * @return The taxRegistrationCertificate.
+       */
+      public java.lang.String getTaxRegistrationCertificate() {
+        java.lang.Object ref = taxRegistrationCertificate_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          taxRegistrationCertificate_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 税务登记证
+       * </pre>
+       *
+       * <code>string tax_registration_certificate = 13;</code>
+       * @return The bytes for taxRegistrationCertificate.
+       */
+      public com.google.protobuf.ByteString
+          getTaxRegistrationCertificateBytes() {
+        java.lang.Object ref = taxRegistrationCertificate_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          taxRegistrationCertificate_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 税务登记证
+       * </pre>
+       *
+       * <code>string tax_registration_certificate = 13;</code>
+       * @param value The taxRegistrationCertificate to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTaxRegistrationCertificate(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        taxRegistrationCertificate_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 税务登记证
+       * </pre>
+       *
+       * <code>string tax_registration_certificate = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTaxRegistrationCertificate() {
+        taxRegistrationCertificate_ = getDefaultInstance().getTaxRegistrationCertificate();
+        bitField0_ = (bitField0_ & ~0x00001000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 税务登记证
+       * </pre>
+       *
+       * <code>string tax_registration_certificate = 13;</code>
+       * @param value The bytes for taxRegistrationCertificate to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTaxRegistrationCertificateBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        taxRegistrationCertificate_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object fireProtectionCertificate_ = "";
+      /**
+       * <pre>
+       * 消防许可证
+       * </pre>
+       *
+       * <code>string fire_protection_certificate = 14;</code>
+       * @return The fireProtectionCertificate.
+       */
+      public java.lang.String getFireProtectionCertificate() {
+        java.lang.Object ref = fireProtectionCertificate_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          fireProtectionCertificate_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 消防许可证
+       * </pre>
+       *
+       * <code>string fire_protection_certificate = 14;</code>
+       * @return The bytes for fireProtectionCertificate.
+       */
+      public com.google.protobuf.ByteString
+          getFireProtectionCertificateBytes() {
+        java.lang.Object ref = fireProtectionCertificate_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          fireProtectionCertificate_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 消防许可证
+       * </pre>
+       *
+       * <code>string fire_protection_certificate = 14;</code>
+       * @param value The fireProtectionCertificate to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFireProtectionCertificate(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        fireProtectionCertificate_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 消防许可证
+       * </pre>
+       *
+       * <code>string fire_protection_certificate = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFireProtectionCertificate() {
+        fireProtectionCertificate_ = getDefaultInstance().getFireProtectionCertificate();
+        bitField0_ = (bitField0_ & ~0x00002000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 消防许可证
+       * </pre>
+       *
+       * <code>string fire_protection_certificate = 14;</code>
+       * @param value The bytes for fireProtectionCertificate to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFireProtectionCertificateBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        fireProtectionCertificate_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object healthLicense_ = "";
+      /**
+       * <pre>
+       * 卫生许可证
+       * </pre>
+       *
+       * <code>string health_license = 15;</code>
+       * @return The healthLicense.
+       */
+      public java.lang.String getHealthLicense() {
+        java.lang.Object ref = healthLicense_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          healthLicense_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 卫生许可证
+       * </pre>
+       *
+       * <code>string health_license = 15;</code>
+       * @return The bytes for healthLicense.
+       */
+      public com.google.protobuf.ByteString
+          getHealthLicenseBytes() {
+        java.lang.Object ref = healthLicense_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          healthLicense_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 卫生许可证
+       * </pre>
+       *
+       * <code>string health_license = 15;</code>
+       * @param value The healthLicense to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHealthLicense(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        healthLicense_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 卫生许可证
+       * </pre>
+       *
+       * <code>string health_license = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHealthLicense() {
+        healthLicense_ = getDefaultInstance().getHealthLicense();
+        bitField0_ = (bitField0_ & ~0x00004000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 卫生许可证
+       * </pre>
+       *
+       * <code>string health_license = 15;</code>
+       * @param value The bytes for healthLicense to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHealthLicenseBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        healthLicense_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object creator_ = "";
       /**
-       * <code>string creator = 6;</code>
+       * <code>string creator = 16;</code>
        * @return The creator.
        */
       public java.lang.String getCreator() {
@@ -2711,7 +5049,7 @@ public final class MechanismInfoClass {
         }
       }
       /**
-       * <code>string creator = 6;</code>
+       * <code>string creator = 16;</code>
        * @return The bytes for creator.
        */
       public com.google.protobuf.ByteString
@@ -2728,7 +5066,7 @@ public final class MechanismInfoClass {
         }
       }
       /**
-       * <code>string creator = 6;</code>
+       * <code>string creator = 16;</code>
        * @param value The creator to set.
        * @return This builder for chaining.
        */
@@ -2736,22 +5074,22 @@ public final class MechanismInfoClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         creator_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
       /**
-       * <code>string creator = 6;</code>
+       * <code>string creator = 16;</code>
        * @return This builder for chaining.
        */
       public Builder clearCreator() {
         creator_ = getDefaultInstance().getCreator();
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00008000);
         onChanged();
         return this;
       }
       /**
-       * <code>string creator = 6;</code>
+       * <code>string creator = 16;</code>
        * @param value The bytes for creator to set.
        * @return This builder for chaining.
        */
@@ -2760,14 +5098,14 @@ public final class MechanismInfoClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         creator_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
 
       private java.lang.Object createTime_ = "";
       /**
-       * <code>string create_time = 7;</code>
+       * <code>string create_time = 17;</code>
        * @return The createTime.
        */
       public java.lang.String getCreateTime() {
@@ -2783,7 +5121,7 @@ public final class MechanismInfoClass {
         }
       }
       /**
-       * <code>string create_time = 7;</code>
+       * <code>string create_time = 17;</code>
        * @return The bytes for createTime.
        */
       public com.google.protobuf.ByteString
@@ -2800,7 +5138,7 @@ public final class MechanismInfoClass {
         }
       }
       /**
-       * <code>string create_time = 7;</code>
+       * <code>string create_time = 17;</code>
        * @param value The createTime to set.
        * @return This builder for chaining.
        */
@@ -2808,22 +5146,22 @@ public final class MechanismInfoClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         createTime_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00010000;
         onChanged();
         return this;
       }
       /**
-       * <code>string create_time = 7;</code>
+       * <code>string create_time = 17;</code>
        * @return This builder for chaining.
        */
       public Builder clearCreateTime() {
         createTime_ = getDefaultInstance().getCreateTime();
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00010000);
         onChanged();
         return this;
       }
       /**
-       * <code>string create_time = 7;</code>
+       * <code>string create_time = 17;</code>
        * @param value The bytes for createTime to set.
        * @return This builder for chaining.
        */
@@ -2832,14 +5170,14 @@ public final class MechanismInfoClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         createTime_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00010000;
         onChanged();
         return this;
       }
 
       private java.lang.Object updater_ = "";
       /**
-       * <code>string updater = 8;</code>
+       * <code>string updater = 18;</code>
        * @return The updater.
        */
       public java.lang.String getUpdater() {
@@ -2855,7 +5193,7 @@ public final class MechanismInfoClass {
         }
       }
       /**
-       * <code>string updater = 8;</code>
+       * <code>string updater = 18;</code>
        * @return The bytes for updater.
        */
       public com.google.protobuf.ByteString
@@ -2872,7 +5210,7 @@ public final class MechanismInfoClass {
         }
       }
       /**
-       * <code>string updater = 8;</code>
+       * <code>string updater = 18;</code>
        * @param value The updater to set.
        * @return This builder for chaining.
        */
@@ -2880,22 +5218,22 @@ public final class MechanismInfoClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         updater_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00020000;
         onChanged();
         return this;
       }
       /**
-       * <code>string updater = 8;</code>
+       * <code>string updater = 18;</code>
        * @return This builder for chaining.
        */
       public Builder clearUpdater() {
         updater_ = getDefaultInstance().getUpdater();
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00020000);
         onChanged();
         return this;
       }
       /**
-       * <code>string updater = 8;</code>
+       * <code>string updater = 18;</code>
        * @param value The bytes for updater to set.
        * @return This builder for chaining.
        */
@@ -2904,14 +5242,14 @@ public final class MechanismInfoClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         updater_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00020000;
         onChanged();
         return this;
       }
 
       private java.lang.Object updateTime_ = "";
       /**
-       * <code>string update_time = 9;</code>
+       * <code>string update_time = 19;</code>
        * @return The updateTime.
        */
       public java.lang.String getUpdateTime() {
@@ -2927,7 +5265,7 @@ public final class MechanismInfoClass {
         }
       }
       /**
-       * <code>string update_time = 9;</code>
+       * <code>string update_time = 19;</code>
        * @return The bytes for updateTime.
        */
       public com.google.protobuf.ByteString
@@ -2944,7 +5282,7 @@ public final class MechanismInfoClass {
         }
       }
       /**
-       * <code>string update_time = 9;</code>
+       * <code>string update_time = 19;</code>
        * @param value The updateTime to set.
        * @return This builder for chaining.
        */
@@ -2952,22 +5290,22 @@ public final class MechanismInfoClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         updateTime_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00040000;
         onChanged();
         return this;
       }
       /**
-       * <code>string update_time = 9;</code>
+       * <code>string update_time = 19;</code>
        * @return This builder for chaining.
        */
       public Builder clearUpdateTime() {
         updateTime_ = getDefaultInstance().getUpdateTime();
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00040000);
         onChanged();
         return this;
       }
       /**
-       * <code>string update_time = 9;</code>
+       * <code>string update_time = 19;</code>
        * @param value The bytes for updateTime to set.
        * @return This builder for chaining.
        */
@@ -2976,7 +5314,7 @@ public final class MechanismInfoClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         updateTime_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00040000;
         onChanged();
         return this;
       }
@@ -3044,6 +5382,3265 @@ public final class MechanismInfoClass {
 
   }
 
+  public interface QueryMechanismInfoParamsOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.mechanism_info.QueryMechanismInfoParams)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string mechanism_code = 1;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <code>string mechanism_code = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.mechanism_info.QueryMechanismInfoParams}
+   */
+  public static final class QueryMechanismInfoParams extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.mechanism_info.QueryMechanismInfoParams)
+      QueryMechanismInfoParamsOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use QueryMechanismInfoParams.newBuilder() to construct.
+    private QueryMechanismInfoParams(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private QueryMechanismInfoParams() {
+      mechanismCode_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new QueryMechanismInfoParams();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.mechanism_info.MechanismInfoClass.internal_static_apollo_mechanism_info_QueryMechanismInfoParams_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.mechanism_info.MechanismInfoClass.internal_static_apollo_mechanism_info_QueryMechanismInfoParams_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams.class, apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams.Builder.class);
+    }
+
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <code>string mechanism_code = 1;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string mechanism_code = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, mechanismCode_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, mechanismCode_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams)) {
+        return super.equals(obj);
+      }
+      apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams other = (apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams) obj;
+
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.mechanism_info.QueryMechanismInfoParams}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.mechanism_info.QueryMechanismInfoParams)
+        apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParamsOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.mechanism_info.MechanismInfoClass.internal_static_apollo_mechanism_info_QueryMechanismInfoParams_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.mechanism_info.MechanismInfoClass.internal_static_apollo_mechanism_info_QueryMechanismInfoParams_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams.class, apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams.Builder.class);
+      }
+
+      // Construct using apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        mechanismCode_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.mechanism_info.MechanismInfoClass.internal_static_apollo_mechanism_info_QueryMechanismInfoParams_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams getDefaultInstanceForType() {
+        return apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams build() {
+        apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams buildPartial() {
+        apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams result = new apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams) {
+          return mergeFrom((apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams other) {
+        if (other == apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams.getDefaultInstance()) return this;
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <code>string mechanism_code = 1;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string mechanism_code = 1;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string mechanism_code = 1;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string mechanism_code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string mechanism_code = 1;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.mechanism_info.QueryMechanismInfoParams)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.mechanism_info.QueryMechanismInfoParams)
+    private static final apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams();
+    }
+
+    public static apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<QueryMechanismInfoParams>
+        PARSER = new com.google.protobuf.AbstractParser<QueryMechanismInfoParams>() {
+      @java.lang.Override
+      public QueryMechanismInfoParams parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<QueryMechanismInfoParams> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<QueryMechanismInfoParams> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface SaveMechanismInfoParamsOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.mechanism_info.SaveMechanismInfoParams)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     *机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 2;</code>
+     * @return The mechanismName.
+     */
+    java.lang.String getMechanismName();
+    /**
+     * <pre>
+     *机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 2;</code>
+     * @return The bytes for mechanismName.
+     */
+    com.google.protobuf.ByteString
+        getMechanismNameBytes();
+
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 3;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 3;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+
+    /**
+     * <pre>
+     *机构类型 1: 医疗
+     * </pre>
+     *
+     * <code>int64 mechanism_type = 4;</code>
+     * @return The mechanismType.
+     */
+    long getMechanismType();
+
+    /**
+     * <pre>
+     *机构类型 1: 能预约； -1 不能预约
+     * </pre>
+     *
+     * <code>int64 appointment = 5;</code>
+     * @return The appointment.
+     */
+    long getAppointment();
+
+    /**
+     * <pre>
+     *联系电话
+     * </pre>
+     *
+     * <code>string tel = 6;</code>
+     * @return The tel.
+     */
+    java.lang.String getTel();
+    /**
+     * <pre>
+     *联系电话
+     * </pre>
+     *
+     * <code>string tel = 6;</code>
+     * @return The bytes for tel.
+     */
+    com.google.protobuf.ByteString
+        getTelBytes();
+
+    /**
+     * <pre>
+     *机构地址
+     * </pre>
+     *
+     * <code>string address = 7;</code>
+     * @return The address.
+     */
+    java.lang.String getAddress();
+    /**
+     * <pre>
+     *机构地址
+     * </pre>
+     *
+     * <code>string address = 7;</code>
+     * @return The bytes for address.
+     */
+    com.google.protobuf.ByteString
+        getAddressBytes();
+
+    /**
+     * <pre>
+     *机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它
+     * </pre>
+     *
+     * <code>int64 mechanism_nature = 8;</code>
+     * @return The mechanismNature.
+     */
+    long getMechanismNature();
+
+    /**
+     * <pre>
+     * 机构介绍
+     * </pre>
+     *
+     * <code>string introduction = 9;</code>
+     * @return The introduction.
+     */
+    java.lang.String getIntroduction();
+    /**
+     * <pre>
+     * 机构介绍
+     * </pre>
+     *
+     * <code>string introduction = 9;</code>
+     * @return The bytes for introduction.
+     */
+    com.google.protobuf.ByteString
+        getIntroductionBytes();
+
+    /**
+     * <pre>
+     * 机构图片
+     * </pre>
+     *
+     * <code>string img = 10;</code>
+     * @return The img.
+     */
+    java.lang.String getImg();
+    /**
+     * <pre>
+     * 机构图片
+     * </pre>
+     *
+     * <code>string img = 10;</code>
+     * @return The bytes for img.
+     */
+    com.google.protobuf.ByteString
+        getImgBytes();
+
+    /**
+     * <pre>
+     *营业执照
+     * </pre>
+     *
+     * <code>string business_license = 11;</code>
+     * @return The businessLicense.
+     */
+    java.lang.String getBusinessLicense();
+    /**
+     * <pre>
+     *营业执照
+     * </pre>
+     *
+     * <code>string business_license = 11;</code>
+     * @return The bytes for businessLicense.
+     */
+    com.google.protobuf.ByteString
+        getBusinessLicenseBytes();
+
+    /**
+     * <pre>
+     *医疗许可证
+     * </pre>
+     *
+     * <code>string medical_license = 12;</code>
+     * @return The medicalLicense.
+     */
+    java.lang.String getMedicalLicense();
+    /**
+     * <pre>
+     *医疗许可证
+     * </pre>
+     *
+     * <code>string medical_license = 12;</code>
+     * @return The bytes for medicalLicense.
+     */
+    com.google.protobuf.ByteString
+        getMedicalLicenseBytes();
+
+    /**
+     * <pre>
+     * 税务登记证
+     * </pre>
+     *
+     * <code>string tax_registration_certificate = 13;</code>
+     * @return The taxRegistrationCertificate.
+     */
+    java.lang.String getTaxRegistrationCertificate();
+    /**
+     * <pre>
+     * 税务登记证
+     * </pre>
+     *
+     * <code>string tax_registration_certificate = 13;</code>
+     * @return The bytes for taxRegistrationCertificate.
+     */
+    com.google.protobuf.ByteString
+        getTaxRegistrationCertificateBytes();
+
+    /**
+     * <pre>
+     * 消防许可证
+     * </pre>
+     *
+     * <code>string fire_protection_certificate = 14;</code>
+     * @return The fireProtectionCertificate.
+     */
+    java.lang.String getFireProtectionCertificate();
+    /**
+     * <pre>
+     * 消防许可证
+     * </pre>
+     *
+     * <code>string fire_protection_certificate = 14;</code>
+     * @return The bytes for fireProtectionCertificate.
+     */
+    com.google.protobuf.ByteString
+        getFireProtectionCertificateBytes();
+
+    /**
+     * <pre>
+     * 卫生许可证
+     * </pre>
+     *
+     * <code>string health_license = 15;</code>
+     * @return The healthLicense.
+     */
+    java.lang.String getHealthLicense();
+    /**
+     * <pre>
+     * 卫生许可证
+     * </pre>
+     *
+     * <code>string health_license = 15;</code>
+     * @return The bytes for healthLicense.
+     */
+    com.google.protobuf.ByteString
+        getHealthLicenseBytes();
+  }
+  /**
+   * Protobuf type {@code apollo.mechanism_info.SaveMechanismInfoParams}
+   */
+  public static final class SaveMechanismInfoParams extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.mechanism_info.SaveMechanismInfoParams)
+      SaveMechanismInfoParamsOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use SaveMechanismInfoParams.newBuilder() to construct.
+    private SaveMechanismInfoParams(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private SaveMechanismInfoParams() {
+      mechanismName_ = "";
+      mechanismCode_ = "";
+      tel_ = "";
+      address_ = "";
+      introduction_ = "";
+      img_ = "";
+      businessLicense_ = "";
+      medicalLicense_ = "";
+      taxRegistrationCertificate_ = "";
+      fireProtectionCertificate_ = "";
+      healthLicense_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new SaveMechanismInfoParams();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.mechanism_info.MechanismInfoClass.internal_static_apollo_mechanism_info_SaveMechanismInfoParams_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.mechanism_info.MechanismInfoClass.internal_static_apollo_mechanism_info_SaveMechanismInfoParams_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams.class, apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams.Builder.class);
+    }
+
+    public static final int MECHANISM_NAME_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismName_ = "";
+    /**
+     * <pre>
+     *机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 2;</code>
+     * @return The mechanismName.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismName() {
+      java.lang.Object ref = mechanismName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *机构名称
+     * </pre>
+     *
+     * <code>string mechanism_name = 2;</code>
+     * @return The bytes for mechanismName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismNameBytes() {
+      java.lang.Object ref = mechanismName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 3;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 3;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MECHANISM_TYPE_FIELD_NUMBER = 4;
+    private long mechanismType_ = 0L;
+    /**
+     * <pre>
+     *机构类型 1: 医疗
+     * </pre>
+     *
+     * <code>int64 mechanism_type = 4;</code>
+     * @return The mechanismType.
+     */
+    @java.lang.Override
+    public long getMechanismType() {
+      return mechanismType_;
+    }
+
+    public static final int APPOINTMENT_FIELD_NUMBER = 5;
+    private long appointment_ = 0L;
+    /**
+     * <pre>
+     *机构类型 1: 能预约； -1 不能预约
+     * </pre>
+     *
+     * <code>int64 appointment = 5;</code>
+     * @return The appointment.
+     */
+    @java.lang.Override
+    public long getAppointment() {
+      return appointment_;
+    }
+
+    public static final int TEL_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object tel_ = "";
+    /**
+     * <pre>
+     *联系电话
+     * </pre>
+     *
+     * <code>string tel = 6;</code>
+     * @return The tel.
+     */
+    @java.lang.Override
+    public java.lang.String getTel() {
+      java.lang.Object ref = tel_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        tel_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *联系电话
+     * </pre>
+     *
+     * <code>string tel = 6;</code>
+     * @return The bytes for tel.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTelBytes() {
+      java.lang.Object ref = tel_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        tel_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ADDRESS_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object address_ = "";
+    /**
+     * <pre>
+     *机构地址
+     * </pre>
+     *
+     * <code>string address = 7;</code>
+     * @return The address.
+     */
+    @java.lang.Override
+    public java.lang.String getAddress() {
+      java.lang.Object ref = address_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        address_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *机构地址
+     * </pre>
+     *
+     * <code>string address = 7;</code>
+     * @return The bytes for address.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAddressBytes() {
+      java.lang.Object ref = address_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        address_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MECHANISM_NATURE_FIELD_NUMBER = 8;
+    private long mechanismNature_ = 0L;
+    /**
+     * <pre>
+     *机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它
+     * </pre>
+     *
+     * <code>int64 mechanism_nature = 8;</code>
+     * @return The mechanismNature.
+     */
+    @java.lang.Override
+    public long getMechanismNature() {
+      return mechanismNature_;
+    }
+
+    public static final int INTRODUCTION_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object introduction_ = "";
+    /**
+     * <pre>
+     * 机构介绍
+     * </pre>
+     *
+     * <code>string introduction = 9;</code>
+     * @return The introduction.
+     */
+    @java.lang.Override
+    public java.lang.String getIntroduction() {
+      java.lang.Object ref = introduction_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        introduction_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构介绍
+     * </pre>
+     *
+     * <code>string introduction = 9;</code>
+     * @return The bytes for introduction.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getIntroductionBytes() {
+      java.lang.Object ref = introduction_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        introduction_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int IMG_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object img_ = "";
+    /**
+     * <pre>
+     * 机构图片
+     * </pre>
+     *
+     * <code>string img = 10;</code>
+     * @return The img.
+     */
+    @java.lang.Override
+    public java.lang.String getImg() {
+      java.lang.Object ref = img_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        img_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构图片
+     * </pre>
+     *
+     * <code>string img = 10;</code>
+     * @return The bytes for img.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getImgBytes() {
+      java.lang.Object ref = img_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        img_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int BUSINESS_LICENSE_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object businessLicense_ = "";
+    /**
+     * <pre>
+     *营业执照
+     * </pre>
+     *
+     * <code>string business_license = 11;</code>
+     * @return The businessLicense.
+     */
+    @java.lang.Override
+    public java.lang.String getBusinessLicense() {
+      java.lang.Object ref = businessLicense_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        businessLicense_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *营业执照
+     * </pre>
+     *
+     * <code>string business_license = 11;</code>
+     * @return The bytes for businessLicense.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBusinessLicenseBytes() {
+      java.lang.Object ref = businessLicense_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        businessLicense_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MEDICAL_LICENSE_FIELD_NUMBER = 12;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object medicalLicense_ = "";
+    /**
+     * <pre>
+     *医疗许可证
+     * </pre>
+     *
+     * <code>string medical_license = 12;</code>
+     * @return The medicalLicense.
+     */
+    @java.lang.Override
+    public java.lang.String getMedicalLicense() {
+      java.lang.Object ref = medicalLicense_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        medicalLicense_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *医疗许可证
+     * </pre>
+     *
+     * <code>string medical_license = 12;</code>
+     * @return The bytes for medicalLicense.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMedicalLicenseBytes() {
+      java.lang.Object ref = medicalLicense_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        medicalLicense_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int TAX_REGISTRATION_CERTIFICATE_FIELD_NUMBER = 13;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object taxRegistrationCertificate_ = "";
+    /**
+     * <pre>
+     * 税务登记证
+     * </pre>
+     *
+     * <code>string tax_registration_certificate = 13;</code>
+     * @return The taxRegistrationCertificate.
+     */
+    @java.lang.Override
+    public java.lang.String getTaxRegistrationCertificate() {
+      java.lang.Object ref = taxRegistrationCertificate_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        taxRegistrationCertificate_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 税务登记证
+     * </pre>
+     *
+     * <code>string tax_registration_certificate = 13;</code>
+     * @return The bytes for taxRegistrationCertificate.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getTaxRegistrationCertificateBytes() {
+      java.lang.Object ref = taxRegistrationCertificate_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        taxRegistrationCertificate_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int FIRE_PROTECTION_CERTIFICATE_FIELD_NUMBER = 14;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object fireProtectionCertificate_ = "";
+    /**
+     * <pre>
+     * 消防许可证
+     * </pre>
+     *
+     * <code>string fire_protection_certificate = 14;</code>
+     * @return The fireProtectionCertificate.
+     */
+    @java.lang.Override
+    public java.lang.String getFireProtectionCertificate() {
+      java.lang.Object ref = fireProtectionCertificate_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        fireProtectionCertificate_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 消防许可证
+     * </pre>
+     *
+     * <code>string fire_protection_certificate = 14;</code>
+     * @return The bytes for fireProtectionCertificate.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getFireProtectionCertificateBytes() {
+      java.lang.Object ref = fireProtectionCertificate_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        fireProtectionCertificate_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int HEALTH_LICENSE_FIELD_NUMBER = 15;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object healthLicense_ = "";
+    /**
+     * <pre>
+     * 卫生许可证
+     * </pre>
+     *
+     * <code>string health_license = 15;</code>
+     * @return The healthLicense.
+     */
+    @java.lang.Override
+    public java.lang.String getHealthLicense() {
+      java.lang.Object ref = healthLicense_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        healthLicense_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 卫生许可证
+     * </pre>
+     *
+     * <code>string health_license = 15;</code>
+     * @return The bytes for healthLicense.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getHealthLicenseBytes() {
+      java.lang.Object ref = healthLicense_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        healthLicense_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, mechanismName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, mechanismCode_);
+      }
+      if (mechanismType_ != 0L) {
+        output.writeInt64(4, mechanismType_);
+      }
+      if (appointment_ != 0L) {
+        output.writeInt64(5, appointment_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tel_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, tel_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(address_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, address_);
+      }
+      if (mechanismNature_ != 0L) {
+        output.writeInt64(8, mechanismNature_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(introduction_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, introduction_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(img_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, img_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(businessLicense_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, businessLicense_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalLicense_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, medicalLicense_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(taxRegistrationCertificate_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 13, taxRegistrationCertificate_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(fireProtectionCertificate_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 14, fireProtectionCertificate_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(healthLicense_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 15, healthLicense_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismName_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, mechanismName_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, mechanismCode_);
+      }
+      if (mechanismType_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(4, mechanismType_);
+      }
+      if (appointment_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(5, appointment_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tel_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, tel_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(address_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, address_);
+      }
+      if (mechanismNature_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(8, mechanismNature_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(introduction_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, introduction_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(img_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, img_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(businessLicense_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, businessLicense_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicalLicense_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, medicalLicense_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(taxRegistrationCertificate_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, taxRegistrationCertificate_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(fireProtectionCertificate_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(14, fireProtectionCertificate_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(healthLicense_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, healthLicense_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams)) {
+        return super.equals(obj);
+      }
+      apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams other = (apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams) obj;
+
+      if (!getMechanismName()
+          .equals(other.getMechanismName())) return false;
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
+      if (getMechanismType()
+          != other.getMechanismType()) return false;
+      if (getAppointment()
+          != other.getAppointment()) return false;
+      if (!getTel()
+          .equals(other.getTel())) return false;
+      if (!getAddress()
+          .equals(other.getAddress())) return false;
+      if (getMechanismNature()
+          != other.getMechanismNature()) return false;
+      if (!getIntroduction()
+          .equals(other.getIntroduction())) return false;
+      if (!getImg()
+          .equals(other.getImg())) return false;
+      if (!getBusinessLicense()
+          .equals(other.getBusinessLicense())) return false;
+      if (!getMedicalLicense()
+          .equals(other.getMedicalLicense())) return false;
+      if (!getTaxRegistrationCertificate()
+          .equals(other.getTaxRegistrationCertificate())) return false;
+      if (!getFireProtectionCertificate()
+          .equals(other.getFireProtectionCertificate())) return false;
+      if (!getHealthLicense()
+          .equals(other.getHealthLicense())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MECHANISM_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismName().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
+      hash = (37 * hash) + MECHANISM_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getMechanismType());
+      hash = (37 * hash) + APPOINTMENT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAppointment());
+      hash = (37 * hash) + TEL_FIELD_NUMBER;
+      hash = (53 * hash) + getTel().hashCode();
+      hash = (37 * hash) + ADDRESS_FIELD_NUMBER;
+      hash = (53 * hash) + getAddress().hashCode();
+      hash = (37 * hash) + MECHANISM_NATURE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getMechanismNature());
+      hash = (37 * hash) + INTRODUCTION_FIELD_NUMBER;
+      hash = (53 * hash) + getIntroduction().hashCode();
+      hash = (37 * hash) + IMG_FIELD_NUMBER;
+      hash = (53 * hash) + getImg().hashCode();
+      hash = (37 * hash) + BUSINESS_LICENSE_FIELD_NUMBER;
+      hash = (53 * hash) + getBusinessLicense().hashCode();
+      hash = (37 * hash) + MEDICAL_LICENSE_FIELD_NUMBER;
+      hash = (53 * hash) + getMedicalLicense().hashCode();
+      hash = (37 * hash) + TAX_REGISTRATION_CERTIFICATE_FIELD_NUMBER;
+      hash = (53 * hash) + getTaxRegistrationCertificate().hashCode();
+      hash = (37 * hash) + FIRE_PROTECTION_CERTIFICATE_FIELD_NUMBER;
+      hash = (53 * hash) + getFireProtectionCertificate().hashCode();
+      hash = (37 * hash) + HEALTH_LICENSE_FIELD_NUMBER;
+      hash = (53 * hash) + getHealthLicense().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.mechanism_info.SaveMechanismInfoParams}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.mechanism_info.SaveMechanismInfoParams)
+        apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParamsOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.mechanism_info.MechanismInfoClass.internal_static_apollo_mechanism_info_SaveMechanismInfoParams_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.mechanism_info.MechanismInfoClass.internal_static_apollo_mechanism_info_SaveMechanismInfoParams_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams.class, apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams.Builder.class);
+      }
+
+      // Construct using apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        mechanismName_ = "";
+        mechanismCode_ = "";
+        mechanismType_ = 0L;
+        appointment_ = 0L;
+        tel_ = "";
+        address_ = "";
+        mechanismNature_ = 0L;
+        introduction_ = "";
+        img_ = "";
+        businessLicense_ = "";
+        medicalLicense_ = "";
+        taxRegistrationCertificate_ = "";
+        fireProtectionCertificate_ = "";
+        healthLicense_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.mechanism_info.MechanismInfoClass.internal_static_apollo_mechanism_info_SaveMechanismInfoParams_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams getDefaultInstanceForType() {
+        return apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams build() {
+        apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams buildPartial() {
+        apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams result = new apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.mechanismName_ = mechanismName_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.mechanismType_ = mechanismType_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.appointment_ = appointment_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.tel_ = tel_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.address_ = address_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.mechanismNature_ = mechanismNature_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.introduction_ = introduction_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.img_ = img_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.businessLicense_ = businessLicense_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.medicalLicense_ = medicalLicense_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.taxRegistrationCertificate_ = taxRegistrationCertificate_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.fireProtectionCertificate_ = fireProtectionCertificate_;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
+          result.healthLicense_ = healthLicense_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams) {
+          return mergeFrom((apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams other) {
+        if (other == apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams.getDefaultInstance()) return this;
+        if (!other.getMechanismName().isEmpty()) {
+          mechanismName_ = other.mechanismName_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (other.getMechanismType() != 0L) {
+          setMechanismType(other.getMechanismType());
+        }
+        if (other.getAppointment() != 0L) {
+          setAppointment(other.getAppointment());
+        }
+        if (!other.getTel().isEmpty()) {
+          tel_ = other.tel_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        if (!other.getAddress().isEmpty()) {
+          address_ = other.address_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        if (other.getMechanismNature() != 0L) {
+          setMechanismNature(other.getMechanismNature());
+        }
+        if (!other.getIntroduction().isEmpty()) {
+          introduction_ = other.introduction_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        if (!other.getImg().isEmpty()) {
+          img_ = other.img_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
+        if (!other.getBusinessLicense().isEmpty()) {
+          businessLicense_ = other.businessLicense_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        if (!other.getMedicalLicense().isEmpty()) {
+          medicalLicense_ = other.medicalLicense_;
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
+        if (!other.getTaxRegistrationCertificate().isEmpty()) {
+          taxRegistrationCertificate_ = other.taxRegistrationCertificate_;
+          bitField0_ |= 0x00000800;
+          onChanged();
+        }
+        if (!other.getFireProtectionCertificate().isEmpty()) {
+          fireProtectionCertificate_ = other.fireProtectionCertificate_;
+          bitField0_ |= 0x00001000;
+          onChanged();
+        }
+        if (!other.getHealthLicense().isEmpty()) {
+          healthLicense_ = other.healthLicense_;
+          bitField0_ |= 0x00002000;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 18: {
+                mechanismName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 18
+              case 26: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 26
+              case 32: {
+                mechanismType_ = input.readInt64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 32
+              case 40: {
+                appointment_ = input.readInt64();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 40
+              case 50: {
+                tel_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 50
+              case 58: {
+                address_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 58
+              case 64: {
+                mechanismNature_ = input.readInt64();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 64
+              case 74: {
+                introduction_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 74
+              case 82: {
+                img_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 82
+              case 90: {
+                businessLicense_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 90
+              case 98: {
+                medicalLicense_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 98
+              case 106: {
+                taxRegistrationCertificate_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 106
+              case 114: {
+                fireProtectionCertificate_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 114
+              case 122: {
+                healthLicense_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 122
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object mechanismName_ = "";
+      /**
+       * <pre>
+       *机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @return The mechanismName.
+       */
+      public java.lang.String getMechanismName() {
+        java.lang.Object ref = mechanismName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @return The bytes for mechanismName.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismNameBytes() {
+        java.lang.Object ref = mechanismName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @param value The mechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismName_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismName() {
+        mechanismName_ = getDefaultInstance().getMechanismName();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构名称
+       * </pre>
+       *
+       * <code>string mechanism_name = 2;</code>
+       * @param value The bytes for mechanismName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismName_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 3;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 3;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 3;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 3;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private long mechanismType_ ;
+      /**
+       * <pre>
+       *机构类型 1: 医疗
+       * </pre>
+       *
+       * <code>int64 mechanism_type = 4;</code>
+       * @return The mechanismType.
+       */
+      @java.lang.Override
+      public long getMechanismType() {
+        return mechanismType_;
+      }
+      /**
+       * <pre>
+       *机构类型 1: 医疗
+       * </pre>
+       *
+       * <code>int64 mechanism_type = 4;</code>
+       * @param value The mechanismType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismType(long value) {
+
+        mechanismType_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构类型 1: 医疗
+       * </pre>
+       *
+       * <code>int64 mechanism_type = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismType() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        mechanismType_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long appointment_ ;
+      /**
+       * <pre>
+       *机构类型 1: 能预约； -1 不能预约
+       * </pre>
+       *
+       * <code>int64 appointment = 5;</code>
+       * @return The appointment.
+       */
+      @java.lang.Override
+      public long getAppointment() {
+        return appointment_;
+      }
+      /**
+       * <pre>
+       *机构类型 1: 能预约； -1 不能预约
+       * </pre>
+       *
+       * <code>int64 appointment = 5;</code>
+       * @param value The appointment to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAppointment(long value) {
+
+        appointment_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构类型 1: 能预约； -1 不能预约
+       * </pre>
+       *
+       * <code>int64 appointment = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAppointment() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        appointment_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object tel_ = "";
+      /**
+       * <pre>
+       *联系电话
+       * </pre>
+       *
+       * <code>string tel = 6;</code>
+       * @return The tel.
+       */
+      public java.lang.String getTel() {
+        java.lang.Object ref = tel_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          tel_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *联系电话
+       * </pre>
+       *
+       * <code>string tel = 6;</code>
+       * @return The bytes for tel.
+       */
+      public com.google.protobuf.ByteString
+          getTelBytes() {
+        java.lang.Object ref = tel_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          tel_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *联系电话
+       * </pre>
+       *
+       * <code>string tel = 6;</code>
+       * @param value The tel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTel(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        tel_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *联系电话
+       * </pre>
+       *
+       * <code>string tel = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTel() {
+        tel_ = getDefaultInstance().getTel();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *联系电话
+       * </pre>
+       *
+       * <code>string tel = 6;</code>
+       * @param value The bytes for tel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTelBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        tel_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object address_ = "";
+      /**
+       * <pre>
+       *机构地址
+       * </pre>
+       *
+       * <code>string address = 7;</code>
+       * @return The address.
+       */
+      public java.lang.String getAddress() {
+        java.lang.Object ref = address_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          address_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构地址
+       * </pre>
+       *
+       * <code>string address = 7;</code>
+       * @return The bytes for address.
+       */
+      public com.google.protobuf.ByteString
+          getAddressBytes() {
+        java.lang.Object ref = address_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          address_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *机构地址
+       * </pre>
+       *
+       * <code>string address = 7;</code>
+       * @param value The address to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAddress(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        address_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构地址
+       * </pre>
+       *
+       * <code>string address = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAddress() {
+        address_ = getDefaultInstance().getAddress();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构地址
+       * </pre>
+       *
+       * <code>string address = 7;</code>
+       * @param value The bytes for address to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAddressBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        address_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private long mechanismNature_ ;
+      /**
+       * <pre>
+       *机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它
+       * </pre>
+       *
+       * <code>int64 mechanism_nature = 8;</code>
+       * @return The mechanismNature.
+       */
+      @java.lang.Override
+      public long getMechanismNature() {
+        return mechanismNature_;
+      }
+      /**
+       * <pre>
+       *机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它
+       * </pre>
+       *
+       * <code>int64 mechanism_nature = 8;</code>
+       * @param value The mechanismNature to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismNature(long value) {
+
+        mechanismNature_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它
+       * </pre>
+       *
+       * <code>int64 mechanism_nature = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismNature() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        mechanismNature_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object introduction_ = "";
+      /**
+       * <pre>
+       * 机构介绍
+       * </pre>
+       *
+       * <code>string introduction = 9;</code>
+       * @return The introduction.
+       */
+      public java.lang.String getIntroduction() {
+        java.lang.Object ref = introduction_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          introduction_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构介绍
+       * </pre>
+       *
+       * <code>string introduction = 9;</code>
+       * @return The bytes for introduction.
+       */
+      public com.google.protobuf.ByteString
+          getIntroductionBytes() {
+        java.lang.Object ref = introduction_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          introduction_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构介绍
+       * </pre>
+       *
+       * <code>string introduction = 9;</code>
+       * @param value The introduction to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIntroduction(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        introduction_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构介绍
+       * </pre>
+       *
+       * <code>string introduction = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIntroduction() {
+        introduction_ = getDefaultInstance().getIntroduction();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构介绍
+       * </pre>
+       *
+       * <code>string introduction = 9;</code>
+       * @param value The bytes for introduction to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIntroductionBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        introduction_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object img_ = "";
+      /**
+       * <pre>
+       * 机构图片
+       * </pre>
+       *
+       * <code>string img = 10;</code>
+       * @return The img.
+       */
+      public java.lang.String getImg() {
+        java.lang.Object ref = img_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          img_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构图片
+       * </pre>
+       *
+       * <code>string img = 10;</code>
+       * @return The bytes for img.
+       */
+      public com.google.protobuf.ByteString
+          getImgBytes() {
+        java.lang.Object ref = img_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          img_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构图片
+       * </pre>
+       *
+       * <code>string img = 10;</code>
+       * @param value The img to set.
+       * @return This builder for chaining.
+       */
+      public Builder setImg(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        img_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构图片
+       * </pre>
+       *
+       * <code>string img = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearImg() {
+        img_ = getDefaultInstance().getImg();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构图片
+       * </pre>
+       *
+       * <code>string img = 10;</code>
+       * @param value The bytes for img to set.
+       * @return This builder for chaining.
+       */
+      public Builder setImgBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        img_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object businessLicense_ = "";
+      /**
+       * <pre>
+       *营业执照
+       * </pre>
+       *
+       * <code>string business_license = 11;</code>
+       * @return The businessLicense.
+       */
+      public java.lang.String getBusinessLicense() {
+        java.lang.Object ref = businessLicense_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          businessLicense_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *营业执照
+       * </pre>
+       *
+       * <code>string business_license = 11;</code>
+       * @return The bytes for businessLicense.
+       */
+      public com.google.protobuf.ByteString
+          getBusinessLicenseBytes() {
+        java.lang.Object ref = businessLicense_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          businessLicense_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *营业执照
+       * </pre>
+       *
+       * <code>string business_license = 11;</code>
+       * @param value The businessLicense to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBusinessLicense(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        businessLicense_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *营业执照
+       * </pre>
+       *
+       * <code>string business_license = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBusinessLicense() {
+        businessLicense_ = getDefaultInstance().getBusinessLicense();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *营业执照
+       * </pre>
+       *
+       * <code>string business_license = 11;</code>
+       * @param value The bytes for businessLicense to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBusinessLicenseBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        businessLicense_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object medicalLicense_ = "";
+      /**
+       * <pre>
+       *医疗许可证
+       * </pre>
+       *
+       * <code>string medical_license = 12;</code>
+       * @return The medicalLicense.
+       */
+      public java.lang.String getMedicalLicense() {
+        java.lang.Object ref = medicalLicense_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          medicalLicense_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *医疗许可证
+       * </pre>
+       *
+       * <code>string medical_license = 12;</code>
+       * @return The bytes for medicalLicense.
+       */
+      public com.google.protobuf.ByteString
+          getMedicalLicenseBytes() {
+        java.lang.Object ref = medicalLicense_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          medicalLicense_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *医疗许可证
+       * </pre>
+       *
+       * <code>string medical_license = 12;</code>
+       * @param value The medicalLicense to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicalLicense(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        medicalLicense_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *医疗许可证
+       * </pre>
+       *
+       * <code>string medical_license = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMedicalLicense() {
+        medicalLicense_ = getDefaultInstance().getMedicalLicense();
+        bitField0_ = (bitField0_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *医疗许可证
+       * </pre>
+       *
+       * <code>string medical_license = 12;</code>
+       * @param value The bytes for medicalLicense to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMedicalLicenseBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        medicalLicense_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object taxRegistrationCertificate_ = "";
+      /**
+       * <pre>
+       * 税务登记证
+       * </pre>
+       *
+       * <code>string tax_registration_certificate = 13;</code>
+       * @return The taxRegistrationCertificate.
+       */
+      public java.lang.String getTaxRegistrationCertificate() {
+        java.lang.Object ref = taxRegistrationCertificate_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          taxRegistrationCertificate_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 税务登记证
+       * </pre>
+       *
+       * <code>string tax_registration_certificate = 13;</code>
+       * @return The bytes for taxRegistrationCertificate.
+       */
+      public com.google.protobuf.ByteString
+          getTaxRegistrationCertificateBytes() {
+        java.lang.Object ref = taxRegistrationCertificate_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          taxRegistrationCertificate_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 税务登记证
+       * </pre>
+       *
+       * <code>string tax_registration_certificate = 13;</code>
+       * @param value The taxRegistrationCertificate to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTaxRegistrationCertificate(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        taxRegistrationCertificate_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 税务登记证
+       * </pre>
+       *
+       * <code>string tax_registration_certificate = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTaxRegistrationCertificate() {
+        taxRegistrationCertificate_ = getDefaultInstance().getTaxRegistrationCertificate();
+        bitField0_ = (bitField0_ & ~0x00000800);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 税务登记证
+       * </pre>
+       *
+       * <code>string tax_registration_certificate = 13;</code>
+       * @param value The bytes for taxRegistrationCertificate to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTaxRegistrationCertificateBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        taxRegistrationCertificate_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object fireProtectionCertificate_ = "";
+      /**
+       * <pre>
+       * 消防许可证
+       * </pre>
+       *
+       * <code>string fire_protection_certificate = 14;</code>
+       * @return The fireProtectionCertificate.
+       */
+      public java.lang.String getFireProtectionCertificate() {
+        java.lang.Object ref = fireProtectionCertificate_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          fireProtectionCertificate_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 消防许可证
+       * </pre>
+       *
+       * <code>string fire_protection_certificate = 14;</code>
+       * @return The bytes for fireProtectionCertificate.
+       */
+      public com.google.protobuf.ByteString
+          getFireProtectionCertificateBytes() {
+        java.lang.Object ref = fireProtectionCertificate_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          fireProtectionCertificate_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 消防许可证
+       * </pre>
+       *
+       * <code>string fire_protection_certificate = 14;</code>
+       * @param value The fireProtectionCertificate to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFireProtectionCertificate(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        fireProtectionCertificate_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 消防许可证
+       * </pre>
+       *
+       * <code>string fire_protection_certificate = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFireProtectionCertificate() {
+        fireProtectionCertificate_ = getDefaultInstance().getFireProtectionCertificate();
+        bitField0_ = (bitField0_ & ~0x00001000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 消防许可证
+       * </pre>
+       *
+       * <code>string fire_protection_certificate = 14;</code>
+       * @param value The bytes for fireProtectionCertificate to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFireProtectionCertificateBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        fireProtectionCertificate_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object healthLicense_ = "";
+      /**
+       * <pre>
+       * 卫生许可证
+       * </pre>
+       *
+       * <code>string health_license = 15;</code>
+       * @return The healthLicense.
+       */
+      public java.lang.String getHealthLicense() {
+        java.lang.Object ref = healthLicense_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          healthLicense_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 卫生许可证
+       * </pre>
+       *
+       * <code>string health_license = 15;</code>
+       * @return The bytes for healthLicense.
+       */
+      public com.google.protobuf.ByteString
+          getHealthLicenseBytes() {
+        java.lang.Object ref = healthLicense_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          healthLicense_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 卫生许可证
+       * </pre>
+       *
+       * <code>string health_license = 15;</code>
+       * @param value The healthLicense to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHealthLicense(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        healthLicense_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 卫生许可证
+       * </pre>
+       *
+       * <code>string health_license = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHealthLicense() {
+        healthLicense_ = getDefaultInstance().getHealthLicense();
+        bitField0_ = (bitField0_ & ~0x00002000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 卫生许可证
+       * </pre>
+       *
+       * <code>string health_license = 15;</code>
+       * @param value The bytes for healthLicense to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHealthLicenseBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        healthLicense_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.mechanism_info.SaveMechanismInfoParams)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.mechanism_info.SaveMechanismInfoParams)
+    private static final apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams();
+    }
+
+    public static apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<SaveMechanismInfoParams>
+        PARSER = new com.google.protobuf.AbstractParser<SaveMechanismInfoParams>() {
+      @java.lang.Override
+      public SaveMechanismInfoParams parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<SaveMechanismInfoParams> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<SaveMechanismInfoParams> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.mechanism_info.MechanismInfoClass.SaveMechanismInfoParams getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_mechanism_info_GetMechanismInfoParams_descriptor;
   private static final 
@@ -3059,6 +8656,16 @@ public final class MechanismInfoClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_mechanism_info_MechanismInfoItem_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_mechanism_info_QueryMechanismInfoParams_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_mechanism_info_QueryMechanismInfoParams_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_mechanism_info_SaveMechanismInfoParams_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_mechanism_info_SaveMechanismInfoParams_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -3070,52 +8677,93 @@ public final class MechanismInfoClass {
     java.lang.String[] descriptorData = {
       "\n*apollo/mechanism_info/mechanism_info.p" +
       "roto\022\025apollo.mechanism_info\032\034google/api/" +
-      "annotations.proto\";\n\026GetMechanismInfoPar" +
-      "ams\022\023\n\013appointment\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\"R" +
-      "\n\030GetMechanismInfoResponse\0226\n\004info\030\001 \003(\013" +
-      "2(.apollo.mechanism_info.MechanismInfoIt" +
-      "em\"\310\001\n\021MechanismInfoItem\022\n\n\002id\030\001 \001(\003\022\026\n\016" +
-      "mechanism_name\030\002 \001(\t\022\026\n\016mechanism_code\030\003" +
-      " \001(\t\022\026\n\016mechanism_type\030\004 \001(\003\022\023\n\013appointm" +
-      "ent\030\005 \001(\003\022\017\n\007creator\030\006 \001(\t\022\023\n\013create_tim" +
-      "e\030\007 \001(\t\022\017\n\007updater\030\010 \001(\t\022\023\n\013update_time\030" +
-      "\t \001(\t2\240\001\n\rMechanismInfo\022\216\001\n\020GetMechanism" +
-      "Info\022-.apollo.mechanism_info.GetMechanis" +
-      "mInfoParams\032/.apollo.mechanism_info.GetM" +
-      "echanismInfoResponse\"\032\202\323\344\223\002\024\022\022/v1/mechan" +
-      "ism_infoBd\n\025apollo.mechanism_infoB\022Mecha" +
-      "nismInfoClassZ7gitlab.yzygs.com/physicia" +
-      "n/idl/go/apollo/mechanism_infob\006proto3"
+      "annotations.proto\032\033google/protobuf/empty" +
+      ".proto\"\233\001\n\026GetMechanismInfoParams\022\023\n\013app" +
+      "ointment\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\022\013\n\003tel\030\003 \001(" +
+      "\t\022\030\n\020mechanism_nature\030\004 \001(\003\022\026\n\016mechanism" +
+      "_type\030\005 \001(\003\022\014\n\004page\030\006 \001(\003\022\021\n\tpage_size\030\007" +
+      " \001(\003\"a\n\030GetMechanismInfoResponse\0226\n\004info" +
+      "\030\001 \003(\0132(.apollo.mechanism_info.Mechanism" +
+      "InfoItem\022\r\n\005total\030\002 \001(\003\"\271\003\n\021MechanismInf" +
+      "oItem\022\n\n\002id\030\001 \001(\003\022\026\n\016mechanism_name\030\002 \001(" +
+      "\t\022\026\n\016mechanism_code\030\003 \001(\t\022\026\n\016mechanism_t" +
+      "ype\030\004 \001(\003\022\023\n\013appointment\030\005 \001(\003\022\013\n\003tel\030\006 " +
+      "\001(\t\022\017\n\007address\030\007 \001(\t\022\030\n\020mechanism_nature" +
+      "\030\010 \001(\003\022\024\n\014introduction\030\t \001(\t\022\013\n\003img\030\n \001(" +
+      "\t\022\030\n\020business_license\030\013 \001(\t\022\027\n\017medical_l" +
+      "icense\030\014 \001(\t\022$\n\034tax_registration_certifi" +
+      "cate\030\r \001(\t\022#\n\033fire_protection_certificat" +
+      "e\030\016 \001(\t\022\026\n\016health_license\030\017 \001(\t\022\017\n\007creat" +
+      "or\030\020 \001(\t\022\023\n\013create_time\030\021 \001(\t\022\017\n\007updater" +
+      "\030\022 \001(\t\022\023\n\013update_time\030\023 \001(\t\"2\n\030QueryMech" +
+      "anismInfoParams\022\026\n\016mechanism_code\030\001 \001(\t\"" +
+      "\347\002\n\027SaveMechanismInfoParams\022\026\n\016mechanism" +
+      "_name\030\002 \001(\t\022\026\n\016mechanism_code\030\003 \001(\t\022\026\n\016m" +
+      "echanism_type\030\004 \001(\003\022\023\n\013appointment\030\005 \001(\003" +
+      "\022\013\n\003tel\030\006 \001(\t\022\017\n\007address\030\007 \001(\t\022\030\n\020mechan" +
+      "ism_nature\030\010 \001(\003\022\024\n\014introduction\030\t \001(\t\022\013" +
+      "\n\003img\030\n \001(\t\022\030\n\020business_license\030\013 \001(\t\022\027\n" +
+      "\017medical_license\030\014 \001(\t\022$\n\034tax_registrati" +
+      "on_certificate\030\r \001(\t\022#\n\033fire_protection_" +
+      "certificate\030\016 \001(\t\022\026\n\016health_license\030\017 \001(" +
+      "\t2\273\003\n\rMechanismInfo\022\216\001\n\020GetMechanismInfo" +
+      "\022-.apollo.mechanism_info.GetMechanismInf" +
+      "oParams\032/.apollo.mechanism_info.GetMecha" +
+      "nismInfoResponse\"\032\202\323\344\223\002\024\022\022/v1/mechanism_" +
+      "info\022z\n\021SaveMechanismInfo\022..apollo.mecha" +
+      "nism_info.SaveMechanismInfoParams\032\026.goog" +
+      "le.protobuf.Empty\"\035\202\323\344\223\002\027\"\022/v1/mechanism" +
+      "_info:\001*\022\234\001\n\022QueryMechanismInfo\022/.apollo" +
+      ".mechanism_info.QueryMechanismInfoParams" +
+      "\032(.apollo.mechanism_info.MechanismInfoIt" +
+      "em\"+\202\323\344\223\002%\022#/v1/mechanism_info/{mechanis" +
+      "m_code}Bd\n\025apollo.mechanism_infoB\022Mechan" +
+      "ismInfoClassZ7gitlab.yzygs.com/physician" +
+      "/idl/go/apollo/mechanism_infob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           com.google.api.AnnotationsProto.getDescriptor(),
+          com.google.protobuf.EmptyProto.getDescriptor(),
         });
     internal_static_apollo_mechanism_info_GetMechanismInfoParams_descriptor =
       getDescriptor().getMessageTypes().get(0);
     internal_static_apollo_mechanism_info_GetMechanismInfoParams_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_info_GetMechanismInfoParams_descriptor,
-        new java.lang.String[] { "Appointment", "Name", });
+        new java.lang.String[] { "Appointment", "Name", "Tel", "MechanismNature", "MechanismType", "Page", "PageSize", });
     internal_static_apollo_mechanism_info_GetMechanismInfoResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_mechanism_info_GetMechanismInfoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_info_GetMechanismInfoResponse_descriptor,
-        new java.lang.String[] { "Info", });
+        new java.lang.String[] { "Info", "Total", });
     internal_static_apollo_mechanism_info_MechanismInfoItem_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_apollo_mechanism_info_MechanismInfoItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_info_MechanismInfoItem_descriptor,
-        new java.lang.String[] { "Id", "MechanismName", "MechanismCode", "MechanismType", "Appointment", "Creator", "CreateTime", "Updater", "UpdateTime", });
+        new java.lang.String[] { "Id", "MechanismName", "MechanismCode", "MechanismType", "Appointment", "Tel", "Address", "MechanismNature", "Introduction", "Img", "BusinessLicense", "MedicalLicense", "TaxRegistrationCertificate", "FireProtectionCertificate", "HealthLicense", "Creator", "CreateTime", "Updater", "UpdateTime", });
+    internal_static_apollo_mechanism_info_QueryMechanismInfoParams_descriptor =
+      getDescriptor().getMessageTypes().get(3);
+    internal_static_apollo_mechanism_info_QueryMechanismInfoParams_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_mechanism_info_QueryMechanismInfoParams_descriptor,
+        new java.lang.String[] { "MechanismCode", });
+    internal_static_apollo_mechanism_info_SaveMechanismInfoParams_descriptor =
+      getDescriptor().getMessageTypes().get(4);
+    internal_static_apollo_mechanism_info_SaveMechanismInfoParams_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_mechanism_info_SaveMechanismInfoParams_descriptor,
+        new java.lang.String[] { "MechanismName", "MechanismCode", "MechanismType", "Appointment", "Tel", "Address", "MechanismNature", "Introduction", "Img", "BusinessLicense", "MedicalLicense", "TaxRegistrationCertificate", "FireProtectionCertificate", "HealthLicense", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
     com.google.protobuf.Descriptors.FileDescriptor
         .internalUpdateFileDescriptor(descriptor, registry);
     com.google.api.AnnotationsProto.getDescriptor();
+    com.google.protobuf.EmptyProto.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

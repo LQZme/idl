@@ -11,6 +11,7 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
+	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -22,7 +23,12 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type MechanismInfoClient interface {
+	// 获取机构信息列表
 	GetMechanismInfo(ctx context.Context, in *GetMechanismInfoParams, opts ...grpc.CallOption) (*GetMechanismInfoResponse, error)
+	// 添加编辑机构信息
+	SaveMechanismInfo(ctx context.Context, in *SaveMechanismInfoParams, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 添加编辑机构信息
+	QueryMechanismInfo(ctx context.Context, in *QueryMechanismInfoParams, opts ...grpc.CallOption) (*MechanismInfoItem, error)
 }
 
 type mechanismInfoClient struct {
@@ -42,11 +48,34 @@ func (c *mechanismInfoClient) GetMechanismInfo(ctx context.Context, in *GetMecha
 	return out, nil
 }
 
+func (c *mechanismInfoClient) SaveMechanismInfo(ctx context.Context, in *SaveMechanismInfoParams, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/apollo.mechanism_info.MechanismInfo/SaveMechanismInfo", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *mechanismInfoClient) QueryMechanismInfo(ctx context.Context, in *QueryMechanismInfoParams, opts ...grpc.CallOption) (*MechanismInfoItem, error) {
+	out := new(MechanismInfoItem)
+	err := c.cc.Invoke(ctx, "/apollo.mechanism_info.MechanismInfo/QueryMechanismInfo", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // MechanismInfoServer is the server API for MechanismInfo service.
 // All implementations must embed UnimplementedMechanismInfoServer
 // for forward compatibility
 type MechanismInfoServer interface {
+	// 获取机构信息列表
 	GetMechanismInfo(context.Context, *GetMechanismInfoParams) (*GetMechanismInfoResponse, error)
+	// 添加编辑机构信息
+	SaveMechanismInfo(context.Context, *SaveMechanismInfoParams) (*emptypb.Empty, error)
+	// 添加编辑机构信息
+	QueryMechanismInfo(context.Context, *QueryMechanismInfoParams) (*MechanismInfoItem, error)
 	mustEmbedUnimplementedMechanismInfoServer()
 }
 
@@ -56,6 +85,12 @@ type UnimplementedMechanismInfoServer struct {
 
 func (UnimplementedMechanismInfoServer) GetMechanismInfo(context.Context, *GetMechanismInfoParams) (*GetMechanismInfoResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetMechanismInfo not implemented")
+}
+func (UnimplementedMechanismInfoServer) SaveMechanismInfo(context.Context, *SaveMechanismInfoParams) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method SaveMechanismInfo not implemented")
+}
+func (UnimplementedMechanismInfoServer) QueryMechanismInfo(context.Context, *QueryMechanismInfoParams) (*MechanismInfoItem, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method QueryMechanismInfo not implemented")
 }
 func (UnimplementedMechanismInfoServer) mustEmbedUnimplementedMechanismInfoServer() {}
 
@@ -88,6 +123,42 @@ func _MechanismInfo_GetMechanismInfo_Handler(srv interface{}, ctx context.Contex
 	return interceptor(ctx, in, info, handler)
 }
 
+func _MechanismInfo_SaveMechanismInfo_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(SaveMechanismInfoParams)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MechanismInfoServer).SaveMechanismInfo(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.mechanism_info.MechanismInfo/SaveMechanismInfo",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MechanismInfoServer).SaveMechanismInfo(ctx, req.(*SaveMechanismInfoParams))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _MechanismInfo_QueryMechanismInfo_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(QueryMechanismInfoParams)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(MechanismInfoServer).QueryMechanismInfo(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.mechanism_info.MechanismInfo/QueryMechanismInfo",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(MechanismInfoServer).QueryMechanismInfo(ctx, req.(*QueryMechanismInfoParams))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // MechanismInfo_ServiceDesc is the grpc.ServiceDesc for MechanismInfo service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -98,6 +169,14 @@ var MechanismInfo_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetMechanismInfo",
 			Handler:    _MechanismInfo_GetMechanismInfo_Handler,
+		},
+		{
+			MethodName: "SaveMechanismInfo",
+			Handler:    _MechanismInfo_SaveMechanismInfo_Handler,
+		},
+		{
+			MethodName: "QueryMechanismInfo",
+			Handler:    _MechanismInfo_QueryMechanismInfo_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

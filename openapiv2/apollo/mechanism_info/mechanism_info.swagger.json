@@ -18,6 +18,7 @@
   "paths": {
     "/v1/mechanism_info": {
       "get": {
+        "summary": "获取机构信息列表",
         "operationId": "MechanismInfo_GetMechanismInfo",
         "responses": {
           "200": {
@@ -46,6 +47,106 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "tel",
+            "description": "联系电话",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "mechanism_nature",
+            "description": "机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "mechanism_type",
+            "description": "机构类型 1: 医疗",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "page_size",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "MechanismInfo"
+        ]
+      },
+      "post": {
+        "summary": "添加编辑机构信息",
+        "operationId": "MechanismInfo_SaveMechanismInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/mechanism_infoSaveMechanismInfoParams"
+            }
+          }
+        ],
+        "tags": [
+          "MechanismInfo"
+        ]
+      }
+    },
+    "/v1/mechanism_info/{mechanism_code}": {
+      "get": {
+        "summary": "添加编辑机构信息",
+        "operationId": "MechanismInfo_QueryMechanismInfo",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/mechanism_infoMechanismInfoItem"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "mechanism_code",
+            "in": "path",
+            "required": true,
+            "type": "string"
           }
         ],
         "tags": [
@@ -64,6 +165,10 @@
             "type": "object",
             "$ref": "#/definitions/mechanism_infoMechanismInfoItem"
           }
+        },
+        "total": {
+          "type": "string",
+          "format": "int64"
         }
       }
     },
@@ -92,6 +197,47 @@
           "format": "int64",
           "title": "机构类型 1: 能预约； -1 不能预约"
         },
+        "tel": {
+          "type": "string",
+          "title": "联系电话"
+        },
+        "address": {
+          "type": "string",
+          "title": "机构地址"
+        },
+        "mechanism_nature": {
+          "type": "string",
+          "format": "int64",
+          "title": "机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它"
+        },
+        "introduction": {
+          "type": "string",
+          "title": "机构介绍"
+        },
+        "img": {
+          "type": "string",
+          "title": "机构图片"
+        },
+        "business_license": {
+          "type": "string",
+          "title": "营业执照"
+        },
+        "medical_license": {
+          "type": "string",
+          "title": "医疗许可证"
+        },
+        "tax_registration_certificate": {
+          "type": "string",
+          "title": "税务登记证"
+        },
+        "fire_protection_certificate": {
+          "type": "string",
+          "title": "消防许可证"
+        },
+        "health_license": {
+          "type": "string",
+          "title": "卫生许可证"
+        },
         "creator": {
           "type": "string"
         },
@@ -103,6 +249,70 @@
         },
         "update_time": {
           "type": "string"
+        }
+      }
+    },
+    "mechanism_infoSaveMechanismInfoParams": {
+      "type": "object",
+      "properties": {
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "mechanism_type": {
+          "type": "string",
+          "format": "int64",
+          "title": "机构类型 1: 医疗"
+        },
+        "appointment": {
+          "type": "string",
+          "format": "int64",
+          "title": "机构类型 1: 能预约； -1 不能预约"
+        },
+        "tel": {
+          "type": "string",
+          "title": "联系电话"
+        },
+        "address": {
+          "type": "string",
+          "title": "机构地址"
+        },
+        "mechanism_nature": {
+          "type": "string",
+          "format": "int64",
+          "title": "机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它"
+        },
+        "introduction": {
+          "type": "string",
+          "title": "机构介绍"
+        },
+        "img": {
+          "type": "string",
+          "title": "机构图片"
+        },
+        "business_license": {
+          "type": "string",
+          "title": "营业执照"
+        },
+        "medical_license": {
+          "type": "string",
+          "title": "医疗许可证"
+        },
+        "tax_registration_certificate": {
+          "type": "string",
+          "title": "税务登记证"
+        },
+        "fire_protection_certificate": {
+          "type": "string",
+          "title": "消防许可证"
+        },
+        "health_license": {
+          "type": "string",
+          "title": "卫生许可证"
         }
       }
     },
