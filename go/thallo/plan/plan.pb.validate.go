@@ -3341,22 +3341,22 @@ var _ interface {
 	ErrorName() string
 } = ListPlanResponseValidationError{}
 
-// Validate checks the field values on DiseaseCodeAndSyndromeCode with the
-// rules defined in the proto definition for this message. If any rules are
+// Validate checks the field values on ConsultationQueryItem with the rules
+// defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
-func (m *DiseaseCodeAndSyndromeCode) Validate() error {
+func (m *ConsultationQueryItem) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on DiseaseCodeAndSyndromeCode with the
-// rules defined in the proto definition for this message. If any rules are
+// ValidateAll checks the field values on ConsultationQueryItem with the rules
+// defined in the proto definition for this message. If any rules are
 // violated, the result is a list of violation errors wrapped in
-// DiseaseCodeAndSyndromeCodeMultiError, or nil if none found.
-func (m *DiseaseCodeAndSyndromeCode) ValidateAll() error {
+// ConsultationQueryItemMultiError, or nil if none found.
+func (m *ConsultationQueryItem) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *DiseaseCodeAndSyndromeCode) validate(all bool) error {
+func (m *ConsultationQueryItem) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -3365,22 +3365,22 @@ func (m *DiseaseCodeAndSyndromeCode) validate(all bool) error {
 
 	// no validation rules for DiseaseCode
 
-	// no validation rules for SyndromeCode
+	// no validation rules for DialecticalClassificationCode
 
 	if len(errors) > 0 {
-		return DiseaseCodeAndSyndromeCodeMultiError(errors)
+		return ConsultationQueryItemMultiError(errors)
 	}
 
 	return nil
 }
 
-// DiseaseCodeAndSyndromeCodeMultiError is an error wrapping multiple
-// validation errors returned by DiseaseCodeAndSyndromeCode.ValidateAll() if
-// the designated constraints aren't met.
-type DiseaseCodeAndSyndromeCodeMultiError []error
+// ConsultationQueryItemMultiError is an error wrapping multiple validation
+// errors returned by ConsultationQueryItem.ValidateAll() if the designated
+// constraints aren't met.
+type ConsultationQueryItemMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m DiseaseCodeAndSyndromeCodeMultiError) Error() string {
+func (m ConsultationQueryItemMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -3389,11 +3389,11 @@ func (m DiseaseCodeAndSyndromeCodeMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m DiseaseCodeAndSyndromeCodeMultiError) AllErrors() []error { return m }
+func (m ConsultationQueryItemMultiError) AllErrors() []error { return m }
 
-// DiseaseCodeAndSyndromeCodeValidationError is the validation error returned
-// by DiseaseCodeAndSyndromeCode.Validate if the designated constraints aren't met.
-type DiseaseCodeAndSyndromeCodeValidationError struct {
+// ConsultationQueryItemValidationError is the validation error returned by
+// ConsultationQueryItem.Validate if the designated constraints aren't met.
+type ConsultationQueryItemValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -3401,24 +3401,24 @@ type DiseaseCodeAndSyndromeCodeValidationError struct {
 }
 
 // Field function returns field value.
-func (e DiseaseCodeAndSyndromeCodeValidationError) Field() string { return e.field }
+func (e ConsultationQueryItemValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e DiseaseCodeAndSyndromeCodeValidationError) Reason() string { return e.reason }
+func (e ConsultationQueryItemValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e DiseaseCodeAndSyndromeCodeValidationError) Cause() error { return e.cause }
+func (e ConsultationQueryItemValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e DiseaseCodeAndSyndromeCodeValidationError) Key() bool { return e.key }
+func (e ConsultationQueryItemValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e DiseaseCodeAndSyndromeCodeValidationError) ErrorName() string {
-	return "DiseaseCodeAndSyndromeCodeValidationError"
+func (e ConsultationQueryItemValidationError) ErrorName() string {
+	return "ConsultationQueryItemValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e DiseaseCodeAndSyndromeCodeValidationError) Error() string {
+func (e ConsultationQueryItemValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -3430,14 +3430,14 @@ func (e DiseaseCodeAndSyndromeCodeValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sDiseaseCodeAndSyndromeCode.%s: %s%s",
+		"invalid %sConsultationQueryItem.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = DiseaseCodeAndSyndromeCodeValidationError{}
+var _ error = ConsultationQueryItemValidationError{}
 
 var _ interface {
 	Field() string
@@ -3445,7 +3445,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = DiseaseCodeAndSyndromeCodeValidationError{}
+} = ConsultationQueryItemValidationError{}
 
 // Validate checks the field values on GetPlansToAssistedConsultationRequest
 // with the rules defined in the proto definition for this message. If any
@@ -3585,6 +3585,146 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = GetPlansToAssistedConsultationRequestValidationError{}
+
+// Validate checks the field values on GetPlansToAssistedConsultationResponse
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the first error encountered is returned, or nil if
+// there are no violations.
+func (m *GetPlansToAssistedConsultationResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on
+// GetPlansToAssistedConsultationResponse with the rules defined in the proto
+// definition for this message. If any rules are violated, the result is a
+// list of violation errors wrapped in
+// GetPlansToAssistedConsultationResponseMultiError, or nil if none found.
+func (m *GetPlansToAssistedConsultationResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetPlansToAssistedConsultationResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, GetPlansToAssistedConsultationResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, GetPlansToAssistedConsultationResponseValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return GetPlansToAssistedConsultationResponseValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return GetPlansToAssistedConsultationResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetPlansToAssistedConsultationResponseMultiError is an error wrapping
+// multiple validation errors returned by
+// GetPlansToAssistedConsultationResponse.ValidateAll() if the designated
+// constraints aren't met.
+type GetPlansToAssistedConsultationResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetPlansToAssistedConsultationResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetPlansToAssistedConsultationResponseMultiError) AllErrors() []error { return m }
+
+// GetPlansToAssistedConsultationResponseValidationError is the validation
+// error returned by GetPlansToAssistedConsultationResponse.Validate if the
+// designated constraints aren't met.
+type GetPlansToAssistedConsultationResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetPlansToAssistedConsultationResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetPlansToAssistedConsultationResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetPlansToAssistedConsultationResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetPlansToAssistedConsultationResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetPlansToAssistedConsultationResponseValidationError) ErrorName() string {
+	return "GetPlansToAssistedConsultationResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetPlansToAssistedConsultationResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetPlansToAssistedConsultationResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetPlansToAssistedConsultationResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetPlansToAssistedConsultationResponseValidationError{}
 
 // Validate checks the field values on
 // GetAcupointListResponse_GetAcupointListItem with the rules defined in the

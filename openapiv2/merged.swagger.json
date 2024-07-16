@@ -50409,6 +50409,19 @@
 			},
 			"type": "object"
 		},
+		"thalloConsultationQueryItem": {
+			"properties": {
+				"dialectical_classification_code": {
+					"title": "辩证分类代码",
+					"type": "string"
+				},
+				"disease_code": {
+					"title": "疾病编码",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"thalloConsumable": {
 			"properties": {
 				"code": {
@@ -50489,19 +50502,6 @@
 				}
 			},
 			"title": "自定义操作列表",
-			"type": "object"
-		},
-		"thalloDiseaseCodeAndSyndromeCode": {
-			"properties": {
-				"disease_code": {
-					"title": "疾病编码",
-					"type": "string"
-				},
-				"syndrome_code": {
-					"title": "辩证分类代码",
-					"type": "string"
-				}
-			},
 			"type": "object"
 		},
 		"thalloDiseaseDictListResponse": {
@@ -52019,6 +52019,18 @@
 				"total": {
 					"format": "int32",
 					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"thalloGetPlansToAssistedConsultationResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/thalloExternalTreatmentPlan",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
