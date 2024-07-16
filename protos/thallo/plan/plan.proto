@@ -91,7 +91,7 @@ service PlanService {
   rpc GetEnablePlanList(GetEnablePlanListRequest) returns (GetEnablePlanListResponse) {};
 
   // 根据 disease_code 和 syndrome_code 获取外治方案
-  rpc GetPlansToAssistedConsultation(GetPlansToAssistedConsultationRequest) returns (ListPlanResponse) {};
+  rpc GetPlansToAssistedConsultation(GetPlansToAssistedConsultationRequest) returns (GetPlansToAssistedConsultationResponse) {};
 }
 
 message GetAcupointListRequest{
@@ -424,14 +424,17 @@ message ListPlanResponse {
   repeated ExternalTreatmentPlan items = 2;
 }
 
-message DiseaseCodeAndSyndromeCode {
+message ConsultationQueryItem {
   // 疾病编码
   string disease_code = 1;
   // 辩证分类代码
-  string syndrome_code = 2;
+  string dialectical_classification_code = 2;
 }
 
 message GetPlansToAssistedConsultationRequest {
+  repeated ConsultationQueryItem items = 1;
+}
 
-  repeated DiseaseCodeAndSyndromeCode items = 1;
+message GetPlansToAssistedConsultationResponse {
+  repeated ExternalTreatmentPlan items = 1;
 }
