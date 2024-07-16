@@ -50,7 +50,7 @@ service PlanService {
   };
 
   // 启用、停用
-  rpc ChangeStatus(ChangePlanStatusRequest) returns(google.protobuf.Empty){
+  rpc ChangeStatus(ChangePlanStatusRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       put: "/v1/external_treatment_plan/{code}"
       body: "*"
@@ -58,7 +58,7 @@ service PlanService {
   };
 
   // 批量启用、停用
-  rpc BatchChangeStatus(BatchChangePlanStatusRequest) returns(google.protobuf.Empty){
+  rpc BatchChangeStatus(BatchChangePlanStatusRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
       put: "/v1/external_treatment_plan/batch/update"
       body: "*"
@@ -88,7 +88,10 @@ service PlanService {
   };
 
   // 获取启用的方案详情
-  rpc GetEnablePlanList(GetEnablePlanListRequest) returns (GetEnablePlanListResponse){};
+  rpc GetEnablePlanList(GetEnablePlanListRequest) returns (GetEnablePlanListResponse) {};
+
+  // 根据 disease_code 和 syndrome_code 获取外治方案
+  rpc GetPlansToAssistedConsultation(GetPlansToAssistedConsultationRequest) returns (ListPlanResponse) {};
 }
 
 message GetAcupointListRequest{
@@ -421,3 +424,14 @@ message ListPlanResponse {
   repeated ExternalTreatmentPlan items = 2;
 }
 
+message DiseaseCodeAndSyndromeCode {
+  // 疾病编码
+  string disease_code = 1;
+  // 辩证分类代码
+  string syndrome_code = 2;
+}
+
+message GetPlansToAssistedConsultationRequest {
+
+  repeated DiseaseCodeAndSyndromeCode items = 1;
+}
