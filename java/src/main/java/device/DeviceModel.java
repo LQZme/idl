@@ -4711,10 +4711,10 @@ public final class DeviceModel {
      * 总条数
      * </pre>
      *
-     * <code>int32 total = 2;</code>
+     * <code>int64 total = 2;</code>
      * @return The total.
      */
-    int getTotal();
+    long getTotal();
   }
   /**
    * Protobuf type {@code device.QueryDeviceModelPageResponse}
@@ -4814,17 +4814,17 @@ public final class DeviceModel {
     }
 
     public static final int TOTAL_FIELD_NUMBER = 2;
-    private int total_ = 0;
+    private long total_ = 0L;
     /**
      * <pre>
      * 总条数
      * </pre>
      *
-     * <code>int32 total = 2;</code>
+     * <code>int64 total = 2;</code>
      * @return The total.
      */
     @java.lang.Override
-    public int getTotal() {
+    public long getTotal() {
       return total_;
     }
 
@@ -4845,8 +4845,8 @@ public final class DeviceModel {
       for (int i = 0; i < items_.size(); i++) {
         output.writeMessage(1, items_.get(i));
       }
-      if (total_ != 0) {
-        output.writeInt32(2, total_);
+      if (total_ != 0L) {
+        output.writeInt64(2, total_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -4861,9 +4861,9 @@ public final class DeviceModel {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, items_.get(i));
       }
-      if (total_ != 0) {
+      if (total_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, total_);
+          .computeInt64Size(2, total_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -4900,7 +4900,8 @@ public final class DeviceModel {
         hash = (53 * hash) + getItemsList().hashCode();
       }
       hash = (37 * hash) + TOTAL_FIELD_NUMBER;
-      hash = (53 * hash) + getTotal();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getTotal());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -5039,7 +5040,7 @@ public final class DeviceModel {
           itemsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
-        total_ = 0;
+        total_ = 0L;
         return this;
       }
 
@@ -5161,7 +5162,7 @@ public final class DeviceModel {
             }
           }
         }
-        if (other.getTotal() != 0) {
+        if (other.getTotal() != 0L) {
           setTotal(other.getTotal());
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -5204,7 +5205,7 @@ public final class DeviceModel {
                 break;
               } // case 10
               case 16: {
-                total_ = input.readInt32();
+                total_ = input.readInt64();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
@@ -5537,17 +5538,17 @@ public final class DeviceModel {
         return itemsBuilder_;
       }
 
-      private int total_ ;
+      private long total_ ;
       /**
        * <pre>
        * 总条数
        * </pre>
        *
-       * <code>int32 total = 2;</code>
+       * <code>int64 total = 2;</code>
        * @return The total.
        */
       @java.lang.Override
-      public int getTotal() {
+      public long getTotal() {
         return total_;
       }
       /**
@@ -5555,11 +5556,11 @@ public final class DeviceModel {
        * 总条数
        * </pre>
        *
-       * <code>int32 total = 2;</code>
+       * <code>int64 total = 2;</code>
        * @param value The total to set.
        * @return This builder for chaining.
        */
-      public Builder setTotal(int value) {
+      public Builder setTotal(long value) {
 
         total_ = value;
         bitField0_ |= 0x00000002;
@@ -5571,12 +5572,12 @@ public final class DeviceModel {
        * 总条数
        * </pre>
        *
-       * <code>int32 total = 2;</code>
+       * <code>int64 total = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearTotal() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        total_ = 0;
+        total_ = 0L;
         onChanged();
         return this;
       }
@@ -9561,7 +9562,7 @@ public final class DeviceModel {
       "odelPageRequest\022\022\n\ndeviceName\030\001 \001(\t\022\017\n\007c" +
       "urrent\030\002 \001(\005\022\014\n\004size\030\003 \001(\005\"U\n\034QueryDevic" +
       "eModelPageResponse\022&\n\005items\030\001 \003(\0132\027.devi" +
-      "ce.DeviceModelItem\022\r\n\005total\030\002 \001(\005\"\217\001\n\017De" +
+      "ce.DeviceModelItem\022\r\n\005total\030\002 \001(\003\"\217\001\n\017De" +
       "viceModelItem\022\014\n\004code\030\001 \001(\t\022\022\n\ndeviceNam" +
       "e\030\002 \001(\t\022\014\n\004type\030\003 \001(\005\022\r\n\005model\030\004 \001(\t\022\030\n\020" +
       "relationTypeName\030\005 \001(\t\022\017\n\007creater\030\006 \001(\t\022" +

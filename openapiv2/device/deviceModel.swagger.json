@@ -290,8 +290,8 @@
           "title": "设备型号列表"
         },
         "total": {
-          "type": "integer",
-          "format": "int32",
+          "type": "string",
+          "format": "int64",
           "title": "总条数"
         }
       }
