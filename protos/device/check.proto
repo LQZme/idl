@@ -109,10 +109,18 @@ service CheckService {
         };
     };
 
-    //根据条件查询已发布体质健康报告的检查列表
-        rpc GetCheckListByHealthReport(HealthCheckRequest) returns (CheckInfoListVoPageResponse) {
+    //根据条件查询已发布体质健康报告的患者列表
+    rpc GetConstitutionPatientListByParams(ConstitutionPatientRequest) returns (ConstitutionPatientListVoPageResponse) {
         option (google.api.http) = {
-            post: "/infrared-check/clinicCheck/getCheckListByHealthReport"
+            post: "/infrared-check/clinicCheck/getConstitutionPatientListByParams"
+            body: "*"
+        };
+    };
+
+    //根据体质患者记录id查询相应的检查列表
+    rpc GetConstitutionCheckListByConstitutionPatientId(ConstitutionPatientIdRequest) returns (ConstitutionCheckListVoResponse) {
+        option (google.api.http) = {
+            post: "/infrared-check/clinicCheck/getConstitutionCheckListByConstitutionPatientId"
             body: "*"
         };
     };
@@ -231,6 +239,42 @@ message CheckInfoListVoPageResponse {
     int64 total = 3;
     // 数组
     repeated CheckRecordVo items = 4;
+}
+
+message ConstitutionPatientListVoPageResponse{
+    // 当前页
+    int64 current = 1;
+    // 每页显示条数
+    int64 size = 2;
+    // 总数
+    int64 total = 3;
+    // 数组
+    repeated ConstitutionPatientVo items = 4;
+}
+
+message ConstitutionPatientVo{
+    // id
+    int64 id = 1;
+    // 诊所code
+    string clinicCode = 2;
+    //患者id
+    string patientId = 3;
+    //用户名
+    string username = 4;
+    //电话号
+    string phone = 5;
+    //性别 0.未知性别 1.男性 2.女性 9.未说明的性别
+    int64 gender = 6;
+    //年龄
+    int64 age = 7;
+    //生日
+    string birthday = 8;
+    //首次筛查时间
+    string firstTime = 9;
+    //末次筛查时间
+    string lastTime = 10;
+    //创建时间
+    string createTime = 11;
 }
 
 message CheckIdsRequest {
@@ -588,30 +632,55 @@ message BatchUpdateCheckInfoResponse{
     bool flag = 1;
 }
 
-message HealthCheckRequest{
+message ConstitutionPatientRequest{
+    //机构code
+    optional string clinicCode = 1;
     //用户名
-    optional string username = 1;
+    optional string username = 2;
     //电话号
-    optional string phone = 2;
-    //检查创建开始时间  2023-09-11 00:00:00
-    optional string checkStartTime = 3;
-    //检查创建结束时间  2023-09-11 23:59:59
-    optional string checkEndTime = 4;
-    //体质报告筛查开始时间  2023-09-11 00:00:00
-    optional string reportStartTime = 5;
-    //体质报告筛查结束时间  2023-09-11 23:59:59
-    optional string reportEndTime = 6;
+    optional string phone = 3;
+    //首次创建开始时间  2023-09-11 00:00:00
+    optional string firstStartTime = 4;
+    //首次创建结束时间  2023-09-11 23:59:59
+    optional string firstEndTime = 5;
+    //末次筛查开始时间  2023-09-11 00:00:00
+    optional string lastStartTime = 6;
+    //末次报告筛查结束时间  2023-09-11 23:59:59
+    optional string lastEndTime = 7;
     // @gotags: binding:"required"
     // 当前页  必填
-    int32 current = 7;
+    int32 current = 8;
     // @gotags: binding:"required"
     // 每页显示条数  必填
-    int32 size = 8;
+    int32 size = 9;
+}
+
+message ConstitutionPatientIdRequest{
+    int32 constitutionPatientId = 1;
 }
 
 message CheckListVoResponse {
     // 数组
     repeated CheckRecordVo items = 1;
+}
+
+message ConstitutionCheckListVoResponse {
+    repeated ConstitutionCheckVo items = 1;
+}
+
+message ConstitutionCheckVo {
+    //id
+    int32 id = 1;
+    //检查id
+    string checkId = 2;
+    //检查项目名称
+    string inspectProjectName = 3;
+    //报告名称
+    string reportName = 4;
+    //报告url
+    string reportUrl = 5;
+    //检查时间
+    string checkTime = 6;
 }
 
 message CheckIdStatusResponse{
