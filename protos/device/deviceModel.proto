@@ -40,9 +40,9 @@ service DeviceModelService {
         };
     }
     // 通过外治方案code获取支持的设备信息
-    rpc QueryDeviceByPlanTypeCode(QueryDeviceByPlanTypeCodeRequest) returns (QueryDeviceByPlanTypeCodeResponse) {
+    rpc QueryDeviceByPlanType(QueryDeviceByPlanTypeRequest) returns (QueryDeviceByPlanTypeResponse) {
         option (google.api.http) = {
-            post: "/device-model/query_by_plan_code_list"
+            post: "/device-model/query_by_plan_type"
             body: "*"
         };
     }
@@ -143,12 +143,12 @@ message DeviceModelInfo {
     string deviceName = 3;
 }
 
-message QueryDeviceByPlanTypeCodeRequest {
+message QueryDeviceByPlanTypeRequest {
     // 外治方案code
-    repeated int32 planCodeList = 1;
+    repeated int32 planTypeList = 1;
 }
 
-message QueryDeviceByPlanTypeCodeResponse {
+message QueryDeviceByPlanTypeResponse {
     repeated DeviceItemInfo itemList = 1;
 }
 
