@@ -11,6 +11,7 @@ import (
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
+	emptypb "google.golang.org/protobuf/types/known/emptypb"
 )
 
 // This is a compile-time assertion to ensure that this generated file
@@ -24,6 +25,8 @@ const _ = grpc.SupportPackageIsVersion7
 type PrescriptionServiceClient interface {
 	// 新建或更新处方
 	CreateUpdate(ctx context.Context, in *PrescriptionCreateUpdateRequest, opts ...grpc.CallOption) (*PrescriptionCreateUpdateResponse, error)
+	// 删除处方
+	DeletePrescription(ctx context.Context, in *DeletePrescriptionRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 根据医嘱id获取处方详情
 	GetPrescription(ctx context.Context, in *PrescriptionGetRequest, opts ...grpc.CallOption) (*PrescriptionGetResponse, error)
 	// 获取处方列表
@@ -53,6 +56,15 @@ func NewPrescriptionServiceClient(cc grpc.ClientConnInterface) PrescriptionServi
 func (c *prescriptionServiceClient) CreateUpdate(ctx context.Context, in *PrescriptionCreateUpdateRequest, opts ...grpc.CallOption) (*PrescriptionCreateUpdateResponse, error) {
 	out := new(PrescriptionCreateUpdateResponse)
 	err := c.cc.Invoke(ctx, "/gaea.PrescriptionService/CreateUpdate", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *prescriptionServiceClient) DeletePrescription(ctx context.Context, in *DeletePrescriptionRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/gaea.PrescriptionService/DeletePrescription", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -137,6 +149,8 @@ func (c *prescriptionServiceClient) PrescriptionCheck(ctx context.Context, in *P
 type PrescriptionServiceServer interface {
 	// 新建或更新处方
 	CreateUpdate(context.Context, *PrescriptionCreateUpdateRequest) (*PrescriptionCreateUpdateResponse, error)
+	// 删除处方
+	DeletePrescription(context.Context, *DeletePrescriptionRequest) (*emptypb.Empty, error)
 	// 根据医嘱id获取处方详情
 	GetPrescription(context.Context, *PrescriptionGetRequest) (*PrescriptionGetResponse, error)
 	// 获取处方列表
@@ -162,6 +176,9 @@ type UnimplementedPrescriptionServiceServer struct {
 
 func (UnimplementedPrescriptionServiceServer) CreateUpdate(context.Context, *PrescriptionCreateUpdateRequest) (*PrescriptionCreateUpdateResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdate not implemented")
+}
+func (UnimplementedPrescriptionServiceServer) DeletePrescription(context.Context, *DeletePrescriptionRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method DeletePrescription not implemented")
 }
 func (UnimplementedPrescriptionServiceServer) GetPrescription(context.Context, *PrescriptionGetRequest) (*PrescriptionGetResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetPrescription not implemented")
@@ -214,6 +231,24 @@ func _PrescriptionService_CreateUpdate_Handler(srv interface{}, ctx context.Cont
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(PrescriptionServiceServer).CreateUpdate(ctx, req.(*PrescriptionCreateUpdateRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _PrescriptionService_DeletePrescription_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(DeletePrescriptionRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PrescriptionServiceServer).DeletePrescription(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/gaea.PrescriptionService/DeletePrescription",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PrescriptionServiceServer).DeletePrescription(ctx, req.(*DeletePrescriptionRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -372,6 +407,10 @@ var PrescriptionService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "CreateUpdate",
 			Handler:    _PrescriptionService_CreateUpdate_Handler,
+		},
+		{
+			MethodName: "DeletePrescription",
+			Handler:    _PrescriptionService_DeletePrescription_Handler,
 		},
 		{
 			MethodName: "GetPrescription",

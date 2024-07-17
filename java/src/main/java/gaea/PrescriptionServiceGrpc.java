@@ -46,6 +46,37 @@ public final class PrescriptionServiceGrpc {
     return getCreateUpdateMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<gaea.GaeaPrescription.DeletePrescriptionRequest,
+      com.google.protobuf.Empty> getDeletePrescriptionMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "DeletePrescription",
+      requestType = gaea.GaeaPrescription.DeletePrescriptionRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<gaea.GaeaPrescription.DeletePrescriptionRequest,
+      com.google.protobuf.Empty> getDeletePrescriptionMethod() {
+    io.grpc.MethodDescriptor<gaea.GaeaPrescription.DeletePrescriptionRequest, com.google.protobuf.Empty> getDeletePrescriptionMethod;
+    if ((getDeletePrescriptionMethod = PrescriptionServiceGrpc.getDeletePrescriptionMethod) == null) {
+      synchronized (PrescriptionServiceGrpc.class) {
+        if ((getDeletePrescriptionMethod = PrescriptionServiceGrpc.getDeletePrescriptionMethod) == null) {
+          PrescriptionServiceGrpc.getDeletePrescriptionMethod = getDeletePrescriptionMethod =
+              io.grpc.MethodDescriptor.<gaea.GaeaPrescription.DeletePrescriptionRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "DeletePrescription"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.GaeaPrescription.DeletePrescriptionRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new PrescriptionServiceMethodDescriptorSupplier("DeletePrescription"))
+              .build();
+        }
+      }
+    }
+    return getDeletePrescriptionMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionGetRequest,
       gaea.GaeaPrescription.PrescriptionGetResponse> getGetPrescriptionMethod;
 
@@ -354,6 +385,16 @@ public final class PrescriptionServiceGrpc {
 
     /**
      * <pre>
+     * 删除处方
+     * </pre>
+     */
+    public void deletePrescription(gaea.GaeaPrescription.DeletePrescriptionRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getDeletePrescriptionMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 根据医嘱id获取处方详情
      * </pre>
      */
@@ -442,6 +483,13 @@ public final class PrescriptionServiceGrpc {
                 gaea.GaeaPrescription.PrescriptionCreateUpdateResponse>(
                   this, METHODID_CREATE_UPDATE)))
           .addMethod(
+            getDeletePrescriptionMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                gaea.GaeaPrescription.DeletePrescriptionRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_DELETE_PRESCRIPTION)))
+          .addMethod(
             getGetPrescriptionMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
@@ -524,6 +572,17 @@ public final class PrescriptionServiceGrpc {
         io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PrescriptionCreateUpdateResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCreateUpdateMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 删除处方
+     * </pre>
+     */
+    public void deletePrescription(gaea.GaeaPrescription.DeletePrescriptionRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getDeletePrescriptionMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -641,6 +700,16 @@ public final class PrescriptionServiceGrpc {
 
     /**
      * <pre>
+     * 删除处方
+     * </pre>
+     */
+    public com.google.protobuf.Empty deletePrescription(gaea.GaeaPrescription.DeletePrescriptionRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getDeletePrescriptionMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      * 根据医嘱id获取处方详情
      * </pre>
      */
@@ -747,6 +816,17 @@ public final class PrescriptionServiceGrpc {
 
     /**
      * <pre>
+     * 删除处方
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> deletePrescription(
+        gaea.GaeaPrescription.DeletePrescriptionRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getDeletePrescriptionMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 根据医嘱id获取处方详情
      * </pre>
      */
@@ -835,14 +915,15 @@ public final class PrescriptionServiceGrpc {
   }
 
   private static final int METHODID_CREATE_UPDATE = 0;
-  private static final int METHODID_GET_PRESCRIPTION = 1;
-  private static final int METHODID_GET_PRESCRIPTION_LIST = 2;
-  private static final int METHODID_GET_DRUG_LIST = 3;
-  private static final int METHODID_UPDATE_STATE = 4;
-  private static final int METHODID_GET_OPERATION_RECORD = 5;
-  private static final int METHODID_GET_PRINT_DATA = 6;
-  private static final int METHODID_GET_PAYMENT_ORDER_PRINT_DATA = 7;
-  private static final int METHODID_PRESCRIPTION_CHECK = 8;
+  private static final int METHODID_DELETE_PRESCRIPTION = 1;
+  private static final int METHODID_GET_PRESCRIPTION = 2;
+  private static final int METHODID_GET_PRESCRIPTION_LIST = 3;
+  private static final int METHODID_GET_DRUG_LIST = 4;
+  private static final int METHODID_UPDATE_STATE = 5;
+  private static final int METHODID_GET_OPERATION_RECORD = 6;
+  private static final int METHODID_GET_PRINT_DATA = 7;
+  private static final int METHODID_GET_PAYMENT_ORDER_PRINT_DATA = 8;
+  private static final int METHODID_PRESCRIPTION_CHECK = 9;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -864,6 +945,10 @@ public final class PrescriptionServiceGrpc {
         case METHODID_CREATE_UPDATE:
           serviceImpl.createUpdate((gaea.GaeaPrescription.PrescriptionCreateUpdateRequest) request,
               (io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PrescriptionCreateUpdateResponse>) responseObserver);
+          break;
+        case METHODID_DELETE_PRESCRIPTION:
+          serviceImpl.deletePrescription((gaea.GaeaPrescription.DeletePrescriptionRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_GET_PRESCRIPTION:
           serviceImpl.getPrescription((gaea.GaeaPrescription.PrescriptionGetRequest) request,
@@ -959,6 +1044,7 @@ public final class PrescriptionServiceGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new PrescriptionServiceFileDescriptorSupplier())
               .addMethod(getCreateUpdateMethod())
+              .addMethod(getDeletePrescriptionMethod())
               .addMethod(getGetPrescriptionMethod())
               .addMethod(getGetPrescriptionListMethod())
               .addMethod(getGetDrugListMethod())

@@ -335,6 +335,40 @@
           "PrescriptionService"
         ]
       }
+    },
+    "/v1/prescription/{id}": {
+      "delete": {
+        "summary": "删除处方",
+        "operationId": "PrescriptionService_DeletePrescription",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "description": "处方id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "PrescriptionService"
+        ]
+      }
     }
   },
   "definitions": {
