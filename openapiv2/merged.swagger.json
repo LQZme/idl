@@ -16309,12 +16309,24 @@
 				"operationId": "MedicamentMaterialMappingService_Page",
 				"parameters": [
 					{
-						"description": "总数",
 						"format": "int32",
 						"in": "query",
-						"name": "total",
+						"name": "page",
 						"required": false,
 						"type": "integer"
+					},
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "page_size",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {

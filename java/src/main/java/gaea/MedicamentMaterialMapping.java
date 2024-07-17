@@ -10678,7 +10678,7 @@ public final class MedicamentMaterialMapping {
       "ceQuantityB\r\n\013_sourceUnitB\007\n\005_rateB\r\n\013_t" +
       "argetCodeB\r\n\013_targetNameB\021\n\017_targetQuant" +
       "ityB\r\n\013_targetUnitB\021\n\017_sourceTypeNameB\021\n" +
-      "\017_targetTypeName2\265\003\n MedicamentMaterialM" +
+      "\017_targetTypeName2\264\003\n MedicamentMaterialM" +
       "appingService\022a\n\006Create\022\027.gaea.MappingAd" +
       "dRequest\032\026.google.protobuf.Empty\"&\202\323\344\223\002 " +
       "\"\033/v1/medicament/mapping/save:\001*\022f\n\006Upda" +
@@ -10686,12 +10686,12 @@ public final class MedicamentMaterialMapping {
       "protobuf.Empty\"(\202\323\344\223\002\"\032\035/v1/medicament/m" +
       "apping/update:\001*\022c\n\006Delete\022\032.gaea.Mappin" +
       "gDeleteRequest\032\026.google.protobuf.Empty\"%" +
-      "\202\323\344\223\002\037*\035/v1/medicament/mapping/delete\022a\n" +
-      "\004Page\022\031.gaea.MappingPageResponse\032\031.gaea." +
-      "MappingPageResponse\"#\202\323\344\223\002\035\022\033/v1/medicam" +
-      "ent/mapping/pageBI\n\004gaeaB\031MedicamentMate" +
-      "rialMappingZ&gitlab.yzygs.com/physician/" +
-      "idl/go/gaeab\006proto3"
+      "\202\323\344\223\002\037*\035/v1/medicament/mapping/delete\022`\n" +
+      "\004Page\022\030.gaea.MappingPageRequest\032\031.gaea.M" +
+      "appingPageResponse\"#\202\323\344\223\002\035\022\033/v1/medicame" +
+      "nt/mapping/pageBI\n\004gaeaB\031MedicamentMater" +
+      "ialMappingZ&gitlab.yzygs.com/physician/i" +
+      "dl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

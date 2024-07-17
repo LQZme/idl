@@ -108,27 +108,27 @@ public final class MedicamentMaterialMappingServiceGrpc {
     return getDeleteMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<gaea.MedicamentMaterialMapping.MappingPageResponse,
+  private static volatile io.grpc.MethodDescriptor<gaea.MedicamentMaterialMapping.MappingPageRequest,
       gaea.MedicamentMaterialMapping.MappingPageResponse> getPageMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "Page",
-      requestType = gaea.MedicamentMaterialMapping.MappingPageResponse.class,
+      requestType = gaea.MedicamentMaterialMapping.MappingPageRequest.class,
       responseType = gaea.MedicamentMaterialMapping.MappingPageResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<gaea.MedicamentMaterialMapping.MappingPageResponse,
+  public static io.grpc.MethodDescriptor<gaea.MedicamentMaterialMapping.MappingPageRequest,
       gaea.MedicamentMaterialMapping.MappingPageResponse> getPageMethod() {
-    io.grpc.MethodDescriptor<gaea.MedicamentMaterialMapping.MappingPageResponse, gaea.MedicamentMaterialMapping.MappingPageResponse> getPageMethod;
+    io.grpc.MethodDescriptor<gaea.MedicamentMaterialMapping.MappingPageRequest, gaea.MedicamentMaterialMapping.MappingPageResponse> getPageMethod;
     if ((getPageMethod = MedicamentMaterialMappingServiceGrpc.getPageMethod) == null) {
       synchronized (MedicamentMaterialMappingServiceGrpc.class) {
         if ((getPageMethod = MedicamentMaterialMappingServiceGrpc.getPageMethod) == null) {
           MedicamentMaterialMappingServiceGrpc.getPageMethod = getPageMethod =
-              io.grpc.MethodDescriptor.<gaea.MedicamentMaterialMapping.MappingPageResponse, gaea.MedicamentMaterialMapping.MappingPageResponse>newBuilder()
+              io.grpc.MethodDescriptor.<gaea.MedicamentMaterialMapping.MappingPageRequest, gaea.MedicamentMaterialMapping.MappingPageResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Page"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  gaea.MedicamentMaterialMapping.MappingPageResponse.getDefaultInstance()))
+                  gaea.MedicamentMaterialMapping.MappingPageRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   gaea.MedicamentMaterialMapping.MappingPageResponse.getDefaultInstance()))
               .setSchemaDescriptor(new MedicamentMaterialMappingServiceMethodDescriptorSupplier("Page"))
@@ -222,7 +222,7 @@ public final class MedicamentMaterialMappingServiceGrpc {
      * 分页
      * </pre>
      */
-    public void page(gaea.MedicamentMaterialMapping.MappingPageResponse request,
+    public void page(gaea.MedicamentMaterialMapping.MappingPageRequest request,
         io.grpc.stub.StreamObserver<gaea.MedicamentMaterialMapping.MappingPageResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getPageMethod(), responseObserver);
     }
@@ -254,7 +254,7 @@ public final class MedicamentMaterialMappingServiceGrpc {
             getPageMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                gaea.MedicamentMaterialMapping.MappingPageResponse,
+                gaea.MedicamentMaterialMapping.MappingPageRequest,
                 gaea.MedicamentMaterialMapping.MappingPageResponse>(
                   this, METHODID_PAGE)))
           .build();
@@ -313,7 +313,7 @@ public final class MedicamentMaterialMappingServiceGrpc {
      * 分页
      * </pre>
      */
-    public void page(gaea.MedicamentMaterialMapping.MappingPageResponse request,
+    public void page(gaea.MedicamentMaterialMapping.MappingPageRequest request,
         io.grpc.stub.StreamObserver<gaea.MedicamentMaterialMapping.MappingPageResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getPageMethod(), getCallOptions()), request, responseObserver);
@@ -369,7 +369,7 @@ public final class MedicamentMaterialMappingServiceGrpc {
      * 分页
      * </pre>
      */
-    public gaea.MedicamentMaterialMapping.MappingPageResponse page(gaea.MedicamentMaterialMapping.MappingPageResponse request) {
+    public gaea.MedicamentMaterialMapping.MappingPageResponse page(gaea.MedicamentMaterialMapping.MappingPageRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getPageMethod(), getCallOptions(), request);
     }
@@ -428,7 +428,7 @@ public final class MedicamentMaterialMappingServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<gaea.MedicamentMaterialMapping.MappingPageResponse> page(
-        gaea.MedicamentMaterialMapping.MappingPageResponse request) {
+        gaea.MedicamentMaterialMapping.MappingPageRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getPageMethod(), getCallOptions()), request);
     }
@@ -469,7 +469,7 @@ public final class MedicamentMaterialMappingServiceGrpc {
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_PAGE:
-          serviceImpl.page((gaea.MedicamentMaterialMapping.MappingPageResponse) request,
+          serviceImpl.page((gaea.MedicamentMaterialMapping.MappingPageRequest) request,
               (io.grpc.stub.StreamObserver<gaea.MedicamentMaterialMapping.MappingPageResponse>) responseObserver);
           break;
         default:

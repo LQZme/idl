@@ -30,7 +30,7 @@ type MedicamentMaterialMappingServiceClient interface {
 	// 删除
 	Delete(ctx context.Context, in *MappingDeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 分页
-	Page(ctx context.Context, in *MappingPageResponse, opts ...grpc.CallOption) (*MappingPageResponse, error)
+	Page(ctx context.Context, in *MappingPageRequest, opts ...grpc.CallOption) (*MappingPageResponse, error)
 }
 
 type medicamentMaterialMappingServiceClient struct {
@@ -68,7 +68,7 @@ func (c *medicamentMaterialMappingServiceClient) Delete(ctx context.Context, in 
 	return out, nil
 }
 
-func (c *medicamentMaterialMappingServiceClient) Page(ctx context.Context, in *MappingPageResponse, opts ...grpc.CallOption) (*MappingPageResponse, error) {
+func (c *medicamentMaterialMappingServiceClient) Page(ctx context.Context, in *MappingPageRequest, opts ...grpc.CallOption) (*MappingPageResponse, error) {
 	out := new(MappingPageResponse)
 	err := c.cc.Invoke(ctx, "/gaea.MedicamentMaterialMappingService/Page", in, out, opts...)
 	if err != nil {
@@ -88,7 +88,7 @@ type MedicamentMaterialMappingServiceServer interface {
 	// 删除
 	Delete(context.Context, *MappingDeleteRequest) (*emptypb.Empty, error)
 	// 分页
-	Page(context.Context, *MappingPageResponse) (*MappingPageResponse, error)
+	Page(context.Context, *MappingPageRequest) (*MappingPageResponse, error)
 	mustEmbedUnimplementedMedicamentMaterialMappingServiceServer()
 }
 
@@ -105,7 +105,7 @@ func (UnimplementedMedicamentMaterialMappingServiceServer) Update(context.Contex
 func (UnimplementedMedicamentMaterialMappingServiceServer) Delete(context.Context, *MappingDeleteRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Delete not implemented")
 }
-func (UnimplementedMedicamentMaterialMappingServiceServer) Page(context.Context, *MappingPageResponse) (*MappingPageResponse, error) {
+func (UnimplementedMedicamentMaterialMappingServiceServer) Page(context.Context, *MappingPageRequest) (*MappingPageResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Page not implemented")
 }
 func (UnimplementedMedicamentMaterialMappingServiceServer) mustEmbedUnimplementedMedicamentMaterialMappingServiceServer() {
@@ -177,7 +177,7 @@ func _MedicamentMaterialMappingService_Delete_Handler(srv interface{}, ctx conte
 }
 
 func _MedicamentMaterialMappingService_Page_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(MappingPageResponse)
+	in := new(MappingPageRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -189,7 +189,7 @@ func _MedicamentMaterialMappingService_Page_Handler(srv interface{}, ctx context
 		FullMethod: "/gaea.MedicamentMaterialMappingService/Page",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MedicamentMaterialMappingServiceServer).Page(ctx, req.(*MappingPageResponse))
+		return srv.(MedicamentMaterialMappingServiceServer).Page(ctx, req.(*MappingPageRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

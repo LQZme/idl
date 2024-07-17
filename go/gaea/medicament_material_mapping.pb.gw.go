@@ -140,7 +140,7 @@ var (
 )
 
 func request_MedicamentMaterialMappingService_Page_0(ctx context.Context, marshaler runtime.Marshaler, client MedicamentMaterialMappingServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq MappingPageResponse
+	var protoReq MappingPageRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -156,7 +156,7 @@ func request_MedicamentMaterialMappingService_Page_0(ctx context.Context, marsha
 }
 
 func local_request_MedicamentMaterialMappingService_Page_0(ctx context.Context, marshaler runtime.Marshaler, server MedicamentMaterialMappingServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq MappingPageResponse
+	var protoReq MappingPageRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
