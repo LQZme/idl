@@ -389,7 +389,7 @@ message PainInfo {
 
 // 设备信息
 message Equipment {
-  int32 type = 1; // 设备类型
+  int32 plan_type = 1; // 设备类型
   string name = 2; // 设备名称
   string model = 3; // 设备型号
   string sn = 4;  // 设备序列号
