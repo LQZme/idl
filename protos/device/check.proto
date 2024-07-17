@@ -93,7 +93,7 @@ service CheckService {
         };
     };
 
-    //根据条件查询除了已取消和生成中状态的所有检查
+    //根据条件查询除了已取消状态的所有检查
     rpc GetCheckListByParams(CheckParamsRequest) returns (CheckListVoResponse) {
         option (google.api.http) = {
             post: "/infrared-check/clinicCheck/getCheckListByParams"

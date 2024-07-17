@@ -739,7 +739,7 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
-     *根据条件查询除了已取消和生成中状态的所有检查
+     *根据条件查询除了已取消状态的所有检查
      * </pre>
      */
     public void getCheckListByParams(device.Check.CheckParamsRequest request,
@@ -1079,7 +1079,7 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
-     *根据条件查询除了已取消和生成中状态的所有检查
+     *根据条件查询除了已取消状态的所有检查
      * </pre>
      */
     public void getCheckListByParams(device.Check.CheckParamsRequest request,
@@ -1284,7 +1284,7 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
-     *根据条件查询除了已取消和生成中状态的所有检查
+     *根据条件查询除了已取消状态的所有检查
      * </pre>
      */
     public device.Check.CheckListVoResponse getCheckListByParams(device.Check.CheckParamsRequest request) {
@@ -1493,7 +1493,7 @@ public final class CheckServiceGrpc {
 
     /**
      * <pre>
-     *根据条件查询除了已取消和生成中状态的所有检查
+     *根据条件查询除了已取消状态的所有检查
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<device.Check.CheckListVoResponse> getCheckListByParams(
