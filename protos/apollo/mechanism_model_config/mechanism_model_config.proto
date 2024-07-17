@@ -40,6 +40,13 @@ rpc GetCheckConfig(GetConfigRequest) returns(GetCheckConfigResponse){
     };
   };
 
+  //删除机构配置
+  rpc DeleteMechanismModelConfig(DeleteRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/system_config/{mechanism_code}"
+    };
+  };
+
 }
 
 // 系统配置表
@@ -94,4 +101,8 @@ message ConfigItems {
 message GetSystemConfigResponse {
   string config = 1; //配置json
   string mechanism_code = 2; //机构code
+}
+
+message DeleteRequest {
+  string mechanism_code = 1; // 机构code
 }
