@@ -615,16 +615,12 @@ message BatchUpdateCheckInfoRequest{
     optional int64 gender = 3;
     //年龄
     optional int64 age = 4;
-    //证件号
-    optional string idCard = 5;
-    //出生日期
-    optional string birthday = 6;
     //门诊号
-    optional string outpatientNumber = 7;
+    optional string outpatientNumber = 5;
     //住院号
-    optional string inpatientNumber = 8;
+    optional string inpatientNumber = 6;
     //检查id集合
-    repeated string checkIds = 9;
+    repeated string checkIds = 7;
 }
 
 message BatchUpdateCheckInfoResponse{
