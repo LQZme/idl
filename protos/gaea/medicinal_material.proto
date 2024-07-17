@@ -1,6 +1,6 @@
 syntax = "proto3";
 
-package apollo.medicinal_material;
+package gaea;
 
 option go_package = "gitlab.yzygs.com/physician/idl/go/gaea";
 option java_package = "gaea";
