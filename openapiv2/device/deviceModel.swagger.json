@@ -214,6 +214,14 @@
         "code": {
           "type": "string",
           "title": "设备型号code （传值则更新）"
+        },
+        "creater": {
+          "type": "string",
+          "title": "创建人 名称"
+        },
+        "updater": {
+          "type": "string",
+          "title": "更新人 名称"
         }
       }
     },
@@ -410,6 +418,10 @@
           "type": "integer",
           "format": "int32",
           "title": "设备型号状态 10 - 启用 20 - 停用"
+        },
+        "updater": {
+          "type": "string",
+          "title": "更新人 名称"
         }
       }
     },

@@ -137,7 +137,16 @@ public final class DeviceModel {
      * 设备型号code （传值则更新）
      * </pre>
      *
-     * <code>string code = 6;</code>
+     * <code>optional string code = 6;</code>
+     * @return Whether the code field is set.
+     */
+    boolean hasCode();
+    /**
+     * <pre>
+     * 设备型号code （传值则更新）
+     * </pre>
+     *
+     * <code>optional string code = 6;</code>
      * @return The code.
      */
     java.lang.String getCode();
@@ -146,11 +155,69 @@ public final class DeviceModel {
      * 设备型号code （传值则更新）
      * </pre>
      *
-     * <code>string code = 6;</code>
+     * <code>optional string code = 6;</code>
      * @return The bytes for code.
      */
     com.google.protobuf.ByteString
         getCodeBytes();
+
+    /**
+     * <pre>
+     * 创建人 名称
+     * </pre>
+     *
+     * <code>optional string creater = 7;</code>
+     * @return Whether the creater field is set.
+     */
+    boolean hasCreater();
+    /**
+     * <pre>
+     * 创建人 名称
+     * </pre>
+     *
+     * <code>optional string creater = 7;</code>
+     * @return The creater.
+     */
+    java.lang.String getCreater();
+    /**
+     * <pre>
+     * 创建人 名称
+     * </pre>
+     *
+     * <code>optional string creater = 7;</code>
+     * @return The bytes for creater.
+     */
+    com.google.protobuf.ByteString
+        getCreaterBytes();
+
+    /**
+     * <pre>
+     * 更新人 名称
+     * </pre>
+     *
+     * <code>optional string updater = 8;</code>
+     * @return Whether the updater field is set.
+     */
+    boolean hasUpdater();
+    /**
+     * <pre>
+     * 更新人 名称
+     * </pre>
+     *
+     * <code>optional string updater = 8;</code>
+     * @return The updater.
+     */
+    java.lang.String getUpdater();
+    /**
+     * <pre>
+     * 更新人 名称
+     * </pre>
+     *
+     * <code>optional string updater = 8;</code>
+     * @return The bytes for updater.
+     */
+    com.google.protobuf.ByteString
+        getUpdaterBytes();
   }
   /**
    * Protobuf type {@code device.CreateDeviceModelRequest}
@@ -170,6 +237,8 @@ public final class DeviceModel {
       relationItems_ = java.util.Collections.emptyList();
       remark_ = "";
       code_ = "";
+      creater_ = "";
+      updater_ = "";
     }
 
     @java.lang.Override
@@ -192,6 +261,7 @@ public final class DeviceModel {
               device.DeviceModel.CreateDeviceModelRequest.class, device.DeviceModel.CreateDeviceModelRequest.Builder.class);
     }
 
+    private int bitField0_;
     public static final int DEVICENAME_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object deviceName_ = "";
@@ -417,7 +487,19 @@ public final class DeviceModel {
      * 设备型号code （传值则更新）
      * </pre>
      *
-     * <code>string code = 6;</code>
+     * <code>optional string code = 6;</code>
+     * @return Whether the code field is set.
+     */
+    @java.lang.Override
+    public boolean hasCode() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     * 设备型号code （传值则更新）
+     * </pre>
+     *
+     * <code>optional string code = 6;</code>
      * @return The code.
      */
     @java.lang.Override
@@ -438,7 +520,7 @@ public final class DeviceModel {
      * 设备型号code （传值则更新）
      * </pre>
      *
-     * <code>string code = 6;</code>
+     * <code>optional string code = 6;</code>
      * @return The bytes for code.
      */
     @java.lang.Override
@@ -450,6 +532,124 @@ public final class DeviceModel {
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         code_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CREATER_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object creater_ = "";
+    /**
+     * <pre>
+     * 创建人 名称
+     * </pre>
+     *
+     * <code>optional string creater = 7;</code>
+     * @return Whether the creater field is set.
+     */
+    @java.lang.Override
+    public boolean hasCreater() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <pre>
+     * 创建人 名称
+     * </pre>
+     *
+     * <code>optional string creater = 7;</code>
+     * @return The creater.
+     */
+    @java.lang.Override
+    public java.lang.String getCreater() {
+      java.lang.Object ref = creater_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        creater_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 创建人 名称
+     * </pre>
+     *
+     * <code>optional string creater = 7;</code>
+     * @return The bytes for creater.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCreaterBytes() {
+      java.lang.Object ref = creater_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        creater_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int UPDATER_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object updater_ = "";
+    /**
+     * <pre>
+     * 更新人 名称
+     * </pre>
+     *
+     * <code>optional string updater = 8;</code>
+     * @return Whether the updater field is set.
+     */
+    @java.lang.Override
+    public boolean hasUpdater() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <pre>
+     * 更新人 名称
+     * </pre>
+     *
+     * <code>optional string updater = 8;</code>
+     * @return The updater.
+     */
+    @java.lang.Override
+    public java.lang.String getUpdater() {
+      java.lang.Object ref = updater_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        updater_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 更新人 名称
+     * </pre>
+     *
+     * <code>optional string updater = 8;</code>
+     * @return The bytes for updater.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUpdaterBytes() {
+      java.lang.Object ref = updater_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        updater_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -485,8 +685,14 @@ public final class DeviceModel {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, remark_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 6, code_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, creater_);
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, updater_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -514,8 +720,14 @@ public final class DeviceModel {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, remark_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, code_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, creater_);
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, updater_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -542,8 +754,21 @@ public final class DeviceModel {
           .equals(other.getRelationItemsList())) return false;
       if (!getRemark()
           .equals(other.getRemark())) return false;
-      if (!getCode()
-          .equals(other.getCode())) return false;
+      if (hasCode() != other.hasCode()) return false;
+      if (hasCode()) {
+        if (!getCode()
+            .equals(other.getCode())) return false;
+      }
+      if (hasCreater() != other.hasCreater()) return false;
+      if (hasCreater()) {
+        if (!getCreater()
+            .equals(other.getCreater())) return false;
+      }
+      if (hasUpdater() != other.hasUpdater()) return false;
+      if (hasUpdater()) {
+        if (!getUpdater()
+            .equals(other.getUpdater())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -567,8 +792,18 @@ public final class DeviceModel {
       }
       hash = (37 * hash) + REMARK_FIELD_NUMBER;
       hash = (53 * hash) + getRemark().hashCode();
-      hash = (37 * hash) + CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getCode().hashCode();
+      if (hasCode()) {
+        hash = (37 * hash) + CODE_FIELD_NUMBER;
+        hash = (53 * hash) + getCode().hashCode();
+      }
+      if (hasCreater()) {
+        hash = (37 * hash) + CREATER_FIELD_NUMBER;
+        hash = (53 * hash) + getCreater().hashCode();
+      }
+      if (hasUpdater()) {
+        hash = (37 * hash) + UPDATER_FIELD_NUMBER;
+        hash = (53 * hash) + getUpdater().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -712,6 +947,8 @@ public final class DeviceModel {
         bitField0_ = (bitField0_ & ~0x00000008);
         remark_ = "";
         code_ = "";
+        creater_ = "";
+        updater_ = "";
         return this;
       }
 
@@ -770,9 +1007,20 @@ public final class DeviceModel {
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.remark_ = remark_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.code_ = code_;
+          to_bitField0_ |= 0x00000001;
         }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.creater_ = creater_;
+          to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.updater_ = updater_;
+          to_bitField0_ |= 0x00000004;
+        }
+        result.bitField0_ |= to_bitField0_;
       }
 
       @java.lang.Override
@@ -863,9 +1111,19 @@ public final class DeviceModel {
           bitField0_ |= 0x00000010;
           onChanged();
         }
-        if (!other.getCode().isEmpty()) {
+        if (other.hasCode()) {
           code_ = other.code_;
           bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        if (other.hasCreater()) {
+          creater_ = other.creater_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
+        if (other.hasUpdater()) {
+          updater_ = other.updater_;
+          bitField0_ |= 0x00000080;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -932,6 +1190,16 @@ public final class DeviceModel {
                 bitField0_ |= 0x00000020;
                 break;
               } // case 50
+              case 58: {
+                creater_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 58
+              case 66: {
+                updater_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1587,7 +1855,18 @@ public final class DeviceModel {
        * 设备型号code （传值则更新）
        * </pre>
        *
-       * <code>string code = 6;</code>
+       * <code>optional string code = 6;</code>
+       * @return Whether the code field is set.
+       */
+      public boolean hasCode() {
+        return ((bitField0_ & 0x00000020) != 0);
+      }
+      /**
+       * <pre>
+       * 设备型号code （传值则更新）
+       * </pre>
+       *
+       * <code>optional string code = 6;</code>
        * @return The code.
        */
       public java.lang.String getCode() {
@@ -1607,7 +1886,7 @@ public final class DeviceModel {
        * 设备型号code （传值则更新）
        * </pre>
        *
-       * <code>string code = 6;</code>
+       * <code>optional string code = 6;</code>
        * @return The bytes for code.
        */
       public com.google.protobuf.ByteString
@@ -1628,7 +1907,7 @@ public final class DeviceModel {
        * 设备型号code （传值则更新）
        * </pre>
        *
-       * <code>string code = 6;</code>
+       * <code>optional string code = 6;</code>
        * @param value The code to set.
        * @return This builder for chaining.
        */
@@ -1645,7 +1924,7 @@ public final class DeviceModel {
        * 设备型号code （传值则更新）
        * </pre>
        *
-       * <code>string code = 6;</code>
+       * <code>optional string code = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearCode() {
@@ -1659,7 +1938,7 @@ public final class DeviceModel {
        * 设备型号code （传值则更新）
        * </pre>
        *
-       * <code>string code = 6;</code>
+       * <code>optional string code = 6;</code>
        * @param value The bytes for code to set.
        * @return This builder for chaining.
        */
@@ -1669,6 +1948,212 @@ public final class DeviceModel {
         checkByteStringIsUtf8(value);
         code_ = value;
         bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object creater_ = "";
+      /**
+       * <pre>
+       * 创建人 名称
+       * </pre>
+       *
+       * <code>optional string creater = 7;</code>
+       * @return Whether the creater field is set.
+       */
+      public boolean hasCreater() {
+        return ((bitField0_ & 0x00000040) != 0);
+      }
+      /**
+       * <pre>
+       * 创建人 名称
+       * </pre>
+       *
+       * <code>optional string creater = 7;</code>
+       * @return The creater.
+       */
+      public java.lang.String getCreater() {
+        java.lang.Object ref = creater_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          creater_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 创建人 名称
+       * </pre>
+       *
+       * <code>optional string creater = 7;</code>
+       * @return The bytes for creater.
+       */
+      public com.google.protobuf.ByteString
+          getCreaterBytes() {
+        java.lang.Object ref = creater_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          creater_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 创建人 名称
+       * </pre>
+       *
+       * <code>optional string creater = 7;</code>
+       * @param value The creater to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreater(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        creater_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建人 名称
+       * </pre>
+       *
+       * <code>optional string creater = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreater() {
+        creater_ = getDefaultInstance().getCreater();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 创建人 名称
+       * </pre>
+       *
+       * <code>optional string creater = 7;</code>
+       * @param value The bytes for creater to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreaterBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        creater_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object updater_ = "";
+      /**
+       * <pre>
+       * 更新人 名称
+       * </pre>
+       *
+       * <code>optional string updater = 8;</code>
+       * @return Whether the updater field is set.
+       */
+      public boolean hasUpdater() {
+        return ((bitField0_ & 0x00000080) != 0);
+      }
+      /**
+       * <pre>
+       * 更新人 名称
+       * </pre>
+       *
+       * <code>optional string updater = 8;</code>
+       * @return The updater.
+       */
+      public java.lang.String getUpdater() {
+        java.lang.Object ref = updater_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          updater_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 更新人 名称
+       * </pre>
+       *
+       * <code>optional string updater = 8;</code>
+       * @return The bytes for updater.
+       */
+      public com.google.protobuf.ByteString
+          getUpdaterBytes() {
+        java.lang.Object ref = updater_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          updater_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 更新人 名称
+       * </pre>
+       *
+       * <code>optional string updater = 8;</code>
+       * @param value The updater to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdater(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        updater_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 更新人 名称
+       * </pre>
+       *
+       * <code>optional string updater = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUpdater() {
+        updater_ = getDefaultInstance().getUpdater();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 更新人 名称
+       * </pre>
+       *
+       * <code>optional string updater = 8;</code>
+       * @param value The bytes for updater to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdaterBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        updater_ = value;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -2946,6 +3431,35 @@ public final class DeviceModel {
      * @return The status.
      */
     int getStatus();
+
+    /**
+     * <pre>
+     * 更新人 名称
+     * </pre>
+     *
+     * <code>optional string updater = 3;</code>
+     * @return Whether the updater field is set.
+     */
+    boolean hasUpdater();
+    /**
+     * <pre>
+     * 更新人 名称
+     * </pre>
+     *
+     * <code>optional string updater = 3;</code>
+     * @return The updater.
+     */
+    java.lang.String getUpdater();
+    /**
+     * <pre>
+     * 更新人 名称
+     * </pre>
+     *
+     * <code>optional string updater = 3;</code>
+     * @return The bytes for updater.
+     */
+    com.google.protobuf.ByteString
+        getUpdaterBytes();
   }
   /**
    * Protobuf type {@code device.UpdateDeviceModelStatusRequest}
@@ -2961,6 +3475,7 @@ public final class DeviceModel {
     }
     private UpdateDeviceModelStatusRequest() {
       modelCode_ = "";
+      updater_ = "";
     }
 
     @java.lang.Override
@@ -2983,6 +3498,7 @@ public final class DeviceModel {
               device.DeviceModel.UpdateDeviceModelStatusRequest.class, device.DeviceModel.UpdateDeviceModelStatusRequest.Builder.class);
     }
 
+    private int bitField0_;
     public static final int MODELCODE_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object modelCode_ = "";
@@ -3045,6 +3561,65 @@ public final class DeviceModel {
       return status_;
     }
 
+    public static final int UPDATER_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object updater_ = "";
+    /**
+     * <pre>
+     * 更新人 名称
+     * </pre>
+     *
+     * <code>optional string updater = 3;</code>
+     * @return Whether the updater field is set.
+     */
+    @java.lang.Override
+    public boolean hasUpdater() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <pre>
+     * 更新人 名称
+     * </pre>
+     *
+     * <code>optional string updater = 3;</code>
+     * @return The updater.
+     */
+    @java.lang.Override
+    public java.lang.String getUpdater() {
+      java.lang.Object ref = updater_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        updater_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 更新人 名称
+     * </pre>
+     *
+     * <code>optional string updater = 3;</code>
+     * @return The bytes for updater.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUpdaterBytes() {
+      java.lang.Object ref = updater_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        updater_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3065,6 +3640,9 @@ public final class DeviceModel {
       if (status_ != 0) {
         output.writeInt32(2, status_);
       }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, updater_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3080,6 +3658,9 @@ public final class DeviceModel {
       if (status_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(2, status_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, updater_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3100,6 +3681,11 @@ public final class DeviceModel {
           .equals(other.getModelCode())) return false;
       if (getStatus()
           != other.getStatus()) return false;
+      if (hasUpdater() != other.hasUpdater()) return false;
+      if (hasUpdater()) {
+        if (!getUpdater()
+            .equals(other.getUpdater())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3115,6 +3701,10 @@ public final class DeviceModel {
       hash = (53 * hash) + getModelCode().hashCode();
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
       hash = (53 * hash) + getStatus();
+      if (hasUpdater()) {
+        hash = (37 * hash) + UPDATER_FIELD_NUMBER;
+        hash = (53 * hash) + getUpdater().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3248,6 +3838,7 @@ public final class DeviceModel {
         bitField0_ = 0;
         modelCode_ = "";
         status_ = 0;
+        updater_ = "";
         return this;
       }
 
@@ -3287,6 +3878,12 @@ public final class DeviceModel {
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.status_ = status_;
         }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.updater_ = updater_;
+          to_bitField0_ |= 0x00000001;
+        }
+        result.bitField0_ |= to_bitField0_;
       }
 
       @java.lang.Override
@@ -3341,6 +3938,11 @@ public final class DeviceModel {
         if (other.getStatus() != 0) {
           setStatus(other.getStatus());
         }
+        if (other.hasUpdater()) {
+          updater_ = other.updater_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -3377,6 +3979,11 @@ public final class DeviceModel {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
+              case 26: {
+                updater_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3526,6 +4133,109 @@ public final class DeviceModel {
       public Builder clearStatus() {
         bitField0_ = (bitField0_ & ~0x00000002);
         status_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object updater_ = "";
+      /**
+       * <pre>
+       * 更新人 名称
+       * </pre>
+       *
+       * <code>optional string updater = 3;</code>
+       * @return Whether the updater field is set.
+       */
+      public boolean hasUpdater() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <pre>
+       * 更新人 名称
+       * </pre>
+       *
+       * <code>optional string updater = 3;</code>
+       * @return The updater.
+       */
+      public java.lang.String getUpdater() {
+        java.lang.Object ref = updater_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          updater_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 更新人 名称
+       * </pre>
+       *
+       * <code>optional string updater = 3;</code>
+       * @return The bytes for updater.
+       */
+      public com.google.protobuf.ByteString
+          getUpdaterBytes() {
+        java.lang.Object ref = updater_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          updater_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 更新人 名称
+       * </pre>
+       *
+       * <code>optional string updater = 3;</code>
+       * @param value The updater to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdater(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        updater_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 更新人 名称
+       * </pre>
+       *
+       * <code>optional string updater = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUpdater() {
+        updater_ = getDefaultInstance().getUpdater();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 更新人 名称
+       * </pre>
+       *
+       * <code>optional string updater = 3;</code>
+       * @param value The bytes for updater to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUpdaterBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        updater_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -12540,55 +13250,58 @@ public final class DeviceModel {
     java.lang.String[] descriptorData = {
       "\n\030device/deviceModel.proto\022\006device\032\034goog" +
       "le/api/annotations.proto\032\036google/protobu" +
-      "f/wrappers.proto\"\226\001\n\030CreateDeviceModelRe" +
+      "f/wrappers.proto\"\350\001\n\030CreateDeviceModelRe" +
       "quest\022\022\n\ndeviceName\030\001 \001(\t\022\014\n\004type\030\002 \001(\005\022" +
       "\r\n\005model\030\003 \001(\t\022+\n\rrelationItems\030\004 \003(\0132\024." +
-      "device.RelationItem\022\016\n\006remark\030\005 \001(\t\022\014\n\004c" +
-      "ode\030\006 \001(\t\"B\n\014RelationItem\022\030\n\020relationTyp" +
-      "eCode\030\001 \001(\t\022\030\n\020relationTypeName\030\002 \001(\t\")\n" +
-      "\031CreateDeviceModelResponse\022\014\n\004flag\030\001 \001(\010" +
-      "\"C\n\036UpdateDeviceModelStatusRequest\022\021\n\tmo" +
-      "delCode\030\001 \001(\t\022\016\n\006status\030\002 \001(\005\"/\n\037UpdateD" +
-      "eviceModelStatusResponse\022\014\n\004flag\030\001 \001(\010\"P" +
-      "\n\033QueryDeviceModelPageRequest\022\022\n\ndeviceN" +
-      "ame\030\001 \001(\t\022\017\n\007current\030\002 \001(\005\022\014\n\004size\030\003 \001(\005" +
-      "\"U\n\034QueryDeviceModelPageResponse\022&\n\005item" +
-      "s\030\001 \003(\0132\027.device.DeviceModelItem\022\r\n\005tota" +
-      "l\030\002 \001(\003\"\237\001\n\017DeviceModelItem\022\014\n\004code\030\001 \001(" +
-      "\t\022\022\n\ndeviceName\030\002 \001(\t\022\014\n\004type\030\003 \001(\005\022\r\n\005m" +
-      "odel\030\004 \001(\t\022\030\n\020relationTypeName\030\005 \001(\t\022\017\n\007" +
-      "creater\030\006 \001(\t\022\022\n\ncreateTime\030\007 \001(\t\022\016\n\006sta" +
-      "tus\030\010 \001(\005\"-\n\035QueryDeviceModelByTypeReque" +
-      "st\022\014\n\004type\030\001 \001(\005\"H\n\036QueryDeviceModelByTy" +
-      "peResponse\022&\n\005items\030\001 \003(\0132\027.device.Devic" +
-      "eModelInfo\"B\n\017DeviceModelInfo\022\014\n\004code\030\001 " +
-      "\001(\t\022\r\n\005model\030\002 \001(\t\022\022\n\ndeviceName\030\003 \001(\t\"4" +
-      "\n\034QueryDeviceByPlanCodeRequest\022\024\n\014planCo" +
-      "deList\030\001 \003(\t\"I\n\035QueryDeviceByPlanCodeRes" +
-      "ponse\022(\n\010itemList\030\001 \003(\0132\026.device.DeviceI" +
-      "temInfo\"Y\n\016DeviceItemInfo\022\n\n\002sn\030\001 \001(\t\022\r\n" +
-      "\005model\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\005" +
-      "\022\020\n\010planType\030\005 \001(\t2\326\005\n\022DeviceModelServic" +
-      "e\022y\n\021CreateDeviceModel\022 .device.CreateDe" +
-      "viceModelRequest\032!.device.CreateDeviceMo" +
-      "delResponse\"\037\202\323\344\223\002\031\"\024/device-model/creat" +
-      "e:\001*\022\222\001\n\027UpdateDeviceModelStatus\022&.devic" +
-      "e.UpdateDeviceModelStatusRequest\032\'.devic" +
-      "e.UpdateDeviceModelStatusResponse\"&\202\323\344\223\002" +
-      " \"\033/device-model/update-status:\001*\022\200\001\n\024Qu" +
-      "eryDeviceModelPage\022#.device.QueryDeviceM" +
-      "odelPageRequest\032$.device.QueryDeviceMode" +
-      "lPageResponse\"\035\202\323\344\223\002\027\"\022/device-model/pag" +
-      "e:\001*\022\217\001\n\026QueryDeviceModelByType\022%.device" +
-      ".QueryDeviceModelByTypeRequest\032&.device." +
-      "QueryDeviceModelByTypeResponse\"&\202\323\344\223\002 \"\033" +
-      "/device-model/query-by-type:\001*\022\232\001\n\031Query" +
-      "DeviceByPlanCodeList\022$.device.QueryDevic" +
-      "eByPlanCodeRequest\032%.device.QueryDeviceB" +
-      "yPlanCodeResponse\"0\202\323\344\223\002*\"%/device-model" +
-      "/query_by_plan_code_list:\001*B?\n\006deviceB\013D" +
-      "eviceModelZ(gitlab.yzygs.com/physician/i" +
-      "dl/go/deviceb\006proto3"
+      "device.RelationItem\022\016\n\006remark\030\005 \001(\t\022\021\n\004c" +
+      "ode\030\006 \001(\tH\000\210\001\001\022\024\n\007creater\030\007 \001(\tH\001\210\001\001\022\024\n\007" +
+      "updater\030\010 \001(\tH\002\210\001\001B\007\n\005_codeB\n\n\010_createrB" +
+      "\n\n\010_updater\"B\n\014RelationItem\022\030\n\020relationT" +
+      "ypeCode\030\001 \001(\t\022\030\n\020relationTypeName\030\002 \001(\t\"" +
+      ")\n\031CreateDeviceModelResponse\022\014\n\004flag\030\001 \001" +
+      "(\010\"e\n\036UpdateDeviceModelStatusRequest\022\021\n\t" +
+      "modelCode\030\001 \001(\t\022\016\n\006status\030\002 \001(\005\022\024\n\007updat" +
+      "er\030\003 \001(\tH\000\210\001\001B\n\n\010_updater\"/\n\037UpdateDevic" +
+      "eModelStatusResponse\022\014\n\004flag\030\001 \001(\010\"P\n\033Qu" +
+      "eryDeviceModelPageRequest\022\022\n\ndeviceName\030" +
+      "\001 \001(\t\022\017\n\007current\030\002 \001(\005\022\014\n\004size\030\003 \001(\005\"U\n\034" +
+      "QueryDeviceModelPageResponse\022&\n\005items\030\001 " +
+      "\003(\0132\027.device.DeviceModelItem\022\r\n\005total\030\002 " +
+      "\001(\003\"\237\001\n\017DeviceModelItem\022\014\n\004code\030\001 \001(\t\022\022\n" +
+      "\ndeviceName\030\002 \001(\t\022\014\n\004type\030\003 \001(\005\022\r\n\005model" +
+      "\030\004 \001(\t\022\030\n\020relationTypeName\030\005 \001(\t\022\017\n\007crea" +
+      "ter\030\006 \001(\t\022\022\n\ncreateTime\030\007 \001(\t\022\016\n\006status\030" +
+      "\010 \001(\005\"-\n\035QueryDeviceModelByTypeRequest\022\014" +
+      "\n\004type\030\001 \001(\005\"H\n\036QueryDeviceModelByTypeRe" +
+      "sponse\022&\n\005items\030\001 \003(\0132\027.device.DeviceMod" +
+      "elInfo\"B\n\017DeviceModelInfo\022\014\n\004code\030\001 \001(\t\022" +
+      "\r\n\005model\030\002 \001(\t\022\022\n\ndeviceName\030\003 \001(\t\"4\n\034Qu" +
+      "eryDeviceByPlanCodeRequest\022\024\n\014planCodeLi" +
+      "st\030\001 \003(\t\"I\n\035QueryDeviceByPlanCodeRespons" +
+      "e\022(\n\010itemList\030\001 \003(\0132\026.device.DeviceItemI" +
+      "nfo\"Y\n\016DeviceItemInfo\022\n\n\002sn\030\001 \001(\t\022\r\n\005mod" +
+      "el\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\005\022\020\n\010" +
+      "planType\030\005 \001(\t2\326\005\n\022DeviceModelService\022y\n" +
+      "\021CreateDeviceModel\022 .device.CreateDevice" +
+      "ModelRequest\032!.device.CreateDeviceModelR" +
+      "esponse\"\037\202\323\344\223\002\031\"\024/device-model/create:\001*" +
+      "\022\222\001\n\027UpdateDeviceModelStatus\022&.device.Up" +
+      "dateDeviceModelStatusRequest\032\'.device.Up" +
+      "dateDeviceModelStatusResponse\"&\202\323\344\223\002 \"\033/" +
+      "device-model/update-status:\001*\022\200\001\n\024QueryD" +
+      "eviceModelPage\022#.device.QueryDeviceModel" +
+      "PageRequest\032$.device.QueryDeviceModelPag" +
+      "eResponse\"\035\202\323\344\223\002\027\"\022/device-model/page:\001*" +
+      "\022\217\001\n\026QueryDeviceModelByType\022%.device.Que" +
+      "ryDeviceModelByTypeRequest\032&.device.Quer" +
+      "yDeviceModelByTypeResponse\"&\202\323\344\223\002 \"\033/dev" +
+      "ice-model/query-by-type:\001*\022\232\001\n\031QueryDevi" +
+      "ceByPlanCodeList\022$.device.QueryDeviceByP" +
+      "lanCodeRequest\032%.device.QueryDeviceByPla" +
+      "nCodeResponse\"0\202\323\344\223\002*\"%/device-model/que" +
+      "ry_by_plan_code_list:\001*B?\n\006deviceB\013Devic" +
+      "eModelZ(gitlab.yzygs.com/physician/idl/g" +
+      "o/deviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -12601,7 +13314,7 @@ public final class DeviceModel {
     internal_static_device_CreateDeviceModelRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_CreateDeviceModelRequest_descriptor,
-        new java.lang.String[] { "DeviceName", "Type", "Model", "RelationItems", "Remark", "Code", });
+        new java.lang.String[] { "DeviceName", "Type", "Model", "RelationItems", "Remark", "Code", "Creater", "Updater", "Code", "Creater", "Updater", });
     internal_static_device_RelationItem_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_device_RelationItem_fieldAccessorTable = new
@@ -12619,7 +13332,7 @@ public final class DeviceModel {
     internal_static_device_UpdateDeviceModelStatusRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_UpdateDeviceModelStatusRequest_descriptor,
-        new java.lang.String[] { "ModelCode", "Status", });
+        new java.lang.String[] { "ModelCode", "Status", "Updater", "Updater", });
     internal_static_device_UpdateDeviceModelStatusResponse_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_device_UpdateDeviceModelStatusResponse_fieldAccessorTable = new
