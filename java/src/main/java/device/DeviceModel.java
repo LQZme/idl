@@ -6682,6 +6682,50 @@ public final class DeviceModel {
      * @return The status.
      */
     int getStatus();
+
+    /**
+     * <pre>
+     * 关联检查/治疗类型集合
+     * </pre>
+     *
+     * <code>repeated .device.RelationItem relationItems = 9;</code>
+     */
+    java.util.List<device.DeviceModel.RelationItem> 
+        getRelationItemsList();
+    /**
+     * <pre>
+     * 关联检查/治疗类型集合
+     * </pre>
+     *
+     * <code>repeated .device.RelationItem relationItems = 9;</code>
+     */
+    device.DeviceModel.RelationItem getRelationItems(int index);
+    /**
+     * <pre>
+     * 关联检查/治疗类型集合
+     * </pre>
+     *
+     * <code>repeated .device.RelationItem relationItems = 9;</code>
+     */
+    int getRelationItemsCount();
+    /**
+     * <pre>
+     * 关联检查/治疗类型集合
+     * </pre>
+     *
+     * <code>repeated .device.RelationItem relationItems = 9;</code>
+     */
+    java.util.List<? extends device.DeviceModel.RelationItemOrBuilder> 
+        getRelationItemsOrBuilderList();
+    /**
+     * <pre>
+     * 关联检查/治疗类型集合
+     * </pre>
+     *
+     * <code>repeated .device.RelationItem relationItems = 9;</code>
+     */
+    device.DeviceModel.RelationItemOrBuilder getRelationItemsOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code device.DeviceModelItem}
@@ -6702,6 +6746,7 @@ public final class DeviceModel {
       relationTypeName_ = "";
       creater_ = "";
       createTime_ = "";
+      relationItems_ = java.util.Collections.emptyList();
     }
 
     @java.lang.Override
@@ -7036,6 +7081,67 @@ public final class DeviceModel {
       return status_;
     }
 
+    public static final int RELATIONITEMS_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private java.util.List<device.DeviceModel.RelationItem> relationItems_;
+    /**
+     * <pre>
+     * 关联检查/治疗类型集合
+     * </pre>
+     *
+     * <code>repeated .device.RelationItem relationItems = 9;</code>
+     */
+    @java.lang.Override
+    public java.util.List<device.DeviceModel.RelationItem> getRelationItemsList() {
+      return relationItems_;
+    }
+    /**
+     * <pre>
+     * 关联检查/治疗类型集合
+     * </pre>
+     *
+     * <code>repeated .device.RelationItem relationItems = 9;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends device.DeviceModel.RelationItemOrBuilder> 
+        getRelationItemsOrBuilderList() {
+      return relationItems_;
+    }
+    /**
+     * <pre>
+     * 关联检查/治疗类型集合
+     * </pre>
+     *
+     * <code>repeated .device.RelationItem relationItems = 9;</code>
+     */
+    @java.lang.Override
+    public int getRelationItemsCount() {
+      return relationItems_.size();
+    }
+    /**
+     * <pre>
+     * 关联检查/治疗类型集合
+     * </pre>
+     *
+     * <code>repeated .device.RelationItem relationItems = 9;</code>
+     */
+    @java.lang.Override
+    public device.DeviceModel.RelationItem getRelationItems(int index) {
+      return relationItems_.get(index);
+    }
+    /**
+     * <pre>
+     * 关联检查/治疗类型集合
+     * </pre>
+     *
+     * <code>repeated .device.RelationItem relationItems = 9;</code>
+     */
+    @java.lang.Override
+    public device.DeviceModel.RelationItemOrBuilder getRelationItemsOrBuilder(
+        int index) {
+      return relationItems_.get(index);
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -7074,6 +7180,9 @@ public final class DeviceModel {
       if (status_ != 0) {
         output.writeInt32(8, status_);
       }
+      for (int i = 0; i < relationItems_.size(); i++) {
+        output.writeMessage(9, relationItems_.get(i));
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -7109,6 +7218,10 @@ public final class DeviceModel {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(8, status_);
       }
+      for (int i = 0; i < relationItems_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(9, relationItems_.get(i));
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -7140,6 +7253,8 @@ public final class DeviceModel {
           .equals(other.getCreateTime())) return false;
       if (getStatus()
           != other.getStatus()) return false;
+      if (!getRelationItemsList()
+          .equals(other.getRelationItemsList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -7167,6 +7282,10 @@ public final class DeviceModel {
       hash = (53 * hash) + getCreateTime().hashCode();
       hash = (37 * hash) + STATUS_FIELD_NUMBER;
       hash = (53 * hash) + getStatus();
+      if (getRelationItemsCount() > 0) {
+        hash = (37 * hash) + RELATIONITEMS_FIELD_NUMBER;
+        hash = (53 * hash) + getRelationItemsList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -7306,6 +7425,13 @@ public final class DeviceModel {
         creater_ = "";
         createTime_ = "";
         status_ = 0;
+        if (relationItemsBuilder_ == null) {
+          relationItems_ = java.util.Collections.emptyList();
+        } else {
+          relationItems_ = null;
+          relationItemsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000100);
         return this;
       }
 
@@ -7332,9 +7458,22 @@ public final class DeviceModel {
       @java.lang.Override
       public device.DeviceModel.DeviceModelItem buildPartial() {
         device.DeviceModel.DeviceModelItem result = new device.DeviceModel.DeviceModelItem(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
+      }
+
+      private void buildPartialRepeatedFields(device.DeviceModel.DeviceModelItem result) {
+        if (relationItemsBuilder_ == null) {
+          if (((bitField0_ & 0x00000100) != 0)) {
+            relationItems_ = java.util.Collections.unmodifiableList(relationItems_);
+            bitField0_ = (bitField0_ & ~0x00000100);
+          }
+          result.relationItems_ = relationItems_;
+        } else {
+          result.relationItems_ = relationItemsBuilder_.build();
+        }
       }
 
       private void buildPartial0(device.DeviceModel.DeviceModelItem result) {
@@ -7445,6 +7584,32 @@ public final class DeviceModel {
         if (other.getStatus() != 0) {
           setStatus(other.getStatus());
         }
+        if (relationItemsBuilder_ == null) {
+          if (!other.relationItems_.isEmpty()) {
+            if (relationItems_.isEmpty()) {
+              relationItems_ = other.relationItems_;
+              bitField0_ = (bitField0_ & ~0x00000100);
+            } else {
+              ensureRelationItemsIsMutable();
+              relationItems_.addAll(other.relationItems_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.relationItems_.isEmpty()) {
+            if (relationItemsBuilder_.isEmpty()) {
+              relationItemsBuilder_.dispose();
+              relationItemsBuilder_ = null;
+              relationItems_ = other.relationItems_;
+              bitField0_ = (bitField0_ & ~0x00000100);
+              relationItemsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getRelationItemsFieldBuilder() : null;
+            } else {
+              relationItemsBuilder_.addAllMessages(other.relationItems_);
+            }
+          }
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -7511,6 +7676,19 @@ public final class DeviceModel {
                 bitField0_ |= 0x00000080;
                 break;
               } // case 64
+              case 74: {
+                device.DeviceModel.RelationItem m =
+                    input.readMessage(
+                        device.DeviceModel.RelationItem.parser(),
+                        extensionRegistry);
+                if (relationItemsBuilder_ == null) {
+                  ensureRelationItemsIsMutable();
+                  relationItems_.add(m);
+                } else {
+                  relationItemsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -8166,6 +8344,318 @@ public final class DeviceModel {
         status_ = 0;
         onChanged();
         return this;
+      }
+
+      private java.util.List<device.DeviceModel.RelationItem> relationItems_ =
+        java.util.Collections.emptyList();
+      private void ensureRelationItemsIsMutable() {
+        if (!((bitField0_ & 0x00000100) != 0)) {
+          relationItems_ = new java.util.ArrayList<device.DeviceModel.RelationItem>(relationItems_);
+          bitField0_ |= 0x00000100;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          device.DeviceModel.RelationItem, device.DeviceModel.RelationItem.Builder, device.DeviceModel.RelationItemOrBuilder> relationItemsBuilder_;
+
+      /**
+       * <pre>
+       * 关联检查/治疗类型集合
+       * </pre>
+       *
+       * <code>repeated .device.RelationItem relationItems = 9;</code>
+       */
+      public java.util.List<device.DeviceModel.RelationItem> getRelationItemsList() {
+        if (relationItemsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(relationItems_);
+        } else {
+          return relationItemsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <pre>
+       * 关联检查/治疗类型集合
+       * </pre>
+       *
+       * <code>repeated .device.RelationItem relationItems = 9;</code>
+       */
+      public int getRelationItemsCount() {
+        if (relationItemsBuilder_ == null) {
+          return relationItems_.size();
+        } else {
+          return relationItemsBuilder_.getCount();
+        }
+      }
+      /**
+       * <pre>
+       * 关联检查/治疗类型集合
+       * </pre>
+       *
+       * <code>repeated .device.RelationItem relationItems = 9;</code>
+       */
+      public device.DeviceModel.RelationItem getRelationItems(int index) {
+        if (relationItemsBuilder_ == null) {
+          return relationItems_.get(index);
+        } else {
+          return relationItemsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <pre>
+       * 关联检查/治疗类型集合
+       * </pre>
+       *
+       * <code>repeated .device.RelationItem relationItems = 9;</code>
+       */
+      public Builder setRelationItems(
+          int index, device.DeviceModel.RelationItem value) {
+        if (relationItemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRelationItemsIsMutable();
+          relationItems_.set(index, value);
+          onChanged();
+        } else {
+          relationItemsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 关联检查/治疗类型集合
+       * </pre>
+       *
+       * <code>repeated .device.RelationItem relationItems = 9;</code>
+       */
+      public Builder setRelationItems(
+          int index, device.DeviceModel.RelationItem.Builder builderForValue) {
+        if (relationItemsBuilder_ == null) {
+          ensureRelationItemsIsMutable();
+          relationItems_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          relationItemsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 关联检查/治疗类型集合
+       * </pre>
+       *
+       * <code>repeated .device.RelationItem relationItems = 9;</code>
+       */
+      public Builder addRelationItems(device.DeviceModel.RelationItem value) {
+        if (relationItemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRelationItemsIsMutable();
+          relationItems_.add(value);
+          onChanged();
+        } else {
+          relationItemsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 关联检查/治疗类型集合
+       * </pre>
+       *
+       * <code>repeated .device.RelationItem relationItems = 9;</code>
+       */
+      public Builder addRelationItems(
+          int index, device.DeviceModel.RelationItem value) {
+        if (relationItemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureRelationItemsIsMutable();
+          relationItems_.add(index, value);
+          onChanged();
+        } else {
+          relationItemsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 关联检查/治疗类型集合
+       * </pre>
+       *
+       * <code>repeated .device.RelationItem relationItems = 9;</code>
+       */
+      public Builder addRelationItems(
+          device.DeviceModel.RelationItem.Builder builderForValue) {
+        if (relationItemsBuilder_ == null) {
+          ensureRelationItemsIsMutable();
+          relationItems_.add(builderForValue.build());
+          onChanged();
+        } else {
+          relationItemsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 关联检查/治疗类型集合
+       * </pre>
+       *
+       * <code>repeated .device.RelationItem relationItems = 9;</code>
+       */
+      public Builder addRelationItems(
+          int index, device.DeviceModel.RelationItem.Builder builderForValue) {
+        if (relationItemsBuilder_ == null) {
+          ensureRelationItemsIsMutable();
+          relationItems_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          relationItemsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 关联检查/治疗类型集合
+       * </pre>
+       *
+       * <code>repeated .device.RelationItem relationItems = 9;</code>
+       */
+      public Builder addAllRelationItems(
+          java.lang.Iterable<? extends device.DeviceModel.RelationItem> values) {
+        if (relationItemsBuilder_ == null) {
+          ensureRelationItemsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, relationItems_);
+          onChanged();
+        } else {
+          relationItemsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 关联检查/治疗类型集合
+       * </pre>
+       *
+       * <code>repeated .device.RelationItem relationItems = 9;</code>
+       */
+      public Builder clearRelationItems() {
+        if (relationItemsBuilder_ == null) {
+          relationItems_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000100);
+          onChanged();
+        } else {
+          relationItemsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 关联检查/治疗类型集合
+       * </pre>
+       *
+       * <code>repeated .device.RelationItem relationItems = 9;</code>
+       */
+      public Builder removeRelationItems(int index) {
+        if (relationItemsBuilder_ == null) {
+          ensureRelationItemsIsMutable();
+          relationItems_.remove(index);
+          onChanged();
+        } else {
+          relationItemsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <pre>
+       * 关联检查/治疗类型集合
+       * </pre>
+       *
+       * <code>repeated .device.RelationItem relationItems = 9;</code>
+       */
+      public device.DeviceModel.RelationItem.Builder getRelationItemsBuilder(
+          int index) {
+        return getRelationItemsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <pre>
+       * 关联检查/治疗类型集合
+       * </pre>
+       *
+       * <code>repeated .device.RelationItem relationItems = 9;</code>
+       */
+      public device.DeviceModel.RelationItemOrBuilder getRelationItemsOrBuilder(
+          int index) {
+        if (relationItemsBuilder_ == null) {
+          return relationItems_.get(index);  } else {
+          return relationItemsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <pre>
+       * 关联检查/治疗类型集合
+       * </pre>
+       *
+       * <code>repeated .device.RelationItem relationItems = 9;</code>
+       */
+      public java.util.List<? extends device.DeviceModel.RelationItemOrBuilder> 
+           getRelationItemsOrBuilderList() {
+        if (relationItemsBuilder_ != null) {
+          return relationItemsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(relationItems_);
+        }
+      }
+      /**
+       * <pre>
+       * 关联检查/治疗类型集合
+       * </pre>
+       *
+       * <code>repeated .device.RelationItem relationItems = 9;</code>
+       */
+      public device.DeviceModel.RelationItem.Builder addRelationItemsBuilder() {
+        return getRelationItemsFieldBuilder().addBuilder(
+            device.DeviceModel.RelationItem.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 关联检查/治疗类型集合
+       * </pre>
+       *
+       * <code>repeated .device.RelationItem relationItems = 9;</code>
+       */
+      public device.DeviceModel.RelationItem.Builder addRelationItemsBuilder(
+          int index) {
+        return getRelationItemsFieldBuilder().addBuilder(
+            index, device.DeviceModel.RelationItem.getDefaultInstance());
+      }
+      /**
+       * <pre>
+       * 关联检查/治疗类型集合
+       * </pre>
+       *
+       * <code>repeated .device.RelationItem relationItems = 9;</code>
+       */
+      public java.util.List<device.DeviceModel.RelationItem.Builder> 
+           getRelationItemsBuilderList() {
+        return getRelationItemsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          device.DeviceModel.RelationItem, device.DeviceModel.RelationItem.Builder, device.DeviceModel.RelationItemOrBuilder> 
+          getRelationItemsFieldBuilder() {
+        if (relationItemsBuilder_ == null) {
+          relationItemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              device.DeviceModel.RelationItem, device.DeviceModel.RelationItem.Builder, device.DeviceModel.RelationItemOrBuilder>(
+                  relationItems_,
+                  ((bitField0_ & 0x00000100) != 0),
+                  getParentForChildren(),
+                  isClean());
+          relationItems_ = null;
+        }
+        return relationItemsBuilder_;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -13137,41 +13627,42 @@ public final class DeviceModel {
       "\001 \001(\t\022\017\n\007current\030\002 \001(\005\022\014\n\004size\030\003 \001(\005\"U\n\034" +
       "QueryDeviceModelPageResponse\022&\n\005items\030\001 " +
       "\003(\0132\027.device.DeviceModelItem\022\r\n\005total\030\002 " +
-      "\001(\003\"\237\001\n\017DeviceModelItem\022\014\n\004code\030\001 \001(\t\022\022\n" +
+      "\001(\003\"\314\001\n\017DeviceModelItem\022\014\n\004code\030\001 \001(\t\022\022\n" +
       "\ndeviceName\030\002 \001(\t\022\014\n\004type\030\003 \001(\005\022\r\n\005model" +
       "\030\004 \001(\t\022\030\n\020relationTypeName\030\005 \001(\t\022\017\n\007crea" +
       "ter\030\006 \001(\t\022\022\n\ncreateTime\030\007 \001(\t\022\016\n\006status\030" +
-      "\010 \001(\005\"-\n\035QueryDeviceModelByTypeRequest\022\014" +
-      "\n\004type\030\001 \001(\005\"H\n\036QueryDeviceModelByTypeRe" +
-      "sponse\022&\n\005items\030\001 \003(\0132\027.device.DeviceMod" +
-      "elInfo\"B\n\017DeviceModelInfo\022\014\n\004code\030\001 \001(\t\022" +
-      "\r\n\005model\030\002 \001(\t\022\022\n\ndeviceName\030\003 \001(\t\"4\n\034Qu" +
-      "eryDeviceByPlanTypeRequest\022\024\n\014planTypeLi" +
-      "st\030\001 \003(\005\"I\n\035QueryDeviceByPlanTypeRespons" +
-      "e\022(\n\010itemList\030\001 \003(\0132\026.device.DeviceItemI" +
-      "nfo\"Y\n\016DeviceItemInfo\022\n\n\002sn\030\001 \001(\t\022\r\n\005mod" +
-      "el\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\005\022\020\n\010" +
-      "planType\030\005 \001(\0052\340\005\n\022DeviceModelService\022\213\001" +
-      "\n\031CreateOrUpdateDeviceModel\022 .device.Cre" +
-      "ateDeviceModelRequest\032!.device.CreateDev" +
-      "iceModelResponse\")\202\323\344\223\002#\"\036/device-model/" +
-      "create_or_update:\001*\022\222\001\n\027UpdateDeviceMode" +
-      "lStatus\022&.device.UpdateDeviceModelStatus" +
-      "Request\032\'.device.UpdateDeviceModelStatus" +
-      "Response\"&\202\323\344\223\002 \"\033/device-model/update-s" +
-      "tatus:\001*\022\200\001\n\024QueryDeviceModelPage\022#.devi" +
-      "ce.QueryDeviceModelPageRequest\032$.device." +
-      "QueryDeviceModelPageResponse\"\035\202\323\344\223\002\027\"\022/d" +
-      "evice-model/page:\001*\022\217\001\n\026QueryDeviceModel" +
-      "ByType\022%.device.QueryDeviceModelByTypeRe" +
-      "quest\032&.device.QueryDeviceModelByTypeRes" +
-      "ponse\"&\202\323\344\223\002 \"\033/device-model/query-by-ty" +
-      "pe:\001*\022\221\001\n\025QueryDeviceByPlanType\022$.device" +
-      ".QueryDeviceByPlanTypeRequest\032%.device.Q" +
-      "ueryDeviceByPlanTypeResponse\"+\202\323\344\223\002%\" /d" +
-      "evice-model/query_by_plan_type:\001*B?\n\006dev" +
-      "iceB\013DeviceModelZ(gitlab.yzygs.com/physi" +
-      "cian/idl/go/deviceb\006proto3"
+      "\010 \001(\005\022+\n\rrelationItems\030\t \003(\0132\024.device.Re" +
+      "lationItem\"-\n\035QueryDeviceModelByTypeRequ" +
+      "est\022\014\n\004type\030\001 \001(\005\"H\n\036QueryDeviceModelByT" +
+      "ypeResponse\022&\n\005items\030\001 \003(\0132\027.device.Devi" +
+      "ceModelInfo\"B\n\017DeviceModelInfo\022\014\n\004code\030\001" +
+      " \001(\t\022\r\n\005model\030\002 \001(\t\022\022\n\ndeviceName\030\003 \001(\t\"" +
+      "4\n\034QueryDeviceByPlanTypeRequest\022\024\n\014planT" +
+      "ypeList\030\001 \003(\005\"I\n\035QueryDeviceByPlanTypeRe" +
+      "sponse\022(\n\010itemList\030\001 \003(\0132\026.device.Device" +
+      "ItemInfo\"Y\n\016DeviceItemInfo\022\n\n\002sn\030\001 \001(\t\022\r" +
+      "\n\005model\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(" +
+      "\005\022\020\n\010planType\030\005 \001(\0052\340\005\n\022DeviceModelServi" +
+      "ce\022\213\001\n\031CreateOrUpdateDeviceModel\022 .devic" +
+      "e.CreateDeviceModelRequest\032!.device.Crea" +
+      "teDeviceModelResponse\")\202\323\344\223\002#\"\036/device-m" +
+      "odel/create_or_update:\001*\022\222\001\n\027UpdateDevic" +
+      "eModelStatus\022&.device.UpdateDeviceModelS" +
+      "tatusRequest\032\'.device.UpdateDeviceModelS" +
+      "tatusResponse\"&\202\323\344\223\002 \"\033/device-model/upd" +
+      "ate-status:\001*\022\200\001\n\024QueryDeviceModelPage\022#" +
+      ".device.QueryDeviceModelPageRequest\032$.de" +
+      "vice.QueryDeviceModelPageResponse\"\035\202\323\344\223\002" +
+      "\027\"\022/device-model/page:\001*\022\217\001\n\026QueryDevice" +
+      "ModelByType\022%.device.QueryDeviceModelByT" +
+      "ypeRequest\032&.device.QueryDeviceModelByTy" +
+      "peResponse\"&\202\323\344\223\002 \"\033/device-model/query-" +
+      "by-type:\001*\022\221\001\n\025QueryDeviceByPlanType\022$.d" +
+      "evice.QueryDeviceByPlanTypeRequest\032%.dev" +
+      "ice.QueryDeviceByPlanTypeResponse\"+\202\323\344\223\002" +
+      "%\" /device-model/query_by_plan_type:\001*B?" +
+      "\n\006deviceB\013DeviceModelZ(gitlab.yzygs.com/" +
+      "physician/idl/go/deviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -13226,7 +13717,7 @@ public final class DeviceModel {
     internal_static_device_DeviceModelItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceModelItem_descriptor,
-        new java.lang.String[] { "Code", "DeviceName", "Type", "Model", "RelationTypeName", "Creater", "CreateTime", "Status", });
+        new java.lang.String[] { "Code", "DeviceName", "Type", "Model", "RelationTypeName", "Creater", "CreateTime", "Status", "RelationItems", });
     internal_static_device_QueryDeviceModelByTypeRequest_descriptor =
       getDescriptor().getMessageTypes().get(8);
     internal_static_device_QueryDeviceModelByTypeRequest_fieldAccessorTable = new

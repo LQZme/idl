@@ -28133,6 +28133,14 @@
 					"title": "设备型号",
 					"type": "string"
 				},
+				"relationItems": {
+					"items": {
+						"$ref": "#/definitions/deviceRelationItem",
+						"type": "object"
+					},
+					"title": "关联检查/治疗类型集合",
+					"type": "array"
+				},
 				"relationTypeName": {
 					"title": "关系类型名称",
 					"type": "string"

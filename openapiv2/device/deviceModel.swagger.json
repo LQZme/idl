@@ -310,6 +310,14 @@
           "type": "integer",
           "format": "int32",
           "title": "状态"
+        },
+        "relationItems": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/deviceRelationItem"
+          },
+          "title": "关联检查/治疗类型集合"
         }
       }
     },
