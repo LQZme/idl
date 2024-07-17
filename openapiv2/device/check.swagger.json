@@ -684,14 +684,6 @@
           "format": "int64",
           "title": "年龄"
         },
-        "idCard": {
-          "type": "string",
-          "title": "证件号"
-        },
-        "birthday": {
-          "type": "string",
-          "title": "出生日期"
-        },
         "outpatientNumber": {
           "type": "string",
           "title": "门诊号"

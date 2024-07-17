@@ -3312,14 +3312,6 @@ func (m *BatchUpdateCheckInfoRequest) validate(all bool) error {
 		// no validation rules for Age
 	}
 
-	if m.IdCard != nil {
-		// no validation rules for IdCard
-	}
-
-	if m.Birthday != nil {
-		// no validation rules for Birthday
-	}
-
 	if m.OutpatientNumber != nil {
 		// no validation rules for OutpatientNumber
 	}

@@ -26417,10 +26417,6 @@
 					"title": "年龄",
 					"type": "string"
 				},
-				"birthday": {
-					"title": "出生日期",
-					"type": "string"
-				},
 				"checkIds": {
 					"items": {
 						"type": "string"
@@ -26431,10 +26427,6 @@
 				"gender": {
 					"format": "int64",
 					"title": "性别 0.未知性别 1.男性 2.女性 9.未说明的性别",
-					"type": "string"
-				},
-				"idCard": {
-					"title": "证件号",
 					"type": "string"
 				},
 				"inpatientNumber": {

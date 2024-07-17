@@ -43259,68 +43259,10 @@ public final class Check {
 
     /**
      * <pre>
-     *证件号
-     * </pre>
-     *
-     * <code>optional string idCard = 5;</code>
-     * @return Whether the idCard field is set.
-     */
-    boolean hasIdCard();
-    /**
-     * <pre>
-     *证件号
-     * </pre>
-     *
-     * <code>optional string idCard = 5;</code>
-     * @return The idCard.
-     */
-    java.lang.String getIdCard();
-    /**
-     * <pre>
-     *证件号
-     * </pre>
-     *
-     * <code>optional string idCard = 5;</code>
-     * @return The bytes for idCard.
-     */
-    com.google.protobuf.ByteString
-        getIdCardBytes();
-
-    /**
-     * <pre>
-     *出生日期
-     * </pre>
-     *
-     * <code>optional string birthday = 6;</code>
-     * @return Whether the birthday field is set.
-     */
-    boolean hasBirthday();
-    /**
-     * <pre>
-     *出生日期
-     * </pre>
-     *
-     * <code>optional string birthday = 6;</code>
-     * @return The birthday.
-     */
-    java.lang.String getBirthday();
-    /**
-     * <pre>
-     *出生日期
-     * </pre>
-     *
-     * <code>optional string birthday = 6;</code>
-     * @return The bytes for birthday.
-     */
-    com.google.protobuf.ByteString
-        getBirthdayBytes();
-
-    /**
-     * <pre>
      *门诊号
      * </pre>
      *
-     * <code>optional string outpatientNumber = 7;</code>
+     * <code>optional string outpatientNumber = 5;</code>
      * @return Whether the outpatientNumber field is set.
      */
     boolean hasOutpatientNumber();
@@ -43329,7 +43271,7 @@ public final class Check {
      *门诊号
      * </pre>
      *
-     * <code>optional string outpatientNumber = 7;</code>
+     * <code>optional string outpatientNumber = 5;</code>
      * @return The outpatientNumber.
      */
     java.lang.String getOutpatientNumber();
@@ -43338,7 +43280,7 @@ public final class Check {
      *门诊号
      * </pre>
      *
-     * <code>optional string outpatientNumber = 7;</code>
+     * <code>optional string outpatientNumber = 5;</code>
      * @return The bytes for outpatientNumber.
      */
     com.google.protobuf.ByteString
@@ -43349,7 +43291,7 @@ public final class Check {
      *住院号
      * </pre>
      *
-     * <code>optional string inpatientNumber = 8;</code>
+     * <code>optional string inpatientNumber = 6;</code>
      * @return Whether the inpatientNumber field is set.
      */
     boolean hasInpatientNumber();
@@ -43358,7 +43300,7 @@ public final class Check {
      *住院号
      * </pre>
      *
-     * <code>optional string inpatientNumber = 8;</code>
+     * <code>optional string inpatientNumber = 6;</code>
      * @return The inpatientNumber.
      */
     java.lang.String getInpatientNumber();
@@ -43367,7 +43309,7 @@ public final class Check {
      *住院号
      * </pre>
      *
-     * <code>optional string inpatientNumber = 8;</code>
+     * <code>optional string inpatientNumber = 6;</code>
      * @return The bytes for inpatientNumber.
      */
     com.google.protobuf.ByteString
@@ -43378,7 +43320,7 @@ public final class Check {
      *检查id集合
      * </pre>
      *
-     * <code>repeated string checkIds = 9;</code>
+     * <code>repeated string checkIds = 7;</code>
      * @return A list containing the checkIds.
      */
     java.util.List<java.lang.String>
@@ -43388,7 +43330,7 @@ public final class Check {
      *检查id集合
      * </pre>
      *
-     * <code>repeated string checkIds = 9;</code>
+     * <code>repeated string checkIds = 7;</code>
      * @return The count of checkIds.
      */
     int getCheckIdsCount();
@@ -43397,7 +43339,7 @@ public final class Check {
      *检查id集合
      * </pre>
      *
-     * <code>repeated string checkIds = 9;</code>
+     * <code>repeated string checkIds = 7;</code>
      * @param index The index of the element to return.
      * @return The checkIds at the given index.
      */
@@ -43407,7 +43349,7 @@ public final class Check {
      *检查id集合
      * </pre>
      *
-     * <code>repeated string checkIds = 9;</code>
+     * <code>repeated string checkIds = 7;</code>
      * @param index The index of the value to return.
      * @return The bytes of the checkIds at the given index.
      */
@@ -43429,8 +43371,6 @@ public final class Check {
     private BatchUpdateCheckInfoRequest() {
       username_ = "";
       phone_ = "";
-      idCard_ = "";
-      birthday_ = "";
       outpatientNumber_ = "";
       inpatientNumber_ = "";
       checkIds_ =
@@ -43630,125 +43570,7 @@ public final class Check {
       return age_;
     }
 
-    public static final int IDCARD_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object idCard_ = "";
-    /**
-     * <pre>
-     *证件号
-     * </pre>
-     *
-     * <code>optional string idCard = 5;</code>
-     * @return Whether the idCard field is set.
-     */
-    @java.lang.Override
-    public boolean hasIdCard() {
-      return ((bitField0_ & 0x00000010) != 0);
-    }
-    /**
-     * <pre>
-     *证件号
-     * </pre>
-     *
-     * <code>optional string idCard = 5;</code>
-     * @return The idCard.
-     */
-    @java.lang.Override
-    public java.lang.String getIdCard() {
-      java.lang.Object ref = idCard_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        idCard_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *证件号
-     * </pre>
-     *
-     * <code>optional string idCard = 5;</code>
-     * @return The bytes for idCard.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getIdCardBytes() {
-      java.lang.Object ref = idCard_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        idCard_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int BIRTHDAY_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object birthday_ = "";
-    /**
-     * <pre>
-     *出生日期
-     * </pre>
-     *
-     * <code>optional string birthday = 6;</code>
-     * @return Whether the birthday field is set.
-     */
-    @java.lang.Override
-    public boolean hasBirthday() {
-      return ((bitField0_ & 0x00000020) != 0);
-    }
-    /**
-     * <pre>
-     *出生日期
-     * </pre>
-     *
-     * <code>optional string birthday = 6;</code>
-     * @return The birthday.
-     */
-    @java.lang.Override
-    public java.lang.String getBirthday() {
-      java.lang.Object ref = birthday_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        birthday_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *出生日期
-     * </pre>
-     *
-     * <code>optional string birthday = 6;</code>
-     * @return The bytes for birthday.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getBirthdayBytes() {
-      java.lang.Object ref = birthday_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        birthday_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int OUTPATIENTNUMBER_FIELD_NUMBER = 7;
+    public static final int OUTPATIENTNUMBER_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private volatile java.lang.Object outpatientNumber_ = "";
     /**
@@ -43756,19 +43578,19 @@ public final class Check {
      *门诊号
      * </pre>
      *
-     * <code>optional string outpatientNumber = 7;</code>
+     * <code>optional string outpatientNumber = 5;</code>
      * @return Whether the outpatientNumber field is set.
      */
     @java.lang.Override
     public boolean hasOutpatientNumber() {
-      return ((bitField0_ & 0x00000040) != 0);
+      return ((bitField0_ & 0x00000010) != 0);
     }
     /**
      * <pre>
      *门诊号
      * </pre>
      *
-     * <code>optional string outpatientNumber = 7;</code>
+     * <code>optional string outpatientNumber = 5;</code>
      * @return The outpatientNumber.
      */
     @java.lang.Override
@@ -43789,7 +43611,7 @@ public final class Check {
      *门诊号
      * </pre>
      *
-     * <code>optional string outpatientNumber = 7;</code>
+     * <code>optional string outpatientNumber = 5;</code>
      * @return The bytes for outpatientNumber.
      */
     @java.lang.Override
@@ -43807,7 +43629,7 @@ public final class Check {
       }
     }
 
-    public static final int INPATIENTNUMBER_FIELD_NUMBER = 8;
+    public static final int INPATIENTNUMBER_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private volatile java.lang.Object inpatientNumber_ = "";
     /**
@@ -43815,19 +43637,19 @@ public final class Check {
      *住院号
      * </pre>
      *
-     * <code>optional string inpatientNumber = 8;</code>
+     * <code>optional string inpatientNumber = 6;</code>
      * @return Whether the inpatientNumber field is set.
      */
     @java.lang.Override
     public boolean hasInpatientNumber() {
-      return ((bitField0_ & 0x00000080) != 0);
+      return ((bitField0_ & 0x00000020) != 0);
     }
     /**
      * <pre>
      *住院号
      * </pre>
      *
-     * <code>optional string inpatientNumber = 8;</code>
+     * <code>optional string inpatientNumber = 6;</code>
      * @return The inpatientNumber.
      */
     @java.lang.Override
@@ -43848,7 +43670,7 @@ public final class Check {
      *住院号
      * </pre>
      *
-     * <code>optional string inpatientNumber = 8;</code>
+     * <code>optional string inpatientNumber = 6;</code>
      * @return The bytes for inpatientNumber.
      */
     @java.lang.Override
@@ -43866,7 +43688,7 @@ public final class Check {
       }
     }
 
-    public static final int CHECKIDS_FIELD_NUMBER = 9;
+    public static final int CHECKIDS_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList checkIds_ =
         com.google.protobuf.LazyStringArrayList.emptyList();
@@ -43875,7 +43697,7 @@ public final class Check {
      *检查id集合
      * </pre>
      *
-     * <code>repeated string checkIds = 9;</code>
+     * <code>repeated string checkIds = 7;</code>
      * @return A list containing the checkIds.
      */
     public com.google.protobuf.ProtocolStringList
@@ -43887,7 +43709,7 @@ public final class Check {
      *检查id集合
      * </pre>
      *
-     * <code>repeated string checkIds = 9;</code>
+     * <code>repeated string checkIds = 7;</code>
      * @return The count of checkIds.
      */
     public int getCheckIdsCount() {
@@ -43898,7 +43720,7 @@ public final class Check {
      *检查id集合
      * </pre>
      *
-     * <code>repeated string checkIds = 9;</code>
+     * <code>repeated string checkIds = 7;</code>
      * @param index The index of the element to return.
      * @return The checkIds at the given index.
      */
@@ -43910,7 +43732,7 @@ public final class Check {
      *检查id集合
      * </pre>
      *
-     * <code>repeated string checkIds = 9;</code>
+     * <code>repeated string checkIds = 7;</code>
      * @param index The index of the value to return.
      * @return The bytes of the checkIds at the given index.
      */
@@ -43946,19 +43768,13 @@ public final class Check {
         output.writeInt64(4, age_);
       }
       if (((bitField0_ & 0x00000010) != 0)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, idCard_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, outpatientNumber_);
       }
       if (((bitField0_ & 0x00000020) != 0)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, birthday_);
-      }
-      if (((bitField0_ & 0x00000040) != 0)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, outpatientNumber_);
-      }
-      if (((bitField0_ & 0x00000080) != 0)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, inpatientNumber_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, inpatientNumber_);
       }
       for (int i = 0; i < checkIds_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, checkIds_.getRaw(i));
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, checkIds_.getRaw(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -43984,16 +43800,10 @@ public final class Check {
           .computeInt64Size(4, age_);
       }
       if (((bitField0_ & 0x00000010) != 0)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, idCard_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, outpatientNumber_);
       }
       if (((bitField0_ & 0x00000020) != 0)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, birthday_);
-      }
-      if (((bitField0_ & 0x00000040) != 0)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, outpatientNumber_);
-      }
-      if (((bitField0_ & 0x00000080) != 0)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, inpatientNumber_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, inpatientNumber_);
       }
       {
         int dataSize = 0;
@@ -44038,16 +43848,6 @@ public final class Check {
         if (getAge()
             != other.getAge()) return false;
       }
-      if (hasIdCard() != other.hasIdCard()) return false;
-      if (hasIdCard()) {
-        if (!getIdCard()
-            .equals(other.getIdCard())) return false;
-      }
-      if (hasBirthday() != other.hasBirthday()) return false;
-      if (hasBirthday()) {
-        if (!getBirthday()
-            .equals(other.getBirthday())) return false;
-      }
       if (hasOutpatientNumber() != other.hasOutpatientNumber()) return false;
       if (hasOutpatientNumber()) {
         if (!getOutpatientNumber()
@@ -44088,14 +43888,6 @@ public final class Check {
         hash = (37 * hash) + AGE_FIELD_NUMBER;
         hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
             getAge());
-      }
-      if (hasIdCard()) {
-        hash = (37 * hash) + IDCARD_FIELD_NUMBER;
-        hash = (53 * hash) + getIdCard().hashCode();
-      }
-      if (hasBirthday()) {
-        hash = (37 * hash) + BIRTHDAY_FIELD_NUMBER;
-        hash = (53 * hash) + getBirthday().hashCode();
       }
       if (hasOutpatientNumber()) {
         hash = (37 * hash) + OUTPATIENTNUMBER_FIELD_NUMBER;
@@ -44244,8 +44036,6 @@ public final class Check {
         phone_ = "";
         gender_ = 0L;
         age_ = 0L;
-        idCard_ = "";
-        birthday_ = "";
         outpatientNumber_ = "";
         inpatientNumber_ = "";
         checkIds_ =
@@ -44301,22 +44091,14 @@ public final class Check {
           to_bitField0_ |= 0x00000008;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.idCard_ = idCard_;
+          result.outpatientNumber_ = outpatientNumber_;
           to_bitField0_ |= 0x00000010;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.birthday_ = birthday_;
+          result.inpatientNumber_ = inpatientNumber_;
           to_bitField0_ |= 0x00000020;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.outpatientNumber_ = outpatientNumber_;
-          to_bitField0_ |= 0x00000040;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.inpatientNumber_ = inpatientNumber_;
-          to_bitField0_ |= 0x00000080;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
           checkIds_.makeImmutable();
           result.checkIds_ = checkIds_;
         }
@@ -44383,30 +44165,20 @@ public final class Check {
         if (other.hasAge()) {
           setAge(other.getAge());
         }
-        if (other.hasIdCard()) {
-          idCard_ = other.idCard_;
-          bitField0_ |= 0x00000010;
-          onChanged();
-        }
-        if (other.hasBirthday()) {
-          birthday_ = other.birthday_;
-          bitField0_ |= 0x00000020;
-          onChanged();
-        }
         if (other.hasOutpatientNumber()) {
           outpatientNumber_ = other.outpatientNumber_;
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         if (other.hasInpatientNumber()) {
           inpatientNumber_ = other.inpatientNumber_;
-          bitField0_ |= 0x00000080;
+          bitField0_ |= 0x00000020;
           onChanged();
         }
         if (!other.checkIds_.isEmpty()) {
           if (checkIds_.isEmpty()) {
             checkIds_ = other.checkIds_;
-            bitField0_ |= 0x00000100;
+            bitField0_ |= 0x00000040;
           } else {
             ensureCheckIdsIsMutable();
             checkIds_.addAll(other.checkIds_);
@@ -44460,31 +44232,21 @@ public final class Check {
                 break;
               } // case 32
               case 42: {
-                idCard_ = input.readStringRequireUtf8();
+                outpatientNumber_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000010;
                 break;
               } // case 42
               case 50: {
-                birthday_ = input.readStringRequireUtf8();
+                inpatientNumber_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000020;
                 break;
               } // case 50
               case 58: {
-                outpatientNumber_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 58
-              case 66: {
-                inpatientNumber_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 66
-              case 74: {
                 java.lang.String s = input.readStringRequireUtf8();
                 ensureCheckIdsIsMutable();
                 checkIds_.add(s);
                 break;
-              } // case 74
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -44820,230 +44582,24 @@ public final class Check {
         return this;
       }
 
-      private java.lang.Object idCard_ = "";
-      /**
-       * <pre>
-       *证件号
-       * </pre>
-       *
-       * <code>optional string idCard = 5;</code>
-       * @return Whether the idCard field is set.
-       */
-      public boolean hasIdCard() {
-        return ((bitField0_ & 0x00000010) != 0);
-      }
-      /**
-       * <pre>
-       *证件号
-       * </pre>
-       *
-       * <code>optional string idCard = 5;</code>
-       * @return The idCard.
-       */
-      public java.lang.String getIdCard() {
-        java.lang.Object ref = idCard_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          idCard_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       *证件号
-       * </pre>
-       *
-       * <code>optional string idCard = 5;</code>
-       * @return The bytes for idCard.
-       */
-      public com.google.protobuf.ByteString
-          getIdCardBytes() {
-        java.lang.Object ref = idCard_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          idCard_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *证件号
-       * </pre>
-       *
-       * <code>optional string idCard = 5;</code>
-       * @param value The idCard to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIdCard(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        idCard_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *证件号
-       * </pre>
-       *
-       * <code>optional string idCard = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIdCard() {
-        idCard_ = getDefaultInstance().getIdCard();
-        bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *证件号
-       * </pre>
-       *
-       * <code>optional string idCard = 5;</code>
-       * @param value The bytes for idCard to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIdCardBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        idCard_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object birthday_ = "";
-      /**
-       * <pre>
-       *出生日期
-       * </pre>
-       *
-       * <code>optional string birthday = 6;</code>
-       * @return Whether the birthday field is set.
-       */
-      public boolean hasBirthday() {
-        return ((bitField0_ & 0x00000020) != 0);
-      }
-      /**
-       * <pre>
-       *出生日期
-       * </pre>
-       *
-       * <code>optional string birthday = 6;</code>
-       * @return The birthday.
-       */
-      public java.lang.String getBirthday() {
-        java.lang.Object ref = birthday_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          birthday_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       *出生日期
-       * </pre>
-       *
-       * <code>optional string birthday = 6;</code>
-       * @return The bytes for birthday.
-       */
-      public com.google.protobuf.ByteString
-          getBirthdayBytes() {
-        java.lang.Object ref = birthday_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          birthday_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *出生日期
-       * </pre>
-       *
-       * <code>optional string birthday = 6;</code>
-       * @param value The birthday to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBirthday(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        birthday_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *出生日期
-       * </pre>
-       *
-       * <code>optional string birthday = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBirthday() {
-        birthday_ = getDefaultInstance().getBirthday();
-        bitField0_ = (bitField0_ & ~0x00000020);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *出生日期
-       * </pre>
-       *
-       * <code>optional string birthday = 6;</code>
-       * @param value The bytes for birthday to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBirthdayBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        birthday_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-
       private java.lang.Object outpatientNumber_ = "";
       /**
        * <pre>
        *门诊号
        * </pre>
        *
-       * <code>optional string outpatientNumber = 7;</code>
+       * <code>optional string outpatientNumber = 5;</code>
        * @return Whether the outpatientNumber field is set.
        */
       public boolean hasOutpatientNumber() {
-        return ((bitField0_ & 0x00000040) != 0);
+        return ((bitField0_ & 0x00000010) != 0);
       }
       /**
        * <pre>
        *门诊号
        * </pre>
        *
-       * <code>optional string outpatientNumber = 7;</code>
+       * <code>optional string outpatientNumber = 5;</code>
        * @return The outpatientNumber.
        */
       public java.lang.String getOutpatientNumber() {
@@ -45063,7 +44619,7 @@ public final class Check {
        *门诊号
        * </pre>
        *
-       * <code>optional string outpatientNumber = 7;</code>
+       * <code>optional string outpatientNumber = 5;</code>
        * @return The bytes for outpatientNumber.
        */
       public com.google.protobuf.ByteString
@@ -45084,7 +44640,7 @@ public final class Check {
        *门诊号
        * </pre>
        *
-       * <code>optional string outpatientNumber = 7;</code>
+       * <code>optional string outpatientNumber = 5;</code>
        * @param value The outpatientNumber to set.
        * @return This builder for chaining.
        */
@@ -45092,7 +44648,7 @@ public final class Check {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         outpatientNumber_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -45101,12 +44657,12 @@ public final class Check {
        *门诊号
        * </pre>
        *
-       * <code>optional string outpatientNumber = 7;</code>
+       * <code>optional string outpatientNumber = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearOutpatientNumber() {
         outpatientNumber_ = getDefaultInstance().getOutpatientNumber();
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
@@ -45115,7 +44671,7 @@ public final class Check {
        *门诊号
        * </pre>
        *
-       * <code>optional string outpatientNumber = 7;</code>
+       * <code>optional string outpatientNumber = 5;</code>
        * @param value The bytes for outpatientNumber to set.
        * @return This builder for chaining.
        */
@@ -45124,7 +44680,7 @@ public final class Check {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         outpatientNumber_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -45135,18 +44691,18 @@ public final class Check {
        *住院号
        * </pre>
        *
-       * <code>optional string inpatientNumber = 8;</code>
+       * <code>optional string inpatientNumber = 6;</code>
        * @return Whether the inpatientNumber field is set.
        */
       public boolean hasInpatientNumber() {
-        return ((bitField0_ & 0x00000080) != 0);
+        return ((bitField0_ & 0x00000020) != 0);
       }
       /**
        * <pre>
        *住院号
        * </pre>
        *
-       * <code>optional string inpatientNumber = 8;</code>
+       * <code>optional string inpatientNumber = 6;</code>
        * @return The inpatientNumber.
        */
       public java.lang.String getInpatientNumber() {
@@ -45166,7 +44722,7 @@ public final class Check {
        *住院号
        * </pre>
        *
-       * <code>optional string inpatientNumber = 8;</code>
+       * <code>optional string inpatientNumber = 6;</code>
        * @return The bytes for inpatientNumber.
        */
       public com.google.protobuf.ByteString
@@ -45187,7 +44743,7 @@ public final class Check {
        *住院号
        * </pre>
        *
-       * <code>optional string inpatientNumber = 8;</code>
+       * <code>optional string inpatientNumber = 6;</code>
        * @param value The inpatientNumber to set.
        * @return This builder for chaining.
        */
@@ -45195,7 +44751,7 @@ public final class Check {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         inpatientNumber_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -45204,12 +44760,12 @@ public final class Check {
        *住院号
        * </pre>
        *
-       * <code>optional string inpatientNumber = 8;</code>
+       * <code>optional string inpatientNumber = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearInpatientNumber() {
         inpatientNumber_ = getDefaultInstance().getInpatientNumber();
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
@@ -45218,7 +44774,7 @@ public final class Check {
        *住院号
        * </pre>
        *
-       * <code>optional string inpatientNumber = 8;</code>
+       * <code>optional string inpatientNumber = 6;</code>
        * @param value The bytes for inpatientNumber to set.
        * @return This builder for chaining.
        */
@@ -45227,7 +44783,7 @@ public final class Check {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         inpatientNumber_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -45238,14 +44794,14 @@ public final class Check {
         if (!checkIds_.isModifiable()) {
           checkIds_ = new com.google.protobuf.LazyStringArrayList(checkIds_);
         }
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000040;
       }
       /**
        * <pre>
        *检查id集合
        * </pre>
        *
-       * <code>repeated string checkIds = 9;</code>
+       * <code>repeated string checkIds = 7;</code>
        * @return A list containing the checkIds.
        */
       public com.google.protobuf.ProtocolStringList
@@ -45258,7 +44814,7 @@ public final class Check {
        *检查id集合
        * </pre>
        *
-       * <code>repeated string checkIds = 9;</code>
+       * <code>repeated string checkIds = 7;</code>
        * @return The count of checkIds.
        */
       public int getCheckIdsCount() {
@@ -45269,7 +44825,7 @@ public final class Check {
        *检查id集合
        * </pre>
        *
-       * <code>repeated string checkIds = 9;</code>
+       * <code>repeated string checkIds = 7;</code>
        * @param index The index of the element to return.
        * @return The checkIds at the given index.
        */
@@ -45281,7 +44837,7 @@ public final class Check {
        *检查id集合
        * </pre>
        *
-       * <code>repeated string checkIds = 9;</code>
+       * <code>repeated string checkIds = 7;</code>
        * @param index The index of the value to return.
        * @return The bytes of the checkIds at the given index.
        */
@@ -45294,7 +44850,7 @@ public final class Check {
        *检查id集合
        * </pre>
        *
-       * <code>repeated string checkIds = 9;</code>
+       * <code>repeated string checkIds = 7;</code>
        * @param index The index to set the value at.
        * @param value The checkIds to set.
        * @return This builder for chaining.
@@ -45304,7 +44860,7 @@ public final class Check {
         if (value == null) { throw new NullPointerException(); }
         ensureCheckIdsIsMutable();
         checkIds_.set(index, value);
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -45313,7 +44869,7 @@ public final class Check {
        *检查id集合
        * </pre>
        *
-       * <code>repeated string checkIds = 9;</code>
+       * <code>repeated string checkIds = 7;</code>
        * @param value The checkIds to add.
        * @return This builder for chaining.
        */
@@ -45322,7 +44878,7 @@ public final class Check {
         if (value == null) { throw new NullPointerException(); }
         ensureCheckIdsIsMutable();
         checkIds_.add(value);
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -45331,7 +44887,7 @@ public final class Check {
        *检查id集合
        * </pre>
        *
-       * <code>repeated string checkIds = 9;</code>
+       * <code>repeated string checkIds = 7;</code>
        * @param values The checkIds to add.
        * @return This builder for chaining.
        */
@@ -45340,7 +44896,7 @@ public final class Check {
         ensureCheckIdsIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, checkIds_);
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -45349,13 +44905,13 @@ public final class Check {
        *检查id集合
        * </pre>
        *
-       * <code>repeated string checkIds = 9;</code>
+       * <code>repeated string checkIds = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearCheckIds() {
         checkIds_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000100);;
+        bitField0_ = (bitField0_ & ~0x00000040);;
         onChanged();
         return this;
       }
@@ -45364,7 +44920,7 @@ public final class Check {
        *检查id集合
        * </pre>
        *
-       * <code>repeated string checkIds = 9;</code>
+       * <code>repeated string checkIds = 7;</code>
        * @param value The bytes of the checkIds to add.
        * @return This builder for chaining.
        */
@@ -45374,7 +44930,7 @@ public final class Check {
         checkByteStringIsUtf8(value);
         ensureCheckIdsIsMutable();
         checkIds_.add(value);
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -54051,109 +53607,107 @@ public final class Check {
       "\001\022\034\n\017inspectTypeCode\030\004 \001(\tH\003\210\001\001\022\037\n\022inspe" +
       "ctProjectCode\030\005 \001(\tH\004\210\001\001B\014\n\n_patientIdB\r" +
       "\n\013_clinicCodeB\n\n\010_visitNoB\022\n\020_inspectTyp" +
-      "eCodeB\025\n\023_inspectProjectCode\"\325\002\n\033BatchUp" +
+      "eCodeB\025\n\023_inspectProjectCode\"\221\002\n\033BatchUp" +
       "dateCheckInfoRequest\022\025\n\010username\030\001 \001(\tH\000" +
       "\210\001\001\022\022\n\005phone\030\002 \001(\tH\001\210\001\001\022\023\n\006gender\030\003 \001(\003H" +
-      "\002\210\001\001\022\020\n\003age\030\004 \001(\003H\003\210\001\001\022\023\n\006idCard\030\005 \001(\tH\004" +
-      "\210\001\001\022\025\n\010birthday\030\006 \001(\tH\005\210\001\001\022\035\n\020outpatient" +
-      "Number\030\007 \001(\tH\006\210\001\001\022\034\n\017inpatientNumber\030\010 \001" +
-      "(\tH\007\210\001\001\022\020\n\010checkIds\030\t \003(\tB\013\n\t_usernameB\010" +
-      "\n\006_phoneB\t\n\007_genderB\006\n\004_ageB\t\n\007_idCardB\013" +
-      "\n\t_birthdayB\023\n\021_outpatientNumberB\022\n\020_inp" +
-      "atientNumber\",\n\034BatchUpdateCheckInfoResp" +
-      "onse\022\014\n\004flag\030\001 \001(\010\"\331\002\n\032ConstitutionPatie" +
-      "ntRequest\022\027\n\nclinicCode\030\001 \001(\tH\000\210\001\001\022\025\n\010us" +
-      "ername\030\002 \001(\tH\001\210\001\001\022\022\n\005phone\030\003 \001(\tH\002\210\001\001\022\033\n" +
-      "\016firstStartTime\030\004 \001(\tH\003\210\001\001\022\031\n\014firstEndTi" +
-      "me\030\005 \001(\tH\004\210\001\001\022\032\n\rlastStartTime\030\006 \001(\tH\005\210\001" +
-      "\001\022\030\n\013lastEndTime\030\007 \001(\tH\006\210\001\001\022\017\n\007current\030\010" +
-      " \001(\005\022\014\n\004size\030\t \001(\005B\r\n\013_clinicCodeB\013\n\t_us" +
-      "ernameB\010\n\006_phoneB\021\n\017_firstStartTimeB\017\n\r_" +
-      "firstEndTimeB\020\n\016_lastStartTimeB\016\n\014_lastE" +
-      "ndTime\"=\n\034ConstitutionPatientIdRequest\022\035" +
-      "\n\025constitutionPatientId\030\001 \001(\005\";\n\023CheckLi" +
-      "stVoResponse\022$\n\005items\030\001 \003(\0132\025.device.Che" +
-      "ckRecordVo\"M\n\037ConstitutionCheckListVoRes" +
-      "ponse\022*\n\005items\030\001 \003(\0132\033.device.Constituti" +
-      "onCheckVo\"\210\001\n\023ConstitutionCheckVo\022\n\n\002id\030" +
-      "\001 \001(\005\022\017\n\007checkId\030\002 \001(\t\022\032\n\022inspectProject" +
-      "Name\030\003 \001(\t\022\022\n\nreportName\030\004 \001(\t\022\021\n\treport" +
-      "Url\030\005 \001(\t\022\021\n\tcheckTime\030\006 \001(\t\"%\n\025CheckIdS" +
-      "tatusResponse\022\014\n\004flag\030\001 \001(\010\"!\n\016CheckIdRe" +
-      "quest\022\017\n\007checkId\030\001 \001(\t\"K\n\025CheckIdContent" +
-      "Request\022\017\n\007checkId\030\001 \001(\t\022\017\n\007content\030\002 \001(" +
-      "\t\022\020\n\010reportId\030\003 \001(\t*\257\001\n\014Check_Status\022\013\n\007" +
-      "WAITING\020\000\022\010\n\004DONE\020\n\022\026\n\022PENDING_EVALUATIO" +
-      "N\020\013\022\r\n\tCANCELLED\020\024\022\025\n\021REPORT_GENERATING\020" +
-      "\036\022\032\n\026REPORT_GENERATE_FAILED\020(\022\030\n\024REPORT_" +
-      "WAITING_EDITE\0202\022\024\n\020REPORT_PUBLISHED\020<2\242\024" +
-      "\n\014CheckService\022u\n\016UploadInfrared\022\033.devic" +
-      "e.InfraredDataRequest\032\032.device.InfraredV" +
-      "oResponse\"*\202\323\344\223\002$\"\037/infrared-check/infra" +
-      "red/upload:\001*\022\214\001\n\024QueryClinicCheckList\022\"" +
-      ".device.ClinicCheckQueryDtoRequest\032#.dev" +
-      "ice.CheckInfoListVoPageResponse\"+\202\323\344\223\002%\"" +
-      " /infrared-check/clinicCheck/list:\001*\022\214\001\n" +
-      "\024QueryDeviceCheckList\022\".device.DeviceChe" +
-      "ckQueryDtoRequest\032#.device.CheckInfoList" +
-      "VoPageResponse\"+\202\323\344\223\002%\" /infrared-check/" +
-      "deviceCheck/list:\001*\022s\n\013RefundCheck\022\026.dev" +
-      "ice.CheckIdRequest\032\033.device.RefundCheckR" +
-      "esponse\"/\202\323\344\223\002)\022\'/infrared-check/clinicC" +
-      "heck/refundCheck\022\200\001\n\027CreateClinicCheckRe" +
-      "cord\022\023.device.CheckRecord\032\033.device.Creat" +
-      "eCheckResponse\"3\202\323\344\223\002-\"(/infrared-check/" +
-      "clinicCheck/createRecord:\001*\022\220\001\n\027CreateDe" +
-      "viceCheckRecord\022).device.CreateCheckReco" +
-      "rdInsertDtoRequest\032\025.device.CheckRecordV" +
-      "o\"3\202\323\344\223\002-\"(/infrared-check/deviceCheck/c" +
-      "reateRecord:\001*\022\177\n\023GetDeviceCheckAlias\022\027." +
-      "device.DeviceSnRequest\032\034.device.CheckAli" +
-      "asVoResponse\"1\202\323\344\223\002+\022)/infrared-check/de" +
-      "viceCheck/getCheckAlias\022q\n\rGetRecordById" +
-      "\022\026.device.CheckIdRequest\032\025.device.CheckR" +
-      "ecordVo\"1\202\323\344\223\002+\022)/infrared-check/clinicC" +
-      "heck/getRecordById\022\206\001\n\025UpdateStatusByChe" +
-      "ckId\022\034.device.CheckIdStatusRequest\032\035.dev" +
-      "ice.CheckIdStatusResponse\"0\202\323\344\223\002*\"%/infr" +
-      "ared-check/updateStatusByCheckId:\001*\022q\n\014G" +
-      "etLastCheck\022\030.device.CheckLastRequest\032\025." +
-      "device.CheckRecordVo\"0\202\323\344\223\002*\022(/infrared-" +
-      "check/clinicCheck/getLastCheck\022\203\001\n\025GetLa" +
-      "stCheckAllStatus\022\030.device.CheckLastReque" +
-      "st\032\025.device.CheckRecordVo\"9\202\323\344\223\0023\0221/infr" +
-      "ared-check/clinicCheck/getLastCheckAllSt" +
-      "atus\022\214\001\n\024GetCheckListByParams\022\032.device.C" +
-      "heckParamsRequest\032\033.device.CheckListVoRe" +
-      "sponse\";\202\323\344\223\0025\"0/infrared-check/clinicCh" +
-      "eck/getCheckListByParams:\001*\022\236\001\n\024BatchUpd" +
-      "ateCheckInfo\022#.device.BatchUpdateCheckIn" +
-      "foRequest\032$.device.BatchUpdateCheckInfoR" +
-      "esponse\";\202\323\344\223\0025\"0/infrared-check/clinicC" +
-      "heck/batchUpdateCheckInfo:\001*\022\302\001\n\"GetCons" +
-      "titutionPatientListByParams\022\".device.Con" +
-      "stitutionPatientRequest\032-.device.Constit" +
-      "utionPatientListVoPageResponse\"I\202\323\344\223\002C\">" +
-      "/infrared-check/clinicCheck/getConstitut" +
-      "ionPatientListByParams:\001*\022\330\001\n/GetConstit" +
-      "utionCheckListByConstitutionPatientId\022$." +
-      "device.ConstitutionPatientIdRequest\032\'.de" +
-      "vice.ConstitutionCheckListVoResponse\"V\202\323" +
-      "\344\223\002P\"K/infrared-check/clinicCheck/getCon" +
-      "stitutionCheckListByConstitutionPatientI" +
-      "d:\001*\022\211\001\n\026UpdateContentByCheckId\022\035.device" +
-      ".CheckIdContentRequest\032\035.device.CheckIdS" +
-      "tatusResponse\"1\202\323\344\223\002+\"&/infrared-check/U" +
-      "pdateContentByCheckId:\001*\022\221\001\n\026GetCheckLis" +
-      "tByCheckIds\022\027.device.CheckIdsRequest\032\037.d" +
-      "evice.CheckInfoListVoResponse\"=\202\323\344\223\0027\"2/" +
-      "infrared-check/clinicCheck/getCheckListB" +
-      "yCheckIds:\001*\022\213\001\n\020SaveInfraredTemp\022\037.devi" +
-      "ce.SaveInfraredTempRequest\032 .device.Save" +
-      "InfraredTempResponse\"4\202\323\344\223\002.\")/infrared-" +
-      "check/infrared/saveInfraredTemp:\001*B9\n\006de" +
-      "viceB\005CheckZ(gitlab.yzygs.com/physician/" +
-      "idl/go/deviceb\006proto3"
+      "\002\210\001\001\022\020\n\003age\030\004 \001(\003H\003\210\001\001\022\035\n\020outpatientNumb" +
+      "er\030\005 \001(\tH\004\210\001\001\022\034\n\017inpatientNumber\030\006 \001(\tH\005" +
+      "\210\001\001\022\020\n\010checkIds\030\007 \003(\tB\013\n\t_usernameB\010\n\006_p" +
+      "honeB\t\n\007_genderB\006\n\004_ageB\023\n\021_outpatientNu" +
+      "mberB\022\n\020_inpatientNumber\",\n\034BatchUpdateC" +
+      "heckInfoResponse\022\014\n\004flag\030\001 \001(\010\"\331\002\n\032Const" +
+      "itutionPatientRequest\022\027\n\nclinicCode\030\001 \001(" +
+      "\tH\000\210\001\001\022\025\n\010username\030\002 \001(\tH\001\210\001\001\022\022\n\005phone\030\003" +
+      " \001(\tH\002\210\001\001\022\033\n\016firstStartTime\030\004 \001(\tH\003\210\001\001\022\031" +
+      "\n\014firstEndTime\030\005 \001(\tH\004\210\001\001\022\032\n\rlastStartTi" +
+      "me\030\006 \001(\tH\005\210\001\001\022\030\n\013lastEndTime\030\007 \001(\tH\006\210\001\001\022" +
+      "\017\n\007current\030\010 \001(\005\022\014\n\004size\030\t \001(\005B\r\n\013_clini" +
+      "cCodeB\013\n\t_usernameB\010\n\006_phoneB\021\n\017_firstSt" +
+      "artTimeB\017\n\r_firstEndTimeB\020\n\016_lastStartTi" +
+      "meB\016\n\014_lastEndTime\"=\n\034ConstitutionPatien" +
+      "tIdRequest\022\035\n\025constitutionPatientId\030\001 \001(" +
+      "\005\";\n\023CheckListVoResponse\022$\n\005items\030\001 \003(\0132" +
+      "\025.device.CheckRecordVo\"M\n\037ConstitutionCh" +
+      "eckListVoResponse\022*\n\005items\030\001 \003(\0132\033.devic" +
+      "e.ConstitutionCheckVo\"\210\001\n\023ConstitutionCh" +
+      "eckVo\022\n\n\002id\030\001 \001(\005\022\017\n\007checkId\030\002 \001(\t\022\032\n\022in" +
+      "spectProjectName\030\003 \001(\t\022\022\n\nreportName\030\004 \001" +
+      "(\t\022\021\n\treportUrl\030\005 \001(\t\022\021\n\tcheckTime\030\006 \001(\t" +
+      "\"%\n\025CheckIdStatusResponse\022\014\n\004flag\030\001 \001(\010\"" +
+      "!\n\016CheckIdRequest\022\017\n\007checkId\030\001 \001(\t\"K\n\025Ch" +
+      "eckIdContentRequest\022\017\n\007checkId\030\001 \001(\t\022\017\n\007" +
+      "content\030\002 \001(\t\022\020\n\010reportId\030\003 \001(\t*\257\001\n\014Chec" +
+      "k_Status\022\013\n\007WAITING\020\000\022\010\n\004DONE\020\n\022\026\n\022PENDI" +
+      "NG_EVALUATION\020\013\022\r\n\tCANCELLED\020\024\022\025\n\021REPORT" +
+      "_GENERATING\020\036\022\032\n\026REPORT_GENERATE_FAILED\020" +
+      "(\022\030\n\024REPORT_WAITING_EDITE\0202\022\024\n\020REPORT_PU" +
+      "BLISHED\020<2\242\024\n\014CheckService\022u\n\016UploadInfr" +
+      "ared\022\033.device.InfraredDataRequest\032\032.devi" +
+      "ce.InfraredVoResponse\"*\202\323\344\223\002$\"\037/infrared" +
+      "-check/infrared/upload:\001*\022\214\001\n\024QueryClini" +
+      "cCheckList\022\".device.ClinicCheckQueryDtoR" +
+      "equest\032#.device.CheckInfoListVoPageRespo" +
+      "nse\"+\202\323\344\223\002%\" /infrared-check/clinicCheck" +
+      "/list:\001*\022\214\001\n\024QueryDeviceCheckList\022\".devi" +
+      "ce.DeviceCheckQueryDtoRequest\032#.device.C" +
+      "heckInfoListVoPageResponse\"+\202\323\344\223\002%\" /inf" +
+      "rared-check/deviceCheck/list:\001*\022s\n\013Refun" +
+      "dCheck\022\026.device.CheckIdRequest\032\033.device." +
+      "RefundCheckResponse\"/\202\323\344\223\002)\022\'/infrared-c" +
+      "heck/clinicCheck/refundCheck\022\200\001\n\027CreateC" +
+      "linicCheckRecord\022\023.device.CheckRecord\032\033." +
+      "device.CreateCheckResponse\"3\202\323\344\223\002-\"(/inf" +
+      "rared-check/clinicCheck/createRecord:\001*\022" +
+      "\220\001\n\027CreateDeviceCheckRecord\022).device.Cre" +
+      "ateCheckRecordInsertDtoRequest\032\025.device." +
+      "CheckRecordVo\"3\202\323\344\223\002-\"(/infrared-check/d" +
+      "eviceCheck/createRecord:\001*\022\177\n\023GetDeviceC" +
+      "heckAlias\022\027.device.DeviceSnRequest\032\034.dev" +
+      "ice.CheckAliasVoResponse\"1\202\323\344\223\002+\022)/infra" +
+      "red-check/deviceCheck/getCheckAlias\022q\n\rG" +
+      "etRecordById\022\026.device.CheckIdRequest\032\025.d" +
+      "evice.CheckRecordVo\"1\202\323\344\223\002+\022)/infrared-c" +
+      "heck/clinicCheck/getRecordById\022\206\001\n\025Updat" +
+      "eStatusByCheckId\022\034.device.CheckIdStatusR" +
+      "equest\032\035.device.CheckIdStatusResponse\"0\202" +
+      "\323\344\223\002*\"%/infrared-check/updateStatusByChe" +
+      "ckId:\001*\022q\n\014GetLastCheck\022\030.device.CheckLa" +
+      "stRequest\032\025.device.CheckRecordVo\"0\202\323\344\223\002*" +
+      "\022(/infrared-check/clinicCheck/getLastChe" +
+      "ck\022\203\001\n\025GetLastCheckAllStatus\022\030.device.Ch" +
+      "eckLastRequest\032\025.device.CheckRecordVo\"9\202" +
+      "\323\344\223\0023\0221/infrared-check/clinicCheck/getLa" +
+      "stCheckAllStatus\022\214\001\n\024GetCheckListByParam" +
+      "s\022\032.device.CheckParamsRequest\032\033.device.C" +
+      "heckListVoResponse\";\202\323\344\223\0025\"0/infrared-ch" +
+      "eck/clinicCheck/getCheckListByParams:\001*\022" +
+      "\236\001\n\024BatchUpdateCheckInfo\022#.device.BatchU" +
+      "pdateCheckInfoRequest\032$.device.BatchUpda" +
+      "teCheckInfoResponse\";\202\323\344\223\0025\"0/infrared-c" +
+      "heck/clinicCheck/batchUpdateCheckInfo:\001*" +
+      "\022\302\001\n\"GetConstitutionPatientListByParams\022" +
+      "\".device.ConstitutionPatientRequest\032-.de" +
+      "vice.ConstitutionPatientListVoPageRespon" +
+      "se\"I\202\323\344\223\002C\">/infrared-check/clinicCheck/" +
+      "getConstitutionPatientListByParams:\001*\022\330\001" +
+      "\n/GetConstitutionCheckListByConstitution" +
+      "PatientId\022$.device.ConstitutionPatientId" +
+      "Request\032\'.device.ConstitutionCheckListVo" +
+      "Response\"V\202\323\344\223\002P\"K/infrared-check/clinic" +
+      "Check/getConstitutionCheckListByConstitu" +
+      "tionPatientId:\001*\022\211\001\n\026UpdateContentByChec" +
+      "kId\022\035.device.CheckIdContentRequest\032\035.dev" +
+      "ice.CheckIdStatusResponse\"1\202\323\344\223\002+\"&/infr" +
+      "ared-check/UpdateContentByCheckId:\001*\022\221\001\n" +
+      "\026GetCheckListByCheckIds\022\027.device.CheckId" +
+      "sRequest\032\037.device.CheckInfoListVoRespons" +
+      "e\"=\202\323\344\223\0027\"2/infrared-check/clinicCheck/g" +
+      "etCheckListByCheckIds:\001*\022\213\001\n\020SaveInfrare" +
+      "dTemp\022\037.device.SaveInfraredTempRequest\032 " +
+      ".device.SaveInfraredTempResponse\"4\202\323\344\223\002." +
+      "\")/infrared-check/infrared/saveInfraredT" +
+      "emp:\001*B9\n\006deviceB\005CheckZ(gitlab.yzygs.co" +
+      "m/physician/idl/go/deviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -54309,7 +53863,7 @@ public final class Check {
     internal_static_device_BatchUpdateCheckInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_BatchUpdateCheckInfoRequest_descriptor,
-        new java.lang.String[] { "Username", "Phone", "Gender", "Age", "IdCard", "Birthday", "OutpatientNumber", "InpatientNumber", "CheckIds", "Username", "Phone", "Gender", "Age", "IdCard", "Birthday", "OutpatientNumber", "InpatientNumber", });
+        new java.lang.String[] { "Username", "Phone", "Gender", "Age", "OutpatientNumber", "InpatientNumber", "CheckIds", "Username", "Phone", "Gender", "Age", "OutpatientNumber", "InpatientNumber", });
     internal_static_device_BatchUpdateCheckInfoResponse_descriptor =
       getDescriptor().getMessageTypes().get(25);
     internal_static_device_BatchUpdateCheckInfoResponse_fieldAccessorTable = new
