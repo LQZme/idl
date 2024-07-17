@@ -19,6 +19,13 @@ service PrescriptionService {
     };
   };
 
+  // 删除处方
+  rpc DeletePrescription(DeletePrescriptionRequest) returns(google.protobuf.Empty) {
+    option (google.api.http) = {
+      delete: "/v1/prescription/{id}"
+    };
+  };
+
   // 根据医嘱id获取处方详情
   rpc GetPrescription(PrescriptionGetRequest) returns(PrescriptionGetResponse) {
     option (google.api.http) = {
@@ -73,6 +80,11 @@ service PrescriptionService {
   rpc PrescriptionCheck(PrescriptionNoRequest) returns(PrescriptionCheckResponse) {
 
   };
+}
+
+message DeletePrescriptionRequest {
+  // 处方id
+  int64 id = 1;
 }
 
 message PaymentOrderPrintDataRequest{
