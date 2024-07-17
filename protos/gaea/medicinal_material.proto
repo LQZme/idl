@@ -10,21 +10,21 @@ import "google/api/annotations.proto";
 
 service MedicinalMaterialService {
   // 获取列表
-  rpc List(GaeaListRequest) returns(ListResponse) {
+  rpc List(ListRequest) returns(ListResponse) {
     option (google.api.http) = {
       get: "/v1/medicinal_material"
     };
   };
 
   // 搜索
-  rpc Search(GaeaSearchRequest) returns(ListResponse) {
+  rpc Search(SearchRequest) returns(ListResponse) {
     option (google.api.http) = {
       get: "/v1/medicinal_material/search"
     };
   };
 }
 
-message GaeaListRequest{
+message ListRequest{
   //处方类型 1:饮片 2:颗粒
   int32 prescription_type = 1;
 }
@@ -51,7 +51,7 @@ message ListResponse {
   }
 }
 
-message GaeaSearchRequest {
+message SearchRequest {
   //处方类型 1:饮片 2:颗粒
   int32 prescription_type = 1;
   string search_body = 2;
