@@ -11,10 +11,10 @@ import "google/protobuf/wrappers.proto";
 // 设备型号管理
 service DeviceModelService {
 
-    // 新建设备型号
-    rpc CreateDeviceModel(CreateDeviceModelRequest) returns (CreateDeviceModelResponse) {
+    // 新建或更新设备型号信息
+    rpc CreateOrUpdateDeviceModel(CreateDeviceModelRequest) returns (CreateDeviceModelResponse) {
         option (google.api.http) = {
-            post: "/device-model/create"
+            post: "/device-model/create_or_update"
             body: "*"
         };
     }
