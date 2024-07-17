@@ -13281,27 +13281,27 @@ public final class DeviceModel {
       "e\022(\n\010itemList\030\001 \003(\0132\026.device.DeviceItemI" +
       "nfo\"Y\n\016DeviceItemInfo\022\n\n\002sn\030\001 \001(\t\022\r\n\005mod" +
       "el\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\005\022\020\n\010" +
-      "planType\030\005 \001(\t2\326\005\n\022DeviceModelService\022y\n" +
-      "\021CreateDeviceModel\022 .device.CreateDevice" +
-      "ModelRequest\032!.device.CreateDeviceModelR" +
-      "esponse\"\037\202\323\344\223\002\031\"\024/device-model/create:\001*" +
-      "\022\222\001\n\027UpdateDeviceModelStatus\022&.device.Up" +
-      "dateDeviceModelStatusRequest\032\'.device.Up" +
-      "dateDeviceModelStatusResponse\"&\202\323\344\223\002 \"\033/" +
-      "device-model/update-status:\001*\022\200\001\n\024QueryD" +
-      "eviceModelPage\022#.device.QueryDeviceModel" +
-      "PageRequest\032$.device.QueryDeviceModelPag" +
-      "eResponse\"\035\202\323\344\223\002\027\"\022/device-model/page:\001*" +
-      "\022\217\001\n\026QueryDeviceModelByType\022%.device.Que" +
-      "ryDeviceModelByTypeRequest\032&.device.Quer" +
-      "yDeviceModelByTypeResponse\"&\202\323\344\223\002 \"\033/dev" +
-      "ice-model/query-by-type:\001*\022\232\001\n\031QueryDevi" +
-      "ceByPlanCodeList\022$.device.QueryDeviceByP" +
-      "lanCodeRequest\032%.device.QueryDeviceByPla" +
-      "nCodeResponse\"0\202\323\344\223\002*\"%/device-model/que" +
-      "ry_by_plan_code_list:\001*B?\n\006deviceB\013Devic" +
-      "eModelZ(gitlab.yzygs.com/physician/idl/g" +
-      "o/deviceb\006proto3"
+      "planType\030\005 \001(\t2\351\005\n\022DeviceModelService\022\213\001" +
+      "\n\031CreateOrUpdateDeviceModel\022 .device.Cre" +
+      "ateDeviceModelRequest\032!.device.CreateDev" +
+      "iceModelResponse\")\202\323\344\223\002#\"\036/device-model/" +
+      "create_or_update:\001*\022\222\001\n\027UpdateDeviceMode" +
+      "lStatus\022&.device.UpdateDeviceModelStatus" +
+      "Request\032\'.device.UpdateDeviceModelStatus" +
+      "Response\"&\202\323\344\223\002 \"\033/device-model/update-s" +
+      "tatus:\001*\022\200\001\n\024QueryDeviceModelPage\022#.devi" +
+      "ce.QueryDeviceModelPageRequest\032$.device." +
+      "QueryDeviceModelPageResponse\"\035\202\323\344\223\002\027\"\022/d" +
+      "evice-model/page:\001*\022\217\001\n\026QueryDeviceModel" +
+      "ByType\022%.device.QueryDeviceModelByTypeRe" +
+      "quest\032&.device.QueryDeviceModelByTypeRes" +
+      "ponse\"&\202\323\344\223\002 \"\033/device-model/query-by-ty" +
+      "pe:\001*\022\232\001\n\031QueryDeviceByPlanCodeList\022$.de" +
+      "vice.QueryDeviceByPlanCodeRequest\032%.devi" +
+      "ce.QueryDeviceByPlanCodeResponse\"0\202\323\344\223\002*" +
+      "\"%/device-model/query_by_plan_code_list:" +
+      "\001*B?\n\006deviceB\013DeviceModelZ(gitlab.yzygs." +
+      "com/physician/idl/go/deviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

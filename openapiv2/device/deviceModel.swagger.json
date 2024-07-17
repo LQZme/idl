@@ -16,10 +16,10 @@
     "application/json"
   ],
   "paths": {
-    "/device-model/create": {
+    "/device-model/create_or_update": {
       "post": {
-        "summary": "新建设备型号",
-        "operationId": "DeviceModelService_CreateDeviceModel",
+        "summary": "新建或更新设备型号信息",
+        "operationId": "DeviceModelService_CreateOrUpdateDeviceModel",
         "responses": {
           "200": {
             "description": "A successful response.",

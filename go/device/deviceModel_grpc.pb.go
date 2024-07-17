@@ -22,8 +22,8 @@ const _ = grpc.SupportPackageIsVersion7
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type DeviceModelServiceClient interface {
-	// 新建设备型号
-	CreateDeviceModel(ctx context.Context, in *CreateDeviceModelRequest, opts ...grpc.CallOption) (*CreateDeviceModelResponse, error)
+	// 新建或更新设备型号信息
+	CreateOrUpdateDeviceModel(ctx context.Context, in *CreateDeviceModelRequest, opts ...grpc.CallOption) (*CreateDeviceModelResponse, error)
 	// 更新设备型号状态
 	UpdateDeviceModelStatus(ctx context.Context, in *UpdateDeviceModelStatusRequest, opts ...grpc.CallOption) (*UpdateDeviceModelStatusResponse, error)
 	// 设备型号管理分页列表
@@ -42,9 +42,9 @@ func NewDeviceModelServiceClient(cc grpc.ClientConnInterface) DeviceModelService
 	return &deviceModelServiceClient{cc}
 }
 
-func (c *deviceModelServiceClient) CreateDeviceModel(ctx context.Context, in *CreateDeviceModelRequest, opts ...grpc.CallOption) (*CreateDeviceModelResponse, error) {
+func (c *deviceModelServiceClient) CreateOrUpdateDeviceModel(ctx context.Context, in *CreateDeviceModelRequest, opts ...grpc.CallOption) (*CreateDeviceModelResponse, error) {
 	out := new(CreateDeviceModelResponse)
-	err := c.cc.Invoke(ctx, "/device.DeviceModelService/CreateDeviceModel", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/device.DeviceModelService/CreateOrUpdateDeviceModel", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -91,8 +91,8 @@ func (c *deviceModelServiceClient) QueryDeviceByPlanCodeList(ctx context.Context
 // All implementations must embed UnimplementedDeviceModelServiceServer
 // for forward compatibility
 type DeviceModelServiceServer interface {
-	// 新建设备型号
-	CreateDeviceModel(context.Context, *CreateDeviceModelRequest) (*CreateDeviceModelResponse, error)
+	// 新建或更新设备型号信息
+	CreateOrUpdateDeviceModel(context.Context, *CreateDeviceModelRequest) (*CreateDeviceModelResponse, error)
 	// 更新设备型号状态
 	UpdateDeviceModelStatus(context.Context, *UpdateDeviceModelStatusRequest) (*UpdateDeviceModelStatusResponse, error)
 	// 设备型号管理分页列表
@@ -108,8 +108,8 @@ type DeviceModelServiceServer interface {
 type UnimplementedDeviceModelServiceServer struct {
 }
 
-func (UnimplementedDeviceModelServiceServer) CreateDeviceModel(context.Context, *CreateDeviceModelRequest) (*CreateDeviceModelResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method CreateDeviceModel not implemented")
+func (UnimplementedDeviceModelServiceServer) CreateOrUpdateDeviceModel(context.Context, *CreateDeviceModelRequest) (*CreateDeviceModelResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateOrUpdateDeviceModel not implemented")
 }
 func (UnimplementedDeviceModelServiceServer) UpdateDeviceModelStatus(context.Context, *UpdateDeviceModelStatusRequest) (*UpdateDeviceModelStatusResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method UpdateDeviceModelStatus not implemented")
@@ -136,20 +136,20 @@ func RegisterDeviceModelServiceServer(s grpc.ServiceRegistrar, srv DeviceModelSe
 	s.RegisterService(&DeviceModelService_ServiceDesc, srv)
 }
 
-func _DeviceModelService_CreateDeviceModel_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _DeviceModelService_CreateOrUpdateDeviceModel_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(CreateDeviceModelRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(DeviceModelServiceServer).CreateDeviceModel(ctx, in)
+		return srv.(DeviceModelServiceServer).CreateOrUpdateDeviceModel(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/device.DeviceModelService/CreateDeviceModel",
+		FullMethod: "/device.DeviceModelService/CreateOrUpdateDeviceModel",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(DeviceModelServiceServer).CreateDeviceModel(ctx, req.(*CreateDeviceModelRequest))
+		return srv.(DeviceModelServiceServer).CreateOrUpdateDeviceModel(ctx, req.(*CreateDeviceModelRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -234,8 +234,8 @@ var DeviceModelService_ServiceDesc = grpc.ServiceDesc{
 	HandlerType: (*DeviceModelServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
-			MethodName: "CreateDeviceModel",
-			Handler:    _DeviceModelService_CreateDeviceModel_Handler,
+			MethodName: "CreateOrUpdateDeviceModel",
+			Handler:    _DeviceModelService_CreateOrUpdateDeviceModel_Handler,
 		},
 		{
 			MethodName: "UpdateDeviceModelStatus",

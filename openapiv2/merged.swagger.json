@@ -517,9 +517,9 @@
 				]
 			}
 		},
-		"/device-model/create": {
+		"/device-model/create_or_update": {
 			"post": {
-				"operationId": "DeviceModelService_CreateDeviceModel",
+				"operationId": "DeviceModelService_CreateOrUpdateDeviceModel",
 				"parameters": [
 					{
 						"in": "body",
@@ -544,7 +544,7 @@
 						}
 					}
 				},
-				"summary": "新建设备型号",
+				"summary": "新建或更新设备型号信息",
 				"tags": [
 					"DeviceModelService"
 				]
