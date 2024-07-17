@@ -15,27 +15,27 @@ public final class MedicinalMaterialServiceGrpc {
   public static final String SERVICE_NAME = "gaea.MedicinalMaterialService";
 
   // Static method descriptors that strictly reflect the proto.
-  private static volatile io.grpc.MethodDescriptor<gaea.GaeaMedicinalMaterial.ListRequest,
+  private static volatile io.grpc.MethodDescriptor<gaea.GaeaMedicinalMaterial.GaeaListRequest,
       gaea.GaeaMedicinalMaterial.ListResponse> getListMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "List",
-      requestType = gaea.GaeaMedicinalMaterial.ListRequest.class,
+      requestType = gaea.GaeaMedicinalMaterial.GaeaListRequest.class,
       responseType = gaea.GaeaMedicinalMaterial.ListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<gaea.GaeaMedicinalMaterial.ListRequest,
+  public static io.grpc.MethodDescriptor<gaea.GaeaMedicinalMaterial.GaeaListRequest,
       gaea.GaeaMedicinalMaterial.ListResponse> getListMethod() {
-    io.grpc.MethodDescriptor<gaea.GaeaMedicinalMaterial.ListRequest, gaea.GaeaMedicinalMaterial.ListResponse> getListMethod;
+    io.grpc.MethodDescriptor<gaea.GaeaMedicinalMaterial.GaeaListRequest, gaea.GaeaMedicinalMaterial.ListResponse> getListMethod;
     if ((getListMethod = MedicinalMaterialServiceGrpc.getListMethod) == null) {
       synchronized (MedicinalMaterialServiceGrpc.class) {
         if ((getListMethod = MedicinalMaterialServiceGrpc.getListMethod) == null) {
           MedicinalMaterialServiceGrpc.getListMethod = getListMethod =
-              io.grpc.MethodDescriptor.<gaea.GaeaMedicinalMaterial.ListRequest, gaea.GaeaMedicinalMaterial.ListResponse>newBuilder()
+              io.grpc.MethodDescriptor.<gaea.GaeaMedicinalMaterial.GaeaListRequest, gaea.GaeaMedicinalMaterial.ListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "List"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  gaea.GaeaMedicinalMaterial.ListRequest.getDefaultInstance()))
+                  gaea.GaeaMedicinalMaterial.GaeaListRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   gaea.GaeaMedicinalMaterial.ListResponse.getDefaultInstance()))
               .setSchemaDescriptor(new MedicinalMaterialServiceMethodDescriptorSupplier("List"))
@@ -46,27 +46,27 @@ public final class MedicinalMaterialServiceGrpc {
     return getListMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<gaea.GaeaMedicinalMaterial.SearchRequest,
+  private static volatile io.grpc.MethodDescriptor<gaea.GaeaMedicinalMaterial.GaeaSearchRequest,
       gaea.GaeaMedicinalMaterial.ListResponse> getSearchMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "Search",
-      requestType = gaea.GaeaMedicinalMaterial.SearchRequest.class,
+      requestType = gaea.GaeaMedicinalMaterial.GaeaSearchRequest.class,
       responseType = gaea.GaeaMedicinalMaterial.ListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<gaea.GaeaMedicinalMaterial.SearchRequest,
+  public static io.grpc.MethodDescriptor<gaea.GaeaMedicinalMaterial.GaeaSearchRequest,
       gaea.GaeaMedicinalMaterial.ListResponse> getSearchMethod() {
-    io.grpc.MethodDescriptor<gaea.GaeaMedicinalMaterial.SearchRequest, gaea.GaeaMedicinalMaterial.ListResponse> getSearchMethod;
+    io.grpc.MethodDescriptor<gaea.GaeaMedicinalMaterial.GaeaSearchRequest, gaea.GaeaMedicinalMaterial.ListResponse> getSearchMethod;
     if ((getSearchMethod = MedicinalMaterialServiceGrpc.getSearchMethod) == null) {
       synchronized (MedicinalMaterialServiceGrpc.class) {
         if ((getSearchMethod = MedicinalMaterialServiceGrpc.getSearchMethod) == null) {
           MedicinalMaterialServiceGrpc.getSearchMethod = getSearchMethod =
-              io.grpc.MethodDescriptor.<gaea.GaeaMedicinalMaterial.SearchRequest, gaea.GaeaMedicinalMaterial.ListResponse>newBuilder()
+              io.grpc.MethodDescriptor.<gaea.GaeaMedicinalMaterial.GaeaSearchRequest, gaea.GaeaMedicinalMaterial.ListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "Search"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  gaea.GaeaMedicinalMaterial.SearchRequest.getDefaultInstance()))
+                  gaea.GaeaMedicinalMaterial.GaeaSearchRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   gaea.GaeaMedicinalMaterial.ListResponse.getDefaultInstance()))
               .setSchemaDescriptor(new MedicinalMaterialServiceMethodDescriptorSupplier("Search"))
@@ -130,7 +130,7 @@ public final class MedicinalMaterialServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public void list(gaea.GaeaMedicinalMaterial.ListRequest request,
+    public void list(gaea.GaeaMedicinalMaterial.GaeaListRequest request,
         io.grpc.stub.StreamObserver<gaea.GaeaMedicinalMaterial.ListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getListMethod(), responseObserver);
     }
@@ -140,7 +140,7 @@ public final class MedicinalMaterialServiceGrpc {
      * 搜索
      * </pre>
      */
-    public void search(gaea.GaeaMedicinalMaterial.SearchRequest request,
+    public void search(gaea.GaeaMedicinalMaterial.GaeaSearchRequest request,
         io.grpc.stub.StreamObserver<gaea.GaeaMedicinalMaterial.ListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSearchMethod(), responseObserver);
     }
@@ -151,14 +151,14 @@ public final class MedicinalMaterialServiceGrpc {
             getListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                gaea.GaeaMedicinalMaterial.ListRequest,
+                gaea.GaeaMedicinalMaterial.GaeaListRequest,
                 gaea.GaeaMedicinalMaterial.ListResponse>(
                   this, METHODID_LIST)))
           .addMethod(
             getSearchMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                gaea.GaeaMedicinalMaterial.SearchRequest,
+                gaea.GaeaMedicinalMaterial.GaeaSearchRequest,
                 gaea.GaeaMedicinalMaterial.ListResponse>(
                   this, METHODID_SEARCH)))
           .build();
@@ -184,7 +184,7 @@ public final class MedicinalMaterialServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public void list(gaea.GaeaMedicinalMaterial.ListRequest request,
+    public void list(gaea.GaeaMedicinalMaterial.GaeaListRequest request,
         io.grpc.stub.StreamObserver<gaea.GaeaMedicinalMaterial.ListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request, responseObserver);
@@ -195,7 +195,7 @@ public final class MedicinalMaterialServiceGrpc {
      * 搜索
      * </pre>
      */
-    public void search(gaea.GaeaMedicinalMaterial.SearchRequest request,
+    public void search(gaea.GaeaMedicinalMaterial.GaeaSearchRequest request,
         io.grpc.stub.StreamObserver<gaea.GaeaMedicinalMaterial.ListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getSearchMethod(), getCallOptions()), request, responseObserver);
@@ -221,7 +221,7 @@ public final class MedicinalMaterialServiceGrpc {
      * 获取列表
      * </pre>
      */
-    public gaea.GaeaMedicinalMaterial.ListResponse list(gaea.GaeaMedicinalMaterial.ListRequest request) {
+    public gaea.GaeaMedicinalMaterial.ListResponse list(gaea.GaeaMedicinalMaterial.GaeaListRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getListMethod(), getCallOptions(), request);
     }
@@ -231,7 +231,7 @@ public final class MedicinalMaterialServiceGrpc {
      * 搜索
      * </pre>
      */
-    public gaea.GaeaMedicinalMaterial.ListResponse search(gaea.GaeaMedicinalMaterial.SearchRequest request) {
+    public gaea.GaeaMedicinalMaterial.ListResponse search(gaea.GaeaMedicinalMaterial.GaeaSearchRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getSearchMethod(), getCallOptions(), request);
     }
@@ -257,7 +257,7 @@ public final class MedicinalMaterialServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<gaea.GaeaMedicinalMaterial.ListResponse> list(
-        gaea.GaeaMedicinalMaterial.ListRequest request) {
+        gaea.GaeaMedicinalMaterial.GaeaListRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getListMethod(), getCallOptions()), request);
     }
@@ -268,7 +268,7 @@ public final class MedicinalMaterialServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<gaea.GaeaMedicinalMaterial.ListResponse> search(
-        gaea.GaeaMedicinalMaterial.SearchRequest request) {
+        gaea.GaeaMedicinalMaterial.GaeaSearchRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getSearchMethod(), getCallOptions()), request);
     }
@@ -295,11 +295,11 @@ public final class MedicinalMaterialServiceGrpc {
     public void invoke(Req request, io.grpc.stub.StreamObserver<Resp> responseObserver) {
       switch (methodId) {
         case METHODID_LIST:
-          serviceImpl.list((gaea.GaeaMedicinalMaterial.ListRequest) request,
+          serviceImpl.list((gaea.GaeaMedicinalMaterial.GaeaListRequest) request,
               (io.grpc.stub.StreamObserver<gaea.GaeaMedicinalMaterial.ListResponse>) responseObserver);
           break;
         case METHODID_SEARCH:
-          serviceImpl.search((gaea.GaeaMedicinalMaterial.SearchRequest) request,
+          serviceImpl.search((gaea.GaeaMedicinalMaterial.GaeaSearchRequest) request,
               (io.grpc.stub.StreamObserver<gaea.GaeaMedicinalMaterial.ListResponse>) responseObserver);
           break;
         default:
