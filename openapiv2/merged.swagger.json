@@ -517,9 +517,9 @@
 				]
 			}
 		},
-		"/device-model/create": {
+		"/device-model/create_or_update": {
 			"post": {
-				"operationId": "DeviceModelService_CreateDeviceModel",
+				"operationId": "DeviceModelService_CreateOrUpdateDeviceModel",
 				"parameters": [
 					{
 						"in": "body",
@@ -544,7 +544,7 @@
 						}
 					}
 				},
-				"summary": "新建设备型号",
+				"summary": "新建或更新设备型号信息",
 				"tags": [
 					"DeviceModelService"
 				]
@@ -27184,6 +27184,14 @@
 		},
 		"deviceCreateDeviceModelRequest": {
 			"properties": {
+				"code": {
+					"title": "设备型号code （传值则更新）",
+					"type": "string"
+				},
+				"creater": {
+					"title": "创建人 名称",
+					"type": "string"
+				},
 				"deviceName": {
 					"title": "设备名称",
 					"type": "string"
@@ -27208,6 +27216,10 @@
 					"format": "int32",
 					"title": "设备类型 1 - 检查 2 -医疗",
 					"type": "integer"
+				},
+				"updater": {
+					"title": "更新人 名称",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -28338,6 +28350,10 @@
 					"format": "int32",
 					"title": "设备型号状态 10 - 启用 20 - 停用",
 					"type": "integer"
+				},
+				"updater": {
+					"title": "更新人 名称",
+					"type": "string"
 				}
 			},
 			"type": "object"
