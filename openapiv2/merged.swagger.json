@@ -16420,6 +16420,16 @@
 		"/v1/medicinal_material": {
 			"get": {
 				"operationId": "MedicinalMaterialService_List",
+				"parameters": [
+					{
+						"description": "处方类型 1:饮片 2:颗粒",
+						"format": "int32",
+						"in": "query",
+						"name": "prescription_type",
+						"required": false,
+						"type": "integer"
+					}
+				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
@@ -16438,74 +16448,20 @@
 				"tags": [
 					"MedicinalMaterialService"
 				]
-			},
-			"post": {
-				"operationId": "MedicinalMaterialService_Create",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/medicinal_materialMedicinalMaterial"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medicinal_materialMedicinalMaterial"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "创建",
-				"tags": [
-					"MedicinalMaterialService"
-				]
-			},
-			"put": {
-				"operationId": "MedicinalMaterialService_Update",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/medicinal_materialMedicinalMaterial"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medicinal_materialMedicinalMaterial"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "更新",
-				"tags": [
-					"MedicinalMaterialService"
-				]
 			}
 		},
 		"/v1/medicinal_material/search": {
 			"get": {
 				"operationId": "MedicinalMaterialService_Search",
 				"parameters": [
+					{
+						"description": "处方类型 1:饮片 2:颗粒",
+						"format": "int32",
+						"in": "query",
+						"name": "prescription_type",
+						"required": false,
+						"type": "integer"
+					},
 					{
 						"in": "query",
 						"name": "search_body",
@@ -22864,6 +22820,78 @@
 				},
 				"name": {
 					"title": "名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"ListResponseMedicinalMaterial": {
+			"properties": {
+				"alias": {
+					"title": "别名",
+					"type": "string"
+				},
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"manufacturer": {
+					"title": "厂商",
+					"type": "string"
+				},
+				"max_limit_quantity": {
+					"format": "int64",
+					"title": "最高限制数量",
+					"type": "string"
+				},
+				"medicinal_material_id": {
+					"title": "药材ID",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"pinyin": {
+					"title": "拼音全拼",
+					"type": "string"
+				},
+				"pinyin_mf": {
+					"title": "拼音声目",
+					"type": "string"
+				},
+				"shorthand_code": {
+					"title": "速记码",
+					"type": "string"
+				},
+				"specification": {
+					"title": "规格",
+					"type": "string"
+				},
+				"toxicity": {
+					"format": "int64",
+					"title": "毒性 0无 1无毒 2小毒 3大毒 4有毒",
+					"type": "string"
+				},
+				"type": {
+					"format": "int64",
+					"title": "类型 \t药品类型说明：1：草药 2：中成药 3：西药",
+					"type": "string"
+				},
+				"unit": {
+					"title": "单位",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
 					"type": "string"
 				}
 			},
@@ -46090,7 +46118,7 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/medicinal_materialMedicinalMaterial",
+						"$ref": "#/definitions/ListResponseMedicinalMaterial",
 						"type": "object"
 					},
 					"type": "array"
