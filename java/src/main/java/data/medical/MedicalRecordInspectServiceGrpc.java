@@ -204,6 +204,37 @@ public final class MedicalRecordInspectServiceGrpc {
     return getSubInspectMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectByCheckIdRequest,
+      data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectResponse> getUpdateTMedicalRecordInspectByCheckIdMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "UpdateTMedicalRecordInspectByCheckId",
+      requestType = data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectByCheckIdRequest.class,
+      responseType = data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectByCheckIdRequest,
+      data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectResponse> getUpdateTMedicalRecordInspectByCheckIdMethod() {
+    io.grpc.MethodDescriptor<data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectByCheckIdRequest, data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectResponse> getUpdateTMedicalRecordInspectByCheckIdMethod;
+    if ((getUpdateTMedicalRecordInspectByCheckIdMethod = MedicalRecordInspectServiceGrpc.getUpdateTMedicalRecordInspectByCheckIdMethod) == null) {
+      synchronized (MedicalRecordInspectServiceGrpc.class) {
+        if ((getUpdateTMedicalRecordInspectByCheckIdMethod = MedicalRecordInspectServiceGrpc.getUpdateTMedicalRecordInspectByCheckIdMethod) == null) {
+          MedicalRecordInspectServiceGrpc.getUpdateTMedicalRecordInspectByCheckIdMethod = getUpdateTMedicalRecordInspectByCheckIdMethod =
+              io.grpc.MethodDescriptor.<data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectByCheckIdRequest, data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UpdateTMedicalRecordInspectByCheckId"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectByCheckIdRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new MedicalRecordInspectServiceMethodDescriptorSupplier("UpdateTMedicalRecordInspectByCheckId"))
+              .build();
+        }
+      }
+    }
+    return getUpdateTMedicalRecordInspectByCheckIdMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -312,6 +343,16 @@ public final class MedicalRecordInspectServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSubInspectMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     *更新检查记录数据
+     * </pre>
+     */
+    public void updateTMedicalRecordInspectByCheckId(data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectByCheckIdRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateTMedicalRecordInspectByCheckIdMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -356,6 +397,13 @@ public final class MedicalRecordInspectServiceGrpc {
                 data.medical.MedicalRecordInspect.inspectSubRequest,
                 data.medical.MedicalRecordInspect.inspectSubResponse>(
                   this, METHODID_SUB_INSPECT)))
+          .addMethod(
+            getUpdateTMedicalRecordInspectByCheckIdMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectByCheckIdRequest,
+                data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectResponse>(
+                  this, METHODID_UPDATE_TMEDICAL_RECORD_INSPECT_BY_CHECK_ID)))
           .build();
     }
   }
@@ -439,6 +487,17 @@ public final class MedicalRecordInspectServiceGrpc {
       io.grpc.stub.ClientCalls.asyncServerStreamingCall(
           getChannel().newCall(getSubInspectMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     *更新检查记录数据
+     * </pre>
+     */
+    public void updateTMedicalRecordInspectByCheckId(data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectByCheckIdRequest request,
+        io.grpc.stub.StreamObserver<data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getUpdateTMedicalRecordInspectByCheckIdMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -515,6 +574,16 @@ public final class MedicalRecordInspectServiceGrpc {
       return io.grpc.stub.ClientCalls.blockingServerStreamingCall(
           getChannel(), getSubInspectMethod(), getCallOptions(), request);
     }
+
+    /**
+     * <pre>
+     *更新检查记录数据
+     * </pre>
+     */
+    public data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectResponse updateTMedicalRecordInspectByCheckId(data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectByCheckIdRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getUpdateTMedicalRecordInspectByCheckIdMethod(), getCallOptions(), request);
+    }
   }
 
   /**
@@ -585,6 +654,17 @@ public final class MedicalRecordInspectServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetInspectByCheckMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     *更新检查记录数据
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectResponse> updateTMedicalRecordInspectByCheckId(
+        data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectByCheckIdRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getUpdateTMedicalRecordInspectByCheckIdMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_GET_TMEDICAL_RECORD_INSPECT = 0;
@@ -593,6 +673,7 @@ public final class MedicalRecordInspectServiceGrpc {
   private static final int METHODID_QUERY_TMEDICAL_RECORD_INSPECT = 3;
   private static final int METHODID_GET_INSPECT_BY_CHECK = 4;
   private static final int METHODID_SUB_INSPECT = 5;
+  private static final int METHODID_UPDATE_TMEDICAL_RECORD_INSPECT_BY_CHECK_ID = 6;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -634,6 +715,10 @@ public final class MedicalRecordInspectServiceGrpc {
         case METHODID_SUB_INSPECT:
           serviceImpl.subInspect((data.medical.MedicalRecordInspect.inspectSubRequest) request,
               (io.grpc.stub.StreamObserver<data.medical.MedicalRecordInspect.inspectSubResponse>) responseObserver);
+          break;
+        case METHODID_UPDATE_TMEDICAL_RECORD_INSPECT_BY_CHECK_ID:
+          serviceImpl.updateTMedicalRecordInspectByCheckId((data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectByCheckIdRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.MedicalRecordInspect.UpdateTMedicalRecordInspectResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -702,6 +787,7 @@ public final class MedicalRecordInspectServiceGrpc {
               .addMethod(getQueryTMedicalRecordInspectMethod())
               .addMethod(getGetInspectByCheckMethod())
               .addMethod(getSubInspectMethod())
+              .addMethod(getUpdateTMedicalRecordInspectByCheckIdMethod())
               .build();
         }
       }
