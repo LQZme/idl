@@ -34,7 +34,7 @@ service MedicamentMaterialMappingService{
   };
 
   // 分页
-  rpc Page(MappingPageResponse) returns(MappingPageResponse) {
+  rpc Page(MappingPageRequest) returns(MappingPageResponse) {
     option (google.api.http) = {
       get: "/v1/medicament/mapping/page"
     };
