@@ -1,0 +1,58 @@
+syntax = "proto3";
+
+package apollo.medicinal_material;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaea";
+option java_package = "gaea";
+option java_outer_classname = "MedicinalMaterial";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+
+service MedicinalMaterialService {
+  // 获取列表
+  rpc List(ListRequest) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/medicinal_material"
+    };
+  };
+
+  // 搜索
+  rpc Search(SearchRequest) returns(ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/medicinal_material/search"
+    };
+  };
+}
+
+message ListRequest{
+  //处方类型 1:饮片 2:颗粒
+  int32 prescription_type = 1;
+}
+
+message ListResponse {
+  repeated MedicinalMaterial items = 1;
+  message MedicinalMaterial {
+    int64 id = 1;
+    string medicinal_material_id = 9; // 药材ID
+    string code = 2; // 编码
+    string shorthand_code = 3; // 速记码
+    string name = 4; // 名称
+    int64 type = 5; // 类型 	药品类型说明：1：草药 2：中成药 3：西药
+    string alias = 6; // 别名
+    string specification = 7; // 规格
+    string manufacturer = 8; // 厂商
+    string unit = 10; // 单位
+    string create_time = 11; // 创建时间
+    string update_time = 12; // 更新时间
+    string pinyin_mf = 13; //拼音声目
+    string pinyin = 14; //拼音全拼
+    int64 max_limit_quantity = 15; // 最高限制数量
+    int64 toxicity = 16; // 毒性 0无 1无毒 2小毒 3大毒 4有毒
+  }
+}
+
+message SearchRequest {
+  //处方类型 1:饮片 2:颗粒
+  int32 prescription_type = 1;
+  string search_body = 2;
+}
