@@ -50,7 +50,7 @@ service MedicalRecordInspectService {
   //更新检查记录数据
   rpc UpdateTMedicalRecordInspectByCheckId(UpdateTMedicalRecordInspectByCheckIdRequest) returns (UpdateTMedicalRecordInspectResponse) {
     option (google.api.http) = {
-      put: "/v1/medical/record/inspect/info/{checkId}"
+      put: "/v1/medical/record/inspect/check_ids"
       body: "*"
     };
   };
@@ -58,7 +58,7 @@ service MedicalRecordInspectService {
 
 message UpdateTMedicalRecordInspectByCheckIdRequest {
   //检查id集合
-  string checkIds = 1;
+  repeated string checkIds = 1;
   //用户名
   optional string patientName = 2;
   //电话号
