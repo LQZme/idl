@@ -61,7 +61,12 @@ message CreateDeviceModelRequest {
     // 备注
     string remark = 5;
     // 设备型号code （传值则更新）
-    string code = 6;
+    optional string code = 6;
+    // 创建人 名称
+    optional string creater = 7;
+    // 更新人 名称
+    optional string updater = 8;
+
 
 }
 
@@ -79,6 +84,8 @@ message UpdateDeviceModelStatusRequest {
     string modelCode = 1;
     // 设备型号状态 10 - 启用 20 - 停用
     int32 status = 2;
+    // 更新人 名称
+    optional string updater = 3;
 }
 
 message UpdateDeviceModelStatusResponse {
