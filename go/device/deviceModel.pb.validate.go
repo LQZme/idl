@@ -99,7 +99,17 @@ func (m *CreateDeviceModelRequest) validate(all bool) error {
 
 	// no validation rules for Remark
 
-	// no validation rules for Code
+	if m.Code != nil {
+		// no validation rules for Code
+	}
+
+	if m.Creater != nil {
+		// no validation rules for Creater
+	}
+
+	if m.Updater != nil {
+		// no validation rules for Updater
+	}
 
 	if len(errors) > 0 {
 		return CreateDeviceModelRequestMultiError(errors)
@@ -413,6 +423,10 @@ func (m *UpdateDeviceModelStatusRequest) validate(all bool) error {
 	// no validation rules for ModelCode
 
 	// no validation rules for Status
+
+	if m.Updater != nil {
+		// no validation rules for Updater
+	}
 
 	if len(errors) > 0 {
 		return UpdateDeviceModelStatusRequestMultiError(errors)

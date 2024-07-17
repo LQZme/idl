@@ -27188,6 +27188,10 @@
 					"title": "设备型号code （传值则更新）",
 					"type": "string"
 				},
+				"creater": {
+					"title": "创建人 名称",
+					"type": "string"
+				},
 				"deviceName": {
 					"title": "设备名称",
 					"type": "string"
@@ -27212,6 +27216,10 @@
 					"format": "int32",
 					"title": "设备类型 1 - 检查 2 -医疗",
 					"type": "integer"
+				},
+				"updater": {
+					"title": "更新人 名称",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -28342,6 +28350,10 @@
 					"format": "int32",
 					"title": "设备型号状态 10 - 启用 20 - 停用",
 					"type": "integer"
+				},
+				"updater": {
+					"title": "更新人 名称",
+					"type": "string"
 				}
 			},
 			"type": "object"
