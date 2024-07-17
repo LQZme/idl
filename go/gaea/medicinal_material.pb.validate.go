@@ -35,22 +35,22 @@ var (
 	_ = sort.Sort
 )
 
-// Validate checks the field values on GaeaListRequest with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// first error encountered is returned, or nil if there are no violations.
-func (m *GaeaListRequest) Validate() error {
+// Validate checks the field values on ListRequest with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *ListRequest) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on GaeaListRequest with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// GaeaListRequestMultiError, or nil if none found.
-func (m *GaeaListRequest) ValidateAll() error {
+// ValidateAll checks the field values on ListRequest with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in ListRequestMultiError, or
+// nil if none found.
+func (m *ListRequest) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *GaeaListRequest) validate(all bool) error {
+func (m *ListRequest) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -60,19 +60,18 @@ func (m *GaeaListRequest) validate(all bool) error {
 	// no validation rules for PrescriptionType
 
 	if len(errors) > 0 {
-		return GaeaListRequestMultiError(errors)
+		return ListRequestMultiError(errors)
 	}
 
 	return nil
 }
 
-// GaeaListRequestMultiError is an error wrapping multiple validation errors
-// returned by GaeaListRequest.ValidateAll() if the designated constraints
-// aren't met.
-type GaeaListRequestMultiError []error
+// ListRequestMultiError is an error wrapping multiple validation errors
+// returned by ListRequest.ValidateAll() if the designated constraints aren't met.
+type ListRequestMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m GaeaListRequestMultiError) Error() string {
+func (m ListRequestMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -81,11 +80,11 @@ func (m GaeaListRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m GaeaListRequestMultiError) AllErrors() []error { return m }
+func (m ListRequestMultiError) AllErrors() []error { return m }
 
-// GaeaListRequestValidationError is the validation error returned by
-// GaeaListRequest.Validate if the designated constraints aren't met.
-type GaeaListRequestValidationError struct {
+// ListRequestValidationError is the validation error returned by
+// ListRequest.Validate if the designated constraints aren't met.
+type ListRequestValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -93,22 +92,22 @@ type GaeaListRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e GaeaListRequestValidationError) Field() string { return e.field }
+func (e ListRequestValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e GaeaListRequestValidationError) Reason() string { return e.reason }
+func (e ListRequestValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e GaeaListRequestValidationError) Cause() error { return e.cause }
+func (e ListRequestValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e GaeaListRequestValidationError) Key() bool { return e.key }
+func (e ListRequestValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e GaeaListRequestValidationError) ErrorName() string { return "GaeaListRequestValidationError" }
+func (e ListRequestValidationError) ErrorName() string { return "ListRequestValidationError" }
 
 // Error satisfies the builtin error interface
-func (e GaeaListRequestValidationError) Error() string {
+func (e ListRequestValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -120,14 +119,14 @@ func (e GaeaListRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sGaeaListRequest.%s: %s%s",
+		"invalid %sListRequest.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = GaeaListRequestValidationError{}
+var _ error = ListRequestValidationError{}
 
 var _ interface {
 	Field() string
@@ -135,7 +134,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = GaeaListRequestValidationError{}
+} = ListRequestValidationError{}
 
 // Validate checks the field values on ListResponse with the rules defined in
 // the proto definition for this message. If any rules are violated, the first
@@ -270,22 +269,22 @@ var _ interface {
 	ErrorName() string
 } = ListResponseValidationError{}
 
-// Validate checks the field values on GaeaSearchRequest with the rules defined
-// in the proto definition for this message. If any rules are violated, the
-// first error encountered is returned, or nil if there are no violations.
-func (m *GaeaSearchRequest) Validate() error {
+// Validate checks the field values on SearchRequest with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *SearchRequest) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on GaeaSearchRequest with the rules
-// defined in the proto definition for this message. If any rules are
-// violated, the result is a list of violation errors wrapped in
-// GaeaSearchRequestMultiError, or nil if none found.
-func (m *GaeaSearchRequest) ValidateAll() error {
+// ValidateAll checks the field values on SearchRequest with the rules defined
+// in the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in SearchRequestMultiError, or
+// nil if none found.
+func (m *SearchRequest) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *GaeaSearchRequest) validate(all bool) error {
+func (m *SearchRequest) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -297,19 +296,19 @@ func (m *GaeaSearchRequest) validate(all bool) error {
 	// no validation rules for SearchBody
 
 	if len(errors) > 0 {
-		return GaeaSearchRequestMultiError(errors)
+		return SearchRequestMultiError(errors)
 	}
 
 	return nil
 }
 
-// GaeaSearchRequestMultiError is an error wrapping multiple validation errors
-// returned by GaeaSearchRequest.ValidateAll() if the designated constraints
+// SearchRequestMultiError is an error wrapping multiple validation errors
+// returned by SearchRequest.ValidateAll() if the designated constraints
 // aren't met.
-type GaeaSearchRequestMultiError []error
+type SearchRequestMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m GaeaSearchRequestMultiError) Error() string {
+func (m SearchRequestMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -318,11 +317,11 @@ func (m GaeaSearchRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m GaeaSearchRequestMultiError) AllErrors() []error { return m }
+func (m SearchRequestMultiError) AllErrors() []error { return m }
 
-// GaeaSearchRequestValidationError is the validation error returned by
-// GaeaSearchRequest.Validate if the designated constraints aren't met.
-type GaeaSearchRequestValidationError struct {
+// SearchRequestValidationError is the validation error returned by
+// SearchRequest.Validate if the designated constraints aren't met.
+type SearchRequestValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -330,24 +329,22 @@ type GaeaSearchRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e GaeaSearchRequestValidationError) Field() string { return e.field }
+func (e SearchRequestValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e GaeaSearchRequestValidationError) Reason() string { return e.reason }
+func (e SearchRequestValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e GaeaSearchRequestValidationError) Cause() error { return e.cause }
+func (e SearchRequestValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e GaeaSearchRequestValidationError) Key() bool { return e.key }
+func (e SearchRequestValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e GaeaSearchRequestValidationError) ErrorName() string {
-	return "GaeaSearchRequestValidationError"
-}
+func (e SearchRequestValidationError) ErrorName() string { return "SearchRequestValidationError" }
 
 // Error satisfies the builtin error interface
-func (e GaeaSearchRequestValidationError) Error() string {
+func (e SearchRequestValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -359,14 +356,14 @@ func (e GaeaSearchRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sGaeaSearchRequest.%s: %s%s",
+		"invalid %sSearchRequest.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = GaeaSearchRequestValidationError{}
+var _ error = SearchRequestValidationError{}
 
 var _ interface {
 	Field() string
@@ -374,7 +371,7 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = GaeaSearchRequestValidationError{}
+} = SearchRequestValidationError{}
 
 // Validate checks the field values on ListResponse_MedicinalMaterial with the
 // rules defined in the proto definition for this message. If any rules are

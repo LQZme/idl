@@ -36,7 +36,7 @@ var (
 )
 
 func request_MedicinalMaterialService_List_0(ctx context.Context, marshaler runtime.Marshaler, client MedicinalMaterialServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq GaeaListRequest
+	var protoReq ListRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -52,7 +52,7 @@ func request_MedicinalMaterialService_List_0(ctx context.Context, marshaler runt
 }
 
 func local_request_MedicinalMaterialService_List_0(ctx context.Context, marshaler runtime.Marshaler, server MedicinalMaterialServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq GaeaListRequest
+	var protoReq ListRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -72,7 +72,7 @@ var (
 )
 
 func request_MedicinalMaterialService_Search_0(ctx context.Context, marshaler runtime.Marshaler, client MedicinalMaterialServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq GaeaSearchRequest
+	var protoReq SearchRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {
@@ -88,7 +88,7 @@ func request_MedicinalMaterialService_Search_0(ctx context.Context, marshaler ru
 }
 
 func local_request_MedicinalMaterialService_Search_0(ctx context.Context, marshaler runtime.Marshaler, server MedicinalMaterialServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq GaeaSearchRequest
+	var protoReq SearchRequest
 	var metadata runtime.ServerMetadata
 
 	if err := req.ParseForm(); err != nil {

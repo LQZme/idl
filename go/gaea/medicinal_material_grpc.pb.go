@@ -23,9 +23,9 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type MedicinalMaterialServiceClient interface {
 	// 获取列表
-	List(ctx context.Context, in *GaeaListRequest, opts ...grpc.CallOption) (*ListResponse, error)
+	List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error)
 	// 搜索
-	Search(ctx context.Context, in *GaeaSearchRequest, opts ...grpc.CallOption) (*ListResponse, error)
+	Search(ctx context.Context, in *SearchRequest, opts ...grpc.CallOption) (*ListResponse, error)
 }
 
 type medicinalMaterialServiceClient struct {
@@ -36,7 +36,7 @@ func NewMedicinalMaterialServiceClient(cc grpc.ClientConnInterface) MedicinalMat
 	return &medicinalMaterialServiceClient{cc}
 }
 
-func (c *medicinalMaterialServiceClient) List(ctx context.Context, in *GaeaListRequest, opts ...grpc.CallOption) (*ListResponse, error) {
+func (c *medicinalMaterialServiceClient) List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error) {
 	out := new(ListResponse)
 	err := c.cc.Invoke(ctx, "/gaea.MedicinalMaterialService/List", in, out, opts...)
 	if err != nil {
@@ -45,7 +45,7 @@ func (c *medicinalMaterialServiceClient) List(ctx context.Context, in *GaeaListR
 	return out, nil
 }
 
-func (c *medicinalMaterialServiceClient) Search(ctx context.Context, in *GaeaSearchRequest, opts ...grpc.CallOption) (*ListResponse, error) {
+func (c *medicinalMaterialServiceClient) Search(ctx context.Context, in *SearchRequest, opts ...grpc.CallOption) (*ListResponse, error) {
 	out := new(ListResponse)
 	err := c.cc.Invoke(ctx, "/gaea.MedicinalMaterialService/Search", in, out, opts...)
 	if err != nil {
@@ -59,9 +59,9 @@ func (c *medicinalMaterialServiceClient) Search(ctx context.Context, in *GaeaSea
 // for forward compatibility
 type MedicinalMaterialServiceServer interface {
 	// 获取列表
-	List(context.Context, *GaeaListRequest) (*ListResponse, error)
+	List(context.Context, *ListRequest) (*ListResponse, error)
 	// 搜索
-	Search(context.Context, *GaeaSearchRequest) (*ListResponse, error)
+	Search(context.Context, *SearchRequest) (*ListResponse, error)
 	mustEmbedUnimplementedMedicinalMaterialServiceServer()
 }
 
@@ -69,10 +69,10 @@ type MedicinalMaterialServiceServer interface {
 type UnimplementedMedicinalMaterialServiceServer struct {
 }
 
-func (UnimplementedMedicinalMaterialServiceServer) List(context.Context, *GaeaListRequest) (*ListResponse, error) {
+func (UnimplementedMedicinalMaterialServiceServer) List(context.Context, *ListRequest) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method List not implemented")
 }
-func (UnimplementedMedicinalMaterialServiceServer) Search(context.Context, *GaeaSearchRequest) (*ListResponse, error) {
+func (UnimplementedMedicinalMaterialServiceServer) Search(context.Context, *SearchRequest) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Search not implemented")
 }
 func (UnimplementedMedicinalMaterialServiceServer) mustEmbedUnimplementedMedicinalMaterialServiceServer() {
@@ -90,7 +90,7 @@ func RegisterMedicinalMaterialServiceServer(s grpc.ServiceRegistrar, srv Medicin
 }
 
 func _MedicinalMaterialService_List_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(GaeaListRequest)
+	in := new(ListRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -102,13 +102,13 @@ func _MedicinalMaterialService_List_Handler(srv interface{}, ctx context.Context
 		FullMethod: "/gaea.MedicinalMaterialService/List",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MedicinalMaterialServiceServer).List(ctx, req.(*GaeaListRequest))
+		return srv.(MedicinalMaterialServiceServer).List(ctx, req.(*ListRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
 func _MedicinalMaterialService_Search_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(GaeaSearchRequest)
+	in := new(SearchRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -120,7 +120,7 @@ func _MedicinalMaterialService_Search_Handler(srv interface{}, ctx context.Conte
 		FullMethod: "/gaea.MedicinalMaterialService/Search",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(MedicinalMaterialServiceServer).Search(ctx, req.(*GaeaSearchRequest))
+		return srv.(MedicinalMaterialServiceServer).Search(ctx, req.(*SearchRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

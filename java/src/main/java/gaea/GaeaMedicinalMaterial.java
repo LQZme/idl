@@ -14,8 +14,8 @@ public final class GaeaMedicinalMaterial {
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
-  public interface GaeaListRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:gaea.GaeaListRequest)
+  public interface ListRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.ListRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -29,38 +29,38 @@ public final class GaeaMedicinalMaterial {
     int getPrescriptionType();
   }
   /**
-   * Protobuf type {@code gaea.GaeaListRequest}
+   * Protobuf type {@code gaea.ListRequest}
    */
-  public static final class GaeaListRequest extends
+  public static final class ListRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:gaea.GaeaListRequest)
-      GaeaListRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:gaea.ListRequest)
+      ListRequestOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use GaeaListRequest.newBuilder() to construct.
-    private GaeaListRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use ListRequest.newBuilder() to construct.
+    private ListRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private GaeaListRequest() {
+    private ListRequest() {
     }
 
     @java.lang.Override
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new GaeaListRequest();
+      return new ListRequest();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return gaea.GaeaMedicinalMaterial.internal_static_gaea_GaeaListRequest_descriptor;
+      return gaea.GaeaMedicinalMaterial.internal_static_gaea_ListRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return gaea.GaeaMedicinalMaterial.internal_static_gaea_GaeaListRequest_fieldAccessorTable
+      return gaea.GaeaMedicinalMaterial.internal_static_gaea_ListRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              gaea.GaeaMedicinalMaterial.GaeaListRequest.class, gaea.GaeaMedicinalMaterial.GaeaListRequest.Builder.class);
+              gaea.GaeaMedicinalMaterial.ListRequest.class, gaea.GaeaMedicinalMaterial.ListRequest.Builder.class);
     }
 
     public static final int PRESCRIPTION_TYPE_FIELD_NUMBER = 1;
@@ -118,10 +118,10 @@ public final class GaeaMedicinalMaterial {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof gaea.GaeaMedicinalMaterial.GaeaListRequest)) {
+      if (!(obj instanceof gaea.GaeaMedicinalMaterial.ListRequest)) {
         return super.equals(obj);
       }
-      gaea.GaeaMedicinalMaterial.GaeaListRequest other = (gaea.GaeaMedicinalMaterial.GaeaListRequest) obj;
+      gaea.GaeaMedicinalMaterial.ListRequest other = (gaea.GaeaMedicinalMaterial.ListRequest) obj;
 
       if (getPrescriptionType()
           != other.getPrescriptionType()) return false;
@@ -143,44 +143,44 @@ public final class GaeaMedicinalMaterial {
       return hash;
     }
 
-    public static gaea.GaeaMedicinalMaterial.GaeaListRequest parseFrom(
+    public static gaea.GaeaMedicinalMaterial.ListRequest parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.GaeaMedicinalMaterial.GaeaListRequest parseFrom(
+    public static gaea.GaeaMedicinalMaterial.ListRequest parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.GaeaMedicinalMaterial.GaeaListRequest parseFrom(
+    public static gaea.GaeaMedicinalMaterial.ListRequest parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.GaeaMedicinalMaterial.GaeaListRequest parseFrom(
+    public static gaea.GaeaMedicinalMaterial.ListRequest parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.GaeaMedicinalMaterial.GaeaListRequest parseFrom(byte[] data)
+    public static gaea.GaeaMedicinalMaterial.ListRequest parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.GaeaMedicinalMaterial.GaeaListRequest parseFrom(
+    public static gaea.GaeaMedicinalMaterial.ListRequest parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.GaeaMedicinalMaterial.GaeaListRequest parseFrom(java.io.InputStream input)
+    public static gaea.GaeaMedicinalMaterial.ListRequest parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static gaea.GaeaMedicinalMaterial.GaeaListRequest parseFrom(
+    public static gaea.GaeaMedicinalMaterial.ListRequest parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -188,26 +188,26 @@ public final class GaeaMedicinalMaterial {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static gaea.GaeaMedicinalMaterial.GaeaListRequest parseDelimitedFrom(java.io.InputStream input)
+    public static gaea.GaeaMedicinalMaterial.ListRequest parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static gaea.GaeaMedicinalMaterial.GaeaListRequest parseDelimitedFrom(
+    public static gaea.GaeaMedicinalMaterial.ListRequest parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static gaea.GaeaMedicinalMaterial.GaeaListRequest parseFrom(
+    public static gaea.GaeaMedicinalMaterial.ListRequest parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static gaea.GaeaMedicinalMaterial.GaeaListRequest parseFrom(
+    public static gaea.GaeaMedicinalMaterial.ListRequest parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -220,7 +220,7 @@ public final class GaeaMedicinalMaterial {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(gaea.GaeaMedicinalMaterial.GaeaListRequest prototype) {
+    public static Builder newBuilder(gaea.GaeaMedicinalMaterial.ListRequest prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -236,26 +236,26 @@ public final class GaeaMedicinalMaterial {
       return builder;
     }
     /**
-     * Protobuf type {@code gaea.GaeaListRequest}
+     * Protobuf type {@code gaea.ListRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:gaea.GaeaListRequest)
-        gaea.GaeaMedicinalMaterial.GaeaListRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:gaea.ListRequest)
+        gaea.GaeaMedicinalMaterial.ListRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return gaea.GaeaMedicinalMaterial.internal_static_gaea_GaeaListRequest_descriptor;
+        return gaea.GaeaMedicinalMaterial.internal_static_gaea_ListRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return gaea.GaeaMedicinalMaterial.internal_static_gaea_GaeaListRequest_fieldAccessorTable
+        return gaea.GaeaMedicinalMaterial.internal_static_gaea_ListRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                gaea.GaeaMedicinalMaterial.GaeaListRequest.class, gaea.GaeaMedicinalMaterial.GaeaListRequest.Builder.class);
+                gaea.GaeaMedicinalMaterial.ListRequest.class, gaea.GaeaMedicinalMaterial.ListRequest.Builder.class);
       }
 
-      // Construct using gaea.GaeaMedicinalMaterial.GaeaListRequest.newBuilder()
+      // Construct using gaea.GaeaMedicinalMaterial.ListRequest.newBuilder()
       private Builder() {
 
       }
@@ -276,17 +276,17 @@ public final class GaeaMedicinalMaterial {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return gaea.GaeaMedicinalMaterial.internal_static_gaea_GaeaListRequest_descriptor;
+        return gaea.GaeaMedicinalMaterial.internal_static_gaea_ListRequest_descriptor;
       }
 
       @java.lang.Override
-      public gaea.GaeaMedicinalMaterial.GaeaListRequest getDefaultInstanceForType() {
-        return gaea.GaeaMedicinalMaterial.GaeaListRequest.getDefaultInstance();
+      public gaea.GaeaMedicinalMaterial.ListRequest getDefaultInstanceForType() {
+        return gaea.GaeaMedicinalMaterial.ListRequest.getDefaultInstance();
       }
 
       @java.lang.Override
-      public gaea.GaeaMedicinalMaterial.GaeaListRequest build() {
-        gaea.GaeaMedicinalMaterial.GaeaListRequest result = buildPartial();
+      public gaea.GaeaMedicinalMaterial.ListRequest build() {
+        gaea.GaeaMedicinalMaterial.ListRequest result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -294,14 +294,14 @@ public final class GaeaMedicinalMaterial {
       }
 
       @java.lang.Override
-      public gaea.GaeaMedicinalMaterial.GaeaListRequest buildPartial() {
-        gaea.GaeaMedicinalMaterial.GaeaListRequest result = new gaea.GaeaMedicinalMaterial.GaeaListRequest(this);
+      public gaea.GaeaMedicinalMaterial.ListRequest buildPartial() {
+        gaea.GaeaMedicinalMaterial.ListRequest result = new gaea.GaeaMedicinalMaterial.ListRequest(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(gaea.GaeaMedicinalMaterial.GaeaListRequest result) {
+      private void buildPartial0(gaea.GaeaMedicinalMaterial.ListRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.prescriptionType_ = prescriptionType_;
@@ -342,16 +342,16 @@ public final class GaeaMedicinalMaterial {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof gaea.GaeaMedicinalMaterial.GaeaListRequest) {
-          return mergeFrom((gaea.GaeaMedicinalMaterial.GaeaListRequest)other);
+        if (other instanceof gaea.GaeaMedicinalMaterial.ListRequest) {
+          return mergeFrom((gaea.GaeaMedicinalMaterial.ListRequest)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(gaea.GaeaMedicinalMaterial.GaeaListRequest other) {
-        if (other == gaea.GaeaMedicinalMaterial.GaeaListRequest.getDefaultInstance()) return this;
+      public Builder mergeFrom(gaea.GaeaMedicinalMaterial.ListRequest other) {
+        if (other == gaea.GaeaMedicinalMaterial.ListRequest.getDefaultInstance()) return this;
         if (other.getPrescriptionType() != 0) {
           setPrescriptionType(other.getPrescriptionType());
         }
@@ -459,23 +459,23 @@ public final class GaeaMedicinalMaterial {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:gaea.GaeaListRequest)
+      // @@protoc_insertion_point(builder_scope:gaea.ListRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:gaea.GaeaListRequest)
-    private static final gaea.GaeaMedicinalMaterial.GaeaListRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:gaea.ListRequest)
+    private static final gaea.GaeaMedicinalMaterial.ListRequest DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new gaea.GaeaMedicinalMaterial.GaeaListRequest();
+      DEFAULT_INSTANCE = new gaea.GaeaMedicinalMaterial.ListRequest();
     }
 
-    public static gaea.GaeaMedicinalMaterial.GaeaListRequest getDefaultInstance() {
+    public static gaea.GaeaMedicinalMaterial.ListRequest getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<GaeaListRequest>
-        PARSER = new com.google.protobuf.AbstractParser<GaeaListRequest>() {
+    private static final com.google.protobuf.Parser<ListRequest>
+        PARSER = new com.google.protobuf.AbstractParser<ListRequest>() {
       @java.lang.Override
-      public GaeaListRequest parsePartialFrom(
+      public ListRequest parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -494,17 +494,17 @@ public final class GaeaMedicinalMaterial {
       }
     };
 
-    public static com.google.protobuf.Parser<GaeaListRequest> parser() {
+    public static com.google.protobuf.Parser<ListRequest> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<GaeaListRequest> getParserForType() {
+    public com.google.protobuf.Parser<ListRequest> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public gaea.GaeaMedicinalMaterial.GaeaListRequest getDefaultInstanceForType() {
+    public gaea.GaeaMedicinalMaterial.ListRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -4256,8 +4256,8 @@ public final class GaeaMedicinalMaterial {
 
   }
 
-  public interface GaeaSearchRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:gaea.GaeaSearchRequest)
+  public interface SearchRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.SearchRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -4283,18 +4283,18 @@ public final class GaeaMedicinalMaterial {
         getSearchBodyBytes();
   }
   /**
-   * Protobuf type {@code gaea.GaeaSearchRequest}
+   * Protobuf type {@code gaea.SearchRequest}
    */
-  public static final class GaeaSearchRequest extends
+  public static final class SearchRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:gaea.GaeaSearchRequest)
-      GaeaSearchRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:gaea.SearchRequest)
+      SearchRequestOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use GaeaSearchRequest.newBuilder() to construct.
-    private GaeaSearchRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use SearchRequest.newBuilder() to construct.
+    private SearchRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private GaeaSearchRequest() {
+    private SearchRequest() {
       searchBody_ = "";
     }
 
@@ -4302,20 +4302,20 @@ public final class GaeaMedicinalMaterial {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new GaeaSearchRequest();
+      return new SearchRequest();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return gaea.GaeaMedicinalMaterial.internal_static_gaea_GaeaSearchRequest_descriptor;
+      return gaea.GaeaMedicinalMaterial.internal_static_gaea_SearchRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return gaea.GaeaMedicinalMaterial.internal_static_gaea_GaeaSearchRequest_fieldAccessorTable
+      return gaea.GaeaMedicinalMaterial.internal_static_gaea_SearchRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              gaea.GaeaMedicinalMaterial.GaeaSearchRequest.class, gaea.GaeaMedicinalMaterial.GaeaSearchRequest.Builder.class);
+              gaea.GaeaMedicinalMaterial.SearchRequest.class, gaea.GaeaMedicinalMaterial.SearchRequest.Builder.class);
     }
 
     public static final int PRESCRIPTION_TYPE_FIELD_NUMBER = 1;
@@ -4418,10 +4418,10 @@ public final class GaeaMedicinalMaterial {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof gaea.GaeaMedicinalMaterial.GaeaSearchRequest)) {
+      if (!(obj instanceof gaea.GaeaMedicinalMaterial.SearchRequest)) {
         return super.equals(obj);
       }
-      gaea.GaeaMedicinalMaterial.GaeaSearchRequest other = (gaea.GaeaMedicinalMaterial.GaeaSearchRequest) obj;
+      gaea.GaeaMedicinalMaterial.SearchRequest other = (gaea.GaeaMedicinalMaterial.SearchRequest) obj;
 
       if (getPrescriptionType()
           != other.getPrescriptionType()) return false;
@@ -4447,44 +4447,44 @@ public final class GaeaMedicinalMaterial {
       return hash;
     }
 
-    public static gaea.GaeaMedicinalMaterial.GaeaSearchRequest parseFrom(
+    public static gaea.GaeaMedicinalMaterial.SearchRequest parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.GaeaMedicinalMaterial.GaeaSearchRequest parseFrom(
+    public static gaea.GaeaMedicinalMaterial.SearchRequest parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.GaeaMedicinalMaterial.GaeaSearchRequest parseFrom(
+    public static gaea.GaeaMedicinalMaterial.SearchRequest parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.GaeaMedicinalMaterial.GaeaSearchRequest parseFrom(
+    public static gaea.GaeaMedicinalMaterial.SearchRequest parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.GaeaMedicinalMaterial.GaeaSearchRequest parseFrom(byte[] data)
+    public static gaea.GaeaMedicinalMaterial.SearchRequest parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static gaea.GaeaMedicinalMaterial.GaeaSearchRequest parseFrom(
+    public static gaea.GaeaMedicinalMaterial.SearchRequest parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static gaea.GaeaMedicinalMaterial.GaeaSearchRequest parseFrom(java.io.InputStream input)
+    public static gaea.GaeaMedicinalMaterial.SearchRequest parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static gaea.GaeaMedicinalMaterial.GaeaSearchRequest parseFrom(
+    public static gaea.GaeaMedicinalMaterial.SearchRequest parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -4492,26 +4492,26 @@ public final class GaeaMedicinalMaterial {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static gaea.GaeaMedicinalMaterial.GaeaSearchRequest parseDelimitedFrom(java.io.InputStream input)
+    public static gaea.GaeaMedicinalMaterial.SearchRequest parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static gaea.GaeaMedicinalMaterial.GaeaSearchRequest parseDelimitedFrom(
+    public static gaea.GaeaMedicinalMaterial.SearchRequest parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static gaea.GaeaMedicinalMaterial.GaeaSearchRequest parseFrom(
+    public static gaea.GaeaMedicinalMaterial.SearchRequest parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static gaea.GaeaMedicinalMaterial.GaeaSearchRequest parseFrom(
+    public static gaea.GaeaMedicinalMaterial.SearchRequest parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -4524,7 +4524,7 @@ public final class GaeaMedicinalMaterial {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(gaea.GaeaMedicinalMaterial.GaeaSearchRequest prototype) {
+    public static Builder newBuilder(gaea.GaeaMedicinalMaterial.SearchRequest prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -4540,26 +4540,26 @@ public final class GaeaMedicinalMaterial {
       return builder;
     }
     /**
-     * Protobuf type {@code gaea.GaeaSearchRequest}
+     * Protobuf type {@code gaea.SearchRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:gaea.GaeaSearchRequest)
-        gaea.GaeaMedicinalMaterial.GaeaSearchRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:gaea.SearchRequest)
+        gaea.GaeaMedicinalMaterial.SearchRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return gaea.GaeaMedicinalMaterial.internal_static_gaea_GaeaSearchRequest_descriptor;
+        return gaea.GaeaMedicinalMaterial.internal_static_gaea_SearchRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return gaea.GaeaMedicinalMaterial.internal_static_gaea_GaeaSearchRequest_fieldAccessorTable
+        return gaea.GaeaMedicinalMaterial.internal_static_gaea_SearchRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                gaea.GaeaMedicinalMaterial.GaeaSearchRequest.class, gaea.GaeaMedicinalMaterial.GaeaSearchRequest.Builder.class);
+                gaea.GaeaMedicinalMaterial.SearchRequest.class, gaea.GaeaMedicinalMaterial.SearchRequest.Builder.class);
       }
 
-      // Construct using gaea.GaeaMedicinalMaterial.GaeaSearchRequest.newBuilder()
+      // Construct using gaea.GaeaMedicinalMaterial.SearchRequest.newBuilder()
       private Builder() {
 
       }
@@ -4581,17 +4581,17 @@ public final class GaeaMedicinalMaterial {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return gaea.GaeaMedicinalMaterial.internal_static_gaea_GaeaSearchRequest_descriptor;
+        return gaea.GaeaMedicinalMaterial.internal_static_gaea_SearchRequest_descriptor;
       }
 
       @java.lang.Override
-      public gaea.GaeaMedicinalMaterial.GaeaSearchRequest getDefaultInstanceForType() {
-        return gaea.GaeaMedicinalMaterial.GaeaSearchRequest.getDefaultInstance();
+      public gaea.GaeaMedicinalMaterial.SearchRequest getDefaultInstanceForType() {
+        return gaea.GaeaMedicinalMaterial.SearchRequest.getDefaultInstance();
       }
 
       @java.lang.Override
-      public gaea.GaeaMedicinalMaterial.GaeaSearchRequest build() {
-        gaea.GaeaMedicinalMaterial.GaeaSearchRequest result = buildPartial();
+      public gaea.GaeaMedicinalMaterial.SearchRequest build() {
+        gaea.GaeaMedicinalMaterial.SearchRequest result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -4599,14 +4599,14 @@ public final class GaeaMedicinalMaterial {
       }
 
       @java.lang.Override
-      public gaea.GaeaMedicinalMaterial.GaeaSearchRequest buildPartial() {
-        gaea.GaeaMedicinalMaterial.GaeaSearchRequest result = new gaea.GaeaMedicinalMaterial.GaeaSearchRequest(this);
+      public gaea.GaeaMedicinalMaterial.SearchRequest buildPartial() {
+        gaea.GaeaMedicinalMaterial.SearchRequest result = new gaea.GaeaMedicinalMaterial.SearchRequest(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(gaea.GaeaMedicinalMaterial.GaeaSearchRequest result) {
+      private void buildPartial0(gaea.GaeaMedicinalMaterial.SearchRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.prescriptionType_ = prescriptionType_;
@@ -4650,16 +4650,16 @@ public final class GaeaMedicinalMaterial {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof gaea.GaeaMedicinalMaterial.GaeaSearchRequest) {
-          return mergeFrom((gaea.GaeaMedicinalMaterial.GaeaSearchRequest)other);
+        if (other instanceof gaea.GaeaMedicinalMaterial.SearchRequest) {
+          return mergeFrom((gaea.GaeaMedicinalMaterial.SearchRequest)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(gaea.GaeaMedicinalMaterial.GaeaSearchRequest other) {
-        if (other == gaea.GaeaMedicinalMaterial.GaeaSearchRequest.getDefaultInstance()) return this;
+      public Builder mergeFrom(gaea.GaeaMedicinalMaterial.SearchRequest other) {
+        if (other == gaea.GaeaMedicinalMaterial.SearchRequest.getDefaultInstance()) return this;
         if (other.getPrescriptionType() != 0) {
           setPrescriptionType(other.getPrescriptionType());
         }
@@ -4849,23 +4849,23 @@ public final class GaeaMedicinalMaterial {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:gaea.GaeaSearchRequest)
+      // @@protoc_insertion_point(builder_scope:gaea.SearchRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:gaea.GaeaSearchRequest)
-    private static final gaea.GaeaMedicinalMaterial.GaeaSearchRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:gaea.SearchRequest)
+    private static final gaea.GaeaMedicinalMaterial.SearchRequest DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new gaea.GaeaMedicinalMaterial.GaeaSearchRequest();
+      DEFAULT_INSTANCE = new gaea.GaeaMedicinalMaterial.SearchRequest();
     }
 
-    public static gaea.GaeaMedicinalMaterial.GaeaSearchRequest getDefaultInstance() {
+    public static gaea.GaeaMedicinalMaterial.SearchRequest getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<GaeaSearchRequest>
-        PARSER = new com.google.protobuf.AbstractParser<GaeaSearchRequest>() {
+    private static final com.google.protobuf.Parser<SearchRequest>
+        PARSER = new com.google.protobuf.AbstractParser<SearchRequest>() {
       @java.lang.Override
-      public GaeaSearchRequest parsePartialFrom(
+      public SearchRequest parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -4884,27 +4884,27 @@ public final class GaeaMedicinalMaterial {
       }
     };
 
-    public static com.google.protobuf.Parser<GaeaSearchRequest> parser() {
+    public static com.google.protobuf.Parser<SearchRequest> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<GaeaSearchRequest> getParserForType() {
+    public com.google.protobuf.Parser<SearchRequest> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public gaea.GaeaMedicinalMaterial.GaeaSearchRequest getDefaultInstanceForType() {
+    public gaea.GaeaMedicinalMaterial.SearchRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
   }
 
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_gaea_GaeaListRequest_descriptor;
+    internal_static_gaea_ListRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_gaea_GaeaListRequest_fieldAccessorTable;
+      internal_static_gaea_ListRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_ListResponse_descriptor;
   private static final 
@@ -4916,10 +4916,10 @@ public final class GaeaMedicinalMaterial {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_ListResponse_MedicinalMaterial_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_gaea_GaeaSearchRequest_descriptor;
+    internal_static_gaea_SearchRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_gaea_GaeaSearchRequest_fieldAccessorTable;
+      internal_static_gaea_SearchRequest_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -4931,27 +4931,26 @@ public final class GaeaMedicinalMaterial {
     java.lang.String[] descriptorData = {
       "\n\035gaea/medicinal_material.proto\022\004gaea\032\033g" +
       "oogle/protobuf/empty.proto\032\034google/api/a" +
-      "nnotations.proto\",\n\017GaeaListRequest\022\031\n\021p" +
-      "rescription_type\030\001 \001(\005\"\213\003\n\014ListResponse\022" +
-      "3\n\005items\030\001 \003(\0132$.gaea.ListResponse.Medic" +
-      "inalMaterial\032\305\002\n\021MedicinalMaterial\022\n\n\002id" +
-      "\030\001 \001(\003\022\035\n\025medicinal_material_id\030\t \001(\t\022\014\n" +
-      "\004code\030\002 \001(\t\022\026\n\016shorthand_code\030\003 \001(\t\022\014\n\004n" +
-      "ame\030\004 \001(\t\022\014\n\004type\030\005 \001(\003\022\r\n\005alias\030\006 \001(\t\022\025" +
-      "\n\rspecification\030\007 \001(\t\022\024\n\014manufacturer\030\010 " +
-      "\001(\t\022\014\n\004unit\030\n \001(\t\022\023\n\013create_time\030\013 \001(\t\022\023" +
-      "\n\013update_time\030\014 \001(\t\022\021\n\tpinyin_mf\030\r \001(\t\022\016" +
-      "\n\006pinyin\030\016 \001(\t\022\032\n\022max_limit_quantity\030\017 \001" +
-      "(\003\022\020\n\010toxicity\030\020 \001(\003\"C\n\021GaeaSearchReques" +
-      "t\022\031\n\021prescription_type\030\001 \001(\005\022\023\n\013search_b" +
-      "ody\030\002 \001(\t2\313\001\n\030MedicinalMaterialService\022Q" +
-      "\n\004List\022\025.gaea.GaeaListRequest\032\022.gaea.Lis" +
-      "tResponse\"\036\202\323\344\223\002\030\022\026/v1/medicinal_materia" +
-      "l\022\\\n\006Search\022\027.gaea.GaeaSearchRequest\032\022.g" +
-      "aea.ListResponse\"%\202\323\344\223\002\037\022\035/v1/medicinal_" +
-      "material/searchBE\n\004gaeaB\025GaeaMedicinalMa" +
-      "terialZ&gitlab.yzygs.com/physician/idl/g" +
-      "o/gaeab\006proto3"
+      "nnotations.proto\"(\n\013ListRequest\022\031\n\021presc" +
+      "ription_type\030\001 \001(\005\"\213\003\n\014ListResponse\0223\n\005i" +
+      "tems\030\001 \003(\0132$.gaea.ListResponse.Medicinal" +
+      "Material\032\305\002\n\021MedicinalMaterial\022\n\n\002id\030\001 \001" +
+      "(\003\022\035\n\025medicinal_material_id\030\t \001(\t\022\014\n\004cod" +
+      "e\030\002 \001(\t\022\026\n\016shorthand_code\030\003 \001(\t\022\014\n\004name\030" +
+      "\004 \001(\t\022\014\n\004type\030\005 \001(\003\022\r\n\005alias\030\006 \001(\t\022\025\n\rsp" +
+      "ecification\030\007 \001(\t\022\024\n\014manufacturer\030\010 \001(\t\022" +
+      "\014\n\004unit\030\n \001(\t\022\023\n\013create_time\030\013 \001(\t\022\023\n\013up" +
+      "date_time\030\014 \001(\t\022\021\n\tpinyin_mf\030\r \001(\t\022\016\n\006pi" +
+      "nyin\030\016 \001(\t\022\032\n\022max_limit_quantity\030\017 \001(\003\022\020" +
+      "\n\010toxicity\030\020 \001(\003\"?\n\rSearchRequest\022\031\n\021pre" +
+      "scription_type\030\001 \001(\005\022\023\n\013search_body\030\002 \001(" +
+      "\t2\303\001\n\030MedicinalMaterialService\022M\n\004List\022\021" +
+      ".gaea.ListRequest\032\022.gaea.ListResponse\"\036\202" +
+      "\323\344\223\002\030\022\026/v1/medicinal_material\022X\n\006Search\022" +
+      "\023.gaea.SearchRequest\032\022.gaea.ListResponse" +
+      "\"%\202\323\344\223\002\037\022\035/v1/medicinal_material/searchB" +
+      "E\n\004gaeaB\025GaeaMedicinalMaterialZ&gitlab.y" +
+      "zygs.com/physician/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -4959,11 +4958,11 @@ public final class GaeaMedicinalMaterial {
           com.google.protobuf.EmptyProto.getDescriptor(),
           com.google.api.AnnotationsProto.getDescriptor(),
         });
-    internal_static_gaea_GaeaListRequest_descriptor =
+    internal_static_gaea_ListRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
-    internal_static_gaea_GaeaListRequest_fieldAccessorTable = new
+    internal_static_gaea_ListRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_gaea_GaeaListRequest_descriptor,
+        internal_static_gaea_ListRequest_descriptor,
         new java.lang.String[] { "PrescriptionType", });
     internal_static_gaea_ListResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
@@ -4977,11 +4976,11 @@ public final class GaeaMedicinalMaterial {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_ListResponse_MedicinalMaterial_descriptor,
         new java.lang.String[] { "Id", "MedicinalMaterialId", "Code", "ShorthandCode", "Name", "Type", "Alias", "Specification", "Manufacturer", "Unit", "CreateTime", "UpdateTime", "PinyinMf", "Pinyin", "MaxLimitQuantity", "Toxicity", });
-    internal_static_gaea_GaeaSearchRequest_descriptor =
+    internal_static_gaea_SearchRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
-    internal_static_gaea_GaeaSearchRequest_fieldAccessorTable = new
+    internal_static_gaea_SearchRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_gaea_GaeaSearchRequest_descriptor,
+        internal_static_gaea_SearchRequest_descriptor,
         new java.lang.String[] { "PrescriptionType", "SearchBody", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
