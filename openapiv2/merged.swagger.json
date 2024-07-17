@@ -16271,6 +16271,140 @@
 				]
 			}
 		},
+		"/v1/medicament/mapping/delete": {
+			"delete": {
+				"operationId": "MedicamentMaterialMappingService_Delete",
+				"parameters": [
+					{
+						"format": "int32",
+						"in": "query",
+						"name": "id",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除",
+				"tags": [
+					"MedicamentMaterialMappingService"
+				]
+			}
+		},
+		"/v1/medicament/mapping/page": {
+			"get": {
+				"operationId": "MedicamentMaterialMappingService_Page",
+				"parameters": [
+					{
+						"description": "总数",
+						"format": "int32",
+						"in": "query",
+						"name": "total",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/gaeaMappingPageResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "分页",
+				"tags": [
+					"MedicamentMaterialMappingService"
+				]
+			}
+		},
+		"/v1/medicament/mapping/save": {
+			"post": {
+				"operationId": "MedicamentMaterialMappingService_Create",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaMappingAddRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "新建",
+				"tags": [
+					"MedicamentMaterialMappingService"
+				]
+			}
+		},
+		"/v1/medicament/mapping/update": {
+			"put": {
+				"operationId": "MedicamentMaterialMappingService_Update",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaMappingUpdateRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新",
+				"tags": [
+					"MedicamentMaterialMappingService"
+				]
+			}
+		},
 		"/v1/medicinal_material": {
 			"get": {
 				"operationId": "MedicinalMaterialService_List",
@@ -22718,6 +22852,70 @@
 				},
 				"name": {
 					"title": "名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"MappingPageResponseMappingPageResponseList": {
+			"properties": {
+				"id": {
+					"format": "int32",
+					"title": "id",
+					"type": "integer"
+				},
+				"rate": {
+					"title": "比例",
+					"type": "string"
+				},
+				"sourceCode": {
+					"title": "药品code",
+					"type": "string"
+				},
+				"sourceName": {
+					"title": "药品名称",
+					"type": "string"
+				},
+				"sourceQuantity": {
+					"title": "药品含量",
+					"type": "string"
+				},
+				"sourceType": {
+					"format": "int32",
+					"title": "药品类型",
+					"type": "integer"
+				},
+				"sourceTypeName": {
+					"title": "药品类型",
+					"type": "string"
+				},
+				"sourceUnit": {
+					"title": "药品单位",
+					"type": "string"
+				},
+				"targetCode": {
+					"title": "映射药品code",
+					"type": "string"
+				},
+				"targetName": {
+					"title": "映射药品名称",
+					"type": "string"
+				},
+				"targetQuantity": {
+					"title": "映射药品总量",
+					"type": "string"
+				},
+				"targetType": {
+					"format": "int32",
+					"title": "映射药品类型",
+					"type": "integer"
+				},
+				"targetTypeName": {
+					"title": "药品类型",
+					"type": "string"
+				},
+				"targetUnit": {
+					"title": "映射药品单位",
 					"type": "string"
 				}
 			},
@@ -30979,6 +31177,131 @@
 				},
 				"unit": {
 					"title": "单位",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMappingAddRequest": {
+			"properties": {
+				"rate": {
+					"title": "比例",
+					"type": "string"
+				},
+				"sourceCode": {
+					"title": "药品code",
+					"type": "string"
+				},
+				"sourceName": {
+					"title": "药品名称",
+					"type": "string"
+				},
+				"sourceQuantity": {
+					"title": "药品含量",
+					"type": "string"
+				},
+				"sourceType": {
+					"format": "int32",
+					"title": "药品类型",
+					"type": "integer"
+				},
+				"sourceUnit": {
+					"title": "药品单位",
+					"type": "string"
+				},
+				"targetCode": {
+					"title": "映射药品code",
+					"type": "string"
+				},
+				"targetName": {
+					"title": "映射药品名称",
+					"type": "string"
+				},
+				"targetQuantity": {
+					"title": "映射药品总量",
+					"type": "string"
+				},
+				"targetType": {
+					"format": "int32",
+					"title": "映射药品类型",
+					"type": "integer"
+				},
+				"targetUnit": {
+					"title": "映射药品单位",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMappingPageResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/MappingPageResponseMappingPageResponseList",
+						"type": "object"
+					},
+					"title": "集合列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int32",
+					"title": "总数",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaMappingUpdateRequest": {
+			"properties": {
+				"id": {
+					"format": "int32",
+					"title": "id",
+					"type": "integer"
+				},
+				"rate": {
+					"title": "比例",
+					"type": "string"
+				},
+				"sourceCode": {
+					"title": "药品code",
+					"type": "string"
+				},
+				"sourceName": {
+					"title": "药品名称",
+					"type": "string"
+				},
+				"sourceQuantity": {
+					"title": "药品含量",
+					"type": "string"
+				},
+				"sourceType": {
+					"format": "int32",
+					"title": "药品类型",
+					"type": "integer"
+				},
+				"sourceUnit": {
+					"title": "药品单位",
+					"type": "string"
+				},
+				"targetCode": {
+					"title": "映射药品code",
+					"type": "string"
+				},
+				"targetName": {
+					"title": "映射药品名称",
+					"type": "string"
+				},
+				"targetQuantity": {
+					"title": "映射药品总量",
+					"type": "string"
+				},
+				"targetType": {
+					"format": "int32",
+					"title": "映射药品类型",
+					"type": "integer"
+				},
+				"targetUnit": {
+					"title": "映射药品单位",
 					"type": "string"
 				}
 			},
