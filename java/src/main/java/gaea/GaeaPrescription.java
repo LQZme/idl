@@ -23,10 +23,10 @@ public final class GaeaPrescription {
      * 处方id
      * </pre>
      *
-     * <code>int64 id = 1;</code>
+     * <code>int32 id = 1;</code>
      * @return The id.
      */
-    long getId();
+    int getId();
   }
   /**
    * Protobuf type {@code gaea.DeletePrescriptionRequest}
@@ -64,17 +64,17 @@ public final class GaeaPrescription {
     }
 
     public static final int ID_FIELD_NUMBER = 1;
-    private long id_ = 0L;
+    private int id_ = 0;
     /**
      * <pre>
      * 处方id
      * </pre>
      *
-     * <code>int64 id = 1;</code>
+     * <code>int32 id = 1;</code>
      * @return The id.
      */
     @java.lang.Override
-    public long getId() {
+    public int getId() {
       return id_;
     }
 
@@ -92,8 +92,8 @@ public final class GaeaPrescription {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (id_ != 0L) {
-        output.writeInt64(1, id_);
+      if (id_ != 0) {
+        output.writeInt32(1, id_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -104,9 +104,9 @@ public final class GaeaPrescription {
       if (size != -1) return size;
 
       size = 0;
-      if (id_ != 0L) {
+      if (id_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(1, id_);
+          .computeInt32Size(1, id_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -137,8 +137,7 @@ public final class GaeaPrescription {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getId());
+      hash = (53 * hash) + getId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -270,7 +269,7 @@ public final class GaeaPrescription {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        id_ = 0L;
+        id_ = 0;
         return this;
       }
 
@@ -353,7 +352,7 @@ public final class GaeaPrescription {
 
       public Builder mergeFrom(gaea.GaeaPrescription.DeletePrescriptionRequest other) {
         if (other == gaea.GaeaPrescription.DeletePrescriptionRequest.getDefaultInstance()) return this;
-        if (other.getId() != 0L) {
+        if (other.getId() != 0) {
           setId(other.getId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -383,7 +382,7 @@ public final class GaeaPrescription {
                 done = true;
                 break;
               case 8: {
-                id_ = input.readInt64();
+                id_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
@@ -404,17 +403,17 @@ public final class GaeaPrescription {
       }
       private int bitField0_;
 
-      private long id_ ;
+      private int id_ ;
       /**
        * <pre>
        * 处方id
        * </pre>
        *
-       * <code>int64 id = 1;</code>
+       * <code>int32 id = 1;</code>
        * @return The id.
        */
       @java.lang.Override
-      public long getId() {
+      public int getId() {
         return id_;
       }
       /**
@@ -422,11 +421,11 @@ public final class GaeaPrescription {
        * 处方id
        * </pre>
        *
-       * <code>int64 id = 1;</code>
+       * <code>int32 id = 1;</code>
        * @param value The id to set.
        * @return This builder for chaining.
        */
-      public Builder setId(long value) {
+      public Builder setId(int value) {
 
         id_ = value;
         bitField0_ |= 0x00000001;
@@ -438,12 +437,12 @@ public final class GaeaPrescription {
        * 处方id
        * </pre>
        *
-       * <code>int64 id = 1;</code>
+       * <code>int32 id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        id_ = 0L;
+        id_ = 0;
         onChanged();
         return this;
       }
@@ -39080,7 +39079,7 @@ public final class GaeaPrescription {
       "ient.proto\032*apollo/medical_record/medica" +
       "l_record.proto\032\034google/api/annotations.p" +
       "roto\"\'\n\031DeletePrescriptionRequest\022\n\n\002id\030" +
-      "\001 \001(\003\"7\n\034PaymentOrderPrintDataRequest\022\027\n" +
+      "\001 \001(\005\"7\n\034PaymentOrderPrintDataRequest\022\027\n" +
       "\017prescription_no\030\001 \001(\t\"\377\004\n\035PaymentOrderP" +
       "rintDataResponse\022O\n\014prescription\030\001 \001(\01329" +
       ".gaea.PaymentOrderPrintDataResponse.Pres" +
