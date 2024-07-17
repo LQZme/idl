@@ -27741,8 +27741,9 @@
 					"type": "string"
 				},
 				"planType": {
+					"format": "int32",
 					"title": "方案code",
-					"type": "string"
+					"type": "integer"
 				},
 				"sn": {
 					"title": "sn号",
@@ -28148,7 +28149,8 @@
 			"properties": {
 				"planCodeList": {
 					"items": {
-						"type": "string"
+						"format": "int32",
+						"type": "integer"
 					},
 					"title": "外治方案code",
 					"type": "array"

@@ -10478,17 +10478,16 @@ public final class DeviceModel {
      * 外治方案code
      * </pre>
      *
-     * <code>repeated string planCodeList = 1;</code>
+     * <code>repeated int32 planCodeList = 1;</code>
      * @return A list containing the planCodeList.
      */
-    java.util.List<java.lang.String>
-        getPlanCodeListList();
+    java.util.List<java.lang.Integer> getPlanCodeListList();
     /**
      * <pre>
      * 外治方案code
      * </pre>
      *
-     * <code>repeated string planCodeList = 1;</code>
+     * <code>repeated int32 planCodeList = 1;</code>
      * @return The count of planCodeList.
      */
     int getPlanCodeListCount();
@@ -10497,22 +10496,11 @@ public final class DeviceModel {
      * 外治方案code
      * </pre>
      *
-     * <code>repeated string planCodeList = 1;</code>
+     * <code>repeated int32 planCodeList = 1;</code>
      * @param index The index of the element to return.
      * @return The planCodeList at the given index.
      */
-    java.lang.String getPlanCodeList(int index);
-    /**
-     * <pre>
-     * 外治方案code
-     * </pre>
-     *
-     * <code>repeated string planCodeList = 1;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the planCodeList at the given index.
-     */
-    com.google.protobuf.ByteString
-        getPlanCodeListBytes(int index);
+    int getPlanCodeList(int index);
   }
   /**
    * Protobuf type {@code device.QueryDeviceByPlanTypeCodeRequest}
@@ -10527,8 +10515,7 @@ public final class DeviceModel {
       super(builder);
     }
     private QueryDeviceByPlanTypeCodeRequest() {
-      planCodeList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+      planCodeList_ = emptyIntList();
     }
 
     @java.lang.Override
@@ -10553,17 +10540,17 @@ public final class DeviceModel {
 
     public static final int PLANCODELIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList planCodeList_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+    private com.google.protobuf.Internal.IntList planCodeList_;
     /**
      * <pre>
      * 外治方案code
      * </pre>
      *
-     * <code>repeated string planCodeList = 1;</code>
+     * <code>repeated int32 planCodeList = 1;</code>
      * @return A list containing the planCodeList.
      */
-    public com.google.protobuf.ProtocolStringList
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
         getPlanCodeListList() {
       return planCodeList_;
     }
@@ -10572,7 +10559,7 @@ public final class DeviceModel {
      * 外治方案code
      * </pre>
      *
-     * <code>repeated string planCodeList = 1;</code>
+     * <code>repeated int32 planCodeList = 1;</code>
      * @return The count of planCodeList.
      */
     public int getPlanCodeListCount() {
@@ -10583,26 +10570,14 @@ public final class DeviceModel {
      * 外治方案code
      * </pre>
      *
-     * <code>repeated string planCodeList = 1;</code>
+     * <code>repeated int32 planCodeList = 1;</code>
      * @param index The index of the element to return.
      * @return The planCodeList at the given index.
      */
-    public java.lang.String getPlanCodeList(int index) {
-      return planCodeList_.get(index);
+    public int getPlanCodeList(int index) {
+      return planCodeList_.getInt(index);
     }
-    /**
-     * <pre>
-     * 外治方案code
-     * </pre>
-     *
-     * <code>repeated string planCodeList = 1;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the planCodeList at the given index.
-     */
-    public com.google.protobuf.ByteString
-        getPlanCodeListBytes(int index) {
-      return planCodeList_.getByteString(index);
-    }
+    private int planCodeListMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -10618,8 +10593,13 @@ public final class DeviceModel {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      getSerializedSize();
+      if (getPlanCodeListList().size() > 0) {
+        output.writeUInt32NoTag(10);
+        output.writeUInt32NoTag(planCodeListMemoizedSerializedSize);
+      }
       for (int i = 0; i < planCodeList_.size(); i++) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, planCodeList_.getRaw(i));
+        output.writeInt32NoTag(planCodeList_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -10633,10 +10613,16 @@ public final class DeviceModel {
       {
         int dataSize = 0;
         for (int i = 0; i < planCodeList_.size(); i++) {
-          dataSize += computeStringSizeNoTag(planCodeList_.getRaw(i));
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeInt32SizeNoTag(planCodeList_.getInt(i));
         }
         size += dataSize;
-        size += 1 * getPlanCodeListList().size();
+        if (!getPlanCodeListList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        planCodeListMemoizedSerializedSize = dataSize;
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -10801,8 +10787,7 @@ public final class DeviceModel {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        planCodeList_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
+        planCodeList_ = emptyIntList();
         return this;
       }
 
@@ -10829,17 +10814,22 @@ public final class DeviceModel {
       @java.lang.Override
       public device.DeviceModel.QueryDeviceByPlanTypeCodeRequest buildPartial() {
         device.DeviceModel.QueryDeviceByPlanTypeCodeRequest result = new device.DeviceModel.QueryDeviceByPlanTypeCodeRequest(this);
+        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
+      private void buildPartialRepeatedFields(device.DeviceModel.QueryDeviceByPlanTypeCodeRequest result) {
+        if (((bitField0_ & 0x00000001) != 0)) {
+          planCodeList_.makeImmutable();
+          bitField0_ = (bitField0_ & ~0x00000001);
+        }
+        result.planCodeList_ = planCodeList_;
+      }
+
       private void buildPartial0(device.DeviceModel.QueryDeviceByPlanTypeCodeRequest result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          planCodeList_.makeImmutable();
-          result.planCodeList_ = planCodeList_;
-        }
       }
 
       @java.lang.Override
@@ -10889,7 +10879,7 @@ public final class DeviceModel {
         if (!other.planCodeList_.isEmpty()) {
           if (planCodeList_.isEmpty()) {
             planCodeList_ = other.planCodeList_;
-            bitField0_ |= 0x00000001;
+            bitField0_ = (bitField0_ & ~0x00000001);
           } else {
             ensurePlanCodeListIsMutable();
             planCodeList_.addAll(other.planCodeList_);
@@ -10922,10 +10912,20 @@ public final class DeviceModel {
               case 0:
                 done = true;
                 break;
-              case 10: {
-                java.lang.String s = input.readStringRequireUtf8();
+              case 8: {
+                int v = input.readInt32();
                 ensurePlanCodeListIsMutable();
-                planCodeList_.add(s);
+                planCodeList_.addInt(v);
+                break;
+              } // case 8
+              case 10: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensurePlanCodeListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  planCodeList_.addInt(input.readInt32());
+                }
+                input.popLimit(limit);
                 break;
               } // case 10
               default: {
@@ -10945,33 +10945,32 @@ public final class DeviceModel {
       }
       private int bitField0_;
 
-      private com.google.protobuf.LazyStringArrayList planCodeList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
+      private com.google.protobuf.Internal.IntList planCodeList_ = emptyIntList();
       private void ensurePlanCodeListIsMutable() {
-        if (!planCodeList_.isModifiable()) {
-          planCodeList_ = new com.google.protobuf.LazyStringArrayList(planCodeList_);
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          planCodeList_ = mutableCopy(planCodeList_);
+          bitField0_ |= 0x00000001;
         }
-        bitField0_ |= 0x00000001;
       }
       /**
        * <pre>
        * 外治方案code
        * </pre>
        *
-       * <code>repeated string planCodeList = 1;</code>
+       * <code>repeated int32 planCodeList = 1;</code>
        * @return A list containing the planCodeList.
        */
-      public com.google.protobuf.ProtocolStringList
+      public java.util.List<java.lang.Integer>
           getPlanCodeListList() {
-        planCodeList_.makeImmutable();
-        return planCodeList_;
+        return ((bitField0_ & 0x00000001) != 0) ?
+                 java.util.Collections.unmodifiableList(planCodeList_) : planCodeList_;
       }
       /**
        * <pre>
        * 外治方案code
        * </pre>
        *
-       * <code>repeated string planCodeList = 1;</code>
+       * <code>repeated int32 planCodeList = 1;</code>
        * @return The count of planCodeList.
        */
       public int getPlanCodeListCount() {
@@ -10982,42 +10981,28 @@ public final class DeviceModel {
        * 外治方案code
        * </pre>
        *
-       * <code>repeated string planCodeList = 1;</code>
+       * <code>repeated int32 planCodeList = 1;</code>
        * @param index The index of the element to return.
        * @return The planCodeList at the given index.
        */
-      public java.lang.String getPlanCodeList(int index) {
-        return planCodeList_.get(index);
+      public int getPlanCodeList(int index) {
+        return planCodeList_.getInt(index);
       }
       /**
        * <pre>
        * 外治方案code
        * </pre>
        *
-       * <code>repeated string planCodeList = 1;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the planCodeList at the given index.
-       */
-      public com.google.protobuf.ByteString
-          getPlanCodeListBytes(int index) {
-        return planCodeList_.getByteString(index);
-      }
-      /**
-       * <pre>
-       * 外治方案code
-       * </pre>
-       *
-       * <code>repeated string planCodeList = 1;</code>
+       * <code>repeated int32 planCodeList = 1;</code>
        * @param index The index to set the value at.
        * @param value The planCodeList to set.
        * @return This builder for chaining.
        */
       public Builder setPlanCodeList(
-          int index, java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+          int index, int value) {
+
         ensurePlanCodeListIsMutable();
-        planCodeList_.set(index, value);
-        bitField0_ |= 0x00000001;
+        planCodeList_.setInt(index, value);
         onChanged();
         return this;
       }
@@ -11026,16 +11011,14 @@ public final class DeviceModel {
        * 外治方案code
        * </pre>
        *
-       * <code>repeated string planCodeList = 1;</code>
+       * <code>repeated int32 planCodeList = 1;</code>
        * @param value The planCodeList to add.
        * @return This builder for chaining.
        */
-      public Builder addPlanCodeList(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder addPlanCodeList(int value) {
+
         ensurePlanCodeListIsMutable();
-        planCodeList_.add(value);
-        bitField0_ |= 0x00000001;
+        planCodeList_.addInt(value);
         onChanged();
         return this;
       }
@@ -11044,16 +11027,15 @@ public final class DeviceModel {
        * 外治方案code
        * </pre>
        *
-       * <code>repeated string planCodeList = 1;</code>
+       * <code>repeated int32 planCodeList = 1;</code>
        * @param values The planCodeList to add.
        * @return This builder for chaining.
        */
       public Builder addAllPlanCodeList(
-          java.lang.Iterable<java.lang.String> values) {
+          java.lang.Iterable<? extends java.lang.Integer> values) {
         ensurePlanCodeListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, planCodeList_);
-        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -11062,32 +11044,12 @@ public final class DeviceModel {
        * 外治方案code
        * </pre>
        *
-       * <code>repeated string planCodeList = 1;</code>
+       * <code>repeated int32 planCodeList = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearPlanCodeList() {
-        planCodeList_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000001);;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 外治方案code
-       * </pre>
-       *
-       * <code>repeated string planCodeList = 1;</code>
-       * @param value The bytes of the planCodeList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addPlanCodeListBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        ensurePlanCodeListIsMutable();
-        planCodeList_.add(value);
-        bitField0_ |= 0x00000001;
+        planCodeList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
@@ -12016,20 +11978,10 @@ public final class DeviceModel {
      * 方案code
      * </pre>
      *
-     * <code>string planType = 5;</code>
+     * <code>int32 planType = 5;</code>
      * @return The planType.
      */
-    java.lang.String getPlanType();
-    /**
-     * <pre>
-     * 方案code
-     * </pre>
-     *
-     * <code>string planType = 5;</code>
-     * @return The bytes for planType.
-     */
-    com.google.protobuf.ByteString
-        getPlanTypeBytes();
+    int getPlanType();
   }
   /**
    * Protobuf type {@code device.DeviceItemInfo}
@@ -12047,7 +11999,6 @@ public final class DeviceModel {
       sn_ = "";
       model_ = "";
       name_ = "";
-      planType_ = "";
     }
 
     @java.lang.Override
@@ -12227,50 +12178,18 @@ public final class DeviceModel {
     }
 
     public static final int PLANTYPE_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object planType_ = "";
+    private int planType_ = 0;
     /**
      * <pre>
      * 方案code
      * </pre>
      *
-     * <code>string planType = 5;</code>
+     * <code>int32 planType = 5;</code>
      * @return The planType.
      */
     @java.lang.Override
-    public java.lang.String getPlanType() {
-      java.lang.Object ref = planType_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        planType_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 方案code
-     * </pre>
-     *
-     * <code>string planType = 5;</code>
-     * @return The bytes for planType.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getPlanTypeBytes() {
-      java.lang.Object ref = planType_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        planType_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public int getPlanType() {
+      return planType_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -12299,8 +12218,8 @@ public final class DeviceModel {
       if (type_ != 0) {
         output.writeInt32(4, type_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planType_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, planType_);
+      if (planType_ != 0) {
+        output.writeInt32(5, planType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -12324,8 +12243,9 @@ public final class DeviceModel {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(4, type_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(planType_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, planType_);
+      if (planType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(5, planType_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -12350,8 +12270,8 @@ public final class DeviceModel {
           .equals(other.getName())) return false;
       if (getType()
           != other.getType()) return false;
-      if (!getPlanType()
-          .equals(other.getPlanType())) return false;
+      if (getPlanType()
+          != other.getPlanType()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -12372,7 +12292,7 @@ public final class DeviceModel {
       hash = (37 * hash) + TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getType();
       hash = (37 * hash) + PLANTYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getPlanType().hashCode();
+      hash = (53 * hash) + getPlanType();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -12508,7 +12428,7 @@ public final class DeviceModel {
         model_ = "";
         name_ = "";
         type_ = 0;
-        planType_ = "";
+        planType_ = 0;
         return this;
       }
 
@@ -12621,10 +12541,8 @@ public final class DeviceModel {
         if (other.getType() != 0) {
           setType(other.getType());
         }
-        if (!other.getPlanType().isEmpty()) {
-          planType_ = other.planType_;
-          bitField0_ |= 0x00000010;
-          onChanged();
+        if (other.getPlanType() != 0) {
+          setPlanType(other.getPlanType());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -12672,11 +12590,11 @@ public final class DeviceModel {
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
-              case 42: {
-                planType_ = input.readStringRequireUtf8();
+              case 40: {
+                planType_ = input.readInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 42
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -13014,60 +12932,30 @@ public final class DeviceModel {
         return this;
       }
 
-      private java.lang.Object planType_ = "";
+      private int planType_ ;
       /**
        * <pre>
        * 方案code
        * </pre>
        *
-       * <code>string planType = 5;</code>
+       * <code>int32 planType = 5;</code>
        * @return The planType.
        */
-      public java.lang.String getPlanType() {
-        java.lang.Object ref = planType_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          planType_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public int getPlanType() {
+        return planType_;
       }
       /**
        * <pre>
        * 方案code
        * </pre>
        *
-       * <code>string planType = 5;</code>
-       * @return The bytes for planType.
-       */
-      public com.google.protobuf.ByteString
-          getPlanTypeBytes() {
-        java.lang.Object ref = planType_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          planType_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 方案code
-       * </pre>
-       *
-       * <code>string planType = 5;</code>
+       * <code>int32 planType = 5;</code>
        * @param value The planType to set.
        * @return This builder for chaining.
        */
-      public Builder setPlanType(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setPlanType(int value) {
+
         planType_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
@@ -13078,30 +12966,12 @@ public final class DeviceModel {
        * 方案code
        * </pre>
        *
-       * <code>string planType = 5;</code>
+       * <code>int32 planType = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearPlanType() {
-        planType_ = getDefaultInstance().getPlanType();
         bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 方案code
-       * </pre>
-       *
-       * <code>string planType = 5;</code>
-       * @param value The bytes for planType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPlanTypeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        planType_ = value;
-        bitField0_ |= 0x00000010;
+        planType_ = 0;
         onChanged();
         return this;
       }
@@ -13277,11 +13147,11 @@ public final class DeviceModel {
       "elInfo\"B\n\017DeviceModelInfo\022\014\n\004code\030\001 \001(\t\022" +
       "\r\n\005model\030\002 \001(\t\022\022\n\ndeviceName\030\003 \001(\t\"8\n Qu" +
       "eryDeviceByPlanTypeCodeRequest\022\024\n\014planCo" +
-      "deList\030\001 \003(\t\"M\n!QueryDeviceByPlanTypeCod" +
+      "deList\030\001 \003(\005\"M\n!QueryDeviceByPlanTypeCod" +
       "eResponse\022(\n\010itemList\030\001 \003(\0132\026.device.Dev" +
       "iceItemInfo\"Y\n\016DeviceItemInfo\022\n\n\002sn\030\001 \001(" +
       "\t\022\r\n\005model\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004" +
-      " \001(\005\022\020\n\010planType\030\005 \001(\t2\361\005\n\022DeviceModelSe" +
+      " \001(\005\022\020\n\010planType\030\005 \001(\0052\361\005\n\022DeviceModelSe" +
       "rvice\022\213\001\n\031CreateOrUpdateDeviceModel\022 .de" +
       "vice.CreateDeviceModelRequest\032!.device.C" +
       "reateDeviceModelResponse\")\202\323\344\223\002#\"\036/devic" +

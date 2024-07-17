@@ -254,7 +254,8 @@
           "title": "设备类型"
         },
         "planType": {
-          "type": "string",
+          "type": "integer",
+          "format": "int32",
           "title": "方案code"
         }
       }
@@ -318,7 +319,8 @@
         "planCodeList": {
           "type": "array",
           "items": {
-            "type": "string"
+            "type": "integer",
+            "format": "int32"
           },
           "title": "外治方案code"
         }
