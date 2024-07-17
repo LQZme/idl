@@ -150,7 +150,7 @@
     },
     "/infrared-check/clinicCheck/getCheckListByParams": {
       "post": {
-        "summary": "根据条件查询除了已取消状态的所有检查",
+        "summary": "根据条件查询除了已取消和生成中状态的所有检查",
         "operationId": "CheckService_GetCheckListByParams",
         "responses": {
           "200": {

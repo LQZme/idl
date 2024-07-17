@@ -44,7 +44,7 @@ type CheckServiceClient interface {
 	GetLastCheck(ctx context.Context, in *CheckLastRequest, opts ...grpc.CallOption) (*CheckRecordVo, error)
 	// 根据条件查询所有状态下最近一次检查的接口
 	GetLastCheckAllStatus(ctx context.Context, in *CheckLastRequest, opts ...grpc.CallOption) (*CheckRecordVo, error)
-	// 根据条件查询除了已取消状态的所有检查
+	// 根据条件查询除了已取消和生成中状态的所有检查
 	GetCheckListByParams(ctx context.Context, in *CheckParamsRequest, opts ...grpc.CallOption) (*CheckListVoResponse, error)
 	// 根据检查ids批量更新检查信息某些字段接口
 	BatchUpdateCheckInfo(ctx context.Context, in *BatchUpdateCheckInfoRequest, opts ...grpc.CallOption) (*BatchUpdateCheckInfoResponse, error)
@@ -256,7 +256,7 @@ type CheckServiceServer interface {
 	GetLastCheck(context.Context, *CheckLastRequest) (*CheckRecordVo, error)
 	// 根据条件查询所有状态下最近一次检查的接口
 	GetLastCheckAllStatus(context.Context, *CheckLastRequest) (*CheckRecordVo, error)
-	// 根据条件查询除了已取消状态的所有检查
+	// 根据条件查询除了已取消和生成中状态的所有检查
 	GetCheckListByParams(context.Context, *CheckParamsRequest) (*CheckListVoResponse, error)
 	// 根据检查ids批量更新检查信息某些字段接口
 	BatchUpdateCheckInfo(context.Context, *BatchUpdateCheckInfoRequest) (*BatchUpdateCheckInfoResponse, error)
