@@ -84,7 +84,7 @@ service PrescriptionService {
 
 message DeletePrescriptionRequest {
   // 处方id
-  int64 id = 1;
+  int32 id = 1;
 }
 
 message PaymentOrderPrintDataRequest{
