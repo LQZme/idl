@@ -145,7 +145,7 @@ message DeviceModelInfo {
 
 message QueryDeviceByPlanTypeCodeRequest {
     // 外治方案code
-    repeated string planCodeList = 1;
+    repeated int32 planCodeList = 1;
 }
 
 message QueryDeviceByPlanTypeCodeResponse {
@@ -162,5 +162,5 @@ message DeviceItemInfo {
     // 设备类型
     int32 type = 4;
     // 方案code
-    string planType = 5;
+    int32 planType = 5;
 }
