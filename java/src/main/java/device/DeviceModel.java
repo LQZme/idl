@@ -10469,8 +10469,8 @@ public final class DeviceModel {
 
   }
 
-  public interface QueryDeviceByPlanCodeRequestOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:device.QueryDeviceByPlanCodeRequest)
+  public interface QueryDeviceByPlanTypeCodeRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:device.QueryDeviceByPlanTypeCodeRequest)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -10515,18 +10515,18 @@ public final class DeviceModel {
         getPlanCodeListBytes(int index);
   }
   /**
-   * Protobuf type {@code device.QueryDeviceByPlanCodeRequest}
+   * Protobuf type {@code device.QueryDeviceByPlanTypeCodeRequest}
    */
-  public static final class QueryDeviceByPlanCodeRequest extends
+  public static final class QueryDeviceByPlanTypeCodeRequest extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:device.QueryDeviceByPlanCodeRequest)
-      QueryDeviceByPlanCodeRequestOrBuilder {
+      // @@protoc_insertion_point(message_implements:device.QueryDeviceByPlanTypeCodeRequest)
+      QueryDeviceByPlanTypeCodeRequestOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use QueryDeviceByPlanCodeRequest.newBuilder() to construct.
-    private QueryDeviceByPlanCodeRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use QueryDeviceByPlanTypeCodeRequest.newBuilder() to construct.
+    private QueryDeviceByPlanTypeCodeRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private QueryDeviceByPlanCodeRequest() {
+    private QueryDeviceByPlanTypeCodeRequest() {
       planCodeList_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
     }
@@ -10535,20 +10535,20 @@ public final class DeviceModel {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new QueryDeviceByPlanCodeRequest();
+      return new QueryDeviceByPlanTypeCodeRequest();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return device.DeviceModel.internal_static_device_QueryDeviceByPlanCodeRequest_descriptor;
+      return device.DeviceModel.internal_static_device_QueryDeviceByPlanTypeCodeRequest_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return device.DeviceModel.internal_static_device_QueryDeviceByPlanCodeRequest_fieldAccessorTable
+      return device.DeviceModel.internal_static_device_QueryDeviceByPlanTypeCodeRequest_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              device.DeviceModel.QueryDeviceByPlanCodeRequest.class, device.DeviceModel.QueryDeviceByPlanCodeRequest.Builder.class);
+              device.DeviceModel.QueryDeviceByPlanTypeCodeRequest.class, device.DeviceModel.QueryDeviceByPlanTypeCodeRequest.Builder.class);
     }
 
     public static final int PLANCODELIST_FIELD_NUMBER = 1;
@@ -10648,10 +10648,10 @@ public final class DeviceModel {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof device.DeviceModel.QueryDeviceByPlanCodeRequest)) {
+      if (!(obj instanceof device.DeviceModel.QueryDeviceByPlanTypeCodeRequest)) {
         return super.equals(obj);
       }
-      device.DeviceModel.QueryDeviceByPlanCodeRequest other = (device.DeviceModel.QueryDeviceByPlanCodeRequest) obj;
+      device.DeviceModel.QueryDeviceByPlanTypeCodeRequest other = (device.DeviceModel.QueryDeviceByPlanTypeCodeRequest) obj;
 
       if (!getPlanCodeListList()
           .equals(other.getPlanCodeListList())) return false;
@@ -10675,44 +10675,44 @@ public final class DeviceModel {
       return hash;
     }
 
-    public static device.DeviceModel.QueryDeviceByPlanCodeRequest parseFrom(
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeRequest parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static device.DeviceModel.QueryDeviceByPlanCodeRequest parseFrom(
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeRequest parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static device.DeviceModel.QueryDeviceByPlanCodeRequest parseFrom(
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeRequest parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static device.DeviceModel.QueryDeviceByPlanCodeRequest parseFrom(
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeRequest parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static device.DeviceModel.QueryDeviceByPlanCodeRequest parseFrom(byte[] data)
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeRequest parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static device.DeviceModel.QueryDeviceByPlanCodeRequest parseFrom(
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeRequest parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static device.DeviceModel.QueryDeviceByPlanCodeRequest parseFrom(java.io.InputStream input)
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeRequest parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static device.DeviceModel.QueryDeviceByPlanCodeRequest parseFrom(
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeRequest parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -10720,26 +10720,26 @@ public final class DeviceModel {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static device.DeviceModel.QueryDeviceByPlanCodeRequest parseDelimitedFrom(java.io.InputStream input)
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeRequest parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static device.DeviceModel.QueryDeviceByPlanCodeRequest parseDelimitedFrom(
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeRequest parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static device.DeviceModel.QueryDeviceByPlanCodeRequest parseFrom(
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeRequest parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static device.DeviceModel.QueryDeviceByPlanCodeRequest parseFrom(
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeRequest parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -10752,7 +10752,7 @@ public final class DeviceModel {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(device.DeviceModel.QueryDeviceByPlanCodeRequest prototype) {
+    public static Builder newBuilder(device.DeviceModel.QueryDeviceByPlanTypeCodeRequest prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -10768,26 +10768,26 @@ public final class DeviceModel {
       return builder;
     }
     /**
-     * Protobuf type {@code device.QueryDeviceByPlanCodeRequest}
+     * Protobuf type {@code device.QueryDeviceByPlanTypeCodeRequest}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:device.QueryDeviceByPlanCodeRequest)
-        device.DeviceModel.QueryDeviceByPlanCodeRequestOrBuilder {
+        // @@protoc_insertion_point(builder_implements:device.QueryDeviceByPlanTypeCodeRequest)
+        device.DeviceModel.QueryDeviceByPlanTypeCodeRequestOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return device.DeviceModel.internal_static_device_QueryDeviceByPlanCodeRequest_descriptor;
+        return device.DeviceModel.internal_static_device_QueryDeviceByPlanTypeCodeRequest_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return device.DeviceModel.internal_static_device_QueryDeviceByPlanCodeRequest_fieldAccessorTable
+        return device.DeviceModel.internal_static_device_QueryDeviceByPlanTypeCodeRequest_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                device.DeviceModel.QueryDeviceByPlanCodeRequest.class, device.DeviceModel.QueryDeviceByPlanCodeRequest.Builder.class);
+                device.DeviceModel.QueryDeviceByPlanTypeCodeRequest.class, device.DeviceModel.QueryDeviceByPlanTypeCodeRequest.Builder.class);
       }
 
-      // Construct using device.DeviceModel.QueryDeviceByPlanCodeRequest.newBuilder()
+      // Construct using device.DeviceModel.QueryDeviceByPlanTypeCodeRequest.newBuilder()
       private Builder() {
 
       }
@@ -10809,17 +10809,17 @@ public final class DeviceModel {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return device.DeviceModel.internal_static_device_QueryDeviceByPlanCodeRequest_descriptor;
+        return device.DeviceModel.internal_static_device_QueryDeviceByPlanTypeCodeRequest_descriptor;
       }
 
       @java.lang.Override
-      public device.DeviceModel.QueryDeviceByPlanCodeRequest getDefaultInstanceForType() {
-        return device.DeviceModel.QueryDeviceByPlanCodeRequest.getDefaultInstance();
+      public device.DeviceModel.QueryDeviceByPlanTypeCodeRequest getDefaultInstanceForType() {
+        return device.DeviceModel.QueryDeviceByPlanTypeCodeRequest.getDefaultInstance();
       }
 
       @java.lang.Override
-      public device.DeviceModel.QueryDeviceByPlanCodeRequest build() {
-        device.DeviceModel.QueryDeviceByPlanCodeRequest result = buildPartial();
+      public device.DeviceModel.QueryDeviceByPlanTypeCodeRequest build() {
+        device.DeviceModel.QueryDeviceByPlanTypeCodeRequest result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -10827,14 +10827,14 @@ public final class DeviceModel {
       }
 
       @java.lang.Override
-      public device.DeviceModel.QueryDeviceByPlanCodeRequest buildPartial() {
-        device.DeviceModel.QueryDeviceByPlanCodeRequest result = new device.DeviceModel.QueryDeviceByPlanCodeRequest(this);
+      public device.DeviceModel.QueryDeviceByPlanTypeCodeRequest buildPartial() {
+        device.DeviceModel.QueryDeviceByPlanTypeCodeRequest result = new device.DeviceModel.QueryDeviceByPlanTypeCodeRequest(this);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartial0(device.DeviceModel.QueryDeviceByPlanCodeRequest result) {
+      private void buildPartial0(device.DeviceModel.QueryDeviceByPlanTypeCodeRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           planCodeList_.makeImmutable();
@@ -10876,16 +10876,16 @@ public final class DeviceModel {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof device.DeviceModel.QueryDeviceByPlanCodeRequest) {
-          return mergeFrom((device.DeviceModel.QueryDeviceByPlanCodeRequest)other);
+        if (other instanceof device.DeviceModel.QueryDeviceByPlanTypeCodeRequest) {
+          return mergeFrom((device.DeviceModel.QueryDeviceByPlanTypeCodeRequest)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(device.DeviceModel.QueryDeviceByPlanCodeRequest other) {
-        if (other == device.DeviceModel.QueryDeviceByPlanCodeRequest.getDefaultInstance()) return this;
+      public Builder mergeFrom(device.DeviceModel.QueryDeviceByPlanTypeCodeRequest other) {
+        if (other == device.DeviceModel.QueryDeviceByPlanTypeCodeRequest.getDefaultInstance()) return this;
         if (!other.planCodeList_.isEmpty()) {
           if (planCodeList_.isEmpty()) {
             planCodeList_ = other.planCodeList_;
@@ -11104,23 +11104,23 @@ public final class DeviceModel {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:device.QueryDeviceByPlanCodeRequest)
+      // @@protoc_insertion_point(builder_scope:device.QueryDeviceByPlanTypeCodeRequest)
     }
 
-    // @@protoc_insertion_point(class_scope:device.QueryDeviceByPlanCodeRequest)
-    private static final device.DeviceModel.QueryDeviceByPlanCodeRequest DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:device.QueryDeviceByPlanTypeCodeRequest)
+    private static final device.DeviceModel.QueryDeviceByPlanTypeCodeRequest DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new device.DeviceModel.QueryDeviceByPlanCodeRequest();
+      DEFAULT_INSTANCE = new device.DeviceModel.QueryDeviceByPlanTypeCodeRequest();
     }
 
-    public static device.DeviceModel.QueryDeviceByPlanCodeRequest getDefaultInstance() {
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeRequest getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<QueryDeviceByPlanCodeRequest>
-        PARSER = new com.google.protobuf.AbstractParser<QueryDeviceByPlanCodeRequest>() {
+    private static final com.google.protobuf.Parser<QueryDeviceByPlanTypeCodeRequest>
+        PARSER = new com.google.protobuf.AbstractParser<QueryDeviceByPlanTypeCodeRequest>() {
       @java.lang.Override
-      public QueryDeviceByPlanCodeRequest parsePartialFrom(
+      public QueryDeviceByPlanTypeCodeRequest parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -11139,24 +11139,24 @@ public final class DeviceModel {
       }
     };
 
-    public static com.google.protobuf.Parser<QueryDeviceByPlanCodeRequest> parser() {
+    public static com.google.protobuf.Parser<QueryDeviceByPlanTypeCodeRequest> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<QueryDeviceByPlanCodeRequest> getParserForType() {
+    public com.google.protobuf.Parser<QueryDeviceByPlanTypeCodeRequest> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public device.DeviceModel.QueryDeviceByPlanCodeRequest getDefaultInstanceForType() {
+    public device.DeviceModel.QueryDeviceByPlanTypeCodeRequest getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
   }
 
-  public interface QueryDeviceByPlanCodeResponseOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:device.QueryDeviceByPlanCodeResponse)
+  public interface QueryDeviceByPlanTypeCodeResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:device.QueryDeviceByPlanTypeCodeResponse)
       com.google.protobuf.MessageOrBuilder {
 
     /**
@@ -11184,18 +11184,18 @@ public final class DeviceModel {
         int index);
   }
   /**
-   * Protobuf type {@code device.QueryDeviceByPlanCodeResponse}
+   * Protobuf type {@code device.QueryDeviceByPlanTypeCodeResponse}
    */
-  public static final class QueryDeviceByPlanCodeResponse extends
+  public static final class QueryDeviceByPlanTypeCodeResponse extends
       com.google.protobuf.GeneratedMessageV3 implements
-      // @@protoc_insertion_point(message_implements:device.QueryDeviceByPlanCodeResponse)
-      QueryDeviceByPlanCodeResponseOrBuilder {
+      // @@protoc_insertion_point(message_implements:device.QueryDeviceByPlanTypeCodeResponse)
+      QueryDeviceByPlanTypeCodeResponseOrBuilder {
   private static final long serialVersionUID = 0L;
-    // Use QueryDeviceByPlanCodeResponse.newBuilder() to construct.
-    private QueryDeviceByPlanCodeResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+    // Use QueryDeviceByPlanTypeCodeResponse.newBuilder() to construct.
+    private QueryDeviceByPlanTypeCodeResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
       super(builder);
     }
-    private QueryDeviceByPlanCodeResponse() {
+    private QueryDeviceByPlanTypeCodeResponse() {
       itemList_ = java.util.Collections.emptyList();
     }
 
@@ -11203,20 +11203,20 @@ public final class DeviceModel {
     @SuppressWarnings({"unused"})
     protected java.lang.Object newInstance(
         UnusedPrivateParameter unused) {
-      return new QueryDeviceByPlanCodeResponse();
+      return new QueryDeviceByPlanTypeCodeResponse();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
         getDescriptor() {
-      return device.DeviceModel.internal_static_device_QueryDeviceByPlanCodeResponse_descriptor;
+      return device.DeviceModel.internal_static_device_QueryDeviceByPlanTypeCodeResponse_descriptor;
     }
 
     @java.lang.Override
     protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
         internalGetFieldAccessorTable() {
-      return device.DeviceModel.internal_static_device_QueryDeviceByPlanCodeResponse_fieldAccessorTable
+      return device.DeviceModel.internal_static_device_QueryDeviceByPlanTypeCodeResponse_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
-              device.DeviceModel.QueryDeviceByPlanCodeResponse.class, device.DeviceModel.QueryDeviceByPlanCodeResponse.Builder.class);
+              device.DeviceModel.QueryDeviceByPlanTypeCodeResponse.class, device.DeviceModel.QueryDeviceByPlanTypeCodeResponse.Builder.class);
     }
 
     public static final int ITEMLIST_FIELD_NUMBER = 1;
@@ -11300,10 +11300,10 @@ public final class DeviceModel {
       if (obj == this) {
        return true;
       }
-      if (!(obj instanceof device.DeviceModel.QueryDeviceByPlanCodeResponse)) {
+      if (!(obj instanceof device.DeviceModel.QueryDeviceByPlanTypeCodeResponse)) {
         return super.equals(obj);
       }
-      device.DeviceModel.QueryDeviceByPlanCodeResponse other = (device.DeviceModel.QueryDeviceByPlanCodeResponse) obj;
+      device.DeviceModel.QueryDeviceByPlanTypeCodeResponse other = (device.DeviceModel.QueryDeviceByPlanTypeCodeResponse) obj;
 
       if (!getItemListList()
           .equals(other.getItemListList())) return false;
@@ -11327,44 +11327,44 @@ public final class DeviceModel {
       return hash;
     }
 
-    public static device.DeviceModel.QueryDeviceByPlanCodeResponse parseFrom(
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeResponse parseFrom(
         java.nio.ByteBuffer data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static device.DeviceModel.QueryDeviceByPlanCodeResponse parseFrom(
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeResponse parseFrom(
         java.nio.ByteBuffer data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static device.DeviceModel.QueryDeviceByPlanCodeResponse parseFrom(
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeResponse parseFrom(
         com.google.protobuf.ByteString data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static device.DeviceModel.QueryDeviceByPlanCodeResponse parseFrom(
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeResponse parseFrom(
         com.google.protobuf.ByteString data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static device.DeviceModel.QueryDeviceByPlanCodeResponse parseFrom(byte[] data)
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeResponse parseFrom(byte[] data)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data);
     }
-    public static device.DeviceModel.QueryDeviceByPlanCodeResponse parseFrom(
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeResponse parseFrom(
         byte[] data,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws com.google.protobuf.InvalidProtocolBufferException {
       return PARSER.parseFrom(data, extensionRegistry);
     }
-    public static device.DeviceModel.QueryDeviceByPlanCodeResponse parseFrom(java.io.InputStream input)
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeResponse parseFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static device.DeviceModel.QueryDeviceByPlanCodeResponse parseFrom(
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeResponse parseFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -11372,26 +11372,26 @@ public final class DeviceModel {
           .parseWithIOException(PARSER, input, extensionRegistry);
     }
 
-    public static device.DeviceModel.QueryDeviceByPlanCodeResponse parseDelimitedFrom(java.io.InputStream input)
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeResponse parseDelimitedFrom(java.io.InputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input);
     }
 
-    public static device.DeviceModel.QueryDeviceByPlanCodeResponse parseDelimitedFrom(
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeResponse parseDelimitedFrom(
         java.io.InputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
     }
-    public static device.DeviceModel.QueryDeviceByPlanCodeResponse parseFrom(
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeResponse parseFrom(
         com.google.protobuf.CodedInputStream input)
         throws java.io.IOException {
       return com.google.protobuf.GeneratedMessageV3
           .parseWithIOException(PARSER, input);
     }
-    public static device.DeviceModel.QueryDeviceByPlanCodeResponse parseFrom(
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeResponse parseFrom(
         com.google.protobuf.CodedInputStream input,
         com.google.protobuf.ExtensionRegistryLite extensionRegistry)
         throws java.io.IOException {
@@ -11404,7 +11404,7 @@ public final class DeviceModel {
     public static Builder newBuilder() {
       return DEFAULT_INSTANCE.toBuilder();
     }
-    public static Builder newBuilder(device.DeviceModel.QueryDeviceByPlanCodeResponse prototype) {
+    public static Builder newBuilder(device.DeviceModel.QueryDeviceByPlanTypeCodeResponse prototype) {
       return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
     }
     @java.lang.Override
@@ -11420,26 +11420,26 @@ public final class DeviceModel {
       return builder;
     }
     /**
-     * Protobuf type {@code device.QueryDeviceByPlanCodeResponse}
+     * Protobuf type {@code device.QueryDeviceByPlanTypeCodeResponse}
      */
     public static final class Builder extends
         com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:device.QueryDeviceByPlanCodeResponse)
-        device.DeviceModel.QueryDeviceByPlanCodeResponseOrBuilder {
+        // @@protoc_insertion_point(builder_implements:device.QueryDeviceByPlanTypeCodeResponse)
+        device.DeviceModel.QueryDeviceByPlanTypeCodeResponseOrBuilder {
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return device.DeviceModel.internal_static_device_QueryDeviceByPlanCodeResponse_descriptor;
+        return device.DeviceModel.internal_static_device_QueryDeviceByPlanTypeCodeResponse_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return device.DeviceModel.internal_static_device_QueryDeviceByPlanCodeResponse_fieldAccessorTable
+        return device.DeviceModel.internal_static_device_QueryDeviceByPlanTypeCodeResponse_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                device.DeviceModel.QueryDeviceByPlanCodeResponse.class, device.DeviceModel.QueryDeviceByPlanCodeResponse.Builder.class);
+                device.DeviceModel.QueryDeviceByPlanTypeCodeResponse.class, device.DeviceModel.QueryDeviceByPlanTypeCodeResponse.Builder.class);
       }
 
-      // Construct using device.DeviceModel.QueryDeviceByPlanCodeResponse.newBuilder()
+      // Construct using device.DeviceModel.QueryDeviceByPlanTypeCodeResponse.newBuilder()
       private Builder() {
 
       }
@@ -11466,17 +11466,17 @@ public final class DeviceModel {
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor
           getDescriptorForType() {
-        return device.DeviceModel.internal_static_device_QueryDeviceByPlanCodeResponse_descriptor;
+        return device.DeviceModel.internal_static_device_QueryDeviceByPlanTypeCodeResponse_descriptor;
       }
 
       @java.lang.Override
-      public device.DeviceModel.QueryDeviceByPlanCodeResponse getDefaultInstanceForType() {
-        return device.DeviceModel.QueryDeviceByPlanCodeResponse.getDefaultInstance();
+      public device.DeviceModel.QueryDeviceByPlanTypeCodeResponse getDefaultInstanceForType() {
+        return device.DeviceModel.QueryDeviceByPlanTypeCodeResponse.getDefaultInstance();
       }
 
       @java.lang.Override
-      public device.DeviceModel.QueryDeviceByPlanCodeResponse build() {
-        device.DeviceModel.QueryDeviceByPlanCodeResponse result = buildPartial();
+      public device.DeviceModel.QueryDeviceByPlanTypeCodeResponse build() {
+        device.DeviceModel.QueryDeviceByPlanTypeCodeResponse result = buildPartial();
         if (!result.isInitialized()) {
           throw newUninitializedMessageException(result);
         }
@@ -11484,15 +11484,15 @@ public final class DeviceModel {
       }
 
       @java.lang.Override
-      public device.DeviceModel.QueryDeviceByPlanCodeResponse buildPartial() {
-        device.DeviceModel.QueryDeviceByPlanCodeResponse result = new device.DeviceModel.QueryDeviceByPlanCodeResponse(this);
+      public device.DeviceModel.QueryDeviceByPlanTypeCodeResponse buildPartial() {
+        device.DeviceModel.QueryDeviceByPlanTypeCodeResponse result = new device.DeviceModel.QueryDeviceByPlanTypeCodeResponse(this);
         buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartialRepeatedFields(device.DeviceModel.QueryDeviceByPlanCodeResponse result) {
+      private void buildPartialRepeatedFields(device.DeviceModel.QueryDeviceByPlanTypeCodeResponse result) {
         if (itemListBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
             itemList_ = java.util.Collections.unmodifiableList(itemList_);
@@ -11504,7 +11504,7 @@ public final class DeviceModel {
         }
       }
 
-      private void buildPartial0(device.DeviceModel.QueryDeviceByPlanCodeResponse result) {
+      private void buildPartial0(device.DeviceModel.QueryDeviceByPlanTypeCodeResponse result) {
         int from_bitField0_ = bitField0_;
       }
 
@@ -11542,16 +11542,16 @@ public final class DeviceModel {
       }
       @java.lang.Override
       public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof device.DeviceModel.QueryDeviceByPlanCodeResponse) {
-          return mergeFrom((device.DeviceModel.QueryDeviceByPlanCodeResponse)other);
+        if (other instanceof device.DeviceModel.QueryDeviceByPlanTypeCodeResponse) {
+          return mergeFrom((device.DeviceModel.QueryDeviceByPlanTypeCodeResponse)other);
         } else {
           super.mergeFrom(other);
           return this;
         }
       }
 
-      public Builder mergeFrom(device.DeviceModel.QueryDeviceByPlanCodeResponse other) {
-        if (other == device.DeviceModel.QueryDeviceByPlanCodeResponse.getDefaultInstance()) return this;
+      public Builder mergeFrom(device.DeviceModel.QueryDeviceByPlanTypeCodeResponse other) {
+        if (other == device.DeviceModel.QueryDeviceByPlanTypeCodeResponse.getDefaultInstance()) return this;
         if (itemListBuilder_ == null) {
           if (!other.itemList_.isEmpty()) {
             if (itemList_.isEmpty()) {
@@ -11886,23 +11886,23 @@ public final class DeviceModel {
       }
 
 
-      // @@protoc_insertion_point(builder_scope:device.QueryDeviceByPlanCodeResponse)
+      // @@protoc_insertion_point(builder_scope:device.QueryDeviceByPlanTypeCodeResponse)
     }
 
-    // @@protoc_insertion_point(class_scope:device.QueryDeviceByPlanCodeResponse)
-    private static final device.DeviceModel.QueryDeviceByPlanCodeResponse DEFAULT_INSTANCE;
+    // @@protoc_insertion_point(class_scope:device.QueryDeviceByPlanTypeCodeResponse)
+    private static final device.DeviceModel.QueryDeviceByPlanTypeCodeResponse DEFAULT_INSTANCE;
     static {
-      DEFAULT_INSTANCE = new device.DeviceModel.QueryDeviceByPlanCodeResponse();
+      DEFAULT_INSTANCE = new device.DeviceModel.QueryDeviceByPlanTypeCodeResponse();
     }
 
-    public static device.DeviceModel.QueryDeviceByPlanCodeResponse getDefaultInstance() {
+    public static device.DeviceModel.QueryDeviceByPlanTypeCodeResponse getDefaultInstance() {
       return DEFAULT_INSTANCE;
     }
 
-    private static final com.google.protobuf.Parser<QueryDeviceByPlanCodeResponse>
-        PARSER = new com.google.protobuf.AbstractParser<QueryDeviceByPlanCodeResponse>() {
+    private static final com.google.protobuf.Parser<QueryDeviceByPlanTypeCodeResponse>
+        PARSER = new com.google.protobuf.AbstractParser<QueryDeviceByPlanTypeCodeResponse>() {
       @java.lang.Override
-      public QueryDeviceByPlanCodeResponse parsePartialFrom(
+      public QueryDeviceByPlanTypeCodeResponse parsePartialFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
@@ -11921,17 +11921,17 @@ public final class DeviceModel {
       }
     };
 
-    public static com.google.protobuf.Parser<QueryDeviceByPlanCodeResponse> parser() {
+    public static com.google.protobuf.Parser<QueryDeviceByPlanTypeCodeResponse> parser() {
       return PARSER;
     }
 
     @java.lang.Override
-    public com.google.protobuf.Parser<QueryDeviceByPlanCodeResponse> getParserForType() {
+    public com.google.protobuf.Parser<QueryDeviceByPlanTypeCodeResponse> getParserForType() {
       return PARSER;
     }
 
     @java.lang.Override
-    public device.DeviceModel.QueryDeviceByPlanCodeResponse getDefaultInstanceForType() {
+    public device.DeviceModel.QueryDeviceByPlanTypeCodeResponse getDefaultInstanceForType() {
       return DEFAULT_INSTANCE;
     }
 
@@ -13225,15 +13225,15 @@ public final class DeviceModel {
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_device_DeviceModelInfo_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_device_QueryDeviceByPlanCodeRequest_descriptor;
+    internal_static_device_QueryDeviceByPlanTypeCodeRequest_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_device_QueryDeviceByPlanCodeRequest_fieldAccessorTable;
+      internal_static_device_QueryDeviceByPlanTypeCodeRequest_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_device_QueryDeviceByPlanCodeResponse_descriptor;
+    internal_static_device_QueryDeviceByPlanTypeCodeResponse_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
-      internal_static_device_QueryDeviceByPlanCodeResponse_fieldAccessorTable;
+      internal_static_device_QueryDeviceByPlanTypeCodeResponse_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_device_DeviceItemInfo_descriptor;
   private static final 
@@ -13275,33 +13275,34 @@ public final class DeviceModel {
       "\n\004type\030\001 \001(\005\"H\n\036QueryDeviceModelByTypeRe" +
       "sponse\022&\n\005items\030\001 \003(\0132\027.device.DeviceMod" +
       "elInfo\"B\n\017DeviceModelInfo\022\014\n\004code\030\001 \001(\t\022" +
-      "\r\n\005model\030\002 \001(\t\022\022\n\ndeviceName\030\003 \001(\t\"4\n\034Qu" +
-      "eryDeviceByPlanCodeRequest\022\024\n\014planCodeLi" +
-      "st\030\001 \003(\t\"I\n\035QueryDeviceByPlanCodeRespons" +
-      "e\022(\n\010itemList\030\001 \003(\0132\026.device.DeviceItemI" +
-      "nfo\"Y\n\016DeviceItemInfo\022\n\n\002sn\030\001 \001(\t\022\r\n\005mod" +
-      "el\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(\005\022\020\n\010" +
-      "planType\030\005 \001(\t2\351\005\n\022DeviceModelService\022\213\001" +
-      "\n\031CreateOrUpdateDeviceModel\022 .device.Cre" +
-      "ateDeviceModelRequest\032!.device.CreateDev" +
-      "iceModelResponse\")\202\323\344\223\002#\"\036/device-model/" +
-      "create_or_update:\001*\022\222\001\n\027UpdateDeviceMode" +
-      "lStatus\022&.device.UpdateDeviceModelStatus" +
-      "Request\032\'.device.UpdateDeviceModelStatus" +
-      "Response\"&\202\323\344\223\002 \"\033/device-model/update-s" +
-      "tatus:\001*\022\200\001\n\024QueryDeviceModelPage\022#.devi" +
-      "ce.QueryDeviceModelPageRequest\032$.device." +
-      "QueryDeviceModelPageResponse\"\035\202\323\344\223\002\027\"\022/d" +
-      "evice-model/page:\001*\022\217\001\n\026QueryDeviceModel" +
-      "ByType\022%.device.QueryDeviceModelByTypeRe" +
-      "quest\032&.device.QueryDeviceModelByTypeRes" +
-      "ponse\"&\202\323\344\223\002 \"\033/device-model/query-by-ty" +
-      "pe:\001*\022\232\001\n\031QueryDeviceByPlanCodeList\022$.de" +
-      "vice.QueryDeviceByPlanCodeRequest\032%.devi" +
-      "ce.QueryDeviceByPlanCodeResponse\"0\202\323\344\223\002*" +
-      "\"%/device-model/query_by_plan_code_list:" +
-      "\001*B?\n\006deviceB\013DeviceModelZ(gitlab.yzygs." +
-      "com/physician/idl/go/deviceb\006proto3"
+      "\r\n\005model\030\002 \001(\t\022\022\n\ndeviceName\030\003 \001(\t\"8\n Qu" +
+      "eryDeviceByPlanTypeCodeRequest\022\024\n\014planCo" +
+      "deList\030\001 \003(\t\"M\n!QueryDeviceByPlanTypeCod" +
+      "eResponse\022(\n\010itemList\030\001 \003(\0132\026.device.Dev" +
+      "iceItemInfo\"Y\n\016DeviceItemInfo\022\n\n\002sn\030\001 \001(" +
+      "\t\022\r\n\005model\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004" +
+      " \001(\005\022\020\n\010planType\030\005 \001(\t2\361\005\n\022DeviceModelSe" +
+      "rvice\022\213\001\n\031CreateOrUpdateDeviceModel\022 .de" +
+      "vice.CreateDeviceModelRequest\032!.device.C" +
+      "reateDeviceModelResponse\")\202\323\344\223\002#\"\036/devic" +
+      "e-model/create_or_update:\001*\022\222\001\n\027UpdateDe" +
+      "viceModelStatus\022&.device.UpdateDeviceMod" +
+      "elStatusRequest\032\'.device.UpdateDeviceMod" +
+      "elStatusResponse\"&\202\323\344\223\002 \"\033/device-model/" +
+      "update-status:\001*\022\200\001\n\024QueryDeviceModelPag" +
+      "e\022#.device.QueryDeviceModelPageRequest\032$" +
+      ".device.QueryDeviceModelPageResponse\"\035\202\323" +
+      "\344\223\002\027\"\022/device-model/page:\001*\022\217\001\n\026QueryDev" +
+      "iceModelByType\022%.device.QueryDeviceModel" +
+      "ByTypeRequest\032&.device.QueryDeviceModelB" +
+      "yTypeResponse\"&\202\323\344\223\002 \"\033/device-model/que" +
+      "ry-by-type:\001*\022\242\001\n\031QueryDeviceByPlanTypeC" +
+      "ode\022(.device.QueryDeviceByPlanTypeCodeRe" +
+      "quest\032).device.QueryDeviceByPlanTypeCode" +
+      "Response\"0\202\323\344\223\002*\"%/device-model/query_by" +
+      "_plan_code_list:\001*B?\n\006deviceB\013DeviceMode" +
+      "lZ(gitlab.yzygs.com/physician/idl/go/dev" +
+      "iceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -13375,17 +13376,17 @@ public final class DeviceModel {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceModelInfo_descriptor,
         new java.lang.String[] { "Code", "Model", "DeviceName", });
-    internal_static_device_QueryDeviceByPlanCodeRequest_descriptor =
+    internal_static_device_QueryDeviceByPlanTypeCodeRequest_descriptor =
       getDescriptor().getMessageTypes().get(11);
-    internal_static_device_QueryDeviceByPlanCodeRequest_fieldAccessorTable = new
+    internal_static_device_QueryDeviceByPlanTypeCodeRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_device_QueryDeviceByPlanCodeRequest_descriptor,
+        internal_static_device_QueryDeviceByPlanTypeCodeRequest_descriptor,
         new java.lang.String[] { "PlanCodeList", });
-    internal_static_device_QueryDeviceByPlanCodeResponse_descriptor =
+    internal_static_device_QueryDeviceByPlanTypeCodeResponse_descriptor =
       getDescriptor().getMessageTypes().get(12);
-    internal_static_device_QueryDeviceByPlanCodeResponse_fieldAccessorTable = new
+    internal_static_device_QueryDeviceByPlanTypeCodeResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
-        internal_static_device_QueryDeviceByPlanCodeResponse_descriptor,
+        internal_static_device_QueryDeviceByPlanTypeCodeResponse_descriptor,
         new java.lang.String[] { "ItemList", });
     internal_static_device_DeviceItemInfo_descriptor =
       getDescriptor().getMessageTypes().get(13);

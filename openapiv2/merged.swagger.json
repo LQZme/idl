@@ -618,14 +618,14 @@
 		},
 		"/device-model/query_by_plan_code_list": {
 			"post": {
-				"operationId": "DeviceModelService_QueryDeviceByPlanCodeList",
+				"operationId": "DeviceModelService_QueryDeviceByPlanTypeCode",
 				"parameters": [
 					{
 						"in": "body",
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/deviceQueryDeviceByPlanCodeRequest"
+							"$ref": "#/definitions/deviceQueryDeviceByPlanTypeCodeRequest"
 						}
 					}
 				],
@@ -633,7 +633,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/deviceQueryDeviceByPlanCodeResponse"
+							"$ref": "#/definitions/deviceQueryDeviceByPlanTypeCodeResponse"
 						}
 					},
 					"default": {
@@ -20865,6 +20865,39 @@
 				]
 			}
 		},
+		"/v1/system_config/{mechanism_code}": {
+			"delete": {
+				"operationId": "MechanismModelConfigService_DeleteMechanismModelConfig",
+				"parameters": [
+					{
+						"description": "机构code",
+						"in": "path",
+						"name": "mechanism_code",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "删除机构配置",
+				"tags": [
+					"MechanismModelConfigService"
+				]
+			}
+		},
 		"/v1/system_dict": {
 			"get": {
 				"operationId": "SystemDictService_List",
@@ -28111,7 +28144,7 @@
 			"title": "红外图像上传返回参数",
 			"type": "object"
 		},
-		"deviceQueryDeviceByPlanCodeRequest": {
+		"deviceQueryDeviceByPlanTypeCodeRequest": {
 			"properties": {
 				"planCodeList": {
 					"items": {
@@ -28123,7 +28156,7 @@
 			},
 			"type": "object"
 		},
-		"deviceQueryDeviceByPlanCodeResponse": {
+		"deviceQueryDeviceByPlanTypeCodeResponse": {
 			"properties": {
 				"itemList": {
 					"items": {
