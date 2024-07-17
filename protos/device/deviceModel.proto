@@ -125,6 +125,8 @@ message DeviceModelItem {
     string createTime = 7;
     // 状态
     int32 status = 8;
+    // 关联检查/治疗类型集合
+    repeated RelationItem relationItems = 9;
 }
 
 message QueryDeviceModelByTypeRequest {
