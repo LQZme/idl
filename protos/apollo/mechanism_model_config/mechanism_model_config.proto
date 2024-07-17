@@ -43,7 +43,7 @@ rpc GetCheckConfig(GetConfigRequest) returns(GetCheckConfigResponse){
   //删除机构配置
   rpc DeleteMechanismModelConfig(DeleteRequest) returns(google.protobuf.Empty) {
     option (google.api.http) = {
-      delete: "/v1/system_config/{mechanism_code}"
+      delete: "/v1/system_config/{mechanism_code}" 
     };
   };
 
