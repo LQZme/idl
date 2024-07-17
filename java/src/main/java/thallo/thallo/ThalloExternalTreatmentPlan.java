@@ -38794,10 +38794,10 @@ public final class ThalloExternalTreatmentPlan {
      * 设备类型
      * </pre>
      *
-     * <code>int32 type = 1;</code>
-     * @return The type.
+     * <code>int32 plan_type = 1;</code>
+     * @return The planType.
      */
-    int getType();
+    int getPlanType();
 
     /**
      * <pre>
@@ -38901,19 +38901,19 @@ public final class ThalloExternalTreatmentPlan {
               thallo.ThalloExternalTreatmentPlan.Equipment.class, thallo.ThalloExternalTreatmentPlan.Equipment.Builder.class);
     }
 
-    public static final int TYPE_FIELD_NUMBER = 1;
-    private int type_ = 0;
+    public static final int PLAN_TYPE_FIELD_NUMBER = 1;
+    private int planType_ = 0;
     /**
      * <pre>
      * 设备类型
      * </pre>
      *
-     * <code>int32 type = 1;</code>
-     * @return The type.
+     * <code>int32 plan_type = 1;</code>
+     * @return The planType.
      */
     @java.lang.Override
-    public int getType() {
-      return type_;
+    public int getPlanType() {
+      return planType_;
     }
 
     public static final int NAME_FIELD_NUMBER = 2;
@@ -39071,8 +39071,8 @@ public final class ThalloExternalTreatmentPlan {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (type_ != 0) {
-        output.writeInt32(1, type_);
+      if (planType_ != 0) {
+        output.writeInt32(1, planType_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
@@ -39092,9 +39092,9 @@ public final class ThalloExternalTreatmentPlan {
       if (size != -1) return size;
 
       size = 0;
-      if (type_ != 0) {
+      if (planType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, type_);
+          .computeInt32Size(1, planType_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
@@ -39120,8 +39120,8 @@ public final class ThalloExternalTreatmentPlan {
       }
       thallo.ThalloExternalTreatmentPlan.Equipment other = (thallo.ThalloExternalTreatmentPlan.Equipment) obj;
 
-      if (getType()
-          != other.getType()) return false;
+      if (getPlanType()
+          != other.getPlanType()) return false;
       if (!getName()
           .equals(other.getName())) return false;
       if (!getModel()
@@ -39139,8 +39139,8 @@ public final class ThalloExternalTreatmentPlan {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getType();
+      hash = (37 * hash) + PLAN_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getPlanType();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + MODEL_FIELD_NUMBER;
@@ -39282,7 +39282,7 @@ public final class ThalloExternalTreatmentPlan {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        type_ = 0;
+        planType_ = 0;
         name_ = "";
         model_ = "";
         sn_ = "";
@@ -39320,7 +39320,7 @@ public final class ThalloExternalTreatmentPlan {
       private void buildPartial0(thallo.ThalloExternalTreatmentPlan.Equipment result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.type_ = type_;
+          result.planType_ = planType_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.name_ = name_;
@@ -39377,8 +39377,8 @@ public final class ThalloExternalTreatmentPlan {
 
       public Builder mergeFrom(thallo.ThalloExternalTreatmentPlan.Equipment other) {
         if (other == thallo.ThalloExternalTreatmentPlan.Equipment.getDefaultInstance()) return this;
-        if (other.getType() != 0) {
-          setType(other.getType());
+        if (other.getPlanType() != 0) {
+          setPlanType(other.getPlanType());
         }
         if (!other.getName().isEmpty()) {
           name_ = other.name_;
@@ -39422,7 +39422,7 @@ public final class ThalloExternalTreatmentPlan {
                 done = true;
                 break;
               case 8: {
-                type_ = input.readInt32();
+                planType_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
@@ -39458,31 +39458,31 @@ public final class ThalloExternalTreatmentPlan {
       }
       private int bitField0_;
 
-      private int type_ ;
+      private int planType_ ;
       /**
        * <pre>
        * 设备类型
        * </pre>
        *
-       * <code>int32 type = 1;</code>
-       * @return The type.
+       * <code>int32 plan_type = 1;</code>
+       * @return The planType.
        */
       @java.lang.Override
-      public int getType() {
-        return type_;
+      public int getPlanType() {
+        return planType_;
       }
       /**
        * <pre>
        * 设备类型
        * </pre>
        *
-       * <code>int32 type = 1;</code>
-       * @param value The type to set.
+       * <code>int32 plan_type = 1;</code>
+       * @param value The planType to set.
        * @return This builder for chaining.
        */
-      public Builder setType(int value) {
+      public Builder setPlanType(int value) {
 
-        type_ = value;
+        planType_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -39492,12 +39492,12 @@ public final class ThalloExternalTreatmentPlan {
        * 设备类型
        * </pre>
        *
-       * <code>int32 type = 1;</code>
+       * <code>int32 plan_type = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearType() {
+      public Builder clearPlanType() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        type_ = 0;
+        planType_ = 0;
         onChanged();
         return this;
       }
@@ -46861,63 +46861,63 @@ public final class ThalloExternalTreatmentPlan {
       "\030\006 \001(\005\022\025\n\rinfrared_time\030\007 \001(\005\022\026\n\016sterili" +
       "ze_time\030\010 \001(\005\022\016\n\006remark\030\t \001(\t\022\014\n\004tips\030\n " +
       "\001(\t\"C\n\010PainInfo\022\014\n\004name\030\001 \001(\t\022)\n\010content" +
-      "s\030\002 \003(\0132\027.thallo.PainInfoContent\"B\n\tEqui" +
-      "pment\022\014\n\004type\030\001 \001(\005\022\014\n\004name\030\002 \001(\t\022\r\n\005mod" +
-      "el\030\003 \001(\t\022\n\n\002sn\030\004 \001(\t\"4\n\017PainInfoContent\022" +
-      "\017\n\007content\030\001 \001(\t\022\020\n\010pictures\030\002 \001(\t\"&\n\030Ba" +
-      "tchChangeStatusRequest\022\n\n\002id\030\001 \003(\005\",\n\034Ba" +
-      "tchChangePlanStatusRequest\022\014\n\004code\030\001 \003(\t" +
-      "\"\227\001\n\017ListPlanRequest\022\014\n\004page\030\001 \001(\005\022\021\n\tpa" +
-      "ge_size\030\002 \001(\005\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(" +
-      "\005\022\016\n\006status\030\005 \001(\005\022\017\n\007creator\030\006 \001(\t\022\026\n\016me" +
-      "chanism_code\030\007 \001(\t\022\016\n\006source\030\010 \001(\005\"O\n\020Li" +
-      "stPlanResponse\022\r\n\005total\030\001 \001(\005\022,\n\005items\030\002" +
-      " \003(\0132\035.thallo.ExternalTreatmentPlan\"V\n\025C" +
-      "onsultationQueryItem\022\024\n\014disease_code\030\001 \001" +
-      "(\t\022\'\n\037dialectical_classification_code\030\002 " +
-      "\001(\t\"U\n%GetPlansToAssistedConsultationReq" +
-      "uest\022,\n\005items\030\001 \003(\0132\035.thallo.Consultatio" +
-      "nQueryItem\"V\n&GetPlansToAssistedConsulta" +
-      "tionResponse\022,\n\005items\030\001 \003(\0132\035.thallo.Ext" +
-      "ernalTreatmentPlan2\235\013\n\013PlanService\022^\n\004Li" +
-      "st\022\027.thallo.ListPlanRequest\032\030.thallo.Lis" +
-      "tPlanResponse\"#\202\323\344\223\002\035\022\033/v1/external_trea" +
-      "tment_plan\022y\n\tGetByCode\022\034.thallo.GetPlan" +
-      "ByCodeRequest\032\035.thallo.ExternalTreatment" +
-      "Plan\"/\202\323\344\223\002)\022\'/v1/external_treatment_pla" +
-      "n/{plan_code}\022g\n\006Create\022\035.thallo.Externa" +
-      "lTreatmentPlan\032\026.google.protobuf.Empty\"&" +
-      "\202\323\344\223\002 \"\033/v1/external_treatment_plan:\001*\022g" +
-      "\n\006Update\022\035.thallo.ExternalTreatmentPlan\032" +
-      "\026.google.protobuf.Empty\"&\202\323\344\223\002 \032\033/v1/ext" +
-      "ernal_treatment_plan:\001*\022|\n\nGetDetails\022$." +
+      "s\030\002 \003(\0132\027.thallo.PainInfoContent\"G\n\tEqui" +
+      "pment\022\021\n\tplan_type\030\001 \001(\005\022\014\n\004name\030\002 \001(\t\022\r" +
+      "\n\005model\030\003 \001(\t\022\n\n\002sn\030\004 \001(\t\"4\n\017PainInfoCon" +
+      "tent\022\017\n\007content\030\001 \001(\t\022\020\n\010pictures\030\002 \001(\t\"" +
+      "&\n\030BatchChangeStatusRequest\022\n\n\002id\030\001 \003(\005\"" +
+      ",\n\034BatchChangePlanStatusRequest\022\014\n\004code\030" +
+      "\001 \003(\t\"\227\001\n\017ListPlanRequest\022\014\n\004page\030\001 \001(\005\022" +
+      "\021\n\tpage_size\030\002 \001(\005\022\014\n\004name\030\003 \001(\t\022\014\n\004type" +
+      "\030\004 \001(\005\022\016\n\006status\030\005 \001(\005\022\017\n\007creator\030\006 \001(\t\022" +
+      "\026\n\016mechanism_code\030\007 \001(\t\022\016\n\006source\030\010 \001(\005\"" +
+      "O\n\020ListPlanResponse\022\r\n\005total\030\001 \001(\005\022,\n\005it" +
+      "ems\030\002 \003(\0132\035.thallo.ExternalTreatmentPlan" +
+      "\"V\n\025ConsultationQueryItem\022\024\n\014disease_cod" +
+      "e\030\001 \001(\t\022\'\n\037dialectical_classification_co" +
+      "de\030\002 \001(\t\"U\n%GetPlansToAssistedConsultati" +
+      "onRequest\022,\n\005items\030\001 \003(\0132\035.thallo.Consul" +
+      "tationQueryItem\"V\n&GetPlansToAssistedCon" +
+      "sultationResponse\022,\n\005items\030\001 \003(\0132\035.thall" +
+      "o.ExternalTreatmentPlan2\235\013\n\013PlanService\022" +
+      "^\n\004List\022\027.thallo.ListPlanRequest\032\030.thall" +
+      "o.ListPlanResponse\"#\202\323\344\223\002\035\022\033/v1/external" +
+      "_treatment_plan\022y\n\tGetByCode\022\034.thallo.Ge" +
+      "tPlanByCodeRequest\032\035.thallo.ExternalTrea" +
+      "tmentPlan\"/\202\323\344\223\002)\022\'/v1/external_treatmen" +
+      "t_plan/{plan_code}\022g\n\006Create\022\035.thallo.Ex" +
+      "ternalTreatmentPlan\032\026.google.protobuf.Em" +
+      "pty\"&\202\323\344\223\002 \"\033/v1/external_treatment_plan" +
+      ":\001*\022g\n\006Update\022\035.thallo.ExternalTreatment" +
+      "Plan\032\026.google.protobuf.Empty\"&\202\323\344\223\002 \032\033/v" +
+      "1/external_treatment_plan:\001*\022|\n\nGetDetai" +
+      "ls\022$.thallo.ExternalTreatmentPlanInfoReq" +
+      "\032\030.thallo.ListPlanResponse\".\202\323\344\223\002(\022&/v1/" +
+      "external_treatment_plan/fetch/info\022v\n\014Ch" +
+      "angeStatus\022\037.thallo.ChangePlanStatusRequ" +
+      "est\032\026.google.protobuf.Empty\"-\202\323\344\223\002\'\032\"/v1" +
+      "/external_treatment_plan/{code}:\001*\022\206\001\n\021B" +
+      "atchChangeStatus\022$.thallo.BatchChangePla" +
+      "nStatusRequest\032\026.google.protobuf.Empty\"3" +
+      "\202\323\344\223\002-\032(/v1/external_treatment_plan/batc" +
+      "h/update:\001*\022\207\001\n\025GetAuthorizedPlanList\022$." +
       "thallo.ExternalTreatmentPlanInfoReq\032\030.th" +
       "allo.ListPlanResponse\".\202\323\344\223\002(\022&/v1/exter" +
-      "nal_treatment_plan/fetch/info\022v\n\014ChangeS" +
-      "tatus\022\037.thallo.ChangePlanStatusRequest\032\026" +
-      ".google.protobuf.Empty\"-\202\323\344\223\002\'\032\"/v1/exte" +
-      "rnal_treatment_plan/{code}:\001*\022\206\001\n\021BatchC" +
-      "hangeStatus\022$.thallo.BatchChangePlanStat" +
-      "usRequest\032\026.google.protobuf.Empty\"3\202\323\344\223\002" +
-      "-\032(/v1/external_treatment_plan/batch/upd" +
-      "ate:\001*\022\207\001\n\025GetAuthorizedPlanList\022$.thall" +
-      "o.ExternalTreatmentPlanInfoReq\032\030.thallo." +
-      "ListPlanResponse\".\202\323\344\223\002(\022&/v1/external_t" +
-      "reatment_plan/authorized\022z\n\017AndroidPlanL" +
-      "ist\022+.thallo.ExternalTreatmentPlanInfoAn" +
-      "droidReq\032\030.thallo.ListPlanResponse\" \202\323\344\223" +
-      "\002\032\"\025/v1/android/plan/list:\001*\022|\n\026AndroidG" +
-      "etAcupointList\022\036.thallo.GetAcupointListR" +
-      "equest\032\037.thallo.GetAcupointListResponse\"" +
-      "!\202\323\344\223\002\033\022\031/v1/android/acupoint/list\022Z\n\021Ge" +
-      "tEnablePlanList\022 .thallo.GetEnablePlanLi" +
-      "stRequest\032!.thallo.GetEnablePlanListResp" +
-      "onse\"\000\022\201\001\n\036GetPlansToAssistedConsultatio" +
-      "n\022-.thallo.GetPlansToAssistedConsultatio" +
-      "nRequest\032..thallo.GetPlansToAssistedCons" +
-      "ultationResponse\"\000BT\n\006thalloB\033ThalloExte" +
-      "rnalTreatmentPlanZ-gitlab.yzygs.com/phys" +
-      "ician/idl/go/thallo/planb\006proto3"
+      "nal_treatment_plan/authorized\022z\n\017Android" +
+      "PlanList\022+.thallo.ExternalTreatmentPlanI" +
+      "nfoAndroidReq\032\030.thallo.ListPlanResponse\"" +
+      " \202\323\344\223\002\032\"\025/v1/android/plan/list:\001*\022|\n\026And" +
+      "roidGetAcupointList\022\036.thallo.GetAcupoint" +
+      "ListRequest\032\037.thallo.GetAcupointListResp" +
+      "onse\"!\202\323\344\223\002\033\022\031/v1/android/acupoint/list\022" +
+      "Z\n\021GetEnablePlanList\022 .thallo.GetEnableP" +
+      "lanListRequest\032!.thallo.GetEnablePlanLis" +
+      "tResponse\"\000\022\201\001\n\036GetPlansToAssistedConsul" +
+      "tation\022-.thallo.GetPlansToAssistedConsul" +
+      "tationRequest\032..thallo.GetPlansToAssiste" +
+      "dConsultationResponse\"\000BT\n\006thalloB\033Thall" +
+      "oExternalTreatmentPlanZ-gitlab.yzygs.com" +
+      "/physician/idl/go/thallo/planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -47062,7 +47062,7 @@ public final class ThalloExternalTreatmentPlan {
     internal_static_thallo_Equipment_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_thallo_Equipment_descriptor,
-        new java.lang.String[] { "Type", "Name", "Model", "Sn", });
+        new java.lang.String[] { "PlanType", "Name", "Model", "Sn", });
     internal_static_thallo_PainInfoContent_descriptor =
       getDescriptor().getMessageTypes().get(21);
     internal_static_thallo_PainInfoContent_fieldAccessorTable = new

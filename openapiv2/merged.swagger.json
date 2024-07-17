@@ -51039,14 +51039,14 @@
 					"title": "设备名称",
 					"type": "string"
 				},
-				"sn": {
-					"title": "设备序列号",
-					"type": "string"
-				},
-				"type": {
+				"plan_type": {
 					"format": "int32",
 					"title": "设备类型",
 					"type": "integer"
+				},
+				"sn": {
+					"title": "设备序列号",
+					"type": "string"
 				}
 			},
 			"title": "设备信息",

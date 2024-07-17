@@ -681,7 +681,7 @@
     "thalloEquipment": {
       "type": "object",
       "properties": {
-        "type": {
+        "plan_type": {
           "type": "integer",
           "format": "int32",
           "title": "设备类型"

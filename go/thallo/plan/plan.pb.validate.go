@@ -2836,7 +2836,7 @@ func (m *Equipment) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for Type
+	// no validation rules for PlanType
 
 	// no validation rules for Name
 
