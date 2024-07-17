@@ -24,7 +24,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/medicinal_materialListResponse"
+              "$ref": "#/definitions/gaeaListResponse"
             }
           },
           "default": {
@@ -57,7 +57,7 @@
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/medicinal_materialListResponse"
+              "$ref": "#/definitions/gaeaListResponse"
             }
           },
           "default": {
@@ -162,7 +162,7 @@
         }
       }
     },
-    "medicinal_materialListResponse": {
+    "gaeaListResponse": {
       "type": "object",
       "properties": {
         "items": {

@@ -16467,7 +16467,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/medicinal_materialListResponse"
+							"$ref": "#/definitions/gaeaListResponse"
 						}
 					},
 					"default": {
@@ -16506,7 +16506,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/medicinal_materialListResponse"
+							"$ref": "#/definitions/gaeaListResponse"
 						}
 					},
 					"default": {
@@ -31251,6 +31251,18 @@
 				"unit": {
 					"title": "单位",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/ListResponseMedicinalMaterial",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
@@ -46195,7 +46207,7 @@
 			"properties": {
 				"items": {
 					"items": {
-						"$ref": "#/definitions/ListResponseMedicinalMaterial",
+						"$ref": "#/definitions/medicinal_materialMedicinalMaterial",
 						"type": "object"
 					},
 					"type": "array"

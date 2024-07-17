@@ -117,7 +117,7 @@ func RegisterMedicinalMaterialServiceHandlerServer(ctx context.Context, mux *run
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.medicinal_material.MedicinalMaterialService/List", runtime.WithHTTPPathPattern("/v1/medicinal_material"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/gaea.MedicinalMaterialService/List", runtime.WithHTTPPathPattern("/v1/medicinal_material"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -142,7 +142,7 @@ func RegisterMedicinalMaterialServiceHandlerServer(ctx context.Context, mux *run
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/apollo.medicinal_material.MedicinalMaterialService/Search", runtime.WithHTTPPathPattern("/v1/medicinal_material/search"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/gaea.MedicinalMaterialService/Search", runtime.WithHTTPPathPattern("/v1/medicinal_material/search"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -206,7 +206,7 @@ func RegisterMedicinalMaterialServiceHandlerClient(ctx context.Context, mux *run
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.medicinal_material.MedicinalMaterialService/List", runtime.WithHTTPPathPattern("/v1/medicinal_material"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/gaea.MedicinalMaterialService/List", runtime.WithHTTPPathPattern("/v1/medicinal_material"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -228,7 +228,7 @@ func RegisterMedicinalMaterialServiceHandlerClient(ctx context.Context, mux *run
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/apollo.medicinal_material.MedicinalMaterialService/Search", runtime.WithHTTPPathPattern("/v1/medicinal_material/search"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/gaea.MedicinalMaterialService/Search", runtime.WithHTTPPathPattern("/v1/medicinal_material/search"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return

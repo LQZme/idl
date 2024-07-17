@@ -12,7 +12,7 @@ public final class MedicinalMaterialServiceGrpc {
 
   private MedicinalMaterialServiceGrpc() {}
 
-  public static final String SERVICE_NAME = "apollo.medicinal_material.MedicinalMaterialService";
+  public static final String SERVICE_NAME = "gaea.MedicinalMaterialService";
 
   // Static method descriptors that strictly reflect the proto.
   private static volatile io.grpc.MethodDescriptor<gaea.GaeaMedicinalMaterial.ListRequest,

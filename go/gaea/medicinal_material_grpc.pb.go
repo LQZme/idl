@@ -38,7 +38,7 @@ func NewMedicinalMaterialServiceClient(cc grpc.ClientConnInterface) MedicinalMat
 
 func (c *medicinalMaterialServiceClient) List(ctx context.Context, in *ListRequest, opts ...grpc.CallOption) (*ListResponse, error) {
 	out := new(ListResponse)
-	err := c.cc.Invoke(ctx, "/apollo.medicinal_material.MedicinalMaterialService/List", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/gaea.MedicinalMaterialService/List", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -47,7 +47,7 @@ func (c *medicinalMaterialServiceClient) List(ctx context.Context, in *ListReque
 
 func (c *medicinalMaterialServiceClient) Search(ctx context.Context, in *SearchRequest, opts ...grpc.CallOption) (*ListResponse, error) {
 	out := new(ListResponse)
-	err := c.cc.Invoke(ctx, "/apollo.medicinal_material.MedicinalMaterialService/Search", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/gaea.MedicinalMaterialService/Search", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -99,7 +99,7 @@ func _MedicinalMaterialService_List_Handler(srv interface{}, ctx context.Context
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/apollo.medicinal_material.MedicinalMaterialService/List",
+		FullMethod: "/gaea.MedicinalMaterialService/List",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(MedicinalMaterialServiceServer).List(ctx, req.(*ListRequest))
@@ -117,7 +117,7 @@ func _MedicinalMaterialService_Search_Handler(srv interface{}, ctx context.Conte
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/apollo.medicinal_material.MedicinalMaterialService/Search",
+		FullMethod: "/gaea.MedicinalMaterialService/Search",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(MedicinalMaterialServiceServer).Search(ctx, req.(*SearchRequest))
@@ -129,7 +129,7 @@ func _MedicinalMaterialService_Search_Handler(srv interface{}, ctx context.Conte
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
 var MedicinalMaterialService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "apollo.medicinal_material.MedicinalMaterialService",
+	ServiceName: "gaea.MedicinalMaterialService",
 	HandlerType: (*MedicinalMaterialServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
