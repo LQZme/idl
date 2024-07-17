@@ -142,35 +142,35 @@ public final class DeviceModelServiceGrpc {
     return getQueryDeviceModelByTypeMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<device.DeviceModel.QueryDeviceByPlanTypeCodeRequest,
-      device.DeviceModel.QueryDeviceByPlanTypeCodeResponse> getQueryDeviceByPlanTypeCodeMethod;
+  private static volatile io.grpc.MethodDescriptor<device.DeviceModel.QueryDeviceByPlanTypeRequest,
+      device.DeviceModel.QueryDeviceByPlanTypeResponse> getQueryDeviceByPlanTypeMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
-      fullMethodName = SERVICE_NAME + '/' + "QueryDeviceByPlanTypeCode",
-      requestType = device.DeviceModel.QueryDeviceByPlanTypeCodeRequest.class,
-      responseType = device.DeviceModel.QueryDeviceByPlanTypeCodeResponse.class,
+      fullMethodName = SERVICE_NAME + '/' + "QueryDeviceByPlanType",
+      requestType = device.DeviceModel.QueryDeviceByPlanTypeRequest.class,
+      responseType = device.DeviceModel.QueryDeviceByPlanTypeResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<device.DeviceModel.QueryDeviceByPlanTypeCodeRequest,
-      device.DeviceModel.QueryDeviceByPlanTypeCodeResponse> getQueryDeviceByPlanTypeCodeMethod() {
-    io.grpc.MethodDescriptor<device.DeviceModel.QueryDeviceByPlanTypeCodeRequest, device.DeviceModel.QueryDeviceByPlanTypeCodeResponse> getQueryDeviceByPlanTypeCodeMethod;
-    if ((getQueryDeviceByPlanTypeCodeMethod = DeviceModelServiceGrpc.getQueryDeviceByPlanTypeCodeMethod) == null) {
+  public static io.grpc.MethodDescriptor<device.DeviceModel.QueryDeviceByPlanTypeRequest,
+      device.DeviceModel.QueryDeviceByPlanTypeResponse> getQueryDeviceByPlanTypeMethod() {
+    io.grpc.MethodDescriptor<device.DeviceModel.QueryDeviceByPlanTypeRequest, device.DeviceModel.QueryDeviceByPlanTypeResponse> getQueryDeviceByPlanTypeMethod;
+    if ((getQueryDeviceByPlanTypeMethod = DeviceModelServiceGrpc.getQueryDeviceByPlanTypeMethod) == null) {
       synchronized (DeviceModelServiceGrpc.class) {
-        if ((getQueryDeviceByPlanTypeCodeMethod = DeviceModelServiceGrpc.getQueryDeviceByPlanTypeCodeMethod) == null) {
-          DeviceModelServiceGrpc.getQueryDeviceByPlanTypeCodeMethod = getQueryDeviceByPlanTypeCodeMethod =
-              io.grpc.MethodDescriptor.<device.DeviceModel.QueryDeviceByPlanTypeCodeRequest, device.DeviceModel.QueryDeviceByPlanTypeCodeResponse>newBuilder()
+        if ((getQueryDeviceByPlanTypeMethod = DeviceModelServiceGrpc.getQueryDeviceByPlanTypeMethod) == null) {
+          DeviceModelServiceGrpc.getQueryDeviceByPlanTypeMethod = getQueryDeviceByPlanTypeMethod =
+              io.grpc.MethodDescriptor.<device.DeviceModel.QueryDeviceByPlanTypeRequest, device.DeviceModel.QueryDeviceByPlanTypeResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
-              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "QueryDeviceByPlanTypeCode"))
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "QueryDeviceByPlanType"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  device.DeviceModel.QueryDeviceByPlanTypeCodeRequest.getDefaultInstance()))
+                  device.DeviceModel.QueryDeviceByPlanTypeRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  device.DeviceModel.QueryDeviceByPlanTypeCodeResponse.getDefaultInstance()))
-              .setSchemaDescriptor(new DeviceModelServiceMethodDescriptorSupplier("QueryDeviceByPlanTypeCode"))
+                  device.DeviceModel.QueryDeviceByPlanTypeResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new DeviceModelServiceMethodDescriptorSupplier("QueryDeviceByPlanType"))
               .build();
         }
       }
     }
-    return getQueryDeviceByPlanTypeCodeMethod;
+    return getQueryDeviceByPlanTypeMethod;
   }
 
   /**
@@ -269,9 +269,9 @@ public final class DeviceModelServiceGrpc {
      * 通过外治方案code获取支持的设备信息
      * </pre>
      */
-    public void queryDeviceByPlanTypeCode(device.DeviceModel.QueryDeviceByPlanTypeCodeRequest request,
-        io.grpc.stub.StreamObserver<device.DeviceModel.QueryDeviceByPlanTypeCodeResponse> responseObserver) {
-      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryDeviceByPlanTypeCodeMethod(), responseObserver);
+    public void queryDeviceByPlanType(device.DeviceModel.QueryDeviceByPlanTypeRequest request,
+        io.grpc.stub.StreamObserver<device.DeviceModel.QueryDeviceByPlanTypeResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryDeviceByPlanTypeMethod(), responseObserver);
     }
 
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
@@ -305,12 +305,12 @@ public final class DeviceModelServiceGrpc {
                 device.DeviceModel.QueryDeviceModelByTypeResponse>(
                   this, METHODID_QUERY_DEVICE_MODEL_BY_TYPE)))
           .addMethod(
-            getQueryDeviceByPlanTypeCodeMethod(),
+            getQueryDeviceByPlanTypeMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                device.DeviceModel.QueryDeviceByPlanTypeCodeRequest,
-                device.DeviceModel.QueryDeviceByPlanTypeCodeResponse>(
-                  this, METHODID_QUERY_DEVICE_BY_PLAN_TYPE_CODE)))
+                device.DeviceModel.QueryDeviceByPlanTypeRequest,
+                device.DeviceModel.QueryDeviceByPlanTypeResponse>(
+                  this, METHODID_QUERY_DEVICE_BY_PLAN_TYPE)))
           .build();
     }
   }
@@ -381,10 +381,10 @@ public final class DeviceModelServiceGrpc {
      * 通过外治方案code获取支持的设备信息
      * </pre>
      */
-    public void queryDeviceByPlanTypeCode(device.DeviceModel.QueryDeviceByPlanTypeCodeRequest request,
-        io.grpc.stub.StreamObserver<device.DeviceModel.QueryDeviceByPlanTypeCodeResponse> responseObserver) {
+    public void queryDeviceByPlanType(device.DeviceModel.QueryDeviceByPlanTypeRequest request,
+        io.grpc.stub.StreamObserver<device.DeviceModel.QueryDeviceByPlanTypeResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
-          getChannel().newCall(getQueryDeviceByPlanTypeCodeMethod(), getCallOptions()), request, responseObserver);
+          getChannel().newCall(getQueryDeviceByPlanTypeMethod(), getCallOptions()), request, responseObserver);
     }
   }
 
@@ -450,9 +450,9 @@ public final class DeviceModelServiceGrpc {
      * 通过外治方案code获取支持的设备信息
      * </pre>
      */
-    public device.DeviceModel.QueryDeviceByPlanTypeCodeResponse queryDeviceByPlanTypeCode(device.DeviceModel.QueryDeviceByPlanTypeCodeRequest request) {
+    public device.DeviceModel.QueryDeviceByPlanTypeResponse queryDeviceByPlanType(device.DeviceModel.QueryDeviceByPlanTypeRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
-          getChannel(), getQueryDeviceByPlanTypeCodeMethod(), getCallOptions(), request);
+          getChannel(), getQueryDeviceByPlanTypeMethod(), getCallOptions(), request);
     }
   }
 
@@ -522,10 +522,10 @@ public final class DeviceModelServiceGrpc {
      * 通过外治方案code获取支持的设备信息
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<device.DeviceModel.QueryDeviceByPlanTypeCodeResponse> queryDeviceByPlanTypeCode(
-        device.DeviceModel.QueryDeviceByPlanTypeCodeRequest request) {
+    public com.google.common.util.concurrent.ListenableFuture<device.DeviceModel.QueryDeviceByPlanTypeResponse> queryDeviceByPlanType(
+        device.DeviceModel.QueryDeviceByPlanTypeRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
-          getChannel().newCall(getQueryDeviceByPlanTypeCodeMethod(), getCallOptions()), request);
+          getChannel().newCall(getQueryDeviceByPlanTypeMethod(), getCallOptions()), request);
     }
   }
 
@@ -533,7 +533,7 @@ public final class DeviceModelServiceGrpc {
   private static final int METHODID_UPDATE_DEVICE_MODEL_STATUS = 1;
   private static final int METHODID_QUERY_DEVICE_MODEL_PAGE = 2;
   private static final int METHODID_QUERY_DEVICE_MODEL_BY_TYPE = 3;
-  private static final int METHODID_QUERY_DEVICE_BY_PLAN_TYPE_CODE = 4;
+  private static final int METHODID_QUERY_DEVICE_BY_PLAN_TYPE = 4;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -568,9 +568,9 @@ public final class DeviceModelServiceGrpc {
           serviceImpl.queryDeviceModelByType((device.DeviceModel.QueryDeviceModelByTypeRequest) request,
               (io.grpc.stub.StreamObserver<device.DeviceModel.QueryDeviceModelByTypeResponse>) responseObserver);
           break;
-        case METHODID_QUERY_DEVICE_BY_PLAN_TYPE_CODE:
-          serviceImpl.queryDeviceByPlanTypeCode((device.DeviceModel.QueryDeviceByPlanTypeCodeRequest) request,
-              (io.grpc.stub.StreamObserver<device.DeviceModel.QueryDeviceByPlanTypeCodeResponse>) responseObserver);
+        case METHODID_QUERY_DEVICE_BY_PLAN_TYPE:
+          serviceImpl.queryDeviceByPlanType((device.DeviceModel.QueryDeviceByPlanTypeRequest) request,
+              (io.grpc.stub.StreamObserver<device.DeviceModel.QueryDeviceByPlanTypeResponse>) responseObserver);
           break;
         default:
           throw new AssertionError();
@@ -637,7 +637,7 @@ public final class DeviceModelServiceGrpc {
               .addMethod(getUpdateDeviceModelStatusMethod())
               .addMethod(getQueryDeviceModelPageMethod())
               .addMethod(getQueryDeviceModelByTypeMethod())
-              .addMethod(getQueryDeviceByPlanTypeCodeMethod())
+              .addMethod(getQueryDeviceByPlanTypeMethod())
               .build();
         }
       }

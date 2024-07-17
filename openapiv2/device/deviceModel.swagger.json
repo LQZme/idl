@@ -115,15 +115,15 @@
         ]
       }
     },
-    "/device-model/query_by_plan_code_list": {
+    "/device-model/query_by_plan_type": {
       "post": {
         "summary": "通过外治方案code获取支持的设备信息",
-        "operationId": "DeviceModelService_QueryDeviceByPlanTypeCode",
+        "operationId": "DeviceModelService_QueryDeviceByPlanType",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "$ref": "#/definitions/deviceQueryDeviceByPlanTypeCodeResponse"
+              "$ref": "#/definitions/deviceQueryDeviceByPlanTypeResponse"
             }
           },
           "default": {
@@ -139,7 +139,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/deviceQueryDeviceByPlanTypeCodeRequest"
+              "$ref": "#/definitions/deviceQueryDeviceByPlanTypeRequest"
             }
           }
         ],
@@ -313,10 +313,10 @@
         }
       }
     },
-    "deviceQueryDeviceByPlanTypeCodeRequest": {
+    "deviceQueryDeviceByPlanTypeRequest": {
       "type": "object",
       "properties": {
-        "planCodeList": {
+        "planTypeList": {
           "type": "array",
           "items": {
             "type": "integer",
@@ -326,7 +326,7 @@
         }
       }
     },
-    "deviceQueryDeviceByPlanTypeCodeResponse": {
+    "deviceQueryDeviceByPlanTypeResponse": {
       "type": "object",
       "properties": {
         "itemList": {

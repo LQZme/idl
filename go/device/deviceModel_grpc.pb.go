@@ -31,7 +31,7 @@ type DeviceModelServiceClient interface {
 	// 通过设备类型查询设备型号信息
 	QueryDeviceModelByType(ctx context.Context, in *QueryDeviceModelByTypeRequest, opts ...grpc.CallOption) (*QueryDeviceModelByTypeResponse, error)
 	// 通过外治方案code获取支持的设备信息
-	QueryDeviceByPlanTypeCode(ctx context.Context, in *QueryDeviceByPlanTypeCodeRequest, opts ...grpc.CallOption) (*QueryDeviceByPlanTypeCodeResponse, error)
+	QueryDeviceByPlanType(ctx context.Context, in *QueryDeviceByPlanTypeRequest, opts ...grpc.CallOption) (*QueryDeviceByPlanTypeResponse, error)
 }
 
 type deviceModelServiceClient struct {
@@ -78,9 +78,9 @@ func (c *deviceModelServiceClient) QueryDeviceModelByType(ctx context.Context, i
 	return out, nil
 }
 
-func (c *deviceModelServiceClient) QueryDeviceByPlanTypeCode(ctx context.Context, in *QueryDeviceByPlanTypeCodeRequest, opts ...grpc.CallOption) (*QueryDeviceByPlanTypeCodeResponse, error) {
-	out := new(QueryDeviceByPlanTypeCodeResponse)
-	err := c.cc.Invoke(ctx, "/device.DeviceModelService/QueryDeviceByPlanTypeCode", in, out, opts...)
+func (c *deviceModelServiceClient) QueryDeviceByPlanType(ctx context.Context, in *QueryDeviceByPlanTypeRequest, opts ...grpc.CallOption) (*QueryDeviceByPlanTypeResponse, error) {
+	out := new(QueryDeviceByPlanTypeResponse)
+	err := c.cc.Invoke(ctx, "/device.DeviceModelService/QueryDeviceByPlanType", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -100,7 +100,7 @@ type DeviceModelServiceServer interface {
 	// 通过设备类型查询设备型号信息
 	QueryDeviceModelByType(context.Context, *QueryDeviceModelByTypeRequest) (*QueryDeviceModelByTypeResponse, error)
 	// 通过外治方案code获取支持的设备信息
-	QueryDeviceByPlanTypeCode(context.Context, *QueryDeviceByPlanTypeCodeRequest) (*QueryDeviceByPlanTypeCodeResponse, error)
+	QueryDeviceByPlanType(context.Context, *QueryDeviceByPlanTypeRequest) (*QueryDeviceByPlanTypeResponse, error)
 	mustEmbedUnimplementedDeviceModelServiceServer()
 }
 
@@ -120,8 +120,8 @@ func (UnimplementedDeviceModelServiceServer) QueryDeviceModelPage(context.Contex
 func (UnimplementedDeviceModelServiceServer) QueryDeviceModelByType(context.Context, *QueryDeviceModelByTypeRequest) (*QueryDeviceModelByTypeResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method QueryDeviceModelByType not implemented")
 }
-func (UnimplementedDeviceModelServiceServer) QueryDeviceByPlanTypeCode(context.Context, *QueryDeviceByPlanTypeCodeRequest) (*QueryDeviceByPlanTypeCodeResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method QueryDeviceByPlanTypeCode not implemented")
+func (UnimplementedDeviceModelServiceServer) QueryDeviceByPlanType(context.Context, *QueryDeviceByPlanTypeRequest) (*QueryDeviceByPlanTypeResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method QueryDeviceByPlanType not implemented")
 }
 func (UnimplementedDeviceModelServiceServer) mustEmbedUnimplementedDeviceModelServiceServer() {}
 
@@ -208,20 +208,20 @@ func _DeviceModelService_QueryDeviceModelByType_Handler(srv interface{}, ctx con
 	return interceptor(ctx, in, info, handler)
 }
 
-func _DeviceModelService_QueryDeviceByPlanTypeCode_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(QueryDeviceByPlanTypeCodeRequest)
+func _DeviceModelService_QueryDeviceByPlanType_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(QueryDeviceByPlanTypeRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(DeviceModelServiceServer).QueryDeviceByPlanTypeCode(ctx, in)
+		return srv.(DeviceModelServiceServer).QueryDeviceByPlanType(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/device.DeviceModelService/QueryDeviceByPlanTypeCode",
+		FullMethod: "/device.DeviceModelService/QueryDeviceByPlanType",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(DeviceModelServiceServer).QueryDeviceByPlanTypeCode(ctx, req.(*QueryDeviceByPlanTypeCodeRequest))
+		return srv.(DeviceModelServiceServer).QueryDeviceByPlanType(ctx, req.(*QueryDeviceByPlanTypeRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -250,8 +250,8 @@ var DeviceModelService_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _DeviceModelService_QueryDeviceModelByType_Handler,
 		},
 		{
-			MethodName: "QueryDeviceByPlanTypeCode",
-			Handler:    _DeviceModelService_QueryDeviceByPlanTypeCode_Handler,
+			MethodName: "QueryDeviceByPlanType",
+			Handler:    _DeviceModelService_QueryDeviceByPlanType_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

@@ -616,16 +616,16 @@
 				]
 			}
 		},
-		"/device-model/query_by_plan_code_list": {
+		"/device-model/query_by_plan_type": {
 			"post": {
-				"operationId": "DeviceModelService_QueryDeviceByPlanTypeCode",
+				"operationId": "DeviceModelService_QueryDeviceByPlanType",
 				"parameters": [
 					{
 						"in": "body",
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/deviceQueryDeviceByPlanTypeCodeRequest"
+							"$ref": "#/definitions/deviceQueryDeviceByPlanTypeRequest"
 						}
 					}
 				],
@@ -633,7 +633,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/deviceQueryDeviceByPlanTypeCodeResponse"
+							"$ref": "#/definitions/deviceQueryDeviceByPlanTypeResponse"
 						}
 					},
 					"default": {
@@ -28145,9 +28145,9 @@
 			"title": "红外图像上传返回参数",
 			"type": "object"
 		},
-		"deviceQueryDeviceByPlanTypeCodeRequest": {
+		"deviceQueryDeviceByPlanTypeRequest": {
 			"properties": {
-				"planCodeList": {
+				"planTypeList": {
 					"items": {
 						"format": "int32",
 						"type": "integer"
@@ -28158,7 +28158,7 @@
 			},
 			"type": "object"
 		},
-		"deviceQueryDeviceByPlanTypeCodeResponse": {
+		"deviceQueryDeviceByPlanTypeResponse": {
 			"properties": {
 				"itemList": {
 					"items": {
