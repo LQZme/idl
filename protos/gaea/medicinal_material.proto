@@ -4,7 +4,7 @@ package apollo.medicinal_material;
 
 option go_package = "gitlab.yzygs.com/physician/idl/go/gaea";
 option java_package = "gaea";
-option java_outer_classname = "MedicinalMaterial";
+option java_outer_classname = "GaeaMedicinalMaterial";
 import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 
