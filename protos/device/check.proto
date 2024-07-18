@@ -624,8 +624,10 @@ message BatchUpdateCheckInfoRequest{
 }
 
 message BatchUpdateCheckInfoResponse{
-    // 修改成功与否
+    // 全部修改成功与否
     bool flag = 1;
+    //修改失败部分的提示报告
+    string msg = 2;
 }
 
 message ConstitutionPatientRequest{
@@ -661,7 +663,17 @@ message CheckListVoResponse {
 }
 
 message ConstitutionCheckListVoResponse {
-    repeated ConstitutionCheckVo items = 1;
+    //用户名
+    string username = 1;
+    //电话号
+    string phone = 2;
+    //性别 0.未知性别 1.男性 2.女性 9.未说明的性别
+    int64 gender = 3;
+    //年龄
+    int64 age = 4;
+    //生日
+    string birthday = 5;
+    repeated ConstitutionCheckVo items = 6;
 }
 
 message ConstitutionCheckVo {
