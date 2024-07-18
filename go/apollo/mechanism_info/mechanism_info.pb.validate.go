@@ -341,6 +341,32 @@ func (m *MechanismInfo) validate(all bool) error {
 
 	// no validation rules for HealthLicense
 
+	// no validation rules for CreditCode
+
+	// no validation rules for LegalPerson
+
+	// no validation rules for LegalPersonId
+
+	// no validation rules for LegalPersonTel
+
+	// no validation rules for BedNum
+
+	// no validation rules for Area
+
+	// no validation rules for Level
+
+	// no validation rules for His
+
+	// no validation rules for Manufacturer
+
+	// no validation rules for OnlineAppointment
+
+	// no validation rules for PlatformServiceAgreement
+
+	// no validation rules for PrivacyPolicy
+
+	// no validation rules for HospitalizationNotice
+
 	// no validation rules for Creator
 
 	// no validation rules for CreateTime
@@ -580,6 +606,32 @@ func (m *SaveMechanismInfoParams) validate(all bool) error {
 	// no validation rules for FireProtectionCertificate
 
 	// no validation rules for HealthLicense
+
+	// no validation rules for CreditCode
+
+	// no validation rules for LegalPerson
+
+	// no validation rules for LegalPersonId
+
+	// no validation rules for LegalPersonTel
+
+	// no validation rules for BedNum
+
+	// no validation rules for Area
+
+	// no validation rules for Level
+
+	// no validation rules for His
+
+	// no validation rules for Manufacturer
+
+	// no validation rules for OnlineAppointment
+
+	// no validation rules for PlatformServiceAgreement
+
+	// no validation rules for PrivacyPolicy
+
+	// no validation rules for HospitalizationNotice
 
 	if len(errors) > 0 {
 		return SaveMechanismInfoParamsMultiError(errors)

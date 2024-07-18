@@ -1022,6 +1022,61 @@
           "type": "string",
           "title": "卫生许可证"
         },
+        "credit_code": {
+          "type": "string",
+          "title": "统一社会信用码"
+        },
+        "legal_person": {
+          "type": "string",
+          "title": "法人代表"
+        },
+        "legal_person_id": {
+          "type": "string",
+          "title": "法人代表身份证号"
+        },
+        "legal_person_tel": {
+          "type": "string",
+          "title": "法人代表联系电话"
+        },
+        "bed_num": {
+          "type": "string",
+          "format": "int64",
+          "title": "床位数"
+        },
+        "area": {
+          "type": "string",
+          "title": "占地面积"
+        },
+        "level": {
+          "type": "string",
+          "title": "机构等级"
+        },
+        "his": {
+          "type": "string",
+          "format": "int64",
+          "title": "是否对接his"
+        },
+        "manufacturer": {
+          "type": "string",
+          "title": "厂商名称"
+        },
+        "online_appointment": {
+          "type": "string",
+          "format": "int64",
+          "title": "线上预约"
+        },
+        "platform_service_agreement": {
+          "type": "string",
+          "title": "平台服务协议"
+        },
+        "privacy_policy": {
+          "type": "string",
+          "title": "隐私政策"
+        },
+        "hospitalization_notice": {
+          "type": "string",
+          "title": "入院须知"
+        },
         "creator": {
           "type": "string"
         },
