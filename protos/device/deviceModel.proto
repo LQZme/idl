@@ -127,6 +127,8 @@ message DeviceModelItem {
     int32 status = 8;
     // 关联检查/治疗类型集合
     repeated RelationItem relationItems = 9;
+    // 备注
+    string remark = 10;
 }
 
 message QueryDeviceModelByTypeRequest {
