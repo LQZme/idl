@@ -61,6 +61,19 @@ message MechanismInfo {
   string tax_registration_certificate = 13;   // 税务登记证
   string fire_protection_certificate = 14;   // 消防许可证
   string health_license = 15;   // 卫生许可证
+  string credit_code = 20;  //统一社会信用码
+  string legal_person = 21;  //法人代表
+  string legal_person_id = 22;  //法人代表身份证号
+  string legal_person_tel = 23;  //法人代表联系电话
+  int64 bed_num = 24;  //床位数
+  string area = 25;  //占地面积
+  string level = 26;  //机构等级
+  int64 his = 27;  // 是否对接his
+  string manufacturer = 28;  // 厂商名称
+  int64 online_appointment = 29;  // 线上预约
+  string platform_service_agreement = 30;  // 平台服务协议
+  string privacy_policy = 31; // 隐私政策
+  string hospitalization_notice = 32; //入院须知
   string creator = 16;
   string create_time = 17;
   string updater = 18;
@@ -86,4 +99,17 @@ message SaveMechanismInfoParams {
   string tax_registration_certificate = 13;   // 税务登记证
   string fire_protection_certificate = 14;   // 消防许可证
   string health_license = 15;   // 卫生许可证
+  string credit_code = 20;  //统一社会信用码
+  string legal_person = 21;  //法人代表
+  string legal_person_id = 22;  //法人代表身份证号
+  string legal_person_tel = 23;  //法人代表联系电话
+  int64 bed_num = 24;  //床位数
+  string area = 25;  //占地面积
+  string level = 26;  //机构等级
+  int64 his = 27;  // 是否对接his
+  string manufacturer = 28;  // 厂商名称
+  int64 online_appointment = 29;  // 线上预约
+  string platform_service_agreement = 30;  // 平台服务协议
+  string privacy_policy = 31; // 隐私政策
+  string hospitalization_notice = 32; //入院须知
 }
