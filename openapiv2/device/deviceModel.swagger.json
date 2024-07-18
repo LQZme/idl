@@ -318,6 +318,10 @@
             "$ref": "#/definitions/deviceRelationItem"
           },
           "title": "关联检查/治疗类型集合"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
         }
       }
     },

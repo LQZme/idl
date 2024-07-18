@@ -934,6 +934,8 @@ func (m *DeviceModelItem) validate(all bool) error {
 
 	}
 
+	// no validation rules for Remark
+
 	if len(errors) > 0 {
 		return DeviceModelItemMultiError(errors)
 	}

@@ -6726,6 +6726,26 @@ public final class DeviceModel {
      */
     device.DeviceModel.RelationItemOrBuilder getRelationItemsOrBuilder(
         int index);
+
+    /**
+     * <pre>
+     * 备注
+     * </pre>
+     *
+     * <code>string remark = 10;</code>
+     * @return The remark.
+     */
+    java.lang.String getRemark();
+    /**
+     * <pre>
+     * 备注
+     * </pre>
+     *
+     * <code>string remark = 10;</code>
+     * @return The bytes for remark.
+     */
+    com.google.protobuf.ByteString
+        getRemarkBytes();
   }
   /**
    * Protobuf type {@code device.DeviceModelItem}
@@ -6747,6 +6767,7 @@ public final class DeviceModel {
       creater_ = "";
       createTime_ = "";
       relationItems_ = java.util.Collections.emptyList();
+      remark_ = "";
     }
 
     @java.lang.Override
@@ -7142,6 +7163,53 @@ public final class DeviceModel {
       return relationItems_.get(index);
     }
 
+    public static final int REMARK_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object remark_ = "";
+    /**
+     * <pre>
+     * 备注
+     * </pre>
+     *
+     * <code>string remark = 10;</code>
+     * @return The remark.
+     */
+    @java.lang.Override
+    public java.lang.String getRemark() {
+      java.lang.Object ref = remark_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        remark_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 备注
+     * </pre>
+     *
+     * <code>string remark = 10;</code>
+     * @return The bytes for remark.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRemarkBytes() {
+      java.lang.Object ref = remark_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        remark_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -7183,6 +7251,9 @@ public final class DeviceModel {
       for (int i = 0; i < relationItems_.size(); i++) {
         output.writeMessage(9, relationItems_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, remark_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -7222,6 +7293,9 @@ public final class DeviceModel {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(9, relationItems_.get(i));
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(remark_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, remark_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -7255,6 +7329,8 @@ public final class DeviceModel {
           != other.getStatus()) return false;
       if (!getRelationItemsList()
           .equals(other.getRelationItemsList())) return false;
+      if (!getRemark()
+          .equals(other.getRemark())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -7286,6 +7362,8 @@ public final class DeviceModel {
         hash = (37 * hash) + RELATIONITEMS_FIELD_NUMBER;
         hash = (53 * hash) + getRelationItemsList().hashCode();
       }
+      hash = (37 * hash) + REMARK_FIELD_NUMBER;
+      hash = (53 * hash) + getRemark().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -7432,6 +7510,7 @@ public final class DeviceModel {
           relationItemsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000100);
+        remark_ = "";
         return this;
       }
 
@@ -7501,6 +7580,9 @@ public final class DeviceModel {
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.status_ = status_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.remark_ = remark_;
         }
       }
 
@@ -7610,6 +7692,11 @@ public final class DeviceModel {
             }
           }
         }
+        if (!other.getRemark().isEmpty()) {
+          remark_ = other.remark_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -7689,6 +7776,11 @@ public final class DeviceModel {
                 }
                 break;
               } // case 74
+              case 82: {
+                remark_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -8656,6 +8748,98 @@ public final class DeviceModel {
           relationItems_ = null;
         }
         return relationItemsBuilder_;
+      }
+
+      private java.lang.Object remark_ = "";
+      /**
+       * <pre>
+       * 备注
+       * </pre>
+       *
+       * <code>string remark = 10;</code>
+       * @return The remark.
+       */
+      public java.lang.String getRemark() {
+        java.lang.Object ref = remark_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          remark_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 备注
+       * </pre>
+       *
+       * <code>string remark = 10;</code>
+       * @return The bytes for remark.
+       */
+      public com.google.protobuf.ByteString
+          getRemarkBytes() {
+        java.lang.Object ref = remark_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          remark_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 备注
+       * </pre>
+       *
+       * <code>string remark = 10;</code>
+       * @param value The remark to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRemark(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        remark_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 备注
+       * </pre>
+       *
+       * <code>string remark = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRemark() {
+        remark_ = getDefaultInstance().getRemark();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 备注
+       * </pre>
+       *
+       * <code>string remark = 10;</code>
+       * @param value The bytes for remark to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRemarkBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        remark_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
       }
       @java.lang.Override
       public final Builder setUnknownFields(
@@ -13627,42 +13811,43 @@ public final class DeviceModel {
       "\001 \001(\t\022\017\n\007current\030\002 \001(\005\022\014\n\004size\030\003 \001(\005\"U\n\034" +
       "QueryDeviceModelPageResponse\022&\n\005items\030\001 " +
       "\003(\0132\027.device.DeviceModelItem\022\r\n\005total\030\002 " +
-      "\001(\003\"\314\001\n\017DeviceModelItem\022\014\n\004code\030\001 \001(\t\022\022\n" +
+      "\001(\003\"\334\001\n\017DeviceModelItem\022\014\n\004code\030\001 \001(\t\022\022\n" +
       "\ndeviceName\030\002 \001(\t\022\014\n\004type\030\003 \001(\005\022\r\n\005model" +
       "\030\004 \001(\t\022\030\n\020relationTypeName\030\005 \001(\t\022\017\n\007crea" +
       "ter\030\006 \001(\t\022\022\n\ncreateTime\030\007 \001(\t\022\016\n\006status\030" +
       "\010 \001(\005\022+\n\rrelationItems\030\t \003(\0132\024.device.Re" +
-      "lationItem\"-\n\035QueryDeviceModelByTypeRequ" +
-      "est\022\014\n\004type\030\001 \001(\005\"H\n\036QueryDeviceModelByT" +
-      "ypeResponse\022&\n\005items\030\001 \003(\0132\027.device.Devi" +
-      "ceModelInfo\"B\n\017DeviceModelInfo\022\014\n\004code\030\001" +
-      " \001(\t\022\r\n\005model\030\002 \001(\t\022\022\n\ndeviceName\030\003 \001(\t\"" +
-      "4\n\034QueryDeviceByPlanTypeRequest\022\024\n\014planT" +
-      "ypeList\030\001 \003(\005\"I\n\035QueryDeviceByPlanTypeRe" +
-      "sponse\022(\n\010itemList\030\001 \003(\0132\026.device.Device" +
-      "ItemInfo\"Y\n\016DeviceItemInfo\022\n\n\002sn\030\001 \001(\t\022\r" +
-      "\n\005model\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(" +
-      "\005\022\020\n\010planType\030\005 \001(\0052\340\005\n\022DeviceModelServi" +
-      "ce\022\213\001\n\031CreateOrUpdateDeviceModel\022 .devic" +
-      "e.CreateDeviceModelRequest\032!.device.Crea" +
-      "teDeviceModelResponse\")\202\323\344\223\002#\"\036/device-m" +
-      "odel/create_or_update:\001*\022\222\001\n\027UpdateDevic" +
-      "eModelStatus\022&.device.UpdateDeviceModelS" +
-      "tatusRequest\032\'.device.UpdateDeviceModelS" +
-      "tatusResponse\"&\202\323\344\223\002 \"\033/device-model/upd" +
-      "ate-status:\001*\022\200\001\n\024QueryDeviceModelPage\022#" +
-      ".device.QueryDeviceModelPageRequest\032$.de" +
-      "vice.QueryDeviceModelPageResponse\"\035\202\323\344\223\002" +
-      "\027\"\022/device-model/page:\001*\022\217\001\n\026QueryDevice" +
-      "ModelByType\022%.device.QueryDeviceModelByT" +
-      "ypeRequest\032&.device.QueryDeviceModelByTy" +
-      "peResponse\"&\202\323\344\223\002 \"\033/device-model/query-" +
-      "by-type:\001*\022\221\001\n\025QueryDeviceByPlanType\022$.d" +
-      "evice.QueryDeviceByPlanTypeRequest\032%.dev" +
-      "ice.QueryDeviceByPlanTypeResponse\"+\202\323\344\223\002" +
-      "%\" /device-model/query_by_plan_type:\001*B?" +
-      "\n\006deviceB\013DeviceModelZ(gitlab.yzygs.com/" +
-      "physician/idl/go/deviceb\006proto3"
+      "lationItem\022\016\n\006remark\030\n \001(\t\"-\n\035QueryDevic" +
+      "eModelByTypeRequest\022\014\n\004type\030\001 \001(\005\"H\n\036Que" +
+      "ryDeviceModelByTypeResponse\022&\n\005items\030\001 \003" +
+      "(\0132\027.device.DeviceModelInfo\"B\n\017DeviceMod" +
+      "elInfo\022\014\n\004code\030\001 \001(\t\022\r\n\005model\030\002 \001(\t\022\022\n\nd" +
+      "eviceName\030\003 \001(\t\"4\n\034QueryDeviceByPlanType" +
+      "Request\022\024\n\014planTypeList\030\001 \003(\005\"I\n\035QueryDe" +
+      "viceByPlanTypeResponse\022(\n\010itemList\030\001 \003(\013" +
+      "2\026.device.DeviceItemInfo\"Y\n\016DeviceItemIn" +
+      "fo\022\n\n\002sn\030\001 \001(\t\022\r\n\005model\030\002 \001(\t\022\014\n\004name\030\003 " +
+      "\001(\t\022\014\n\004type\030\004 \001(\005\022\020\n\010planType\030\005 \001(\0052\340\005\n\022" +
+      "DeviceModelService\022\213\001\n\031CreateOrUpdateDev" +
+      "iceModel\022 .device.CreateDeviceModelReque" +
+      "st\032!.device.CreateDeviceModelResponse\")\202" +
+      "\323\344\223\002#\"\036/device-model/create_or_update:\001*" +
+      "\022\222\001\n\027UpdateDeviceModelStatus\022&.device.Up" +
+      "dateDeviceModelStatusRequest\032\'.device.Up" +
+      "dateDeviceModelStatusResponse\"&\202\323\344\223\002 \"\033/" +
+      "device-model/update-status:\001*\022\200\001\n\024QueryD" +
+      "eviceModelPage\022#.device.QueryDeviceModel" +
+      "PageRequest\032$.device.QueryDeviceModelPag" +
+      "eResponse\"\035\202\323\344\223\002\027\"\022/device-model/page:\001*" +
+      "\022\217\001\n\026QueryDeviceModelByType\022%.device.Que" +
+      "ryDeviceModelByTypeRequest\032&.device.Quer" +
+      "yDeviceModelByTypeResponse\"&\202\323\344\223\002 \"\033/dev" +
+      "ice-model/query-by-type:\001*\022\221\001\n\025QueryDevi" +
+      "ceByPlanType\022$.device.QueryDeviceByPlanT" +
+      "ypeRequest\032%.device.QueryDeviceByPlanTyp" +
+      "eResponse\"+\202\323\344\223\002%\" /device-model/query_b" +
+      "y_plan_type:\001*B?\n\006deviceB\013DeviceModelZ(g" +
+      "itlab.yzygs.com/physician/idl/go/deviceb" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -13717,7 +13902,7 @@ public final class DeviceModel {
     internal_static_device_DeviceModelItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_DeviceModelItem_descriptor,
-        new java.lang.String[] { "Code", "DeviceName", "Type", "Model", "RelationTypeName", "Creater", "CreateTime", "Status", "RelationItems", });
+        new java.lang.String[] { "Code", "DeviceName", "Type", "Model", "RelationTypeName", "Creater", "CreateTime", "Status", "RelationItems", "Remark", });
     internal_static_device_QueryDeviceModelByTypeRequest_descriptor =
       getDescriptor().getMessageTypes().get(8);
     internal_static_device_QueryDeviceModelByTypeRequest_fieldAccessorTable = new

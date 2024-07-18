@@ -28171,6 +28171,10 @@
 					"title": "关系类型名称",
 					"type": "string"
 				},
+				"remark": {
+					"title": "备注",
+					"type": "string"
+				},
 				"status": {
 					"format": "int32",
 					"title": "状态",
