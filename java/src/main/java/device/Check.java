@@ -45004,13 +45004,33 @@ public final class Check {
 
     /**
      * <pre>
-     * 修改成功与否
+     * 全部修改成功与否
      * </pre>
      *
      * <code>bool flag = 1;</code>
      * @return The flag.
      */
     boolean getFlag();
+
+    /**
+     * <pre>
+     *修改失败部分的提示报告
+     * </pre>
+     *
+     * <code>string msg = 2;</code>
+     * @return The msg.
+     */
+    java.lang.String getMsg();
+    /**
+     * <pre>
+     *修改失败部分的提示报告
+     * </pre>
+     *
+     * <code>string msg = 2;</code>
+     * @return The bytes for msg.
+     */
+    com.google.protobuf.ByteString
+        getMsgBytes();
   }
   /**
    * Protobuf type {@code device.BatchUpdateCheckInfoResponse}
@@ -45025,6 +45045,7 @@ public final class Check {
       super(builder);
     }
     private BatchUpdateCheckInfoResponse() {
+      msg_ = "";
     }
 
     @java.lang.Override
@@ -45051,7 +45072,7 @@ public final class Check {
     private boolean flag_ = false;
     /**
      * <pre>
-     * 修改成功与否
+     * 全部修改成功与否
      * </pre>
      *
      * <code>bool flag = 1;</code>
@@ -45060,6 +45081,53 @@ public final class Check {
     @java.lang.Override
     public boolean getFlag() {
       return flag_;
+    }
+
+    public static final int MSG_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object msg_ = "";
+    /**
+     * <pre>
+     *修改失败部分的提示报告
+     * </pre>
+     *
+     * <code>string msg = 2;</code>
+     * @return The msg.
+     */
+    @java.lang.Override
+    public java.lang.String getMsg() {
+      java.lang.Object ref = msg_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        msg_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *修改失败部分的提示报告
+     * </pre>
+     *
+     * <code>string msg = 2;</code>
+     * @return The bytes for msg.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMsgBytes() {
+      java.lang.Object ref = msg_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        msg_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     private byte memoizedIsInitialized = -1;
@@ -45079,6 +45147,9 @@ public final class Check {
       if (flag_ != false) {
         output.writeBool(1, flag_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(msg_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, msg_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -45091,6 +45162,9 @@ public final class Check {
       if (flag_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(1, flag_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(msg_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, msg_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -45109,6 +45183,8 @@ public final class Check {
 
       if (getFlag()
           != other.getFlag()) return false;
+      if (!getMsg()
+          .equals(other.getMsg())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -45123,6 +45199,8 @@ public final class Check {
       hash = (37 * hash) + FLAG_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getFlag());
+      hash = (37 * hash) + MSG_FIELD_NUMBER;
+      hash = (53 * hash) + getMsg().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -45255,6 +45333,7 @@ public final class Check {
         super.clear();
         bitField0_ = 0;
         flag_ = false;
+        msg_ = "";
         return this;
       }
 
@@ -45290,6 +45369,9 @@ public final class Check {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.flag_ = flag_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.msg_ = msg_;
         }
       }
 
@@ -45340,6 +45422,11 @@ public final class Check {
         if (other.getFlag() != false) {
           setFlag(other.getFlag());
         }
+        if (!other.getMsg().isEmpty()) {
+          msg_ = other.msg_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -45371,6 +45458,11 @@ public final class Check {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
+              case 18: {
+                msg_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -45391,7 +45483,7 @@ public final class Check {
       private boolean flag_ ;
       /**
        * <pre>
-       * 修改成功与否
+       * 全部修改成功与否
        * </pre>
        *
        * <code>bool flag = 1;</code>
@@ -45403,7 +45495,7 @@ public final class Check {
       }
       /**
        * <pre>
-       * 修改成功与否
+       * 全部修改成功与否
        * </pre>
        *
        * <code>bool flag = 1;</code>
@@ -45419,7 +45511,7 @@ public final class Check {
       }
       /**
        * <pre>
-       * 修改成功与否
+       * 全部修改成功与否
        * </pre>
        *
        * <code>bool flag = 1;</code>
@@ -45428,6 +45520,98 @@ public final class Check {
       public Builder clearFlag() {
         bitField0_ = (bitField0_ & ~0x00000001);
         flag_ = false;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object msg_ = "";
+      /**
+       * <pre>
+       *修改失败部分的提示报告
+       * </pre>
+       *
+       * <code>string msg = 2;</code>
+       * @return The msg.
+       */
+      public java.lang.String getMsg() {
+        java.lang.Object ref = msg_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          msg_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *修改失败部分的提示报告
+       * </pre>
+       *
+       * <code>string msg = 2;</code>
+       * @return The bytes for msg.
+       */
+      public com.google.protobuf.ByteString
+          getMsgBytes() {
+        java.lang.Object ref = msg_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          msg_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *修改失败部分的提示报告
+       * </pre>
+       *
+       * <code>string msg = 2;</code>
+       * @param value The msg to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMsg(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        msg_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *修改失败部分的提示报告
+       * </pre>
+       *
+       * <code>string msg = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMsg() {
+        msg_ = getDefaultInstance().getMsg();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *修改失败部分的提示报告
+       * </pre>
+       *
+       * <code>string msg = 2;</code>
+       * @param value The bytes for msg to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMsgBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        msg_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -49025,25 +49209,105 @@ public final class Check {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+     * <pre>
+     *用户名
+     * </pre>
+     *
+     * <code>string username = 1;</code>
+     * @return The username.
+     */
+    java.lang.String getUsername();
+    /**
+     * <pre>
+     *用户名
+     * </pre>
+     *
+     * <code>string username = 1;</code>
+     * @return The bytes for username.
+     */
+    com.google.protobuf.ByteString
+        getUsernameBytes();
+
+    /**
+     * <pre>
+     *电话号
+     * </pre>
+     *
+     * <code>string phone = 2;</code>
+     * @return The phone.
+     */
+    java.lang.String getPhone();
+    /**
+     * <pre>
+     *电话号
+     * </pre>
+     *
+     * <code>string phone = 2;</code>
+     * @return The bytes for phone.
+     */
+    com.google.protobuf.ByteString
+        getPhoneBytes();
+
+    /**
+     * <pre>
+     *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
+     * </pre>
+     *
+     * <code>int64 gender = 3;</code>
+     * @return The gender.
+     */
+    long getGender();
+
+    /**
+     * <pre>
+     *年龄
+     * </pre>
+     *
+     * <code>int64 age = 4;</code>
+     * @return The age.
+     */
+    long getAge();
+
+    /**
+     * <pre>
+     *生日
+     * </pre>
+     *
+     * <code>string birthday = 5;</code>
+     * @return The birthday.
+     */
+    java.lang.String getBirthday();
+    /**
+     * <pre>
+     *生日
+     * </pre>
+     *
+     * <code>string birthday = 5;</code>
+     * @return The bytes for birthday.
+     */
+    com.google.protobuf.ByteString
+        getBirthdayBytes();
+
+    /**
+     * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
      */
     java.util.List<device.Check.ConstitutionCheckVo> 
         getItemsList();
     /**
-     * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+     * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
      */
     device.Check.ConstitutionCheckVo getItems(int index);
     /**
-     * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+     * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
      */
     int getItemsCount();
     /**
-     * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+     * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
      */
     java.util.List<? extends device.Check.ConstitutionCheckVoOrBuilder> 
         getItemsOrBuilderList();
     /**
-     * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+     * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
      */
     device.Check.ConstitutionCheckVoOrBuilder getItemsOrBuilder(
         int index);
@@ -49061,6 +49325,9 @@ public final class Check {
       super(builder);
     }
     private ConstitutionCheckListVoResponse() {
+      username_ = "";
+      phone_ = "";
+      birthday_ = "";
       items_ = java.util.Collections.emptyList();
     }
 
@@ -49084,18 +49351,189 @@ public final class Check {
               device.Check.ConstitutionCheckListVoResponse.class, device.Check.ConstitutionCheckListVoResponse.Builder.class);
     }
 
-    public static final int ITEMS_FIELD_NUMBER = 1;
+    public static final int USERNAME_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object username_ = "";
+    /**
+     * <pre>
+     *用户名
+     * </pre>
+     *
+     * <code>string username = 1;</code>
+     * @return The username.
+     */
+    @java.lang.Override
+    public java.lang.String getUsername() {
+      java.lang.Object ref = username_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        username_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *用户名
+     * </pre>
+     *
+     * <code>string username = 1;</code>
+     * @return The bytes for username.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUsernameBytes() {
+      java.lang.Object ref = username_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        username_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PHONE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object phone_ = "";
+    /**
+     * <pre>
+     *电话号
+     * </pre>
+     *
+     * <code>string phone = 2;</code>
+     * @return The phone.
+     */
+    @java.lang.Override
+    public java.lang.String getPhone() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phone_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *电话号
+     * </pre>
+     *
+     * <code>string phone = 2;</code>
+     * @return The bytes for phone.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhoneBytes() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phone_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int GENDER_FIELD_NUMBER = 3;
+    private long gender_ = 0L;
+    /**
+     * <pre>
+     *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
+     * </pre>
+     *
+     * <code>int64 gender = 3;</code>
+     * @return The gender.
+     */
+    @java.lang.Override
+    public long getGender() {
+      return gender_;
+    }
+
+    public static final int AGE_FIELD_NUMBER = 4;
+    private long age_ = 0L;
+    /**
+     * <pre>
+     *年龄
+     * </pre>
+     *
+     * <code>int64 age = 4;</code>
+     * @return The age.
+     */
+    @java.lang.Override
+    public long getAge() {
+      return age_;
+    }
+
+    public static final int BIRTHDAY_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object birthday_ = "";
+    /**
+     * <pre>
+     *生日
+     * </pre>
+     *
+     * <code>string birthday = 5;</code>
+     * @return The birthday.
+     */
+    @java.lang.Override
+    public java.lang.String getBirthday() {
+      java.lang.Object ref = birthday_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        birthday_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *生日
+     * </pre>
+     *
+     * <code>string birthday = 5;</code>
+     * @return The bytes for birthday.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBirthdayBytes() {
+      java.lang.Object ref = birthday_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        birthday_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ITEMS_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private java.util.List<device.Check.ConstitutionCheckVo> items_;
     /**
-     * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+     * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
      */
     @java.lang.Override
     public java.util.List<device.Check.ConstitutionCheckVo> getItemsList() {
       return items_;
     }
     /**
-     * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+     * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
      */
     @java.lang.Override
     public java.util.List<? extends device.Check.ConstitutionCheckVoOrBuilder> 
@@ -49103,21 +49541,21 @@ public final class Check {
       return items_;
     }
     /**
-     * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+     * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
      */
     @java.lang.Override
     public int getItemsCount() {
       return items_.size();
     }
     /**
-     * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+     * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
      */
     @java.lang.Override
     public device.Check.ConstitutionCheckVo getItems(int index) {
       return items_.get(index);
     }
     /**
-     * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+     * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
      */
     @java.lang.Override
     public device.Check.ConstitutionCheckVoOrBuilder getItemsOrBuilder(
@@ -49139,8 +49577,23 @@ public final class Check {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(username_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, username_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, phone_);
+      }
+      if (gender_ != 0L) {
+        output.writeInt64(3, gender_);
+      }
+      if (age_ != 0L) {
+        output.writeInt64(4, age_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthday_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 5, birthday_);
+      }
       for (int i = 0; i < items_.size(); i++) {
-        output.writeMessage(1, items_.get(i));
+        output.writeMessage(6, items_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -49151,9 +49604,26 @@ public final class Check {
       if (size != -1) return size;
 
       size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(username_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, username_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, phone_);
+      }
+      if (gender_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(3, gender_);
+      }
+      if (age_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(4, age_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthday_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, birthday_);
+      }
       for (int i = 0; i < items_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, items_.get(i));
+          .computeMessageSize(6, items_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -49170,6 +49640,16 @@ public final class Check {
       }
       device.Check.ConstitutionCheckListVoResponse other = (device.Check.ConstitutionCheckListVoResponse) obj;
 
+      if (!getUsername()
+          .equals(other.getUsername())) return false;
+      if (!getPhone()
+          .equals(other.getPhone())) return false;
+      if (getGender()
+          != other.getGender()) return false;
+      if (getAge()
+          != other.getAge()) return false;
+      if (!getBirthday()
+          .equals(other.getBirthday())) return false;
       if (!getItemsList()
           .equals(other.getItemsList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -49183,6 +49663,18 @@ public final class Check {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + USERNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getUsername().hashCode();
+      hash = (37 * hash) + PHONE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhone().hashCode();
+      hash = (37 * hash) + GENDER_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getGender());
+      hash = (37 * hash) + AGE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAge());
+      hash = (37 * hash) + BIRTHDAY_FIELD_NUMBER;
+      hash = (53 * hash) + getBirthday().hashCode();
       if (getItemsCount() > 0) {
         hash = (37 * hash) + ITEMS_FIELD_NUMBER;
         hash = (53 * hash) + getItemsList().hashCode();
@@ -49318,13 +49810,18 @@ public final class Check {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        username_ = "";
+        phone_ = "";
+        gender_ = 0L;
+        age_ = 0L;
+        birthday_ = "";
         if (itemsBuilder_ == null) {
           items_ = java.util.Collections.emptyList();
         } else {
           items_ = null;
           itemsBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000020);
         return this;
       }
 
@@ -49359,9 +49856,9 @@ public final class Check {
 
       private void buildPartialRepeatedFields(device.Check.ConstitutionCheckListVoResponse result) {
         if (itemsBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000020) != 0)) {
             items_ = java.util.Collections.unmodifiableList(items_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000020);
           }
           result.items_ = items_;
         } else {
@@ -49371,6 +49868,21 @@ public final class Check {
 
       private void buildPartial0(device.Check.ConstitutionCheckListVoResponse result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.username_ = username_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.phone_ = phone_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.gender_ = gender_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.age_ = age_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.birthday_ = birthday_;
+        }
       }
 
       @java.lang.Override
@@ -49417,11 +49929,32 @@ public final class Check {
 
       public Builder mergeFrom(device.Check.ConstitutionCheckListVoResponse other) {
         if (other == device.Check.ConstitutionCheckListVoResponse.getDefaultInstance()) return this;
+        if (!other.getUsername().isEmpty()) {
+          username_ = other.username_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getPhone().isEmpty()) {
+          phone_ = other.phone_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (other.getGender() != 0L) {
+          setGender(other.getGender());
+        }
+        if (other.getAge() != 0L) {
+          setAge(other.getAge());
+        }
+        if (!other.getBirthday().isEmpty()) {
+          birthday_ = other.birthday_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
         if (itemsBuilder_ == null) {
           if (!other.items_.isEmpty()) {
             if (items_.isEmpty()) {
               items_ = other.items_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000020);
             } else {
               ensureItemsIsMutable();
               items_.addAll(other.items_);
@@ -49434,7 +49967,7 @@ public final class Check {
               itemsBuilder_.dispose();
               itemsBuilder_ = null;
               items_ = other.items_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000020);
               itemsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getItemsFieldBuilder() : null;
@@ -49470,6 +50003,31 @@ public final class Check {
                 done = true;
                 break;
               case 10: {
+                username_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                phone_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 24: {
+                gender_ = input.readInt64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              case 32: {
+                age_ = input.readInt64();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 42: {
+                birthday_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 42
+              case 50: {
                 device.Check.ConstitutionCheckVo m =
                     input.readMessage(
                         device.Check.ConstitutionCheckVo.parser(),
@@ -49481,7 +50039,7 @@ public final class Check {
                   itemsBuilder_.addMessage(m);
                 }
                 break;
-              } // case 10
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -49499,12 +50057,376 @@ public final class Check {
       }
       private int bitField0_;
 
+      private java.lang.Object username_ = "";
+      /**
+       * <pre>
+       *用户名
+       * </pre>
+       *
+       * <code>string username = 1;</code>
+       * @return The username.
+       */
+      public java.lang.String getUsername() {
+        java.lang.Object ref = username_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          username_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *用户名
+       * </pre>
+       *
+       * <code>string username = 1;</code>
+       * @return The bytes for username.
+       */
+      public com.google.protobuf.ByteString
+          getUsernameBytes() {
+        java.lang.Object ref = username_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          username_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *用户名
+       * </pre>
+       *
+       * <code>string username = 1;</code>
+       * @param value The username to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUsername(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        username_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *用户名
+       * </pre>
+       *
+       * <code>string username = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUsername() {
+        username_ = getDefaultInstance().getUsername();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *用户名
+       * </pre>
+       *
+       * <code>string username = 1;</code>
+       * @param value The bytes for username to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUsernameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        username_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object phone_ = "";
+      /**
+       * <pre>
+       *电话号
+       * </pre>
+       *
+       * <code>string phone = 2;</code>
+       * @return The phone.
+       */
+      public java.lang.String getPhone() {
+        java.lang.Object ref = phone_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phone_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *电话号
+       * </pre>
+       *
+       * <code>string phone = 2;</code>
+       * @return The bytes for phone.
+       */
+      public com.google.protobuf.ByteString
+          getPhoneBytes() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *电话号
+       * </pre>
+       *
+       * <code>string phone = 2;</code>
+       * @param value The phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhone(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        phone_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *电话号
+       * </pre>
+       *
+       * <code>string phone = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhone() {
+        phone_ = getDefaultInstance().getPhone();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *电话号
+       * </pre>
+       *
+       * <code>string phone = 2;</code>
+       * @param value The bytes for phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        phone_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private long gender_ ;
+      /**
+       * <pre>
+       *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
+       * </pre>
+       *
+       * <code>int64 gender = 3;</code>
+       * @return The gender.
+       */
+      @java.lang.Override
+      public long getGender() {
+        return gender_;
+      }
+      /**
+       * <pre>
+       *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
+       * </pre>
+       *
+       * <code>int64 gender = 3;</code>
+       * @param value The gender to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGender(long value) {
+
+        gender_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *性别 0.未知性别 1.男性 2.女性 9.未说明的性别
+       * </pre>
+       *
+       * <code>int64 gender = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGender() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        gender_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long age_ ;
+      /**
+       * <pre>
+       *年龄
+       * </pre>
+       *
+       * <code>int64 age = 4;</code>
+       * @return The age.
+       */
+      @java.lang.Override
+      public long getAge() {
+        return age_;
+      }
+      /**
+       * <pre>
+       *年龄
+       * </pre>
+       *
+       * <code>int64 age = 4;</code>
+       * @param value The age to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAge(long value) {
+
+        age_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *年龄
+       * </pre>
+       *
+       * <code>int64 age = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAge() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        age_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object birthday_ = "";
+      /**
+       * <pre>
+       *生日
+       * </pre>
+       *
+       * <code>string birthday = 5;</code>
+       * @return The birthday.
+       */
+      public java.lang.String getBirthday() {
+        java.lang.Object ref = birthday_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          birthday_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       *生日
+       * </pre>
+       *
+       * <code>string birthday = 5;</code>
+       * @return The bytes for birthday.
+       */
+      public com.google.protobuf.ByteString
+          getBirthdayBytes() {
+        java.lang.Object ref = birthday_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          birthday_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *生日
+       * </pre>
+       *
+       * <code>string birthday = 5;</code>
+       * @param value The birthday to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBirthday(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        birthday_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *生日
+       * </pre>
+       *
+       * <code>string birthday = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBirthday() {
+        birthday_ = getDefaultInstance().getBirthday();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *生日
+       * </pre>
+       *
+       * <code>string birthday = 5;</code>
+       * @param value The bytes for birthday to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBirthdayBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        birthday_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<device.Check.ConstitutionCheckVo> items_ =
         java.util.Collections.emptyList();
       private void ensureItemsIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000020) != 0)) {
           items_ = new java.util.ArrayList<device.Check.ConstitutionCheckVo>(items_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000020;
          }
       }
 
@@ -49512,7 +50434,7 @@ public final class Check {
           device.Check.ConstitutionCheckVo, device.Check.ConstitutionCheckVo.Builder, device.Check.ConstitutionCheckVoOrBuilder> itemsBuilder_;
 
       /**
-       * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+       * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
        */
       public java.util.List<device.Check.ConstitutionCheckVo> getItemsList() {
         if (itemsBuilder_ == null) {
@@ -49522,7 +50444,7 @@ public final class Check {
         }
       }
       /**
-       * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+       * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
        */
       public int getItemsCount() {
         if (itemsBuilder_ == null) {
@@ -49532,7 +50454,7 @@ public final class Check {
         }
       }
       /**
-       * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+       * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
        */
       public device.Check.ConstitutionCheckVo getItems(int index) {
         if (itemsBuilder_ == null) {
@@ -49542,7 +50464,7 @@ public final class Check {
         }
       }
       /**
-       * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+       * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
        */
       public Builder setItems(
           int index, device.Check.ConstitutionCheckVo value) {
@@ -49559,7 +50481,7 @@ public final class Check {
         return this;
       }
       /**
-       * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+       * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
        */
       public Builder setItems(
           int index, device.Check.ConstitutionCheckVo.Builder builderForValue) {
@@ -49573,7 +50495,7 @@ public final class Check {
         return this;
       }
       /**
-       * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+       * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
        */
       public Builder addItems(device.Check.ConstitutionCheckVo value) {
         if (itemsBuilder_ == null) {
@@ -49589,7 +50511,7 @@ public final class Check {
         return this;
       }
       /**
-       * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+       * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
        */
       public Builder addItems(
           int index, device.Check.ConstitutionCheckVo value) {
@@ -49606,7 +50528,7 @@ public final class Check {
         return this;
       }
       /**
-       * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+       * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
        */
       public Builder addItems(
           device.Check.ConstitutionCheckVo.Builder builderForValue) {
@@ -49620,7 +50542,7 @@ public final class Check {
         return this;
       }
       /**
-       * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+       * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
        */
       public Builder addItems(
           int index, device.Check.ConstitutionCheckVo.Builder builderForValue) {
@@ -49634,7 +50556,7 @@ public final class Check {
         return this;
       }
       /**
-       * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+       * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
        */
       public Builder addAllItems(
           java.lang.Iterable<? extends device.Check.ConstitutionCheckVo> values) {
@@ -49649,12 +50571,12 @@ public final class Check {
         return this;
       }
       /**
-       * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+       * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
        */
       public Builder clearItems() {
         if (itemsBuilder_ == null) {
           items_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000020);
           onChanged();
         } else {
           itemsBuilder_.clear();
@@ -49662,7 +50584,7 @@ public final class Check {
         return this;
       }
       /**
-       * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+       * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
        */
       public Builder removeItems(int index) {
         if (itemsBuilder_ == null) {
@@ -49675,14 +50597,14 @@ public final class Check {
         return this;
       }
       /**
-       * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+       * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
        */
       public device.Check.ConstitutionCheckVo.Builder getItemsBuilder(
           int index) {
         return getItemsFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+       * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
        */
       public device.Check.ConstitutionCheckVoOrBuilder getItemsOrBuilder(
           int index) {
@@ -49692,7 +50614,7 @@ public final class Check {
         }
       }
       /**
-       * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+       * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
        */
       public java.util.List<? extends device.Check.ConstitutionCheckVoOrBuilder> 
            getItemsOrBuilderList() {
@@ -49703,14 +50625,14 @@ public final class Check {
         }
       }
       /**
-       * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+       * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
        */
       public device.Check.ConstitutionCheckVo.Builder addItemsBuilder() {
         return getItemsFieldBuilder().addBuilder(
             device.Check.ConstitutionCheckVo.getDefaultInstance());
       }
       /**
-       * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+       * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
        */
       public device.Check.ConstitutionCheckVo.Builder addItemsBuilder(
           int index) {
@@ -49718,7 +50640,7 @@ public final class Check {
             index, device.Check.ConstitutionCheckVo.getDefaultInstance());
       }
       /**
-       * <code>repeated .device.ConstitutionCheckVo items = 1;</code>
+       * <code>repeated .device.ConstitutionCheckVo items = 6;</code>
        */
       public java.util.List<device.Check.ConstitutionCheckVo.Builder> 
            getItemsBuilderList() {
@@ -49731,7 +50653,7 @@ public final class Check {
           itemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               device.Check.ConstitutionCheckVo, device.Check.ConstitutionCheckVo.Builder, device.Check.ConstitutionCheckVoOrBuilder>(
                   items_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000020) != 0),
                   getParentForChildren(),
                   isClean());
           items_ = null;
@@ -53614,100 +54536,103 @@ public final class Check {
       "er\030\005 \001(\tH\004\210\001\001\022\034\n\017inpatientNumber\030\006 \001(\tH\005" +
       "\210\001\001\022\020\n\010checkIds\030\007 \003(\tB\013\n\t_usernameB\010\n\006_p" +
       "honeB\t\n\007_genderB\006\n\004_ageB\023\n\021_outpatientNu" +
-      "mberB\022\n\020_inpatientNumber\",\n\034BatchUpdateC" +
-      "heckInfoResponse\022\014\n\004flag\030\001 \001(\010\"\331\002\n\032Const" +
-      "itutionPatientRequest\022\027\n\nclinicCode\030\001 \001(" +
-      "\tH\000\210\001\001\022\025\n\010username\030\002 \001(\tH\001\210\001\001\022\022\n\005phone\030\003" +
-      " \001(\tH\002\210\001\001\022\033\n\016firstStartTime\030\004 \001(\tH\003\210\001\001\022\031" +
-      "\n\014firstEndTime\030\005 \001(\tH\004\210\001\001\022\032\n\rlastStartTi" +
-      "me\030\006 \001(\tH\005\210\001\001\022\030\n\013lastEndTime\030\007 \001(\tH\006\210\001\001\022" +
-      "\017\n\007current\030\010 \001(\005\022\014\n\004size\030\t \001(\005B\r\n\013_clini" +
-      "cCodeB\013\n\t_usernameB\010\n\006_phoneB\021\n\017_firstSt" +
-      "artTimeB\017\n\r_firstEndTimeB\020\n\016_lastStartTi" +
-      "meB\016\n\014_lastEndTime\"=\n\034ConstitutionPatien" +
-      "tIdRequest\022\035\n\025constitutionPatientId\030\001 \001(" +
-      "\005\";\n\023CheckListVoResponse\022$\n\005items\030\001 \003(\0132" +
-      "\025.device.CheckRecordVo\"M\n\037ConstitutionCh" +
-      "eckListVoResponse\022*\n\005items\030\001 \003(\0132\033.devic" +
-      "e.ConstitutionCheckVo\"\210\001\n\023ConstitutionCh" +
-      "eckVo\022\n\n\002id\030\001 \001(\005\022\017\n\007checkId\030\002 \001(\t\022\032\n\022in" +
-      "spectProjectName\030\003 \001(\t\022\022\n\nreportName\030\004 \001" +
-      "(\t\022\021\n\treportUrl\030\005 \001(\t\022\021\n\tcheckTime\030\006 \001(\t" +
-      "\"%\n\025CheckIdStatusResponse\022\014\n\004flag\030\001 \001(\010\"" +
-      "!\n\016CheckIdRequest\022\017\n\007checkId\030\001 \001(\t\"K\n\025Ch" +
-      "eckIdContentRequest\022\017\n\007checkId\030\001 \001(\t\022\017\n\007" +
-      "content\030\002 \001(\t\022\020\n\010reportId\030\003 \001(\t*\257\001\n\014Chec" +
-      "k_Status\022\013\n\007WAITING\020\000\022\010\n\004DONE\020\n\022\026\n\022PENDI" +
-      "NG_EVALUATION\020\013\022\r\n\tCANCELLED\020\024\022\025\n\021REPORT" +
-      "_GENERATING\020\036\022\032\n\026REPORT_GENERATE_FAILED\020" +
-      "(\022\030\n\024REPORT_WAITING_EDITE\0202\022\024\n\020REPORT_PU" +
-      "BLISHED\020<2\242\024\n\014CheckService\022u\n\016UploadInfr" +
-      "ared\022\033.device.InfraredDataRequest\032\032.devi" +
-      "ce.InfraredVoResponse\"*\202\323\344\223\002$\"\037/infrared" +
-      "-check/infrared/upload:\001*\022\214\001\n\024QueryClini" +
-      "cCheckList\022\".device.ClinicCheckQueryDtoR" +
-      "equest\032#.device.CheckInfoListVoPageRespo" +
-      "nse\"+\202\323\344\223\002%\" /infrared-check/clinicCheck" +
-      "/list:\001*\022\214\001\n\024QueryDeviceCheckList\022\".devi" +
-      "ce.DeviceCheckQueryDtoRequest\032#.device.C" +
-      "heckInfoListVoPageResponse\"+\202\323\344\223\002%\" /inf" +
-      "rared-check/deviceCheck/list:\001*\022s\n\013Refun" +
-      "dCheck\022\026.device.CheckIdRequest\032\033.device." +
-      "RefundCheckResponse\"/\202\323\344\223\002)\022\'/infrared-c" +
-      "heck/clinicCheck/refundCheck\022\200\001\n\027CreateC" +
-      "linicCheckRecord\022\023.device.CheckRecord\032\033." +
-      "device.CreateCheckResponse\"3\202\323\344\223\002-\"(/inf" +
-      "rared-check/clinicCheck/createRecord:\001*\022" +
-      "\220\001\n\027CreateDeviceCheckRecord\022).device.Cre" +
-      "ateCheckRecordInsertDtoRequest\032\025.device." +
-      "CheckRecordVo\"3\202\323\344\223\002-\"(/infrared-check/d" +
-      "eviceCheck/createRecord:\001*\022\177\n\023GetDeviceC" +
-      "heckAlias\022\027.device.DeviceSnRequest\032\034.dev" +
-      "ice.CheckAliasVoResponse\"1\202\323\344\223\002+\022)/infra" +
-      "red-check/deviceCheck/getCheckAlias\022q\n\rG" +
-      "etRecordById\022\026.device.CheckIdRequest\032\025.d" +
-      "evice.CheckRecordVo\"1\202\323\344\223\002+\022)/infrared-c" +
-      "heck/clinicCheck/getRecordById\022\206\001\n\025Updat" +
-      "eStatusByCheckId\022\034.device.CheckIdStatusR" +
-      "equest\032\035.device.CheckIdStatusResponse\"0\202" +
-      "\323\344\223\002*\"%/infrared-check/updateStatusByChe" +
-      "ckId:\001*\022q\n\014GetLastCheck\022\030.device.CheckLa" +
-      "stRequest\032\025.device.CheckRecordVo\"0\202\323\344\223\002*" +
-      "\022(/infrared-check/clinicCheck/getLastChe" +
-      "ck\022\203\001\n\025GetLastCheckAllStatus\022\030.device.Ch" +
-      "eckLastRequest\032\025.device.CheckRecordVo\"9\202" +
-      "\323\344\223\0023\0221/infrared-check/clinicCheck/getLa" +
-      "stCheckAllStatus\022\214\001\n\024GetCheckListByParam" +
-      "s\022\032.device.CheckParamsRequest\032\033.device.C" +
-      "heckListVoResponse\";\202\323\344\223\0025\"0/infrared-ch" +
-      "eck/clinicCheck/getCheckListByParams:\001*\022" +
-      "\236\001\n\024BatchUpdateCheckInfo\022#.device.BatchU" +
-      "pdateCheckInfoRequest\032$.device.BatchUpda" +
-      "teCheckInfoResponse\";\202\323\344\223\0025\"0/infrared-c" +
-      "heck/clinicCheck/batchUpdateCheckInfo:\001*" +
-      "\022\302\001\n\"GetConstitutionPatientListByParams\022" +
-      "\".device.ConstitutionPatientRequest\032-.de" +
-      "vice.ConstitutionPatientListVoPageRespon" +
-      "se\"I\202\323\344\223\002C\">/infrared-check/clinicCheck/" +
-      "getConstitutionPatientListByParams:\001*\022\330\001" +
-      "\n/GetConstitutionCheckListByConstitution" +
-      "PatientId\022$.device.ConstitutionPatientId" +
-      "Request\032\'.device.ConstitutionCheckListVo" +
-      "Response\"V\202\323\344\223\002P\"K/infrared-check/clinic" +
-      "Check/getConstitutionCheckListByConstitu" +
-      "tionPatientId:\001*\022\211\001\n\026UpdateContentByChec" +
-      "kId\022\035.device.CheckIdContentRequest\032\035.dev" +
-      "ice.CheckIdStatusResponse\"1\202\323\344\223\002+\"&/infr" +
-      "ared-check/UpdateContentByCheckId:\001*\022\221\001\n" +
-      "\026GetCheckListByCheckIds\022\027.device.CheckId" +
-      "sRequest\032\037.device.CheckInfoListVoRespons" +
-      "e\"=\202\323\344\223\0027\"2/infrared-check/clinicCheck/g" +
-      "etCheckListByCheckIds:\001*\022\213\001\n\020SaveInfrare" +
-      "dTemp\022\037.device.SaveInfraredTempRequest\032 " +
-      ".device.SaveInfraredTempResponse\"4\202\323\344\223\002." +
-      "\")/infrared-check/infrared/saveInfraredT" +
-      "emp:\001*B9\n\006deviceB\005CheckZ(gitlab.yzygs.co" +
-      "m/physician/idl/go/deviceb\006proto3"
+      "mberB\022\n\020_inpatientNumber\"9\n\034BatchUpdateC" +
+      "heckInfoResponse\022\014\n\004flag\030\001 \001(\010\022\013\n\003msg\030\002 " +
+      "\001(\t\"\331\002\n\032ConstitutionPatientRequest\022\027\n\ncl" +
+      "inicCode\030\001 \001(\tH\000\210\001\001\022\025\n\010username\030\002 \001(\tH\001\210" +
+      "\001\001\022\022\n\005phone\030\003 \001(\tH\002\210\001\001\022\033\n\016firstStartTime" +
+      "\030\004 \001(\tH\003\210\001\001\022\031\n\014firstEndTime\030\005 \001(\tH\004\210\001\001\022\032" +
+      "\n\rlastStartTime\030\006 \001(\tH\005\210\001\001\022\030\n\013lastEndTim" +
+      "e\030\007 \001(\tH\006\210\001\001\022\017\n\007current\030\010 \001(\005\022\014\n\004size\030\t " +
+      "\001(\005B\r\n\013_clinicCodeB\013\n\t_usernameB\010\n\006_phon" +
+      "eB\021\n\017_firstStartTimeB\017\n\r_firstEndTimeB\020\n" +
+      "\016_lastStartTimeB\016\n\014_lastEndTime\"=\n\034Const" +
+      "itutionPatientIdRequest\022\035\n\025constitutionP" +
+      "atientId\030\001 \001(\005\";\n\023CheckListVoResponse\022$\n" +
+      "\005items\030\001 \003(\0132\025.device.CheckRecordVo\"\235\001\n\037" +
+      "ConstitutionCheckListVoResponse\022\020\n\010usern" +
+      "ame\030\001 \001(\t\022\r\n\005phone\030\002 \001(\t\022\016\n\006gender\030\003 \001(\003" +
+      "\022\013\n\003age\030\004 \001(\003\022\020\n\010birthday\030\005 \001(\t\022*\n\005items" +
+      "\030\006 \003(\0132\033.device.ConstitutionCheckVo\"\210\001\n\023" +
+      "ConstitutionCheckVo\022\n\n\002id\030\001 \001(\005\022\017\n\007check" +
+      "Id\030\002 \001(\t\022\032\n\022inspectProjectName\030\003 \001(\t\022\022\n\n" +
+      "reportName\030\004 \001(\t\022\021\n\treportUrl\030\005 \001(\t\022\021\n\tc" +
+      "heckTime\030\006 \001(\t\"%\n\025CheckIdStatusResponse\022" +
+      "\014\n\004flag\030\001 \001(\010\"!\n\016CheckIdRequest\022\017\n\007check" +
+      "Id\030\001 \001(\t\"K\n\025CheckIdContentRequest\022\017\n\007che" +
+      "ckId\030\001 \001(\t\022\017\n\007content\030\002 \001(\t\022\020\n\010reportId\030" +
+      "\003 \001(\t*\257\001\n\014Check_Status\022\013\n\007WAITING\020\000\022\010\n\004D" +
+      "ONE\020\n\022\026\n\022PENDING_EVALUATION\020\013\022\r\n\tCANCELL" +
+      "ED\020\024\022\025\n\021REPORT_GENERATING\020\036\022\032\n\026REPORT_GE" +
+      "NERATE_FAILED\020(\022\030\n\024REPORT_WAITING_EDITE\020" +
+      "2\022\024\n\020REPORT_PUBLISHED\020<2\242\024\n\014CheckService" +
+      "\022u\n\016UploadInfrared\022\033.device.InfraredData" +
+      "Request\032\032.device.InfraredVoResponse\"*\202\323\344" +
+      "\223\002$\"\037/infrared-check/infrared/upload:\001*\022" +
+      "\214\001\n\024QueryClinicCheckList\022\".device.Clinic" +
+      "CheckQueryDtoRequest\032#.device.CheckInfoL" +
+      "istVoPageResponse\"+\202\323\344\223\002%\" /infrared-che" +
+      "ck/clinicCheck/list:\001*\022\214\001\n\024QueryDeviceCh" +
+      "eckList\022\".device.DeviceCheckQueryDtoRequ" +
+      "est\032#.device.CheckInfoListVoPageResponse" +
+      "\"+\202\323\344\223\002%\" /infrared-check/deviceCheck/li" +
+      "st:\001*\022s\n\013RefundCheck\022\026.device.CheckIdReq" +
+      "uest\032\033.device.RefundCheckResponse\"/\202\323\344\223\002" +
+      ")\022\'/infrared-check/clinicCheck/refundChe" +
+      "ck\022\200\001\n\027CreateClinicCheckRecord\022\023.device." +
+      "CheckRecord\032\033.device.CreateCheckResponse" +
+      "\"3\202\323\344\223\002-\"(/infrared-check/clinicCheck/cr" +
+      "eateRecord:\001*\022\220\001\n\027CreateDeviceCheckRecor" +
+      "d\022).device.CreateCheckRecordInsertDtoReq" +
+      "uest\032\025.device.CheckRecordVo\"3\202\323\344\223\002-\"(/in" +
+      "frared-check/deviceCheck/createRecord:\001*" +
+      "\022\177\n\023GetDeviceCheckAlias\022\027.device.DeviceS" +
+      "nRequest\032\034.device.CheckAliasVoResponse\"1" +
+      "\202\323\344\223\002+\022)/infrared-check/deviceCheck/getC" +
+      "heckAlias\022q\n\rGetRecordById\022\026.device.Chec" +
+      "kIdRequest\032\025.device.CheckRecordVo\"1\202\323\344\223\002" +
+      "+\022)/infrared-check/clinicCheck/getRecord" +
+      "ById\022\206\001\n\025UpdateStatusByCheckId\022\034.device." +
+      "CheckIdStatusRequest\032\035.device.CheckIdSta" +
+      "tusResponse\"0\202\323\344\223\002*\"%/infrared-check/upd" +
+      "ateStatusByCheckId:\001*\022q\n\014GetLastCheck\022\030." +
+      "device.CheckLastRequest\032\025.device.CheckRe" +
+      "cordVo\"0\202\323\344\223\002*\022(/infrared-check/clinicCh" +
+      "eck/getLastCheck\022\203\001\n\025GetLastCheckAllStat" +
+      "us\022\030.device.CheckLastRequest\032\025.device.Ch" +
+      "eckRecordVo\"9\202\323\344\223\0023\0221/infrared-check/cli" +
+      "nicCheck/getLastCheckAllStatus\022\214\001\n\024GetCh" +
+      "eckListByParams\022\032.device.CheckParamsRequ" +
+      "est\032\033.device.CheckListVoResponse\";\202\323\344\223\0025" +
+      "\"0/infrared-check/clinicCheck/getCheckLi" +
+      "stByParams:\001*\022\236\001\n\024BatchUpdateCheckInfo\022#" +
+      ".device.BatchUpdateCheckInfoRequest\032$.de" +
+      "vice.BatchUpdateCheckInfoResponse\";\202\323\344\223\002" +
+      "5\"0/infrared-check/clinicCheck/batchUpda" +
+      "teCheckInfo:\001*\022\302\001\n\"GetConstitutionPatien" +
+      "tListByParams\022\".device.ConstitutionPatie" +
+      "ntRequest\032-.device.ConstitutionPatientLi" +
+      "stVoPageResponse\"I\202\323\344\223\002C\">/infrared-chec" +
+      "k/clinicCheck/getConstitutionPatientList" +
+      "ByParams:\001*\022\330\001\n/GetConstitutionCheckList" +
+      "ByConstitutionPatientId\022$.device.Constit" +
+      "utionPatientIdRequest\032\'.device.Constitut" +
+      "ionCheckListVoResponse\"V\202\323\344\223\002P\"K/infrare" +
+      "d-check/clinicCheck/getConstitutionCheck" +
+      "ListByConstitutionPatientId:\001*\022\211\001\n\026Updat" +
+      "eContentByCheckId\022\035.device.CheckIdConten" +
+      "tRequest\032\035.device.CheckIdStatusResponse\"" +
+      "1\202\323\344\223\002+\"&/infrared-check/UpdateContentBy" +
+      "CheckId:\001*\022\221\001\n\026GetCheckListByCheckIds\022\027." +
+      "device.CheckIdsRequest\032\037.device.CheckInf" +
+      "oListVoResponse\"=\202\323\344\223\0027\"2/infrared-check" +
+      "/clinicCheck/getCheckListByCheckIds:\001*\022\213" +
+      "\001\n\020SaveInfraredTemp\022\037.device.SaveInfrare" +
+      "dTempRequest\032 .device.SaveInfraredTempRe" +
+      "sponse\"4\202\323\344\223\002.\")/infrared-check/infrared" +
+      "/saveInfraredTemp:\001*B9\n\006deviceB\005CheckZ(g" +
+      "itlab.yzygs.com/physician/idl/go/deviceb" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -53869,7 +54794,7 @@ public final class Check {
     internal_static_device_BatchUpdateCheckInfoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_BatchUpdateCheckInfoResponse_descriptor,
-        new java.lang.String[] { "Flag", });
+        new java.lang.String[] { "Flag", "Msg", });
     internal_static_device_ConstitutionPatientRequest_descriptor =
       getDescriptor().getMessageTypes().get(26);
     internal_static_device_ConstitutionPatientRequest_fieldAccessorTable = new
@@ -53893,7 +54818,7 @@ public final class Check {
     internal_static_device_ConstitutionCheckListVoResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_ConstitutionCheckListVoResponse_descriptor,
-        new java.lang.String[] { "Items", });
+        new java.lang.String[] { "Username", "Phone", "Gender", "Age", "Birthday", "Items", });
     internal_static_device_ConstitutionCheckVo_descriptor =
       getDescriptor().getMessageTypes().get(30);
     internal_static_device_ConstitutionCheckVo_fieldAccessorTable = new

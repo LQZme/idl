@@ -26722,8 +26722,12 @@
 		"deviceBatchUpdateCheckInfoResponse": {
 			"properties": {
 				"flag": {
-					"title": "修改成功与否",
+					"title": "全部修改成功与否",
 					"type": "boolean"
+				},
+				"msg": {
+					"title": "修改失败部分的提示报告",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -27274,12 +27278,34 @@
 		},
 		"deviceConstitutionCheckListVoResponse": {
 			"properties": {
+				"age": {
+					"format": "int64",
+					"title": "年龄",
+					"type": "string"
+				},
+				"birthday": {
+					"title": "生日",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "性别 0.未知性别 1.男性 2.女性 9.未说明的性别",
+					"type": "string"
+				},
 				"items": {
 					"items": {
 						"$ref": "#/definitions/deviceConstitutionCheckVo",
 						"type": "object"
 					},
 					"type": "array"
+				},
+				"phone": {
+					"title": "电话号",
+					"type": "string"
+				},
+				"username": {
+					"title": "用户名",
+					"type": "string"
 				}
 			},
 			"type": "object"

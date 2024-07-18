@@ -3425,6 +3425,8 @@ func (m *BatchUpdateCheckInfoResponse) validate(all bool) error {
 
 	// no validation rules for Flag
 
+	// no validation rules for Msg
+
 	if len(errors) > 0 {
 		return BatchUpdateCheckInfoResponseMultiError(errors)
 	}
@@ -3902,6 +3904,16 @@ func (m *ConstitutionCheckListVoResponse) validate(all bool) error {
 	}
 
 	var errors []error
+
+	// no validation rules for Username
+
+	// no validation rules for Phone
+
+	// no validation rules for Gender
+
+	// no validation rules for Age
+
+	// no validation rules for Birthday
 
 	for idx, item := range m.GetItems() {
 		_, _ = idx, item

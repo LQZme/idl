@@ -706,7 +706,11 @@
       "properties": {
         "flag": {
           "type": "boolean",
-          "title": "修改成功与否"
+          "title": "全部修改成功与否"
+        },
+        "msg": {
+          "type": "string",
+          "title": "修改失败部分的提示报告"
         }
       }
     },
@@ -1228,6 +1232,28 @@
     "deviceConstitutionCheckListVoResponse": {
       "type": "object",
       "properties": {
+        "username": {
+          "type": "string",
+          "title": "用户名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "电话号"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别 0.未知性别 1.男性 2.女性 9.未说明的性别"
+        },
+        "age": {
+          "type": "string",
+          "format": "int64",
+          "title": "年龄"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日"
+        },
         "items": {
           "type": "array",
           "items": {
