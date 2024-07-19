@@ -48,17 +48,53 @@ service MedicalRecordInspectService {
   rpc subInspect (inspectSubRequest) returns (stream inspectSubResponse) {};
 
   //更新检查记录数据
-  rpc UpdateTMedicalRecordInspectByCheckId(UpdateTMedicalRecordInspectByCheckIdRequest) returns (UpdateTMedicalRecordInspectResponse) {
+  rpc batchUpdateTMedicalRecordInspectByCheckIds(BatchUpdateTMedicalRecordInspectByCheckIdRequest) returns (BatchUpdateTMedicalRecordInspectResponse) {
     option (google.api.http) = {
       put: "/v1/medical/record/inspect/check_ids"
       body: "*"
     };
   };
-}
 
-message UpdateTMedicalRecordInspectByCheckIdRequest {
+  //更新检查记录数据
+  rpc UpdateTMedicalRecordInspectByCheckId(UpdateTMedicalRecordInspectByCheckIdRequest) returns (UpdateTMedicalRecordInspectResponse) {
+    option (google.api.http) = {
+      put: "/v1/medical/record/inspect/check_id"
+      body: "*"
+    };
+  };
+}
+message BatchUpdateTMedicalRecordInspectByCheckIdRequest {
   //检查id集合
   repeated string checkIds = 1;
+  //用户名
+  optional string patientName = 2;
+  //电话号
+  optional string phone = 3;
+  //性别 0.未知性别 1.男性 2.女性 9.未说明的性别
+  optional string sex = 4;
+  //年龄
+  optional string ageYear = 5;
+  //证件号
+  optional string idCard = 6;
+  //出生日期
+  optional string birthday = 7;
+  //门诊号
+  optional string outpatientNumber = 8;
+  //住院号
+  optional string inpatientNumber = 9;
+
+}
+
+message BatchUpdateTMedicalRecordInspectByCheckIdResponse {
+  //更新结果
+  int32 result = 1;
+}
+
+
+
+message UpdateTMedicalRecordInspectByCheckIdRequest {
+  //检查id
+  string checkId = 1;
   //用户名
   optional string patientName = 2;
   //电话号
