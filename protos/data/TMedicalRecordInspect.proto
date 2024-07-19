@@ -48,7 +48,7 @@ service MedicalRecordInspectService {
   rpc subInspect (inspectSubRequest) returns (stream inspectSubResponse) {};
 
   //更新检查记录数据
-  rpc batchUpdateTMedicalRecordInspectByCheckIds(BatchUpdateTMedicalRecordInspectByCheckIdRequest) returns (BatchUpdateTMedicalRecordInspectResponse) {
+  rpc batchUpdateTMedicalRecordInspectByCheckIds(BatchUpdateTMedicalRecordInspectByCheckIdRequest) returns (BatchUpdateTMedicalRecordInspectByCheckIdResponse) {
     option (google.api.http) = {
       put: "/v1/medical/record/inspect/check_ids"
       body: "*"
