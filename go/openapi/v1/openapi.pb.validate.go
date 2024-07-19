@@ -962,3 +962,263 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = MedicalReportDetailRespValidationError{}
+
+// Validate checks the field values on AddDeviceAndBindMechanismRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *AddDeviceAndBindMechanismRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on AddDeviceAndBindMechanismRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// AddDeviceAndBindMechanismRequestMultiError, or nil if none found.
+func (m *AddDeviceAndBindMechanismRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *AddDeviceAndBindMechanismRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Sn
+
+	// no validation rules for DeviceName
+
+	// no validation rules for MechanismCode
+
+	// no validation rules for MechanismName
+
+	if m.Model != nil {
+		// no validation rules for Model
+	}
+
+	if m.Type != nil {
+		// no validation rules for Type
+	}
+
+	if m.ProductionNo != nil {
+		// no validation rules for ProductionNo
+	}
+
+	if m.SoftwareVersion != nil {
+		// no validation rules for SoftwareVersion
+	}
+
+	if m.HardwareVersion != nil {
+		// no validation rules for HardwareVersion
+	}
+
+	if m.ModelCode != nil {
+		// no validation rules for ModelCode
+	}
+
+	if m.InspectProjectCode != nil {
+		// no validation rules for InspectProjectCode
+	}
+
+	if m.InspectProjectName != nil {
+		// no validation rules for InspectProjectName
+	}
+
+	if m.EternalTeatmentPlanCode != nil {
+		// no validation rules for EternalTeatmentPlanCode
+	}
+
+	if m.EternalTeatmentPlanName != nil {
+		// no validation rules for EternalTeatmentPlanName
+	}
+
+	if len(errors) > 0 {
+		return AddDeviceAndBindMechanismRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// AddDeviceAndBindMechanismRequestMultiError is an error wrapping multiple
+// validation errors returned by
+// AddDeviceAndBindMechanismRequest.ValidateAll() if the designated
+// constraints aren't met.
+type AddDeviceAndBindMechanismRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m AddDeviceAndBindMechanismRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m AddDeviceAndBindMechanismRequestMultiError) AllErrors() []error { return m }
+
+// AddDeviceAndBindMechanismRequestValidationError is the validation error
+// returned by AddDeviceAndBindMechanismRequest.Validate if the designated
+// constraints aren't met.
+type AddDeviceAndBindMechanismRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e AddDeviceAndBindMechanismRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e AddDeviceAndBindMechanismRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e AddDeviceAndBindMechanismRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e AddDeviceAndBindMechanismRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e AddDeviceAndBindMechanismRequestValidationError) ErrorName() string {
+	return "AddDeviceAndBindMechanismRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e AddDeviceAndBindMechanismRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sAddDeviceAndBindMechanismRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = AddDeviceAndBindMechanismRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = AddDeviceAndBindMechanismRequestValidationError{}
+
+// Validate checks the field values on AddDeviceAndBindMechanismResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *AddDeviceAndBindMechanismResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on AddDeviceAndBindMechanismResponse
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// AddDeviceAndBindMechanismResponseMultiError, or nil if none found.
+func (m *AddDeviceAndBindMechanismResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *AddDeviceAndBindMechanismResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Flag
+
+	if len(errors) > 0 {
+		return AddDeviceAndBindMechanismResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// AddDeviceAndBindMechanismResponseMultiError is an error wrapping multiple
+// validation errors returned by
+// AddDeviceAndBindMechanismResponse.ValidateAll() if the designated
+// constraints aren't met.
+type AddDeviceAndBindMechanismResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m AddDeviceAndBindMechanismResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m AddDeviceAndBindMechanismResponseMultiError) AllErrors() []error { return m }
+
+// AddDeviceAndBindMechanismResponseValidationError is the validation error
+// returned by AddDeviceAndBindMechanismResponse.Validate if the designated
+// constraints aren't met.
+type AddDeviceAndBindMechanismResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e AddDeviceAndBindMechanismResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e AddDeviceAndBindMechanismResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e AddDeviceAndBindMechanismResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e AddDeviceAndBindMechanismResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e AddDeviceAndBindMechanismResponseValidationError) ErrorName() string {
+	return "AddDeviceAndBindMechanismResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e AddDeviceAndBindMechanismResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sAddDeviceAndBindMechanismResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = AddDeviceAndBindMechanismResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = AddDeviceAndBindMechanismResponseValidationError{}

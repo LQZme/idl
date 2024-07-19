@@ -96,6 +96,8 @@ type OpenapiClient interface {
 	MedicalReportDetail(ctx context.Context, in *data.GetDetailRequest, opts ...grpc.CallOption) (*MedicalReportDetailResp, error)
 	// 根据报告id获取报告pdf string
 	InfraredMedicalReportPdf(ctx context.Context, in *data.GetDetailRequest, opts ...grpc.CallOption) (*InfraredMedicalReportPdfResponse, error)
+	// 添加设备并绑定机构
+	AddDeviceAndBindMechanism(ctx context.Context, in *AddDeviceAndBindMechanismRequest, opts ...grpc.CallOption) (*AddDeviceAndBindMechanismResponse, error)
 }
 
 type openapiClient struct {
@@ -376,6 +378,15 @@ func (c *openapiClient) InfraredMedicalReportPdf(ctx context.Context, in *data.G
 	return out, nil
 }
 
+func (c *openapiClient) AddDeviceAndBindMechanism(ctx context.Context, in *AddDeviceAndBindMechanismRequest, opts ...grpc.CallOption) (*AddDeviceAndBindMechanismResponse, error) {
+	out := new(AddDeviceAndBindMechanismResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/AddDeviceAndBindMechanism", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // OpenapiServer is the server API for Openapi service.
 // All implementations must embed UnimplementedOpenapiServer
 // for forward compatibility
@@ -442,6 +453,8 @@ type OpenapiServer interface {
 	MedicalReportDetail(context.Context, *data.GetDetailRequest) (*MedicalReportDetailResp, error)
 	// 根据报告id获取报告pdf string
 	InfraredMedicalReportPdf(context.Context, *data.GetDetailRequest) (*InfraredMedicalReportPdfResponse, error)
+	// 添加设备并绑定机构
+	AddDeviceAndBindMechanism(context.Context, *AddDeviceAndBindMechanismRequest) (*AddDeviceAndBindMechanismResponse, error)
 	mustEmbedUnimplementedOpenapiServer()
 }
 
@@ -538,6 +551,9 @@ func (UnimplementedOpenapiServer) MedicalReportDetail(context.Context, *data.Get
 }
 func (UnimplementedOpenapiServer) InfraredMedicalReportPdf(context.Context, *data.GetDetailRequest) (*InfraredMedicalReportPdfResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method InfraredMedicalReportPdf not implemented")
+}
+func (UnimplementedOpenapiServer) AddDeviceAndBindMechanism(context.Context, *AddDeviceAndBindMechanismRequest) (*AddDeviceAndBindMechanismResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method AddDeviceAndBindMechanism not implemented")
 }
 func (UnimplementedOpenapiServer) mustEmbedUnimplementedOpenapiServer() {}
 
@@ -1092,6 +1108,24 @@ func _Openapi_InfraredMedicalReportPdf_Handler(srv interface{}, ctx context.Cont
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_AddDeviceAndBindMechanism_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(AddDeviceAndBindMechanismRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).AddDeviceAndBindMechanism(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/AddDeviceAndBindMechanism",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).AddDeviceAndBindMechanism(ctx, req.(*AddDeviceAndBindMechanismRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // Openapi_ServiceDesc is the grpc.ServiceDesc for Openapi service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -1218,6 +1252,10 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "InfraredMedicalReportPdf",
 			Handler:    _Openapi_InfraredMedicalReportPdf_Handler,
+		},
+		{
+			MethodName: "AddDeviceAndBindMechanism",
+			Handler:    _Openapi_AddDeviceAndBindMechanism_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

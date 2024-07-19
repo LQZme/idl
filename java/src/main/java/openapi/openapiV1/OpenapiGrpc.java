@@ -945,6 +945,37 @@ public final class OpenapiGrpc {
     return getInfraredMedicalReportPdfMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismRequest,
+      openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismResponse> getAddDeviceAndBindMechanismMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "AddDeviceAndBindMechanism",
+      requestType = openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismRequest.class,
+      responseType = openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismRequest,
+      openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismResponse> getAddDeviceAndBindMechanismMethod() {
+    io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismRequest, openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismResponse> getAddDeviceAndBindMechanismMethod;
+    if ((getAddDeviceAndBindMechanismMethod = OpenapiGrpc.getAddDeviceAndBindMechanismMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getAddDeviceAndBindMechanismMethod = OpenapiGrpc.getAddDeviceAndBindMechanismMethod) == null) {
+          OpenapiGrpc.getAddDeviceAndBindMechanismMethod = getAddDeviceAndBindMechanismMethod =
+              io.grpc.MethodDescriptor.<openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismRequest, openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "AddDeviceAndBindMechanism"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("AddDeviceAndBindMechanism"))
+              .build();
+        }
+      }
+    }
+    return getAddDeviceAndBindMechanismMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -1295,6 +1326,16 @@ public final class OpenapiGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getInfraredMedicalReportPdfMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 添加设备并绑定机构
+     * </pre>
+     */
+    public void addDeviceAndBindMechanism(openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismRequest request,
+        io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getAddDeviceAndBindMechanismMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -1507,6 +1548,13 @@ public final class OpenapiGrpc {
                 data.medical.InfraredMedicalReportClass.GetDetailRequest,
                 openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse>(
                   this, METHODID_INFRARED_MEDICAL_REPORT_PDF)))
+          .addMethod(
+            getAddDeviceAndBindMechanismMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismRequest,
+                openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismResponse>(
+                  this, METHODID_ADD_DEVICE_AND_BIND_MECHANISM)))
           .build();
     }
   }
@@ -1856,6 +1904,17 @@ public final class OpenapiGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getInfraredMedicalReportPdfMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 添加设备并绑定机构
+     * </pre>
+     */
+    public void addDeviceAndBindMechanism(openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismRequest request,
+        io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getAddDeviceAndBindMechanismMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -2172,6 +2231,16 @@ public final class OpenapiGrpc {
     public openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse infraredMedicalReportPdf(data.medical.InfraredMedicalReportClass.GetDetailRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getInfraredMedicalReportPdfMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 添加设备并绑定机构
+     * </pre>
+     */
+    public openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismResponse addDeviceAndBindMechanism(openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getAddDeviceAndBindMechanismMethod(), getCallOptions(), request);
     }
   }
 
@@ -2520,6 +2589,17 @@ public final class OpenapiGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getInfraredMedicalReportPdfMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 添加设备并绑定机构
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismResponse> addDeviceAndBindMechanism(
+        openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getAddDeviceAndBindMechanismMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_AUTH = 0;
@@ -2552,6 +2632,7 @@ public final class OpenapiGrpc {
   private static final int METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CANCEL = 27;
   private static final int METHODID_MEDICAL_REPORT_DETAIL = 28;
   private static final int METHODID_INFRARED_MEDICAL_REPORT_PDF = 29;
+  private static final int METHODID_ADD_DEVICE_AND_BIND_MECHANISM = 30;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -2690,6 +2771,10 @@ public final class OpenapiGrpc {
           serviceImpl.infraredMedicalReportPdf((data.medical.InfraredMedicalReportClass.GetDetailRequest) request,
               (io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.InfraredMedicalReportPdfResponse>) responseObserver);
           break;
+        case METHODID_ADD_DEVICE_AND_BIND_MECHANISM:
+          serviceImpl.addDeviceAndBindMechanism((openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismRequest) request,
+              (io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismResponse>) responseObserver);
+          break;
         default:
           throw new AssertionError();
       }
@@ -2781,6 +2866,7 @@ public final class OpenapiGrpc {
               .addMethod(getExternalTreatmentExecPlanCancelMethod())
               .addMethod(getMedicalReportDetailMethod())
               .addMethod(getInfraredMedicalReportPdfMethod())
+              .addMethod(getAddDeviceAndBindMechanismMethod())
               .build();
         }
       }

@@ -2660,6 +2660,39 @@
 				]
 			}
 		},
+		"/openapi/v1/device/create_bind": {
+			"post": {
+				"operationId": "Openapi_AddDeviceAndBindMechanism",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/v1AddDeviceAndBindMechanismRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/v1AddDeviceAndBindMechanismResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "添加设备并绑定机构",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/external_treatment_execution_plan": {
 			"post": {
 				"operationId": "OpenApiService_ExternalTreatmentExecPlanCreate",
@@ -54428,6 +54461,76 @@
 				"update_time": {
 					"title": "修改时间",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"v1AddDeviceAndBindMechanismRequest": {
+			"properties": {
+				"deviceName": {
+					"title": "设备名称",
+					"type": "string"
+				},
+				"eternalTeatmentPlanCode": {
+					"title": "外治方案编码",
+					"type": "string"
+				},
+				"eternalTeatmentPlanName": {
+					"title": "外治方案名称",
+					"type": "string"
+				},
+				"hardwareVersion": {
+					"title": "硬件版本",
+					"type": "string"
+				},
+				"inspectProjectCode": {
+					"title": "检查项目编码",
+					"type": "string"
+				},
+				"inspectProjectName": {
+					"title": "检查项目名称",
+					"type": "string"
+				},
+				"mechanismCode": {
+					"title": "机构编码",
+					"type": "string"
+				},
+				"mechanismName": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"model": {
+					"title": "型号",
+					"type": "string"
+				},
+				"modelCode": {
+					"title": "设备型号",
+					"type": "string"
+				},
+				"productionNo": {
+					"title": "生产编号",
+					"type": "string"
+				},
+				"sn": {
+					"title": "设备编码",
+					"type": "string"
+				},
+				"softwareVersion": {
+					"title": "软件版本",
+					"type": "string"
+				},
+				"type": {
+					"format": "int32",
+					"title": "设备类型 1:检查",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"v1AddDeviceAndBindMechanismResponse": {
+			"properties": {
+				"flag": {
+					"type": "boolean"
 				}
 			},
 			"type": "object"
