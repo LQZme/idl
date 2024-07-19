@@ -299,10 +299,6 @@ message AddDeviceAndBindMechanismRequest{
   optional string softwareVersion = 6;  // 软件版本
   optional string hardwareVersion = 7;  // 硬件版本
   optional string modelCode = 8;  // 设备型号
-  optional string inspectProjectCode = 9;  // 检查项目编码
-  optional string inspectProjectName = 10;  // 检查项目名称
-  optional string eternalTeatmentPlanCode = 11;  // 外治方案编码
-  optional string eternalTeatmentPlanName = 12;  // 外治方案名称
   string mechanismCode = 13;  // 机构编码
   string mechanismName = 14;  // 机构名称
 }
