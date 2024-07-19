@@ -6458,122 +6458,6 @@ public final class OpenapiV1Class {
 
     /**
      * <pre>
-     * 检查项目编码
-     * </pre>
-     *
-     * <code>optional string inspectProjectCode = 9;</code>
-     * @return Whether the inspectProjectCode field is set.
-     */
-    boolean hasInspectProjectCode();
-    /**
-     * <pre>
-     * 检查项目编码
-     * </pre>
-     *
-     * <code>optional string inspectProjectCode = 9;</code>
-     * @return The inspectProjectCode.
-     */
-    java.lang.String getInspectProjectCode();
-    /**
-     * <pre>
-     * 检查项目编码
-     * </pre>
-     *
-     * <code>optional string inspectProjectCode = 9;</code>
-     * @return The bytes for inspectProjectCode.
-     */
-    com.google.protobuf.ByteString
-        getInspectProjectCodeBytes();
-
-    /**
-     * <pre>
-     * 检查项目名称
-     * </pre>
-     *
-     * <code>optional string inspectProjectName = 10;</code>
-     * @return Whether the inspectProjectName field is set.
-     */
-    boolean hasInspectProjectName();
-    /**
-     * <pre>
-     * 检查项目名称
-     * </pre>
-     *
-     * <code>optional string inspectProjectName = 10;</code>
-     * @return The inspectProjectName.
-     */
-    java.lang.String getInspectProjectName();
-    /**
-     * <pre>
-     * 检查项目名称
-     * </pre>
-     *
-     * <code>optional string inspectProjectName = 10;</code>
-     * @return The bytes for inspectProjectName.
-     */
-    com.google.protobuf.ByteString
-        getInspectProjectNameBytes();
-
-    /**
-     * <pre>
-     * 外治方案编码
-     * </pre>
-     *
-     * <code>optional string eternalTeatmentPlanCode = 11;</code>
-     * @return Whether the eternalTeatmentPlanCode field is set.
-     */
-    boolean hasEternalTeatmentPlanCode();
-    /**
-     * <pre>
-     * 外治方案编码
-     * </pre>
-     *
-     * <code>optional string eternalTeatmentPlanCode = 11;</code>
-     * @return The eternalTeatmentPlanCode.
-     */
-    java.lang.String getEternalTeatmentPlanCode();
-    /**
-     * <pre>
-     * 外治方案编码
-     * </pre>
-     *
-     * <code>optional string eternalTeatmentPlanCode = 11;</code>
-     * @return The bytes for eternalTeatmentPlanCode.
-     */
-    com.google.protobuf.ByteString
-        getEternalTeatmentPlanCodeBytes();
-
-    /**
-     * <pre>
-     * 外治方案名称
-     * </pre>
-     *
-     * <code>optional string eternalTeatmentPlanName = 12;</code>
-     * @return Whether the eternalTeatmentPlanName field is set.
-     */
-    boolean hasEternalTeatmentPlanName();
-    /**
-     * <pre>
-     * 外治方案名称
-     * </pre>
-     *
-     * <code>optional string eternalTeatmentPlanName = 12;</code>
-     * @return The eternalTeatmentPlanName.
-     */
-    java.lang.String getEternalTeatmentPlanName();
-    /**
-     * <pre>
-     * 外治方案名称
-     * </pre>
-     *
-     * <code>optional string eternalTeatmentPlanName = 12;</code>
-     * @return The bytes for eternalTeatmentPlanName.
-     */
-    com.google.protobuf.ByteString
-        getEternalTeatmentPlanNameBytes();
-
-    /**
-     * <pre>
      * 机构编码
      * </pre>
      *
@@ -6632,10 +6516,6 @@ public final class OpenapiV1Class {
       softwareVersion_ = "";
       hardwareVersion_ = "";
       modelCode_ = "";
-      inspectProjectCode_ = "";
-      inspectProjectName_ = "";
-      eternalTeatmentPlanCode_ = "";
-      eternalTeatmentPlanName_ = "";
       mechanismCode_ = "";
       mechanismName_ = "";
     }
@@ -7077,242 +6957,6 @@ public final class OpenapiV1Class {
       }
     }
 
-    public static final int INSPECTPROJECTCODE_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object inspectProjectCode_ = "";
-    /**
-     * <pre>
-     * 检查项目编码
-     * </pre>
-     *
-     * <code>optional string inspectProjectCode = 9;</code>
-     * @return Whether the inspectProjectCode field is set.
-     */
-    @java.lang.Override
-    public boolean hasInspectProjectCode() {
-      return ((bitField0_ & 0x00000040) != 0);
-    }
-    /**
-     * <pre>
-     * 检查项目编码
-     * </pre>
-     *
-     * <code>optional string inspectProjectCode = 9;</code>
-     * @return The inspectProjectCode.
-     */
-    @java.lang.Override
-    public java.lang.String getInspectProjectCode() {
-      java.lang.Object ref = inspectProjectCode_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        inspectProjectCode_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 检查项目编码
-     * </pre>
-     *
-     * <code>optional string inspectProjectCode = 9;</code>
-     * @return The bytes for inspectProjectCode.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getInspectProjectCodeBytes() {
-      java.lang.Object ref = inspectProjectCode_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        inspectProjectCode_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int INSPECTPROJECTNAME_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object inspectProjectName_ = "";
-    /**
-     * <pre>
-     * 检查项目名称
-     * </pre>
-     *
-     * <code>optional string inspectProjectName = 10;</code>
-     * @return Whether the inspectProjectName field is set.
-     */
-    @java.lang.Override
-    public boolean hasInspectProjectName() {
-      return ((bitField0_ & 0x00000080) != 0);
-    }
-    /**
-     * <pre>
-     * 检查项目名称
-     * </pre>
-     *
-     * <code>optional string inspectProjectName = 10;</code>
-     * @return The inspectProjectName.
-     */
-    @java.lang.Override
-    public java.lang.String getInspectProjectName() {
-      java.lang.Object ref = inspectProjectName_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        inspectProjectName_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 检查项目名称
-     * </pre>
-     *
-     * <code>optional string inspectProjectName = 10;</code>
-     * @return The bytes for inspectProjectName.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getInspectProjectNameBytes() {
-      java.lang.Object ref = inspectProjectName_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        inspectProjectName_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int ETERNALTEATMENTPLANCODE_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object eternalTeatmentPlanCode_ = "";
-    /**
-     * <pre>
-     * 外治方案编码
-     * </pre>
-     *
-     * <code>optional string eternalTeatmentPlanCode = 11;</code>
-     * @return Whether the eternalTeatmentPlanCode field is set.
-     */
-    @java.lang.Override
-    public boolean hasEternalTeatmentPlanCode() {
-      return ((bitField0_ & 0x00000100) != 0);
-    }
-    /**
-     * <pre>
-     * 外治方案编码
-     * </pre>
-     *
-     * <code>optional string eternalTeatmentPlanCode = 11;</code>
-     * @return The eternalTeatmentPlanCode.
-     */
-    @java.lang.Override
-    public java.lang.String getEternalTeatmentPlanCode() {
-      java.lang.Object ref = eternalTeatmentPlanCode_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        eternalTeatmentPlanCode_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 外治方案编码
-     * </pre>
-     *
-     * <code>optional string eternalTeatmentPlanCode = 11;</code>
-     * @return The bytes for eternalTeatmentPlanCode.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getEternalTeatmentPlanCodeBytes() {
-      java.lang.Object ref = eternalTeatmentPlanCode_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        eternalTeatmentPlanCode_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int ETERNALTEATMENTPLANNAME_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object eternalTeatmentPlanName_ = "";
-    /**
-     * <pre>
-     * 外治方案名称
-     * </pre>
-     *
-     * <code>optional string eternalTeatmentPlanName = 12;</code>
-     * @return Whether the eternalTeatmentPlanName field is set.
-     */
-    @java.lang.Override
-    public boolean hasEternalTeatmentPlanName() {
-      return ((bitField0_ & 0x00000200) != 0);
-    }
-    /**
-     * <pre>
-     * 外治方案名称
-     * </pre>
-     *
-     * <code>optional string eternalTeatmentPlanName = 12;</code>
-     * @return The eternalTeatmentPlanName.
-     */
-    @java.lang.Override
-    public java.lang.String getEternalTeatmentPlanName() {
-      java.lang.Object ref = eternalTeatmentPlanName_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        eternalTeatmentPlanName_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 外治方案名称
-     * </pre>
-     *
-     * <code>optional string eternalTeatmentPlanName = 12;</code>
-     * @return The bytes for eternalTeatmentPlanName.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getEternalTeatmentPlanNameBytes() {
-      java.lang.Object ref = eternalTeatmentPlanName_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        eternalTeatmentPlanName_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
     public static final int MECHANISMCODE_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private volatile java.lang.Object mechanismCode_ = "";
@@ -7445,18 +7089,6 @@ public final class OpenapiV1Class {
       if (((bitField0_ & 0x00000020) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 8, modelCode_);
       }
-      if (((bitField0_ & 0x00000040) != 0)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, inspectProjectCode_);
-      }
-      if (((bitField0_ & 0x00000080) != 0)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 10, inspectProjectName_);
-      }
-      if (((bitField0_ & 0x00000100) != 0)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, eternalTeatmentPlanCode_);
-      }
-      if (((bitField0_ & 0x00000200) != 0)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 12, eternalTeatmentPlanName_);
-      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 13, mechanismCode_);
       }
@@ -7496,18 +7128,6 @@ public final class OpenapiV1Class {
       }
       if (((bitField0_ & 0x00000020) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, modelCode_);
-      }
-      if (((bitField0_ & 0x00000040) != 0)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, inspectProjectCode_);
-      }
-      if (((bitField0_ & 0x00000080) != 0)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, inspectProjectName_);
-      }
-      if (((bitField0_ & 0x00000100) != 0)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, eternalTeatmentPlanCode_);
-      }
-      if (((bitField0_ & 0x00000200) != 0)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(12, eternalTeatmentPlanName_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(13, mechanismCode_);
@@ -7564,26 +7184,6 @@ public final class OpenapiV1Class {
         if (!getModelCode()
             .equals(other.getModelCode())) return false;
       }
-      if (hasInspectProjectCode() != other.hasInspectProjectCode()) return false;
-      if (hasInspectProjectCode()) {
-        if (!getInspectProjectCode()
-            .equals(other.getInspectProjectCode())) return false;
-      }
-      if (hasInspectProjectName() != other.hasInspectProjectName()) return false;
-      if (hasInspectProjectName()) {
-        if (!getInspectProjectName()
-            .equals(other.getInspectProjectName())) return false;
-      }
-      if (hasEternalTeatmentPlanCode() != other.hasEternalTeatmentPlanCode()) return false;
-      if (hasEternalTeatmentPlanCode()) {
-        if (!getEternalTeatmentPlanCode()
-            .equals(other.getEternalTeatmentPlanCode())) return false;
-      }
-      if (hasEternalTeatmentPlanName() != other.hasEternalTeatmentPlanName()) return false;
-      if (hasEternalTeatmentPlanName()) {
-        if (!getEternalTeatmentPlanName()
-            .equals(other.getEternalTeatmentPlanName())) return false;
-      }
       if (!getMechanismCode()
           .equals(other.getMechanismCode())) return false;
       if (!getMechanismName()
@@ -7626,22 +7226,6 @@ public final class OpenapiV1Class {
       if (hasModelCode()) {
         hash = (37 * hash) + MODELCODE_FIELD_NUMBER;
         hash = (53 * hash) + getModelCode().hashCode();
-      }
-      if (hasInspectProjectCode()) {
-        hash = (37 * hash) + INSPECTPROJECTCODE_FIELD_NUMBER;
-        hash = (53 * hash) + getInspectProjectCode().hashCode();
-      }
-      if (hasInspectProjectName()) {
-        hash = (37 * hash) + INSPECTPROJECTNAME_FIELD_NUMBER;
-        hash = (53 * hash) + getInspectProjectName().hashCode();
-      }
-      if (hasEternalTeatmentPlanCode()) {
-        hash = (37 * hash) + ETERNALTEATMENTPLANCODE_FIELD_NUMBER;
-        hash = (53 * hash) + getEternalTeatmentPlanCode().hashCode();
-      }
-      if (hasEternalTeatmentPlanName()) {
-        hash = (37 * hash) + ETERNALTEATMENTPLANNAME_FIELD_NUMBER;
-        hash = (53 * hash) + getEternalTeatmentPlanName().hashCode();
       }
       hash = (37 * hash) + MECHANISMCODE_FIELD_NUMBER;
       hash = (53 * hash) + getMechanismCode().hashCode();
@@ -7786,10 +7370,6 @@ public final class OpenapiV1Class {
         softwareVersion_ = "";
         hardwareVersion_ = "";
         modelCode_ = "";
-        inspectProjectCode_ = "";
-        inspectProjectName_ = "";
-        eternalTeatmentPlanCode_ = "";
-        eternalTeatmentPlanName_ = "";
         mechanismCode_ = "";
         mechanismName_ = "";
         return this;
@@ -7857,25 +7437,9 @@ public final class OpenapiV1Class {
           to_bitField0_ |= 0x00000020;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.inspectProjectCode_ = inspectProjectCode_;
-          to_bitField0_ |= 0x00000040;
-        }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.inspectProjectName_ = inspectProjectName_;
-          to_bitField0_ |= 0x00000080;
-        }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.eternalTeatmentPlanCode_ = eternalTeatmentPlanCode_;
-          to_bitField0_ |= 0x00000100;
-        }
-        if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.eternalTeatmentPlanName_ = eternalTeatmentPlanName_;
-          to_bitField0_ |= 0x00000200;
-        }
-        if (((from_bitField0_ & 0x00001000) != 0)) {
           result.mechanismCode_ = mechanismCode_;
         }
-        if (((from_bitField0_ & 0x00002000) != 0)) {
+        if (((from_bitField0_ & 0x00000200) != 0)) {
           result.mechanismName_ = mechanismName_;
         }
         result.bitField0_ |= to_bitField0_;
@@ -7963,34 +7527,14 @@ public final class OpenapiV1Class {
           bitField0_ |= 0x00000080;
           onChanged();
         }
-        if (other.hasInspectProjectCode()) {
-          inspectProjectCode_ = other.inspectProjectCode_;
-          bitField0_ |= 0x00000100;
-          onChanged();
-        }
-        if (other.hasInspectProjectName()) {
-          inspectProjectName_ = other.inspectProjectName_;
-          bitField0_ |= 0x00000200;
-          onChanged();
-        }
-        if (other.hasEternalTeatmentPlanCode()) {
-          eternalTeatmentPlanCode_ = other.eternalTeatmentPlanCode_;
-          bitField0_ |= 0x00000400;
-          onChanged();
-        }
-        if (other.hasEternalTeatmentPlanName()) {
-          eternalTeatmentPlanName_ = other.eternalTeatmentPlanName_;
-          bitField0_ |= 0x00000800;
-          onChanged();
-        }
         if (!other.getMechanismCode().isEmpty()) {
           mechanismCode_ = other.mechanismCode_;
-          bitField0_ |= 0x00001000;
+          bitField0_ |= 0x00000100;
           onChanged();
         }
         if (!other.getMechanismName().isEmpty()) {
           mechanismName_ = other.mechanismName_;
-          bitField0_ |= 0x00002000;
+          bitField0_ |= 0x00000200;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -8059,34 +7603,14 @@ public final class OpenapiV1Class {
                 bitField0_ |= 0x00000080;
                 break;
               } // case 66
-              case 74: {
-                inspectProjectCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 74
-              case 82: {
-                inspectProjectName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 82
-              case 90: {
-                eternalTeatmentPlanCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000400;
-                break;
-              } // case 90
-              case 98: {
-                eternalTeatmentPlanName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000800;
-                break;
-              } // case 98
               case 106: {
                 mechanismCode_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00001000;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 106
               case 114: {
                 mechanismName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00002000;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 114
               default: {
@@ -8861,418 +8385,6 @@ public final class OpenapiV1Class {
         return this;
       }
 
-      private java.lang.Object inspectProjectCode_ = "";
-      /**
-       * <pre>
-       * 检查项目编码
-       * </pre>
-       *
-       * <code>optional string inspectProjectCode = 9;</code>
-       * @return Whether the inspectProjectCode field is set.
-       */
-      public boolean hasInspectProjectCode() {
-        return ((bitField0_ & 0x00000100) != 0);
-      }
-      /**
-       * <pre>
-       * 检查项目编码
-       * </pre>
-       *
-       * <code>optional string inspectProjectCode = 9;</code>
-       * @return The inspectProjectCode.
-       */
-      public java.lang.String getInspectProjectCode() {
-        java.lang.Object ref = inspectProjectCode_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          inspectProjectCode_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 检查项目编码
-       * </pre>
-       *
-       * <code>optional string inspectProjectCode = 9;</code>
-       * @return The bytes for inspectProjectCode.
-       */
-      public com.google.protobuf.ByteString
-          getInspectProjectCodeBytes() {
-        java.lang.Object ref = inspectProjectCode_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          inspectProjectCode_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 检查项目编码
-       * </pre>
-       *
-       * <code>optional string inspectProjectCode = 9;</code>
-       * @param value The inspectProjectCode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setInspectProjectCode(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        inspectProjectCode_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 检查项目编码
-       * </pre>
-       *
-       * <code>optional string inspectProjectCode = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearInspectProjectCode() {
-        inspectProjectCode_ = getDefaultInstance().getInspectProjectCode();
-        bitField0_ = (bitField0_ & ~0x00000100);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 检查项目编码
-       * </pre>
-       *
-       * <code>optional string inspectProjectCode = 9;</code>
-       * @param value The bytes for inspectProjectCode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setInspectProjectCodeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        inspectProjectCode_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object inspectProjectName_ = "";
-      /**
-       * <pre>
-       * 检查项目名称
-       * </pre>
-       *
-       * <code>optional string inspectProjectName = 10;</code>
-       * @return Whether the inspectProjectName field is set.
-       */
-      public boolean hasInspectProjectName() {
-        return ((bitField0_ & 0x00000200) != 0);
-      }
-      /**
-       * <pre>
-       * 检查项目名称
-       * </pre>
-       *
-       * <code>optional string inspectProjectName = 10;</code>
-       * @return The inspectProjectName.
-       */
-      public java.lang.String getInspectProjectName() {
-        java.lang.Object ref = inspectProjectName_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          inspectProjectName_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 检查项目名称
-       * </pre>
-       *
-       * <code>optional string inspectProjectName = 10;</code>
-       * @return The bytes for inspectProjectName.
-       */
-      public com.google.protobuf.ByteString
-          getInspectProjectNameBytes() {
-        java.lang.Object ref = inspectProjectName_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          inspectProjectName_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 检查项目名称
-       * </pre>
-       *
-       * <code>optional string inspectProjectName = 10;</code>
-       * @param value The inspectProjectName to set.
-       * @return This builder for chaining.
-       */
-      public Builder setInspectProjectName(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        inspectProjectName_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 检查项目名称
-       * </pre>
-       *
-       * <code>optional string inspectProjectName = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearInspectProjectName() {
-        inspectProjectName_ = getDefaultInstance().getInspectProjectName();
-        bitField0_ = (bitField0_ & ~0x00000200);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 检查项目名称
-       * </pre>
-       *
-       * <code>optional string inspectProjectName = 10;</code>
-       * @param value The bytes for inspectProjectName to set.
-       * @return This builder for chaining.
-       */
-      public Builder setInspectProjectNameBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        inspectProjectName_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object eternalTeatmentPlanCode_ = "";
-      /**
-       * <pre>
-       * 外治方案编码
-       * </pre>
-       *
-       * <code>optional string eternalTeatmentPlanCode = 11;</code>
-       * @return Whether the eternalTeatmentPlanCode field is set.
-       */
-      public boolean hasEternalTeatmentPlanCode() {
-        return ((bitField0_ & 0x00000400) != 0);
-      }
-      /**
-       * <pre>
-       * 外治方案编码
-       * </pre>
-       *
-       * <code>optional string eternalTeatmentPlanCode = 11;</code>
-       * @return The eternalTeatmentPlanCode.
-       */
-      public java.lang.String getEternalTeatmentPlanCode() {
-        java.lang.Object ref = eternalTeatmentPlanCode_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          eternalTeatmentPlanCode_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 外治方案编码
-       * </pre>
-       *
-       * <code>optional string eternalTeatmentPlanCode = 11;</code>
-       * @return The bytes for eternalTeatmentPlanCode.
-       */
-      public com.google.protobuf.ByteString
-          getEternalTeatmentPlanCodeBytes() {
-        java.lang.Object ref = eternalTeatmentPlanCode_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          eternalTeatmentPlanCode_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 外治方案编码
-       * </pre>
-       *
-       * <code>optional string eternalTeatmentPlanCode = 11;</code>
-       * @param value The eternalTeatmentPlanCode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEternalTeatmentPlanCode(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        eternalTeatmentPlanCode_ = value;
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 外治方案编码
-       * </pre>
-       *
-       * <code>optional string eternalTeatmentPlanCode = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEternalTeatmentPlanCode() {
-        eternalTeatmentPlanCode_ = getDefaultInstance().getEternalTeatmentPlanCode();
-        bitField0_ = (bitField0_ & ~0x00000400);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 外治方案编码
-       * </pre>
-       *
-       * <code>optional string eternalTeatmentPlanCode = 11;</code>
-       * @param value The bytes for eternalTeatmentPlanCode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEternalTeatmentPlanCodeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        eternalTeatmentPlanCode_ = value;
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object eternalTeatmentPlanName_ = "";
-      /**
-       * <pre>
-       * 外治方案名称
-       * </pre>
-       *
-       * <code>optional string eternalTeatmentPlanName = 12;</code>
-       * @return Whether the eternalTeatmentPlanName field is set.
-       */
-      public boolean hasEternalTeatmentPlanName() {
-        return ((bitField0_ & 0x00000800) != 0);
-      }
-      /**
-       * <pre>
-       * 外治方案名称
-       * </pre>
-       *
-       * <code>optional string eternalTeatmentPlanName = 12;</code>
-       * @return The eternalTeatmentPlanName.
-       */
-      public java.lang.String getEternalTeatmentPlanName() {
-        java.lang.Object ref = eternalTeatmentPlanName_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          eternalTeatmentPlanName_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 外治方案名称
-       * </pre>
-       *
-       * <code>optional string eternalTeatmentPlanName = 12;</code>
-       * @return The bytes for eternalTeatmentPlanName.
-       */
-      public com.google.protobuf.ByteString
-          getEternalTeatmentPlanNameBytes() {
-        java.lang.Object ref = eternalTeatmentPlanName_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          eternalTeatmentPlanName_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 外治方案名称
-       * </pre>
-       *
-       * <code>optional string eternalTeatmentPlanName = 12;</code>
-       * @param value The eternalTeatmentPlanName to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEternalTeatmentPlanName(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
-        eternalTeatmentPlanName_ = value;
-        bitField0_ |= 0x00000800;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 外治方案名称
-       * </pre>
-       *
-       * <code>optional string eternalTeatmentPlanName = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEternalTeatmentPlanName() {
-        eternalTeatmentPlanName_ = getDefaultInstance().getEternalTeatmentPlanName();
-        bitField0_ = (bitField0_ & ~0x00000800);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 外治方案名称
-       * </pre>
-       *
-       * <code>optional string eternalTeatmentPlanName = 12;</code>
-       * @param value The bytes for eternalTeatmentPlanName to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEternalTeatmentPlanNameBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        eternalTeatmentPlanName_ = value;
-        bitField0_ |= 0x00000800;
-        onChanged();
-        return this;
-      }
-
       private java.lang.Object mechanismCode_ = "";
       /**
        * <pre>
@@ -9328,7 +8440,7 @@ public final class OpenapiV1Class {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         mechanismCode_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -9342,7 +8454,7 @@ public final class OpenapiV1Class {
        */
       public Builder clearMechanismCode() {
         mechanismCode_ = getDefaultInstance().getMechanismCode();
-        bitField0_ = (bitField0_ & ~0x00001000);
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
@@ -9360,7 +8472,7 @@ public final class OpenapiV1Class {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         mechanismCode_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -9420,7 +8532,7 @@ public final class OpenapiV1Class {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         mechanismName_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -9434,7 +8546,7 @@ public final class OpenapiV1Class {
        */
       public Builder clearMechanismName() {
         mechanismName_ = getDefaultInstance().getMechanismName();
-        bitField0_ = (bitField0_ & ~0x00002000);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
@@ -9452,7 +8564,7 @@ public final class OpenapiV1Class {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         mechanismName_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -10090,140 +9202,134 @@ public final class OpenapiV1Class {
       "\001(\t\"*\n\013Temperature\022\014\n\004type\030\001 \001(\t\022\r\n\005Valu" +
       "e\030\002 \001(\t\"*\n\026GetTAlgoRecordDataResp\022\020\n\010alg" +
       "oData\030\001 \001(\t\"5\n\027MedicalReportDetailResp\022\032" +
-      "\n\022report_detail_data\030\001 \001(\t\"\324\004\n AddDevice" +
+      "\n\022report_detail_data\030\001 \001(\t\"\340\002\n AddDevice" +
       "AndBindMechanismRequest\022\n\n\002sn\030\001 \001(\t\022\022\n\nd" +
       "eviceName\030\002 \001(\t\022\022\n\005model\030\003 \001(\tH\000\210\001\001\022\021\n\004t" +
       "ype\030\004 \001(\005H\001\210\001\001\022\031\n\014productionNo\030\005 \001(\tH\002\210\001" +
       "\001\022\034\n\017softwareVersion\030\006 \001(\tH\003\210\001\001\022\034\n\017hardw" +
       "areVersion\030\007 \001(\tH\004\210\001\001\022\026\n\tmodelCode\030\010 \001(\t" +
-      "H\005\210\001\001\022\037\n\022inspectProjectCode\030\t \001(\tH\006\210\001\001\022\037" +
-      "\n\022inspectProjectName\030\n \001(\tH\007\210\001\001\022$\n\027etern" +
-      "alTeatmentPlanCode\030\013 \001(\tH\010\210\001\001\022$\n\027eternal" +
-      "TeatmentPlanName\030\014 \001(\tH\t\210\001\001\022\025\n\rmechanism" +
-      "Code\030\r \001(\t\022\025\n\rmechanismName\030\016 \001(\tB\010\n\006_mo" +
-      "delB\007\n\005_typeB\017\n\r_productionNoB\022\n\020_softwa" +
-      "reVersionB\022\n\020_hardwareVersionB\014\n\n_modelC" +
-      "odeB\025\n\023_inspectProjectCodeB\025\n\023_inspectPr" +
-      "ojectNameB\032\n\030_eternalTeatmentPlanCodeB\032\n" +
-      "\030_eternalTeatmentPlanName\"1\n!AddDeviceAn" +
-      "dBindMechanismResponse\022\014\n\004flag\030\001 \001(\0102\363#\n" +
-      "\007Openapi\022V\n\004Auth\022\027.openapi.v1.AuthReques" +
-      "t\032\030.openapi.v1.AuthResponse\"\033\202\323\344\223\002\025\"\020/op" +
-      "enapi/v1/auth:\001*\022\226\001\n\rPatientCreate\0221.dat" +
-      "a.medical.CreateTMedicalRecordUserInfoRe" +
-      "quest\0322.data.medical.CreateTMedicalRecor" +
-      "dUserInfoResponse\"\036\202\323\344\223\002\030\"\023/openapi/v1/p" +
-      "atient:\001*\022\242\001\n\rPatientUpdate\0221.data.medic" +
-      "al.UpdateTMedicalRecordUserInfoRequest\0322" +
-      ".data.medical.UpdateTMedicalRecordUserIn" +
-      "foResponse\"*\202\323\344\223\002$\032\037/openapi/v1/patient/" +
-      "{patientId}:\001*\022\213\001\n\nPatientGet\022..data.med" +
-      "ical.GetTMedicalRecordUserInfoRequest\032$." +
-      "data.medical.TMedicalRecordUserInfo\"\'\202\323\344" +
-      "\223\002!\022\037/openapi/v1/patient/{patientId}\022\215\001\n" +
-      "\013PatientList\0220.data.medical.QueryTMedica" +
-      "lRecordUserInfoRequest\032/.data.medical.Li" +
-      "stMedicalRecordUserInfoResponse\"\033\202\323\344\223\002\025\022" +
-      "\023/openapi/v1/patient\022\266\001\n\032PatientMedicalR" +
-      "ecordCreate\0223.data.medical.CreateTMedica" +
-      "lRecordOutpatientRequest\0324.data.medical." +
-      "CreateTMedicalRecordOutpatientResponse\"-" +
-      "\202\323\344\223\002\'\"\"/openapi/v1/patient/medical/reco" +
-      "rd:\001*\022\305\001\n\032PatientMedicalRecordUpdate\0223.d" +
-      "ata.medical.UpdateTMedicalRecordOutpatie" +
-      "ntRequest\0324.data.medical.UpdateTMedicalR" +
-      "ecordOutpatientResponse\"<\202\323\344\223\0026\0321/openap" +
-      "i/v1/patient/medical/record/{outpatientI" +
-      "d}:\001*\022\256\001\n\027PatientMedicalRecordGet\0220.data" +
-      ".medical.GetTMedicalRecordOutpatientRequ" +
-      "est\032&.data.medical.TMedicalRecordOutpati" +
-      "ent\"9\202\323\344\223\0023\0221/openapi/v1/patient/medical" +
-      "/record/{outpatientId}\022\255\001\n\030PatientMedica" +
-      "lRecordList\0222.data.medical.QueryTMedical" +
-      "RecordOutpatientRequest\0321.data.medical.L" +
-      "istMedicalRecordOutpatientResponse\"*\202\323\344\223" +
-      "\002$\022\"/openapi/v1/patient/medical/record\022\220" +
-      "\001\n\021MedicalRecordFile\022/.zeus.medical_reco" +
-      "rd.UpdateMedicalRecordRequest\032\026.google.p" +
-      "rotobuf.Empty\"2\202\323\344\223\002,\"\'/openapi/v1/patie" +
-      "nt/medical/record/file:\001*\022\250\001\n\026CheckTypeF" +
-      "romMechanism\0223.apollo.mechanism_config.M" +
-      "echanismConfigListRequest\0324.apollo.mecha" +
-      "nism_config.MechanismConfigListResponse\"" +
-      "#\202\323\344\223\002\035\022\033/openapi/v1/check/mechanism\022\205\001\n" +
-      "\030CheckReportFromMechanism\022 .apollo.repor" +
-      "t.MechanismCheckReq\032\033.apollo.report.List" +
-      "Response\"*\202\323\344\223\002$\022\"/openapi/v1/check/mech" +
-      "anism/report\022\227\001\n\022CreatePatientCheck\0220.da" +
-      "ta.medical.CreateTMedicalRecordInspectRe" +
-      "quest\0321.data.medical.CreateTMedicalRecor" +
-      "dInspectResponse\"\034\202\323\344\223\002\026\"\021/openapi/v1/ch" +
-      "eck:\001*\022s\n\022CancelPatientCheck\022\034.device.Ch" +
-      "eckIdStatusRequest\032\035.device.CheckIdStatu" +
-      "sResponse\" \202\323\344\223\002\032\022\030/openapi/v1/check/can" +
-      "cel\022Z\n\tCheckInfo\022\026.device.CheckIdRequest" +
-      "\032\025.device.CheckRecordVo\"\036\202\323\344\223\002\030\022\026/openap" +
-      "i/v1/check/info\022u\n\tCheckList\022\".device.Cl" +
-      "inicCheckQueryDtoRequest\032#.device.CheckI" +
-      "nfoListVoPageResponse\"\037\202\323\344\223\002\031\022\027/openapi/" +
-      "v1/check/query\022\203\001\n\007GetList\022\034.data.medica" +
-      "l.GetListRequest\032\035.data.medical.GetListR" +
-      "esponse\";\202\323\344\223\0025\0223/openapi/v1/infrared/me" +
-      "dical/report/list/{check_id}\022\216\001\n\rInfrare" +
-      "dImage\022&.data.medical.GetTInfraredCheckR" +
-      "equest\032\'.data.medical.ListInfraredCheckR" +
-      "esponse\",\202\323\344\223\002&\022$/openapi/v1/infrared/ch" +
-      "eck/{checkId}\022q\n\016GetTAlgoRecord\022#.data.m" +
-      "edical.GetTAlgoRecordRequest\032\031.data.medi" +
-      "cal.TAlgoRecord\"\037\202\323\344\223\002\031\022\027/openapi/v1/alg" +
-      "o/record\022\307\001\n(GetInfraredDetectionReportB" +
-      "yOutpatientNo\022/.apollo.medical_record.Ge" +
-      "tByOutpatientNoRequest\032+.openapi.v1.Infr" +
-      "aredDetectionReportListResp\"=\202\323\344\223\0027\0225/op" +
-      "enapi/v1/infrared/detection/report/{outp" +
-      "atient_no}\022\220\001\n\022GetTAlgoRecordData\022#.data" +
-      ".medical.GetTAlgoRecordRequest\032\".openapi" +
-      ".v1.GetTAlgoRecordDataResp\"1\202\323\344\223\002+\022)/ope" +
-      "napi/v1/algorithm/prescription/record\022\217\001" +
-      "\n\034ExternalTreatmentPlanTypeGet\022\026.google." +
-      "protobuf.Empty\032%.thallo.ExternalTreatmen" +
-      "tPlanTypeResp\"0\202\323\344\223\002*\022(/openapi/v1/exter" +
-      "nal_treatment_plan/type\022\216\001\n\036ExternalTrea" +
-      "tmentPlanMechanism\022\031.thallo.SearchPlanRe" +
-      "quest\032\032.thallo.SearchPlanResponse\"5\202\323\344\223\002" +
-      "/\022-/openapi/v1/external_treatment_plan/m" +
-      "echanism\022\200\001\n\031ExternalTreatmentPlanList\022\027" +
-      ".thallo.ListPlanRequest\032\030.thallo.ListPla" +
-      "nResponse\"0\202\323\344\223\002*\022(/openapi/v1/external_" +
-      "treatment_plan/list\022\215\001\n\031ExternalTreatmen" +
-      "tPlanInfo\022$.thallo.ExternalTreatmentPlan" +
-      "InfoReq\032\030.thallo.ListPlanResponse\"0\202\323\344\223\002" +
-      "*\022(/openapi/v1/external_treatment_plan/i" +
-      "nfo\022\213\001\n\033ExternalTreatmentPlanCreate\022\035.th" +
-      "allo.ExternalTreatmentPlan\032\035.thallo.Exte" +
-      "rnalTreatmentPlan\".\202\323\344\223\002(\"#/openapi/v1/e" +
-      "xternal_treatment_plan:\001*\022\230\001\n\033ExternalTr" +
-      "eatmentPlanCancel\022&.thallo.ExternalTreat" +
-      "mentPlanCancelReq\032\026.google.protobuf.Empt" +
-      "y\"9\202\323\344\223\0023\0321/openapi/v1/external_treatmen" +
-      "t_plan/cancel/{code}\022\232\001\n\037ExternalTreatme" +
-      "ntExecPlanCancel\022\026.thallo.InvalidRequest" +
-      "\032\026.google.protobuf.Empty\"G\202\323\344\223\002A\"</opena" +
-      "pi/v1/external_treatment_execution_plan/" +
-      "record/invalid:\001*\022\211\001\n\023MedicalReportDetai" +
-      "l\022\036.data.medical.GetDetailRequest\032#.open" +
-      "api.v1.MedicalReportDetailResp\"-\202\323\344\223\002\'\022%" +
-      "/openapi/v1/report/detail/{report_id}\022\224\001" +
-      "\n\030InfraredMedicalReportPdf\022\036.data.medica" +
-      "l.GetDetailRequest\032,.openapi.v1.Infrared" +
-      "MedicalReportPdfResponse\"*\202\323\344\223\002$\022\"/opena" +
-      "pi/v1/report/pdf/{report_id}\022\243\001\n\031AddDevi" +
-      "ceAndBindMechanism\022,.openapi.v1.AddDevic" +
-      "eAndBindMechanismRequest\032-.openapi.v1.Ad" +
-      "dDeviceAndBindMechanismResponse\")\202\323\344\223\002#\"" +
-      "\036/openapi/v1/device/create_bind:\001*BI\n\top" +
-      "enapiV1B\016OpenapiV1ClassZ,gitlab.yzygs.co" +
-      "m/physician/idl/go/openapi/v1b\006proto3"
+      "H\005\210\001\001\022\025\n\rmechanismCode\030\r \001(\t\022\025\n\rmechanis" +
+      "mName\030\016 \001(\tB\010\n\006_modelB\007\n\005_typeB\017\n\r_produ" +
+      "ctionNoB\022\n\020_softwareVersionB\022\n\020_hardware" +
+      "VersionB\014\n\n_modelCode\"1\n!AddDeviceAndBin" +
+      "dMechanismResponse\022\014\n\004flag\030\001 \001(\0102\363#\n\007Ope" +
+      "napi\022V\n\004Auth\022\027.openapi.v1.AuthRequest\032\030." +
+      "openapi.v1.AuthResponse\"\033\202\323\344\223\002\025\"\020/openap" +
+      "i/v1/auth:\001*\022\226\001\n\rPatientCreate\0221.data.me" +
+      "dical.CreateTMedicalRecordUserInfoReques" +
+      "t\0322.data.medical.CreateTMedicalRecordUse" +
+      "rInfoResponse\"\036\202\323\344\223\002\030\"\023/openapi/v1/patie" +
+      "nt:\001*\022\242\001\n\rPatientUpdate\0221.data.medical.U" +
+      "pdateTMedicalRecordUserInfoRequest\0322.dat" +
+      "a.medical.UpdateTMedicalRecordUserInfoRe" +
+      "sponse\"*\202\323\344\223\002$\032\037/openapi/v1/patient/{pat" +
+      "ientId}:\001*\022\213\001\n\nPatientGet\022..data.medical" +
+      ".GetTMedicalRecordUserInfoRequest\032$.data" +
+      ".medical.TMedicalRecordUserInfo\"\'\202\323\344\223\002!\022" +
+      "\037/openapi/v1/patient/{patientId}\022\215\001\n\013Pat" +
+      "ientList\0220.data.medical.QueryTMedicalRec" +
+      "ordUserInfoRequest\032/.data.medical.ListMe" +
+      "dicalRecordUserInfoResponse\"\033\202\323\344\223\002\025\022\023/op" +
+      "enapi/v1/patient\022\266\001\n\032PatientMedicalRecor" +
+      "dCreate\0223.data.medical.CreateTMedicalRec" +
+      "ordOutpatientRequest\0324.data.medical.Crea" +
+      "teTMedicalRecordOutpatientResponse\"-\202\323\344\223" +
+      "\002\'\"\"/openapi/v1/patient/medical/record:\001" +
+      "*\022\305\001\n\032PatientMedicalRecordUpdate\0223.data." +
+      "medical.UpdateTMedicalRecordOutpatientRe" +
+      "quest\0324.data.medical.UpdateTMedicalRecor" +
+      "dOutpatientResponse\"<\202\323\344\223\0026\0321/openapi/v1" +
+      "/patient/medical/record/{outpatientId}:\001" +
+      "*\022\256\001\n\027PatientMedicalRecordGet\0220.data.med" +
+      "ical.GetTMedicalRecordOutpatientRequest\032" +
+      "&.data.medical.TMedicalRecordOutpatient\"" +
+      "9\202\323\344\223\0023\0221/openapi/v1/patient/medical/rec" +
+      "ord/{outpatientId}\022\255\001\n\030PatientMedicalRec" +
+      "ordList\0222.data.medical.QueryTMedicalReco" +
+      "rdOutpatientRequest\0321.data.medical.ListM" +
+      "edicalRecordOutpatientResponse\"*\202\323\344\223\002$\022\"" +
+      "/openapi/v1/patient/medical/record\022\220\001\n\021M" +
+      "edicalRecordFile\022/.zeus.medical_record.U" +
+      "pdateMedicalRecordRequest\032\026.google.proto" +
+      "buf.Empty\"2\202\323\344\223\002,\"\'/openapi/v1/patient/m" +
+      "edical/record/file:\001*\022\250\001\n\026CheckTypeFromM" +
+      "echanism\0223.apollo.mechanism_config.Mecha" +
+      "nismConfigListRequest\0324.apollo.mechanism" +
+      "_config.MechanismConfigListResponse\"#\202\323\344" +
+      "\223\002\035\022\033/openapi/v1/check/mechanism\022\205\001\n\030Che" +
+      "ckReportFromMechanism\022 .apollo.report.Me" +
+      "chanismCheckReq\032\033.apollo.report.ListResp" +
+      "onse\"*\202\323\344\223\002$\022\"/openapi/v1/check/mechanis" +
+      "m/report\022\227\001\n\022CreatePatientCheck\0220.data.m" +
+      "edical.CreateTMedicalRecordInspectReques" +
+      "t\0321.data.medical.CreateTMedicalRecordIns" +
+      "pectResponse\"\034\202\323\344\223\002\026\"\021/openapi/v1/check:" +
+      "\001*\022s\n\022CancelPatientCheck\022\034.device.CheckI" +
+      "dStatusRequest\032\035.device.CheckIdStatusRes" +
+      "ponse\" \202\323\344\223\002\032\022\030/openapi/v1/check/cancel\022" +
+      "Z\n\tCheckInfo\022\026.device.CheckIdRequest\032\025.d" +
+      "evice.CheckRecordVo\"\036\202\323\344\223\002\030\022\026/openapi/v1" +
+      "/check/info\022u\n\tCheckList\022\".device.Clinic" +
+      "CheckQueryDtoRequest\032#.device.CheckInfoL" +
+      "istVoPageResponse\"\037\202\323\344\223\002\031\022\027/openapi/v1/c" +
+      "heck/query\022\203\001\n\007GetList\022\034.data.medical.Ge" +
+      "tListRequest\032\035.data.medical.GetListRespo" +
+      "nse\";\202\323\344\223\0025\0223/openapi/v1/infrared/medica" +
+      "l/report/list/{check_id}\022\216\001\n\rInfraredIma" +
+      "ge\022&.data.medical.GetTInfraredCheckReque" +
+      "st\032\'.data.medical.ListInfraredCheckRespo" +
+      "nse\",\202\323\344\223\002&\022$/openapi/v1/infrared/check/" +
+      "{checkId}\022q\n\016GetTAlgoRecord\022#.data.medic" +
+      "al.GetTAlgoRecordRequest\032\031.data.medical." +
+      "TAlgoRecord\"\037\202\323\344\223\002\031\022\027/openapi/v1/algo/re" +
+      "cord\022\307\001\n(GetInfraredDetectionReportByOut" +
+      "patientNo\022/.apollo.medical_record.GetByO" +
+      "utpatientNoRequest\032+.openapi.v1.Infrared" +
+      "DetectionReportListResp\"=\202\323\344\223\0027\0225/openap" +
+      "i/v1/infrared/detection/report/{outpatie" +
+      "nt_no}\022\220\001\n\022GetTAlgoRecordData\022#.data.med" +
+      "ical.GetTAlgoRecordRequest\032\".openapi.v1." +
+      "GetTAlgoRecordDataResp\"1\202\323\344\223\002+\022)/openapi" +
+      "/v1/algorithm/prescription/record\022\217\001\n\034Ex" +
+      "ternalTreatmentPlanTypeGet\022\026.google.prot" +
+      "obuf.Empty\032%.thallo.ExternalTreatmentPla" +
+      "nTypeResp\"0\202\323\344\223\002*\022(/openapi/v1/external_" +
+      "treatment_plan/type\022\216\001\n\036ExternalTreatmen" +
+      "tPlanMechanism\022\031.thallo.SearchPlanReques" +
+      "t\032\032.thallo.SearchPlanResponse\"5\202\323\344\223\002/\022-/" +
+      "openapi/v1/external_treatment_plan/mecha" +
+      "nism\022\200\001\n\031ExternalTreatmentPlanList\022\027.tha" +
+      "llo.ListPlanRequest\032\030.thallo.ListPlanRes" +
+      "ponse\"0\202\323\344\223\002*\022(/openapi/v1/external_trea" +
+      "tment_plan/list\022\215\001\n\031ExternalTreatmentPla" +
+      "nInfo\022$.thallo.ExternalTreatmentPlanInfo" +
+      "Req\032\030.thallo.ListPlanResponse\"0\202\323\344\223\002*\022(/" +
+      "openapi/v1/external_treatment_plan/info\022" +
+      "\213\001\n\033ExternalTreatmentPlanCreate\022\035.thallo" +
+      ".ExternalTreatmentPlan\032\035.thallo.External" +
+      "TreatmentPlan\".\202\323\344\223\002(\"#/openapi/v1/exter" +
+      "nal_treatment_plan:\001*\022\230\001\n\033ExternalTreatm" +
+      "entPlanCancel\022&.thallo.ExternalTreatment" +
+      "PlanCancelReq\032\026.google.protobuf.Empty\"9\202" +
+      "\323\344\223\0023\0321/openapi/v1/external_treatment_pl" +
+      "an/cancel/{code}\022\232\001\n\037ExternalTreatmentEx" +
+      "ecPlanCancel\022\026.thallo.InvalidRequest\032\026.g" +
+      "oogle.protobuf.Empty\"G\202\323\344\223\002A\"</openapi/v" +
+      "1/external_treatment_execution_plan/reco" +
+      "rd/invalid:\001*\022\211\001\n\023MedicalReportDetail\022\036." +
+      "data.medical.GetDetailRequest\032#.openapi." +
+      "v1.MedicalReportDetailResp\"-\202\323\344\223\002\'\022%/ope" +
+      "napi/v1/report/detail/{report_id}\022\224\001\n\030In" +
+      "fraredMedicalReportPdf\022\036.data.medical.Ge" +
+      "tDetailRequest\032,.openapi.v1.InfraredMedi" +
+      "calReportPdfResponse\"*\202\323\344\223\002$\022\"/openapi/v" +
+      "1/report/pdf/{report_id}\022\243\001\n\031AddDeviceAn" +
+      "dBindMechanism\022,.openapi.v1.AddDeviceAnd" +
+      "BindMechanismRequest\032-.openapi.v1.AddDev" +
+      "iceAndBindMechanismResponse\")\202\323\344\223\002#\"\036/op" +
+      "enapi/v1/device/create_bind:\001*BI\n\topenap" +
+      "iV1B\016OpenapiV1ClassZ,gitlab.yzygs.com/ph" +
+      "ysician/idl/go/openapi/v1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -10303,7 +9409,7 @@ public final class OpenapiV1Class {
     internal_static_openapi_v1_AddDeviceAndBindMechanismRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_openapi_v1_AddDeviceAndBindMechanismRequest_descriptor,
-        new java.lang.String[] { "Sn", "DeviceName", "Model", "Type", "ProductionNo", "SoftwareVersion", "HardwareVersion", "ModelCode", "InspectProjectCode", "InspectProjectName", "EternalTeatmentPlanCode", "EternalTeatmentPlanName", "MechanismCode", "MechanismName", "Model", "Type", "ProductionNo", "SoftwareVersion", "HardwareVersion", "ModelCode", "InspectProjectCode", "InspectProjectName", "EternalTeatmentPlanCode", "EternalTeatmentPlanName", });
+        new java.lang.String[] { "Sn", "DeviceName", "Model", "Type", "ProductionNo", "SoftwareVersion", "HardwareVersion", "ModelCode", "MechanismCode", "MechanismName", "Model", "Type", "ProductionNo", "SoftwareVersion", "HardwareVersion", "ModelCode", });
     internal_static_openapi_v1_AddDeviceAndBindMechanismResponse_descriptor =
       getDescriptor().getMessageTypes().get(9);
     internal_static_openapi_v1_AddDeviceAndBindMechanismResponse_fieldAccessorTable = new

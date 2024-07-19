@@ -1018,22 +1018,6 @@ func (m *AddDeviceAndBindMechanismRequest) validate(all bool) error {
 		// no validation rules for ModelCode
 	}
 
-	if m.InspectProjectCode != nil {
-		// no validation rules for InspectProjectCode
-	}
-
-	if m.InspectProjectName != nil {
-		// no validation rules for InspectProjectName
-	}
-
-	if m.EternalTeatmentPlanCode != nil {
-		// no validation rules for EternalTeatmentPlanCode
-	}
-
-	if m.EternalTeatmentPlanName != nil {
-		// no validation rules for EternalTeatmentPlanName
-	}
-
 	if len(errors) > 0 {
 		return AddDeviceAndBindMechanismRequestMultiError(errors)
 	}
