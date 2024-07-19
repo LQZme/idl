@@ -613,8 +613,8 @@ message BatchUpdateCheckInfoRequest{
     optional string phone = 2;
     //性别 0.未知性别 1.男性 2.女性 9.未说明的性别
     optional int64 gender = 3;
-    //年龄
-    optional int64 age = 4;
+    //出生日期  1997-01-01
+    optional string birthday = 4;
     //门诊号
     optional string outpatientNumber = 5;
     //住院号
