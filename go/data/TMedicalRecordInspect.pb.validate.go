@@ -36,6 +36,266 @@ var (
 )
 
 // Validate checks the field values on
+// BatchUpdateTMedicalRecordInspectByCheckIdRequest with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *BatchUpdateTMedicalRecordInspectByCheckIdRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on
+// BatchUpdateTMedicalRecordInspectByCheckIdRequest with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in
+// BatchUpdateTMedicalRecordInspectByCheckIdRequestMultiError, or nil if none found.
+func (m *BatchUpdateTMedicalRecordInspectByCheckIdRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *BatchUpdateTMedicalRecordInspectByCheckIdRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	if m.PatientName != nil {
+		// no validation rules for PatientName
+	}
+
+	if m.Phone != nil {
+		// no validation rules for Phone
+	}
+
+	if m.Sex != nil {
+		// no validation rules for Sex
+	}
+
+	if m.AgeYear != nil {
+		// no validation rules for AgeYear
+	}
+
+	if m.IdCard != nil {
+		// no validation rules for IdCard
+	}
+
+	if m.Birthday != nil {
+		// no validation rules for Birthday
+	}
+
+	if m.OutpatientNumber != nil {
+		// no validation rules for OutpatientNumber
+	}
+
+	if m.InpatientNumber != nil {
+		// no validation rules for InpatientNumber
+	}
+
+	if len(errors) > 0 {
+		return BatchUpdateTMedicalRecordInspectByCheckIdRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// BatchUpdateTMedicalRecordInspectByCheckIdRequestMultiError is an error
+// wrapping multiple validation errors returned by
+// BatchUpdateTMedicalRecordInspectByCheckIdRequest.ValidateAll() if the
+// designated constraints aren't met.
+type BatchUpdateTMedicalRecordInspectByCheckIdRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m BatchUpdateTMedicalRecordInspectByCheckIdRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m BatchUpdateTMedicalRecordInspectByCheckIdRequestMultiError) AllErrors() []error { return m }
+
+// BatchUpdateTMedicalRecordInspectByCheckIdRequestValidationError is the
+// validation error returned by
+// BatchUpdateTMedicalRecordInspectByCheckIdRequest.Validate if the designated
+// constraints aren't met.
+type BatchUpdateTMedicalRecordInspectByCheckIdRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e BatchUpdateTMedicalRecordInspectByCheckIdRequestValidationError) Field() string {
+	return e.field
+}
+
+// Reason function returns reason value.
+func (e BatchUpdateTMedicalRecordInspectByCheckIdRequestValidationError) Reason() string {
+	return e.reason
+}
+
+// Cause function returns cause value.
+func (e BatchUpdateTMedicalRecordInspectByCheckIdRequestValidationError) Cause() error {
+	return e.cause
+}
+
+// Key function returns key value.
+func (e BatchUpdateTMedicalRecordInspectByCheckIdRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e BatchUpdateTMedicalRecordInspectByCheckIdRequestValidationError) ErrorName() string {
+	return "BatchUpdateTMedicalRecordInspectByCheckIdRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e BatchUpdateTMedicalRecordInspectByCheckIdRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sBatchUpdateTMedicalRecordInspectByCheckIdRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = BatchUpdateTMedicalRecordInspectByCheckIdRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = BatchUpdateTMedicalRecordInspectByCheckIdRequestValidationError{}
+
+// Validate checks the field values on
+// BatchUpdateTMedicalRecordInspectByCheckIdResponse with the rules defined in
+// the proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *BatchUpdateTMedicalRecordInspectByCheckIdResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on
+// BatchUpdateTMedicalRecordInspectByCheckIdResponse with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in
+// BatchUpdateTMedicalRecordInspectByCheckIdResponseMultiError, or nil if none found.
+func (m *BatchUpdateTMedicalRecordInspectByCheckIdResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *BatchUpdateTMedicalRecordInspectByCheckIdResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Result
+
+	if len(errors) > 0 {
+		return BatchUpdateTMedicalRecordInspectByCheckIdResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// BatchUpdateTMedicalRecordInspectByCheckIdResponseMultiError is an error
+// wrapping multiple validation errors returned by
+// BatchUpdateTMedicalRecordInspectByCheckIdResponse.ValidateAll() if the
+// designated constraints aren't met.
+type BatchUpdateTMedicalRecordInspectByCheckIdResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m BatchUpdateTMedicalRecordInspectByCheckIdResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m BatchUpdateTMedicalRecordInspectByCheckIdResponseMultiError) AllErrors() []error { return m }
+
+// BatchUpdateTMedicalRecordInspectByCheckIdResponseValidationError is the
+// validation error returned by
+// BatchUpdateTMedicalRecordInspectByCheckIdResponse.Validate if the
+// designated constraints aren't met.
+type BatchUpdateTMedicalRecordInspectByCheckIdResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e BatchUpdateTMedicalRecordInspectByCheckIdResponseValidationError) Field() string {
+	return e.field
+}
+
+// Reason function returns reason value.
+func (e BatchUpdateTMedicalRecordInspectByCheckIdResponseValidationError) Reason() string {
+	return e.reason
+}
+
+// Cause function returns cause value.
+func (e BatchUpdateTMedicalRecordInspectByCheckIdResponseValidationError) Cause() error {
+	return e.cause
+}
+
+// Key function returns key value.
+func (e BatchUpdateTMedicalRecordInspectByCheckIdResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e BatchUpdateTMedicalRecordInspectByCheckIdResponseValidationError) ErrorName() string {
+	return "BatchUpdateTMedicalRecordInspectByCheckIdResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e BatchUpdateTMedicalRecordInspectByCheckIdResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sBatchUpdateTMedicalRecordInspectByCheckIdResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = BatchUpdateTMedicalRecordInspectByCheckIdResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = BatchUpdateTMedicalRecordInspectByCheckIdResponseValidationError{}
+
+// Validate checks the field values on
 // UpdateTMedicalRecordInspectByCheckIdRequest with the rules defined in the
 // proto definition for this message. If any rules are violated, the first
 // error encountered is returned, or nil if there are no violations.
@@ -58,6 +318,8 @@ func (m *UpdateTMedicalRecordInspectByCheckIdRequest) validate(all bool) error {
 	}
 
 	var errors []error
+
+	// no validation rules for CheckId
 
 	if m.PatientName != nil {
 		// no validation rules for PatientName

@@ -46,7 +46,7 @@
         ]
       }
     },
-    "/v1/medical/record/inspect/check_ids": {
+    "/v1/medical/record/inspect/check_id": {
       "put": {
         "summary": "更新检查记录数据",
         "operationId": "MedicalRecordInspectService_UpdateTMedicalRecordInspectByCheckId",
@@ -71,6 +71,39 @@
             "required": true,
             "schema": {
               "$ref": "#/definitions/medicalUpdateTMedicalRecordInspectByCheckIdRequest"
+            }
+          }
+        ],
+        "tags": [
+          "MedicalRecordInspectService"
+        ]
+      }
+    },
+    "/v1/medical/record/inspect/check_ids": {
+      "put": {
+        "summary": "更新检查记录数据",
+        "operationId": "MedicalRecordInspectService_batchUpdateTMedicalRecordInspectByCheckIds",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/medicalBatchUpdateTMedicalRecordInspectByCheckIdResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/medicalBatchUpdateTMedicalRecordInspectByCheckIdRequest"
             }
           }
         ],
@@ -210,6 +243,60 @@
     }
   },
   "definitions": {
+    "medicalBatchUpdateTMedicalRecordInspectByCheckIdRequest": {
+      "type": "object",
+      "properties": {
+        "checkIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "检查id集合"
+        },
+        "patientName": {
+          "type": "string",
+          "title": "用户名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "电话号"
+        },
+        "sex": {
+          "type": "string",
+          "title": "性别 0.未知性别 1.男性 2.女性 9.未说明的性别"
+        },
+        "ageYear": {
+          "type": "string",
+          "title": "年龄"
+        },
+        "idCard": {
+          "type": "string",
+          "title": "证件号"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "出生日期"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "门诊号"
+        },
+        "inpatientNumber": {
+          "type": "string",
+          "title": "住院号"
+        }
+      }
+    },
+    "medicalBatchUpdateTMedicalRecordInspectByCheckIdResponse": {
+      "type": "object",
+      "properties": {
+        "result": {
+          "type": "integer",
+          "format": "int32",
+          "title": "更新结果"
+        }
+      }
+    },
     "medicalCreateTMedicalRecordInspectRequest": {
       "type": "object",
       "properties": {
@@ -1338,12 +1425,9 @@
     "medicalUpdateTMedicalRecordInspectByCheckIdRequest": {
       "type": "object",
       "properties": {
-        "checkIds": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "title": "检查id集合"
+        "checkId": {
+          "type": "string",
+          "title": "检查id"
         },
         "patientName": {
           "type": "string",
