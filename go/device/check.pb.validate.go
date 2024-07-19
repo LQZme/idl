@@ -3308,8 +3308,8 @@ func (m *BatchUpdateCheckInfoRequest) validate(all bool) error {
 		// no validation rules for Gender
 	}
 
-	if m.Age != nil {
-		// no validation rules for Age
+	if m.Birthday != nil {
+		// no validation rules for Birthday
 	}
 
 	if m.OutpatientNumber != nil {

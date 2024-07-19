@@ -43240,22 +43240,32 @@ public final class Check {
 
     /**
      * <pre>
-     *年龄
+     *出生日期  1997-01-01
      * </pre>
      *
-     * <code>optional int64 age = 4;</code>
-     * @return Whether the age field is set.
+     * <code>optional string birthday = 4;</code>
+     * @return Whether the birthday field is set.
      */
-    boolean hasAge();
+    boolean hasBirthday();
     /**
      * <pre>
-     *年龄
+     *出生日期  1997-01-01
      * </pre>
      *
-     * <code>optional int64 age = 4;</code>
-     * @return The age.
+     * <code>optional string birthday = 4;</code>
+     * @return The birthday.
      */
-    long getAge();
+    java.lang.String getBirthday();
+    /**
+     * <pre>
+     *出生日期  1997-01-01
+     * </pre>
+     *
+     * <code>optional string birthday = 4;</code>
+     * @return The bytes for birthday.
+     */
+    com.google.protobuf.ByteString
+        getBirthdayBytes();
 
     /**
      * <pre>
@@ -43371,6 +43381,7 @@ public final class Check {
     private BatchUpdateCheckInfoRequest() {
       username_ = "";
       phone_ = "";
+      birthday_ = "";
       outpatientNumber_ = "";
       inpatientNumber_ = "";
       checkIds_ =
@@ -43543,31 +43554,63 @@ public final class Check {
       return gender_;
     }
 
-    public static final int AGE_FIELD_NUMBER = 4;
-    private long age_ = 0L;
+    public static final int BIRTHDAY_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object birthday_ = "";
     /**
      * <pre>
-     *年龄
+     *出生日期  1997-01-01
      * </pre>
      *
-     * <code>optional int64 age = 4;</code>
-     * @return Whether the age field is set.
+     * <code>optional string birthday = 4;</code>
+     * @return Whether the birthday field is set.
      */
     @java.lang.Override
-    public boolean hasAge() {
+    public boolean hasBirthday() {
       return ((bitField0_ & 0x00000008) != 0);
     }
     /**
      * <pre>
-     *年龄
+     *出生日期  1997-01-01
      * </pre>
      *
-     * <code>optional int64 age = 4;</code>
-     * @return The age.
+     * <code>optional string birthday = 4;</code>
+     * @return The birthday.
      */
     @java.lang.Override
-    public long getAge() {
-      return age_;
+    public java.lang.String getBirthday() {
+      java.lang.Object ref = birthday_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        birthday_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     *出生日期  1997-01-01
+     * </pre>
+     *
+     * <code>optional string birthday = 4;</code>
+     * @return The bytes for birthday.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBirthdayBytes() {
+      java.lang.Object ref = birthday_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        birthday_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int OUTPATIENTNUMBER_FIELD_NUMBER = 5;
@@ -43765,7 +43808,7 @@ public final class Check {
         output.writeInt64(3, gender_);
       }
       if (((bitField0_ & 0x00000008) != 0)) {
-        output.writeInt64(4, age_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, birthday_);
       }
       if (((bitField0_ & 0x00000010) != 0)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, outpatientNumber_);
@@ -43796,8 +43839,7 @@ public final class Check {
           .computeInt64Size(3, gender_);
       }
       if (((bitField0_ & 0x00000008) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt64Size(4, age_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(4, birthday_);
       }
       if (((bitField0_ & 0x00000010) != 0)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, outpatientNumber_);
@@ -43843,10 +43885,10 @@ public final class Check {
         if (getGender()
             != other.getGender()) return false;
       }
-      if (hasAge() != other.hasAge()) return false;
-      if (hasAge()) {
-        if (getAge()
-            != other.getAge()) return false;
+      if (hasBirthday() != other.hasBirthday()) return false;
+      if (hasBirthday()) {
+        if (!getBirthday()
+            .equals(other.getBirthday())) return false;
       }
       if (hasOutpatientNumber() != other.hasOutpatientNumber()) return false;
       if (hasOutpatientNumber()) {
@@ -43884,10 +43926,9 @@ public final class Check {
         hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
             getGender());
       }
-      if (hasAge()) {
-        hash = (37 * hash) + AGE_FIELD_NUMBER;
-        hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-            getAge());
+      if (hasBirthday()) {
+        hash = (37 * hash) + BIRTHDAY_FIELD_NUMBER;
+        hash = (53 * hash) + getBirthday().hashCode();
       }
       if (hasOutpatientNumber()) {
         hash = (37 * hash) + OUTPATIENTNUMBER_FIELD_NUMBER;
@@ -44035,7 +44076,7 @@ public final class Check {
         username_ = "";
         phone_ = "";
         gender_ = 0L;
-        age_ = 0L;
+        birthday_ = "";
         outpatientNumber_ = "";
         inpatientNumber_ = "";
         checkIds_ =
@@ -44087,7 +44128,7 @@ public final class Check {
           to_bitField0_ |= 0x00000004;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.age_ = age_;
+          result.birthday_ = birthday_;
           to_bitField0_ |= 0x00000008;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -44162,8 +44203,10 @@ public final class Check {
         if (other.hasGender()) {
           setGender(other.getGender());
         }
-        if (other.hasAge()) {
-          setAge(other.getAge());
+        if (other.hasBirthday()) {
+          birthday_ = other.birthday_;
+          bitField0_ |= 0x00000008;
+          onChanged();
         }
         if (other.hasOutpatientNumber()) {
           outpatientNumber_ = other.outpatientNumber_;
@@ -44226,11 +44269,11 @@ public final class Check {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 24
-              case 32: {
-                age_ = input.readInt64();
+              case 34: {
+                birthday_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 32
+              } // case 34
               case 42: {
                 outpatientNumber_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000010;
@@ -44526,58 +44569,105 @@ public final class Check {
         return this;
       }
 
-      private long age_ ;
+      private java.lang.Object birthday_ = "";
       /**
        * <pre>
-       *年龄
+       *出生日期  1997-01-01
        * </pre>
        *
-       * <code>optional int64 age = 4;</code>
-       * @return Whether the age field is set.
+       * <code>optional string birthday = 4;</code>
+       * @return Whether the birthday field is set.
        */
-      @java.lang.Override
-      public boolean hasAge() {
+      public boolean hasBirthday() {
         return ((bitField0_ & 0x00000008) != 0);
       }
       /**
        * <pre>
-       *年龄
+       *出生日期  1997-01-01
        * </pre>
        *
-       * <code>optional int64 age = 4;</code>
-       * @return The age.
+       * <code>optional string birthday = 4;</code>
+       * @return The birthday.
        */
-      @java.lang.Override
-      public long getAge() {
-        return age_;
+      public java.lang.String getBirthday() {
+        java.lang.Object ref = birthday_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          birthday_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
        * <pre>
-       *年龄
+       *出生日期  1997-01-01
        * </pre>
        *
-       * <code>optional int64 age = 4;</code>
-       * @param value The age to set.
+       * <code>optional string birthday = 4;</code>
+       * @return The bytes for birthday.
+       */
+      public com.google.protobuf.ByteString
+          getBirthdayBytes() {
+        java.lang.Object ref = birthday_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          birthday_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       *出生日期  1997-01-01
+       * </pre>
+       *
+       * <code>optional string birthday = 4;</code>
+       * @param value The birthday to set.
        * @return This builder for chaining.
        */
-      public Builder setAge(long value) {
-
-        age_ = value;
+      public Builder setBirthday(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        birthday_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *年龄
+       *出生日期  1997-01-01
        * </pre>
        *
-       * <code>optional int64 age = 4;</code>
+       * <code>optional string birthday = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearAge() {
+      public Builder clearBirthday() {
+        birthday_ = getDefaultInstance().getBirthday();
         bitField0_ = (bitField0_ & ~0x00000008);
-        age_ = 0L;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *出生日期  1997-01-01
+       * </pre>
+       *
+       * <code>optional string birthday = 4;</code>
+       * @param value The bytes for birthday to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBirthdayBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        birthday_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -54529,110 +54619,110 @@ public final class Check {
       "\001\022\034\n\017inspectTypeCode\030\004 \001(\tH\003\210\001\001\022\037\n\022inspe" +
       "ctProjectCode\030\005 \001(\tH\004\210\001\001B\014\n\n_patientIdB\r" +
       "\n\013_clinicCodeB\n\n\010_visitNoB\022\n\020_inspectTyp" +
-      "eCodeB\025\n\023_inspectProjectCode\"\221\002\n\033BatchUp" +
+      "eCodeB\025\n\023_inspectProjectCode\"\233\002\n\033BatchUp" +
       "dateCheckInfoRequest\022\025\n\010username\030\001 \001(\tH\000" +
       "\210\001\001\022\022\n\005phone\030\002 \001(\tH\001\210\001\001\022\023\n\006gender\030\003 \001(\003H" +
-      "\002\210\001\001\022\020\n\003age\030\004 \001(\003H\003\210\001\001\022\035\n\020outpatientNumb" +
-      "er\030\005 \001(\tH\004\210\001\001\022\034\n\017inpatientNumber\030\006 \001(\tH\005" +
-      "\210\001\001\022\020\n\010checkIds\030\007 \003(\tB\013\n\t_usernameB\010\n\006_p" +
-      "honeB\t\n\007_genderB\006\n\004_ageB\023\n\021_outpatientNu" +
-      "mberB\022\n\020_inpatientNumber\"9\n\034BatchUpdateC" +
-      "heckInfoResponse\022\014\n\004flag\030\001 \001(\010\022\013\n\003msg\030\002 " +
-      "\001(\t\"\331\002\n\032ConstitutionPatientRequest\022\027\n\ncl" +
-      "inicCode\030\001 \001(\tH\000\210\001\001\022\025\n\010username\030\002 \001(\tH\001\210" +
-      "\001\001\022\022\n\005phone\030\003 \001(\tH\002\210\001\001\022\033\n\016firstStartTime" +
-      "\030\004 \001(\tH\003\210\001\001\022\031\n\014firstEndTime\030\005 \001(\tH\004\210\001\001\022\032" +
-      "\n\rlastStartTime\030\006 \001(\tH\005\210\001\001\022\030\n\013lastEndTim" +
-      "e\030\007 \001(\tH\006\210\001\001\022\017\n\007current\030\010 \001(\005\022\014\n\004size\030\t " +
-      "\001(\005B\r\n\013_clinicCodeB\013\n\t_usernameB\010\n\006_phon" +
-      "eB\021\n\017_firstStartTimeB\017\n\r_firstEndTimeB\020\n" +
-      "\016_lastStartTimeB\016\n\014_lastEndTime\"=\n\034Const" +
-      "itutionPatientIdRequest\022\035\n\025constitutionP" +
-      "atientId\030\001 \001(\005\";\n\023CheckListVoResponse\022$\n" +
-      "\005items\030\001 \003(\0132\025.device.CheckRecordVo\"\235\001\n\037" +
-      "ConstitutionCheckListVoResponse\022\020\n\010usern" +
-      "ame\030\001 \001(\t\022\r\n\005phone\030\002 \001(\t\022\016\n\006gender\030\003 \001(\003" +
-      "\022\013\n\003age\030\004 \001(\003\022\020\n\010birthday\030\005 \001(\t\022*\n\005items" +
-      "\030\006 \003(\0132\033.device.ConstitutionCheckVo\"\210\001\n\023" +
-      "ConstitutionCheckVo\022\n\n\002id\030\001 \001(\005\022\017\n\007check" +
-      "Id\030\002 \001(\t\022\032\n\022inspectProjectName\030\003 \001(\t\022\022\n\n" +
-      "reportName\030\004 \001(\t\022\021\n\treportUrl\030\005 \001(\t\022\021\n\tc" +
-      "heckTime\030\006 \001(\t\"%\n\025CheckIdStatusResponse\022" +
-      "\014\n\004flag\030\001 \001(\010\"!\n\016CheckIdRequest\022\017\n\007check" +
-      "Id\030\001 \001(\t\"K\n\025CheckIdContentRequest\022\017\n\007che" +
-      "ckId\030\001 \001(\t\022\017\n\007content\030\002 \001(\t\022\020\n\010reportId\030" +
-      "\003 \001(\t*\257\001\n\014Check_Status\022\013\n\007WAITING\020\000\022\010\n\004D" +
-      "ONE\020\n\022\026\n\022PENDING_EVALUATION\020\013\022\r\n\tCANCELL" +
-      "ED\020\024\022\025\n\021REPORT_GENERATING\020\036\022\032\n\026REPORT_GE" +
-      "NERATE_FAILED\020(\022\030\n\024REPORT_WAITING_EDITE\020" +
-      "2\022\024\n\020REPORT_PUBLISHED\020<2\242\024\n\014CheckService" +
-      "\022u\n\016UploadInfrared\022\033.device.InfraredData" +
-      "Request\032\032.device.InfraredVoResponse\"*\202\323\344" +
-      "\223\002$\"\037/infrared-check/infrared/upload:\001*\022" +
-      "\214\001\n\024QueryClinicCheckList\022\".device.Clinic" +
-      "CheckQueryDtoRequest\032#.device.CheckInfoL" +
-      "istVoPageResponse\"+\202\323\344\223\002%\" /infrared-che" +
-      "ck/clinicCheck/list:\001*\022\214\001\n\024QueryDeviceCh" +
-      "eckList\022\".device.DeviceCheckQueryDtoRequ" +
-      "est\032#.device.CheckInfoListVoPageResponse" +
-      "\"+\202\323\344\223\002%\" /infrared-check/deviceCheck/li" +
-      "st:\001*\022s\n\013RefundCheck\022\026.device.CheckIdReq" +
-      "uest\032\033.device.RefundCheckResponse\"/\202\323\344\223\002" +
-      ")\022\'/infrared-check/clinicCheck/refundChe" +
-      "ck\022\200\001\n\027CreateClinicCheckRecord\022\023.device." +
-      "CheckRecord\032\033.device.CreateCheckResponse" +
-      "\"3\202\323\344\223\002-\"(/infrared-check/clinicCheck/cr" +
-      "eateRecord:\001*\022\220\001\n\027CreateDeviceCheckRecor" +
-      "d\022).device.CreateCheckRecordInsertDtoReq" +
-      "uest\032\025.device.CheckRecordVo\"3\202\323\344\223\002-\"(/in" +
-      "frared-check/deviceCheck/createRecord:\001*" +
-      "\022\177\n\023GetDeviceCheckAlias\022\027.device.DeviceS" +
-      "nRequest\032\034.device.CheckAliasVoResponse\"1" +
-      "\202\323\344\223\002+\022)/infrared-check/deviceCheck/getC" +
-      "heckAlias\022q\n\rGetRecordById\022\026.device.Chec" +
-      "kIdRequest\032\025.device.CheckRecordVo\"1\202\323\344\223\002" +
-      "+\022)/infrared-check/clinicCheck/getRecord" +
-      "ById\022\206\001\n\025UpdateStatusByCheckId\022\034.device." +
-      "CheckIdStatusRequest\032\035.device.CheckIdSta" +
-      "tusResponse\"0\202\323\344\223\002*\"%/infrared-check/upd" +
-      "ateStatusByCheckId:\001*\022q\n\014GetLastCheck\022\030." +
-      "device.CheckLastRequest\032\025.device.CheckRe" +
-      "cordVo\"0\202\323\344\223\002*\022(/infrared-check/clinicCh" +
-      "eck/getLastCheck\022\203\001\n\025GetLastCheckAllStat" +
-      "us\022\030.device.CheckLastRequest\032\025.device.Ch" +
-      "eckRecordVo\"9\202\323\344\223\0023\0221/infrared-check/cli" +
-      "nicCheck/getLastCheckAllStatus\022\214\001\n\024GetCh" +
-      "eckListByParams\022\032.device.CheckParamsRequ" +
-      "est\032\033.device.CheckListVoResponse\";\202\323\344\223\0025" +
-      "\"0/infrared-check/clinicCheck/getCheckLi" +
-      "stByParams:\001*\022\236\001\n\024BatchUpdateCheckInfo\022#" +
-      ".device.BatchUpdateCheckInfoRequest\032$.de" +
-      "vice.BatchUpdateCheckInfoResponse\";\202\323\344\223\002" +
-      "5\"0/infrared-check/clinicCheck/batchUpda" +
-      "teCheckInfo:\001*\022\302\001\n\"GetConstitutionPatien" +
-      "tListByParams\022\".device.ConstitutionPatie" +
-      "ntRequest\032-.device.ConstitutionPatientLi" +
-      "stVoPageResponse\"I\202\323\344\223\002C\">/infrared-chec" +
-      "k/clinicCheck/getConstitutionPatientList" +
-      "ByParams:\001*\022\330\001\n/GetConstitutionCheckList" +
-      "ByConstitutionPatientId\022$.device.Constit" +
-      "utionPatientIdRequest\032\'.device.Constitut" +
-      "ionCheckListVoResponse\"V\202\323\344\223\002P\"K/infrare" +
-      "d-check/clinicCheck/getConstitutionCheck" +
-      "ListByConstitutionPatientId:\001*\022\211\001\n\026Updat" +
-      "eContentByCheckId\022\035.device.CheckIdConten" +
-      "tRequest\032\035.device.CheckIdStatusResponse\"" +
-      "1\202\323\344\223\002+\"&/infrared-check/UpdateContentBy" +
-      "CheckId:\001*\022\221\001\n\026GetCheckListByCheckIds\022\027." +
-      "device.CheckIdsRequest\032\037.device.CheckInf" +
-      "oListVoResponse\"=\202\323\344\223\0027\"2/infrared-check" +
-      "/clinicCheck/getCheckListByCheckIds:\001*\022\213" +
-      "\001\n\020SaveInfraredTemp\022\037.device.SaveInfrare" +
-      "dTempRequest\032 .device.SaveInfraredTempRe" +
-      "sponse\"4\202\323\344\223\002.\")/infrared-check/infrared" +
-      "/saveInfraredTemp:\001*B9\n\006deviceB\005CheckZ(g" +
-      "itlab.yzygs.com/physician/idl/go/deviceb" +
-      "\006proto3"
+      "\002\210\001\001\022\025\n\010birthday\030\004 \001(\tH\003\210\001\001\022\035\n\020outpatien" +
+      "tNumber\030\005 \001(\tH\004\210\001\001\022\034\n\017inpatientNumber\030\006 " +
+      "\001(\tH\005\210\001\001\022\020\n\010checkIds\030\007 \003(\tB\013\n\t_usernameB" +
+      "\010\n\006_phoneB\t\n\007_genderB\013\n\t_birthdayB\023\n\021_ou" +
+      "tpatientNumberB\022\n\020_inpatientNumber\"9\n\034Ba" +
+      "tchUpdateCheckInfoResponse\022\014\n\004flag\030\001 \001(\010" +
+      "\022\013\n\003msg\030\002 \001(\t\"\331\002\n\032ConstitutionPatientReq" +
+      "uest\022\027\n\nclinicCode\030\001 \001(\tH\000\210\001\001\022\025\n\010usernam" +
+      "e\030\002 \001(\tH\001\210\001\001\022\022\n\005phone\030\003 \001(\tH\002\210\001\001\022\033\n\016firs" +
+      "tStartTime\030\004 \001(\tH\003\210\001\001\022\031\n\014firstEndTime\030\005 " +
+      "\001(\tH\004\210\001\001\022\032\n\rlastStartTime\030\006 \001(\tH\005\210\001\001\022\030\n\013" +
+      "lastEndTime\030\007 \001(\tH\006\210\001\001\022\017\n\007current\030\010 \001(\005\022" +
+      "\014\n\004size\030\t \001(\005B\r\n\013_clinicCodeB\013\n\t_usernam" +
+      "eB\010\n\006_phoneB\021\n\017_firstStartTimeB\017\n\r_first" +
+      "EndTimeB\020\n\016_lastStartTimeB\016\n\014_lastEndTim" +
+      "e\"=\n\034ConstitutionPatientIdRequest\022\035\n\025con" +
+      "stitutionPatientId\030\001 \001(\005\";\n\023CheckListVoR" +
+      "esponse\022$\n\005items\030\001 \003(\0132\025.device.CheckRec" +
+      "ordVo\"\235\001\n\037ConstitutionCheckListVoRespons" +
+      "e\022\020\n\010username\030\001 \001(\t\022\r\n\005phone\030\002 \001(\t\022\016\n\006ge" +
+      "nder\030\003 \001(\003\022\013\n\003age\030\004 \001(\003\022\020\n\010birthday\030\005 \001(" +
+      "\t\022*\n\005items\030\006 \003(\0132\033.device.ConstitutionCh" +
+      "eckVo\"\210\001\n\023ConstitutionCheckVo\022\n\n\002id\030\001 \001(" +
+      "\005\022\017\n\007checkId\030\002 \001(\t\022\032\n\022inspectProjectName" +
+      "\030\003 \001(\t\022\022\n\nreportName\030\004 \001(\t\022\021\n\treportUrl\030" +
+      "\005 \001(\t\022\021\n\tcheckTime\030\006 \001(\t\"%\n\025CheckIdStatu" +
+      "sResponse\022\014\n\004flag\030\001 \001(\010\"!\n\016CheckIdReques" +
+      "t\022\017\n\007checkId\030\001 \001(\t\"K\n\025CheckIdContentRequ" +
+      "est\022\017\n\007checkId\030\001 \001(\t\022\017\n\007content\030\002 \001(\t\022\020\n" +
+      "\010reportId\030\003 \001(\t*\257\001\n\014Check_Status\022\013\n\007WAIT" +
+      "ING\020\000\022\010\n\004DONE\020\n\022\026\n\022PENDING_EVALUATION\020\013\022" +
+      "\r\n\tCANCELLED\020\024\022\025\n\021REPORT_GENERATING\020\036\022\032\n" +
+      "\026REPORT_GENERATE_FAILED\020(\022\030\n\024REPORT_WAIT" +
+      "ING_EDITE\0202\022\024\n\020REPORT_PUBLISHED\020<2\242\024\n\014Ch" +
+      "eckService\022u\n\016UploadInfrared\022\033.device.In" +
+      "fraredDataRequest\032\032.device.InfraredVoRes" +
+      "ponse\"*\202\323\344\223\002$\"\037/infrared-check/infrared/" +
+      "upload:\001*\022\214\001\n\024QueryClinicCheckList\022\".dev" +
+      "ice.ClinicCheckQueryDtoRequest\032#.device." +
+      "CheckInfoListVoPageResponse\"+\202\323\344\223\002%\" /in" +
+      "frared-check/clinicCheck/list:\001*\022\214\001\n\024Que" +
+      "ryDeviceCheckList\022\".device.DeviceCheckQu" +
+      "eryDtoRequest\032#.device.CheckInfoListVoPa" +
+      "geResponse\"+\202\323\344\223\002%\" /infrared-check/devi" +
+      "ceCheck/list:\001*\022s\n\013RefundCheck\022\026.device." +
+      "CheckIdRequest\032\033.device.RefundCheckRespo" +
+      "nse\"/\202\323\344\223\002)\022\'/infrared-check/clinicCheck" +
+      "/refundCheck\022\200\001\n\027CreateClinicCheckRecord" +
+      "\022\023.device.CheckRecord\032\033.device.CreateChe" +
+      "ckResponse\"3\202\323\344\223\002-\"(/infrared-check/clin" +
+      "icCheck/createRecord:\001*\022\220\001\n\027CreateDevice" +
+      "CheckRecord\022).device.CreateCheckRecordIn" +
+      "sertDtoRequest\032\025.device.CheckRecordVo\"3\202" +
+      "\323\344\223\002-\"(/infrared-check/deviceCheck/creat" +
+      "eRecord:\001*\022\177\n\023GetDeviceCheckAlias\022\027.devi" +
+      "ce.DeviceSnRequest\032\034.device.CheckAliasVo" +
+      "Response\"1\202\323\344\223\002+\022)/infrared-check/device" +
+      "Check/getCheckAlias\022q\n\rGetRecordById\022\026.d" +
+      "evice.CheckIdRequest\032\025.device.CheckRecor" +
+      "dVo\"1\202\323\344\223\002+\022)/infrared-check/clinicCheck" +
+      "/getRecordById\022\206\001\n\025UpdateStatusByCheckId" +
+      "\022\034.device.CheckIdStatusRequest\032\035.device." +
+      "CheckIdStatusResponse\"0\202\323\344\223\002*\"%/infrared" +
+      "-check/updateStatusByCheckId:\001*\022q\n\014GetLa" +
+      "stCheck\022\030.device.CheckLastRequest\032\025.devi" +
+      "ce.CheckRecordVo\"0\202\323\344\223\002*\022(/infrared-chec" +
+      "k/clinicCheck/getLastCheck\022\203\001\n\025GetLastCh" +
+      "eckAllStatus\022\030.device.CheckLastRequest\032\025" +
+      ".device.CheckRecordVo\"9\202\323\344\223\0023\0221/infrared" +
+      "-check/clinicCheck/getLastCheckAllStatus" +
+      "\022\214\001\n\024GetCheckListByParams\022\032.device.Check" +
+      "ParamsRequest\032\033.device.CheckListVoRespon" +
+      "se\";\202\323\344\223\0025\"0/infrared-check/clinicCheck/" +
+      "getCheckListByParams:\001*\022\236\001\n\024BatchUpdateC" +
+      "heckInfo\022#.device.BatchUpdateCheckInfoRe" +
+      "quest\032$.device.BatchUpdateCheckInfoRespo" +
+      "nse\";\202\323\344\223\0025\"0/infrared-check/clinicCheck" +
+      "/batchUpdateCheckInfo:\001*\022\302\001\n\"GetConstitu" +
+      "tionPatientListByParams\022\".device.Constit" +
+      "utionPatientRequest\032-.device.Constitutio" +
+      "nPatientListVoPageResponse\"I\202\323\344\223\002C\">/inf" +
+      "rared-check/clinicCheck/getConstitutionP" +
+      "atientListByParams:\001*\022\330\001\n/GetConstitutio" +
+      "nCheckListByConstitutionPatientId\022$.devi" +
+      "ce.ConstitutionPatientIdRequest\032\'.device" +
+      ".ConstitutionCheckListVoResponse\"V\202\323\344\223\002P" +
+      "\"K/infrared-check/clinicCheck/getConstit" +
+      "utionCheckListByConstitutionPatientId:\001*" +
+      "\022\211\001\n\026UpdateContentByCheckId\022\035.device.Che" +
+      "ckIdContentRequest\032\035.device.CheckIdStatu" +
+      "sResponse\"1\202\323\344\223\002+\"&/infrared-check/Updat" +
+      "eContentByCheckId:\001*\022\221\001\n\026GetCheckListByC" +
+      "heckIds\022\027.device.CheckIdsRequest\032\037.devic" +
+      "e.CheckInfoListVoResponse\"=\202\323\344\223\0027\"2/infr" +
+      "ared-check/clinicCheck/getCheckListByChe" +
+      "ckIds:\001*\022\213\001\n\020SaveInfraredTemp\022\037.device.S" +
+      "aveInfraredTempRequest\032 .device.SaveInfr" +
+      "aredTempResponse\"4\202\323\344\223\002.\")/infrared-chec" +
+      "k/infrared/saveInfraredTemp:\001*B9\n\006device" +
+      "B\005CheckZ(gitlab.yzygs.com/physician/idl/" +
+      "go/deviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -54788,7 +54878,7 @@ public final class Check {
     internal_static_device_BatchUpdateCheckInfoRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_BatchUpdateCheckInfoRequest_descriptor,
-        new java.lang.String[] { "Username", "Phone", "Gender", "Age", "OutpatientNumber", "InpatientNumber", "CheckIds", "Username", "Phone", "Gender", "Age", "OutpatientNumber", "InpatientNumber", });
+        new java.lang.String[] { "Username", "Phone", "Gender", "Birthday", "OutpatientNumber", "InpatientNumber", "CheckIds", "Username", "Phone", "Gender", "Birthday", "OutpatientNumber", "InpatientNumber", });
     internal_static_device_BatchUpdateCheckInfoResponse_descriptor =
       getDescriptor().getMessageTypes().get(25);
     internal_static_device_BatchUpdateCheckInfoResponse_fieldAccessorTable = new

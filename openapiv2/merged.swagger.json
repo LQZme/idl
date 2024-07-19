@@ -26716,9 +26716,8 @@
 		},
 		"deviceBatchUpdateCheckInfoRequest": {
 			"properties": {
-				"age": {
-					"format": "int64",
-					"title": "年龄",
+				"birthday": {
+					"title": "出生日期  1997-01-01",
 					"type": "string"
 				},
 				"checkIds": {

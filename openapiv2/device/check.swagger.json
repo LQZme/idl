@@ -679,10 +679,9 @@
           "format": "int64",
           "title": "性别 0.未知性别 1.男性 2.女性 9.未说明的性别"
         },
-        "age": {
+        "birthday": {
           "type": "string",
-          "format": "int64",
-          "title": "年龄"
+          "title": "出生日期  1997-01-01"
         },
         "outpatientNumber": {
           "type": "string",
