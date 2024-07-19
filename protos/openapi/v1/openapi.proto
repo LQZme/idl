@@ -244,6 +244,14 @@ service Openapi{
       get: "/openapi/v1/report/pdf/{report_id}"
     };
   };
+
+  // 添加设备并绑定机构
+  rpc AddDeviceAndBindMechanism(AddDeviceAndBindMechanismRequest) returns (AddDeviceAndBindMechanismResponse) {
+    option (google.api.http) = {
+      post: "/openapi/v1/device/create_bind"
+      body: "*"
+    };
+  };
 }
 //认证请求
 message AuthRequest{
@@ -280,4 +288,25 @@ message GetTAlgoRecordDataResp {
 
 message MedicalReportDetailResp {
   string report_detail_data = 1; //报告数据
+}
+
+message AddDeviceAndBindMechanismRequest{
+  string sn = 1;  // 设备编码
+  string deviceName = 2;  // 设备名称
+  optional string model = 3;  // 型号
+  optional int32 type = 4;  // 设备类型 1:检查
+  optional string productionNo = 5;  // 生产编号
+  optional string softwareVersion = 6;  // 软件版本
+  optional string hardwareVersion = 7;  // 硬件版本
+  optional string modelCode = 8;  // 设备型号
+  optional string inspectProjectCode = 9;  // 检查项目编码
+  optional string inspectProjectName = 10;  // 检查项目名称
+  optional string eternalTeatmentPlanCode = 11;  // 外治方案编码
+  optional string eternalTeatmentPlanName = 12;  // 外治方案名称
+  string mechanismCode = 13;  // 机构编码
+  string mechanismName = 14;  // 机构名称
+}
+
+message AddDeviceAndBindMechanismResponse{
+  bool flag = 1;
 }
