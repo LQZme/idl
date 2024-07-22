@@ -37,6 +37,22 @@ service Openapi{
     };
   };
 
+  //创建机构
+  rpc CreateOrganization(CreateOrganizationReq) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/openapi/v1/organization"
+      body: "*"
+    };
+  };
+
+  //修改机构名称
+  rpc UpdateOrganizationName(UpdateOrganizationNameReq) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/openapi/v1/organization"
+      body: "*"
+    };
+  };
+
   //创建患者主索引
   rpc PatientCreate(data.medical.CreateTMedicalRecordUserInfoRequest)returns(data.medical.CreateTMedicalRecordUserInfoResponse){
     option (google.api.http) = {
@@ -262,6 +278,17 @@ message AuthRequest{
 message AuthResponse{
   string token = 1;//认证token，加入http请求的Authorization中，Authorization: Bearer ${token}
   float expired_time = 2;//token有效时长
+}
+
+message CreateOrganizationReq {
+  string code = 1; // 待创建组织的code
+  string name = 2; // 待创建组织的名称
+  string parent_code = 3; // 需要创建的组织的上级code
+}
+
+message UpdateOrganizationNameReq {
+  string code = 1; // 待创建组织的code
+  string name = 2; // 待创建组织的名称
 }
 
 message InfraredDetectionReportListResp {
