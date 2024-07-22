@@ -33073,6 +33073,10 @@
 					"title": "药材id(算法中台)",
 					"type": "string"
 				},
+				"center_drug_name": {
+					"title": "药材名称(算法中台)",
+					"type": "string"
+				},
 				"quantity": {
 					"title": "数量",
 					"type": "string"

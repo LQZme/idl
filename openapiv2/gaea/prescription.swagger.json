@@ -1184,6 +1184,10 @@
           "type": "string",
           "title": "药材id(算法中台)"
         },
+        "center_drug_name": {
+          "type": "string",
+          "title": "药材名称(算法中台)"
+        },
         "unit": {
           "type": "string",
           "title": "单位"

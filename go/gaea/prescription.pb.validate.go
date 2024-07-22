@@ -3490,6 +3490,8 @@ func (m *SwitchPrescriptionTypeDrug) validate(all bool) error {
 
 	// no validation rules for CenterDrugId
 
+	// no validation rules for CenterDrugName
+
 	// no validation rules for Unit
 
 	// no validation rules for Quantity
