@@ -1597,7 +1597,7 @@
           "title": "设备序列号"
         }
       },
-      "title": "设备信息"
+      "title": "设备信息 v1.4.1"
     },
     "thalloExternalTreatmentPlan": {
       "type": "object",

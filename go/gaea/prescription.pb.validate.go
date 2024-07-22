@@ -3466,6 +3466,392 @@ var _ interface {
 	ErrorName() string
 } = PrescriptionGetPrintDataResponseValidationError{}
 
+// Validate checks the field values on SwitchPrescriptionTypeDrug with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *SwitchPrescriptionTypeDrug) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SwitchPrescriptionTypeDrug with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// SwitchPrescriptionTypeDrugMultiError, or nil if none found.
+func (m *SwitchPrescriptionTypeDrug) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SwitchPrescriptionTypeDrug) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for CenterDrugId
+
+	// no validation rules for Unit
+
+	// no validation rules for Quantity
+
+	if len(errors) > 0 {
+		return SwitchPrescriptionTypeDrugMultiError(errors)
+	}
+
+	return nil
+}
+
+// SwitchPrescriptionTypeDrugMultiError is an error wrapping multiple
+// validation errors returned by SwitchPrescriptionTypeDrug.ValidateAll() if
+// the designated constraints aren't met.
+type SwitchPrescriptionTypeDrugMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SwitchPrescriptionTypeDrugMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SwitchPrescriptionTypeDrugMultiError) AllErrors() []error { return m }
+
+// SwitchPrescriptionTypeDrugValidationError is the validation error returned
+// by SwitchPrescriptionTypeDrug.Validate if the designated constraints aren't met.
+type SwitchPrescriptionTypeDrugValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SwitchPrescriptionTypeDrugValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SwitchPrescriptionTypeDrugValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SwitchPrescriptionTypeDrugValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SwitchPrescriptionTypeDrugValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SwitchPrescriptionTypeDrugValidationError) ErrorName() string {
+	return "SwitchPrescriptionTypeDrugValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e SwitchPrescriptionTypeDrugValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSwitchPrescriptionTypeDrug.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SwitchPrescriptionTypeDrugValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SwitchPrescriptionTypeDrugValidationError{}
+
+// Validate checks the field values on SwitchPrescriptionTypeRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *SwitchPrescriptionTypeRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SwitchPrescriptionTypeRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// SwitchPrescriptionTypeRequestMultiError, or nil if none found.
+func (m *SwitchPrescriptionTypeRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SwitchPrescriptionTypeRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for PrescriptionType
+
+	for idx, item := range m.GetDrugs() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, SwitchPrescriptionTypeRequestValidationError{
+						field:  fmt.Sprintf("Drugs[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, SwitchPrescriptionTypeRequestValidationError{
+						field:  fmt.Sprintf("Drugs[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return SwitchPrescriptionTypeRequestValidationError{
+					field:  fmt.Sprintf("Drugs[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return SwitchPrescriptionTypeRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// SwitchPrescriptionTypeRequestMultiError is an error wrapping multiple
+// validation errors returned by SwitchPrescriptionTypeRequest.ValidateAll()
+// if the designated constraints aren't met.
+type SwitchPrescriptionTypeRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SwitchPrescriptionTypeRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SwitchPrescriptionTypeRequestMultiError) AllErrors() []error { return m }
+
+// SwitchPrescriptionTypeRequestValidationError is the validation error
+// returned by SwitchPrescriptionTypeRequest.Validate if the designated
+// constraints aren't met.
+type SwitchPrescriptionTypeRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SwitchPrescriptionTypeRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SwitchPrescriptionTypeRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SwitchPrescriptionTypeRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SwitchPrescriptionTypeRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SwitchPrescriptionTypeRequestValidationError) ErrorName() string {
+	return "SwitchPrescriptionTypeRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e SwitchPrescriptionTypeRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSwitchPrescriptionTypeRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SwitchPrescriptionTypeRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SwitchPrescriptionTypeRequestValidationError{}
+
+// Validate checks the field values on SwitchPrescriptionTypeResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *SwitchPrescriptionTypeResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on SwitchPrescriptionTypeResponse with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the result is a list of violation errors wrapped in
+// SwitchPrescriptionTypeResponseMultiError, or nil if none found.
+func (m *SwitchPrescriptionTypeResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *SwitchPrescriptionTypeResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for PrescriptionType
+
+	for idx, item := range m.GetDrugs() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, SwitchPrescriptionTypeResponseValidationError{
+						field:  fmt.Sprintf("Drugs[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, SwitchPrescriptionTypeResponseValidationError{
+						field:  fmt.Sprintf("Drugs[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return SwitchPrescriptionTypeResponseValidationError{
+					field:  fmt.Sprintf("Drugs[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return SwitchPrescriptionTypeResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// SwitchPrescriptionTypeResponseMultiError is an error wrapping multiple
+// validation errors returned by SwitchPrescriptionTypeResponse.ValidateAll()
+// if the designated constraints aren't met.
+type SwitchPrescriptionTypeResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m SwitchPrescriptionTypeResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m SwitchPrescriptionTypeResponseMultiError) AllErrors() []error { return m }
+
+// SwitchPrescriptionTypeResponseValidationError is the validation error
+// returned by SwitchPrescriptionTypeResponse.Validate if the designated
+// constraints aren't met.
+type SwitchPrescriptionTypeResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e SwitchPrescriptionTypeResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e SwitchPrescriptionTypeResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e SwitchPrescriptionTypeResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e SwitchPrescriptionTypeResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e SwitchPrescriptionTypeResponseValidationError) ErrorName() string {
+	return "SwitchPrescriptionTypeResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e SwitchPrescriptionTypeResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sSwitchPrescriptionTypeResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = SwitchPrescriptionTypeResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = SwitchPrescriptionTypeResponseValidationError{}
+
 // Validate checks the field values on
 // PaymentOrderPrintDataResponse_PrescriptionPrintData with the rules defined
 // in the proto definition for this message. If any rules are violated, the

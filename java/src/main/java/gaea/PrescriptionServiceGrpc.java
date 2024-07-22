@@ -294,6 +294,37 @@ public final class PrescriptionServiceGrpc {
     return getGetPaymentOrderPrintDataMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<gaea.GaeaPrescription.SwitchPrescriptionTypeRequest,
+      gaea.GaeaPrescription.SwitchPrescriptionTypeResponse> getSwitchPrescriptionTypeMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "SwitchPrescriptionType",
+      requestType = gaea.GaeaPrescription.SwitchPrescriptionTypeRequest.class,
+      responseType = gaea.GaeaPrescription.SwitchPrescriptionTypeResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<gaea.GaeaPrescription.SwitchPrescriptionTypeRequest,
+      gaea.GaeaPrescription.SwitchPrescriptionTypeResponse> getSwitchPrescriptionTypeMethod() {
+    io.grpc.MethodDescriptor<gaea.GaeaPrescription.SwitchPrescriptionTypeRequest, gaea.GaeaPrescription.SwitchPrescriptionTypeResponse> getSwitchPrescriptionTypeMethod;
+    if ((getSwitchPrescriptionTypeMethod = PrescriptionServiceGrpc.getSwitchPrescriptionTypeMethod) == null) {
+      synchronized (PrescriptionServiceGrpc.class) {
+        if ((getSwitchPrescriptionTypeMethod = PrescriptionServiceGrpc.getSwitchPrescriptionTypeMethod) == null) {
+          PrescriptionServiceGrpc.getSwitchPrescriptionTypeMethod = getSwitchPrescriptionTypeMethod =
+              io.grpc.MethodDescriptor.<gaea.GaeaPrescription.SwitchPrescriptionTypeRequest, gaea.GaeaPrescription.SwitchPrescriptionTypeResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "SwitchPrescriptionType"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.GaeaPrescription.SwitchPrescriptionTypeRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.GaeaPrescription.SwitchPrescriptionTypeResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new PrescriptionServiceMethodDescriptorSupplier("SwitchPrescriptionType"))
+              .build();
+        }
+      }
+    }
+    return getSwitchPrescriptionTypeMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<gaea.GaeaPrescription.PrescriptionNoRequest,
       gaea.GaeaPrescription.PrescriptionCheckResponse> getPrescriptionCheckMethod;
 
@@ -465,6 +496,16 @@ public final class PrescriptionServiceGrpc {
 
     /**
      * <pre>
+     * 切换处方类型
+     * </pre>
+     */
+    public void switchPrescriptionType(gaea.GaeaPrescription.SwitchPrescriptionTypeRequest request,
+        io.grpc.stub.StreamObserver<gaea.GaeaPrescription.SwitchPrescriptionTypeResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getSwitchPrescriptionTypeMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 处方单是否进行到调配(及已发药)阶段
      * </pre>
      */
@@ -538,6 +579,13 @@ public final class PrescriptionServiceGrpc {
                 gaea.GaeaPrescription.PaymentOrderPrintDataRequest,
                 gaea.GaeaPrescription.PaymentOrderPrintDataResponse>(
                   this, METHODID_GET_PAYMENT_ORDER_PRINT_DATA)))
+          .addMethod(
+            getSwitchPrescriptionTypeMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                gaea.GaeaPrescription.SwitchPrescriptionTypeRequest,
+                gaea.GaeaPrescription.SwitchPrescriptionTypeResponse>(
+                  this, METHODID_SWITCH_PRESCRIPTION_TYPE)))
           .addMethod(
             getPrescriptionCheckMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -664,6 +712,17 @@ public final class PrescriptionServiceGrpc {
 
     /**
      * <pre>
+     * 切换处方类型
+     * </pre>
+     */
+    public void switchPrescriptionType(gaea.GaeaPrescription.SwitchPrescriptionTypeRequest request,
+        io.grpc.stub.StreamObserver<gaea.GaeaPrescription.SwitchPrescriptionTypeResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getSwitchPrescriptionTypeMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      * 处方单是否进行到调配(及已发药)阶段
      * </pre>
      */
@@ -776,6 +835,16 @@ public final class PrescriptionServiceGrpc {
     public gaea.GaeaPrescription.PaymentOrderPrintDataResponse getPaymentOrderPrintData(gaea.GaeaPrescription.PaymentOrderPrintDataRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetPaymentOrderPrintDataMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 切换处方类型
+     * </pre>
+     */
+    public gaea.GaeaPrescription.SwitchPrescriptionTypeResponse switchPrescriptionType(gaea.GaeaPrescription.SwitchPrescriptionTypeRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getSwitchPrescriptionTypeMethod(), getCallOptions(), request);
     }
 
     /**
@@ -904,6 +973,17 @@ public final class PrescriptionServiceGrpc {
 
     /**
      * <pre>
+     * 切换处方类型
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<gaea.GaeaPrescription.SwitchPrescriptionTypeResponse> switchPrescriptionType(
+        gaea.GaeaPrescription.SwitchPrescriptionTypeRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getSwitchPrescriptionTypeMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 处方单是否进行到调配(及已发药)阶段
      * </pre>
      */
@@ -923,7 +1003,8 @@ public final class PrescriptionServiceGrpc {
   private static final int METHODID_GET_OPERATION_RECORD = 6;
   private static final int METHODID_GET_PRINT_DATA = 7;
   private static final int METHODID_GET_PAYMENT_ORDER_PRINT_DATA = 8;
-  private static final int METHODID_PRESCRIPTION_CHECK = 9;
+  private static final int METHODID_SWITCH_PRESCRIPTION_TYPE = 9;
+  private static final int METHODID_PRESCRIPTION_CHECK = 10;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -977,6 +1058,10 @@ public final class PrescriptionServiceGrpc {
         case METHODID_GET_PAYMENT_ORDER_PRINT_DATA:
           serviceImpl.getPaymentOrderPrintData((gaea.GaeaPrescription.PaymentOrderPrintDataRequest) request,
               (io.grpc.stub.StreamObserver<gaea.GaeaPrescription.PaymentOrderPrintDataResponse>) responseObserver);
+          break;
+        case METHODID_SWITCH_PRESCRIPTION_TYPE:
+          serviceImpl.switchPrescriptionType((gaea.GaeaPrescription.SwitchPrescriptionTypeRequest) request,
+              (io.grpc.stub.StreamObserver<gaea.GaeaPrescription.SwitchPrescriptionTypeResponse>) responseObserver);
           break;
         case METHODID_PRESCRIPTION_CHECK:
           serviceImpl.prescriptionCheck((gaea.GaeaPrescription.PrescriptionNoRequest) request,
@@ -1052,6 +1137,7 @@ public final class PrescriptionServiceGrpc {
               .addMethod(getGetOperationRecordMethod())
               .addMethod(getGetPrintDataMethod())
               .addMethod(getGetPaymentOrderPrintDataMethod())
+              .addMethod(getSwitchPrescriptionTypeMethod())
               .addMethod(getPrescriptionCheckMethod())
               .build();
         }

@@ -38925,6 +38925,2710 @@ public final class GaeaPrescription {
 
   }
 
+  public interface SwitchPrescriptionTypeDrugOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.SwitchPrescriptionTypeDrug)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 药材id(算法中台)
+     * </pre>
+     *
+     * <code>string center_drug_id = 1;</code>
+     * @return The centerDrugId.
+     */
+    java.lang.String getCenterDrugId();
+    /**
+     * <pre>
+     * 药材id(算法中台)
+     * </pre>
+     *
+     * <code>string center_drug_id = 1;</code>
+     * @return The bytes for centerDrugId.
+     */
+    com.google.protobuf.ByteString
+        getCenterDrugIdBytes();
+
+    /**
+     * <pre>
+     * 单位
+     * </pre>
+     *
+     * <code>string unit = 2;</code>
+     * @return The unit.
+     */
+    java.lang.String getUnit();
+    /**
+     * <pre>
+     * 单位
+     * </pre>
+     *
+     * <code>string unit = 2;</code>
+     * @return The bytes for unit.
+     */
+    com.google.protobuf.ByteString
+        getUnitBytes();
+
+    /**
+     * <pre>
+     * 数量
+     * </pre>
+     *
+     * <code>string quantity = 3;</code>
+     * @return The quantity.
+     */
+    java.lang.String getQuantity();
+    /**
+     * <pre>
+     * 数量
+     * </pre>
+     *
+     * <code>string quantity = 3;</code>
+     * @return The bytes for quantity.
+     */
+    com.google.protobuf.ByteString
+        getQuantityBytes();
+  }
+  /**
+   * Protobuf type {@code gaea.SwitchPrescriptionTypeDrug}
+   */
+  public static final class SwitchPrescriptionTypeDrug extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.SwitchPrescriptionTypeDrug)
+      SwitchPrescriptionTypeDrugOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use SwitchPrescriptionTypeDrug.newBuilder() to construct.
+    private SwitchPrescriptionTypeDrug(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private SwitchPrescriptionTypeDrug() {
+      centerDrugId_ = "";
+      unit_ = "";
+      quantity_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new SwitchPrescriptionTypeDrug();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.GaeaPrescription.internal_static_gaea_SwitchPrescriptionTypeDrug_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.GaeaPrescription.internal_static_gaea_SwitchPrescriptionTypeDrug_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.class, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder.class);
+    }
+
+    public static final int CENTER_DRUG_ID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object centerDrugId_ = "";
+    /**
+     * <pre>
+     * 药材id(算法中台)
+     * </pre>
+     *
+     * <code>string center_drug_id = 1;</code>
+     * @return The centerDrugId.
+     */
+    @java.lang.Override
+    public java.lang.String getCenterDrugId() {
+      java.lang.Object ref = centerDrugId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        centerDrugId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 药材id(算法中台)
+     * </pre>
+     *
+     * <code>string center_drug_id = 1;</code>
+     * @return The bytes for centerDrugId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCenterDrugIdBytes() {
+      java.lang.Object ref = centerDrugId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        centerDrugId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int UNIT_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object unit_ = "";
+    /**
+     * <pre>
+     * 单位
+     * </pre>
+     *
+     * <code>string unit = 2;</code>
+     * @return The unit.
+     */
+    @java.lang.Override
+    public java.lang.String getUnit() {
+      java.lang.Object ref = unit_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        unit_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 单位
+     * </pre>
+     *
+     * <code>string unit = 2;</code>
+     * @return The bytes for unit.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getUnitBytes() {
+      java.lang.Object ref = unit_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        unit_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int QUANTITY_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object quantity_ = "";
+    /**
+     * <pre>
+     * 数量
+     * </pre>
+     *
+     * <code>string quantity = 3;</code>
+     * @return The quantity.
+     */
+    @java.lang.Override
+    public java.lang.String getQuantity() {
+      java.lang.Object ref = quantity_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        quantity_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 数量
+     * </pre>
+     *
+     * <code>string quantity = 3;</code>
+     * @return The bytes for quantity.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getQuantityBytes() {
+      java.lang.Object ref = quantity_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        quantity_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(centerDrugId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, centerDrugId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, unit_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(quantity_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, quantity_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(centerDrugId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, centerDrugId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(unit_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, unit_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(quantity_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, quantity_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.GaeaPrescription.SwitchPrescriptionTypeDrug)) {
+        return super.equals(obj);
+      }
+      gaea.GaeaPrescription.SwitchPrescriptionTypeDrug other = (gaea.GaeaPrescription.SwitchPrescriptionTypeDrug) obj;
+
+      if (!getCenterDrugId()
+          .equals(other.getCenterDrugId())) return false;
+      if (!getUnit()
+          .equals(other.getUnit())) return false;
+      if (!getQuantity()
+          .equals(other.getQuantity())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CENTER_DRUG_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCenterDrugId().hashCode();
+      hash = (37 * hash) + UNIT_FIELD_NUMBER;
+      hash = (53 * hash) + getUnit().hashCode();
+      hash = (37 * hash) + QUANTITY_FIELD_NUMBER;
+      hash = (53 * hash) + getQuantity().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeDrug parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeDrug parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeDrug parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeDrug parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeDrug parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeDrug parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeDrug parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeDrug parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeDrug parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeDrug parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeDrug parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeDrug parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.GaeaPrescription.SwitchPrescriptionTypeDrug prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code gaea.SwitchPrescriptionTypeDrug}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.SwitchPrescriptionTypeDrug)
+        gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.GaeaPrescription.internal_static_gaea_SwitchPrescriptionTypeDrug_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.GaeaPrescription.internal_static_gaea_SwitchPrescriptionTypeDrug_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.class, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder.class);
+      }
+
+      // Construct using gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        centerDrugId_ = "";
+        unit_ = "";
+        quantity_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.GaeaPrescription.internal_static_gaea_SwitchPrescriptionTypeDrug_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.GaeaPrescription.SwitchPrescriptionTypeDrug getDefaultInstanceForType() {
+        return gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.GaeaPrescription.SwitchPrescriptionTypeDrug build() {
+        gaea.GaeaPrescription.SwitchPrescriptionTypeDrug result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.GaeaPrescription.SwitchPrescriptionTypeDrug buildPartial() {
+        gaea.GaeaPrescription.SwitchPrescriptionTypeDrug result = new gaea.GaeaPrescription.SwitchPrescriptionTypeDrug(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(gaea.GaeaPrescription.SwitchPrescriptionTypeDrug result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.centerDrugId_ = centerDrugId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.unit_ = unit_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.quantity_ = quantity_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.GaeaPrescription.SwitchPrescriptionTypeDrug) {
+          return mergeFrom((gaea.GaeaPrescription.SwitchPrescriptionTypeDrug)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.GaeaPrescription.SwitchPrescriptionTypeDrug other) {
+        if (other == gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.getDefaultInstance()) return this;
+        if (!other.getCenterDrugId().isEmpty()) {
+          centerDrugId_ = other.centerDrugId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getUnit().isEmpty()) {
+          unit_ = other.unit_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getQuantity().isEmpty()) {
+          quantity_ = other.quantity_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                centerDrugId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                unit_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                quantity_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object centerDrugId_ = "";
+      /**
+       * <pre>
+       * 药材id(算法中台)
+       * </pre>
+       *
+       * <code>string center_drug_id = 1;</code>
+       * @return The centerDrugId.
+       */
+      public java.lang.String getCenterDrugId() {
+        java.lang.Object ref = centerDrugId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          centerDrugId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 药材id(算法中台)
+       * </pre>
+       *
+       * <code>string center_drug_id = 1;</code>
+       * @return The bytes for centerDrugId.
+       */
+      public com.google.protobuf.ByteString
+          getCenterDrugIdBytes() {
+        java.lang.Object ref = centerDrugId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          centerDrugId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 药材id(算法中台)
+       * </pre>
+       *
+       * <code>string center_drug_id = 1;</code>
+       * @param value The centerDrugId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCenterDrugId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        centerDrugId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 药材id(算法中台)
+       * </pre>
+       *
+       * <code>string center_drug_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCenterDrugId() {
+        centerDrugId_ = getDefaultInstance().getCenterDrugId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 药材id(算法中台)
+       * </pre>
+       *
+       * <code>string center_drug_id = 1;</code>
+       * @param value The bytes for centerDrugId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCenterDrugIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        centerDrugId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object unit_ = "";
+      /**
+       * <pre>
+       * 单位
+       * </pre>
+       *
+       * <code>string unit = 2;</code>
+       * @return The unit.
+       */
+      public java.lang.String getUnit() {
+        java.lang.Object ref = unit_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          unit_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 单位
+       * </pre>
+       *
+       * <code>string unit = 2;</code>
+       * @return The bytes for unit.
+       */
+      public com.google.protobuf.ByteString
+          getUnitBytes() {
+        java.lang.Object ref = unit_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          unit_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 单位
+       * </pre>
+       *
+       * <code>string unit = 2;</code>
+       * @param value The unit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUnit(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        unit_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 单位
+       * </pre>
+       *
+       * <code>string unit = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUnit() {
+        unit_ = getDefaultInstance().getUnit();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 单位
+       * </pre>
+       *
+       * <code>string unit = 2;</code>
+       * @param value The bytes for unit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUnitBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        unit_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object quantity_ = "";
+      /**
+       * <pre>
+       * 数量
+       * </pre>
+       *
+       * <code>string quantity = 3;</code>
+       * @return The quantity.
+       */
+      public java.lang.String getQuantity() {
+        java.lang.Object ref = quantity_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          quantity_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 数量
+       * </pre>
+       *
+       * <code>string quantity = 3;</code>
+       * @return The bytes for quantity.
+       */
+      public com.google.protobuf.ByteString
+          getQuantityBytes() {
+        java.lang.Object ref = quantity_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          quantity_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 数量
+       * </pre>
+       *
+       * <code>string quantity = 3;</code>
+       * @param value The quantity to set.
+       * @return This builder for chaining.
+       */
+      public Builder setQuantity(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        quantity_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 数量
+       * </pre>
+       *
+       * <code>string quantity = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearQuantity() {
+        quantity_ = getDefaultInstance().getQuantity();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 数量
+       * </pre>
+       *
+       * <code>string quantity = 3;</code>
+       * @param value The bytes for quantity to set.
+       * @return This builder for chaining.
+       */
+      public Builder setQuantityBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        quantity_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.SwitchPrescriptionTypeDrug)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.SwitchPrescriptionTypeDrug)
+    private static final gaea.GaeaPrescription.SwitchPrescriptionTypeDrug DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.GaeaPrescription.SwitchPrescriptionTypeDrug();
+    }
+
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeDrug getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<SwitchPrescriptionTypeDrug>
+        PARSER = new com.google.protobuf.AbstractParser<SwitchPrescriptionTypeDrug>() {
+      @java.lang.Override
+      public SwitchPrescriptionTypeDrug parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<SwitchPrescriptionTypeDrug> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<SwitchPrescriptionTypeDrug> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.GaeaPrescription.SwitchPrescriptionTypeDrug getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface SwitchPrescriptionTypeRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.SwitchPrescriptionTypeRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 处方类型 1 饮片处方 2 颗粒处方 
+     * </pre>
+     *
+     * <code>int32 prescription_type = 1;</code>
+     * @return The prescriptionType.
+     */
+    int getPrescriptionType();
+
+    /**
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     */
+    java.util.List<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug> 
+        getDrugsList();
+    /**
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     */
+    gaea.GaeaPrescription.SwitchPrescriptionTypeDrug getDrugs(int index);
+    /**
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     */
+    int getDrugsCount();
+    /**
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     */
+    java.util.List<? extends gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder> 
+        getDrugsOrBuilderList();
+    /**
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     */
+    gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder getDrugsOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code gaea.SwitchPrescriptionTypeRequest}
+   */
+  public static final class SwitchPrescriptionTypeRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.SwitchPrescriptionTypeRequest)
+      SwitchPrescriptionTypeRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use SwitchPrescriptionTypeRequest.newBuilder() to construct.
+    private SwitchPrescriptionTypeRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private SwitchPrescriptionTypeRequest() {
+      drugs_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new SwitchPrescriptionTypeRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.GaeaPrescription.internal_static_gaea_SwitchPrescriptionTypeRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.GaeaPrescription.internal_static_gaea_SwitchPrescriptionTypeRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.GaeaPrescription.SwitchPrescriptionTypeRequest.class, gaea.GaeaPrescription.SwitchPrescriptionTypeRequest.Builder.class);
+    }
+
+    public static final int PRESCRIPTION_TYPE_FIELD_NUMBER = 1;
+    private int prescriptionType_ = 0;
+    /**
+     * <pre>
+     * 处方类型 1 饮片处方 2 颗粒处方 
+     * </pre>
+     *
+     * <code>int32 prescription_type = 1;</code>
+     * @return The prescriptionType.
+     */
+    @java.lang.Override
+    public int getPrescriptionType() {
+      return prescriptionType_;
+    }
+
+    public static final int DRUGS_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug> drugs_;
+    /**
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug> getDrugsList() {
+      return drugs_;
+    }
+    /**
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder> 
+        getDrugsOrBuilderList() {
+      return drugs_;
+    }
+    /**
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     */
+    @java.lang.Override
+    public int getDrugsCount() {
+      return drugs_.size();
+    }
+    /**
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     */
+    @java.lang.Override
+    public gaea.GaeaPrescription.SwitchPrescriptionTypeDrug getDrugs(int index) {
+      return drugs_.get(index);
+    }
+    /**
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     */
+    @java.lang.Override
+    public gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder getDrugsOrBuilder(
+        int index) {
+      return drugs_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (prescriptionType_ != 0) {
+        output.writeInt32(1, prescriptionType_);
+      }
+      for (int i = 0; i < drugs_.size(); i++) {
+        output.writeMessage(2, drugs_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (prescriptionType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(1, prescriptionType_);
+      }
+      for (int i = 0; i < drugs_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(2, drugs_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.GaeaPrescription.SwitchPrescriptionTypeRequest)) {
+        return super.equals(obj);
+      }
+      gaea.GaeaPrescription.SwitchPrescriptionTypeRequest other = (gaea.GaeaPrescription.SwitchPrescriptionTypeRequest) obj;
+
+      if (getPrescriptionType()
+          != other.getPrescriptionType()) return false;
+      if (!getDrugsList()
+          .equals(other.getDrugsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PRESCRIPTION_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getPrescriptionType();
+      if (getDrugsCount() > 0) {
+        hash = (37 * hash) + DRUGS_FIELD_NUMBER;
+        hash = (53 * hash) + getDrugsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.GaeaPrescription.SwitchPrescriptionTypeRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code gaea.SwitchPrescriptionTypeRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.SwitchPrescriptionTypeRequest)
+        gaea.GaeaPrescription.SwitchPrescriptionTypeRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.GaeaPrescription.internal_static_gaea_SwitchPrescriptionTypeRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.GaeaPrescription.internal_static_gaea_SwitchPrescriptionTypeRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.GaeaPrescription.SwitchPrescriptionTypeRequest.class, gaea.GaeaPrescription.SwitchPrescriptionTypeRequest.Builder.class);
+      }
+
+      // Construct using gaea.GaeaPrescription.SwitchPrescriptionTypeRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        prescriptionType_ = 0;
+        if (drugsBuilder_ == null) {
+          drugs_ = java.util.Collections.emptyList();
+        } else {
+          drugs_ = null;
+          drugsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000002);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.GaeaPrescription.internal_static_gaea_SwitchPrescriptionTypeRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.GaeaPrescription.SwitchPrescriptionTypeRequest getDefaultInstanceForType() {
+        return gaea.GaeaPrescription.SwitchPrescriptionTypeRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.GaeaPrescription.SwitchPrescriptionTypeRequest build() {
+        gaea.GaeaPrescription.SwitchPrescriptionTypeRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.GaeaPrescription.SwitchPrescriptionTypeRequest buildPartial() {
+        gaea.GaeaPrescription.SwitchPrescriptionTypeRequest result = new gaea.GaeaPrescription.SwitchPrescriptionTypeRequest(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(gaea.GaeaPrescription.SwitchPrescriptionTypeRequest result) {
+        if (drugsBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            drugs_ = java.util.Collections.unmodifiableList(drugs_);
+            bitField0_ = (bitField0_ & ~0x00000002);
+          }
+          result.drugs_ = drugs_;
+        } else {
+          result.drugs_ = drugsBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(gaea.GaeaPrescription.SwitchPrescriptionTypeRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.prescriptionType_ = prescriptionType_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.GaeaPrescription.SwitchPrescriptionTypeRequest) {
+          return mergeFrom((gaea.GaeaPrescription.SwitchPrescriptionTypeRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.GaeaPrescription.SwitchPrescriptionTypeRequest other) {
+        if (other == gaea.GaeaPrescription.SwitchPrescriptionTypeRequest.getDefaultInstance()) return this;
+        if (other.getPrescriptionType() != 0) {
+          setPrescriptionType(other.getPrescriptionType());
+        }
+        if (drugsBuilder_ == null) {
+          if (!other.drugs_.isEmpty()) {
+            if (drugs_.isEmpty()) {
+              drugs_ = other.drugs_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+            } else {
+              ensureDrugsIsMutable();
+              drugs_.addAll(other.drugs_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.drugs_.isEmpty()) {
+            if (drugsBuilder_.isEmpty()) {
+              drugsBuilder_.dispose();
+              drugsBuilder_ = null;
+              drugs_ = other.drugs_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              drugsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getDrugsFieldBuilder() : null;
+            } else {
+              drugsBuilder_.addAllMessages(other.drugs_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                prescriptionType_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                gaea.GaeaPrescription.SwitchPrescriptionTypeDrug m =
+                    input.readMessage(
+                        gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.parser(),
+                        extensionRegistry);
+                if (drugsBuilder_ == null) {
+                  ensureDrugsIsMutable();
+                  drugs_.add(m);
+                } else {
+                  drugsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int prescriptionType_ ;
+      /**
+       * <pre>
+       * 处方类型 1 饮片处方 2 颗粒处方 
+       * </pre>
+       *
+       * <code>int32 prescription_type = 1;</code>
+       * @return The prescriptionType.
+       */
+      @java.lang.Override
+      public int getPrescriptionType() {
+        return prescriptionType_;
+      }
+      /**
+       * <pre>
+       * 处方类型 1 饮片处方 2 颗粒处方 
+       * </pre>
+       *
+       * <code>int32 prescription_type = 1;</code>
+       * @param value The prescriptionType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPrescriptionType(int value) {
+
+        prescriptionType_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方类型 1 饮片处方 2 颗粒处方 
+       * </pre>
+       *
+       * <code>int32 prescription_type = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPrescriptionType() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        prescriptionType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug> drugs_ =
+        java.util.Collections.emptyList();
+      private void ensureDrugsIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          drugs_ = new java.util.ArrayList<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug>(drugs_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          gaea.GaeaPrescription.SwitchPrescriptionTypeDrug, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder, gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder> drugsBuilder_;
+
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public java.util.List<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug> getDrugsList() {
+        if (drugsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(drugs_);
+        } else {
+          return drugsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public int getDrugsCount() {
+        if (drugsBuilder_ == null) {
+          return drugs_.size();
+        } else {
+          return drugsBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public gaea.GaeaPrescription.SwitchPrescriptionTypeDrug getDrugs(int index) {
+        if (drugsBuilder_ == null) {
+          return drugs_.get(index);
+        } else {
+          return drugsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public Builder setDrugs(
+          int index, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug value) {
+        if (drugsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDrugsIsMutable();
+          drugs_.set(index, value);
+          onChanged();
+        } else {
+          drugsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public Builder setDrugs(
+          int index, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder builderForValue) {
+        if (drugsBuilder_ == null) {
+          ensureDrugsIsMutable();
+          drugs_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          drugsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public Builder addDrugs(gaea.GaeaPrescription.SwitchPrescriptionTypeDrug value) {
+        if (drugsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDrugsIsMutable();
+          drugs_.add(value);
+          onChanged();
+        } else {
+          drugsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public Builder addDrugs(
+          int index, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug value) {
+        if (drugsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDrugsIsMutable();
+          drugs_.add(index, value);
+          onChanged();
+        } else {
+          drugsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public Builder addDrugs(
+          gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder builderForValue) {
+        if (drugsBuilder_ == null) {
+          ensureDrugsIsMutable();
+          drugs_.add(builderForValue.build());
+          onChanged();
+        } else {
+          drugsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public Builder addDrugs(
+          int index, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder builderForValue) {
+        if (drugsBuilder_ == null) {
+          ensureDrugsIsMutable();
+          drugs_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          drugsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public Builder addAllDrugs(
+          java.lang.Iterable<? extends gaea.GaeaPrescription.SwitchPrescriptionTypeDrug> values) {
+        if (drugsBuilder_ == null) {
+          ensureDrugsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, drugs_);
+          onChanged();
+        } else {
+          drugsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public Builder clearDrugs() {
+        if (drugsBuilder_ == null) {
+          drugs_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          drugsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public Builder removeDrugs(int index) {
+        if (drugsBuilder_ == null) {
+          ensureDrugsIsMutable();
+          drugs_.remove(index);
+          onChanged();
+        } else {
+          drugsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder getDrugsBuilder(
+          int index) {
+        return getDrugsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder getDrugsOrBuilder(
+          int index) {
+        if (drugsBuilder_ == null) {
+          return drugs_.get(index);  } else {
+          return drugsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public java.util.List<? extends gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder> 
+           getDrugsOrBuilderList() {
+        if (drugsBuilder_ != null) {
+          return drugsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(drugs_);
+        }
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder addDrugsBuilder() {
+        return getDrugsFieldBuilder().addBuilder(
+            gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder addDrugsBuilder(
+          int index) {
+        return getDrugsFieldBuilder().addBuilder(
+            index, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public java.util.List<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder> 
+           getDrugsBuilderList() {
+        return getDrugsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          gaea.GaeaPrescription.SwitchPrescriptionTypeDrug, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder, gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder> 
+          getDrugsFieldBuilder() {
+        if (drugsBuilder_ == null) {
+          drugsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              gaea.GaeaPrescription.SwitchPrescriptionTypeDrug, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder, gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder>(
+                  drugs_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          drugs_ = null;
+        }
+        return drugsBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.SwitchPrescriptionTypeRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.SwitchPrescriptionTypeRequest)
+    private static final gaea.GaeaPrescription.SwitchPrescriptionTypeRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.GaeaPrescription.SwitchPrescriptionTypeRequest();
+    }
+
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<SwitchPrescriptionTypeRequest>
+        PARSER = new com.google.protobuf.AbstractParser<SwitchPrescriptionTypeRequest>() {
+      @java.lang.Override
+      public SwitchPrescriptionTypeRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<SwitchPrescriptionTypeRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<SwitchPrescriptionTypeRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.GaeaPrescription.SwitchPrescriptionTypeRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface SwitchPrescriptionTypeResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:gaea.SwitchPrescriptionTypeResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <pre>
+     * 处方类型 1 饮片处方 2 颗粒处方 
+     * </pre>
+     *
+     * <code>int32 prescription_type = 1;</code>
+     * @return The prescriptionType.
+     */
+    int getPrescriptionType();
+
+    /**
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     */
+    java.util.List<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug> 
+        getDrugsList();
+    /**
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     */
+    gaea.GaeaPrescription.SwitchPrescriptionTypeDrug getDrugs(int index);
+    /**
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     */
+    int getDrugsCount();
+    /**
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     */
+    java.util.List<? extends gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder> 
+        getDrugsOrBuilderList();
+    /**
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     */
+    gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder getDrugsOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code gaea.SwitchPrescriptionTypeResponse}
+   */
+  public static final class SwitchPrescriptionTypeResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:gaea.SwitchPrescriptionTypeResponse)
+      SwitchPrescriptionTypeResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use SwitchPrescriptionTypeResponse.newBuilder() to construct.
+    private SwitchPrescriptionTypeResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private SwitchPrescriptionTypeResponse() {
+      drugs_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new SwitchPrescriptionTypeResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return gaea.GaeaPrescription.internal_static_gaea_SwitchPrescriptionTypeResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return gaea.GaeaPrescription.internal_static_gaea_SwitchPrescriptionTypeResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              gaea.GaeaPrescription.SwitchPrescriptionTypeResponse.class, gaea.GaeaPrescription.SwitchPrescriptionTypeResponse.Builder.class);
+    }
+
+    public static final int PRESCRIPTION_TYPE_FIELD_NUMBER = 1;
+    private int prescriptionType_ = 0;
+    /**
+     * <pre>
+     * 处方类型 1 饮片处方 2 颗粒处方 
+     * </pre>
+     *
+     * <code>int32 prescription_type = 1;</code>
+     * @return The prescriptionType.
+     */
+    @java.lang.Override
+    public int getPrescriptionType() {
+      return prescriptionType_;
+    }
+
+    public static final int DRUGS_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug> drugs_;
+    /**
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug> getDrugsList() {
+      return drugs_;
+    }
+    /**
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder> 
+        getDrugsOrBuilderList() {
+      return drugs_;
+    }
+    /**
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     */
+    @java.lang.Override
+    public int getDrugsCount() {
+      return drugs_.size();
+    }
+    /**
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     */
+    @java.lang.Override
+    public gaea.GaeaPrescription.SwitchPrescriptionTypeDrug getDrugs(int index) {
+      return drugs_.get(index);
+    }
+    /**
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     */
+    @java.lang.Override
+    public gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder getDrugsOrBuilder(
+        int index) {
+      return drugs_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (prescriptionType_ != 0) {
+        output.writeInt32(1, prescriptionType_);
+      }
+      for (int i = 0; i < drugs_.size(); i++) {
+        output.writeMessage(2, drugs_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (prescriptionType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(1, prescriptionType_);
+      }
+      for (int i = 0; i < drugs_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(2, drugs_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof gaea.GaeaPrescription.SwitchPrescriptionTypeResponse)) {
+        return super.equals(obj);
+      }
+      gaea.GaeaPrescription.SwitchPrescriptionTypeResponse other = (gaea.GaeaPrescription.SwitchPrescriptionTypeResponse) obj;
+
+      if (getPrescriptionType()
+          != other.getPrescriptionType()) return false;
+      if (!getDrugsList()
+          .equals(other.getDrugsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PRESCRIPTION_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getPrescriptionType();
+      if (getDrugsCount() > 0) {
+        hash = (37 * hash) + DRUGS_FIELD_NUMBER;
+        hash = (53 * hash) + getDrugsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(gaea.GaeaPrescription.SwitchPrescriptionTypeResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code gaea.SwitchPrescriptionTypeResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:gaea.SwitchPrescriptionTypeResponse)
+        gaea.GaeaPrescription.SwitchPrescriptionTypeResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return gaea.GaeaPrescription.internal_static_gaea_SwitchPrescriptionTypeResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return gaea.GaeaPrescription.internal_static_gaea_SwitchPrescriptionTypeResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                gaea.GaeaPrescription.SwitchPrescriptionTypeResponse.class, gaea.GaeaPrescription.SwitchPrescriptionTypeResponse.Builder.class);
+      }
+
+      // Construct using gaea.GaeaPrescription.SwitchPrescriptionTypeResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        prescriptionType_ = 0;
+        if (drugsBuilder_ == null) {
+          drugs_ = java.util.Collections.emptyList();
+        } else {
+          drugs_ = null;
+          drugsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000002);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return gaea.GaeaPrescription.internal_static_gaea_SwitchPrescriptionTypeResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public gaea.GaeaPrescription.SwitchPrescriptionTypeResponse getDefaultInstanceForType() {
+        return gaea.GaeaPrescription.SwitchPrescriptionTypeResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public gaea.GaeaPrescription.SwitchPrescriptionTypeResponse build() {
+        gaea.GaeaPrescription.SwitchPrescriptionTypeResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public gaea.GaeaPrescription.SwitchPrescriptionTypeResponse buildPartial() {
+        gaea.GaeaPrescription.SwitchPrescriptionTypeResponse result = new gaea.GaeaPrescription.SwitchPrescriptionTypeResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(gaea.GaeaPrescription.SwitchPrescriptionTypeResponse result) {
+        if (drugsBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            drugs_ = java.util.Collections.unmodifiableList(drugs_);
+            bitField0_ = (bitField0_ & ~0x00000002);
+          }
+          result.drugs_ = drugs_;
+        } else {
+          result.drugs_ = drugsBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(gaea.GaeaPrescription.SwitchPrescriptionTypeResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.prescriptionType_ = prescriptionType_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof gaea.GaeaPrescription.SwitchPrescriptionTypeResponse) {
+          return mergeFrom((gaea.GaeaPrescription.SwitchPrescriptionTypeResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(gaea.GaeaPrescription.SwitchPrescriptionTypeResponse other) {
+        if (other == gaea.GaeaPrescription.SwitchPrescriptionTypeResponse.getDefaultInstance()) return this;
+        if (other.getPrescriptionType() != 0) {
+          setPrescriptionType(other.getPrescriptionType());
+        }
+        if (drugsBuilder_ == null) {
+          if (!other.drugs_.isEmpty()) {
+            if (drugs_.isEmpty()) {
+              drugs_ = other.drugs_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+            } else {
+              ensureDrugsIsMutable();
+              drugs_.addAll(other.drugs_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.drugs_.isEmpty()) {
+            if (drugsBuilder_.isEmpty()) {
+              drugsBuilder_.dispose();
+              drugsBuilder_ = null;
+              drugs_ = other.drugs_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              drugsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getDrugsFieldBuilder() : null;
+            } else {
+              drugsBuilder_.addAllMessages(other.drugs_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 8: {
+                prescriptionType_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 18: {
+                gaea.GaeaPrescription.SwitchPrescriptionTypeDrug m =
+                    input.readMessage(
+                        gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.parser(),
+                        extensionRegistry);
+                if (drugsBuilder_ == null) {
+                  ensureDrugsIsMutable();
+                  drugs_.add(m);
+                } else {
+                  drugsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private int prescriptionType_ ;
+      /**
+       * <pre>
+       * 处方类型 1 饮片处方 2 颗粒处方 
+       * </pre>
+       *
+       * <code>int32 prescription_type = 1;</code>
+       * @return The prescriptionType.
+       */
+      @java.lang.Override
+      public int getPrescriptionType() {
+        return prescriptionType_;
+      }
+      /**
+       * <pre>
+       * 处方类型 1 饮片处方 2 颗粒处方 
+       * </pre>
+       *
+       * <code>int32 prescription_type = 1;</code>
+       * @param value The prescriptionType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPrescriptionType(int value) {
+
+        prescriptionType_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 处方类型 1 饮片处方 2 颗粒处方 
+       * </pre>
+       *
+       * <code>int32 prescription_type = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPrescriptionType() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        prescriptionType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug> drugs_ =
+        java.util.Collections.emptyList();
+      private void ensureDrugsIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          drugs_ = new java.util.ArrayList<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug>(drugs_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          gaea.GaeaPrescription.SwitchPrescriptionTypeDrug, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder, gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder> drugsBuilder_;
+
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public java.util.List<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug> getDrugsList() {
+        if (drugsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(drugs_);
+        } else {
+          return drugsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public int getDrugsCount() {
+        if (drugsBuilder_ == null) {
+          return drugs_.size();
+        } else {
+          return drugsBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public gaea.GaeaPrescription.SwitchPrescriptionTypeDrug getDrugs(int index) {
+        if (drugsBuilder_ == null) {
+          return drugs_.get(index);
+        } else {
+          return drugsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public Builder setDrugs(
+          int index, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug value) {
+        if (drugsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDrugsIsMutable();
+          drugs_.set(index, value);
+          onChanged();
+        } else {
+          drugsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public Builder setDrugs(
+          int index, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder builderForValue) {
+        if (drugsBuilder_ == null) {
+          ensureDrugsIsMutable();
+          drugs_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          drugsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public Builder addDrugs(gaea.GaeaPrescription.SwitchPrescriptionTypeDrug value) {
+        if (drugsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDrugsIsMutable();
+          drugs_.add(value);
+          onChanged();
+        } else {
+          drugsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public Builder addDrugs(
+          int index, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug value) {
+        if (drugsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureDrugsIsMutable();
+          drugs_.add(index, value);
+          onChanged();
+        } else {
+          drugsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public Builder addDrugs(
+          gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder builderForValue) {
+        if (drugsBuilder_ == null) {
+          ensureDrugsIsMutable();
+          drugs_.add(builderForValue.build());
+          onChanged();
+        } else {
+          drugsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public Builder addDrugs(
+          int index, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder builderForValue) {
+        if (drugsBuilder_ == null) {
+          ensureDrugsIsMutable();
+          drugs_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          drugsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public Builder addAllDrugs(
+          java.lang.Iterable<? extends gaea.GaeaPrescription.SwitchPrescriptionTypeDrug> values) {
+        if (drugsBuilder_ == null) {
+          ensureDrugsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, drugs_);
+          onChanged();
+        } else {
+          drugsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public Builder clearDrugs() {
+        if (drugsBuilder_ == null) {
+          drugs_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          drugsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public Builder removeDrugs(int index) {
+        if (drugsBuilder_ == null) {
+          ensureDrugsIsMutable();
+          drugs_.remove(index);
+          onChanged();
+        } else {
+          drugsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder getDrugsBuilder(
+          int index) {
+        return getDrugsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder getDrugsOrBuilder(
+          int index) {
+        if (drugsBuilder_ == null) {
+          return drugs_.get(index);  } else {
+          return drugsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public java.util.List<? extends gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder> 
+           getDrugsOrBuilderList() {
+        if (drugsBuilder_ != null) {
+          return drugsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(drugs_);
+        }
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder addDrugsBuilder() {
+        return getDrugsFieldBuilder().addBuilder(
+            gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder addDrugsBuilder(
+          int index) {
+        return getDrugsFieldBuilder().addBuilder(
+            index, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       */
+      public java.util.List<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder> 
+           getDrugsBuilderList() {
+        return getDrugsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          gaea.GaeaPrescription.SwitchPrescriptionTypeDrug, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder, gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder> 
+          getDrugsFieldBuilder() {
+        if (drugsBuilder_ == null) {
+          drugsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              gaea.GaeaPrescription.SwitchPrescriptionTypeDrug, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder, gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder>(
+                  drugs_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          drugs_ = null;
+        }
+        return drugsBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:gaea.SwitchPrescriptionTypeResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:gaea.SwitchPrescriptionTypeResponse)
+    private static final gaea.GaeaPrescription.SwitchPrescriptionTypeResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new gaea.GaeaPrescription.SwitchPrescriptionTypeResponse();
+    }
+
+    public static gaea.GaeaPrescription.SwitchPrescriptionTypeResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<SwitchPrescriptionTypeResponse>
+        PARSER = new com.google.protobuf.AbstractParser<SwitchPrescriptionTypeResponse>() {
+      @java.lang.Override
+      public SwitchPrescriptionTypeResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<SwitchPrescriptionTypeResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<SwitchPrescriptionTypeResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public gaea.GaeaPrescription.SwitchPrescriptionTypeResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_gaea_DeletePrescriptionRequest_descriptor;
   private static final 
@@ -39065,6 +41769,21 @@ public final class GaeaPrescription {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_gaea_PrescriptionGetPrintDataResponse_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_SwitchPrescriptionTypeDrug_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_SwitchPrescriptionTypeDrug_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_SwitchPrescriptionTypeRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_SwitchPrescriptionTypeRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_gaea_SwitchPrescriptionTypeResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_gaea_SwitchPrescriptionTypeResponse_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -39204,41 +41923,52 @@ public final class GaeaPrescription {
       "\031\n\021western_diagnosis\030\021 \001(\t\022\024\n\014deliver_us" +
       "er\030\022 \001(\t\022\026\n\016machining_type\030\023 \001(\t\022*\n\005drug" +
       "s\030\024 \003(\0132\033.gaea.PrescriptionPrintDrug\022\023\n\013" +
-      "agent_price\030\025 \001(\t2\201\n\n\023PrescriptionServic" +
-      "e\022z\n\014CreateUpdate\022%.gaea.PrescriptionCre" +
-      "ateUpdateRequest\032&.gaea.PrescriptionCrea" +
-      "teUpdateResponse\"\033\202\323\344\223\002\025\"\020/v1/prescripti" +
-      "on:\001*\022l\n\022DeletePrescription\022\037.gaea.Delet" +
-      "ePrescriptionRequest\032\026.google.protobuf.E" +
-      "mpty\"\035\202\323\344\223\002\027*\025/v1/prescription/{id}\022\201\001\n\017" +
-      "GetPrescription\022\034.gaea.PrescriptionGetRe" +
-      "quest\032\035.gaea.PrescriptionGetResponse\"1\202\323" +
-      "\344\223\002+\022)/v1/prescription/info/{medical_rec" +
-      "ord_id}\022n\n\023GetPrescriptionList\022\035.gaea.Pr" +
-      "escriptionListRequest\032\036.gaea.Prescriptio" +
-      "nListResponse\"\030\202\323\344\223\002\022\022\020/v1/prescription\022" +
-      "x\n\013GetDrugList\022!.gaea.PrescriptionDrugLi" +
-      "stRequest\032\".gaea.PrescriptionDrugListRes" +
-      "ponse\"\"\202\323\344\223\002\034\022\032/v1/prescription/drug/{id" +
-      "}\022}\n\013UpdateState\022$.gaea.PrescriptionUpda" +
-      "teStateRequest\032%.gaea.PrescriptionUpdate" +
-      "StateResponse\"!\202\323\344\223\002\033\032\026/v1/prescription/" +
-      "state:\001*\022\230\001\n\022GetOperationRecord\022+.gaea.P" +
-      "rescriptionGetOperationRecordRequest\032,.g" +
-      "aea.PrescriptionGetOperationRecordRespon" +
-      "se\"\'\202\323\344\223\002!\022\037/v1/prescription/operation/{" +
-      "id}\022\202\001\n\014GetPrintData\022%.gaea.Prescription" +
-      "GetPrintDataRequest\032&.gaea.PrescriptionG" +
-      "etPrintDataResponse\"#\202\323\344\223\002\035\022\033/v1/prescri" +
-      "ption/print/{id}\022\235\001\n\030GetPaymentOrderPrin" +
-      "tData\022\".gaea.PaymentOrderPrintDataReques" +
-      "t\032#.gaea.PaymentOrderPrintDataResponse\"8" +
-      "\202\323\344\223\0022\0220/v1/payment/prescription/print/{" +
-      "prescription_no}\022S\n\021PrescriptionCheck\022\033." +
-      "gaea.PrescriptionNoRequest\032\037.gaea.Prescr" +
-      "iptionCheckResponse\"\000B@\n\004gaeaB\020GaeaPresc" +
-      "riptionZ&gitlab.yzygs.com/physician/idl/" +
-      "go/gaeab\006proto3"
+      "agent_price\030\025 \001(\t\"T\n\032SwitchPrescriptionT" +
+      "ypeDrug\022\026\n\016center_drug_id\030\001 \001(\t\022\014\n\004unit\030" +
+      "\002 \001(\t\022\020\n\010quantity\030\003 \001(\t\"k\n\035SwitchPrescri" +
+      "ptionTypeRequest\022\031\n\021prescription_type\030\001 " +
+      "\001(\005\022/\n\005drugs\030\002 \003(\0132 .gaea.SwitchPrescrip" +
+      "tionTypeDrug\"l\n\036SwitchPrescriptionTypeRe" +
+      "sponse\022\031\n\021prescription_type\030\001 \001(\005\022/\n\005dru" +
+      "gs\030\002 \003(\0132 .gaea.SwitchPrescriptionTypeDr" +
+      "ug2\206\013\n\023PrescriptionService\022z\n\014CreateUpda" +
+      "te\022%.gaea.PrescriptionCreateUpdateReques" +
+      "t\032&.gaea.PrescriptionCreateUpdateRespons" +
+      "e\"\033\202\323\344\223\002\025\"\020/v1/prescription:\001*\022l\n\022Delete" +
+      "Prescription\022\037.gaea.DeletePrescriptionRe" +
+      "quest\032\026.google.protobuf.Empty\"\035\202\323\344\223\002\027*\025/" +
+      "v1/prescription/{id}\022\201\001\n\017GetPrescription" +
+      "\022\034.gaea.PrescriptionGetRequest\032\035.gaea.Pr" +
+      "escriptionGetResponse\"1\202\323\344\223\002+\022)/v1/presc" +
+      "ription/info/{medical_record_id}\022n\n\023GetP" +
+      "rescriptionList\022\035.gaea.PrescriptionListR" +
+      "equest\032\036.gaea.PrescriptionListResponse\"\030" +
+      "\202\323\344\223\002\022\022\020/v1/prescription\022x\n\013GetDrugList\022" +
+      "!.gaea.PrescriptionDrugListRequest\032\".gae" +
+      "a.PrescriptionDrugListResponse\"\"\202\323\344\223\002\034\022\032" +
+      "/v1/prescription/drug/{id}\022}\n\013UpdateStat" +
+      "e\022$.gaea.PrescriptionUpdateStateRequest\032" +
+      "%.gaea.PrescriptionUpdateStateResponse\"!" +
+      "\202\323\344\223\002\033\032\026/v1/prescription/state:\001*\022\230\001\n\022Ge" +
+      "tOperationRecord\022+.gaea.PrescriptionGetO" +
+      "perationRecordRequest\032,.gaea.Prescriptio" +
+      "nGetOperationRecordResponse\"\'\202\323\344\223\002!\022\037/v1" +
+      "/prescription/operation/{id}\022\202\001\n\014GetPrin" +
+      "tData\022%.gaea.PrescriptionGetPrintDataReq" +
+      "uest\032&.gaea.PrescriptionGetPrintDataResp" +
+      "onse\"#\202\323\344\223\002\035\022\033/v1/prescription/print/{id" +
+      "}\022\235\001\n\030GetPaymentOrderPrintData\022\".gaea.Pa" +
+      "ymentOrderPrintDataRequest\032#.gaea.Paymen" +
+      "tOrderPrintDataResponse\"8\202\323\344\223\0022\0220/v1/pay" +
+      "ment/prescription/print/{prescription_no" +
+      "}\022\202\001\n\026SwitchPrescriptionType\022#.gaea.Swit" +
+      "chPrescriptionTypeRequest\032$.gaea.SwitchP" +
+      "rescriptionTypeResponse\"\035\202\323\344\223\002\027\032\025/v1/pre" +
+      "scription/type\022S\n\021PrescriptionCheck\022\033.ga" +
+      "ea.PrescriptionNoRequest\032\037.gaea.Prescrip" +
+      "tionCheckResponse\"\000B@\n\004gaeaB\020GaeaPrescri" +
+      "ptionZ&gitlab.yzygs.com/physician/idl/go" +
+      "/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -39416,6 +42146,24 @@ public final class GaeaPrescription {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_PrescriptionGetPrintDataResponse_descriptor,
         new java.lang.String[] { "PrescriptionNo", "PrescriptionTime", "OutpatientId", "InpatientId", "CostType", "DepartmentName", "PatientName", "PatientGender", "PatientAge", "PatientAddress", "ChineseDiagnosis", "PrescriptionDesc", "TotalDosage", "TotalPrice", "AuditUser", "DispenseUser", "WesternDiagnosis", "DeliverUser", "MachiningType", "Drugs", "AgentPrice", });
+    internal_static_gaea_SwitchPrescriptionTypeDrug_descriptor =
+      getDescriptor().getMessageTypes().get(27);
+    internal_static_gaea_SwitchPrescriptionTypeDrug_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_SwitchPrescriptionTypeDrug_descriptor,
+        new java.lang.String[] { "CenterDrugId", "Unit", "Quantity", });
+    internal_static_gaea_SwitchPrescriptionTypeRequest_descriptor =
+      getDescriptor().getMessageTypes().get(28);
+    internal_static_gaea_SwitchPrescriptionTypeRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_SwitchPrescriptionTypeRequest_descriptor,
+        new java.lang.String[] { "PrescriptionType", "Drugs", });
+    internal_static_gaea_SwitchPrescriptionTypeResponse_descriptor =
+      getDescriptor().getMessageTypes().get(29);
+    internal_static_gaea_SwitchPrescriptionTypeResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_gaea_SwitchPrescriptionTypeResponse_descriptor,
+        new java.lang.String[] { "PrescriptionType", "Drugs", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

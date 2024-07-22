@@ -1985,7 +1985,7 @@ func (x *PainInfo) GetContents() []*PainInfoContent {
 	return nil
 }
 
-// 设备信息
+// 设备信息 v1.4.1
 type Equipment struct {
 	state         protoimpl.MessageState
 	sizeCache     protoimpl.SizeCache

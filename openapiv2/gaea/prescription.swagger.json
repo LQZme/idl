@@ -336,6 +336,39 @@
         ]
       }
     },
+    "/v1/prescription/type": {
+      "put": {
+        "summary": "切换处方类型",
+        "operationId": "PrescriptionService_SwitchPrescriptionType",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/gaeaSwitchPrescriptionTypeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "prescription_type",
+            "description": "处方类型 1 饮片处方 2 颗粒处方",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "PrescriptionService"
+        ]
+      }
+    },
     "/v1/prescription/{id}": {
       "delete": {
         "summary": "删除处方",
@@ -1133,6 +1166,40 @@
       "properties": {
         "err_msg": {
           "type": "string"
+        }
+      }
+    },
+    "gaeaSwitchPrescriptionTypeDrug": {
+      "type": "object",
+      "properties": {
+        "center_drug_id": {
+          "type": "string",
+          "title": "药材id(算法中台)"
+        },
+        "unit": {
+          "type": "string",
+          "title": "单位"
+        },
+        "quantity": {
+          "type": "string",
+          "title": "数量"
+        }
+      }
+    },
+    "gaeaSwitchPrescriptionTypeResponse": {
+      "type": "object",
+      "properties": {
+        "prescription_type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "处方类型 1 饮片处方 2 颗粒处方"
+        },
+        "drugs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaSwitchPrescriptionTypeDrug"
+          }
         }
       }
     },

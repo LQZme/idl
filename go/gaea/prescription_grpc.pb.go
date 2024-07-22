@@ -41,6 +41,8 @@ type PrescriptionServiceClient interface {
 	GetPrintData(ctx context.Context, in *PrescriptionGetPrintDataRequest, opts ...grpc.CallOption) (*PrescriptionGetPrintDataResponse, error)
 	// 缴费单使用打印
 	GetPaymentOrderPrintData(ctx context.Context, in *PaymentOrderPrintDataRequest, opts ...grpc.CallOption) (*PaymentOrderPrintDataResponse, error)
+	// 切换处方类型
+	SwitchPrescriptionType(ctx context.Context, in *SwitchPrescriptionTypeRequest, opts ...grpc.CallOption) (*SwitchPrescriptionTypeResponse, error)
 	// 处方单是否进行到调配(及已发药)阶段
 	PrescriptionCheck(ctx context.Context, in *PrescriptionNoRequest, opts ...grpc.CallOption) (*PrescriptionCheckResponse, error)
 }
@@ -134,6 +136,15 @@ func (c *prescriptionServiceClient) GetPaymentOrderPrintData(ctx context.Context
 	return out, nil
 }
 
+func (c *prescriptionServiceClient) SwitchPrescriptionType(ctx context.Context, in *SwitchPrescriptionTypeRequest, opts ...grpc.CallOption) (*SwitchPrescriptionTypeResponse, error) {
+	out := new(SwitchPrescriptionTypeResponse)
+	err := c.cc.Invoke(ctx, "/gaea.PrescriptionService/SwitchPrescriptionType", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *prescriptionServiceClient) PrescriptionCheck(ctx context.Context, in *PrescriptionNoRequest, opts ...grpc.CallOption) (*PrescriptionCheckResponse, error) {
 	out := new(PrescriptionCheckResponse)
 	err := c.cc.Invoke(ctx, "/gaea.PrescriptionService/PrescriptionCheck", in, out, opts...)
@@ -165,6 +176,8 @@ type PrescriptionServiceServer interface {
 	GetPrintData(context.Context, *PrescriptionGetPrintDataRequest) (*PrescriptionGetPrintDataResponse, error)
 	// 缴费单使用打印
 	GetPaymentOrderPrintData(context.Context, *PaymentOrderPrintDataRequest) (*PaymentOrderPrintDataResponse, error)
+	// 切换处方类型
+	SwitchPrescriptionType(context.Context, *SwitchPrescriptionTypeRequest) (*SwitchPrescriptionTypeResponse, error)
 	// 处方单是否进行到调配(及已发药)阶段
 	PrescriptionCheck(context.Context, *PrescriptionNoRequest) (*PrescriptionCheckResponse, error)
 	mustEmbedUnimplementedPrescriptionServiceServer()
@@ -200,6 +213,9 @@ func (UnimplementedPrescriptionServiceServer) GetPrintData(context.Context, *Pre
 }
 func (UnimplementedPrescriptionServiceServer) GetPaymentOrderPrintData(context.Context, *PaymentOrderPrintDataRequest) (*PaymentOrderPrintDataResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetPaymentOrderPrintData not implemented")
+}
+func (UnimplementedPrescriptionServiceServer) SwitchPrescriptionType(context.Context, *SwitchPrescriptionTypeRequest) (*SwitchPrescriptionTypeResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method SwitchPrescriptionType not implemented")
 }
 func (UnimplementedPrescriptionServiceServer) PrescriptionCheck(context.Context, *PrescriptionNoRequest) (*PrescriptionCheckResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method PrescriptionCheck not implemented")
@@ -379,6 +395,24 @@ func _PrescriptionService_GetPaymentOrderPrintData_Handler(srv interface{}, ctx 
 	return interceptor(ctx, in, info, handler)
 }
 
+func _PrescriptionService_SwitchPrescriptionType_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(SwitchPrescriptionTypeRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PrescriptionServiceServer).SwitchPrescriptionType(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/gaea.PrescriptionService/SwitchPrescriptionType",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PrescriptionServiceServer).SwitchPrescriptionType(ctx, req.(*SwitchPrescriptionTypeRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _PrescriptionService_PrescriptionCheck_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(PrescriptionNoRequest)
 	if err := dec(in); err != nil {
@@ -439,6 +473,10 @@ var PrescriptionService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetPaymentOrderPrintData",
 			Handler:    _PrescriptionService_GetPaymentOrderPrintData_Handler,
+		},
+		{
+			MethodName: "SwitchPrescriptionType",
+			Handler:    _PrescriptionService_SwitchPrescriptionType_Handler,
 		},
 		{
 			MethodName: "PrescriptionCheck",

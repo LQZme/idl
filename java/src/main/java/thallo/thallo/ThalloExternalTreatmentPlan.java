@@ -38861,7 +38861,7 @@ public final class ThalloExternalTreatmentPlan {
   }
   /**
    * <pre>
-   * 设备信息
+   * 设备信息 v1.4.1
    * </pre>
    *
    * Protobuf type {@code thallo.Equipment}
@@ -39246,7 +39246,7 @@ public final class ThalloExternalTreatmentPlan {
     }
     /**
      * <pre>
-     * 设备信息
+     * 设备信息 v1.4.1
      * </pre>
      *
      * Protobuf type {@code thallo.Equipment}
