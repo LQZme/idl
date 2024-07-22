@@ -387,7 +387,7 @@ message PainInfo {
   repeated PainInfoContent contents = 2; // 服务内容
 }
 
-// 设备信息
+// 设备信息 v1.4.1
 message Equipment {
   int32 plan_type = 1; // 设备类型
   string name = 2; // 设备名称

@@ -76,6 +76,13 @@ service PrescriptionService {
     };
   };
 
+  // 切换处方类型
+  rpc SwitchPrescriptionType(SwitchPrescriptionTypeRequest) returns(SwitchPrescriptionTypeResponse) {
+    option (google.api.http) = {
+      put: "/v1/prescription/type"
+    };
+  };
+
   // 处方单是否进行到调配(及已发药)阶段
   rpc PrescriptionCheck(PrescriptionNoRequest) returns(PrescriptionCheckResponse) {
 
@@ -459,4 +466,20 @@ message PrescriptionGetPrintDataResponse {
   repeated PrescriptionPrintDrug drugs = 20;
   // 代煎费
   string agent_price = 21;
+}
+
+message SwitchPrescriptionTypeDrug {
+  string center_drug_id = 1; // 药材id(算法中台)
+  string unit = 2; // 单位
+  string quantity = 3; // 数量
+}
+
+message SwitchPrescriptionTypeRequest {
+  int32 prescription_type = 1; // 处方类型 1 饮片处方 2 颗粒处方 
+  repeated SwitchPrescriptionTypeDrug drugs = 2;
+}
+
+message SwitchPrescriptionTypeResponse {
+  int32 prescription_type = 1; // 处方类型 1 饮片处方 2 颗粒处方 
+  repeated SwitchPrescriptionTypeDrug drugs = 2;
 }
