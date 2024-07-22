@@ -79,7 +79,7 @@ service PrescriptionService {
   // 切换处方类型
   rpc SwitchPrescriptionType(SwitchPrescriptionTypeRequest) returns(SwitchPrescriptionTypeResponse) {
     option (google.api.http) = {
-      put: "/v1/prescription/type"
+      post: "/v1/prescription/type"
     };
   };
 
@@ -475,11 +475,11 @@ message SwitchPrescriptionTypeDrug {
 }
 
 message SwitchPrescriptionTypeRequest {
-  int32 prescription_type = 1; // 处方类型 1 饮片处方 2 颗粒处方 
+  int32 source_type = 1; // 原始处方类型 1 饮片处方 2 颗粒处方 
+  int32 target_type = 1; // 目标处方类型 1 饮片处方 2 颗粒处方 
   repeated SwitchPrescriptionTypeDrug drugs = 2;
 }
 
 message SwitchPrescriptionTypeResponse {
-  int32 prescription_type = 1; // 处方类型 1 饮片处方 2 颗粒处方 
   repeated SwitchPrescriptionTypeDrug drugs = 2;
 }
