@@ -911,6 +911,72 @@
         ]
       }
     },
+    "/openapi/v1/organization": {
+      "post": {
+        "summary": "创建机构",
+        "operationId": "Openapi_CreateOrganization",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/v1CreateOrganizationReq"
+            }
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      },
+      "put": {
+        "summary": "修改机构名称",
+        "operationId": "Openapi_UpdateOrganizationName",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/v1UpdateOrganizationNameReq"
+            }
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
     "/openapi/v1/patient": {
       "get": {
         "summary": "获取患者列表",
@@ -6408,6 +6474,23 @@
       },
       "title": "认证结果"
     },
+    "v1CreateOrganizationReq": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "待创建组织的code"
+        },
+        "name": {
+          "type": "string",
+          "title": "待创建组织的名称"
+        },
+        "parent_code": {
+          "type": "string",
+          "title": "需要创建的组织的上级code"
+        }
+      }
+    },
     "v1GetTAlgoRecordDataResp": {
       "type": "object",
       "properties": {
@@ -6466,6 +6549,19 @@
         "report_detail_data": {
           "type": "string",
           "title": "报告数据"
+        }
+      }
+    },
+    "v1UpdateOrganizationNameReq": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "待创建组织的code"
+        },
+        "name": {
+          "type": "string",
+          "title": "待创建组织的名称"
         }
       }
     },

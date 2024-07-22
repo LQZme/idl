@@ -36,6 +36,10 @@ const _ = grpc.SupportPackageIsVersion7
 type OpenapiClient interface {
 	// 认证
 	Auth(ctx context.Context, in *AuthRequest, opts ...grpc.CallOption) (*AuthResponse, error)
+	// 创建机构
+	CreateOrganization(ctx context.Context, in *CreateOrganizationReq, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 修改机构名称
+	UpdateOrganizationName(ctx context.Context, in *UpdateOrganizationNameReq, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 创建患者主索引
 	PatientCreate(ctx context.Context, in *data.CreateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.CreateTMedicalRecordUserInfoResponse, error)
 	// 修改患者信息
@@ -111,6 +115,24 @@ func NewOpenapiClient(cc grpc.ClientConnInterface) OpenapiClient {
 func (c *openapiClient) Auth(ctx context.Context, in *AuthRequest, opts ...grpc.CallOption) (*AuthResponse, error) {
 	out := new(AuthResponse)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/Auth", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) CreateOrganization(ctx context.Context, in *CreateOrganizationReq, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/CreateOrganization", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) UpdateOrganizationName(ctx context.Context, in *UpdateOrganizationNameReq, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/UpdateOrganizationName", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -393,6 +415,10 @@ func (c *openapiClient) AddDeviceAndBindMechanism(ctx context.Context, in *AddDe
 type OpenapiServer interface {
 	// 认证
 	Auth(context.Context, *AuthRequest) (*AuthResponse, error)
+	// 创建机构
+	CreateOrganization(context.Context, *CreateOrganizationReq) (*emptypb.Empty, error)
+	// 修改机构名称
+	UpdateOrganizationName(context.Context, *UpdateOrganizationNameReq) (*emptypb.Empty, error)
 	// 创建患者主索引
 	PatientCreate(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*data.CreateTMedicalRecordUserInfoResponse, error)
 	// 修改患者信息
@@ -464,6 +490,12 @@ type UnimplementedOpenapiServer struct {
 
 func (UnimplementedOpenapiServer) Auth(context.Context, *AuthRequest) (*AuthResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Auth not implemented")
+}
+func (UnimplementedOpenapiServer) CreateOrganization(context.Context, *CreateOrganizationReq) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateOrganization not implemented")
+}
+func (UnimplementedOpenapiServer) UpdateOrganizationName(context.Context, *UpdateOrganizationNameReq) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UpdateOrganizationName not implemented")
 }
 func (UnimplementedOpenapiServer) PatientCreate(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*data.CreateTMedicalRecordUserInfoResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method PatientCreate not implemented")
@@ -582,6 +614,42 @@ func _Openapi_Auth_Handler(srv interface{}, ctx context.Context, dec func(interf
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(OpenapiServer).Auth(ctx, req.(*AuthRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_CreateOrganization_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CreateOrganizationReq)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).CreateOrganization(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/CreateOrganization",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).CreateOrganization(ctx, req.(*CreateOrganizationReq))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_UpdateOrganizationName_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(UpdateOrganizationNameReq)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).UpdateOrganizationName(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/UpdateOrganizationName",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).UpdateOrganizationName(ctx, req.(*UpdateOrganizationNameReq))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -1136,6 +1204,14 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Auth",
 			Handler:    _Openapi_Auth_Handler,
+		},
+		{
+			MethodName: "CreateOrganization",
+			Handler:    _Openapi_CreateOrganization_Handler,
+		},
+		{
+			MethodName: "UpdateOrganizationName",
+			Handler:    _Openapi_UpdateOrganizationName_Handler,
 		},
 		{
 			MethodName: "PatientCreate",
