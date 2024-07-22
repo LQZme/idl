@@ -470,8 +470,9 @@ message PrescriptionGetPrintDataResponse {
 
 message SwitchPrescriptionTypeDrug {
   string center_drug_id = 1; // 药材id(算法中台)
-  string unit = 2; // 单位
-  string quantity = 3; // 数量
+  string center_drug_name = 2; // 药材名称(算法中台)
+  string unit = 3; // 单位
+  string quantity = 4; // 数量
 }
 
 message SwitchPrescriptionTypeRequest {
