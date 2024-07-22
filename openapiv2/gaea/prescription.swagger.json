@@ -337,7 +337,7 @@
       }
     },
     "/v1/prescription/type": {
-      "put": {
+      "post": {
         "summary": "切换处方类型",
         "operationId": "PrescriptionService_SwitchPrescriptionType",
         "responses": {
@@ -356,8 +356,16 @@
         },
         "parameters": [
           {
-            "name": "prescription_type",
-            "description": "处方类型 1 饮片处方 2 颗粒处方",
+            "name": "source_type",
+            "description": "原始处方类型 1 饮片处方 2 颗粒处方",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "target_type",
+            "description": "目标处方类型 1 饮片处方 2 颗粒处方",
             "in": "query",
             "required": false,
             "type": "integer",
@@ -1189,11 +1197,6 @@
     "gaeaSwitchPrescriptionTypeResponse": {
       "type": "object",
       "properties": {
-        "prescription_type": {
-          "type": "integer",
-          "format": "int32",
-          "title": "处方类型 1 饮片处方 2 颗粒处方"
-        },
         "drugs": {
           "type": "array",
           "items": {

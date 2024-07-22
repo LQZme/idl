@@ -18965,14 +18965,22 @@
 			}
 		},
 		"/v1/prescription/type": {
-			"put": {
+			"post": {
 				"operationId": "PrescriptionService_SwitchPrescriptionType",
 				"parameters": [
 					{
-						"description": "处方类型 1 饮片处方 2 颗粒处方",
+						"description": "原始处方类型 1 饮片处方 2 颗粒处方",
 						"format": "int32",
 						"in": "query",
-						"name": "prescription_type",
+						"name": "source_type",
+						"required": false,
+						"type": "integer"
+					},
+					{
+						"description": "目标处方类型 1 饮片处方 2 颗粒处方",
+						"format": "int32",
+						"in": "query",
+						"name": "target_type",
 						"required": false,
 						"type": "integer"
 					}
@@ -33084,11 +33092,6 @@
 						"type": "object"
 					},
 					"type": "array"
-				},
-				"prescription_type": {
-					"format": "int32",
-					"title": "处方类型 1 饮片处方 2 颗粒处方",
-					"type": "integer"
 				}
 			},
 			"type": "object"

@@ -3596,7 +3596,9 @@ func (m *SwitchPrescriptionTypeRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for PrescriptionType
+	// no validation rules for SourceType
+
+	// no validation rules for TargetType
 
 	for idx, item := range m.GetDrugs() {
 		_, _ = idx, item
@@ -3734,8 +3736,6 @@ func (m *SwitchPrescriptionTypeResponse) validate(all bool) error {
 	}
 
 	var errors []error
-
-	// no validation rules for PrescriptionType
 
 	for idx, item := range m.GetDrugs() {
 		_, _ = idx, item

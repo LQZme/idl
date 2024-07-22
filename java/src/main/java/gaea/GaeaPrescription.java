@@ -39887,34 +39887,44 @@ public final class GaeaPrescription {
 
     /**
      * <pre>
-     * 处方类型 1 饮片处方 2 颗粒处方 
+     * 原始处方类型 1 饮片处方 2 颗粒处方 
      * </pre>
      *
-     * <code>int32 prescription_type = 1;</code>
-     * @return The prescriptionType.
+     * <code>int32 source_type = 1;</code>
+     * @return The sourceType.
      */
-    int getPrescriptionType();
+    int getSourceType();
 
     /**
-     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     * <pre>
+     * 目标处方类型 1 饮片处方 2 颗粒处方 
+     * </pre>
+     *
+     * <code>int32 target_type = 2;</code>
+     * @return The targetType.
+     */
+    int getTargetType();
+
+    /**
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
      */
     java.util.List<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug> 
         getDrugsList();
     /**
-     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
      */
     gaea.GaeaPrescription.SwitchPrescriptionTypeDrug getDrugs(int index);
     /**
-     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
      */
     int getDrugsCount();
     /**
-     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
      */
     java.util.List<? extends gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder> 
         getDrugsOrBuilderList();
     /**
-     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
      */
     gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder getDrugsOrBuilder(
         int index);
@@ -39955,33 +39965,48 @@ public final class GaeaPrescription {
               gaea.GaeaPrescription.SwitchPrescriptionTypeRequest.class, gaea.GaeaPrescription.SwitchPrescriptionTypeRequest.Builder.class);
     }
 
-    public static final int PRESCRIPTION_TYPE_FIELD_NUMBER = 1;
-    private int prescriptionType_ = 0;
+    public static final int SOURCE_TYPE_FIELD_NUMBER = 1;
+    private int sourceType_ = 0;
     /**
      * <pre>
-     * 处方类型 1 饮片处方 2 颗粒处方 
+     * 原始处方类型 1 饮片处方 2 颗粒处方 
      * </pre>
      *
-     * <code>int32 prescription_type = 1;</code>
-     * @return The prescriptionType.
+     * <code>int32 source_type = 1;</code>
+     * @return The sourceType.
      */
     @java.lang.Override
-    public int getPrescriptionType() {
-      return prescriptionType_;
+    public int getSourceType() {
+      return sourceType_;
     }
 
-    public static final int DRUGS_FIELD_NUMBER = 2;
+    public static final int TARGET_TYPE_FIELD_NUMBER = 2;
+    private int targetType_ = 0;
+    /**
+     * <pre>
+     * 目标处方类型 1 饮片处方 2 颗粒处方 
+     * </pre>
+     *
+     * <code>int32 target_type = 2;</code>
+     * @return The targetType.
+     */
+    @java.lang.Override
+    public int getTargetType() {
+      return targetType_;
+    }
+
+    public static final int DRUGS_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private java.util.List<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug> drugs_;
     /**
-     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
      */
     @java.lang.Override
     public java.util.List<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug> getDrugsList() {
       return drugs_;
     }
     /**
-     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
      */
     @java.lang.Override
     public java.util.List<? extends gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder> 
@@ -39989,21 +40014,21 @@ public final class GaeaPrescription {
       return drugs_;
     }
     /**
-     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
      */
     @java.lang.Override
     public int getDrugsCount() {
       return drugs_.size();
     }
     /**
-     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
      */
     @java.lang.Override
     public gaea.GaeaPrescription.SwitchPrescriptionTypeDrug getDrugs(int index) {
       return drugs_.get(index);
     }
     /**
-     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
      */
     @java.lang.Override
     public gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder getDrugsOrBuilder(
@@ -40025,11 +40050,14 @@ public final class GaeaPrescription {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (prescriptionType_ != 0) {
-        output.writeInt32(1, prescriptionType_);
+      if (sourceType_ != 0) {
+        output.writeInt32(1, sourceType_);
+      }
+      if (targetType_ != 0) {
+        output.writeInt32(2, targetType_);
       }
       for (int i = 0; i < drugs_.size(); i++) {
-        output.writeMessage(2, drugs_.get(i));
+        output.writeMessage(5, drugs_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -40040,13 +40068,17 @@ public final class GaeaPrescription {
       if (size != -1) return size;
 
       size = 0;
-      if (prescriptionType_ != 0) {
+      if (sourceType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, prescriptionType_);
+          .computeInt32Size(1, sourceType_);
+      }
+      if (targetType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(2, targetType_);
       }
       for (int i = 0; i < drugs_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, drugs_.get(i));
+          .computeMessageSize(5, drugs_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -40063,8 +40095,10 @@ public final class GaeaPrescription {
       }
       gaea.GaeaPrescription.SwitchPrescriptionTypeRequest other = (gaea.GaeaPrescription.SwitchPrescriptionTypeRequest) obj;
 
-      if (getPrescriptionType()
-          != other.getPrescriptionType()) return false;
+      if (getSourceType()
+          != other.getSourceType()) return false;
+      if (getTargetType()
+          != other.getTargetType()) return false;
       if (!getDrugsList()
           .equals(other.getDrugsList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -40078,8 +40112,10 @@ public final class GaeaPrescription {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + PRESCRIPTION_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getPrescriptionType();
+      hash = (37 * hash) + SOURCE_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getSourceType();
+      hash = (37 * hash) + TARGET_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getTargetType();
       if (getDrugsCount() > 0) {
         hash = (37 * hash) + DRUGS_FIELD_NUMBER;
         hash = (53 * hash) + getDrugsList().hashCode();
@@ -40215,14 +40251,15 @@ public final class GaeaPrescription {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        prescriptionType_ = 0;
+        sourceType_ = 0;
+        targetType_ = 0;
         if (drugsBuilder_ == null) {
           drugs_ = java.util.Collections.emptyList();
         } else {
           drugs_ = null;
           drugsBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         return this;
       }
 
@@ -40257,9 +40294,9 @@ public final class GaeaPrescription {
 
       private void buildPartialRepeatedFields(gaea.GaeaPrescription.SwitchPrescriptionTypeRequest result) {
         if (drugsBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000004) != 0)) {
             drugs_ = java.util.Collections.unmodifiableList(drugs_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
           result.drugs_ = drugs_;
         } else {
@@ -40270,7 +40307,10 @@ public final class GaeaPrescription {
       private void buildPartial0(gaea.GaeaPrescription.SwitchPrescriptionTypeRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.prescriptionType_ = prescriptionType_;
+          result.sourceType_ = sourceType_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.targetType_ = targetType_;
         }
       }
 
@@ -40318,14 +40358,17 @@ public final class GaeaPrescription {
 
       public Builder mergeFrom(gaea.GaeaPrescription.SwitchPrescriptionTypeRequest other) {
         if (other == gaea.GaeaPrescription.SwitchPrescriptionTypeRequest.getDefaultInstance()) return this;
-        if (other.getPrescriptionType() != 0) {
-          setPrescriptionType(other.getPrescriptionType());
+        if (other.getSourceType() != 0) {
+          setSourceType(other.getSourceType());
+        }
+        if (other.getTargetType() != 0) {
+          setTargetType(other.getTargetType());
         }
         if (drugsBuilder_ == null) {
           if (!other.drugs_.isEmpty()) {
             if (drugs_.isEmpty()) {
               drugs_ = other.drugs_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureDrugsIsMutable();
               drugs_.addAll(other.drugs_);
@@ -40338,7 +40381,7 @@ public final class GaeaPrescription {
               drugsBuilder_.dispose();
               drugsBuilder_ = null;
               drugs_ = other.drugs_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000004);
               drugsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getDrugsFieldBuilder() : null;
@@ -40374,11 +40417,16 @@ public final class GaeaPrescription {
                 done = true;
                 break;
               case 8: {
-                prescriptionType_ = input.readInt32();
+                sourceType_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
-              case 18: {
+              case 16: {
+                targetType_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 42: {
                 gaea.GaeaPrescription.SwitchPrescriptionTypeDrug m =
                     input.readMessage(
                         gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.parser(),
@@ -40390,7 +40438,7 @@ public final class GaeaPrescription {
                   drugsBuilder_.addMessage(m);
                 }
                 break;
-              } // case 18
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -40408,46 +40456,90 @@ public final class GaeaPrescription {
       }
       private int bitField0_;
 
-      private int prescriptionType_ ;
+      private int sourceType_ ;
       /**
        * <pre>
-       * 处方类型 1 饮片处方 2 颗粒处方 
+       * 原始处方类型 1 饮片处方 2 颗粒处方 
        * </pre>
        *
-       * <code>int32 prescription_type = 1;</code>
-       * @return The prescriptionType.
+       * <code>int32 source_type = 1;</code>
+       * @return The sourceType.
        */
       @java.lang.Override
-      public int getPrescriptionType() {
-        return prescriptionType_;
+      public int getSourceType() {
+        return sourceType_;
       }
       /**
        * <pre>
-       * 处方类型 1 饮片处方 2 颗粒处方 
+       * 原始处方类型 1 饮片处方 2 颗粒处方 
        * </pre>
        *
-       * <code>int32 prescription_type = 1;</code>
-       * @param value The prescriptionType to set.
+       * <code>int32 source_type = 1;</code>
+       * @param value The sourceType to set.
        * @return This builder for chaining.
        */
-      public Builder setPrescriptionType(int value) {
+      public Builder setSourceType(int value) {
 
-        prescriptionType_ = value;
+        sourceType_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       * 处方类型 1 饮片处方 2 颗粒处方 
+       * 原始处方类型 1 饮片处方 2 颗粒处方 
        * </pre>
        *
-       * <code>int32 prescription_type = 1;</code>
+       * <code>int32 source_type = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPrescriptionType() {
+      public Builder clearSourceType() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        prescriptionType_ = 0;
+        sourceType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int targetType_ ;
+      /**
+       * <pre>
+       * 目标处方类型 1 饮片处方 2 颗粒处方 
+       * </pre>
+       *
+       * <code>int32 target_type = 2;</code>
+       * @return The targetType.
+       */
+      @java.lang.Override
+      public int getTargetType() {
+        return targetType_;
+      }
+      /**
+       * <pre>
+       * 目标处方类型 1 饮片处方 2 颗粒处方 
+       * </pre>
+       *
+       * <code>int32 target_type = 2;</code>
+       * @param value The targetType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTargetType(int value) {
+
+        targetType_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 目标处方类型 1 饮片处方 2 颗粒处方 
+       * </pre>
+       *
+       * <code>int32 target_type = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTargetType() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        targetType_ = 0;
         onChanged();
         return this;
       }
@@ -40455,9 +40547,9 @@ public final class GaeaPrescription {
       private java.util.List<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug> drugs_ =
         java.util.Collections.emptyList();
       private void ensureDrugsIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000004) != 0)) {
           drugs_ = new java.util.ArrayList<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug>(drugs_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
          }
       }
 
@@ -40465,7 +40557,7 @@ public final class GaeaPrescription {
           gaea.GaeaPrescription.SwitchPrescriptionTypeDrug, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder, gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder> drugsBuilder_;
 
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public java.util.List<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug> getDrugsList() {
         if (drugsBuilder_ == null) {
@@ -40475,7 +40567,7 @@ public final class GaeaPrescription {
         }
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public int getDrugsCount() {
         if (drugsBuilder_ == null) {
@@ -40485,7 +40577,7 @@ public final class GaeaPrescription {
         }
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public gaea.GaeaPrescription.SwitchPrescriptionTypeDrug getDrugs(int index) {
         if (drugsBuilder_ == null) {
@@ -40495,7 +40587,7 @@ public final class GaeaPrescription {
         }
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public Builder setDrugs(
           int index, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug value) {
@@ -40512,7 +40604,7 @@ public final class GaeaPrescription {
         return this;
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public Builder setDrugs(
           int index, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder builderForValue) {
@@ -40526,7 +40618,7 @@ public final class GaeaPrescription {
         return this;
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public Builder addDrugs(gaea.GaeaPrescription.SwitchPrescriptionTypeDrug value) {
         if (drugsBuilder_ == null) {
@@ -40542,7 +40634,7 @@ public final class GaeaPrescription {
         return this;
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public Builder addDrugs(
           int index, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug value) {
@@ -40559,7 +40651,7 @@ public final class GaeaPrescription {
         return this;
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public Builder addDrugs(
           gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder builderForValue) {
@@ -40573,7 +40665,7 @@ public final class GaeaPrescription {
         return this;
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public Builder addDrugs(
           int index, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder builderForValue) {
@@ -40587,7 +40679,7 @@ public final class GaeaPrescription {
         return this;
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public Builder addAllDrugs(
           java.lang.Iterable<? extends gaea.GaeaPrescription.SwitchPrescriptionTypeDrug> values) {
@@ -40602,12 +40694,12 @@ public final class GaeaPrescription {
         return this;
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public Builder clearDrugs() {
         if (drugsBuilder_ == null) {
           drugs_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
           drugsBuilder_.clear();
@@ -40615,7 +40707,7 @@ public final class GaeaPrescription {
         return this;
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public Builder removeDrugs(int index) {
         if (drugsBuilder_ == null) {
@@ -40628,14 +40720,14 @@ public final class GaeaPrescription {
         return this;
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder getDrugsBuilder(
           int index) {
         return getDrugsFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder getDrugsOrBuilder(
           int index) {
@@ -40645,7 +40737,7 @@ public final class GaeaPrescription {
         }
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public java.util.List<? extends gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder> 
            getDrugsOrBuilderList() {
@@ -40656,14 +40748,14 @@ public final class GaeaPrescription {
         }
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder addDrugsBuilder() {
         return getDrugsFieldBuilder().addBuilder(
             gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.getDefaultInstance());
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder addDrugsBuilder(
           int index) {
@@ -40671,7 +40763,7 @@ public final class GaeaPrescription {
             index, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.getDefaultInstance());
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public java.util.List<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder> 
            getDrugsBuilderList() {
@@ -40684,7 +40776,7 @@ public final class GaeaPrescription {
           drugsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               gaea.GaeaPrescription.SwitchPrescriptionTypeDrug, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder, gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder>(
                   drugs_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
           drugs_ = null;
@@ -40760,35 +40852,25 @@ public final class GaeaPrescription {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <pre>
-     * 处方类型 1 饮片处方 2 颗粒处方 
-     * </pre>
-     *
-     * <code>int32 prescription_type = 1;</code>
-     * @return The prescriptionType.
-     */
-    int getPrescriptionType();
-
-    /**
-     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
      */
     java.util.List<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug> 
         getDrugsList();
     /**
-     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
      */
     gaea.GaeaPrescription.SwitchPrescriptionTypeDrug getDrugs(int index);
     /**
-     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
      */
     int getDrugsCount();
     /**
-     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
      */
     java.util.List<? extends gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder> 
         getDrugsOrBuilderList();
     /**
-     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
      */
     gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder getDrugsOrBuilder(
         int index);
@@ -40829,33 +40911,18 @@ public final class GaeaPrescription {
               gaea.GaeaPrescription.SwitchPrescriptionTypeResponse.class, gaea.GaeaPrescription.SwitchPrescriptionTypeResponse.Builder.class);
     }
 
-    public static final int PRESCRIPTION_TYPE_FIELD_NUMBER = 1;
-    private int prescriptionType_ = 0;
-    /**
-     * <pre>
-     * 处方类型 1 饮片处方 2 颗粒处方 
-     * </pre>
-     *
-     * <code>int32 prescription_type = 1;</code>
-     * @return The prescriptionType.
-     */
-    @java.lang.Override
-    public int getPrescriptionType() {
-      return prescriptionType_;
-    }
-
-    public static final int DRUGS_FIELD_NUMBER = 2;
+    public static final int DRUGS_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private java.util.List<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug> drugs_;
     /**
-     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
      */
     @java.lang.Override
     public java.util.List<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug> getDrugsList() {
       return drugs_;
     }
     /**
-     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
      */
     @java.lang.Override
     public java.util.List<? extends gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder> 
@@ -40863,21 +40930,21 @@ public final class GaeaPrescription {
       return drugs_;
     }
     /**
-     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
      */
     @java.lang.Override
     public int getDrugsCount() {
       return drugs_.size();
     }
     /**
-     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
      */
     @java.lang.Override
     public gaea.GaeaPrescription.SwitchPrescriptionTypeDrug getDrugs(int index) {
       return drugs_.get(index);
     }
     /**
-     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+     * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
      */
     @java.lang.Override
     public gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder getDrugsOrBuilder(
@@ -40899,11 +40966,8 @@ public final class GaeaPrescription {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (prescriptionType_ != 0) {
-        output.writeInt32(1, prescriptionType_);
-      }
       for (int i = 0; i < drugs_.size(); i++) {
-        output.writeMessage(2, drugs_.get(i));
+        output.writeMessage(5, drugs_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -40914,13 +40978,9 @@ public final class GaeaPrescription {
       if (size != -1) return size;
 
       size = 0;
-      if (prescriptionType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, prescriptionType_);
-      }
       for (int i = 0; i < drugs_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, drugs_.get(i));
+          .computeMessageSize(5, drugs_.get(i));
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -40937,8 +40997,6 @@ public final class GaeaPrescription {
       }
       gaea.GaeaPrescription.SwitchPrescriptionTypeResponse other = (gaea.GaeaPrescription.SwitchPrescriptionTypeResponse) obj;
 
-      if (getPrescriptionType()
-          != other.getPrescriptionType()) return false;
       if (!getDrugsList()
           .equals(other.getDrugsList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -40952,8 +41010,6 @@ public final class GaeaPrescription {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + PRESCRIPTION_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getPrescriptionType();
       if (getDrugsCount() > 0) {
         hash = (37 * hash) + DRUGS_FIELD_NUMBER;
         hash = (53 * hash) + getDrugsList().hashCode();
@@ -41089,14 +41145,13 @@ public final class GaeaPrescription {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        prescriptionType_ = 0;
         if (drugsBuilder_ == null) {
           drugs_ = java.util.Collections.emptyList();
         } else {
           drugs_ = null;
           drugsBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         return this;
       }
 
@@ -41131,9 +41186,9 @@ public final class GaeaPrescription {
 
       private void buildPartialRepeatedFields(gaea.GaeaPrescription.SwitchPrescriptionTypeResponse result) {
         if (drugsBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000001) != 0)) {
             drugs_ = java.util.Collections.unmodifiableList(drugs_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
           result.drugs_ = drugs_;
         } else {
@@ -41143,9 +41198,6 @@ public final class GaeaPrescription {
 
       private void buildPartial0(gaea.GaeaPrescription.SwitchPrescriptionTypeResponse result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.prescriptionType_ = prescriptionType_;
-        }
       }
 
       @java.lang.Override
@@ -41192,14 +41244,11 @@ public final class GaeaPrescription {
 
       public Builder mergeFrom(gaea.GaeaPrescription.SwitchPrescriptionTypeResponse other) {
         if (other == gaea.GaeaPrescription.SwitchPrescriptionTypeResponse.getDefaultInstance()) return this;
-        if (other.getPrescriptionType() != 0) {
-          setPrescriptionType(other.getPrescriptionType());
-        }
         if (drugsBuilder_ == null) {
           if (!other.drugs_.isEmpty()) {
             if (drugs_.isEmpty()) {
               drugs_ = other.drugs_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
             } else {
               ensureDrugsIsMutable();
               drugs_.addAll(other.drugs_);
@@ -41212,7 +41261,7 @@ public final class GaeaPrescription {
               drugsBuilder_.dispose();
               drugsBuilder_ = null;
               drugs_ = other.drugs_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
               drugsBuilder_ = 
                 com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
                    getDrugsFieldBuilder() : null;
@@ -41247,12 +41296,7 @@ public final class GaeaPrescription {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                prescriptionType_ = input.readInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 8
-              case 18: {
+              case 42: {
                 gaea.GaeaPrescription.SwitchPrescriptionTypeDrug m =
                     input.readMessage(
                         gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.parser(),
@@ -41264,7 +41308,7 @@ public final class GaeaPrescription {
                   drugsBuilder_.addMessage(m);
                 }
                 break;
-              } // case 18
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -41282,56 +41326,12 @@ public final class GaeaPrescription {
       }
       private int bitField0_;
 
-      private int prescriptionType_ ;
-      /**
-       * <pre>
-       * 处方类型 1 饮片处方 2 颗粒处方 
-       * </pre>
-       *
-       * <code>int32 prescription_type = 1;</code>
-       * @return The prescriptionType.
-       */
-      @java.lang.Override
-      public int getPrescriptionType() {
-        return prescriptionType_;
-      }
-      /**
-       * <pre>
-       * 处方类型 1 饮片处方 2 颗粒处方 
-       * </pre>
-       *
-       * <code>int32 prescription_type = 1;</code>
-       * @param value The prescriptionType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPrescriptionType(int value) {
-
-        prescriptionType_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 处方类型 1 饮片处方 2 颗粒处方 
-       * </pre>
-       *
-       * <code>int32 prescription_type = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPrescriptionType() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        prescriptionType_ = 0;
-        onChanged();
-        return this;
-      }
-
       private java.util.List<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug> drugs_ =
         java.util.Collections.emptyList();
       private void ensureDrugsIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000001) != 0)) {
           drugs_ = new java.util.ArrayList<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug>(drugs_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
          }
       }
 
@@ -41339,7 +41339,7 @@ public final class GaeaPrescription {
           gaea.GaeaPrescription.SwitchPrescriptionTypeDrug, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder, gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder> drugsBuilder_;
 
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public java.util.List<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug> getDrugsList() {
         if (drugsBuilder_ == null) {
@@ -41349,7 +41349,7 @@ public final class GaeaPrescription {
         }
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public int getDrugsCount() {
         if (drugsBuilder_ == null) {
@@ -41359,7 +41359,7 @@ public final class GaeaPrescription {
         }
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public gaea.GaeaPrescription.SwitchPrescriptionTypeDrug getDrugs(int index) {
         if (drugsBuilder_ == null) {
@@ -41369,7 +41369,7 @@ public final class GaeaPrescription {
         }
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public Builder setDrugs(
           int index, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug value) {
@@ -41386,7 +41386,7 @@ public final class GaeaPrescription {
         return this;
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public Builder setDrugs(
           int index, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder builderForValue) {
@@ -41400,7 +41400,7 @@ public final class GaeaPrescription {
         return this;
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public Builder addDrugs(gaea.GaeaPrescription.SwitchPrescriptionTypeDrug value) {
         if (drugsBuilder_ == null) {
@@ -41416,7 +41416,7 @@ public final class GaeaPrescription {
         return this;
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public Builder addDrugs(
           int index, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug value) {
@@ -41433,7 +41433,7 @@ public final class GaeaPrescription {
         return this;
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public Builder addDrugs(
           gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder builderForValue) {
@@ -41447,7 +41447,7 @@ public final class GaeaPrescription {
         return this;
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public Builder addDrugs(
           int index, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder builderForValue) {
@@ -41461,7 +41461,7 @@ public final class GaeaPrescription {
         return this;
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public Builder addAllDrugs(
           java.lang.Iterable<? extends gaea.GaeaPrescription.SwitchPrescriptionTypeDrug> values) {
@@ -41476,12 +41476,12 @@ public final class GaeaPrescription {
         return this;
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public Builder clearDrugs() {
         if (drugsBuilder_ == null) {
           drugs_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
           drugsBuilder_.clear();
@@ -41489,7 +41489,7 @@ public final class GaeaPrescription {
         return this;
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public Builder removeDrugs(int index) {
         if (drugsBuilder_ == null) {
@@ -41502,14 +41502,14 @@ public final class GaeaPrescription {
         return this;
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder getDrugsBuilder(
           int index) {
         return getDrugsFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder getDrugsOrBuilder(
           int index) {
@@ -41519,7 +41519,7 @@ public final class GaeaPrescription {
         }
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public java.util.List<? extends gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder> 
            getDrugsOrBuilderList() {
@@ -41530,14 +41530,14 @@ public final class GaeaPrescription {
         }
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder addDrugsBuilder() {
         return getDrugsFieldBuilder().addBuilder(
             gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.getDefaultInstance());
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder addDrugsBuilder(
           int index) {
@@ -41545,7 +41545,7 @@ public final class GaeaPrescription {
             index, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.getDefaultInstance());
       }
       /**
-       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 2;</code>
+       * <code>repeated .gaea.SwitchPrescriptionTypeDrug drugs = 5;</code>
        */
       public java.util.List<gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder> 
            getDrugsBuilderList() {
@@ -41558,7 +41558,7 @@ public final class GaeaPrescription {
           drugsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
               gaea.GaeaPrescription.SwitchPrescriptionTypeDrug, gaea.GaeaPrescription.SwitchPrescriptionTypeDrug.Builder, gaea.GaeaPrescription.SwitchPrescriptionTypeDrugOrBuilder>(
                   drugs_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
           drugs_ = null;
@@ -41925,50 +41925,50 @@ public final class GaeaPrescription {
       "s\030\024 \003(\0132\033.gaea.PrescriptionPrintDrug\022\023\n\013" +
       "agent_price\030\025 \001(\t\"T\n\032SwitchPrescriptionT" +
       "ypeDrug\022\026\n\016center_drug_id\030\001 \001(\t\022\014\n\004unit\030" +
-      "\002 \001(\t\022\020\n\010quantity\030\003 \001(\t\"k\n\035SwitchPrescri" +
-      "ptionTypeRequest\022\031\n\021prescription_type\030\001 " +
-      "\001(\005\022/\n\005drugs\030\002 \003(\0132 .gaea.SwitchPrescrip" +
-      "tionTypeDrug\"l\n\036SwitchPrescriptionTypeRe" +
-      "sponse\022\031\n\021prescription_type\030\001 \001(\005\022/\n\005dru" +
-      "gs\030\002 \003(\0132 .gaea.SwitchPrescriptionTypeDr" +
-      "ug2\206\013\n\023PrescriptionService\022z\n\014CreateUpda" +
-      "te\022%.gaea.PrescriptionCreateUpdateReques" +
-      "t\032&.gaea.PrescriptionCreateUpdateRespons" +
-      "e\"\033\202\323\344\223\002\025\"\020/v1/prescription:\001*\022l\n\022Delete" +
-      "Prescription\022\037.gaea.DeletePrescriptionRe" +
-      "quest\032\026.google.protobuf.Empty\"\035\202\323\344\223\002\027*\025/" +
-      "v1/prescription/{id}\022\201\001\n\017GetPrescription" +
-      "\022\034.gaea.PrescriptionGetRequest\032\035.gaea.Pr" +
-      "escriptionGetResponse\"1\202\323\344\223\002+\022)/v1/presc" +
-      "ription/info/{medical_record_id}\022n\n\023GetP" +
-      "rescriptionList\022\035.gaea.PrescriptionListR" +
-      "equest\032\036.gaea.PrescriptionListResponse\"\030" +
-      "\202\323\344\223\002\022\022\020/v1/prescription\022x\n\013GetDrugList\022" +
-      "!.gaea.PrescriptionDrugListRequest\032\".gae" +
-      "a.PrescriptionDrugListResponse\"\"\202\323\344\223\002\034\022\032" +
-      "/v1/prescription/drug/{id}\022}\n\013UpdateStat" +
-      "e\022$.gaea.PrescriptionUpdateStateRequest\032" +
-      "%.gaea.PrescriptionUpdateStateResponse\"!" +
-      "\202\323\344\223\002\033\032\026/v1/prescription/state:\001*\022\230\001\n\022Ge" +
-      "tOperationRecord\022+.gaea.PrescriptionGetO" +
-      "perationRecordRequest\032,.gaea.Prescriptio" +
-      "nGetOperationRecordResponse\"\'\202\323\344\223\002!\022\037/v1" +
-      "/prescription/operation/{id}\022\202\001\n\014GetPrin" +
-      "tData\022%.gaea.PrescriptionGetPrintDataReq" +
-      "uest\032&.gaea.PrescriptionGetPrintDataResp" +
-      "onse\"#\202\323\344\223\002\035\022\033/v1/prescription/print/{id" +
-      "}\022\235\001\n\030GetPaymentOrderPrintData\022\".gaea.Pa" +
-      "ymentOrderPrintDataRequest\032#.gaea.Paymen" +
-      "tOrderPrintDataResponse\"8\202\323\344\223\0022\0220/v1/pay" +
-      "ment/prescription/print/{prescription_no" +
-      "}\022\202\001\n\026SwitchPrescriptionType\022#.gaea.Swit" +
-      "chPrescriptionTypeRequest\032$.gaea.SwitchP" +
-      "rescriptionTypeResponse\"\035\202\323\344\223\002\027\032\025/v1/pre" +
-      "scription/type\022S\n\021PrescriptionCheck\022\033.ga" +
-      "ea.PrescriptionNoRequest\032\037.gaea.Prescrip" +
-      "tionCheckResponse\"\000B@\n\004gaeaB\020GaeaPrescri" +
-      "ptionZ&gitlab.yzygs.com/physician/idl/go" +
-      "/gaeab\006proto3"
+      "\002 \001(\t\022\020\n\010quantity\030\003 \001(\t\"z\n\035SwitchPrescri" +
+      "ptionTypeRequest\022\023\n\013source_type\030\001 \001(\005\022\023\n" +
+      "\013target_type\030\002 \001(\005\022/\n\005drugs\030\005 \003(\0132 .gaea" +
+      ".SwitchPrescriptionTypeDrug\"Q\n\036SwitchPre" +
+      "scriptionTypeResponse\022/\n\005drugs\030\005 \003(\0132 .g" +
+      "aea.SwitchPrescriptionTypeDrug2\206\013\n\023Presc" +
+      "riptionService\022z\n\014CreateUpdate\022%.gaea.Pr" +
+      "escriptionCreateUpdateRequest\032&.gaea.Pre" +
+      "scriptionCreateUpdateResponse\"\033\202\323\344\223\002\025\"\020/" +
+      "v1/prescription:\001*\022l\n\022DeletePrescription" +
+      "\022\037.gaea.DeletePrescriptionRequest\032\026.goog" +
+      "le.protobuf.Empty\"\035\202\323\344\223\002\027*\025/v1/prescript" +
+      "ion/{id}\022\201\001\n\017GetPrescription\022\034.gaea.Pres" +
+      "criptionGetRequest\032\035.gaea.PrescriptionGe" +
+      "tResponse\"1\202\323\344\223\002+\022)/v1/prescription/info" +
+      "/{medical_record_id}\022n\n\023GetPrescriptionL" +
+      "ist\022\035.gaea.PrescriptionListRequest\032\036.gae" +
+      "a.PrescriptionListResponse\"\030\202\323\344\223\002\022\022\020/v1/" +
+      "prescription\022x\n\013GetDrugList\022!.gaea.Presc" +
+      "riptionDrugListRequest\032\".gaea.Prescripti" +
+      "onDrugListResponse\"\"\202\323\344\223\002\034\022\032/v1/prescrip" +
+      "tion/drug/{id}\022}\n\013UpdateState\022$.gaea.Pre" +
+      "scriptionUpdateStateRequest\032%.gaea.Presc" +
+      "riptionUpdateStateResponse\"!\202\323\344\223\002\033\032\026/v1/" +
+      "prescription/state:\001*\022\230\001\n\022GetOperationRe" +
+      "cord\022+.gaea.PrescriptionGetOperationReco" +
+      "rdRequest\032,.gaea.PrescriptionGetOperatio" +
+      "nRecordResponse\"\'\202\323\344\223\002!\022\037/v1/prescriptio" +
+      "n/operation/{id}\022\202\001\n\014GetPrintData\022%.gaea" +
+      ".PrescriptionGetPrintDataRequest\032&.gaea." +
+      "PrescriptionGetPrintDataResponse\"#\202\323\344\223\002\035" +
+      "\022\033/v1/prescription/print/{id}\022\235\001\n\030GetPay" +
+      "mentOrderPrintData\022\".gaea.PaymentOrderPr" +
+      "intDataRequest\032#.gaea.PaymentOrderPrintD" +
+      "ataResponse\"8\202\323\344\223\0022\0220/v1/payment/prescri" +
+      "ption/print/{prescription_no}\022\202\001\n\026Switch" +
+      "PrescriptionType\022#.gaea.SwitchPrescripti" +
+      "onTypeRequest\032$.gaea.SwitchPrescriptionT" +
+      "ypeResponse\"\035\202\323\344\223\002\027\"\025/v1/prescription/ty" +
+      "pe\022S\n\021PrescriptionCheck\022\033.gaea.Prescript" +
+      "ionNoRequest\032\037.gaea.PrescriptionCheckRes" +
+      "ponse\"\000B@\n\004gaeaB\020GaeaPrescriptionZ&gitla" +
+      "b.yzygs.com/physician/idl/go/gaeab\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -42157,13 +42157,13 @@ public final class GaeaPrescription {
     internal_static_gaea_SwitchPrescriptionTypeRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_SwitchPrescriptionTypeRequest_descriptor,
-        new java.lang.String[] { "PrescriptionType", "Drugs", });
+        new java.lang.String[] { "SourceType", "TargetType", "Drugs", });
     internal_static_gaea_SwitchPrescriptionTypeResponse_descriptor =
       getDescriptor().getMessageTypes().get(29);
     internal_static_gaea_SwitchPrescriptionTypeResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_gaea_SwitchPrescriptionTypeResponse_descriptor,
-        new java.lang.String[] { "PrescriptionType", "Drugs", });
+        new java.lang.String[] { "Drugs", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);
