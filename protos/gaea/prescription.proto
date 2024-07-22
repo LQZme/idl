@@ -476,10 +476,10 @@ message SwitchPrescriptionTypeDrug {
 
 message SwitchPrescriptionTypeRequest {
   int32 source_type = 1; // 原始处方类型 1 饮片处方 2 颗粒处方 
-  int32 target_type = 1; // 目标处方类型 1 饮片处方 2 颗粒处方 
-  repeated SwitchPrescriptionTypeDrug drugs = 2;
+  int32 target_type = 2; // 目标处方类型 1 饮片处方 2 颗粒处方 
+  repeated SwitchPrescriptionTypeDrug drugs = 5;
 }
 
 message SwitchPrescriptionTypeResponse {
-  repeated SwitchPrescriptionTypeDrug drugs = 2;
+  repeated SwitchPrescriptionTypeDrug drugs = 5;
 }
