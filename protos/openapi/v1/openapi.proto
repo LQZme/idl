@@ -10,6 +10,7 @@ import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "data/TMedicalRecordUserInfo.proto";
 import "data/TMedicalRecordOutpatient.proto";
+import "data/TPatientImage.proto";
 import "data/TInfraredCheck.proto";
 import "data/TAlgoRecord.proto";
 import "data/TInfraredMedicalReport.proto";
@@ -171,6 +172,12 @@ service Openapi{
   rpc InfraredImage(data.medical.GetTInfraredCheckRequest) returns (data.medical.ListInfraredCheckResponse) {
     option (google.api.http) = {
       get: "/openapi/v1/infrared/check/{checkId}"
+    };
+  }
+  //根据检查号获取舌面脉原始图像数据
+  rpc TPatientImage(data.medical.GetTPatientImageRequest) returns (data.medical.TPatientImage) {
+    option (google.api.http) = {
+      get: "/openapi/v1/patient/image/{checkId}"
     };
   }
 
