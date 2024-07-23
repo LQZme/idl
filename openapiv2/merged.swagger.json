@@ -22835,32 +22835,6 @@
 			},
 			"type": "object"
 		},
-		"GetPlansToAssistedConsultationRequestConsultationQueryItem": {
-			"properties": {
-				"dialectical_classification_code": {
-					"title": "辩证分类代码",
-					"type": "string"
-				},
-				"disease_code": {
-					"title": "疾病编码",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"GetPlansToQiBoConsultationRequestConsultationQiBoQueryItem": {
-			"properties": {
-				"dialectical_classification_name": {
-					"title": "辩证分类名称",
-					"type": "string"
-				},
-				"disease_name": {
-					"title": "疾病名称",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"ListExecRecordResponseExternalTreatmentOrderExecRecord": {
 			"properties": {
 				"appointment_status": {
@@ -51868,6 +51842,32 @@
 				},
 				"userName": {
 					"title": "修改人",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloConsultationQiBoQueryItem": {
+			"properties": {
+				"dialectical_classification_name": {
+					"title": "辩证分类名称",
+					"type": "string"
+				},
+				"disease_name": {
+					"title": "疾病名称",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloConsultationQueryItem": {
+			"properties": {
+				"dialectical_classification_code": {
+					"title": "辩证分类代码",
+					"type": "string"
+				},
+				"disease_code": {
+					"title": "疾病编码",
 					"type": "string"
 				}
 			},
