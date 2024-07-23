@@ -23,7 +23,7 @@ service MechanismInfoService {
     };
   }
   //添加编辑机构信息
-  rpc QueryMechanismInfo(QueryMechanismInfoParams) returns (MechanismInfo){
+  rpc QueryMechanismInfo(QueryMechanismInfoParams) returns (MechanismInfoItem){
     option (google.api.http) = {
       get: "/v1/mechanism_info/{mechanism_code}"
     };
@@ -80,6 +80,41 @@ message MechanismInfo {
   string update_time = 19;
 }
 
+message MechanismInfoItem {
+  int64 id = 1;
+  string mechanism_name =2; //机构名称
+  string mechanism_code = 3; //机构code
+  int64 mechanism_type = 4; //机构类型 1: 医疗
+  int64 appointment = 5; //机构类型 1: 能预约； -1 不能预约
+  string tel = 6; //联系电话
+  string address = 7; //机构地址
+  int64 mechanism_nature = 8; //机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它
+  string introduction = 9;   // 机构介绍
+  repeated string img = 10; // 机构图片
+  repeated string business_license = 11;   //营业执照
+  repeated string medical_license = 12; //医疗许可证
+  repeated string tax_registration_certificate = 13;   // 税务登记证
+  repeated string fire_protection_certificate = 14;   // 消防许可证
+  repeated string health_license = 15;   // 卫生许可证
+  string credit_code = 20;  //统一社会信用码
+  string legal_person = 21;  //法人代表
+  string legal_person_id = 22;  //法人代表身份证号
+  string legal_person_tel = 23;  //法人代表联系电话
+  int64 bed_num = 24;  //床位数
+  string area = 25;  //占地面积
+  string level = 26;  //机构等级
+  int64 his = 27;  // 是否对接his
+  string manufacturer = 28;  // 厂商名称
+  int64 online_appointment = 29;  // 线上预约
+  string platform_service_agreement = 30;  // 平台服务协议
+  string privacy_policy = 31; // 隐私政策
+  string hospitalization_notice = 32; //入院须知
+  string creator = 16;
+  string create_time = 17;
+  string updater = 18;
+  string update_time = 19;
+}
+
 message QueryMechanismInfoParams {
   string mechanism_code = 1;
 }
@@ -93,12 +128,12 @@ message SaveMechanismInfoParams {
   string address = 7; //机构地址
   int64 mechanism_nature = 8; //机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它
   string introduction = 9;   // 机构介绍
-  string img = 10; // 机构图片
-  string business_license = 11;   //营业执照
-  string medical_license = 12; //医疗许可证
-  string tax_registration_certificate = 13;   // 税务登记证
-  string fire_protection_certificate = 14;   // 消防许可证
-  string health_license = 15;   // 卫生许可证
+  repeated string img = 10; // 机构图片
+  repeated string business_license = 11;   //营业执照
+  repeated string medical_license = 12; //医疗许可证
+  repeated string tax_registration_certificate = 13;   // 税务登记证
+  repeated string fire_protection_certificate = 14;   // 消防许可证
+  repeated string health_license = 15;   // 卫生许可证
   string credit_code = 20;  //统一社会信用码
   string legal_person = 21;  //法人代表
   string legal_person_id = 22;  //法人代表身份证号
