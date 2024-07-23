@@ -3374,6 +3374,38 @@
 				]
 			}
 		},
+		"/openapi/v1/patient/image/{checkId}": {
+			"get": {
+				"operationId": "Openapi_TPatientImage",
+				"parameters": [
+					{
+						"description": "检查id",
+						"in": "path",
+						"name": "checkId",
+						"required": true,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/medicalTPatientImage"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据检查号获取舌面脉原始图像数据",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/patient/medical/record": {
 			"get": {
 				"operationId": "Openapi_PatientMedicalRecordList",

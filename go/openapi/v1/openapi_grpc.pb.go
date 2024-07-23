@@ -75,6 +75,8 @@ type OpenapiClient interface {
 	GetList(ctx context.Context, in *data.GetListRequest, opts ...grpc.CallOption) (*data.GetListResponse, error)
 	// 根据检查号红外检查原始图像数据
 	InfraredImage(ctx context.Context, in *data.GetTInfraredCheckRequest, opts ...grpc.CallOption) (*data.ListInfraredCheckResponse, error)
+	// 根据检查号获取舌面脉原始图像数据
+	TPatientImage(ctx context.Context, in *data.GetTPatientImageRequest, opts ...grpc.CallOption) (*data.TPatientImage, error)
 	// 根据检查号和算法标志获取算法结果
 	GetTAlgoRecord(ctx context.Context, in *data.GetTAlgoRecordRequest, opts ...grpc.CallOption) (*data.TAlgoRecord, error)
 	// 根据就诊流水号获取本次就诊的所有红外检测报告列表:返回检查和报告信息
@@ -292,6 +294,15 @@ func (c *openapiClient) InfraredImage(ctx context.Context, in *data.GetTInfrared
 	return out, nil
 }
 
+func (c *openapiClient) TPatientImage(ctx context.Context, in *data.GetTPatientImageRequest, opts ...grpc.CallOption) (*data.TPatientImage, error) {
+	out := new(data.TPatientImage)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/TPatientImage", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *openapiClient) GetTAlgoRecord(ctx context.Context, in *data.GetTAlgoRecordRequest, opts ...grpc.CallOption) (*data.TAlgoRecord, error) {
 	out := new(data.TAlgoRecord)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/GetTAlgoRecord", in, out, opts...)
@@ -454,6 +465,8 @@ type OpenapiServer interface {
 	GetList(context.Context, *data.GetListRequest) (*data.GetListResponse, error)
 	// 根据检查号红外检查原始图像数据
 	InfraredImage(context.Context, *data.GetTInfraredCheckRequest) (*data.ListInfraredCheckResponse, error)
+	// 根据检查号获取舌面脉原始图像数据
+	TPatientImage(context.Context, *data.GetTPatientImageRequest) (*data.TPatientImage, error)
 	// 根据检查号和算法标志获取算法结果
 	GetTAlgoRecord(context.Context, *data.GetTAlgoRecordRequest) (*data.TAlgoRecord, error)
 	// 根据就诊流水号获取本次就诊的所有红外检测报告列表:返回检查和报告信息
@@ -547,6 +560,9 @@ func (UnimplementedOpenapiServer) GetList(context.Context, *data.GetListRequest)
 }
 func (UnimplementedOpenapiServer) InfraredImage(context.Context, *data.GetTInfraredCheckRequest) (*data.ListInfraredCheckResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method InfraredImage not implemented")
+}
+func (UnimplementedOpenapiServer) TPatientImage(context.Context, *data.GetTPatientImageRequest) (*data.TPatientImage, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method TPatientImage not implemented")
 }
 func (UnimplementedOpenapiServer) GetTAlgoRecord(context.Context, *data.GetTAlgoRecordRequest) (*data.TAlgoRecord, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetTAlgoRecord not implemented")
@@ -960,6 +976,24 @@ func _Openapi_InfraredImage_Handler(srv interface{}, ctx context.Context, dec fu
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_TPatientImage_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(data.GetTPatientImageRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).TPatientImage(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/TPatientImage",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).TPatientImage(ctx, req.(*data.GetTPatientImageRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _Openapi_GetTAlgoRecord_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(data.GetTAlgoRecordRequest)
 	if err := dec(in); err != nil {
@@ -1280,6 +1314,10 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "InfraredImage",
 			Handler:    _Openapi_InfraredImage_Handler,
+		},
+		{
+			MethodName: "TPatientImage",
+			Handler:    _Openapi_TPatientImage_Handler,
 		},
 		{
 			MethodName: "GetTAlgoRecord",
