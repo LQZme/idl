@@ -50375,7 +50375,7 @@
 				},
 				"external_treats": {
 					"items": {
-						"$ref": "#/definitions/apolloexternal_treatment_planExternalTreatmentPlan",
+						"$ref": "#/definitions/thalloExternalTreatmentPlan",
 						"type": "object"
 					},
 					"title": "外治方案列表",
