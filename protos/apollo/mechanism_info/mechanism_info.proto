@@ -22,7 +22,7 @@ service MechanismInfoService {
       body: "*"
     };
   }
-  //添加编辑机构信息
+  //查询机构信息
   rpc QueryMechanismInfo(QueryMechanismInfoParams) returns (MechanismInfoItem){
     option (google.api.http) = {
       get: "/v1/mechanism_info/{mechanism_code}"
