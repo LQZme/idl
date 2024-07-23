@@ -14347,7 +14347,7 @@
 						}
 					}
 				},
-				"summary": "添加编辑机构信息",
+				"summary": "查询机构信息",
 				"tags": [
 					"MechanismInfoService"
 				]

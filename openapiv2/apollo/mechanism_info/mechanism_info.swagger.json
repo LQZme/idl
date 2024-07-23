@@ -125,7 +125,7 @@
     },
     "/v1/mechanism_info/{mechanism_code}": {
       "get": {
-        "summary": "添加编辑机构信息",
+        "summary": "查询机构信息",
         "operationId": "MechanismInfoService_QueryMechanismInfo",
         "responses": {
           "200": {

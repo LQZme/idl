@@ -27,7 +27,7 @@ type MechanismInfoServiceClient interface {
 	GetMechanismInfo(ctx context.Context, in *GetMechanismInfoParams, opts ...grpc.CallOption) (*GetMechanismInfoResponse, error)
 	// 添加编辑机构信息
 	SaveMechanismInfo(ctx context.Context, in *SaveMechanismInfoParams, opts ...grpc.CallOption) (*emptypb.Empty, error)
-	// 添加编辑机构信息
+	// 查询机构信息
 	QueryMechanismInfo(ctx context.Context, in *QueryMechanismInfoParams, opts ...grpc.CallOption) (*MechanismInfoItem, error)
 }
 
@@ -74,7 +74,7 @@ type MechanismInfoServiceServer interface {
 	GetMechanismInfo(context.Context, *GetMechanismInfoParams) (*GetMechanismInfoResponse, error)
 	// 添加编辑机构信息
 	SaveMechanismInfo(context.Context, *SaveMechanismInfoParams) (*emptypb.Empty, error)
-	// 添加编辑机构信息
+	// 查询机构信息
 	QueryMechanismInfo(context.Context, *QueryMechanismInfoParams) (*MechanismInfoItem, error)
 	mustEmbedUnimplementedMechanismInfoServiceServer()
 }

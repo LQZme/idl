@@ -178,7 +178,7 @@ public final class MechanismInfoServiceGrpc {
 
     /**
      * <pre>
-     *添加编辑机构信息
+     *查询机构信息
      * </pre>
      */
     public void queryMechanismInfo(apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams request,
@@ -251,7 +251,7 @@ public final class MechanismInfoServiceGrpc {
 
     /**
      * <pre>
-     *添加编辑机构信息
+     *查询机构信息
      * </pre>
      */
     public void queryMechanismInfo(apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams request,
@@ -297,7 +297,7 @@ public final class MechanismInfoServiceGrpc {
 
     /**
      * <pre>
-     *添加编辑机构信息
+     *查询机构信息
      * </pre>
      */
     public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem queryMechanismInfo(apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams request) {
@@ -344,7 +344,7 @@ public final class MechanismInfoServiceGrpc {
 
     /**
      * <pre>
-     *添加编辑机构信息
+     *查询机构信息
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> queryMechanismInfo(
