@@ -387,6 +387,37 @@ public final class PlanServiceGrpc {
     return getGetPlansToAssistedConsultationMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.GetPlansToQiBoConsultationRequest,
+      thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse> getGetPlansToQiBoConsultationMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetPlansToQiBoConsultation",
+      requestType = thallo.ThalloExternalTreatmentPlan.GetPlansToQiBoConsultationRequest.class,
+      responseType = thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.GetPlansToQiBoConsultationRequest,
+      thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse> getGetPlansToQiBoConsultationMethod() {
+    io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.GetPlansToQiBoConsultationRequest, thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse> getGetPlansToQiBoConsultationMethod;
+    if ((getGetPlansToQiBoConsultationMethod = PlanServiceGrpc.getGetPlansToQiBoConsultationMethod) == null) {
+      synchronized (PlanServiceGrpc.class) {
+        if ((getGetPlansToQiBoConsultationMethod = PlanServiceGrpc.getGetPlansToQiBoConsultationMethod) == null) {
+          PlanServiceGrpc.getGetPlansToQiBoConsultationMethod = getGetPlansToQiBoConsultationMethod =
+              io.grpc.MethodDescriptor.<thallo.ThalloExternalTreatmentPlan.GetPlansToQiBoConsultationRequest, thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetPlansToQiBoConsultation"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloExternalTreatmentPlan.GetPlansToQiBoConsultationRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new PlanServiceMethodDescriptorSupplier("GetPlansToQiBoConsultation"))
+              .build();
+        }
+      }
+    }
+    return getGetPlansToQiBoConsultationMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -555,6 +586,16 @@ public final class PlanServiceGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetPlansToAssistedConsultationMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 根据 disease_name 和 syndrome_name 获取外治方案
+     * </pre>
+     */
+    public void getPlansToQiBoConsultation(thallo.ThalloExternalTreatmentPlan.GetPlansToQiBoConsultationRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetPlansToQiBoConsultationMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -641,6 +682,13 @@ public final class PlanServiceGrpc {
                 thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationRequest,
                 thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse>(
                   this, METHODID_GET_PLANS_TO_ASSISTED_CONSULTATION)))
+          .addMethod(
+            getGetPlansToQiBoConsultationMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                thallo.ThalloExternalTreatmentPlan.GetPlansToQiBoConsultationRequest,
+                thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse>(
+                  this, METHODID_GET_PLANS_TO_QI_BO_CONSULTATION)))
           .build();
     }
   }
@@ -790,6 +838,17 @@ public final class PlanServiceGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetPlansToAssistedConsultationMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 根据 disease_name 和 syndrome_name 获取外治方案
+     * </pre>
+     */
+    public void getPlansToQiBoConsultation(thallo.ThalloExternalTreatmentPlan.GetPlansToQiBoConsultationRequest request,
+        io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetPlansToQiBoConsultationMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -924,6 +983,16 @@ public final class PlanServiceGrpc {
     public thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse getPlansToAssistedConsultation(thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetPlansToAssistedConsultationMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 根据 disease_name 和 syndrome_name 获取外治方案
+     * </pre>
+     */
+    public thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse getPlansToQiBoConsultation(thallo.ThalloExternalTreatmentPlan.GetPlansToQiBoConsultationRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetPlansToQiBoConsultationMethod(), getCallOptions(), request);
     }
   }
 
@@ -1072,6 +1141,17 @@ public final class PlanServiceGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetPlansToAssistedConsultationMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 根据 disease_name 和 syndrome_name 获取外治方案
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse> getPlansToQiBoConsultation(
+        thallo.ThalloExternalTreatmentPlan.GetPlansToQiBoConsultationRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetPlansToQiBoConsultationMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_LIST = 0;
@@ -1086,6 +1166,7 @@ public final class PlanServiceGrpc {
   private static final int METHODID_ANDROID_GET_ACUPOINT_LIST = 9;
   private static final int METHODID_GET_ENABLE_PLAN_LIST = 10;
   private static final int METHODID_GET_PLANS_TO_ASSISTED_CONSULTATION = 11;
+  private static final int METHODID_GET_PLANS_TO_QI_BO_CONSULTATION = 12;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -1150,6 +1231,10 @@ public final class PlanServiceGrpc {
           break;
         case METHODID_GET_PLANS_TO_ASSISTED_CONSULTATION:
           serviceImpl.getPlansToAssistedConsultation((thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationRequest) request,
+              (io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse>) responseObserver);
+          break;
+        case METHODID_GET_PLANS_TO_QI_BO_CONSULTATION:
+          serviceImpl.getPlansToQiBoConsultation((thallo.ThalloExternalTreatmentPlan.GetPlansToQiBoConsultationRequest) request,
               (io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.GetPlansToAssistedConsultationResponse>) responseObserver);
           break;
         default:
@@ -1225,6 +1310,7 @@ public final class PlanServiceGrpc {
               .addMethod(getAndroidGetAcupointListMethod())
               .addMethod(getGetEnablePlanListMethod())
               .addMethod(getGetPlansToAssistedConsultationMethod())
+              .addMethod(getGetPlansToQiBoConsultationMethod())
               .build();
         }
       }
