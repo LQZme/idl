@@ -14337,7 +14337,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/mechanism_infoMechanismInfo"
+							"$ref": "#/definitions/mechanism_infoMechanismInfoItem"
 						}
 					},
 					"default": {
@@ -34374,7 +34374,7 @@
 			},
 			"type": "object"
 		},
-		"mechanism_infoSaveMechanismInfoParams": {
+		"mechanism_infoMechanismInfoItem": {
 			"properties": {
 				"address": {
 					"title": "机构地址",
@@ -34395,7 +34395,16 @@
 					"type": "string"
 				},
 				"business_license": {
+					"items": {
+						"type": "string"
+					},
 					"title": "营业执照",
+					"type": "array"
+				},
+				"create_time": {
+					"type": "string"
+				},
+				"creator": {
 					"type": "string"
 				},
 				"credit_code": {
@@ -34403,12 +34412,18 @@
 					"type": "string"
 				},
 				"fire_protection_certificate": {
+					"items": {
+						"type": "string"
+					},
 					"title": "消防许可证",
-					"type": "string"
+					"type": "array"
 				},
 				"health_license": {
+					"items": {
+						"type": "string"
+					},
 					"title": "卫生许可证",
-					"type": "string"
+					"type": "array"
 				},
 				"his": {
 					"format": "int64",
@@ -34419,9 +34434,16 @@
 					"title": "入院须知",
 					"type": "string"
 				},
-				"img": {
-					"title": "机构图片",
+				"id": {
+					"format": "int64",
 					"type": "string"
+				},
+				"img": {
+					"items": {
+						"type": "string"
+					},
+					"title": "机构图片",
+					"type": "array"
 				},
 				"introduction": {
 					"title": "机构介绍",
@@ -34466,8 +34488,11 @@
 					"type": "string"
 				},
 				"medical_license": {
+					"items": {
+						"type": "string"
+					},
 					"title": "医疗许可证",
-					"type": "string"
+					"type": "array"
 				},
 				"online_appointment": {
 					"format": "int64",
@@ -34483,8 +34508,154 @@
 					"type": "string"
 				},
 				"tax_registration_certificate": {
+					"items": {
+						"type": "string"
+					},
 					"title": "税务登记证",
+					"type": "array"
+				},
+				"tel": {
+					"title": "联系电话",
 					"type": "string"
+				},
+				"update_time": {
+					"type": "string"
+				},
+				"updater": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"mechanism_infoSaveMechanismInfoParams": {
+			"properties": {
+				"address": {
+					"title": "机构地址",
+					"type": "string"
+				},
+				"appointment": {
+					"format": "int64",
+					"title": "机构类型 1: 能预约； -1 不能预约",
+					"type": "string"
+				},
+				"area": {
+					"title": "占地面积",
+					"type": "string"
+				},
+				"bed_num": {
+					"format": "int64",
+					"title": "床位数",
+					"type": "string"
+				},
+				"business_license": {
+					"items": {
+						"type": "string"
+					},
+					"title": "营业执照",
+					"type": "array"
+				},
+				"credit_code": {
+					"title": "统一社会信用码",
+					"type": "string"
+				},
+				"fire_protection_certificate": {
+					"items": {
+						"type": "string"
+					},
+					"title": "消防许可证",
+					"type": "array"
+				},
+				"health_license": {
+					"items": {
+						"type": "string"
+					},
+					"title": "卫生许可证",
+					"type": "array"
+				},
+				"his": {
+					"format": "int64",
+					"title": "是否对接his",
+					"type": "string"
+				},
+				"hospitalization_notice": {
+					"title": "入院须知",
+					"type": "string"
+				},
+				"img": {
+					"items": {
+						"type": "string"
+					},
+					"title": "机构图片",
+					"type": "array"
+				},
+				"introduction": {
+					"title": "机构介绍",
+					"type": "string"
+				},
+				"legal_person": {
+					"title": "法人代表",
+					"type": "string"
+				},
+				"legal_person_id": {
+					"title": "法人代表身份证号",
+					"type": "string"
+				},
+				"legal_person_tel": {
+					"title": "法人代表联系电话",
+					"type": "string"
+				},
+				"level": {
+					"title": "机构等级",
+					"type": "string"
+				},
+				"manufacturer": {
+					"title": "厂商名称",
+					"type": "string"
+				},
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
+				"mechanism_name": {
+					"title": "机构名称",
+					"type": "string"
+				},
+				"mechanism_nature": {
+					"format": "int64",
+					"title": "机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它",
+					"type": "string"
+				},
+				"mechanism_type": {
+					"format": "int64",
+					"title": "机构类型 1: 医疗",
+					"type": "string"
+				},
+				"medical_license": {
+					"items": {
+						"type": "string"
+					},
+					"title": "医疗许可证",
+					"type": "array"
+				},
+				"online_appointment": {
+					"format": "int64",
+					"title": "线上预约",
+					"type": "string"
+				},
+				"platform_service_agreement": {
+					"title": "平台服务协议",
+					"type": "string"
+				},
+				"privacy_policy": {
+					"title": "隐私政策",
+					"type": "string"
+				},
+				"tax_registration_certificate": {
+					"items": {
+						"type": "string"
+					},
+					"title": "税务登记证",
+					"type": "array"
 				},
 				"tel": {
 					"title": "联系电话",

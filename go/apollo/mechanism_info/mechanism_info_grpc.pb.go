@@ -28,7 +28,7 @@ type MechanismInfoServiceClient interface {
 	// 添加编辑机构信息
 	SaveMechanismInfo(ctx context.Context, in *SaveMechanismInfoParams, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 添加编辑机构信息
-	QueryMechanismInfo(ctx context.Context, in *QueryMechanismInfoParams, opts ...grpc.CallOption) (*MechanismInfo, error)
+	QueryMechanismInfo(ctx context.Context, in *QueryMechanismInfoParams, opts ...grpc.CallOption) (*MechanismInfoItem, error)
 }
 
 type mechanismInfoServiceClient struct {
@@ -57,8 +57,8 @@ func (c *mechanismInfoServiceClient) SaveMechanismInfo(ctx context.Context, in *
 	return out, nil
 }
 
-func (c *mechanismInfoServiceClient) QueryMechanismInfo(ctx context.Context, in *QueryMechanismInfoParams, opts ...grpc.CallOption) (*MechanismInfo, error) {
-	out := new(MechanismInfo)
+func (c *mechanismInfoServiceClient) QueryMechanismInfo(ctx context.Context, in *QueryMechanismInfoParams, opts ...grpc.CallOption) (*MechanismInfoItem, error) {
+	out := new(MechanismInfoItem)
 	err := c.cc.Invoke(ctx, "/apollo.mechanism_info.MechanismInfoService/QueryMechanismInfo", in, out, opts...)
 	if err != nil {
 		return nil, err
@@ -75,7 +75,7 @@ type MechanismInfoServiceServer interface {
 	// 添加编辑机构信息
 	SaveMechanismInfo(context.Context, *SaveMechanismInfoParams) (*emptypb.Empty, error)
 	// 添加编辑机构信息
-	QueryMechanismInfo(context.Context, *QueryMechanismInfoParams) (*MechanismInfo, error)
+	QueryMechanismInfo(context.Context, *QueryMechanismInfoParams) (*MechanismInfoItem, error)
 	mustEmbedUnimplementedMechanismInfoServiceServer()
 }
 
@@ -89,7 +89,7 @@ func (UnimplementedMechanismInfoServiceServer) GetMechanismInfo(context.Context,
 func (UnimplementedMechanismInfoServiceServer) SaveMechanismInfo(context.Context, *SaveMechanismInfoParams) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method SaveMechanismInfo not implemented")
 }
-func (UnimplementedMechanismInfoServiceServer) QueryMechanismInfo(context.Context, *QueryMechanismInfoParams) (*MechanismInfo, error) {
+func (UnimplementedMechanismInfoServiceServer) QueryMechanismInfo(context.Context, *QueryMechanismInfoParams) (*MechanismInfoItem, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method QueryMechanismInfo not implemented")
 }
 func (UnimplementedMechanismInfoServiceServer) mustEmbedUnimplementedMechanismInfoServiceServer() {}

@@ -78,28 +78,28 @@ public final class MechanismInfoServiceGrpc {
   }
 
   private static volatile io.grpc.MethodDescriptor<apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams,
-      apollo.mechanism_info.MechanismInfoClass.MechanismInfo> getQueryMechanismInfoMethod;
+      apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> getQueryMechanismInfoMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "QueryMechanismInfo",
       requestType = apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams.class,
-      responseType = apollo.mechanism_info.MechanismInfoClass.MechanismInfo.class,
+      responseType = apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
   public static io.grpc.MethodDescriptor<apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams,
-      apollo.mechanism_info.MechanismInfoClass.MechanismInfo> getQueryMechanismInfoMethod() {
-    io.grpc.MethodDescriptor<apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams, apollo.mechanism_info.MechanismInfoClass.MechanismInfo> getQueryMechanismInfoMethod;
+      apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> getQueryMechanismInfoMethod() {
+    io.grpc.MethodDescriptor<apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> getQueryMechanismInfoMethod;
     if ((getQueryMechanismInfoMethod = MechanismInfoServiceGrpc.getQueryMechanismInfoMethod) == null) {
       synchronized (MechanismInfoServiceGrpc.class) {
         if ((getQueryMechanismInfoMethod = MechanismInfoServiceGrpc.getQueryMechanismInfoMethod) == null) {
           MechanismInfoServiceGrpc.getQueryMechanismInfoMethod = getQueryMechanismInfoMethod =
-              io.grpc.MethodDescriptor.<apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams, apollo.mechanism_info.MechanismInfoClass.MechanismInfo>newBuilder()
+              io.grpc.MethodDescriptor.<apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "QueryMechanismInfo"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  apollo.mechanism_info.MechanismInfoClass.MechanismInfo.getDefaultInstance()))
+                  apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.getDefaultInstance()))
               .setSchemaDescriptor(new MechanismInfoServiceMethodDescriptorSupplier("QueryMechanismInfo"))
               .build();
         }
@@ -182,7 +182,7 @@ public final class MechanismInfoServiceGrpc {
      * </pre>
      */
     public void queryMechanismInfo(apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams request,
-        io.grpc.stub.StreamObserver<apollo.mechanism_info.MechanismInfoClass.MechanismInfo> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryMechanismInfoMethod(), responseObserver);
     }
 
@@ -207,7 +207,7 @@ public final class MechanismInfoServiceGrpc {
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
                 apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams,
-                apollo.mechanism_info.MechanismInfoClass.MechanismInfo>(
+                apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem>(
                   this, METHODID_QUERY_MECHANISM_INFO)))
           .build();
     }
@@ -255,7 +255,7 @@ public final class MechanismInfoServiceGrpc {
      * </pre>
      */
     public void queryMechanismInfo(apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams request,
-        io.grpc.stub.StreamObserver<apollo.mechanism_info.MechanismInfoClass.MechanismInfo> responseObserver) {
+        io.grpc.stub.StreamObserver<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getQueryMechanismInfoMethod(), getCallOptions()), request, responseObserver);
     }
@@ -300,7 +300,7 @@ public final class MechanismInfoServiceGrpc {
      *添加编辑机构信息
      * </pre>
      */
-    public apollo.mechanism_info.MechanismInfoClass.MechanismInfo queryMechanismInfo(apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams request) {
+    public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem queryMechanismInfo(apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getQueryMechanismInfoMethod(), getCallOptions(), request);
     }
@@ -347,7 +347,7 @@ public final class MechanismInfoServiceGrpc {
      *添加编辑机构信息
      * </pre>
      */
-    public com.google.common.util.concurrent.ListenableFuture<apollo.mechanism_info.MechanismInfoClass.MechanismInfo> queryMechanismInfo(
+    public com.google.common.util.concurrent.ListenableFuture<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> queryMechanismInfo(
         apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getQueryMechanismInfoMethod(), getCallOptions()), request);
@@ -385,7 +385,7 @@ public final class MechanismInfoServiceGrpc {
           break;
         case METHODID_QUERY_MECHANISM_INFO:
           serviceImpl.queryMechanismInfo((apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams) request,
-              (io.grpc.stub.StreamObserver<apollo.mechanism_info.MechanismInfoClass.MechanismInfo>) responseObserver);
+              (io.grpc.stub.StreamObserver<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem>) responseObserver);
           break;
         default:
           throw new AssertionError();
