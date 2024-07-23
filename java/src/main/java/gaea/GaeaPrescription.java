@@ -42115,7 +42115,7 @@ public final class GaeaPrescription {
       " \001(\005\022/\n\005drugs\030\005 \003(\0132 .gaea.SwitchPrescri" +
       "ptionTypeDrug\"Q\n\036SwitchPrescriptionTypeR" +
       "esponse\022/\n\005drugs\030\005 \003(\0132 .gaea.SwitchPres" +
-      "criptionTypeDrug2\206\013\n\023PrescriptionService" +
+      "criptionTypeDrug2\211\013\n\023PrescriptionService" +
       "\022z\n\014CreateUpdate\022%.gaea.PrescriptionCrea" +
       "teUpdateRequest\032&.gaea.PrescriptionCreat" +
       "eUpdateResponse\"\033\202\323\344\223\002\025\"\020/v1/prescriptio" +
@@ -42145,14 +42145,14 @@ public final class GaeaPrescription {
       "Data\022\".gaea.PaymentOrderPrintDataRequest" +
       "\032#.gaea.PaymentOrderPrintDataResponse\"8\202" +
       "\323\344\223\0022\0220/v1/payment/prescription/print/{p" +
-      "rescription_no}\022\202\001\n\026SwitchPrescriptionTy" +
+      "rescription_no}\022\205\001\n\026SwitchPrescriptionTy" +
       "pe\022#.gaea.SwitchPrescriptionTypeRequest\032" +
-      "$.gaea.SwitchPrescriptionTypeResponse\"\035\202" +
-      "\323\344\223\002\027\"\025/v1/prescription/type\022S\n\021Prescrip" +
-      "tionCheck\022\033.gaea.PrescriptionNoRequest\032\037" +
-      ".gaea.PrescriptionCheckResponse\"\000B@\n\004gae" +
-      "aB\020GaeaPrescriptionZ&gitlab.yzygs.com/ph" +
-      "ysician/idl/go/gaeab\006proto3"
+      "$.gaea.SwitchPrescriptionTypeResponse\" \202" +
+      "\323\344\223\002\032\"\025/v1/prescription/type:\001*\022S\n\021Presc" +
+      "riptionCheck\022\033.gaea.PrescriptionNoReques" +
+      "t\032\037.gaea.PrescriptionCheckResponse\"\000B@\n\004" +
+      "gaeaB\020GaeaPrescriptionZ&gitlab.yzygs.com" +
+      "/physician/idl/go/gaeab\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

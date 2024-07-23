@@ -18969,20 +18969,12 @@
 				"operationId": "PrescriptionService_SwitchPrescriptionType",
 				"parameters": [
 					{
-						"description": "原始处方类型 1 饮片处方 2 颗粒处方",
-						"format": "int32",
-						"in": "query",
-						"name": "source_type",
-						"required": false,
-						"type": "integer"
-					},
-					{
-						"description": "目标处方类型 1 饮片处方 2 颗粒处方",
-						"format": "int32",
-						"in": "query",
-						"name": "target_type",
-						"required": false,
-						"type": "integer"
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaSwitchPrescriptionTypeRequest"
+						}
 					}
 				],
 				"responses": {
@@ -33084,6 +33076,28 @@
 				"unit": {
 					"title": "单位",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"gaeaSwitchPrescriptionTypeRequest": {
+			"properties": {
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/gaeaSwitchPrescriptionTypeDrug",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"source_type": {
+					"format": "int32",
+					"title": "原始处方类型 1 饮片处方 2 颗粒处方",
+					"type": "integer"
+				},
+				"target_type": {
+					"format": "int32",
+					"title": "目标处方类型 1 饮片处方 2 颗粒处方",
+					"type": "integer"
 				}
 			},
 			"type": "object"
