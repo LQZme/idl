@@ -41,7 +41,7 @@ message GetMechanismInfoParams {
 }
 
 message GetMechanismInfoResponse {
-  repeated MechanismInfo info = 1;
+  repeated MechanismInfoItem info = 1;
   int64 total = 2;
 }
 
