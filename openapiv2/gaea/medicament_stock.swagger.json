@@ -712,7 +712,8 @@
           "title": "药品编码"
         },
         "occupyQuantity": {
-          "type": "string",
+          "type": "integer",
+          "format": "int32",
           "title": "占用数量"
         }
       }
