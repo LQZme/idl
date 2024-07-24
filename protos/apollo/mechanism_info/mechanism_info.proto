@@ -16,7 +16,7 @@ service MechanismInfoService {
     };
   }
   //添加编辑机构信息
-  rpc SaveMechanismInfo(SaveMechanismInfoParams) returns (google.protobuf.Empty){
+  rpc SaveMechanismInfo(SaveMechanismInfoParams) returns (google.protobuf.Empty){ 
     option (google.api.http) = {
       post: "/v1/mechanism_info"
       body: "*"

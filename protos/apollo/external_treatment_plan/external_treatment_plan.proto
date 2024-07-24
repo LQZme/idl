@@ -317,6 +317,7 @@ message GetPlanByCodeRequest {
 message MechanismInfo {
   string mechanism_code = 1; // 机构code
   string mechanism_name = 2; // 机构名称
+  string superior = 3; // 上级部门
 }
 
 message ExternalTreatmentPlanTypeResp {
