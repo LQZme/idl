@@ -1160,27 +1160,27 @@ public final class MechanismInfoClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
-    java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfo> 
+    java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> 
         getInfoList();
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
-    apollo.mechanism_info.MechanismInfoClass.MechanismInfo getInfo(int index);
+    apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem getInfo(int index);
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
     int getInfoCount();
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
-    java.util.List<? extends apollo.mechanism_info.MechanismInfoClass.MechanismInfoOrBuilder> 
+    java.util.List<? extends apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder> 
         getInfoOrBuilderList();
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
-    apollo.mechanism_info.MechanismInfoClass.MechanismInfoOrBuilder getInfoOrBuilder(
+    apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder getInfoOrBuilder(
         int index);
 
     /**
@@ -1227,41 +1227,41 @@ public final class MechanismInfoClass {
 
     public static final int INFO_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfo> info_;
+    private java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> info_;
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfo> getInfoList() {
+    public java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> getInfoList() {
       return info_;
     }
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends apollo.mechanism_info.MechanismInfoClass.MechanismInfoOrBuilder> 
+    public java.util.List<? extends apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder> 
         getInfoOrBuilderList() {
       return info_;
     }
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
     @java.lang.Override
     public int getInfoCount() {
       return info_.size();
     }
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
     @java.lang.Override
-    public apollo.mechanism_info.MechanismInfoClass.MechanismInfo getInfo(int index) {
+    public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem getInfo(int index) {
       return info_.get(index);
     }
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
     @java.lang.Override
-    public apollo.mechanism_info.MechanismInfoClass.MechanismInfoOrBuilder getInfoOrBuilder(
+    public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder getInfoOrBuilder(
         int index) {
       return info_.get(index);
     }
@@ -1641,9 +1641,9 @@ public final class MechanismInfoClass {
                 done = true;
                 break;
               case 10: {
-                apollo.mechanism_info.MechanismInfoClass.MechanismInfo m =
+                apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem m =
                     input.readMessage(
-                        apollo.mechanism_info.MechanismInfoClass.MechanismInfo.parser(),
+                        apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.parser(),
                         extensionRegistry);
                 if (infoBuilder_ == null) {
                   ensureInfoIsMutable();
@@ -1675,22 +1675,22 @@ public final class MechanismInfoClass {
       }
       private int bitField0_;
 
-      private java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfo> info_ =
+      private java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> info_ =
         java.util.Collections.emptyList();
       private void ensureInfoIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          info_ = new java.util.ArrayList<apollo.mechanism_info.MechanismInfoClass.MechanismInfo>(info_);
+          info_ = new java.util.ArrayList<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem>(info_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.mechanism_info.MechanismInfoClass.MechanismInfo, apollo.mechanism_info.MechanismInfoClass.MechanismInfo.Builder, apollo.mechanism_info.MechanismInfoClass.MechanismInfoOrBuilder> infoBuilder_;
+          apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder> infoBuilder_;
 
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfo> getInfoList() {
+      public java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> getInfoList() {
         if (infoBuilder_ == null) {
           return java.util.Collections.unmodifiableList(info_);
         } else {
@@ -1698,7 +1698,7 @@ public final class MechanismInfoClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public int getInfoCount() {
         if (infoBuilder_ == null) {
@@ -1708,9 +1708,9 @@ public final class MechanismInfoClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public apollo.mechanism_info.MechanismInfoClass.MechanismInfo getInfo(int index) {
+      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem getInfo(int index) {
         if (infoBuilder_ == null) {
           return info_.get(index);
         } else {
@@ -1718,10 +1718,10 @@ public final class MechanismInfoClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public Builder setInfo(
-          int index, apollo.mechanism_info.MechanismInfoClass.MechanismInfo value) {
+          int index, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem value) {
         if (infoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -1735,10 +1735,10 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public Builder setInfo(
-          int index, apollo.mechanism_info.MechanismInfoClass.MechanismInfo.Builder builderForValue) {
+          int index, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder builderForValue) {
         if (infoBuilder_ == null) {
           ensureInfoIsMutable();
           info_.set(index, builderForValue.build());
@@ -1749,9 +1749,9 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public Builder addInfo(apollo.mechanism_info.MechanismInfoClass.MechanismInfo value) {
+      public Builder addInfo(apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem value) {
         if (infoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -1765,10 +1765,10 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public Builder addInfo(
-          int index, apollo.mechanism_info.MechanismInfoClass.MechanismInfo value) {
+          int index, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem value) {
         if (infoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -1782,10 +1782,10 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public Builder addInfo(
-          apollo.mechanism_info.MechanismInfoClass.MechanismInfo.Builder builderForValue) {
+          apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder builderForValue) {
         if (infoBuilder_ == null) {
           ensureInfoIsMutable();
           info_.add(builderForValue.build());
@@ -1796,10 +1796,10 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public Builder addInfo(
-          int index, apollo.mechanism_info.MechanismInfoClass.MechanismInfo.Builder builderForValue) {
+          int index, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder builderForValue) {
         if (infoBuilder_ == null) {
           ensureInfoIsMutable();
           info_.add(index, builderForValue.build());
@@ -1810,10 +1810,10 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public Builder addAllInfo(
-          java.lang.Iterable<? extends apollo.mechanism_info.MechanismInfoClass.MechanismInfo> values) {
+          java.lang.Iterable<? extends apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> values) {
         if (infoBuilder_ == null) {
           ensureInfoIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -1825,7 +1825,7 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public Builder clearInfo() {
         if (infoBuilder_ == null) {
@@ -1838,7 +1838,7 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public Builder removeInfo(int index) {
         if (infoBuilder_ == null) {
@@ -1851,16 +1851,16 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public apollo.mechanism_info.MechanismInfoClass.MechanismInfo.Builder getInfoBuilder(
+      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder getInfoBuilder(
           int index) {
         return getInfoFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoOrBuilder getInfoOrBuilder(
+      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder getInfoOrBuilder(
           int index) {
         if (infoBuilder_ == null) {
           return info_.get(index);  } else {
@@ -1868,9 +1868,9 @@ public final class MechanismInfoClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public java.util.List<? extends apollo.mechanism_info.MechanismInfoClass.MechanismInfoOrBuilder> 
+      public java.util.List<? extends apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder> 
            getInfoOrBuilderList() {
         if (infoBuilder_ != null) {
           return infoBuilder_.getMessageOrBuilderList();
@@ -1879,33 +1879,33 @@ public final class MechanismInfoClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public apollo.mechanism_info.MechanismInfoClass.MechanismInfo.Builder addInfoBuilder() {
+      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder addInfoBuilder() {
         return getInfoFieldBuilder().addBuilder(
-            apollo.mechanism_info.MechanismInfoClass.MechanismInfo.getDefaultInstance());
+            apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public apollo.mechanism_info.MechanismInfoClass.MechanismInfo.Builder addInfoBuilder(
+      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder addInfoBuilder(
           int index) {
         return getInfoFieldBuilder().addBuilder(
-            index, apollo.mechanism_info.MechanismInfoClass.MechanismInfo.getDefaultInstance());
+            index, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfo.Builder> 
+      public java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder> 
            getInfoBuilderList() {
         return getInfoFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.mechanism_info.MechanismInfoClass.MechanismInfo, apollo.mechanism_info.MechanismInfoClass.MechanismInfo.Builder, apollo.mechanism_info.MechanismInfoClass.MechanismInfoOrBuilder> 
+          apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder> 
           getInfoFieldBuilder() {
         if (infoBuilder_ == null) {
           infoBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.mechanism_info.MechanismInfoClass.MechanismInfo, apollo.mechanism_info.MechanismInfoClass.MechanismInfo.Builder, apollo.mechanism_info.MechanismInfoClass.MechanismInfoOrBuilder>(
+              apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder>(
                   info_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -19592,56 +19592,18 @@ public final class MechanismInfoClass {
       "ointment\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\022\013\n\003tel\030\003 \001(" +
       "\t\022\030\n\020mechanism_nature\030\004 \001(\003\022\026\n\016mechanism" +
       "_type\030\005 \001(\003\022\014\n\004page\030\006 \001(\003\022\021\n\tpage_size\030\007" +
-      " \001(\003\"]\n\030GetMechanismInfoResponse\0222\n\004info" +
-      "\030\001 \003(\0132$.apollo.mechanism_info.Mechanism" +
-      "Info\022\r\n\005total\030\002 \001(\003\"\334\005\n\rMechanismInfo\022\n\n" +
-      "\002id\030\001 \001(\003\022\026\n\016mechanism_name\030\002 \001(\t\022\026\n\016mec" +
-      "hanism_code\030\003 \001(\t\022\026\n\016mechanism_type\030\004 \001(" +
-      "\003\022\023\n\013appointment\030\005 \001(\003\022\013\n\003tel\030\006 \001(\t\022\017\n\007a" +
-      "ddress\030\007 \001(\t\022\030\n\020mechanism_nature\030\010 \001(\003\022\024" +
-      "\n\014introduction\030\t \001(\t\022\013\n\003img\030\n \001(\t\022\030\n\020bus" +
-      "iness_license\030\013 \001(\t\022\027\n\017medical_license\030\014" +
-      " \001(\t\022$\n\034tax_registration_certificate\030\r \001" +
-      "(\t\022#\n\033fire_protection_certificate\030\016 \001(\t\022" +
-      "\026\n\016health_license\030\017 \001(\t\022\023\n\013credit_code\030\024" +
-      " \001(\t\022\024\n\014legal_person\030\025 \001(\t\022\027\n\017legal_pers" +
-      "on_id\030\026 \001(\t\022\030\n\020legal_person_tel\030\027 \001(\t\022\017\n" +
-      "\007bed_num\030\030 \001(\003\022\014\n\004area\030\031 \001(\t\022\r\n\005level\030\032 " +
-      "\001(\t\022\013\n\003his\030\033 \001(\003\022\024\n\014manufacturer\030\034 \001(\t\022\032" +
-      "\n\022online_appointment\030\035 \001(\003\022\"\n\032platform_s" +
-      "ervice_agreement\030\036 \001(\t\022\026\n\016privacy_policy" +
-      "\030\037 \001(\t\022\036\n\026hospitalization_notice\030  \001(\t\022\017" +
-      "\n\007creator\030\020 \001(\t\022\023\n\013create_time\030\021 \001(\t\022\017\n\007" +
-      "updater\030\022 \001(\t\022\023\n\013update_time\030\023 \001(\t\"\340\005\n\021M" +
-      "echanismInfoItem\022\n\n\002id\030\001 \001(\003\022\026\n\016mechanis" +
-      "m_name\030\002 \001(\t\022\026\n\016mechanism_code\030\003 \001(\t\022\026\n\016" +
-      "mechanism_type\030\004 \001(\003\022\023\n\013appointment\030\005 \001(" +
-      "\003\022\013\n\003tel\030\006 \001(\t\022\017\n\007address\030\007 \001(\t\022\030\n\020mecha" +
-      "nism_nature\030\010 \001(\003\022\024\n\014introduction\030\t \001(\t\022" +
-      "\013\n\003img\030\n \003(\t\022\030\n\020business_license\030\013 \003(\t\022\027" +
-      "\n\017medical_license\030\014 \003(\t\022$\n\034tax_registrat" +
-      "ion_certificate\030\r \003(\t\022#\n\033fire_protection" +
-      "_certificate\030\016 \003(\t\022\026\n\016health_license\030\017 \003" +
-      "(\t\022\023\n\013credit_code\030\024 \001(\t\022\024\n\014legal_person\030" +
-      "\025 \001(\t\022\027\n\017legal_person_id\030\026 \001(\t\022\030\n\020legal_" +
-      "person_tel\030\027 \001(\t\022\017\n\007bed_num\030\030 \001(\003\022\014\n\004are" +
-      "a\030\031 \001(\t\022\r\n\005level\030\032 \001(\t\022\013\n\003his\030\033 \001(\003\022\024\n\014m" +
-      "anufacturer\030\034 \001(\t\022\032\n\022online_appointment\030" +
-      "\035 \001(\003\022\"\n\032platform_service_agreement\030\036 \001(" +
-      "\t\022\026\n\016privacy_policy\030\037 \001(\t\022\036\n\026hospitaliza" +
-      "tion_notice\030  \001(\t\022\017\n\007creator\030\020 \001(\t\022\023\n\013cr" +
-      "eate_time\030\021 \001(\t\022\017\n\007updater\030\022 \001(\t\022\023\n\013upda" +
-      "te_time\030\023 \001(\t\"2\n\030QueryMechanismInfoParam" +
-      "s\022\026\n\016mechanism_code\030\001 \001(\t\"\216\005\n\027SaveMechan" +
-      "ismInfoParams\022\026\n\016mechanism_name\030\002 \001(\t\022\026\n" +
+      " \001(\003\"a\n\030GetMechanismInfoResponse\0226\n\004info" +
+      "\030\001 \003(\0132(.apollo.mechanism_info.Mechanism" +
+      "InfoItem\022\r\n\005total\030\002 \001(\003\"\334\005\n\rMechanismInf" +
+      "o\022\n\n\002id\030\001 \001(\003\022\026\n\016mechanism_name\030\002 \001(\t\022\026\n" +
       "\016mechanism_code\030\003 \001(\t\022\026\n\016mechanism_type\030" +
       "\004 \001(\003\022\023\n\013appointment\030\005 \001(\003\022\013\n\003tel\030\006 \001(\t\022" +
       "\017\n\007address\030\007 \001(\t\022\030\n\020mechanism_nature\030\010 \001" +
-      "(\003\022\024\n\014introduction\030\t \001(\t\022\013\n\003img\030\n \003(\t\022\030\n" +
-      "\020business_license\030\013 \003(\t\022\027\n\017medical_licen" +
-      "se\030\014 \003(\t\022$\n\034tax_registration_certificate" +
-      "\030\r \003(\t\022#\n\033fire_protection_certificate\030\016 " +
-      "\003(\t\022\026\n\016health_license\030\017 \003(\t\022\023\n\013credit_co" +
+      "(\003\022\024\n\014introduction\030\t \001(\t\022\013\n\003img\030\n \001(\t\022\030\n" +
+      "\020business_license\030\013 \001(\t\022\027\n\017medical_licen" +
+      "se\030\014 \001(\t\022$\n\034tax_registration_certificate" +
+      "\030\r \001(\t\022#\n\033fire_protection_certificate\030\016 " +
+      "\001(\t\022\026\n\016health_license\030\017 \001(\t\022\023\n\013credit_co" +
       "de\030\024 \001(\t\022\024\n\014legal_person\030\025 \001(\t\022\027\n\017legal_" +
       "person_id\030\026 \001(\t\022\030\n\020legal_person_tel\030\027 \001(" +
       "\t\022\017\n\007bed_num\030\030 \001(\003\022\014\n\004area\030\031 \001(\t\022\r\n\005leve" +
@@ -19649,21 +19611,59 @@ public final class MechanismInfoClass {
       "(\t\022\032\n\022online_appointment\030\035 \001(\003\022\"\n\032platfo" +
       "rm_service_agreement\030\036 \001(\t\022\026\n\016privacy_po" +
       "licy\030\037 \001(\t\022\036\n\026hospitalization_notice\030  \001" +
-      "(\t2\302\003\n\024MechanismInfoService\022\216\001\n\020GetMecha" +
-      "nismInfo\022-.apollo.mechanism_info.GetMech" +
-      "anismInfoParams\032/.apollo.mechanism_info." +
-      "GetMechanismInfoResponse\"\032\202\323\344\223\002\024\022\022/v1/me" +
-      "chanism_info\022z\n\021SaveMechanismInfo\022..apol" +
-      "lo.mechanism_info.SaveMechanismInfoParam" +
-      "s\032\026.google.protobuf.Empty\"\035\202\323\344\223\002\027\"\022/v1/m" +
-      "echanism_info:\001*\022\234\001\n\022QueryMechanismInfo\022" +
-      "/.apollo.mechanism_info.QueryMechanismIn" +
-      "foParams\032(.apollo.mechanism_info.Mechani" +
-      "smInfoItem\"+\202\323\344\223\002%\022#/v1/mechanism_info/{" +
-      "mechanism_code}Bd\n\025apollo.mechanism_info" +
-      "B\022MechanismInfoClassZ7gitlab.yzygs.com/p" +
-      "hysician/idl/go/apollo/mechanism_infob\006p" +
-      "roto3"
+      "(\t\022\017\n\007creator\030\020 \001(\t\022\023\n\013create_time\030\021 \001(\t" +
+      "\022\017\n\007updater\030\022 \001(\t\022\023\n\013update_time\030\023 \001(\t\"\340" +
+      "\005\n\021MechanismInfoItem\022\n\n\002id\030\001 \001(\003\022\026\n\016mech" +
+      "anism_name\030\002 \001(\t\022\026\n\016mechanism_code\030\003 \001(\t" +
+      "\022\026\n\016mechanism_type\030\004 \001(\003\022\023\n\013appointment\030" +
+      "\005 \001(\003\022\013\n\003tel\030\006 \001(\t\022\017\n\007address\030\007 \001(\t\022\030\n\020m" +
+      "echanism_nature\030\010 \001(\003\022\024\n\014introduction\030\t " +
+      "\001(\t\022\013\n\003img\030\n \003(\t\022\030\n\020business_license\030\013 \003" +
+      "(\t\022\027\n\017medical_license\030\014 \003(\t\022$\n\034tax_regis" +
+      "tration_certificate\030\r \003(\t\022#\n\033fire_protec" +
+      "tion_certificate\030\016 \003(\t\022\026\n\016health_license" +
+      "\030\017 \003(\t\022\023\n\013credit_code\030\024 \001(\t\022\024\n\014legal_per" +
+      "son\030\025 \001(\t\022\027\n\017legal_person_id\030\026 \001(\t\022\030\n\020le" +
+      "gal_person_tel\030\027 \001(\t\022\017\n\007bed_num\030\030 \001(\003\022\014\n" +
+      "\004area\030\031 \001(\t\022\r\n\005level\030\032 \001(\t\022\013\n\003his\030\033 \001(\003\022" +
+      "\024\n\014manufacturer\030\034 \001(\t\022\032\n\022online_appointm" +
+      "ent\030\035 \001(\003\022\"\n\032platform_service_agreement\030" +
+      "\036 \001(\t\022\026\n\016privacy_policy\030\037 \001(\t\022\036\n\026hospita" +
+      "lization_notice\030  \001(\t\022\017\n\007creator\030\020 \001(\t\022\023" +
+      "\n\013create_time\030\021 \001(\t\022\017\n\007updater\030\022 \001(\t\022\023\n\013" +
+      "update_time\030\023 \001(\t\"2\n\030QueryMechanismInfoP" +
+      "arams\022\026\n\016mechanism_code\030\001 \001(\t\"\216\005\n\027SaveMe" +
+      "chanismInfoParams\022\026\n\016mechanism_name\030\002 \001(" +
+      "\t\022\026\n\016mechanism_code\030\003 \001(\t\022\026\n\016mechanism_t" +
+      "ype\030\004 \001(\003\022\023\n\013appointment\030\005 \001(\003\022\013\n\003tel\030\006 " +
+      "\001(\t\022\017\n\007address\030\007 \001(\t\022\030\n\020mechanism_nature" +
+      "\030\010 \001(\003\022\024\n\014introduction\030\t \001(\t\022\013\n\003img\030\n \003(" +
+      "\t\022\030\n\020business_license\030\013 \003(\t\022\027\n\017medical_l" +
+      "icense\030\014 \003(\t\022$\n\034tax_registration_certifi" +
+      "cate\030\r \003(\t\022#\n\033fire_protection_certificat" +
+      "e\030\016 \003(\t\022\026\n\016health_license\030\017 \003(\t\022\023\n\013credi" +
+      "t_code\030\024 \001(\t\022\024\n\014legal_person\030\025 \001(\t\022\027\n\017le" +
+      "gal_person_id\030\026 \001(\t\022\030\n\020legal_person_tel\030" +
+      "\027 \001(\t\022\017\n\007bed_num\030\030 \001(\003\022\014\n\004area\030\031 \001(\t\022\r\n\005" +
+      "level\030\032 \001(\t\022\013\n\003his\030\033 \001(\003\022\024\n\014manufacturer" +
+      "\030\034 \001(\t\022\032\n\022online_appointment\030\035 \001(\003\022\"\n\032pl" +
+      "atform_service_agreement\030\036 \001(\t\022\026\n\016privac" +
+      "y_policy\030\037 \001(\t\022\036\n\026hospitalization_notice" +
+      "\030  \001(\t2\302\003\n\024MechanismInfoService\022\216\001\n\020GetM" +
+      "echanismInfo\022-.apollo.mechanism_info.Get" +
+      "MechanismInfoParams\032/.apollo.mechanism_i" +
+      "nfo.GetMechanismInfoResponse\"\032\202\323\344\223\002\024\022\022/v" +
+      "1/mechanism_info\022z\n\021SaveMechanismInfo\022.." +
+      "apollo.mechanism_info.SaveMechanismInfoP" +
+      "arams\032\026.google.protobuf.Empty\"\035\202\323\344\223\002\027\"\022/" +
+      "v1/mechanism_info:\001*\022\234\001\n\022QueryMechanismI" +
+      "nfo\022/.apollo.mechanism_info.QueryMechani" +
+      "smInfoParams\032(.apollo.mechanism_info.Mec" +
+      "hanismInfoItem\"+\202\323\344\223\002%\022#/v1/mechanism_in" +
+      "fo/{mechanism_code}Bd\n\025apollo.mechanism_" +
+      "infoB\022MechanismInfoClassZ7gitlab.yzygs.c" +
+      "om/physician/idl/go/apollo/mechanism_inf" +
+      "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
