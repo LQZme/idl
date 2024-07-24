@@ -3339,20 +3339,10 @@ public final class MedicamentStock {
      * 占用数量
      * </pre>
      *
-     * <code>string occupyQuantity = 2;</code>
+     * <code>int32 occupyQuantity = 2;</code>
      * @return The occupyQuantity.
      */
-    java.lang.String getOccupyQuantity();
-    /**
-     * <pre>
-     * 占用数量
-     * </pre>
-     *
-     * <code>string occupyQuantity = 2;</code>
-     * @return The bytes for occupyQuantity.
-     */
-    com.google.protobuf.ByteString
-        getOccupyQuantityBytes();
+    int getOccupyQuantity();
   }
   /**
    * Protobuf type {@code gaea.MedicamentInfo}
@@ -3368,7 +3358,6 @@ public final class MedicamentStock {
     }
     private MedicamentInfo() {
       medicamentCode_ = "";
-      occupyQuantity_ = "";
     }
 
     @java.lang.Override
@@ -3439,50 +3428,18 @@ public final class MedicamentStock {
     }
 
     public static final int OCCUPYQUANTITY_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object occupyQuantity_ = "";
+    private int occupyQuantity_ = 0;
     /**
      * <pre>
      * 占用数量
      * </pre>
      *
-     * <code>string occupyQuantity = 2;</code>
+     * <code>int32 occupyQuantity = 2;</code>
      * @return The occupyQuantity.
      */
     @java.lang.Override
-    public java.lang.String getOccupyQuantity() {
-      java.lang.Object ref = occupyQuantity_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        occupyQuantity_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 占用数量
-     * </pre>
-     *
-     * <code>string occupyQuantity = 2;</code>
-     * @return The bytes for occupyQuantity.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getOccupyQuantityBytes() {
-      java.lang.Object ref = occupyQuantity_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        occupyQuantity_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public int getOccupyQuantity() {
+      return occupyQuantity_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -3502,8 +3459,8 @@ public final class MedicamentStock {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicamentCode_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 1, medicamentCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(occupyQuantity_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, occupyQuantity_);
+      if (occupyQuantity_ != 0) {
+        output.writeInt32(2, occupyQuantity_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -3517,8 +3474,9 @@ public final class MedicamentStock {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(medicamentCode_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, medicamentCode_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(occupyQuantity_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, occupyQuantity_);
+      if (occupyQuantity_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(2, occupyQuantity_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -3537,8 +3495,8 @@ public final class MedicamentStock {
 
       if (!getMedicamentCode()
           .equals(other.getMedicamentCode())) return false;
-      if (!getOccupyQuantity()
-          .equals(other.getOccupyQuantity())) return false;
+      if (getOccupyQuantity()
+          != other.getOccupyQuantity()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3553,7 +3511,7 @@ public final class MedicamentStock {
       hash = (37 * hash) + MEDICAMENTCODE_FIELD_NUMBER;
       hash = (53 * hash) + getMedicamentCode().hashCode();
       hash = (37 * hash) + OCCUPYQUANTITY_FIELD_NUMBER;
-      hash = (53 * hash) + getOccupyQuantity().hashCode();
+      hash = (53 * hash) + getOccupyQuantity();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3686,7 +3644,7 @@ public final class MedicamentStock {
         super.clear();
         bitField0_ = 0;
         medicamentCode_ = "";
-        occupyQuantity_ = "";
+        occupyQuantity_ = 0;
         return this;
       }
 
@@ -3777,10 +3735,8 @@ public final class MedicamentStock {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getOccupyQuantity().isEmpty()) {
-          occupyQuantity_ = other.occupyQuantity_;
-          bitField0_ |= 0x00000002;
-          onChanged();
+        if (other.getOccupyQuantity() != 0) {
+          setOccupyQuantity(other.getOccupyQuantity());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -3813,11 +3769,11 @@ public final class MedicamentStock {
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 18: {
-                occupyQuantity_ = input.readStringRequireUtf8();
+              case 16: {
+                occupyQuantity_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 18
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3927,60 +3883,30 @@ public final class MedicamentStock {
         return this;
       }
 
-      private java.lang.Object occupyQuantity_ = "";
+      private int occupyQuantity_ ;
       /**
        * <pre>
        * 占用数量
        * </pre>
        *
-       * <code>string occupyQuantity = 2;</code>
+       * <code>int32 occupyQuantity = 2;</code>
        * @return The occupyQuantity.
        */
-      public java.lang.String getOccupyQuantity() {
-        java.lang.Object ref = occupyQuantity_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          occupyQuantity_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public int getOccupyQuantity() {
+        return occupyQuantity_;
       }
       /**
        * <pre>
        * 占用数量
        * </pre>
        *
-       * <code>string occupyQuantity = 2;</code>
-       * @return The bytes for occupyQuantity.
-       */
-      public com.google.protobuf.ByteString
-          getOccupyQuantityBytes() {
-        java.lang.Object ref = occupyQuantity_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          occupyQuantity_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 占用数量
-       * </pre>
-       *
-       * <code>string occupyQuantity = 2;</code>
+       * <code>int32 occupyQuantity = 2;</code>
        * @param value The occupyQuantity to set.
        * @return This builder for chaining.
        */
-      public Builder setOccupyQuantity(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setOccupyQuantity(int value) {
+
         occupyQuantity_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
@@ -3991,30 +3917,12 @@ public final class MedicamentStock {
        * 占用数量
        * </pre>
        *
-       * <code>string occupyQuantity = 2;</code>
+       * <code>int32 occupyQuantity = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearOccupyQuantity() {
-        occupyQuantity_ = getDefaultInstance().getOccupyQuantity();
         bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 占用数量
-       * </pre>
-       *
-       * <code>string occupyQuantity = 2;</code>
-       * @param value The bytes for occupyQuantity to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOccupyQuantityBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        occupyQuantity_ = value;
-        bitField0_ |= 0x00000002;
+        occupyQuantity_ = 0;
         onChanged();
         return this;
       }
@@ -29114,7 +29022,7 @@ public final class MedicamentStock {
       "hanismCode\030\002 \001(\t\022-\n\017medicamentInfos\030\003 \003(" +
       "\0132\024.gaea.MedicamentInfo\"@\n\016MedicamentInf" +
       "o\022\026\n\016medicamentCode\030\001 \001(\t\022\026\n\016occupyQuant" +
-      "ity\030\002 \001(\t\"9\n\022CheckStockResponse\022#\n\005items" +
+      "ity\030\002 \001(\005\"9\n\022CheckStockResponse\022#\n\005items" +
       "\030\001 \003(\0132\024.gaea.CheckStockItem\"q\n\016CheckSto" +
       "ckItem\022\026\n\016medicamentName\030\001 \001(\t\022\026\n\016medica" +
       "mentCode\030\002 \001(\t\022\031\n\021availableQuantity\030\003 \001(" +

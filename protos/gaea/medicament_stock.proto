@@ -115,7 +115,7 @@ message MedicamentInfo{
   // 药品编码
   string medicamentCode = 1;
   // 占用数量
-  string occupyQuantity = 2;
+  int32 occupyQuantity = 2;
 }
 
 message CheckStockResponse{
