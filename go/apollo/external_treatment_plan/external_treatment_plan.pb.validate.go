@@ -3040,6 +3040,8 @@ func (m *MechanismInfo) validate(all bool) error {
 
 	// no validation rules for MechanismName
 
+	// no validation rules for Superior
+
 	if len(errors) > 0 {
 		return MechanismInfoMultiError(errors)
 	}

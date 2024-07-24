@@ -30579,6 +30579,10 @@
 				"mechanism_name": {
 					"title": "机构名称",
 					"type": "string"
+				},
+				"superior": {
+					"title": "上级部门",
+					"type": "string"
 				}
 			},
 			"type": "object"

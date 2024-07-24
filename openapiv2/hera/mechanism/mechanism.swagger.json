@@ -146,6 +146,10 @@
         "mechanism_name": {
           "type": "string",
           "title": "机构名称"
+        },
+        "superior": {
+          "type": "string",
+          "title": "上级部门"
         }
       }
     },
