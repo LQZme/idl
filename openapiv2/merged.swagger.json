@@ -31615,9 +31615,8 @@
 					"type": "string"
 				},
 				"occupyQuantity": {
-					"format": "int32",
 					"title": "占用数量",
-					"type": "integer"
+					"type": "string"
 				}
 			},
 			"type": "object"
