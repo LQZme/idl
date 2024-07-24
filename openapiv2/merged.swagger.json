@@ -22438,6 +22438,45 @@
 				]
 			}
 		},
+		"/v1/tongue_pulse/ai_tongue_pulse": {
+			"get": {
+				"operationId": "TonguePulseService_GetAiTonguePulse",
+				"parameters": [
+					{
+						"description": "患者id",
+						"in": "query",
+						"name": "patient_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "门诊流水号",
+						"in": "query",
+						"name": "outpatient_no",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/tongue_pulseGetAiTonguePulseResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取AI舌诊脉诊",
+				"tags": [
+					"TonguePulseService"
+				]
+			}
+		},
 		"/v1/tongue_pulse/{id}": {
 			"delete": {
 				"operationId": "TonguePulseService_Delete",
@@ -54715,6 +54754,25 @@
 				"short_name": {
 					"title": "简短名称",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"tongue_pulseGetAiTonguePulseResponse": {
+			"properties": {
+				"pulse_items": {
+					"items": {
+						"$ref": "#/definitions/tongue_pulseTonguePulse",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"tongue_items": {
+					"items": {
+						"$ref": "#/definitions/tongue_pulseTonguePulse",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
