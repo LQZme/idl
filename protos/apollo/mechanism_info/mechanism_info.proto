@@ -149,4 +149,5 @@ message SaveMechanismInfoParams {
   string platform_service_agreement = 30;  // 平台服务协议
   string privacy_policy = 31; // 隐私政策
   string hospitalization_notice = 32; //入院须知
+  string superior = 33; // 上级机构
 }
