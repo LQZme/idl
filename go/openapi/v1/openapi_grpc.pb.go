@@ -9,6 +9,7 @@ package v1
 import (
 	context "context"
 	mechanism_config "gitlab.yzygs.com/physician/idl/go/apollo/mechanism_config"
+	mechanism_info "gitlab.yzygs.com/physician/idl/go/apollo/mechanism_info"
 	medical_record1 "gitlab.yzygs.com/physician/idl/go/apollo/medical_record"
 	report "gitlab.yzygs.com/physician/idl/go/apollo/report"
 	data "gitlab.yzygs.com/physician/idl/go/data"
@@ -98,6 +99,8 @@ type OpenapiClient interface {
 	InfraredMedicalReportPdf(ctx context.Context, in *data.GetDetailRequest, opts ...grpc.CallOption) (*InfraredMedicalReportPdfResponse, error)
 	// 添加设备并绑定机构
 	AddDeviceAndBindMechanism(ctx context.Context, in *AddDeviceAndBindMechanismRequest, opts ...grpc.CallOption) (*AddDeviceAndBindMechanismResponse, error)
+	// 获取机构信息
+	GetMechanismInfo(ctx context.Context, in *mechanism_info.QueryMechanismInfoParams, opts ...grpc.CallOption) (*mechanism_info.MechanismInfoItem, error)
 }
 
 type openapiClient struct {
@@ -387,6 +390,15 @@ func (c *openapiClient) AddDeviceAndBindMechanism(ctx context.Context, in *AddDe
 	return out, nil
 }
 
+func (c *openapiClient) GetMechanismInfo(ctx context.Context, in *mechanism_info.QueryMechanismInfoParams, opts ...grpc.CallOption) (*mechanism_info.MechanismInfoItem, error) {
+	out := new(mechanism_info.MechanismInfoItem)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/GetMechanismInfo", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // OpenapiServer is the server API for Openapi service.
 // All implementations must embed UnimplementedOpenapiServer
 // for forward compatibility
@@ -455,6 +467,8 @@ type OpenapiServer interface {
 	InfraredMedicalReportPdf(context.Context, *data.GetDetailRequest) (*InfraredMedicalReportPdfResponse, error)
 	// 添加设备并绑定机构
 	AddDeviceAndBindMechanism(context.Context, *AddDeviceAndBindMechanismRequest) (*AddDeviceAndBindMechanismResponse, error)
+	// 获取机构信息
+	GetMechanismInfo(context.Context, *mechanism_info.QueryMechanismInfoParams) (*mechanism_info.MechanismInfoItem, error)
 	mustEmbedUnimplementedOpenapiServer()
 }
 
@@ -554,6 +568,9 @@ func (UnimplementedOpenapiServer) InfraredMedicalReportPdf(context.Context, *dat
 }
 func (UnimplementedOpenapiServer) AddDeviceAndBindMechanism(context.Context, *AddDeviceAndBindMechanismRequest) (*AddDeviceAndBindMechanismResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method AddDeviceAndBindMechanism not implemented")
+}
+func (UnimplementedOpenapiServer) GetMechanismInfo(context.Context, *mechanism_info.QueryMechanismInfoParams) (*mechanism_info.MechanismInfoItem, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetMechanismInfo not implemented")
 }
 func (UnimplementedOpenapiServer) mustEmbedUnimplementedOpenapiServer() {}
 
@@ -1126,6 +1143,24 @@ func _Openapi_AddDeviceAndBindMechanism_Handler(srv interface{}, ctx context.Con
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_GetMechanismInfo_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(mechanism_info.QueryMechanismInfoParams)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).GetMechanismInfo(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/GetMechanismInfo",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).GetMechanismInfo(ctx, req.(*mechanism_info.QueryMechanismInfoParams))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // Openapi_ServiceDesc is the grpc.ServiceDesc for Openapi service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -1256,6 +1291,10 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "AddDeviceAndBindMechanism",
 			Handler:    _Openapi_AddDeviceAndBindMechanism_Handler,
+		},
+		{
+			MethodName: "GetMechanismInfo",
+			Handler:    _Openapi_GetMechanismInfo_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

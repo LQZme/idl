@@ -976,6 +976,37 @@ public final class OpenapiGrpc {
     return getAddDeviceAndBindMechanismMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams,
+      apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> getGetMechanismInfoMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetMechanismInfo",
+      requestType = apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams.class,
+      responseType = apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams,
+      apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> getGetMechanismInfoMethod() {
+    io.grpc.MethodDescriptor<apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> getGetMechanismInfoMethod;
+    if ((getGetMechanismInfoMethod = OpenapiGrpc.getGetMechanismInfoMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getGetMechanismInfoMethod = OpenapiGrpc.getGetMechanismInfoMethod) == null) {
+          OpenapiGrpc.getGetMechanismInfoMethod = getGetMechanismInfoMethod =
+              io.grpc.MethodDescriptor.<apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetMechanismInfo"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("GetMechanismInfo"))
+              .build();
+        }
+      }
+    }
+    return getGetMechanismInfoMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -1336,6 +1367,16 @@ public final class OpenapiGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getAddDeviceAndBindMechanismMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 获取机构信息
+     * </pre>
+     */
+    public void getMechanismInfo(apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams request,
+        io.grpc.stub.StreamObserver<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetMechanismInfoMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -1555,6 +1596,13 @@ public final class OpenapiGrpc {
                 openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismRequest,
                 openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismResponse>(
                   this, METHODID_ADD_DEVICE_AND_BIND_MECHANISM)))
+          .addMethod(
+            getGetMechanismInfoMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams,
+                apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem>(
+                  this, METHODID_GET_MECHANISM_INFO)))
           .build();
     }
   }
@@ -1915,6 +1963,17 @@ public final class OpenapiGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getAddDeviceAndBindMechanismMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 获取机构信息
+     * </pre>
+     */
+    public void getMechanismInfo(apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams request,
+        io.grpc.stub.StreamObserver<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetMechanismInfoMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -2241,6 +2300,16 @@ public final class OpenapiGrpc {
     public openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismResponse addDeviceAndBindMechanism(openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getAddDeviceAndBindMechanismMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 获取机构信息
+     * </pre>
+     */
+    public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem getMechanismInfo(apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetMechanismInfoMethod(), getCallOptions(), request);
     }
   }
 
@@ -2600,6 +2669,17 @@ public final class OpenapiGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getAddDeviceAndBindMechanismMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 获取机构信息
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> getMechanismInfo(
+        apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetMechanismInfoMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_AUTH = 0;
@@ -2633,6 +2713,7 @@ public final class OpenapiGrpc {
   private static final int METHODID_MEDICAL_REPORT_DETAIL = 28;
   private static final int METHODID_INFRARED_MEDICAL_REPORT_PDF = 29;
   private static final int METHODID_ADD_DEVICE_AND_BIND_MECHANISM = 30;
+  private static final int METHODID_GET_MECHANISM_INFO = 31;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -2775,6 +2856,10 @@ public final class OpenapiGrpc {
           serviceImpl.addDeviceAndBindMechanism((openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismRequest) request,
               (io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismResponse>) responseObserver);
           break;
+        case METHODID_GET_MECHANISM_INFO:
+          serviceImpl.getMechanismInfo((apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams) request,
+              (io.grpc.stub.StreamObserver<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem>) responseObserver);
+          break;
         default:
           throw new AssertionError();
       }
@@ -2867,6 +2952,7 @@ public final class OpenapiGrpc {
               .addMethod(getMedicalReportDetailMethod())
               .addMethod(getInfraredMedicalReportPdfMethod())
               .addMethod(getAddDeviceAndBindMechanismMethod())
+              .addMethod(getGetMechanismInfoMethod())
               .build();
         }
       }

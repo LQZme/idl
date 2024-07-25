@@ -3180,6 +3180,37 @@
 				]
 			}
 		},
+		"/openapi/v1/mechanism/info": {
+			"get": {
+				"operationId": "Openapi_GetMechanismInfo",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/mechanism_infoMechanismInfoItem"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取机构信息",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/patient": {
 			"get": {
 				"operationId": "Openapi_PatientList",
