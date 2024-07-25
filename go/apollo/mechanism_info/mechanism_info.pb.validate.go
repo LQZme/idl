@@ -375,6 +375,8 @@ func (m *MechanismInfo) validate(all bool) error {
 
 	// no validation rules for UpdateTime
 
+	// no validation rules for Superior
+
 	if len(errors) > 0 {
 		return MechanismInfoMultiError(errors)
 	}
@@ -526,6 +528,8 @@ func (m *MechanismInfoItem) validate(all bool) error {
 	// no validation rules for Updater
 
 	// no validation rules for UpdateTime
+
+	// no validation rules for Superior
 
 	if len(errors) > 0 {
 		return MechanismInfoItemMultiError(errors)
