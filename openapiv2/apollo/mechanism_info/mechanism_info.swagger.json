@@ -463,6 +463,10 @@
         "hospitalization_notice": {
           "type": "string",
           "title": "入院须知"
+        },
+        "superior": {
+          "type": "string",
+          "title": "上级机构"
         }
       }
     },

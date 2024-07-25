@@ -779,6 +779,8 @@ func (m *SaveMechanismInfoParams) validate(all bool) error {
 
 	// no validation rules for HospitalizationNotice
 
+	// no validation rules for Superior
+
 	if len(errors) > 0 {
 		return SaveMechanismInfoParamsMultiError(errors)
 	}
