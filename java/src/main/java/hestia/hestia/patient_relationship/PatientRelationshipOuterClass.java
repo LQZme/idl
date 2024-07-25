@@ -76,7 +76,7 @@ public final class PatientRelationshipOuterClass {
 
     /**
      * <pre>
-     * 身份证号
+     * 证件号
      * </pre>
      *
      * <code>string id_card = 5;</code>
@@ -85,7 +85,7 @@ public final class PatientRelationshipOuterClass {
     java.lang.String getIdCard();
     /**
      * <pre>
-     * 身份证号
+     * 证件号
      * </pre>
      *
      * <code>string id_card = 5;</code>
@@ -93,6 +93,26 @@ public final class PatientRelationshipOuterClass {
      */
     com.google.protobuf.ByteString
         getIdCardBytes();
+
+    /**
+     * <pre>
+     * 证件号类型
+     * </pre>
+     *
+     * <code>string id_card_type = 16;</code>
+     * @return The idCardType.
+     */
+    java.lang.String getIdCardType();
+    /**
+     * <pre>
+     * 证件号类型
+     * </pre>
+     *
+     * <code>string id_card_type = 16;</code>
+     * @return The bytes for idCardType.
+     */
+    com.google.protobuf.ByteString
+        getIdCardTypeBytes();
 
     /**
      * <pre>
@@ -300,6 +320,7 @@ public final class PatientRelationshipOuterClass {
       name_ = "";
       phone_ = "";
       idCard_ = "";
+      idCardType_ = "";
       birthday_ = "";
       patientId_ = "";
       supPatientId_ = "";
@@ -456,7 +477,7 @@ public final class PatientRelationshipOuterClass {
     private volatile java.lang.Object idCard_ = "";
     /**
      * <pre>
-     * 身份证号
+     * 证件号
      * </pre>
      *
      * <code>string id_card = 5;</code>
@@ -477,7 +498,7 @@ public final class PatientRelationshipOuterClass {
     }
     /**
      * <pre>
-     * 身份证号
+     * 证件号
      * </pre>
      *
      * <code>string id_card = 5;</code>
@@ -492,6 +513,53 @@ public final class PatientRelationshipOuterClass {
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         idCard_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ID_CARD_TYPE_FIELD_NUMBER = 16;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object idCardType_ = "";
+    /**
+     * <pre>
+     * 证件号类型
+     * </pre>
+     *
+     * <code>string id_card_type = 16;</code>
+     * @return The idCardType.
+     */
+    @java.lang.Override
+    public java.lang.String getIdCardType() {
+      java.lang.Object ref = idCardType_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        idCardType_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 证件号类型
+     * </pre>
+     *
+     * <code>string id_card_type = 16;</code>
+     * @return The bytes for idCardType.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getIdCardTypeBytes() {
+      java.lang.Object ref = idCardType_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        idCardType_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -995,6 +1063,9 @@ public final class PatientRelationshipOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 15, updateTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCardType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 16, idCardType_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -1052,6 +1123,9 @@ public final class PatientRelationshipOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updateTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(15, updateTime_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCardType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(16, idCardType_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -1077,6 +1151,8 @@ public final class PatientRelationshipOuterClass {
           != other.getGender()) return false;
       if (!getIdCard()
           .equals(other.getIdCard())) return false;
+      if (!getIdCardType()
+          .equals(other.getIdCardType())) return false;
       if (!getBirthday()
           .equals(other.getBirthday())) return false;
       if (getAge()
@@ -1120,6 +1196,8 @@ public final class PatientRelationshipOuterClass {
           getGender());
       hash = (37 * hash) + ID_CARD_FIELD_NUMBER;
       hash = (53 * hash) + getIdCard().hashCode();
+      hash = (37 * hash) + ID_CARD_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getIdCardType().hashCode();
       hash = (37 * hash) + BIRTHDAY_FIELD_NUMBER;
       hash = (53 * hash) + getBirthday().hashCode();
       hash = (37 * hash) + AGE_FIELD_NUMBER;
@@ -1277,6 +1355,7 @@ public final class PatientRelationshipOuterClass {
         phone_ = "";
         gender_ = 0L;
         idCard_ = "";
+        idCardType_ = "";
         birthday_ = "";
         age_ = 0L;
         patientId_ = "";
@@ -1336,33 +1415,36 @@ public final class PatientRelationshipOuterClass {
           result.idCard_ = idCard_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.birthday_ = birthday_;
+          result.idCardType_ = idCardType_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.age_ = age_;
+          result.birthday_ = birthday_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.patientId_ = patientId_;
+          result.age_ = age_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.supPatientId_ = supPatientId_;
+          result.patientId_ = patientId_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.relationship_ = relationship_;
+          result.supPatientId_ = supPatientId_;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.relationshipDesc_ = relationshipDesc_;
+          result.relationship_ = relationship_;
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.creator_ = creator_;
+          result.relationshipDesc_ = relationshipDesc_;
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.createTime_ = createTime_;
+          result.creator_ = creator_;
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.updater_ = updater_;
+          result.createTime_ = createTime_;
         }
         if (((from_bitField0_ & 0x00004000) != 0)) {
+          result.updater_ = updater_;
+        }
+        if (((from_bitField0_ & 0x00008000) != 0)) {
           result.updateTime_ = updateTime_;
         }
       }
@@ -1432,9 +1514,14 @@ public final class PatientRelationshipOuterClass {
           bitField0_ |= 0x00000010;
           onChanged();
         }
+        if (!other.getIdCardType().isEmpty()) {
+          idCardType_ = other.idCardType_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
         if (!other.getBirthday().isEmpty()) {
           birthday_ = other.birthday_;
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000040;
           onChanged();
         }
         if (other.getAge() != 0L) {
@@ -1442,42 +1529,42 @@ public final class PatientRelationshipOuterClass {
         }
         if (!other.getPatientId().isEmpty()) {
           patientId_ = other.patientId_;
-          bitField0_ |= 0x00000080;
+          bitField0_ |= 0x00000100;
           onChanged();
         }
         if (!other.getSupPatientId().isEmpty()) {
           supPatientId_ = other.supPatientId_;
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00000200;
           onChanged();
         }
         if (!other.getRelationship().isEmpty()) {
           relationship_ = other.relationship_;
-          bitField0_ |= 0x00000200;
+          bitField0_ |= 0x00000400;
           onChanged();
         }
         if (!other.getRelationshipDesc().isEmpty()) {
           relationshipDesc_ = other.relationshipDesc_;
-          bitField0_ |= 0x00000400;
+          bitField0_ |= 0x00000800;
           onChanged();
         }
         if (!other.getCreator().isEmpty()) {
           creator_ = other.creator_;
-          bitField0_ |= 0x00000800;
+          bitField0_ |= 0x00001000;
           onChanged();
         }
         if (!other.getCreateTime().isEmpty()) {
           createTime_ = other.createTime_;
-          bitField0_ |= 0x00001000;
+          bitField0_ |= 0x00002000;
           onChanged();
         }
         if (!other.getUpdater().isEmpty()) {
           updater_ = other.updater_;
-          bitField0_ |= 0x00002000;
+          bitField0_ |= 0x00004000;
           onChanged();
         }
         if (!other.getUpdateTime().isEmpty()) {
           updateTime_ = other.updateTime_;
-          bitField0_ |= 0x00004000;
+          bitField0_ |= 0x00008000;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -1533,54 +1620,59 @@ public final class PatientRelationshipOuterClass {
               } // case 42
               case 50: {
                 birthday_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 50
               case 56: {
                 age_ = input.readInt64();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 56
               case 66: {
                 patientId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 66
               case 74: {
                 supPatientId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 74
               case 82: {
                 relationship_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 82
               case 90: {
                 relationshipDesc_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00000800;
                 break;
               } // case 90
               case 98: {
                 creator_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000800;
+                bitField0_ |= 0x00001000;
                 break;
               } // case 98
               case 106: {
                 createTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00001000;
+                bitField0_ |= 0x00002000;
                 break;
               } // case 106
               case 114: {
                 updater_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00002000;
+                bitField0_ |= 0x00004000;
                 break;
               } // case 114
               case 122: {
                 updateTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00004000;
+                bitField0_ |= 0x00008000;
                 break;
               } // case 122
+              case 130: {
+                idCardType_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 130
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1861,7 +1953,7 @@ public final class PatientRelationshipOuterClass {
       private java.lang.Object idCard_ = "";
       /**
        * <pre>
-       * 身份证号
+       * 证件号
        * </pre>
        *
        * <code>string id_card = 5;</code>
@@ -1881,7 +1973,7 @@ public final class PatientRelationshipOuterClass {
       }
       /**
        * <pre>
-       * 身份证号
+       * 证件号
        * </pre>
        *
        * <code>string id_card = 5;</code>
@@ -1902,7 +1994,7 @@ public final class PatientRelationshipOuterClass {
       }
       /**
        * <pre>
-       * 身份证号
+       * 证件号
        * </pre>
        *
        * <code>string id_card = 5;</code>
@@ -1919,7 +2011,7 @@ public final class PatientRelationshipOuterClass {
       }
       /**
        * <pre>
-       * 身份证号
+       * 证件号
        * </pre>
        *
        * <code>string id_card = 5;</code>
@@ -1933,7 +2025,7 @@ public final class PatientRelationshipOuterClass {
       }
       /**
        * <pre>
-       * 身份证号
+       * 证件号
        * </pre>
        *
        * <code>string id_card = 5;</code>
@@ -1946,6 +2038,98 @@ public final class PatientRelationshipOuterClass {
         checkByteStringIsUtf8(value);
         idCard_ = value;
         bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object idCardType_ = "";
+      /**
+       * <pre>
+       * 证件号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 16;</code>
+       * @return The idCardType.
+       */
+      public java.lang.String getIdCardType() {
+        java.lang.Object ref = idCardType_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          idCardType_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 证件号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 16;</code>
+       * @return The bytes for idCardType.
+       */
+      public com.google.protobuf.ByteString
+          getIdCardTypeBytes() {
+        java.lang.Object ref = idCardType_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          idCardType_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 证件号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 16;</code>
+       * @param value The idCardType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIdCardType(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        idCardType_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 证件号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 16;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIdCardType() {
+        idCardType_ = getDefaultInstance().getIdCardType();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 证件号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 16;</code>
+       * @param value The bytes for idCardType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIdCardTypeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        idCardType_ = value;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -2005,7 +2189,7 @@ public final class PatientRelationshipOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         birthday_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -2019,7 +2203,7 @@ public final class PatientRelationshipOuterClass {
        */
       public Builder clearBirthday() {
         birthday_ = getDefaultInstance().getBirthday();
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
@@ -2037,7 +2221,7 @@ public final class PatientRelationshipOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         birthday_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -2067,7 +2251,7 @@ public final class PatientRelationshipOuterClass {
       public Builder setAge(long value) {
 
         age_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -2080,7 +2264,7 @@ public final class PatientRelationshipOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearAge() {
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000080);
         age_ = 0L;
         onChanged();
         return this;
@@ -2141,7 +2325,7 @@ public final class PatientRelationshipOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         patientId_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -2155,7 +2339,7 @@ public final class PatientRelationshipOuterClass {
        */
       public Builder clearPatientId() {
         patientId_ = getDefaultInstance().getPatientId();
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
@@ -2173,7 +2357,7 @@ public final class PatientRelationshipOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         patientId_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -2233,7 +2417,7 @@ public final class PatientRelationshipOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         supPatientId_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -2247,7 +2431,7 @@ public final class PatientRelationshipOuterClass {
        */
       public Builder clearSupPatientId() {
         supPatientId_ = getDefaultInstance().getSupPatientId();
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
@@ -2265,7 +2449,7 @@ public final class PatientRelationshipOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         supPatientId_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -2325,7 +2509,7 @@ public final class PatientRelationshipOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         relationship_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -2339,7 +2523,7 @@ public final class PatientRelationshipOuterClass {
        */
       public Builder clearRelationship() {
         relationship_ = getDefaultInstance().getRelationship();
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;
       }
@@ -2357,7 +2541,7 @@ public final class PatientRelationshipOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         relationship_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -2417,7 +2601,7 @@ public final class PatientRelationshipOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         relationshipDesc_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -2431,7 +2615,7 @@ public final class PatientRelationshipOuterClass {
        */
       public Builder clearRelationshipDesc() {
         relationshipDesc_ = getDefaultInstance().getRelationshipDesc();
-        bitField0_ = (bitField0_ & ~0x00000400);
+        bitField0_ = (bitField0_ & ~0x00000800);
         onChanged();
         return this;
       }
@@ -2449,7 +2633,7 @@ public final class PatientRelationshipOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         relationshipDesc_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -2509,7 +2693,7 @@ public final class PatientRelationshipOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         creator_ = value;
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -2523,7 +2707,7 @@ public final class PatientRelationshipOuterClass {
        */
       public Builder clearCreator() {
         creator_ = getDefaultInstance().getCreator();
-        bitField0_ = (bitField0_ & ~0x00000800);
+        bitField0_ = (bitField0_ & ~0x00001000);
         onChanged();
         return this;
       }
@@ -2541,7 +2725,7 @@ public final class PatientRelationshipOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         creator_ = value;
-        bitField0_ |= 0x00000800;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -2601,7 +2785,7 @@ public final class PatientRelationshipOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         createTime_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -2615,7 +2799,7 @@ public final class PatientRelationshipOuterClass {
        */
       public Builder clearCreateTime() {
         createTime_ = getDefaultInstance().getCreateTime();
-        bitField0_ = (bitField0_ & ~0x00001000);
+        bitField0_ = (bitField0_ & ~0x00002000);
         onChanged();
         return this;
       }
@@ -2633,7 +2817,7 @@ public final class PatientRelationshipOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         createTime_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -2693,7 +2877,7 @@ public final class PatientRelationshipOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         updater_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -2707,7 +2891,7 @@ public final class PatientRelationshipOuterClass {
        */
       public Builder clearUpdater() {
         updater_ = getDefaultInstance().getUpdater();
-        bitField0_ = (bitField0_ & ~0x00002000);
+        bitField0_ = (bitField0_ & ~0x00004000);
         onChanged();
         return this;
       }
@@ -2725,7 +2909,7 @@ public final class PatientRelationshipOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         updater_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
@@ -2785,7 +2969,7 @@ public final class PatientRelationshipOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         updateTime_ = value;
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -2799,7 +2983,7 @@ public final class PatientRelationshipOuterClass {
        */
       public Builder clearUpdateTime() {
         updateTime_ = getDefaultInstance().getUpdateTime();
-        bitField0_ = (bitField0_ & ~0x00004000);
+        bitField0_ = (bitField0_ & ~0x00008000);
         onChanged();
         return this;
       }
@@ -2817,7 +3001,7 @@ public final class PatientRelationshipOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         updateTime_ = value;
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -2941,7 +3125,7 @@ public final class PatientRelationshipOuterClass {
 
     /**
      * <pre>
-     * 身份证号
+     * 证件号
      * </pre>
      *
      * <code>string id_card = 4;</code>
@@ -2950,7 +3134,7 @@ public final class PatientRelationshipOuterClass {
     java.lang.String getIdCard();
     /**
      * <pre>
-     * 身份证号
+     * 证件号
      * </pre>
      *
      * <code>string id_card = 4;</code>
@@ -2958,6 +3142,26 @@ public final class PatientRelationshipOuterClass {
      */
     com.google.protobuf.ByteString
         getIdCardBytes();
+
+    /**
+     * <pre>
+     * 证件号类型
+     * </pre>
+     *
+     * <code>string id_card_type = 11;</code>
+     * @return The idCardType.
+     */
+    java.lang.String getIdCardType();
+    /**
+     * <pre>
+     * 证件号类型
+     * </pre>
+     *
+     * <code>string id_card_type = 11;</code>
+     * @return The bytes for idCardType.
+     */
+    com.google.protobuf.ByteString
+        getIdCardTypeBytes();
 
     /**
      * <pre>
@@ -3075,6 +3279,7 @@ public final class PatientRelationshipOuterClass {
       name_ = "";
       phone_ = "";
       idCard_ = "";
+      idCardType_ = "";
       birthday_ = "";
       patientId_ = "";
       relationship_ = "";
@@ -3216,7 +3421,7 @@ public final class PatientRelationshipOuterClass {
     private volatile java.lang.Object idCard_ = "";
     /**
      * <pre>
-     * 身份证号
+     * 证件号
      * </pre>
      *
      * <code>string id_card = 4;</code>
@@ -3237,7 +3442,7 @@ public final class PatientRelationshipOuterClass {
     }
     /**
      * <pre>
-     * 身份证号
+     * 证件号
      * </pre>
      *
      * <code>string id_card = 4;</code>
@@ -3252,6 +3457,53 @@ public final class PatientRelationshipOuterClass {
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         idCard_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ID_CARD_TYPE_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object idCardType_ = "";
+    /**
+     * <pre>
+     * 证件号类型
+     * </pre>
+     *
+     * <code>string id_card_type = 11;</code>
+     * @return The idCardType.
+     */
+    @java.lang.Override
+    public java.lang.String getIdCardType() {
+      java.lang.Object ref = idCardType_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        idCardType_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 证件号类型
+     * </pre>
+     *
+     * <code>string id_card_type = 11;</code>
+     * @return The bytes for idCardType.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getIdCardTypeBytes() {
+      java.lang.Object ref = idCardType_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        idCardType_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -3534,6 +3786,9 @@ public final class PatientRelationshipOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, creator_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCardType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, idCardType_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3571,6 +3826,9 @@ public final class PatientRelationshipOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(creator_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, creator_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCardType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, idCardType_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -3594,6 +3852,8 @@ public final class PatientRelationshipOuterClass {
           != other.getGender()) return false;
       if (!getIdCard()
           .equals(other.getIdCard())) return false;
+      if (!getIdCardType()
+          .equals(other.getIdCardType())) return false;
       if (!getBirthday()
           .equals(other.getBirthday())) return false;
       if (!getPatientId()
@@ -3624,6 +3884,8 @@ public final class PatientRelationshipOuterClass {
           getGender());
       hash = (37 * hash) + ID_CARD_FIELD_NUMBER;
       hash = (53 * hash) + getIdCard().hashCode();
+      hash = (37 * hash) + ID_CARD_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getIdCardType().hashCode();
       hash = (37 * hash) + BIRTHDAY_FIELD_NUMBER;
       hash = (53 * hash) + getBirthday().hashCode();
       hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
@@ -3769,6 +4031,7 @@ public final class PatientRelationshipOuterClass {
         phone_ = "";
         gender_ = 0L;
         idCard_ = "";
+        idCardType_ = "";
         birthday_ = "";
         patientId_ = "";
         relationship_ = "";
@@ -3820,18 +4083,21 @@ public final class PatientRelationshipOuterClass {
           result.idCard_ = idCard_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.birthday_ = birthday_;
+          result.idCardType_ = idCardType_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.patientId_ = patientId_;
+          result.birthday_ = birthday_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.relationship_ = relationship_;
+          result.patientId_ = patientId_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.relationshipDesc_ = relationshipDesc_;
+          result.relationship_ = relationship_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.relationshipDesc_ = relationshipDesc_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
           result.creator_ = creator_;
         }
       }
@@ -3898,29 +4164,34 @@ public final class PatientRelationshipOuterClass {
           bitField0_ |= 0x00000008;
           onChanged();
         }
+        if (!other.getIdCardType().isEmpty()) {
+          idCardType_ = other.idCardType_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
         if (!other.getBirthday().isEmpty()) {
           birthday_ = other.birthday_;
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000020;
           onChanged();
         }
         if (!other.getPatientId().isEmpty()) {
           patientId_ = other.patientId_;
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000040;
           onChanged();
         }
         if (!other.getRelationship().isEmpty()) {
           relationship_ = other.relationship_;
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000080;
           onChanged();
         }
         if (!other.getRelationshipDesc().isEmpty()) {
           relationshipDesc_ = other.relationshipDesc_;
-          bitField0_ |= 0x00000080;
+          bitField0_ |= 0x00000100;
           onChanged();
         }
         if (!other.getCreator().isEmpty()) {
           creator_ = other.creator_;
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00000200;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -3971,29 +4242,34 @@ public final class PatientRelationshipOuterClass {
               } // case 34
               case 42: {
                 birthday_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 42
               case 50: {
                 patientId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 50
               case 66: {
                 relationship_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 66
               case 74: {
                 relationshipDesc_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 74
               case 82: {
                 creator_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 82
+              case 90: {
+                idCardType_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4242,7 +4518,7 @@ public final class PatientRelationshipOuterClass {
       private java.lang.Object idCard_ = "";
       /**
        * <pre>
-       * 身份证号
+       * 证件号
        * </pre>
        *
        * <code>string id_card = 4;</code>
@@ -4262,7 +4538,7 @@ public final class PatientRelationshipOuterClass {
       }
       /**
        * <pre>
-       * 身份证号
+       * 证件号
        * </pre>
        *
        * <code>string id_card = 4;</code>
@@ -4283,7 +4559,7 @@ public final class PatientRelationshipOuterClass {
       }
       /**
        * <pre>
-       * 身份证号
+       * 证件号
        * </pre>
        *
        * <code>string id_card = 4;</code>
@@ -4300,7 +4576,7 @@ public final class PatientRelationshipOuterClass {
       }
       /**
        * <pre>
-       * 身份证号
+       * 证件号
        * </pre>
        *
        * <code>string id_card = 4;</code>
@@ -4314,7 +4590,7 @@ public final class PatientRelationshipOuterClass {
       }
       /**
        * <pre>
-       * 身份证号
+       * 证件号
        * </pre>
        *
        * <code>string id_card = 4;</code>
@@ -4327,6 +4603,98 @@ public final class PatientRelationshipOuterClass {
         checkByteStringIsUtf8(value);
         idCard_ = value;
         bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object idCardType_ = "";
+      /**
+       * <pre>
+       * 证件号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 11;</code>
+       * @return The idCardType.
+       */
+      public java.lang.String getIdCardType() {
+        java.lang.Object ref = idCardType_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          idCardType_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 证件号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 11;</code>
+       * @return The bytes for idCardType.
+       */
+      public com.google.protobuf.ByteString
+          getIdCardTypeBytes() {
+        java.lang.Object ref = idCardType_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          idCardType_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 证件号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 11;</code>
+       * @param value The idCardType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIdCardType(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        idCardType_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 证件号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIdCardType() {
+        idCardType_ = getDefaultInstance().getIdCardType();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 证件号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 11;</code>
+       * @param value The bytes for idCardType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIdCardTypeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        idCardType_ = value;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -4386,7 +4754,7 @@ public final class PatientRelationshipOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         birthday_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -4400,7 +4768,7 @@ public final class PatientRelationshipOuterClass {
        */
       public Builder clearBirthday() {
         birthday_ = getDefaultInstance().getBirthday();
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
@@ -4418,7 +4786,7 @@ public final class PatientRelationshipOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         birthday_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -4478,7 +4846,7 @@ public final class PatientRelationshipOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         patientId_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -4492,7 +4860,7 @@ public final class PatientRelationshipOuterClass {
        */
       public Builder clearPatientId() {
         patientId_ = getDefaultInstance().getPatientId();
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
@@ -4510,7 +4878,7 @@ public final class PatientRelationshipOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         patientId_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -4570,7 +4938,7 @@ public final class PatientRelationshipOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         relationship_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -4584,7 +4952,7 @@ public final class PatientRelationshipOuterClass {
        */
       public Builder clearRelationship() {
         relationship_ = getDefaultInstance().getRelationship();
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
       }
@@ -4602,7 +4970,7 @@ public final class PatientRelationshipOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         relationship_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -4662,7 +5030,7 @@ public final class PatientRelationshipOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         relationshipDesc_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -4676,7 +5044,7 @@ public final class PatientRelationshipOuterClass {
        */
       public Builder clearRelationshipDesc() {
         relationshipDesc_ = getDefaultInstance().getRelationshipDesc();
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
@@ -4694,7 +5062,7 @@ public final class PatientRelationshipOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         relationshipDesc_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -4754,7 +5122,7 @@ public final class PatientRelationshipOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         creator_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -4768,7 +5136,7 @@ public final class PatientRelationshipOuterClass {
        */
       public Builder clearCreator() {
         creator_ = getDefaultInstance().getCreator();
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
@@ -4786,7 +5154,7 @@ public final class PatientRelationshipOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         creator_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -4920,7 +5288,7 @@ public final class PatientRelationshipOuterClass {
 
     /**
      * <pre>
-     * 身份证号
+     * 证件号
      * </pre>
      *
      * <code>string id_card = 5;</code>
@@ -4929,7 +5297,7 @@ public final class PatientRelationshipOuterClass {
     java.lang.String getIdCard();
     /**
      * <pre>
-     * 身份证号
+     * 证件号
      * </pre>
      *
      * <code>string id_card = 5;</code>
@@ -4937,6 +5305,26 @@ public final class PatientRelationshipOuterClass {
      */
     com.google.protobuf.ByteString
         getIdCardBytes();
+
+    /**
+     * <pre>
+     * 证件号类型
+     * </pre>
+     *
+     * <code>string id_card_type = 11;</code>
+     * @return The idCardType.
+     */
+    java.lang.String getIdCardType();
+    /**
+     * <pre>
+     * 证件号类型
+     * </pre>
+     *
+     * <code>string id_card_type = 11;</code>
+     * @return The bytes for idCardType.
+     */
+    com.google.protobuf.ByteString
+        getIdCardTypeBytes();
 
     /**
      * <pre>
@@ -5054,6 +5442,7 @@ public final class PatientRelationshipOuterClass {
       name_ = "";
       phone_ = "";
       idCard_ = "";
+      idCardType_ = "";
       birthday_ = "";
       patientId_ = "";
       relationship_ = "";
@@ -5210,7 +5599,7 @@ public final class PatientRelationshipOuterClass {
     private volatile java.lang.Object idCard_ = "";
     /**
      * <pre>
-     * 身份证号
+     * 证件号
      * </pre>
      *
      * <code>string id_card = 5;</code>
@@ -5231,7 +5620,7 @@ public final class PatientRelationshipOuterClass {
     }
     /**
      * <pre>
-     * 身份证号
+     * 证件号
      * </pre>
      *
      * <code>string id_card = 5;</code>
@@ -5246,6 +5635,53 @@ public final class PatientRelationshipOuterClass {
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         idCard_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int ID_CARD_TYPE_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object idCardType_ = "";
+    /**
+     * <pre>
+     * 证件号类型
+     * </pre>
+     *
+     * <code>string id_card_type = 11;</code>
+     * @return The idCardType.
+     */
+    @java.lang.Override
+    public java.lang.String getIdCardType() {
+      java.lang.Object ref = idCardType_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        idCardType_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 证件号类型
+     * </pre>
+     *
+     * <code>string id_card_type = 11;</code>
+     * @return The bytes for idCardType.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getIdCardTypeBytes() {
+      java.lang.Object ref = idCardType_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        idCardType_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -5531,6 +5967,9 @@ public final class PatientRelationshipOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 10, updater_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCardType_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 11, idCardType_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -5572,6 +6011,9 @@ public final class PatientRelationshipOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(updater_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(10, updater_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCardType_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(11, idCardType_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -5597,6 +6039,8 @@ public final class PatientRelationshipOuterClass {
           != other.getGender()) return false;
       if (!getIdCard()
           .equals(other.getIdCard())) return false;
+      if (!getIdCardType()
+          .equals(other.getIdCardType())) return false;
       if (!getBirthday()
           .equals(other.getBirthday())) return false;
       if (!getPatientId()
@@ -5630,6 +6074,8 @@ public final class PatientRelationshipOuterClass {
           getGender());
       hash = (37 * hash) + ID_CARD_FIELD_NUMBER;
       hash = (53 * hash) + getIdCard().hashCode();
+      hash = (37 * hash) + ID_CARD_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getIdCardType().hashCode();
       hash = (37 * hash) + BIRTHDAY_FIELD_NUMBER;
       hash = (53 * hash) + getBirthday().hashCode();
       hash = (37 * hash) + PATIENT_ID_FIELD_NUMBER;
@@ -5776,6 +6222,7 @@ public final class PatientRelationshipOuterClass {
         phone_ = "";
         gender_ = 0L;
         idCard_ = "";
+        idCardType_ = "";
         birthday_ = "";
         patientId_ = "";
         relationship_ = "";
@@ -5830,18 +6277,21 @@ public final class PatientRelationshipOuterClass {
           result.idCard_ = idCard_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.birthday_ = birthday_;
+          result.idCardType_ = idCardType_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.patientId_ = patientId_;
+          result.birthday_ = birthday_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.relationship_ = relationship_;
+          result.patientId_ = patientId_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.relationshipDesc_ = relationshipDesc_;
+          result.relationship_ = relationship_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.relationshipDesc_ = relationshipDesc_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
           result.updater_ = updater_;
         }
       }
@@ -5911,29 +6361,34 @@ public final class PatientRelationshipOuterClass {
           bitField0_ |= 0x00000010;
           onChanged();
         }
+        if (!other.getIdCardType().isEmpty()) {
+          idCardType_ = other.idCardType_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
         if (!other.getBirthday().isEmpty()) {
           birthday_ = other.birthday_;
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000040;
           onChanged();
         }
         if (!other.getPatientId().isEmpty()) {
           patientId_ = other.patientId_;
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000080;
           onChanged();
         }
         if (!other.getRelationship().isEmpty()) {
           relationship_ = other.relationship_;
-          bitField0_ |= 0x00000080;
+          bitField0_ |= 0x00000100;
           onChanged();
         }
         if (!other.getRelationshipDesc().isEmpty()) {
           relationshipDesc_ = other.relationshipDesc_;
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00000200;
           onChanged();
         }
         if (!other.getUpdater().isEmpty()) {
           updater_ = other.updater_;
-          bitField0_ |= 0x00000200;
+          bitField0_ |= 0x00000400;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -5989,29 +6444,34 @@ public final class PatientRelationshipOuterClass {
               } // case 42
               case 50: {
                 birthday_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 50
               case 58: {
                 patientId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 58
               case 66: {
                 relationship_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 66
               case 74: {
                 relationshipDesc_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 74
               case 82: {
                 updater_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 82
+              case 90: {
+                idCardType_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -6304,7 +6764,7 @@ public final class PatientRelationshipOuterClass {
       private java.lang.Object idCard_ = "";
       /**
        * <pre>
-       * 身份证号
+       * 证件号
        * </pre>
        *
        * <code>string id_card = 5;</code>
@@ -6324,7 +6784,7 @@ public final class PatientRelationshipOuterClass {
       }
       /**
        * <pre>
-       * 身份证号
+       * 证件号
        * </pre>
        *
        * <code>string id_card = 5;</code>
@@ -6345,7 +6805,7 @@ public final class PatientRelationshipOuterClass {
       }
       /**
        * <pre>
-       * 身份证号
+       * 证件号
        * </pre>
        *
        * <code>string id_card = 5;</code>
@@ -6362,7 +6822,7 @@ public final class PatientRelationshipOuterClass {
       }
       /**
        * <pre>
-       * 身份证号
+       * 证件号
        * </pre>
        *
        * <code>string id_card = 5;</code>
@@ -6376,7 +6836,7 @@ public final class PatientRelationshipOuterClass {
       }
       /**
        * <pre>
-       * 身份证号
+       * 证件号
        * </pre>
        *
        * <code>string id_card = 5;</code>
@@ -6389,6 +6849,98 @@ public final class PatientRelationshipOuterClass {
         checkByteStringIsUtf8(value);
         idCard_ = value;
         bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object idCardType_ = "";
+      /**
+       * <pre>
+       * 证件号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 11;</code>
+       * @return The idCardType.
+       */
+      public java.lang.String getIdCardType() {
+        java.lang.Object ref = idCardType_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          idCardType_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 证件号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 11;</code>
+       * @return The bytes for idCardType.
+       */
+      public com.google.protobuf.ByteString
+          getIdCardTypeBytes() {
+        java.lang.Object ref = idCardType_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          idCardType_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 证件号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 11;</code>
+       * @param value The idCardType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIdCardType(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        idCardType_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 证件号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIdCardType() {
+        idCardType_ = getDefaultInstance().getIdCardType();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 证件号类型
+       * </pre>
+       *
+       * <code>string id_card_type = 11;</code>
+       * @param value The bytes for idCardType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIdCardTypeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        idCardType_ = value;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -6448,7 +7000,7 @@ public final class PatientRelationshipOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         birthday_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -6462,7 +7014,7 @@ public final class PatientRelationshipOuterClass {
        */
       public Builder clearBirthday() {
         birthday_ = getDefaultInstance().getBirthday();
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
@@ -6480,7 +7032,7 @@ public final class PatientRelationshipOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         birthday_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -6540,7 +7092,7 @@ public final class PatientRelationshipOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         patientId_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -6554,7 +7106,7 @@ public final class PatientRelationshipOuterClass {
        */
       public Builder clearPatientId() {
         patientId_ = getDefaultInstance().getPatientId();
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
       }
@@ -6572,7 +7124,7 @@ public final class PatientRelationshipOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         patientId_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -6632,7 +7184,7 @@ public final class PatientRelationshipOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         relationship_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -6646,7 +7198,7 @@ public final class PatientRelationshipOuterClass {
        */
       public Builder clearRelationship() {
         relationship_ = getDefaultInstance().getRelationship();
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
@@ -6664,7 +7216,7 @@ public final class PatientRelationshipOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         relationship_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -6724,7 +7276,7 @@ public final class PatientRelationshipOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         relationshipDesc_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -6738,7 +7290,7 @@ public final class PatientRelationshipOuterClass {
        */
       public Builder clearRelationshipDesc() {
         relationshipDesc_ = getDefaultInstance().getRelationshipDesc();
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
@@ -6756,7 +7308,7 @@ public final class PatientRelationshipOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         relationshipDesc_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -6816,7 +7368,7 @@ public final class PatientRelationshipOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         updater_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -6830,7 +7382,7 @@ public final class PatientRelationshipOuterClass {
        */
       public Builder clearUpdater() {
         updater_ = getDefaultInstance().getUpdater();
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000400);
         onChanged();
         return this;
       }
@@ -6848,7 +7400,7 @@ public final class PatientRelationshipOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         updater_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -10239,7 +10791,7 @@ public final class PatientRelationshipOuterClass {
 
     /**
      * <pre>
-     * 身份证号
+     * 证件号
      * </pre>
      *
      * <code>string id_card = 6;</code>
@@ -10248,7 +10800,7 @@ public final class PatientRelationshipOuterClass {
     java.lang.String getIdCard();
     /**
      * <pre>
-     * 身份证号
+     * 证件号
      * </pre>
      *
      * <code>string id_card = 6;</code>
@@ -10478,7 +11030,7 @@ public final class PatientRelationshipOuterClass {
     private volatile java.lang.Object idCard_ = "";
     /**
      * <pre>
-     * 身份证号
+     * 证件号
      * </pre>
      *
      * <code>string id_card = 6;</code>
@@ -10499,7 +11051,7 @@ public final class PatientRelationshipOuterClass {
     }
     /**
      * <pre>
-     * 身份证号
+     * 证件号
      * </pre>
      *
      * <code>string id_card = 6;</code>
@@ -11336,7 +11888,7 @@ public final class PatientRelationshipOuterClass {
       private java.lang.Object idCard_ = "";
       /**
        * <pre>
-       * 身份证号
+       * 证件号
        * </pre>
        *
        * <code>string id_card = 6;</code>
@@ -11356,7 +11908,7 @@ public final class PatientRelationshipOuterClass {
       }
       /**
        * <pre>
-       * 身份证号
+       * 证件号
        * </pre>
        *
        * <code>string id_card = 6;</code>
@@ -11377,7 +11929,7 @@ public final class PatientRelationshipOuterClass {
       }
       /**
        * <pre>
-       * 身份证号
+       * 证件号
        * </pre>
        *
        * <code>string id_card = 6;</code>
@@ -11394,7 +11946,7 @@ public final class PatientRelationshipOuterClass {
       }
       /**
        * <pre>
-       * 身份证号
+       * 证件号
        * </pre>
        *
        * <code>string id_card = 6;</code>
@@ -11408,7 +11960,7 @@ public final class PatientRelationshipOuterClass {
       }
       /**
        * <pre>
-       * 身份证号
+       * 证件号
        * </pre>
        *
        * <code>string id_card = 6;</code>
@@ -12390,66 +12942,67 @@ public final class PatientRelationshipOuterClass {
       "\n)hestia/patient_relationship/patient.pr" +
       "oto\022\033hestia.patient_relationship\032\033google" +
       "/protobuf/empty.proto\032\034google/api/annota" +
-      "tions.proto\"\253\002\n\027PatientRelationshipInfo\022" +
+      "tions.proto\"\301\002\n\027PatientRelationshipInfo\022" +
       "\n\n\002id\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t" +
-      "\022\016\n\006gender\030\004 \001(\003\022\017\n\007id_card\030\005 \001(\t\022\020\n\010bir" +
-      "thday\030\006 \001(\t\022\013\n\003age\030\007 \001(\003\022\022\n\npatient_id\030\010" +
-      " \001(\t\022\026\n\016sup_patient_id\030\t \001(\t\022\024\n\014relation" +
-      "ship\030\n \001(\t\022\031\n\021relationship_desc\030\013 \001(\t\022\017\n" +
-      "\007creator\030\014 \001(\t\022\023\n\013create_time\030\r \001(\t\022\017\n\007u" +
-      "pdater\030\016 \001(\t\022\023\n\013update_time\030\017 \001(\t\"\301\001\n\031Cr" +
-      "eateRelationshipRequest\022\014\n\004name\030\001 \001(\t\022\r\n" +
-      "\005phone\030\002 \001(\t\022\016\n\006gender\030\003 \001(\003\022\017\n\007id_card\030" +
-      "\004 \001(\t\022\020\n\010birthday\030\005 \001(\t\022\022\n\npatient_id\030\006 " +
-      "\001(\t\022\024\n\014relationship\030\010 \001(\t\022\031\n\021relationshi" +
-      "p_desc\030\t \001(\t\022\017\n\007creator\030\n \001(\t\"\315\001\n\031Update" +
-      "RelationshipRequest\022\n\n\002id\030\001 \001(\003\022\014\n\004name\030" +
-      "\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\017\n\007" +
-      "id_card\030\005 \001(\t\022\020\n\010birthday\030\006 \001(\t\022\022\n\npatie" +
-      "nt_id\030\007 \001(\t\022\024\n\014relationship\030\010 \001(\t\022\031\n\021rel" +
-      "ationship_desc\030\t \001(\t\022\017\n\007updater\030\n \001(\t\"~\n" +
-      "\036ListPatientRelationshipRequest\022\014\n\004page\030" +
-      "\001 \001(\003\022\021\n\tpage_size\030\002 \001(\003\022\r\n\005phone\030\003 \001(\t\022" +
-      "\024\n\014relationship\030\004 \001(\t\022\026\n\016sup_patient_id\030" +
-      "\005 \001(\t\"u\n\037ListPatientRelationshipResponse" +
-      "\022\r\n\005total\030\001 \001(\003\022C\n\005items\030\002 \003(\01324.hestia." +
-      "patient_relationship.PatientRelationship" +
-      "Info\"6\n\031VerifyPhoneBindingRequest\022\r\n\005pho" +
-      "ne\030\001 \001(\t\022\n\n\002id\030\002 \001(\003\"3\n\032VerifyPhoneBindi" +
-      "ngResponse\022\025\n\rverify_status\030\001 \001(\010\"\210\001\n Ve" +
-      "rifyPatientRelationshipRequest\022\014\n\004name\030\002" +
-      " \001(\t\022\r\n\005phone\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\020\n\010b" +
-      "irthday\030\005 \001(\t\022\017\n\007id_card\030\006 \001(\t\022\024\n\014id_car" +
-      "d_type\030\007 \001(\t\"w\n!VerifyPatientRelationshi" +
-      "pResponse\022\016\n\006status\030\001 \001(\003\022B\n\004info\030\002 \001(\0132" +
-      "4.hestia.patient_relationship.PatientRel" +
-      "ationshipInfo2\207\007\n\032PatientRelationshipSer" +
-      "vice\022\220\001\n\031CreatePatientRelationship\0226.hes" +
-      "tia.patient_relationship.CreateRelations" +
-      "hipRequest\032\026.google.protobuf.Empty\"#\202\323\344\223" +
-      "\002\035\"\030/v1/patient/relationship:\001*\022\220\001\n\031Upda" +
-      "tePatientRelationship\0226.hestia.patient_r" +
-      "elationship.UpdateRelationshipRequest\032\026." +
-      "google.protobuf.Empty\"#\202\323\344\223\002\035\032\030/v1/patie" +
-      "nt/relationship:\001*\022\266\001\n\027ListPatientRelati" +
-      "onship\022;.hestia.patient_relationship.Lis" +
-      "tPatientRelationshipRequest\032<.hestia.pat" +
-      "ient_relationship.ListPatientRelationshi" +
-      "pResponse\" \202\323\344\223\002\032\022\030/v1/patient/relations" +
-      "hip\022\256\001\n\022VerifyPhoneBinding\0226.hestia.pati" +
-      "ent_relationship.VerifyPhoneBindingReque" +
-      "st\0327.hestia.patient_relationship.VerifyP" +
-      "honeBindingResponse\"\'\202\323\344\223\002!\022\037/v1/patient" +
-      "/relationship/verify\022\330\001\n\031VerifyPatientRe" +
-      "lationship\022=.hestia.patient_relationship" +
-      ".VerifyPatientRelationshipRequest\032>.hest" +
-      "ia.patient_relationship.VerifyPatientRel" +
-      "ationshipResponse\"<\202\323\344\223\0026\0224/v1/patient/r" +
-      "elationship/verify/patient_relationshipB" +
-      "{\n\033hestia.patient_relationshipB\035PatientR" +
-      "elationshipOuterClassZ=gitlab.yzygs.com/" +
-      "physician/idl/go/hestia/patient_relation" +
-      "shipb\006proto3"
+      "\022\016\n\006gender\030\004 \001(\003\022\017\n\007id_card\030\005 \001(\t\022\024\n\014id_" +
+      "card_type\030\020 \001(\t\022\020\n\010birthday\030\006 \001(\t\022\013\n\003age" +
+      "\030\007 \001(\003\022\022\n\npatient_id\030\010 \001(\t\022\026\n\016sup_patien" +
+      "t_id\030\t \001(\t\022\024\n\014relationship\030\n \001(\t\022\031\n\021rela" +
+      "tionship_desc\030\013 \001(\t\022\017\n\007creator\030\014 \001(\t\022\023\n\013" +
+      "create_time\030\r \001(\t\022\017\n\007updater\030\016 \001(\t\022\023\n\013up" +
+      "date_time\030\017 \001(\t\"\327\001\n\031CreateRelationshipRe" +
+      "quest\022\014\n\004name\030\001 \001(\t\022\r\n\005phone\030\002 \001(\t\022\016\n\006ge" +
+      "nder\030\003 \001(\003\022\017\n\007id_card\030\004 \001(\t\022\024\n\014id_card_t" +
+      "ype\030\013 \001(\t\022\020\n\010birthday\030\005 \001(\t\022\022\n\npatient_i" +
+      "d\030\006 \001(\t\022\024\n\014relationship\030\010 \001(\t\022\031\n\021relatio" +
+      "nship_desc\030\t \001(\t\022\017\n\007creator\030\n \001(\t\"\343\001\n\031Up" +
+      "dateRelationshipRequest\022\n\n\002id\030\001 \001(\003\022\014\n\004n" +
+      "ame\030\002 \001(\t\022\r\n\005phone\030\003 \001(\t\022\016\n\006gender\030\004 \001(\003" +
+      "\022\017\n\007id_card\030\005 \001(\t\022\024\n\014id_card_type\030\013 \001(\t\022" +
+      "\020\n\010birthday\030\006 \001(\t\022\022\n\npatient_id\030\007 \001(\t\022\024\n" +
+      "\014relationship\030\010 \001(\t\022\031\n\021relationship_desc" +
+      "\030\t \001(\t\022\017\n\007updater\030\n \001(\t\"~\n\036ListPatientRe" +
+      "lationshipRequest\022\014\n\004page\030\001 \001(\003\022\021\n\tpage_" +
+      "size\030\002 \001(\003\022\r\n\005phone\030\003 \001(\t\022\024\n\014relationshi" +
+      "p\030\004 \001(\t\022\026\n\016sup_patient_id\030\005 \001(\t\"u\n\037ListP" +
+      "atientRelationshipResponse\022\r\n\005total\030\001 \001(" +
+      "\003\022C\n\005items\030\002 \003(\01324.hestia.patient_relati" +
+      "onship.PatientRelationshipInfo\"6\n\031Verify" +
+      "PhoneBindingRequest\022\r\n\005phone\030\001 \001(\t\022\n\n\002id" +
+      "\030\002 \001(\003\"3\n\032VerifyPhoneBindingResponse\022\025\n\r" +
+      "verify_status\030\001 \001(\010\"\210\001\n VerifyPatientRel" +
+      "ationshipRequest\022\014\n\004name\030\002 \001(\t\022\r\n\005phone\030" +
+      "\003 \001(\t\022\016\n\006gender\030\004 \001(\003\022\020\n\010birthday\030\005 \001(\t\022" +
+      "\017\n\007id_card\030\006 \001(\t\022\024\n\014id_card_type\030\007 \001(\t\"w" +
+      "\n!VerifyPatientRelationshipResponse\022\016\n\006s" +
+      "tatus\030\001 \001(\003\022B\n\004info\030\002 \001(\01324.hestia.patie" +
+      "nt_relationship.PatientRelationshipInfo2" +
+      "\207\007\n\032PatientRelationshipService\022\220\001\n\031Creat" +
+      "ePatientRelationship\0226.hestia.patient_re" +
+      "lationship.CreateRelationshipRequest\032\026.g" +
+      "oogle.protobuf.Empty\"#\202\323\344\223\002\035\"\030/v1/patien" +
+      "t/relationship:\001*\022\220\001\n\031UpdatePatientRelat" +
+      "ionship\0226.hestia.patient_relationship.Up" +
+      "dateRelationshipRequest\032\026.google.protobu" +
+      "f.Empty\"#\202\323\344\223\002\035\032\030/v1/patient/relationshi" +
+      "p:\001*\022\266\001\n\027ListPatientRelationship\022;.hesti" +
+      "a.patient_relationship.ListPatientRelati" +
+      "onshipRequest\032<.hestia.patient_relations" +
+      "hip.ListPatientRelationshipResponse\" \202\323\344" +
+      "\223\002\032\022\030/v1/patient/relationship\022\256\001\n\022Verify" +
+      "PhoneBinding\0226.hestia.patient_relationsh" +
+      "ip.VerifyPhoneBindingRequest\0327.hestia.pa" +
+      "tient_relationship.VerifyPhoneBindingRes" +
+      "ponse\"\'\202\323\344\223\002!\022\037/v1/patient/relationship/" +
+      "verify\022\330\001\n\031VerifyPatientRelationship\022=.h" +
+      "estia.patient_relationship.VerifyPatient" +
+      "RelationshipRequest\032>.hestia.patient_rel" +
+      "ationship.VerifyPatientRelationshipRespo" +
+      "nse\"<\202\323\344\223\0026\0224/v1/patient/relationship/ve" +
+      "rify/patient_relationshipB{\n\033hestia.pati" +
+      "ent_relationshipB\035PatientRelationshipOut" +
+      "erClassZ=gitlab.yzygs.com/physician/idl/" +
+      "go/hestia/patient_relationshipb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -12462,19 +13015,19 @@ public final class PatientRelationshipOuterClass {
     internal_static_hestia_patient_relationship_PatientRelationshipInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_patient_relationship_PatientRelationshipInfo_descriptor,
-        new java.lang.String[] { "Id", "Name", "Phone", "Gender", "IdCard", "Birthday", "Age", "PatientId", "SupPatientId", "Relationship", "RelationshipDesc", "Creator", "CreateTime", "Updater", "UpdateTime", });
+        new java.lang.String[] { "Id", "Name", "Phone", "Gender", "IdCard", "IdCardType", "Birthday", "Age", "PatientId", "SupPatientId", "Relationship", "RelationshipDesc", "Creator", "CreateTime", "Updater", "UpdateTime", });
     internal_static_hestia_patient_relationship_CreateRelationshipRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_hestia_patient_relationship_CreateRelationshipRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_patient_relationship_CreateRelationshipRequest_descriptor,
-        new java.lang.String[] { "Name", "Phone", "Gender", "IdCard", "Birthday", "PatientId", "Relationship", "RelationshipDesc", "Creator", });
+        new java.lang.String[] { "Name", "Phone", "Gender", "IdCard", "IdCardType", "Birthday", "PatientId", "Relationship", "RelationshipDesc", "Creator", });
     internal_static_hestia_patient_relationship_UpdateRelationshipRequest_descriptor =
       getDescriptor().getMessageTypes().get(2);
     internal_static_hestia_patient_relationship_UpdateRelationshipRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_patient_relationship_UpdateRelationshipRequest_descriptor,
-        new java.lang.String[] { "Id", "Name", "Phone", "Gender", "IdCard", "Birthday", "PatientId", "Relationship", "RelationshipDesc", "Updater", });
+        new java.lang.String[] { "Id", "Name", "Phone", "Gender", "IdCard", "IdCardType", "Birthday", "PatientId", "Relationship", "RelationshipDesc", "Updater", });
     internal_static_hestia_patient_relationship_ListPatientRelationshipRequest_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_hestia_patient_relationship_ListPatientRelationshipRequest_fieldAccessorTable = new

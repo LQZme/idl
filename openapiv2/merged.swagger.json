@@ -17945,7 +17945,7 @@
 						"type": "string"
 					},
 					{
-						"description": "身份证号",
+						"description": "证件号",
 						"in": "query",
 						"name": "id_card",
 						"required": false,
@@ -46374,7 +46374,11 @@
 					"type": "string"
 				},
 				"id_card": {
-					"title": "身份证号",
+					"title": "证件号",
+					"type": "string"
+				},
+				"id_card_type": {
+					"title": "证件号类型",
 					"type": "string"
 				},
 				"name": {
@@ -46446,7 +46450,11 @@
 					"type": "string"
 				},
 				"id_card": {
-					"title": "身份证号",
+					"title": "证件号",
+					"type": "string"
+				},
+				"id_card_type": {
+					"title": "证件号类型",
 					"type": "string"
 				},
 				"name": {
@@ -46501,7 +46509,11 @@
 					"type": "string"
 				},
 				"id_card": {
-					"title": "身份证号",
+					"title": "证件号",
+					"type": "string"
+				},
+				"id_card_type": {
+					"title": "证件号类型",
 					"type": "string"
 				},
 				"name": {

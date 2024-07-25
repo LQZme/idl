@@ -67,6 +67,8 @@ func (m *PatientRelationshipInfo) validate(all bool) error {
 
 	// no validation rules for IdCard
 
+	// no validation rules for IdCardType
+
 	// no validation rules for Birthday
 
 	// no validation rules for Age
@@ -197,6 +199,8 @@ func (m *CreateRelationshipRequest) validate(all bool) error {
 
 	// no validation rules for IdCard
 
+	// no validation rules for IdCardType
+
 	// no validation rules for Birthday
 
 	// no validation rules for PatientId
@@ -318,6 +322,8 @@ func (m *UpdateRelationshipRequest) validate(all bool) error {
 	// no validation rules for Gender
 
 	// no validation rules for IdCard
+
+	// no validation rules for IdCardType
 
 	// no validation rules for Birthday
 

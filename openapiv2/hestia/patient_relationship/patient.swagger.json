@@ -230,7 +230,7 @@
           },
           {
             "name": "id_card",
-            "description": "身份证号",
+            "description": "证件号",
             "in": "query",
             "required": false,
             "type": "string"
@@ -268,7 +268,11 @@
         },
         "id_card": {
           "type": "string",
-          "title": "身份证号"
+          "title": "证件号"
+        },
+        "id_card_type": {
+          "type": "string",
+          "title": "证件号类型"
         },
         "birthday": {
           "type": "string",
@@ -331,7 +335,11 @@
         },
         "id_card": {
           "type": "string",
-          "title": "身份证号"
+          "title": "证件号"
+        },
+        "id_card_type": {
+          "type": "string",
+          "title": "证件号类型"
         },
         "birthday": {
           "type": "string",
@@ -399,7 +407,11 @@
         },
         "id_card": {
           "type": "string",
-          "title": "身份证号"
+          "title": "证件号"
+        },
+        "id_card_type": {
+          "type": "string",
+          "title": "证件号类型"
         },
         "birthday": {
           "type": "string",
