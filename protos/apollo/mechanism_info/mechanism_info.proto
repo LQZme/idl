@@ -78,6 +78,7 @@ message MechanismInfo {
   string create_time = 17;
   string updater = 18;
   string update_time = 19;
+  string superior = 33; // 上级机构
 }
 
 message MechanismInfoItem {
@@ -113,6 +114,7 @@ message MechanismInfoItem {
   string create_time = 17;
   string updater = 18;
   string update_time = 19;
+  string superior = 33; // 上级机构
 }
 
 message QueryMechanismInfoParams {
