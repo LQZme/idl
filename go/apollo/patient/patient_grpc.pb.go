@@ -225,15 +225,7 @@ var PatientService_ServiceDesc = grpc.ServiceDesc{
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type PatientRelationshipServiceClient interface {
-	Create(ctx context.Context, in *PatientRelationship, opts ...grpc.CallOption) (*emptypb.Empty, error)
-	// 创建患者关系（小程序）
-	CreatePatientRelationship(ctx context.Context, in *CreateRelationshipRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
-	// 更新患者关系（小程序）
-	UpdatePatientRelationship(ctx context.Context, in *UpdateRelationshipRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
-	// 获取患者关系列表
-	ListPatientRelationship(ctx context.Context, in *ListPatientRelationshipRequest, opts ...grpc.CallOption) (*ListPatientRelationshipResponse, error)
-	// 校验患者手机号绑定
-	VerifyPhoneBinding(ctx context.Context, in *VerifyPhoneBindingRequest, opts ...grpc.CallOption) (*VerifyPhoneBindingResponse, error)
+	CreateUpdate(ctx context.Context, in *PatientRelationship, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type patientRelationshipServiceClient struct {
@@ -244,45 +236,9 @@ func NewPatientRelationshipServiceClient(cc grpc.ClientConnInterface) PatientRel
 	return &patientRelationshipServiceClient{cc}
 }
 
-func (c *patientRelationshipServiceClient) Create(ctx context.Context, in *PatientRelationship, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *patientRelationshipServiceClient) CreateUpdate(ctx context.Context, in *PatientRelationship, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/apollo.patient.PatientRelationshipService/Create", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *patientRelationshipServiceClient) CreatePatientRelationship(ctx context.Context, in *CreateRelationshipRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/apollo.patient.PatientRelationshipService/CreatePatientRelationship", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *patientRelationshipServiceClient) UpdatePatientRelationship(ctx context.Context, in *UpdateRelationshipRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
-	out := new(emptypb.Empty)
-	err := c.cc.Invoke(ctx, "/apollo.patient.PatientRelationshipService/UpdatePatientRelationship", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *patientRelationshipServiceClient) ListPatientRelationship(ctx context.Context, in *ListPatientRelationshipRequest, opts ...grpc.CallOption) (*ListPatientRelationshipResponse, error) {
-	out := new(ListPatientRelationshipResponse)
-	err := c.cc.Invoke(ctx, "/apollo.patient.PatientRelationshipService/ListPatientRelationship", in, out, opts...)
-	if err != nil {
-		return nil, err
-	}
-	return out, nil
-}
-
-func (c *patientRelationshipServiceClient) VerifyPhoneBinding(ctx context.Context, in *VerifyPhoneBindingRequest, opts ...grpc.CallOption) (*VerifyPhoneBindingResponse, error) {
-	out := new(VerifyPhoneBindingResponse)
-	err := c.cc.Invoke(ctx, "/apollo.patient.PatientRelationshipService/VerifyPhoneBinding", in, out, opts...)
+	err := c.cc.Invoke(ctx, "/apollo.patient.PatientRelationshipService/CreateUpdate", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -293,15 +249,7 @@ func (c *patientRelationshipServiceClient) VerifyPhoneBinding(ctx context.Contex
 // All implementations must embed UnimplementedPatientRelationshipServiceServer
 // for forward compatibility
 type PatientRelationshipServiceServer interface {
-	Create(context.Context, *PatientRelationship) (*emptypb.Empty, error)
-	// 创建患者关系（小程序）
-	CreatePatientRelationship(context.Context, *CreateRelationshipRequest) (*emptypb.Empty, error)
-	// 更新患者关系（小程序）
-	UpdatePatientRelationship(context.Context, *UpdateRelationshipRequest) (*emptypb.Empty, error)
-	// 获取患者关系列表
-	ListPatientRelationship(context.Context, *ListPatientRelationshipRequest) (*ListPatientRelationshipResponse, error)
-	// 校验患者手机号绑定
-	VerifyPhoneBinding(context.Context, *VerifyPhoneBindingRequest) (*VerifyPhoneBindingResponse, error)
+	CreateUpdate(context.Context, *PatientRelationship) (*emptypb.Empty, error)
 	mustEmbedUnimplementedPatientRelationshipServiceServer()
 }
 
@@ -309,20 +257,8 @@ type PatientRelationshipServiceServer interface {
 type UnimplementedPatientRelationshipServiceServer struct {
 }
 
-func (UnimplementedPatientRelationshipServiceServer) Create(context.Context, *PatientRelationship) (*emptypb.Empty, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method Create not implemented")
-}
-func (UnimplementedPatientRelationshipServiceServer) CreatePatientRelationship(context.Context, *CreateRelationshipRequest) (*emptypb.Empty, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method CreatePatientRelationship not implemented")
-}
-func (UnimplementedPatientRelationshipServiceServer) UpdatePatientRelationship(context.Context, *UpdateRelationshipRequest) (*emptypb.Empty, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method UpdatePatientRelationship not implemented")
-}
-func (UnimplementedPatientRelationshipServiceServer) ListPatientRelationship(context.Context, *ListPatientRelationshipRequest) (*ListPatientRelationshipResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method ListPatientRelationship not implemented")
-}
-func (UnimplementedPatientRelationshipServiceServer) VerifyPhoneBinding(context.Context, *VerifyPhoneBindingRequest) (*VerifyPhoneBindingResponse, error) {
-	return nil, status.Errorf(codes.Unimplemented, "method VerifyPhoneBinding not implemented")
+func (UnimplementedPatientRelationshipServiceServer) CreateUpdate(context.Context, *PatientRelationship) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateUpdate not implemented")
 }
 func (UnimplementedPatientRelationshipServiceServer) mustEmbedUnimplementedPatientRelationshipServiceServer() {
 }
@@ -338,92 +274,20 @@ func RegisterPatientRelationshipServiceServer(s grpc.ServiceRegistrar, srv Patie
 	s.RegisterService(&PatientRelationshipService_ServiceDesc, srv)
 }
 
-func _PatientRelationshipService_Create_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _PatientRelationshipService_CreateUpdate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(PatientRelationship)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(PatientRelationshipServiceServer).Create(ctx, in)
+		return srv.(PatientRelationshipServiceServer).CreateUpdate(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: "/apollo.patient.PatientRelationshipService/Create",
+		FullMethod: "/apollo.patient.PatientRelationshipService/CreateUpdate",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(PatientRelationshipServiceServer).Create(ctx, req.(*PatientRelationship))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _PatientRelationshipService_CreatePatientRelationship_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(CreateRelationshipRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(PatientRelationshipServiceServer).CreatePatientRelationship(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/apollo.patient.PatientRelationshipService/CreatePatientRelationship",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(PatientRelationshipServiceServer).CreatePatientRelationship(ctx, req.(*CreateRelationshipRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _PatientRelationshipService_UpdatePatientRelationship_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(UpdateRelationshipRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(PatientRelationshipServiceServer).UpdatePatientRelationship(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/apollo.patient.PatientRelationshipService/UpdatePatientRelationship",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(PatientRelationshipServiceServer).UpdatePatientRelationship(ctx, req.(*UpdateRelationshipRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _PatientRelationshipService_ListPatientRelationship_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(ListPatientRelationshipRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(PatientRelationshipServiceServer).ListPatientRelationship(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/apollo.patient.PatientRelationshipService/ListPatientRelationship",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(PatientRelationshipServiceServer).ListPatientRelationship(ctx, req.(*ListPatientRelationshipRequest))
-	}
-	return interceptor(ctx, in, info, handler)
-}
-
-func _PatientRelationshipService_VerifyPhoneBinding_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(VerifyPhoneBindingRequest)
-	if err := dec(in); err != nil {
-		return nil, err
-	}
-	if interceptor == nil {
-		return srv.(PatientRelationshipServiceServer).VerifyPhoneBinding(ctx, in)
-	}
-	info := &grpc.UnaryServerInfo{
-		Server:     srv,
-		FullMethod: "/apollo.patient.PatientRelationshipService/VerifyPhoneBinding",
-	}
-	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(PatientRelationshipServiceServer).VerifyPhoneBinding(ctx, req.(*VerifyPhoneBindingRequest))
+		return srv.(PatientRelationshipServiceServer).CreateUpdate(ctx, req.(*PatientRelationship))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -436,24 +300,8 @@ var PatientRelationshipService_ServiceDesc = grpc.ServiceDesc{
 	HandlerType: (*PatientRelationshipServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
-			MethodName: "Create",
-			Handler:    _PatientRelationshipService_Create_Handler,
-		},
-		{
-			MethodName: "CreatePatientRelationship",
-			Handler:    _PatientRelationshipService_CreatePatientRelationship_Handler,
-		},
-		{
-			MethodName: "UpdatePatientRelationship",
-			Handler:    _PatientRelationshipService_UpdatePatientRelationship_Handler,
-		},
-		{
-			MethodName: "ListPatientRelationship",
-			Handler:    _PatientRelationshipService_ListPatientRelationship_Handler,
-		},
-		{
-			MethodName: "VerifyPhoneBinding",
-			Handler:    _PatientRelationshipService_VerifyPhoneBinding_Handler,
+			MethodName: "CreateUpdate",
+			Handler:    _PatientRelationshipService_CreateUpdate_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

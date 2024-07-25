@@ -17791,7 +17791,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/patientListPatientRelationshipResponse"
+							"$ref": "#/definitions/patient_relationshipListPatientRelationshipResponse"
 						}
 					},
 					"default": {
@@ -17814,7 +17814,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/patientCreateRelationshipRequest"
+							"$ref": "#/definitions/patient_relationshipCreateRelationshipRequest"
 						}
 					}
 				],
@@ -17846,7 +17846,7 @@
 						"name": "body",
 						"required": true,
 						"schema": {
-							"$ref": "#/definitions/patientUpdateRelationshipRequest"
+							"$ref": "#/definitions/patient_relationshipUpdateRelationshipRequest"
 						}
 					}
 				],
@@ -17895,7 +17895,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/patientVerifyPhoneBindingResponse"
+							"$ref": "#/definitions/patient_relationshipVerifyPhoneBindingResponse"
 						}
 					},
 					"default": {
@@ -17906,6 +17906,74 @@
 					}
 				},
 				"summary": "校验患者手机号绑定",
+				"tags": [
+					"PatientRelationshipService"
+				]
+			}
+		},
+		"/v1/patient/relationship/verify/patient_relationship": {
+			"get": {
+				"operationId": "PatientRelationshipService_VerifyPatientRelationship",
+				"parameters": [
+					{
+						"description": "姓名",
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "手机号",
+						"in": "query",
+						"name": "phone",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "性别, 1男 2女",
+						"format": "int64",
+						"in": "query",
+						"name": "gender",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "生日（出生日期）",
+						"in": "query",
+						"name": "birthday",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "身份证号",
+						"in": "query",
+						"name": "id_card",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "证件号类型",
+						"in": "query",
+						"name": "id_card_type",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/patient_relationshipVerifyPatientRelationshipResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "校验就诊人是否已存在",
 				"tags": [
 					"PatientRelationshipService"
 				]
@@ -45551,48 +45619,6 @@
 			},
 			"type": "object"
 		},
-		"patientCreateRelationshipRequest": {
-			"properties": {
-				"birthday": {
-					"title": "生日（出生日期）",
-					"type": "string"
-				},
-				"creator": {
-					"title": "创建人",
-					"type": "string"
-				},
-				"gender": {
-					"format": "int64",
-					"title": "性别, 1男 2女",
-					"type": "string"
-				},
-				"id_card": {
-					"title": "身份证号",
-					"type": "string"
-				},
-				"name": {
-					"title": "姓名",
-					"type": "string"
-				},
-				"patient_id": {
-					"title": "患者ID",
-					"type": "string"
-				},
-				"phone": {
-					"title": "手机号",
-					"type": "string"
-				},
-				"relationship": {
-					"title": "关系code",
-					"type": "string"
-				},
-				"relationship_desc": {
-					"title": "关系",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"patientCreateUpdatePatientArchivesRequest": {
 			"properties": {
 				"address": {
@@ -45792,23 +45818,6 @@
 					},
 					"title": "list",
 					"type": "array"
-				}
-			},
-			"type": "object"
-		},
-		"patientListPatientRelationshipResponse": {
-			"properties": {
-				"items": {
-					"items": {
-						"$ref": "#/definitions/patientPatientRelationshipInfo",
-						"type": "object"
-					},
-					"title": "患者关系列表",
-					"type": "array"
-				},
-				"total": {
-					"format": "int64",
-					"type": "string"
 				}
 			},
 			"type": "object"
@@ -46266,73 +46275,6 @@
 			},
 			"type": "object"
 		},
-		"patientPatientRelationshipInfo": {
-			"properties": {
-				"age": {
-					"format": "int64",
-					"title": "年龄",
-					"type": "string"
-				},
-				"birthday": {
-					"title": "生日（出生日期）",
-					"type": "string"
-				},
-				"create_time": {
-					"title": "创建时间",
-					"type": "string"
-				},
-				"creator": {
-					"title": "创建人",
-					"type": "string"
-				},
-				"gender": {
-					"format": "int64",
-					"title": "性别, 1男 2女",
-					"type": "string"
-				},
-				"id": {
-					"format": "int64",
-					"type": "string"
-				},
-				"id_card": {
-					"title": "身份证号",
-					"type": "string"
-				},
-				"name": {
-					"title": "姓名",
-					"type": "string"
-				},
-				"patient_id": {
-					"title": "患者ID",
-					"type": "string"
-				},
-				"phone": {
-					"title": "手机号",
-					"type": "string"
-				},
-				"relationship": {
-					"title": "关系",
-					"type": "string"
-				},
-				"relationship_desc": {
-					"title": "关系",
-					"type": "string"
-				},
-				"sup_patient_id": {
-					"title": "从属上级患者ID",
-					"type": "string"
-				},
-				"update_time": {
-					"title": "更新时间",
-					"type": "string"
-				},
-				"updater": {
-					"title": "修改人",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"patientPatientResponse": {
 			"properties": {
 				"address": {
@@ -46416,7 +46358,133 @@
 			},
 			"type": "object"
 		},
-		"patientUpdateRelationshipRequest": {
+		"patient_relationshipCreateRelationshipRequest": {
+			"properties": {
+				"birthday": {
+					"title": "生日（出生日期）",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "性别, 1男 2女",
+					"type": "string"
+				},
+				"id_card": {
+					"title": "身份证号",
+					"type": "string"
+				},
+				"name": {
+					"title": "姓名",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者ID",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"relationship": {
+					"title": "关系code",
+					"type": "string"
+				},
+				"relationship_desc": {
+					"title": "关系",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"patient_relationshipListPatientRelationshipResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/patient_relationshipPatientRelationshipInfo",
+						"type": "object"
+					},
+					"title": "患者关系列表",
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"patient_relationshipPatientRelationshipInfo": {
+			"properties": {
+				"age": {
+					"format": "int64",
+					"title": "年龄",
+					"type": "string"
+				},
+				"birthday": {
+					"title": "生日（出生日期）",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"creator": {
+					"title": "创建人",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "性别, 1男 2女",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"id_card": {
+					"title": "身份证号",
+					"type": "string"
+				},
+				"name": {
+					"title": "姓名",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者ID",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				},
+				"relationship": {
+					"title": "关系",
+					"type": "string"
+				},
+				"relationship_desc": {
+					"title": "关系",
+					"type": "string"
+				},
+				"sup_patient_id": {
+					"title": "从属上级患者ID",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				},
+				"updater": {
+					"title": "修改人",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"patient_relationshipUpdateRelationshipRequest": {
 			"properties": {
 				"birthday": {
 					"title": "生日（出生日期）",
@@ -46463,7 +46531,21 @@
 			},
 			"type": "object"
 		},
-		"patientVerifyPhoneBindingResponse": {
+		"patient_relationshipVerifyPatientRelationshipResponse": {
+			"properties": {
+				"info": {
+					"$ref": "#/definitions/patient_relationshipPatientRelationshipInfo",
+					"title": "患者信息"
+				},
+				"status": {
+					"format": "int64",
+					"title": "患者合并状态： 1：已合并 2：未合并 3：新增",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"patient_relationshipVerifyPhoneBindingResponse": {
 			"properties": {
 				"verify_status": {
 					"title": "验证状态",
