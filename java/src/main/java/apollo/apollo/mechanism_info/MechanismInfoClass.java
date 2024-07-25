@@ -2547,6 +2547,26 @@ public final class MechanismInfoClass {
      */
     com.google.protobuf.ByteString
         getUpdateTimeBytes();
+
+    /**
+     * <pre>
+     * 上级机构
+     * </pre>
+     *
+     * <code>string superior = 33;</code>
+     * @return The superior.
+     */
+    java.lang.String getSuperior();
+    /**
+     * <pre>
+     * 上级机构
+     * </pre>
+     *
+     * <code>string superior = 33;</code>
+     * @return The bytes for superior.
+     */
+    com.google.protobuf.ByteString
+        getSuperiorBytes();
   }
   /**
    * Protobuf type {@code apollo.mechanism_info.MechanismInfo}
@@ -2586,6 +2606,7 @@ public final class MechanismInfoClass {
       createTime_ = "";
       updater_ = "";
       updateTime_ = "";
+      superior_ = "";
     }
 
     @java.lang.Override
@@ -3852,6 +3873,53 @@ public final class MechanismInfoClass {
       }
     }
 
+    public static final int SUPERIOR_FIELD_NUMBER = 33;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object superior_ = "";
+    /**
+     * <pre>
+     * 上级机构
+     * </pre>
+     *
+     * <code>string superior = 33;</code>
+     * @return The superior.
+     */
+    @java.lang.Override
+    public java.lang.String getSuperior() {
+      java.lang.Object ref = superior_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        superior_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 上级机构
+     * </pre>
+     *
+     * <code>string superior = 33;</code>
+     * @return The bytes for superior.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSuperiorBytes() {
+      java.lang.Object ref = superior_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        superior_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3961,6 +4029,9 @@ public final class MechanismInfoClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hospitalizationNotice_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 32, hospitalizationNotice_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(superior_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 33, superior_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -4074,6 +4145,9 @@ public final class MechanismInfoClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hospitalizationNotice_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(32, hospitalizationNotice_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(superior_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(33, superior_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -4153,6 +4227,8 @@ public final class MechanismInfoClass {
           .equals(other.getUpdater())) return false;
       if (!getUpdateTime()
           .equals(other.getUpdateTime())) return false;
+      if (!getSuperior()
+          .equals(other.getSuperior())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -4235,6 +4311,8 @@ public final class MechanismInfoClass {
       hash = (53 * hash) + getUpdater().hashCode();
       hash = (37 * hash) + UPDATE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getUpdateTime().hashCode();
+      hash = (37 * hash) + SUPERIOR_FIELD_NUMBER;
+      hash = (53 * hash) + getSuperior().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -4366,6 +4444,7 @@ public final class MechanismInfoClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        bitField1_ = 0;
         id_ = 0L;
         mechanismName_ = "";
         mechanismCode_ = "";
@@ -4398,6 +4477,7 @@ public final class MechanismInfoClass {
         createTime_ = "";
         updater_ = "";
         updateTime_ = "";
+        superior_ = "";
         return this;
       }
 
@@ -4425,6 +4505,7 @@ public final class MechanismInfoClass {
       public apollo.mechanism_info.MechanismInfoClass.MechanismInfo buildPartial() {
         apollo.mechanism_info.MechanismInfoClass.MechanismInfo result = new apollo.mechanism_info.MechanismInfoClass.MechanismInfo(this);
         if (bitField0_ != 0) { buildPartial0(result); }
+        if (bitField1_ != 0) { buildPartial1(result); }
         onBuilt();
         return result;
       }
@@ -4526,6 +4607,13 @@ public final class MechanismInfoClass {
         }
         if (((from_bitField0_ & 0x80000000) != 0)) {
           result.updateTime_ = updateTime_;
+        }
+      }
+
+      private void buildPartial1(apollo.mechanism_info.MechanismInfoClass.MechanismInfo result) {
+        int from_bitField1_ = bitField1_;
+        if (((from_bitField1_ & 0x00000001) != 0)) {
+          result.superior_ = superior_;
         }
       }
 
@@ -4719,6 +4807,11 @@ public final class MechanismInfoClass {
           bitField0_ |= 0x80000000;
           onChanged();
         }
+        if (!other.getSuperior().isEmpty()) {
+          superior_ = other.superior_;
+          bitField1_ |= 0x00000001;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -4905,6 +4998,11 @@ public final class MechanismInfoClass {
                 bitField0_ |= 0x08000000;
                 break;
               } // case 258
+              case 266: {
+                superior_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000001;
+                break;
+              } // case 266
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4921,6 +5019,7 @@ public final class MechanismInfoClass {
         return this;
       }
       private int bitField0_;
+      private int bitField1_;
 
       private long id_ ;
       /**
@@ -7437,6 +7536,98 @@ public final class MechanismInfoClass {
         onChanged();
         return this;
       }
+
+      private java.lang.Object superior_ = "";
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @return The superior.
+       */
+      public java.lang.String getSuperior() {
+        java.lang.Object ref = superior_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          superior_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @return The bytes for superior.
+       */
+      public com.google.protobuf.ByteString
+          getSuperiorBytes() {
+        java.lang.Object ref = superior_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          superior_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @param value The superior to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSuperior(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        superior_ = value;
+        bitField1_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSuperior() {
+        superior_ = getDefaultInstance().getSuperior();
+        bitField1_ = (bitField1_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @param value The bytes for superior to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSuperiorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        superior_ = value;
+        bitField1_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -8164,6 +8355,26 @@ public final class MechanismInfoClass {
      */
     com.google.protobuf.ByteString
         getUpdateTimeBytes();
+
+    /**
+     * <pre>
+     * 上级机构
+     * </pre>
+     *
+     * <code>string superior = 33;</code>
+     * @return The superior.
+     */
+    java.lang.String getSuperior();
+    /**
+     * <pre>
+     * 上级机构
+     * </pre>
+     *
+     * <code>string superior = 33;</code>
+     * @return The bytes for superior.
+     */
+    com.google.protobuf.ByteString
+        getSuperiorBytes();
   }
   /**
    * Protobuf type {@code apollo.mechanism_info.MechanismInfoItem}
@@ -8209,6 +8420,7 @@ public final class MechanismInfoClass {
       createTime_ = "";
       updater_ = "";
       updateTime_ = "";
+      superior_ = "";
     }
 
     @java.lang.Override
@@ -9511,6 +9723,53 @@ public final class MechanismInfoClass {
       }
     }
 
+    public static final int SUPERIOR_FIELD_NUMBER = 33;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object superior_ = "";
+    /**
+     * <pre>
+     * 上级机构
+     * </pre>
+     *
+     * <code>string superior = 33;</code>
+     * @return The superior.
+     */
+    @java.lang.Override
+    public java.lang.String getSuperior() {
+      java.lang.Object ref = superior_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        superior_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 上级机构
+     * </pre>
+     *
+     * <code>string superior = 33;</code>
+     * @return The bytes for superior.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSuperiorBytes() {
+      java.lang.Object ref = superior_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        superior_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -9620,6 +9879,9 @@ public final class MechanismInfoClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hospitalizationNotice_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 32, hospitalizationNotice_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(superior_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 33, superior_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -9763,6 +10025,9 @@ public final class MechanismInfoClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hospitalizationNotice_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(32, hospitalizationNotice_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(superior_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(33, superior_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -9842,6 +10107,8 @@ public final class MechanismInfoClass {
           .equals(other.getUpdater())) return false;
       if (!getUpdateTime()
           .equals(other.getUpdateTime())) return false;
+      if (!getSuperior()
+          .equals(other.getSuperior())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -9936,6 +10203,8 @@ public final class MechanismInfoClass {
       hash = (53 * hash) + getUpdater().hashCode();
       hash = (37 * hash) + UPDATE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getUpdateTime().hashCode();
+      hash = (37 * hash) + SUPERIOR_FIELD_NUMBER;
+      hash = (53 * hash) + getSuperior().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -10067,6 +10336,7 @@ public final class MechanismInfoClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        bitField1_ = 0;
         id_ = 0L;
         mechanismName_ = "";
         mechanismCode_ = "";
@@ -10105,6 +10375,7 @@ public final class MechanismInfoClass {
         createTime_ = "";
         updater_ = "";
         updateTime_ = "";
+        superior_ = "";
         return this;
       }
 
@@ -10132,6 +10403,7 @@ public final class MechanismInfoClass {
       public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem buildPartial() {
         apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem result = new apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem(this);
         if (bitField0_ != 0) { buildPartial0(result); }
+        if (bitField1_ != 0) { buildPartial1(result); }
         onBuilt();
         return result;
       }
@@ -10239,6 +10511,13 @@ public final class MechanismInfoClass {
         }
         if (((from_bitField0_ & 0x80000000) != 0)) {
           result.updateTime_ = updateTime_;
+        }
+      }
+
+      private void buildPartial1(apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem result) {
+        int from_bitField1_ = bitField1_;
+        if (((from_bitField1_ & 0x00000001) != 0)) {
+          result.superior_ = superior_;
         }
       }
 
@@ -10462,6 +10741,11 @@ public final class MechanismInfoClass {
           bitField0_ |= 0x80000000;
           onChanged();
         }
+        if (!other.getSuperior().isEmpty()) {
+          superior_ = other.superior_;
+          bitField1_ |= 0x00000001;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -10654,6 +10938,11 @@ public final class MechanismInfoClass {
                 bitField0_ |= 0x08000000;
                 break;
               } // case 258
+              case 266: {
+                superior_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000001;
+                break;
+              } // case 266
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -10670,6 +10959,7 @@ public final class MechanismInfoClass {
         return this;
       }
       private int bitField0_;
+      private int bitField1_;
 
       private long id_ ;
       /**
@@ -13513,6 +13803,98 @@ public final class MechanismInfoClass {
         checkByteStringIsUtf8(value);
         updateTime_ = value;
         bitField0_ |= 0x80000000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object superior_ = "";
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @return The superior.
+       */
+      public java.lang.String getSuperior() {
+        java.lang.Object ref = superior_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          superior_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @return The bytes for superior.
+       */
+      public com.google.protobuf.ByteString
+          getSuperiorBytes() {
+        java.lang.Object ref = superior_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          superior_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @param value The superior to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSuperior(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        superior_ = value;
+        bitField1_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSuperior() {
+        superior_ = getDefaultInstance().getSuperior();
+        bitField1_ = (bitField1_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @param value The bytes for superior to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSuperiorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        superior_ = value;
+        bitField1_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -19594,7 +19976,7 @@ public final class MechanismInfoClass {
       "_type\030\005 \001(\003\022\014\n\004page\030\006 \001(\003\022\021\n\tpage_size\030\007" +
       " \001(\003\"a\n\030GetMechanismInfoResponse\0226\n\004info" +
       "\030\001 \003(\0132(.apollo.mechanism_info.Mechanism" +
-      "InfoItem\022\r\n\005total\030\002 \001(\003\"\334\005\n\rMechanismInf" +
+      "InfoItem\022\r\n\005total\030\002 \001(\003\"\356\005\n\rMechanismInf" +
       "o\022\n\n\002id\030\001 \001(\003\022\026\n\016mechanism_name\030\002 \001(\t\022\026\n" +
       "\016mechanism_code\030\003 \001(\t\022\026\n\016mechanism_type\030" +
       "\004 \001(\003\022\023\n\013appointment\030\005 \001(\003\022\013\n\003tel\030\006 \001(\t\022" +
@@ -19612,58 +19994,59 @@ public final class MechanismInfoClass {
       "rm_service_agreement\030\036 \001(\t\022\026\n\016privacy_po" +
       "licy\030\037 \001(\t\022\036\n\026hospitalization_notice\030  \001" +
       "(\t\022\017\n\007creator\030\020 \001(\t\022\023\n\013create_time\030\021 \001(\t" +
-      "\022\017\n\007updater\030\022 \001(\t\022\023\n\013update_time\030\023 \001(\t\"\340" +
-      "\005\n\021MechanismInfoItem\022\n\n\002id\030\001 \001(\003\022\026\n\016mech" +
-      "anism_name\030\002 \001(\t\022\026\n\016mechanism_code\030\003 \001(\t" +
-      "\022\026\n\016mechanism_type\030\004 \001(\003\022\023\n\013appointment\030" +
-      "\005 \001(\003\022\013\n\003tel\030\006 \001(\t\022\017\n\007address\030\007 \001(\t\022\030\n\020m" +
-      "echanism_nature\030\010 \001(\003\022\024\n\014introduction\030\t " +
-      "\001(\t\022\013\n\003img\030\n \003(\t\022\030\n\020business_license\030\013 \003" +
-      "(\t\022\027\n\017medical_license\030\014 \003(\t\022$\n\034tax_regis" +
-      "tration_certificate\030\r \003(\t\022#\n\033fire_protec" +
-      "tion_certificate\030\016 \003(\t\022\026\n\016health_license" +
-      "\030\017 \003(\t\022\023\n\013credit_code\030\024 \001(\t\022\024\n\014legal_per" +
-      "son\030\025 \001(\t\022\027\n\017legal_person_id\030\026 \001(\t\022\030\n\020le" +
-      "gal_person_tel\030\027 \001(\t\022\017\n\007bed_num\030\030 \001(\003\022\014\n" +
-      "\004area\030\031 \001(\t\022\r\n\005level\030\032 \001(\t\022\013\n\003his\030\033 \001(\003\022" +
-      "\024\n\014manufacturer\030\034 \001(\t\022\032\n\022online_appointm" +
-      "ent\030\035 \001(\003\022\"\n\032platform_service_agreement\030" +
-      "\036 \001(\t\022\026\n\016privacy_policy\030\037 \001(\t\022\036\n\026hospita" +
-      "lization_notice\030  \001(\t\022\017\n\007creator\030\020 \001(\t\022\023" +
-      "\n\013create_time\030\021 \001(\t\022\017\n\007updater\030\022 \001(\t\022\023\n\013" +
-      "update_time\030\023 \001(\t\"2\n\030QueryMechanismInfoP" +
-      "arams\022\026\n\016mechanism_code\030\001 \001(\t\"\216\005\n\027SaveMe" +
-      "chanismInfoParams\022\026\n\016mechanism_name\030\002 \001(" +
-      "\t\022\026\n\016mechanism_code\030\003 \001(\t\022\026\n\016mechanism_t" +
-      "ype\030\004 \001(\003\022\023\n\013appointment\030\005 \001(\003\022\013\n\003tel\030\006 " +
-      "\001(\t\022\017\n\007address\030\007 \001(\t\022\030\n\020mechanism_nature" +
-      "\030\010 \001(\003\022\024\n\014introduction\030\t \001(\t\022\013\n\003img\030\n \003(" +
-      "\t\022\030\n\020business_license\030\013 \003(\t\022\027\n\017medical_l" +
-      "icense\030\014 \003(\t\022$\n\034tax_registration_certifi" +
-      "cate\030\r \003(\t\022#\n\033fire_protection_certificat" +
-      "e\030\016 \003(\t\022\026\n\016health_license\030\017 \003(\t\022\023\n\013credi" +
-      "t_code\030\024 \001(\t\022\024\n\014legal_person\030\025 \001(\t\022\027\n\017le" +
-      "gal_person_id\030\026 \001(\t\022\030\n\020legal_person_tel\030" +
-      "\027 \001(\t\022\017\n\007bed_num\030\030 \001(\003\022\014\n\004area\030\031 \001(\t\022\r\n\005" +
-      "level\030\032 \001(\t\022\013\n\003his\030\033 \001(\003\022\024\n\014manufacturer" +
-      "\030\034 \001(\t\022\032\n\022online_appointment\030\035 \001(\003\022\"\n\032pl" +
-      "atform_service_agreement\030\036 \001(\t\022\026\n\016privac" +
-      "y_policy\030\037 \001(\t\022\036\n\026hospitalization_notice" +
-      "\030  \001(\t2\302\003\n\024MechanismInfoService\022\216\001\n\020GetM" +
-      "echanismInfo\022-.apollo.mechanism_info.Get" +
-      "MechanismInfoParams\032/.apollo.mechanism_i" +
-      "nfo.GetMechanismInfoResponse\"\032\202\323\344\223\002\024\022\022/v" +
-      "1/mechanism_info\022z\n\021SaveMechanismInfo\022.." +
-      "apollo.mechanism_info.SaveMechanismInfoP" +
-      "arams\032\026.google.protobuf.Empty\"\035\202\323\344\223\002\027\"\022/" +
-      "v1/mechanism_info:\001*\022\234\001\n\022QueryMechanismI" +
-      "nfo\022/.apollo.mechanism_info.QueryMechani" +
-      "smInfoParams\032(.apollo.mechanism_info.Mec" +
-      "hanismInfoItem\"+\202\323\344\223\002%\022#/v1/mechanism_in" +
-      "fo/{mechanism_code}Bd\n\025apollo.mechanism_" +
-      "infoB\022MechanismInfoClassZ7gitlab.yzygs.c" +
-      "om/physician/idl/go/apollo/mechanism_inf" +
-      "ob\006proto3"
+      "\022\017\n\007updater\030\022 \001(\t\022\023\n\013update_time\030\023 \001(\t\022\020" +
+      "\n\010superior\030! \001(\t\"\362\005\n\021MechanismInfoItem\022\n" +
+      "\n\002id\030\001 \001(\003\022\026\n\016mechanism_name\030\002 \001(\t\022\026\n\016me" +
+      "chanism_code\030\003 \001(\t\022\026\n\016mechanism_type\030\004 \001" +
+      "(\003\022\023\n\013appointment\030\005 \001(\003\022\013\n\003tel\030\006 \001(\t\022\017\n\007" +
+      "address\030\007 \001(\t\022\030\n\020mechanism_nature\030\010 \001(\003\022" +
+      "\024\n\014introduction\030\t \001(\t\022\013\n\003img\030\n \003(\t\022\030\n\020bu" +
+      "siness_license\030\013 \003(\t\022\027\n\017medical_license\030" +
+      "\014 \003(\t\022$\n\034tax_registration_certificate\030\r " +
+      "\003(\t\022#\n\033fire_protection_certificate\030\016 \003(\t" +
+      "\022\026\n\016health_license\030\017 \003(\t\022\023\n\013credit_code\030" +
+      "\024 \001(\t\022\024\n\014legal_person\030\025 \001(\t\022\027\n\017legal_per" +
+      "son_id\030\026 \001(\t\022\030\n\020legal_person_tel\030\027 \001(\t\022\017" +
+      "\n\007bed_num\030\030 \001(\003\022\014\n\004area\030\031 \001(\t\022\r\n\005level\030\032" +
+      " \001(\t\022\013\n\003his\030\033 \001(\003\022\024\n\014manufacturer\030\034 \001(\t\022" +
+      "\032\n\022online_appointment\030\035 \001(\003\022\"\n\032platform_" +
+      "service_agreement\030\036 \001(\t\022\026\n\016privacy_polic" +
+      "y\030\037 \001(\t\022\036\n\026hospitalization_notice\030  \001(\t\022" +
+      "\017\n\007creator\030\020 \001(\t\022\023\n\013create_time\030\021 \001(\t\022\017\n" +
+      "\007updater\030\022 \001(\t\022\023\n\013update_time\030\023 \001(\t\022\020\n\010s" +
+      "uperior\030! \001(\t\"2\n\030QueryMechanismInfoParam" +
+      "s\022\026\n\016mechanism_code\030\001 \001(\t\"\216\005\n\027SaveMechan" +
+      "ismInfoParams\022\026\n\016mechanism_name\030\002 \001(\t\022\026\n" +
+      "\016mechanism_code\030\003 \001(\t\022\026\n\016mechanism_type\030" +
+      "\004 \001(\003\022\023\n\013appointment\030\005 \001(\003\022\013\n\003tel\030\006 \001(\t\022" +
+      "\017\n\007address\030\007 \001(\t\022\030\n\020mechanism_nature\030\010 \001" +
+      "(\003\022\024\n\014introduction\030\t \001(\t\022\013\n\003img\030\n \003(\t\022\030\n" +
+      "\020business_license\030\013 \003(\t\022\027\n\017medical_licen" +
+      "se\030\014 \003(\t\022$\n\034tax_registration_certificate" +
+      "\030\r \003(\t\022#\n\033fire_protection_certificate\030\016 " +
+      "\003(\t\022\026\n\016health_license\030\017 \003(\t\022\023\n\013credit_co" +
+      "de\030\024 \001(\t\022\024\n\014legal_person\030\025 \001(\t\022\027\n\017legal_" +
+      "person_id\030\026 \001(\t\022\030\n\020legal_person_tel\030\027 \001(" +
+      "\t\022\017\n\007bed_num\030\030 \001(\003\022\014\n\004area\030\031 \001(\t\022\r\n\005leve" +
+      "l\030\032 \001(\t\022\013\n\003his\030\033 \001(\003\022\024\n\014manufacturer\030\034 \001" +
+      "(\t\022\032\n\022online_appointment\030\035 \001(\003\022\"\n\032platfo" +
+      "rm_service_agreement\030\036 \001(\t\022\026\n\016privacy_po" +
+      "licy\030\037 \001(\t\022\036\n\026hospitalization_notice\030  \001" +
+      "(\t2\302\003\n\024MechanismInfoService\022\216\001\n\020GetMecha" +
+      "nismInfo\022-.apollo.mechanism_info.GetMech" +
+      "anismInfoParams\032/.apollo.mechanism_info." +
+      "GetMechanismInfoResponse\"\032\202\323\344\223\002\024\022\022/v1/me" +
+      "chanism_info\022z\n\021SaveMechanismInfo\022..apol" +
+      "lo.mechanism_info.SaveMechanismInfoParam" +
+      "s\032\026.google.protobuf.Empty\"\035\202\323\344\223\002\027\"\022/v1/m" +
+      "echanism_info:\001*\022\234\001\n\022QueryMechanismInfo\022" +
+      "/.apollo.mechanism_info.QueryMechanismIn" +
+      "foParams\032(.apollo.mechanism_info.Mechani" +
+      "smInfoItem\"+\202\323\344\223\002%\022#/v1/mechanism_info/{" +
+      "mechanism_code}Bd\n\025apollo.mechanism_info" +
+      "B\022MechanismInfoClassZ7gitlab.yzygs.com/p" +
+      "hysician/idl/go/apollo/mechanism_infob\006p" +
+      "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -19688,13 +20071,13 @@ public final class MechanismInfoClass {
     internal_static_apollo_mechanism_info_MechanismInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_info_MechanismInfo_descriptor,
-        new java.lang.String[] { "Id", "MechanismName", "MechanismCode", "MechanismType", "Appointment", "Tel", "Address", "MechanismNature", "Introduction", "Img", "BusinessLicense", "MedicalLicense", "TaxRegistrationCertificate", "FireProtectionCertificate", "HealthLicense", "CreditCode", "LegalPerson", "LegalPersonId", "LegalPersonTel", "BedNum", "Area", "Level", "His", "Manufacturer", "OnlineAppointment", "PlatformServiceAgreement", "PrivacyPolicy", "HospitalizationNotice", "Creator", "CreateTime", "Updater", "UpdateTime", });
+        new java.lang.String[] { "Id", "MechanismName", "MechanismCode", "MechanismType", "Appointment", "Tel", "Address", "MechanismNature", "Introduction", "Img", "BusinessLicense", "MedicalLicense", "TaxRegistrationCertificate", "FireProtectionCertificate", "HealthLicense", "CreditCode", "LegalPerson", "LegalPersonId", "LegalPersonTel", "BedNum", "Area", "Level", "His", "Manufacturer", "OnlineAppointment", "PlatformServiceAgreement", "PrivacyPolicy", "HospitalizationNotice", "Creator", "CreateTime", "Updater", "UpdateTime", "Superior", });
     internal_static_apollo_mechanism_info_MechanismInfoItem_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_mechanism_info_MechanismInfoItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_info_MechanismInfoItem_descriptor,
-        new java.lang.String[] { "Id", "MechanismName", "MechanismCode", "MechanismType", "Appointment", "Tel", "Address", "MechanismNature", "Introduction", "Img", "BusinessLicense", "MedicalLicense", "TaxRegistrationCertificate", "FireProtectionCertificate", "HealthLicense", "CreditCode", "LegalPerson", "LegalPersonId", "LegalPersonTel", "BedNum", "Area", "Level", "His", "Manufacturer", "OnlineAppointment", "PlatformServiceAgreement", "PrivacyPolicy", "HospitalizationNotice", "Creator", "CreateTime", "Updater", "UpdateTime", });
+        new java.lang.String[] { "Id", "MechanismName", "MechanismCode", "MechanismType", "Appointment", "Tel", "Address", "MechanismNature", "Introduction", "Img", "BusinessLicense", "MedicalLicense", "TaxRegistrationCertificate", "FireProtectionCertificate", "HealthLicense", "CreditCode", "LegalPerson", "LegalPersonId", "LegalPersonTel", "BedNum", "Area", "Level", "His", "Manufacturer", "OnlineAppointment", "PlatformServiceAgreement", "PrivacyPolicy", "HospitalizationNotice", "Creator", "CreateTime", "Updater", "UpdateTime", "Superior", });
     internal_static_apollo_mechanism_info_QueryMechanismInfoParams_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_mechanism_info_QueryMechanismInfoParams_fieldAccessorTable = new
