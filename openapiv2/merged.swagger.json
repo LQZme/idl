@@ -17957,6 +17957,13 @@
 						"name": "id_card_type",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "微信openid 不需要前端传值",
+						"in": "query",
+						"name": "open_id",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {

@@ -276,6 +276,13 @@
             "in": "query",
             "required": false,
             "type": "string"
+          },
+          {
+            "name": "open_id",
+            "description": "微信openid 不需要前端传值",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [

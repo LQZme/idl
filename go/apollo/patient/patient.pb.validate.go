@@ -349,6 +349,8 @@ func (m *PatientRelationship) validate(all bool) error {
 
 	// no validation rules for RelationshipDesc
 
+	// no validation rules for OpenId
+
 	// no validation rules for Creator
 
 	// no validation rules for CreateTime
@@ -1950,6 +1952,8 @@ func (m *VerifyPatientRelationshipRequest) validate(all bool) error {
 	// no validation rules for IdCard
 
 	// no validation rules for IdCardType
+
+	// no validation rules for OpenId
 
 	if len(errors) > 0 {
 		return VerifyPatientRelationshipRequestMultiError(errors)
