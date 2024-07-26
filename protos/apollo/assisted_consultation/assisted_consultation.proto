@@ -57,7 +57,7 @@ message MainAndChannels {
 message MainAndChannelsData {
   string code = 1; // 经络编码
   string name = 2; // 经络名称
-  float socre = 3; // 经络得分
+  double socre = 3; // 经络得分
 }
 
 message BloodPressure {
