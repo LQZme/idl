@@ -271,14 +271,17 @@ message VerifyPhoneBindingResponse{
 }
 
 message VerifyPatientRelationshipRequest{
+  int64 id = 1; //就诊人主键id 更新校验时必填
   string name = 2; // 姓名
   string phone = 3; // 手机号
   int64 gender = 4; // 性别, 1男 2女
   string birthday = 5; // 生日（出生日期）
   string id_card = 6; // 证件号
   string id_card_type = 7; //证件号类型
-  string open_id  = 8;//微信openid 不需要前端传值
+  string patient_id = 8; //患者id
+  string open_id  = 9;//微信openid 不需要前端传值
 }
+
 
 message VerifyPatientRelationshipResponse{
   int64 status = 1; //患者合并状态： 1：已合并 2：未合并 3：新增
