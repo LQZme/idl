@@ -10,6 +10,7 @@ import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "data/TMedicalRecordUserInfo.proto";
 import "data/TMedicalRecordOutpatient.proto";
+import "data/TPatientImage.proto";
 import "data/TInfraredCheck.proto";
 import "data/TAlgoRecord.proto";
 import "data/TInfraredMedicalReport.proto";
@@ -34,6 +35,22 @@ service Openapi{
   rpc Auth(AuthRequest) returns (AuthResponse){
     option (google.api.http) = {
       post: "/openapi/v1/auth"
+      body: "*"
+    };
+  };
+
+  //创建机构
+  rpc CreateOrganization(CreateOrganizationReq) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/openapi/v1/organization"
+      body: "*"
+    };
+  };
+
+  //修改机构名称
+  rpc UpdateOrganizationName(UpdateOrganizationNameReq) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/openapi/v1/organization"
       body: "*"
     };
   };
@@ -158,6 +175,12 @@ service Openapi{
       get: "/openapi/v1/infrared/check/{checkId}"
     };
   }
+  //根据检查号获取舌面脉原始图像数据
+  rpc TPatientImage(data.medical.GetTPatientImageRequest) returns (data.medical.TPatientImage) {
+    option (google.api.http) = {
+      get: "/openapi/v1/patient/image/{checkId}"
+    };
+  }
 
   //根据检查号和算法标志获取算法结果
   rpc GetTAlgoRecord(data.medical.GetTAlgoRecordRequest) returns (data.medical.TAlgoRecord) {
@@ -270,6 +293,17 @@ message AuthRequest{
 message AuthResponse{
   string token = 1;//认证token，加入http请求的Authorization中，Authorization: Bearer ${token}
   float expired_time = 2;//token有效时长
+}
+
+message CreateOrganizationReq {
+  string code = 1; // 待创建组织的code
+  string name = 2; // 待创建组织的名称
+  string parent_code = 3; // 需要创建的组织的上级code
+}
+
+message UpdateOrganizationNameReq {
+  string code = 1; // 待创建组织的code
+  string name = 2; // 待创建组织的名称
 }
 
 message InfraredDetectionReportListResp {

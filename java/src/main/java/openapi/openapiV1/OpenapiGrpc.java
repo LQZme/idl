@@ -46,6 +46,68 @@ public final class OpenapiGrpc {
     return getAuthMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.CreateOrganizationReq,
+      com.google.protobuf.Empty> getCreateOrganizationMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CreateOrganization",
+      requestType = openapiV1.OpenapiV1Class.CreateOrganizationReq.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.CreateOrganizationReq,
+      com.google.protobuf.Empty> getCreateOrganizationMethod() {
+    io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.CreateOrganizationReq, com.google.protobuf.Empty> getCreateOrganizationMethod;
+    if ((getCreateOrganizationMethod = OpenapiGrpc.getCreateOrganizationMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getCreateOrganizationMethod = OpenapiGrpc.getCreateOrganizationMethod) == null) {
+          OpenapiGrpc.getCreateOrganizationMethod = getCreateOrganizationMethod =
+              io.grpc.MethodDescriptor.<openapiV1.OpenapiV1Class.CreateOrganizationReq, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateOrganization"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  openapiV1.OpenapiV1Class.CreateOrganizationReq.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("CreateOrganization"))
+              .build();
+        }
+      }
+    }
+    return getCreateOrganizationMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.UpdateOrganizationNameReq,
+      com.google.protobuf.Empty> getUpdateOrganizationNameMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "UpdateOrganizationName",
+      requestType = openapiV1.OpenapiV1Class.UpdateOrganizationNameReq.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.UpdateOrganizationNameReq,
+      com.google.protobuf.Empty> getUpdateOrganizationNameMethod() {
+    io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.UpdateOrganizationNameReq, com.google.protobuf.Empty> getUpdateOrganizationNameMethod;
+    if ((getUpdateOrganizationNameMethod = OpenapiGrpc.getUpdateOrganizationNameMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getUpdateOrganizationNameMethod = OpenapiGrpc.getUpdateOrganizationNameMethod) == null) {
+          OpenapiGrpc.getUpdateOrganizationNameMethod = getUpdateOrganizationNameMethod =
+              io.grpc.MethodDescriptor.<openapiV1.OpenapiV1Class.UpdateOrganizationNameReq, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UpdateOrganizationName"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  openapiV1.OpenapiV1Class.UpdateOrganizationNameReq.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("UpdateOrganizationName"))
+              .build();
+        }
+      }
+    }
+    return getUpdateOrganizationNameMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest,
       data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoResponse> getPatientCreateMethod;
 
@@ -573,6 +635,37 @@ public final class OpenapiGrpc {
     return getInfraredImageMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<data.medical.PatientImage.GetTPatientImageRequest,
+      data.medical.PatientImage.TPatientImage> getTPatientImageMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "TPatientImage",
+      requestType = data.medical.PatientImage.GetTPatientImageRequest.class,
+      responseType = data.medical.PatientImage.TPatientImage.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<data.medical.PatientImage.GetTPatientImageRequest,
+      data.medical.PatientImage.TPatientImage> getTPatientImageMethod() {
+    io.grpc.MethodDescriptor<data.medical.PatientImage.GetTPatientImageRequest, data.medical.PatientImage.TPatientImage> getTPatientImageMethod;
+    if ((getTPatientImageMethod = OpenapiGrpc.getTPatientImageMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getTPatientImageMethod = OpenapiGrpc.getTPatientImageMethod) == null) {
+          OpenapiGrpc.getTPatientImageMethod = getTPatientImageMethod =
+              io.grpc.MethodDescriptor.<data.medical.PatientImage.GetTPatientImageRequest, data.medical.PatientImage.TPatientImage>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "TPatientImage"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.PatientImage.GetTPatientImageRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  data.medical.PatientImage.TPatientImage.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("TPatientImage"))
+              .build();
+        }
+      }
+    }
+    return getTPatientImageMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<data.medical.AlgoRecord.GetTAlgoRecordRequest,
       data.medical.AlgoRecord.TAlgoRecord> getGetTAlgoRecordMethod;
 
@@ -1067,6 +1160,26 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     *创建机构
+     * </pre>
+     */
+    public void createOrganization(openapiV1.OpenapiV1Class.CreateOrganizationReq request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateOrganizationMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     *修改机构名称
+     * </pre>
+     */
+    public void updateOrganizationName(openapiV1.OpenapiV1Class.UpdateOrganizationNameReq request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateOrganizationNameMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      *创建患者主索引
      * </pre>
      */
@@ -1238,6 +1351,16 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     *根据检查号获取舌面脉原始图像数据
+     * </pre>
+     */
+    public void tPatientImage(data.medical.PatientImage.GetTPatientImageRequest request,
+        io.grpc.stub.StreamObserver<data.medical.PatientImage.TPatientImage> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getTPatientImageMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      *根据检查号和算法标志获取算法结果
      * </pre>
      */
@@ -1387,6 +1510,20 @@ public final class OpenapiGrpc {
                 openapiV1.OpenapiV1Class.AuthResponse>(
                   this, METHODID_AUTH)))
           .addMethod(
+            getCreateOrganizationMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                openapiV1.OpenapiV1Class.CreateOrganizationReq,
+                com.google.protobuf.Empty>(
+                  this, METHODID_CREATE_ORGANIZATION)))
+          .addMethod(
+            getUpdateOrganizationNameMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                openapiV1.OpenapiV1Class.UpdateOrganizationNameReq,
+                com.google.protobuf.Empty>(
+                  this, METHODID_UPDATE_ORGANIZATION_NAME)))
+          .addMethod(
             getPatientCreateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
@@ -1505,6 +1642,13 @@ public final class OpenapiGrpc {
                 data.medical.InfraredCheck.GetTInfraredCheckRequest,
                 data.medical.InfraredCheck.ListInfraredCheckResponse>(
                   this, METHODID_INFRARED_IMAGE)))
+          .addMethod(
+            getTPatientImageMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                data.medical.PatientImage.GetTPatientImageRequest,
+                data.medical.PatientImage.TPatientImage>(
+                  this, METHODID_TPATIENT_IMAGE)))
           .addMethod(
             getGetTAlgoRecordMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -1630,6 +1774,28 @@ public final class OpenapiGrpc {
         io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.AuthResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getAuthMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *创建机构
+     * </pre>
+     */
+    public void createOrganization(openapiV1.OpenapiV1Class.CreateOrganizationReq request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCreateOrganizationMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     *修改机构名称
+     * </pre>
+     */
+    public void updateOrganizationName(openapiV1.OpenapiV1Class.UpdateOrganizationNameReq request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getUpdateOrganizationNameMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -1822,6 +1988,17 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     *根据检查号获取舌面脉原始图像数据
+     * </pre>
+     */
+    public void tPatientImage(data.medical.PatientImage.GetTPatientImageRequest request,
+        io.grpc.stub.StreamObserver<data.medical.PatientImage.TPatientImage> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getTPatientImageMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      *根据检查号和算法标志获取算法结果
      * </pre>
      */
@@ -2002,6 +2179,26 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     *创建机构
+     * </pre>
+     */
+    public com.google.protobuf.Empty createOrganization(openapiV1.OpenapiV1Class.CreateOrganizationReq request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCreateOrganizationMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     *修改机构名称
+     * </pre>
+     */
+    public com.google.protobuf.Empty updateOrganizationName(openapiV1.OpenapiV1Class.UpdateOrganizationNameReq request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getUpdateOrganizationNameMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      *创建患者主索引
      * </pre>
      */
@@ -2173,6 +2370,16 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     *根据检查号获取舌面脉原始图像数据
+     * </pre>
+     */
+    public data.medical.PatientImage.TPatientImage tPatientImage(data.medical.PatientImage.GetTPatientImageRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getTPatientImageMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
      *根据检查号和算法标志获取算法结果
      * </pre>
      */
@@ -2336,6 +2543,28 @@ public final class OpenapiGrpc {
         openapiV1.OpenapiV1Class.AuthRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getAuthMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *创建机构
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> createOrganization(
+        openapiV1.OpenapiV1Class.CreateOrganizationReq request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCreateOrganizationMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     *修改机构名称
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> updateOrganizationName(
+        openapiV1.OpenapiV1Class.UpdateOrganizationNameReq request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getUpdateOrganizationNameMethod(), getCallOptions()), request);
     }
 
     /**
@@ -2528,6 +2757,17 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     *根据检查号获取舌面脉原始图像数据
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<data.medical.PatientImage.TPatientImage> tPatientImage(
+        data.medical.PatientImage.GetTPatientImageRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getTPatientImageMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      *根据检查号和算法标志获取算法结果
      * </pre>
      */
@@ -2683,37 +2923,40 @@ public final class OpenapiGrpc {
   }
 
   private static final int METHODID_AUTH = 0;
-  private static final int METHODID_PATIENT_CREATE = 1;
-  private static final int METHODID_PATIENT_UPDATE = 2;
-  private static final int METHODID_PATIENT_GET = 3;
-  private static final int METHODID_PATIENT_LIST = 4;
-  private static final int METHODID_PATIENT_MEDICAL_RECORD_CREATE = 5;
-  private static final int METHODID_PATIENT_MEDICAL_RECORD_UPDATE = 6;
-  private static final int METHODID_PATIENT_MEDICAL_RECORD_GET = 7;
-  private static final int METHODID_PATIENT_MEDICAL_RECORD_LIST = 8;
-  private static final int METHODID_MEDICAL_RECORD_FILE = 9;
-  private static final int METHODID_CHECK_TYPE_FROM_MECHANISM = 10;
-  private static final int METHODID_CHECK_REPORT_FROM_MECHANISM = 11;
-  private static final int METHODID_CREATE_PATIENT_CHECK = 12;
-  private static final int METHODID_CANCEL_PATIENT_CHECK = 13;
-  private static final int METHODID_CHECK_INFO = 14;
-  private static final int METHODID_CHECK_LIST = 15;
-  private static final int METHODID_GET_LIST = 16;
-  private static final int METHODID_INFRARED_IMAGE = 17;
-  private static final int METHODID_GET_TALGO_RECORD = 18;
-  private static final int METHODID_GET_INFRARED_DETECTION_REPORT_BY_OUTPATIENT_NO = 19;
-  private static final int METHODID_GET_TALGO_RECORD_DATA = 20;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_TYPE_GET = 21;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_MECHANISM = 22;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_LIST = 23;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_INFO = 24;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CREATE = 25;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL = 26;
-  private static final int METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CANCEL = 27;
-  private static final int METHODID_MEDICAL_REPORT_DETAIL = 28;
-  private static final int METHODID_INFRARED_MEDICAL_REPORT_PDF = 29;
-  private static final int METHODID_ADD_DEVICE_AND_BIND_MECHANISM = 30;
-  private static final int METHODID_GET_MECHANISM_INFO = 31;
+  private static final int METHODID_CREATE_ORGANIZATION = 1;
+  private static final int METHODID_UPDATE_ORGANIZATION_NAME = 2;
+  private static final int METHODID_PATIENT_CREATE = 3;
+  private static final int METHODID_PATIENT_UPDATE = 4;
+  private static final int METHODID_PATIENT_GET = 5;
+  private static final int METHODID_PATIENT_LIST = 6;
+  private static final int METHODID_PATIENT_MEDICAL_RECORD_CREATE = 7;
+  private static final int METHODID_PATIENT_MEDICAL_RECORD_UPDATE = 8;
+  private static final int METHODID_PATIENT_MEDICAL_RECORD_GET = 9;
+  private static final int METHODID_PATIENT_MEDICAL_RECORD_LIST = 10;
+  private static final int METHODID_MEDICAL_RECORD_FILE = 11;
+  private static final int METHODID_CHECK_TYPE_FROM_MECHANISM = 12;
+  private static final int METHODID_CHECK_REPORT_FROM_MECHANISM = 13;
+  private static final int METHODID_CREATE_PATIENT_CHECK = 14;
+  private static final int METHODID_CANCEL_PATIENT_CHECK = 15;
+  private static final int METHODID_CHECK_INFO = 16;
+  private static final int METHODID_CHECK_LIST = 17;
+  private static final int METHODID_GET_LIST = 18;
+  private static final int METHODID_INFRARED_IMAGE = 19;
+  private static final int METHODID_TPATIENT_IMAGE = 20;
+  private static final int METHODID_GET_TALGO_RECORD = 21;
+  private static final int METHODID_GET_INFRARED_DETECTION_REPORT_BY_OUTPATIENT_NO = 22;
+  private static final int METHODID_GET_TALGO_RECORD_DATA = 23;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_TYPE_GET = 24;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_MECHANISM = 25;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_LIST = 26;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_INFO = 27;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CREATE = 28;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL = 29;
+  private static final int METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CANCEL = 30;
+  private static final int METHODID_MEDICAL_REPORT_DETAIL = 31;
+  private static final int METHODID_INFRARED_MEDICAL_REPORT_PDF = 32;
+  private static final int METHODID_ADD_DEVICE_AND_BIND_MECHANISM = 33;
+  private static final int METHODID_GET_MECHANISM_INFO = 34;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -2735,6 +2978,14 @@ public final class OpenapiGrpc {
         case METHODID_AUTH:
           serviceImpl.auth((openapiV1.OpenapiV1Class.AuthRequest) request,
               (io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.AuthResponse>) responseObserver);
+          break;
+        case METHODID_CREATE_ORGANIZATION:
+          serviceImpl.createOrganization((openapiV1.OpenapiV1Class.CreateOrganizationReq) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
+        case METHODID_UPDATE_ORGANIZATION_NAME:
+          serviceImpl.updateOrganizationName((openapiV1.OpenapiV1Class.UpdateOrganizationNameReq) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
         case METHODID_PATIENT_CREATE:
           serviceImpl.patientCreate((data.medical.MedicalRecordUserInfo.CreateTMedicalRecordUserInfoRequest) request,
@@ -2803,6 +3054,10 @@ public final class OpenapiGrpc {
         case METHODID_INFRARED_IMAGE:
           serviceImpl.infraredImage((data.medical.InfraredCheck.GetTInfraredCheckRequest) request,
               (io.grpc.stub.StreamObserver<data.medical.InfraredCheck.ListInfraredCheckResponse>) responseObserver);
+          break;
+        case METHODID_TPATIENT_IMAGE:
+          serviceImpl.tPatientImage((data.medical.PatientImage.GetTPatientImageRequest) request,
+              (io.grpc.stub.StreamObserver<data.medical.PatientImage.TPatientImage>) responseObserver);
           break;
         case METHODID_GET_TALGO_RECORD:
           serviceImpl.getTAlgoRecord((data.medical.AlgoRecord.GetTAlgoRecordRequest) request,
@@ -2922,6 +3177,8 @@ public final class OpenapiGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new OpenapiFileDescriptorSupplier())
               .addMethod(getAuthMethod())
+              .addMethod(getCreateOrganizationMethod())
+              .addMethod(getUpdateOrganizationNameMethod())
               .addMethod(getPatientCreateMethod())
               .addMethod(getPatientUpdateMethod())
               .addMethod(getPatientGetMethod())
@@ -2939,6 +3196,7 @@ public final class OpenapiGrpc {
               .addMethod(getCheckListMethod())
               .addMethod(getGetListMethod())
               .addMethod(getInfraredImageMethod())
+              .addMethod(getTPatientImageMethod())
               .addMethod(getGetTAlgoRecordMethod())
               .addMethod(getGetInfraredDetectionReportByOutpatientNoMethod())
               .addMethod(getGetTAlgoRecordDataMethod())

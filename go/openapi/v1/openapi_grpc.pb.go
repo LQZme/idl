@@ -37,6 +37,10 @@ const _ = grpc.SupportPackageIsVersion7
 type OpenapiClient interface {
 	// 认证
 	Auth(ctx context.Context, in *AuthRequest, opts ...grpc.CallOption) (*AuthResponse, error)
+	// 创建机构
+	CreateOrganization(ctx context.Context, in *CreateOrganizationReq, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 修改机构名称
+	UpdateOrganizationName(ctx context.Context, in *UpdateOrganizationNameReq, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 创建患者主索引
 	PatientCreate(ctx context.Context, in *data.CreateTMedicalRecordUserInfoRequest, opts ...grpc.CallOption) (*data.CreateTMedicalRecordUserInfoResponse, error)
 	// 修改患者信息
@@ -72,6 +76,8 @@ type OpenapiClient interface {
 	GetList(ctx context.Context, in *data.GetListRequest, opts ...grpc.CallOption) (*data.GetListResponse, error)
 	// 根据检查号红外检查原始图像数据
 	InfraredImage(ctx context.Context, in *data.GetTInfraredCheckRequest, opts ...grpc.CallOption) (*data.ListInfraredCheckResponse, error)
+	// 根据检查号获取舌面脉原始图像数据
+	TPatientImage(ctx context.Context, in *data.GetTPatientImageRequest, opts ...grpc.CallOption) (*data.TPatientImage, error)
 	// 根据检查号和算法标志获取算法结果
 	GetTAlgoRecord(ctx context.Context, in *data.GetTAlgoRecordRequest, opts ...grpc.CallOption) (*data.TAlgoRecord, error)
 	// 根据就诊流水号获取本次就诊的所有红外检测报告列表:返回检查和报告信息
@@ -114,6 +120,24 @@ func NewOpenapiClient(cc grpc.ClientConnInterface) OpenapiClient {
 func (c *openapiClient) Auth(ctx context.Context, in *AuthRequest, opts ...grpc.CallOption) (*AuthResponse, error) {
 	out := new(AuthResponse)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/Auth", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) CreateOrganization(ctx context.Context, in *CreateOrganizationReq, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/CreateOrganization", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) UpdateOrganizationName(ctx context.Context, in *UpdateOrganizationNameReq, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/UpdateOrganizationName", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -273,6 +297,15 @@ func (c *openapiClient) InfraredImage(ctx context.Context, in *data.GetTInfrared
 	return out, nil
 }
 
+func (c *openapiClient) TPatientImage(ctx context.Context, in *data.GetTPatientImageRequest, opts ...grpc.CallOption) (*data.TPatientImage, error) {
+	out := new(data.TPatientImage)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/TPatientImage", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *openapiClient) GetTAlgoRecord(ctx context.Context, in *data.GetTAlgoRecordRequest, opts ...grpc.CallOption) (*data.TAlgoRecord, error) {
 	out := new(data.TAlgoRecord)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/GetTAlgoRecord", in, out, opts...)
@@ -405,6 +438,10 @@ func (c *openapiClient) GetMechanismInfo(ctx context.Context, in *mechanism_info
 type OpenapiServer interface {
 	// 认证
 	Auth(context.Context, *AuthRequest) (*AuthResponse, error)
+	// 创建机构
+	CreateOrganization(context.Context, *CreateOrganizationReq) (*emptypb.Empty, error)
+	// 修改机构名称
+	UpdateOrganizationName(context.Context, *UpdateOrganizationNameReq) (*emptypb.Empty, error)
 	// 创建患者主索引
 	PatientCreate(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*data.CreateTMedicalRecordUserInfoResponse, error)
 	// 修改患者信息
@@ -440,6 +477,8 @@ type OpenapiServer interface {
 	GetList(context.Context, *data.GetListRequest) (*data.GetListResponse, error)
 	// 根据检查号红外检查原始图像数据
 	InfraredImage(context.Context, *data.GetTInfraredCheckRequest) (*data.ListInfraredCheckResponse, error)
+	// 根据检查号获取舌面脉原始图像数据
+	TPatientImage(context.Context, *data.GetTPatientImageRequest) (*data.TPatientImage, error)
 	// 根据检查号和算法标志获取算法结果
 	GetTAlgoRecord(context.Context, *data.GetTAlgoRecordRequest) (*data.TAlgoRecord, error)
 	// 根据就诊流水号获取本次就诊的所有红外检测报告列表:返回检查和报告信息
@@ -478,6 +517,12 @@ type UnimplementedOpenapiServer struct {
 
 func (UnimplementedOpenapiServer) Auth(context.Context, *AuthRequest) (*AuthResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Auth not implemented")
+}
+func (UnimplementedOpenapiServer) CreateOrganization(context.Context, *CreateOrganizationReq) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreateOrganization not implemented")
+}
+func (UnimplementedOpenapiServer) UpdateOrganizationName(context.Context, *UpdateOrganizationNameReq) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UpdateOrganizationName not implemented")
 }
 func (UnimplementedOpenapiServer) PatientCreate(context.Context, *data.CreateTMedicalRecordUserInfoRequest) (*data.CreateTMedicalRecordUserInfoResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method PatientCreate not implemented")
@@ -529,6 +574,9 @@ func (UnimplementedOpenapiServer) GetList(context.Context, *data.GetListRequest)
 }
 func (UnimplementedOpenapiServer) InfraredImage(context.Context, *data.GetTInfraredCheckRequest) (*data.ListInfraredCheckResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method InfraredImage not implemented")
+}
+func (UnimplementedOpenapiServer) TPatientImage(context.Context, *data.GetTPatientImageRequest) (*data.TPatientImage, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method TPatientImage not implemented")
 }
 func (UnimplementedOpenapiServer) GetTAlgoRecord(context.Context, *data.GetTAlgoRecordRequest) (*data.TAlgoRecord, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetTAlgoRecord not implemented")
@@ -599,6 +647,42 @@ func _Openapi_Auth_Handler(srv interface{}, ctx context.Context, dec func(interf
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(OpenapiServer).Auth(ctx, req.(*AuthRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_CreateOrganization_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CreateOrganizationReq)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).CreateOrganization(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/CreateOrganization",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).CreateOrganization(ctx, req.(*CreateOrganizationReq))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_UpdateOrganizationName_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(UpdateOrganizationNameReq)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).UpdateOrganizationName(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/UpdateOrganizationName",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).UpdateOrganizationName(ctx, req.(*UpdateOrganizationNameReq))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -909,6 +993,24 @@ func _Openapi_InfraredImage_Handler(srv interface{}, ctx context.Context, dec fu
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_TPatientImage_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(data.GetTPatientImageRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).TPatientImage(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/TPatientImage",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).TPatientImage(ctx, req.(*data.GetTPatientImageRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _Openapi_GetTAlgoRecord_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(data.GetTAlgoRecordRequest)
 	if err := dec(in); err != nil {
@@ -1173,6 +1275,14 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 			Handler:    _Openapi_Auth_Handler,
 		},
 		{
+			MethodName: "CreateOrganization",
+			Handler:    _Openapi_CreateOrganization_Handler,
+		},
+		{
+			MethodName: "UpdateOrganizationName",
+			Handler:    _Openapi_UpdateOrganizationName_Handler,
+		},
+		{
 			MethodName: "PatientCreate",
 			Handler:    _Openapi_PatientCreate_Handler,
 		},
@@ -1239,6 +1349,10 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "InfraredImage",
 			Handler:    _Openapi_InfraredImage_Handler,
+		},
+		{
+			MethodName: "TPatientImage",
+			Handler:    _Openapi_TPatientImage_Handler,
 		},
 		{
 			MethodName: "GetTAlgoRecord",
