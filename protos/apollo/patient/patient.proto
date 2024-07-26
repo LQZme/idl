@@ -126,6 +126,7 @@ message PatientRelationship {
   string sup_patient_id = 8; // 从属上级患者ID
   string relationship = 9; // 关系code 1本人 2父亲 3母亲 4女儿 5儿子 6妻子 7其他 8姐姐 9哥哥 10弟弟 11妹妹
   string relationship_desc = 10; // 关系
+  string open_id = 16; //微信open_id
   string creator = 11; // 创建人
   string create_time = 12; // 创建时间
   string updater = 13; // 修改人
@@ -276,6 +277,7 @@ message VerifyPatientRelationshipRequest{
   string birthday = 5; // 生日（出生日期）
   string id_card = 6; // 证件号
   string id_card_type = 7; //证件号类型
+  string open_id  = 8;//微信openid 不需要前端传值
 }
 
 message VerifyPatientRelationshipResponse{
