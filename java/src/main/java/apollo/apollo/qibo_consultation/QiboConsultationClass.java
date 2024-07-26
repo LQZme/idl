@@ -11574,24 +11574,24 @@ public final class QiboConsultationClass {
      * 外治方案列表
      * </pre>
      *
-     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+     * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
      */
-    java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> 
+    java.util.List<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan> 
         getExternalTreatsList();
     /**
      * <pre>
      * 外治方案列表
      * </pre>
      *
-     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+     * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
      */
-    apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan getExternalTreats(int index);
+    thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan getExternalTreats(int index);
     /**
      * <pre>
      * 外治方案列表
      * </pre>
      *
-     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+     * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
      */
     int getExternalTreatsCount();
     /**
@@ -11599,18 +11599,18 @@ public final class QiboConsultationClass {
      * 外治方案列表
      * </pre>
      *
-     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+     * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
      */
-    java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder> 
+    java.util.List<? extends thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder> 
         getExternalTreatsOrBuilderList();
     /**
      * <pre>
      * 外治方案列表
      * </pre>
      *
-     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+     * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
      */
-    apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder getExternalTreatsOrBuilder(
+    thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder getExternalTreatsOrBuilder(
         int index);
 
     /**
@@ -12715,16 +12715,16 @@ public final class QiboConsultationClass {
 
     public static final int EXTERNAL_TREATS_FIELD_NUMBER = 19;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> externalTreats_;
+    private java.util.List<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan> externalTreats_;
     /**
      * <pre>
      * 外治方案列表
      * </pre>
      *
-     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+     * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> getExternalTreatsList() {
+    public java.util.List<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan> getExternalTreatsList() {
       return externalTreats_;
     }
     /**
@@ -12732,10 +12732,10 @@ public final class QiboConsultationClass {
      * 外治方案列表
      * </pre>
      *
-     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+     * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder> 
+    public java.util.List<? extends thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder> 
         getExternalTreatsOrBuilderList() {
       return externalTreats_;
     }
@@ -12744,7 +12744,7 @@ public final class QiboConsultationClass {
      * 外治方案列表
      * </pre>
      *
-     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+     * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
      */
     @java.lang.Override
     public int getExternalTreatsCount() {
@@ -12755,10 +12755,10 @@ public final class QiboConsultationClass {
      * 外治方案列表
      * </pre>
      *
-     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+     * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
      */
     @java.lang.Override
-    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan getExternalTreats(int index) {
+    public thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan getExternalTreats(int index) {
       return externalTreats_.get(index);
     }
     /**
@@ -12766,10 +12766,10 @@ public final class QiboConsultationClass {
      * 外治方案列表
      * </pre>
      *
-     * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+     * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
      */
     @java.lang.Override
-    public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder getExternalTreatsOrBuilder(
+    public thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder getExternalTreatsOrBuilder(
         int index) {
       return externalTreats_.get(index);
     }
@@ -14073,9 +14073,9 @@ public final class QiboConsultationClass {
                 break;
               } // case 146
               case 154: {
-                apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan m =
+                thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan m =
                     input.readMessage(
-                        apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.parser(),
+                        thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.parser(),
                         extensionRegistry);
                 if (externalTreatsBuilder_ == null) {
                   ensureExternalTreatsIsMutable();
@@ -17605,26 +17605,26 @@ public final class QiboConsultationClass {
         return this;
       }
 
-      private java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> externalTreats_ =
+      private java.util.List<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan> externalTreats_ =
         java.util.Collections.emptyList();
       private void ensureExternalTreatsIsMutable() {
         if (!((bitField0_ & 0x00100000) != 0)) {
-          externalTreats_ = new java.util.ArrayList<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan>(externalTreats_);
+          externalTreats_ = new java.util.ArrayList<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan>(externalTreats_);
           bitField0_ |= 0x00100000;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder> externalTreatsBuilder_;
+          thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder> externalTreatsBuilder_;
 
       /**
        * <pre>
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
-      public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> getExternalTreatsList() {
+      public java.util.List<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan> getExternalTreatsList() {
         if (externalTreatsBuilder_ == null) {
           return java.util.Collections.unmodifiableList(externalTreats_);
         } else {
@@ -17636,7 +17636,7 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
       public int getExternalTreatsCount() {
         if (externalTreatsBuilder_ == null) {
@@ -17650,9 +17650,9 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
-      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan getExternalTreats(int index) {
+      public thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan getExternalTreats(int index) {
         if (externalTreatsBuilder_ == null) {
           return externalTreats_.get(index);
         } else {
@@ -17664,10 +17664,10 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
       public Builder setExternalTreats(
-          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan value) {
+          int index, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan value) {
         if (externalTreatsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -17685,10 +17685,10 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
       public Builder setExternalTreats(
-          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder builderForValue) {
+          int index, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder builderForValue) {
         if (externalTreatsBuilder_ == null) {
           ensureExternalTreatsIsMutable();
           externalTreats_.set(index, builderForValue.build());
@@ -17703,9 +17703,9 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
-      public Builder addExternalTreats(apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan value) {
+      public Builder addExternalTreats(thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan value) {
         if (externalTreatsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -17723,10 +17723,10 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
       public Builder addExternalTreats(
-          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan value) {
+          int index, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan value) {
         if (externalTreatsBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -17744,10 +17744,10 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
       public Builder addExternalTreats(
-          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder builderForValue) {
+          thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder builderForValue) {
         if (externalTreatsBuilder_ == null) {
           ensureExternalTreatsIsMutable();
           externalTreats_.add(builderForValue.build());
@@ -17762,10 +17762,10 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
       public Builder addExternalTreats(
-          int index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder builderForValue) {
+          int index, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder builderForValue) {
         if (externalTreatsBuilder_ == null) {
           ensureExternalTreatsIsMutable();
           externalTreats_.add(index, builderForValue.build());
@@ -17780,10 +17780,10 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
       public Builder addAllExternalTreats(
-          java.lang.Iterable<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan> values) {
+          java.lang.Iterable<? extends thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan> values) {
         if (externalTreatsBuilder_ == null) {
           ensureExternalTreatsIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -17799,7 +17799,7 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
       public Builder clearExternalTreats() {
         if (externalTreatsBuilder_ == null) {
@@ -17816,7 +17816,7 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
       public Builder removeExternalTreats(int index) {
         if (externalTreatsBuilder_ == null) {
@@ -17833,9 +17833,9 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
-      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder getExternalTreatsBuilder(
+      public thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder getExternalTreatsBuilder(
           int index) {
         return getExternalTreatsFieldBuilder().getBuilder(index);
       }
@@ -17844,9 +17844,9 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
-      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder getExternalTreatsOrBuilder(
+      public thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder getExternalTreatsOrBuilder(
           int index) {
         if (externalTreatsBuilder_ == null) {
           return externalTreats_.get(index);  } else {
@@ -17858,9 +17858,9 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
-      public java.util.List<? extends apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder> 
+      public java.util.List<? extends thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder> 
            getExternalTreatsOrBuilderList() {
         if (externalTreatsBuilder_ != null) {
           return externalTreatsBuilder_.getMessageOrBuilderList();
@@ -17873,41 +17873,41 @@ public final class QiboConsultationClass {
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
-      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder addExternalTreatsBuilder() {
+      public thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder addExternalTreatsBuilder() {
         return getExternalTreatsFieldBuilder().addBuilder(
-            apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.getDefaultInstance());
+            thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.getDefaultInstance());
       }
       /**
        * <pre>
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
-      public apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder addExternalTreatsBuilder(
+      public thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder addExternalTreatsBuilder(
           int index) {
         return getExternalTreatsFieldBuilder().addBuilder(
-            index, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.getDefaultInstance());
+            index, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.getDefaultInstance());
       }
       /**
        * <pre>
        * 外治方案列表
        * </pre>
        *
-       * <code>repeated .apollo.external_treatment_plan.ExternalTreatmentPlan external_treats = 19;</code>
+       * <code>repeated .thallo.ExternalTreatmentPlan external_treats = 19;</code>
        */
-      public java.util.List<apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder> 
+      public java.util.List<thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder> 
            getExternalTreatsBuilderList() {
         return getExternalTreatsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder> 
+          thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder> 
           getExternalTreatsFieldBuilder() {
         if (externalTreatsBuilder_ == null) {
           externalTreatsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlan.Builder, apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.ExternalTreatmentPlanOrBuilder>(
+              thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlan.Builder, thallo.ThalloExternalTreatmentPlan.ExternalTreatmentPlanOrBuilder>(
                   externalTreats_,
                   ((bitField0_ & 0x00100000) != 0),
                   getParentForChildren(),
@@ -30747,55 +30747,55 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
       "ogle/api/annotations.proto\0328apollo/assis" +
       "ted_consultation/assisted_consultation.p" +
       "roto\032<apollo/external_treatment_plan/ext" +
-      "ernal_treatment_plan.proto\"\"\n\017MainSuitRe" +
-      "quest\022\017\n\007keyword\030\001 \001(\t\"I\n\020MainSuitRespon" +
-      "se\0225\n\005items\030\001 \003(\0132&.apollo.qibo_consulta" +
-      "tion.MainSuitItem\"*\n\014MainSuitItem\022\014\n\004nam" +
-      "e\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\"\200\003\n\023ConsultationRe" +
-      "quest\0221\n\tmain_suit\030\001 \003(\0132\036.apollo.qibo_c" +
-      "onsultation.item\022.\n\006status\030\002 \003(\0132\036.apoll" +
-      "o.qibo_consultation.item\0228\n\020operation_st" +
-      "atus\030\003 \003(\0132\036.apollo.qibo_consultation.it" +
-      "em\022\013\n\003sex\030\004 \001(\003\022\013\n\003age\030\005 \001(\003\022\017\n\007content\030" +
-      "\006 \003(\t\022\016\n\006tongue\030\007 \003(\t\022\r\n\005pulse\030\010 \003(\t\022\024\n\014" +
-      "ai_recommend\030\t \001(\010\022$\n\034main_suit_free_inp" +
-      "ut_content\030\n \003(\t\022\037\n\027main_suit_input_keyw" +
-      "ord\030\013 \003(\t\022%\n\035present_history_input_keywo" +
-      "rd\030\014 \003(\t\"S\n\024ConsultationResponse\022-\n\005item" +
-      "s\030\001 \003(\0132\036.apollo.qibo_consultation.item\022" +
-      "\014\n\004mark\030\002 \001(\t\"\221\002\n\004item\022\n\n\002id\030\001 \001(\t\022\014\n\004na" +
-      "me\030\002 \001(\t\0228\n\020attribute_select\030\003 \003(\0132\036.apo" +
-      "llo.qibo_consultation.item\022\020\n\010position\030\004" +
-      " \001(\003\022\021\n\toperation\030\005 \001(\003\0222\n\nsubject_to\030\006 " +
-      "\003(\0132\036.apollo.qibo_consultation.item\022/\n\007c" +
-      "ontent\030\007 \003(\0132\036.apollo.qibo_consultation." +
-      "item\022\016\n\006source\030\010 \001(\003\022\013\n\003sex\030\t \001(\t\022\016\n\006sin" +
-      "gle\030\n \001(\t\"\360\001\n\032TreatmentRecommendResponse" +
-      "\022F\n\031similar_medical_recommend\030\001 \003(\0132#.ap" +
-      "ollo.qibo_consultation.Recommend\0229\n\014ai_r" +
-      "ecommend\030\002 \003(\0132#.apollo.qibo_consultatio" +
-      "n.Recommend\022\017\n\007summary\030\003 \003(\t\022>\n\021teaching" +
-      "_material\030\004 \003(\0132#.apollo.qibo_consultati" +
-      "on.Recommend\"\246\006\n\tRecommend\022\027\n\017medical_re" +
-      "cords\030\001 \001(\t\0228\n\007symptom\030\002 \003(\0132\'.apollo.qi" +
-      "bo_consultation.DiagnosisItem\022E\n\024chinese" +
-      "_disease_name\030\003 \003(\0132\'.apollo.qibo_consul" +
-      "tation.DiagnosisItem\022E\n\024western_disease_" +
-      "name\030\004 \003(\0132\'.apollo.qibo_consultation.Di" +
-      "agnosisItem\022\021\n\ttreatment\030\005 \003(\t\022\016\n\006report" +
-      "\030\006 \003(\t\022\022\n\nprovenance\030\007 \003(\t\022\025\n\rdoctor_adv" +
-      "ice\030\010 \003(\t\022\037\n\027chinese_patent_medicine\030\t \003" +
-      "(\t\022\032\n\022external_treatment\030\n \003(\t\022\024\n\014diet_t" +
-      "herapy\030\013 \003(\t\022B\n\021prescription_info\030\014 \003(\0132" +
-      "\'.apollo.qibo_consultation.DiagnosisItem" +
-      "\022T\n\031display_prescription_info\030\026 \003(\01321.ap" +
-      "ollo.qibo_consultation.DisplayPrescripti" +
-      "onInfo\022\r\n\005score\030\r \001(\002\022\021\n\tmain_suit\030\016 \003(\t" +
-      "\022\027\n\017disease_symptom\030\017 \003(\t\022\025\n\rcoated_tong" +
-      "ue\030\020 \003(\t\022\026\n\016tongue_quality\030\021 \003(\t\022\025\n\rpuls" +
-      "e_pattern\030\022 \003(\t\022\016\n\006coding\030\024 \003(\003\022N\n\017exter" +
-      "nal_treats\030\023 \003(\01325.apollo.external_treat" +
-      "ment_plan.ExternalTreatmentPlan\022\034\n\024sympt" +
+      "ernal_treatment_plan.proto\032\026thallo/plan/" +
+      "plan.proto\"\"\n\017MainSuitRequest\022\017\n\007keyword" +
+      "\030\001 \001(\t\"I\n\020MainSuitResponse\0225\n\005items\030\001 \003(" +
+      "\0132&.apollo.qibo_consultation.MainSuitIte" +
+      "m\"*\n\014MainSuitItem\022\014\n\004name\030\001 \001(\t\022\014\n\004code\030" +
+      "\002 \001(\t\"\200\003\n\023ConsultationRequest\0221\n\tmain_su" +
+      "it\030\001 \003(\0132\036.apollo.qibo_consultation.item" +
+      "\022.\n\006status\030\002 \003(\0132\036.apollo.qibo_consultat" +
+      "ion.item\0228\n\020operation_status\030\003 \003(\0132\036.apo" +
+      "llo.qibo_consultation.item\022\013\n\003sex\030\004 \001(\003\022" +
+      "\013\n\003age\030\005 \001(\003\022\017\n\007content\030\006 \003(\t\022\016\n\006tongue\030" +
+      "\007 \003(\t\022\r\n\005pulse\030\010 \003(\t\022\024\n\014ai_recommend\030\t \001" +
+      "(\010\022$\n\034main_suit_free_input_content\030\n \003(\t" +
+      "\022\037\n\027main_suit_input_keyword\030\013 \003(\t\022%\n\035pre" +
+      "sent_history_input_keyword\030\014 \003(\t\"S\n\024Cons" +
+      "ultationResponse\022-\n\005items\030\001 \003(\0132\036.apollo" +
+      ".qibo_consultation.item\022\014\n\004mark\030\002 \001(\t\"\221\002" +
+      "\n\004item\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\0228\n\020attr" +
+      "ibute_select\030\003 \003(\0132\036.apollo.qibo_consult" +
+      "ation.item\022\020\n\010position\030\004 \001(\003\022\021\n\toperatio" +
+      "n\030\005 \001(\003\0222\n\nsubject_to\030\006 \003(\0132\036.apollo.qib" +
+      "o_consultation.item\022/\n\007content\030\007 \003(\0132\036.a" +
+      "pollo.qibo_consultation.item\022\016\n\006source\030\010" +
+      " \001(\003\022\013\n\003sex\030\t \001(\t\022\016\n\006single\030\n \001(\t\"\360\001\n\032Tr" +
+      "eatmentRecommendResponse\022F\n\031similar_medi" +
+      "cal_recommend\030\001 \003(\0132#.apollo.qibo_consul" +
+      "tation.Recommend\0229\n\014ai_recommend\030\002 \003(\0132#" +
+      ".apollo.qibo_consultation.Recommend\022\017\n\007s" +
+      "ummary\030\003 \003(\t\022>\n\021teaching_material\030\004 \003(\0132" +
+      "#.apollo.qibo_consultation.Recommend\"\216\006\n" +
+      "\tRecommend\022\027\n\017medical_records\030\001 \001(\t\0228\n\007s" +
+      "ymptom\030\002 \003(\0132\'.apollo.qibo_consultation." +
+      "DiagnosisItem\022E\n\024chinese_disease_name\030\003 " +
+      "\003(\0132\'.apollo.qibo_consultation.Diagnosis" +
+      "Item\022E\n\024western_disease_name\030\004 \003(\0132\'.apo" +
+      "llo.qibo_consultation.DiagnosisItem\022\021\n\tt" +
+      "reatment\030\005 \003(\t\022\016\n\006report\030\006 \003(\t\022\022\n\nproven" +
+      "ance\030\007 \003(\t\022\025\n\rdoctor_advice\030\010 \003(\t\022\037\n\027chi" +
+      "nese_patent_medicine\030\t \003(\t\022\032\n\022external_t" +
+      "reatment\030\n \003(\t\022\024\n\014diet_therapy\030\013 \003(\t\022B\n\021" +
+      "prescription_info\030\014 \003(\0132\'.apollo.qibo_co" +
+      "nsultation.DiagnosisItem\022T\n\031display_pres" +
+      "cription_info\030\026 \003(\01321.apollo.qibo_consul" +
+      "tation.DisplayPrescriptionInfo\022\r\n\005score\030" +
+      "\r \001(\002\022\021\n\tmain_suit\030\016 \003(\t\022\027\n\017disease_symp" +
+      "tom\030\017 \003(\t\022\025\n\rcoated_tongue\030\020 \003(\t\022\026\n\016tong" +
+      "ue_quality\030\021 \003(\t\022\025\n\rpulse_pattern\030\022 \003(\t\022" +
+      "\016\n\006coding\030\024 \003(\003\0226\n\017external_treats\030\023 \003(\013" +
+      "2\035.thallo.ExternalTreatmentPlan\022\034\n\024sympt" +
       "om_presentation\030\025 \001(\t\"5\n\027DisplayPrescrip" +
       "tionInfo\022\014\n\004name\030\001 \001(\t\022\014\n\004data\030\002 \001(\t\"\320\001\n" +
       "\rDiagnosisItem\022\n\n\002id\030\001 \001(\t\022\014\n\004name\030\002 \001(\t" +
@@ -30872,6 +30872,7 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
           com.google.api.AnnotationsProto.getDescriptor(),
           apollo.assisted_consultation.AssistedConsultationOuterClass.getDescriptor(),
           apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.getDescriptor(),
+          thallo.ThalloExternalTreatmentPlan.getDescriptor(),
         });
     internal_static_apollo_qibo_consultation_MainSuitRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -31007,6 +31008,7 @@ apollo.qibo_consultation.QiboConsultationClass.MainSuitResponse defaultValue) {
     com.google.api.AnnotationsProto.getDescriptor();
     apollo.assisted_consultation.AssistedConsultationOuterClass.getDescriptor();
     apollo.external_treatment_plan.ExternalTreatmentPlanOuterClass.getDescriptor();
+    thallo.ThalloExternalTreatmentPlan.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

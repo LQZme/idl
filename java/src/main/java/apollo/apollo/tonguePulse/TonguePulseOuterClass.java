@@ -4224,6 +4224,1162 @@ public final class TonguePulseOuterClass {
 
   }
 
+  public interface GetAiTonguePulseResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:apollo.tongue_pulse.GetAiTonguePulseResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+     */
+    java.util.List<apollo.tonguePulse.TonguePulseOuterClass.TonguePulse> 
+        getTongueItemsList();
+    /**
+     * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+     */
+    apollo.tonguePulse.TonguePulseOuterClass.TonguePulse getTongueItems(int index);
+    /**
+     * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+     */
+    int getTongueItemsCount();
+    /**
+     * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+     */
+    java.util.List<? extends apollo.tonguePulse.TonguePulseOuterClass.TonguePulseOrBuilder> 
+        getTongueItemsOrBuilderList();
+    /**
+     * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+     */
+    apollo.tonguePulse.TonguePulseOuterClass.TonguePulseOrBuilder getTongueItemsOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+     */
+    java.util.List<apollo.tonguePulse.TonguePulseOuterClass.TonguePulse> 
+        getPulseItemsList();
+    /**
+     * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+     */
+    apollo.tonguePulse.TonguePulseOuterClass.TonguePulse getPulseItems(int index);
+    /**
+     * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+     */
+    int getPulseItemsCount();
+    /**
+     * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+     */
+    java.util.List<? extends apollo.tonguePulse.TonguePulseOuterClass.TonguePulseOrBuilder> 
+        getPulseItemsOrBuilderList();
+    /**
+     * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+     */
+    apollo.tonguePulse.TonguePulseOuterClass.TonguePulseOrBuilder getPulseItemsOrBuilder(
+        int index);
+  }
+  /**
+   * Protobuf type {@code apollo.tongue_pulse.GetAiTonguePulseResponse}
+   */
+  public static final class GetAiTonguePulseResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:apollo.tongue_pulse.GetAiTonguePulseResponse)
+      GetAiTonguePulseResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GetAiTonguePulseResponse.newBuilder() to construct.
+    private GetAiTonguePulseResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GetAiTonguePulseResponse() {
+      tongueItems_ = java.util.Collections.emptyList();
+      pulseItems_ = java.util.Collections.emptyList();
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GetAiTonguePulseResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_GetAiTonguePulseResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_GetAiTonguePulseResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse.class, apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse.Builder.class);
+    }
+
+    public static final int TONGUE_ITEMS_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.tonguePulse.TonguePulseOuterClass.TonguePulse> tongueItems_;
+    /**
+     * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.tonguePulse.TonguePulseOuterClass.TonguePulse> getTongueItemsList() {
+      return tongueItems_;
+    }
+    /**
+     * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.tonguePulse.TonguePulseOuterClass.TonguePulseOrBuilder> 
+        getTongueItemsOrBuilderList() {
+      return tongueItems_;
+    }
+    /**
+     * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+     */
+    @java.lang.Override
+    public int getTongueItemsCount() {
+      return tongueItems_.size();
+    }
+    /**
+     * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+     */
+    @java.lang.Override
+    public apollo.tonguePulse.TonguePulseOuterClass.TonguePulse getTongueItems(int index) {
+      return tongueItems_.get(index);
+    }
+    /**
+     * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+     */
+    @java.lang.Override
+    public apollo.tonguePulse.TonguePulseOuterClass.TonguePulseOrBuilder getTongueItemsOrBuilder(
+        int index) {
+      return tongueItems_.get(index);
+    }
+
+    public static final int PULSE_ITEMS_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<apollo.tonguePulse.TonguePulseOuterClass.TonguePulse> pulseItems_;
+    /**
+     * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<apollo.tonguePulse.TonguePulseOuterClass.TonguePulse> getPulseItemsList() {
+      return pulseItems_;
+    }
+    /**
+     * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends apollo.tonguePulse.TonguePulseOuterClass.TonguePulseOrBuilder> 
+        getPulseItemsOrBuilderList() {
+      return pulseItems_;
+    }
+    /**
+     * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+     */
+    @java.lang.Override
+    public int getPulseItemsCount() {
+      return pulseItems_.size();
+    }
+    /**
+     * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+     */
+    @java.lang.Override
+    public apollo.tonguePulse.TonguePulseOuterClass.TonguePulse getPulseItems(int index) {
+      return pulseItems_.get(index);
+    }
+    /**
+     * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+     */
+    @java.lang.Override
+    public apollo.tonguePulse.TonguePulseOuterClass.TonguePulseOrBuilder getPulseItemsOrBuilder(
+        int index) {
+      return pulseItems_.get(index);
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      for (int i = 0; i < tongueItems_.size(); i++) {
+        output.writeMessage(1, tongueItems_.get(i));
+      }
+      for (int i = 0; i < pulseItems_.size(); i++) {
+        output.writeMessage(2, pulseItems_.get(i));
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      for (int i = 0; i < tongueItems_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, tongueItems_.get(i));
+      }
+      for (int i = 0; i < pulseItems_.size(); i++) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(2, pulseItems_.get(i));
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse)) {
+        return super.equals(obj);
+      }
+      apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse other = (apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse) obj;
+
+      if (!getTongueItemsList()
+          .equals(other.getTongueItemsList())) return false;
+      if (!getPulseItemsList()
+          .equals(other.getPulseItemsList())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      if (getTongueItemsCount() > 0) {
+        hash = (37 * hash) + TONGUE_ITEMS_FIELD_NUMBER;
+        hash = (53 * hash) + getTongueItemsList().hashCode();
+      }
+      if (getPulseItemsCount() > 0) {
+        hash = (37 * hash) + PULSE_ITEMS_FIELD_NUMBER;
+        hash = (53 * hash) + getPulseItemsList().hashCode();
+      }
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code apollo.tongue_pulse.GetAiTonguePulseResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:apollo.tongue_pulse.GetAiTonguePulseResponse)
+        apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_GetAiTonguePulseResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_GetAiTonguePulseResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse.class, apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse.Builder.class);
+      }
+
+      // Construct using apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        if (tongueItemsBuilder_ == null) {
+          tongueItems_ = java.util.Collections.emptyList();
+        } else {
+          tongueItems_ = null;
+          tongueItemsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        if (pulseItemsBuilder_ == null) {
+          pulseItems_ = java.util.Collections.emptyList();
+        } else {
+          pulseItems_ = null;
+          pulseItemsBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000002);
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return apollo.tonguePulse.TonguePulseOuterClass.internal_static_apollo_tongue_pulse_GetAiTonguePulseResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse getDefaultInstanceForType() {
+        return apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse build() {
+        apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse buildPartial() {
+        apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse result = new apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse(this);
+        buildPartialRepeatedFields(result);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartialRepeatedFields(apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse result) {
+        if (tongueItemsBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            tongueItems_ = java.util.Collections.unmodifiableList(tongueItems_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.tongueItems_ = tongueItems_;
+        } else {
+          result.tongueItems_ = tongueItemsBuilder_.build();
+        }
+        if (pulseItemsBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            pulseItems_ = java.util.Collections.unmodifiableList(pulseItems_);
+            bitField0_ = (bitField0_ & ~0x00000002);
+          }
+          result.pulseItems_ = pulseItems_;
+        } else {
+          result.pulseItems_ = pulseItemsBuilder_.build();
+        }
+      }
+
+      private void buildPartial0(apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse result) {
+        int from_bitField0_ = bitField0_;
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse) {
+          return mergeFrom((apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse other) {
+        if (other == apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse.getDefaultInstance()) return this;
+        if (tongueItemsBuilder_ == null) {
+          if (!other.tongueItems_.isEmpty()) {
+            if (tongueItems_.isEmpty()) {
+              tongueItems_ = other.tongueItems_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureTongueItemsIsMutable();
+              tongueItems_.addAll(other.tongueItems_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.tongueItems_.isEmpty()) {
+            if (tongueItemsBuilder_.isEmpty()) {
+              tongueItemsBuilder_.dispose();
+              tongueItemsBuilder_ = null;
+              tongueItems_ = other.tongueItems_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              tongueItemsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getTongueItemsFieldBuilder() : null;
+            } else {
+              tongueItemsBuilder_.addAllMessages(other.tongueItems_);
+            }
+          }
+        }
+        if (pulseItemsBuilder_ == null) {
+          if (!other.pulseItems_.isEmpty()) {
+            if (pulseItems_.isEmpty()) {
+              pulseItems_ = other.pulseItems_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+            } else {
+              ensurePulseItemsIsMutable();
+              pulseItems_.addAll(other.pulseItems_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.pulseItems_.isEmpty()) {
+            if (pulseItemsBuilder_.isEmpty()) {
+              pulseItemsBuilder_.dispose();
+              pulseItemsBuilder_ = null;
+              pulseItems_ = other.pulseItems_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              pulseItemsBuilder_ = 
+                com.google.protobuf.GeneratedMessageV3.alwaysUseFieldBuilders ?
+                   getPulseItemsFieldBuilder() : null;
+            } else {
+              pulseItemsBuilder_.addAllMessages(other.pulseItems_);
+            }
+          }
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                apollo.tonguePulse.TonguePulseOuterClass.TonguePulse m =
+                    input.readMessage(
+                        apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.parser(),
+                        extensionRegistry);
+                if (tongueItemsBuilder_ == null) {
+                  ensureTongueItemsIsMutable();
+                  tongueItems_.add(m);
+                } else {
+                  tongueItemsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              case 18: {
+                apollo.tonguePulse.TonguePulseOuterClass.TonguePulse m =
+                    input.readMessage(
+                        apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.parser(),
+                        extensionRegistry);
+                if (pulseItemsBuilder_ == null) {
+                  ensurePulseItemsIsMutable();
+                  pulseItems_.add(m);
+                } else {
+                  pulseItemsBuilder_.addMessage(m);
+                }
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.util.List<apollo.tonguePulse.TonguePulseOuterClass.TonguePulse> tongueItems_ =
+        java.util.Collections.emptyList();
+      private void ensureTongueItemsIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          tongueItems_ = new java.util.ArrayList<apollo.tonguePulse.TonguePulseOuterClass.TonguePulse>(tongueItems_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.tonguePulse.TonguePulseOuterClass.TonguePulse, apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.Builder, apollo.tonguePulse.TonguePulseOuterClass.TonguePulseOrBuilder> tongueItemsBuilder_;
+
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+       */
+      public java.util.List<apollo.tonguePulse.TonguePulseOuterClass.TonguePulse> getTongueItemsList() {
+        if (tongueItemsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(tongueItems_);
+        } else {
+          return tongueItemsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+       */
+      public int getTongueItemsCount() {
+        if (tongueItemsBuilder_ == null) {
+          return tongueItems_.size();
+        } else {
+          return tongueItemsBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+       */
+      public apollo.tonguePulse.TonguePulseOuterClass.TonguePulse getTongueItems(int index) {
+        if (tongueItemsBuilder_ == null) {
+          return tongueItems_.get(index);
+        } else {
+          return tongueItemsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+       */
+      public Builder setTongueItems(
+          int index, apollo.tonguePulse.TonguePulseOuterClass.TonguePulse value) {
+        if (tongueItemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureTongueItemsIsMutable();
+          tongueItems_.set(index, value);
+          onChanged();
+        } else {
+          tongueItemsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+       */
+      public Builder setTongueItems(
+          int index, apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.Builder builderForValue) {
+        if (tongueItemsBuilder_ == null) {
+          ensureTongueItemsIsMutable();
+          tongueItems_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          tongueItemsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+       */
+      public Builder addTongueItems(apollo.tonguePulse.TonguePulseOuterClass.TonguePulse value) {
+        if (tongueItemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureTongueItemsIsMutable();
+          tongueItems_.add(value);
+          onChanged();
+        } else {
+          tongueItemsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+       */
+      public Builder addTongueItems(
+          int index, apollo.tonguePulse.TonguePulseOuterClass.TonguePulse value) {
+        if (tongueItemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensureTongueItemsIsMutable();
+          tongueItems_.add(index, value);
+          onChanged();
+        } else {
+          tongueItemsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+       */
+      public Builder addTongueItems(
+          apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.Builder builderForValue) {
+        if (tongueItemsBuilder_ == null) {
+          ensureTongueItemsIsMutable();
+          tongueItems_.add(builderForValue.build());
+          onChanged();
+        } else {
+          tongueItemsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+       */
+      public Builder addTongueItems(
+          int index, apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.Builder builderForValue) {
+        if (tongueItemsBuilder_ == null) {
+          ensureTongueItemsIsMutable();
+          tongueItems_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          tongueItemsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+       */
+      public Builder addAllTongueItems(
+          java.lang.Iterable<? extends apollo.tonguePulse.TonguePulseOuterClass.TonguePulse> values) {
+        if (tongueItemsBuilder_ == null) {
+          ensureTongueItemsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, tongueItems_);
+          onChanged();
+        } else {
+          tongueItemsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+       */
+      public Builder clearTongueItems() {
+        if (tongueItemsBuilder_ == null) {
+          tongueItems_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          tongueItemsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+       */
+      public Builder removeTongueItems(int index) {
+        if (tongueItemsBuilder_ == null) {
+          ensureTongueItemsIsMutable();
+          tongueItems_.remove(index);
+          onChanged();
+        } else {
+          tongueItemsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+       */
+      public apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.Builder getTongueItemsBuilder(
+          int index) {
+        return getTongueItemsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+       */
+      public apollo.tonguePulse.TonguePulseOuterClass.TonguePulseOrBuilder getTongueItemsOrBuilder(
+          int index) {
+        if (tongueItemsBuilder_ == null) {
+          return tongueItems_.get(index);  } else {
+          return tongueItemsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+       */
+      public java.util.List<? extends apollo.tonguePulse.TonguePulseOuterClass.TonguePulseOrBuilder> 
+           getTongueItemsOrBuilderList() {
+        if (tongueItemsBuilder_ != null) {
+          return tongueItemsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(tongueItems_);
+        }
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+       */
+      public apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.Builder addTongueItemsBuilder() {
+        return getTongueItemsFieldBuilder().addBuilder(
+            apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+       */
+      public apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.Builder addTongueItemsBuilder(
+          int index) {
+        return getTongueItemsFieldBuilder().addBuilder(
+            index, apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse tongue_items = 1;</code>
+       */
+      public java.util.List<apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.Builder> 
+           getTongueItemsBuilderList() {
+        return getTongueItemsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.tonguePulse.TonguePulseOuterClass.TonguePulse, apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.Builder, apollo.tonguePulse.TonguePulseOuterClass.TonguePulseOrBuilder> 
+          getTongueItemsFieldBuilder() {
+        if (tongueItemsBuilder_ == null) {
+          tongueItemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.tonguePulse.TonguePulseOuterClass.TonguePulse, apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.Builder, apollo.tonguePulse.TonguePulseOuterClass.TonguePulseOrBuilder>(
+                  tongueItems_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          tongueItems_ = null;
+        }
+        return tongueItemsBuilder_;
+      }
+
+      private java.util.List<apollo.tonguePulse.TonguePulseOuterClass.TonguePulse> pulseItems_ =
+        java.util.Collections.emptyList();
+      private void ensurePulseItemsIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          pulseItems_ = new java.util.ArrayList<apollo.tonguePulse.TonguePulseOuterClass.TonguePulse>(pulseItems_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.tonguePulse.TonguePulseOuterClass.TonguePulse, apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.Builder, apollo.tonguePulse.TonguePulseOuterClass.TonguePulseOrBuilder> pulseItemsBuilder_;
+
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+       */
+      public java.util.List<apollo.tonguePulse.TonguePulseOuterClass.TonguePulse> getPulseItemsList() {
+        if (pulseItemsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(pulseItems_);
+        } else {
+          return pulseItemsBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+       */
+      public int getPulseItemsCount() {
+        if (pulseItemsBuilder_ == null) {
+          return pulseItems_.size();
+        } else {
+          return pulseItemsBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+       */
+      public apollo.tonguePulse.TonguePulseOuterClass.TonguePulse getPulseItems(int index) {
+        if (pulseItemsBuilder_ == null) {
+          return pulseItems_.get(index);
+        } else {
+          return pulseItemsBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+       */
+      public Builder setPulseItems(
+          int index, apollo.tonguePulse.TonguePulseOuterClass.TonguePulse value) {
+        if (pulseItemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePulseItemsIsMutable();
+          pulseItems_.set(index, value);
+          onChanged();
+        } else {
+          pulseItemsBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+       */
+      public Builder setPulseItems(
+          int index, apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.Builder builderForValue) {
+        if (pulseItemsBuilder_ == null) {
+          ensurePulseItemsIsMutable();
+          pulseItems_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          pulseItemsBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+       */
+      public Builder addPulseItems(apollo.tonguePulse.TonguePulseOuterClass.TonguePulse value) {
+        if (pulseItemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePulseItemsIsMutable();
+          pulseItems_.add(value);
+          onChanged();
+        } else {
+          pulseItemsBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+       */
+      public Builder addPulseItems(
+          int index, apollo.tonguePulse.TonguePulseOuterClass.TonguePulse value) {
+        if (pulseItemsBuilder_ == null) {
+          if (value == null) {
+            throw new NullPointerException();
+          }
+          ensurePulseItemsIsMutable();
+          pulseItems_.add(index, value);
+          onChanged();
+        } else {
+          pulseItemsBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+       */
+      public Builder addPulseItems(
+          apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.Builder builderForValue) {
+        if (pulseItemsBuilder_ == null) {
+          ensurePulseItemsIsMutable();
+          pulseItems_.add(builderForValue.build());
+          onChanged();
+        } else {
+          pulseItemsBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+       */
+      public Builder addPulseItems(
+          int index, apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.Builder builderForValue) {
+        if (pulseItemsBuilder_ == null) {
+          ensurePulseItemsIsMutable();
+          pulseItems_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          pulseItemsBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+       */
+      public Builder addAllPulseItems(
+          java.lang.Iterable<? extends apollo.tonguePulse.TonguePulseOuterClass.TonguePulse> values) {
+        if (pulseItemsBuilder_ == null) {
+          ensurePulseItemsIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, pulseItems_);
+          onChanged();
+        } else {
+          pulseItemsBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+       */
+      public Builder clearPulseItems() {
+        if (pulseItemsBuilder_ == null) {
+          pulseItems_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          pulseItemsBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+       */
+      public Builder removePulseItems(int index) {
+        if (pulseItemsBuilder_ == null) {
+          ensurePulseItemsIsMutable();
+          pulseItems_.remove(index);
+          onChanged();
+        } else {
+          pulseItemsBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+       */
+      public apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.Builder getPulseItemsBuilder(
+          int index) {
+        return getPulseItemsFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+       */
+      public apollo.tonguePulse.TonguePulseOuterClass.TonguePulseOrBuilder getPulseItemsOrBuilder(
+          int index) {
+        if (pulseItemsBuilder_ == null) {
+          return pulseItems_.get(index);  } else {
+          return pulseItemsBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+       */
+      public java.util.List<? extends apollo.tonguePulse.TonguePulseOuterClass.TonguePulseOrBuilder> 
+           getPulseItemsOrBuilderList() {
+        if (pulseItemsBuilder_ != null) {
+          return pulseItemsBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(pulseItems_);
+        }
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+       */
+      public apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.Builder addPulseItemsBuilder() {
+        return getPulseItemsFieldBuilder().addBuilder(
+            apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+       */
+      public apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.Builder addPulseItemsBuilder(
+          int index) {
+        return getPulseItemsFieldBuilder().addBuilder(
+            index, apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .apollo.tongue_pulse.TonguePulse pulse_items = 2;</code>
+       */
+      public java.util.List<apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.Builder> 
+           getPulseItemsBuilderList() {
+        return getPulseItemsFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilderV3<
+          apollo.tonguePulse.TonguePulseOuterClass.TonguePulse, apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.Builder, apollo.tonguePulse.TonguePulseOuterClass.TonguePulseOrBuilder> 
+          getPulseItemsFieldBuilder() {
+        if (pulseItemsBuilder_ == null) {
+          pulseItemsBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
+              apollo.tonguePulse.TonguePulseOuterClass.TonguePulse, apollo.tonguePulse.TonguePulseOuterClass.TonguePulse.Builder, apollo.tonguePulse.TonguePulseOuterClass.TonguePulseOrBuilder>(
+                  pulseItems_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          pulseItems_ = null;
+        }
+        return pulseItemsBuilder_;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:apollo.tongue_pulse.GetAiTonguePulseResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:apollo.tongue_pulse.GetAiTonguePulseResponse)
+    private static final apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse();
+    }
+
+    public static apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GetAiTonguePulseResponse>
+        PARSER = new com.google.protobuf.AbstractParser<GetAiTonguePulseResponse>() {
+      @java.lang.Override
+      public GetAiTonguePulseResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GetAiTonguePulseResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GetAiTonguePulseResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public apollo.tonguePulse.TonguePulseOuterClass.GetAiTonguePulseResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_apollo_tongue_pulse_TonguePulse_descriptor;
   private static final 
@@ -4249,6 +5405,11 @@ public final class TonguePulseOuterClass {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_apollo_tongue_pulse_GetAiTongueRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_apollo_tongue_pulse_GetAiTonguePulseResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_apollo_tongue_pulse_GetAiTonguePulseResponse_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -4269,24 +5430,32 @@ public final class TonguePulseOuterClass {
       "pollo.tongue_pulse.TonguePulse\"\033\n\rDelete" +
       "Request\022\n\n\002id\030\001 \001(\003\" \n\013ListRequest\022\021\n\tit" +
       "em_type\030\001 \001(\003\"?\n\022GetAiTongueRequest\022\022\n\np" +
-      "atient_id\030\001 \001(\t\022\025\n\routpatient_no\030\002 \001(\t2\265" +
-      "\004\n\022TonguePulseService\022e\n\004List\022 .apollo.t" +
-      "ongue_pulse.ListRequest\032!.apollo.tongue_" +
-      "pulse.ListResponse\"\030\202\323\344\223\002\022\022\020/v1/tongue_p" +
-      "ulse\022i\n\006Create\022 .apollo.tongue_pulse.Ton" +
-      "guePulse\032 .apollo.tongue_pulse.TonguePul" +
-      "se\"\033\202\323\344\223\002\025\"\020/v1/tongue_pulse:\001*\022i\n\006Updat" +
-      "e\022 .apollo.tongue_pulse.TonguePulse\032 .ap" +
-      "ollo.tongue_pulse.TonguePulse\"\033\202\323\344\223\002\025\032\020/" +
-      "v1/tongue_pulse:\001*\022c\n\006Delete\022\".apollo.to" +
-      "ngue_pulse.DeleteRequest\032\026.google.protob" +
-      "uf.Empty\"\035\202\323\344\223\002\027*\025/v1/tongue_pulse/{id}\022" +
-      "}\n\013GetAiTongue\022\'.apollo.tongue_pulse.Get" +
-      "AiTongueRequest\032!.apollo.tongue_pulse.Li" +
-      "stResponse\"\"\202\323\344\223\002\034\022\032/v1/tongue_pulse/ai_" +
-      "tongueBb\n\022apollo.tonguePulseB\025TonguePuls" +
-      "eOuterClassZ5gitlab.yzygs.com/physician/" +
-      "idl/go/apollo/tongue_pulseb\006proto3"
+      "atient_id\030\001 \001(\t\022\025\n\routpatient_no\030\002 \001(\t\"\211" +
+      "\001\n\030GetAiTonguePulseResponse\0226\n\014tongue_it" +
+      "ems\030\001 \003(\0132 .apollo.tongue_pulse.TonguePu" +
+      "lse\0225\n\013pulse_items\030\002 \003(\0132 .apollo.tongue" +
+      "_pulse.TonguePulse2\314\005\n\022TonguePulseServic" +
+      "e\022e\n\004List\022 .apollo.tongue_pulse.ListRequ" +
+      "est\032!.apollo.tongue_pulse.ListResponse\"\030" +
+      "\202\323\344\223\002\022\022\020/v1/tongue_pulse\022i\n\006Create\022 .apo" +
+      "llo.tongue_pulse.TonguePulse\032 .apollo.to" +
+      "ngue_pulse.TonguePulse\"\033\202\323\344\223\002\025\"\020/v1/tong" +
+      "ue_pulse:\001*\022i\n\006Update\022 .apollo.tongue_pu" +
+      "lse.TonguePulse\032 .apollo.tongue_pulse.To" +
+      "nguePulse\"\033\202\323\344\223\002\025\032\020/v1/tongue_pulse:\001*\022c" +
+      "\n\006Delete\022\".apollo.tongue_pulse.DeleteReq" +
+      "uest\032\026.google.protobuf.Empty\"\035\202\323\344\223\002\027*\025/v" +
+      "1/tongue_pulse/{id}\022}\n\013GetAiTongue\022\'.apo" +
+      "llo.tongue_pulse.GetAiTongueRequest\032!.ap" +
+      "ollo.tongue_pulse.ListResponse\"\"\202\323\344\223\002\034\022\032" +
+      "/v1/tongue_pulse/ai_tongue\022\224\001\n\020GetAiTong" +
+      "uePulse\022\'.apollo.tongue_pulse.GetAiTongu" +
+      "eRequest\032-.apollo.tongue_pulse.GetAiTong" +
+      "uePulseResponse\"(\202\323\344\223\002\"\022 /v1/tongue_puls" +
+      "e/ai_tongue_pulseBb\n\022apollo.tonguePulseB" +
+      "\025TonguePulseOuterClassZ5gitlab.yzygs.com" +
+      "/physician/idl/go/apollo/tongue_pulseb\006p" +
+      "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -4324,6 +5493,12 @@ public final class TonguePulseOuterClass {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_tongue_pulse_GetAiTongueRequest_descriptor,
         new java.lang.String[] { "PatientId", "OutpatientNo", });
+    internal_static_apollo_tongue_pulse_GetAiTonguePulseResponse_descriptor =
+      getDescriptor().getMessageTypes().get(5);
+    internal_static_apollo_tongue_pulse_GetAiTonguePulseResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_apollo_tongue_pulse_GetAiTonguePulseResponse_descriptor,
+        new java.lang.String[] { "TongueItems", "PulseItems", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

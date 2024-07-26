@@ -3727,6 +3727,251 @@ var _ interface {
 	ErrorName() string
 } = GetPlansToAssistedConsultationRequestValidationError{}
 
+// Validate checks the field values on ConsultationQiBoQueryItem with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *ConsultationQiBoQueryItem) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on ConsultationQiBoQueryItem with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// ConsultationQiBoQueryItemMultiError, or nil if none found.
+func (m *ConsultationQiBoQueryItem) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *ConsultationQiBoQueryItem) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for DiseaseName
+
+	// no validation rules for DialecticalClassificationName
+
+	if len(errors) > 0 {
+		return ConsultationQiBoQueryItemMultiError(errors)
+	}
+
+	return nil
+}
+
+// ConsultationQiBoQueryItemMultiError is an error wrapping multiple validation
+// errors returned by ConsultationQiBoQueryItem.ValidateAll() if the
+// designated constraints aren't met.
+type ConsultationQiBoQueryItemMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m ConsultationQiBoQueryItemMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m ConsultationQiBoQueryItemMultiError) AllErrors() []error { return m }
+
+// ConsultationQiBoQueryItemValidationError is the validation error returned by
+// ConsultationQiBoQueryItem.Validate if the designated constraints aren't met.
+type ConsultationQiBoQueryItemValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e ConsultationQiBoQueryItemValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e ConsultationQiBoQueryItemValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e ConsultationQiBoQueryItemValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e ConsultationQiBoQueryItemValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e ConsultationQiBoQueryItemValidationError) ErrorName() string {
+	return "ConsultationQiBoQueryItemValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e ConsultationQiBoQueryItemValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sConsultationQiBoQueryItem.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = ConsultationQiBoQueryItemValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = ConsultationQiBoQueryItemValidationError{}
+
+// Validate checks the field values on GetPlansToQiBoConsultationRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *GetPlansToQiBoConsultationRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetPlansToQiBoConsultationRequest
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// GetPlansToQiBoConsultationRequestMultiError, or nil if none found.
+func (m *GetPlansToQiBoConsultationRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetPlansToQiBoConsultationRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, GetPlansToQiBoConsultationRequestValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, GetPlansToQiBoConsultationRequestValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return GetPlansToQiBoConsultationRequestValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return GetPlansToQiBoConsultationRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetPlansToQiBoConsultationRequestMultiError is an error wrapping multiple
+// validation errors returned by
+// GetPlansToQiBoConsultationRequest.ValidateAll() if the designated
+// constraints aren't met.
+type GetPlansToQiBoConsultationRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetPlansToQiBoConsultationRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetPlansToQiBoConsultationRequestMultiError) AllErrors() []error { return m }
+
+// GetPlansToQiBoConsultationRequestValidationError is the validation error
+// returned by GetPlansToQiBoConsultationRequest.Validate if the designated
+// constraints aren't met.
+type GetPlansToQiBoConsultationRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetPlansToQiBoConsultationRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetPlansToQiBoConsultationRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetPlansToQiBoConsultationRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetPlansToQiBoConsultationRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetPlansToQiBoConsultationRequestValidationError) ErrorName() string {
+	return "GetPlansToQiBoConsultationRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetPlansToQiBoConsultationRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetPlansToQiBoConsultationRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetPlansToQiBoConsultationRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetPlansToQiBoConsultationRequestValidationError{}
+
 // Validate checks the field values on GetPlansToAssistedConsultationResponse
 // with the rules defined in the proto definition for this message. If any
 // rules are violated, the first error encountered is returned, or nil if

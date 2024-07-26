@@ -3180,25 +3180,22 @@
 				]
 			}
 		},
-		"/openapi/v1/organization": {
-			"post": {
-				"operationId": "Openapi_CreateOrganization",
+		"/openapi/v1/mechanism/info": {
+			"get": {
+				"operationId": "Openapi_GetMechanismInfo",
 				"parameters": [
 					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/v1CreateOrganizationReq"
-						}
+						"in": "query",
+						"name": "mechanism_code",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"properties": {},
-							"type": "object"
+							"$ref": "#/definitions/mechanism_infoMechanismInfoItem"
 						}
 					},
 					"default": {
@@ -3208,39 +3205,7 @@
 						}
 					}
 				},
-				"summary": "创建机构",
-				"tags": [
-					"Openapi"
-				]
-			},
-			"put": {
-				"operationId": "Openapi_UpdateOrganizationName",
-				"parameters": [
-					{
-						"in": "body",
-						"name": "body",
-						"required": true,
-						"schema": {
-							"$ref": "#/definitions/v1UpdateOrganizationNameReq"
-						}
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"properties": {},
-							"type": "object"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "修改机构名称",
+				"summary": "获取机构信息",
 				"tags": [
 					"Openapi"
 				]
@@ -3369,38 +3334,6 @@
 					}
 				},
 				"summary": "创建患者主索引",
-				"tags": [
-					"Openapi"
-				]
-			}
-		},
-		"/openapi/v1/patient/image/{checkId}": {
-			"get": {
-				"operationId": "Openapi_TPatientImage",
-				"parameters": [
-					{
-						"description": "检查id",
-						"in": "path",
-						"name": "checkId",
-						"required": true,
-						"type": "string"
-					}
-				],
-				"responses": {
-					"200": {
-						"description": "A successful response.",
-						"schema": {
-							"$ref": "#/definitions/medicalTPatientImage"
-						}
-					},
-					"default": {
-						"description": "An unexpected error response.",
-						"schema": {
-							"$ref": "#/definitions/rpcStatus"
-						}
-					}
-				},
-				"summary": "根据检查号获取舌面脉原始图像数据",
 				"tags": [
 					"Openapi"
 				]
@@ -14435,7 +14368,7 @@
 					"200": {
 						"description": "A successful response.",
 						"schema": {
-							"$ref": "#/definitions/mechanism_infoMechanismInfo"
+							"$ref": "#/definitions/mechanism_infoMechanismInfoItem"
 						}
 					},
 					"default": {
@@ -14445,7 +14378,7 @@
 						}
 					}
 				},
-				"summary": "添加编辑机构信息",
+				"summary": "查询机构信息",
 				"tags": [
 					"MechanismInfoService"
 				]
@@ -19067,20 +19000,12 @@
 				"operationId": "PrescriptionService_SwitchPrescriptionType",
 				"parameters": [
 					{
-						"description": "原始处方类型 1 饮片处方 2 颗粒处方",
-						"format": "int32",
-						"in": "query",
-						"name": "source_type",
-						"required": false,
-						"type": "integer"
-					},
-					{
-						"description": "目标处方类型 1 饮片处方 2 颗粒处方",
-						"format": "int32",
-						"in": "query",
-						"name": "target_type",
-						"required": false,
-						"type": "integer"
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaSwitchPrescriptionTypeRequest"
+						}
 					}
 				],
 				"responses": {
@@ -22539,6 +22464,45 @@
 					}
 				},
 				"summary": "获取AI舌诊",
+				"tags": [
+					"TonguePulseService"
+				]
+			}
+		},
+		"/v1/tongue_pulse/ai_tongue_pulse": {
+			"get": {
+				"operationId": "TonguePulseService_GetAiTonguePulse",
+				"parameters": [
+					{
+						"description": "患者id",
+						"in": "query",
+						"name": "patient_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "门诊流水号",
+						"in": "query",
+						"name": "outpatient_no",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/tongue_pulseGetAiTonguePulseResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取AI舌诊脉诊",
 				"tags": [
 					"TonguePulseService"
 				]
@@ -30646,6 +30610,10 @@
 				"mechanism_name": {
 					"title": "机构名称",
 					"type": "string"
+				},
+				"superior": {
+					"title": "上级部门",
+					"type": "string"
 				}
 			},
 			"type": "object"
@@ -33186,6 +33154,28 @@
 			},
 			"type": "object"
 		},
+		"gaeaSwitchPrescriptionTypeRequest": {
+			"properties": {
+				"drugs": {
+					"items": {
+						"$ref": "#/definitions/gaeaSwitchPrescriptionTypeDrug",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"source_type": {
+					"format": "int32",
+					"title": "原始处方类型 1 饮片处方 2 颗粒处方",
+					"type": "integer"
+				},
+				"target_type": {
+					"format": "int32",
+					"title": "目标处方类型 1 饮片处方 2 颗粒处方",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
 		"gaeaSwitchPrescriptionTypeResponse": {
 			"properties": {
 				"drugs": {
@@ -34325,7 +34315,7 @@
 			"properties": {
 				"info": {
 					"items": {
-						"$ref": "#/definitions/mechanism_infoMechanismInfo",
+						"$ref": "#/definitions/mechanism_infoMechanismInfoItem",
 						"type": "object"
 					},
 					"type": "array"
@@ -34337,7 +34327,7 @@
 			},
 			"type": "object"
 		},
-		"mechanism_infoMechanismInfo": {
+		"mechanism_infoMechanismInfoItem": {
 			"properties": {
 				"address": {
 					"title": "机构地址",
@@ -34358,8 +34348,11 @@
 					"type": "string"
 				},
 				"business_license": {
+					"items": {
+						"type": "string"
+					},
 					"title": "营业执照",
-					"type": "string"
+					"type": "array"
 				},
 				"create_time": {
 					"type": "string"
@@ -34372,12 +34365,18 @@
 					"type": "string"
 				},
 				"fire_protection_certificate": {
+					"items": {
+						"type": "string"
+					},
 					"title": "消防许可证",
-					"type": "string"
+					"type": "array"
 				},
 				"health_license": {
+					"items": {
+						"type": "string"
+					},
 					"title": "卫生许可证",
-					"type": "string"
+					"type": "array"
 				},
 				"his": {
 					"format": "int64",
@@ -34393,8 +34392,11 @@
 					"type": "string"
 				},
 				"img": {
+					"items": {
+						"type": "string"
+					},
 					"title": "机构图片",
-					"type": "string"
+					"type": "array"
 				},
 				"introduction": {
 					"title": "机构介绍",
@@ -34439,8 +34441,11 @@
 					"type": "string"
 				},
 				"medical_license": {
+					"items": {
+						"type": "string"
+					},
 					"title": "医疗许可证",
-					"type": "string"
+					"type": "array"
 				},
 				"online_appointment": {
 					"format": "int64",
@@ -34455,9 +34460,16 @@
 					"title": "隐私政策",
 					"type": "string"
 				},
-				"tax_registration_certificate": {
-					"title": "税务登记证",
+				"superior": {
+					"title": "上级机构",
 					"type": "string"
+				},
+				"tax_registration_certificate": {
+					"items": {
+						"type": "string"
+					},
+					"title": "税务登记证",
+					"type": "array"
 				},
 				"tel": {
 					"title": "联系电话",
@@ -34493,20 +34505,29 @@
 					"type": "string"
 				},
 				"business_license": {
+					"items": {
+						"type": "string"
+					},
 					"title": "营业执照",
-					"type": "string"
+					"type": "array"
 				},
 				"credit_code": {
 					"title": "统一社会信用码",
 					"type": "string"
 				},
 				"fire_protection_certificate": {
+					"items": {
+						"type": "string"
+					},
 					"title": "消防许可证",
-					"type": "string"
+					"type": "array"
 				},
 				"health_license": {
+					"items": {
+						"type": "string"
+					},
 					"title": "卫生许可证",
-					"type": "string"
+					"type": "array"
 				},
 				"his": {
 					"format": "int64",
@@ -34518,8 +34539,11 @@
 					"type": "string"
 				},
 				"img": {
+					"items": {
+						"type": "string"
+					},
 					"title": "机构图片",
-					"type": "string"
+					"type": "array"
 				},
 				"introduction": {
 					"title": "机构介绍",
@@ -34564,8 +34588,11 @@
 					"type": "string"
 				},
 				"medical_license": {
+					"items": {
+						"type": "string"
+					},
 					"title": "医疗许可证",
-					"type": "string"
+					"type": "array"
 				},
 				"online_appointment": {
 					"format": "int64",
@@ -34580,9 +34607,16 @@
 					"title": "隐私政策",
 					"type": "string"
 				},
-				"tax_registration_certificate": {
-					"title": "税务登记证",
+				"superior": {
+					"title": "上级机构",
 					"type": "string"
+				},
+				"tax_registration_certificate": {
+					"items": {
+						"type": "string"
+					},
+					"title": "税务登记证",
+					"type": "array"
 				},
 				"tel": {
 					"title": "联系电话",
@@ -50302,7 +50336,7 @@
 				},
 				"external_treats": {
 					"items": {
-						"$ref": "#/definitions/apolloexternal_treatment_planExternalTreatmentPlan",
+						"$ref": "#/definitions/thalloExternalTreatmentPlan",
 						"type": "object"
 					},
 					"title": "外治方案列表",
@@ -51755,6 +51789,19 @@
 				},
 				"userName": {
 					"title": "修改人",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloConsultationQiBoQueryItem": {
+			"properties": {
+				"dialectical_classification_name": {
+					"title": "辩证分类名称",
+					"type": "string"
+				},
+				"disease_name": {
+					"title": "疾病名称",
 					"type": "string"
 				}
 			},
@@ -54619,6 +54666,25 @@
 			},
 			"type": "object"
 		},
+		"tongue_pulseGetAiTonguePulseResponse": {
+			"properties": {
+				"pulse_items": {
+					"items": {
+						"$ref": "#/definitions/tongue_pulseTonguePulse",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"tongue_items": {
+					"items": {
+						"$ref": "#/definitions/tongue_pulseTonguePulse",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
 		"tongue_pulseListResponse": {
 			"properties": {
 				"items": {
@@ -54803,23 +54869,6 @@
 			"title": "认证结果",
 			"type": "object"
 		},
-		"v1CreateOrganizationReq": {
-			"properties": {
-				"code": {
-					"title": "待创建组织的code",
-					"type": "string"
-				},
-				"name": {
-					"title": "待创建组织的名称",
-					"type": "string"
-				},
-				"parent_code": {
-					"title": "需要创建的组织的上级code",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
 		"v1GetTAlgoRecordDataResp": {
 			"properties": {
 				"algoData": {
@@ -54876,19 +54925,6 @@
 			"properties": {
 				"report_detail_data": {
 					"title": "报告数据",
-					"type": "string"
-				}
-			},
-			"type": "object"
-		},
-		"v1UpdateOrganizationNameReq": {
-			"properties": {
-				"code": {
-					"title": "待创建组织的code",
-					"type": "string"
-				},
-				"name": {
-					"title": "待创建组织的名称",
 					"type": "string"
 				}
 			},

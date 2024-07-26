@@ -33,6 +33,8 @@ type TonguePulseServiceClient interface {
 	Delete(ctx context.Context, in *DeleteRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 获取AI舌诊
 	GetAiTongue(ctx context.Context, in *GetAiTongueRequest, opts ...grpc.CallOption) (*ListResponse, error)
+	// 获取AI舌诊脉诊
+	GetAiTonguePulse(ctx context.Context, in *GetAiTongueRequest, opts ...grpc.CallOption) (*GetAiTonguePulseResponse, error)
 }
 
 type tonguePulseServiceClient struct {
@@ -88,6 +90,15 @@ func (c *tonguePulseServiceClient) GetAiTongue(ctx context.Context, in *GetAiTon
 	return out, nil
 }
 
+func (c *tonguePulseServiceClient) GetAiTonguePulse(ctx context.Context, in *GetAiTongueRequest, opts ...grpc.CallOption) (*GetAiTonguePulseResponse, error) {
+	out := new(GetAiTonguePulseResponse)
+	err := c.cc.Invoke(ctx, "/apollo.tongue_pulse.TonguePulseService/GetAiTonguePulse", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // TonguePulseServiceServer is the server API for TonguePulseService service.
 // All implementations must embed UnimplementedTonguePulseServiceServer
 // for forward compatibility
@@ -102,6 +113,8 @@ type TonguePulseServiceServer interface {
 	Delete(context.Context, *DeleteRequest) (*emptypb.Empty, error)
 	// 获取AI舌诊
 	GetAiTongue(context.Context, *GetAiTongueRequest) (*ListResponse, error)
+	// 获取AI舌诊脉诊
+	GetAiTonguePulse(context.Context, *GetAiTongueRequest) (*GetAiTonguePulseResponse, error)
 	mustEmbedUnimplementedTonguePulseServiceServer()
 }
 
@@ -123,6 +136,9 @@ func (UnimplementedTonguePulseServiceServer) Delete(context.Context, *DeleteRequ
 }
 func (UnimplementedTonguePulseServiceServer) GetAiTongue(context.Context, *GetAiTongueRequest) (*ListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetAiTongue not implemented")
+}
+func (UnimplementedTonguePulseServiceServer) GetAiTonguePulse(context.Context, *GetAiTongueRequest) (*GetAiTonguePulseResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetAiTonguePulse not implemented")
 }
 func (UnimplementedTonguePulseServiceServer) mustEmbedUnimplementedTonguePulseServiceServer() {}
 
@@ -227,6 +243,24 @@ func _TonguePulseService_GetAiTongue_Handler(srv interface{}, ctx context.Contex
 	return interceptor(ctx, in, info, handler)
 }
 
+func _TonguePulseService_GetAiTonguePulse_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetAiTongueRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(TonguePulseServiceServer).GetAiTonguePulse(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/apollo.tongue_pulse.TonguePulseService/GetAiTonguePulse",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(TonguePulseServiceServer).GetAiTonguePulse(ctx, req.(*GetAiTongueRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // TonguePulseService_ServiceDesc is the grpc.ServiceDesc for TonguePulseService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -253,6 +287,10 @@ var TonguePulseService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetAiTongue",
 			Handler:    _TonguePulseService_GetAiTongue_Handler,
+		},
+		{
+			MethodName: "GetAiTonguePulse",
+			Handler:    _TonguePulseService_GetAiTonguePulse_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

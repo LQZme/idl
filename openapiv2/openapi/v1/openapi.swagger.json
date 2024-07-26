@@ -911,16 +911,15 @@
         ]
       }
     },
-    "/openapi/v1/organization": {
-      "post": {
-        "summary": "创建机构",
-        "operationId": "Openapi_CreateOrganization",
+    "/openapi/v1/mechanism/info": {
+      "get": {
+        "summary": "获取机构信息",
+        "operationId": "Openapi_GetMechanismInfo",
         "responses": {
           "200": {
             "description": "A successful response.",
             "schema": {
-              "type": "object",
-              "properties": {}
+              "$ref": "#/definitions/mechanism_infoMechanismInfoItem"
             }
           },
           "default": {
@@ -932,44 +931,10 @@
         },
         "parameters": [
           {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/v1CreateOrganizationReq"
-            }
-          }
-        ],
-        "tags": [
-          "Openapi"
-        ]
-      },
-      "put": {
-        "summary": "修改机构名称",
-        "operationId": "Openapi_UpdateOrganizationName",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "type": "object",
-              "properties": {}
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "body",
-            "in": "body",
-            "required": true,
-            "schema": {
-              "$ref": "#/definitions/v1UpdateOrganizationNameReq"
-            }
+            "name": "mechanism_code",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -1098,38 +1063,6 @@
             "schema": {
               "$ref": "#/definitions/medicalCreateTMedicalRecordUserInfoRequest"
             }
-          }
-        ],
-        "tags": [
-          "Openapi"
-        ]
-      }
-    },
-    "/openapi/v1/patient/image/{checkId}": {
-      "get": {
-        "summary": "根据检查号获取舌面脉原始图像数据",
-        "operationId": "Openapi_TPatientImage",
-        "responses": {
-          "200": {
-            "description": "A successful response.",
-            "schema": {
-              "$ref": "#/definitions/medicalTPatientImage"
-            }
-          },
-          "default": {
-            "description": "An unexpected error response.",
-            "schema": {
-              "$ref": "#/definitions/rpcStatus"
-            }
-          }
-        },
-        "parameters": [
-          {
-            "name": "checkId",
-            "description": "检查id",
-            "in": "path",
-            "required": true,
-            "type": "string"
           }
         ],
         "tags": [
@@ -2828,6 +2761,163 @@
         "report_name": {
           "type": "string",
           "title": "报告名称"
+        }
+      }
+    },
+    "mechanism_infoMechanismInfoItem": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "mechanism_name": {
+          "type": "string",
+          "title": "机构名称"
+        },
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
+        "mechanism_type": {
+          "type": "string",
+          "format": "int64",
+          "title": "机构类型 1: 医疗"
+        },
+        "appointment": {
+          "type": "string",
+          "format": "int64",
+          "title": "机构类型 1: 能预约； -1 不能预约"
+        },
+        "tel": {
+          "type": "string",
+          "title": "联系电话"
+        },
+        "address": {
+          "type": "string",
+          "title": "机构地址"
+        },
+        "mechanism_nature": {
+          "type": "string",
+          "format": "int64",
+          "title": "机构性质 1: 公立； 2: 私立; 3: 集团; 4: 其它"
+        },
+        "introduction": {
+          "type": "string",
+          "title": "机构介绍"
+        },
+        "img": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "机构图片"
+        },
+        "business_license": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "营业执照"
+        },
+        "medical_license": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "医疗许可证"
+        },
+        "tax_registration_certificate": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "税务登记证"
+        },
+        "fire_protection_certificate": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "消防许可证"
+        },
+        "health_license": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "title": "卫生许可证"
+        },
+        "credit_code": {
+          "type": "string",
+          "title": "统一社会信用码"
+        },
+        "legal_person": {
+          "type": "string",
+          "title": "法人代表"
+        },
+        "legal_person_id": {
+          "type": "string",
+          "title": "法人代表身份证号"
+        },
+        "legal_person_tel": {
+          "type": "string",
+          "title": "法人代表联系电话"
+        },
+        "bed_num": {
+          "type": "string",
+          "format": "int64",
+          "title": "床位数"
+        },
+        "area": {
+          "type": "string",
+          "title": "占地面积"
+        },
+        "level": {
+          "type": "string",
+          "title": "机构等级"
+        },
+        "his": {
+          "type": "string",
+          "format": "int64",
+          "title": "是否对接his"
+        },
+        "manufacturer": {
+          "type": "string",
+          "title": "厂商名称"
+        },
+        "online_appointment": {
+          "type": "string",
+          "format": "int64",
+          "title": "线上预约"
+        },
+        "platform_service_agreement": {
+          "type": "string",
+          "title": "平台服务协议"
+        },
+        "privacy_policy": {
+          "type": "string",
+          "title": "隐私政策"
+        },
+        "hospitalization_notice": {
+          "type": "string",
+          "title": "入院须知"
+        },
+        "creator": {
+          "type": "string"
+        },
+        "create_time": {
+          "type": "string"
+        },
+        "updater": {
+          "type": "string"
+        },
+        "update_time": {
+          "type": "string"
+        },
+        "superior": {
+          "type": "string",
+          "title": "上级机构"
         }
       }
     },
@@ -5054,44 +5144,6 @@
         }
       }
     },
-    "medicalTPatientImage": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string",
-          "format": "int64",
-          "title": "患者图片 id"
-        },
-        "mobile": {
-          "type": "string",
-          "title": "患者手机号"
-        },
-        "hardwareNum": {
-          "type": "string",
-          "title": "设备编号"
-        },
-        "doctorMobile": {
-          "type": "string",
-          "title": "医生手机号"
-        },
-        "dataJson": {
-          "type": "string",
-          "title": "三方结果集json"
-        },
-        "createTime": {
-          "type": "string",
-          "title": "系统创建时间 非采集时间 不用传"
-        },
-        "checkId": {
-          "type": "string",
-          "title": "检查id"
-        },
-        "imagesJson": {
-          "type": "string",
-          "title": "舌面、面部图像数据json"
-        }
-      }
-    },
     "medicalUpdateTMedicalRecordOutpatientResponse": {
       "type": "object",
       "properties": {
@@ -6544,23 +6596,6 @@
       },
       "title": "认证结果"
     },
-    "v1CreateOrganizationReq": {
-      "type": "object",
-      "properties": {
-        "code": {
-          "type": "string",
-          "title": "待创建组织的code"
-        },
-        "name": {
-          "type": "string",
-          "title": "待创建组织的名称"
-        },
-        "parent_code": {
-          "type": "string",
-          "title": "需要创建的组织的上级code"
-        }
-      }
-    },
     "v1GetTAlgoRecordDataResp": {
       "type": "object",
       "properties": {
@@ -6619,19 +6654,6 @@
         "report_detail_data": {
           "type": "string",
           "title": "报告数据"
-        }
-      }
-    },
-    "v1UpdateOrganizationNameReq": {
-      "type": "object",
-      "properties": {
-        "code": {
-          "type": "string",
-          "title": "待创建组织的code"
-        },
-        "name": {
-          "type": "string",
-          "title": "待创建组织的名称"
         }
       }
     },

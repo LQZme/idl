@@ -23,6 +23,7 @@ import "zeus/medical_record/medical_record.proto";
 import "apollo/report/report.proto";
 import "device/check.proto";
 import "apollo/mechanism_config/mechanism_config.proto";
+import "apollo/mechanism_info/mechanism_info.proto";
 import "thallo/openapi/openApi.proto";
 import "thallo/plan/plan.proto";
 import "thallo/plantype/plantype.proto";
@@ -273,6 +274,13 @@ service Openapi{
     option (google.api.http) = {
       post: "/openapi/v1/device/create_bind"
       body: "*"
+    };
+  };
+
+  // 获取机构信息
+  rpc GetMechanismInfo(apollo.mechanism_info.QueryMechanismInfoParams) returns (apollo.mechanism_info.MechanismInfoItem) {
+    option (google.api.http) = {
+      get: "/openapi/v1/mechanism/info"
     };
   };
 }

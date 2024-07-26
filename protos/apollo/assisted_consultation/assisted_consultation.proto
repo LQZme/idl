@@ -44,6 +44,7 @@ message MultipleDiagnosticMergingRequest {
   repeated string inquiry_codes = 3;//症素code
   repeated string  face_head_codes =4;//头面算法证候编码集合
   repeated string pulse_diagnosis_codes =5; //脉诊编码集合
+  repeated string sensor_data_codes = 7; //经络编码集合
   BloodPressure blood_pressure = 6;//血压合参
 }
 

@@ -80,6 +80,7 @@ service PrescriptionService {
   rpc SwitchPrescriptionType(SwitchPrescriptionTypeRequest) returns(SwitchPrescriptionTypeResponse) {
     option (google.api.http) = {
       post: "/v1/prescription/type"
+      body: "*"
     };
   };
 

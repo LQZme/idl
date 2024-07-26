@@ -41,6 +41,13 @@ service TonguePulseService {
       get: "/v1/tongue_pulse/ai_tongue"
     };
   }
+
+  // 获取AI舌诊脉诊
+  rpc GetAiTonguePulse(GetAiTongueRequest) returns(GetAiTonguePulseResponse) {
+    option (google.api.http) = {
+      get: "/v1/tongue_pulse/ai_tongue_pulse"
+    };
+  }
 }
 
 // 舌象脉象字典表
@@ -70,4 +77,9 @@ message ListRequest {
 message GetAiTongueRequest {
   string patient_id = 1; // 患者id
   string outpatient_no = 2; // 门诊流水号
+}
+
+message GetAiTonguePulseResponse {
+  repeated TonguePulse tongue_items = 1;
+  repeated TonguePulse pulse_items = 2;
 }

@@ -92,6 +92,9 @@ service PlanService {
 
   // 根据 disease_code 和 syndrome_code 获取外治方案
   rpc GetPlansToAssistedConsultation(GetPlansToAssistedConsultationRequest) returns (GetPlansToAssistedConsultationResponse) {};
+
+  // 根据 disease_name 和 syndrome_name 获取外治方案
+  rpc GetPlansToQiBoConsultation(GetPlansToQiBoConsultationRequest) returns (GetPlansToAssistedConsultationResponse) {};
 }
 
 message GetAcupointListRequest{
@@ -434,7 +437,7 @@ message ListPlanResponse {
   repeated ExternalTreatmentPlan items = 2;
 }
 
-message ConsultationQueryItem {
+message ConsultationQueryItem{
   // 疾病编码
   string disease_code = 1;
   // 辩证分类代码
@@ -443,6 +446,17 @@ message ConsultationQueryItem {
 
 message GetPlansToAssistedConsultationRequest {
   repeated ConsultationQueryItem items = 1;
+}
+
+message ConsultationQiBoQueryItem{
+  // 疾病名称
+  string disease_name = 1;
+  // 辩证分类名称
+  string dialectical_classification_name = 2;
+}
+
+message GetPlansToQiBoConsultationRequest{
+  repeated ConsultationQiBoQueryItem items = 1;
 }
 
 message GetPlansToAssistedConsultationResponse {

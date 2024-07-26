@@ -30,6 +30,7 @@ message Sensorgram {
 message SensorData{
   string source = 1;// 数据来月--经络位置
   string value = 2; // 传感数值
+  string code = 3; // 编码
 }
 
 
