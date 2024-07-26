@@ -2967,20 +2967,10 @@ public final class AssistedConsultationOuterClass {
      * 传导平均值
      * </pre>
      *
-     * <code>string average = 1;</code>
+     * <code>double average = 1;</code>
      * @return The average.
      */
-    java.lang.String getAverage();
-    /**
-     * <pre>
-     * 传导平均值
-     * </pre>
-     *
-     * <code>string average = 1;</code>
-     * @return The bytes for average.
-     */
-    com.google.protobuf.ByteString
-        getAverageBytes();
+    double getAverage();
 
     /**
      * <pre>
@@ -3083,7 +3073,6 @@ public final class AssistedConsultationOuterClass {
       super(builder);
     }
     private MainAndChannels() {
-      average_ = "";
       left_ = java.util.Collections.emptyList();
       right_ = java.util.Collections.emptyList();
     }
@@ -3109,50 +3098,18 @@ public final class AssistedConsultationOuterClass {
     }
 
     public static final int AVERAGE_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object average_ = "";
+    private double average_ = 0D;
     /**
      * <pre>
      * 传导平均值
      * </pre>
      *
-     * <code>string average = 1;</code>
+     * <code>double average = 1;</code>
      * @return The average.
      */
     @java.lang.Override
-    public java.lang.String getAverage() {
-      java.lang.Object ref = average_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        average_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     * 传导平均值
-     * </pre>
-     *
-     * <code>string average = 1;</code>
-     * @return The bytes for average.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getAverageBytes() {
-      java.lang.Object ref = average_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        average_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public double getAverage() {
+      return average_;
     }
 
     public static final int LEFT_FIELD_NUMBER = 2;
@@ -3291,8 +3248,8 @@ public final class AssistedConsultationOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(average_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, average_);
+      if (java.lang.Double.doubleToRawLongBits(average_) != 0) {
+        output.writeDouble(1, average_);
       }
       for (int i = 0; i < left_.size(); i++) {
         output.writeMessage(2, left_.get(i));
@@ -3309,8 +3266,9 @@ public final class AssistedConsultationOuterClass {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(average_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, average_);
+      if (java.lang.Double.doubleToRawLongBits(average_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(1, average_);
       }
       for (int i = 0; i < left_.size(); i++) {
         size += com.google.protobuf.CodedOutputStream
@@ -3335,8 +3293,9 @@ public final class AssistedConsultationOuterClass {
       }
       apollo.assisted_consultation.AssistedConsultationOuterClass.MainAndChannels other = (apollo.assisted_consultation.AssistedConsultationOuterClass.MainAndChannels) obj;
 
-      if (!getAverage()
-          .equals(other.getAverage())) return false;
+      if (java.lang.Double.doubleToLongBits(getAverage())
+          != java.lang.Double.doubleToLongBits(
+              other.getAverage())) return false;
       if (!getLeftList()
           .equals(other.getLeftList())) return false;
       if (!getRightList()
@@ -3353,7 +3312,8 @@ public final class AssistedConsultationOuterClass {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + AVERAGE_FIELD_NUMBER;
-      hash = (53 * hash) + getAverage().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getAverage()));
       if (getLeftCount() > 0) {
         hash = (37 * hash) + LEFT_FIELD_NUMBER;
         hash = (53 * hash) + getLeftList().hashCode();
@@ -3493,7 +3453,7 @@ public final class AssistedConsultationOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        average_ = "";
+        average_ = 0D;
         if (leftBuilder_ == null) {
           left_ = java.util.Collections.emptyList();
         } else {
@@ -3612,10 +3572,8 @@ public final class AssistedConsultationOuterClass {
 
       public Builder mergeFrom(apollo.assisted_consultation.AssistedConsultationOuterClass.MainAndChannels other) {
         if (other == apollo.assisted_consultation.AssistedConsultationOuterClass.MainAndChannels.getDefaultInstance()) return this;
-        if (!other.getAverage().isEmpty()) {
-          average_ = other.average_;
-          bitField0_ |= 0x00000001;
-          onChanged();
+        if (other.getAverage() != 0D) {
+          setAverage(other.getAverage());
         }
         if (leftBuilder_ == null) {
           if (!other.left_.isEmpty()) {
@@ -3695,11 +3653,11 @@ public final class AssistedConsultationOuterClass {
               case 0:
                 done = true;
                 break;
-              case 10: {
-                average_ = input.readStringRequireUtf8();
+              case 9: {
+                average_ = input.readDouble();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
+              } // case 9
               case 18: {
                 apollo.assisted_consultation.AssistedConsultationOuterClass.MainAndChannelsData m =
                     input.readMessage(
@@ -3743,60 +3701,30 @@ public final class AssistedConsultationOuterClass {
       }
       private int bitField0_;
 
-      private java.lang.Object average_ = "";
+      private double average_ ;
       /**
        * <pre>
        * 传导平均值
        * </pre>
        *
-       * <code>string average = 1;</code>
+       * <code>double average = 1;</code>
        * @return The average.
        */
-      public java.lang.String getAverage() {
-        java.lang.Object ref = average_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          average_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public double getAverage() {
+        return average_;
       }
       /**
        * <pre>
        * 传导平均值
        * </pre>
        *
-       * <code>string average = 1;</code>
-       * @return The bytes for average.
-       */
-      public com.google.protobuf.ByteString
-          getAverageBytes() {
-        java.lang.Object ref = average_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          average_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       * 传导平均值
-       * </pre>
-       *
-       * <code>string average = 1;</code>
+       * <code>double average = 1;</code>
        * @param value The average to set.
        * @return This builder for chaining.
        */
-      public Builder setAverage(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setAverage(double value) {
+
         average_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
@@ -3807,30 +3735,12 @@ public final class AssistedConsultationOuterClass {
        * 传导平均值
        * </pre>
        *
-       * <code>string average = 1;</code>
+       * <code>double average = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearAverage() {
-        average_ = getDefaultInstance().getAverage();
         bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       * 传导平均值
-       * </pre>
-       *
-       * <code>string average = 1;</code>
-       * @param value The bytes for average to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAverageBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        average_ = value;
-        bitField0_ |= 0x00000001;
+        average_ = 0D;
         onChanged();
         return this;
       }
@@ -29701,7 +29611,7 @@ public final class AssistedConsultationOuterClass {
       ".assisted_consultation.MainAndChannels\022C" +
       "\n\016blood_pressure\030\006 \001(\0132+.apollo.assisted" +
       "_consultation.BloodPressure\"\245\001\n\017MainAndC" +
-      "hannels\022\017\n\007average\030\001 \001(\t\022?\n\004left\030\002 \003(\01321" +
+      "hannels\022\017\n\007average\030\001 \001(\001\022?\n\004left\030\002 \003(\01321" +
       ".apollo.assisted_consultation.MainAndCha" +
       "nnelsData\022@\n\005right\030\003 \003(\01321.apollo.assist" +
       "ed_consultation.MainAndChannelsData\"@\n\023M" +

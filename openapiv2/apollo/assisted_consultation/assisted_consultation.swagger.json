@@ -394,7 +394,8 @@
       "type": "object",
       "properties": {
         "average": {
-          "type": "string",
+          "type": "number",
+          "format": "double",
           "title": "传导平均值"
         },
         "left": {

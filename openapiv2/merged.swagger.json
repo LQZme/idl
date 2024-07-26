@@ -25556,8 +25556,9 @@
 		"assisted_consultationMainAndChannels": {
 			"properties": {
 				"average": {
+					"format": "double",
 					"title": "传导平均值",
-					"type": "string"
+					"type": "number"
 				},
 				"left": {
 					"items": {
