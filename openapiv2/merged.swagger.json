@@ -25553,6 +25553,49 @@
 			},
 			"type": "object"
 		},
+		"assisted_consultationMainAndChannels": {
+			"properties": {
+				"average": {
+					"title": "传导平均值",
+					"type": "string"
+				},
+				"left": {
+					"items": {
+						"$ref": "#/definitions/assisted_consultationMainAndChannelsData",
+						"type": "object"
+					},
+					"title": "左经络集合",
+					"type": "array"
+				},
+				"right": {
+					"items": {
+						"$ref": "#/definitions/assisted_consultationMainAndChannelsData",
+						"type": "object"
+					},
+					"title": "右经络集合",
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"assisted_consultationMainAndChannelsData": {
+			"properties": {
+				"code": {
+					"title": "经络编码",
+					"type": "string"
+				},
+				"name": {
+					"title": "经络名称",
+					"type": "string"
+				},
+				"socre": {
+					"format": "float",
+					"title": "经络得分",
+					"type": "number"
+				}
+			},
+			"type": "object"
+		},
 		"assisted_consultationMultipleDiagnosticMergingParam": {
 			"properties": {
 				"DiastolicPressure": {
