@@ -49,7 +49,7 @@ message MultipleDiagnosticMergingRequest {
 }
 
 message MainAndChannels {
-  string average = 1; // 传导平均值
+  double average = 1; // 传导平均值
   repeated MainAndChannelsData left = 2; // 左经络集合
   repeated MainAndChannelsData right = 3; // 右经络集合
 }
