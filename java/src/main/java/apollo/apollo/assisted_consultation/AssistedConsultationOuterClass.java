@@ -4571,10 +4571,10 @@ public final class AssistedConsultationOuterClass {
      * 经络得分
      * </pre>
      *
-     * <code>float socre = 3;</code>
+     * <code>double socre = 3;</code>
      * @return The socre.
      */
-    float getSocre();
+    double getSocre();
   }
   /**
    * Protobuf type {@code apollo.assisted_consultation.MainAndChannelsData}
@@ -4708,17 +4708,17 @@ public final class AssistedConsultationOuterClass {
     }
 
     public static final int SOCRE_FIELD_NUMBER = 3;
-    private float socre_ = 0F;
+    private double socre_ = 0D;
     /**
      * <pre>
      * 经络得分
      * </pre>
      *
-     * <code>float socre = 3;</code>
+     * <code>double socre = 3;</code>
      * @return The socre.
      */
     @java.lang.Override
-    public float getSocre() {
+    public double getSocre() {
       return socre_;
     }
 
@@ -4742,8 +4742,8 @@ public final class AssistedConsultationOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, name_);
       }
-      if (java.lang.Float.floatToRawIntBits(socre_) != 0) {
-        output.writeFloat(3, socre_);
+      if (java.lang.Double.doubleToRawLongBits(socre_) != 0) {
+        output.writeDouble(3, socre_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -4760,9 +4760,9 @@ public final class AssistedConsultationOuterClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, name_);
       }
-      if (java.lang.Float.floatToRawIntBits(socre_) != 0) {
+      if (java.lang.Double.doubleToRawLongBits(socre_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(3, socre_);
+          .computeDoubleSize(3, socre_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -4783,8 +4783,8 @@ public final class AssistedConsultationOuterClass {
           .equals(other.getCode())) return false;
       if (!getName()
           .equals(other.getName())) return false;
-      if (java.lang.Float.floatToIntBits(getSocre())
-          != java.lang.Float.floatToIntBits(
+      if (java.lang.Double.doubleToLongBits(getSocre())
+          != java.lang.Double.doubleToLongBits(
               other.getSocre())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
@@ -4802,8 +4802,8 @@ public final class AssistedConsultationOuterClass {
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + SOCRE_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getSocre());
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getSocre()));
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -4937,7 +4937,7 @@ public final class AssistedConsultationOuterClass {
         bitField0_ = 0;
         code_ = "";
         name_ = "";
-        socre_ = 0F;
+        socre_ = 0D;
         return this;
       }
 
@@ -5036,7 +5036,7 @@ public final class AssistedConsultationOuterClass {
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (other.getSocre() != 0F) {
+        if (other.getSocre() != 0D) {
           setSocre(other.getSocre());
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -5075,11 +5075,11 @@ public final class AssistedConsultationOuterClass {
                 bitField0_ |= 0x00000002;
                 break;
               } // case 18
-              case 29: {
-                socre_ = input.readFloat();
+              case 25: {
+                socre_ = input.readDouble();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 29
+              } // case 25
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -5281,17 +5281,17 @@ public final class AssistedConsultationOuterClass {
         return this;
       }
 
-      private float socre_ ;
+      private double socre_ ;
       /**
        * <pre>
        * 经络得分
        * </pre>
        *
-       * <code>float socre = 3;</code>
+       * <code>double socre = 3;</code>
        * @return The socre.
        */
       @java.lang.Override
-      public float getSocre() {
+      public double getSocre() {
         return socre_;
       }
       /**
@@ -5299,11 +5299,11 @@ public final class AssistedConsultationOuterClass {
        * 经络得分
        * </pre>
        *
-       * <code>float socre = 3;</code>
+       * <code>double socre = 3;</code>
        * @param value The socre to set.
        * @return This builder for chaining.
        */
-      public Builder setSocre(float value) {
+      public Builder setSocre(double value) {
 
         socre_ = value;
         bitField0_ |= 0x00000004;
@@ -5315,12 +5315,12 @@ public final class AssistedConsultationOuterClass {
        * 经络得分
        * </pre>
        *
-       * <code>float socre = 3;</code>
+       * <code>double socre = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearSocre() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        socre_ = 0F;
+        socre_ = 0D;
         onChanged();
         return this;
       }
@@ -29706,7 +29706,7 @@ public final class AssistedConsultationOuterClass {
       "nnelsData\022@\n\005right\030\003 \003(\01321.apollo.assist" +
       "ed_consultation.MainAndChannelsData\"@\n\023M" +
       "ainAndChannelsData\022\014\n\004code\030\001 \001(\t\022\014\n\004name" +
-      "\030\002 \001(\t\022\r\n\005socre\030\003 \001(\002\"3\n\rBloodPressure\022\020" +
+      "\030\002 \001(\t\022\r\n\005socre\030\003 \001(\001\"3\n\rBloodPressure\022\020" +
       "\n\010systolic\030\001 \001(\003\022\020\n\010diastole\030\002 \001(\003\"K\n\023Di" +
       "seaseListResponse\0224\n\005items\030\001 \003(\0132%.apoll" +
       "o.assisted_consultation.Disease\"\203\001\n\007Dise" +

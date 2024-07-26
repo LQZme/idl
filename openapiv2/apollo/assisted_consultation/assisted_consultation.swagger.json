@@ -428,7 +428,7 @@
         },
         "socre": {
           "type": "number",
-          "format": "float",
+          "format": "double",
           "title": "经络得分"
         }
       }
