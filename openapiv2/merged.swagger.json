@@ -616,6 +616,39 @@
 				]
 			}
 		},
+		"/device-model/queryEnableListByType": {
+			"get": {
+				"operationId": "DeviceModelService_QueryEnableDeviceModelByType",
+				"parameters": [
+					{
+						"description": "设备类型",
+						"format": "int32",
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "integer"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceQueryDeviceModelByTypeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "通过设备类型查询设备型号信息",
+				"tags": [
+					"DeviceModelService"
+				]
+			}
+		},
 		"/device-model/query_by_plan_type": {
 			"post": {
 				"operationId": "DeviceModelService_QueryDeviceByPlanType",

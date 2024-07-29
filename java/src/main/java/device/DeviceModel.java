@@ -13826,7 +13826,7 @@ public final class DeviceModel {
       "viceByPlanTypeResponse\022(\n\010itemList\030\001 \003(\013" +
       "2\026.device.DeviceItemInfo\"Y\n\016DeviceItemIn" +
       "fo\022\n\n\002sn\030\001 \001(\t\022\r\n\005model\030\002 \001(\t\022\014\n\004name\030\003 " +
-      "\001(\t\022\014\n\004type\030\004 \001(\005\022\020\n\010planType\030\005 \001(\0052\340\005\n\022" +
+      "\001(\t\022\014\n\004type\030\004 \001(\005\022\020\n\010planType\030\005 \001(\0052\375\006\n\022" +
       "DeviceModelService\022\213\001\n\031CreateOrUpdateDev" +
       "iceModel\022 .device.CreateDeviceModelReque" +
       "st\032!.device.CreateDeviceModelResponse\")\202" +
@@ -13841,13 +13841,17 @@ public final class DeviceModel {
       "\022\217\001\n\026QueryDeviceModelByType\022%.device.Que" +
       "ryDeviceModelByTypeRequest\032&.device.Quer" +
       "yDeviceModelByTypeResponse\"&\202\323\344\223\002 \"\033/dev" +
-      "ice-model/query-by-type:\001*\022\221\001\n\025QueryDevi" +
-      "ceByPlanType\022$.device.QueryDeviceByPlanT" +
-      "ypeRequest\032%.device.QueryDeviceByPlanTyp" +
-      "eResponse\"+\202\323\344\223\002%\" /device-model/query_b" +
-      "y_plan_type:\001*B?\n\006deviceB\013DeviceModelZ(g" +
-      "itlab.yzygs.com/physician/idl/go/deviceb" +
-      "\006proto3"
+      "ice-model/query-by-type:\001*\022\232\001\n\034QueryEnab" +
+      "leDeviceModelByType\022%.device.QueryDevice" +
+      "ModelByTypeRequest\032&.device.QueryDeviceM" +
+      "odelByTypeResponse\"+\202\323\344\223\002%\022#/device-mode" +
+      "l/queryEnableListByType\022\221\001\n\025QueryDeviceB" +
+      "yPlanType\022$.device.QueryDeviceByPlanType" +
+      "Request\032%.device.QueryDeviceByPlanTypeRe" +
+      "sponse\"+\202\323\344\223\002%\" /device-model/query_by_p" +
+      "lan_type:\001*B?\n\006deviceB\013DeviceModelZ(gitl" +
+      "ab.yzygs.com/physician/idl/go/deviceb\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

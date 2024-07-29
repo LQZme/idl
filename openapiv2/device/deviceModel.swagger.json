@@ -115,6 +115,39 @@
         ]
       }
     },
+    "/device-model/queryEnableListByType": {
+      "get": {
+        "summary": "通过设备类型查询设备型号信息",
+        "operationId": "DeviceModelService_QueryEnableDeviceModelByType",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceQueryDeviceModelByTypeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "type",
+            "description": "设备类型",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "DeviceModelService"
+        ]
+      }
+    },
     "/device-model/query_by_plan_type": {
       "post": {
         "summary": "通过外治方案code获取支持的设备信息",
