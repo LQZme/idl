@@ -1941,6 +1941,8 @@ func (m *VerifyPatientRelationshipRequest) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for Id
+
 	// no validation rules for Name
 
 	// no validation rules for Phone
@@ -1952,6 +1954,8 @@ func (m *VerifyPatientRelationshipRequest) validate(all bool) error {
 	// no validation rules for IdCard
 
 	// no validation rules for IdCardType
+
+	// no validation rules for PatientId
 
 	// no validation rules for OpenId
 

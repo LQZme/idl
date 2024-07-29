@@ -235,6 +235,14 @@
         },
         "parameters": [
           {
+            "name": "id",
+            "description": "就诊人主键id 更新校验时必填",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
             "name": "name",
             "description": "姓名",
             "in": "query",
@@ -273,6 +281,13 @@
           {
             "name": "id_card_type",
             "description": "证件号类型",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "patient_id",
+            "description": "患者id",
             "in": "query",
             "required": false,
             "type": "string"

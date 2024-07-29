@@ -17916,6 +17916,14 @@
 				"operationId": "PatientRelationshipService_VerifyPatientRelationship",
 				"parameters": [
 					{
+						"description": "就诊人主键id 更新校验时必填",
+						"format": "int64",
+						"in": "query",
+						"name": "id",
+						"required": false,
+						"type": "string"
+					},
+					{
 						"description": "姓名",
 						"in": "query",
 						"name": "name",
@@ -17955,6 +17963,13 @@
 						"description": "证件号类型",
 						"in": "query",
 						"name": "id_card_type",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "患者id",
+						"in": "query",
+						"name": "patient_id",
 						"required": false,
 						"type": "string"
 					},
