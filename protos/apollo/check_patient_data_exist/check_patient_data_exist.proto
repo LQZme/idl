@@ -25,7 +25,12 @@ message CheckPatientDataExistRequest {
   string outpatient_id = 3; // 门诊号
   string inpatient_id = 4; // 住院ID
   string id_card_type = 5;// 证件号类型
+  string name = 6; // 姓名
+  string phone = 7; // 手机号
+  string gender = 8; // 性别, 1男 2女
+  string birthday = 9; // 生日（出生日期）
 }
+
 
 message CheckPatientDataExistResponse {
   bool id_card = 1; // 身份证号是否存在
