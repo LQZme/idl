@@ -22,6 +22,7 @@ import "apollo/external_treatment_medical_advice/external_treatment_medical_advi
 import "zeus/medical_record/medical_record.proto";
 import "apollo/report/report.proto";
 import "device/check.proto";
+import "device/deviceModel.proto";
 import "apollo/mechanism_config/mechanism_config.proto";
 import "apollo/mechanism_info/mechanism_info.proto";
 import "thallo/openapi/openApi.proto";
@@ -162,6 +163,13 @@ service Openapi{
       get: "/openapi/v1/check/query"
     };
   };
+
+  // 通过设备类型查询设备型号信息
+  rpc QueryEnableDeviceModelByType(device.QueryDeviceModelByTypeRequest) returns (device.QueryDeviceModelByTypeResponse) {
+    option (google.api.http) = {
+      get: "/openapi/v1/device/enable_list"
+    };
+  }
 
   //根据检查号获取检查生成的报告列表
   rpc GetList(data.medical.GetListRequest) returns (data.medical.GetListResponse) {
