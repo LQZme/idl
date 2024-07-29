@@ -117,6 +117,86 @@ public final class CheckPatientDataExistClass {
      */
     com.google.protobuf.ByteString
         getIdCardTypeBytes();
+
+    /**
+     * <pre>
+     * 姓名
+     * </pre>
+     *
+     * <code>string name = 6;</code>
+     * @return The name.
+     */
+    java.lang.String getName();
+    /**
+     * <pre>
+     * 姓名
+     * </pre>
+     *
+     * <code>string name = 6;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
+
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 7;</code>
+     * @return The phone.
+     */
+    java.lang.String getPhone();
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 7;</code>
+     * @return The bytes for phone.
+     */
+    com.google.protobuf.ByteString
+        getPhoneBytes();
+
+    /**
+     * <pre>
+     * 性别, 1男 2女
+     * </pre>
+     *
+     * <code>string gender = 8;</code>
+     * @return The gender.
+     */
+    java.lang.String getGender();
+    /**
+     * <pre>
+     * 性别, 1男 2女
+     * </pre>
+     *
+     * <code>string gender = 8;</code>
+     * @return The bytes for gender.
+     */
+    com.google.protobuf.ByteString
+        getGenderBytes();
+
+    /**
+     * <pre>
+     * 生日（出生日期）
+     * </pre>
+     *
+     * <code>string birthday = 9;</code>
+     * @return The birthday.
+     */
+    java.lang.String getBirthday();
+    /**
+     * <pre>
+     * 生日（出生日期）
+     * </pre>
+     *
+     * <code>string birthday = 9;</code>
+     * @return The bytes for birthday.
+     */
+    com.google.protobuf.ByteString
+        getBirthdayBytes();
   }
   /**
    * Protobuf type {@code apollo.check_patient_data_exist.CheckPatientDataExistRequest}
@@ -136,6 +216,10 @@ public final class CheckPatientDataExistClass {
       outpatientId_ = "";
       inpatientId_ = "";
       idCardType_ = "";
+      name_ = "";
+      phone_ = "";
+      gender_ = "";
+      birthday_ = "";
     }
 
     @java.lang.Override
@@ -393,6 +477,194 @@ public final class CheckPatientDataExistClass {
       }
     }
 
+    public static final int NAME_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    /**
+     * <pre>
+     * 姓名
+     * </pre>
+     *
+     * <code>string name = 6;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 姓名
+     * </pre>
+     *
+     * <code>string name = 6;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PHONE_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object phone_ = "";
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 7;</code>
+     * @return The phone.
+     */
+    @java.lang.Override
+    public java.lang.String getPhone() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        phone_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 手机号
+     * </pre>
+     *
+     * <code>string phone = 7;</code>
+     * @return The bytes for phone.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPhoneBytes() {
+      java.lang.Object ref = phone_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        phone_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int GENDER_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object gender_ = "";
+    /**
+     * <pre>
+     * 性别, 1男 2女
+     * </pre>
+     *
+     * <code>string gender = 8;</code>
+     * @return The gender.
+     */
+    @java.lang.Override
+    public java.lang.String getGender() {
+      java.lang.Object ref = gender_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        gender_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 性别, 1男 2女
+     * </pre>
+     *
+     * <code>string gender = 8;</code>
+     * @return The bytes for gender.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getGenderBytes() {
+      java.lang.Object ref = gender_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        gender_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int BIRTHDAY_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object birthday_ = "";
+    /**
+     * <pre>
+     * 生日（出生日期）
+     * </pre>
+     *
+     * <code>string birthday = 9;</code>
+     * @return The birthday.
+     */
+    @java.lang.Override
+    public java.lang.String getBirthday() {
+      java.lang.Object ref = birthday_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        birthday_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 生日（出生日期）
+     * </pre>
+     *
+     * <code>string birthday = 9;</code>
+     * @return The bytes for birthday.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getBirthdayBytes() {
+      java.lang.Object ref = birthday_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        birthday_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -422,6 +694,18 @@ public final class CheckPatientDataExistClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCardType_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, idCardType_);
       }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 6, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 7, phone_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gender_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 8, gender_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthday_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 9, birthday_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -445,6 +729,18 @@ public final class CheckPatientDataExistClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(idCardType_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, idCardType_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(6, name_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(phone_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(7, phone_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(gender_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(8, gender_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(birthday_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(9, birthday_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -471,6 +767,14 @@ public final class CheckPatientDataExistClass {
           .equals(other.getInpatientId())) return false;
       if (!getIdCardType()
           .equals(other.getIdCardType())) return false;
+      if (!getName()
+          .equals(other.getName())) return false;
+      if (!getPhone()
+          .equals(other.getPhone())) return false;
+      if (!getGender()
+          .equals(other.getGender())) return false;
+      if (!getBirthday()
+          .equals(other.getBirthday())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -492,6 +796,14 @@ public final class CheckPatientDataExistClass {
       hash = (53 * hash) + getInpatientId().hashCode();
       hash = (37 * hash) + ID_CARD_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getIdCardType().hashCode();
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + PHONE_FIELD_NUMBER;
+      hash = (53 * hash) + getPhone().hashCode();
+      hash = (37 * hash) + GENDER_FIELD_NUMBER;
+      hash = (53 * hash) + getGender().hashCode();
+      hash = (37 * hash) + BIRTHDAY_FIELD_NUMBER;
+      hash = (53 * hash) + getBirthday().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -628,6 +940,10 @@ public final class CheckPatientDataExistClass {
         outpatientId_ = "";
         inpatientId_ = "";
         idCardType_ = "";
+        name_ = "";
+        phone_ = "";
+        gender_ = "";
+        birthday_ = "";
         return this;
       }
 
@@ -675,6 +991,18 @@ public final class CheckPatientDataExistClass {
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.idCardType_ = idCardType_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.name_ = name_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.phone_ = phone_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.gender_ = gender_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.birthday_ = birthday_;
         }
       }
 
@@ -747,6 +1075,26 @@ public final class CheckPatientDataExistClass {
           bitField0_ |= 0x00000010;
           onChanged();
         }
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        if (!other.getPhone().isEmpty()) {
+          phone_ = other.phone_;
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
+        if (!other.getGender().isEmpty()) {
+          gender_ = other.gender_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        if (!other.getBirthday().isEmpty()) {
+          birthday_ = other.birthday_;
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -798,6 +1146,26 @@ public final class CheckPatientDataExistClass {
                 bitField0_ |= 0x00000010;
                 break;
               } // case 42
+              case 50: {
+                name_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 50
+              case 58: {
+                phone_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 58
+              case 66: {
+                gender_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 74: {
+                birthday_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1271,6 +1639,374 @@ public final class CheckPatientDataExistClass {
         checkByteStringIsUtf8(value);
         idCardType_ = value;
         bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object name_ = "";
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 6;</code>
+       * @return The name.
+       */
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 6;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 6;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        name_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        name_ = getDefaultInstance().getName();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 姓名
+       * </pre>
+       *
+       * <code>string name = 6;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object phone_ = "";
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 7;</code>
+       * @return The phone.
+       */
+      public java.lang.String getPhone() {
+        java.lang.Object ref = phone_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          phone_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 7;</code>
+       * @return The bytes for phone.
+       */
+      public com.google.protobuf.ByteString
+          getPhoneBytes() {
+        java.lang.Object ref = phone_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          phone_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 7;</code>
+       * @param value The phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhone(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        phone_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPhone() {
+        phone_ = getDefaultInstance().getPhone();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 手机号
+       * </pre>
+       *
+       * <code>string phone = 7;</code>
+       * @param value The bytes for phone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPhoneBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        phone_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object gender_ = "";
+      /**
+       * <pre>
+       * 性别, 1男 2女
+       * </pre>
+       *
+       * <code>string gender = 8;</code>
+       * @return The gender.
+       */
+      public java.lang.String getGender() {
+        java.lang.Object ref = gender_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          gender_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 性别, 1男 2女
+       * </pre>
+       *
+       * <code>string gender = 8;</code>
+       * @return The bytes for gender.
+       */
+      public com.google.protobuf.ByteString
+          getGenderBytes() {
+        java.lang.Object ref = gender_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          gender_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 性别, 1男 2女
+       * </pre>
+       *
+       * <code>string gender = 8;</code>
+       * @param value The gender to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGender(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        gender_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 性别, 1男 2女
+       * </pre>
+       *
+       * <code>string gender = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGender() {
+        gender_ = getDefaultInstance().getGender();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 性别, 1男 2女
+       * </pre>
+       *
+       * <code>string gender = 8;</code>
+       * @param value The bytes for gender to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGenderBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        gender_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object birthday_ = "";
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 9;</code>
+       * @return The birthday.
+       */
+      public java.lang.String getBirthday() {
+        java.lang.Object ref = birthday_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          birthday_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 9;</code>
+       * @return The bytes for birthday.
+       */
+      public com.google.protobuf.ByteString
+          getBirthdayBytes() {
+        java.lang.Object ref = birthday_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          birthday_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 9;</code>
+       * @param value The birthday to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBirthday(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        birthday_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBirthday() {
+        birthday_ = getDefaultInstance().getBirthday();
+        bitField0_ = (bitField0_ & ~0x00000100);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 生日（出生日期）
+       * </pre>
+       *
+       * <code>string birthday = 9;</code>
+       * @param value The bytes for birthday to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBirthdayBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        birthday_ = value;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -2300,23 +3036,25 @@ public final class CheckPatientDataExistClass {
       "patient_data_exist.proto\022\037apollo.check_p" +
       "atient_data_exist\032\033google/protobuf/empty" +
       ".proto\032\034google/api/annotations.proto\032\032ze" +
-      "us/patient/patient.proto\"\206\001\n\034CheckPatien" +
+      "us/patient/patient.proto\"\305\001\n\034CheckPatien" +
       "tDataExistRequest\022\022\n\npatient_id\030\001 \001(\t\022\017\n" +
       "\007id_card\030\002 \001(\t\022\025\n\routpatient_id\030\003 \001(\t\022\024\n" +
       "\014inpatient_id\030\004 \001(\t\022\024\n\014id_card_type\030\005 \001(" +
-      "\t\"\215\001\n\035CheckPatientDataExistResponse\022\017\n\007i" +
-      "d_card\030\001 \001(\010\022\025\n\routpatient_id\030\002 \001(\010\022\024\n\014i" +
-      "npatient_id\030\003 \001(\010\022.\n\007patient\030\004 \001(\0132\035.zeu" +
-      "s.patient.PatientArchives2\335\001\n\034CheckPatie" +
-      "ntDataExistService\022\274\001\n\025CheckPatientDataE" +
-      "xist\022=.apollo.check_patient_data_exist.C" +
-      "heckPatientDataExistRequest\032>.apollo.che" +
+      "\t\022\014\n\004name\030\006 \001(\t\022\r\n\005phone\030\007 \001(\t\022\016\n\006gender" +
+      "\030\010 \001(\t\022\020\n\010birthday\030\t \001(\t\"\215\001\n\035CheckPatien" +
+      "tDataExistResponse\022\017\n\007id_card\030\001 \001(\010\022\025\n\ro" +
+      "utpatient_id\030\002 \001(\010\022\024\n\014inpatient_id\030\003 \001(\010" +
+      "\022.\n\007patient\030\004 \001(\0132\035.zeus.patient.Patient" +
+      "Archives2\335\001\n\034CheckPatientDataExistServic" +
+      "e\022\274\001\n\025CheckPatientDataExist\022=.apollo.che" +
       "ck_patient_data_exist.CheckPatientDataEx" +
-      "istResponse\"$\202\323\344\223\002\036\022\034/v1/check_patient_d" +
-      "ata_existB\200\001\n\037apollo.check_patient_data_" +
-      "existB\032CheckPatientDataExistClassZAgitla" +
-      "b.yzygs.com/physician/idl/go/apollo/chec" +
-      "k_patient_data_existb\006proto3"
+      "istRequest\032>.apollo.check_patient_data_e" +
+      "xist.CheckPatientDataExistResponse\"$\202\323\344\223" +
+      "\002\036\022\034/v1/check_patient_data_existB\200\001\n\037apo" +
+      "llo.check_patient_data_existB\032CheckPatie" +
+      "ntDataExistClassZAgitlab.yzygs.com/physi" +
+      "cian/idl/go/apollo/check_patient_data_ex" +
+      "istb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2330,7 +3068,7 @@ public final class CheckPatientDataExistClass {
     internal_static_apollo_check_patient_data_exist_CheckPatientDataExistRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_check_patient_data_exist_CheckPatientDataExistRequest_descriptor,
-        new java.lang.String[] { "PatientId", "IdCard", "OutpatientId", "InpatientId", "IdCardType", });
+        new java.lang.String[] { "PatientId", "IdCard", "OutpatientId", "InpatientId", "IdCardType", "Name", "Phone", "Gender", "Birthday", });
     internal_static_apollo_check_patient_data_exist_CheckPatientDataExistResponse_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_apollo_check_patient_data_exist_CheckPatientDataExistResponse_fieldAccessorTable = new

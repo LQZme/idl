@@ -6092,6 +6092,34 @@
 						"name": "id_card_type",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "姓名",
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "手机号",
+						"in": "query",
+						"name": "phone",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "性别, 1男 2女",
+						"in": "query",
+						"name": "gender",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "生日（出生日期）",
+						"in": "query",
+						"name": "birthday",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
