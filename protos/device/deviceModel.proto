@@ -11,160 +11,166 @@ import "google/protobuf/wrappers.proto";
 // 设备型号管理
 service DeviceModelService {
 
-    // 新建或更新设备型号信息
-    rpc CreateOrUpdateDeviceModel(CreateDeviceModelRequest) returns (CreateDeviceModelResponse) {
-        option (google.api.http) = {
-            post: "/device-model/create_or_update"
-            body: "*"
-        };
-    }
-    // 更新设备型号状态
-    rpc UpdateDeviceModelStatus(UpdateDeviceModelStatusRequest) returns (UpdateDeviceModelStatusResponse) {
-        option (google.api.http) = {
-            post: "/device-model/update-status"
-            body: "*"
-        };
-    }
-    // 设备型号管理分页列表
-    rpc QueryDeviceModelPage(QueryDeviceModelPageRequest) returns (QueryDeviceModelPageResponse) {
-        option (google.api.http) = {
-            post: "/device-model/page"
-            body: "*"
-        };
-    }
-    // 通过设备类型查询设备型号信息
-    rpc QueryDeviceModelByType(QueryDeviceModelByTypeRequest) returns (QueryDeviceModelByTypeResponse) {
-        option (google.api.http) = {
-            post: "/device-model/query-by-type"
-            body: "*"
-        };
-    }
-    // 通过外治方案code获取支持的设备信息
-    rpc QueryDeviceByPlanType(QueryDeviceByPlanTypeRequest) returns (QueryDeviceByPlanTypeResponse) {
-        option (google.api.http) = {
-            post: "/device-model/query_by_plan_type"
-            body: "*"
-        };
-    }
+  // 新建或更新设备型号信息
+  rpc CreateOrUpdateDeviceModel(CreateDeviceModelRequest) returns (CreateDeviceModelResponse) {
+    option (google.api.http) = {
+      post: "/device-model/create_or_update"
+      body: "*"
+    };
+  }
+  // 更新设备型号状态
+  rpc UpdateDeviceModelStatus(UpdateDeviceModelStatusRequest) returns (UpdateDeviceModelStatusResponse) {
+    option (google.api.http) = {
+      post: "/device-model/update-status"
+      body: "*"
+    };
+  }
+  // 设备型号管理分页列表
+  rpc QueryDeviceModelPage(QueryDeviceModelPageRequest) returns (QueryDeviceModelPageResponse) {
+    option (google.api.http) = {
+      post: "/device-model/page"
+      body: "*"
+    };
+  }
+  // 通过设备类型查询设备型号信息
+  rpc QueryDeviceModelByType(QueryDeviceModelByTypeRequest) returns (QueryDeviceModelByTypeResponse) {
+    option (google.api.http) = {
+      post: "/device-model/query-by-type"
+      body: "*"
+    };
+  }
+  // 通过设备类型查询设备型号信息
+  rpc QueryEnableDeviceModelByType(QueryDeviceModelByTypeRequest) returns (QueryDeviceModelByTypeResponse) {
+    option (google.api.http) = {
+      get: "/device-model/queryEnableListByType"
+    };
+  }
+  // 通过外治方案code获取支持的设备信息
+  rpc QueryDeviceByPlanType(QueryDeviceByPlanTypeRequest) returns (QueryDeviceByPlanTypeResponse) {
+    option (google.api.http) = {
+      post: "/device-model/query_by_plan_type"
+      body: "*"
+    };
+  }
 
 }
 
 message CreateDeviceModelRequest {
-    // 设备名称
-    string deviceName = 1;
-    // 设备类型 1 - 检查 2 -医疗
-    int32 type = 2;
-    // 设备型号
-    string model = 3;
-    // 关联检查/治疗类型集合
-    repeated RelationItem relationItems = 4;
-    // 备注
-    string remark = 5;
-    // 设备型号code （传值则更新）
-    optional string code = 6;
-    // 创建人 名称
-    optional string creater = 7;
-    // 更新人 名称
-    optional string updater = 8;
+  // 设备名称
+  string deviceName = 1;
+  // 设备类型 1 - 检查 2 -医疗
+  int32 type = 2;
+  // 设备型号
+  string model = 3;
+  // 关联检查/治疗类型集合
+  repeated RelationItem relationItems = 4;
+  // 备注
+  string remark = 5;
+  // 设备型号code （传值则更新）
+  optional string code = 6;
+  // 创建人 名称
+  optional string creater = 7;
+  // 更新人 名称
+  optional string updater = 8;
 
 
 }
 
 message RelationItem {
-    string relationTypeCode = 1;
-    string relationTypeName = 2;
+  string relationTypeCode = 1;
+  string relationTypeName = 2;
 }
 
 message CreateDeviceModelResponse {
-    bool flag = 1;
+  bool flag = 1;
 }
 
 message UpdateDeviceModelStatusRequest {
-    // 设备型号编码
-    string modelCode = 1;
-    // 设备型号状态 10 - 启用 20 - 停用
-    int32 status = 2;
-    // 更新人 名称
-    optional string updater = 3;
+  // 设备型号编码
+  string modelCode = 1;
+  // 设备型号状态 10 - 启用 20 - 停用
+  int32 status = 2;
+  // 更新人 名称
+  optional string updater = 3;
 }
 
 message UpdateDeviceModelStatusResponse {
-    bool flag = 1;
+  bool flag = 1;
 }
 
 message QueryDeviceModelPageRequest {
-    // 设备名称
-    string deviceName = 1;
-    // 当前页
-    int32 current = 2;
-    // 每页条数
-    int32 size = 3;
+  // 设备名称
+  string deviceName = 1;
+  // 当前页
+  int32 current = 2;
+  // 每页条数
+  int32 size = 3;
 }
 
 message QueryDeviceModelPageResponse {
-    // 设备型号列表
-    repeated DeviceModelItem items = 1;
-    // 总条数
-    int64 total = 2;
+  // 设备型号列表
+  repeated DeviceModelItem items = 1;
+  // 总条数
+  int64 total = 2;
 }
 
 message DeviceModelItem {
-    // 设备型号编码
-    string code = 1;
-    // 设备名称
-    string deviceName = 2;
-    // 设备类型
-    int32 type = 3;
-    // 设备型号
-    string model = 4;
-    // 关系类型名称
-    string relationTypeName = 5;
-    // 创建人
-    string creater = 6;
-    // 创建时间
-    string createTime = 7;
-    // 状态
-    int32 status = 8;
-    // 关联检查/治疗类型集合
-    repeated RelationItem relationItems = 9;
-    // 备注
-    string remark = 10;
+  // 设备型号编码
+  string code = 1;
+  // 设备名称
+  string deviceName = 2;
+  // 设备类型
+  int32 type = 3;
+  // 设备型号
+  string model = 4;
+  // 关系类型名称
+  string relationTypeName = 5;
+  // 创建人
+  string creater = 6;
+  // 创建时间
+  string createTime = 7;
+  // 状态
+  int32 status = 8;
+  // 关联检查/治疗类型集合
+  repeated RelationItem relationItems = 9;
+  // 备注
+  string remark = 10;
 }
 
 message QueryDeviceModelByTypeRequest {
-    // 设备类型
-    int32 type = 1;
+  // 设备类型
+  int32 type = 1;
 }
 
 message QueryDeviceModelByTypeResponse {
-    // 设备型号列表
-    repeated DeviceModelInfo items = 1;
+  // 设备型号列表
+  repeated DeviceModelInfo items = 1;
 }
 
 message DeviceModelInfo {
-    string code = 1;
-    string model = 2;
-    string deviceName = 3;
+  string code = 1;
+  string model = 2;
+  string deviceName = 3;
 }
 
 message QueryDeviceByPlanTypeRequest {
-    // 外治方案code
-    repeated int32 planTypeList = 1;
+  // 外治方案code
+  repeated int32 planTypeList = 1;
 }
 
 message QueryDeviceByPlanTypeResponse {
-    repeated DeviceItemInfo itemList = 1;
+  repeated DeviceItemInfo itemList = 1;
 }
 
 message DeviceItemInfo {
-    // sn号
-    string sn = 1;
-    // 设备型号
-    string model = 2;
-    // 设备名称
-    string name = 3;
-    // 设备类型
-    int32 type = 4;
-    // 方案code
-    int32 planType = 5;
+  // sn号
+  string sn = 1;
+  // 设备型号
+  string model = 2;
+  // 设备名称
+  string name = 3;
+  // 设备类型
+  int32 type = 4;
+  // 方案code
+  int32 planType = 5;
 }
