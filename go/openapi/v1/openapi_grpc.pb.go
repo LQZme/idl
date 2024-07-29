@@ -72,6 +72,8 @@ type OpenapiClient interface {
 	CheckInfo(ctx context.Context, in *device.CheckIdRequest, opts ...grpc.CallOption) (*device.CheckRecordVo, error)
 	// 根据患者号和机构号获取患者做过的检查，支持检查类型、事件等条件筛选
 	CheckList(ctx context.Context, in *device.ClinicCheckQueryDtoRequest, opts ...grpc.CallOption) (*device.CheckInfoListVoPageResponse, error)
+	// 通过设备类型查询设备型号信息
+	QueryEnableDeviceModelByType(ctx context.Context, in *device.QueryDeviceModelByTypeRequest, opts ...grpc.CallOption) (*device.QueryDeviceModelByTypeResponse, error)
 	// 根据检查号获取检查生成的报告列表
 	GetList(ctx context.Context, in *data.GetListRequest, opts ...grpc.CallOption) (*data.GetListResponse, error)
 	// 根据检查号红外检查原始图像数据
@@ -279,6 +281,15 @@ func (c *openapiClient) CheckList(ctx context.Context, in *device.ClinicCheckQue
 	return out, nil
 }
 
+func (c *openapiClient) QueryEnableDeviceModelByType(ctx context.Context, in *device.QueryDeviceModelByTypeRequest, opts ...grpc.CallOption) (*device.QueryDeviceModelByTypeResponse, error) {
+	out := new(device.QueryDeviceModelByTypeResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/QueryEnableDeviceModelByType", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *openapiClient) GetList(ctx context.Context, in *data.GetListRequest, opts ...grpc.CallOption) (*data.GetListResponse, error) {
 	out := new(data.GetListResponse)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/GetList", in, out, opts...)
@@ -473,6 +484,8 @@ type OpenapiServer interface {
 	CheckInfo(context.Context, *device.CheckIdRequest) (*device.CheckRecordVo, error)
 	// 根据患者号和机构号获取患者做过的检查，支持检查类型、事件等条件筛选
 	CheckList(context.Context, *device.ClinicCheckQueryDtoRequest) (*device.CheckInfoListVoPageResponse, error)
+	// 通过设备类型查询设备型号信息
+	QueryEnableDeviceModelByType(context.Context, *device.QueryDeviceModelByTypeRequest) (*device.QueryDeviceModelByTypeResponse, error)
 	// 根据检查号获取检查生成的报告列表
 	GetList(context.Context, *data.GetListRequest) (*data.GetListResponse, error)
 	// 根据检查号红外检查原始图像数据
@@ -568,6 +581,9 @@ func (UnimplementedOpenapiServer) CheckInfo(context.Context, *device.CheckIdRequ
 }
 func (UnimplementedOpenapiServer) CheckList(context.Context, *device.ClinicCheckQueryDtoRequest) (*device.CheckInfoListVoPageResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CheckList not implemented")
+}
+func (UnimplementedOpenapiServer) QueryEnableDeviceModelByType(context.Context, *device.QueryDeviceModelByTypeRequest) (*device.QueryDeviceModelByTypeResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method QueryEnableDeviceModelByType not implemented")
 }
 func (UnimplementedOpenapiServer) GetList(context.Context, *data.GetListRequest) (*data.GetListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetList not implemented")
@@ -957,6 +973,24 @@ func _Openapi_CheckList_Handler(srv interface{}, ctx context.Context, dec func(i
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_QueryEnableDeviceModelByType_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(device.QueryDeviceModelByTypeRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).QueryEnableDeviceModelByType(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/QueryEnableDeviceModelByType",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).QueryEnableDeviceModelByType(ctx, req.(*device.QueryDeviceModelByTypeRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _Openapi_GetList_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(data.GetListRequest)
 	if err := dec(in); err != nil {
@@ -1341,6 +1375,10 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "CheckList",
 			Handler:    _Openapi_CheckList_Handler,
+		},
+		{
+			MethodName: "QueryEnableDeviceModelByType",
+			Handler:    _Openapi_QueryEnableDeviceModelByType_Handler,
 		},
 		{
 			MethodName: "GetList",

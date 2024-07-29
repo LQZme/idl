@@ -457,6 +457,39 @@
         ]
       }
     },
+    "/openapi/v1/device/enable_list": {
+      "get": {
+        "summary": "通过设备类型查询设备型号信息",
+        "operationId": "Openapi_QueryEnableDeviceModelByType",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceQueryDeviceModelByTypeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "type",
+            "description": "设备类型",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
     "/openapi/v1/external_treatment_execution_plan/record/invalid": {
       "post": {
         "summary": "作废外治外治执行记录",
@@ -2504,6 +2537,33 @@
         }
       },
       "title": "检查记录信息"
+    },
+    "deviceDeviceModelInfo": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "model": {
+          "type": "string"
+        },
+        "deviceName": {
+          "type": "string"
+        }
+      }
+    },
+    "deviceQueryDeviceModelByTypeResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/deviceDeviceModelInfo"
+          },
+          "title": "设备型号列表"
+        }
+      }
     },
     "gaeaDrugInfo": {
       "type": "object",

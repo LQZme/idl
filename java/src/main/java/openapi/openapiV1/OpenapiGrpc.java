@@ -573,6 +573,37 @@ public final class OpenapiGrpc {
     return getCheckListMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<device.DeviceModel.QueryDeviceModelByTypeRequest,
+      device.DeviceModel.QueryDeviceModelByTypeResponse> getQueryEnableDeviceModelByTypeMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "QueryEnableDeviceModelByType",
+      requestType = device.DeviceModel.QueryDeviceModelByTypeRequest.class,
+      responseType = device.DeviceModel.QueryDeviceModelByTypeResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.DeviceModel.QueryDeviceModelByTypeRequest,
+      device.DeviceModel.QueryDeviceModelByTypeResponse> getQueryEnableDeviceModelByTypeMethod() {
+    io.grpc.MethodDescriptor<device.DeviceModel.QueryDeviceModelByTypeRequest, device.DeviceModel.QueryDeviceModelByTypeResponse> getQueryEnableDeviceModelByTypeMethod;
+    if ((getQueryEnableDeviceModelByTypeMethod = OpenapiGrpc.getQueryEnableDeviceModelByTypeMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getQueryEnableDeviceModelByTypeMethod = OpenapiGrpc.getQueryEnableDeviceModelByTypeMethod) == null) {
+          OpenapiGrpc.getQueryEnableDeviceModelByTypeMethod = getQueryEnableDeviceModelByTypeMethod =
+              io.grpc.MethodDescriptor.<device.DeviceModel.QueryDeviceModelByTypeRequest, device.DeviceModel.QueryDeviceModelByTypeResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "QueryEnableDeviceModelByType"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.DeviceModel.QueryDeviceModelByTypeRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.DeviceModel.QueryDeviceModelByTypeResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("QueryEnableDeviceModelByType"))
+              .build();
+        }
+      }
+    }
+    return getQueryEnableDeviceModelByTypeMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<data.medical.InfraredMedicalReportClass.GetListRequest,
       data.medical.InfraredMedicalReportClass.GetListResponse> getGetListMethod;
 
@@ -1331,6 +1362,16 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     * 通过设备类型查询设备型号信息
+     * </pre>
+     */
+    public void queryEnableDeviceModelByType(device.DeviceModel.QueryDeviceModelByTypeRequest request,
+        io.grpc.stub.StreamObserver<device.DeviceModel.QueryDeviceModelByTypeResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getQueryEnableDeviceModelByTypeMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      *根据检查号获取检查生成的报告列表
      * </pre>
      */
@@ -1628,6 +1669,13 @@ public final class OpenapiGrpc {
                 device.Check.ClinicCheckQueryDtoRequest,
                 device.Check.CheckInfoListVoPageResponse>(
                   this, METHODID_CHECK_LIST)))
+          .addMethod(
+            getQueryEnableDeviceModelByTypeMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.DeviceModel.QueryDeviceModelByTypeRequest,
+                device.DeviceModel.QueryDeviceModelByTypeResponse>(
+                  this, METHODID_QUERY_ENABLE_DEVICE_MODEL_BY_TYPE)))
           .addMethod(
             getGetListMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -1962,6 +2010,17 @@ public final class OpenapiGrpc {
         io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getCheckListMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 通过设备类型查询设备型号信息
+     * </pre>
+     */
+    public void queryEnableDeviceModelByType(device.DeviceModel.QueryDeviceModelByTypeRequest request,
+        io.grpc.stub.StreamObserver<device.DeviceModel.QueryDeviceModelByTypeResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getQueryEnableDeviceModelByTypeMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -2346,6 +2405,16 @@ public final class OpenapiGrpc {
     public device.Check.CheckInfoListVoPageResponse checkList(device.Check.ClinicCheckQueryDtoRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCheckListMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 通过设备类型查询设备型号信息
+     * </pre>
+     */
+    public device.DeviceModel.QueryDeviceModelByTypeResponse queryEnableDeviceModelByType(device.DeviceModel.QueryDeviceModelByTypeRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getQueryEnableDeviceModelByTypeMethod(), getCallOptions(), request);
     }
 
     /**
@@ -2735,6 +2804,17 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     * 通过设备类型查询设备型号信息
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.DeviceModel.QueryDeviceModelByTypeResponse> queryEnableDeviceModelByType(
+        device.DeviceModel.QueryDeviceModelByTypeRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getQueryEnableDeviceModelByTypeMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      *根据检查号获取检查生成的报告列表
      * </pre>
      */
@@ -2940,23 +3020,24 @@ public final class OpenapiGrpc {
   private static final int METHODID_CANCEL_PATIENT_CHECK = 15;
   private static final int METHODID_CHECK_INFO = 16;
   private static final int METHODID_CHECK_LIST = 17;
-  private static final int METHODID_GET_LIST = 18;
-  private static final int METHODID_INFRARED_IMAGE = 19;
-  private static final int METHODID_TPATIENT_IMAGE = 20;
-  private static final int METHODID_GET_TALGO_RECORD = 21;
-  private static final int METHODID_GET_INFRARED_DETECTION_REPORT_BY_OUTPATIENT_NO = 22;
-  private static final int METHODID_GET_TALGO_RECORD_DATA = 23;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_TYPE_GET = 24;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_MECHANISM = 25;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_LIST = 26;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_INFO = 27;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CREATE = 28;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL = 29;
-  private static final int METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CANCEL = 30;
-  private static final int METHODID_MEDICAL_REPORT_DETAIL = 31;
-  private static final int METHODID_INFRARED_MEDICAL_REPORT_PDF = 32;
-  private static final int METHODID_ADD_DEVICE_AND_BIND_MECHANISM = 33;
-  private static final int METHODID_GET_MECHANISM_INFO = 34;
+  private static final int METHODID_QUERY_ENABLE_DEVICE_MODEL_BY_TYPE = 18;
+  private static final int METHODID_GET_LIST = 19;
+  private static final int METHODID_INFRARED_IMAGE = 20;
+  private static final int METHODID_TPATIENT_IMAGE = 21;
+  private static final int METHODID_GET_TALGO_RECORD = 22;
+  private static final int METHODID_GET_INFRARED_DETECTION_REPORT_BY_OUTPATIENT_NO = 23;
+  private static final int METHODID_GET_TALGO_RECORD_DATA = 24;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_TYPE_GET = 25;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_MECHANISM = 26;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_LIST = 27;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_INFO = 28;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CREATE = 29;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL = 30;
+  private static final int METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CANCEL = 31;
+  private static final int METHODID_MEDICAL_REPORT_DETAIL = 32;
+  private static final int METHODID_INFRARED_MEDICAL_REPORT_PDF = 33;
+  private static final int METHODID_ADD_DEVICE_AND_BIND_MECHANISM = 34;
+  private static final int METHODID_GET_MECHANISM_INFO = 35;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -3046,6 +3127,10 @@ public final class OpenapiGrpc {
         case METHODID_CHECK_LIST:
           serviceImpl.checkList((device.Check.ClinicCheckQueryDtoRequest) request,
               (io.grpc.stub.StreamObserver<device.Check.CheckInfoListVoPageResponse>) responseObserver);
+          break;
+        case METHODID_QUERY_ENABLE_DEVICE_MODEL_BY_TYPE:
+          serviceImpl.queryEnableDeviceModelByType((device.DeviceModel.QueryDeviceModelByTypeRequest) request,
+              (io.grpc.stub.StreamObserver<device.DeviceModel.QueryDeviceModelByTypeResponse>) responseObserver);
           break;
         case METHODID_GET_LIST:
           serviceImpl.getList((data.medical.InfraredMedicalReportClass.GetListRequest) request,
@@ -3194,6 +3279,7 @@ public final class OpenapiGrpc {
               .addMethod(getCancelPatientCheckMethod())
               .addMethod(getCheckInfoMethod())
               .addMethod(getCheckListMethod())
+              .addMethod(getQueryEnableDeviceModelByTypeMethod())
               .addMethod(getGetListMethod())
               .addMethod(getInfraredImageMethod())
               .addMethod(getTPatientImageMethod())
