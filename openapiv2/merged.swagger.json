@@ -28824,6 +28824,10 @@
 		},
 		"deviceQueryDeviceByPlanTypeRequest": {
 			"properties": {
+				"mechanism_code": {
+					"title": "机构code",
+					"type": "string"
+				},
 				"planTypeList": {
 					"items": {
 						"format": "int32",

@@ -1384,6 +1384,8 @@ func (m *QueryDeviceByPlanTypeRequest) validate(all bool) error {
 
 	var errors []error
 
+	// no validation rules for MechanismCode
+
 	if len(errors) > 0 {
 		return QueryDeviceByPlanTypeRequestMultiError(errors)
 	}

@@ -361,6 +361,10 @@
     "deviceQueryDeviceByPlanTypeRequest": {
       "type": "object",
       "properties": {
+        "mechanism_code": {
+          "type": "string",
+          "title": "机构code"
+        },
         "planTypeList": {
           "type": "array",
           "items": {

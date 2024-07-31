@@ -11149,10 +11149,30 @@ public final class DeviceModel {
 
     /**
      * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The mechanismCode.
+     */
+    java.lang.String getMechanismCode();
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    com.google.protobuf.ByteString
+        getMechanismCodeBytes();
+
+    /**
+     * <pre>
      * 外治方案code
      * </pre>
      *
-     * <code>repeated int32 planTypeList = 1;</code>
+     * <code>repeated int32 planTypeList = 2;</code>
      * @return A list containing the planTypeList.
      */
     java.util.List<java.lang.Integer> getPlanTypeListList();
@@ -11161,7 +11181,7 @@ public final class DeviceModel {
      * 外治方案code
      * </pre>
      *
-     * <code>repeated int32 planTypeList = 1;</code>
+     * <code>repeated int32 planTypeList = 2;</code>
      * @return The count of planTypeList.
      */
     int getPlanTypeListCount();
@@ -11170,7 +11190,7 @@ public final class DeviceModel {
      * 外治方案code
      * </pre>
      *
-     * <code>repeated int32 planTypeList = 1;</code>
+     * <code>repeated int32 planTypeList = 2;</code>
      * @param index The index of the element to return.
      * @return The planTypeList at the given index.
      */
@@ -11189,6 +11209,7 @@ public final class DeviceModel {
       super(builder);
     }
     private QueryDeviceByPlanTypeRequest() {
+      mechanismCode_ = "";
       planTypeList_ = emptyIntList();
     }
 
@@ -11212,7 +11233,54 @@ public final class DeviceModel {
               device.DeviceModel.QueryDeviceByPlanTypeRequest.class, device.DeviceModel.QueryDeviceByPlanTypeRequest.Builder.class);
     }
 
-    public static final int PLANTYPELIST_FIELD_NUMBER = 1;
+    public static final int MECHANISM_CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mechanismCode_ = "";
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The mechanismCode.
+     */
+    @java.lang.Override
+    public java.lang.String getMechanismCode() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        mechanismCode_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 机构code
+     * </pre>
+     *
+     * <code>string mechanism_code = 1;</code>
+     * @return The bytes for mechanismCode.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getMechanismCodeBytes() {
+      java.lang.Object ref = mechanismCode_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        mechanismCode_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int PLANTYPELIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList planTypeList_;
     /**
@@ -11220,7 +11288,7 @@ public final class DeviceModel {
      * 外治方案code
      * </pre>
      *
-     * <code>repeated int32 planTypeList = 1;</code>
+     * <code>repeated int32 planTypeList = 2;</code>
      * @return A list containing the planTypeList.
      */
     @java.lang.Override
@@ -11233,7 +11301,7 @@ public final class DeviceModel {
      * 外治方案code
      * </pre>
      *
-     * <code>repeated int32 planTypeList = 1;</code>
+     * <code>repeated int32 planTypeList = 2;</code>
      * @return The count of planTypeList.
      */
     public int getPlanTypeListCount() {
@@ -11244,7 +11312,7 @@ public final class DeviceModel {
      * 外治方案code
      * </pre>
      *
-     * <code>repeated int32 planTypeList = 1;</code>
+     * <code>repeated int32 planTypeList = 2;</code>
      * @param index The index of the element to return.
      * @return The planTypeList at the given index.
      */
@@ -11268,8 +11336,11 @@ public final class DeviceModel {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, mechanismCode_);
+      }
       if (getPlanTypeListList().size() > 0) {
-        output.writeUInt32NoTag(10);
+        output.writeUInt32NoTag(18);
         output.writeUInt32NoTag(planTypeListMemoizedSerializedSize);
       }
       for (int i = 0; i < planTypeList_.size(); i++) {
@@ -11284,6 +11355,9 @@ public final class DeviceModel {
       if (size != -1) return size;
 
       size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(mechanismCode_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, mechanismCode_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < planTypeList_.size(); i++) {
@@ -11313,6 +11387,8 @@ public final class DeviceModel {
       }
       device.DeviceModel.QueryDeviceByPlanTypeRequest other = (device.DeviceModel.QueryDeviceByPlanTypeRequest) obj;
 
+      if (!getMechanismCode()
+          .equals(other.getMechanismCode())) return false;
       if (!getPlanTypeListList()
           .equals(other.getPlanTypeListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -11326,6 +11402,8 @@ public final class DeviceModel {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MECHANISM_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getMechanismCode().hashCode();
       if (getPlanTypeListCount() > 0) {
         hash = (37 * hash) + PLANTYPELIST_FIELD_NUMBER;
         hash = (53 * hash) + getPlanTypeListList().hashCode();
@@ -11461,6 +11539,7 @@ public final class DeviceModel {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        mechanismCode_ = "";
         planTypeList_ = emptyIntList();
         return this;
       }
@@ -11495,15 +11574,18 @@ public final class DeviceModel {
       }
 
       private void buildPartialRepeatedFields(device.DeviceModel.QueryDeviceByPlanTypeRequest result) {
-        if (((bitField0_ & 0x00000001) != 0)) {
+        if (((bitField0_ & 0x00000002) != 0)) {
           planTypeList_.makeImmutable();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
         }
         result.planTypeList_ = planTypeList_;
       }
 
       private void buildPartial0(device.DeviceModel.QueryDeviceByPlanTypeRequest result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.mechanismCode_ = mechanismCode_;
+        }
       }
 
       @java.lang.Override
@@ -11550,10 +11632,15 @@ public final class DeviceModel {
 
       public Builder mergeFrom(device.DeviceModel.QueryDeviceByPlanTypeRequest other) {
         if (other == device.DeviceModel.QueryDeviceByPlanTypeRequest.getDefaultInstance()) return this;
+        if (!other.getMechanismCode().isEmpty()) {
+          mechanismCode_ = other.mechanismCode_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
         if (!other.planTypeList_.isEmpty()) {
           if (planTypeList_.isEmpty()) {
             planTypeList_ = other.planTypeList_;
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           } else {
             ensurePlanTypeListIsMutable();
             planTypeList_.addAll(other.planTypeList_);
@@ -11586,13 +11673,18 @@ public final class DeviceModel {
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 10: {
+                mechanismCode_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 16: {
                 int v = input.readInt32();
                 ensurePlanTypeListIsMutable();
                 planTypeList_.addInt(v);
                 break;
-              } // case 8
-              case 10: {
+              } // case 16
+              case 18: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensurePlanTypeListIsMutable();
@@ -11601,7 +11693,7 @@ public final class DeviceModel {
                 }
                 input.popLimit(limit);
                 break;
-              } // case 10
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -11619,11 +11711,103 @@ public final class DeviceModel {
       }
       private int bitField0_;
 
+      private java.lang.Object mechanismCode_ = "";
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return The mechanismCode.
+       */
+      public java.lang.String getMechanismCode() {
+        java.lang.Object ref = mechanismCode_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mechanismCode_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return The bytes for mechanismCode.
+       */
+      public com.google.protobuf.ByteString
+          getMechanismCodeBytes() {
+        java.lang.Object ref = mechanismCode_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mechanismCode_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @param value The mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMechanismCode() {
+        mechanismCode_ = getDefaultInstance().getMechanismCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 机构code
+       * </pre>
+       *
+       * <code>string mechanism_code = 1;</code>
+       * @param value The bytes for mechanismCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMechanismCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        mechanismCode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList planTypeList_ = emptyIntList();
       private void ensurePlanTypeListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           planTypeList_ = mutableCopy(planTypeList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
         }
       }
       /**
@@ -11631,12 +11815,12 @@ public final class DeviceModel {
        * 外治方案code
        * </pre>
        *
-       * <code>repeated int32 planTypeList = 1;</code>
+       * <code>repeated int32 planTypeList = 2;</code>
        * @return A list containing the planTypeList.
        */
       public java.util.List<java.lang.Integer>
           getPlanTypeListList() {
-        return ((bitField0_ & 0x00000001) != 0) ?
+        return ((bitField0_ & 0x00000002) != 0) ?
                  java.util.Collections.unmodifiableList(planTypeList_) : planTypeList_;
       }
       /**
@@ -11644,7 +11828,7 @@ public final class DeviceModel {
        * 外治方案code
        * </pre>
        *
-       * <code>repeated int32 planTypeList = 1;</code>
+       * <code>repeated int32 planTypeList = 2;</code>
        * @return The count of planTypeList.
        */
       public int getPlanTypeListCount() {
@@ -11655,7 +11839,7 @@ public final class DeviceModel {
        * 外治方案code
        * </pre>
        *
-       * <code>repeated int32 planTypeList = 1;</code>
+       * <code>repeated int32 planTypeList = 2;</code>
        * @param index The index of the element to return.
        * @return The planTypeList at the given index.
        */
@@ -11667,7 +11851,7 @@ public final class DeviceModel {
        * 外治方案code
        * </pre>
        *
-       * <code>repeated int32 planTypeList = 1;</code>
+       * <code>repeated int32 planTypeList = 2;</code>
        * @param index The index to set the value at.
        * @param value The planTypeList to set.
        * @return This builder for chaining.
@@ -11685,7 +11869,7 @@ public final class DeviceModel {
        * 外治方案code
        * </pre>
        *
-       * <code>repeated int32 planTypeList = 1;</code>
+       * <code>repeated int32 planTypeList = 2;</code>
        * @param value The planTypeList to add.
        * @return This builder for chaining.
        */
@@ -11701,7 +11885,7 @@ public final class DeviceModel {
        * 外治方案code
        * </pre>
        *
-       * <code>repeated int32 planTypeList = 1;</code>
+       * <code>repeated int32 planTypeList = 2;</code>
        * @param values The planTypeList to add.
        * @return This builder for chaining.
        */
@@ -11718,12 +11902,12 @@ public final class DeviceModel {
        * 外治方案code
        * </pre>
        *
-       * <code>repeated int32 planTypeList = 1;</code>
+       * <code>repeated int32 planTypeList = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearPlanTypeList() {
         planTypeList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -13821,37 +14005,37 @@ public final class DeviceModel {
       "ryDeviceModelByTypeResponse\022&\n\005items\030\001 \003" +
       "(\0132\027.device.DeviceModelInfo\"B\n\017DeviceMod" +
       "elInfo\022\014\n\004code\030\001 \001(\t\022\r\n\005model\030\002 \001(\t\022\022\n\nd" +
-      "eviceName\030\003 \001(\t\"4\n\034QueryDeviceByPlanType" +
-      "Request\022\024\n\014planTypeList\030\001 \003(\005\"I\n\035QueryDe" +
-      "viceByPlanTypeResponse\022(\n\010itemList\030\001 \003(\013" +
-      "2\026.device.DeviceItemInfo\"Y\n\016DeviceItemIn" +
-      "fo\022\n\n\002sn\030\001 \001(\t\022\r\n\005model\030\002 \001(\t\022\014\n\004name\030\003 " +
-      "\001(\t\022\014\n\004type\030\004 \001(\005\022\020\n\010planType\030\005 \001(\0052\375\006\n\022" +
-      "DeviceModelService\022\213\001\n\031CreateOrUpdateDev" +
-      "iceModel\022 .device.CreateDeviceModelReque" +
-      "st\032!.device.CreateDeviceModelResponse\")\202" +
-      "\323\344\223\002#\"\036/device-model/create_or_update:\001*" +
-      "\022\222\001\n\027UpdateDeviceModelStatus\022&.device.Up" +
-      "dateDeviceModelStatusRequest\032\'.device.Up" +
-      "dateDeviceModelStatusResponse\"&\202\323\344\223\002 \"\033/" +
-      "device-model/update-status:\001*\022\200\001\n\024QueryD" +
-      "eviceModelPage\022#.device.QueryDeviceModel" +
-      "PageRequest\032$.device.QueryDeviceModelPag" +
-      "eResponse\"\035\202\323\344\223\002\027\"\022/device-model/page:\001*" +
-      "\022\217\001\n\026QueryDeviceModelByType\022%.device.Que" +
-      "ryDeviceModelByTypeRequest\032&.device.Quer" +
-      "yDeviceModelByTypeResponse\"&\202\323\344\223\002 \"\033/dev" +
-      "ice-model/query-by-type:\001*\022\232\001\n\034QueryEnab" +
-      "leDeviceModelByType\022%.device.QueryDevice" +
-      "ModelByTypeRequest\032&.device.QueryDeviceM" +
-      "odelByTypeResponse\"+\202\323\344\223\002%\022#/device-mode" +
-      "l/queryEnableListByType\022\221\001\n\025QueryDeviceB" +
-      "yPlanType\022$.device.QueryDeviceByPlanType" +
-      "Request\032%.device.QueryDeviceByPlanTypeRe" +
-      "sponse\"+\202\323\344\223\002%\" /device-model/query_by_p" +
-      "lan_type:\001*B?\n\006deviceB\013DeviceModelZ(gitl" +
-      "ab.yzygs.com/physician/idl/go/deviceb\006pr" +
-      "oto3"
+      "eviceName\030\003 \001(\t\"L\n\034QueryDeviceByPlanType" +
+      "Request\022\026\n\016mechanism_code\030\001 \001(\t\022\024\n\014planT" +
+      "ypeList\030\002 \003(\005\"I\n\035QueryDeviceByPlanTypeRe" +
+      "sponse\022(\n\010itemList\030\001 \003(\0132\026.device.Device" +
+      "ItemInfo\"Y\n\016DeviceItemInfo\022\n\n\002sn\030\001 \001(\t\022\r" +
+      "\n\005model\030\002 \001(\t\022\014\n\004name\030\003 \001(\t\022\014\n\004type\030\004 \001(" +
+      "\005\022\020\n\010planType\030\005 \001(\0052\375\006\n\022DeviceModelServi" +
+      "ce\022\213\001\n\031CreateOrUpdateDeviceModel\022 .devic" +
+      "e.CreateDeviceModelRequest\032!.device.Crea" +
+      "teDeviceModelResponse\")\202\323\344\223\002#\"\036/device-m" +
+      "odel/create_or_update:\001*\022\222\001\n\027UpdateDevic" +
+      "eModelStatus\022&.device.UpdateDeviceModelS" +
+      "tatusRequest\032\'.device.UpdateDeviceModelS" +
+      "tatusResponse\"&\202\323\344\223\002 \"\033/device-model/upd" +
+      "ate-status:\001*\022\200\001\n\024QueryDeviceModelPage\022#" +
+      ".device.QueryDeviceModelPageRequest\032$.de" +
+      "vice.QueryDeviceModelPageResponse\"\035\202\323\344\223\002" +
+      "\027\"\022/device-model/page:\001*\022\217\001\n\026QueryDevice" +
+      "ModelByType\022%.device.QueryDeviceModelByT" +
+      "ypeRequest\032&.device.QueryDeviceModelByTy" +
+      "peResponse\"&\202\323\344\223\002 \"\033/device-model/query-" +
+      "by-type:\001*\022\232\001\n\034QueryEnableDeviceModelByT" +
+      "ype\022%.device.QueryDeviceModelByTypeReque" +
+      "st\032&.device.QueryDeviceModelByTypeRespon" +
+      "se\"+\202\323\344\223\002%\022#/device-model/queryEnableLis" +
+      "tByType\022\221\001\n\025QueryDeviceByPlanType\022$.devi" +
+      "ce.QueryDeviceByPlanTypeRequest\032%.device" +
+      ".QueryDeviceByPlanTypeResponse\"+\202\323\344\223\002%\" " +
+      "/device-model/query_by_plan_type:\001*B?\n\006d" +
+      "eviceB\013DeviceModelZ(gitlab.yzygs.com/phy" +
+      "sician/idl/go/deviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -13930,7 +14114,7 @@ public final class DeviceModel {
     internal_static_device_QueryDeviceByPlanTypeRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_device_QueryDeviceByPlanTypeRequest_descriptor,
-        new java.lang.String[] { "PlanTypeList", });
+        new java.lang.String[] { "MechanismCode", "PlanTypeList", });
     internal_static_device_QueryDeviceByPlanTypeResponse_descriptor =
       getDescriptor().getMessageTypes().get(12);
     internal_static_device_QueryDeviceByPlanTypeResponse_fieldAccessorTable = new
