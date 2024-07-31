@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package gaea;
+
+option go_package = "gitlab.yzygs.com/physician/idl/go/gaea";
+option java_package = "gaea";
+option java_outer_classname = "GaeaThirdService";
+import "google/protobuf/empty.proto";
+import "google/api/annotations.proto";
+import "gaea/medicament_store.proto";
+
+service ThirdService{
+
+  //对接三方完成药品入库
+  rpc createOrUpdate(MedicamentStoreBatchAddRequest) returns(google.protobuf.Empty) {};
+}
