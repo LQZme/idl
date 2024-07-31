@@ -154,8 +154,10 @@ message DeviceModelInfo {
 }
 
 message QueryDeviceByPlanTypeRequest {
-  // 外治方案code
-  repeated int32 planTypeList = 1;
+   // 机构code
+   string mechanism_code = 1; 
+   // 外治方案code
+   repeated int32 planTypeList = 2;
 }
 
 message QueryDeviceByPlanTypeResponse {
