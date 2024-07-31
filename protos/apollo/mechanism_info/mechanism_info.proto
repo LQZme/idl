@@ -67,7 +67,7 @@ message MechanismInfo {
   string legal_person_tel = 23;  //法人代表联系电话
   int64 bed_num = 24;  //床位数
   string area = 25;  //占地面积
-  string level = 26;  //机构等级
+  int64 level = 26;  //机构等级
   int64 his = 27;  // 是否对接his
   string manufacturer = 28;  // 厂商名称
   int64 online_appointment = 29;  // 线上预约
@@ -103,7 +103,7 @@ message MechanismInfoItem {
   string legal_person_tel = 23;  //法人代表联系电话
   int64 bed_num = 24;  //床位数
   string area = 25;  //占地面积
-  string level = 26;  //机构等级
+  int64 level = 26;  //机构等级
   int64 his = 27;  // 是否对接his
   string manufacturer = 28;  // 厂商名称
   int64 online_appointment = 29;  // 线上预约
@@ -142,7 +142,7 @@ message SaveMechanismInfoParams {
   string legal_person_tel = 23;  //法人代表联系电话
   int64 bed_num = 24;  //床位数
   string area = 25;  //占地面积
-  string level = 26;  //机构等级
+  int64 level = 26;  //机构等级
   int64 his = 27;  // 是否对接his
   string manufacturer = 28;  // 厂商名称
   int64 online_appointment = 29;  // 线上预约
