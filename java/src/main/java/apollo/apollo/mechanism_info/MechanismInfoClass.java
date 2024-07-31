@@ -2385,20 +2385,10 @@ public final class MechanismInfoClass {
      *机构等级
      * </pre>
      *
-     * <code>string level = 26;</code>
+     * <code>int64 level = 26;</code>
      * @return The level.
      */
-    java.lang.String getLevel();
-    /**
-     * <pre>
-     *机构等级
-     * </pre>
-     *
-     * <code>string level = 26;</code>
-     * @return The bytes for level.
-     */
-    com.google.protobuf.ByteString
-        getLevelBytes();
+    long getLevel();
 
     /**
      * <pre>
@@ -2597,7 +2587,6 @@ public final class MechanismInfoClass {
       legalPersonId_ = "";
       legalPersonTel_ = "";
       area_ = "";
-      level_ = "";
       manufacturer_ = "";
       platformServiceAgreement_ = "";
       privacyPolicy_ = "";
@@ -3453,50 +3442,18 @@ public final class MechanismInfoClass {
     }
 
     public static final int LEVEL_FIELD_NUMBER = 26;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object level_ = "";
+    private long level_ = 0L;
     /**
      * <pre>
      *机构等级
      * </pre>
      *
-     * <code>string level = 26;</code>
+     * <code>int64 level = 26;</code>
      * @return The level.
      */
     @java.lang.Override
-    public java.lang.String getLevel() {
-      java.lang.Object ref = level_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        level_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *机构等级
-     * </pre>
-     *
-     * <code>string level = 26;</code>
-     * @return The bytes for level.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getLevelBytes() {
-      java.lang.Object ref = level_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        level_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getLevel() {
+      return level_;
     }
 
     public static final int HIS_FIELD_NUMBER = 27;
@@ -4009,8 +3966,8 @@ public final class MechanismInfoClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(area_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 25, area_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(level_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 26, level_);
+      if (level_ != 0L) {
+        output.writeInt64(26, level_);
       }
       if (his_ != 0L) {
         output.writeInt64(27, his_);
@@ -4122,8 +4079,9 @@ public final class MechanismInfoClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(area_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(25, area_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(level_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(26, level_);
+      if (level_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(26, level_);
       }
       if (his_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -4205,8 +4163,8 @@ public final class MechanismInfoClass {
           != other.getBedNum()) return false;
       if (!getArea()
           .equals(other.getArea())) return false;
-      if (!getLevel()
-          .equals(other.getLevel())) return false;
+      if (getLevel()
+          != other.getLevel()) return false;
       if (getHis()
           != other.getHis()) return false;
       if (!getManufacturer()
@@ -4288,7 +4246,8 @@ public final class MechanismInfoClass {
       hash = (37 * hash) + AREA_FIELD_NUMBER;
       hash = (53 * hash) + getArea().hashCode();
       hash = (37 * hash) + LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getLevel().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getLevel());
       hash = (37 * hash) + HIS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getHis());
@@ -4466,7 +4425,7 @@ public final class MechanismInfoClass {
         legalPersonTel_ = "";
         bedNum_ = 0L;
         area_ = "";
-        level_ = "";
+        level_ = 0L;
         his_ = 0L;
         manufacturer_ = "";
         onlineAppointment_ = 0L;
@@ -4756,10 +4715,8 @@ public final class MechanismInfoClass {
           bitField0_ |= 0x00100000;
           onChanged();
         }
-        if (!other.getLevel().isEmpty()) {
-          level_ = other.level_;
-          bitField0_ |= 0x00200000;
-          onChanged();
+        if (other.getLevel() != 0L) {
+          setLevel(other.getLevel());
         }
         if (other.getHis() != 0L) {
           setHis(other.getHis());
@@ -4963,11 +4920,11 @@ public final class MechanismInfoClass {
                 bitField0_ |= 0x00100000;
                 break;
               } // case 202
-              case 210: {
-                level_ = input.readStringRequireUtf8();
+              case 208: {
+                level_ = input.readInt64();
                 bitField0_ |= 0x00200000;
                 break;
-              } // case 210
+              } // case 208
               case 216: {
                 his_ = input.readInt64();
                 bitField0_ |= 0x00400000;
@@ -6701,60 +6658,30 @@ public final class MechanismInfoClass {
         return this;
       }
 
-      private java.lang.Object level_ = "";
+      private long level_ ;
       /**
        * <pre>
        *机构等级
        * </pre>
        *
-       * <code>string level = 26;</code>
+       * <code>int64 level = 26;</code>
        * @return The level.
        */
-      public java.lang.String getLevel() {
-        java.lang.Object ref = level_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          level_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getLevel() {
+        return level_;
       }
       /**
        * <pre>
        *机构等级
        * </pre>
        *
-       * <code>string level = 26;</code>
-       * @return The bytes for level.
-       */
-      public com.google.protobuf.ByteString
-          getLevelBytes() {
-        java.lang.Object ref = level_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          level_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *机构等级
-       * </pre>
-       *
-       * <code>string level = 26;</code>
+       * <code>int64 level = 26;</code>
        * @param value The level to set.
        * @return This builder for chaining.
        */
-      public Builder setLevel(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setLevel(long value) {
+
         level_ = value;
         bitField0_ |= 0x00200000;
         onChanged();
@@ -6765,30 +6692,12 @@ public final class MechanismInfoClass {
        *机构等级
        * </pre>
        *
-       * <code>string level = 26;</code>
+       * <code>int64 level = 26;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevel() {
-        level_ = getDefaultInstance().getLevel();
         bitField0_ = (bitField0_ & ~0x00200000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *机构等级
-       * </pre>
-       *
-       * <code>string level = 26;</code>
-       * @param value The bytes for level to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        level_ = value;
-        bitField0_ |= 0x00200000;
+        level_ = 0L;
         onChanged();
         return this;
       }
@@ -8193,20 +8102,10 @@ public final class MechanismInfoClass {
      *机构等级
      * </pre>
      *
-     * <code>string level = 26;</code>
+     * <code>int64 level = 26;</code>
      * @return The level.
      */
-    java.lang.String getLevel();
-    /**
-     * <pre>
-     *机构等级
-     * </pre>
-     *
-     * <code>string level = 26;</code>
-     * @return The bytes for level.
-     */
-    com.google.protobuf.ByteString
-        getLevelBytes();
+    long getLevel();
 
     /**
      * <pre>
@@ -8411,7 +8310,6 @@ public final class MechanismInfoClass {
       legalPersonId_ = "";
       legalPersonTel_ = "";
       area_ = "";
-      level_ = "";
       manufacturer_ = "";
       platformServiceAgreement_ = "";
       privacyPolicy_ = "";
@@ -9303,50 +9201,18 @@ public final class MechanismInfoClass {
     }
 
     public static final int LEVEL_FIELD_NUMBER = 26;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object level_ = "";
+    private long level_ = 0L;
     /**
      * <pre>
      *机构等级
      * </pre>
      *
-     * <code>string level = 26;</code>
+     * <code>int64 level = 26;</code>
      * @return The level.
      */
     @java.lang.Override
-    public java.lang.String getLevel() {
-      java.lang.Object ref = level_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        level_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *机构等级
-     * </pre>
-     *
-     * <code>string level = 26;</code>
-     * @return The bytes for level.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getLevelBytes() {
-      java.lang.Object ref = level_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        level_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getLevel() {
+      return level_;
     }
 
     public static final int HIS_FIELD_NUMBER = 27;
@@ -9859,8 +9725,8 @@ public final class MechanismInfoClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(area_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 25, area_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(level_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 26, level_);
+      if (level_ != 0L) {
+        output.writeInt64(26, level_);
       }
       if (his_ != 0L) {
         output.writeInt64(27, his_);
@@ -10002,8 +9868,9 @@ public final class MechanismInfoClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(area_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(25, area_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(level_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(26, level_);
+      if (level_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(26, level_);
       }
       if (his_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -10085,8 +9952,8 @@ public final class MechanismInfoClass {
           != other.getBedNum()) return false;
       if (!getArea()
           .equals(other.getArea())) return false;
-      if (!getLevel()
-          .equals(other.getLevel())) return false;
+      if (getLevel()
+          != other.getLevel()) return false;
       if (getHis()
           != other.getHis()) return false;
       if (!getManufacturer()
@@ -10180,7 +10047,8 @@ public final class MechanismInfoClass {
       hash = (37 * hash) + AREA_FIELD_NUMBER;
       hash = (53 * hash) + getArea().hashCode();
       hash = (37 * hash) + LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getLevel().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getLevel());
       hash = (37 * hash) + HIS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getHis());
@@ -10364,7 +10232,7 @@ public final class MechanismInfoClass {
         legalPersonTel_ = "";
         bedNum_ = 0L;
         area_ = "";
-        level_ = "";
+        level_ = 0L;
         his_ = 0L;
         manufacturer_ = "";
         onlineAppointment_ = 0L;
@@ -10690,10 +10558,8 @@ public final class MechanismInfoClass {
           bitField0_ |= 0x00100000;
           onChanged();
         }
-        if (!other.getLevel().isEmpty()) {
-          level_ = other.level_;
-          bitField0_ |= 0x00200000;
-          onChanged();
+        if (other.getLevel() != 0L) {
+          setLevel(other.getLevel());
         }
         if (other.getHis() != 0L) {
           setHis(other.getHis());
@@ -10903,11 +10769,11 @@ public final class MechanismInfoClass {
                 bitField0_ |= 0x00100000;
                 break;
               } // case 202
-              case 210: {
-                level_ = input.readStringRequireUtf8();
+              case 208: {
+                level_ = input.readInt64();
                 bitField0_ |= 0x00200000;
                 break;
-              } // case 210
+              } // case 208
               case 216: {
                 his_ = input.readInt64();
                 bitField0_ |= 0x00400000;
@@ -12971,60 +12837,30 @@ public final class MechanismInfoClass {
         return this;
       }
 
-      private java.lang.Object level_ = "";
+      private long level_ ;
       /**
        * <pre>
        *机构等级
        * </pre>
        *
-       * <code>string level = 26;</code>
+       * <code>int64 level = 26;</code>
        * @return The level.
        */
-      public java.lang.String getLevel() {
-        java.lang.Object ref = level_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          level_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getLevel() {
+        return level_;
       }
       /**
        * <pre>
        *机构等级
        * </pre>
        *
-       * <code>string level = 26;</code>
-       * @return The bytes for level.
-       */
-      public com.google.protobuf.ByteString
-          getLevelBytes() {
-        java.lang.Object ref = level_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          level_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *机构等级
-       * </pre>
-       *
-       * <code>string level = 26;</code>
+       * <code>int64 level = 26;</code>
        * @param value The level to set.
        * @return This builder for chaining.
        */
-      public Builder setLevel(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setLevel(long value) {
+
         level_ = value;
         bitField0_ |= 0x00200000;
         onChanged();
@@ -13035,30 +12871,12 @@ public final class MechanismInfoClass {
        *机构等级
        * </pre>
        *
-       * <code>string level = 26;</code>
+       * <code>int64 level = 26;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevel() {
-        level_ = getDefaultInstance().getLevel();
         bitField0_ = (bitField0_ & ~0x00200000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *机构等级
-       * </pre>
-       *
-       * <code>string level = 26;</code>
-       * @param value The bytes for level to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        level_ = value;
-        bitField0_ |= 0x00200000;
+        level_ = 0L;
         onChanged();
         return this;
       }
@@ -15009,20 +14827,10 @@ public final class MechanismInfoClass {
      *机构等级
      * </pre>
      *
-     * <code>string level = 26;</code>
+     * <code>int64 level = 26;</code>
      * @return The level.
      */
-    java.lang.String getLevel();
-    /**
-     * <pre>
-     *机构等级
-     * </pre>
-     *
-     * <code>string level = 26;</code>
-     * @return The bytes for level.
-     */
-    com.google.protobuf.ByteString
-        getLevelBytes();
+    long getLevel();
 
     /**
      * <pre>
@@ -15179,7 +14987,6 @@ public final class MechanismInfoClass {
       legalPersonId_ = "";
       legalPersonTel_ = "";
       area_ = "";
-      level_ = "";
       manufacturer_ = "";
       platformServiceAgreement_ = "";
       privacyPolicy_ = "";
@@ -16056,50 +15863,18 @@ public final class MechanismInfoClass {
     }
 
     public static final int LEVEL_FIELD_NUMBER = 26;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object level_ = "";
+    private long level_ = 0L;
     /**
      * <pre>
      *机构等级
      * </pre>
      *
-     * <code>string level = 26;</code>
+     * <code>int64 level = 26;</code>
      * @return The level.
      */
     @java.lang.Override
-    public java.lang.String getLevel() {
-      java.lang.Object ref = level_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        level_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *机构等级
-     * </pre>
-     *
-     * <code>string level = 26;</code>
-     * @return The bytes for level.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getLevelBytes() {
-      java.lang.Object ref = level_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        level_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getLevel() {
+      return level_;
     }
 
     public static final int HIS_FIELD_NUMBER = 27;
@@ -16441,8 +16216,8 @@ public final class MechanismInfoClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(area_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 25, area_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(level_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 26, level_);
+      if (level_ != 0L) {
+        output.writeInt64(26, level_);
       }
       if (his_ != 0L) {
         output.writeInt64(27, his_);
@@ -16568,8 +16343,9 @@ public final class MechanismInfoClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(area_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(25, area_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(level_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(26, level_);
+      if (level_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(26, level_);
       }
       if (his_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -16649,8 +16425,8 @@ public final class MechanismInfoClass {
           != other.getBedNum()) return false;
       if (!getArea()
           .equals(other.getArea())) return false;
-      if (!getLevel()
-          .equals(other.getLevel())) return false;
+      if (getLevel()
+          != other.getLevel()) return false;
       if (getHis()
           != other.getHis()) return false;
       if (!getManufacturer()
@@ -16733,7 +16509,8 @@ public final class MechanismInfoClass {
       hash = (37 * hash) + AREA_FIELD_NUMBER;
       hash = (53 * hash) + getArea().hashCode();
       hash = (37 * hash) + LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getLevel().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getLevel());
       hash = (37 * hash) + HIS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getHis());
@@ -16907,7 +16684,7 @@ public final class MechanismInfoClass {
         legalPersonTel_ = "";
         bedNum_ = 0L;
         area_ = "";
-        level_ = "";
+        level_ = 0L;
         his_ = 0L;
         manufacturer_ = "";
         onlineAppointment_ = 0L;
@@ -17206,10 +16983,8 @@ public final class MechanismInfoClass {
           bitField0_ |= 0x00080000;
           onChanged();
         }
-        if (!other.getLevel().isEmpty()) {
-          level_ = other.level_;
-          bitField0_ |= 0x00100000;
-          onChanged();
+        if (other.getLevel() != 0L) {
+          setLevel(other.getLevel());
         }
         if (other.getHis() != 0L) {
           setHis(other.getHis());
@@ -17374,11 +17149,11 @@ public final class MechanismInfoClass {
                 bitField0_ |= 0x00080000;
                 break;
               } // case 202
-              case 210: {
-                level_ = input.readStringRequireUtf8();
+              case 208: {
+                level_ = input.readInt64();
                 bitField0_ |= 0x00100000;
                 break;
-              } // case 210
+              } // case 208
               case 216: {
                 his_ = input.readInt64();
                 bitField0_ |= 0x00200000;
@@ -19409,60 +19184,30 @@ public final class MechanismInfoClass {
         return this;
       }
 
-      private java.lang.Object level_ = "";
+      private long level_ ;
       /**
        * <pre>
        *机构等级
        * </pre>
        *
-       * <code>string level = 26;</code>
+       * <code>int64 level = 26;</code>
        * @return The level.
        */
-      public java.lang.String getLevel() {
-        java.lang.Object ref = level_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          level_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getLevel() {
+        return level_;
       }
       /**
        * <pre>
        *机构等级
        * </pre>
        *
-       * <code>string level = 26;</code>
-       * @return The bytes for level.
-       */
-      public com.google.protobuf.ByteString
-          getLevelBytes() {
-        java.lang.Object ref = level_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          level_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *机构等级
-       * </pre>
-       *
-       * <code>string level = 26;</code>
+       * <code>int64 level = 26;</code>
        * @param value The level to set.
        * @return This builder for chaining.
        */
-      public Builder setLevel(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setLevel(long value) {
+
         level_ = value;
         bitField0_ |= 0x00100000;
         onChanged();
@@ -19473,30 +19218,12 @@ public final class MechanismInfoClass {
        *机构等级
        * </pre>
        *
-       * <code>string level = 26;</code>
+       * <code>int64 level = 26;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevel() {
-        level_ = getDefaultInstance().getLevel();
         bitField0_ = (bitField0_ & ~0x00100000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *机构等级
-       * </pre>
-       *
-       * <code>string level = 26;</code>
-       * @param value The bytes for level to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        level_ = value;
-        bitField0_ |= 0x00100000;
+        level_ = 0L;
         onChanged();
         return this;
       }
@@ -20173,7 +19900,7 @@ public final class MechanismInfoClass {
       "de\030\024 \001(\t\022\024\n\014legal_person\030\025 \001(\t\022\027\n\017legal_" +
       "person_id\030\026 \001(\t\022\030\n\020legal_person_tel\030\027 \001(" +
       "\t\022\017\n\007bed_num\030\030 \001(\003\022\014\n\004area\030\031 \001(\t\022\r\n\005leve" +
-      "l\030\032 \001(\t\022\013\n\003his\030\033 \001(\003\022\024\n\014manufacturer\030\034 \001" +
+      "l\030\032 \001(\003\022\013\n\003his\030\033 \001(\003\022\024\n\014manufacturer\030\034 \001" +
       "(\t\022\032\n\022online_appointment\030\035 \001(\003\022\"\n\032platfo" +
       "rm_service_agreement\030\036 \001(\t\022\026\n\016privacy_po" +
       "licy\030\037 \001(\t\022\036\n\026hospitalization_notice\030  \001" +
@@ -20192,7 +19919,7 @@ public final class MechanismInfoClass {
       "\024 \001(\t\022\024\n\014legal_person\030\025 \001(\t\022\027\n\017legal_per" +
       "son_id\030\026 \001(\t\022\030\n\020legal_person_tel\030\027 \001(\t\022\017" +
       "\n\007bed_num\030\030 \001(\003\022\014\n\004area\030\031 \001(\t\022\r\n\005level\030\032" +
-      " \001(\t\022\013\n\003his\030\033 \001(\003\022\024\n\014manufacturer\030\034 \001(\t\022" +
+      " \001(\003\022\013\n\003his\030\033 \001(\003\022\024\n\014manufacturer\030\034 \001(\t\022" +
       "\032\n\022online_appointment\030\035 \001(\003\022\"\n\032platform_" +
       "service_agreement\030\036 \001(\t\022\026\n\016privacy_polic" +
       "y\030\037 \001(\t\022\036\n\026hospitalization_notice\030  \001(\t\022" +
@@ -20212,7 +19939,7 @@ public final class MechanismInfoClass {
       "de\030\024 \001(\t\022\024\n\014legal_person\030\025 \001(\t\022\027\n\017legal_" +
       "person_id\030\026 \001(\t\022\030\n\020legal_person_tel\030\027 \001(" +
       "\t\022\017\n\007bed_num\030\030 \001(\003\022\014\n\004area\030\031 \001(\t\022\r\n\005leve" +
-      "l\030\032 \001(\t\022\013\n\003his\030\033 \001(\003\022\024\n\014manufacturer\030\034 \001" +
+      "l\030\032 \001(\003\022\013\n\003his\030\033 \001(\003\022\024\n\014manufacturer\030\034 \001" +
       "(\t\022\032\n\022online_appointment\030\035 \001(\003\022\"\n\032platfo" +
       "rm_service_agreement\030\036 \001(\t\022\026\n\016privacy_po" +
       "licy\030\037 \001(\t\022\036\n\026hospitalization_notice\030  \001" +

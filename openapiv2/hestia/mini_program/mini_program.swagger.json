@@ -1067,6 +1067,7 @@
         },
         "level": {
           "type": "string",
+          "format": "int64",
           "title": "机构等级"
         },
         "his": {

@@ -34623,6 +34623,7 @@
 					"type": "string"
 				},
 				"level": {
+					"format": "int64",
 					"title": "机构等级",
 					"type": "string"
 				},
@@ -34770,6 +34771,7 @@
 					"type": "string"
 				},
 				"level": {
+					"format": "int64",
 					"title": "机构等级",
 					"type": "string"
 				},

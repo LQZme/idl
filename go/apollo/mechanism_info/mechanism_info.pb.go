@@ -198,7 +198,7 @@ type MechanismInfo struct {
 	LegalPersonTel             string `protobuf:"bytes,23,opt,name=legal_person_tel,json=legalPersonTel,proto3" json:"legal_person_tel,omitempty"`                                     //法人代表联系电话
 	BedNum                     int64  `protobuf:"varint,24,opt,name=bed_num,json=bedNum,proto3" json:"bed_num,omitempty"`                                                              //床位数
 	Area                       string `protobuf:"bytes,25,opt,name=area,proto3" json:"area,omitempty"`                                                                                 //占地面积
-	Level                      string `protobuf:"bytes,26,opt,name=level,proto3" json:"level,omitempty"`                                                                               //机构等级
+	Level                      int64  `protobuf:"varint,26,opt,name=level,proto3" json:"level,omitempty"`                                                                              //机构等级
 	His                        int64  `protobuf:"varint,27,opt,name=his,proto3" json:"his,omitempty"`                                                                                  // 是否对接his
 	Manufacturer               string `protobuf:"bytes,28,opt,name=manufacturer,proto3" json:"manufacturer,omitempty"`                                                                 // 厂商名称
 	OnlineAppointment          int64  `protobuf:"varint,29,opt,name=online_appointment,json=onlineAppointment,proto3" json:"online_appointment,omitempty"`                             // 线上预约
@@ -391,11 +391,11 @@ func (x *MechanismInfo) GetArea() string {
 	return ""
 }
 
-func (x *MechanismInfo) GetLevel() string {
+func (x *MechanismInfo) GetLevel() int64 {
 	if x != nil {
 		return x.Level
 	}
-	return ""
+	return 0
 }
 
 func (x *MechanismInfo) GetHis() int64 {
@@ -501,7 +501,7 @@ type MechanismInfoItem struct {
 	LegalPersonTel             string   `protobuf:"bytes,23,opt,name=legal_person_tel,json=legalPersonTel,proto3" json:"legal_person_tel,omitempty"`                                     //法人代表联系电话
 	BedNum                     int64    `protobuf:"varint,24,opt,name=bed_num,json=bedNum,proto3" json:"bed_num,omitempty"`                                                              //床位数
 	Area                       string   `protobuf:"bytes,25,opt,name=area,proto3" json:"area,omitempty"`                                                                                 //占地面积
-	Level                      string   `protobuf:"bytes,26,opt,name=level,proto3" json:"level,omitempty"`                                                                               //机构等级
+	Level                      int64    `protobuf:"varint,26,opt,name=level,proto3" json:"level,omitempty"`                                                                              //机构等级
 	His                        int64    `protobuf:"varint,27,opt,name=his,proto3" json:"his,omitempty"`                                                                                  // 是否对接his
 	Manufacturer               string   `protobuf:"bytes,28,opt,name=manufacturer,proto3" json:"manufacturer,omitempty"`                                                                 // 厂商名称
 	OnlineAppointment          int64    `protobuf:"varint,29,opt,name=online_appointment,json=onlineAppointment,proto3" json:"online_appointment,omitempty"`                             // 线上预约
@@ -694,11 +694,11 @@ func (x *MechanismInfoItem) GetArea() string {
 	return ""
 }
 
-func (x *MechanismInfoItem) GetLevel() string {
+func (x *MechanismInfoItem) GetLevel() int64 {
 	if x != nil {
 		return x.Level
 	}
-	return ""
+	return 0
 }
 
 func (x *MechanismInfoItem) GetHis() int64 {
@@ -850,7 +850,7 @@ type SaveMechanismInfoParams struct {
 	LegalPersonTel             string   `protobuf:"bytes,23,opt,name=legal_person_tel,json=legalPersonTel,proto3" json:"legal_person_tel,omitempty"`                                     //法人代表联系电话
 	BedNum                     int64    `protobuf:"varint,24,opt,name=bed_num,json=bedNum,proto3" json:"bed_num,omitempty"`                                                              //床位数
 	Area                       string   `protobuf:"bytes,25,opt,name=area,proto3" json:"area,omitempty"`                                                                                 //占地面积
-	Level                      string   `protobuf:"bytes,26,opt,name=level,proto3" json:"level,omitempty"`                                                                               //机构等级
+	Level                      int64    `protobuf:"varint,26,opt,name=level,proto3" json:"level,omitempty"`                                                                              //机构等级
 	His                        int64    `protobuf:"varint,27,opt,name=his,proto3" json:"his,omitempty"`                                                                                  // 是否对接his
 	Manufacturer               string   `protobuf:"bytes,28,opt,name=manufacturer,proto3" json:"manufacturer,omitempty"`                                                                 // 厂商名称
 	OnlineAppointment          int64    `protobuf:"varint,29,opt,name=online_appointment,json=onlineAppointment,proto3" json:"online_appointment,omitempty"`                             // 线上预约
@@ -1032,11 +1032,11 @@ func (x *SaveMechanismInfoParams) GetArea() string {
 	return ""
 }
 
-func (x *SaveMechanismInfoParams) GetLevel() string {
+func (x *SaveMechanismInfoParams) GetLevel() int64 {
 	if x != nil {
 		return x.Level
 	}
-	return ""
+	return 0
 }
 
 func (x *SaveMechanismInfoParams) GetHis() int64 {
@@ -1169,7 +1169,7 @@ var file_apollo_mechanism_info_mechanism_info_proto_rawDesc = []byte{
 	0x07, 0x62, 0x65, 0x64, 0x5f, 0x6e, 0x75, 0x6d, 0x18, 0x18, 0x20, 0x01, 0x28, 0x03, 0x52, 0x06,
 	0x62, 0x65, 0x64, 0x4e, 0x75, 0x6d, 0x12, 0x12, 0x0a, 0x04, 0x61, 0x72, 0x65, 0x61, 0x18, 0x19,
 	0x20, 0x01, 0x28, 0x09, 0x52, 0x04, 0x61, 0x72, 0x65, 0x61, 0x12, 0x14, 0x0a, 0x05, 0x6c, 0x65,
-	0x76, 0x65, 0x6c, 0x18, 0x1a, 0x20, 0x01, 0x28, 0x09, 0x52, 0x05, 0x6c, 0x65, 0x76, 0x65, 0x6c,
+	0x76, 0x65, 0x6c, 0x18, 0x1a, 0x20, 0x01, 0x28, 0x03, 0x52, 0x05, 0x6c, 0x65, 0x76, 0x65, 0x6c,
 	0x12, 0x10, 0x0a, 0x03, 0x68, 0x69, 0x73, 0x18, 0x1b, 0x20, 0x01, 0x28, 0x03, 0x52, 0x03, 0x68,
 	0x69, 0x73, 0x12, 0x22, 0x0a, 0x0c, 0x6d, 0x61, 0x6e, 0x75, 0x66, 0x61, 0x63, 0x74, 0x75, 0x72,
 	0x65, 0x72, 0x18, 0x1c, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0c, 0x6d, 0x61, 0x6e, 0x75, 0x66, 0x61,
@@ -1244,7 +1244,7 @@ var file_apollo_mechanism_info_mechanism_info_proto_rawDesc = []byte{
 	0x12, 0x17, 0x0a, 0x07, 0x62, 0x65, 0x64, 0x5f, 0x6e, 0x75, 0x6d, 0x18, 0x18, 0x20, 0x01, 0x28,
 	0x03, 0x52, 0x06, 0x62, 0x65, 0x64, 0x4e, 0x75, 0x6d, 0x12, 0x12, 0x0a, 0x04, 0x61, 0x72, 0x65,
 	0x61, 0x18, 0x19, 0x20, 0x01, 0x28, 0x09, 0x52, 0x04, 0x61, 0x72, 0x65, 0x61, 0x12, 0x14, 0x0a,
-	0x05, 0x6c, 0x65, 0x76, 0x65, 0x6c, 0x18, 0x1a, 0x20, 0x01, 0x28, 0x09, 0x52, 0x05, 0x6c, 0x65,
+	0x05, 0x6c, 0x65, 0x76, 0x65, 0x6c, 0x18, 0x1a, 0x20, 0x01, 0x28, 0x03, 0x52, 0x05, 0x6c, 0x65,
 	0x76, 0x65, 0x6c, 0x12, 0x10, 0x0a, 0x03, 0x68, 0x69, 0x73, 0x18, 0x1b, 0x20, 0x01, 0x28, 0x03,
 	0x52, 0x03, 0x68, 0x69, 0x73, 0x12, 0x22, 0x0a, 0x0c, 0x6d, 0x61, 0x6e, 0x75, 0x66, 0x61, 0x63,
 	0x74, 0x75, 0x72, 0x65, 0x72, 0x18, 0x1c, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0c, 0x6d, 0x61, 0x6e,
@@ -1323,7 +1323,7 @@ var file_apollo_mechanism_info_mechanism_info_proto_rawDesc = []byte{
 	0x62, 0x65, 0x64, 0x5f, 0x6e, 0x75, 0x6d, 0x18, 0x18, 0x20, 0x01, 0x28, 0x03, 0x52, 0x06, 0x62,
 	0x65, 0x64, 0x4e, 0x75, 0x6d, 0x12, 0x12, 0x0a, 0x04, 0x61, 0x72, 0x65, 0x61, 0x18, 0x19, 0x20,
 	0x01, 0x28, 0x09, 0x52, 0x04, 0x61, 0x72, 0x65, 0x61, 0x12, 0x14, 0x0a, 0x05, 0x6c, 0x65, 0x76,
-	0x65, 0x6c, 0x18, 0x1a, 0x20, 0x01, 0x28, 0x09, 0x52, 0x05, 0x6c, 0x65, 0x76, 0x65, 0x6c, 0x12,
+	0x65, 0x6c, 0x18, 0x1a, 0x20, 0x01, 0x28, 0x03, 0x52, 0x05, 0x6c, 0x65, 0x76, 0x65, 0x6c, 0x12,
 	0x10, 0x0a, 0x03, 0x68, 0x69, 0x73, 0x18, 0x1b, 0x20, 0x01, 0x28, 0x03, 0x52, 0x03, 0x68, 0x69,
 	0x73, 0x12, 0x22, 0x0a, 0x0c, 0x6d, 0x61, 0x6e, 0x75, 0x66, 0x61, 0x63, 0x74, 0x75, 0x72, 0x65,
 	0x72, 0x18, 0x1c, 0x20, 0x01, 0x28, 0x09, 0x52, 0x0c, 0x6d, 0x61, 0x6e, 0x75, 0x66, 0x61, 0x63,
