@@ -45,6 +45,8 @@ type PlanServiceClient interface {
 	AndroidGetAcupointList(ctx context.Context, in *GetAcupointListRequest, opts ...grpc.CallOption) (*GetAcupointListResponse, error)
 	// 获取启用的方案详情
 	GetEnablePlanList(ctx context.Context, in *GetEnablePlanListRequest, opts ...grpc.CallOption) (*GetEnablePlanListResponse, error)
+	// 获取启用的方案详情(查询其他信息拼装)
+	GetEnablePlanListWithGrpcInfo(ctx context.Context, in *GetEnablePlanListRequest, opts ...grpc.CallOption) (*GetEnablePlanListResponse, error)
 	// 根据 disease_code 和 syndrome_code 获取外治方案
 	GetPlansToAssistedConsultation(ctx context.Context, in *GetPlansToAssistedConsultationRequest, opts ...grpc.CallOption) (*GetPlansToAssistedConsultationResponse, error)
 	// 根据 disease_name 和 syndrome_name 获取外治方案
@@ -158,6 +160,15 @@ func (c *planServiceClient) GetEnablePlanList(ctx context.Context, in *GetEnable
 	return out, nil
 }
 
+func (c *planServiceClient) GetEnablePlanListWithGrpcInfo(ctx context.Context, in *GetEnablePlanListRequest, opts ...grpc.CallOption) (*GetEnablePlanListResponse, error) {
+	out := new(GetEnablePlanListResponse)
+	err := c.cc.Invoke(ctx, "/thallo.PlanService/GetEnablePlanListWithGrpcInfo", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *planServiceClient) GetPlansToAssistedConsultation(ctx context.Context, in *GetPlansToAssistedConsultationRequest, opts ...grpc.CallOption) (*GetPlansToAssistedConsultationResponse, error) {
 	out := new(GetPlansToAssistedConsultationResponse)
 	err := c.cc.Invoke(ctx, "/thallo.PlanService/GetPlansToAssistedConsultation", in, out, opts...)
@@ -202,6 +213,8 @@ type PlanServiceServer interface {
 	AndroidGetAcupointList(context.Context, *GetAcupointListRequest) (*GetAcupointListResponse, error)
 	// 获取启用的方案详情
 	GetEnablePlanList(context.Context, *GetEnablePlanListRequest) (*GetEnablePlanListResponse, error)
+	// 获取启用的方案详情(查询其他信息拼装)
+	GetEnablePlanListWithGrpcInfo(context.Context, *GetEnablePlanListRequest) (*GetEnablePlanListResponse, error)
 	// 根据 disease_code 和 syndrome_code 获取外治方案
 	GetPlansToAssistedConsultation(context.Context, *GetPlansToAssistedConsultationRequest) (*GetPlansToAssistedConsultationResponse, error)
 	// 根据 disease_name 和 syndrome_name 获取外治方案
@@ -245,6 +258,9 @@ func (UnimplementedPlanServiceServer) AndroidGetAcupointList(context.Context, *G
 }
 func (UnimplementedPlanServiceServer) GetEnablePlanList(context.Context, *GetEnablePlanListRequest) (*GetEnablePlanListResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetEnablePlanList not implemented")
+}
+func (UnimplementedPlanServiceServer) GetEnablePlanListWithGrpcInfo(context.Context, *GetEnablePlanListRequest) (*GetEnablePlanListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetEnablePlanListWithGrpcInfo not implemented")
 }
 func (UnimplementedPlanServiceServer) GetPlansToAssistedConsultation(context.Context, *GetPlansToAssistedConsultationRequest) (*GetPlansToAssistedConsultationResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetPlansToAssistedConsultation not implemented")
@@ -463,6 +479,24 @@ func _PlanService_GetEnablePlanList_Handler(srv interface{}, ctx context.Context
 	return interceptor(ctx, in, info, handler)
 }
 
+func _PlanService_GetEnablePlanListWithGrpcInfo_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GetEnablePlanListRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(PlanServiceServer).GetEnablePlanListWithGrpcInfo(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/thallo.PlanService/GetEnablePlanListWithGrpcInfo",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(PlanServiceServer).GetEnablePlanListWithGrpcInfo(ctx, req.(*GetEnablePlanListRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _PlanService_GetPlansToAssistedConsultation_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(GetPlansToAssistedConsultationRequest)
 	if err := dec(in); err != nil {
@@ -549,6 +583,10 @@ var PlanService_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "GetEnablePlanList",
 			Handler:    _PlanService_GetEnablePlanList_Handler,
+		},
+		{
+			MethodName: "GetEnablePlanListWithGrpcInfo",
+			Handler:    _PlanService_GetEnablePlanListWithGrpcInfo_Handler,
 		},
 		{
 			MethodName: "GetPlansToAssistedConsultation",

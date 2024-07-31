@@ -48448,7 +48448,7 @@ public final class ThalloExternalTreatmentPlan {
       "!.thallo.ConsultationQiBoQueryItem\"V\n&Ge" +
       "tPlansToAssistedConsultationResponse\022,\n\005" +
       "items\030\001 \003(\0132\035.thallo.ExternalTreatmentPl" +
-      "an2\230\014\n\013PlanService\022^\n\004List\022\027.thallo.List" +
+      "an2\200\r\n\013PlanService\022^\n\004List\022\027.thallo.List" +
       "PlanRequest\032\030.thallo.ListPlanResponse\"#\202" +
       "\323\344\223\002\035\022\033/v1/external_treatment_plan\022y\n\tGe" +
       "tByCode\022\034.thallo.GetPlanByCodeRequest\032\035." +
@@ -48480,16 +48480,19 @@ public final class ThalloExternalTreatmentPlan {
       "GetAcupointListResponse\"!\202\323\344\223\002\033\022\031/v1/and" +
       "roid/acupoint/list\022Z\n\021GetEnablePlanList\022" +
       " .thallo.GetEnablePlanListRequest\032!.thal" +
-      "lo.GetEnablePlanListResponse\"\000\022\201\001\n\036GetPl" +
-      "ansToAssistedConsultation\022-.thallo.GetPl" +
-      "ansToAssistedConsultationRequest\032..thall" +
-      "o.GetPlansToAssistedConsultationResponse" +
-      "\"\000\022y\n\032GetPlansToQiBoConsultation\022).thall" +
-      "o.GetPlansToQiBoConsultationRequest\032..th" +
-      "allo.GetPlansToAssistedConsultationRespo" +
-      "nse\"\000BT\n\006thalloB\033ThalloExternalTreatment" +
-      "PlanZ-gitlab.yzygs.com/physician/idl/go/" +
-      "thallo/planb\006proto3"
+      "lo.GetEnablePlanListResponse\"\000\022f\n\035GetEna" +
+      "blePlanListWithGrpcInfo\022 .thallo.GetEnab" +
+      "lePlanListRequest\032!.thallo.GetEnablePlan" +
+      "ListResponse\"\000\022\201\001\n\036GetPlansToAssistedCon" +
+      "sultation\022-.thallo.GetPlansToAssistedCon" +
+      "sultationRequest\032..thallo.GetPlansToAssi" +
+      "stedConsultationResponse\"\000\022y\n\032GetPlansTo" +
+      "QiBoConsultation\022).thallo.GetPlansToQiBo" +
+      "ConsultationRequest\032..thallo.GetPlansToA" +
+      "ssistedConsultationResponse\"\000BT\n\006thalloB" +
+      "\033ThalloExternalTreatmentPlanZ-gitlab.yzy" +
+      "gs.com/physician/idl/go/thallo/planb\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
