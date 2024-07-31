@@ -132,6 +132,14 @@ message GetEnablePlanListRequest {
   repeated string planCodeList = 1;
 }
 
+message GetEnablePlanListWithGrpcInfoRequest {
+  // 机构code
+  string mechanism_code = 1;
+  //编码
+  repeated string planCodeList = 2;
+}
+
+
 message GetEnablePlanListResponse {
   // 方案列表
   repeated ExternalTreatmentPlan enableList = 1;
