@@ -91,7 +91,7 @@ service PlanService {
   rpc GetEnablePlanList(GetEnablePlanListRequest) returns (GetEnablePlanListResponse) {};
 
   // 获取启用的方案详情(查询其他信息拼装)
-  rpc GetEnablePlanListWithGrpcInfo(GetEnablePlanListRequest) returns (GetEnablePlanListResponse) {};
+  rpc GetEnablePlanListWithGrpcInfo(GetEnablePlanListWithGrpcInfoRequest) returns (GetEnablePlanListResponse) {};
 
   // 根据 disease_code 和 syndrome_code 获取外治方案
   rpc GetPlansToAssistedConsultation(GetPlansToAssistedConsultationRequest) returns (GetPlansToAssistedConsultationResponse) {};
