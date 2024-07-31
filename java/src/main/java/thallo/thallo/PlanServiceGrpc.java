@@ -356,27 +356,27 @@ public final class PlanServiceGrpc {
     return getGetEnablePlanListMethod;
   }
 
-  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest,
+  private static volatile io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.GetEnablePlanListWithGrpcInfoRequest,
       thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse> getGetEnablePlanListWithGrpcInfoMethod;
 
   @io.grpc.stub.annotations.RpcMethod(
       fullMethodName = SERVICE_NAME + '/' + "GetEnablePlanListWithGrpcInfo",
-      requestType = thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest.class,
+      requestType = thallo.ThalloExternalTreatmentPlan.GetEnablePlanListWithGrpcInfoRequest.class,
       responseType = thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse.class,
       methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
-  public static io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest,
+  public static io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.GetEnablePlanListWithGrpcInfoRequest,
       thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse> getGetEnablePlanListWithGrpcInfoMethod() {
-    io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest, thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse> getGetEnablePlanListWithGrpcInfoMethod;
+    io.grpc.MethodDescriptor<thallo.ThalloExternalTreatmentPlan.GetEnablePlanListWithGrpcInfoRequest, thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse> getGetEnablePlanListWithGrpcInfoMethod;
     if ((getGetEnablePlanListWithGrpcInfoMethod = PlanServiceGrpc.getGetEnablePlanListWithGrpcInfoMethod) == null) {
       synchronized (PlanServiceGrpc.class) {
         if ((getGetEnablePlanListWithGrpcInfoMethod = PlanServiceGrpc.getGetEnablePlanListWithGrpcInfoMethod) == null) {
           PlanServiceGrpc.getGetEnablePlanListWithGrpcInfoMethod = getGetEnablePlanListWithGrpcInfoMethod =
-              io.grpc.MethodDescriptor.<thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest, thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse>newBuilder()
+              io.grpc.MethodDescriptor.<thallo.ThalloExternalTreatmentPlan.GetEnablePlanListWithGrpcInfoRequest, thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse>newBuilder()
               .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
               .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetEnablePlanListWithGrpcInfo"))
               .setSampledToLocalTracing(true)
               .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
-                  thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest.getDefaultInstance()))
+                  thallo.ThalloExternalTreatmentPlan.GetEnablePlanListWithGrpcInfoRequest.getDefaultInstance()))
               .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
                   thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse.getDefaultInstance()))
               .setSchemaDescriptor(new PlanServiceMethodDescriptorSupplier("GetEnablePlanListWithGrpcInfo"))
@@ -612,7 +612,7 @@ public final class PlanServiceGrpc {
      * 获取启用的方案详情(查询其他信息拼装)
      * </pre>
      */
-    public void getEnablePlanListWithGrpcInfo(thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest request,
+    public void getEnablePlanListWithGrpcInfo(thallo.ThalloExternalTreatmentPlan.GetEnablePlanListWithGrpcInfoRequest request,
         io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse> responseObserver) {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetEnablePlanListWithGrpcInfoMethod(), responseObserver);
     }
@@ -720,7 +720,7 @@ public final class PlanServiceGrpc {
             getGetEnablePlanListWithGrpcInfoMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
-                thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest,
+                thallo.ThalloExternalTreatmentPlan.GetEnablePlanListWithGrpcInfoRequest,
                 thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse>(
                   this, METHODID_GET_ENABLE_PLAN_LIST_WITH_GRPC_INFO)))
           .addMethod(
@@ -881,7 +881,7 @@ public final class PlanServiceGrpc {
      * 获取启用的方案详情(查询其他信息拼装)
      * </pre>
      */
-    public void getEnablePlanListWithGrpcInfo(thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest request,
+    public void getEnablePlanListWithGrpcInfo(thallo.ThalloExternalTreatmentPlan.GetEnablePlanListWithGrpcInfoRequest request,
         io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetEnablePlanListWithGrpcInfoMethod(), getCallOptions()), request, responseObserver);
@@ -1039,7 +1039,7 @@ public final class PlanServiceGrpc {
      * 获取启用的方案详情(查询其他信息拼装)
      * </pre>
      */
-    public thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse getEnablePlanListWithGrpcInfo(thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest request) {
+    public thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse getEnablePlanListWithGrpcInfo(thallo.ThalloExternalTreatmentPlan.GetEnablePlanListWithGrpcInfoRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetEnablePlanListWithGrpcInfoMethod(), getCallOptions(), request);
     }
@@ -1206,7 +1206,7 @@ public final class PlanServiceGrpc {
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse> getEnablePlanListWithGrpcInfo(
-        thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest request) {
+        thallo.ThalloExternalTreatmentPlan.GetEnablePlanListWithGrpcInfoRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetEnablePlanListWithGrpcInfoMethod(), getCallOptions()), request);
     }
@@ -1311,7 +1311,7 @@ public final class PlanServiceGrpc {
               (io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse>) responseObserver);
           break;
         case METHODID_GET_ENABLE_PLAN_LIST_WITH_GRPC_INFO:
-          serviceImpl.getEnablePlanListWithGrpcInfo((thallo.ThalloExternalTreatmentPlan.GetEnablePlanListRequest) request,
+          serviceImpl.getEnablePlanListWithGrpcInfo((thallo.ThalloExternalTreatmentPlan.GetEnablePlanListWithGrpcInfoRequest) request,
               (io.grpc.stub.StreamObserver<thallo.ThalloExternalTreatmentPlan.GetEnablePlanListResponse>) responseObserver);
           break;
         case METHODID_GET_PLANS_TO_ASSISTED_CONSULTATION:

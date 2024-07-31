@@ -466,7 +466,7 @@ func local_request_PlanService_GetEnablePlanList_0(ctx context.Context, marshale
 }
 
 func request_PlanService_GetEnablePlanListWithGrpcInfo_0(ctx context.Context, marshaler runtime.Marshaler, client PlanServiceClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq GetEnablePlanListRequest
+	var protoReq GetEnablePlanListWithGrpcInfoRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -483,7 +483,7 @@ func request_PlanService_GetEnablePlanListWithGrpcInfo_0(ctx context.Context, ma
 }
 
 func local_request_PlanService_GetEnablePlanListWithGrpcInfo_0(ctx context.Context, marshaler runtime.Marshaler, server PlanServiceServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq GetEnablePlanListRequest
+	var protoReq GetEnablePlanListWithGrpcInfoRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)

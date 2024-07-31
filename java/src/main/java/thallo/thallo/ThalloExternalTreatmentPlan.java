@@ -49325,7 +49325,7 @@ public final class ThalloExternalTreatmentPlan {
       "\001 \003(\0132!.thallo.ConsultationQiBoQueryItem" +
       "\"V\n&GetPlansToAssistedConsultationRespon" +
       "se\022,\n\005items\030\001 \003(\0132\035.thallo.ExternalTreat" +
-      "mentPlan2\200\r\n\013PlanService\022^\n\004List\022\027.thall" +
+      "mentPlan2\214\r\n\013PlanService\022^\n\004List\022\027.thall" +
       "o.ListPlanRequest\032\030.thallo.ListPlanRespo" +
       "nse\"#\202\323\344\223\002\035\022\033/v1/external_treatment_plan" +
       "\022y\n\tGetByCode\022\034.thallo.GetPlanByCodeRequ" +
@@ -49357,19 +49357,19 @@ public final class ThalloExternalTreatmentPlan {
       "hallo.GetAcupointListResponse\"!\202\323\344\223\002\033\022\031/" +
       "v1/android/acupoint/list\022Z\n\021GetEnablePla" +
       "nList\022 .thallo.GetEnablePlanListRequest\032" +
-      "!.thallo.GetEnablePlanListResponse\"\000\022f\n\035" +
-      "GetEnablePlanListWithGrpcInfo\022 .thallo.G" +
-      "etEnablePlanListRequest\032!.thallo.GetEnab" +
-      "lePlanListResponse\"\000\022\201\001\n\036GetPlansToAssis" +
-      "tedConsultation\022-.thallo.GetPlansToAssis" +
-      "tedConsultationRequest\032..thallo.GetPlans" +
-      "ToAssistedConsultationResponse\"\000\022y\n\032GetP" +
-      "lansToQiBoConsultation\022).thallo.GetPlans" +
-      "ToQiBoConsultationRequest\032..thallo.GetPl" +
-      "ansToAssistedConsultationResponse\"\000BT\n\006t" +
-      "halloB\033ThalloExternalTreatmentPlanZ-gitl" +
-      "ab.yzygs.com/physician/idl/go/thallo/pla" +
-      "nb\006proto3"
+      "!.thallo.GetEnablePlanListResponse\"\000\022r\n\035" +
+      "GetEnablePlanListWithGrpcInfo\022,.thallo.G" +
+      "etEnablePlanListWithGrpcInfoRequest\032!.th" +
+      "allo.GetEnablePlanListResponse\"\000\022\201\001\n\036Get" +
+      "PlansToAssistedConsultation\022-.thallo.Get" +
+      "PlansToAssistedConsultationRequest\032..tha" +
+      "llo.GetPlansToAssistedConsultationRespon" +
+      "se\"\000\022y\n\032GetPlansToQiBoConsultation\022).tha" +
+      "llo.GetPlansToQiBoConsultationRequest\032.." +
+      "thallo.GetPlansToAssistedConsultationRes" +
+      "ponse\"\000BT\n\006thalloB\033ThalloExternalTreatme" +
+      "ntPlanZ-gitlab.yzygs.com/physician/idl/g" +
+      "o/thallo/planb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
