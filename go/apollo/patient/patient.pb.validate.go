@@ -1128,6 +1128,8 @@ func (m *CreateUpdatePatientArchivesRequest) validate(all bool) error {
 
 	// no validation rules for PatientId
 
+	// no validation rules for Source
+
 	if len(errors) > 0 {
 		return CreateUpdatePatientArchivesRequestMultiError(errors)
 	}
@@ -2067,11 +2069,11 @@ func (m *VerifyPatientRelationshipResponse) validate(all bool) error {
 	// no validation rules for Status
 
 	if all {
-		switch v := interface{}(m.GetInfo()).(type) {
+		switch v := interface{}(m.GetAddInfo()).(type) {
 		case interface{ ValidateAll() error }:
 			if err := v.ValidateAll(); err != nil {
 				errors = append(errors, VerifyPatientRelationshipResponseValidationError{
-					field:  "Info",
+					field:  "AddInfo",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
@@ -2079,16 +2081,45 @@ func (m *VerifyPatientRelationshipResponse) validate(all bool) error {
 		case interface{ Validate() error }:
 			if err := v.Validate(); err != nil {
 				errors = append(errors, VerifyPatientRelationshipResponseValidationError{
-					field:  "Info",
+					field:  "AddInfo",
 					reason: "embedded message failed validation",
 					cause:  err,
 				})
 			}
 		}
-	} else if v, ok := interface{}(m.GetInfo()).(interface{ Validate() error }); ok {
+	} else if v, ok := interface{}(m.GetAddInfo()).(interface{ Validate() error }); ok {
 		if err := v.Validate(); err != nil {
 			return VerifyPatientRelationshipResponseValidationError{
-				field:  "Info",
+				field:  "AddInfo",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
+
+	if all {
+		switch v := interface{}(m.GetMergeInfo()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, VerifyPatientRelationshipResponseValidationError{
+					field:  "MergeInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, VerifyPatientRelationshipResponseValidationError{
+					field:  "MergeInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetMergeInfo()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return VerifyPatientRelationshipResponseValidationError{
+				field:  "MergeInfo",
 				reason: "embedded message failed validation",
 				cause:  err,
 			}
@@ -2176,3 +2207,222 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = VerifyPatientRelationshipResponseValidationError{}
+
+// Validate checks the field values on MergeInfo with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *MergeInfo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on MergeInfo with the rules defined in
+// the proto definition for this message. If any rules are violated, the
+// result is a list of violation errors wrapped in MergeInfoMultiError, or nil
+// if none found.
+func (m *MergeInfo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *MergeInfo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MainPatientId
+
+	// no validation rules for PatientId
+
+	// no validation rules for OldPhone
+
+	// no validation rules for NewPhone
+
+	if len(errors) > 0 {
+		return MergeInfoMultiError(errors)
+	}
+
+	return nil
+}
+
+// MergeInfoMultiError is an error wrapping multiple validation errors returned
+// by MergeInfo.ValidateAll() if the designated constraints aren't met.
+type MergeInfoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m MergeInfoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m MergeInfoMultiError) AllErrors() []error { return m }
+
+// MergeInfoValidationError is the validation error returned by
+// MergeInfo.Validate if the designated constraints aren't met.
+type MergeInfoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e MergeInfoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e MergeInfoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e MergeInfoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e MergeInfoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e MergeInfoValidationError) ErrorName() string { return "MergeInfoValidationError" }
+
+// Error satisfies the builtin error interface
+func (e MergeInfoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sMergeInfo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = MergeInfoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = MergeInfoValidationError{}
+
+// Validate checks the field values on AddInfo with the rules defined in the
+// proto definition for this message. If any rules are violated, the first
+// error encountered is returned, or nil if there are no violations.
+func (m *AddInfo) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on AddInfo with the rules defined in the
+// proto definition for this message. If any rules are violated, the result is
+// a list of violation errors wrapped in AddInfoMultiError, or nil if none found.
+func (m *AddInfo) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *AddInfo) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Name
+
+	// no validation rules for Phone
+
+	// no validation rules for Gender
+
+	// no validation rules for Birthday
+
+	// no validation rules for IdCard
+
+	// no validation rules for IdCardType
+
+	// no validation rules for PatientId
+
+	if len(errors) > 0 {
+		return AddInfoMultiError(errors)
+	}
+
+	return nil
+}
+
+// AddInfoMultiError is an error wrapping multiple validation errors returned
+// by AddInfo.ValidateAll() if the designated constraints aren't met.
+type AddInfoMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m AddInfoMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m AddInfoMultiError) AllErrors() []error { return m }
+
+// AddInfoValidationError is the validation error returned by AddInfo.Validate
+// if the designated constraints aren't met.
+type AddInfoValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e AddInfoValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e AddInfoValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e AddInfoValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e AddInfoValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e AddInfoValidationError) ErrorName() string { return "AddInfoValidationError" }
+
+// Error satisfies the builtin error interface
+func (e AddInfoValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sAddInfo.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = AddInfoValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = AddInfoValidationError{}
