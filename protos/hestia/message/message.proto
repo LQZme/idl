@@ -133,11 +133,12 @@ message ListMessageRequest {
   Type type = 1;
   uint32 page = 2; // 页码
   uint32 pageSize = 3; // 每页条数
-  string user_id = 4; // 筛选条件-用户id
+//  string user_id = 4; // 筛选条件-用户id
   string notice_start_time = 5; // 通知时间筛选-开始时间
   string notice_end_time = 6; // 通知时间筛选-开始时间
   IsViewed is_viewed = 7; // 是否已查看
   bool is_update_viewed = 8; // 是否将查到的message更新为已查看
+  string open_id = 9;//无需前端传
 }
 
 message ListMessageResponse {
@@ -146,7 +147,8 @@ message ListMessageResponse {
 }
 
 message MiniHomeRequest {
-  string user_id = 1;
+//  string user_id = 1;
+  string open_id = 1;//无需前端传
 }
 
 message MiniHomeResponse {
