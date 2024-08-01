@@ -217,6 +217,7 @@ message CreateUpdatePatientArchivesRequest {
   string domicile_city_id = 41;  //市(地区,州) id
   string domicile_county_id = 42;  //县(区) id
   string patient_id = 43; //患者id
+  string source = 44; //
 }
 
 message CreateRelationshipRequest {
@@ -285,5 +286,23 @@ message VerifyPatientRelationshipRequest{
 
 message VerifyPatientRelationshipResponse{
   int64 status = 1; //患者合并状态： 1：已合并 2：未合并 3：新增
-  PatientRelationshipInfo info = 2;//患者信息
+  AddInfo add_info = 2;//新增信息
+  MergeInfo merge_info = 3;//合并信息
+}
+
+message MergeInfo {
+  string main_patient_id = 1; //患者档案主索引id
+  string patient_id = 2; //患者id
+  string old_phone = 3; //历史就诊人手机号
+  string new_phone = 4; //二维码新手机号
+}
+
+message AddInfo {
+  string name = 2; // 姓名
+  string phone = 3; // 手机号
+  int64 gender = 4; // 性别, 1男 2女
+  string birthday = 5; // 生日（出生日期）
+  string id_card = 6; // 证件号
+  string id_card_type = 7; //证件号类型
+  string patient_id = 8; //患者id
 }
