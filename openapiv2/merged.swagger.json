@@ -17808,9 +17808,9 @@
 						"type": "string"
 					},
 					{
-						"description": "从属上级患者ID",
+						"description": "就诊人所属微信对应open_id 无需前端进行传参",
 						"in": "query",
-						"name": "sup_patient_id",
+						"name": "open_id",
 						"required": false,
 						"type": "string"
 					}
