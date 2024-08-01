@@ -114,7 +114,7 @@ type OpenapiClient interface {
 	UpdateDevice(ctx context.Context, in *device.UpdateDeviceRequest, opts ...grpc.CallOption) (*device.UpdateDeviceResponse, error)
 	// 获取机构信息
 	GetMechanismInfo(ctx context.Context, in *mechanism_info.QueryMechanismInfoParams, opts ...grpc.CallOption) (*mechanism_info.MechanismInfoItem, error)
-	// 获取机构信息
+	// 第三方药品入库
 	CreateOrUpdate(ctx context.Context, in *gaea.MedicamentStoreBatchAddRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
@@ -559,7 +559,7 @@ type OpenapiServer interface {
 	UpdateDevice(context.Context, *device.UpdateDeviceRequest) (*device.UpdateDeviceResponse, error)
 	// 获取机构信息
 	GetMechanismInfo(context.Context, *mechanism_info.QueryMechanismInfoParams) (*mechanism_info.MechanismInfoItem, error)
-	// 获取机构信息
+	// 第三方药品入库
 	CreateOrUpdate(context.Context, *gaea.MedicamentStoreBatchAddRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedOpenapiServer()
 }

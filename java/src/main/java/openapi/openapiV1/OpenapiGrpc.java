@@ -1656,7 +1656,7 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     * 获取机构信息
+     * 第三方药品入库
      * </pre>
      */
     public void createOrUpdate(gaea.MedicamentStore.MedicamentStoreBatchAddRequest request,
@@ -2379,7 +2379,7 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     * 获取机构信息
+     * 第三方药品入库
      * </pre>
      */
     public void createOrUpdate(gaea.MedicamentStore.MedicamentStoreBatchAddRequest request,
@@ -2787,7 +2787,7 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     * 获取机构信息
+     * 第三方药品入库
      * </pre>
      */
     public com.google.protobuf.Empty createOrUpdate(gaea.MedicamentStore.MedicamentStoreBatchAddRequest request) {
@@ -3232,7 +3232,7 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
-     * 获取机构信息
+     * 第三方药品入库
      * </pre>
      */
     public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> createOrUpdate(

@@ -2886,7 +2886,7 @@
 						}
 					}
 				},
-				"summary": "获取机构信息",
+				"summary": "第三方药品入库",
 				"tags": [
 					"Openapi"
 				]

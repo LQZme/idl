@@ -558,7 +558,7 @@
     },
     "/openapi/v1/drug": {
       "post": {
-        "summary": "获取机构信息",
+        "summary": "第三方药品入库",
         "operationId": "Openapi_CreateOrUpdate",
         "responses": {
           "200": {
