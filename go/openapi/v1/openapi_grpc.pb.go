@@ -107,6 +107,10 @@ type OpenapiClient interface {
 	InfraredMedicalReportPdf(ctx context.Context, in *data.GetDetailRequest, opts ...grpc.CallOption) (*InfraredMedicalReportPdfResponse, error)
 	// 添加设备并绑定机构
 	AddDeviceAndBindMechanism(ctx context.Context, in *AddDeviceAndBindMechanismRequest, opts ...grpc.CallOption) (*AddDeviceAndBindMechanismResponse, error)
+	// 解除绑定
+	UnbindDevice(ctx context.Context, in *device.UnBindRequest, opts ...grpc.CallOption) (*device.UnBindResponse, error)
+	// 更新设备信息
+	UpdateDevice(ctx context.Context, in *device.UpdateDeviceRequest, opts ...grpc.CallOption) (*device.UpdateDeviceResponse, error)
 	// 获取机构信息
 	GetMechanismInfo(ctx context.Context, in *mechanism_info.QueryMechanismInfoParams, opts ...grpc.CallOption) (*mechanism_info.MechanismInfoItem, error)
 }
@@ -434,6 +438,24 @@ func (c *openapiClient) AddDeviceAndBindMechanism(ctx context.Context, in *AddDe
 	return out, nil
 }
 
+func (c *openapiClient) UnbindDevice(ctx context.Context, in *device.UnBindRequest, opts ...grpc.CallOption) (*device.UnBindResponse, error) {
+	out := new(device.UnBindResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/UnbindDevice", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) UpdateDevice(ctx context.Context, in *device.UpdateDeviceRequest, opts ...grpc.CallOption) (*device.UpdateDeviceResponse, error) {
+	out := new(device.UpdateDeviceResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/UpdateDevice", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *openapiClient) GetMechanismInfo(ctx context.Context, in *mechanism_info.QueryMechanismInfoParams, opts ...grpc.CallOption) (*mechanism_info.MechanismInfoItem, error) {
 	out := new(mechanism_info.MechanismInfoItem)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/GetMechanismInfo", in, out, opts...)
@@ -519,6 +541,10 @@ type OpenapiServer interface {
 	InfraredMedicalReportPdf(context.Context, *data.GetDetailRequest) (*InfraredMedicalReportPdfResponse, error)
 	// 添加设备并绑定机构
 	AddDeviceAndBindMechanism(context.Context, *AddDeviceAndBindMechanismRequest) (*AddDeviceAndBindMechanismResponse, error)
+	// 解除绑定
+	UnbindDevice(context.Context, *device.UnBindRequest) (*device.UnBindResponse, error)
+	// 更新设备信息
+	UpdateDevice(context.Context, *device.UpdateDeviceRequest) (*device.UpdateDeviceResponse, error)
 	// 获取机构信息
 	GetMechanismInfo(context.Context, *mechanism_info.QueryMechanismInfoParams) (*mechanism_info.MechanismInfoItem, error)
 	mustEmbedUnimplementedOpenapiServer()
@@ -632,6 +658,12 @@ func (UnimplementedOpenapiServer) InfraredMedicalReportPdf(context.Context, *dat
 }
 func (UnimplementedOpenapiServer) AddDeviceAndBindMechanism(context.Context, *AddDeviceAndBindMechanismRequest) (*AddDeviceAndBindMechanismResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method AddDeviceAndBindMechanism not implemented")
+}
+func (UnimplementedOpenapiServer) UnbindDevice(context.Context, *device.UnBindRequest) (*device.UnBindResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UnbindDevice not implemented")
+}
+func (UnimplementedOpenapiServer) UpdateDevice(context.Context, *device.UpdateDeviceRequest) (*device.UpdateDeviceResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method UpdateDevice not implemented")
 }
 func (UnimplementedOpenapiServer) GetMechanismInfo(context.Context, *mechanism_info.QueryMechanismInfoParams) (*mechanism_info.MechanismInfoItem, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetMechanismInfo not implemented")
@@ -1279,6 +1311,42 @@ func _Openapi_AddDeviceAndBindMechanism_Handler(srv interface{}, ctx context.Con
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_UnbindDevice_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(device.UnBindRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).UnbindDevice(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/UnbindDevice",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).UnbindDevice(ctx, req.(*device.UnBindRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_UpdateDevice_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(device.UpdateDeviceRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).UpdateDevice(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/UpdateDevice",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).UpdateDevice(ctx, req.(*device.UpdateDeviceRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _Openapi_GetMechanismInfo_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(mechanism_info.QueryMechanismInfoParams)
 	if err := dec(in); err != nil {
@@ -1443,6 +1511,14 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "AddDeviceAndBindMechanism",
 			Handler:    _Openapi_AddDeviceAndBindMechanism_Handler,
+		},
+		{
+			MethodName: "UnbindDevice",
+			Handler:    _Openapi_UnbindDevice_Handler,
+		},
+		{
+			MethodName: "UpdateDevice",
+			Handler:    _Openapi_UpdateDevice_Handler,
 		},
 		{
 			MethodName: "GetMechanismInfo",

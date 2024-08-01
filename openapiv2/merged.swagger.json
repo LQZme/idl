@@ -2792,6 +2792,72 @@
 				]
 			}
 		},
+		"/openapi/v1/device/unbind": {
+			"post": {
+				"operationId": "Openapi_UnbindDevice",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceUnBindRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceUnBindResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "解除绑定",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/device/update": {
+			"post": {
+				"operationId": "Openapi_UpdateDevice",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceUpdateDeviceRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceUpdateDeviceResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新设备信息",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/external_treatment_execution_plan": {
 			"post": {
 				"operationId": "OpenApiService_ExternalTreatmentExecPlanCreate",

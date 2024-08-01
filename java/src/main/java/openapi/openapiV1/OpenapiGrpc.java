@@ -1100,6 +1100,68 @@ public final class OpenapiGrpc {
     return getAddDeviceAndBindMechanismMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<device.Device.UnBindRequest,
+      device.Device.UnBindResponse> getUnbindDeviceMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "UnbindDevice",
+      requestType = device.Device.UnBindRequest.class,
+      responseType = device.Device.UnBindResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Device.UnBindRequest,
+      device.Device.UnBindResponse> getUnbindDeviceMethod() {
+    io.grpc.MethodDescriptor<device.Device.UnBindRequest, device.Device.UnBindResponse> getUnbindDeviceMethod;
+    if ((getUnbindDeviceMethod = OpenapiGrpc.getUnbindDeviceMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getUnbindDeviceMethod = OpenapiGrpc.getUnbindDeviceMethod) == null) {
+          OpenapiGrpc.getUnbindDeviceMethod = getUnbindDeviceMethod =
+              io.grpc.MethodDescriptor.<device.Device.UnBindRequest, device.Device.UnBindResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UnbindDevice"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.UnBindRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.UnBindResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("UnbindDevice"))
+              .build();
+        }
+      }
+    }
+    return getUnbindDeviceMethod;
+  }
+
+  private static volatile io.grpc.MethodDescriptor<device.Device.UpdateDeviceRequest,
+      device.Device.UpdateDeviceResponse> getUpdateDeviceMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "UpdateDevice",
+      requestType = device.Device.UpdateDeviceRequest.class,
+      responseType = device.Device.UpdateDeviceResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<device.Device.UpdateDeviceRequest,
+      device.Device.UpdateDeviceResponse> getUpdateDeviceMethod() {
+    io.grpc.MethodDescriptor<device.Device.UpdateDeviceRequest, device.Device.UpdateDeviceResponse> getUpdateDeviceMethod;
+    if ((getUpdateDeviceMethod = OpenapiGrpc.getUpdateDeviceMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getUpdateDeviceMethod = OpenapiGrpc.getUpdateDeviceMethod) == null) {
+          OpenapiGrpc.getUpdateDeviceMethod = getUpdateDeviceMethod =
+              io.grpc.MethodDescriptor.<device.Device.UpdateDeviceRequest, device.Device.UpdateDeviceResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "UpdateDevice"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.UpdateDeviceRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  device.Device.UpdateDeviceResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("UpdateDevice"))
+              .build();
+        }
+      }
+    }
+    return getUpdateDeviceMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams,
       apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> getGetMechanismInfoMethod;
 
@@ -1533,6 +1595,26 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     * 解除绑定
+     * </pre>
+     */
+    public void unbindDevice(device.Device.UnBindRequest request,
+        io.grpc.stub.StreamObserver<device.Device.UnBindResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUnbindDeviceMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 更新设备信息
+     * </pre>
+     */
+    public void updateDevice(device.Device.UpdateDeviceRequest request,
+        io.grpc.stub.StreamObserver<device.Device.UpdateDeviceResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getUpdateDeviceMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 获取机构信息
      * </pre>
      */
@@ -1788,6 +1870,20 @@ public final class OpenapiGrpc {
                 openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismRequest,
                 openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismResponse>(
                   this, METHODID_ADD_DEVICE_AND_BIND_MECHANISM)))
+          .addMethod(
+            getUnbindDeviceMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Device.UnBindRequest,
+                device.Device.UnBindResponse>(
+                  this, METHODID_UNBIND_DEVICE)))
+          .addMethod(
+            getUpdateDeviceMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                device.Device.UpdateDeviceRequest,
+                device.Device.UpdateDeviceResponse>(
+                  this, METHODID_UPDATE_DEVICE)))
           .addMethod(
             getGetMechanismInfoMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -2202,6 +2298,28 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     * 解除绑定
+     * </pre>
+     */
+    public void unbindDevice(device.Device.UnBindRequest request,
+        io.grpc.stub.StreamObserver<device.Device.UnBindResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getUnbindDeviceMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
+     * 更新设备信息
+     * </pre>
+     */
+    public void updateDevice(device.Device.UpdateDeviceRequest request,
+        io.grpc.stub.StreamObserver<device.Device.UpdateDeviceResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getUpdateDeviceMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      * 获取机构信息
      * </pre>
      */
@@ -2576,6 +2694,26 @@ public final class OpenapiGrpc {
     public openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismResponse addDeviceAndBindMechanism(openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getAddDeviceAndBindMechanismMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 解除绑定
+     * </pre>
+     */
+    public device.Device.UnBindResponse unbindDevice(device.Device.UnBindRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getUnbindDeviceMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 更新设备信息
+     * </pre>
+     */
+    public device.Device.UpdateDeviceResponse updateDevice(device.Device.UpdateDeviceRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getUpdateDeviceMethod(), getCallOptions(), request);
     }
 
     /**
@@ -2992,6 +3130,28 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     * 解除绑定
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Device.UnBindResponse> unbindDevice(
+        device.Device.UnBindRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getUnbindDeviceMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
+     * 更新设备信息
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<device.Device.UpdateDeviceResponse> updateDevice(
+        device.Device.UpdateDeviceRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getUpdateDeviceMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 获取机构信息
      * </pre>
      */
@@ -3037,7 +3197,9 @@ public final class OpenapiGrpc {
   private static final int METHODID_MEDICAL_REPORT_DETAIL = 32;
   private static final int METHODID_INFRARED_MEDICAL_REPORT_PDF = 33;
   private static final int METHODID_ADD_DEVICE_AND_BIND_MECHANISM = 34;
-  private static final int METHODID_GET_MECHANISM_INFO = 35;
+  private static final int METHODID_UNBIND_DEVICE = 35;
+  private static final int METHODID_UPDATE_DEVICE = 36;
+  private static final int METHODID_GET_MECHANISM_INFO = 37;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -3196,6 +3358,14 @@ public final class OpenapiGrpc {
           serviceImpl.addDeviceAndBindMechanism((openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismRequest) request,
               (io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.AddDeviceAndBindMechanismResponse>) responseObserver);
           break;
+        case METHODID_UNBIND_DEVICE:
+          serviceImpl.unbindDevice((device.Device.UnBindRequest) request,
+              (io.grpc.stub.StreamObserver<device.Device.UnBindResponse>) responseObserver);
+          break;
+        case METHODID_UPDATE_DEVICE:
+          serviceImpl.updateDevice((device.Device.UpdateDeviceRequest) request,
+              (io.grpc.stub.StreamObserver<device.Device.UpdateDeviceResponse>) responseObserver);
+          break;
         case METHODID_GET_MECHANISM_INFO:
           serviceImpl.getMechanismInfo((apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams) request,
               (io.grpc.stub.StreamObserver<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem>) responseObserver);
@@ -3296,6 +3466,8 @@ public final class OpenapiGrpc {
               .addMethod(getMedicalReportDetailMethod())
               .addMethod(getInfraredMedicalReportPdfMethod())
               .addMethod(getAddDeviceAndBindMechanismMethod())
+              .addMethod(getUnbindDeviceMethod())
+              .addMethod(getUpdateDeviceMethod())
               .addMethod(getGetMechanismInfoMethod())
               .build();
         }
