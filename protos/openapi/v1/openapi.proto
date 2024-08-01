@@ -23,6 +23,7 @@ import "zeus/medical_record/medical_record.proto";
 import "apollo/report/report.proto";
 import "device/check.proto";
 import "device/deviceModel.proto";
+import "device/device.proto";
 import "apollo/mechanism_config/mechanism_config.proto";
 import "apollo/mechanism_info/mechanism_info.proto";
 import "thallo/openapi/openApi.proto";
@@ -281,6 +282,20 @@ service Openapi{
   rpc AddDeviceAndBindMechanism(AddDeviceAndBindMechanismRequest) returns (AddDeviceAndBindMechanismResponse) {
     option (google.api.http) = {
       post: "/openapi/v1/device/create_bind"
+      body: "*"
+    };
+  };
+  // 解除绑定
+  rpc UnbindDevice(device.UnBindRequest) returns (device.UnBindResponse) {
+    option (google.api.http) = {
+      post: "/openapi/v1/device/unbind"
+      body: "*"
+    };
+  };
+  // 更新设备信息
+  rpc UpdateDevice(device.UpdateDeviceRequest) returns (device.UpdateDeviceResponse) {
+    option (google.api.http) = {
+      post: "/openapi/v1/device/update"
       body: "*"
     };
   };
