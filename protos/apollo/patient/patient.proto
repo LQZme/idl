@@ -253,7 +253,7 @@ message ListPatientRelationshipRequest{
   int64 page_size = 2;
   string phone = 3; //手机号
   string relationship = 4; //关系
-  string sup_patient_id = 5;// 从属上级患者ID
+  string open_id = 5;// 就诊人所属微信对应open_id 无需前端进行传参
 }
 
 message ListPatientRelationshipResponse{
