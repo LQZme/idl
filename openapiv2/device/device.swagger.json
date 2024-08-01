@@ -483,6 +483,39 @@
         ]
       }
     },
+    "/device-manage/update": {
+      "post": {
+        "summary": "更新设备信息",
+        "operationId": "DeviceService_UpdateDevice",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/deviceUpdateDeviceResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/deviceUpdateDeviceRequest"
+            }
+          }
+        ],
+        "tags": [
+          "DeviceService"
+        ]
+      }
+    },
     "/device-manage/usage-history": {
       "post": {
         "summary": "获取设备的使用情况记录信息",
@@ -1221,6 +1254,65 @@
             "type": "object",
             "$ref": "#/definitions/deviceDeviceInfo"
           }
+        }
+      }
+    },
+    "deviceUpdateDeviceRequest": {
+      "type": "object",
+      "properties": {
+        "sn": {
+          "type": "string",
+          "title": "设备编码"
+        },
+        "deviceName": {
+          "type": "string",
+          "title": "设备名称"
+        },
+        "model": {
+          "type": "string",
+          "title": "型号编码"
+        },
+        "type": {
+          "type": "integer",
+          "format": "int32",
+          "title": "设备类型 1:检查"
+        },
+        "productionNo": {
+          "type": "string",
+          "title": "生产编号"
+        },
+        "softwareVersion": {
+          "type": "string",
+          "title": "软件版本"
+        },
+        "hardwareVersion": {
+          "type": "string",
+          "title": "硬件版本"
+        },
+        "modelCode": {
+          "type": "string",
+          "title": "设备型号"
+        },
+        "clinicName": {
+          "type": "string",
+          "title": "绑定机构名称"
+        },
+        "clinicCode": {
+          "type": "string",
+          "title": "绑定机构code"
+        },
+        "deviceStatus": {
+          "type": "integer",
+          "format": "int32",
+          "title": "设备状态 1:在线；2:离线;3:停用"
+        }
+      }
+    },
+    "deviceUpdateDeviceResponse": {
+      "type": "object",
+      "properties": {
+        "flag": {
+          "type": "boolean"
         }
       }
     },

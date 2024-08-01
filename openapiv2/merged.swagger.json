@@ -484,6 +484,39 @@
 				]
 			}
 		},
+		"/device-manage/update": {
+			"post": {
+				"operationId": "DeviceService_UpdateDevice",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/deviceUpdateDeviceRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/deviceUpdateDeviceResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "更新设备信息",
+				"tags": [
+					"DeviceService"
+				]
+			}
+		},
 		"/device-manage/usage-history": {
 			"post": {
 				"operationId": "DeviceService_QueryDeviceLog",
@@ -29075,6 +29108,65 @@
 			"type": "object"
 		},
 		"deviceUpdateDeviceModelStatusResponse": {
+			"properties": {
+				"flag": {
+					"type": "boolean"
+				}
+			},
+			"type": "object"
+		},
+		"deviceUpdateDeviceRequest": {
+			"properties": {
+				"clinicCode": {
+					"title": "绑定机构code",
+					"type": "string"
+				},
+				"clinicName": {
+					"title": "绑定机构名称",
+					"type": "string"
+				},
+				"deviceName": {
+					"title": "设备名称",
+					"type": "string"
+				},
+				"deviceStatus": {
+					"format": "int32",
+					"title": "设备状态 1:在线；2:离线;3:停用",
+					"type": "integer"
+				},
+				"hardwareVersion": {
+					"title": "硬件版本",
+					"type": "string"
+				},
+				"model": {
+					"title": "型号编码",
+					"type": "string"
+				},
+				"modelCode": {
+					"title": "设备型号",
+					"type": "string"
+				},
+				"productionNo": {
+					"title": "生产编号",
+					"type": "string"
+				},
+				"sn": {
+					"title": "设备编码",
+					"type": "string"
+				},
+				"softwareVersion": {
+					"title": "软件版本",
+					"type": "string"
+				},
+				"type": {
+					"format": "int32",
+					"title": "设备类型 1:检查",
+					"type": "integer"
+				}
+			},
+			"type": "object"
+		},
+		"deviceUpdateDeviceResponse": {
 			"properties": {
 				"flag": {
 					"type": "boolean"
