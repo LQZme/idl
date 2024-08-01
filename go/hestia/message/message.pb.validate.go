@@ -732,8 +732,6 @@ func (m *ListMessageRequest) validate(all bool) error {
 
 	// no validation rules for PageSize
 
-	// no validation rules for UserId
-
 	// no validation rules for NoticeStartTime
 
 	// no validation rules for NoticeEndTime
@@ -741,6 +739,8 @@ func (m *ListMessageRequest) validate(all bool) error {
 	// no validation rules for IsViewed
 
 	// no validation rules for IsUpdateViewed
+
+	// no validation rules for OpenId
 
 	if len(errors) > 0 {
 		return ListMessageRequestMultiError(errors)
@@ -982,7 +982,7 @@ func (m *MiniHomeRequest) validate(all bool) error {
 
 	var errors []error
 
-	// no validation rules for UserId
+	// no validation rules for OpenId
 
 	if len(errors) > 0 {
 		return MiniHomeRequestMultiError(errors)

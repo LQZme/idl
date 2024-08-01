@@ -65,15 +65,8 @@
             "format": "int64"
           },
           {
-            "name": "user_id",
-            "description": "筛选条件-用户id",
-            "in": "query",
-            "required": false,
-            "type": "string"
-          },
-          {
             "name": "notice_start_time",
-            "description": "通知时间筛选-开始时间",
+            "description": "string user_id = 4; // 筛选条件-用户id\n\n通知时间筛选-开始时间",
             "in": "query",
             "required": false,
             "type": "string"
@@ -104,6 +97,13 @@
             "in": "query",
             "required": false,
             "type": "boolean"
+          },
+          {
+            "name": "open_id",
+            "description": "无需前端传",
+            "in": "query",
+            "required": false,
+            "type": "string"
           }
         ],
         "tags": [
@@ -162,7 +162,8 @@
         },
         "parameters": [
           {
-            "name": "user_id",
+            "name": "open_id",
+            "description": "string user_id = 1;\n\n无需前端传",
             "in": "query",
             "required": false,
             "type": "string"
