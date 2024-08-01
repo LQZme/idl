@@ -308,7 +308,7 @@ service Openapi{
     };
   };
 
-  // 获取机构信息
+  // 第三方药品入库
   rpc CreateOrUpdate(gaea.MedicamentStoreBatchAddRequest) returns (google.protobuf.Empty) {
     option (google.api.http) = {
       post: "/openapi/v1/drug"
