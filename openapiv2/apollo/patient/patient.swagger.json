@@ -307,6 +307,40 @@
     }
   },
   "definitions": {
+    "patientAddInfo": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "title": "姓名"
+        },
+        "phone": {
+          "type": "string",
+          "title": "手机号"
+        },
+        "gender": {
+          "type": "string",
+          "format": "int64",
+          "title": "性别, 1男 2女"
+        },
+        "birthday": {
+          "type": "string",
+          "title": "生日（出生日期）"
+        },
+        "id_card": {
+          "type": "string",
+          "title": "证件号"
+        },
+        "id_card_type": {
+          "type": "string",
+          "title": "证件号类型"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
+        }
+      }
+    },
     "patientCreateRelationshipRequest": {
       "type": "object",
       "properties": {
@@ -389,6 +423,27 @@
             "$ref": "#/definitions/patientPatientResponse"
           },
           "title": "患者列表"
+        }
+      }
+    },
+    "patientMergeInfo": {
+      "type": "object",
+      "properties": {
+        "main_patient_id": {
+          "type": "string",
+          "title": "患者档案主索引id"
+        },
+        "patient_id": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "old_phone": {
+          "type": "string",
+          "title": "历史就诊人手机号"
+        },
+        "new_phone": {
+          "type": "string",
+          "title": "二维码新手机号"
         }
       }
     },
@@ -688,9 +743,13 @@
           "format": "int64",
           "title": "患者合并状态： 1：已合并 2：未合并 3：新增"
         },
-        "info": {
-          "$ref": "#/definitions/patientPatientRelationshipInfo",
-          "title": "患者信息"
+        "add_info": {
+          "$ref": "#/definitions/patientAddInfo",
+          "title": "新增信息"
+        },
+        "merge_info": {
+          "$ref": "#/definitions/patientMergeInfo",
+          "title": "合并信息"
         }
       }
     },

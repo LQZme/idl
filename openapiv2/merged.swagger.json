@@ -45547,6 +45547,40 @@
 			"title": "发病节气表",
 			"type": "object"
 		},
+		"patientAddInfo": {
+			"properties": {
+				"birthday": {
+					"title": "生日（出生日期）",
+					"type": "string"
+				},
+				"gender": {
+					"format": "int64",
+					"title": "性别, 1男 2女",
+					"type": "string"
+				},
+				"id_card": {
+					"title": "证件号",
+					"type": "string"
+				},
+				"id_card_type": {
+					"title": "证件号类型",
+					"type": "string"
+				},
+				"name": {
+					"title": "姓名",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"phone": {
+					"title": "手机号",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"patientChinesePrescription": {
 			"properties": {
 				"age_year": {
@@ -45956,6 +45990,27 @@
 				"status": {
 					"format": "int64",
 					"title": "检查状态",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"patientMergeInfo": {
+			"properties": {
+				"main_patient_id": {
+					"title": "患者档案主索引id",
+					"type": "string"
+				},
+				"new_phone": {
+					"title": "二维码新手机号",
+					"type": "string"
+				},
+				"old_phone": {
+					"title": "历史就诊人手机号",
+					"type": "string"
+				},
+				"patient_id": {
+					"title": "患者id",
 					"type": "string"
 				}
 			},
@@ -46595,9 +46650,13 @@
 		},
 		"patientVerifyPatientRelationshipResponse": {
 			"properties": {
-				"info": {
-					"$ref": "#/definitions/patientPatientRelationshipInfo",
-					"title": "患者信息"
+				"add_info": {
+					"$ref": "#/definitions/patientAddInfo",
+					"title": "新增信息"
+				},
+				"merge_info": {
+					"$ref": "#/definitions/patientMergeInfo",
+					"title": "合并信息"
 				},
 				"status": {
 					"format": "int64",
