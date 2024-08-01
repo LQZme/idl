@@ -10930,173 +10930,176 @@ public final class OpenapiV1Class {
       "roto\032\026thallo/plan/plan.proto\032\036thallo/pla" +
       "ntype/plantype.proto\032/thallo/medicaladvi" +
       "ce/MedicalAdviceService.proto\032\037thallo/or" +
-      "der/OrderService.proto\"%\n\013AuthRequest\022\n\n" +
-      "\002ak\030\001 \001(\t\022\n\n\002sk\030\002 \001(\t\"3\n\014AuthResponse\022\r\n" +
-      "\005token\030\001 \001(\t\022\024\n\014expired_time\030\002 \001(\002\"H\n\025Cr" +
-      "eateOrganizationReq\022\014\n\004code\030\001 \001(\t\022\014\n\004nam" +
-      "e\030\002 \001(\t\022\023\n\013parent_code\030\003 \001(\t\"7\n\031UpdateOr" +
-      "ganizationNameReq\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030" +
-      "\002 \001(\t\"P\n\037InfraredDetectionReportListResp" +
-      "\022-\n\006report\030\001 \003(\0132\035.openapi.v1.InfraredDe" +
-      "tection\"\223\001\n\021InfraredDetection\022\020\n\010check_i" +
-      "d\030\001 \001(\t\0227\n\ncheck_info\030\002 \001(\0132#.data.medic" +
-      "al.TMedicalRecordInspect\0223\n\013report_list\030" +
-      "\003 \003(\0132\036.data.medical.ReportSimpleInfo\"4\n" +
-      " InfraredMedicalReportPdfResponse\022\020\n\010pdf" +
-      "_data\030\001 \001(\t\"*\n\013Temperature\022\014\n\004type\030\001 \001(\t" +
-      "\022\r\n\005Value\030\002 \001(\t\"*\n\026GetTAlgoRecordDataRes" +
-      "p\022\020\n\010algoData\030\001 \001(\t\"5\n\027MedicalReportDeta" +
-      "ilResp\022\032\n\022report_detail_data\030\001 \001(\t\"\340\002\n A" +
-      "ddDeviceAndBindMechanismRequest\022\n\n\002sn\030\001 " +
-      "\001(\t\022\022\n\ndeviceName\030\002 \001(\t\022\022\n\005model\030\003 \001(\tH\000" +
-      "\210\001\001\022\021\n\004type\030\004 \001(\005H\001\210\001\001\022\031\n\014productionNo\030\005" +
-      " \001(\tH\002\210\001\001\022\034\n\017softwareVersion\030\006 \001(\tH\003\210\001\001\022" +
-      "\034\n\017hardwareVersion\030\007 \001(\tH\004\210\001\001\022\026\n\tmodelCo" +
-      "de\030\010 \001(\tH\005\210\001\001\022\025\n\rmechanismCode\030\r \001(\t\022\025\n\r" +
-      "mechanismName\030\016 \001(\tB\010\n\006_modelB\007\n\005_typeB\017" +
-      "\n\r_productionNoB\022\n\020_softwareVersionB\022\n\020_" +
-      "hardwareVersionB\014\n\n_modelCode\"1\n!AddDevi" +
-      "ceAndBindMechanismResponse\022\014\n\004flag\030\001 \001(\010" +
-      "2\354*\n\007Openapi\022V\n\004Auth\022\027.openapi.v1.AuthRe" +
-      "quest\032\030.openapi.v1.AuthResponse\"\033\202\323\344\223\002\025\"" +
-      "\020/openapi/v1/auth:\001*\022t\n\022CreateOrganizati" +
-      "on\022!.openapi.v1.CreateOrganizationReq\032\026." +
-      "google.protobuf.Empty\"#\202\323\344\223\002\035\"\030/openapi/" +
-      "v1/organization:\001*\022|\n\026UpdateOrganization" +
-      "Name\022%.openapi.v1.UpdateOrganizationName" +
-      "Req\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035\032\030/op" +
-      "enapi/v1/organization:\001*\022\226\001\n\rPatientCrea" +
-      "te\0221.data.medical.CreateTMedicalRecordUs" +
-      "erInfoRequest\0322.data.medical.CreateTMedi" +
-      "calRecordUserInfoResponse\"\036\202\323\344\223\002\030\"\023/open" +
-      "api/v1/patient:\001*\022\242\001\n\rPatientUpdate\0221.da" +
+      "der/OrderService.proto\032\033gaea/medicament_" +
+      "store.proto\"%\n\013AuthRequest\022\n\n\002ak\030\001 \001(\t\022\n" +
+      "\n\002sk\030\002 \001(\t\"3\n\014AuthResponse\022\r\n\005token\030\001 \001(" +
+      "\t\022\024\n\014expired_time\030\002 \001(\002\"H\n\025CreateOrganiz" +
+      "ationReq\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\022\023\n\013" +
+      "parent_code\030\003 \001(\t\"7\n\031UpdateOrganizationN" +
+      "ameReq\022\014\n\004code\030\001 \001(\t\022\014\n\004name\030\002 \001(\t\"P\n\037In" +
+      "fraredDetectionReportListResp\022-\n\006report\030" +
+      "\001 \003(\0132\035.openapi.v1.InfraredDetection\"\223\001\n" +
+      "\021InfraredDetection\022\020\n\010check_id\030\001 \001(\t\0227\n\n" +
+      "check_info\030\002 \001(\0132#.data.medical.TMedical" +
+      "RecordInspect\0223\n\013report_list\030\003 \003(\0132\036.dat" +
+      "a.medical.ReportSimpleInfo\"4\n InfraredMe" +
+      "dicalReportPdfResponse\022\020\n\010pdf_data\030\001 \001(\t" +
+      "\"*\n\013Temperature\022\014\n\004type\030\001 \001(\t\022\r\n\005Value\030\002" +
+      " \001(\t\"*\n\026GetTAlgoRecordDataResp\022\020\n\010algoDa" +
+      "ta\030\001 \001(\t\"5\n\027MedicalReportDetailResp\022\032\n\022r" +
+      "eport_detail_data\030\001 \001(\t\"\340\002\n AddDeviceAnd" +
+      "BindMechanismRequest\022\n\n\002sn\030\001 \001(\t\022\022\n\ndevi" +
+      "ceName\030\002 \001(\t\022\022\n\005model\030\003 \001(\tH\000\210\001\001\022\021\n\004type" +
+      "\030\004 \001(\005H\001\210\001\001\022\031\n\014productionNo\030\005 \001(\tH\002\210\001\001\022\034" +
+      "\n\017softwareVersion\030\006 \001(\tH\003\210\001\001\022\034\n\017hardware" +
+      "Version\030\007 \001(\tH\004\210\001\001\022\026\n\tmodelCode\030\010 \001(\tH\005\210" +
+      "\001\001\022\025\n\rmechanismCode\030\r \001(\t\022\025\n\rmechanismNa" +
+      "me\030\016 \001(\tB\010\n\006_modelB\007\n\005_typeB\017\n\r_producti" +
+      "onNoB\022\n\020_softwareVersionB\022\n\020_hardwareVer" +
+      "sionB\014\n\n_modelCode\"1\n!AddDeviceAndBindMe" +
+      "chanismResponse\022\014\n\004flag\030\001 \001(\0102\331+\n\007Openap" +
+      "i\022V\n\004Auth\022\027.openapi.v1.AuthRequest\032\030.ope" +
+      "napi.v1.AuthResponse\"\033\202\323\344\223\002\025\"\020/openapi/v" +
+      "1/auth:\001*\022t\n\022CreateOrganization\022!.openap" +
+      "i.v1.CreateOrganizationReq\032\026.google.prot" +
+      "obuf.Empty\"#\202\323\344\223\002\035\"\030/openapi/v1/organiza" +
+      "tion:\001*\022|\n\026UpdateOrganizationName\022%.open" +
+      "api.v1.UpdateOrganizationNameReq\032\026.googl" +
+      "e.protobuf.Empty\"#\202\323\344\223\002\035\032\030/openapi/v1/or" +
+      "ganization:\001*\022\226\001\n\rPatientCreate\0221.data.m" +
+      "edical.CreateTMedicalRecordUserInfoReque" +
+      "st\0322.data.medical.CreateTMedicalRecordUs" +
+      "erInfoResponse\"\036\202\323\344\223\002\030\"\023/openapi/v1/pati" +
+      "ent:\001*\022\242\001\n\rPatientUpdate\0221.data.medical." +
+      "UpdateTMedicalRecordUserInfoRequest\0322.da" +
       "ta.medical.UpdateTMedicalRecordUserInfoR" +
-      "equest\0322.data.medical.UpdateTMedicalReco" +
-      "rdUserInfoResponse\"*\202\323\344\223\002$\032\037/openapi/v1/" +
-      "patient/{patientId}:\001*\022\213\001\n\nPatientGet\022.." +
-      "data.medical.GetTMedicalRecordUserInfoRe" +
-      "quest\032$.data.medical.TMedicalRecordUserI" +
-      "nfo\"\'\202\323\344\223\002!\022\037/openapi/v1/patient/{patien" +
-      "tId}\022\215\001\n\013PatientList\0220.data.medical.Quer" +
-      "yTMedicalRecordUserInfoRequest\032/.data.me" +
-      "dical.ListMedicalRecordUserInfoResponse\"" +
-      "\033\202\323\344\223\002\025\022\023/openapi/v1/patient\022\266\001\n\032Patient" +
-      "MedicalRecordCreate\0223.data.medical.Creat" +
-      "eTMedicalRecordOutpatientRequest\0324.data." +
-      "medical.CreateTMedicalRecordOutpatientRe" +
-      "sponse\"-\202\323\344\223\002\'\"\"/openapi/v1/patient/medi" +
-      "cal/record:\001*\022\305\001\n\032PatientMedicalRecordUp" +
-      "date\0223.data.medical.UpdateTMedicalRecord" +
-      "OutpatientRequest\0324.data.medical.UpdateT" +
-      "MedicalRecordOutpatientResponse\"<\202\323\344\223\0026\032" +
-      "1/openapi/v1/patient/medical/record/{out" +
-      "patientId}:\001*\022\256\001\n\027PatientMedicalRecordGe" +
-      "t\0220.data.medical.GetTMedicalRecordOutpat" +
-      "ientRequest\032&.data.medical.TMedicalRecor" +
-      "dOutpatient\"9\202\323\344\223\0023\0221/openapi/v1/patient" +
-      "/medical/record/{outpatientId}\022\255\001\n\030Patie" +
-      "ntMedicalRecordList\0222.data.medical.Query" +
-      "TMedicalRecordOutpatientRequest\0321.data.m" +
-      "edical.ListMedicalRecordOutpatientRespon" +
-      "se\"*\202\323\344\223\002$\022\"/openapi/v1/patient/medical/" +
-      "record\022\220\001\n\021MedicalRecordFile\022/.zeus.medi" +
-      "cal_record.UpdateMedicalRecordRequest\032\026." +
-      "google.protobuf.Empty\"2\202\323\344\223\002,\"\'/openapi/" +
-      "v1/patient/medical/record/file:\001*\022\250\001\n\026Ch" +
-      "eckTypeFromMechanism\0223.apollo.mechanism_" +
-      "config.MechanismConfigListRequest\0324.apol" +
-      "lo.mechanism_config.MechanismConfigListR" +
-      "esponse\"#\202\323\344\223\002\035\022\033/openapi/v1/check/mecha" +
-      "nism\022\205\001\n\030CheckReportFromMechanism\022 .apol" +
-      "lo.report.MechanismCheckReq\032\033.apollo.rep" +
-      "ort.ListResponse\"*\202\323\344\223\002$\022\"/openapi/v1/ch" +
-      "eck/mechanism/report\022\227\001\n\022CreatePatientCh" +
-      "eck\0220.data.medical.CreateTMedicalRecordI" +
-      "nspectRequest\0321.data.medical.CreateTMedi" +
-      "calRecordInspectResponse\"\034\202\323\344\223\002\026\"\021/opena" +
-      "pi/v1/check:\001*\022s\n\022CancelPatientCheck\022\034.d" +
-      "evice.CheckIdStatusRequest\032\035.device.Chec" +
-      "kIdStatusResponse\" \202\323\344\223\002\032\022\030/openapi/v1/c" +
-      "heck/cancel\022Z\n\tCheckInfo\022\026.device.CheckI" +
-      "dRequest\032\025.device.CheckRecordVo\"\036\202\323\344\223\002\030\022" +
-      "\026/openapi/v1/check/info\022u\n\tCheckList\022\".d" +
-      "evice.ClinicCheckQueryDtoRequest\032#.devic" +
-      "e.CheckInfoListVoPageResponse\"\037\202\323\344\223\002\031\022\027/" +
-      "openapi/v1/check/query\022\225\001\n\034QueryEnableDe" +
-      "viceModelByType\022%.device.QueryDeviceMode" +
-      "lByTypeRequest\032&.device.QueryDeviceModel" +
-      "ByTypeResponse\"&\202\323\344\223\002 \022\036/openapi/v1/devi" +
-      "ce/enable_list\022\203\001\n\007GetList\022\034.data.medica" +
-      "l.GetListRequest\032\035.data.medical.GetListR" +
-      "esponse\";\202\323\344\223\0025\0223/openapi/v1/infrared/me" +
-      "dical/report/list/{check_id}\022\216\001\n\rInfrare" +
-      "dImage\022&.data.medical.GetTInfraredCheckR" +
-      "equest\032\'.data.medical.ListInfraredCheckR" +
-      "esponse\",\202\323\344\223\002&\022$/openapi/v1/infrared/ch" +
-      "eck/{checkId}\022\200\001\n\rTPatientImage\022%.data.m" +
-      "edical.GetTPatientImageRequest\032\033.data.me" +
-      "dical.TPatientImage\"+\202\323\344\223\002%\022#/openapi/v1" +
-      "/patient/image/{checkId}\022q\n\016GetTAlgoReco" +
-      "rd\022#.data.medical.GetTAlgoRecordRequest\032" +
-      "\031.data.medical.TAlgoRecord\"\037\202\323\344\223\002\031\022\027/ope" +
-      "napi/v1/algo/record\022\307\001\n(GetInfraredDetec" +
-      "tionReportByOutpatientNo\022/.apollo.medica" +
-      "l_record.GetByOutpatientNoRequest\032+.open" +
-      "api.v1.InfraredDetectionReportListResp\"=" +
-      "\202\323\344\223\0027\0225/openapi/v1/infrared/detection/r" +
-      "eport/{outpatient_no}\022\220\001\n\022GetTAlgoRecord" +
-      "Data\022#.data.medical.GetTAlgoRecordReques" +
-      "t\032\".openapi.v1.GetTAlgoRecordDataResp\"1\202" +
-      "\323\344\223\002+\022)/openapi/v1/algorithm/prescriptio" +
-      "n/record\022\217\001\n\034ExternalTreatmentPlanTypeGe" +
-      "t\022\026.google.protobuf.Empty\032%.thallo.Exter" +
-      "nalTreatmentPlanTypeResp\"0\202\323\344\223\002*\022(/opena" +
-      "pi/v1/external_treatment_plan/type\022\216\001\n\036E" +
-      "xternalTreatmentPlanMechanism\022\031.thallo.S" +
-      "earchPlanRequest\032\032.thallo.SearchPlanResp" +
-      "onse\"5\202\323\344\223\002/\022-/openapi/v1/external_treat" +
-      "ment_plan/mechanism\022\200\001\n\031ExternalTreatmen" +
-      "tPlanList\022\027.thallo.ListPlanRequest\032\030.tha" +
-      "llo.ListPlanResponse\"0\202\323\344\223\002*\022(/openapi/v" +
-      "1/external_treatment_plan/list\022\215\001\n\031Exter" +
-      "nalTreatmentPlanInfo\022$.thallo.ExternalTr" +
-      "eatmentPlanInfoReq\032\030.thallo.ListPlanResp" +
-      "onse\"0\202\323\344\223\002*\022(/openapi/v1/external_treat" +
-      "ment_plan/info\022\213\001\n\033ExternalTreatmentPlan" +
-      "Create\022\035.thallo.ExternalTreatmentPlan\032\035." +
-      "thallo.ExternalTreatmentPlan\".\202\323\344\223\002(\"#/o" +
-      "penapi/v1/external_treatment_plan:\001*\022\230\001\n" +
-      "\033ExternalTreatmentPlanCancel\022&.thallo.Ex" +
-      "ternalTreatmentPlanCancelReq\032\026.google.pr" +
-      "otobuf.Empty\"9\202\323\344\223\0023\0321/openapi/v1/extern" +
-      "al_treatment_plan/cancel/{code}\022\232\001\n\037Exte" +
-      "rnalTreatmentExecPlanCancel\022\026.thallo.Inv" +
-      "alidRequest\032\026.google.protobuf.Empty\"G\202\323\344" +
-      "\223\002A\"</openapi/v1/external_treatment_exec" +
-      "ution_plan/record/invalid:\001*\022\211\001\n\023Medical" +
-      "ReportDetail\022\036.data.medical.GetDetailReq" +
-      "uest\032#.openapi.v1.MedicalReportDetailRes" +
-      "p\"-\202\323\344\223\002\'\022%/openapi/v1/report/detail/{re" +
-      "port_id}\022\224\001\n\030InfraredMedicalReportPdf\022\036." +
-      "data.medical.GetDetailRequest\032,.openapi." +
-      "v1.InfraredMedicalReportPdfResponse\"*\202\323\344" +
-      "\223\002$\022\"/openapi/v1/report/pdf/{report_id}\022" +
-      "\243\001\n\031AddDeviceAndBindMechanism\022,.openapi." +
-      "v1.AddDeviceAndBindMechanismRequest\032-.op" +
-      "enapi.v1.AddDeviceAndBindMechanismRespon" +
-      "se\")\202\323\344\223\002#\"\036/openapi/v1/device/create_bi" +
-      "nd:\001*\022c\n\014UnbindDevice\022\025.device.UnBindReq" +
-      "uest\032\026.device.UnBindResponse\"$\202\323\344\223\002\036\"\031/o" +
-      "penapi/v1/device/unbind:\001*\022o\n\014UpdateDevi" +
-      "ce\022\033.device.UpdateDeviceRequest\032\034.device" +
-      ".UpdateDeviceResponse\"$\202\323\344\223\002\036\"\031/openapi/" +
-      "v1/device/update:\001*\022\221\001\n\020GetMechanismInfo" +
-      "\022/.apollo.mechanism_info.QueryMechanismI" +
-      "nfoParams\032(.apollo.mechanism_info.Mechan" +
-      "ismInfoItem\"\"\202\323\344\223\002\034\022\032/openapi/v1/mechani" +
-      "sm/infoBI\n\topenapiV1B\016OpenapiV1ClassZ,gi" +
-      "tlab.yzygs.com/physician/idl/go/openapi/" +
-      "v1b\006proto3"
+      "esponse\"*\202\323\344\223\002$\032\037/openapi/v1/patient/{pa" +
+      "tientId}:\001*\022\213\001\n\nPatientGet\022..data.medica" +
+      "l.GetTMedicalRecordUserInfoRequest\032$.dat" +
+      "a.medical.TMedicalRecordUserInfo\"\'\202\323\344\223\002!" +
+      "\022\037/openapi/v1/patient/{patientId}\022\215\001\n\013Pa" +
+      "tientList\0220.data.medical.QueryTMedicalRe" +
+      "cordUserInfoRequest\032/.data.medical.ListM" +
+      "edicalRecordUserInfoResponse\"\033\202\323\344\223\002\025\022\023/o" +
+      "penapi/v1/patient\022\266\001\n\032PatientMedicalReco" +
+      "rdCreate\0223.data.medical.CreateTMedicalRe" +
+      "cordOutpatientRequest\0324.data.medical.Cre" +
+      "ateTMedicalRecordOutpatientResponse\"-\202\323\344" +
+      "\223\002\'\"\"/openapi/v1/patient/medical/record:" +
+      "\001*\022\305\001\n\032PatientMedicalRecordUpdate\0223.data" +
+      ".medical.UpdateTMedicalRecordOutpatientR" +
+      "equest\0324.data.medical.UpdateTMedicalReco" +
+      "rdOutpatientResponse\"<\202\323\344\223\0026\0321/openapi/v" +
+      "1/patient/medical/record/{outpatientId}:" +
+      "\001*\022\256\001\n\027PatientMedicalRecordGet\0220.data.me" +
+      "dical.GetTMedicalRecordOutpatientRequest" +
+      "\032&.data.medical.TMedicalRecordOutpatient" +
+      "\"9\202\323\344\223\0023\0221/openapi/v1/patient/medical/re" +
+      "cord/{outpatientId}\022\255\001\n\030PatientMedicalRe" +
+      "cordList\0222.data.medical.QueryTMedicalRec" +
+      "ordOutpatientRequest\0321.data.medical.List" +
+      "MedicalRecordOutpatientResponse\"*\202\323\344\223\002$\022" +
+      "\"/openapi/v1/patient/medical/record\022\220\001\n\021" +
+      "MedicalRecordFile\022/.zeus.medical_record." +
+      "UpdateMedicalRecordRequest\032\026.google.prot" +
+      "obuf.Empty\"2\202\323\344\223\002,\"\'/openapi/v1/patient/" +
+      "medical/record/file:\001*\022\250\001\n\026CheckTypeFrom" +
+      "Mechanism\0223.apollo.mechanism_config.Mech" +
+      "anismConfigListRequest\0324.apollo.mechanis" +
+      "m_config.MechanismConfigListResponse\"#\202\323" +
+      "\344\223\002\035\022\033/openapi/v1/check/mechanism\022\205\001\n\030Ch" +
+      "eckReportFromMechanism\022 .apollo.report.M" +
+      "echanismCheckReq\032\033.apollo.report.ListRes" +
+      "ponse\"*\202\323\344\223\002$\022\"/openapi/v1/check/mechani" +
+      "sm/report\022\227\001\n\022CreatePatientCheck\0220.data." +
+      "medical.CreateTMedicalRecordInspectReque" +
+      "st\0321.data.medical.CreateTMedicalRecordIn" +
+      "spectResponse\"\034\202\323\344\223\002\026\"\021/openapi/v1/check" +
+      ":\001*\022s\n\022CancelPatientCheck\022\034.device.Check" +
+      "IdStatusRequest\032\035.device.CheckIdStatusRe" +
+      "sponse\" \202\323\344\223\002\032\022\030/openapi/v1/check/cancel" +
+      "\022Z\n\tCheckInfo\022\026.device.CheckIdRequest\032\025." +
+      "device.CheckRecordVo\"\036\202\323\344\223\002\030\022\026/openapi/v" +
+      "1/check/info\022u\n\tCheckList\022\".device.Clini" +
+      "cCheckQueryDtoRequest\032#.device.CheckInfo" +
+      "ListVoPageResponse\"\037\202\323\344\223\002\031\022\027/openapi/v1/" +
+      "check/query\022\225\001\n\034QueryEnableDeviceModelBy" +
+      "Type\022%.device.QueryDeviceModelByTypeRequ" +
+      "est\032&.device.QueryDeviceModelByTypeRespo" +
+      "nse\"&\202\323\344\223\002 \022\036/openapi/v1/device/enable_l" +
+      "ist\022\203\001\n\007GetList\022\034.data.medical.GetListRe" +
+      "quest\032\035.data.medical.GetListResponse\";\202\323" +
+      "\344\223\0025\0223/openapi/v1/infrared/medical/repor" +
+      "t/list/{check_id}\022\216\001\n\rInfraredImage\022&.da" +
+      "ta.medical.GetTInfraredCheckRequest\032\'.da" +
+      "ta.medical.ListInfraredCheckResponse\",\202\323" +
+      "\344\223\002&\022$/openapi/v1/infrared/check/{checkI" +
+      "d}\022\200\001\n\rTPatientImage\022%.data.medical.GetT" +
+      "PatientImageRequest\032\033.data.medical.TPati" +
+      "entImage\"+\202\323\344\223\002%\022#/openapi/v1/patient/im" +
+      "age/{checkId}\022q\n\016GetTAlgoRecord\022#.data.m" +
+      "edical.GetTAlgoRecordRequest\032\031.data.medi" +
+      "cal.TAlgoRecord\"\037\202\323\344\223\002\031\022\027/openapi/v1/alg" +
+      "o/record\022\307\001\n(GetInfraredDetectionReportB" +
+      "yOutpatientNo\022/.apollo.medical_record.Ge" +
+      "tByOutpatientNoRequest\032+.openapi.v1.Infr" +
+      "aredDetectionReportListResp\"=\202\323\344\223\0027\0225/op" +
+      "enapi/v1/infrared/detection/report/{outp" +
+      "atient_no}\022\220\001\n\022GetTAlgoRecordData\022#.data" +
+      ".medical.GetTAlgoRecordRequest\032\".openapi" +
+      ".v1.GetTAlgoRecordDataResp\"1\202\323\344\223\002+\022)/ope" +
+      "napi/v1/algorithm/prescription/record\022\217\001" +
+      "\n\034ExternalTreatmentPlanTypeGet\022\026.google." +
+      "protobuf.Empty\032%.thallo.ExternalTreatmen" +
+      "tPlanTypeResp\"0\202\323\344\223\002*\022(/openapi/v1/exter" +
+      "nal_treatment_plan/type\022\216\001\n\036ExternalTrea" +
+      "tmentPlanMechanism\022\031.thallo.SearchPlanRe" +
+      "quest\032\032.thallo.SearchPlanResponse\"5\202\323\344\223\002" +
+      "/\022-/openapi/v1/external_treatment_plan/m" +
+      "echanism\022\200\001\n\031ExternalTreatmentPlanList\022\027" +
+      ".thallo.ListPlanRequest\032\030.thallo.ListPla" +
+      "nResponse\"0\202\323\344\223\002*\022(/openapi/v1/external_" +
+      "treatment_plan/list\022\215\001\n\031ExternalTreatmen" +
+      "tPlanInfo\022$.thallo.ExternalTreatmentPlan" +
+      "InfoReq\032\030.thallo.ListPlanResponse\"0\202\323\344\223\002" +
+      "*\022(/openapi/v1/external_treatment_plan/i" +
+      "nfo\022\213\001\n\033ExternalTreatmentPlanCreate\022\035.th" +
+      "allo.ExternalTreatmentPlan\032\035.thallo.Exte" +
+      "rnalTreatmentPlan\".\202\323\344\223\002(\"#/openapi/v1/e" +
+      "xternal_treatment_plan:\001*\022\230\001\n\033ExternalTr" +
+      "eatmentPlanCancel\022&.thallo.ExternalTreat" +
+      "mentPlanCancelReq\032\026.google.protobuf.Empt" +
+      "y\"9\202\323\344\223\0023\0321/openapi/v1/external_treatmen" +
+      "t_plan/cancel/{code}\022\232\001\n\037ExternalTreatme" +
+      "ntExecPlanCancel\022\026.thallo.InvalidRequest" +
+      "\032\026.google.protobuf.Empty\"G\202\323\344\223\002A\"</opena" +
+      "pi/v1/external_treatment_execution_plan/" +
+      "record/invalid:\001*\022\211\001\n\023MedicalReportDetai" +
+      "l\022\036.data.medical.GetDetailRequest\032#.open" +
+      "api.v1.MedicalReportDetailResp\"-\202\323\344\223\002\'\022%" +
+      "/openapi/v1/report/detail/{report_id}\022\224\001" +
+      "\n\030InfraredMedicalReportPdf\022\036.data.medica" +
+      "l.GetDetailRequest\032,.openapi.v1.Infrared" +
+      "MedicalReportPdfResponse\"*\202\323\344\223\002$\022\"/opena" +
+      "pi/v1/report/pdf/{report_id}\022\243\001\n\031AddDevi" +
+      "ceAndBindMechanism\022,.openapi.v1.AddDevic" +
+      "eAndBindMechanismRequest\032-.openapi.v1.Ad" +
+      "dDeviceAndBindMechanismResponse\")\202\323\344\223\002#\"" +
+      "\036/openapi/v1/device/create_bind:\001*\022c\n\014Un" +
+      "bindDevice\022\025.device.UnBindRequest\032\026.devi" +
+      "ce.UnBindResponse\"$\202\323\344\223\002\036\"\031/openapi/v1/d" +
+      "evice/unbind:\001*\022o\n\014UpdateDevice\022\033.device" +
+      ".UpdateDeviceRequest\032\034.device.UpdateDevi" +
+      "ceResponse\"$\202\323\344\223\002\036\"\031/openapi/v1/device/u" +
+      "pdate:\001*\022\221\001\n\020GetMechanismInfo\022/.apollo.m" +
+      "echanism_info.QueryMechanismInfoParams\032(" +
+      ".apollo.mechanism_info.MechanismInfoItem" +
+      "\"\"\202\323\344\223\002\034\022\032/openapi/v1/mechanism/info\022k\n\016" +
+      "CreateOrUpdate\022$.gaea.MedicamentStoreBat" +
+      "chAddRequest\032\026.google.protobuf.Empty\"\033\202\323" +
+      "\344\223\002\025\"\020/openapi/v1/drug:\001*BI\n\topenapiV1B\016" +
+      "OpenapiV1ClassZ,gitlab.yzygs.com/physici" +
+      "an/idl/go/openapi/v1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -11126,6 +11129,7 @@ public final class OpenapiV1Class {
           thallo.ThalloExternalTreatmentPlanType.getDescriptor(),
           thallo.ThalloMedicalAdvice.getDescriptor(),
           thallo.ThalloOrderService.getDescriptor(),
+          gaea.MedicamentStore.getDescriptor(),
         });
     internal_static_openapi_v1_AuthRequest_descriptor =
       getDescriptor().getMessageTypes().get(0);
@@ -11229,6 +11233,7 @@ public final class OpenapiV1Class {
     thallo.ThalloExternalTreatmentPlanType.getDescriptor();
     thallo.ThalloMedicalAdvice.getDescriptor();
     thallo.ThalloOrderService.getDescriptor();
+    gaea.MedicamentStore.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

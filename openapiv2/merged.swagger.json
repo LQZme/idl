@@ -2858,6 +2858,40 @@
 				]
 			}
 		},
+		"/openapi/v1/drug": {
+			"post": {
+				"operationId": "Openapi_CreateOrUpdate",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/gaeaMedicamentStoreBatchAddRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "获取机构信息",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/external_treatment_execution_plan": {
 			"post": {
 				"operationId": "OpenApiService_ExternalTreatmentExecPlanCreate",

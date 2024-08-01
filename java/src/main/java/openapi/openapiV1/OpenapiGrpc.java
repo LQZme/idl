@@ -1193,6 +1193,37 @@ public final class OpenapiGrpc {
     return getGetMechanismInfoMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<gaea.MedicamentStore.MedicamentStoreBatchAddRequest,
+      com.google.protobuf.Empty> getCreateOrUpdateMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CreateOrUpdate",
+      requestType = gaea.MedicamentStore.MedicamentStoreBatchAddRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<gaea.MedicamentStore.MedicamentStoreBatchAddRequest,
+      com.google.protobuf.Empty> getCreateOrUpdateMethod() {
+    io.grpc.MethodDescriptor<gaea.MedicamentStore.MedicamentStoreBatchAddRequest, com.google.protobuf.Empty> getCreateOrUpdateMethod;
+    if ((getCreateOrUpdateMethod = OpenapiGrpc.getCreateOrUpdateMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getCreateOrUpdateMethod = OpenapiGrpc.getCreateOrUpdateMethod) == null) {
+          OpenapiGrpc.getCreateOrUpdateMethod = getCreateOrUpdateMethod =
+              io.grpc.MethodDescriptor.<gaea.MedicamentStore.MedicamentStoreBatchAddRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreateOrUpdate"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  gaea.MedicamentStore.MedicamentStoreBatchAddRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("CreateOrUpdate"))
+              .build();
+        }
+      }
+    }
+    return getCreateOrUpdateMethod;
+  }
+
   /**
    * Creates a new async stub that supports all call types for the service
    */
@@ -1623,6 +1654,16 @@ public final class OpenapiGrpc {
       io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetMechanismInfoMethod(), responseObserver);
     }
 
+    /**
+     * <pre>
+     * 获取机构信息
+     * </pre>
+     */
+    public void createOrUpdate(gaea.MedicamentStore.MedicamentStoreBatchAddRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreateOrUpdateMethod(), responseObserver);
+    }
+
     @java.lang.Override public final io.grpc.ServerServiceDefinition bindService() {
       return io.grpc.ServerServiceDefinition.builder(getServiceDescriptor())
           .addMethod(
@@ -1891,6 +1932,13 @@ public final class OpenapiGrpc {
                 apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams,
                 apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem>(
                   this, METHODID_GET_MECHANISM_INFO)))
+          .addMethod(
+            getCreateOrUpdateMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                gaea.MedicamentStore.MedicamentStoreBatchAddRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_CREATE_OR_UPDATE)))
           .build();
     }
   }
@@ -2328,6 +2376,17 @@ public final class OpenapiGrpc {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getGetMechanismInfoMethod(), getCallOptions()), request, responseObserver);
     }
+
+    /**
+     * <pre>
+     * 获取机构信息
+     * </pre>
+     */
+    public void createOrUpdate(gaea.MedicamentStore.MedicamentStoreBatchAddRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCreateOrUpdateMethod(), getCallOptions()), request, responseObserver);
+    }
   }
 
   /**
@@ -2724,6 +2783,16 @@ public final class OpenapiGrpc {
     public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem getMechanismInfo(apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getGetMechanismInfoMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 获取机构信息
+     * </pre>
+     */
+    public com.google.protobuf.Empty createOrUpdate(gaea.MedicamentStore.MedicamentStoreBatchAddRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCreateOrUpdateMethod(), getCallOptions(), request);
     }
   }
 
@@ -3160,6 +3229,17 @@ public final class OpenapiGrpc {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getGetMechanismInfoMethod(), getCallOptions()), request);
     }
+
+    /**
+     * <pre>
+     * 获取机构信息
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> createOrUpdate(
+        gaea.MedicamentStore.MedicamentStoreBatchAddRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCreateOrUpdateMethod(), getCallOptions()), request);
+    }
   }
 
   private static final int METHODID_AUTH = 0;
@@ -3200,6 +3280,7 @@ public final class OpenapiGrpc {
   private static final int METHODID_UNBIND_DEVICE = 35;
   private static final int METHODID_UPDATE_DEVICE = 36;
   private static final int METHODID_GET_MECHANISM_INFO = 37;
+  private static final int METHODID_CREATE_OR_UPDATE = 38;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -3370,6 +3451,10 @@ public final class OpenapiGrpc {
           serviceImpl.getMechanismInfo((apollo.mechanism_info.MechanismInfoClass.QueryMechanismInfoParams) request,
               (io.grpc.stub.StreamObserver<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem>) responseObserver);
           break;
+        case METHODID_CREATE_OR_UPDATE:
+          serviceImpl.createOrUpdate((gaea.MedicamentStore.MedicamentStoreBatchAddRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
         default:
           throw new AssertionError();
       }
@@ -3469,6 +3554,7 @@ public final class OpenapiGrpc {
               .addMethod(getUnbindDeviceMethod())
               .addMethod(getUpdateDeviceMethod())
               .addMethod(getGetMechanismInfoMethod())
+              .addMethod(getCreateOrUpdateMethod())
               .build();
         }
       }
