@@ -29264,14 +29264,6 @@
 		},
 		"deviceUpdateDeviceRequest": {
 			"properties": {
-				"clinicCode": {
-					"title": "绑定机构code",
-					"type": "string"
-				},
-				"clinicName": {
-					"title": "绑定机构名称",
-					"type": "string"
-				},
 				"deviceName": {
 					"title": "设备名称",
 					"type": "string"
@@ -29283,6 +29275,14 @@
 				},
 				"hardwareVersion": {
 					"title": "硬件版本",
+					"type": "string"
+				},
+				"mechanismCode": {
+					"title": "绑定机构code",
+					"type": "string"
+				},
+				"mechanismName": {
+					"title": "绑定机构名称",
 					"type": "string"
 				},
 				"model": {

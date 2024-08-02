@@ -1293,11 +1293,11 @@
           "type": "string",
           "title": "设备型号"
         },
-        "clinicName": {
+        "mechanismName": {
           "type": "string",
           "title": "绑定机构名称"
         },
-        "clinicCode": {
+        "mechanismCode": {
           "type": "string",
           "title": "绑定机构code"
         },

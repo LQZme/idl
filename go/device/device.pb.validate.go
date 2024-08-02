@@ -85,12 +85,12 @@ func (m *UpdateDeviceRequest) validate(all bool) error {
 		// no validation rules for ModelCode
 	}
 
-	if m.ClinicName != nil {
-		// no validation rules for ClinicName
+	if m.MechanismName != nil {
+		// no validation rules for MechanismName
 	}
 
-	if m.ClinicCode != nil {
-		// no validation rules for ClinicCode
+	if m.MechanismCode != nil {
+		// no validation rules for MechanismCode
 	}
 
 	if m.DeviceStatus != nil {
