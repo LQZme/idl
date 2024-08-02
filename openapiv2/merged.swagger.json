@@ -4901,7 +4901,7 @@
 		},
 		"/v1/appointment_check_in/list_own": {
 			"get": {
-				"operationId": "AppointmentCheckInService_ListOwn",
+				"operationId": "MiniProgramAppointmentCheckInService_ListOwn",
 				"parameters": [
 					{
 						"description": "预约状态：0全部 1已预约 2已签到 -1已取消 3已停诊 4已过期",
@@ -4912,11 +4912,15 @@
 						"type": "string"
 					},
 					{
-						"description": "患者id",
+						"collectionFormat": "multi",
+						"description": "患者ids 无需前端传",
 						"in": "query",
-						"name": "patient_id",
+						"items": {
+							"type": "string"
+						},
+						"name": "patient_ids",
 						"required": false,
-						"type": "string"
+						"type": "array"
 					},
 					{
 						"description": "到诊开始时间",
@@ -4939,6 +4943,13 @@
 						"name": "is_patient",
 						"required": false,
 						"type": "string"
+					},
+					{
+						"description": "无需前端传",
+						"in": "query",
+						"name": "open_id",
+						"required": false,
+						"type": "string"
 					}
 				],
 				"responses": {
@@ -4957,7 +4968,7 @@
 				},
 				"summary": "查询我的预约列表",
 				"tags": [
-					"AppointmentCheckInService"
+					"MiniProgramAppointmentCheckInService"
 				]
 			}
 		},
