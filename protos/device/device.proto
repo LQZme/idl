@@ -153,9 +153,9 @@ message UpdateDeviceRequest {
     // 设备型号
     optional string modelCode = 8;
     // 绑定机构名称
-    optional string clinicName = 9;
+    optional string mechanismName = 9;
     // 绑定机构code
-    optional string clinicCode = 10;
+    optional string mechanismCode = 10;
     // 设备状态 1:在线；2:离线;3:停用
     optional int32 deviceStatus = 11;
 }
