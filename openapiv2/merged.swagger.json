@@ -16676,7 +16676,18 @@
 						"type": "integer"
 					},
 					{
-						"description": "string user_id = 4; // 筛选条件-用户id\n\n通知时间筛选-开始时间",
+						"collectionFormat": "multi",
+						"description": "筛选条件-用户ids",
+						"in": "query",
+						"items": {
+							"type": "string"
+						},
+						"name": "user_ids",
+						"required": false,
+						"type": "array"
+					},
+					{
+						"description": "通知时间筛选-开始时间",
 						"in": "query",
 						"name": "notice_start_time",
 						"required": false,
@@ -16773,7 +16784,17 @@
 				"operationId": "MessageService_MiniHome",
 				"parameters": [
 					{
-						"description": "string user_id = 1;\n\n无需前端传",
+						"collectionFormat": "multi",
+						"in": "query",
+						"items": {
+							"type": "string"
+						},
+						"name": "user_ids",
+						"required": false,
+						"type": "array"
+					},
+					{
+						"description": "无需前端传",
 						"in": "query",
 						"name": "open_id",
 						"required": false,

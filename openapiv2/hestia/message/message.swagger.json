@@ -65,8 +65,19 @@
             "format": "int64"
           },
           {
+            "name": "user_ids",
+            "description": "筛选条件-用户ids",
+            "in": "query",
+            "required": false,
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "collectionFormat": "multi"
+          },
+          {
             "name": "notice_start_time",
-            "description": "string user_id = 4; // 筛选条件-用户id\n\n通知时间筛选-开始时间",
+            "description": "通知时间筛选-开始时间",
             "in": "query",
             "required": false,
             "type": "string"
@@ -162,8 +173,18 @@
         },
         "parameters": [
           {
+            "name": "user_ids",
+            "in": "query",
+            "required": false,
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "collectionFormat": "multi"
+          },
+          {
             "name": "open_id",
-            "description": "string user_id = 1;\n\n无需前端传",
+            "description": "无需前端传",
             "in": "query",
             "required": false,
             "type": "string"

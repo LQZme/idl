@@ -8439,7 +8439,48 @@ public final class MessageOuterClass {
 
     /**
      * <pre>
-     *  string user_id = 4; // 筛选条件-用户id
+     * 筛选条件-用户ids
+     * </pre>
+     *
+     * <code>repeated string user_ids = 4;</code>
+     * @return A list containing the userIds.
+     */
+    java.util.List<java.lang.String>
+        getUserIdsList();
+    /**
+     * <pre>
+     * 筛选条件-用户ids
+     * </pre>
+     *
+     * <code>repeated string user_ids = 4;</code>
+     * @return The count of userIds.
+     */
+    int getUserIdsCount();
+    /**
+     * <pre>
+     * 筛选条件-用户ids
+     * </pre>
+     *
+     * <code>repeated string user_ids = 4;</code>
+     * @param index The index of the element to return.
+     * @return The userIds at the given index.
+     */
+    java.lang.String getUserIds(int index);
+    /**
+     * <pre>
+     * 筛选条件-用户ids
+     * </pre>
+     *
+     * <code>repeated string user_ids = 4;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the userIds at the given index.
+     */
+    com.google.protobuf.ByteString
+        getUserIdsBytes(int index);
+
+    /**
+     * <pre>
+     * 通知时间筛选-开始时间
      * </pre>
      *
      * <code>string notice_start_time = 5;</code>
@@ -8448,7 +8489,7 @@ public final class MessageOuterClass {
     java.lang.String getNoticeStartTime();
     /**
      * <pre>
-     *  string user_id = 4; // 筛选条件-用户id
+     * 通知时间筛选-开始时间
      * </pre>
      *
      * <code>string notice_start_time = 5;</code>
@@ -8540,6 +8581,8 @@ public final class MessageOuterClass {
     }
     private ListMessageRequest() {
       type_ = 0;
+      userIds_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
       noticeStartTime_ = "";
       noticeEndTime_ = "";
       isViewed_ = 0;
@@ -8614,12 +8657,65 @@ public final class MessageOuterClass {
       return pageSize_;
     }
 
+    public static final int USER_IDS_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList userIds_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <pre>
+     * 筛选条件-用户ids
+     * </pre>
+     *
+     * <code>repeated string user_ids = 4;</code>
+     * @return A list containing the userIds.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getUserIdsList() {
+      return userIds_;
+    }
+    /**
+     * <pre>
+     * 筛选条件-用户ids
+     * </pre>
+     *
+     * <code>repeated string user_ids = 4;</code>
+     * @return The count of userIds.
+     */
+    public int getUserIdsCount() {
+      return userIds_.size();
+    }
+    /**
+     * <pre>
+     * 筛选条件-用户ids
+     * </pre>
+     *
+     * <code>repeated string user_ids = 4;</code>
+     * @param index The index of the element to return.
+     * @return The userIds at the given index.
+     */
+    public java.lang.String getUserIds(int index) {
+      return userIds_.get(index);
+    }
+    /**
+     * <pre>
+     * 筛选条件-用户ids
+     * </pre>
+     *
+     * <code>repeated string user_ids = 4;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the userIds at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getUserIdsBytes(int index) {
+      return userIds_.getByteString(index);
+    }
+
     public static final int NOTICE_START_TIME_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private volatile java.lang.Object noticeStartTime_ = "";
     /**
      * <pre>
-     *  string user_id = 4; // 筛选条件-用户id
+     * 通知时间筛选-开始时间
      * </pre>
      *
      * <code>string notice_start_time = 5;</code>
@@ -8640,7 +8736,7 @@ public final class MessageOuterClass {
     }
     /**
      * <pre>
-     *  string user_id = 4; // 筛选条件-用户id
+     * 通知时间筛选-开始时间
      * </pre>
      *
      * <code>string notice_start_time = 5;</code>
@@ -8819,6 +8915,9 @@ public final class MessageOuterClass {
       if (pageSize_ != 0) {
         output.writeUInt32(3, pageSize_);
       }
+      for (int i = 0; i < userIds_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 4, userIds_.getRaw(i));
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(noticeStartTime_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 5, noticeStartTime_);
       }
@@ -8854,6 +8953,14 @@ public final class MessageOuterClass {
       if (pageSize_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(3, pageSize_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < userIds_.size(); i++) {
+          dataSize += computeStringSizeNoTag(userIds_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getUserIdsList().size();
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(noticeStartTime_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(5, noticeStartTime_);
@@ -8892,6 +8999,8 @@ public final class MessageOuterClass {
           != other.getPage()) return false;
       if (getPageSize()
           != other.getPageSize()) return false;
+      if (!getUserIdsList()
+          .equals(other.getUserIdsList())) return false;
       if (!getNoticeStartTime()
           .equals(other.getNoticeStartTime())) return false;
       if (!getNoticeEndTime()
@@ -8918,6 +9027,10 @@ public final class MessageOuterClass {
       hash = (53 * hash) + getPage();
       hash = (37 * hash) + PAGESIZE_FIELD_NUMBER;
       hash = (53 * hash) + getPageSize();
+      if (getUserIdsCount() > 0) {
+        hash = (37 * hash) + USER_IDS_FIELD_NUMBER;
+        hash = (53 * hash) + getUserIdsList().hashCode();
+      }
       hash = (37 * hash) + NOTICE_START_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getNoticeStartTime().hashCode();
       hash = (37 * hash) + NOTICE_END_TIME_FIELD_NUMBER;
@@ -9063,6 +9176,8 @@ public final class MessageOuterClass {
         type_ = 0;
         page_ = 0;
         pageSize_ = 0;
+        userIds_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         noticeStartTime_ = "";
         noticeEndTime_ = "";
         isViewed_ = 0;
@@ -9111,18 +9226,22 @@ public final class MessageOuterClass {
           result.pageSize_ = pageSize_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.noticeStartTime_ = noticeStartTime_;
+          userIds_.makeImmutable();
+          result.userIds_ = userIds_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.noticeEndTime_ = noticeEndTime_;
+          result.noticeStartTime_ = noticeStartTime_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.isViewed_ = isViewed_;
+          result.noticeEndTime_ = noticeEndTime_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.isUpdateViewed_ = isUpdateViewed_;
+          result.isViewed_ = isViewed_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.isUpdateViewed_ = isUpdateViewed_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
           result.openId_ = openId_;
         }
       }
@@ -9180,14 +9299,24 @@ public final class MessageOuterClass {
         if (other.getPageSize() != 0) {
           setPageSize(other.getPageSize());
         }
+        if (!other.userIds_.isEmpty()) {
+          if (userIds_.isEmpty()) {
+            userIds_ = other.userIds_;
+            bitField0_ |= 0x00000008;
+          } else {
+            ensureUserIdsIsMutable();
+            userIds_.addAll(other.userIds_);
+          }
+          onChanged();
+        }
         if (!other.getNoticeStartTime().isEmpty()) {
           noticeStartTime_ = other.noticeStartTime_;
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         if (!other.getNoticeEndTime().isEmpty()) {
           noticeEndTime_ = other.noticeEndTime_;
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000020;
           onChanged();
         }
         if (other.isViewed_ != 0) {
@@ -9198,7 +9327,7 @@ public final class MessageOuterClass {
         }
         if (!other.getOpenId().isEmpty()) {
           openId_ = other.openId_;
-          bitField0_ |= 0x00000080;
+          bitField0_ |= 0x00000100;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -9242,29 +9371,35 @@ public final class MessageOuterClass {
                 bitField0_ |= 0x00000004;
                 break;
               } // case 24
+              case 34: {
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureUserIdsIsMutable();
+                userIds_.add(s);
+                break;
+              } // case 34
               case 42: {
                 noticeStartTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 42
               case 50: {
                 noticeEndTime_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 50
               case 56: {
                 isViewed_ = input.readEnum();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 56
               case 64: {
                 isUpdateViewed_ = input.readBool();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 64
               case 74: {
                 openId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 74
               default: {
@@ -9425,10 +9560,157 @@ public final class MessageOuterClass {
         return this;
       }
 
+      private com.google.protobuf.LazyStringArrayList userIds_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureUserIdsIsMutable() {
+        if (!userIds_.isModifiable()) {
+          userIds_ = new com.google.protobuf.LazyStringArrayList(userIds_);
+        }
+        bitField0_ |= 0x00000008;
+      }
+      /**
+       * <pre>
+       * 筛选条件-用户ids
+       * </pre>
+       *
+       * <code>repeated string user_ids = 4;</code>
+       * @return A list containing the userIds.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getUserIdsList() {
+        userIds_.makeImmutable();
+        return userIds_;
+      }
+      /**
+       * <pre>
+       * 筛选条件-用户ids
+       * </pre>
+       *
+       * <code>repeated string user_ids = 4;</code>
+       * @return The count of userIds.
+       */
+      public int getUserIdsCount() {
+        return userIds_.size();
+      }
+      /**
+       * <pre>
+       * 筛选条件-用户ids
+       * </pre>
+       *
+       * <code>repeated string user_ids = 4;</code>
+       * @param index The index of the element to return.
+       * @return The userIds at the given index.
+       */
+      public java.lang.String getUserIds(int index) {
+        return userIds_.get(index);
+      }
+      /**
+       * <pre>
+       * 筛选条件-用户ids
+       * </pre>
+       *
+       * <code>repeated string user_ids = 4;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the userIds at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getUserIdsBytes(int index) {
+        return userIds_.getByteString(index);
+      }
+      /**
+       * <pre>
+       * 筛选条件-用户ids
+       * </pre>
+       *
+       * <code>repeated string user_ids = 4;</code>
+       * @param index The index to set the value at.
+       * @param value The userIds to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserIds(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureUserIdsIsMutable();
+        userIds_.set(index, value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 筛选条件-用户ids
+       * </pre>
+       *
+       * <code>repeated string user_ids = 4;</code>
+       * @param value The userIds to add.
+       * @return This builder for chaining.
+       */
+      public Builder addUserIds(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureUserIdsIsMutable();
+        userIds_.add(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 筛选条件-用户ids
+       * </pre>
+       *
+       * <code>repeated string user_ids = 4;</code>
+       * @param values The userIds to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllUserIds(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureUserIdsIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, userIds_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 筛选条件-用户ids
+       * </pre>
+       *
+       * <code>repeated string user_ids = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUserIds() {
+        userIds_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000008);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 筛选条件-用户ids
+       * </pre>
+       *
+       * <code>repeated string user_ids = 4;</code>
+       * @param value The bytes of the userIds to add.
+       * @return This builder for chaining.
+       */
+      public Builder addUserIdsBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensureUserIdsIsMutable();
+        userIds_.add(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object noticeStartTime_ = "";
       /**
        * <pre>
-       *  string user_id = 4; // 筛选条件-用户id
+       * 通知时间筛选-开始时间
        * </pre>
        *
        * <code>string notice_start_time = 5;</code>
@@ -9448,7 +9730,7 @@ public final class MessageOuterClass {
       }
       /**
        * <pre>
-       *  string user_id = 4; // 筛选条件-用户id
+       * 通知时间筛选-开始时间
        * </pre>
        *
        * <code>string notice_start_time = 5;</code>
@@ -9469,7 +9751,7 @@ public final class MessageOuterClass {
       }
       /**
        * <pre>
-       *  string user_id = 4; // 筛选条件-用户id
+       * 通知时间筛选-开始时间
        * </pre>
        *
        * <code>string notice_start_time = 5;</code>
@@ -9480,13 +9762,13 @@ public final class MessageOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         noticeStartTime_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *  string user_id = 4; // 筛选条件-用户id
+       * 通知时间筛选-开始时间
        * </pre>
        *
        * <code>string notice_start_time = 5;</code>
@@ -9494,13 +9776,13 @@ public final class MessageOuterClass {
        */
       public Builder clearNoticeStartTime() {
         noticeStartTime_ = getDefaultInstance().getNoticeStartTime();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *  string user_id = 4; // 筛选条件-用户id
+       * 通知时间筛选-开始时间
        * </pre>
        *
        * <code>string notice_start_time = 5;</code>
@@ -9512,7 +9794,7 @@ public final class MessageOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         noticeStartTime_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -9572,7 +9854,7 @@ public final class MessageOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         noticeEndTime_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -9586,7 +9868,7 @@ public final class MessageOuterClass {
        */
       public Builder clearNoticeEndTime() {
         noticeEndTime_ = getDefaultInstance().getNoticeEndTime();
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000020);
         onChanged();
         return this;
       }
@@ -9604,7 +9886,7 @@ public final class MessageOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         noticeEndTime_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -9632,7 +9914,7 @@ public final class MessageOuterClass {
        */
       public Builder setIsViewedValue(int value) {
         isViewed_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -9662,7 +9944,7 @@ public final class MessageOuterClass {
         if (value == null) {
           throw new NullPointerException();
         }
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         isViewed_ = value.getNumber();
         onChanged();
         return this;
@@ -9676,7 +9958,7 @@ public final class MessageOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearIsViewed() {
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000040);
         isViewed_ = 0;
         onChanged();
         return this;
@@ -9707,7 +9989,7 @@ public final class MessageOuterClass {
       public Builder setIsUpdateViewed(boolean value) {
 
         isUpdateViewed_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -9720,7 +10002,7 @@ public final class MessageOuterClass {
        * @return This builder for chaining.
        */
       public Builder clearIsUpdateViewed() {
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000080);
         isUpdateViewed_ = false;
         onChanged();
         return this;
@@ -9781,7 +10063,7 @@ public final class MessageOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         openId_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -9795,7 +10077,7 @@ public final class MessageOuterClass {
        */
       public Builder clearOpenId() {
         openId_ = getDefaultInstance().getOpenId();
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
@@ -9813,7 +10095,7 @@ public final class MessageOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         openId_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -10741,20 +11023,45 @@ public final class MessageOuterClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>repeated string user_ids = 1;</code>
+     * @return A list containing the userIds.
+     */
+    java.util.List<java.lang.String>
+        getUserIdsList();
+    /**
+     * <code>repeated string user_ids = 1;</code>
+     * @return The count of userIds.
+     */
+    int getUserIdsCount();
+    /**
+     * <code>repeated string user_ids = 1;</code>
+     * @param index The index of the element to return.
+     * @return The userIds at the given index.
+     */
+    java.lang.String getUserIds(int index);
+    /**
+     * <code>repeated string user_ids = 1;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the userIds at the given index.
+     */
+    com.google.protobuf.ByteString
+        getUserIdsBytes(int index);
+
+    /**
      * <pre>
-     *  string user_id = 1;
+     *无需前端传
      * </pre>
      *
-     * <code>string open_id = 1;</code>
+     * <code>string open_id = 2;</code>
      * @return The openId.
      */
     java.lang.String getOpenId();
     /**
      * <pre>
-     *  string user_id = 1;
+     *无需前端传
      * </pre>
      *
-     * <code>string open_id = 1;</code>
+     * <code>string open_id = 2;</code>
      * @return The bytes for openId.
      */
     com.google.protobuf.ByteString
@@ -10773,6 +11080,8 @@ public final class MessageOuterClass {
       super(builder);
     }
     private MiniHomeRequest() {
+      userIds_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
       openId_ = "";
     }
 
@@ -10796,15 +11105,52 @@ public final class MessageOuterClass {
               hestia.message.MessageOuterClass.MiniHomeRequest.class, hestia.message.MessageOuterClass.MiniHomeRequest.Builder.class);
     }
 
-    public static final int OPEN_ID_FIELD_NUMBER = 1;
+    public static final int USER_IDS_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList userIds_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <code>repeated string user_ids = 1;</code>
+     * @return A list containing the userIds.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getUserIdsList() {
+      return userIds_;
+    }
+    /**
+     * <code>repeated string user_ids = 1;</code>
+     * @return The count of userIds.
+     */
+    public int getUserIdsCount() {
+      return userIds_.size();
+    }
+    /**
+     * <code>repeated string user_ids = 1;</code>
+     * @param index The index of the element to return.
+     * @return The userIds at the given index.
+     */
+    public java.lang.String getUserIds(int index) {
+      return userIds_.get(index);
+    }
+    /**
+     * <code>repeated string user_ids = 1;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the userIds at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getUserIdsBytes(int index) {
+      return userIds_.getByteString(index);
+    }
+
+    public static final int OPEN_ID_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object openId_ = "";
     /**
      * <pre>
-     *  string user_id = 1;
+     *无需前端传
      * </pre>
      *
-     * <code>string open_id = 1;</code>
+     * <code>string open_id = 2;</code>
      * @return The openId.
      */
     @java.lang.Override
@@ -10822,10 +11168,10 @@ public final class MessageOuterClass {
     }
     /**
      * <pre>
-     *  string user_id = 1;
+     *无需前端传
      * </pre>
      *
-     * <code>string open_id = 1;</code>
+     * <code>string open_id = 2;</code>
      * @return The bytes for openId.
      */
     @java.lang.Override
@@ -10857,8 +11203,11 @@ public final class MessageOuterClass {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      for (int i = 0; i < userIds_.size(); i++) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, userIds_.getRaw(i));
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(openId_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, openId_);
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, openId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -10869,8 +11218,16 @@ public final class MessageOuterClass {
       if (size != -1) return size;
 
       size = 0;
+      {
+        int dataSize = 0;
+        for (int i = 0; i < userIds_.size(); i++) {
+          dataSize += computeStringSizeNoTag(userIds_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getUserIdsList().size();
+      }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(openId_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, openId_);
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, openId_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -10887,6 +11244,8 @@ public final class MessageOuterClass {
       }
       hestia.message.MessageOuterClass.MiniHomeRequest other = (hestia.message.MessageOuterClass.MiniHomeRequest) obj;
 
+      if (!getUserIdsList()
+          .equals(other.getUserIdsList())) return false;
       if (!getOpenId()
           .equals(other.getOpenId())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -10900,6 +11259,10 @@ public final class MessageOuterClass {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      if (getUserIdsCount() > 0) {
+        hash = (37 * hash) + USER_IDS_FIELD_NUMBER;
+        hash = (53 * hash) + getUserIdsList().hashCode();
+      }
       hash = (37 * hash) + OPEN_ID_FIELD_NUMBER;
       hash = (53 * hash) + getOpenId().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -11033,6 +11396,8 @@ public final class MessageOuterClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        userIds_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
         openId_ = "";
         return this;
       }
@@ -11068,6 +11433,10 @@ public final class MessageOuterClass {
       private void buildPartial0(hestia.message.MessageOuterClass.MiniHomeRequest result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          userIds_.makeImmutable();
+          result.userIds_ = userIds_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.openId_ = openId_;
         }
       }
@@ -11116,9 +11485,19 @@ public final class MessageOuterClass {
 
       public Builder mergeFrom(hestia.message.MessageOuterClass.MiniHomeRequest other) {
         if (other == hestia.message.MessageOuterClass.MiniHomeRequest.getDefaultInstance()) return this;
+        if (!other.userIds_.isEmpty()) {
+          if (userIds_.isEmpty()) {
+            userIds_ = other.userIds_;
+            bitField0_ |= 0x00000001;
+          } else {
+            ensureUserIdsIsMutable();
+            userIds_.addAll(other.userIds_);
+          }
+          onChanged();
+        }
         if (!other.getOpenId().isEmpty()) {
           openId_ = other.openId_;
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -11148,10 +11527,16 @@ public final class MessageOuterClass {
                 done = true;
                 break;
               case 10: {
-                openId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
+                java.lang.String s = input.readStringRequireUtf8();
+                ensureUserIdsIsMutable();
+                userIds_.add(s);
                 break;
               } // case 10
+              case 18: {
+                openId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -11169,13 +11554,124 @@ public final class MessageOuterClass {
       }
       private int bitField0_;
 
+      private com.google.protobuf.LazyStringArrayList userIds_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureUserIdsIsMutable() {
+        if (!userIds_.isModifiable()) {
+          userIds_ = new com.google.protobuf.LazyStringArrayList(userIds_);
+        }
+        bitField0_ |= 0x00000001;
+      }
+      /**
+       * <code>repeated string user_ids = 1;</code>
+       * @return A list containing the userIds.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getUserIdsList() {
+        userIds_.makeImmutable();
+        return userIds_;
+      }
+      /**
+       * <code>repeated string user_ids = 1;</code>
+       * @return The count of userIds.
+       */
+      public int getUserIdsCount() {
+        return userIds_.size();
+      }
+      /**
+       * <code>repeated string user_ids = 1;</code>
+       * @param index The index of the element to return.
+       * @return The userIds at the given index.
+       */
+      public java.lang.String getUserIds(int index) {
+        return userIds_.get(index);
+      }
+      /**
+       * <code>repeated string user_ids = 1;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the userIds at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getUserIdsBytes(int index) {
+        return userIds_.getByteString(index);
+      }
+      /**
+       * <code>repeated string user_ids = 1;</code>
+       * @param index The index to set the value at.
+       * @param value The userIds to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUserIds(
+          int index, java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureUserIdsIsMutable();
+        userIds_.set(index, value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string user_ids = 1;</code>
+       * @param value The userIds to add.
+       * @return This builder for chaining.
+       */
+      public Builder addUserIds(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        ensureUserIdsIsMutable();
+        userIds_.add(value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string user_ids = 1;</code>
+       * @param values The userIds to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllUserIds(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureUserIdsIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, userIds_);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string user_ids = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUserIds() {
+        userIds_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000001);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string user_ids = 1;</code>
+       * @param value The bytes of the userIds to add.
+       * @return This builder for chaining.
+       */
+      public Builder addUserIdsBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        ensureUserIdsIsMutable();
+        userIds_.add(value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object openId_ = "";
       /**
        * <pre>
-       *  string user_id = 1;
+       *无需前端传
        * </pre>
        *
-       * <code>string open_id = 1;</code>
+       * <code>string open_id = 2;</code>
        * @return The openId.
        */
       public java.lang.String getOpenId() {
@@ -11192,10 +11688,10 @@ public final class MessageOuterClass {
       }
       /**
        * <pre>
-       *  string user_id = 1;
+       *无需前端传
        * </pre>
        *
-       * <code>string open_id = 1;</code>
+       * <code>string open_id = 2;</code>
        * @return The bytes for openId.
        */
       public com.google.protobuf.ByteString
@@ -11213,10 +11709,10 @@ public final class MessageOuterClass {
       }
       /**
        * <pre>
-       *  string user_id = 1;
+       *无需前端传
        * </pre>
        *
-       * <code>string open_id = 1;</code>
+       * <code>string open_id = 2;</code>
        * @param value The openId to set.
        * @return This builder for chaining.
        */
@@ -11224,30 +11720,30 @@ public final class MessageOuterClass {
           java.lang.String value) {
         if (value == null) { throw new NullPointerException(); }
         openId_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *  string user_id = 1;
+       *无需前端传
        * </pre>
        *
-       * <code>string open_id = 1;</code>
+       * <code>string open_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearOpenId() {
         openId_ = getDefaultInstance().getOpenId();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
       /**
        * <pre>
-       *  string user_id = 1;
+       *无需前端传
        * </pre>
        *
-       * <code>string open_id = 1;</code>
+       * <code>string open_id = 2;</code>
        * @param value The bytes for openId to set.
        * @return This builder for chaining.
        */
@@ -11256,7 +11752,7 @@ public final class MessageOuterClass {
         if (value == null) { throw new NullPointerException(); }
         checkByteStringIsUtf8(value);
         openId_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -14512,50 +15008,51 @@ public final class MessageOuterClass {
       "ction\030\010 \001(\t\":\n\010SMSExtra\022\025\n\rtemplate_code" +
       "\030\001 \001(\t\022\027\n\017template_params\030\002 \001(\t\"\037\n\021GetMe" +
       "ssageRequest\022\n\n\002id\030\001 \001(\003\"\"\n\024DeleteMessag" +
-      "eRequest\022\n\n\002id\030\001 \001(\003\"\344\001\n\022ListMessageRequ" +
+      "eRequest\022\n\n\002id\030\001 \001(\003\"\366\001\n\022ListMessageRequ" +
       "est\022\"\n\004type\030\001 \001(\0162\024.hestia.message.Type\022" +
-      "\014\n\004page\030\002 \001(\r\022\020\n\010pageSize\030\003 \001(\r\022\031\n\021notic" +
-      "e_start_time\030\005 \001(\t\022\027\n\017notice_end_time\030\006 " +
-      "\001(\t\022+\n\tis_viewed\030\007 \001(\0162\030.hestia.message." +
-      "IsViewed\022\030\n\020is_update_viewed\030\010 \001(\010\022\017\n\007op" +
-      "en_id\030\t \001(\t\"L\n\023ListMessageResponse\022\r\n\005to" +
-      "tal\030\001 \001(\003\022&\n\005items\030\002 \003(\0132\027.hestia.messag" +
-      "e.Message\"\"\n\017MiniHomeRequest\022\017\n\007open_id\030" +
-      "\001 \001(\t\":\n\020MiniHomeResponse\022\023\n\013total_count" +
-      "\030\001 \001(\003\022\021\n\tnew_count\030\002 \001(\003\"\206\001\n\rCancelMess" +
-      "age\022\n\n\002id\030\001 \001(\003\022\017\n\007user_id\030\002 \001(\t\022\025\n\rbusi" +
-      "ness_uuid\030\003 \001(\t\022\023\n\013create_time\030\004 \001(\t\022\023\n\013" +
-      "update_time\030\005 \001(\t\022\027\n\017business_action\030\006 \001" +
-      "(\t\"R\n\017IsCancelRequest\022\017\n\007user_id\030\001 \001(\t\022\025" +
-      "\n\rbusiness_uuid\030\002 \001(\t\022\027\n\017business_action" +
-      "\030\003 \001(\t\"\'\n\020IsCancelResponse\022\023\n\013is_cancele" +
-      "d\030\001 \001(\010*\'\n\004Type\022\010\n\004NONE\020\000\022\014\n\010INTERNAL\020\001\022" +
-      "\007\n\003SMS\020\002*/\n\010IsViewed\022\n\n\006I_NONE\020\000\022\n\n\006I_TR" +
-      "UE\020\001\022\013\n\007I_FALSE\020\0022\357\006\n\016MessageService\022R\n\006" +
-      "Create\022\027.hestia.message.Message\032\027.hestia" +
-      ".message.Message\"\026\202\323\344\223\002\020\"\013/v1/message:\001*" +
-      "\022V\n\006Update\022\027.hestia.message.Message\032\026.go" +
-      "ogle.protobuf.Empty\"\033\202\323\344\223\002\025\032\020/v1/message" +
-      "/{id}:\001*\022`\n\006Delete\022$.hestia.message.Dele" +
-      "teMessageRequest\032\026.google.protobuf.Empty" +
-      "\"\030\202\323\344\223\002\022*\020/v1/message/{id}\022d\n\004List\022\".hes" +
-      "tia.message.ListMessageRequest\032#.hestia." +
-      "message.ListMessageResponse\"\023\202\323\344\223\002\r\022\013/v1" +
-      "/message\022l\n\010MiniHome\022\037.hestia.message.Mi" +
-      "niHomeRequest\032 .hestia.message.MiniHomeR" +
-      "esponse\"\035\202\323\344\223\002\027\022\025/v1/message-mini-home\022[" +
-      "\n\003Get\022!.hestia.message.GetMessageRequest" +
-      "\032\027.hestia.message.Message\"\030\202\323\344\223\002\022\022\020/v1/m" +
-      "essage/{id}\022?\n\006Cancel\022\035.hestia.message.C" +
-      "ancelMessage\032\026.google.protobuf.Empty\022M\n\010" +
-      "IsCancel\022\037.hestia.message.IsCancelReques" +
-      "t\032 .hestia.message.IsCancelResponse\022F\n\020C" +
-      "reateMessageSms\022\032.hestia.message.Message" +
-      "Sms\032\026.google.protobuf.Empty\022F\n\020CancelMes" +
-      "sageSms\022\032.hestia.message.MessageSms\032\026.go" +
-      "ogle.protobuf.EmptyBU\n\016hestia.messageB\021M" +
-      "essageOuterClassZ0gitlab.yzygs.com/physi" +
-      "cian/idl/go/hestia/messageb\006proto3"
+      "\014\n\004page\030\002 \001(\r\022\020\n\010pageSize\030\003 \001(\r\022\020\n\010user_" +
+      "ids\030\004 \003(\t\022\031\n\021notice_start_time\030\005 \001(\t\022\027\n\017" +
+      "notice_end_time\030\006 \001(\t\022+\n\tis_viewed\030\007 \001(\016" +
+      "2\030.hestia.message.IsViewed\022\030\n\020is_update_" +
+      "viewed\030\010 \001(\010\022\017\n\007open_id\030\t \001(\t\"L\n\023ListMes" +
+      "sageResponse\022\r\n\005total\030\001 \001(\003\022&\n\005items\030\002 \003" +
+      "(\0132\027.hestia.message.Message\"4\n\017MiniHomeR" +
+      "equest\022\020\n\010user_ids\030\001 \003(\t\022\017\n\007open_id\030\002 \001(" +
+      "\t\":\n\020MiniHomeResponse\022\023\n\013total_count\030\001 \001" +
+      "(\003\022\021\n\tnew_count\030\002 \001(\003\"\206\001\n\rCancelMessage\022" +
+      "\n\n\002id\030\001 \001(\003\022\017\n\007user_id\030\002 \001(\t\022\025\n\rbusiness" +
+      "_uuid\030\003 \001(\t\022\023\n\013create_time\030\004 \001(\t\022\023\n\013upda" +
+      "te_time\030\005 \001(\t\022\027\n\017business_action\030\006 \001(\t\"R" +
+      "\n\017IsCancelRequest\022\017\n\007user_id\030\001 \001(\t\022\025\n\rbu" +
+      "siness_uuid\030\002 \001(\t\022\027\n\017business_action\030\003 \001" +
+      "(\t\"\'\n\020IsCancelResponse\022\023\n\013is_canceled\030\001 " +
+      "\001(\010*\'\n\004Type\022\010\n\004NONE\020\000\022\014\n\010INTERNAL\020\001\022\007\n\003S" +
+      "MS\020\002*/\n\010IsViewed\022\n\n\006I_NONE\020\000\022\n\n\006I_TRUE\020\001" +
+      "\022\013\n\007I_FALSE\020\0022\357\006\n\016MessageService\022R\n\006Crea" +
+      "te\022\027.hestia.message.Message\032\027.hestia.mes" +
+      "sage.Message\"\026\202\323\344\223\002\020\"\013/v1/message:\001*\022V\n\006" +
+      "Update\022\027.hestia.message.Message\032\026.google" +
+      ".protobuf.Empty\"\033\202\323\344\223\002\025\032\020/v1/message/{id" +
+      "}:\001*\022`\n\006Delete\022$.hestia.message.DeleteMe" +
+      "ssageRequest\032\026.google.protobuf.Empty\"\030\202\323" +
+      "\344\223\002\022*\020/v1/message/{id}\022d\n\004List\022\".hestia." +
+      "message.ListMessageRequest\032#.hestia.mess" +
+      "age.ListMessageResponse\"\023\202\323\344\223\002\r\022\013/v1/mes" +
+      "sage\022l\n\010MiniHome\022\037.hestia.message.MiniHo" +
+      "meRequest\032 .hestia.message.MiniHomeRespo" +
+      "nse\"\035\202\323\344\223\002\027\022\025/v1/message-mini-home\022[\n\003Ge" +
+      "t\022!.hestia.message.GetMessageRequest\032\027.h" +
+      "estia.message.Message\"\030\202\323\344\223\002\022\022\020/v1/messa" +
+      "ge/{id}\022?\n\006Cancel\022\035.hestia.message.Cance" +
+      "lMessage\032\026.google.protobuf.Empty\022M\n\010IsCa" +
+      "ncel\022\037.hestia.message.IsCancelRequest\032 ." +
+      "hestia.message.IsCancelResponse\022F\n\020Creat" +
+      "eMessageSms\022\032.hestia.message.MessageSms\032" +
+      "\026.google.protobuf.Empty\022F\n\020CancelMessage" +
+      "Sms\022\032.hestia.message.MessageSms\032\026.google" +
+      ".protobuf.EmptyBU\n\016hestia.messageB\021Messa" +
+      "geOuterClassZ0gitlab.yzygs.com/physician" +
+      "/idl/go/hestia/messageb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -14604,7 +15101,7 @@ public final class MessageOuterClass {
     internal_static_hestia_message_ListMessageRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_message_ListMessageRequest_descriptor,
-        new java.lang.String[] { "Type", "Page", "PageSize", "NoticeStartTime", "NoticeEndTime", "IsViewed", "IsUpdateViewed", "OpenId", });
+        new java.lang.String[] { "Type", "Page", "PageSize", "UserIds", "NoticeStartTime", "NoticeEndTime", "IsViewed", "IsUpdateViewed", "OpenId", });
     internal_static_hestia_message_ListMessageResponse_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_hestia_message_ListMessageResponse_fieldAccessorTable = new
@@ -14616,7 +15113,7 @@ public final class MessageOuterClass {
     internal_static_hestia_message_MiniHomeRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_hestia_message_MiniHomeRequest_descriptor,
-        new java.lang.String[] { "OpenId", });
+        new java.lang.String[] { "UserIds", "OpenId", });
     internal_static_hestia_message_MiniHomeResponse_descriptor =
       getDescriptor().getMessageTypes().get(9);
     internal_static_hestia_message_MiniHomeResponse_fieldAccessorTable = new
