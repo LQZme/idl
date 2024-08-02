@@ -3224,6 +3224,52 @@
 				]
 			}
 		},
+		"/openapi/v1/external_treatment_plan/listByType": {
+			"get": {
+				"operationId": "OpenApiService_ExternalTreatmentPlanListByType",
+				"parameters": [
+					{
+						"description": "类型",
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "编码",
+						"in": "query",
+						"name": "code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "关键词检索",
+						"in": "query",
+						"name": "searchBody",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloExternalTreatmentPlanListByTypeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "根据外治类型检索",
+				"tags": [
+					"OpenApiService"
+				]
+			}
+		},
 		"/openapi/v1/external_treatment_plan/mechanism": {
 			"get": {
 				"operationId": "OpenApiService_ExternalTreatmentPlanMechanism",
@@ -53305,6 +53351,18 @@
 				"plan_name": {
 					"title": "方案名称",
 					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"thalloExternalTreatmentPlanListByTypeResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/thalloExternalTreatmentPlan",
+						"type": "object"
+					},
+					"type": "array"
 				}
 			},
 			"type": "object"
