@@ -19,6 +19,12 @@ service OpenApiService{
       get: "/openapi/v1/external_treatment_plan/type"
     };
   }
+  //根据外治类型检索
+  rpc ExternalTreatmentPlanListByType(ExternalTreatmentPlanListByTypeRequest) returns(ExternalTreatmentPlanListByTypeResponse){
+    option (google.api.http) = {
+      get: "/openapi/v1/external_treatment_plan/list"
+    };
+  }
   //获取机构支持的外治方案列表
   rpc ExternalTreatmentPlanMechanism(thallo.SearchPlanRequest) returns (thallo.SearchPlanResponse) {
     option (google.api.http) = {
@@ -64,6 +70,20 @@ service OpenApiService{
       body: "*"
     };
   };
+}
+
+message ExternalTreatmentPlanListByTypeRequest{
+  //类型
+  string type = 1;
+  //编码
+  string code = 2;
+  //关键词检索
+  string searchBody = 3;
+}
+
+message ExternalTreatmentPlanListByTypeResponse{
+
+  repeated ExternalTreatmentPlan items = 1;
 }
 
 message ExternalTreatmentPlanCancelReq{
