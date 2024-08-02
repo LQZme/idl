@@ -917,6 +917,16 @@ public final class MedicalRecordOutpatientChinesePrescription {
      */
     com.google.protobuf.ByteString
         getTmcUseMethodNameBytes();
+
+    /**
+     * <pre>
+     *是否代煎
+     * </pre>
+     *
+     * <code>int32 isAgent = 48;</code>
+     * @return The isAgent.
+     */
+    int getIsAgent();
   }
   /**
    * Protobuf type {@code data.medical.TMedicalRecordOutpatientChinesePrescription}
@@ -3077,6 +3087,21 @@ public final class MedicalRecordOutpatientChinesePrescription {
       }
     }
 
+    public static final int ISAGENT_FIELD_NUMBER = 48;
+    private int isAgent_ = 0;
+    /**
+     * <pre>
+     *是否代煎
+     * </pre>
+     *
+     * <code>int32 isAgent = 48;</code>
+     * @return The isAgent.
+     */
+    @java.lang.Override
+    public int getIsAgent() {
+      return isAgent_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3232,6 +3257,9 @@ public final class MedicalRecordOutpatientChinesePrescription {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tmcUseMethodName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 47, tmcUseMethodName_);
       }
+      if (isAgent_ != 0) {
+        output.writeInt32(48, isAgent_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -3386,6 +3414,10 @@ public final class MedicalRecordOutpatientChinesePrescription {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tmcUseMethodName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(47, tmcUseMethodName_);
       }
+      if (isAgent_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(48, isAgent_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -3496,6 +3528,8 @@ public final class MedicalRecordOutpatientChinesePrescription {
           .equals(other.getTmcDecoctionMethodName())) return false;
       if (!getTmcUseMethodName()
           .equals(other.getTmcUseMethodName())) return false;
+      if (getIsAgent()
+          != other.getIsAgent()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3603,6 +3637,8 @@ public final class MedicalRecordOutpatientChinesePrescription {
       hash = (53 * hash) + getTmcDecoctionMethodName().hashCode();
       hash = (37 * hash) + TMCUSEMETHODNAME_FIELD_NUMBER;
       hash = (53 * hash) + getTmcUseMethodName().hashCode();
+      hash = (37 * hash) + ISAGENT_FIELD_NUMBER;
+      hash = (53 * hash) + getIsAgent();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3782,6 +3818,7 @@ public final class MedicalRecordOutpatientChinesePrescription {
         drugId_ = "";
         tmcDecoctionMethodName_ = "";
         tmcUseMethodName_ = "";
+        isAgent_ = 0;
         return this;
       }
 
@@ -3960,6 +3997,9 @@ public final class MedicalRecordOutpatientChinesePrescription {
         }
         if (((from_bitField1_ & 0x00004000) != 0)) {
           result.tmcUseMethodName_ = tmcUseMethodName_;
+        }
+        if (((from_bitField1_ & 0x00008000) != 0)) {
+          result.isAgent_ = isAgent_;
         }
       }
 
@@ -4234,6 +4274,9 @@ public final class MedicalRecordOutpatientChinesePrescription {
           bitField1_ |= 0x00004000;
           onChanged();
         }
+        if (other.getIsAgent() != 0) {
+          setIsAgent(other.getIsAgent());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -4495,6 +4538,11 @@ public final class MedicalRecordOutpatientChinesePrescription {
                 bitField1_ |= 0x00004000;
                 break;
               } // case 378
+              case 384: {
+                isAgent_ = input.readInt32();
+                bitField1_ |= 0x00008000;
+                break;
+              } // case 384
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -8644,6 +8692,50 @@ public final class MedicalRecordOutpatientChinesePrescription {
         onChanged();
         return this;
       }
+
+      private int isAgent_ ;
+      /**
+       * <pre>
+       *是否代煎
+       * </pre>
+       *
+       * <code>int32 isAgent = 48;</code>
+       * @return The isAgent.
+       */
+      @java.lang.Override
+      public int getIsAgent() {
+        return isAgent_;
+      }
+      /**
+       * <pre>
+       *是否代煎
+       * </pre>
+       *
+       * <code>int32 isAgent = 48;</code>
+       * @param value The isAgent to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsAgent(int value) {
+
+        isAgent_ = value;
+        bitField1_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *是否代煎
+       * </pre>
+       *
+       * <code>int32 isAgent = 48;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsAgent() {
+        bitField1_ = (bitField1_ & ~0x00008000);
+        isAgent_ = 0;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -10850,6 +10942,16 @@ public final class MedicalRecordOutpatientChinesePrescription {
      */
     com.google.protobuf.ByteString
         getTmcUseMethodNameBytes();
+
+    /**
+     * <pre>
+     *是否代煎
+     * </pre>
+     *
+     * <code>int32 isAgent = 46;</code>
+     * @return The isAgent.
+     */
+    int getIsAgent();
   }
   /**
    * Protobuf type {@code data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest}
@@ -12914,6 +13016,21 @@ public final class MedicalRecordOutpatientChinesePrescription {
       }
     }
 
+    public static final int ISAGENT_FIELD_NUMBER = 46;
+    private int isAgent_ = 0;
+    /**
+     * <pre>
+     *是否代煎
+     * </pre>
+     *
+     * <code>int32 isAgent = 46;</code>
+     * @return The isAgent.
+     */
+    @java.lang.Override
+    public int getIsAgent() {
+      return isAgent_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -13063,6 +13180,9 @@ public final class MedicalRecordOutpatientChinesePrescription {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tmcUseMethodName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 45, tmcUseMethodName_);
       }
+      if (isAgent_ != 0) {
+        output.writeInt32(46, isAgent_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -13211,6 +13331,10 @@ public final class MedicalRecordOutpatientChinesePrescription {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tmcUseMethodName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(45, tmcUseMethodName_);
       }
+      if (isAgent_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(46, isAgent_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -13317,6 +13441,8 @@ public final class MedicalRecordOutpatientChinesePrescription {
           .equals(other.getTmcDecoctionMethodName())) return false;
       if (!getTmcUseMethodName()
           .equals(other.getTmcUseMethodName())) return false;
+      if (getIsAgent()
+          != other.getIsAgent()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -13420,6 +13546,8 @@ public final class MedicalRecordOutpatientChinesePrescription {
       hash = (53 * hash) + getTmcDecoctionMethodName().hashCode();
       hash = (37 * hash) + TMCUSEMETHODNAME_FIELD_NUMBER;
       hash = (53 * hash) + getTmcUseMethodName().hashCode();
+      hash = (37 * hash) + ISAGENT_FIELD_NUMBER;
+      hash = (53 * hash) + getIsAgent();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -13597,6 +13725,7 @@ public final class MedicalRecordOutpatientChinesePrescription {
         id_ = 0L;
         tmcDecoctionMethodName_ = "";
         tmcUseMethodName_ = "";
+        isAgent_ = 0;
         return this;
       }
 
@@ -13769,6 +13898,9 @@ public final class MedicalRecordOutpatientChinesePrescription {
         }
         if (((from_bitField1_ & 0x00001000) != 0)) {
           result.tmcUseMethodName_ = tmcUseMethodName_;
+        }
+        if (((from_bitField1_ & 0x00002000) != 0)) {
+          result.isAgent_ = isAgent_;
         }
       }
 
@@ -14033,6 +14165,9 @@ public final class MedicalRecordOutpatientChinesePrescription {
           bitField1_ |= 0x00001000;
           onChanged();
         }
+        if (other.getIsAgent() != 0) {
+          setIsAgent(other.getIsAgent());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -14284,6 +14419,11 @@ public final class MedicalRecordOutpatientChinesePrescription {
                 bitField1_ |= 0x00001000;
                 break;
               } // case 362
+              case 368: {
+                isAgent_ = input.readInt32();
+                bitField1_ |= 0x00002000;
+                break;
+              } // case 368
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -18246,6 +18386,50 @@ public final class MedicalRecordOutpatientChinesePrescription {
         checkByteStringIsUtf8(value);
         tmcUseMethodName_ = value;
         bitField1_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+
+      private int isAgent_ ;
+      /**
+       * <pre>
+       *是否代煎
+       * </pre>
+       *
+       * <code>int32 isAgent = 46;</code>
+       * @return The isAgent.
+       */
+      @java.lang.Override
+      public int getIsAgent() {
+        return isAgent_;
+      }
+      /**
+       * <pre>
+       *是否代煎
+       * </pre>
+       *
+       * <code>int32 isAgent = 46;</code>
+       * @param value The isAgent to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsAgent(int value) {
+
+        isAgent_ = value;
+        bitField1_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *是否代煎
+       * </pre>
+       *
+       * <code>int32 isAgent = 46;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsAgent() {
+        bitField1_ = (bitField1_ & ~0x00002000);
+        isAgent_ = 0;
         onChanged();
         return this;
       }
@@ -20454,6 +20638,16 @@ public final class MedicalRecordOutpatientChinesePrescription {
      */
     com.google.protobuf.ByteString
         getTmcUseMethodNameBytes();
+
+    /**
+     * <pre>
+     *是否代煎
+     * </pre>
+     *
+     * <code>int32 isAgent = 46;</code>
+     * @return The isAgent.
+     */
+    int getIsAgent();
   }
   /**
    * Protobuf type {@code data.medical.UpdateTMedicalRecordOutpatientChinesePrescriptionRequest}
@@ -22518,6 +22712,21 @@ public final class MedicalRecordOutpatientChinesePrescription {
       }
     }
 
+    public static final int ISAGENT_FIELD_NUMBER = 46;
+    private int isAgent_ = 0;
+    /**
+     * <pre>
+     *是否代煎
+     * </pre>
+     *
+     * <code>int32 isAgent = 46;</code>
+     * @return The isAgent.
+     */
+    @java.lang.Override
+    public int getIsAgent() {
+      return isAgent_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -22667,6 +22876,9 @@ public final class MedicalRecordOutpatientChinesePrescription {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tmcUseMethodName_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 45, tmcUseMethodName_);
       }
+      if (isAgent_ != 0) {
+        output.writeInt32(46, isAgent_);
+      }
       getUnknownFields().writeTo(output);
     }
 
@@ -22815,6 +23027,10 @@ public final class MedicalRecordOutpatientChinesePrescription {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(tmcUseMethodName_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(45, tmcUseMethodName_);
       }
+      if (isAgent_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(46, isAgent_);
+      }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
       return size;
@@ -22921,6 +23137,8 @@ public final class MedicalRecordOutpatientChinesePrescription {
           .equals(other.getTmcDecoctionMethodName())) return false;
       if (!getTmcUseMethodName()
           .equals(other.getTmcUseMethodName())) return false;
+      if (getIsAgent()
+          != other.getIsAgent()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -23024,6 +23242,8 @@ public final class MedicalRecordOutpatientChinesePrescription {
       hash = (53 * hash) + getTmcDecoctionMethodName().hashCode();
       hash = (37 * hash) + TMCUSEMETHODNAME_FIELD_NUMBER;
       hash = (53 * hash) + getTmcUseMethodName().hashCode();
+      hash = (37 * hash) + ISAGENT_FIELD_NUMBER;
+      hash = (53 * hash) + getIsAgent();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -23201,6 +23421,7 @@ public final class MedicalRecordOutpatientChinesePrescription {
         drugId_ = "";
         tmcDecoctionMethodName_ = "";
         tmcUseMethodName_ = "";
+        isAgent_ = 0;
         return this;
       }
 
@@ -23373,6 +23594,9 @@ public final class MedicalRecordOutpatientChinesePrescription {
         }
         if (((from_bitField1_ & 0x00001000) != 0)) {
           result.tmcUseMethodName_ = tmcUseMethodName_;
+        }
+        if (((from_bitField1_ & 0x00002000) != 0)) {
+          result.isAgent_ = isAgent_;
         }
       }
 
@@ -23637,6 +23861,9 @@ public final class MedicalRecordOutpatientChinesePrescription {
           bitField1_ |= 0x00001000;
           onChanged();
         }
+        if (other.getIsAgent() != 0) {
+          setIsAgent(other.getIsAgent());
+        }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -23888,6 +24115,11 @@ public final class MedicalRecordOutpatientChinesePrescription {
                 bitField1_ |= 0x00001000;
                 break;
               } // case 362
+              case 368: {
+                isAgent_ = input.readInt32();
+                bitField1_ |= 0x00002000;
+                break;
+              } // case 368
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -27850,6 +28082,50 @@ public final class MedicalRecordOutpatientChinesePrescription {
         checkByteStringIsUtf8(value);
         tmcUseMethodName_ = value;
         bitField1_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+
+      private int isAgent_ ;
+      /**
+       * <pre>
+       *是否代煎
+       * </pre>
+       *
+       * <code>int32 isAgent = 46;</code>
+       * @return The isAgent.
+       */
+      @java.lang.Override
+      public int getIsAgent() {
+        return isAgent_;
+      }
+      /**
+       * <pre>
+       *是否代煎
+       * </pre>
+       *
+       * <code>int32 isAgent = 46;</code>
+       * @param value The isAgent to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsAgent(int value) {
+
+        isAgent_ = value;
+        bitField1_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       *是否代煎
+       * </pre>
+       *
+       * <code>int32 isAgent = 46;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsAgent() {
+        bitField1_ = (bitField1_ & ~0x00002000);
+        isAgent_ = 0;
         onChanged();
         return this;
       }
@@ -30858,7 +31134,7 @@ public final class MedicalRecordOutpatientChinesePrescription {
     java.lang.String[] descriptorData = {
       "\n6data/TMedicalRecordOutpatientChinesePr" +
       "escription.proto\022\014data.medical\032\034google/a" +
-      "pi/annotations.proto\"\323\t\n+TMedicalRecordO" +
+      "pi/annotations.proto\"\344\t\n+TMedicalRecordO" +
       "utpatientChinesePrescription\022\n\n\002id\030\001 \001(\003" +
       "\022\037\n\027medicalOrganizationCode\030\002 \001(\t\022\030\n\020out" +
       "patientNumber\030\003 \001(\t\022\032\n\022prescriptionNumbe" +
@@ -30889,118 +31165,120 @@ public final class MedicalRecordOutpatientChinesePrescription {
       "No\030) \001(\t\022\020\n\010giveMode\030* \001(\t\022\024\n\014storeHouse" +
       "Id\030+ \001(\t\022\016\n\006subSno\030, \001(\005\022\016\n\006drugId\030- \001(\t" +
       "\022\036\n\026tmcDecoctionMethodName\030. \001(\t\022\030\n\020tmcU" +
-      "seMethodName\030/ \001(\t\"C\n5GetTMedicalRecordO" +
-      "utpatientChinesePrescriptionRequest\022\n\n\002i" +
-      "d\030\001 \001(\003\"\232\001\n<CreateTMedicalRecordOutpatie" +
-      "ntChinesePrescriptionListRequest\022Z\n\ncrea" +
-      "teList\030\001 \003(\0132F.data.medical.CreateTMedic" +
-      "alRecordOutpatientChinesePrescriptionReq" +
-      "uest\"\270\t\n8CreateTMedicalRecordOutpatientC" +
-      "hinesePrescriptionRequest\022\037\n\027medicalOrga" +
-      "nizationCode\030\001 \001(\t\022\030\n\020outpatientNumber\030\002" +
-      " \001(\t\022\032\n\022prescriptionNumber\030\003 \001(\t\022\030\n\020pres" +
-      "criptionType\030\004 \001(\t\022\036\n\026prescriptionCreate" +
-      "Date\030\005 \001(\t\022\030\n\020prescriptionDays\030\006 \001(\005\022\"\n\032" +
-      "prescriptionDepartmentName\030\007 \001(\t\022 \n\030pres" +
-      "criptionDepartmentId\030\010 \001(\t\022\023\n\013patientNam" +
-      "e\030\t \001(\t\022\021\n\tpatientId\030\n \001(\t\022\013\n\003sex\030\013 \001(\t\022" +
-      "\017\n\007ageYear\030\014 \001(\t\022\020\n\010ageMonth\030\r \001(\t\022\034\n\024we" +
-      "sternDiseaseCoding\030\016 \001(\t\022\026\n\016tmcDiseaseCo" +
-      "de\030\017 \001(\t\022\027\n\017tmcSymptomsCode\030\020 \001(\t\022\020\n\010dru" +
-      "gName\030\021 \001(\t\022\020\n\010drugUnit\030\022 \001(\t\022\026\n\016drugDos" +
-      "ageCode\030\023 \001(\t\022\027\n\017drugDosageCount\030\024 \001(\t\022\026" +
-      "\n\016drugDosageUnit\030\025 \001(\t\022\037\n\027drugDosageFreq" +
-      "uencyCode\030\026 \001(\t\022\027\n\017drugChannelCode\030\027 \001(\t" +
-      "\022\027\n\017drugDosageTotal\030\030 \001(\t\022\035\n\025prescriptio" +
-      "nDrugsCode\030\031 \001(\t\022\031\n\021tmcDecoctionCount\030\032 " +
-      "\001(\t\022\032\n\022tmcDecoctionMethod\030\033 \001(\t\022\024\n\014tmcUs" +
-      "eMethod\030\034 \001(\t\022\016\n\006method\030\035 \001(\t\022\037\n\027prescri" +
-      "ptionDrugsDoctor\030\036 \001(\t\022!\n\031prescriptionEx" +
-      "amineDoctor\030\037 \001(\t\022!\n\031prescriptionFormula" +
-      "Doctor\030  \001(\t\022\037\n\027prescriptionCheckDoctor\030" +
-      "! \001(\t\022\037\n\027prescriptionGrantDoctor\030\" \001(\t\022\030" +
-      "\n\020prescriptionNote\030# \001(\t\022\037\n\027prescription" +
-      "DrugsAmount\030$ \001(\001\022 \n\030tmcDecoctionPrescri" +
-      "ption\030% \001(\t\022\024\n\014outpatientNo\030& \001(\t\022\020\n\010giv" +
-      "eMode\030\' \001(\t\022\024\n\014storeHouseId\030( \001(\t\022\016\n\006sub" +
-      "Sno\030) \001(\005\022\016\n\006drugId\030* \001(\t\022\n\n\002id\030+ \001(\003\022\036\n" +
-      "\026tmcDecoctionMethodName\030, \001(\t\022\030\n\020tmcUseM" +
-      "ethodName\030- \001(\t\"K\n9CreateTMedicalRecordO" +
-      "utpatientChinesePrescriptionResponse\022\016\n\006" +
-      "result\030\001 \001(\005\"\232\001\n<UpdateTMedicalRecordOut" +
-      "patientChinesePrescriptionListRequest\022Z\n" +
-      "\nupdateList\030\001 \003(\0132F.data.medical.UpdateT" +
-      "MedicalRecordOutpatientChinesePrescripti" +
-      "onRequest\"\270\t\n8UpdateTMedicalRecordOutpat" +
-      "ientChinesePrescriptionRequest\022\n\n\002id\030\001 \001" +
-      "(\003\022\037\n\027medicalOrganizationCode\030\002 \001(\t\022\030\n\020o" +
-      "utpatientNumber\030\003 \001(\t\022\032\n\022prescriptionNum" +
-      "ber\030\004 \001(\t\022\030\n\020prescriptionType\030\005 \001(\t\022\036\n\026p" +
-      "rescriptionCreateDate\030\006 \001(\t\022\030\n\020prescript" +
-      "ionDays\030\007 \001(\005\022\"\n\032prescriptionDepartmentN" +
-      "ame\030\010 \001(\t\022 \n\030prescriptionDepartmentId\030\t " +
-      "\001(\t\022\023\n\013patientName\030\n \001(\t\022\021\n\tpatientId\030\013 " +
-      "\001(\t\022\013\n\003sex\030\014 \001(\t\022\017\n\007ageYear\030\r \001(\t\022\020\n\010age" +
-      "Month\030\016 \001(\t\022\034\n\024westernDiseaseCoding\030\017 \001(" +
-      "\t\022\026\n\016tmcDiseaseCode\030\020 \001(\t\022\027\n\017tmcSymptoms" +
-      "Code\030\021 \001(\t\022\020\n\010drugName\030\022 \001(\t\022\020\n\010drugUnit" +
-      "\030\023 \001(\t\022\026\n\016drugDosageCode\030\024 \001(\t\022\027\n\017drugDo" +
-      "sageCount\030\025 \001(\t\022\026\n\016drugDosageUnit\030\026 \001(\t\022" +
-      "\037\n\027drugDosageFrequencyCode\030\027 \001(\t\022\027\n\017drug" +
-      "ChannelCode\030\030 \001(\t\022\027\n\017drugDosageTotal\030\031 \001" +
-      "(\t\022\035\n\025prescriptionDrugsCode\030\032 \001(\t\022\031\n\021tmc" +
-      "DecoctionCount\030\033 \001(\t\022\032\n\022tmcDecoctionMeth" +
-      "od\030\034 \001(\t\022\024\n\014tmcUseMethod\030\035 \001(\t\022\016\n\006method" +
-      "\030\036 \001(\t\022\037\n\027prescriptionDrugsDoctor\030\037 \001(\t\022" +
-      "!\n\031prescriptionExamineDoctor\030  \001(\t\022!\n\031pr" +
-      "escriptionFormulaDoctor\030! \001(\t\022\037\n\027prescri" +
-      "ptionCheckDoctor\030\" \001(\t\022\037\n\027prescriptionGr" +
-      "antDoctor\030# \001(\t\022\030\n\020prescriptionNote\030$ \001(" +
-      "\t\022\037\n\027prescriptionDrugsAmount\030% \001(\001\022 \n\030tm" +
-      "cDecoctionPrescription\030& \001(\t\022\024\n\014outpatie" +
-      "ntNo\030\' \001(\t\022\020\n\010giveMode\030( \001(\t\022\024\n\014storeHou" +
-      "seId\030) \001(\t\022\016\n\006subSno\030* \001(\005\022\016\n\006drugId\030+ \001" +
-      "(\t\022\036\n\026tmcDecoctionMethodName\030, \001(\t\022\030\n\020tm" +
-      "cUseMethodName\030- \001(\t\"K\n9UpdateTMedicalRe" +
-      "cordOutpatientChinesePrescriptionRespons" +
-      "e\022\016\n\006result\030\001 \001(\005\"\265\001\n7QueryTMedicalRecor" +
-      "dOutpatientChinesePrescriptionRequest\022\n\n" +
-      "\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022\021\n\tstartTim" +
-      "e\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007pageNum\030\005 \001(" +
-      "\005\022\020\n\010pageSize\030\006 \001(\005\022\024\n\014outpatientNo\030\007 \001(" +
-      "\t\"\221\001\n6ListMedicalRecordOutpatientChinese" +
-      "PrescriptionResponse\022H\n\005items\030\001 \003(\01329.da" +
-      "ta.medical.TMedicalRecordOutpatientChine" +
-      "sePrescription\022\r\n\005count\030\002 \001(\0032\233\010\n1Medica" +
-      "lRecordOutpatientChinesePrescriptionServ" +
-      "ice\022\345\001\n.GetTMedicalRecordOutpatientChine" +
-      "sePrescription\022C.data.medical.GetTMedica" +
+      "seMethodName\030/ \001(\t\022\017\n\007isAgent\0300 \001(\005\"C\n5G" +
+      "etTMedicalRecordOutpatientChinesePrescri" +
+      "ptionRequest\022\n\n\002id\030\001 \001(\003\"\232\001\n<CreateTMedi" +
+      "calRecordOutpatientChinesePrescriptionLi" +
+      "stRequest\022Z\n\ncreateList\030\001 \003(\0132F.data.med" +
+      "ical.CreateTMedicalRecordOutpatientChine" +
+      "sePrescriptionRequest\"\311\t\n8CreateTMedical" +
+      "RecordOutpatientChinesePrescriptionReque" +
+      "st\022\037\n\027medicalOrganizationCode\030\001 \001(\t\022\030\n\020o" +
+      "utpatientNumber\030\002 \001(\t\022\032\n\022prescriptionNum" +
+      "ber\030\003 \001(\t\022\030\n\020prescriptionType\030\004 \001(\t\022\036\n\026p" +
+      "rescriptionCreateDate\030\005 \001(\t\022\030\n\020prescript" +
+      "ionDays\030\006 \001(\005\022\"\n\032prescriptionDepartmentN" +
+      "ame\030\007 \001(\t\022 \n\030prescriptionDepartmentId\030\010 " +
+      "\001(\t\022\023\n\013patientName\030\t \001(\t\022\021\n\tpatientId\030\n " +
+      "\001(\t\022\013\n\003sex\030\013 \001(\t\022\017\n\007ageYear\030\014 \001(\t\022\020\n\010age" +
+      "Month\030\r \001(\t\022\034\n\024westernDiseaseCoding\030\016 \001(" +
+      "\t\022\026\n\016tmcDiseaseCode\030\017 \001(\t\022\027\n\017tmcSymptoms" +
+      "Code\030\020 \001(\t\022\020\n\010drugName\030\021 \001(\t\022\020\n\010drugUnit" +
+      "\030\022 \001(\t\022\026\n\016drugDosageCode\030\023 \001(\t\022\027\n\017drugDo" +
+      "sageCount\030\024 \001(\t\022\026\n\016drugDosageUnit\030\025 \001(\t\022" +
+      "\037\n\027drugDosageFrequencyCode\030\026 \001(\t\022\027\n\017drug" +
+      "ChannelCode\030\027 \001(\t\022\027\n\017drugDosageTotal\030\030 \001" +
+      "(\t\022\035\n\025prescriptionDrugsCode\030\031 \001(\t\022\031\n\021tmc" +
+      "DecoctionCount\030\032 \001(\t\022\032\n\022tmcDecoctionMeth" +
+      "od\030\033 \001(\t\022\024\n\014tmcUseMethod\030\034 \001(\t\022\016\n\006method" +
+      "\030\035 \001(\t\022\037\n\027prescriptionDrugsDoctor\030\036 \001(\t\022" +
+      "!\n\031prescriptionExamineDoctor\030\037 \001(\t\022!\n\031pr" +
+      "escriptionFormulaDoctor\030  \001(\t\022\037\n\027prescri" +
+      "ptionCheckDoctor\030! \001(\t\022\037\n\027prescriptionGr" +
+      "antDoctor\030\" \001(\t\022\030\n\020prescriptionNote\030# \001(" +
+      "\t\022\037\n\027prescriptionDrugsAmount\030$ \001(\001\022 \n\030tm" +
+      "cDecoctionPrescription\030% \001(\t\022\024\n\014outpatie" +
+      "ntNo\030& \001(\t\022\020\n\010giveMode\030\' \001(\t\022\024\n\014storeHou" +
+      "seId\030( \001(\t\022\016\n\006subSno\030) \001(\005\022\016\n\006drugId\030* \001" +
+      "(\t\022\n\n\002id\030+ \001(\003\022\036\n\026tmcDecoctionMethodName" +
+      "\030, \001(\t\022\030\n\020tmcUseMethodName\030- \001(\t\022\017\n\007isAg" +
+      "ent\030. \001(\005\"K\n9CreateTMedicalRecordOutpati" +
+      "entChinesePrescriptionResponse\022\016\n\006result" +
+      "\030\001 \001(\005\"\232\001\n<UpdateTMedicalRecordOutpatien" +
+      "tChinesePrescriptionListRequest\022Z\n\nupdat" +
+      "eList\030\001 \003(\0132F.data.medical.UpdateTMedica" +
       "lRecordOutpatientChinesePrescriptionRequ" +
-      "est\0329.data.medical.TMedicalRecordOutpati" +
-      "entChinesePrescription\"3\202\323\344\223\002-\022+/v1/medi" +
-      "cal/record/out_patient/chinese/{id}\022\200\002\n1" +
-      "CreateTMedicalRecordOutpatientChinesePre" +
-      "scription\022J.data.medical.CreateTMedicalR" +
-      "ecordOutpatientChinesePrescriptionListRe" +
-      "quest\032G.data.medical.CreateTMedicalRecor" +
+      "est\"\311\t\n8UpdateTMedicalRecordOutpatientCh" +
+      "inesePrescriptionRequest\022\n\n\002id\030\001 \001(\003\022\037\n\027" +
+      "medicalOrganizationCode\030\002 \001(\t\022\030\n\020outpati" +
+      "entNumber\030\003 \001(\t\022\032\n\022prescriptionNumber\030\004 " +
+      "\001(\t\022\030\n\020prescriptionType\030\005 \001(\t\022\036\n\026prescri" +
+      "ptionCreateDate\030\006 \001(\t\022\030\n\020prescriptionDay" +
+      "s\030\007 \001(\005\022\"\n\032prescriptionDepartmentName\030\010 " +
+      "\001(\t\022 \n\030prescriptionDepartmentId\030\t \001(\t\022\023\n" +
+      "\013patientName\030\n \001(\t\022\021\n\tpatientId\030\013 \001(\t\022\013\n" +
+      "\003sex\030\014 \001(\t\022\017\n\007ageYear\030\r \001(\t\022\020\n\010ageMonth\030" +
+      "\016 \001(\t\022\034\n\024westernDiseaseCoding\030\017 \001(\t\022\026\n\016t" +
+      "mcDiseaseCode\030\020 \001(\t\022\027\n\017tmcSymptomsCode\030\021" +
+      " \001(\t\022\020\n\010drugName\030\022 \001(\t\022\020\n\010drugUnit\030\023 \001(\t" +
+      "\022\026\n\016drugDosageCode\030\024 \001(\t\022\027\n\017drugDosageCo" +
+      "unt\030\025 \001(\t\022\026\n\016drugDosageUnit\030\026 \001(\t\022\037\n\027dru" +
+      "gDosageFrequencyCode\030\027 \001(\t\022\027\n\017drugChanne" +
+      "lCode\030\030 \001(\t\022\027\n\017drugDosageTotal\030\031 \001(\t\022\035\n\025" +
+      "prescriptionDrugsCode\030\032 \001(\t\022\031\n\021tmcDecoct" +
+      "ionCount\030\033 \001(\t\022\032\n\022tmcDecoctionMethod\030\034 \001" +
+      "(\t\022\024\n\014tmcUseMethod\030\035 \001(\t\022\016\n\006method\030\036 \001(\t" +
+      "\022\037\n\027prescriptionDrugsDoctor\030\037 \001(\t\022!\n\031pre" +
+      "scriptionExamineDoctor\030  \001(\t\022!\n\031prescrip" +
+      "tionFormulaDoctor\030! \001(\t\022\037\n\027prescriptionC" +
+      "heckDoctor\030\" \001(\t\022\037\n\027prescriptionGrantDoc" +
+      "tor\030# \001(\t\022\030\n\020prescriptionNote\030$ \001(\t\022\037\n\027p" +
+      "rescriptionDrugsAmount\030% \001(\001\022 \n\030tmcDecoc" +
+      "tionPrescription\030& \001(\t\022\024\n\014outpatientNo\030\'" +
+      " \001(\t\022\020\n\010giveMode\030( \001(\t\022\024\n\014storeHouseId\030)" +
+      " \001(\t\022\016\n\006subSno\030* \001(\005\022\016\n\006drugId\030+ \001(\t\022\036\n\026" +
+      "tmcDecoctionMethodName\030, \001(\t\022\030\n\020tmcUseMe" +
+      "thodName\030- \001(\t\022\017\n\007isAgent\030. \001(\005\"K\n9Updat" +
+      "eTMedicalRecordOutpatientChinesePrescrip" +
+      "tionResponse\022\016\n\006result\030\001 \001(\005\"\265\001\n7QueryTM" +
+      "edicalRecordOutpatientChinesePrescriptio" +
+      "nRequest\022\n\n\002id\030\001 \001(\003\022\021\n\tpatientId\030\002 \001(\t\022" +
+      "\021\n\tstartTime\030\003 \001(\t\022\017\n\007endTime\030\004 \001(\t\022\017\n\007p" +
+      "ageNum\030\005 \001(\005\022\020\n\010pageSize\030\006 \001(\005\022\024\n\014outpat" +
+      "ientNo\030\007 \001(\t\"\221\001\n6ListMedicalRecordOutpat" +
+      "ientChinesePrescriptionResponse\022H\n\005items" +
+      "\030\001 \003(\01329.data.medical.TMedicalRecordOutp" +
+      "atientChinesePrescription\022\r\n\005count\030\002 \001(\003" +
+      "2\233\010\n1MedicalRecordOutpatientChinesePresc" +
+      "riptionService\022\345\001\n.GetTMedicalRecordOutp" +
+      "atientChinesePrescription\022C.data.medical" +
+      ".GetTMedicalRecordOutpatientChinesePresc" +
+      "riptionRequest\0329.data.medical.TMedicalRe" +
+      "cordOutpatientChinesePrescription\"3\202\323\344\223\002" +
+      "-\022+/v1/medical/record/out_patient/chines" +
+      "e/{id}\022\200\002\n1CreateTMedicalRecordOutpatien" +
+      "tChinesePrescription\022J.data.medical.Crea" +
+      "teTMedicalRecordOutpatientChinesePrescri" +
+      "ptionListRequest\032G.data.medical.CreateTM" +
+      "edicalRecordOutpatientChinesePrescriptio" +
+      "nResponse\"6\202\323\344\223\0020\"+/v1/medical/record/ou" +
+      "t_patient/chinese/info:\001*\022\200\002\n1UpdateTMed" +
+      "icalRecordOutpatientChinesePrescription\022" +
+      "J.data.medical.UpdateTMedicalRecordOutpa" +
+      "tientChinesePrescriptionListRequest\032G.da" +
+      "ta.medical.UpdateTMedicalRecordOutpatien" +
+      "tChinesePrescriptionResponse\"6\202\323\344\223\0020\032+/v" +
+      "1/medical/record/out_patient/chinese/inf" +
+      "o:\001*\022\367\001\n0QueryTMedicalRecordOutpatientCh" +
+      "inesePrescription\022E.data.medical.QueryTM" +
+      "edicalRecordOutpatientChinesePrescriptio" +
+      "nRequest\032D.data.medical.ListMedicalRecor" +
       "dOutpatientChinesePrescriptionResponse\"6" +
       "\202\323\344\223\0020\"+/v1/medical/record/out_patient/c" +
-      "hinese/info:\001*\022\200\002\n1UpdateTMedicalRecordO" +
-      "utpatientChinesePrescription\022J.data.medi" +
-      "cal.UpdateTMedicalRecordOutpatientChines" +
-      "ePrescriptionListRequest\032G.data.medical." +
-      "UpdateTMedicalRecordOutpatientChinesePre" +
-      "scriptionResponse\"6\202\323\344\223\0020\032+/v1/medical/r" +
-      "ecord/out_patient/chinese/info:\001*\022\367\001\n0Qu" +
-      "eryTMedicalRecordOutpatientChinesePrescr" +
-      "iption\022E.data.medical.QueryTMedicalRecor" +
-      "dOutpatientChinesePrescriptionRequest\032D." +
-      "data.medical.ListMedicalRecordOutpatient" +
-      "ChinesePrescriptionResponse\"6\202\323\344\223\0020\"+/v1" +
-      "/medical/record/out_patient/chinese/list" +
-      ":\001*Bb\n\014data.medicalB*MedicalRecordOutpat" +
-      "ientChinesePrescriptionZ&gitlab.yzygs.co" +
-      "m/physician/idl/go/datab\006proto3"
+      "hinese/list:\001*Bb\n\014data.medicalB*MedicalR" +
+      "ecordOutpatientChinesePrescriptionZ&gitl" +
+      "ab.yzygs.com/physician/idl/go/datab\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -31012,7 +31290,7 @@ public final class MedicalRecordOutpatientChinesePrescription {
     internal_static_data_medical_TMedicalRecordOutpatientChinesePrescription_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_TMedicalRecordOutpatientChinesePrescription_descriptor,
-        new java.lang.String[] { "Id", "MedicalOrganizationCode", "OutpatientNumber", "PrescriptionNumber", "PrescriptionType", "PrescriptionCreateDate", "PrescriptionDays", "PrescriptionDepartmentName", "PrescriptionDepartmentId", "PatientName", "PatientId", "Sex", "AgeYear", "AgeMonth", "WesternDiseaseCoding", "TmcDiseaseCode", "TmcSymptomsCode", "DrugName", "DrugUnit", "DrugDosageCode", "DrugDosageCount", "DrugDosageUnit", "DrugDosageFrequencyCode", "DrugChannelCode", "DrugDosageTotal", "PrescriptionDrugsCode", "TmcDecoctionCount", "TmcDecoctionMethod", "TmcUseMethod", "Method", "PrescriptionDrugsDoctor", "PrescriptionExamineDoctor", "PrescriptionFormulaDoctor", "PrescriptionCheckDoctor", "PrescriptionGrantDoctor", "PrescriptionNote", "PrescriptionDrugsAmount", "TmcDecoctionPrescription", "CreateTime", "UpdateTime", "OutpatientNo", "GiveMode", "StoreHouseId", "SubSno", "DrugId", "TmcDecoctionMethodName", "TmcUseMethodName", });
+        new java.lang.String[] { "Id", "MedicalOrganizationCode", "OutpatientNumber", "PrescriptionNumber", "PrescriptionType", "PrescriptionCreateDate", "PrescriptionDays", "PrescriptionDepartmentName", "PrescriptionDepartmentId", "PatientName", "PatientId", "Sex", "AgeYear", "AgeMonth", "WesternDiseaseCoding", "TmcDiseaseCode", "TmcSymptomsCode", "DrugName", "DrugUnit", "DrugDosageCode", "DrugDosageCount", "DrugDosageUnit", "DrugDosageFrequencyCode", "DrugChannelCode", "DrugDosageTotal", "PrescriptionDrugsCode", "TmcDecoctionCount", "TmcDecoctionMethod", "TmcUseMethod", "Method", "PrescriptionDrugsDoctor", "PrescriptionExamineDoctor", "PrescriptionFormulaDoctor", "PrescriptionCheckDoctor", "PrescriptionGrantDoctor", "PrescriptionNote", "PrescriptionDrugsAmount", "TmcDecoctionPrescription", "CreateTime", "UpdateTime", "OutpatientNo", "GiveMode", "StoreHouseId", "SubSno", "DrugId", "TmcDecoctionMethodName", "TmcUseMethodName", "IsAgent", });
     internal_static_data_medical_GetTMedicalRecordOutpatientChinesePrescriptionRequest_descriptor =
       getDescriptor().getMessageTypes().get(1);
     internal_static_data_medical_GetTMedicalRecordOutpatientChinesePrescriptionRequest_fieldAccessorTable = new
@@ -31030,7 +31308,7 @@ public final class MedicalRecordOutpatientChinesePrescription {
     internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionRequest_descriptor,
-        new java.lang.String[] { "MedicalOrganizationCode", "OutpatientNumber", "PrescriptionNumber", "PrescriptionType", "PrescriptionCreateDate", "PrescriptionDays", "PrescriptionDepartmentName", "PrescriptionDepartmentId", "PatientName", "PatientId", "Sex", "AgeYear", "AgeMonth", "WesternDiseaseCoding", "TmcDiseaseCode", "TmcSymptomsCode", "DrugName", "DrugUnit", "DrugDosageCode", "DrugDosageCount", "DrugDosageUnit", "DrugDosageFrequencyCode", "DrugChannelCode", "DrugDosageTotal", "PrescriptionDrugsCode", "TmcDecoctionCount", "TmcDecoctionMethod", "TmcUseMethod", "Method", "PrescriptionDrugsDoctor", "PrescriptionExamineDoctor", "PrescriptionFormulaDoctor", "PrescriptionCheckDoctor", "PrescriptionGrantDoctor", "PrescriptionNote", "PrescriptionDrugsAmount", "TmcDecoctionPrescription", "OutpatientNo", "GiveMode", "StoreHouseId", "SubSno", "DrugId", "Id", "TmcDecoctionMethodName", "TmcUseMethodName", });
+        new java.lang.String[] { "MedicalOrganizationCode", "OutpatientNumber", "PrescriptionNumber", "PrescriptionType", "PrescriptionCreateDate", "PrescriptionDays", "PrescriptionDepartmentName", "PrescriptionDepartmentId", "PatientName", "PatientId", "Sex", "AgeYear", "AgeMonth", "WesternDiseaseCoding", "TmcDiseaseCode", "TmcSymptomsCode", "DrugName", "DrugUnit", "DrugDosageCode", "DrugDosageCount", "DrugDosageUnit", "DrugDosageFrequencyCode", "DrugChannelCode", "DrugDosageTotal", "PrescriptionDrugsCode", "TmcDecoctionCount", "TmcDecoctionMethod", "TmcUseMethod", "Method", "PrescriptionDrugsDoctor", "PrescriptionExamineDoctor", "PrescriptionFormulaDoctor", "PrescriptionCheckDoctor", "PrescriptionGrantDoctor", "PrescriptionNote", "PrescriptionDrugsAmount", "TmcDecoctionPrescription", "OutpatientNo", "GiveMode", "StoreHouseId", "SubSno", "DrugId", "Id", "TmcDecoctionMethodName", "TmcUseMethodName", "IsAgent", });
     internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionResponse_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_data_medical_CreateTMedicalRecordOutpatientChinesePrescriptionResponse_fieldAccessorTable = new
@@ -31048,7 +31326,7 @@ public final class MedicalRecordOutpatientChinesePrescription {
     internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionRequest_descriptor,
-        new java.lang.String[] { "Id", "MedicalOrganizationCode", "OutpatientNumber", "PrescriptionNumber", "PrescriptionType", "PrescriptionCreateDate", "PrescriptionDays", "PrescriptionDepartmentName", "PrescriptionDepartmentId", "PatientName", "PatientId", "Sex", "AgeYear", "AgeMonth", "WesternDiseaseCoding", "TmcDiseaseCode", "TmcSymptomsCode", "DrugName", "DrugUnit", "DrugDosageCode", "DrugDosageCount", "DrugDosageUnit", "DrugDosageFrequencyCode", "DrugChannelCode", "DrugDosageTotal", "PrescriptionDrugsCode", "TmcDecoctionCount", "TmcDecoctionMethod", "TmcUseMethod", "Method", "PrescriptionDrugsDoctor", "PrescriptionExamineDoctor", "PrescriptionFormulaDoctor", "PrescriptionCheckDoctor", "PrescriptionGrantDoctor", "PrescriptionNote", "PrescriptionDrugsAmount", "TmcDecoctionPrescription", "OutpatientNo", "GiveMode", "StoreHouseId", "SubSno", "DrugId", "TmcDecoctionMethodName", "TmcUseMethodName", });
+        new java.lang.String[] { "Id", "MedicalOrganizationCode", "OutpatientNumber", "PrescriptionNumber", "PrescriptionType", "PrescriptionCreateDate", "PrescriptionDays", "PrescriptionDepartmentName", "PrescriptionDepartmentId", "PatientName", "PatientId", "Sex", "AgeYear", "AgeMonth", "WesternDiseaseCoding", "TmcDiseaseCode", "TmcSymptomsCode", "DrugName", "DrugUnit", "DrugDosageCode", "DrugDosageCount", "DrugDosageUnit", "DrugDosageFrequencyCode", "DrugChannelCode", "DrugDosageTotal", "PrescriptionDrugsCode", "TmcDecoctionCount", "TmcDecoctionMethod", "TmcUseMethod", "Method", "PrescriptionDrugsDoctor", "PrescriptionExamineDoctor", "PrescriptionFormulaDoctor", "PrescriptionCheckDoctor", "PrescriptionGrantDoctor", "PrescriptionNote", "PrescriptionDrugsAmount", "TmcDecoctionPrescription", "OutpatientNo", "GiveMode", "StoreHouseId", "SubSno", "DrugId", "TmcDecoctionMethodName", "TmcUseMethodName", "IsAgent", });
     internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionResponse_descriptor =
       getDescriptor().getMessageTypes().get(7);
     internal_static_data_medical_UpdateTMedicalRecordOutpatientChinesePrescriptionResponse_fieldAccessorTable = new

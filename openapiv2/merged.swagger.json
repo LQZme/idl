@@ -36292,6 +36292,11 @@
 					"title": "主键id",
 					"type": "string"
 				},
+				"isAgent": {
+					"format": "int32",
+					"title": "是否代煎",
+					"type": "integer"
+				},
 				"medicalOrganizationCode": {
 					"title": "医疗机构组织机构代码WS218-2002",
 					"type": "string"
@@ -41256,6 +41261,11 @@
 					"title": "主键id",
 					"type": "string"
 				},
+				"isAgent": {
+					"format": "int32",
+					"title": "是否代煎",
+					"type": "integer"
+				},
 				"medicalOrganizationCode": {
 					"title": "医疗机构组织机构代码WS218-2002",
 					"type": "string"
@@ -44395,6 +44405,11 @@
 					"format": "int64",
 					"title": "主键id",
 					"type": "string"
+				},
+				"isAgent": {
+					"format": "int32",
+					"title": "是否代煎",
+					"type": "integer"
 				},
 				"medicalOrganizationCode": {
 					"title": "医疗机构组织机构代码WS218-2002",
