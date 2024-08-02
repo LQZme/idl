@@ -23,20 +23,10 @@ public final class ThalloOpenApi {
      *类型
      * </pre>
      *
-     * <code>string type = 1;</code>
+     * <code>int32 type = 1;</code>
      * @return The type.
      */
-    java.lang.String getType();
-    /**
-     * <pre>
-     *类型
-     * </pre>
-     *
-     * <code>string type = 1;</code>
-     * @return The bytes for type.
-     */
-    com.google.protobuf.ByteString
-        getTypeBytes();
+    int getType();
 
     /**
      * <pre>
@@ -91,7 +81,6 @@ public final class ThalloOpenApi {
       super(builder);
     }
     private ExternalTreatmentPlanListByTypeRequest() {
-      type_ = "";
       code_ = "";
       searchBody_ = "";
     }
@@ -117,50 +106,18 @@ public final class ThalloOpenApi {
     }
 
     public static final int TYPE_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object type_ = "";
+    private int type_ = 0;
     /**
      * <pre>
      *类型
      * </pre>
      *
-     * <code>string type = 1;</code>
+     * <code>int32 type = 1;</code>
      * @return The type.
      */
     @java.lang.Override
-    public java.lang.String getType() {
-      java.lang.Object ref = type_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        type_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *类型
-     * </pre>
-     *
-     * <code>string type = 1;</code>
-     * @return The bytes for type.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getTypeBytes() {
-      java.lang.Object ref = type_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        type_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public int getType() {
+      return type_;
     }
 
     public static final int CODE_FIELD_NUMBER = 2;
@@ -271,8 +228,8 @@ public final class ThalloOpenApi {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(type_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, type_);
+      if (type_ != 0) {
+        output.writeInt32(1, type_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 2, code_);
@@ -289,8 +246,9 @@ public final class ThalloOpenApi {
       if (size != -1) return size;
 
       size = 0;
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(type_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, type_);
+      if (type_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(1, type_);
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, code_);
@@ -313,8 +271,8 @@ public final class ThalloOpenApi {
       }
       thallo.ThalloOpenApi.ExternalTreatmentPlanListByTypeRequest other = (thallo.ThalloOpenApi.ExternalTreatmentPlanListByTypeRequest) obj;
 
-      if (!getType()
-          .equals(other.getType())) return false;
+      if (getType()
+          != other.getType()) return false;
       if (!getCode()
           .equals(other.getCode())) return false;
       if (!getSearchBody()
@@ -331,7 +289,7 @@ public final class ThalloOpenApi {
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getType().hashCode();
+      hash = (53 * hash) + getType();
       hash = (37 * hash) + CODE_FIELD_NUMBER;
       hash = (53 * hash) + getCode().hashCode();
       hash = (37 * hash) + SEARCHBODY_FIELD_NUMBER;
@@ -467,7 +425,7 @@ public final class ThalloOpenApi {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        type_ = "";
+        type_ = 0;
         code_ = "";
         searchBody_ = "";
         return this;
@@ -558,10 +516,8 @@ public final class ThalloOpenApi {
 
       public Builder mergeFrom(thallo.ThalloOpenApi.ExternalTreatmentPlanListByTypeRequest other) {
         if (other == thallo.ThalloOpenApi.ExternalTreatmentPlanListByTypeRequest.getDefaultInstance()) return this;
-        if (!other.getType().isEmpty()) {
-          type_ = other.type_;
-          bitField0_ |= 0x00000001;
-          onChanged();
+        if (other.getType() != 0) {
+          setType(other.getType());
         }
         if (!other.getCode().isEmpty()) {
           code_ = other.code_;
@@ -599,11 +555,11 @@ public final class ThalloOpenApi {
               case 0:
                 done = true;
                 break;
-              case 10: {
-                type_ = input.readStringRequireUtf8();
+              case 8: {
+                type_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
+              } // case 8
               case 18: {
                 code_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
@@ -631,60 +587,30 @@ public final class ThalloOpenApi {
       }
       private int bitField0_;
 
-      private java.lang.Object type_ = "";
+      private int type_ ;
       /**
        * <pre>
        *类型
        * </pre>
        *
-       * <code>string type = 1;</code>
+       * <code>int32 type = 1;</code>
        * @return The type.
        */
-      public java.lang.String getType() {
-        java.lang.Object ref = type_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          type_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public int getType() {
+        return type_;
       }
       /**
        * <pre>
        *类型
        * </pre>
        *
-       * <code>string type = 1;</code>
-       * @return The bytes for type.
-       */
-      public com.google.protobuf.ByteString
-          getTypeBytes() {
-        java.lang.Object ref = type_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          type_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *类型
-       * </pre>
-       *
-       * <code>string type = 1;</code>
+       * <code>int32 type = 1;</code>
        * @param value The type to set.
        * @return This builder for chaining.
        */
-      public Builder setType(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setType(int value) {
+
         type_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
@@ -695,30 +621,12 @@ public final class ThalloOpenApi {
        *类型
        * </pre>
        *
-       * <code>string type = 1;</code>
+       * <code>int32 type = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearType() {
-        type_ = getDefaultInstance().getType();
         bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *类型
-       * </pre>
-       *
-       * <code>string type = 1;</code>
-       * @param value The bytes for type to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTypeBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        type_ = value;
-        bitField0_ |= 0x00000001;
+        type_ = 0;
         onChanged();
         return this;
       }
@@ -2371,7 +2279,7 @@ public final class ThalloOpenApi {
       "o/medicaladvice/MedicalAdviceService.pro" +
       "to\032\037thallo/order/OrderService.proto\"X\n&E" +
       "xternalTreatmentPlanListByTypeRequest\022\014\n" +
-      "\004type\030\001 \001(\t\022\014\n\004code\030\002 \001(\t\022\022\n\nsearchBody\030" +
+      "\004type\030\001 \001(\005\022\014\n\004code\030\002 \001(\t\022\022\n\nsearchBody\030" +
       "\003 \001(\t\"W\n\'ExternalTreatmentPlanListByType" +
       "Response\022,\n\005items\030\001 \003(\0132\035.thallo.Externa" +
       "lTreatmentPlan\".\n\036ExternalTreatmentPlanC" +

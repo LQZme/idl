@@ -3230,10 +3230,11 @@
 				"parameters": [
 					{
 						"description": "类型",
+						"format": "int32",
 						"in": "query",
 						"name": "type",
 						"required": false,
-						"type": "string"
+						"type": "integer"
 					},
 					{
 						"description": "编码",
