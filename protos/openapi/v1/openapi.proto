@@ -32,6 +32,8 @@ import "thallo/plantype/plantype.proto";
 import "thallo/medicaladvice/MedicalAdviceService.proto";
 import "thallo/order/OrderService.proto";
 import "gaea/medicament_store.proto";
+import "gitlab.yzygs.com/physician/idl/go/thallo/medicaladvice";
+
 
 service Openapi{
   //认证
@@ -312,6 +314,14 @@ service Openapi{
   rpc CreateOrUpdate(gaea.MedicamentStoreBatchAddRequest) returns (google.protobuf.Empty) {
     option (google.api.http) = {
       post: "/openapi/v1/drug"
+      body: "*"
+    };
+  };
+
+  // 保存外治方案
+  rpc MedicalAdviceUpdate(medicaladvice.ExternalTreatmentMedicalAdviceDetail) returns (medicaladvice.CreateUpdateResponse) {
+    option (google.api.http) = {
+      post: "/openapi/v1/medicalAdvice/update"
       body: "*"
     };
   };
