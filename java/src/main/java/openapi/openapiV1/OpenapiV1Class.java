@@ -10957,7 +10957,7 @@ public final class OpenapiV1Class {
       "me\030\016 \001(\tB\010\n\006_modelB\007\n\005_typeB\017\n\r_producti" +
       "onNoB\022\n\020_softwareVersionB\022\n\020_hardwareVer" +
       "sionB\014\n\n_modelCode\"1\n!AddDeviceAndBindMe" +
-      "chanismResponse\022\014\n\004flag\030\001 \001(\0102\331+\n\007Openap" +
+      "chanismResponse\022\014\n\004flag\030\001 \001(\0102\352,\n\007Openap" +
       "i\022V\n\004Auth\022\027.openapi.v1.AuthRequest\032\030.ope" +
       "napi.v1.AuthResponse\"\033\202\323\344\223\002\025\"\020/openapi/v" +
       "1/auth:\001*\022t\n\022CreateOrganization\022!.openap" +
@@ -11097,9 +11097,13 @@ public final class OpenapiV1Class {
       "\"\"\202\323\344\223\002\034\022\032/openapi/v1/mechanism/info\022k\n\016" +
       "CreateOrUpdate\022$.gaea.MedicamentStoreBat" +
       "chAddRequest\032\026.google.protobuf.Empty\"\033\202\323" +
-      "\344\223\002\025\"\020/openapi/v1/drug:\001*BI\n\topenapiV1B\016" +
-      "OpenapiV1ClassZ,gitlab.yzygs.com/physici" +
-      "an/idl/go/openapi/v1b\006proto3"
+      "\344\223\002\025\"\020/openapi/v1/drug:\001*\022\216\001\n\023MedicalAdv" +
+      "iceUpdate\022,.thallo.ExternalTreatmentMedi" +
+      "calAdviceDetail\032\034.thallo.CreateUpdateRes" +
+      "ponse\"+\202\323\344\223\002%\" /openapi/v1/medicalAdvice" +
+      "/update:\001*BI\n\topenapiV1B\016OpenapiV1ClassZ" +
+      ",gitlab.yzygs.com/physician/idl/go/opena" +
+      "pi/v1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -1075,6 +1075,39 @@
         ]
       }
     },
+    "/openapi/v1/medicalAdvice/update": {
+      "post": {
+        "summary": "保存外治方案",
+        "operationId": "Openapi_MedicalAdviceUpdate",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloCreateUpdateResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/thalloExternalTreatmentMedicalAdviceDetail"
+            }
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
     "/openapi/v1/organization": {
       "post": {
         "summary": "创建机构",
@@ -6056,6 +6089,31 @@
         }
       },
       "title": "耗材信息"
+    },
+    "thalloCreateUpdateResponse": {
+      "type": "object",
+      "properties": {
+        "detail": {
+          "$ref": "#/definitions/thalloExternalTreatmentMedicalAdviceDetail",
+          "title": "外治医嘱详情信息"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        },
+        "exec_ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "title": "执行id列表(project detail id)"
+        }
+      }
     },
     "thalloCustomStep": {
       "type": "object",

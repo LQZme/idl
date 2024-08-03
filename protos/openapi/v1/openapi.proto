@@ -34,6 +34,7 @@ import "thallo/medicaladvice/MedicalAdviceService.proto";
 import "thallo/order/OrderService.proto";
 import "gaea/medicament_store.proto";
 
+
 service Openapi{
   //认证
   rpc Auth(AuthRequest) returns (AuthResponse){
@@ -324,6 +325,14 @@ service Openapi{
       body: "*"
     };
   }
+
+  // 保存外治方案
+  rpc MedicalAdviceUpdate(thallo.ExternalTreatmentMedicalAdviceDetail) returns (thallo.CreateUpdateResponse) {
+    option (google.api.http) = {
+      post: "/openapi/v1/medicalAdvice/update"
+      body: "*"
+    };
+  };
 }
 //认证请求
 message AuthRequest{
