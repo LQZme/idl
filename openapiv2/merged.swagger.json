@@ -4578,6 +4578,40 @@
 				]
 			}
 		},
+		"/openapi/v1/prescription": {
+			"post": {
+				"operationId": "Openapi_CreatePrescription",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/v1CreatePrescriptionRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"properties": {},
+							"type": "object"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "创建饮片、颗粒等处方信息",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/report/detail/{report_id}": {
 			"get": {
 				"operationId": "Openapi_MedicalReportDetail",
@@ -55399,6 +55433,50 @@
 				},
 				"parent_code": {
 					"title": "需要创建的组织的上级code",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"v1CreatePrescriptionRequest": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/medicalCreateTMedicalRecordOutpatientChinesePrescriptionRequest",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"medicalOrganizationCode": {
+					"title": "医疗机构组织机构代码WS218-2002",
+					"type": "string"
+				},
+				"method": {
+					"title": "治则治法GB/T16751.3",
+					"type": "string"
+				},
+				"outpatientNo": {
+					"title": "门诊流水号",
+					"type": "string"
+				},
+				"outpatientNumber": {
+					"title": "门急诊号",
+					"type": "string"
+				},
+				"patientId": {
+					"title": "患者id",
+					"type": "string"
+				},
+				"tmcDiseaseCode": {
+					"title": "中医病名代码GB/T15657",
+					"type": "string"
+				},
+				"tmcSymptomsCode": {
+					"title": "中医症候代码GB/T15657",
+					"type": "string"
+				},
+				"westernDiseaseCoding": {
+					"title": "西医诊断编码ICD-10",
 					"type": "string"
 				}
 			},

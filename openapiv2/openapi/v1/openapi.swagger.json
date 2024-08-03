@@ -2196,6 +2196,40 @@
         ]
       }
     },
+    "/openapi/v1/prescription": {
+      "post": {
+        "summary": "创建饮片、颗粒等处方信息",
+        "operationId": "Openapi_CreatePrescription",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "type": "object",
+              "properties": {}
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/v1CreatePrescriptionRequest"
+            }
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
     "/openapi/v1/report/detail/{report_id}": {
       "get": {
         "summary": "根据报告id获取报告结构化数据 //todo 包装报告平台的接口，返回string",
@@ -3718,6 +3752,200 @@
           "type": "integer",
           "format": "int32",
           "title": "添加结果"
+        }
+      }
+    },
+    "medicalCreateTMedicalRecordOutpatientChinesePrescriptionRequest": {
+      "type": "object",
+      "properties": {
+        "medicalOrganizationCode": {
+          "type": "string",
+          "title": "医疗机构组织机构代码WS218-2002"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "门急诊号"
+        },
+        "prescriptionNumber": {
+          "type": "string",
+          "title": "处方编号"
+        },
+        "prescriptionType": {
+          "type": "string",
+          "title": "处方类别代码 1 中药饮片处方 2 中成药处方"
+        },
+        "prescriptionCreateDate": {
+          "type": "string",
+          "title": "处方开立日期"
+        },
+        "prescriptionDays": {
+          "type": "integer",
+          "format": "int32",
+          "title": "处方有效天数"
+        },
+        "prescriptionDepartmentName": {
+          "type": "string",
+          "title": "处方开立科室名称"
+        },
+        "prescriptionDepartmentId": {
+          "type": "string",
+          "title": "处方开立科室id"
+        },
+        "patientName": {
+          "type": "string",
+          "title": "患者姓名"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "sex": {
+          "type": "string",
+          "title": "性别代码 GB/T2261.1"
+        },
+        "ageYear": {
+          "type": "string",
+          "title": "年龄(岁)"
+        },
+        "ageMonth": {
+          "type": "string",
+          "title": "年龄(月)"
+        },
+        "westernDiseaseCoding": {
+          "type": "string",
+          "title": "西医诊断编码ICD-10"
+        },
+        "tmcDiseaseCode": {
+          "type": "string",
+          "title": "中医病名代码GB/T15657"
+        },
+        "tmcSymptomsCode": {
+          "type": "string",
+          "title": "中医症候代码GB/T15657"
+        },
+        "drugName": {
+          "type": "string",
+          "title": "药物名称"
+        },
+        "drugUnit": {
+          "type": "string",
+          "title": "药物规格"
+        },
+        "drugDosageCode": {
+          "type": "string",
+          "title": "药物剂型代码 CV08.50.002"
+        },
+        "drugDosageCount": {
+          "type": "string",
+          "title": "药物使用次剂量"
+        },
+        "drugDosageUnit": {
+          "type": "string",
+          "title": "药物使用剂量单位"
+        },
+        "drugDosageFrequencyCode": {
+          "type": "string",
+          "title": "药物使用频次代码CV06.00.228"
+        },
+        "drugChannelCode": {
+          "type": "string",
+          "title": "用药途径代码CV06.00.102"
+        },
+        "drugDosageTotal": {
+          "type": "string",
+          "title": "药物使用总剂量"
+        },
+        "prescriptionDrugsCode": {
+          "type": "string",
+          "title": "处方药品租号"
+        },
+        "tmcDecoctionCount": {
+          "type": "string",
+          "title": "中药饮片剂数"
+        },
+        "tmcDecoctionMethod": {
+          "type": "string",
+          "title": "处方加工code"
+        },
+        "tmcUseMethod": {
+          "type": "string",
+          "title": "药品加工code"
+        },
+        "method": {
+          "type": "string",
+          "title": "治则治法GB/T16751.3"
+        },
+        "prescriptionDrugsDoctor": {
+          "type": "string",
+          "title": "处方开立医师签名"
+        },
+        "prescriptionExamineDoctor": {
+          "type": "string",
+          "title": "处方审核药剂师签名"
+        },
+        "prescriptionFormulaDoctor": {
+          "type": "string",
+          "title": "处方调配药剂师签名"
+        },
+        "prescriptionCheckDoctor": {
+          "type": "string",
+          "title": "处方核对药剂师签名"
+        },
+        "prescriptionGrantDoctor": {
+          "type": "string",
+          "title": "处方发药药剂师签名"
+        },
+        "prescriptionNote": {
+          "type": "string",
+          "title": "处方备注信息"
+        },
+        "prescriptionDrugsAmount": {
+          "type": "number",
+          "format": "double",
+          "title": "处方药品金额"
+        },
+        "tmcDecoctionPrescription": {
+          "type": "string",
+          "title": "中药饮片处方"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
+        },
+        "giveMode": {
+          "type": "string",
+          "title": "给药方式"
+        },
+        "storeHouseId": {
+          "type": "string",
+          "title": "药房id"
+        },
+        "subSno": {
+          "type": "integer",
+          "format": "int32",
+          "title": "药材索引"
+        },
+        "drugId": {
+          "type": "string",
+          "title": "药物id"
+        },
+        "id": {
+          "type": "string",
+          "format": "int64",
+          "title": "主键id"
+        },
+        "tmcDecoctionMethodName": {
+          "type": "string",
+          "title": "处方加工名称"
+        },
+        "tmcUseMethodName": {
+          "type": "string",
+          "title": "药品加工名称"
+        },
+        "isAgent": {
+          "type": "integer",
+          "format": "int32",
+          "title": "是否代煎"
         }
       }
     },
@@ -7136,6 +7364,50 @@
         "parent_code": {
           "type": "string",
           "title": "需要创建的组织的上级code"
+        }
+      }
+    },
+    "v1CreatePrescriptionRequest": {
+      "type": "object",
+      "properties": {
+        "medicalOrganizationCode": {
+          "type": "string",
+          "title": "医疗机构组织机构代码WS218-2002"
+        },
+        "outpatientNumber": {
+          "type": "string",
+          "title": "门急诊号"
+        },
+        "patientId": {
+          "type": "string",
+          "title": "患者id"
+        },
+        "westernDiseaseCoding": {
+          "type": "string",
+          "title": "西医诊断编码ICD-10"
+        },
+        "tmcDiseaseCode": {
+          "type": "string",
+          "title": "中医病名代码GB/T15657"
+        },
+        "tmcSymptomsCode": {
+          "type": "string",
+          "title": "中医症候代码GB/T15657"
+        },
+        "method": {
+          "type": "string",
+          "title": "治则治法GB/T16751.3"
+        },
+        "outpatientNo": {
+          "type": "string",
+          "title": "门诊流水号"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicalCreateTMedicalRecordOutpatientChinesePrescriptionRequest"
+          }
         }
       }
     },

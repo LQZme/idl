@@ -116,6 +116,8 @@ type OpenapiClient interface {
 	GetMechanismInfo(ctx context.Context, in *mechanism_info.QueryMechanismInfoParams, opts ...grpc.CallOption) (*mechanism_info.MechanismInfoItem, error)
 	// 第三方药品入库
 	CreateOrUpdate(ctx context.Context, in *gaea.MedicamentStoreBatchAddRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 创建饮片、颗粒等处方信息
+	CreatePrescription(ctx context.Context, in *CreatePrescriptionRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 保存外治方案
 	MedicalAdviceUpdate(ctx context.Context, in *medicaladvice.ExternalTreatmentMedicalAdviceDetail, opts ...grpc.CallOption) (*medicaladvice.CreateUpdateResponse, error)
 }
@@ -479,6 +481,15 @@ func (c *openapiClient) CreateOrUpdate(ctx context.Context, in *gaea.MedicamentS
 	return out, nil
 }
 
+func (c *openapiClient) CreatePrescription(ctx context.Context, in *CreatePrescriptionRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+	out := new(emptypb.Empty)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/CreatePrescription", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *openapiClient) MedicalAdviceUpdate(ctx context.Context, in *medicaladvice.ExternalTreatmentMedicalAdviceDetail, opts ...grpc.CallOption) (*medicaladvice.CreateUpdateResponse, error) {
 	out := new(medicaladvice.CreateUpdateResponse)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/MedicalAdviceUpdate", in, out, opts...)
@@ -572,6 +583,8 @@ type OpenapiServer interface {
 	GetMechanismInfo(context.Context, *mechanism_info.QueryMechanismInfoParams) (*mechanism_info.MechanismInfoItem, error)
 	// 第三方药品入库
 	CreateOrUpdate(context.Context, *gaea.MedicamentStoreBatchAddRequest) (*emptypb.Empty, error)
+	// 创建饮片、颗粒等处方信息
+	CreatePrescription(context.Context, *CreatePrescriptionRequest) (*emptypb.Empty, error)
 	// 保存外治方案
 	MedicalAdviceUpdate(context.Context, *medicaladvice.ExternalTreatmentMedicalAdviceDetail) (*medicaladvice.CreateUpdateResponse, error)
 	mustEmbedUnimplementedOpenapiServer()
@@ -697,6 +710,9 @@ func (UnimplementedOpenapiServer) GetMechanismInfo(context.Context, *mechanism_i
 }
 func (UnimplementedOpenapiServer) CreateOrUpdate(context.Context, *gaea.MedicamentStoreBatchAddRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateOrUpdate not implemented")
+}
+func (UnimplementedOpenapiServer) CreatePrescription(context.Context, *CreatePrescriptionRequest) (*emptypb.Empty, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method CreatePrescription not implemented")
 }
 func (UnimplementedOpenapiServer) MedicalAdviceUpdate(context.Context, *medicaladvice.ExternalTreatmentMedicalAdviceDetail) (*medicaladvice.CreateUpdateResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MedicalAdviceUpdate not implemented")
@@ -1416,6 +1432,24 @@ func _Openapi_CreateOrUpdate_Handler(srv interface{}, ctx context.Context, dec f
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_CreatePrescription_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(CreatePrescriptionRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).CreatePrescription(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/CreatePrescription",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).CreatePrescription(ctx, req.(*CreatePrescriptionRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _Openapi_MedicalAdviceUpdate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(medicaladvice.ExternalTreatmentMedicalAdviceDetail)
 	if err := dec(in); err != nil {
@@ -1596,6 +1630,10 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "CreateOrUpdate",
 			Handler:    _Openapi_CreateOrUpdate_Handler,
+		},
+		{
+			MethodName: "CreatePrescription",
+			Handler:    _Openapi_CreatePrescription_Handler,
 		},
 		{
 			MethodName: "MedicalAdviceUpdate",

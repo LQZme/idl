@@ -1224,6 +1224,37 @@ public final class OpenapiGrpc {
     return getCreateOrUpdateMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.CreatePrescriptionRequest,
+      com.google.protobuf.Empty> getCreatePrescriptionMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "CreatePrescription",
+      requestType = openapiV1.OpenapiV1Class.CreatePrescriptionRequest.class,
+      responseType = com.google.protobuf.Empty.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.CreatePrescriptionRequest,
+      com.google.protobuf.Empty> getCreatePrescriptionMethod() {
+    io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.CreatePrescriptionRequest, com.google.protobuf.Empty> getCreatePrescriptionMethod;
+    if ((getCreatePrescriptionMethod = OpenapiGrpc.getCreatePrescriptionMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getCreatePrescriptionMethod = OpenapiGrpc.getCreatePrescriptionMethod) == null) {
+          OpenapiGrpc.getCreatePrescriptionMethod = getCreatePrescriptionMethod =
+              io.grpc.MethodDescriptor.<openapiV1.OpenapiV1Class.CreatePrescriptionRequest, com.google.protobuf.Empty>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "CreatePrescription"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  openapiV1.OpenapiV1Class.CreatePrescriptionRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  com.google.protobuf.Empty.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("CreatePrescription"))
+              .build();
+        }
+      }
+    }
+    return getCreatePrescriptionMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail,
       thallo.ThalloMedicalAdvice.CreateUpdateResponse> getMedicalAdviceUpdateMethod;
 
@@ -1697,6 +1728,16 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     * 创建饮片、颗粒等处方信息
+     * </pre>
+     */
+    public void createPrescription(openapiV1.OpenapiV1Class.CreatePrescriptionRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getCreatePrescriptionMethod(), responseObserver);
+    }
+
+    /**
+     * <pre>
      * 保存外治方案
      * </pre>
      */
@@ -1980,6 +2021,13 @@ public final class OpenapiGrpc {
                 gaea.MedicamentStore.MedicamentStoreBatchAddRequest,
                 com.google.protobuf.Empty>(
                   this, METHODID_CREATE_OR_UPDATE)))
+          .addMethod(
+            getCreatePrescriptionMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                openapiV1.OpenapiV1Class.CreatePrescriptionRequest,
+                com.google.protobuf.Empty>(
+                  this, METHODID_CREATE_PRESCRIPTION)))
           .addMethod(
             getMedicalAdviceUpdateMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
@@ -2438,6 +2486,17 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     * 创建饮片、颗粒等处方信息
+     * </pre>
+     */
+    public void createPrescription(openapiV1.OpenapiV1Class.CreatePrescriptionRequest request,
+        io.grpc.stub.StreamObserver<com.google.protobuf.Empty> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getCreatePrescriptionMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     * <pre>
      * 保存外治方案
      * </pre>
      */
@@ -2852,6 +2911,16 @@ public final class OpenapiGrpc {
     public com.google.protobuf.Empty createOrUpdate(gaea.MedicamentStore.MedicamentStoreBatchAddRequest request) {
       return io.grpc.stub.ClientCalls.blockingUnaryCall(
           getChannel(), getCreateOrUpdateMethod(), getCallOptions(), request);
+    }
+
+    /**
+     * <pre>
+     * 创建饮片、颗粒等处方信息
+     * </pre>
+     */
+    public com.google.protobuf.Empty createPrescription(openapiV1.OpenapiV1Class.CreatePrescriptionRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getCreatePrescriptionMethod(), getCallOptions(), request);
     }
 
     /**
@@ -3312,6 +3381,17 @@ public final class OpenapiGrpc {
 
     /**
      * <pre>
+     * 创建饮片、颗粒等处方信息
+     * </pre>
+     */
+    public com.google.common.util.concurrent.ListenableFuture<com.google.protobuf.Empty> createPrescription(
+        openapiV1.OpenapiV1Class.CreatePrescriptionRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getCreatePrescriptionMethod(), getCallOptions()), request);
+    }
+
+    /**
+     * <pre>
      * 保存外治方案
      * </pre>
      */
@@ -3361,7 +3441,8 @@ public final class OpenapiGrpc {
   private static final int METHODID_UPDATE_DEVICE = 36;
   private static final int METHODID_GET_MECHANISM_INFO = 37;
   private static final int METHODID_CREATE_OR_UPDATE = 38;
-  private static final int METHODID_MEDICAL_ADVICE_UPDATE = 39;
+  private static final int METHODID_CREATE_PRESCRIPTION = 39;
+  private static final int METHODID_MEDICAL_ADVICE_UPDATE = 40;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -3536,6 +3617,10 @@ public final class OpenapiGrpc {
           serviceImpl.createOrUpdate((gaea.MedicamentStore.MedicamentStoreBatchAddRequest) request,
               (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
           break;
+        case METHODID_CREATE_PRESCRIPTION:
+          serviceImpl.createPrescription((openapiV1.OpenapiV1Class.CreatePrescriptionRequest) request,
+              (io.grpc.stub.StreamObserver<com.google.protobuf.Empty>) responseObserver);
+          break;
         case METHODID_MEDICAL_ADVICE_UPDATE:
           serviceImpl.medicalAdviceUpdate((thallo.ThalloMedicalAdvice.ExternalTreatmentMedicalAdviceDetail) request,
               (io.grpc.stub.StreamObserver<thallo.ThalloMedicalAdvice.CreateUpdateResponse>) responseObserver);
@@ -3640,6 +3725,7 @@ public final class OpenapiGrpc {
               .addMethod(getUpdateDeviceMethod())
               .addMethod(getGetMechanismInfoMethod())
               .addMethod(getCreateOrUpdateMethod())
+              .addMethod(getCreatePrescriptionMethod())
               .addMethod(getMedicalAdviceUpdateMethod())
               .build();
         }

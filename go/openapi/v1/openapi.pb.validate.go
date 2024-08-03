@@ -1420,3 +1420,155 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = AddDeviceAndBindMechanismResponseValidationError{}
+
+// Validate checks the field values on CreatePrescriptionRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *CreatePrescriptionRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on CreatePrescriptionRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// CreatePrescriptionRequestMultiError, or nil if none found.
+func (m *CreatePrescriptionRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *CreatePrescriptionRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MedicalOrganizationCode
+
+	// no validation rules for OutpatientNumber
+
+	// no validation rules for PatientId
+
+	// no validation rules for WesternDiseaseCoding
+
+	// no validation rules for TmcDiseaseCode
+
+	// no validation rules for TmcSymptomsCode
+
+	// no validation rules for Method
+
+	// no validation rules for OutpatientNo
+
+	for idx, item := range m.GetItems() {
+		_, _ = idx, item
+
+		if all {
+			switch v := interface{}(item).(type) {
+			case interface{ ValidateAll() error }:
+				if err := v.ValidateAll(); err != nil {
+					errors = append(errors, CreatePrescriptionRequestValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			case interface{ Validate() error }:
+				if err := v.Validate(); err != nil {
+					errors = append(errors, CreatePrescriptionRequestValidationError{
+						field:  fmt.Sprintf("Items[%v]", idx),
+						reason: "embedded message failed validation",
+						cause:  err,
+					})
+				}
+			}
+		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
+			if err := v.Validate(); err != nil {
+				return CreatePrescriptionRequestValidationError{
+					field:  fmt.Sprintf("Items[%v]", idx),
+					reason: "embedded message failed validation",
+					cause:  err,
+				}
+			}
+		}
+
+	}
+
+	if len(errors) > 0 {
+		return CreatePrescriptionRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// CreatePrescriptionRequestMultiError is an error wrapping multiple validation
+// errors returned by CreatePrescriptionRequest.ValidateAll() if the
+// designated constraints aren't met.
+type CreatePrescriptionRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m CreatePrescriptionRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m CreatePrescriptionRequestMultiError) AllErrors() []error { return m }
+
+// CreatePrescriptionRequestValidationError is the validation error returned by
+// CreatePrescriptionRequest.Validate if the designated constraints aren't met.
+type CreatePrescriptionRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e CreatePrescriptionRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e CreatePrescriptionRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e CreatePrescriptionRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e CreatePrescriptionRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e CreatePrescriptionRequestValidationError) ErrorName() string {
+	return "CreatePrescriptionRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e CreatePrescriptionRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sCreatePrescriptionRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = CreatePrescriptionRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = CreatePrescriptionRequestValidationError{}
