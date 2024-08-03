@@ -32,7 +32,6 @@ import "thallo/plantype/plantype.proto";
 import "thallo/medicaladvice/MedicalAdviceService.proto";
 import "thallo/order/OrderService.proto";
 import "gaea/medicament_store.proto";
-import "gitlab.yzygs.com/physician/idl/go/thallo/medicaladvice";
 
 
 service Openapi{
@@ -319,7 +318,7 @@ service Openapi{
   };
 
   // 保存外治方案
-  rpc MedicalAdviceUpdate(medicaladvice.ExternalTreatmentMedicalAdviceDetail) returns (medicaladvice.CreateUpdateResponse) {
+  rpc MedicalAdviceUpdate(thallo.ExternalTreatmentMedicalAdviceDetail) returns (thallo.CreateUpdateResponse) {
     option (google.api.http) = {
       post: "/openapi/v1/medicalAdvice/update"
       body: "*"
