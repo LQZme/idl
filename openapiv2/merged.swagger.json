@@ -48057,6 +48057,11 @@
 					"title": "年龄(岁)",
 					"type": "string"
 				},
+				"is_agent": {
+					"format": "int32",
+					"title": "是否代煎",
+					"type": "integer"
+				},
 				"items": {
 					"items": {
 						"$ref": "#/definitions/medicalTMedicalRecordOutpatientChinesePrescription",
