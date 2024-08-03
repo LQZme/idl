@@ -15,6 +15,7 @@ import "data/TInfraredCheck.proto";
 import "data/TAlgoRecord.proto";
 import "data/TInfraredMedicalReport.proto";
 import "data/TMedicalRecordInspect.proto";
+import "data/TMedicalRecordOutpatientChinesePrescription.proto";
 import "apollo/external_treatment_plan/external_treatment_plan.proto";
 import "apollo/medical_record/medical_record.proto";
 import "apollo/external_treatment_execution_plan/external_treatment_execution_plan.proto";
@@ -315,6 +316,14 @@ service Openapi{
       body: "*"
     };
   };
+
+  // 创建饮片、颗粒等处方信息
+  rpc CreatePrescription(CreatePrescriptionRequest) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/openapi/v1/prescription"
+      body: "*"
+    };
+  }
 }
 //认证请求
 message AuthRequest{
@@ -379,4 +388,24 @@ message AddDeviceAndBindMechanismRequest{
 
 message AddDeviceAndBindMechanismResponse{
   bool flag = 1;
+}
+
+message CreatePrescriptionRequest {
+  //医疗机构组织机构代码WS218-2002
+  string medicalOrganizationCode = 1;
+  //门急诊号
+  string outpatientNumber = 2;
+  //患者id
+  string patientId = 3;
+  //西医诊断编码ICD-10
+  string westernDiseaseCoding = 4;
+  //中医病名代码GB/T15657
+  string tmcDiseaseCode = 5;
+  //中医症候代码GB/T15657
+  string tmcSymptomsCode = 6;
+  //治则治法GB/T16751.3
+  string method = 7;
+  // 门诊流水号
+  string outpatientNo = 8;
+  repeated data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest items = 9;
 }
