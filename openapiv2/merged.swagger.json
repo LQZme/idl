@@ -3457,6 +3457,39 @@
 				]
 			}
 		},
+		"/openapi/v1/medicalAdvice/update": {
+			"post": {
+				"operationId": "Openapi_MedicalAdviceUpdate",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/thalloExternalTreatmentMedicalAdviceDetail"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/thalloCreateUpdateResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "保存外治方案",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/organization": {
 			"post": {
 				"operationId": "Openapi_CreateOrganization",

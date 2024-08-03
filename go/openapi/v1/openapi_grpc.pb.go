@@ -116,6 +116,8 @@ type OpenapiClient interface {
 	GetMechanismInfo(ctx context.Context, in *mechanism_info.QueryMechanismInfoParams, opts ...grpc.CallOption) (*mechanism_info.MechanismInfoItem, error)
 	// 第三方药品入库
 	CreateOrUpdate(ctx context.Context, in *gaea.MedicamentStoreBatchAddRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 保存外治方案
+	MedicalAdviceUpdate(ctx context.Context, in *medicaladvice.ExternalTreatmentMedicalAdviceDetail, opts ...grpc.CallOption) (*medicaladvice.CreateUpdateResponse, error)
 }
 
 type openapiClient struct {
@@ -477,6 +479,15 @@ func (c *openapiClient) CreateOrUpdate(ctx context.Context, in *gaea.MedicamentS
 	return out, nil
 }
 
+func (c *openapiClient) MedicalAdviceUpdate(ctx context.Context, in *medicaladvice.ExternalTreatmentMedicalAdviceDetail, opts ...grpc.CallOption) (*medicaladvice.CreateUpdateResponse, error) {
+	out := new(medicaladvice.CreateUpdateResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/MedicalAdviceUpdate", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // OpenapiServer is the server API for Openapi service.
 // All implementations must embed UnimplementedOpenapiServer
 // for forward compatibility
@@ -561,6 +572,8 @@ type OpenapiServer interface {
 	GetMechanismInfo(context.Context, *mechanism_info.QueryMechanismInfoParams) (*mechanism_info.MechanismInfoItem, error)
 	// 第三方药品入库
 	CreateOrUpdate(context.Context, *gaea.MedicamentStoreBatchAddRequest) (*emptypb.Empty, error)
+	// 保存外治方案
+	MedicalAdviceUpdate(context.Context, *medicaladvice.ExternalTreatmentMedicalAdviceDetail) (*medicaladvice.CreateUpdateResponse, error)
 	mustEmbedUnimplementedOpenapiServer()
 }
 
@@ -684,6 +697,9 @@ func (UnimplementedOpenapiServer) GetMechanismInfo(context.Context, *mechanism_i
 }
 func (UnimplementedOpenapiServer) CreateOrUpdate(context.Context, *gaea.MedicamentStoreBatchAddRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateOrUpdate not implemented")
+}
+func (UnimplementedOpenapiServer) MedicalAdviceUpdate(context.Context, *medicaladvice.ExternalTreatmentMedicalAdviceDetail) (*medicaladvice.CreateUpdateResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method MedicalAdviceUpdate not implemented")
 }
 func (UnimplementedOpenapiServer) mustEmbedUnimplementedOpenapiServer() {}
 
@@ -1400,6 +1416,24 @@ func _Openapi_CreateOrUpdate_Handler(srv interface{}, ctx context.Context, dec f
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_MedicalAdviceUpdate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(medicaladvice.ExternalTreatmentMedicalAdviceDetail)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).MedicalAdviceUpdate(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/MedicalAdviceUpdate",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).MedicalAdviceUpdate(ctx, req.(*medicaladvice.ExternalTreatmentMedicalAdviceDetail))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // Openapi_ServiceDesc is the grpc.ServiceDesc for Openapi service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -1562,6 +1596,10 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "CreateOrUpdate",
 			Handler:    _Openapi_CreateOrUpdate_Handler,
+		},
+		{
+			MethodName: "MedicalAdviceUpdate",
+			Handler:    _Openapi_MedicalAdviceUpdate_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},
