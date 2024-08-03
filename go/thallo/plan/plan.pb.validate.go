@@ -377,6 +377,113 @@ var _ interface {
 	ErrorName() string
 } = GetEnablePlanListRequestValidationError{}
 
+// Validate checks the field values on GetEnablePlanListWithGrpcInfoRequest
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the first error encountered is returned, or nil if
+// there are no violations.
+func (m *GetEnablePlanListWithGrpcInfoRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GetEnablePlanListWithGrpcInfoRequest
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// GetEnablePlanListWithGrpcInfoRequestMultiError, or nil if none found.
+func (m *GetEnablePlanListWithGrpcInfoRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GetEnablePlanListWithGrpcInfoRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for MechanismCode
+
+	if len(errors) > 0 {
+		return GetEnablePlanListWithGrpcInfoRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GetEnablePlanListWithGrpcInfoRequestMultiError is an error wrapping multiple
+// validation errors returned by
+// GetEnablePlanListWithGrpcInfoRequest.ValidateAll() if the designated
+// constraints aren't met.
+type GetEnablePlanListWithGrpcInfoRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GetEnablePlanListWithGrpcInfoRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GetEnablePlanListWithGrpcInfoRequestMultiError) AllErrors() []error { return m }
+
+// GetEnablePlanListWithGrpcInfoRequestValidationError is the validation error
+// returned by GetEnablePlanListWithGrpcInfoRequest.Validate if the designated
+// constraints aren't met.
+type GetEnablePlanListWithGrpcInfoRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GetEnablePlanListWithGrpcInfoRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GetEnablePlanListWithGrpcInfoRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GetEnablePlanListWithGrpcInfoRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GetEnablePlanListWithGrpcInfoRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GetEnablePlanListWithGrpcInfoRequestValidationError) ErrorName() string {
+	return "GetEnablePlanListWithGrpcInfoRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GetEnablePlanListWithGrpcInfoRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGetEnablePlanListWithGrpcInfoRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GetEnablePlanListWithGrpcInfoRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GetEnablePlanListWithGrpcInfoRequestValidationError{}
+
 // Validate checks the field values on GetEnablePlanListResponse with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.

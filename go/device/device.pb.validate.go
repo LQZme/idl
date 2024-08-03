@@ -35,6 +35,252 @@ var (
 	_ = sort.Sort
 )
 
+// Validate checks the field values on UpdateDeviceRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *UpdateDeviceRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on UpdateDeviceRequest with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// UpdateDeviceRequestMultiError, or nil if none found.
+func (m *UpdateDeviceRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *UpdateDeviceRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Sn
+
+	// no validation rules for DeviceName
+
+	if m.Model != nil {
+		// no validation rules for Model
+	}
+
+	if m.Type != nil {
+		// no validation rules for Type
+	}
+
+	if m.ProductionNo != nil {
+		// no validation rules for ProductionNo
+	}
+
+	if m.SoftwareVersion != nil {
+		// no validation rules for SoftwareVersion
+	}
+
+	if m.HardwareVersion != nil {
+		// no validation rules for HardwareVersion
+	}
+
+	if m.ModelCode != nil {
+		// no validation rules for ModelCode
+	}
+
+	if m.MechanismName != nil {
+		// no validation rules for MechanismName
+	}
+
+	if m.MechanismCode != nil {
+		// no validation rules for MechanismCode
+	}
+
+	if m.DeviceStatus != nil {
+		// no validation rules for DeviceStatus
+	}
+
+	if len(errors) > 0 {
+		return UpdateDeviceRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// UpdateDeviceRequestMultiError is an error wrapping multiple validation
+// errors returned by UpdateDeviceRequest.ValidateAll() if the designated
+// constraints aren't met.
+type UpdateDeviceRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m UpdateDeviceRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m UpdateDeviceRequestMultiError) AllErrors() []error { return m }
+
+// UpdateDeviceRequestValidationError is the validation error returned by
+// UpdateDeviceRequest.Validate if the designated constraints aren't met.
+type UpdateDeviceRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e UpdateDeviceRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e UpdateDeviceRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e UpdateDeviceRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e UpdateDeviceRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e UpdateDeviceRequestValidationError) ErrorName() string {
+	return "UpdateDeviceRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e UpdateDeviceRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sUpdateDeviceRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = UpdateDeviceRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = UpdateDeviceRequestValidationError{}
+
+// Validate checks the field values on UpdateDeviceResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *UpdateDeviceResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on UpdateDeviceResponse with the rules
+// defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// UpdateDeviceResponseMultiError, or nil if none found.
+func (m *UpdateDeviceResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *UpdateDeviceResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Flag
+
+	if len(errors) > 0 {
+		return UpdateDeviceResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// UpdateDeviceResponseMultiError is an error wrapping multiple validation
+// errors returned by UpdateDeviceResponse.ValidateAll() if the designated
+// constraints aren't met.
+type UpdateDeviceResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m UpdateDeviceResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m UpdateDeviceResponseMultiError) AllErrors() []error { return m }
+
+// UpdateDeviceResponseValidationError is the validation error returned by
+// UpdateDeviceResponse.Validate if the designated constraints aren't met.
+type UpdateDeviceResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e UpdateDeviceResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e UpdateDeviceResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e UpdateDeviceResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e UpdateDeviceResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e UpdateDeviceResponseValidationError) ErrorName() string {
+	return "UpdateDeviceResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e UpdateDeviceResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sUpdateDeviceResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = UpdateDeviceResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = UpdateDeviceResponseValidationError{}
+
 // Validate checks the field values on DeleteDeviceRequest with the rules
 // defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.

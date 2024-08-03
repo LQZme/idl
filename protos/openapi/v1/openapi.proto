@@ -10,6 +10,7 @@ import "google/protobuf/empty.proto";
 import "google/api/annotations.proto";
 import "data/TMedicalRecordUserInfo.proto";
 import "data/TMedicalRecordOutpatient.proto";
+import "data/TPatientImage.proto";
 import "data/TInfraredCheck.proto";
 import "data/TAlgoRecord.proto";
 import "data/TInfraredMedicalReport.proto";
@@ -21,18 +22,38 @@ import "apollo/external_treatment_medical_advice/external_treatment_medical_advi
 import "zeus/medical_record/medical_record.proto";
 import "apollo/report/report.proto";
 import "device/check.proto";
+import "device/deviceModel.proto";
+import "device/device.proto";
 import "apollo/mechanism_config/mechanism_config.proto";
+import "apollo/mechanism_info/mechanism_info.proto";
 import "thallo/openapi/openApi.proto";
 import "thallo/plan/plan.proto";
 import "thallo/plantype/plantype.proto";
 import "thallo/medicaladvice/MedicalAdviceService.proto";
 import "thallo/order/OrderService.proto";
+import "gaea/medicament_store.proto";
 
 service Openapi{
   //认证
   rpc Auth(AuthRequest) returns (AuthResponse){
     option (google.api.http) = {
       post: "/openapi/v1/auth"
+      body: "*"
+    };
+  };
+
+  //创建机构
+  rpc CreateOrganization(CreateOrganizationReq) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/openapi/v1/organization"
+      body: "*"
+    };
+  };
+
+  //修改机构名称
+  rpc UpdateOrganizationName(UpdateOrganizationNameReq) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      put: "/openapi/v1/organization"
       body: "*"
     };
   };
@@ -145,6 +166,13 @@ service Openapi{
     };
   };
 
+  // 通过设备类型查询设备型号信息
+  rpc QueryEnableDeviceModelByType(device.QueryDeviceModelByTypeRequest) returns (device.QueryDeviceModelByTypeResponse) {
+    option (google.api.http) = {
+      get: "/openapi/v1/device/enable_list"
+    };
+  }
+
   //根据检查号获取检查生成的报告列表
   rpc GetList(data.medical.GetListRequest) returns (data.medical.GetListResponse) {
     option (google.api.http) = {
@@ -155,6 +183,12 @@ service Openapi{
   rpc InfraredImage(data.medical.GetTInfraredCheckRequest) returns (data.medical.ListInfraredCheckResponse) {
     option (google.api.http) = {
       get: "/openapi/v1/infrared/check/{checkId}"
+    };
+  }
+  //根据检查号获取舌面脉原始图像数据
+  rpc TPatientImage(data.medical.GetTPatientImageRequest) returns (data.medical.TPatientImage) {
+    option (google.api.http) = {
+      get: "/openapi/v1/patient/image/{checkId}"
     };
   }
 
@@ -252,6 +286,35 @@ service Openapi{
       body: "*"
     };
   };
+  // 解除绑定
+  rpc UnbindDevice(device.UnBindRequest) returns (device.UnBindResponse) {
+    option (google.api.http) = {
+      post: "/openapi/v1/device/unbind"
+      body: "*"
+    };
+  };
+  // 更新设备信息
+  rpc UpdateDevice(device.UpdateDeviceRequest) returns (device.UpdateDeviceResponse) {
+    option (google.api.http) = {
+      post: "/openapi/v1/device/update"
+      body: "*"
+    };
+  };
+
+  // 获取机构信息
+  rpc GetMechanismInfo(apollo.mechanism_info.QueryMechanismInfoParams) returns (apollo.mechanism_info.MechanismInfoItem) {
+    option (google.api.http) = {
+      get: "/openapi/v1/mechanism/info"
+    };
+  };
+
+  // 第三方药品入库
+  rpc CreateOrUpdate(gaea.MedicamentStoreBatchAddRequest) returns (google.protobuf.Empty) {
+    option (google.api.http) = {
+      post: "/openapi/v1/drug"
+      body: "*"
+    };
+  };
 }
 //认证请求
 message AuthRequest{
@@ -262,6 +325,17 @@ message AuthRequest{
 message AuthResponse{
   string token = 1;//认证token，加入http请求的Authorization中，Authorization: Bearer ${token}
   float expired_time = 2;//token有效时长
+}
+
+message CreateOrganizationReq {
+  string code = 1; // 待创建组织的code
+  string name = 2; // 待创建组织的名称
+  string parent_code = 3; // 需要创建的组织的上级code
+}
+
+message UpdateOrganizationNameReq {
+  string code = 1; // 待创建组织的code
+  string name = 2; // 待创建组织的名称
 }
 
 message InfraredDetectionReportListResp {

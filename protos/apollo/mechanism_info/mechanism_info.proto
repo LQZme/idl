@@ -16,7 +16,7 @@ service MechanismInfoService {
     };
   }
   //添加编辑机构信息
-  rpc SaveMechanismInfo(SaveMechanismInfoParams) returns (google.protobuf.Empty){
+  rpc SaveMechanismInfo(SaveMechanismInfoParams) returns (google.protobuf.Empty){ 
     option (google.api.http) = {
       post: "/v1/mechanism_info"
       body: "*"
@@ -41,7 +41,7 @@ message GetMechanismInfoParams {
 }
 
 message GetMechanismInfoResponse {
-  repeated MechanismInfo info = 1;
+  repeated MechanismInfoItem info = 1;
   int64 total = 2;
 }
 
@@ -67,7 +67,7 @@ message MechanismInfo {
   string legal_person_tel = 23;  //法人代表联系电话
   int64 bed_num = 24;  //床位数
   string area = 25;  //占地面积
-  string level = 26;  //机构等级
+  int64 level = 26;  //机构等级
   int64 his = 27;  // 是否对接his
   string manufacturer = 28;  // 厂商名称
   int64 online_appointment = 29;  // 线上预约
@@ -78,6 +78,7 @@ message MechanismInfo {
   string create_time = 17;
   string updater = 18;
   string update_time = 19;
+  string superior = 33; // 上级机构
 }
 
 message MechanismInfoItem {
@@ -102,7 +103,7 @@ message MechanismInfoItem {
   string legal_person_tel = 23;  //法人代表联系电话
   int64 bed_num = 24;  //床位数
   string area = 25;  //占地面积
-  string level = 26;  //机构等级
+  int64 level = 26;  //机构等级
   int64 his = 27;  // 是否对接his
   string manufacturer = 28;  // 厂商名称
   int64 online_appointment = 29;  // 线上预约
@@ -113,6 +114,7 @@ message MechanismInfoItem {
   string create_time = 17;
   string updater = 18;
   string update_time = 19;
+  string superior = 33; // 上级机构
 }
 
 message QueryMechanismInfoParams {
@@ -140,11 +142,12 @@ message SaveMechanismInfoParams {
   string legal_person_tel = 23;  //法人代表联系电话
   int64 bed_num = 24;  //床位数
   string area = 25;  //占地面积
-  string level = 26;  //机构等级
+  int64 level = 26;  //机构等级
   int64 his = 27;  // 是否对接his
   string manufacturer = 28;  // 厂商名称
   int64 online_appointment = 29;  // 线上预约
   string platform_service_agreement = 30;  // 平台服务协议
   string privacy_policy = 31; // 隐私政策
   string hospitalization_notice = 32; //入院须知
+  string superior = 33; // 上级机构
 }

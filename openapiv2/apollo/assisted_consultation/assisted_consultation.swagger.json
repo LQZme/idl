@@ -390,6 +390,50 @@
         }
       }
     },
+    "assisted_consultationMainAndChannels": {
+      "type": "object",
+      "properties": {
+        "average": {
+          "type": "number",
+          "format": "double",
+          "title": "传导平均值"
+        },
+        "left": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/assisted_consultationMainAndChannelsData"
+          },
+          "title": "左经络集合"
+        },
+        "right": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/assisted_consultationMainAndChannelsData"
+          },
+          "title": "右经络集合"
+        }
+      }
+    },
+    "assisted_consultationMainAndChannelsData": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "title": "经络编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "经络名称"
+        },
+        "socre": {
+          "type": "number",
+          "format": "double",
+          "title": "经络得分"
+        }
+      }
+    },
     "assisted_consultationOptionName": {
       "type": "object",
       "properties": {

@@ -375,6 +375,8 @@ func (m *MechanismInfo) validate(all bool) error {
 
 	// no validation rules for UpdateTime
 
+	// no validation rules for Superior
+
 	if len(errors) > 0 {
 		return MechanismInfoMultiError(errors)
 	}
@@ -526,6 +528,8 @@ func (m *MechanismInfoItem) validate(all bool) error {
 	// no validation rules for Updater
 
 	// no validation rules for UpdateTime
+
+	// no validation rules for Superior
 
 	if len(errors) > 0 {
 		return MechanismInfoItemMultiError(errors)
@@ -774,6 +778,8 @@ func (m *SaveMechanismInfoParams) validate(all bool) error {
 	// no validation rules for PrivacyPolicy
 
 	// no validation rules for HospitalizationNotice
+
+	// no validation rules for Superior
 
 	if len(errors) > 0 {
 		return SaveMechanismInfoParamsMultiError(errors)

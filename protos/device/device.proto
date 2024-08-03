@@ -126,8 +126,43 @@ service DeviceService {
       body: "*"
     };
   }
+  // 更新设备信息
+  rpc UpdateDevice(UpdateDeviceRequest) returns (UpdateDeviceResponse){
+    option (google.api.http) = {
+      post: "/device-manage/update"
+      body: "*"
+    };
+  }
 }
 
+message UpdateDeviceRequest {
+    // 设备编码
+    string sn = 1;
+    // 设备名称
+    string deviceName = 2;
+    // 型号编码
+    optional string model = 3;
+    // 设备类型 1:检查
+    optional int32 type = 4;
+    // 生产编号
+    optional string productionNo = 5;
+    // 软件版本
+    optional string softwareVersion = 6;
+    // 硬件版本
+    optional string hardwareVersion = 7;
+    // 设备型号
+    optional string modelCode = 8;
+    // 绑定机构名称
+    optional string mechanismName = 9;
+    // 绑定机构code
+    optional string mechanismCode = 10;
+    // 设备状态 1:在线；2:离线;3:停用
+    optional int32 deviceStatus = 11;
+}
+
+message UpdateDeviceResponse {
+  bool flag = 1;
+}
 message DeleteDeviceRequest{
   // 设备编码
   string sn = 1;

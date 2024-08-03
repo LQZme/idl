@@ -1160,27 +1160,27 @@ public final class MechanismInfoClass {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
-    java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfo> 
+    java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> 
         getInfoList();
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
-    apollo.mechanism_info.MechanismInfoClass.MechanismInfo getInfo(int index);
+    apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem getInfo(int index);
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
     int getInfoCount();
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
-    java.util.List<? extends apollo.mechanism_info.MechanismInfoClass.MechanismInfoOrBuilder> 
+    java.util.List<? extends apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder> 
         getInfoOrBuilderList();
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
-    apollo.mechanism_info.MechanismInfoClass.MechanismInfoOrBuilder getInfoOrBuilder(
+    apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder getInfoOrBuilder(
         int index);
 
     /**
@@ -1227,41 +1227,41 @@ public final class MechanismInfoClass {
 
     public static final int INFO_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfo> info_;
+    private java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> info_;
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfo> getInfoList() {
+    public java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> getInfoList() {
       return info_;
     }
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends apollo.mechanism_info.MechanismInfoClass.MechanismInfoOrBuilder> 
+    public java.util.List<? extends apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder> 
         getInfoOrBuilderList() {
       return info_;
     }
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
     @java.lang.Override
     public int getInfoCount() {
       return info_.size();
     }
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
     @java.lang.Override
-    public apollo.mechanism_info.MechanismInfoClass.MechanismInfo getInfo(int index) {
+    public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem getInfo(int index) {
       return info_.get(index);
     }
     /**
-     * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+     * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
      */
     @java.lang.Override
-    public apollo.mechanism_info.MechanismInfoClass.MechanismInfoOrBuilder getInfoOrBuilder(
+    public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder getInfoOrBuilder(
         int index) {
       return info_.get(index);
     }
@@ -1641,9 +1641,9 @@ public final class MechanismInfoClass {
                 done = true;
                 break;
               case 10: {
-                apollo.mechanism_info.MechanismInfoClass.MechanismInfo m =
+                apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem m =
                     input.readMessage(
-                        apollo.mechanism_info.MechanismInfoClass.MechanismInfo.parser(),
+                        apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.parser(),
                         extensionRegistry);
                 if (infoBuilder_ == null) {
                   ensureInfoIsMutable();
@@ -1675,22 +1675,22 @@ public final class MechanismInfoClass {
       }
       private int bitField0_;
 
-      private java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfo> info_ =
+      private java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> info_ =
         java.util.Collections.emptyList();
       private void ensureInfoIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          info_ = new java.util.ArrayList<apollo.mechanism_info.MechanismInfoClass.MechanismInfo>(info_);
+          info_ = new java.util.ArrayList<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem>(info_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.mechanism_info.MechanismInfoClass.MechanismInfo, apollo.mechanism_info.MechanismInfoClass.MechanismInfo.Builder, apollo.mechanism_info.MechanismInfoClass.MechanismInfoOrBuilder> infoBuilder_;
+          apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder> infoBuilder_;
 
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfo> getInfoList() {
+      public java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> getInfoList() {
         if (infoBuilder_ == null) {
           return java.util.Collections.unmodifiableList(info_);
         } else {
@@ -1698,7 +1698,7 @@ public final class MechanismInfoClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public int getInfoCount() {
         if (infoBuilder_ == null) {
@@ -1708,9 +1708,9 @@ public final class MechanismInfoClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public apollo.mechanism_info.MechanismInfoClass.MechanismInfo getInfo(int index) {
+      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem getInfo(int index) {
         if (infoBuilder_ == null) {
           return info_.get(index);
         } else {
@@ -1718,10 +1718,10 @@ public final class MechanismInfoClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public Builder setInfo(
-          int index, apollo.mechanism_info.MechanismInfoClass.MechanismInfo value) {
+          int index, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem value) {
         if (infoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -1735,10 +1735,10 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public Builder setInfo(
-          int index, apollo.mechanism_info.MechanismInfoClass.MechanismInfo.Builder builderForValue) {
+          int index, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder builderForValue) {
         if (infoBuilder_ == null) {
           ensureInfoIsMutable();
           info_.set(index, builderForValue.build());
@@ -1749,9 +1749,9 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public Builder addInfo(apollo.mechanism_info.MechanismInfoClass.MechanismInfo value) {
+      public Builder addInfo(apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem value) {
         if (infoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -1765,10 +1765,10 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public Builder addInfo(
-          int index, apollo.mechanism_info.MechanismInfoClass.MechanismInfo value) {
+          int index, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem value) {
         if (infoBuilder_ == null) {
           if (value == null) {
             throw new NullPointerException();
@@ -1782,10 +1782,10 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public Builder addInfo(
-          apollo.mechanism_info.MechanismInfoClass.MechanismInfo.Builder builderForValue) {
+          apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder builderForValue) {
         if (infoBuilder_ == null) {
           ensureInfoIsMutable();
           info_.add(builderForValue.build());
@@ -1796,10 +1796,10 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public Builder addInfo(
-          int index, apollo.mechanism_info.MechanismInfoClass.MechanismInfo.Builder builderForValue) {
+          int index, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder builderForValue) {
         if (infoBuilder_ == null) {
           ensureInfoIsMutable();
           info_.add(index, builderForValue.build());
@@ -1810,10 +1810,10 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public Builder addAllInfo(
-          java.lang.Iterable<? extends apollo.mechanism_info.MechanismInfoClass.MechanismInfo> values) {
+          java.lang.Iterable<? extends apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem> values) {
         if (infoBuilder_ == null) {
           ensureInfoIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -1825,7 +1825,7 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public Builder clearInfo() {
         if (infoBuilder_ == null) {
@@ -1838,7 +1838,7 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
       public Builder removeInfo(int index) {
         if (infoBuilder_ == null) {
@@ -1851,16 +1851,16 @@ public final class MechanismInfoClass {
         return this;
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public apollo.mechanism_info.MechanismInfoClass.MechanismInfo.Builder getInfoBuilder(
+      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder getInfoBuilder(
           int index) {
         return getInfoFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoOrBuilder getInfoOrBuilder(
+      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder getInfoOrBuilder(
           int index) {
         if (infoBuilder_ == null) {
           return info_.get(index);  } else {
@@ -1868,9 +1868,9 @@ public final class MechanismInfoClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public java.util.List<? extends apollo.mechanism_info.MechanismInfoClass.MechanismInfoOrBuilder> 
+      public java.util.List<? extends apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder> 
            getInfoOrBuilderList() {
         if (infoBuilder_ != null) {
           return infoBuilder_.getMessageOrBuilderList();
@@ -1879,33 +1879,33 @@ public final class MechanismInfoClass {
         }
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public apollo.mechanism_info.MechanismInfoClass.MechanismInfo.Builder addInfoBuilder() {
+      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder addInfoBuilder() {
         return getInfoFieldBuilder().addBuilder(
-            apollo.mechanism_info.MechanismInfoClass.MechanismInfo.getDefaultInstance());
+            apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public apollo.mechanism_info.MechanismInfoClass.MechanismInfo.Builder addInfoBuilder(
+      public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder addInfoBuilder(
           int index) {
         return getInfoFieldBuilder().addBuilder(
-            index, apollo.mechanism_info.MechanismInfoClass.MechanismInfo.getDefaultInstance());
+            index, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.getDefaultInstance());
       }
       /**
-       * <code>repeated .apollo.mechanism_info.MechanismInfo info = 1;</code>
+       * <code>repeated .apollo.mechanism_info.MechanismInfoItem info = 1;</code>
        */
-      public java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfo.Builder> 
+      public java.util.List<apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder> 
            getInfoBuilderList() {
         return getInfoFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilderV3<
-          apollo.mechanism_info.MechanismInfoClass.MechanismInfo, apollo.mechanism_info.MechanismInfoClass.MechanismInfo.Builder, apollo.mechanism_info.MechanismInfoClass.MechanismInfoOrBuilder> 
+          apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder> 
           getInfoFieldBuilder() {
         if (infoBuilder_ == null) {
           infoBuilder_ = new com.google.protobuf.RepeatedFieldBuilderV3<
-              apollo.mechanism_info.MechanismInfoClass.MechanismInfo, apollo.mechanism_info.MechanismInfoClass.MechanismInfo.Builder, apollo.mechanism_info.MechanismInfoClass.MechanismInfoOrBuilder>(
+              apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem.Builder, apollo.mechanism_info.MechanismInfoClass.MechanismInfoItemOrBuilder>(
                   info_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -2385,20 +2385,10 @@ public final class MechanismInfoClass {
      *机构等级
      * </pre>
      *
-     * <code>string level = 26;</code>
+     * <code>int64 level = 26;</code>
      * @return The level.
      */
-    java.lang.String getLevel();
-    /**
-     * <pre>
-     *机构等级
-     * </pre>
-     *
-     * <code>string level = 26;</code>
-     * @return The bytes for level.
-     */
-    com.google.protobuf.ByteString
-        getLevelBytes();
+    long getLevel();
 
     /**
      * <pre>
@@ -2547,6 +2537,26 @@ public final class MechanismInfoClass {
      */
     com.google.protobuf.ByteString
         getUpdateTimeBytes();
+
+    /**
+     * <pre>
+     * 上级机构
+     * </pre>
+     *
+     * <code>string superior = 33;</code>
+     * @return The superior.
+     */
+    java.lang.String getSuperior();
+    /**
+     * <pre>
+     * 上级机构
+     * </pre>
+     *
+     * <code>string superior = 33;</code>
+     * @return The bytes for superior.
+     */
+    com.google.protobuf.ByteString
+        getSuperiorBytes();
   }
   /**
    * Protobuf type {@code apollo.mechanism_info.MechanismInfo}
@@ -2577,7 +2587,6 @@ public final class MechanismInfoClass {
       legalPersonId_ = "";
       legalPersonTel_ = "";
       area_ = "";
-      level_ = "";
       manufacturer_ = "";
       platformServiceAgreement_ = "";
       privacyPolicy_ = "";
@@ -2586,6 +2595,7 @@ public final class MechanismInfoClass {
       createTime_ = "";
       updater_ = "";
       updateTime_ = "";
+      superior_ = "";
     }
 
     @java.lang.Override
@@ -3432,50 +3442,18 @@ public final class MechanismInfoClass {
     }
 
     public static final int LEVEL_FIELD_NUMBER = 26;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object level_ = "";
+    private long level_ = 0L;
     /**
      * <pre>
      *机构等级
      * </pre>
      *
-     * <code>string level = 26;</code>
+     * <code>int64 level = 26;</code>
      * @return The level.
      */
     @java.lang.Override
-    public java.lang.String getLevel() {
-      java.lang.Object ref = level_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        level_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *机构等级
-     * </pre>
-     *
-     * <code>string level = 26;</code>
-     * @return The bytes for level.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getLevelBytes() {
-      java.lang.Object ref = level_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        level_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getLevel() {
+      return level_;
     }
 
     public static final int HIS_FIELD_NUMBER = 27;
@@ -3852,6 +3830,53 @@ public final class MechanismInfoClass {
       }
     }
 
+    public static final int SUPERIOR_FIELD_NUMBER = 33;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object superior_ = "";
+    /**
+     * <pre>
+     * 上级机构
+     * </pre>
+     *
+     * <code>string superior = 33;</code>
+     * @return The superior.
+     */
+    @java.lang.Override
+    public java.lang.String getSuperior() {
+      java.lang.Object ref = superior_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        superior_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 上级机构
+     * </pre>
+     *
+     * <code>string superior = 33;</code>
+     * @return The bytes for superior.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSuperiorBytes() {
+      java.lang.Object ref = superior_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        superior_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -3941,8 +3966,8 @@ public final class MechanismInfoClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(area_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 25, area_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(level_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 26, level_);
+      if (level_ != 0L) {
+        output.writeInt64(26, level_);
       }
       if (his_ != 0L) {
         output.writeInt64(27, his_);
@@ -3961,6 +3986,9 @@ public final class MechanismInfoClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hospitalizationNotice_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 32, hospitalizationNotice_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(superior_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 33, superior_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -4051,8 +4079,9 @@ public final class MechanismInfoClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(area_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(25, area_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(level_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(26, level_);
+      if (level_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(26, level_);
       }
       if (his_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -4073,6 +4102,9 @@ public final class MechanismInfoClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hospitalizationNotice_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(32, hospitalizationNotice_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(superior_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(33, superior_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -4131,8 +4163,8 @@ public final class MechanismInfoClass {
           != other.getBedNum()) return false;
       if (!getArea()
           .equals(other.getArea())) return false;
-      if (!getLevel()
-          .equals(other.getLevel())) return false;
+      if (getLevel()
+          != other.getLevel()) return false;
       if (getHis()
           != other.getHis()) return false;
       if (!getManufacturer()
@@ -4153,6 +4185,8 @@ public final class MechanismInfoClass {
           .equals(other.getUpdater())) return false;
       if (!getUpdateTime()
           .equals(other.getUpdateTime())) return false;
+      if (!getSuperior()
+          .equals(other.getSuperior())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -4212,7 +4246,8 @@ public final class MechanismInfoClass {
       hash = (37 * hash) + AREA_FIELD_NUMBER;
       hash = (53 * hash) + getArea().hashCode();
       hash = (37 * hash) + LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getLevel().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getLevel());
       hash = (37 * hash) + HIS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getHis());
@@ -4235,6 +4270,8 @@ public final class MechanismInfoClass {
       hash = (53 * hash) + getUpdater().hashCode();
       hash = (37 * hash) + UPDATE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getUpdateTime().hashCode();
+      hash = (37 * hash) + SUPERIOR_FIELD_NUMBER;
+      hash = (53 * hash) + getSuperior().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -4366,6 +4403,7 @@ public final class MechanismInfoClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        bitField1_ = 0;
         id_ = 0L;
         mechanismName_ = "";
         mechanismCode_ = "";
@@ -4387,7 +4425,7 @@ public final class MechanismInfoClass {
         legalPersonTel_ = "";
         bedNum_ = 0L;
         area_ = "";
-        level_ = "";
+        level_ = 0L;
         his_ = 0L;
         manufacturer_ = "";
         onlineAppointment_ = 0L;
@@ -4398,6 +4436,7 @@ public final class MechanismInfoClass {
         createTime_ = "";
         updater_ = "";
         updateTime_ = "";
+        superior_ = "";
         return this;
       }
 
@@ -4425,6 +4464,7 @@ public final class MechanismInfoClass {
       public apollo.mechanism_info.MechanismInfoClass.MechanismInfo buildPartial() {
         apollo.mechanism_info.MechanismInfoClass.MechanismInfo result = new apollo.mechanism_info.MechanismInfoClass.MechanismInfo(this);
         if (bitField0_ != 0) { buildPartial0(result); }
+        if (bitField1_ != 0) { buildPartial1(result); }
         onBuilt();
         return result;
       }
@@ -4526,6 +4566,13 @@ public final class MechanismInfoClass {
         }
         if (((from_bitField0_ & 0x80000000) != 0)) {
           result.updateTime_ = updateTime_;
+        }
+      }
+
+      private void buildPartial1(apollo.mechanism_info.MechanismInfoClass.MechanismInfo result) {
+        int from_bitField1_ = bitField1_;
+        if (((from_bitField1_ & 0x00000001) != 0)) {
+          result.superior_ = superior_;
         }
       }
 
@@ -4668,10 +4715,8 @@ public final class MechanismInfoClass {
           bitField0_ |= 0x00100000;
           onChanged();
         }
-        if (!other.getLevel().isEmpty()) {
-          level_ = other.level_;
-          bitField0_ |= 0x00200000;
-          onChanged();
+        if (other.getLevel() != 0L) {
+          setLevel(other.getLevel());
         }
         if (other.getHis() != 0L) {
           setHis(other.getHis());
@@ -4717,6 +4762,11 @@ public final class MechanismInfoClass {
         if (!other.getUpdateTime().isEmpty()) {
           updateTime_ = other.updateTime_;
           bitField0_ |= 0x80000000;
+          onChanged();
+        }
+        if (!other.getSuperior().isEmpty()) {
+          superior_ = other.superior_;
+          bitField1_ |= 0x00000001;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -4870,11 +4920,11 @@ public final class MechanismInfoClass {
                 bitField0_ |= 0x00100000;
                 break;
               } // case 202
-              case 210: {
-                level_ = input.readStringRequireUtf8();
+              case 208: {
+                level_ = input.readInt64();
                 bitField0_ |= 0x00200000;
                 break;
-              } // case 210
+              } // case 208
               case 216: {
                 his_ = input.readInt64();
                 bitField0_ |= 0x00400000;
@@ -4905,6 +4955,11 @@ public final class MechanismInfoClass {
                 bitField0_ |= 0x08000000;
                 break;
               } // case 258
+              case 266: {
+                superior_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000001;
+                break;
+              } // case 266
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -4921,6 +4976,7 @@ public final class MechanismInfoClass {
         return this;
       }
       private int bitField0_;
+      private int bitField1_;
 
       private long id_ ;
       /**
@@ -6602,60 +6658,30 @@ public final class MechanismInfoClass {
         return this;
       }
 
-      private java.lang.Object level_ = "";
+      private long level_ ;
       /**
        * <pre>
        *机构等级
        * </pre>
        *
-       * <code>string level = 26;</code>
+       * <code>int64 level = 26;</code>
        * @return The level.
        */
-      public java.lang.String getLevel() {
-        java.lang.Object ref = level_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          level_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getLevel() {
+        return level_;
       }
       /**
        * <pre>
        *机构等级
        * </pre>
        *
-       * <code>string level = 26;</code>
-       * @return The bytes for level.
-       */
-      public com.google.protobuf.ByteString
-          getLevelBytes() {
-        java.lang.Object ref = level_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          level_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *机构等级
-       * </pre>
-       *
-       * <code>string level = 26;</code>
+       * <code>int64 level = 26;</code>
        * @param value The level to set.
        * @return This builder for chaining.
        */
-      public Builder setLevel(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setLevel(long value) {
+
         level_ = value;
         bitField0_ |= 0x00200000;
         onChanged();
@@ -6666,30 +6692,12 @@ public final class MechanismInfoClass {
        *机构等级
        * </pre>
        *
-       * <code>string level = 26;</code>
+       * <code>int64 level = 26;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevel() {
-        level_ = getDefaultInstance().getLevel();
         bitField0_ = (bitField0_ & ~0x00200000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *机构等级
-       * </pre>
-       *
-       * <code>string level = 26;</code>
-       * @param value The bytes for level to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        level_ = value;
-        bitField0_ |= 0x00200000;
+        level_ = 0L;
         onChanged();
         return this;
       }
@@ -7437,6 +7445,98 @@ public final class MechanismInfoClass {
         onChanged();
         return this;
       }
+
+      private java.lang.Object superior_ = "";
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @return The superior.
+       */
+      public java.lang.String getSuperior() {
+        java.lang.Object ref = superior_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          superior_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @return The bytes for superior.
+       */
+      public com.google.protobuf.ByteString
+          getSuperiorBytes() {
+        java.lang.Object ref = superior_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          superior_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @param value The superior to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSuperior(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        superior_ = value;
+        bitField1_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSuperior() {
+        superior_ = getDefaultInstance().getSuperior();
+        bitField1_ = (bitField1_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @param value The bytes for superior to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSuperiorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        superior_ = value;
+        bitField1_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -8002,20 +8102,10 @@ public final class MechanismInfoClass {
      *机构等级
      * </pre>
      *
-     * <code>string level = 26;</code>
+     * <code>int64 level = 26;</code>
      * @return The level.
      */
-    java.lang.String getLevel();
-    /**
-     * <pre>
-     *机构等级
-     * </pre>
-     *
-     * <code>string level = 26;</code>
-     * @return The bytes for level.
-     */
-    com.google.protobuf.ByteString
-        getLevelBytes();
+    long getLevel();
 
     /**
      * <pre>
@@ -8164,6 +8254,26 @@ public final class MechanismInfoClass {
      */
     com.google.protobuf.ByteString
         getUpdateTimeBytes();
+
+    /**
+     * <pre>
+     * 上级机构
+     * </pre>
+     *
+     * <code>string superior = 33;</code>
+     * @return The superior.
+     */
+    java.lang.String getSuperior();
+    /**
+     * <pre>
+     * 上级机构
+     * </pre>
+     *
+     * <code>string superior = 33;</code>
+     * @return The bytes for superior.
+     */
+    com.google.protobuf.ByteString
+        getSuperiorBytes();
   }
   /**
    * Protobuf type {@code apollo.mechanism_info.MechanismInfoItem}
@@ -8200,7 +8310,6 @@ public final class MechanismInfoClass {
       legalPersonId_ = "";
       legalPersonTel_ = "";
       area_ = "";
-      level_ = "";
       manufacturer_ = "";
       platformServiceAgreement_ = "";
       privacyPolicy_ = "";
@@ -8209,6 +8318,7 @@ public final class MechanismInfoClass {
       createTime_ = "";
       updater_ = "";
       updateTime_ = "";
+      superior_ = "";
     }
 
     @java.lang.Override
@@ -9091,50 +9201,18 @@ public final class MechanismInfoClass {
     }
 
     public static final int LEVEL_FIELD_NUMBER = 26;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object level_ = "";
+    private long level_ = 0L;
     /**
      * <pre>
      *机构等级
      * </pre>
      *
-     * <code>string level = 26;</code>
+     * <code>int64 level = 26;</code>
      * @return The level.
      */
     @java.lang.Override
-    public java.lang.String getLevel() {
-      java.lang.Object ref = level_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        level_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *机构等级
-     * </pre>
-     *
-     * <code>string level = 26;</code>
-     * @return The bytes for level.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getLevelBytes() {
-      java.lang.Object ref = level_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        level_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getLevel() {
+      return level_;
     }
 
     public static final int HIS_FIELD_NUMBER = 27;
@@ -9511,6 +9589,53 @@ public final class MechanismInfoClass {
       }
     }
 
+    public static final int SUPERIOR_FIELD_NUMBER = 33;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object superior_ = "";
+    /**
+     * <pre>
+     * 上级机构
+     * </pre>
+     *
+     * <code>string superior = 33;</code>
+     * @return The superior.
+     */
+    @java.lang.Override
+    public java.lang.String getSuperior() {
+      java.lang.Object ref = superior_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        superior_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 上级机构
+     * </pre>
+     *
+     * <code>string superior = 33;</code>
+     * @return The bytes for superior.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSuperiorBytes() {
+      java.lang.Object ref = superior_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        superior_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -9600,8 +9725,8 @@ public final class MechanismInfoClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(area_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 25, area_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(level_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 26, level_);
+      if (level_ != 0L) {
+        output.writeInt64(26, level_);
       }
       if (his_ != 0L) {
         output.writeInt64(27, his_);
@@ -9620,6 +9745,9 @@ public final class MechanismInfoClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hospitalizationNotice_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 32, hospitalizationNotice_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(superior_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 33, superior_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -9740,8 +9868,9 @@ public final class MechanismInfoClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(area_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(25, area_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(level_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(26, level_);
+      if (level_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(26, level_);
       }
       if (his_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -9762,6 +9891,9 @@ public final class MechanismInfoClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hospitalizationNotice_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(32, hospitalizationNotice_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(superior_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(33, superior_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -9820,8 +9952,8 @@ public final class MechanismInfoClass {
           != other.getBedNum()) return false;
       if (!getArea()
           .equals(other.getArea())) return false;
-      if (!getLevel()
-          .equals(other.getLevel())) return false;
+      if (getLevel()
+          != other.getLevel()) return false;
       if (getHis()
           != other.getHis()) return false;
       if (!getManufacturer()
@@ -9842,6 +9974,8 @@ public final class MechanismInfoClass {
           .equals(other.getUpdater())) return false;
       if (!getUpdateTime()
           .equals(other.getUpdateTime())) return false;
+      if (!getSuperior()
+          .equals(other.getSuperior())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -9913,7 +10047,8 @@ public final class MechanismInfoClass {
       hash = (37 * hash) + AREA_FIELD_NUMBER;
       hash = (53 * hash) + getArea().hashCode();
       hash = (37 * hash) + LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getLevel().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getLevel());
       hash = (37 * hash) + HIS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getHis());
@@ -9936,6 +10071,8 @@ public final class MechanismInfoClass {
       hash = (53 * hash) + getUpdater().hashCode();
       hash = (37 * hash) + UPDATE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getUpdateTime().hashCode();
+      hash = (37 * hash) + SUPERIOR_FIELD_NUMBER;
+      hash = (53 * hash) + getSuperior().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -10067,6 +10204,7 @@ public final class MechanismInfoClass {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        bitField1_ = 0;
         id_ = 0L;
         mechanismName_ = "";
         mechanismCode_ = "";
@@ -10094,7 +10232,7 @@ public final class MechanismInfoClass {
         legalPersonTel_ = "";
         bedNum_ = 0L;
         area_ = "";
-        level_ = "";
+        level_ = 0L;
         his_ = 0L;
         manufacturer_ = "";
         onlineAppointment_ = 0L;
@@ -10105,6 +10243,7 @@ public final class MechanismInfoClass {
         createTime_ = "";
         updater_ = "";
         updateTime_ = "";
+        superior_ = "";
         return this;
       }
 
@@ -10132,6 +10271,7 @@ public final class MechanismInfoClass {
       public apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem buildPartial() {
         apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem result = new apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem(this);
         if (bitField0_ != 0) { buildPartial0(result); }
+        if (bitField1_ != 0) { buildPartial1(result); }
         onBuilt();
         return result;
       }
@@ -10239,6 +10379,13 @@ public final class MechanismInfoClass {
         }
         if (((from_bitField0_ & 0x80000000) != 0)) {
           result.updateTime_ = updateTime_;
+        }
+      }
+
+      private void buildPartial1(apollo.mechanism_info.MechanismInfoClass.MechanismInfoItem result) {
+        int from_bitField1_ = bitField1_;
+        if (((from_bitField1_ & 0x00000001) != 0)) {
+          result.superior_ = superior_;
         }
       }
 
@@ -10411,10 +10558,8 @@ public final class MechanismInfoClass {
           bitField0_ |= 0x00100000;
           onChanged();
         }
-        if (!other.getLevel().isEmpty()) {
-          level_ = other.level_;
-          bitField0_ |= 0x00200000;
-          onChanged();
+        if (other.getLevel() != 0L) {
+          setLevel(other.getLevel());
         }
         if (other.getHis() != 0L) {
           setHis(other.getHis());
@@ -10460,6 +10605,11 @@ public final class MechanismInfoClass {
         if (!other.getUpdateTime().isEmpty()) {
           updateTime_ = other.updateTime_;
           bitField0_ |= 0x80000000;
+          onChanged();
+        }
+        if (!other.getSuperior().isEmpty()) {
+          superior_ = other.superior_;
+          bitField1_ |= 0x00000001;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -10619,11 +10769,11 @@ public final class MechanismInfoClass {
                 bitField0_ |= 0x00100000;
                 break;
               } // case 202
-              case 210: {
-                level_ = input.readStringRequireUtf8();
+              case 208: {
+                level_ = input.readInt64();
                 bitField0_ |= 0x00200000;
                 break;
-              } // case 210
+              } // case 208
               case 216: {
                 his_ = input.readInt64();
                 bitField0_ |= 0x00400000;
@@ -10654,6 +10804,11 @@ public final class MechanismInfoClass {
                 bitField0_ |= 0x08000000;
                 break;
               } // case 258
+              case 266: {
+                superior_ = input.readStringRequireUtf8();
+                bitField1_ |= 0x00000001;
+                break;
+              } // case 266
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -10670,6 +10825,7 @@ public final class MechanismInfoClass {
         return this;
       }
       private int bitField0_;
+      private int bitField1_;
 
       private long id_ ;
       /**
@@ -12681,60 +12837,30 @@ public final class MechanismInfoClass {
         return this;
       }
 
-      private java.lang.Object level_ = "";
+      private long level_ ;
       /**
        * <pre>
        *机构等级
        * </pre>
        *
-       * <code>string level = 26;</code>
+       * <code>int64 level = 26;</code>
        * @return The level.
        */
-      public java.lang.String getLevel() {
-        java.lang.Object ref = level_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          level_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getLevel() {
+        return level_;
       }
       /**
        * <pre>
        *机构等级
        * </pre>
        *
-       * <code>string level = 26;</code>
-       * @return The bytes for level.
-       */
-      public com.google.protobuf.ByteString
-          getLevelBytes() {
-        java.lang.Object ref = level_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          level_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *机构等级
-       * </pre>
-       *
-       * <code>string level = 26;</code>
+       * <code>int64 level = 26;</code>
        * @param value The level to set.
        * @return This builder for chaining.
        */
-      public Builder setLevel(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setLevel(long value) {
+
         level_ = value;
         bitField0_ |= 0x00200000;
         onChanged();
@@ -12745,30 +12871,12 @@ public final class MechanismInfoClass {
        *机构等级
        * </pre>
        *
-       * <code>string level = 26;</code>
+       * <code>int64 level = 26;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevel() {
-        level_ = getDefaultInstance().getLevel();
         bitField0_ = (bitField0_ & ~0x00200000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *机构等级
-       * </pre>
-       *
-       * <code>string level = 26;</code>
-       * @param value The bytes for level to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        level_ = value;
-        bitField0_ |= 0x00200000;
+        level_ = 0L;
         onChanged();
         return this;
       }
@@ -13513,6 +13621,98 @@ public final class MechanismInfoClass {
         checkByteStringIsUtf8(value);
         updateTime_ = value;
         bitField0_ |= 0x80000000;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object superior_ = "";
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @return The superior.
+       */
+      public java.lang.String getSuperior() {
+        java.lang.Object ref = superior_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          superior_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @return The bytes for superior.
+       */
+      public com.google.protobuf.ByteString
+          getSuperiorBytes() {
+        java.lang.Object ref = superior_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          superior_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @param value The superior to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSuperior(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        superior_ = value;
+        bitField1_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSuperior() {
+        superior_ = getDefaultInstance().getSuperior();
+        bitField1_ = (bitField1_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @param value The bytes for superior to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSuperiorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        superior_ = value;
+        bitField1_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -14627,20 +14827,10 @@ public final class MechanismInfoClass {
      *机构等级
      * </pre>
      *
-     * <code>string level = 26;</code>
+     * <code>int64 level = 26;</code>
      * @return The level.
      */
-    java.lang.String getLevel();
-    /**
-     * <pre>
-     *机构等级
-     * </pre>
-     *
-     * <code>string level = 26;</code>
-     * @return The bytes for level.
-     */
-    com.google.protobuf.ByteString
-        getLevelBytes();
+    long getLevel();
 
     /**
      * <pre>
@@ -14741,6 +14931,26 @@ public final class MechanismInfoClass {
      */
     com.google.protobuf.ByteString
         getHospitalizationNoticeBytes();
+
+    /**
+     * <pre>
+     * 上级机构
+     * </pre>
+     *
+     * <code>string superior = 33;</code>
+     * @return The superior.
+     */
+    java.lang.String getSuperior();
+    /**
+     * <pre>
+     * 上级机构
+     * </pre>
+     *
+     * <code>string superior = 33;</code>
+     * @return The bytes for superior.
+     */
+    com.google.protobuf.ByteString
+        getSuperiorBytes();
   }
   /**
    * Protobuf type {@code apollo.mechanism_info.SaveMechanismInfoParams}
@@ -14777,11 +14987,11 @@ public final class MechanismInfoClass {
       legalPersonId_ = "";
       legalPersonTel_ = "";
       area_ = "";
-      level_ = "";
       manufacturer_ = "";
       platformServiceAgreement_ = "";
       privacyPolicy_ = "";
       hospitalizationNotice_ = "";
+      superior_ = "";
     }
 
     @java.lang.Override
@@ -15653,50 +15863,18 @@ public final class MechanismInfoClass {
     }
 
     public static final int LEVEL_FIELD_NUMBER = 26;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object level_ = "";
+    private long level_ = 0L;
     /**
      * <pre>
      *机构等级
      * </pre>
      *
-     * <code>string level = 26;</code>
+     * <code>int64 level = 26;</code>
      * @return The level.
      */
     @java.lang.Override
-    public java.lang.String getLevel() {
-      java.lang.Object ref = level_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        level_ = s;
-        return s;
-      }
-    }
-    /**
-     * <pre>
-     *机构等级
-     * </pre>
-     *
-     * <code>string level = 26;</code>
-     * @return The bytes for level.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getLevelBytes() {
-      java.lang.Object ref = level_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        level_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public long getLevel() {
+      return level_;
     }
 
     public static final int HIS_FIELD_NUMBER = 27;
@@ -15917,6 +16095,53 @@ public final class MechanismInfoClass {
       }
     }
 
+    public static final int SUPERIOR_FIELD_NUMBER = 33;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object superior_ = "";
+    /**
+     * <pre>
+     * 上级机构
+     * </pre>
+     *
+     * <code>string superior = 33;</code>
+     * @return The superior.
+     */
+    @java.lang.Override
+    public java.lang.String getSuperior() {
+      java.lang.Object ref = superior_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        superior_ = s;
+        return s;
+      }
+    }
+    /**
+     * <pre>
+     * 上级机构
+     * </pre>
+     *
+     * <code>string superior = 33;</code>
+     * @return The bytes for superior.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSuperiorBytes() {
+      java.lang.Object ref = superior_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        superior_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -15991,8 +16216,8 @@ public final class MechanismInfoClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(area_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 25, area_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(level_)) {
-        com.google.protobuf.GeneratedMessageV3.writeString(output, 26, level_);
+      if (level_ != 0L) {
+        output.writeInt64(26, level_);
       }
       if (his_ != 0L) {
         output.writeInt64(27, his_);
@@ -16011,6 +16236,9 @@ public final class MechanismInfoClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hospitalizationNotice_)) {
         com.google.protobuf.GeneratedMessageV3.writeString(output, 32, hospitalizationNotice_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(superior_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 33, superior_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -16115,8 +16343,9 @@ public final class MechanismInfoClass {
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(area_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(25, area_);
       }
-      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(level_)) {
-        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(26, level_);
+      if (level_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt64Size(26, level_);
       }
       if (his_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -16137,6 +16366,9 @@ public final class MechanismInfoClass {
       }
       if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(hospitalizationNotice_)) {
         size += com.google.protobuf.GeneratedMessageV3.computeStringSize(32, hospitalizationNotice_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(superior_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(33, superior_);
       }
       size += getUnknownFields().getSerializedSize();
       memoizedSize = size;
@@ -16193,8 +16425,8 @@ public final class MechanismInfoClass {
           != other.getBedNum()) return false;
       if (!getArea()
           .equals(other.getArea())) return false;
-      if (!getLevel()
-          .equals(other.getLevel())) return false;
+      if (getLevel()
+          != other.getLevel()) return false;
       if (getHis()
           != other.getHis()) return false;
       if (!getManufacturer()
@@ -16207,6 +16439,8 @@ public final class MechanismInfoClass {
           .equals(other.getPrivacyPolicy())) return false;
       if (!getHospitalizationNotice()
           .equals(other.getHospitalizationNotice())) return false;
+      if (!getSuperior()
+          .equals(other.getSuperior())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -16275,7 +16509,8 @@ public final class MechanismInfoClass {
       hash = (37 * hash) + AREA_FIELD_NUMBER;
       hash = (53 * hash) + getArea().hashCode();
       hash = (37 * hash) + LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getLevel().hashCode();
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getLevel());
       hash = (37 * hash) + HIS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getHis());
@@ -16290,6 +16525,8 @@ public final class MechanismInfoClass {
       hash = (53 * hash) + getPrivacyPolicy().hashCode();
       hash = (37 * hash) + HOSPITALIZATION_NOTICE_FIELD_NUMBER;
       hash = (53 * hash) + getHospitalizationNotice().hashCode();
+      hash = (37 * hash) + SUPERIOR_FIELD_NUMBER;
+      hash = (53 * hash) + getSuperior().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -16447,13 +16684,14 @@ public final class MechanismInfoClass {
         legalPersonTel_ = "";
         bedNum_ = 0L;
         area_ = "";
-        level_ = "";
+        level_ = 0L;
         his_ = 0L;
         manufacturer_ = "";
         onlineAppointment_ = 0L;
         platformServiceAgreement_ = "";
         privacyPolicy_ = "";
         hospitalizationNotice_ = "";
+        superior_ = "";
         return this;
       }
 
@@ -16573,6 +16811,9 @@ public final class MechanismInfoClass {
         }
         if (((from_bitField0_ & 0x04000000) != 0)) {
           result.hospitalizationNotice_ = hospitalizationNotice_;
+        }
+        if (((from_bitField0_ & 0x08000000) != 0)) {
+          result.superior_ = superior_;
         }
       }
 
@@ -16742,10 +16983,8 @@ public final class MechanismInfoClass {
           bitField0_ |= 0x00080000;
           onChanged();
         }
-        if (!other.getLevel().isEmpty()) {
-          level_ = other.level_;
-          bitField0_ |= 0x00100000;
-          onChanged();
+        if (other.getLevel() != 0L) {
+          setLevel(other.getLevel());
         }
         if (other.getHis() != 0L) {
           setHis(other.getHis());
@@ -16771,6 +17010,11 @@ public final class MechanismInfoClass {
         if (!other.getHospitalizationNotice().isEmpty()) {
           hospitalizationNotice_ = other.hospitalizationNotice_;
           bitField0_ |= 0x04000000;
+          onChanged();
+        }
+        if (!other.getSuperior().isEmpty()) {
+          superior_ = other.superior_;
+          bitField0_ |= 0x08000000;
           onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
@@ -16905,11 +17149,11 @@ public final class MechanismInfoClass {
                 bitField0_ |= 0x00080000;
                 break;
               } // case 202
-              case 210: {
-                level_ = input.readStringRequireUtf8();
+              case 208: {
+                level_ = input.readInt64();
                 bitField0_ |= 0x00100000;
                 break;
-              } // case 210
+              } // case 208
               case 216: {
                 his_ = input.readInt64();
                 bitField0_ |= 0x00200000;
@@ -16940,6 +17184,11 @@ public final class MechanismInfoClass {
                 bitField0_ |= 0x04000000;
                 break;
               } // case 258
+              case 266: {
+                superior_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x08000000;
+                break;
+              } // case 266
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -18935,60 +19184,30 @@ public final class MechanismInfoClass {
         return this;
       }
 
-      private java.lang.Object level_ = "";
+      private long level_ ;
       /**
        * <pre>
        *机构等级
        * </pre>
        *
-       * <code>string level = 26;</code>
+       * <code>int64 level = 26;</code>
        * @return The level.
        */
-      public java.lang.String getLevel() {
-        java.lang.Object ref = level_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          level_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public long getLevel() {
+        return level_;
       }
       /**
        * <pre>
        *机构等级
        * </pre>
        *
-       * <code>string level = 26;</code>
-       * @return The bytes for level.
-       */
-      public com.google.protobuf.ByteString
-          getLevelBytes() {
-        java.lang.Object ref = level_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          level_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <pre>
-       *机构等级
-       * </pre>
-       *
-       * <code>string level = 26;</code>
+       * <code>int64 level = 26;</code>
        * @param value The level to set.
        * @return This builder for chaining.
        */
-      public Builder setLevel(
-          java.lang.String value) {
-        if (value == null) { throw new NullPointerException(); }
+      public Builder setLevel(long value) {
+
         level_ = value;
         bitField0_ |= 0x00100000;
         onChanged();
@@ -18999,30 +19218,12 @@ public final class MechanismInfoClass {
        *机构等级
        * </pre>
        *
-       * <code>string level = 26;</code>
+       * <code>int64 level = 26;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevel() {
-        level_ = getDefaultInstance().getLevel();
         bitField0_ = (bitField0_ & ~0x00100000);
-        onChanged();
-        return this;
-      }
-      /**
-       * <pre>
-       *机构等级
-       * </pre>
-       *
-       * <code>string level = 26;</code>
-       * @param value The bytes for level to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelBytes(
-          com.google.protobuf.ByteString value) {
-        if (value == null) { throw new NullPointerException(); }
-        checkByteStringIsUtf8(value);
-        level_ = value;
-        bitField0_ |= 0x00100000;
+        level_ = 0L;
         onChanged();
         return this;
       }
@@ -19482,6 +19683,98 @@ public final class MechanismInfoClass {
         onChanged();
         return this;
       }
+
+      private java.lang.Object superior_ = "";
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @return The superior.
+       */
+      public java.lang.String getSuperior() {
+        java.lang.Object ref = superior_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          superior_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @return The bytes for superior.
+       */
+      public com.google.protobuf.ByteString
+          getSuperiorBytes() {
+        java.lang.Object ref = superior_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          superior_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @param value The superior to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSuperior(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        superior_ = value;
+        bitField0_ |= 0x08000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSuperior() {
+        superior_ = getDefaultInstance().getSuperior();
+        bitField0_ = (bitField0_ & ~0x08000000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <pre>
+       * 上级机构
+       * </pre>
+       *
+       * <code>string superior = 33;</code>
+       * @param value The bytes for superior to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSuperiorBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        superior_ = value;
+        bitField0_ |= 0x08000000;
+        onChanged();
+        return this;
+      }
       @java.lang.Override
       public final Builder setUnknownFields(
           final com.google.protobuf.UnknownFieldSet unknownFields) {
@@ -19592,47 +19885,48 @@ public final class MechanismInfoClass {
       "ointment\030\001 \001(\003\022\014\n\004name\030\002 \001(\t\022\013\n\003tel\030\003 \001(" +
       "\t\022\030\n\020mechanism_nature\030\004 \001(\003\022\026\n\016mechanism" +
       "_type\030\005 \001(\003\022\014\n\004page\030\006 \001(\003\022\021\n\tpage_size\030\007" +
-      " \001(\003\"]\n\030GetMechanismInfoResponse\0222\n\004info" +
-      "\030\001 \003(\0132$.apollo.mechanism_info.Mechanism" +
-      "Info\022\r\n\005total\030\002 \001(\003\"\334\005\n\rMechanismInfo\022\n\n" +
-      "\002id\030\001 \001(\003\022\026\n\016mechanism_name\030\002 \001(\t\022\026\n\016mec" +
-      "hanism_code\030\003 \001(\t\022\026\n\016mechanism_type\030\004 \001(" +
-      "\003\022\023\n\013appointment\030\005 \001(\003\022\013\n\003tel\030\006 \001(\t\022\017\n\007a" +
-      "ddress\030\007 \001(\t\022\030\n\020mechanism_nature\030\010 \001(\003\022\024" +
-      "\n\014introduction\030\t \001(\t\022\013\n\003img\030\n \001(\t\022\030\n\020bus" +
-      "iness_license\030\013 \001(\t\022\027\n\017medical_license\030\014" +
-      " \001(\t\022$\n\034tax_registration_certificate\030\r \001" +
-      "(\t\022#\n\033fire_protection_certificate\030\016 \001(\t\022" +
-      "\026\n\016health_license\030\017 \001(\t\022\023\n\013credit_code\030\024" +
-      " \001(\t\022\024\n\014legal_person\030\025 \001(\t\022\027\n\017legal_pers" +
-      "on_id\030\026 \001(\t\022\030\n\020legal_person_tel\030\027 \001(\t\022\017\n" +
-      "\007bed_num\030\030 \001(\003\022\014\n\004area\030\031 \001(\t\022\r\n\005level\030\032 " +
-      "\001(\t\022\013\n\003his\030\033 \001(\003\022\024\n\014manufacturer\030\034 \001(\t\022\032" +
-      "\n\022online_appointment\030\035 \001(\003\022\"\n\032platform_s" +
-      "ervice_agreement\030\036 \001(\t\022\026\n\016privacy_policy" +
-      "\030\037 \001(\t\022\036\n\026hospitalization_notice\030  \001(\t\022\017" +
-      "\n\007creator\030\020 \001(\t\022\023\n\013create_time\030\021 \001(\t\022\017\n\007" +
-      "updater\030\022 \001(\t\022\023\n\013update_time\030\023 \001(\t\"\340\005\n\021M" +
-      "echanismInfoItem\022\n\n\002id\030\001 \001(\003\022\026\n\016mechanis" +
-      "m_name\030\002 \001(\t\022\026\n\016mechanism_code\030\003 \001(\t\022\026\n\016" +
-      "mechanism_type\030\004 \001(\003\022\023\n\013appointment\030\005 \001(" +
-      "\003\022\013\n\003tel\030\006 \001(\t\022\017\n\007address\030\007 \001(\t\022\030\n\020mecha" +
-      "nism_nature\030\010 \001(\003\022\024\n\014introduction\030\t \001(\t\022" +
-      "\013\n\003img\030\n \003(\t\022\030\n\020business_license\030\013 \003(\t\022\027" +
-      "\n\017medical_license\030\014 \003(\t\022$\n\034tax_registrat" +
-      "ion_certificate\030\r \003(\t\022#\n\033fire_protection" +
-      "_certificate\030\016 \003(\t\022\026\n\016health_license\030\017 \003" +
-      "(\t\022\023\n\013credit_code\030\024 \001(\t\022\024\n\014legal_person\030" +
-      "\025 \001(\t\022\027\n\017legal_person_id\030\026 \001(\t\022\030\n\020legal_" +
-      "person_tel\030\027 \001(\t\022\017\n\007bed_num\030\030 \001(\003\022\014\n\004are" +
-      "a\030\031 \001(\t\022\r\n\005level\030\032 \001(\t\022\013\n\003his\030\033 \001(\003\022\024\n\014m" +
-      "anufacturer\030\034 \001(\t\022\032\n\022online_appointment\030" +
-      "\035 \001(\003\022\"\n\032platform_service_agreement\030\036 \001(" +
-      "\t\022\026\n\016privacy_policy\030\037 \001(\t\022\036\n\026hospitaliza" +
-      "tion_notice\030  \001(\t\022\017\n\007creator\030\020 \001(\t\022\023\n\013cr" +
-      "eate_time\030\021 \001(\t\022\017\n\007updater\030\022 \001(\t\022\023\n\013upda" +
-      "te_time\030\023 \001(\t\"2\n\030QueryMechanismInfoParam" +
-      "s\022\026\n\016mechanism_code\030\001 \001(\t\"\216\005\n\027SaveMechan" +
+      " \001(\003\"a\n\030GetMechanismInfoResponse\0226\n\004info" +
+      "\030\001 \003(\0132(.apollo.mechanism_info.Mechanism" +
+      "InfoItem\022\r\n\005total\030\002 \001(\003\"\356\005\n\rMechanismInf" +
+      "o\022\n\n\002id\030\001 \001(\003\022\026\n\016mechanism_name\030\002 \001(\t\022\026\n" +
+      "\016mechanism_code\030\003 \001(\t\022\026\n\016mechanism_type\030" +
+      "\004 \001(\003\022\023\n\013appointment\030\005 \001(\003\022\013\n\003tel\030\006 \001(\t\022" +
+      "\017\n\007address\030\007 \001(\t\022\030\n\020mechanism_nature\030\010 \001" +
+      "(\003\022\024\n\014introduction\030\t \001(\t\022\013\n\003img\030\n \001(\t\022\030\n" +
+      "\020business_license\030\013 \001(\t\022\027\n\017medical_licen" +
+      "se\030\014 \001(\t\022$\n\034tax_registration_certificate" +
+      "\030\r \001(\t\022#\n\033fire_protection_certificate\030\016 " +
+      "\001(\t\022\026\n\016health_license\030\017 \001(\t\022\023\n\013credit_co" +
+      "de\030\024 \001(\t\022\024\n\014legal_person\030\025 \001(\t\022\027\n\017legal_" +
+      "person_id\030\026 \001(\t\022\030\n\020legal_person_tel\030\027 \001(" +
+      "\t\022\017\n\007bed_num\030\030 \001(\003\022\014\n\004area\030\031 \001(\t\022\r\n\005leve" +
+      "l\030\032 \001(\003\022\013\n\003his\030\033 \001(\003\022\024\n\014manufacturer\030\034 \001" +
+      "(\t\022\032\n\022online_appointment\030\035 \001(\003\022\"\n\032platfo" +
+      "rm_service_agreement\030\036 \001(\t\022\026\n\016privacy_po" +
+      "licy\030\037 \001(\t\022\036\n\026hospitalization_notice\030  \001" +
+      "(\t\022\017\n\007creator\030\020 \001(\t\022\023\n\013create_time\030\021 \001(\t" +
+      "\022\017\n\007updater\030\022 \001(\t\022\023\n\013update_time\030\023 \001(\t\022\020" +
+      "\n\010superior\030! \001(\t\"\362\005\n\021MechanismInfoItem\022\n" +
+      "\n\002id\030\001 \001(\003\022\026\n\016mechanism_name\030\002 \001(\t\022\026\n\016me" +
+      "chanism_code\030\003 \001(\t\022\026\n\016mechanism_type\030\004 \001" +
+      "(\003\022\023\n\013appointment\030\005 \001(\003\022\013\n\003tel\030\006 \001(\t\022\017\n\007" +
+      "address\030\007 \001(\t\022\030\n\020mechanism_nature\030\010 \001(\003\022" +
+      "\024\n\014introduction\030\t \001(\t\022\013\n\003img\030\n \003(\t\022\030\n\020bu" +
+      "siness_license\030\013 \003(\t\022\027\n\017medical_license\030" +
+      "\014 \003(\t\022$\n\034tax_registration_certificate\030\r " +
+      "\003(\t\022#\n\033fire_protection_certificate\030\016 \003(\t" +
+      "\022\026\n\016health_license\030\017 \003(\t\022\023\n\013credit_code\030" +
+      "\024 \001(\t\022\024\n\014legal_person\030\025 \001(\t\022\027\n\017legal_per" +
+      "son_id\030\026 \001(\t\022\030\n\020legal_person_tel\030\027 \001(\t\022\017" +
+      "\n\007bed_num\030\030 \001(\003\022\014\n\004area\030\031 \001(\t\022\r\n\005level\030\032" +
+      " \001(\003\022\013\n\003his\030\033 \001(\003\022\024\n\014manufacturer\030\034 \001(\t\022" +
+      "\032\n\022online_appointment\030\035 \001(\003\022\"\n\032platform_" +
+      "service_agreement\030\036 \001(\t\022\026\n\016privacy_polic" +
+      "y\030\037 \001(\t\022\036\n\026hospitalization_notice\030  \001(\t\022" +
+      "\017\n\007creator\030\020 \001(\t\022\023\n\013create_time\030\021 \001(\t\022\017\n" +
+      "\007updater\030\022 \001(\t\022\023\n\013update_time\030\023 \001(\t\022\020\n\010s" +
+      "uperior\030! \001(\t\"2\n\030QueryMechanismInfoParam" +
+      "s\022\026\n\016mechanism_code\030\001 \001(\t\"\240\005\n\027SaveMechan" +
       "ismInfoParams\022\026\n\016mechanism_name\030\002 \001(\t\022\026\n" +
       "\016mechanism_code\030\003 \001(\t\022\026\n\016mechanism_type\030" +
       "\004 \001(\003\022\023\n\013appointment\030\005 \001(\003\022\013\n\003tel\030\006 \001(\t\022" +
@@ -19645,25 +19939,25 @@ public final class MechanismInfoClass {
       "de\030\024 \001(\t\022\024\n\014legal_person\030\025 \001(\t\022\027\n\017legal_" +
       "person_id\030\026 \001(\t\022\030\n\020legal_person_tel\030\027 \001(" +
       "\t\022\017\n\007bed_num\030\030 \001(\003\022\014\n\004area\030\031 \001(\t\022\r\n\005leve" +
-      "l\030\032 \001(\t\022\013\n\003his\030\033 \001(\003\022\024\n\014manufacturer\030\034 \001" +
+      "l\030\032 \001(\003\022\013\n\003his\030\033 \001(\003\022\024\n\014manufacturer\030\034 \001" +
       "(\t\022\032\n\022online_appointment\030\035 \001(\003\022\"\n\032platfo" +
       "rm_service_agreement\030\036 \001(\t\022\026\n\016privacy_po" +
       "licy\030\037 \001(\t\022\036\n\026hospitalization_notice\030  \001" +
-      "(\t2\302\003\n\024MechanismInfoService\022\216\001\n\020GetMecha" +
-      "nismInfo\022-.apollo.mechanism_info.GetMech" +
-      "anismInfoParams\032/.apollo.mechanism_info." +
-      "GetMechanismInfoResponse\"\032\202\323\344\223\002\024\022\022/v1/me" +
-      "chanism_info\022z\n\021SaveMechanismInfo\022..apol" +
-      "lo.mechanism_info.SaveMechanismInfoParam" +
-      "s\032\026.google.protobuf.Empty\"\035\202\323\344\223\002\027\"\022/v1/m" +
-      "echanism_info:\001*\022\234\001\n\022QueryMechanismInfo\022" +
-      "/.apollo.mechanism_info.QueryMechanismIn" +
-      "foParams\032(.apollo.mechanism_info.Mechani" +
-      "smInfoItem\"+\202\323\344\223\002%\022#/v1/mechanism_info/{" +
-      "mechanism_code}Bd\n\025apollo.mechanism_info" +
-      "B\022MechanismInfoClassZ7gitlab.yzygs.com/p" +
-      "hysician/idl/go/apollo/mechanism_infob\006p" +
-      "roto3"
+      "(\t\022\020\n\010superior\030! \001(\t2\302\003\n\024MechanismInfoSe" +
+      "rvice\022\216\001\n\020GetMechanismInfo\022-.apollo.mech" +
+      "anism_info.GetMechanismInfoParams\032/.apol" +
+      "lo.mechanism_info.GetMechanismInfoRespon" +
+      "se\"\032\202\323\344\223\002\024\022\022/v1/mechanism_info\022z\n\021SaveMe" +
+      "chanismInfo\022..apollo.mechanism_info.Save" +
+      "MechanismInfoParams\032\026.google.protobuf.Em" +
+      "pty\"\035\202\323\344\223\002\027\"\022/v1/mechanism_info:\001*\022\234\001\n\022Q" +
+      "ueryMechanismInfo\022/.apollo.mechanism_inf" +
+      "o.QueryMechanismInfoParams\032(.apollo.mech" +
+      "anism_info.MechanismInfoItem\"+\202\323\344\223\002%\022#/v" +
+      "1/mechanism_info/{mechanism_code}Bd\n\025apo" +
+      "llo.mechanism_infoB\022MechanismInfoClassZ7" +
+      "gitlab.yzygs.com/physician/idl/go/apollo" +
+      "/mechanism_infob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -19688,13 +19982,13 @@ public final class MechanismInfoClass {
     internal_static_apollo_mechanism_info_MechanismInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_info_MechanismInfo_descriptor,
-        new java.lang.String[] { "Id", "MechanismName", "MechanismCode", "MechanismType", "Appointment", "Tel", "Address", "MechanismNature", "Introduction", "Img", "BusinessLicense", "MedicalLicense", "TaxRegistrationCertificate", "FireProtectionCertificate", "HealthLicense", "CreditCode", "LegalPerson", "LegalPersonId", "LegalPersonTel", "BedNum", "Area", "Level", "His", "Manufacturer", "OnlineAppointment", "PlatformServiceAgreement", "PrivacyPolicy", "HospitalizationNotice", "Creator", "CreateTime", "Updater", "UpdateTime", });
+        new java.lang.String[] { "Id", "MechanismName", "MechanismCode", "MechanismType", "Appointment", "Tel", "Address", "MechanismNature", "Introduction", "Img", "BusinessLicense", "MedicalLicense", "TaxRegistrationCertificate", "FireProtectionCertificate", "HealthLicense", "CreditCode", "LegalPerson", "LegalPersonId", "LegalPersonTel", "BedNum", "Area", "Level", "His", "Manufacturer", "OnlineAppointment", "PlatformServiceAgreement", "PrivacyPolicy", "HospitalizationNotice", "Creator", "CreateTime", "Updater", "UpdateTime", "Superior", });
     internal_static_apollo_mechanism_info_MechanismInfoItem_descriptor =
       getDescriptor().getMessageTypes().get(3);
     internal_static_apollo_mechanism_info_MechanismInfoItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_info_MechanismInfoItem_descriptor,
-        new java.lang.String[] { "Id", "MechanismName", "MechanismCode", "MechanismType", "Appointment", "Tel", "Address", "MechanismNature", "Introduction", "Img", "BusinessLicense", "MedicalLicense", "TaxRegistrationCertificate", "FireProtectionCertificate", "HealthLicense", "CreditCode", "LegalPerson", "LegalPersonId", "LegalPersonTel", "BedNum", "Area", "Level", "His", "Manufacturer", "OnlineAppointment", "PlatformServiceAgreement", "PrivacyPolicy", "HospitalizationNotice", "Creator", "CreateTime", "Updater", "UpdateTime", });
+        new java.lang.String[] { "Id", "MechanismName", "MechanismCode", "MechanismType", "Appointment", "Tel", "Address", "MechanismNature", "Introduction", "Img", "BusinessLicense", "MedicalLicense", "TaxRegistrationCertificate", "FireProtectionCertificate", "HealthLicense", "CreditCode", "LegalPerson", "LegalPersonId", "LegalPersonTel", "BedNum", "Area", "Level", "His", "Manufacturer", "OnlineAppointment", "PlatformServiceAgreement", "PrivacyPolicy", "HospitalizationNotice", "Creator", "CreateTime", "Updater", "UpdateTime", "Superior", });
     internal_static_apollo_mechanism_info_QueryMechanismInfoParams_descriptor =
       getDescriptor().getMessageTypes().get(4);
     internal_static_apollo_mechanism_info_QueryMechanismInfoParams_fieldAccessorTable = new
@@ -19706,7 +20000,7 @@ public final class MechanismInfoClass {
     internal_static_apollo_mechanism_info_SaveMechanismInfoParams_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_apollo_mechanism_info_SaveMechanismInfoParams_descriptor,
-        new java.lang.String[] { "MechanismName", "MechanismCode", "MechanismType", "Appointment", "Tel", "Address", "MechanismNature", "Introduction", "Img", "BusinessLicense", "MedicalLicense", "TaxRegistrationCertificate", "FireProtectionCertificate", "HealthLicense", "CreditCode", "LegalPerson", "LegalPersonId", "LegalPersonTel", "BedNum", "Area", "Level", "His", "Manufacturer", "OnlineAppointment", "PlatformServiceAgreement", "PrivacyPolicy", "HospitalizationNotice", });
+        new java.lang.String[] { "MechanismName", "MechanismCode", "MechanismType", "Appointment", "Tel", "Address", "MechanismNature", "Introduction", "Img", "BusinessLicense", "MedicalLicense", "TaxRegistrationCertificate", "FireProtectionCertificate", "HealthLicense", "CreditCode", "LegalPerson", "LegalPersonId", "LegalPersonTel", "BedNum", "Area", "Level", "His", "Manufacturer", "OnlineAppointment", "PlatformServiceAgreement", "PrivacyPolicy", "HospitalizationNotice", "Superior", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

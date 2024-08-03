@@ -44,9 +44,21 @@ message MultipleDiagnosticMergingRequest {
   repeated string inquiry_codes = 3;//症素code
   repeated string  face_head_codes =4;//头面算法证候编码集合
   repeated string pulse_diagnosis_codes =5; //脉诊编码集合
+  MainAndChannels main_and_channels = 7; //	经络合参
   BloodPressure blood_pressure = 6;//血压合参
 }
 
+message MainAndChannels {
+  double average = 1; // 传导平均值
+  repeated MainAndChannelsData left = 2; // 左经络集合
+  repeated MainAndChannelsData right = 3; // 右经络集合
+}
+
+message MainAndChannelsData {
+  string code = 1; // 经络编码
+  string name = 2; // 经络名称
+  double socre = 3; // 经络得分
+}
 
 message BloodPressure {
   int64 systolic =1; //收缩压
