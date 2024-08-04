@@ -1572,3 +1572,219 @@ var _ interface {
 	Cause() error
 	ErrorName() string
 } = CreatePrescriptionRequestValidationError{}
+
+// Validate checks the field values on GenAuthorizationCodeRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GenAuthorizationCodeRequest) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GenAuthorizationCodeRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GenAuthorizationCodeRequestMultiError, or nil if none found.
+func (m *GenAuthorizationCodeRequest) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GenAuthorizationCodeRequest) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for AppId
+
+	// no validation rules for Secret
+
+	// no validation rules for Identity
+
+	if len(errors) > 0 {
+		return GenAuthorizationCodeRequestMultiError(errors)
+	}
+
+	return nil
+}
+
+// GenAuthorizationCodeRequestMultiError is an error wrapping multiple
+// validation errors returned by GenAuthorizationCodeRequest.ValidateAll() if
+// the designated constraints aren't met.
+type GenAuthorizationCodeRequestMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GenAuthorizationCodeRequestMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GenAuthorizationCodeRequestMultiError) AllErrors() []error { return m }
+
+// GenAuthorizationCodeRequestValidationError is the validation error returned
+// by GenAuthorizationCodeRequest.Validate if the designated constraints
+// aren't met.
+type GenAuthorizationCodeRequestValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GenAuthorizationCodeRequestValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GenAuthorizationCodeRequestValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GenAuthorizationCodeRequestValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GenAuthorizationCodeRequestValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GenAuthorizationCodeRequestValidationError) ErrorName() string {
+	return "GenAuthorizationCodeRequestValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GenAuthorizationCodeRequestValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGenAuthorizationCodeRequest.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GenAuthorizationCodeRequestValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GenAuthorizationCodeRequestValidationError{}
+
+// Validate checks the field values on GenAuthorizationCodeResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the first error encountered is returned, or nil if there are no violations.
+func (m *GenAuthorizationCodeResponse) Validate() error {
+	return m.validate(false)
+}
+
+// ValidateAll checks the field values on GenAuthorizationCodeResponse with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// GenAuthorizationCodeResponseMultiError, or nil if none found.
+func (m *GenAuthorizationCodeResponse) ValidateAll() error {
+	return m.validate(true)
+}
+
+func (m *GenAuthorizationCodeResponse) validate(all bool) error {
+	if m == nil {
+		return nil
+	}
+
+	var errors []error
+
+	// no validation rules for Code
+
+	// no validation rules for RedirectUri
+
+	if len(errors) > 0 {
+		return GenAuthorizationCodeResponseMultiError(errors)
+	}
+
+	return nil
+}
+
+// GenAuthorizationCodeResponseMultiError is an error wrapping multiple
+// validation errors returned by GenAuthorizationCodeResponse.ValidateAll() if
+// the designated constraints aren't met.
+type GenAuthorizationCodeResponseMultiError []error
+
+// Error returns a concatenation of all the error messages it wraps.
+func (m GenAuthorizationCodeResponseMultiError) Error() string {
+	var msgs []string
+	for _, err := range m {
+		msgs = append(msgs, err.Error())
+	}
+	return strings.Join(msgs, "; ")
+}
+
+// AllErrors returns a list of validation violation errors.
+func (m GenAuthorizationCodeResponseMultiError) AllErrors() []error { return m }
+
+// GenAuthorizationCodeResponseValidationError is the validation error returned
+// by GenAuthorizationCodeResponse.Validate if the designated constraints
+// aren't met.
+type GenAuthorizationCodeResponseValidationError struct {
+	field  string
+	reason string
+	cause  error
+	key    bool
+}
+
+// Field function returns field value.
+func (e GenAuthorizationCodeResponseValidationError) Field() string { return e.field }
+
+// Reason function returns reason value.
+func (e GenAuthorizationCodeResponseValidationError) Reason() string { return e.reason }
+
+// Cause function returns cause value.
+func (e GenAuthorizationCodeResponseValidationError) Cause() error { return e.cause }
+
+// Key function returns key value.
+func (e GenAuthorizationCodeResponseValidationError) Key() bool { return e.key }
+
+// ErrorName returns error name.
+func (e GenAuthorizationCodeResponseValidationError) ErrorName() string {
+	return "GenAuthorizationCodeResponseValidationError"
+}
+
+// Error satisfies the builtin error interface
+func (e GenAuthorizationCodeResponseValidationError) Error() string {
+	cause := ""
+	if e.cause != nil {
+		cause = fmt.Sprintf(" | caused by: %v", e.cause)
+	}
+
+	key := ""
+	if e.key {
+		key = "key for "
+	}
+
+	return fmt.Sprintf(
+		"invalid %sGenAuthorizationCodeResponse.%s: %s%s",
+		key,
+		e.field,
+		e.reason,
+		cause)
+}
+
+var _ error = GenAuthorizationCodeResponseValidationError{}
+
+var _ interface {
+	Field() string
+	Reason() string
+	Key() bool
+	Cause() error
+	ErrorName() string
+} = GenAuthorizationCodeResponseValidationError{}

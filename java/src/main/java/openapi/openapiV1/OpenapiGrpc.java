@@ -46,6 +46,37 @@ public final class OpenapiGrpc {
     return getAuthMethod;
   }
 
+  private static volatile io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest,
+      openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse> getGetAuthCodeMethod;
+
+  @io.grpc.stub.annotations.RpcMethod(
+      fullMethodName = SERVICE_NAME + '/' + "GetAuthCode",
+      requestType = openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest.class,
+      responseType = openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse.class,
+      methodType = io.grpc.MethodDescriptor.MethodType.UNARY)
+  public static io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest,
+      openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse> getGetAuthCodeMethod() {
+    io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest, openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse> getGetAuthCodeMethod;
+    if ((getGetAuthCodeMethod = OpenapiGrpc.getGetAuthCodeMethod) == null) {
+      synchronized (OpenapiGrpc.class) {
+        if ((getGetAuthCodeMethod = OpenapiGrpc.getGetAuthCodeMethod) == null) {
+          OpenapiGrpc.getGetAuthCodeMethod = getGetAuthCodeMethod =
+              io.grpc.MethodDescriptor.<openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest, openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse>newBuilder()
+              .setType(io.grpc.MethodDescriptor.MethodType.UNARY)
+              .setFullMethodName(generateFullMethodName(SERVICE_NAME, "GetAuthCode"))
+              .setSampledToLocalTracing(true)
+              .setRequestMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest.getDefaultInstance()))
+              .setResponseMarshaller(io.grpc.protobuf.ProtoUtils.marshaller(
+                  openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse.getDefaultInstance()))
+              .setSchemaDescriptor(new OpenapiMethodDescriptorSupplier("GetAuthCode"))
+              .build();
+        }
+      }
+    }
+    return getGetAuthCodeMethod;
+  }
+
   private static volatile io.grpc.MethodDescriptor<openapiV1.OpenapiV1Class.CreateOrganizationReq,
       com.google.protobuf.Empty> getCreateOrganizationMethod;
 
@@ -1345,6 +1376,13 @@ public final class OpenapiGrpc {
     }
 
     /**
+     */
+    public void getAuthCode(openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest request,
+        io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse> responseObserver) {
+      io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall(getGetAuthCodeMethod(), responseObserver);
+    }
+
+    /**
      * <pre>
      *创建机构
      * </pre>
@@ -1756,6 +1794,13 @@ public final class OpenapiGrpc {
                 openapiV1.OpenapiV1Class.AuthResponse>(
                   this, METHODID_AUTH)))
           .addMethod(
+            getGetAuthCodeMethod(),
+            io.grpc.stub.ServerCalls.asyncUnaryCall(
+              new MethodHandlers<
+                openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest,
+                openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse>(
+                  this, METHODID_GET_AUTH_CODE)))
+          .addMethod(
             getCreateOrganizationMethod(),
             io.grpc.stub.ServerCalls.asyncUnaryCall(
               new MethodHandlers<
@@ -2062,6 +2107,14 @@ public final class OpenapiGrpc {
         io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.AuthResponse> responseObserver) {
       io.grpc.stub.ClientCalls.asyncUnaryCall(
           getChannel().newCall(getAuthMethod(), getCallOptions()), request, responseObserver);
+    }
+
+    /**
+     */
+    public void getAuthCode(openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest request,
+        io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse> responseObserver) {
+      io.grpc.stub.ClientCalls.asyncUnaryCall(
+          getChannel().newCall(getGetAuthCodeMethod(), getCallOptions()), request, responseObserver);
     }
 
     /**
@@ -2532,6 +2585,13 @@ public final class OpenapiGrpc {
     }
 
     /**
+     */
+    public openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse getAuthCode(openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest request) {
+      return io.grpc.stub.ClientCalls.blockingUnaryCall(
+          getChannel(), getGetAuthCodeMethod(), getCallOptions(), request);
+    }
+
+    /**
      * <pre>
      *创建机构
      * </pre>
@@ -2957,6 +3017,14 @@ public final class OpenapiGrpc {
         openapiV1.OpenapiV1Class.AuthRequest request) {
       return io.grpc.stub.ClientCalls.futureUnaryCall(
           getChannel().newCall(getAuthMethod(), getCallOptions()), request);
+    }
+
+    /**
+     */
+    public com.google.common.util.concurrent.ListenableFuture<openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse> getAuthCode(
+        openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest request) {
+      return io.grpc.stub.ClientCalls.futureUnaryCall(
+          getChannel().newCall(getGetAuthCodeMethod(), getCallOptions()), request);
     }
 
     /**
@@ -3403,46 +3471,47 @@ public final class OpenapiGrpc {
   }
 
   private static final int METHODID_AUTH = 0;
-  private static final int METHODID_CREATE_ORGANIZATION = 1;
-  private static final int METHODID_UPDATE_ORGANIZATION_NAME = 2;
-  private static final int METHODID_PATIENT_CREATE = 3;
-  private static final int METHODID_PATIENT_UPDATE = 4;
-  private static final int METHODID_PATIENT_GET = 5;
-  private static final int METHODID_PATIENT_LIST = 6;
-  private static final int METHODID_PATIENT_MEDICAL_RECORD_CREATE = 7;
-  private static final int METHODID_PATIENT_MEDICAL_RECORD_UPDATE = 8;
-  private static final int METHODID_PATIENT_MEDICAL_RECORD_GET = 9;
-  private static final int METHODID_PATIENT_MEDICAL_RECORD_LIST = 10;
-  private static final int METHODID_MEDICAL_RECORD_FILE = 11;
-  private static final int METHODID_CHECK_TYPE_FROM_MECHANISM = 12;
-  private static final int METHODID_CHECK_REPORT_FROM_MECHANISM = 13;
-  private static final int METHODID_CREATE_PATIENT_CHECK = 14;
-  private static final int METHODID_CANCEL_PATIENT_CHECK = 15;
-  private static final int METHODID_CHECK_INFO = 16;
-  private static final int METHODID_CHECK_LIST = 17;
-  private static final int METHODID_QUERY_ENABLE_DEVICE_MODEL_BY_TYPE = 18;
-  private static final int METHODID_GET_LIST = 19;
-  private static final int METHODID_INFRARED_IMAGE = 20;
-  private static final int METHODID_TPATIENT_IMAGE = 21;
-  private static final int METHODID_GET_TALGO_RECORD = 22;
-  private static final int METHODID_GET_INFRARED_DETECTION_REPORT_BY_OUTPATIENT_NO = 23;
-  private static final int METHODID_GET_TALGO_RECORD_DATA = 24;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_TYPE_GET = 25;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_MECHANISM = 26;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_LIST = 27;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_INFO = 28;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CREATE = 29;
-  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL = 30;
-  private static final int METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CANCEL = 31;
-  private static final int METHODID_MEDICAL_REPORT_DETAIL = 32;
-  private static final int METHODID_INFRARED_MEDICAL_REPORT_PDF = 33;
-  private static final int METHODID_ADD_DEVICE_AND_BIND_MECHANISM = 34;
-  private static final int METHODID_UNBIND_DEVICE = 35;
-  private static final int METHODID_UPDATE_DEVICE = 36;
-  private static final int METHODID_GET_MECHANISM_INFO = 37;
-  private static final int METHODID_CREATE_OR_UPDATE = 38;
-  private static final int METHODID_CREATE_PRESCRIPTION = 39;
-  private static final int METHODID_MEDICAL_ADVICE_UPDATE = 40;
+  private static final int METHODID_GET_AUTH_CODE = 1;
+  private static final int METHODID_CREATE_ORGANIZATION = 2;
+  private static final int METHODID_UPDATE_ORGANIZATION_NAME = 3;
+  private static final int METHODID_PATIENT_CREATE = 4;
+  private static final int METHODID_PATIENT_UPDATE = 5;
+  private static final int METHODID_PATIENT_GET = 6;
+  private static final int METHODID_PATIENT_LIST = 7;
+  private static final int METHODID_PATIENT_MEDICAL_RECORD_CREATE = 8;
+  private static final int METHODID_PATIENT_MEDICAL_RECORD_UPDATE = 9;
+  private static final int METHODID_PATIENT_MEDICAL_RECORD_GET = 10;
+  private static final int METHODID_PATIENT_MEDICAL_RECORD_LIST = 11;
+  private static final int METHODID_MEDICAL_RECORD_FILE = 12;
+  private static final int METHODID_CHECK_TYPE_FROM_MECHANISM = 13;
+  private static final int METHODID_CHECK_REPORT_FROM_MECHANISM = 14;
+  private static final int METHODID_CREATE_PATIENT_CHECK = 15;
+  private static final int METHODID_CANCEL_PATIENT_CHECK = 16;
+  private static final int METHODID_CHECK_INFO = 17;
+  private static final int METHODID_CHECK_LIST = 18;
+  private static final int METHODID_QUERY_ENABLE_DEVICE_MODEL_BY_TYPE = 19;
+  private static final int METHODID_GET_LIST = 20;
+  private static final int METHODID_INFRARED_IMAGE = 21;
+  private static final int METHODID_TPATIENT_IMAGE = 22;
+  private static final int METHODID_GET_TALGO_RECORD = 23;
+  private static final int METHODID_GET_INFRARED_DETECTION_REPORT_BY_OUTPATIENT_NO = 24;
+  private static final int METHODID_GET_TALGO_RECORD_DATA = 25;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_TYPE_GET = 26;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_MECHANISM = 27;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_LIST = 28;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_INFO = 29;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CREATE = 30;
+  private static final int METHODID_EXTERNAL_TREATMENT_PLAN_CANCEL = 31;
+  private static final int METHODID_EXTERNAL_TREATMENT_EXEC_PLAN_CANCEL = 32;
+  private static final int METHODID_MEDICAL_REPORT_DETAIL = 33;
+  private static final int METHODID_INFRARED_MEDICAL_REPORT_PDF = 34;
+  private static final int METHODID_ADD_DEVICE_AND_BIND_MECHANISM = 35;
+  private static final int METHODID_UNBIND_DEVICE = 36;
+  private static final int METHODID_UPDATE_DEVICE = 37;
+  private static final int METHODID_GET_MECHANISM_INFO = 38;
+  private static final int METHODID_CREATE_OR_UPDATE = 39;
+  private static final int METHODID_CREATE_PRESCRIPTION = 40;
+  private static final int METHODID_MEDICAL_ADVICE_UPDATE = 41;
 
   private static final class MethodHandlers<Req, Resp> implements
       io.grpc.stub.ServerCalls.UnaryMethod<Req, Resp>,
@@ -3464,6 +3533,10 @@ public final class OpenapiGrpc {
         case METHODID_AUTH:
           serviceImpl.auth((openapiV1.OpenapiV1Class.AuthRequest) request,
               (io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.AuthResponse>) responseObserver);
+          break;
+        case METHODID_GET_AUTH_CODE:
+          serviceImpl.getAuthCode((openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest) request,
+              (io.grpc.stub.StreamObserver<openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse>) responseObserver);
           break;
         case METHODID_CREATE_ORGANIZATION:
           serviceImpl.createOrganization((openapiV1.OpenapiV1Class.CreateOrganizationReq) request,
@@ -3687,6 +3760,7 @@ public final class OpenapiGrpc {
           serviceDescriptor = result = io.grpc.ServiceDescriptor.newBuilder(SERVICE_NAME)
               .setSchemaDescriptor(new OpenapiFileDescriptorSupplier())
               .addMethod(getAuthMethod())
+              .addMethod(getGetAuthCodeMethod())
               .addMethod(getCreateOrganizationMethod())
               .addMethod(getUpdateOrganizationNameMethod())
               .addMethod(getPatientCreateMethod())

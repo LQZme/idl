@@ -38,6 +38,7 @@ const _ = grpc.SupportPackageIsVersion7
 type OpenapiClient interface {
 	// 认证
 	Auth(ctx context.Context, in *AuthRequest, opts ...grpc.CallOption) (*AuthResponse, error)
+	GetAuthCode(ctx context.Context, in *GenAuthorizationCodeRequest, opts ...grpc.CallOption) (*GenAuthorizationCodeResponse, error)
 	// 创建机构
 	CreateOrganization(ctx context.Context, in *CreateOrganizationReq, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 修改机构名称
@@ -133,6 +134,15 @@ func NewOpenapiClient(cc grpc.ClientConnInterface) OpenapiClient {
 func (c *openapiClient) Auth(ctx context.Context, in *AuthRequest, opts ...grpc.CallOption) (*AuthResponse, error) {
 	out := new(AuthResponse)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/Auth", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) GetAuthCode(ctx context.Context, in *GenAuthorizationCodeRequest, opts ...grpc.CallOption) (*GenAuthorizationCodeResponse, error) {
+	out := new(GenAuthorizationCodeResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/GetAuthCode", in, out, opts...)
 	if err != nil {
 		return nil, err
 	}
@@ -505,6 +515,7 @@ func (c *openapiClient) MedicalAdviceUpdate(ctx context.Context, in *medicaladvi
 type OpenapiServer interface {
 	// 认证
 	Auth(context.Context, *AuthRequest) (*AuthResponse, error)
+	GetAuthCode(context.Context, *GenAuthorizationCodeRequest) (*GenAuthorizationCodeResponse, error)
 	// 创建机构
 	CreateOrganization(context.Context, *CreateOrganizationReq) (*emptypb.Empty, error)
 	// 修改机构名称
@@ -596,6 +607,9 @@ type UnimplementedOpenapiServer struct {
 
 func (UnimplementedOpenapiServer) Auth(context.Context, *AuthRequest) (*AuthResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method Auth not implemented")
+}
+func (UnimplementedOpenapiServer) GetAuthCode(context.Context, *GenAuthorizationCodeRequest) (*GenAuthorizationCodeResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method GetAuthCode not implemented")
 }
 func (UnimplementedOpenapiServer) CreateOrganization(context.Context, *CreateOrganizationReq) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateOrganization not implemented")
@@ -744,6 +758,24 @@ func _Openapi_Auth_Handler(srv interface{}, ctx context.Context, dec func(interf
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
 		return srv.(OpenapiServer).Auth(ctx, req.(*AuthRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_GetAuthCode_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(GenAuthorizationCodeRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).GetAuthCode(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/GetAuthCode",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).GetAuthCode(ctx, req.(*GenAuthorizationCodeRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
@@ -1478,6 +1510,10 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "Auth",
 			Handler:    _Openapi_Auth_Handler,
+		},
+		{
+			MethodName: "GetAuthCode",
+			Handler:    _Openapi_GetAuthCode_Handler,
 		},
 		{
 			MethodName: "CreateOrganization",

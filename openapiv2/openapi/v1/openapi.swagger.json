@@ -1108,6 +1108,38 @@
         ]
       }
     },
+    "/openapi/v1/oidc/code": {
+      "post": {
+        "operationId": "Openapi_GetAuthCode",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/v1GenAuthorizationCodeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/v1GenAuthorizationCodeRequest"
+            }
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
     "/openapi/v1/organization": {
       "post": {
         "summary": "创建机构",
@@ -7408,6 +7440,31 @@
             "type": "object",
             "$ref": "#/definitions/medicalCreateTMedicalRecordOutpatientChinesePrescriptionRequest"
           }
+        }
+      }
+    },
+    "v1GenAuthorizationCodeRequest": {
+      "type": "object",
+      "properties": {
+        "app_id": {
+          "type": "string"
+        },
+        "secret": {
+          "type": "string"
+        },
+        "identity": {
+          "type": "string"
+        }
+      }
+    },
+    "v1GenAuthorizationCodeResponse": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "redirect_uri": {
+          "type": "string"
         }
       }
     },

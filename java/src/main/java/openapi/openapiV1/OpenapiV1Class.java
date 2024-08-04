@@ -13091,6 +13091,1554 @@ public final class OpenapiV1Class {
 
   }
 
+  public interface GenAuthorizationCodeRequestOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:openapi.v1.GenAuthorizationCodeRequest)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string app_id = 1;</code>
+     * @return The appId.
+     */
+    java.lang.String getAppId();
+    /**
+     * <code>string app_id = 1;</code>
+     * @return The bytes for appId.
+     */
+    com.google.protobuf.ByteString
+        getAppIdBytes();
+
+    /**
+     * <code>string secret = 2;</code>
+     * @return The secret.
+     */
+    java.lang.String getSecret();
+    /**
+     * <code>string secret = 2;</code>
+     * @return The bytes for secret.
+     */
+    com.google.protobuf.ByteString
+        getSecretBytes();
+
+    /**
+     * <code>string identity = 3;</code>
+     * @return The identity.
+     */
+    java.lang.String getIdentity();
+    /**
+     * <code>string identity = 3;</code>
+     * @return The bytes for identity.
+     */
+    com.google.protobuf.ByteString
+        getIdentityBytes();
+  }
+  /**
+   * Protobuf type {@code openapi.v1.GenAuthorizationCodeRequest}
+   */
+  public static final class GenAuthorizationCodeRequest extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:openapi.v1.GenAuthorizationCodeRequest)
+      GenAuthorizationCodeRequestOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GenAuthorizationCodeRequest.newBuilder() to construct.
+    private GenAuthorizationCodeRequest(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GenAuthorizationCodeRequest() {
+      appId_ = "";
+      secret_ = "";
+      identity_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GenAuthorizationCodeRequest();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GenAuthorizationCodeRequest_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GenAuthorizationCodeRequest_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest.class, openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest.Builder.class);
+    }
+
+    public static final int APP_ID_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object appId_ = "";
+    /**
+     * <code>string app_id = 1;</code>
+     * @return The appId.
+     */
+    @java.lang.Override
+    public java.lang.String getAppId() {
+      java.lang.Object ref = appId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        appId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string app_id = 1;</code>
+     * @return The bytes for appId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getAppIdBytes() {
+      java.lang.Object ref = appId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        appId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int SECRET_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object secret_ = "";
+    /**
+     * <code>string secret = 2;</code>
+     * @return The secret.
+     */
+    @java.lang.Override
+    public java.lang.String getSecret() {
+      java.lang.Object ref = secret_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        secret_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string secret = 2;</code>
+     * @return The bytes for secret.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSecretBytes() {
+      java.lang.Object ref = secret_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        secret_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int IDENTITY_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object identity_ = "";
+    /**
+     * <code>string identity = 3;</code>
+     * @return The identity.
+     */
+    @java.lang.Override
+    public java.lang.String getIdentity() {
+      java.lang.Object ref = identity_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        identity_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string identity = 3;</code>
+     * @return The bytes for identity.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getIdentityBytes() {
+      java.lang.Object ref = identity_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        identity_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(appId_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, appId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(secret_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, secret_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(identity_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 3, identity_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(appId_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, appId_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(secret_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, secret_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(identity_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(3, identity_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest)) {
+        return super.equals(obj);
+      }
+      openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest other = (openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest) obj;
+
+      if (!getAppId()
+          .equals(other.getAppId())) return false;
+      if (!getSecret()
+          .equals(other.getSecret())) return false;
+      if (!getIdentity()
+          .equals(other.getIdentity())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + APP_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getAppId().hashCode();
+      hash = (37 * hash) + SECRET_FIELD_NUMBER;
+      hash = (53 * hash) + getSecret().hashCode();
+      hash = (37 * hash) + IDENTITY_FIELD_NUMBER;
+      hash = (53 * hash) + getIdentity().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code openapi.v1.GenAuthorizationCodeRequest}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:openapi.v1.GenAuthorizationCodeRequest)
+        openapiV1.OpenapiV1Class.GenAuthorizationCodeRequestOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GenAuthorizationCodeRequest_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GenAuthorizationCodeRequest_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest.class, openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest.Builder.class);
+      }
+
+      // Construct using openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        appId_ = "";
+        secret_ = "";
+        identity_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GenAuthorizationCodeRequest_descriptor;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest getDefaultInstanceForType() {
+        return openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest build() {
+        openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest buildPartial() {
+        openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest result = new openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.appId_ = appId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.secret_ = secret_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.identity_ = identity_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest) {
+          return mergeFrom((openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest other) {
+        if (other == openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest.getDefaultInstance()) return this;
+        if (!other.getAppId().isEmpty()) {
+          appId_ = other.appId_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getSecret().isEmpty()) {
+          secret_ = other.secret_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getIdentity().isEmpty()) {
+          identity_ = other.identity_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                appId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                secret_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                identity_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object appId_ = "";
+      /**
+       * <code>string app_id = 1;</code>
+       * @return The appId.
+       */
+      public java.lang.String getAppId() {
+        java.lang.Object ref = appId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          appId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string app_id = 1;</code>
+       * @return The bytes for appId.
+       */
+      public com.google.protobuf.ByteString
+          getAppIdBytes() {
+        java.lang.Object ref = appId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          appId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string app_id = 1;</code>
+       * @param value The appId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAppId(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        appId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string app_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAppId() {
+        appId_ = getDefaultInstance().getAppId();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string app_id = 1;</code>
+       * @param value The bytes for appId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAppIdBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        appId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object secret_ = "";
+      /**
+       * <code>string secret = 2;</code>
+       * @return The secret.
+       */
+      public java.lang.String getSecret() {
+        java.lang.Object ref = secret_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          secret_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string secret = 2;</code>
+       * @return The bytes for secret.
+       */
+      public com.google.protobuf.ByteString
+          getSecretBytes() {
+        java.lang.Object ref = secret_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          secret_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string secret = 2;</code>
+       * @param value The secret to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSecret(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        secret_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string secret = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSecret() {
+        secret_ = getDefaultInstance().getSecret();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string secret = 2;</code>
+       * @param value The bytes for secret to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSecretBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        secret_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object identity_ = "";
+      /**
+       * <code>string identity = 3;</code>
+       * @return The identity.
+       */
+      public java.lang.String getIdentity() {
+        java.lang.Object ref = identity_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          identity_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string identity = 3;</code>
+       * @return The bytes for identity.
+       */
+      public com.google.protobuf.ByteString
+          getIdentityBytes() {
+        java.lang.Object ref = identity_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          identity_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string identity = 3;</code>
+       * @param value The identity to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIdentity(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        identity_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string identity = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIdentity() {
+        identity_ = getDefaultInstance().getIdentity();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string identity = 3;</code>
+       * @param value The bytes for identity to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIdentityBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        identity_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:openapi.v1.GenAuthorizationCodeRequest)
+    }
+
+    // @@protoc_insertion_point(class_scope:openapi.v1.GenAuthorizationCodeRequest)
+    private static final openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest();
+    }
+
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GenAuthorizationCodeRequest>
+        PARSER = new com.google.protobuf.AbstractParser<GenAuthorizationCodeRequest>() {
+      @java.lang.Override
+      public GenAuthorizationCodeRequest parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GenAuthorizationCodeRequest> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GenAuthorizationCodeRequest> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.GenAuthorizationCodeRequest getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
+  public interface GenAuthorizationCodeResponseOrBuilder extends
+      // @@protoc_insertion_point(interface_extends:openapi.v1.GenAuthorizationCodeResponse)
+      com.google.protobuf.MessageOrBuilder {
+
+    /**
+     * <code>string code = 1;</code>
+     * @return The code.
+     */
+    java.lang.String getCode();
+    /**
+     * <code>string code = 1;</code>
+     * @return The bytes for code.
+     */
+    com.google.protobuf.ByteString
+        getCodeBytes();
+
+    /**
+     * <code>string redirect_uri = 2;</code>
+     * @return The redirectUri.
+     */
+    java.lang.String getRedirectUri();
+    /**
+     * <code>string redirect_uri = 2;</code>
+     * @return The bytes for redirectUri.
+     */
+    com.google.protobuf.ByteString
+        getRedirectUriBytes();
+  }
+  /**
+   * Protobuf type {@code openapi.v1.GenAuthorizationCodeResponse}
+   */
+  public static final class GenAuthorizationCodeResponse extends
+      com.google.protobuf.GeneratedMessageV3 implements
+      // @@protoc_insertion_point(message_implements:openapi.v1.GenAuthorizationCodeResponse)
+      GenAuthorizationCodeResponseOrBuilder {
+  private static final long serialVersionUID = 0L;
+    // Use GenAuthorizationCodeResponse.newBuilder() to construct.
+    private GenAuthorizationCodeResponse(com.google.protobuf.GeneratedMessageV3.Builder<?> builder) {
+      super(builder);
+    }
+    private GenAuthorizationCodeResponse() {
+      code_ = "";
+      redirectUri_ = "";
+    }
+
+    @java.lang.Override
+    @SuppressWarnings({"unused"})
+    protected java.lang.Object newInstance(
+        UnusedPrivateParameter unused) {
+      return new GenAuthorizationCodeResponse();
+    }
+
+    public static final com.google.protobuf.Descriptors.Descriptor
+        getDescriptor() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GenAuthorizationCodeResponse_descriptor;
+    }
+
+    @java.lang.Override
+    protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+        internalGetFieldAccessorTable() {
+      return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GenAuthorizationCodeResponse_fieldAccessorTable
+          .ensureFieldAccessorsInitialized(
+              openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse.class, openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse.Builder.class);
+    }
+
+    public static final int CODE_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object code_ = "";
+    /**
+     * <code>string code = 1;</code>
+     * @return The code.
+     */
+    @java.lang.Override
+    public java.lang.String getCode() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        code_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string code = 1;</code>
+     * @return The bytes for code.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCodeBytes() {
+      java.lang.Object ref = code_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        code_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int REDIRECT_URI_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object redirectUri_ = "";
+    /**
+     * <code>string redirect_uri = 2;</code>
+     * @return The redirectUri.
+     */
+    @java.lang.Override
+    public java.lang.String getRedirectUri() {
+      java.lang.Object ref = redirectUri_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        redirectUri_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string redirect_uri = 2;</code>
+     * @return The bytes for redirectUri.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getRedirectUriBytes() {
+      java.lang.Object ref = redirectUri_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        redirectUri_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    private byte memoizedIsInitialized = -1;
+    @java.lang.Override
+    public final boolean isInitialized() {
+      byte isInitialized = memoizedIsInitialized;
+      if (isInitialized == 1) return true;
+      if (isInitialized == 0) return false;
+
+      memoizedIsInitialized = 1;
+      return true;
+    }
+
+    @java.lang.Override
+    public void writeTo(com.google.protobuf.CodedOutputStream output)
+                        throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 1, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(redirectUri_)) {
+        com.google.protobuf.GeneratedMessageV3.writeString(output, 2, redirectUri_);
+      }
+      getUnknownFields().writeTo(output);
+    }
+
+    @java.lang.Override
+    public int getSerializedSize() {
+      int size = memoizedSize;
+      if (size != -1) return size;
+
+      size = 0;
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(code_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(1, code_);
+      }
+      if (!com.google.protobuf.GeneratedMessageV3.isStringEmpty(redirectUri_)) {
+        size += com.google.protobuf.GeneratedMessageV3.computeStringSize(2, redirectUri_);
+      }
+      size += getUnknownFields().getSerializedSize();
+      memoizedSize = size;
+      return size;
+    }
+
+    @java.lang.Override
+    public boolean equals(final java.lang.Object obj) {
+      if (obj == this) {
+       return true;
+      }
+      if (!(obj instanceof openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse)) {
+        return super.equals(obj);
+      }
+      openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse other = (openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse) obj;
+
+      if (!getCode()
+          .equals(other.getCode())) return false;
+      if (!getRedirectUri()
+          .equals(other.getRedirectUri())) return false;
+      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+      return true;
+    }
+
+    @java.lang.Override
+    public int hashCode() {
+      if (memoizedHashCode != 0) {
+        return memoizedHashCode;
+      }
+      int hash = 41;
+      hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getCode().hashCode();
+      hash = (37 * hash) + REDIRECT_URI_FIELD_NUMBER;
+      hash = (53 * hash) + getRedirectUri().hashCode();
+      hash = (29 * hash) + getUnknownFields().hashCode();
+      memoizedHashCode = hash;
+      return hash;
+    }
+
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse parseFrom(
+        java.nio.ByteBuffer data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse parseFrom(
+        java.nio.ByteBuffer data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse parseFrom(
+        com.google.protobuf.ByteString data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse parseFrom(
+        com.google.protobuf.ByteString data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse parseFrom(byte[] data)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data);
+    }
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse parseFrom(
+        byte[] data,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws com.google.protobuf.InvalidProtocolBufferException {
+      return PARSER.parseFrom(data, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse parseFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse parseFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse parseDelimitedFrom(java.io.InputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input);
+    }
+
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse parseDelimitedFrom(
+        java.io.InputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+    }
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse parseFrom(
+        com.google.protobuf.CodedInputStream input)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input);
+    }
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse parseFrom(
+        com.google.protobuf.CodedInputStream input,
+        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+        throws java.io.IOException {
+      return com.google.protobuf.GeneratedMessageV3
+          .parseWithIOException(PARSER, input, extensionRegistry);
+    }
+
+    @java.lang.Override
+    public Builder newBuilderForType() { return newBuilder(); }
+    public static Builder newBuilder() {
+      return DEFAULT_INSTANCE.toBuilder();
+    }
+    public static Builder newBuilder(openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse prototype) {
+      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+    }
+    @java.lang.Override
+    public Builder toBuilder() {
+      return this == DEFAULT_INSTANCE
+          ? new Builder() : new Builder().mergeFrom(this);
+    }
+
+    @java.lang.Override
+    protected Builder newBuilderForType(
+        com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+      Builder builder = new Builder(parent);
+      return builder;
+    }
+    /**
+     * Protobuf type {@code openapi.v1.GenAuthorizationCodeResponse}
+     */
+    public static final class Builder extends
+        com.google.protobuf.GeneratedMessageV3.Builder<Builder> implements
+        // @@protoc_insertion_point(builder_implements:openapi.v1.GenAuthorizationCodeResponse)
+        openapiV1.OpenapiV1Class.GenAuthorizationCodeResponseOrBuilder {
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GenAuthorizationCodeResponse_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GenAuthorizationCodeResponse_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse.class, openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse.Builder.class);
+      }
+
+      // Construct using openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse.newBuilder()
+      private Builder() {
+
+      }
+
+      private Builder(
+          com.google.protobuf.GeneratedMessageV3.BuilderParent parent) {
+        super(parent);
+
+      }
+      @java.lang.Override
+      public Builder clear() {
+        super.clear();
+        bitField0_ = 0;
+        code_ = "";
+        redirectUri_ = "";
+        return this;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor
+          getDescriptorForType() {
+        return openapiV1.OpenapiV1Class.internal_static_openapi_v1_GenAuthorizationCodeResponse_descriptor;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse getDefaultInstanceForType() {
+        return openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse.getDefaultInstance();
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse build() {
+        openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse result = buildPartial();
+        if (!result.isInitialized()) {
+          throw newUninitializedMessageException(result);
+        }
+        return result;
+      }
+
+      @java.lang.Override
+      public openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse buildPartial() {
+        openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse result = new openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse(this);
+        if (bitField0_ != 0) { buildPartial0(result); }
+        onBuilt();
+        return result;
+      }
+
+      private void buildPartial0(openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse result) {
+        int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.code_ = code_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.redirectUri_ = redirectUri_;
+        }
+      }
+
+      @java.lang.Override
+      public Builder clone() {
+        return super.clone();
+      }
+      @java.lang.Override
+      public Builder setField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.setField(field, value);
+      }
+      @java.lang.Override
+      public Builder clearField(
+          com.google.protobuf.Descriptors.FieldDescriptor field) {
+        return super.clearField(field);
+      }
+      @java.lang.Override
+      public Builder clearOneof(
+          com.google.protobuf.Descriptors.OneofDescriptor oneof) {
+        return super.clearOneof(oneof);
+      }
+      @java.lang.Override
+      public Builder setRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          int index, java.lang.Object value) {
+        return super.setRepeatedField(field, index, value);
+      }
+      @java.lang.Override
+      public Builder addRepeatedField(
+          com.google.protobuf.Descriptors.FieldDescriptor field,
+          java.lang.Object value) {
+        return super.addRepeatedField(field, value);
+      }
+      @java.lang.Override
+      public Builder mergeFrom(com.google.protobuf.Message other) {
+        if (other instanceof openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse) {
+          return mergeFrom((openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse)other);
+        } else {
+          super.mergeFrom(other);
+          return this;
+        }
+      }
+
+      public Builder mergeFrom(openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse other) {
+        if (other == openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse.getDefaultInstance()) return this;
+        if (!other.getCode().isEmpty()) {
+          code_ = other.code_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        if (!other.getRedirectUri().isEmpty()) {
+          redirectUri_ = other.redirectUri_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        this.mergeUnknownFields(other.getUnknownFields());
+        onChanged();
+        return this;
+      }
+
+      @java.lang.Override
+      public final boolean isInitialized() {
+        return true;
+      }
+
+      @java.lang.Override
+      public Builder mergeFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        if (extensionRegistry == null) {
+          throw new java.lang.NullPointerException();
+        }
+        try {
+          boolean done = false;
+          while (!done) {
+            int tag = input.readTag();
+            switch (tag) {
+              case 0:
+                done = true;
+                break;
+              case 10: {
+                code_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 18: {
+                redirectUri_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              default: {
+                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                  done = true; // was an endgroup tag
+                }
+                break;
+              } // default:
+            } // switch (tag)
+          } // while (!done)
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.unwrapIOException();
+        } finally {
+          onChanged();
+        } // finally
+        return this;
+      }
+      private int bitField0_;
+
+      private java.lang.Object code_ = "";
+      /**
+       * <code>string code = 1;</code>
+       * @return The code.
+       */
+      public java.lang.String getCode() {
+        java.lang.Object ref = code_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          code_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @return The bytes for code.
+       */
+      public com.google.protobuf.ByteString
+          getCodeBytes() {
+        java.lang.Object ref = code_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          code_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @param value The code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCode(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        code_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCode() {
+        code_ = getDefaultInstance().getCode();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string code = 1;</code>
+       * @param value The bytes for code to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodeBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        code_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object redirectUri_ = "";
+      /**
+       * <code>string redirect_uri = 2;</code>
+       * @return The redirectUri.
+       */
+      public java.lang.String getRedirectUri() {
+        java.lang.Object ref = redirectUri_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          redirectUri_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string redirect_uri = 2;</code>
+       * @return The bytes for redirectUri.
+       */
+      public com.google.protobuf.ByteString
+          getRedirectUriBytes() {
+        java.lang.Object ref = redirectUri_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          redirectUri_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string redirect_uri = 2;</code>
+       * @param value The redirectUri to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRedirectUri(
+          java.lang.String value) {
+        if (value == null) { throw new NullPointerException(); }
+        redirectUri_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string redirect_uri = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRedirectUri() {
+        redirectUri_ = getDefaultInstance().getRedirectUri();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string redirect_uri = 2;</code>
+       * @param value The bytes for redirectUri to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRedirectUriBytes(
+          com.google.protobuf.ByteString value) {
+        if (value == null) { throw new NullPointerException(); }
+        checkByteStringIsUtf8(value);
+        redirectUri_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      @java.lang.Override
+      public final Builder setUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.setUnknownFields(unknownFields);
+      }
+
+      @java.lang.Override
+      public final Builder mergeUnknownFields(
+          final com.google.protobuf.UnknownFieldSet unknownFields) {
+        return super.mergeUnknownFields(unknownFields);
+      }
+
+
+      // @@protoc_insertion_point(builder_scope:openapi.v1.GenAuthorizationCodeResponse)
+    }
+
+    // @@protoc_insertion_point(class_scope:openapi.v1.GenAuthorizationCodeResponse)
+    private static final openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse DEFAULT_INSTANCE;
+    static {
+      DEFAULT_INSTANCE = new openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse();
+    }
+
+    public static openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse getDefaultInstance() {
+      return DEFAULT_INSTANCE;
+    }
+
+    private static final com.google.protobuf.Parser<GenAuthorizationCodeResponse>
+        PARSER = new com.google.protobuf.AbstractParser<GenAuthorizationCodeResponse>() {
+      @java.lang.Override
+      public GenAuthorizationCodeResponse parsePartialFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        Builder builder = newBuilder();
+        try {
+          builder.mergeFrom(input, extensionRegistry);
+        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+          throw e.setUnfinishedMessage(builder.buildPartial());
+        } catch (com.google.protobuf.UninitializedMessageException e) {
+          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+        } catch (java.io.IOException e) {
+          throw new com.google.protobuf.InvalidProtocolBufferException(e)
+              .setUnfinishedMessage(builder.buildPartial());
+        }
+        return builder.buildPartial();
+      }
+    };
+
+    public static com.google.protobuf.Parser<GenAuthorizationCodeResponse> parser() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public com.google.protobuf.Parser<GenAuthorizationCodeResponse> getParserForType() {
+      return PARSER;
+    }
+
+    @java.lang.Override
+    public openapiV1.OpenapiV1Class.GenAuthorizationCodeResponse getDefaultInstanceForType() {
+      return DEFAULT_INSTANCE;
+    }
+
+  }
+
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_openapi_v1_AuthRequest_descriptor;
   private static final 
@@ -13156,6 +14704,16 @@ public final class OpenapiV1Class {
   private static final 
     com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
       internal_static_openapi_v1_CreatePrescriptionRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_openapi_v1_GenAuthorizationCodeRequest_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_openapi_v1_GenAuthorizationCodeRequest_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_openapi_v1_GenAuthorizationCodeResponse_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessageV3.FieldAccessorTable
+      internal_static_openapi_v1_GenAuthorizationCodeResponse_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -13225,156 +14783,163 @@ public final class OpenapiV1Class {
       "e\030\005 \001(\t\022\027\n\017tmcSymptomsCode\030\006 \001(\t\022\016\n\006meth" +
       "od\030\007 \001(\t\022\024\n\014outpatientNo\030\010 \001(\t\022U\n\005items\030" +
       "\t \003(\0132F.data.medical.CreateTMedicalRecor" +
-      "dOutpatientChinesePrescriptionRequest2\344-" +
-      "\n\007Openapi\022V\n\004Auth\022\027.openapi.v1.AuthReque" +
-      "st\032\030.openapi.v1.AuthResponse\"\033\202\323\344\223\002\025\"\020/o" +
-      "penapi/v1/auth:\001*\022t\n\022CreateOrganization\022" +
-      "!.openapi.v1.CreateOrganizationReq\032\026.goo" +
-      "gle.protobuf.Empty\"#\202\323\344\223\002\035\"\030/openapi/v1/" +
-      "organization:\001*\022|\n\026UpdateOrganizationNam" +
-      "e\022%.openapi.v1.UpdateOrganizationNameReq" +
-      "\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035\032\030/opena" +
-      "pi/v1/organization:\001*\022\226\001\n\rPatientCreate\022" +
-      "1.data.medical.CreateTMedicalRecordUserI" +
-      "nfoRequest\0322.data.medical.CreateTMedical" +
-      "RecordUserInfoResponse\"\036\202\323\344\223\002\030\"\023/openapi" +
-      "/v1/patient:\001*\022\242\001\n\rPatientUpdate\0221.data." +
-      "medical.UpdateTMedicalRecordUserInfoRequ" +
-      "est\0322.data.medical.UpdateTMedicalRecordU" +
-      "serInfoResponse\"*\202\323\344\223\002$\032\037/openapi/v1/pat" +
-      "ient/{patientId}:\001*\022\213\001\n\nPatientGet\022..dat" +
-      "a.medical.GetTMedicalRecordUserInfoReque" +
-      "st\032$.data.medical.TMedicalRecordUserInfo" +
-      "\"\'\202\323\344\223\002!\022\037/openapi/v1/patient/{patientId" +
-      "}\022\215\001\n\013PatientList\0220.data.medical.QueryTM" +
-      "edicalRecordUserInfoRequest\032/.data.medic" +
-      "al.ListMedicalRecordUserInfoResponse\"\033\202\323" +
-      "\344\223\002\025\022\023/openapi/v1/patient\022\266\001\n\032PatientMed" +
-      "icalRecordCreate\0223.data.medical.CreateTM" +
-      "edicalRecordOutpatientRequest\0324.data.med" +
-      "ical.CreateTMedicalRecordOutpatientRespo" +
-      "nse\"-\202\323\344\223\002\'\"\"/openapi/v1/patient/medical" +
-      "/record:\001*\022\305\001\n\032PatientMedicalRecordUpdat" +
-      "e\0223.data.medical.UpdateTMedicalRecordOut" +
-      "patientRequest\0324.data.medical.UpdateTMed" +
-      "icalRecordOutpatientResponse\"<\202\323\344\223\0026\0321/o" +
-      "penapi/v1/patient/medical/record/{outpat" +
-      "ientId}:\001*\022\256\001\n\027PatientMedicalRecordGet\0220" +
-      ".data.medical.GetTMedicalRecordOutpatien" +
-      "tRequest\032&.data.medical.TMedicalRecordOu" +
-      "tpatient\"9\202\323\344\223\0023\0221/openapi/v1/patient/me" +
-      "dical/record/{outpatientId}\022\255\001\n\030PatientM" +
-      "edicalRecordList\0222.data.medical.QueryTMe" +
-      "dicalRecordOutpatientRequest\0321.data.medi" +
-      "cal.ListMedicalRecordOutpatientResponse\"" +
-      "*\202\323\344\223\002$\022\"/openapi/v1/patient/medical/rec" +
-      "ord\022\220\001\n\021MedicalRecordFile\022/.zeus.medical" +
-      "_record.UpdateMedicalRecordRequest\032\026.goo" +
-      "gle.protobuf.Empty\"2\202\323\344\223\002,\"\'/openapi/v1/" +
-      "patient/medical/record/file:\001*\022\250\001\n\026Check" +
-      "TypeFromMechanism\0223.apollo.mechanism_con" +
-      "fig.MechanismConfigListRequest\0324.apollo." +
-      "mechanism_config.MechanismConfigListResp" +
-      "onse\"#\202\323\344\223\002\035\022\033/openapi/v1/check/mechanis" +
-      "m\022\205\001\n\030CheckReportFromMechanism\022 .apollo." +
-      "report.MechanismCheckReq\032\033.apollo.report" +
-      ".ListResponse\"*\202\323\344\223\002$\022\"/openapi/v1/check" +
-      "/mechanism/report\022\227\001\n\022CreatePatientCheck" +
-      "\0220.data.medical.CreateTMedicalRecordInsp" +
-      "ectRequest\0321.data.medical.CreateTMedical" +
-      "RecordInspectResponse\"\034\202\323\344\223\002\026\"\021/openapi/" +
-      "v1/check:\001*\022s\n\022CancelPatientCheck\022\034.devi" +
-      "ce.CheckIdStatusRequest\032\035.device.CheckId" +
-      "StatusResponse\" \202\323\344\223\002\032\022\030/openapi/v1/chec" +
-      "k/cancel\022Z\n\tCheckInfo\022\026.device.CheckIdRe" +
-      "quest\032\025.device.CheckRecordVo\"\036\202\323\344\223\002\030\022\026/o" +
-      "penapi/v1/check/info\022u\n\tCheckList\022\".devi" +
-      "ce.ClinicCheckQueryDtoRequest\032#.device.C" +
-      "heckInfoListVoPageResponse\"\037\202\323\344\223\002\031\022\027/ope" +
-      "napi/v1/check/query\022\225\001\n\034QueryEnableDevic" +
-      "eModelByType\022%.device.QueryDeviceModelBy" +
-      "TypeRequest\032&.device.QueryDeviceModelByT" +
-      "ypeResponse\"&\202\323\344\223\002 \022\036/openapi/v1/device/" +
-      "enable_list\022\203\001\n\007GetList\022\034.data.medical.G" +
-      "etListRequest\032\035.data.medical.GetListResp" +
-      "onse\";\202\323\344\223\0025\0223/openapi/v1/infrared/medic" +
-      "al/report/list/{check_id}\022\216\001\n\rInfraredIm" +
-      "age\022&.data.medical.GetTInfraredCheckRequ" +
-      "est\032\'.data.medical.ListInfraredCheckResp" +
-      "onse\",\202\323\344\223\002&\022$/openapi/v1/infrared/check" +
-      "/{checkId}\022\200\001\n\rTPatientImage\022%.data.medi" +
-      "cal.GetTPatientImageRequest\032\033.data.medic" +
-      "al.TPatientImage\"+\202\323\344\223\002%\022#/openapi/v1/pa" +
-      "tient/image/{checkId}\022q\n\016GetTAlgoRecord\022" +
-      "#.data.medical.GetTAlgoRecordRequest\032\031.d" +
-      "ata.medical.TAlgoRecord\"\037\202\323\344\223\002\031\022\027/openap" +
-      "i/v1/algo/record\022\307\001\n(GetInfraredDetectio" +
-      "nReportByOutpatientNo\022/.apollo.medical_r" +
-      "ecord.GetByOutpatientNoRequest\032+.openapi" +
-      ".v1.InfraredDetectionReportListResp\"=\202\323\344" +
-      "\223\0027\0225/openapi/v1/infrared/detection/repo" +
-      "rt/{outpatient_no}\022\220\001\n\022GetTAlgoRecordDat" +
-      "a\022#.data.medical.GetTAlgoRecordRequest\032\"" +
-      ".openapi.v1.GetTAlgoRecordDataResp\"1\202\323\344\223" +
-      "\002+\022)/openapi/v1/algorithm/prescription/r" +
-      "ecord\022\217\001\n\034ExternalTreatmentPlanTypeGet\022\026" +
-      ".google.protobuf.Empty\032%.thallo.External" +
-      "TreatmentPlanTypeResp\"0\202\323\344\223\002*\022(/openapi/" +
-      "v1/external_treatment_plan/type\022\216\001\n\036Exte" +
-      "rnalTreatmentPlanMechanism\022\031.thallo.Sear" +
-      "chPlanRequest\032\032.thallo.SearchPlanRespons" +
-      "e\"5\202\323\344\223\002/\022-/openapi/v1/external_treatmen" +
-      "t_plan/mechanism\022\200\001\n\031ExternalTreatmentPl" +
-      "anList\022\027.thallo.ListPlanRequest\032\030.thallo" +
-      ".ListPlanResponse\"0\202\323\344\223\002*\022(/openapi/v1/e" +
-      "xternal_treatment_plan/list\022\215\001\n\031External" +
-      "TreatmentPlanInfo\022$.thallo.ExternalTreat" +
-      "mentPlanInfoReq\032\030.thallo.ListPlanRespons" +
-      "e\"0\202\323\344\223\002*\022(/openapi/v1/external_treatmen" +
-      "t_plan/info\022\213\001\n\033ExternalTreatmentPlanCre" +
-      "ate\022\035.thallo.ExternalTreatmentPlan\032\035.tha" +
-      "llo.ExternalTreatmentPlan\".\202\323\344\223\002(\"#/open" +
-      "api/v1/external_treatment_plan:\001*\022\230\001\n\033Ex" +
-      "ternalTreatmentPlanCancel\022&.thallo.Exter" +
-      "nalTreatmentPlanCancelReq\032\026.google.proto" +
-      "buf.Empty\"9\202\323\344\223\0023\0321/openapi/v1/external_" +
-      "treatment_plan/cancel/{code}\022\232\001\n\037Externa" +
-      "lTreatmentExecPlanCancel\022\026.thallo.Invali" +
-      "dRequest\032\026.google.protobuf.Empty\"G\202\323\344\223\002A" +
-      "\"</openapi/v1/external_treatment_executi" +
-      "on_plan/record/invalid:\001*\022\211\001\n\023MedicalRep" +
-      "ortDetail\022\036.data.medical.GetDetailReques" +
-      "t\032#.openapi.v1.MedicalReportDetailResp\"-" +
-      "\202\323\344\223\002\'\022%/openapi/v1/report/detail/{repor" +
-      "t_id}\022\224\001\n\030InfraredMedicalReportPdf\022\036.dat" +
-      "a.medical.GetDetailRequest\032,.openapi.v1." +
-      "InfraredMedicalReportPdfResponse\"*\202\323\344\223\002$" +
-      "\022\"/openapi/v1/report/pdf/{report_id}\022\243\001\n" +
-      "\031AddDeviceAndBindMechanism\022,.openapi.v1." +
-      "AddDeviceAndBindMechanismRequest\032-.opena" +
-      "pi.v1.AddDeviceAndBindMechanismResponse\"" +
-      ")\202\323\344\223\002#\"\036/openapi/v1/device/create_bind:" +
-      "\001*\022c\n\014UnbindDevice\022\025.device.UnBindReques" +
-      "t\032\026.device.UnBindResponse\"$\202\323\344\223\002\036\"\031/open" +
-      "api/v1/device/unbind:\001*\022o\n\014UpdateDevice\022" +
-      "\033.device.UpdateDeviceRequest\032\034.device.Up" +
-      "dateDeviceResponse\"$\202\323\344\223\002\036\"\031/openapi/v1/" +
-      "device/update:\001*\022\221\001\n\020GetMechanismInfo\022/." +
-      "apollo.mechanism_info.QueryMechanismInfo" +
-      "Params\032(.apollo.mechanism_info.Mechanism" +
-      "InfoItem\"\"\202\323\344\223\002\034\022\032/openapi/v1/mechanism/" +
-      "info\022k\n\016CreateOrUpdate\022$.gaea.Medicament" +
-      "StoreBatchAddRequest\032\026.google.protobuf.E" +
-      "mpty\"\033\202\323\344\223\002\025\"\020/openapi/v1/drug:\001*\022x\n\022Cre" +
-      "atePrescription\022%.openapi.v1.CreatePresc" +
-      "riptionRequest\032\026.google.protobuf.Empty\"#" +
-      "\202\323\344\223\002\035\"\030/openapi/v1/prescription:\001*\022\216\001\n\023" +
-      "MedicalAdviceUpdate\022,.thallo.ExternalTre" +
-      "atmentMedicalAdviceDetail\032\034.thallo.Creat" +
-      "eUpdateResponse\"+\202\323\344\223\002%\" /openapi/v1/med" +
-      "icalAdvice/update:\001*BI\n\topenapiV1B\016Opena" +
-      "piV1ClassZ,gitlab.yzygs.com/physician/id" +
-      "l/go/openapi/v1b\006proto3"
+      "dOutpatientChinesePrescriptionRequest\"O\n" +
+      "\033GenAuthorizationCodeRequest\022\016\n\006app_id\030\001" +
+      " \001(\t\022\016\n\006secret\030\002 \001(\t\022\020\n\010identity\030\003 \001(\t\"B" +
+      "\n\034GenAuthorizationCodeResponse\022\014\n\004code\030\001" +
+      " \001(\t\022\024\n\014redirect_uri\030\002 \001(\t2\351.\n\007Openapi\022V" +
+      "\n\004Auth\022\027.openapi.v1.AuthRequest\032\030.openap" +
+      "i.v1.AuthResponse\"\033\202\323\344\223\002\025\"\020/openapi/v1/a" +
+      "uth:\001*\022\202\001\n\013GetAuthCode\022\'.openapi.v1.GenA" +
+      "uthorizationCodeRequest\032(.openapi.v1.Gen" +
+      "AuthorizationCodeResponse\" \202\323\344\223\002\032\"\025/open" +
+      "api/v1/oidc/code:\001*\022t\n\022CreateOrganizatio" +
+      "n\022!.openapi.v1.CreateOrganizationReq\032\026.g" +
+      "oogle.protobuf.Empty\"#\202\323\344\223\002\035\"\030/openapi/v" +
+      "1/organization:\001*\022|\n\026UpdateOrganizationN" +
+      "ame\022%.openapi.v1.UpdateOrganizationNameR" +
+      "eq\032\026.google.protobuf.Empty\"#\202\323\344\223\002\035\032\030/ope" +
+      "napi/v1/organization:\001*\022\226\001\n\rPatientCreat" +
+      "e\0221.data.medical.CreateTMedicalRecordUse" +
+      "rInfoRequest\0322.data.medical.CreateTMedic" +
+      "alRecordUserInfoResponse\"\036\202\323\344\223\002\030\"\023/opena" +
+      "pi/v1/patient:\001*\022\242\001\n\rPatientUpdate\0221.dat" +
+      "a.medical.UpdateTMedicalRecordUserInfoRe" +
+      "quest\0322.data.medical.UpdateTMedicalRecor" +
+      "dUserInfoResponse\"*\202\323\344\223\002$\032\037/openapi/v1/p" +
+      "atient/{patientId}:\001*\022\213\001\n\nPatientGet\022..d" +
+      "ata.medical.GetTMedicalRecordUserInfoReq" +
+      "uest\032$.data.medical.TMedicalRecordUserIn" +
+      "fo\"\'\202\323\344\223\002!\022\037/openapi/v1/patient/{patient" +
+      "Id}\022\215\001\n\013PatientList\0220.data.medical.Query" +
+      "TMedicalRecordUserInfoRequest\032/.data.med" +
+      "ical.ListMedicalRecordUserInfoResponse\"\033" +
+      "\202\323\344\223\002\025\022\023/openapi/v1/patient\022\266\001\n\032PatientM" +
+      "edicalRecordCreate\0223.data.medical.Create" +
+      "TMedicalRecordOutpatientRequest\0324.data.m" +
+      "edical.CreateTMedicalRecordOutpatientRes" +
+      "ponse\"-\202\323\344\223\002\'\"\"/openapi/v1/patient/medic" +
+      "al/record:\001*\022\305\001\n\032PatientMedicalRecordUpd" +
+      "ate\0223.data.medical.UpdateTMedicalRecordO" +
+      "utpatientRequest\0324.data.medical.UpdateTM" +
+      "edicalRecordOutpatientResponse\"<\202\323\344\223\0026\0321" +
+      "/openapi/v1/patient/medical/record/{outp" +
+      "atientId}:\001*\022\256\001\n\027PatientMedicalRecordGet" +
+      "\0220.data.medical.GetTMedicalRecordOutpati" +
+      "entRequest\032&.data.medical.TMedicalRecord" +
+      "Outpatient\"9\202\323\344\223\0023\0221/openapi/v1/patient/" +
+      "medical/record/{outpatientId}\022\255\001\n\030Patien" +
+      "tMedicalRecordList\0222.data.medical.QueryT" +
+      "MedicalRecordOutpatientRequest\0321.data.me" +
+      "dical.ListMedicalRecordOutpatientRespons" +
+      "e\"*\202\323\344\223\002$\022\"/openapi/v1/patient/medical/r" +
+      "ecord\022\220\001\n\021MedicalRecordFile\022/.zeus.medic" +
+      "al_record.UpdateMedicalRecordRequest\032\026.g" +
+      "oogle.protobuf.Empty\"2\202\323\344\223\002,\"\'/openapi/v" +
+      "1/patient/medical/record/file:\001*\022\250\001\n\026Che" +
+      "ckTypeFromMechanism\0223.apollo.mechanism_c" +
+      "onfig.MechanismConfigListRequest\0324.apoll" +
+      "o.mechanism_config.MechanismConfigListRe" +
+      "sponse\"#\202\323\344\223\002\035\022\033/openapi/v1/check/mechan" +
+      "ism\022\205\001\n\030CheckReportFromMechanism\022 .apoll" +
+      "o.report.MechanismCheckReq\032\033.apollo.repo" +
+      "rt.ListResponse\"*\202\323\344\223\002$\022\"/openapi/v1/che" +
+      "ck/mechanism/report\022\227\001\n\022CreatePatientChe" +
+      "ck\0220.data.medical.CreateTMedicalRecordIn" +
+      "spectRequest\0321.data.medical.CreateTMedic" +
+      "alRecordInspectResponse\"\034\202\323\344\223\002\026\"\021/openap" +
+      "i/v1/check:\001*\022s\n\022CancelPatientCheck\022\034.de" +
+      "vice.CheckIdStatusRequest\032\035.device.Check" +
+      "IdStatusResponse\" \202\323\344\223\002\032\022\030/openapi/v1/ch" +
+      "eck/cancel\022Z\n\tCheckInfo\022\026.device.CheckId" +
+      "Request\032\025.device.CheckRecordVo\"\036\202\323\344\223\002\030\022\026" +
+      "/openapi/v1/check/info\022u\n\tCheckList\022\".de" +
+      "vice.ClinicCheckQueryDtoRequest\032#.device" +
+      ".CheckInfoListVoPageResponse\"\037\202\323\344\223\002\031\022\027/o" +
+      "penapi/v1/check/query\022\225\001\n\034QueryEnableDev" +
+      "iceModelByType\022%.device.QueryDeviceModel" +
+      "ByTypeRequest\032&.device.QueryDeviceModelB" +
+      "yTypeResponse\"&\202\323\344\223\002 \022\036/openapi/v1/devic" +
+      "e/enable_list\022\203\001\n\007GetList\022\034.data.medical" +
+      ".GetListRequest\032\035.data.medical.GetListRe" +
+      "sponse\";\202\323\344\223\0025\0223/openapi/v1/infrared/med" +
+      "ical/report/list/{check_id}\022\216\001\n\rInfrared" +
+      "Image\022&.data.medical.GetTInfraredCheckRe" +
+      "quest\032\'.data.medical.ListInfraredCheckRe" +
+      "sponse\",\202\323\344\223\002&\022$/openapi/v1/infrared/che" +
+      "ck/{checkId}\022\200\001\n\rTPatientImage\022%.data.me" +
+      "dical.GetTPatientImageRequest\032\033.data.med" +
+      "ical.TPatientImage\"+\202\323\344\223\002%\022#/openapi/v1/" +
+      "patient/image/{checkId}\022q\n\016GetTAlgoRecor" +
+      "d\022#.data.medical.GetTAlgoRecordRequest\032\031" +
+      ".data.medical.TAlgoRecord\"\037\202\323\344\223\002\031\022\027/open" +
+      "api/v1/algo/record\022\307\001\n(GetInfraredDetect" +
+      "ionReportByOutpatientNo\022/.apollo.medical" +
+      "_record.GetByOutpatientNoRequest\032+.opena" +
+      "pi.v1.InfraredDetectionReportListResp\"=\202" +
+      "\323\344\223\0027\0225/openapi/v1/infrared/detection/re" +
+      "port/{outpatient_no}\022\220\001\n\022GetTAlgoRecordD" +
+      "ata\022#.data.medical.GetTAlgoRecordRequest" +
+      "\032\".openapi.v1.GetTAlgoRecordDataResp\"1\202\323" +
+      "\344\223\002+\022)/openapi/v1/algorithm/prescription" +
+      "/record\022\217\001\n\034ExternalTreatmentPlanTypeGet" +
+      "\022\026.google.protobuf.Empty\032%.thallo.Extern" +
+      "alTreatmentPlanTypeResp\"0\202\323\344\223\002*\022(/openap" +
+      "i/v1/external_treatment_plan/type\022\216\001\n\036Ex" +
+      "ternalTreatmentPlanMechanism\022\031.thallo.Se" +
+      "archPlanRequest\032\032.thallo.SearchPlanRespo" +
+      "nse\"5\202\323\344\223\002/\022-/openapi/v1/external_treatm" +
+      "ent_plan/mechanism\022\200\001\n\031ExternalTreatment" +
+      "PlanList\022\027.thallo.ListPlanRequest\032\030.thal" +
+      "lo.ListPlanResponse\"0\202\323\344\223\002*\022(/openapi/v1" +
+      "/external_treatment_plan/list\022\215\001\n\031Extern" +
+      "alTreatmentPlanInfo\022$.thallo.ExternalTre" +
+      "atmentPlanInfoReq\032\030.thallo.ListPlanRespo" +
+      "nse\"0\202\323\344\223\002*\022(/openapi/v1/external_treatm" +
+      "ent_plan/info\022\213\001\n\033ExternalTreatmentPlanC" +
+      "reate\022\035.thallo.ExternalTreatmentPlan\032\035.t" +
+      "hallo.ExternalTreatmentPlan\".\202\323\344\223\002(\"#/op" +
+      "enapi/v1/external_treatment_plan:\001*\022\230\001\n\033" +
+      "ExternalTreatmentPlanCancel\022&.thallo.Ext" +
+      "ernalTreatmentPlanCancelReq\032\026.google.pro" +
+      "tobuf.Empty\"9\202\323\344\223\0023\0321/openapi/v1/externa" +
+      "l_treatment_plan/cancel/{code}\022\232\001\n\037Exter" +
+      "nalTreatmentExecPlanCancel\022\026.thallo.Inva" +
+      "lidRequest\032\026.google.protobuf.Empty\"G\202\323\344\223" +
+      "\002A\"</openapi/v1/external_treatment_execu" +
+      "tion_plan/record/invalid:\001*\022\211\001\n\023MedicalR" +
+      "eportDetail\022\036.data.medical.GetDetailRequ" +
+      "est\032#.openapi.v1.MedicalReportDetailResp" +
+      "\"-\202\323\344\223\002\'\022%/openapi/v1/report/detail/{rep" +
+      "ort_id}\022\224\001\n\030InfraredMedicalReportPdf\022\036.d" +
+      "ata.medical.GetDetailRequest\032,.openapi.v" +
+      "1.InfraredMedicalReportPdfResponse\"*\202\323\344\223" +
+      "\002$\022\"/openapi/v1/report/pdf/{report_id}\022\243" +
+      "\001\n\031AddDeviceAndBindMechanism\022,.openapi.v" +
+      "1.AddDeviceAndBindMechanismRequest\032-.ope" +
+      "napi.v1.AddDeviceAndBindMechanismRespons" +
+      "e\")\202\323\344\223\002#\"\036/openapi/v1/device/create_bin" +
+      "d:\001*\022c\n\014UnbindDevice\022\025.device.UnBindRequ" +
+      "est\032\026.device.UnBindResponse\"$\202\323\344\223\002\036\"\031/op" +
+      "enapi/v1/device/unbind:\001*\022o\n\014UpdateDevic" +
+      "e\022\033.device.UpdateDeviceRequest\032\034.device." +
+      "UpdateDeviceResponse\"$\202\323\344\223\002\036\"\031/openapi/v" +
+      "1/device/update:\001*\022\221\001\n\020GetMechanismInfo\022" +
+      "/.apollo.mechanism_info.QueryMechanismIn" +
+      "foParams\032(.apollo.mechanism_info.Mechani" +
+      "smInfoItem\"\"\202\323\344\223\002\034\022\032/openapi/v1/mechanis" +
+      "m/info\022k\n\016CreateOrUpdate\022$.gaea.Medicame" +
+      "ntStoreBatchAddRequest\032\026.google.protobuf" +
+      ".Empty\"\033\202\323\344\223\002\025\"\020/openapi/v1/drug:\001*\022x\n\022C" +
+      "reatePrescription\022%.openapi.v1.CreatePre" +
+      "scriptionRequest\032\026.google.protobuf.Empty" +
+      "\"#\202\323\344\223\002\035\"\030/openapi/v1/prescription:\001*\022\216\001" +
+      "\n\023MedicalAdviceUpdate\022,.thallo.ExternalT" +
+      "reatmentMedicalAdviceDetail\032\034.thallo.Cre" +
+      "ateUpdateResponse\"+\202\323\344\223\002%\" /openapi/v1/m" +
+      "edicalAdvice/update:\001*BI\n\topenapiV1B\016Ope" +
+      "napiV1ClassZ,gitlab.yzygs.com/physician/" +
+      "idl/go/openapi/v1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -13485,6 +15050,18 @@ public final class OpenapiV1Class {
       com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
         internal_static_openapi_v1_CreatePrescriptionRequest_descriptor,
         new java.lang.String[] { "MedicalOrganizationCode", "OutpatientNumber", "PatientId", "WesternDiseaseCoding", "TmcDiseaseCode", "TmcSymptomsCode", "Method", "OutpatientNo", "Items", });
+    internal_static_openapi_v1_GenAuthorizationCodeRequest_descriptor =
+      getDescriptor().getMessageTypes().get(13);
+    internal_static_openapi_v1_GenAuthorizationCodeRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_openapi_v1_GenAuthorizationCodeRequest_descriptor,
+        new java.lang.String[] { "AppId", "Secret", "Identity", });
+    internal_static_openapi_v1_GenAuthorizationCodeResponse_descriptor =
+      getDescriptor().getMessageTypes().get(14);
+    internal_static_openapi_v1_GenAuthorizationCodeResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessageV3.FieldAccessorTable(
+        internal_static_openapi_v1_GenAuthorizationCodeResponse_descriptor,
+        new java.lang.String[] { "Code", "RedirectUri", });
     com.google.protobuf.ExtensionRegistry registry =
         com.google.protobuf.ExtensionRegistry.newInstance();
     registry.add(com.google.api.AnnotationsProto.http);

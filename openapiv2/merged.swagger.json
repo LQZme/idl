@@ -3490,6 +3490,38 @@
 				]
 			}
 		},
+		"/openapi/v1/oidc/code": {
+			"post": {
+				"operationId": "Openapi_GetAuthCode",
+				"parameters": [
+					{
+						"in": "body",
+						"name": "body",
+						"required": true,
+						"schema": {
+							"$ref": "#/definitions/v1GenAuthorizationCodeRequest"
+						}
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/v1GenAuthorizationCodeResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/organization": {
 			"post": {
 				"operationId": "Openapi_CreateOrganization",
@@ -55477,6 +55509,31 @@
 				},
 				"westernDiseaseCoding": {
 					"title": "西医诊断编码ICD-10",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"v1GenAuthorizationCodeRequest": {
+			"properties": {
+				"app_id": {
+					"type": "string"
+				},
+				"identity": {
+					"type": "string"
+				},
+				"secret": {
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
+		"v1GenAuthorizationCodeResponse": {
+			"properties": {
+				"code": {
+					"type": "string"
+				},
+				"redirect_uri": {
 					"type": "string"
 				}
 			},
