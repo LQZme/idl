@@ -44,6 +44,14 @@ service Openapi{
     };
   };
 
+  rpc GetAuthCode(GenAuthorizationCodeRequest) returns (GenAuthorizationCodeResponse){
+    option (google.api.http) = {
+      post: "/openapi/v1/oidc/code"
+      body: "*"
+    };
+  };
+
+
   //创建机构
   rpc CreateOrganization(CreateOrganizationReq) returns (google.protobuf.Empty) {
     option (google.api.http) = {
@@ -253,13 +261,6 @@ service Openapi{
       put: "/openapi/v1/external_treatment_plan/cancel/{code}"
     };
   };
-//  // 创建外治订单
-//  rpc ExternalTreatmentExecPlanCreate(apollo.external_treatment_execution_plan.CreateRequest) returns(apollo.external_treatment_execution_plan.ExternalTreatmentOrder) {
-//    option (google.api.http) = {
-//      post: "/openapi/v1/external_treatment_execution_plan"
-//      body: "*"
-//    };
-//  };
 
   // 作废外治外治执行记录
   rpc ExternalTreatmentExecPlanCancel(thallo.InvalidRequest) returns(google.protobuf.Empty) {
@@ -333,6 +334,7 @@ service Openapi{
       body: "*"
     };
   };
+
 }
 //认证请求
 message AuthRequest{
@@ -417,4 +419,15 @@ message CreatePrescriptionRequest {
   // 门诊流水号
   string outpatientNo = 8;
   repeated data.medical.CreateTMedicalRecordOutpatientChinesePrescriptionRequest items = 9;
+}
+
+message GenAuthorizationCodeRequest {
+  string app_id = 1;
+  string secret = 2;
+  string identity = 3;
+}
+
+message GenAuthorizationCodeResponse {
+  string code = 1;
+  string redirect_uri = 2;
 }
