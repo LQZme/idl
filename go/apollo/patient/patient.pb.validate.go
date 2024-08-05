@@ -2234,9 +2234,40 @@ func (m *MergeInfo) validate(all bool) error {
 
 	// no validation rules for PatientId
 
+	// no validation rules for IsUpdatePatient
+
 	// no validation rules for OldPhone
 
 	// no validation rules for NewPhone
+
+	if all {
+		switch v := interface{}(m.GetUpdateInfo()).(type) {
+		case interface{ ValidateAll() error }:
+			if err := v.ValidateAll(); err != nil {
+				errors = append(errors, MergeInfoValidationError{
+					field:  "UpdateInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		case interface{ Validate() error }:
+			if err := v.Validate(); err != nil {
+				errors = append(errors, MergeInfoValidationError{
+					field:  "UpdateInfo",
+					reason: "embedded message failed validation",
+					cause:  err,
+				})
+			}
+		}
+	} else if v, ok := interface{}(m.GetUpdateInfo()).(interface{ Validate() error }); ok {
+		if err := v.Validate(); err != nil {
+			return MergeInfoValidationError{
+				field:  "UpdateInfo",
+				reason: "embedded message failed validation",
+				cause:  err,
+			}
+		}
+	}
 
 	if len(errors) > 0 {
 		return MergeInfoMultiError(errors)

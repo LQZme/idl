@@ -437,6 +437,10 @@
           "type": "string",
           "title": "患者id"
         },
+        "is_update_patient": {
+          "type": "boolean",
+          "title": "是否更新患者"
+        },
         "old_phone": {
           "type": "string",
           "title": "历史就诊人手机号"
@@ -444,6 +448,10 @@
         "new_phone": {
           "type": "string",
           "title": "二维码新手机号"
+        },
+        "update_info": {
+          "$ref": "#/definitions/patientUpdateRelationshipRequest",
+          "title": "更新信息"
         }
       }
     },

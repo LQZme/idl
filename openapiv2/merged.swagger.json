@@ -46030,6 +46030,10 @@
 		},
 		"patientMergeInfo": {
 			"properties": {
+				"is_update_patient": {
+					"title": "是否更新患者",
+					"type": "boolean"
+				},
 				"main_patient_id": {
 					"title": "患者档案主索引id",
 					"type": "string"
@@ -46045,6 +46049,10 @@
 				"patient_id": {
 					"title": "患者id",
 					"type": "string"
+				},
+				"update_info": {
+					"$ref": "#/definitions/patientUpdateRelationshipRequest",
+					"title": "更新信息"
 				}
 			},
 			"type": "object"
