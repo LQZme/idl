@@ -293,8 +293,10 @@ message VerifyPatientRelationshipResponse{
 message MergeInfo {
   string main_patient_id = 1; //患者档案主索引id
   string patient_id = 2; //患者id
-  string old_phone = 3; //历史就诊人手机号
-  string new_phone = 4; //二维码新手机号
+  bool   is_update_patient = 3;//是否更新患者
+  string old_phone = 4; //历史就诊人手机号
+  string new_phone = 5; //二维码新手机号
+  UpdateRelationshipRequest update_info = 6; //更新信息
 }
 
 message AddInfo {
