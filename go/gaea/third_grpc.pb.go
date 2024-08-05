@@ -24,7 +24,7 @@ const _ = grpc.SupportPackageIsVersion7
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
 type ThirdServiceClient interface {
 	// 对接三方完成药品入库
-	CreateOrUpdate(ctx context.Context, in *MedicamentStoreBatchAddRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	CreateOrUpdate(ctx context.Context, in *MedicamentStoreFromOutsideRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 }
 
 type thirdServiceClient struct {
@@ -35,7 +35,7 @@ func NewThirdServiceClient(cc grpc.ClientConnInterface) ThirdServiceClient {
 	return &thirdServiceClient{cc}
 }
 
-func (c *thirdServiceClient) CreateOrUpdate(ctx context.Context, in *MedicamentStoreBatchAddRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *thirdServiceClient) CreateOrUpdate(ctx context.Context, in *MedicamentStoreFromOutsideRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/gaea.ThirdService/createOrUpdate", in, out, opts...)
 	if err != nil {
@@ -49,7 +49,7 @@ func (c *thirdServiceClient) CreateOrUpdate(ctx context.Context, in *MedicamentS
 // for forward compatibility
 type ThirdServiceServer interface {
 	// 对接三方完成药品入库
-	CreateOrUpdate(context.Context, *MedicamentStoreBatchAddRequest) (*emptypb.Empty, error)
+	CreateOrUpdate(context.Context, *MedicamentStoreFromOutsideRequest) (*emptypb.Empty, error)
 	mustEmbedUnimplementedThirdServiceServer()
 }
 
@@ -57,7 +57,7 @@ type ThirdServiceServer interface {
 type UnimplementedThirdServiceServer struct {
 }
 
-func (UnimplementedThirdServiceServer) CreateOrUpdate(context.Context, *MedicamentStoreBatchAddRequest) (*emptypb.Empty, error) {
+func (UnimplementedThirdServiceServer) CreateOrUpdate(context.Context, *MedicamentStoreFromOutsideRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateOrUpdate not implemented")
 }
 func (UnimplementedThirdServiceServer) mustEmbedUnimplementedThirdServiceServer() {}
@@ -74,7 +74,7 @@ func RegisterThirdServiceServer(s grpc.ServiceRegistrar, srv ThirdServiceServer)
 }
 
 func _ThirdService_CreateOrUpdate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(MedicamentStoreBatchAddRequest)
+	in := new(MedicamentStoreFromOutsideRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -86,7 +86,7 @@ func _ThirdService_CreateOrUpdate_Handler(srv interface{}, ctx context.Context, 
 		FullMethod: "/gaea.ThirdService/createOrUpdate",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(ThirdServiceServer).CreateOrUpdate(ctx, req.(*MedicamentStoreBatchAddRequest))
+		return srv.(ThirdServiceServer).CreateOrUpdate(ctx, req.(*MedicamentStoreFromOutsideRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

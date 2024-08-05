@@ -35,22 +35,23 @@ var (
 	_ = sort.Sort
 )
 
-// Validate checks the field values on MedicamentStoreBatchAddRequest with the
-// rules defined in the proto definition for this message. If any rules are
-// violated, the first error encountered is returned, or nil if there are no violations.
-func (m *MedicamentStoreBatchAddRequest) Validate() error {
+// Validate checks the field values on MedicamentStoreFromOutsideRequest with
+// the rules defined in the proto definition for this message. If any rules
+// are violated, the first error encountered is returned, or nil if there are
+// no violations.
+func (m *MedicamentStoreFromOutsideRequest) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on MedicamentStoreBatchAddRequest with
-// the rules defined in the proto definition for this message. If any rules
-// are violated, the result is a list of violation errors wrapped in
-// MedicamentStoreBatchAddRequestMultiError, or nil if none found.
-func (m *MedicamentStoreBatchAddRequest) ValidateAll() error {
+// ValidateAll checks the field values on MedicamentStoreFromOutsideRequest
+// with the rules defined in the proto definition for this message. If any
+// rules are violated, the result is a list of violation errors wrapped in
+// MedicamentStoreFromOutsideRequestMultiError, or nil if none found.
+func (m *MedicamentStoreFromOutsideRequest) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *MedicamentStoreBatchAddRequest) validate(all bool) error {
+func (m *MedicamentStoreFromOutsideRequest) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -64,7 +65,7 @@ func (m *MedicamentStoreBatchAddRequest) validate(all bool) error {
 			switch v := interface{}(item).(type) {
 			case interface{ ValidateAll() error }:
 				if err := v.ValidateAll(); err != nil {
-					errors = append(errors, MedicamentStoreBatchAddRequestValidationError{
+					errors = append(errors, MedicamentStoreFromOutsideRequestValidationError{
 						field:  fmt.Sprintf("DetailList[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -72,7 +73,7 @@ func (m *MedicamentStoreBatchAddRequest) validate(all bool) error {
 				}
 			case interface{ Validate() error }:
 				if err := v.Validate(); err != nil {
-					errors = append(errors, MedicamentStoreBatchAddRequestValidationError{
+					errors = append(errors, MedicamentStoreFromOutsideRequestValidationError{
 						field:  fmt.Sprintf("DetailList[%v]", idx),
 						reason: "embedded message failed validation",
 						cause:  err,
@@ -81,7 +82,7 @@ func (m *MedicamentStoreBatchAddRequest) validate(all bool) error {
 			}
 		} else if v, ok := interface{}(item).(interface{ Validate() error }); ok {
 			if err := v.Validate(); err != nil {
-				return MedicamentStoreBatchAddRequestValidationError{
+				return MedicamentStoreFromOutsideRequestValidationError{
 					field:  fmt.Sprintf("DetailList[%v]", idx),
 					reason: "embedded message failed validation",
 					cause:  err,
@@ -122,19 +123,20 @@ func (m *MedicamentStoreBatchAddRequest) validate(all bool) error {
 	}
 
 	if len(errors) > 0 {
-		return MedicamentStoreBatchAddRequestMultiError(errors)
+		return MedicamentStoreFromOutsideRequestMultiError(errors)
 	}
 
 	return nil
 }
 
-// MedicamentStoreBatchAddRequestMultiError is an error wrapping multiple
-// validation errors returned by MedicamentStoreBatchAddRequest.ValidateAll()
-// if the designated constraints aren't met.
-type MedicamentStoreBatchAddRequestMultiError []error
+// MedicamentStoreFromOutsideRequestMultiError is an error wrapping multiple
+// validation errors returned by
+// MedicamentStoreFromOutsideRequest.ValidateAll() if the designated
+// constraints aren't met.
+type MedicamentStoreFromOutsideRequestMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m MedicamentStoreBatchAddRequestMultiError) Error() string {
+func (m MedicamentStoreFromOutsideRequestMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -143,12 +145,12 @@ func (m MedicamentStoreBatchAddRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m MedicamentStoreBatchAddRequestMultiError) AllErrors() []error { return m }
+func (m MedicamentStoreFromOutsideRequestMultiError) AllErrors() []error { return m }
 
-// MedicamentStoreBatchAddRequestValidationError is the validation error
-// returned by MedicamentStoreBatchAddRequest.Validate if the designated
+// MedicamentStoreFromOutsideRequestValidationError is the validation error
+// returned by MedicamentStoreFromOutsideRequest.Validate if the designated
 // constraints aren't met.
-type MedicamentStoreBatchAddRequestValidationError struct {
+type MedicamentStoreFromOutsideRequestValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -156,24 +158,24 @@ type MedicamentStoreBatchAddRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e MedicamentStoreBatchAddRequestValidationError) Field() string { return e.field }
+func (e MedicamentStoreFromOutsideRequestValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e MedicamentStoreBatchAddRequestValidationError) Reason() string { return e.reason }
+func (e MedicamentStoreFromOutsideRequestValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e MedicamentStoreBatchAddRequestValidationError) Cause() error { return e.cause }
+func (e MedicamentStoreFromOutsideRequestValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e MedicamentStoreBatchAddRequestValidationError) Key() bool { return e.key }
+func (e MedicamentStoreFromOutsideRequestValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e MedicamentStoreBatchAddRequestValidationError) ErrorName() string {
-	return "MedicamentStoreBatchAddRequestValidationError"
+func (e MedicamentStoreFromOutsideRequestValidationError) ErrorName() string {
+	return "MedicamentStoreFromOutsideRequestValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e MedicamentStoreBatchAddRequestValidationError) Error() string {
+func (e MedicamentStoreFromOutsideRequestValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -185,14 +187,14 @@ func (e MedicamentStoreBatchAddRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sMedicamentStoreBatchAddRequest.%s: %s%s",
+		"invalid %sMedicamentStoreFromOutsideRequest.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = MedicamentStoreBatchAddRequestValidationError{}
+var _ error = MedicamentStoreFromOutsideRequestValidationError{}
 
 var _ interface {
 	Field() string
@@ -200,24 +202,24 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = MedicamentStoreBatchAddRequestValidationError{}
+} = MedicamentStoreFromOutsideRequestValidationError{}
 
-// Validate checks the field values on MedicamentStoreDetailAddRequest with the
-// rules defined in the proto definition for this message. If any rules are
+// Validate checks the field values on MedicamentDetailRequest with the rules
+// defined in the proto definition for this message. If any rules are
 // violated, the first error encountered is returned, or nil if there are no violations.
-func (m *MedicamentStoreDetailAddRequest) Validate() error {
+func (m *MedicamentDetailRequest) Validate() error {
 	return m.validate(false)
 }
 
-// ValidateAll checks the field values on MedicamentStoreDetailAddRequest with
-// the rules defined in the proto definition for this message. If any rules
-// are violated, the result is a list of violation errors wrapped in
-// MedicamentStoreDetailAddRequestMultiError, or nil if none found.
-func (m *MedicamentStoreDetailAddRequest) ValidateAll() error {
+// ValidateAll checks the field values on MedicamentDetailRequest with the
+// rules defined in the proto definition for this message. If any rules are
+// violated, the result is a list of violation errors wrapped in
+// MedicamentDetailRequestMultiError, or nil if none found.
+func (m *MedicamentDetailRequest) ValidateAll() error {
 	return m.validate(true)
 }
 
-func (m *MedicamentStoreDetailAddRequest) validate(all bool) error {
+func (m *MedicamentDetailRequest) validate(all bool) error {
 	if m == nil {
 		return nil
 	}
@@ -249,19 +251,19 @@ func (m *MedicamentStoreDetailAddRequest) validate(all bool) error {
 	// no validation rules for ExpirationDate
 
 	if len(errors) > 0 {
-		return MedicamentStoreDetailAddRequestMultiError(errors)
+		return MedicamentDetailRequestMultiError(errors)
 	}
 
 	return nil
 }
 
-// MedicamentStoreDetailAddRequestMultiError is an error wrapping multiple
-// validation errors returned by MedicamentStoreDetailAddRequest.ValidateAll()
-// if the designated constraints aren't met.
-type MedicamentStoreDetailAddRequestMultiError []error
+// MedicamentDetailRequestMultiError is an error wrapping multiple validation
+// errors returned by MedicamentDetailRequest.ValidateAll() if the designated
+// constraints aren't met.
+type MedicamentDetailRequestMultiError []error
 
 // Error returns a concatenation of all the error messages it wraps.
-func (m MedicamentStoreDetailAddRequestMultiError) Error() string {
+func (m MedicamentDetailRequestMultiError) Error() string {
 	var msgs []string
 	for _, err := range m {
 		msgs = append(msgs, err.Error())
@@ -270,12 +272,11 @@ func (m MedicamentStoreDetailAddRequestMultiError) Error() string {
 }
 
 // AllErrors returns a list of validation violation errors.
-func (m MedicamentStoreDetailAddRequestMultiError) AllErrors() []error { return m }
+func (m MedicamentDetailRequestMultiError) AllErrors() []error { return m }
 
-// MedicamentStoreDetailAddRequestValidationError is the validation error
-// returned by MedicamentStoreDetailAddRequest.Validate if the designated
-// constraints aren't met.
-type MedicamentStoreDetailAddRequestValidationError struct {
+// MedicamentDetailRequestValidationError is the validation error returned by
+// MedicamentDetailRequest.Validate if the designated constraints aren't met.
+type MedicamentDetailRequestValidationError struct {
 	field  string
 	reason string
 	cause  error
@@ -283,24 +284,24 @@ type MedicamentStoreDetailAddRequestValidationError struct {
 }
 
 // Field function returns field value.
-func (e MedicamentStoreDetailAddRequestValidationError) Field() string { return e.field }
+func (e MedicamentDetailRequestValidationError) Field() string { return e.field }
 
 // Reason function returns reason value.
-func (e MedicamentStoreDetailAddRequestValidationError) Reason() string { return e.reason }
+func (e MedicamentDetailRequestValidationError) Reason() string { return e.reason }
 
 // Cause function returns cause value.
-func (e MedicamentStoreDetailAddRequestValidationError) Cause() error { return e.cause }
+func (e MedicamentDetailRequestValidationError) Cause() error { return e.cause }
 
 // Key function returns key value.
-func (e MedicamentStoreDetailAddRequestValidationError) Key() bool { return e.key }
+func (e MedicamentDetailRequestValidationError) Key() bool { return e.key }
 
 // ErrorName returns error name.
-func (e MedicamentStoreDetailAddRequestValidationError) ErrorName() string {
-	return "MedicamentStoreDetailAddRequestValidationError"
+func (e MedicamentDetailRequestValidationError) ErrorName() string {
+	return "MedicamentDetailRequestValidationError"
 }
 
 // Error satisfies the builtin error interface
-func (e MedicamentStoreDetailAddRequestValidationError) Error() string {
+func (e MedicamentDetailRequestValidationError) Error() string {
 	cause := ""
 	if e.cause != nil {
 		cause = fmt.Sprintf(" | caused by: %v", e.cause)
@@ -312,14 +313,14 @@ func (e MedicamentStoreDetailAddRequestValidationError) Error() string {
 	}
 
 	return fmt.Sprintf(
-		"invalid %sMedicamentStoreDetailAddRequest.%s: %s%s",
+		"invalid %sMedicamentDetailRequest.%s: %s%s",
 		key,
 		e.field,
 		e.reason,
 		cause)
 }
 
-var _ error = MedicamentStoreDetailAddRequestValidationError{}
+var _ error = MedicamentDetailRequestValidationError{}
 
 var _ interface {
 	Field() string
@@ -327,4 +328,4 @@ var _ interface {
 	Key() bool
 	Cause() error
 	ErrorName() string
-} = MedicamentStoreDetailAddRequestValidationError{}
+} = MedicamentDetailRequestValidationError{}
