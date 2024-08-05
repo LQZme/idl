@@ -33,6 +33,7 @@ import "thallo/plantype/plantype.proto";
 import "thallo/medicaladvice/MedicalAdviceService.proto";
 import "thallo/order/OrderService.proto";
 import "gaea/medicament_store.proto";
+import "gaea/third.proto";
 
 
 service Openapi{
@@ -318,9 +319,9 @@ service Openapi{
   };
 
   // 第三方药品入库
-  rpc CreateOrUpdate(gaea.MedicamentStoreBatchAddRequest) returns (google.protobuf.Empty) {
+  rpc CreateOrUpdate(gaea.MedicamentStoreFromOutsideRequest) returns (google.protobuf.Empty) {
     option (google.api.http) = {
-      post: "/openapi/v1/drug"
+      post: "/openapi/v1/drug/update"
       body: "*"
     };
   };
