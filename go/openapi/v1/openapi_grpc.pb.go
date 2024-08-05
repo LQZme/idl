@@ -118,7 +118,7 @@ type OpenapiClient interface {
 	// 获取机构信息
 	GetMechanismInfo(ctx context.Context, in *mechanism_info.QueryMechanismInfoParams, opts ...grpc.CallOption) (*mechanism_info.MechanismInfoItem, error)
 	// 第三方药品入库
-	CreateOrUpdate(ctx context.Context, in *gaea.MedicamentStoreBatchAddRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	CreateOrUpdate(ctx context.Context, in *gaea.MedicamentStoreFromOutsideRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 创建饮片、颗粒等处方信息
 	CreatePrescription(ctx context.Context, in *CreatePrescriptionRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 保存外治方案
@@ -493,7 +493,7 @@ func (c *openapiClient) GetMechanismInfo(ctx context.Context, in *mechanism_info
 	return out, nil
 }
 
-func (c *openapiClient) CreateOrUpdate(ctx context.Context, in *gaea.MedicamentStoreBatchAddRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
+func (c *openapiClient) CreateOrUpdate(ctx context.Context, in *gaea.MedicamentStoreFromOutsideRequest, opts ...grpc.CallOption) (*emptypb.Empty, error) {
 	out := new(emptypb.Empty)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/CreateOrUpdate", in, out, opts...)
 	if err != nil {
@@ -606,7 +606,7 @@ type OpenapiServer interface {
 	// 获取机构信息
 	GetMechanismInfo(context.Context, *mechanism_info.QueryMechanismInfoParams) (*mechanism_info.MechanismInfoItem, error)
 	// 第三方药品入库
-	CreateOrUpdate(context.Context, *gaea.MedicamentStoreBatchAddRequest) (*emptypb.Empty, error)
+	CreateOrUpdate(context.Context, *gaea.MedicamentStoreFromOutsideRequest) (*emptypb.Empty, error)
 	// 创建饮片、颗粒等处方信息
 	CreatePrescription(context.Context, *CreatePrescriptionRequest) (*emptypb.Empty, error)
 	// 保存外治方案
@@ -738,7 +738,7 @@ func (UnimplementedOpenapiServer) UpdateDevice(context.Context, *device.UpdateDe
 func (UnimplementedOpenapiServer) GetMechanismInfo(context.Context, *mechanism_info.QueryMechanismInfoParams) (*mechanism_info.MechanismInfoItem, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method GetMechanismInfo not implemented")
 }
-func (UnimplementedOpenapiServer) CreateOrUpdate(context.Context, *gaea.MedicamentStoreBatchAddRequest) (*emptypb.Empty, error) {
+func (UnimplementedOpenapiServer) CreateOrUpdate(context.Context, *gaea.MedicamentStoreFromOutsideRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method CreateOrUpdate not implemented")
 }
 func (UnimplementedOpenapiServer) CreatePrescription(context.Context, *CreatePrescriptionRequest) (*emptypb.Empty, error) {
@@ -1481,7 +1481,7 @@ func _Openapi_GetMechanismInfo_Handler(srv interface{}, ctx context.Context, dec
 }
 
 func _Openapi_CreateOrUpdate_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
-	in := new(gaea.MedicamentStoreBatchAddRequest)
+	in := new(gaea.MedicamentStoreFromOutsideRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
@@ -1493,7 +1493,7 @@ func _Openapi_CreateOrUpdate_Handler(srv interface{}, ctx context.Context, dec f
 		FullMethod: "/openapi.v1.Openapi/CreateOrUpdate",
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenapiServer).CreateOrUpdate(ctx, req.(*gaea.MedicamentStoreBatchAddRequest))
+		return srv.(OpenapiServer).CreateOrUpdate(ctx, req.(*gaea.MedicamentStoreFromOutsideRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }

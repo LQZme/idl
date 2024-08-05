@@ -556,7 +556,7 @@
         ]
       }
     },
-    "/openapi/v1/drug": {
+    "/openapi/v1/drug/update": {
       "post": {
         "summary": "第三方药品入库",
         "operationId": "Openapi_CreateOrUpdate",
@@ -581,7 +581,7 @@
             "in": "body",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/gaeaMedicamentStoreBatchAddRequest"
+              "$ref": "#/definitions/gaeaMedicamentStoreFromOutsideRequest"
             }
           }
         ],
@@ -2941,48 +2941,7 @@
         }
       }
     },
-    "gaeaMedicamentStoreBatchAddRequest": {
-      "type": "object",
-      "properties": {
-        "type": {
-          "type": "string",
-          "title": "入库类型"
-        },
-        "departmentCode": {
-          "type": "string",
-          "title": "入库药房code"
-        },
-        "departmentName": {
-          "type": "string",
-          "title": "入库药房name"
-        },
-        "storeBatchNo": {
-          "type": "string",
-          "title": "入库单号"
-        },
-        "creator": {
-          "type": "string",
-          "title": "入库人"
-        },
-        "preparer": {
-          "type": "string",
-          "title": "制单人"
-        },
-        "detailList": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "$ref": "#/definitions/gaeaMedicamentStoreDetailAddRequest"
-          },
-          "title": "集合列表"
-        },
-        "mechanismCode": {
-          "type": "string",
-          "title": "机构编号"
-        }
-      }
-    },
-    "gaeaMedicamentStoreDetailAddRequest": {
+    "gaeaMedicamentDetailRequest": {
       "type": "object",
       "properties": {
         "medicamentCode": {
@@ -3032,6 +2991,51 @@
         "expirationDate": {
           "type": "string",
           "title": "有效期至"
+        }
+      }
+    },
+    "gaeaMedicamentStoreFromOutsideRequest": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "title": "入库类型"
+        },
+        "departmentCode": {
+          "type": "string",
+          "title": "入库药房code"
+        },
+        "departmentName": {
+          "type": "string",
+          "title": "入库药房name"
+        },
+        "storeBatchNo": {
+          "type": "string",
+          "title": "入库单号"
+        },
+        "creator": {
+          "type": "string",
+          "title": "入库人"
+        },
+        "preparer": {
+          "type": "string",
+          "title": "制单人"
+        },
+        "detailList": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/gaeaMedicamentDetailRequest"
+          },
+          "title": "集合列表"
+        },
+        "medicalOrganizationCode": {
+          "type": "string",
+          "title": "医疗机构组织机构代码"
+        },
+        "medicalOrganizationName": {
+          "type": "string",
+          "title": "医疗机构组织机构名称"
         }
       }
     },

@@ -1685,7 +1685,7 @@ func local_request_Openapi_GetMechanismInfo_0(ctx context.Context, marshaler run
 }
 
 func request_Openapi_CreateOrUpdate_0(ctx context.Context, marshaler runtime.Marshaler, client OpenapiClient, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq gaea.MedicamentStoreBatchAddRequest
+	var protoReq gaea.MedicamentStoreFromOutsideRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -1702,7 +1702,7 @@ func request_Openapi_CreateOrUpdate_0(ctx context.Context, marshaler runtime.Mar
 }
 
 func local_request_Openapi_CreateOrUpdate_0(ctx context.Context, marshaler runtime.Marshaler, server OpenapiServer, req *http.Request, pathParams map[string]string) (proto.Message, runtime.ServerMetadata, error) {
-	var protoReq gaea.MedicamentStoreBatchAddRequest
+	var protoReq gaea.MedicamentStoreFromOutsideRequest
 	var metadata runtime.ServerMetadata
 
 	newReader, berr := utilities.IOReaderFactory(req.Body)
@@ -2800,7 +2800,7 @@ func RegisterOpenapiHandlerServer(ctx context.Context, mux *runtime.ServeMux, se
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/openapi.v1.Openapi/CreateOrUpdate", runtime.WithHTTPPathPattern("/openapi/v1/drug"))
+		annotatedContext, err = runtime.AnnotateIncomingContext(ctx, mux, req, "/openapi.v1.Openapi/CreateOrUpdate", runtime.WithHTTPPathPattern("/openapi/v1/drug/update"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -3794,7 +3794,7 @@ func RegisterOpenapiHandlerClient(ctx context.Context, mux *runtime.ServeMux, cl
 		inboundMarshaler, outboundMarshaler := runtime.MarshalerForRequest(mux, req)
 		var err error
 		var annotatedContext context.Context
-		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/openapi.v1.Openapi/CreateOrUpdate", runtime.WithHTTPPathPattern("/openapi/v1/drug"))
+		annotatedContext, err = runtime.AnnotateContext(ctx, mux, req, "/openapi.v1.Openapi/CreateOrUpdate", runtime.WithHTTPPathPattern("/openapi/v1/drug/update"))
 		if err != nil {
 			runtime.HTTPError(ctx, mux, outboundMarshaler, w, req, err)
 			return
@@ -3938,7 +3938,7 @@ var (
 
 	pattern_Openapi_GetMechanismInfo_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"openapi", "v1", "mechanism", "info"}, ""))
 
-	pattern_Openapi_CreateOrUpdate_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"openapi", "v1", "drug"}, ""))
+	pattern_Openapi_CreateOrUpdate_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2, 2, 3}, []string{"openapi", "v1", "drug", "update"}, ""))
 
 	pattern_Openapi_CreatePrescription_0 = runtime.MustPattern(runtime.NewPattern(1, []int{2, 0, 2, 1, 2, 2}, []string{"openapi", "v1", "prescription"}, ""))
 
