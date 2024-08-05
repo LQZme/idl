@@ -1155,6 +1155,45 @@
         ]
       }
     },
+    "/openapi/v1/medicine_diagnosis/search": {
+      "get": {
+        "summary": "诊断字典搜索",
+        "operationId": "Openapi_MedicineDiagnosisSearch",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/apollomedicine_diagnosisListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "search_body",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "description": "诊断类型",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
     "/openapi/v1/oidc/code": {
       "post": {
         "operationId": "Openapi_GetAuthCode",
@@ -2370,9 +2409,113 @@
           "Openapi"
         ]
       }
+    },
+    "/openapi/v1/syndrome/search": {
+      "get": {
+        "summary": "证候字典搜索",
+        "operationId": "Openapi_SyndromeSearch",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/apollosyndromeListResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": false,
+            "type": "string",
+            "format": "int64"
+          },
+          {
+            "name": "syndrome_id",
+            "description": "证候ID",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "code",
+            "description": "编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "description": "名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "type_code",
+            "description": "类型编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "description": "类型名称",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "alias",
+            "description": "别名",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "create_time",
+            "description": "创建时间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "update_time",
+            "description": "更新时间",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
     }
   },
   "definitions": {
+    "apollomedicine_diagnosisListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/medicine_diagnosisMedicineDiagnosis"
+          }
+        },
+        "total": {
+          "type": "string",
+          "format": "int64"
+        }
+      }
+    },
     "apolloreportListResponse": {
       "type": "object",
       "properties": {
@@ -2384,6 +2527,60 @@
           }
         }
       }
+    },
+    "apollosyndromeListResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/apollosyndromeSyndrome"
+          }
+        }
+      }
+    },
+    "apollosyndromeSyndrome": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "syndrome_id": {
+          "type": "string",
+          "title": "证候ID"
+        },
+        "code": {
+          "type": "string",
+          "title": "编码"
+        },
+        "name": {
+          "type": "string",
+          "title": "名称"
+        },
+        "type_code": {
+          "type": "string",
+          "title": "类型编码"
+        },
+        "type": {
+          "type": "string",
+          "title": "类型名称"
+        },
+        "alias": {
+          "type": "string",
+          "title": "别名"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      },
+      "title": "证候字典表"
     },
     "datamedicalCheckRecordVo": {
       "type": "object",
@@ -6245,6 +6442,63 @@
           "title": "患者信息"
         }
       }
+    },
+    "medicine_diagnosisMedicineDiagnosis": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "int64"
+        },
+        "code": {
+          "type": "string",
+          "title": "编码"
+        },
+        "shorthand_code": {
+          "type": "string",
+          "title": "速记码"
+        },
+        "name": {
+          "type": "string",
+          "title": "诊断名称"
+        },
+        "classification": {
+          "type": "string",
+          "format": "int64",
+          "title": "诊断分类 默认为0"
+        },
+        "type": {
+          "type": "string",
+          "format": "int64",
+          "title": "诊断类型 1：ICD9 西医诊断 2：ICD10 西医诊断 3：中医诊断"
+        },
+        "medical_insurance_code": {
+          "type": "string",
+          "title": "医保诊断码"
+        },
+        "medical_insurance_name": {
+          "type": "string",
+          "title": "医保诊断名称"
+        },
+        "status": {
+          "type": "string",
+          "format": "int64",
+          "title": "状态 1启用 -1停用"
+        },
+        "remark": {
+          "type": "string",
+          "title": "备注"
+        },
+        "create_time": {
+          "type": "string",
+          "title": "创建时间"
+        },
+        "update_time": {
+          "type": "string",
+          "title": "更新时间"
+        }
+      },
+      "title": "诊断字典表"
     },
     "patientPatient": {
       "type": "object",

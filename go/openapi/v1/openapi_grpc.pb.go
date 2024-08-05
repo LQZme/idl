@@ -11,7 +11,9 @@ import (
 	mechanism_config "gitlab.yzygs.com/physician/idl/go/apollo/mechanism_config"
 	mechanism_info "gitlab.yzygs.com/physician/idl/go/apollo/mechanism_info"
 	medical_record1 "gitlab.yzygs.com/physician/idl/go/apollo/medical_record"
+	medicine_diagnosis "gitlab.yzygs.com/physician/idl/go/apollo/medicine_diagnosis"
 	report "gitlab.yzygs.com/physician/idl/go/apollo/report"
+	syndrome "gitlab.yzygs.com/physician/idl/go/apollo/syndrome"
 	data "gitlab.yzygs.com/physician/idl/go/data"
 	device "gitlab.yzygs.com/physician/idl/go/device"
 	gaea "gitlab.yzygs.com/physician/idl/go/gaea"
@@ -123,6 +125,10 @@ type OpenapiClient interface {
 	CreatePrescription(ctx context.Context, in *CreatePrescriptionRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 保存外治方案
 	MedicalAdviceUpdate(ctx context.Context, in *medicaladvice.ExternalTreatmentMedicalAdviceDetail, opts ...grpc.CallOption) (*medicaladvice.CreateUpdateResponse, error)
+	// 证候字典搜索
+	SyndromeSearch(ctx context.Context, in *syndrome.Syndrome, opts ...grpc.CallOption) (*syndrome.ListResponse, error)
+	// 诊断字典搜索
+	MedicineDiagnosisSearch(ctx context.Context, in *medicine_diagnosis.SearchRequest, opts ...grpc.CallOption) (*medicine_diagnosis.ListResponse, error)
 }
 
 type openapiClient struct {
@@ -520,6 +526,24 @@ func (c *openapiClient) MedicalAdviceUpdate(ctx context.Context, in *medicaladvi
 	return out, nil
 }
 
+func (c *openapiClient) SyndromeSearch(ctx context.Context, in *syndrome.Syndrome, opts ...grpc.CallOption) (*syndrome.ListResponse, error) {
+	out := new(syndrome.ListResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/SyndromeSearch", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
+func (c *openapiClient) MedicineDiagnosisSearch(ctx context.Context, in *medicine_diagnosis.SearchRequest, opts ...grpc.CallOption) (*medicine_diagnosis.ListResponse, error) {
+	out := new(medicine_diagnosis.ListResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/MedicineDiagnosisSearch", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 // OpenapiServer is the server API for Openapi service.
 // All implementations must embed UnimplementedOpenapiServer
 // for forward compatibility
@@ -611,6 +635,10 @@ type OpenapiServer interface {
 	CreatePrescription(context.Context, *CreatePrescriptionRequest) (*emptypb.Empty, error)
 	// 保存外治方案
 	MedicalAdviceUpdate(context.Context, *medicaladvice.ExternalTreatmentMedicalAdviceDetail) (*medicaladvice.CreateUpdateResponse, error)
+	// 证候字典搜索
+	SyndromeSearch(context.Context, *syndrome.Syndrome) (*syndrome.ListResponse, error)
+	// 诊断字典搜索
+	MedicineDiagnosisSearch(context.Context, *medicine_diagnosis.SearchRequest) (*medicine_diagnosis.ListResponse, error)
 	mustEmbedUnimplementedOpenapiServer()
 }
 
@@ -746,6 +774,12 @@ func (UnimplementedOpenapiServer) CreatePrescription(context.Context, *CreatePre
 }
 func (UnimplementedOpenapiServer) MedicalAdviceUpdate(context.Context, *medicaladvice.ExternalTreatmentMedicalAdviceDetail) (*medicaladvice.CreateUpdateResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MedicalAdviceUpdate not implemented")
+}
+func (UnimplementedOpenapiServer) SyndromeSearch(context.Context, *syndrome.Syndrome) (*syndrome.ListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method SyndromeSearch not implemented")
+}
+func (UnimplementedOpenapiServer) MedicineDiagnosisSearch(context.Context, *medicine_diagnosis.SearchRequest) (*medicine_diagnosis.ListResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method MedicineDiagnosisSearch not implemented")
 }
 func (UnimplementedOpenapiServer) mustEmbedUnimplementedOpenapiServer() {}
 
@@ -1534,6 +1568,42 @@ func _Openapi_MedicalAdviceUpdate_Handler(srv interface{}, ctx context.Context, 
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_SyndromeSearch_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(syndrome.Syndrome)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).SyndromeSearch(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/SyndromeSearch",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).SyndromeSearch(ctx, req.(*syndrome.Syndrome))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
+func _Openapi_MedicineDiagnosisSearch_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(medicine_diagnosis.SearchRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).MedicineDiagnosisSearch(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/MedicineDiagnosisSearch",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).MedicineDiagnosisSearch(ctx, req.(*medicine_diagnosis.SearchRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 // Openapi_ServiceDesc is the grpc.ServiceDesc for Openapi service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
@@ -1712,6 +1782,14 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "MedicalAdviceUpdate",
 			Handler:    _Openapi_MedicalAdviceUpdate_Handler,
+		},
+		{
+			MethodName: "SyndromeSearch",
+			Handler:    _Openapi_SyndromeSearch_Handler,
+		},
+		{
+			MethodName: "MedicineDiagnosisSearch",
+			Handler:    _Openapi_MedicineDiagnosisSearch_Handler,
 		},
 	},
 	Streams:  []grpc.StreamDesc{},

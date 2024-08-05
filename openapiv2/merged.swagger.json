@@ -3537,6 +3537,45 @@
 				]
 			}
 		},
+		"/openapi/v1/medicine_diagnosis/search": {
+			"get": {
+				"operationId": "Openapi_MedicineDiagnosisSearch",
+				"parameters": [
+					{
+						"in": "query",
+						"name": "search_body",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "诊断类型",
+						"format": "int64",
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/apollomedicine_diagnosisListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "诊断字典搜索",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
 		"/openapi/v1/oidc/code": {
 			"post": {
 				"operationId": "Openapi_GetAuthCode",
@@ -4748,6 +4787,94 @@
 					}
 				},
 				"summary": "根据报告id获取报告pdf string",
+				"tags": [
+					"Openapi"
+				]
+			}
+		},
+		"/openapi/v1/syndrome/search": {
+			"get": {
+				"operationId": "Openapi_SyndromeSearch",
+				"parameters": [
+					{
+						"format": "int64",
+						"in": "query",
+						"name": "id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "证候ID",
+						"in": "query",
+						"name": "syndrome_id",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "编码",
+						"in": "query",
+						"name": "code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "名称",
+						"in": "query",
+						"name": "name",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "类型编码",
+						"in": "query",
+						"name": "type_code",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "类型名称",
+						"in": "query",
+						"name": "type",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "别名",
+						"in": "query",
+						"name": "alias",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "创建时间",
+						"in": "query",
+						"name": "create_time",
+						"required": false,
+						"type": "string"
+					},
+					{
+						"description": "更新时间",
+						"in": "query",
+						"name": "update_time",
+						"required": false,
+						"type": "string"
+					}
+				],
+				"responses": {
+					"200": {
+						"description": "A successful response.",
+						"schema": {
+							"$ref": "#/definitions/apollosyndromeListResponse"
+						}
+					},
+					"default": {
+						"description": "An unexpected error response.",
+						"schema": {
+							"$ref": "#/definitions/rpcStatus"
+						}
+					}
+				},
+				"summary": "证候字典搜索",
 				"tags": [
 					"Openapi"
 				]
@@ -25102,6 +25229,22 @@
 			},
 			"type": "object"
 		},
+		"apollomedicine_diagnosisListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/medicine_diagnosisMedicineDiagnosis",
+						"type": "object"
+					},
+					"type": "array"
+				},
+				"total": {
+					"format": "int64",
+					"type": "string"
+				}
+			},
+			"type": "object"
+		},
 		"apolloprescriptionDrugInfo": {
 			"properties": {
 				"center_drug_id": {
@@ -25166,6 +25309,60 @@
 					"type": "array"
 				}
 			},
+			"type": "object"
+		},
+		"apollosyndromeListResponse": {
+			"properties": {
+				"items": {
+					"items": {
+						"$ref": "#/definitions/apollosyndromeSyndrome",
+						"type": "object"
+					},
+					"type": "array"
+				}
+			},
+			"type": "object"
+		},
+		"apollosyndromeSyndrome": {
+			"properties": {
+				"alias": {
+					"title": "别名",
+					"type": "string"
+				},
+				"code": {
+					"title": "编码",
+					"type": "string"
+				},
+				"create_time": {
+					"title": "创建时间",
+					"type": "string"
+				},
+				"id": {
+					"format": "int64",
+					"type": "string"
+				},
+				"name": {
+					"title": "名称",
+					"type": "string"
+				},
+				"syndrome_id": {
+					"title": "证候ID",
+					"type": "string"
+				},
+				"type": {
+					"title": "类型名称",
+					"type": "string"
+				},
+				"type_code": {
+					"title": "类型编码",
+					"type": "string"
+				},
+				"update_time": {
+					"title": "更新时间",
+					"type": "string"
+				}
+			},
+			"title": "证候字典表",
 			"type": "object"
 		},
 		"apollosystem_rbacRole": {
