@@ -348,19 +348,19 @@ service Openapi{
   // 证候字典搜索
   rpc SyndromeSearch(apollo.syndrome.Syndrome) returns(apollo.syndrome.ListResponse) {
     option (google.api.http) = {
-      get: "/v1/syndrome/search"
+      get: "/openapi/v1/syndrome/search"
     };
   };
 
   // 诊断字典搜索
   rpc MedicineDiagnosisSearch(apollo.medicine_diagnosis.SearchRequest) returns(apollo.medicine_diagnosis.ListResponse) {
     option (google.api.http) = {
-      get: "/v1/medicine_diagnosis/search"
+      get: "/openapi/v1/medicine_diagnosis/search"
     };
   };
 }
 
-}
+
 //认证请求
 message AuthRequest{
   string ak = 1;//ID服务颁发的ak
