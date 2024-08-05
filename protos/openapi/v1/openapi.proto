@@ -346,7 +346,7 @@ service Openapi{
 
 
   // 证候字典搜索
-  rpc SyndromeSearch(apollo.syndrome.Syndrome) returns(apollo.syndrome.ListResponse) {
+  rpc SyndromeSearch(apollo.syndrome.SearchRequest) returns(apollo.syndrome.ListResponse) {
     option (google.api.http) = {
       get: "/openapi/v1/syndrome/search"
     };
