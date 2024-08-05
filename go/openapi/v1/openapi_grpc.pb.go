@@ -103,6 +103,8 @@ type OpenapiClient interface {
 	ExternalTreatmentPlanCancel(ctx context.Context, in *openapi.ExternalTreatmentPlanCancelReq, opts ...grpc.CallOption) (*emptypb.Empty, error)
 	// 作废外治外治执行记录
 	ExternalTreatmentExecPlanCancel(ctx context.Context, in *order.InvalidRequest, opts ...grpc.CallOption) (*emptypb.Empty, error)
+	// 根据外治类型检索
+	ExternalTreatmentPlanListByType(ctx context.Context, in *openapi.ExternalTreatmentPlanListByTypeRequest, opts ...grpc.CallOption) (*openapi.ExternalTreatmentPlanListByTypeResponse, error)
 	// 根据报告id获取报告结构化数据 //todo 包装报告平台的接口，返回string
 	MedicalReportDetail(ctx context.Context, in *data.GetDetailRequest, opts ...grpc.CallOption) (*MedicalReportDetailResp, error)
 	// 根据报告id获取报告pdf string
@@ -428,6 +430,15 @@ func (c *openapiClient) ExternalTreatmentExecPlanCancel(ctx context.Context, in 
 	return out, nil
 }
 
+func (c *openapiClient) ExternalTreatmentPlanListByType(ctx context.Context, in *openapi.ExternalTreatmentPlanListByTypeRequest, opts ...grpc.CallOption) (*openapi.ExternalTreatmentPlanListByTypeResponse, error) {
+	out := new(openapi.ExternalTreatmentPlanListByTypeResponse)
+	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/ExternalTreatmentPlanListByType", in, out, opts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *openapiClient) MedicalReportDetail(ctx context.Context, in *data.GetDetailRequest, opts ...grpc.CallOption) (*MedicalReportDetailResp, error) {
 	out := new(MedicalReportDetailResp)
 	err := c.cc.Invoke(ctx, "/openapi.v1.Openapi/MedicalReportDetail", in, out, opts...)
@@ -580,6 +591,8 @@ type OpenapiServer interface {
 	ExternalTreatmentPlanCancel(context.Context, *openapi.ExternalTreatmentPlanCancelReq) (*emptypb.Empty, error)
 	// 作废外治外治执行记录
 	ExternalTreatmentExecPlanCancel(context.Context, *order.InvalidRequest) (*emptypb.Empty, error)
+	// 根据外治类型检索
+	ExternalTreatmentPlanListByType(context.Context, *openapi.ExternalTreatmentPlanListByTypeRequest) (*openapi.ExternalTreatmentPlanListByTypeResponse, error)
 	// 根据报告id获取报告结构化数据 //todo 包装报告平台的接口，返回string
 	MedicalReportDetail(context.Context, *data.GetDetailRequest) (*MedicalReportDetailResp, error)
 	// 根据报告id获取报告pdf string
@@ -703,6 +716,9 @@ func (UnimplementedOpenapiServer) ExternalTreatmentPlanCancel(context.Context, *
 }
 func (UnimplementedOpenapiServer) ExternalTreatmentExecPlanCancel(context.Context, *order.InvalidRequest) (*emptypb.Empty, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentExecPlanCancel not implemented")
+}
+func (UnimplementedOpenapiServer) ExternalTreatmentPlanListByType(context.Context, *openapi.ExternalTreatmentPlanListByTypeRequest) (*openapi.ExternalTreatmentPlanListByTypeResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method ExternalTreatmentPlanListByType not implemented")
 }
 func (UnimplementedOpenapiServer) MedicalReportDetail(context.Context, *data.GetDetailRequest) (*MedicalReportDetailResp, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method MedicalReportDetail not implemented")
@@ -1338,6 +1354,24 @@ func _Openapi_ExternalTreatmentExecPlanCancel_Handler(srv interface{}, ctx conte
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Openapi_ExternalTreatmentPlanListByType_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(openapi.ExternalTreatmentPlanListByTypeRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(OpenapiServer).ExternalTreatmentPlanListByType(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: "/openapi.v1.Openapi/ExternalTreatmentPlanListByType",
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(OpenapiServer).ExternalTreatmentPlanListByType(ctx, req.(*openapi.ExternalTreatmentPlanListByTypeRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _Openapi_MedicalReportDetail_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(data.GetDetailRequest)
 	if err := dec(in); err != nil {
@@ -1638,6 +1672,10 @@ var Openapi_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "ExternalTreatmentExecPlanCancel",
 			Handler:    _Openapi_ExternalTreatmentExecPlanCancel_Handler,
+		},
+		{
+			MethodName: "ExternalTreatmentPlanListByType",
+			Handler:    _Openapi_ExternalTreatmentPlanListByType_Handler,
 		},
 		{
 			MethodName: "MedicalReportDetail",

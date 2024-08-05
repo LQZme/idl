@@ -889,6 +889,53 @@
         ]
       }
     },
+    "/openapi/v1/external_treatment_plan/list_by_type": {
+      "get": {
+        "summary": "根据外治类型检索",
+        "operationId": "Openapi_ExternalTreatmentPlanListByType",
+        "responses": {
+          "200": {
+            "description": "A successful response.",
+            "schema": {
+              "$ref": "#/definitions/thalloExternalTreatmentPlanListByTypeResponse"
+            }
+          },
+          "default": {
+            "description": "An unexpected error response.",
+            "schema": {
+              "$ref": "#/definitions/rpcStatus"
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "type",
+            "description": "类型",
+            "in": "query",
+            "required": false,
+            "type": "integer",
+            "format": "int32"
+          },
+          {
+            "name": "code",
+            "description": "编码",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          },
+          {
+            "name": "searchBody",
+            "description": "关键词检索",
+            "in": "query",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "tags": [
+          "Openapi"
+        ]
+      }
+    },
     "/openapi/v1/external_treatment_plan/mechanism": {
       "get": {
         "summary": "获取机构支持的外治方案列表",
@@ -6780,6 +6827,18 @@
             "$ref": "#/definitions/thalloEquipment"
           },
           "title": "设备列表"
+        }
+      }
+    },
+    "thalloExternalTreatmentPlanListByTypeResponse": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "$ref": "#/definitions/thalloExternalTreatmentPlan"
+          }
         }
       }
     },
