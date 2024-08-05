@@ -18,6 +18,8 @@ import "data/TMedicalRecordInspect.proto";
 import "data/TMedicalRecordOutpatientChinesePrescription.proto";
 import "apollo/external_treatment_plan/external_treatment_plan.proto";
 import "apollo/medical_record/medical_record.proto";
+import "apollo/syndrome/syndrome.proto";
+import "apollo/medicine_diagnosis/medicine_diagnosis.proto";
 import "apollo/external_treatment_execution_plan/external_treatment_execution_plan.proto";
 import "apollo/external_treatment_medical_advice/external_treatment_medical_advice.proto";
 import "zeus/medical_record/medical_record.proto";
@@ -341,6 +343,22 @@ service Openapi{
       body: "*"
     };
   };
+
+
+  // 证候字典搜索
+  rpc SyndromeSearch(apollo.syndrome.Syndrome) returns(apollo.syndrome.ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/syndrome/search"
+    };
+  };
+
+  // 诊断字典搜索
+  rpc MedicineDiagnosisSearch(apollo.medicine_diagnosis.SearchRequest) returns(apollo.medicine_diagnosis.ListResponse) {
+    option (google.api.http) = {
+      get: "/v1/medicine_diagnosis/search"
+    };
+  };
+}
 
 }
 //认证请求
