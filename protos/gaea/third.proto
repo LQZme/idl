@@ -12,7 +12,7 @@ import "google/api/annotations.proto";
 service ThirdService{
 
   //对接三方完成药品入库
-  rpc createOrUpdate(MedicamentStoreBatchAddRequest) returns(google.protobuf.Empty) {};
+  rpc createOrUpdate(MedicamentStoreFromOutsideRequest) returns(google.protobuf.Empty) {};
 }
 
 message MedicamentStoreFromOutsideRequest{
